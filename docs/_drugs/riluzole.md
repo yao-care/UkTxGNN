@@ -55,7 +55,7 @@ The TxGNN model predicts it may be effective for **bilateral parasagittal pariet
 
 ## Why is This Prediction Reasonable?
 
-According to the Mechanism of Action section of the US FDA-approved prescribing information for riluzole: "The mechanism by which riluzole exerts its therapeutic effects in patients with ALS is unknown." ([DailyMed: Tiglutik (riluzole) prescribing information, EDW PHARMA, INC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=75d68f19-4208-109e-e053-2991aa0ac857), label version 2026-07-27; accessed 2026-11-19.) Riluzole is widely understood to reduce glutamate-mediated excitotoxicity, and it is the established disease-modifying treatment for ALS, where it modestly prolongs survival.
+ChEMBL (EMBL-EBI) records the mechanism of action of riluzole as: Sodium channel alpha subunit blocker ([ChEMBL CHEMBL744 (riluzole): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL744), CC BY-SA 3.0; accessed 2026-12-01.) Riluzole is widely understood to reduce glutamate-mediated excitotoxicity, and it is the established disease-modifying treatment for ALS, where it modestly prolongs survival.
 
 Polymicrogyria is a malformation of cortical development. Riluzole's glutamate-modulating activity could plausibly relate to the cortical hyperexcitability seen in such malformations, but this is speculative. No mechanistic link is supported by the data compiled, and the very high TxGNN score is the only basis for the prediction.
 
@@ -133,7 +133,7 @@ Below is the review log for this page: statements checked against the official d
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
-| 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Tiglutik (riluzole) prescribing information, EDW PHARMA, INC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=75d68f19-4208-109e-e053-2991aa0ac857) |
+| 2026-12-01 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-12-01; earlier version kept in the record) | [ChEMBL CHEMBL744 (riluzole): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL744) |
 | 2026-11-24 | Corrected: "The licence number shown is not in the usual MHRA "PL" format, and the dosage form and approved indication text were not available in the data compiled." | Corrected | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
 
 <!-- review:end log -->

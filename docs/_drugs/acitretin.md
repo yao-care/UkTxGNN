@@ -55,7 +55,7 @@ The TxGNN model predicts it may be effective for **acne (disease)**, with **1 cl
 
 ## Why is This Prediction Reasonable?
 
-According to the Clinical Pharmacology section of the US FDA-approved prescribing information for acitretin: "The mechanism of action of acitretin is unknown." ([DailyMed: acitretin prescribing information, AvKARE](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6af396c2-af3e-436d-ba9a-583637495910), label version 2026-10-20; accessed 2026-11-19.) Based on the literature retrieved, acitretin is a second-generation oral retinoid that modulates keratinocyte differentiation and proliferation and has anti-inflammatory effects. Retinoids as a class are known to reduce sebaceous gland activity. However, this is best established for isotretinoin, not acitretin.
+ChEMBL (EMBL-EBI) records the mechanism of action of acitretin as: Retinoid receptor agonist ([ChEMBL CHEMBL1131 (acitretin): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1131), CC BY-SA 3.0; accessed 2026-12-01.) Based on the literature retrieved, acitretin is a second-generation oral retinoid that modulates keratinocyte differentiation and proliferation and has anti-inflammatory effects. Retinoids as a class are known to reduce sebaceous gland activity. However, this is best established for isotretinoin, not acitretin.
 
 The TxGNN term "acne (disease)" appears to be conflated with acne inversa (hidradenitis suppurativa), which is the context of most of the acitretin evidence retrieved. Follicular occlusion and inflammation in hidradenitis suppurativa and nodulocystic acne could plausibly respond to retinoid-mediated normalisation of follicular keratinisation. Acitretin is not a standard therapy for common acne vulgaris. Its teratogenicity, with a long-lasting risk and a contraception requirement of about three years after treatment, strongly limits its use in women of childbearing potential.
 
@@ -154,7 +154,7 @@ Below is the review log for this page: statements checked against the official d
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-24 | Removed: "The data compiled for this report show one valid single-ingredient authorisation" | Corrected (revised 2026-11-24; earlier version kept in the record) | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
-| 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: acitretin prescribing information, AvKARE](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6af396c2-af3e-436d-ba9a-583637495910) |
+| 2026-12-01 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-12-01; earlier version kept in the record) | [ChEMBL CHEMBL1131 (acitretin): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1131) |
 | 2026-11-24 | Corrected: "The original licensed indication, mechanism of action data, and SmPC warnings and contraindications for the UK product" | Corrected | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
 
 <!-- review:end log -->

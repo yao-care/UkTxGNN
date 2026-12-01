@@ -55,7 +55,7 @@ The TxGNN model predicts it may be relevant to **elevated plasma zinc**, but the
 
 ## Why is This Prediction Reasonable?
 
-According to the Mechanism of Action section of the US FDA-approved prescribing information for norgestimate and ethinyl estradiol (a combination product containing norgestimate): "While the combination of ethinyl estradiol and norgestimate increases sex hormone-binding globulin (SHBG) and decreases free testosterone, the relationship between these changes and a decrease in the severity of facial acne in otherwise healthy women with this skin condition has not been established." ([DailyMed: Tri-Sprintec (norgestimate and ethinyl estradiol) prescribing information, Preferred Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1f8b9aad-f31f-4cda-861d-c08a977fc923), label version 2026-10-12; accessed 2026-11-19.) Based on known information, norgestimate is a progestin that is normally combined with ethinylestradiol in oral contraceptive products.
+ChEMBL (EMBL-EBI) records the mechanism of action of norgestimate as: Progesterone receptor agonist ([ChEMBL CHEMBL1200934 (norgestimate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200934), CC BY-SA 3.0; accessed 2026-12-01.) Based on known information, norgestimate is a progestin that is normally combined with ethinylestradiol in oral contraceptive products.
 
 No established mechanistic link to elevated plasma zinc has been identified. The only support is the high TxGNN TxGNN model (deep learning) score. Oral contraceptive oestrogens are known to raise serum copper and may modestly alter circulating zinc. This is a general hormonal effect on trace-element binding proteins rather than a documented therapeutic action.
 
@@ -146,7 +146,7 @@ Below is the review log for this page: statements checked against the official d
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-24 | Removed: "The product is a single-ingredient-listed authorisation record that is currently valid" | Corrected (revised 2026-11-24; earlier version kept in the record) | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
-| 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Tri-Sprintec (norgestimate and ethinyl estradiol) prescribing information, Preferred Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1f8b9aad-f31f-4cda-861d-c08a977fc923) |
+| 2026-12-01 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-12-01; earlier version kept in the record) | [ChEMBL CHEMBL1200934 (norgestimate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200934) |
 | 2026-11-24 | Corrected: "Approved indication text and dosage form for the UK authorisation" | Corrected | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
 
 <!-- review:end log -->
