@@ -58,7 +58,7 @@ Capreomycin is an injectable antibiotic used against mycobacterial infection. Th
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism of action data is not available in the data compiled for this report. Capreomycin is a cyclic peptide antibiotic that is generally understood to act by binding bacterial ribosomes and inhibiting protein synthesis.
+ChEMBL (EMBL-EBI) records the mechanism of action of capreomycin as: 70S ribosome inhibitor ([ChEMBL CHEMBL2218913 (capreomycin sulfate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2218913), CC BY-SA 3.0; accessed 2026-12-01.) Capreomycin is a cyclic peptide antibiotic that is generally understood to act by binding bacterial ribosomes and inhibiting protein synthesis.
 
 Gout is driven by urate crystal-induced inflammation, which has no obvious connection to this antibacterial action. No mechanistic link has been established. The high TxGNN score (0.9991) is a model-based output only, so this prediction should be treated as a hypothesis, not as a reasoned repurposing opportunity.
 
@@ -132,12 +132,13 @@ The prediction is supported only by a model score, with no clinical trials or pu
 
 ## Review Log
 
-Below is the review log for this page: statements checked against the official data this site uses (the NHSBSA BNF prescribing code list; MHRA licence status is not included in it). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against the official data this site uses (the NHSBSA BNF prescribing code list; MHRA licence status is not included in it). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-24 | Removed: "The data compiled for this report records one valid single-ingredient licence for an injectable capreomycin product (1 g vial). The licence " | Corrected (revised 2026-11-24; earlier version kept in the record) | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
 | 2026-11-24 | Corrected: "Confirmation of the UK authorisation details, dosage form and route" | Corrected | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
+| 2026-12-01 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL2218913 (capreomycin sulfate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2218913) |
 
 <!-- review:end log -->
 

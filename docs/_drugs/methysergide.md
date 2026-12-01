@@ -61,7 +61,7 @@ The TxGNN model predicts it may be useful for **migraine with brainstem aura**. 
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism of action data are not available in the data compiled for this report. Methysergide is generally characterised as a 5-HT2 receptor antagonist, and serotonergic and platelet-based hypotheses of migraine fit with this pharmacology.
+ChEMBL (EMBL-EBI) records the mechanism of action of methysergide as: Serotonin 2b (5-HT2b) receptor antagonist; Serotonin 1a (5-HT1a) receptor partial agonist; Serotonin 2c (5-HT2c) receptor antagonist ([ChEMBL CHEMBL1200938 (methysergide maleate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200938), CC BY-SA 3.0; accessed 2026-12-01.) Methysergide is generally characterised as a 5-HT2 receptor antagonist, and serotonergic and platelet-based hypotheses of migraine fit with this pharmacology.
 
 Migraine with brainstem aura is a subtype of migraine, so evidence of a preventive effect in migraine more broadly might apply indirectly. However, none of the cited studies examines this subtype specifically. Methysergide has vasoconstrictive properties, which may call for caution in aura subtypes involving brainstem or vertebrobasilar symptoms.
 
@@ -134,12 +134,13 @@ The prediction score is very high, but no study directly addresses migraine with
 
 ## Review Log
 
-Below is the review log for this page: statements checked against the official data this site uses (the NHSBSA BNF prescribing code list; MHRA licence status is not included in it). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against the official data this site uses (the NHSBSA BNF prescribing code list; MHRA licence status is not included in it). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-24 | Removed: "One valid single-ingredient licence is listed" | Corrected (revised 2026-11-24; earlier version kept in the record) | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
 | 2026-11-25 | Corrected: "Methysergide is a serotonin receptor antagonist that is currently marketed in the UK." | Corrected | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
+| 2026-12-01 | "Detailed mechanism of action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1200938 (methysergide maleate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200938) |
 
 <!-- review:end log -->
 

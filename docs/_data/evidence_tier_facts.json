@@ -1898,7 +1898,7 @@
     "i": "nasal cavity disease",
     "lt": 33,
     "lv": 33,
-    "r": 2,
+    "r": 3,
     "rs": "Corrected: \"Dihydrocodeine is an opioid analgesic and cough suppressant that is marketed in the UK, mostly in…",
     "x": 0
    },
@@ -2272,7 +2272,7 @@
     "i": "allergic urticaria",
     "lt": 23,
     "lv": 23,
-    "r": 1,
+    "r": 2,
     "rs": "Removed: \"The data compiled for this report list one valid single-ingredient licence for cyclizine\"",
     "x": 0
    },
@@ -2525,7 +2525,7 @@
     "i": "manic bipolar affective disorder",
     "lt": 20,
     "lv": 20,
-    "r": 2,
+    "r": 3,
     "rs": "Corrected: \"SmPC warnings and contraindications (currently missing), as well as the authorised indications…",
     "x": 0
    },
@@ -2580,7 +2580,7 @@
     "i": "epiglottitis",
     "lt": 19,
     "lv": 19,
-    "r": 2,
+    "r": 3,
     "rs": "Corrected: \"Approved indication and dosage form for the UK authorisation\"",
     "x": 0
    },
@@ -2690,7 +2690,7 @@
     "i": "rosacea conjunctivitis",
     "lt": 18,
     "lv": 18,
-    "r": 2,
+    "r": 3,
     "rs": "Corrected: \"The approved indication text and PL number for the UK authorisation\"",
     "x": 0
    },
@@ -3174,7 +3174,7 @@
     "i": "Rasmussen subacute encephalitis",
     "lt": 13,
     "lv": 13,
-    "r": 2,
+    "r": 3,
     "rs": "Corrected: \"Confirmation of the licensed indication and product details for the UK authorisation\"",
     "x": 0
    },
@@ -3625,7 +3625,7 @@
     "i": "nephrogenic syndrome of inappropriate antidiuresis",
     "lt": 9,
     "lv": 9,
-    "r": 4,
+    "r": 5,
     "rs": "Corrected: \"Not stated in the licence data compiled for this report\"",
     "x": 0
    },
@@ -4483,7 +4483,7 @@
     "i": "hypotrichosis simplex of the scalp",
     "lt": 6,
     "lv": 6,
-    "r": 2,
+    "r": 3,
     "rs": "Corrected: \" Original Indication  Temporary relief of eye redness (vasoconstrictor eye drops; the…",
     "x": 0
    },
@@ -4538,7 +4538,7 @@
     "i": "rheumatoid arthritis",
     "lt": 6,
     "lv": 6,
-    "r": 2,
+    "r": 3,
     "rs": "Corrected: \"Piperacillin is a beta-lactam antibiotic, marketed in the UK as an injectable (including the…",
     "x": 0
    },
@@ -5132,7 +5132,7 @@
     "i": "drug-induced osteoporosis",
     "lt": 4,
     "lv": 4,
-    "r": 2,
+    "r": 3,
     "rs": "Corrected: \" Original Indication  Ascaridiasis and ancylostomiasis (relations recorded in the knowledge…",
     "x": 1
    },
@@ -5209,7 +5209,7 @@
     "i": "hypervitaminosis",
     "lt": 4,
     "lv": 4,
-    "r": 2,
+    "r": 3,
     "rs": "Corrected: \"Label warnings and contraindications (SmPC/BNF), and verification of the UK authorisation and its…",
     "x": 0
    },
@@ -5495,7 +5495,7 @@
     "i": "gout",
     "lt": 2,
     "lv": 2,
-    "r": 2,
+    "r": 3,
     "rs": "Corrected: \"Confirmation of the UK authorisation details, dosage form and route\"",
     "x": 0
    },
@@ -5660,7 +5660,7 @@
     "i": "hereditary hemochromatosis",
     "lt": 2,
     "lv": 2,
-    "r": 2,
+    "r": 3,
     "rs": "Corrected: \"Methyl aminolevulinate (MAL) is a topical photosensitiser prodrug used in photodynamic therapy…",
     "x": 0
    },
@@ -5671,7 +5671,7 @@
     "i": "migraine with brainstem aura",
     "lt": 2,
     "lv": 2,
-    "r": 2,
+    "r": 3,
     "rs": "Corrected: \"Methysergide is a serotonin receptor antagonist that is currently marketed in the UK.\"",
     "x": 5
    },

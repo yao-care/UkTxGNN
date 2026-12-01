@@ -61,7 +61,7 @@ The TxGNN model predicts it may be effective for **Rasmussen subacute encephalit
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism of action data is not available. Based on its drug class, procyclidine is a muscarinic antagonist. It is used in parkinsonism and dystonia to restore the balance between cholinergic and dopaminergic signalling in the basal ganglia.
+ChEMBL (EMBL-EBI) records the mechanism of action of procyclidine as: Muscarinic acetylcholine receptor M1 antagonist ([ChEMBL CHEMBL1761 (procyclidine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1761), CC BY-SA 3.0; accessed 2026-12-01.) Based on its drug class, procyclidine is a muscarinic antagonist. It is used in parkinsonism and dystonia to restore the balance between cholinergic and dopaminergic signalling in the basal ganglia.
 
 Rasmussen encephalitis is a different kind of condition. It is a chronic, immune-mediated, T-cell-driven inflammation of one brain hemisphere, causing focal seizures and progressive atrophy. Blocking muscarinic receptors does not address this inflammation. The very high score of 0.9974 comes from the TxGNN model (deep learning) and may reflect similarities the model learned between related diseases, not biological evidence.
 
@@ -158,12 +158,13 @@ The top prediction, Rasmussen encephalitis, has no trial or literature support (
 
 ## Review Log
 
-Below is the review log for this page: statements checked against the official data this site uses (the NHSBSA BNF prescribing code list; MHRA licence status is not included in it). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against the official data this site uses (the NHSBSA BNF prescribing code list; MHRA licence status is not included in it). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-24 | Corrected: "&#124; Original Indication &#124; Parkinson's disease and related parkinsonian and dystonic disorders (from the knowledge graph; no indication text is recorded on the UK authorisation data) &#124;" | Corrected | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
 | 2026-11-24 | Corrected: "Confirmation of the licensed indication and product details for the UK authorisation" | Corrected | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
+| 2026-12-01 | "Detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1761 (procyclidine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1761) |
 
 <!-- review:end log -->
 

@@ -66,7 +66,7 @@ but there are **no clinical trials and no publications** supporting this predict
 
 ## Why is This Prediction Reasonable?
 
-Currently, detailed mechanism of action data is not available from the data compiled for this report. Based on known pharmacology, naphazoline is a topical alpha-adrenergic agonist. It acts on alpha-1A, alpha-2A and alpha-2C adrenoceptors and narrows blood vessels, which is why it is used in decongestant eye drops.
+ChEMBL (EMBL-EBI) records the mechanism of action of naphazoline as: Adrenergic receptor alpha agonist ([ChEMBL CHEMBL1706 (naphazoline hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1706), CC BY-SA 3.0; accessed 2026-12-01.) Based on known pharmacology, naphazoline is a topical alpha-adrenergic agonist. It acts on alpha-1A, alpha-2A and alpha-2C adrenoceptors and narrows blood vessels, which is why it is used in decongestant eye drops.
 
 On review, **the prediction is not biologically plausible**. Local vasoconstriction is not a recognised way to promote hair growth, and it could in theory reduce blood flow to hair follicles. Established hair-loss treatments act through different pathways: minoxidil (a vasodilator and potassium channel opener), finasteride, and JAK inhibitors.
 
@@ -142,12 +142,13 @@ The prediction rests on a model score alone (L5). There are no trials or relevan
 
 ## Review Log
 
-Below is the review log for this page: statements checked against the official data this site uses (the NHSBSA BNF prescribing code list; MHRA licence status is not included in it). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against the official data this site uses (the NHSBSA BNF prescribing code list; MHRA licence status is not included in it). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-24 | Removed: "This is a single-ingredient authorisation record for a witch hazel (hamamelis) and naphazoline eye drop product" | Corrected (revised 2026-11-24; earlier version kept in the record) | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
 | 2026-11-24 | Corrected: "&#124; Original Indication &#124; Temporary relief of eye redness (vasoconstrictor eye drops; the authorisation record contains no indication text) &#124;" | Corrected | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
+| 2026-12-01 | "Currently, detailed mechanism of action data is not available from the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1706 (naphazoline hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1706) |
 
 <!-- review:end log -->
 

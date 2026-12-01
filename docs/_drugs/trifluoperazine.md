@@ -62,7 +62,7 @@ but there are **no registered clinical trials** and the **20 publications** comp
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism of action data is not available in the data compiled for this report. From general knowledge of the drug class (not from the supplied data), trifluoperazine is a phenothiazine antipsychotic whose main pharmacology is dopamine D2 receptor antagonism. D2 blockade is the mechanism shared by antipsychotics used to treat acute mania, which makes the prediction plausible.
+ChEMBL (EMBL-EBI) records the mechanism of action of trifluoperazine as: Serotonin 2a (5-HT2a) receptor antagonist; Serotonin 2c (5-HT2c) receptor antagonist; D2-like dopamine receptor antagonist ([ChEMBL CHEMBL1257040 (trifluoperazine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1257040), CC BY-SA 3.0; accessed 2026-12-01.) From general knowledge of the drug class (not from the supplied data), trifluoperazine is a phenothiazine antipsychotic whose main pharmacology is dopamine D2 receptor antagonism. D2 blockade is the mechanism shared by antipsychotics used to treat acute mania, which makes the prediction plausible.
 
 Schizophrenia and manic episodes of bipolar disorder both involve psychotic and behavioural symptoms that respond to antipsychotics. The high TxGNN score probably reflects trifluoperazine's similarity to other antipsychotics already used in mania. It is a computational prediction and not clinical evidence for trifluoperazine itself. None of the supplied records shows trifluoperazine tested specifically in bipolar mania.
 
@@ -182,12 +182,13 @@ The prediction rests on a high model score and class-level pharmacology. No clin
 
 ## Review Log
 
-Below is the review log for this page: statements checked against the official data this site uses (the NHSBSA BNF prescribing code list; MHRA licence status is not included in it). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against the official data this site uses (the NHSBSA BNF prescribing code list; MHRA licence status is not included in it). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-24 | Removed: "The licence record gives no dosage form or approved indication text" | Corrected (revised 2026-11-24; earlier version kept in the record) | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
 | 2026-11-24 | Corrected: "SmPC warnings and contraindications (currently missing), as well as the authorised indications and dosage form for the UK product" | Corrected | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
+| 2026-12-01 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1257040 (trifluoperazine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1257040) |
 
 <!-- review:end log -->
 

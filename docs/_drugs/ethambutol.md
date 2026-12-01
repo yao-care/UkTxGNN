@@ -55,7 +55,7 @@ The TxGNN model predicts it may be effective for **epiglottitis**, but there are
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism of action data are not available in the data compiled for this report. Based on known pharmacology, ethambutol is an anti-mycobacterial agent that inhibits arabinosyl transferase (embCAB), disrupting arabinogalactan synthesis in the mycobacterial cell wall. Its efficacy in pulmonary tuberculosis is well established.
+ChEMBL (EMBL-EBI) records the mechanism of action of ethambutol as: Arabinosyltransferase A inhibitor ([ChEMBL CHEMBL3140361 (ethambutol hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3140361), CC BY-SA 3.0; accessed 2026-12-01.) Based on known pharmacology, ethambutol is an anti-mycobacterial agent that inhibits arabinosyl transferase (embCAB), disrupting arabinogalactan synthesis in the mycobacterial cell wall. Its efficacy in pulmonary tuberculosis is well established.
 
 The only supporting literature concerns laryngeal tuberculosis, in which the epiglottis can be affected. Ethambutol is used there as one component of standard multi-drug anti-tuberculous regimens. Any benefit would therefore be limited to tuberculous involvement of the epiglottis, which is essentially the existing indication at a different anatomical site.
 
@@ -154,12 +154,13 @@ The only supporting evidence is a single case series on laryngeal tuberculosis, 
 
 ## Review Log
 
-Below is the review log for this page: statements checked against the official data this site uses (the NHSBSA BNF prescribing code list; MHRA licence status is not included in it). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against the official data this site uses (the NHSBSA BNF prescribing code list; MHRA licence status is not included in it). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-24 | Removed: "Only one single-ingredient authorisation is recorded, and its status is valid" | Corrected (revised 2026-11-24; earlier version kept in the record) | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
 | 2026-11-24 | Corrected: "Approved indication and dosage form for the UK authorisation" | Corrected | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
+| 2026-12-01 | "Detailed mechanism of action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL3140361 (ethambutol hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3140361) |
 
 <!-- review:end log -->
 

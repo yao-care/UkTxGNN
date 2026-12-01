@@ -65,7 +65,7 @@ The TxGNN model predicts it may be relevant to **nasal cavity disease**, but **n
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism of action data are not available in the data compiled for this report. Dihydrocodeine is an opioid with analgesic and antitussive effects, so its action is on pain and cough pathways rather than on nasal tissue itself.
+ChEMBL (EMBL-EBI) records the mechanism of action of dihydrocodeine as: Mu opioid receptor agonist ([ChEMBL CHEMBL2062266 (dihydrocodeine bitartrate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2062266), CC BY-SA 3.0; accessed 2026-12-01.) Dihydrocodeine is an opioid with analgesic and antitussive effects, so its action is on pain and cough pathways rather than on nasal tissue itself.
 
 The prediction may reflect the fact that dihydrocodeine-containing products are used for symptom relief in upper-airway conditions such as colds and rhinitis. If so, the model may be recognising existing symptomatic use rather than a new disease-modifying indication. This is an interpretation only: no study in the compiled data tests dihydrocodeine in nasal cavity disease, and the mechanistic link has not been assessed further.
 
@@ -149,12 +149,13 @@ The prediction is supported only by a very high model score, with no trials or p
 
 ## Review Log
 
-Below is the review log for this page: statements checked against the official data this site uses (the NHSBSA BNF prescribing code list; MHRA licence status is not included in it). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against the official data this site uses (the NHSBSA BNF prescribing code list; MHRA licence status is not included in it). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-24 | Removed: "Twenty single-ingredient licence records are listed as valid in the local data, and the list may be partial" | Corrected (revised 2026-11-24; earlier version kept in the record) | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
 | 2026-11-25 | Corrected: "Dihydrocodeine is an opioid analgesic and cough suppressant that is marketed in the UK, mostly in combination products for cold, flu and pain relief." | Corrected | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
+| 2026-12-01 | "Detailed mechanism of action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL2062266 (dihydrocodeine bitartrate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2062266) |
 
 <!-- review:end log -->
 

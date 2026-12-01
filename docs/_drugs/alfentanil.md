@@ -62,7 +62,7 @@ but there are currently **no clinical trials** and **no publications** supportin
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism of action data is not available in the data compiled for this report. Based on known pharmacology, alfentanil is a short-acting mu-opioid receptor agonist. Its efficacy in anaesthesia and analgesia is established, but this does not obviously carry over to NSIAD.
+ChEMBL (EMBL-EBI) records the mechanism of action of alfentanil as: Mu opioid receptor agonist ([ChEMBL CHEMBL1200531 (alfentanil hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200531), CC BY-SA 3.0; accessed 2026-12-01.) Based on known pharmacology, alfentanil is a short-acting mu-opioid receptor agonist. Its efficacy in anaesthesia and analgesia is established, but this does not obviously carry over to NSIAD.
 
 NSIAD is caused by gain-of-function mutations in the vasopressin V2 receptor (AVPR2). These cause water retention and low blood sodium (hyponatraemia) independent of vasopressin. Opioids can influence vasopressin release in the brain: kappa-opioid agonists tend to suppress it, whereas mu-opioids are often associated with antidiuresis.
 
@@ -135,7 +135,7 @@ The prediction rests only on a high model score (L5). There are no trials or pub
 
 ## Review Log
 
-Below is the review log for this page: statements checked against the official data this site uses (the NHSBSA BNF prescribing code list; MHRA licence status is not included in it). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against the official data this site uses (the NHSBSA BNF prescribing code list; MHRA licence status is not included in it). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
@@ -143,6 +143,7 @@ Below is the review log for this page: statements checked against the official d
 | 2026-11-24 | Corrected: "Licensed indication text and dosage form for the UK authorisation" | Corrected | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
 | 2026-11-24 | Corrected: "&#124; Original Indication &#124; Not stated in the licence data compiled for this report (general use: anaesthesia and analgesia) &#124;" | Corrected | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
 | 2026-11-24 | Corrected: "Not stated in the licence data compiled for this report" | Corrected | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
+| 2026-12-01 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1200531 (alfentanil hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200531) |
 
 <!-- review:end log -->
 

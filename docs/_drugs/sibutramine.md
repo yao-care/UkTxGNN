@@ -55,7 +55,7 @@ The TxGNN model predicts it may be effective for **hypervitaminosis**, but there
 
 ## Why is This Prediction Reasonable?
 
-Currently, detailed mechanism of action data is not available. Based on known information, sibutramine is a serotonin-noradrenaline reuptake inhibitor (SNRI) that was used for appetite suppression, and its use in obesity is its established role.
+ChEMBL (EMBL-EBI) records the mechanism of action of sibutramine as: Monoamine transporter inhibitor ([ChEMBL CHEMBL3989830 (sibutramine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3989830), CC BY-SA 3.0; accessed 2026-12-01.) Based on known information, sibutramine is a serotonin-noradrenaline reuptake inhibitor (SNRI) that was used for appetite suppression, and its use in obesity is its established role.
 
 No plausible mechanistic link to hypervitaminosis has been identified. Hypervitaminosis results from excess vitamin intake and is managed by stopping the offending supplement and providing supportive care. An appetite suppressant has no obvious role in this process. The high score (0.9998) comes from the TxGNN model (deep learning) and may reflect similarities the model learned between related diseases, not biological evidence. It has no clinical or literature support.
 
@@ -137,12 +137,13 @@ The prediction is supported only by a model score, with no trials, no publicatio
 
 ## Review Log
 
-Below is the review log for this page: statements checked against the official data this site uses (the NHSBSA BNF prescribing code list; MHRA licence status is not included in it). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against the official data this site uses (the NHSBSA BNF prescribing code list; MHRA licence status is not included in it). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-24 | Removed: "The marketed status and the single authorisation should be checked against the MHRA register before any decision relies on them" | Corrected (revised 2026-11-24; earlier version kept in the record) | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
 | 2026-11-24 | Corrected: "Label warnings and contraindications (SmPC/BNF), and verification of the UK authorisation and its current regulatory status" | Corrected | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
+| 2026-12-01 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL3989830 (sibutramine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3989830) |
 
 <!-- review:end log -->
 

@@ -66,7 +66,7 @@ This report therefore focuses on acne and briefly compares the other predictions
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism of action data are not available in the compiled data. Based on known information, MAL is a prodrug that is converted to protoporphyrin IX (PpIX) through the haem biosynthesis pathway. After illumination with red light, PpIX generates reactive oxygen species that destroy the target cells.
+ChEMBL (EMBL-EBI) records the mechanism of action of methyl aminolevulinate as: DNA inhibitor ([ChEMBL CHEMBL1201093 (methyl aminolevulinate hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201093), CC BY-SA 3.0; accessed 2026-12-01.) Based on known information, MAL is a prodrug that is converted to protoporphyrin IX (PpIX) through the haem biosynthesis pathway. After illumination with red light, PpIX generates reactive oxygen species that destroy the target cells.
 
 For acne, MAL is taken up by sebaceous glands and *Cutibacterium acnes*, where it is converted to PpIX. Light activation may reduce sebaceous gland activity and bacterial load. This is a plausible extension of MAL-PDT from hyperproliferative skin lesions to a pilosebaceous disease.
 
@@ -160,12 +160,13 @@ Please refer to the SmPC and BNF for full warnings and contraindications. Trial 
 
 ## Review Log
 
-Below is the review log for this page: statements checked against the official data this site uses (the NHSBSA BNF prescribing code list; MHRA licence status is not included in it). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against the official data this site uses (the NHSBSA BNF prescribing code list; MHRA licence status is not included in it). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-24 | Removed: "Both authorisations are valid single-ingredient products" | Corrected (revised 2026-11-24; earlier version kept in the record) | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
 | 2026-11-25 | Corrected: "Methyl aminolevulinate (MAL) is a topical photosensitiser prodrug used in photodynamic therapy (PDT) of the skin, marketed in the UK as Metvix cream 16%." | Corrected | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
+| 2026-12-01 | "Detailed mechanism of action data are not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1201093 (methyl aminolevulinate hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201093) |
 
 <!-- review:end log -->
 

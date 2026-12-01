@@ -65,7 +65,7 @@ The TxGNN model predicts it may be effective for **drug-induced osteoporosis**, 
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism of action data are not available for this report. Levamisole is generally described as an immunomodulator and cholinergic agonist, but that description is not supported by the data compiled here.
+ChEMBL (EMBL-EBI) records the mechanism of action of levamisole as: Nicotinic acetylcholine receptor alpha subunit agonist ([ChEMBL CHEMBL1770 (levamisole hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1770), CC BY-SA 3.0; accessed 2026-12-01.) Levamisole is generally described as an immunomodulator and cholinergic agonist, but that description is not supported by the data compiled here.
 
 Levamisole is used against parasitic worm infections. Nothing in the data compiled for this report connects those infections, or levamisole's immune effects, to bone metabolism. The very high TxGNN score (1.0000) comes from the TxGNN model (deep learning) and may reflect similarities the model learned between related diseases, not biological or clinical evidence. At present the prediction should be treated as a hypothesis only.
 
@@ -138,12 +138,13 @@ The prediction rests on the model score alone. No trials or publications address
 
 ## Review Log
 
-Below is the review log for this page: statements checked against the official data this site uses (the NHSBSA BNF prescribing code list; MHRA licence status is not included in it). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against the official data this site uses (the NHSBSA BNF prescribing code list; MHRA licence status is not included in it). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-24 | Removed: "This is a single-ingredient product record. The list is complete (1 of 1)." | Corrected (revised 2026-11-24; earlier version kept in the record) | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
 | 2026-11-24 | Corrected: "&#124; Original Indication &#124; Ascaridiasis and ancylostomiasis (relations recorded in the knowledge graph; no approved indication text is available in the UK licence record) &#124;" | Corrected | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
+| 2026-12-01 | "Detailed mechanism of action data are not available for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1770 (levamisole hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1770) |
 
 <!-- review:end log -->
 
