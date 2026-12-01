@@ -403,7 +403,7 @@
     "i": "seborrheic keratosis",
     "lt": 19,
     "lv": 19,
-    "r": 2,
+    "r": 3,
     "rs": "Corrected: \"The licensed indication, dosage form and SmPC warnings and contraindications for the UK product\"",
     "x": 0
    },
@@ -579,7 +579,7 @@
     "i": "gastroparesis (disease)",
     "lt": 22,
     "lv": 22,
-    "r": 3,
+    "r": 4,
     "rs": "Corrected: \"marketed in the UK in single-ingredient liquid and powder products,\"",
     "x": 0
    },
@@ -1568,7 +1568,7 @@
     "i": "feline acquired immunodeficiency syndrome",
     "lt": 43,
     "lv": 43,
-    "r": 1,
+    "r": 2,
     "rs": "Removed: \"Both authorisations are valid single-ingredient entries\"",
     "x": 0
    },
@@ -2019,7 +2019,7 @@
     "i": "Prinzmetal angina",
     "lt": 29,
     "lv": 29,
-    "r": 1,
+    "r": 2,
     "rs": "Corrected: \"Olmesartan is an angiotensin II receptor blocker (ARB) with a UK marketing authorisation for its…",
     "x": 0
    },
@@ -2316,7 +2316,7 @@
     "i": "malignant hypertensive renal disease",
     "lt": 23,
     "lv": 23,
-    "r": 2,
+    "r": 3,
     "rs": "Removed: \"for the four UK authorisations\"",
     "x": 0
    },

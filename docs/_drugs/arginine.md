@@ -5,7 +5,7 @@ parent: Moderate Evidence (L3-L4)
 nav_order: 70
 evidence_level: L4
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Arginine: predicted new indication Gastroparesis (evidence level L4). Approved use: Not available in the data compiled for this report"
 monitor_inn: "Arginine"
 predicted_indications: ["gastroparesis (disease)"]
@@ -62,7 +62,7 @@ Evidence is therefore limited to a model prediction plus a plausible mechanistic
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism of action data for arginine is not available in the data compiled for this report. Based on known biochemistry, arginine is the substrate for neuronal nitric oxide synthase (nNOS), which produces nitric oxide (NO). NO is the main inhibitory neurotransmitter responsible for gastric fundic accommodation and pyloric relaxation.
+According to the Clinical Pharmacology section of the US FDA-approved prescribing information for arginine: "Intravenous infusion of R-Gene ® 10 often induces a pronounced rise in the plasma level of human growth hormone (HGH) in subjects with intact pituitary function. This rise is usually diminished or absent in patients with impairment of this function." ([DailyMed: R-Gene (arginine hydrochloride) prescribing information, Pharmacia & Upjohn Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6accf33f-9841-4327-8923-93c42020ef12), label version 2024-04-02; accessed 2026-12-01.) Based on known biochemistry, arginine is the substrate for neuronal nitric oxide synthase (nNOS), which produces nitric oxide (NO). NO is the main inhibitory neurotransmitter responsible for gastric fundic accommodation and pyloric relaxation.
 
 Preclinical work in mice (PMID 25057793) found that glucocorticoid-induced gastroparesis was associated with depletion of L-arginine, and that L-arginine supplementation reversed the delayed gastric emptying. Other animal studies describe impaired nitrergic relaxation of the pyloric sphincter in a Parkinson's disease rat model (PMID 35380456) and myenteric neuropathy in diabetic rats (PMID 18312542). These are consistent with nitrergic dysfunction being a common feature of gastroparesis.
 
@@ -163,13 +163,14 @@ The prediction rests on a computational score and animal data, with no registere
 
 ## Review Log
 
-Below is the review log for this page: statements checked against the official data this site uses (the NHSBSA BNF prescribing code list; MHRA licence status is not included in it). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against the official data this site uses (the NHSBSA BNF prescribing code list; MHRA licence status is not included in it). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-24 | Removed: "Both products are listed as valid, single-ingredient authorisations" | Corrected (revised 2026-11-24; earlier version kept in the record) | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
 | 2026-11-24 | Removed: "for the two UK authorisations" | Corrected (revised 2026-11-24; earlier version kept in the record) | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
 | 2026-11-24 | Corrected: "marketed in the UK in single-ingredient liquid and powder products," | Corrected | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
+| 2026-12-01 | "Detailed mechanism of action data for arginine is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: R-Gene (arginine hydrochloride) prescribing information, Pharmacia & Upjohn Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6accf33f-9841-4327-8923-93c42020ef12) |
 
 <!-- review:end log -->
 
