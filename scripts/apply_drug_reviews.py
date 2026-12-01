@@ -444,6 +444,13 @@ def run(check=False, only=None, touch_date=False):
         _m = _ilu.module_from_spec(_spec)
         _spec.loader.exec_module(_m)
         changed += [f for f in _m.run(only=only, touch_date=touch_date)[0] if f not in changed]
+    if not check:
+        # 2026-12-01（用戶決定「全部改讀頁面」）：搜尋索引的 original 照頁面原適應症同步（scripts/sync_search_index_originals.py）
+        import importlib.util as _ilso
+        _spso = _ilso.spec_from_file_location("sync_search_index_originals", Path(__file__).resolve().parent / "sync_search_index_originals.py")
+        _msso = _ilso.module_from_spec(_spso)
+        _spso.loader.exec_module(_msso)
+        _msso.run()
     return problems, changed
 
 

@@ -610,3 +610,10 @@ python3 scripts/check_seo_docs.py              # 必須 exit 0
   句中劑型逐句對照證據包 tfda.records（Release data-20261116-160902），不全的改成「in several forms, including …」：例 acyclovir（另有錠劑、輸注液、眼藥膏）、fluticasone（不只複方吸入劑）、allantoin（另有 lidocaine 複方）、dihydrocodeine 的「cold, flu」拿掉（複方是 paracetamol 止痛錠）、nefopam「the marketed product is an oral tablet」（另有懸液、注射劑）、cinchocaine「topical ointment」（BNF 1.7 肛門直腸軟膏與栓劑）、charcoal 的 CharcoAid（不在 BNF 清單，改列 Actidose-Aqua、Carbomix、Charcodote）、cysteine 待辦拿掉「the marketed product is a 5 mg tablet」（BNF 清單沒有 cysteine）、carbidopa（noindex）「not available as a standalone licensed medicine … only in fixed-dose combination products」（BNF 另有 Carbidopa 25 mg tablets）。
 - 照留、不改：講別國上市的（estriol「marketed in Europe and Asia」）、歷史事實（dosulepin「formerly one of the most widely prescribed … in the United Kingdom」、chlorpropamide「discontinued from the UK market」，noindex）、不帶國名的一般說法（ramipril、pirenzepine「already marketed」）、azelastine「in clinical use internationally」、要求確認英國供應情況的待辦（nefazodone、rifampicin、tobramycin、dexketoprofen）。
 - 產生器在本機 scratchpad UkTxGNN-r5（wide5.py、edits5.py、gen5.py），未進 repo。正文有變的 77 頁 last_modified_at 改 2026-11-25。
+
+## 搜尋索引的原適應症改讀頁面（2026-12-01）
+
+用戶 2026-12-01 決定「全部改讀頁面」（照 TwTxGNN 第七輪、JpTxGNN 51bc129）：搜尋索引 `docs/data/search-index.json` 的 drugs[].original 以前取自證據包（知識圖譜的英文已知適應症，或收錯品項的適應症），跟頁面對不上，SMART App 與站內搜尋顯示的是這個值。
+- `scripts/sync_search_index_originals.py`：值＝頁面快速總覽「原適應症」列（列名照母目錄 drug_meta_description.py 的 ORIG_LABEL；原文照抄，只拿掉只有連結的「…PDF」與 markdown）；沒有這列用 front matter description 的「<原適應症標籤>：…」；都沒有＝空字串（SMART 顯示「—」）。截 50 字。母目錄 rebuild_search_index.py 會沿用既有 original，同步後重產不會被改回。
+- `scripts/apply_drug_reviews.py`（非 --check）結尾每次跑；`scripts/check_seo_docs.py` 擋索引跟頁面不一致。
+- 2026-12-01 套用：583 個藥中 568 個改變（頁面寫「本地資料未記載」的照抄那句；空字串 41 個）。頁面沒有改。
