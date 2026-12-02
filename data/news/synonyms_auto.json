@@ -1,0 +1,3822 @@
+{
+  "description": "新聞比對用的預測適應症在地同義詞，由 scripts/build_news_synonyms.py 產生（頁面中文名＋claude CLI，過程式檢查）；人工維護的在 synonyms.json。",
+  "generated": "2026-12-02",
+  "synonyms": {
+    "2-hydroxyethyl methacrylate sensitization": {
+      "terms": [
+        "HEMA allergy",
+        "acrylate allergy",
+        "gel nail allergy"
+      ],
+      "sources": {
+        "HEMA allergy": "llm",
+        "acrylate allergy": "llm",
+        "gel nail allergy": "llm"
+      }
+    },
+    "abri amyloidosis": {
+      "terms": [
+        "familial British dementia"
+      ],
+      "sources": {
+        "familial British dementia": "llm"
+      }
+    },
+    "acne keloid": {
+      "terms": [
+        "acne keloidalis nuchae"
+      ],
+      "sources": {
+        "acne keloidalis nuchae": "llm"
+      }
+    },
+    "acute contagious conjunctivitis": {
+      "terms": [
+        "conjunctivitis"
+      ],
+      "sources": {
+        "conjunctivitis": "llm"
+      }
+    },
+    "acute hemorrhagic conjunctivitis": {
+      "terms": [
+        "haemorrhagic conjunctivitis"
+      ],
+      "sources": {
+        "haemorrhagic conjunctivitis": "llm"
+      }
+    },
+    "acute pulmonary heart disease": {
+      "terms": [
+        "pulmonary embolism"
+      ],
+      "sources": {
+        "pulmonary embolism": "llm"
+      }
+    },
+    "aids": {
+      "terms": [
+        "HIV AIDS"
+      ],
+      "sources": {
+        "HIV AIDS": "llm"
+      }
+    },
+    "alcohol withdrawal delirium": {
+      "terms": [
+        "delirium tremens",
+        "the DTs"
+      ],
+      "sources": {
+        "delirium tremens": "llm",
+        "the DTs": "llm"
+      }
+    },
+    "allergic urticaria": {
+      "terms": [
+        "hives",
+        "nettle rash"
+      ],
+      "sources": {
+        "hives": "llm",
+        "nettle rash": "llm"
+      }
+    },
+    "alopecia": {
+      "terms": [
+        "hair loss",
+        "baldness"
+      ],
+      "sources": {
+        "hair loss": "llm",
+        "baldness": "llm"
+      }
+    },
+    "alopecia areata": {
+      "terms": [
+        "patchy hair loss"
+      ],
+      "sources": {
+        "patchy hair loss": "llm"
+      }
+    },
+    "ambras type hypertrichosis universalis congenita": {
+      "terms": [
+        "werewolf syndrome"
+      ],
+      "sources": {
+        "werewolf syndrome": "llm"
+      }
+    },
+    "amebic dysentery": {
+      "terms": [
+        "amoebic dysentery",
+        "amoebiasis"
+      ],
+      "sources": {
+        "amoebic dysentery": "llm",
+        "amoebiasis": "llm"
+      }
+    },
+    "amelocerebrohypohidrotic syndrome": {
+      "terms": [
+        "Kohlschütter-Tönz syndrome"
+      ],
+      "sources": {
+        "Kohlschütter-Tönz syndrome": "llm"
+      }
+    },
+    "anaphylaxis": {
+      "terms": [
+        "anaphylactic shock",
+        "anaphylactic reaction",
+        "severe allergic reaction"
+      ],
+      "sources": {
+        "anaphylactic shock": "llm",
+        "anaphylactic reaction": "llm",
+        "severe allergic reaction": "llm"
+      }
+    },
+    "angioedema": {
+      "terms": [
+        "angio-oedema",
+        "angioneurotic oedema"
+      ],
+      "sources": {
+        "angio-oedema": "llm",
+        "angioneurotic oedema": "llm"
+      }
+    },
+    "angle-closure glaucoma": {
+      "terms": [
+        "closed-angle glaucoma",
+        "narrow-angle glaucoma"
+      ],
+      "sources": {
+        "closed-angle glaucoma": "llm",
+        "narrow-angle glaucoma": "llm"
+      }
+    },
+    "ankylosing spondylitis": {
+      "terms": [
+        "Bechterew's disease"
+      ],
+      "sources": {
+        "Bechterew's disease": "llm"
+      }
+    },
+    "anorectal stricture": {
+      "terms": [
+        "anal stricture",
+        "anal stenosis"
+      ],
+      "sources": {
+        "anal stricture": "llm",
+        "anal stenosis": "llm"
+      }
+    },
+    "antidepressant type abuse": {
+      "terms": [
+        "antidepressant misuse"
+      ],
+      "sources": {
+        "antidepressant misuse": "llm"
+      }
+    },
+    "anxiety disorder": {
+      "terms": [
+        "generalised anxiety disorder"
+      ],
+      "sources": {
+        "generalised anxiety disorder": "llm"
+      }
+    },
+    "aqueous misdirection": {
+      "terms": [
+        "malignant glaucoma"
+      ],
+      "sources": {
+        "malignant glaucoma": "llm"
+      }
+    },
+    "arrhythmogenic right ventricular cardiomyopathy": {
+      "terms": [
+        "ARVC",
+        "arrhythmogenic cardiomyopathy"
+      ],
+      "sources": {
+        "ARVC": "llm",
+        "arrhythmogenic cardiomyopathy": "llm"
+      }
+    },
+    "atopic conjunctivitis": {
+      "terms": [
+        "allergic conjunctivitis"
+      ],
+      "sources": {
+        "allergic conjunctivitis": "llm"
+      }
+    },
+    "attention deficit hyperactivity disorder, inattentive type": {
+      "terms": [
+        "attention deficit disorder",
+        "inattentive ADHD"
+      ],
+      "sources": {
+        "attention deficit disorder": "llm",
+        "inattentive ADHD": "llm"
+      }
+    },
+    "attention deficit-hyperactivity disorder": {
+      "terms": [
+        "ADHD",
+        "attention deficit hyperactivity disorder"
+      ],
+      "sources": {
+        "ADHD": "llm",
+        "attention deficit hyperactivity disorder": "llm"
+      }
+    },
+    "autoimmune hemolytic anemia": {
+      "terms": [
+        "autoimmune haemolytic anaemia",
+        "AIHA"
+      ],
+      "sources": {
+        "autoimmune haemolytic anaemia": "llm",
+        "AIHA": "llm"
+      }
+    },
+    "autonomic nervous system disease": {
+      "terms": [
+        "dysautonomia",
+        "autonomic dysfunction"
+      ],
+      "sources": {
+        "dysautonomia": "llm",
+        "autonomic dysfunction": "llm"
+      }
+    },
+    "autosomal dominant cerebellar ataxia": {
+      "terms": [
+        "spinocerebellar ataxia"
+      ],
+      "sources": {
+        "spinocerebellar ataxia": "llm"
+      }
+    },
+    "bacterial arthritis": {
+      "terms": [
+        "septic arthritis",
+        "infectious arthritis"
+      ],
+      "sources": {
+        "septic arthritis": "llm",
+        "infectious arthritis": "llm"
+      }
+    },
+    "barbiturate abuse": {
+      "terms": [
+        "barbiturate addiction",
+        "barbiturate misuse"
+      ],
+      "sources": {
+        "barbiturate addiction": "llm",
+        "barbiturate misuse": "llm"
+      }
+    },
+    "benign mammary dysplasia": {
+      "terms": [
+        "fibrocystic breast disease"
+      ],
+      "sources": {
+        "fibrocystic breast disease": "llm"
+      }
+    },
+    "benign occipital epilepsy": {
+      "terms": [
+        "Panayiotopoulos syndrome"
+      ],
+      "sources": {
+        "Panayiotopoulos syndrome": "llm"
+      }
+    },
+    "benign shuddering attacks": {
+      "terms": [
+        "shuddering attacks"
+      ],
+      "sources": {
+        "shuddering attacks": "llm"
+      }
+    },
+    "bilateral renal agenesis": {
+      "terms": [
+        "Potter sequence"
+      ],
+      "sources": {
+        "Potter sequence": "llm"
+      }
+    },
+    "bile duct neoplasm": {
+      "terms": [
+        "bile duct cancer",
+        "cholangiocarcinoma"
+      ],
+      "sources": {
+        "bile duct cancer": "llm",
+        "cholangiocarcinoma": "llm"
+      }
+    },
+    "bipolar disorder": {
+      "terms": [
+        "bipolar",
+        "manic depression",
+        "bipolar affective disorder"
+      ],
+      "sources": {
+        "bipolar": "llm",
+        "manic depression": "llm",
+        "bipolar affective disorder": "llm"
+      }
+    },
+    "blepharophimosis-epicanthus inversus-ptosis": {
+      "terms": [
+        "BPES"
+      ],
+      "sources": {
+        "BPES": "llm"
+      }
+    },
+    "blood group incompatibility": {
+      "terms": [
+        "Rh incompatibility"
+      ],
+      "sources": {
+        "Rh incompatibility": "llm"
+      }
+    },
+    "bone paget disease": {
+      "terms": [
+        "Paget's disease of bone",
+        "Paget's disease"
+      ],
+      "sources": {
+        "Paget's disease of bone": "llm",
+        "Paget's disease": "llm"
+      }
+    },
+    "brain aneurysm": {
+      "terms": [
+        "cerebral aneurysm",
+        "aneurysm in the brain"
+      ],
+      "sources": {
+        "cerebral aneurysm": "llm",
+        "aneurysm in the brain": "llm"
+      }
+    },
+    "brain stem infarction": {
+      "terms": [
+        "brainstem stroke",
+        "brain stem stroke"
+      ],
+      "sources": {
+        "brainstem stroke": "llm",
+        "brain stem stroke": "llm"
+      }
+    },
+    "breast fibrocystic disease": {
+      "terms": [
+        "lumpy breasts"
+      ],
+      "sources": {
+        "lumpy breasts": "llm"
+      }
+    },
+    "calcium-alkali syndrome": {
+      "terms": [
+        "milk-alkali syndrome"
+      ],
+      "sources": {
+        "milk-alkali syndrome": "llm"
+      }
+    },
+    "candidiasis": {
+      "terms": [
+        "candida",
+        "yeast infection"
+      ],
+      "sources": {
+        "candida": "llm",
+        "yeast infection": "llm"
+      }
+    },
+    "cardiomyopathy": {
+      "terms": [
+        "heart muscle disease"
+      ],
+      "sources": {
+        "heart muscle disease": "llm"
+      }
+    },
+    "catecholaminergic polymorphic ventricular tachycardia": {
+      "terms": [
+        "CPVT"
+      ],
+      "sources": {
+        "CPVT": "llm"
+      }
+    },
+    "celiac trunk compression syndrome": {
+      "terms": [
+        "median arcuate ligament syndrome",
+        "MALS"
+      ],
+      "sources": {
+        "median arcuate ligament syndrome": "llm",
+        "MALS": "llm"
+      }
+    },
+    "centra precocious puberty 1": {
+      "terms": [
+        "early puberty",
+        "precocious puberty"
+      ],
+      "sources": {
+        "early puberty": "llm",
+        "precocious puberty": "llm"
+      }
+    },
+    "central core myopathy": {
+      "terms": [
+        "central core disease"
+      ],
+      "sources": {
+        "central core disease": "llm"
+      }
+    },
+    "cerebral artery occlusion": {
+      "terms": [
+        "ischaemic stroke",
+        "blocked artery in the brain"
+      ],
+      "sources": {
+        "ischaemic stroke": "llm",
+        "blocked artery in the brain": "llm"
+      }
+    },
+    "cerebral palsy, spastic quadriplegic": {
+      "terms": [
+        "spastic quadriplegia",
+        "quadriplegic cerebral palsy"
+      ],
+      "sources": {
+        "spastic quadriplegia": "llm",
+        "quadriplegic cerebral palsy": "llm"
+      }
+    },
+    "cerebrovascular disorder": {
+      "terms": [
+        "cerebrovascular disease"
+      ],
+      "sources": {
+        "cerebrovascular disease": "llm"
+      }
+    },
+    "cervical disc degenerative disorder": {
+      "terms": [
+        "degenerative disc disease",
+        "cervical spondylosis",
+        "neck arthritis"
+      ],
+      "sources": {
+        "degenerative disc disease": "llm",
+        "cervical spondylosis": "llm",
+        "neck arthritis": "llm"
+      }
+    },
+    "chagas cardiomyopathy": {
+      "terms": [
+        "Chagas disease"
+      ],
+      "sources": {
+        "Chagas disease": "llm"
+      }
+    },
+    "chickenpox": {
+      "terms": [
+        "chicken pox",
+        "varicella"
+      ],
+      "sources": {
+        "chicken pox": "llm",
+        "varicella": "llm"
+      }
+    },
+    "chronic hepatitis b virus infection": {
+      "terms": [
+        "chronic hep B"
+      ],
+      "sources": {
+        "chronic hep B": "llm"
+      }
+    },
+    "chronic hepatitis c virus infection": {
+      "terms": [
+        "chronic hep C"
+      ],
+      "sources": {
+        "chronic hep C": "llm"
+      }
+    },
+    "chronic otitis media": {
+      "terms": [
+        "chronic ear infection"
+      ],
+      "sources": {
+        "chronic ear infection": "llm"
+      }
+    },
+    "chronic pulmonary heart disease": {
+      "terms": [
+        "cor pulmonale"
+      ],
+      "sources": {
+        "cor pulmonale": "llm"
+      }
+    },
+    "chronic rhinosinusitis": {
+      "terms": [
+        "chronic sinusitis"
+      ],
+      "sources": {
+        "chronic sinusitis": "llm"
+      }
+    },
+    "classic stiff person syndrome": {
+      "terms": [
+        "stiff person syndrome"
+      ],
+      "sources": {
+        "stiff person syndrome": "llm"
+      }
+    },
+    "closed-angle glaucoma": {
+      "terms": [
+        "angle closure glaucoma"
+      ],
+      "sources": {
+        "angle closure glaucoma": "llm"
+      }
+    },
+    "coccygodynia": {
+      "terms": [
+        "tailbone pain",
+        "coccydynia"
+      ],
+      "sources": {
+        "tailbone pain": "llm",
+        "coccydynia": "llm"
+      }
+    },
+    "cold urticaria": {
+      "terms": [
+        "cold hives",
+        "cold allergy"
+      ],
+      "sources": {
+        "cold hives": "llm",
+        "cold allergy": "llm"
+      }
+    },
+    "common cold": {
+      "terms": [
+        "cold"
+      ],
+      "sources": {
+        "cold": "llm"
+      }
+    },
+    "common wart": {
+      "terms": [
+        "wart",
+        "warts"
+      ],
+      "sources": {
+        "wart": "llm",
+        "warts": "llm"
+      }
+    },
+    "congenital prothrombin deficiency": {
+      "terms": [
+        "prothrombin deficiency",
+        "factor II deficiency"
+      ],
+      "sources": {
+        "prothrombin deficiency": "llm",
+        "factor II deficiency": "llm"
+      }
+    },
+    "conjunctivitis": {
+      "terms": [
+        "red eye",
+        "sticky eye"
+      ],
+      "sources": {
+        "red eye": "llm",
+        "sticky eye": "llm"
+      }
+    },
+    "contact dermatitis": {
+      "terms": [
+        "allergic contact dermatitis",
+        "irritant contact dermatitis"
+      ],
+      "sources": {
+        "allergic contact dermatitis": "llm",
+        "irritant contact dermatitis": "llm"
+      }
+    },
+    "continuous spikes and waves during sleep": {
+      "terms": [
+        "CSWS",
+        "ESES"
+      ],
+      "sources": {
+        "CSWS": "llm",
+        "ESES": "llm"
+      }
+    },
+    "coronary artery disease": {
+      "terms": [
+        "coronary heart disease",
+        "ischaemic heart disease",
+        "furred arteries"
+      ],
+      "sources": {
+        "coronary heart disease": "llm",
+        "ischaemic heart disease": "llm",
+        "furred arteries": "llm"
+      }
+    },
+    "coronary stenosis": {
+      "terms": [
+        "narrowed coronary arteries",
+        "blocked coronary arteries"
+      ],
+      "sources": {
+        "narrowed coronary arteries": "llm",
+        "blocked coronary arteries": "llm"
+      }
+    },
+    "cystic teratoma": {
+      "terms": [
+        "dermoid cyst"
+      ],
+      "sources": {
+        "dermoid cyst": "llm"
+      }
+    },
+    "cytomegalovirus infection": {
+      "terms": [
+        "cytomegalovirus"
+      ],
+      "sources": {
+        "cytomegalovirus": "llm"
+      }
+    },
+    "dermatitis, atopic": {
+      "terms": [
+        "eczema",
+        "atopic eczema"
+      ],
+      "sources": {
+        "eczema": "llm",
+        "atopic eczema": "llm"
+      }
+    },
+    "dermatofibrosarcoma protuberans": {
+      "terms": [
+        "DFSP"
+      ],
+      "sources": {
+        "DFSP": "llm"
+      }
+    },
+    "diabetic nephropathy": {
+      "terms": [
+        "diabetic kidney disease"
+      ],
+      "sources": {
+        "diabetic kidney disease": "llm"
+      }
+    },
+    "diabetic retinopathy": {
+      "terms": [
+        "diabetic eye disease"
+      ],
+      "sources": {
+        "diabetic eye disease": "llm"
+      }
+    },
+    "diffuse scleroderma": {
+      "terms": [
+        "diffuse cutaneous systemic sclerosis"
+      ],
+      "sources": {
+        "diffuse cutaneous systemic sclerosis": "llm"
+      }
+    },
+    "dry eye syndrome": {
+      "terms": [
+        "dry eye",
+        "dry eyes",
+        "dry eye disease"
+      ],
+      "sources": {
+        "dry eye": "llm",
+        "dry eyes": "llm",
+        "dry eye disease": "llm"
+      }
+    },
+    "duodenogastric reflux": {
+      "terms": [
+        "bile reflux"
+      ],
+      "sources": {
+        "bile reflux": "llm"
+      }
+    },
+    "dyspepsia": {
+      "terms": [
+        "indigestion"
+      ],
+      "sources": {
+        "indigestion": "llm"
+      }
+    },
+    "dysthymic disorder": {
+      "terms": [
+        "dysthymia",
+        "persistent depressive disorder"
+      ],
+      "sources": {
+        "dysthymia": "llm",
+        "persistent depressive disorder": "llm"
+      }
+    },
+    "echinococcus granulosus infectious disease": {
+      "terms": [
+        "hydatid disease",
+        "cystic echinococcosis",
+        "hydatid cyst"
+      ],
+      "sources": {
+        "hydatid disease": "llm",
+        "cystic echinococcosis": "llm",
+        "hydatid cyst": "llm"
+      }
+    },
+    "endemic goiter": {
+      "terms": [
+        "endemic goitre"
+      ],
+      "sources": {
+        "endemic goitre": "llm"
+      }
+    },
+    "endocarditis": {
+      "terms": [
+        "infective endocarditis",
+        "bacterial endocarditis"
+      ],
+      "sources": {
+        "infective endocarditis": "llm",
+        "bacterial endocarditis": "llm"
+      }
+    },
+    "epidemic keratoconjunctivitis": {
+      "terms": [
+        "adenoviral conjunctivitis"
+      ],
+      "sources": {
+        "adenoviral conjunctivitis": "llm"
+      }
+    },
+    "esophageal varices with bleeding": {
+      "terms": [
+        "bleeding oesophageal varices",
+        "variceal bleeding",
+        "variceal haemorrhage"
+      ],
+      "sources": {
+        "bleeding oesophageal varices": "llm",
+        "variceal bleeding": "llm",
+        "variceal haemorrhage": "llm"
+      }
+    },
+    "esophageal varices without bleeding": {
+      "terms": [
+        "oesophageal varices"
+      ],
+      "sources": {
+        "oesophageal varices": "llm"
+      }
+    },
+    "esotropia": {
+      "terms": [
+        "crossed eyes",
+        "convergent squint"
+      ],
+      "sources": {
+        "crossed eyes": "llm",
+        "convergent squint": "llm"
+      }
+    },
+    "ewing sarcoma": {
+      "terms": [
+        "Ewing's sarcoma"
+      ],
+      "sources": {
+        "Ewing's sarcoma": "llm"
+      }
+    },
+    "exostosis": {
+      "terms": [
+        "bone spur",
+        "bony growth"
+      ],
+      "sources": {
+        "bone spur": "llm",
+        "bony growth": "llm"
+      }
+    },
+    "extrapyramidal and movement disease": {
+      "terms": [
+        "movement disorder"
+      ],
+      "sources": {
+        "movement disorder": "llm"
+      }
+    },
+    "faciodigitogenital syndrome": {
+      "terms": [
+        "Aarskog syndrome",
+        "Aarskog-Scott syndrome"
+      ],
+      "sources": {
+        "Aarskog syndrome": "llm",
+        "Aarskog-Scott syndrome": "llm"
+      }
+    },
+    "familial male-limited precocious puberty": {
+      "terms": [
+        "testotoxicosis"
+      ],
+      "sources": {
+        "testotoxicosis": "llm"
+      }
+    },
+    "fascioliasis": {
+      "terms": [
+        "liver fluke"
+      ],
+      "sources": {
+        "liver fluke": "llm"
+      }
+    },
+    "febrile infection-related epilepsy syndrome": {
+      "terms": [
+        "FIRES"
+      ],
+      "sources": {
+        "FIRES": "llm"
+      }
+    },
+    "feline acquired immunodeficiency syndrome": {
+      "terms": [
+        "feline AIDS",
+        "feline immunodeficiency virus"
+      ],
+      "sources": {
+        "feline AIDS": "llm",
+        "feline immunodeficiency virus": "llm"
+      }
+    },
+    "fetal and neonatal alloimmune thrombocytopenia": {
+      "terms": [
+        "FNAIT"
+      ],
+      "sources": {
+        "FNAIT": "llm"
+      }
+    },
+    "fibroepithelial polyp": {
+      "terms": [
+        "skin tag",
+        "skin tags"
+      ],
+      "sources": {
+        "skin tag": "llm",
+        "skin tags": "llm"
+      }
+    },
+    "fibromyalgia": {
+      "terms": [
+        "fibro"
+      ],
+      "sources": {
+        "fibro": "llm"
+      }
+    },
+    "furuncular myiasis": {
+      "terms": [
+        "botfly infestation"
+      ],
+      "sources": {
+        "botfly infestation": "llm"
+      }
+    },
+    "galactosemia": {
+      "terms": [
+        "galactosaemia"
+      ],
+      "sources": {
+        "galactosaemia": "llm"
+      }
+    },
+    "gastric adenocarcinoma and proximal polyposis of the stomach": {
+      "terms": [
+        "GAPPS"
+      ],
+      "sources": {
+        "GAPPS": "llm"
+      }
+    },
+    "gingivitis": {
+      "terms": [
+        "gum disease",
+        "bleeding gums"
+      ],
+      "sources": {
+        "gum disease": "llm",
+        "bleeding gums": "llm"
+      }
+    },
+    "glanzmann thrombasthenia": {
+      "terms": [
+        "Glanzmann's thrombasthenia"
+      ],
+      "sources": {
+        "Glanzmann's thrombasthenia": "llm"
+      }
+    },
+    "glaucoma 1, open angle": {
+      "terms": [
+        "open angle glaucoma",
+        "primary open angle glaucoma"
+      ],
+      "sources": {
+        "open angle glaucoma": "llm",
+        "primary open angle glaucoma": "llm"
+      }
+    },
+    "glossodynia": {
+      "terms": [
+        "burning tongue"
+      ],
+      "sources": {
+        "burning tongue": "llm"
+      }
+    },
+    "glycogen storage disease due to acid maltase deficiency, late-onset": {
+      "terms": [
+        "Pompe disease",
+        "late-onset Pompe disease"
+      ],
+      "sources": {
+        "Pompe disease": "llm",
+        "late-onset Pompe disease": "llm"
+      }
+    },
+    "glycogen storage disease due to glucose-6-phosphatase deficiency": {
+      "terms": [
+        "von Gierke disease",
+        "GSD type 1"
+      ],
+      "sources": {
+        "von Gierke disease": "llm",
+        "GSD type 1": "llm"
+      }
+    },
+    "gonococcal urethritis": {
+      "terms": [
+        "gonorrhoea",
+        "the clap"
+      ],
+      "sources": {
+        "gonorrhoea": "llm",
+        "the clap": "llm"
+      }
+    },
+    "hamartoma of lung": {
+      "terms": [
+        "lung hamartoma"
+      ],
+      "sources": {
+        "lung hamartoma": "llm"
+      }
+    },
+    "heart septal defect": {
+      "terms": [
+        "hole in the heart"
+      ],
+      "sources": {
+        "hole in the heart": "llm"
+      }
+    },
+    "hemangioendothelioma": {
+      "terms": [
+        "haemangioendothelioma"
+      ],
+      "sources": {
+        "haemangioendothelioma": "llm"
+      }
+    },
+    "hemoglobinopathy": {
+      "terms": [
+        "haemoglobinopathy",
+        "inherited blood disorder"
+      ],
+      "sources": {
+        "haemoglobinopathy": "llm",
+        "inherited blood disorder": "llm"
+      }
+    },
+    "hemoglobinuria": {
+      "terms": [
+        "haemoglobinuria"
+      ],
+      "sources": {
+        "haemoglobinuria": "llm"
+      }
+    },
+    "hemorrhagic disease of newborn": {
+      "terms": [
+        "vitamin K deficiency bleeding",
+        "haemorrhagic disease of the newborn"
+      ],
+      "sources": {
+        "vitamin K deficiency bleeding": "llm",
+        "haemorrhagic disease of the newborn": "llm"
+      }
+    },
+    "hemosiderosis": {
+      "terms": [
+        "haemosiderosis"
+      ],
+      "sources": {
+        "haemosiderosis": "llm"
+      }
+    },
+    "hepatic porphyria": {
+      "terms": [
+        "acute hepatic porphyria"
+      ],
+      "sources": {
+        "acute hepatic porphyria": "llm"
+      }
+    },
+    "hepatic veno-occlusive disease": {
+      "terms": [
+        "veno-occlusive disease",
+        "sinusoidal obstruction syndrome"
+      ],
+      "sources": {
+        "veno-occlusive disease": "llm",
+        "sinusoidal obstruction syndrome": "llm"
+      }
+    },
+    "hepatitis a virus infection": {
+      "terms": [
+        "hepatitis A"
+      ],
+      "sources": {
+        "hepatitis A": "llm"
+      }
+    },
+    "hepatitis c virus infection": {
+      "terms": [
+        "hepatitis C"
+      ],
+      "sources": {
+        "hepatitis C": "llm"
+      }
+    },
+    "hepatitis e virus infection": {
+      "terms": [
+        "hepatitis E",
+        "hep E"
+      ],
+      "sources": {
+        "hepatitis E": "llm",
+        "hep E": "llm"
+      }
+    },
+    "her2 positive breast carcinoma": {
+      "terms": [
+        "HER2-positive breast cancer",
+        "HER2 breast cancer"
+      ],
+      "sources": {
+        "HER2-positive breast cancer": "llm",
+        "HER2 breast cancer": "llm"
+      }
+    },
+    "hereditary hemochromatosis": {
+      "terms": [
+        "haemochromatosis",
+        "Celtic curse"
+      ],
+      "sources": {
+        "haemochromatosis": "llm",
+        "Celtic curse": "llm"
+      }
+    },
+    "herpes zoster": {
+      "terms": [
+        "shingles"
+      ],
+      "sources": {
+        "shingles": "llm"
+      }
+    },
+    "hodgkins lymphoma": {
+      "terms": [
+        "Hodgkin lymphoma",
+        "Hodgkin's disease"
+      ],
+      "sources": {
+        "Hodgkin lymphoma": "llm",
+        "Hodgkin's disease": "llm"
+      }
+    },
+    "hordeolum": {
+      "terms": [
+        "stye"
+      ],
+      "sources": {
+        "stye": "llm"
+      }
+    },
+    "hyperthyroidism": {
+      "terms": [
+        "overactive thyroid"
+      ],
+      "sources": {
+        "overactive thyroid": "llm"
+      }
+    },
+    "hypertrophic cardiomyopathy": {
+      "terms": [
+        "thickened heart muscle"
+      ],
+      "sources": {
+        "thickened heart muscle": "llm"
+      }
+    },
+    "hypertrophic cardiomyopathy due to intensive athletic training": {
+      "terms": [
+        "athlete's heart"
+      ],
+      "sources": {
+        "athlete's heart": "llm"
+      }
+    },
+    "hypervitaminosis": {
+      "terms": [
+        "vitamin overdose",
+        "vitamin toxicity"
+      ],
+      "sources": {
+        "vitamin overdose": "llm",
+        "vitamin toxicity": "llm"
+      }
+    },
+    "hypogonadotropic hypogonadism with or without anosmia": {
+      "terms": [
+        "Kallmann syndrome"
+      ],
+      "sources": {
+        "Kallmann syndrome": "llm"
+      }
+    },
+    "hypotensive disorder": {
+      "terms": [
+        "low blood pressure"
+      ],
+      "sources": {
+        "low blood pressure": "llm"
+      }
+    },
+    "idiopathic spontaneous coronary artery dissection": {
+      "terms": [
+        "SCAD",
+        "spontaneous coronary artery dissection"
+      ],
+      "sources": {
+        "SCAD": "llm",
+        "spontaneous coronary artery dissection": "llm"
+      }
+    },
+    "immune-mediated necrotizing myopathy": {
+      "terms": [
+        "immune-mediated necrotising myopathy"
+      ],
+      "sources": {
+        "immune-mediated necrotising myopathy": "llm"
+      }
+    },
+    "impaired renal function disease": {
+      "terms": [
+        "renal failure",
+        "kidney disease"
+      ],
+      "sources": {
+        "renal failure": "llm",
+        "kidney disease": "llm"
+      }
+    },
+    "impetigo": {
+      "terms": [
+        "school sores"
+      ],
+      "sources": {
+        "school sores": "llm"
+      }
+    },
+    "inclusion body myopathy with early-onset paget disease with or without frontotemporal dementia": {
+      "terms": [
+        "multisystem proteinopathy"
+      ],
+      "sources": {
+        "multisystem proteinopathy": "llm"
+      }
+    },
+    "infection-related hemolytic uremic syndrome": {
+      "terms": [
+        "haemolytic uraemic syndrome"
+      ],
+      "sources": {
+        "haemolytic uraemic syndrome": "llm"
+      }
+    },
+    "infectious otitis interna": {
+      "terms": [
+        "labyrinthitis"
+      ],
+      "sources": {
+        "labyrinthitis": "llm"
+      }
+    },
+    "infectious otitis media": {
+      "terms": [
+        "middle ear infection"
+      ],
+      "sources": {
+        "middle ear infection": "llm"
+      }
+    },
+    "inflammatory spondylopathy": {
+      "terms": [
+        "ankylosing spondylitis"
+      ],
+      "sources": {
+        "ankylosing spondylitis": "llm"
+      }
+    },
+    "intestinal obstruction": {
+      "terms": [
+        "bowel obstruction",
+        "blocked bowel"
+      ],
+      "sources": {
+        "bowel obstruction": "llm",
+        "blocked bowel": "llm"
+      }
+    },
+    "intracerebral hemorrhage": {
+      "terms": [
+        "brain haemorrhage",
+        "brain bleed",
+        "haemorrhagic stroke",
+        "bleed on the brain"
+      ],
+      "sources": {
+        "brain haemorrhage": "llm",
+        "brain bleed": "llm",
+        "haemorrhagic stroke": "llm",
+        "bleed on the brain": "llm"
+      }
+    },
+    "iron deficiency anemia": {
+      "terms": [
+        "iron deficiency anaemia",
+        "iron deficiency"
+      ],
+      "sources": {
+        "iron deficiency anaemia": "llm",
+        "iron deficiency": "llm"
+      }
+    },
+    "irritable bowel syndrome": {
+      "terms": [
+        "irritable bowel"
+      ],
+      "sources": {
+        "irritable bowel": "llm"
+      }
+    },
+    "isolated growth hormone deficiency": {
+      "terms": [
+        "growth hormone deficiency"
+      ],
+      "sources": {
+        "growth hormone deficiency": "llm"
+      }
+    },
+    "junctional epidermolysis bullosa": {
+      "terms": [
+        "butterfly skin"
+      ],
+      "sources": {
+        "butterfly skin": "llm"
+      }
+    },
+    "juvenile idiopathic arthritis": {
+      "terms": [
+        "juvenile arthritis"
+      ],
+      "sources": {
+        "juvenile arthritis": "llm"
+      }
+    },
+    "laryngotracheitis": {
+      "terms": [
+        "croup"
+      ],
+      "sources": {
+        "croup": "llm"
+      }
+    },
+    "leprosy": {
+      "terms": [
+        "Hansen's disease"
+      ],
+      "sources": {
+        "Hansen's disease": "llm"
+      }
+    },
+    "lewy body dementia": {
+      "terms": [
+        "dementia with Lewy bodies"
+      ],
+      "sources": {
+        "dementia with Lewy bodies": "llm"
+      }
+    },
+    "lumbar spinal stenosis": {
+      "terms": [
+        "lumbar stenosis"
+      ],
+      "sources": {
+        "lumbar stenosis": "llm"
+      }
+    },
+    "lyme disease": {
+      "terms": [
+        "Lyme borreliosis"
+      ],
+      "sources": {
+        "Lyme borreliosis": "llm"
+      }
+    },
+    "malan overgrowth syndrome": {
+      "terms": [
+        "Malan syndrome"
+      ],
+      "sources": {
+        "Malan syndrome": "llm"
+      }
+    },
+    "malignant hyperthermia of anesthesia": {
+      "terms": [
+        "malignant hyperthermia"
+      ],
+      "sources": {
+        "malignant hyperthermia": "llm"
+      }
+    },
+    "malignant pleural mesothelioma": {
+      "terms": [
+        "pleural mesothelioma"
+      ],
+      "sources": {
+        "pleural mesothelioma": "llm"
+      }
+    },
+    "may-thurner syndrome": {
+      "terms": [
+        "iliac vein compression syndrome"
+      ],
+      "sources": {
+        "iliac vein compression syndrome": "llm"
+      }
+    },
+    "meningococcal infection": {
+      "terms": [
+        "meningococcal disease",
+        "meningococcal meningitis",
+        "MenB"
+      ],
+      "sources": {
+        "meningococcal disease": "llm",
+        "meningococcal meningitis": "llm",
+        "MenB": "llm"
+      }
+    },
+    "methemoglobinemia": {
+      "terms": [
+        "methaemoglobinaemia",
+        "blue baby syndrome"
+      ],
+      "sources": {
+        "methaemoglobinaemia": "llm",
+        "blue baby syndrome": "llm"
+      }
+    },
+    "migraine disorder": {
+      "terms": [
+        "migraine"
+      ],
+      "sources": {
+        "migraine": "llm"
+      }
+    },
+    "migraine with brainstem aura": {
+      "terms": [
+        "basilar migraine"
+      ],
+      "sources": {
+        "basilar migraine": "llm"
+      }
+    },
+    "monoclonal gammopathy": {
+      "terms": [
+        "MGUS"
+      ],
+      "sources": {
+        "MGUS": "llm"
+      }
+    },
+    "monocytic leukemia": {
+      "terms": [
+        "monocytic leukaemia"
+      ],
+      "sources": {
+        "monocytic leukaemia": "llm"
+      }
+    },
+    "monomelic amyotrophy": {
+      "terms": [
+        "Hirayama disease"
+      ],
+      "sources": {
+        "Hirayama disease": "llm"
+      }
+    },
+    "monosomy x": {
+      "terms": [
+        "Turner syndrome",
+        "Turner's syndrome"
+      ],
+      "sources": {
+        "Turner syndrome": "llm",
+        "Turner's syndrome": "llm"
+      }
+    },
+    "mri defined brain infarct": {
+      "terms": [
+        "silent stroke"
+      ],
+      "sources": {
+        "silent stroke": "llm"
+      }
+    },
+    "multiple endocrine neoplasia": {
+      "terms": [
+        "MEN syndrome"
+      ],
+      "sources": {
+        "MEN syndrome": "llm"
+      }
+    },
+    "myelodysplastic syndrome": {
+      "terms": [
+        "myelodysplasia"
+      ],
+      "sources": {
+        "myelodysplasia": "llm"
+      }
+    },
+    "myeloid leukemia": {
+      "terms": [
+        "myeloid leukaemia"
+      ],
+      "sources": {
+        "myeloid leukaemia": "llm"
+      }
+    },
+    "myocardial ischemia": {
+      "terms": [
+        "myocardial ischaemia",
+        "cardiac ischaemia"
+      ],
+      "sources": {
+        "myocardial ischaemia": "llm",
+        "cardiac ischaemia": "llm"
+      }
+    },
+    "myopathy, centronuclear": {
+      "terms": [
+        "centronuclear myopathy"
+      ],
+      "sources": {
+        "centronuclear myopathy": "llm"
+      }
+    },
+    "myxoma": {
+      "terms": [
+        "cardiac myxoma"
+      ],
+      "sources": {
+        "cardiac myxoma": "llm"
+      }
+    },
+    "nasal cavity inverting papilloma": {
+      "terms": [
+        "inverted papilloma"
+      ],
+      "sources": {
+        "inverted papilloma": "llm"
+      }
+    },
+    "necrotizing ulcerative gingivitis": {
+      "terms": [
+        "trench mouth",
+        "necrotising ulcerative gingivitis"
+      ],
+      "sources": {
+        "trench mouth": "llm",
+        "necrotising ulcerative gingivitis": "llm"
+      }
+    },
+    "neonatal hemochromatosis": {
+      "terms": [
+        "neonatal haemochromatosis"
+      ],
+      "sources": {
+        "neonatal haemochromatosis": "llm"
+      }
+    },
+    "nephrolithiasis": {
+      "terms": [
+        "kidney stones",
+        "kidney stone",
+        "renal calculi"
+      ],
+      "sources": {
+        "kidney stones": "llm",
+        "kidney stone": "llm",
+        "renal calculi": "llm"
+      }
+    },
+    "neuralgia": {
+      "terms": [
+        "nerve pain"
+      ],
+      "sources": {
+        "nerve pain": "llm"
+      }
+    },
+    "neurocirculatory asthenia": {
+      "terms": [
+        "soldier's heart",
+        "effort syndrome",
+        "Da Costa's syndrome"
+      ],
+      "sources": {
+        "soldier's heart": "llm",
+        "effort syndrome": "llm",
+        "Da Costa's syndrome": "llm"
+      }
+    },
+    "neurotic disorder": {
+      "terms": [
+        "neurosis"
+      ],
+      "sources": {
+        "neurosis": "llm"
+      }
+    },
+    "neurotrophic keratopathy": {
+      "terms": [
+        "neurotrophic keratitis"
+      ],
+      "sources": {
+        "neurotrophic keratitis": "llm"
+      }
+    },
+    "nicotine dependence": {
+      "terms": [
+        "nicotine addiction",
+        "smoking addiction",
+        "tobacco addiction"
+      ],
+      "sources": {
+        "nicotine addiction": "llm",
+        "smoking addiction": "llm",
+        "tobacco addiction": "llm"
+      }
+    },
+    "nipple carcinoma": {
+      "terms": [
+        "Paget's disease of the nipple"
+      ],
+      "sources": {
+        "Paget's disease of the nipple": "llm"
+      }
+    },
+    "non-seminomatous lesion": {
+      "terms": [
+        "non-seminoma"
+      ],
+      "sources": {
+        "non-seminoma": "llm"
+      }
+    },
+    "obesity disorder": {
+      "terms": [
+        "obesity"
+      ],
+      "sources": {
+        "obesity": "llm"
+      }
+    },
+    "obsolete bundle branch block": {
+      "terms": [
+        "bundle branch block"
+      ],
+      "sources": {
+        "bundle branch block": "llm"
+      }
+    },
+    "obsolete familial combined hyperlipidemia": {
+      "terms": [
+        "familial combined hyperlipidaemia"
+      ],
+      "sources": {
+        "familial combined hyperlipidaemia": "llm"
+      }
+    },
+    "obsolete vitamin d deficiency": {
+      "terms": [
+        "vitamin D deficiency",
+        "lack of vitamin D"
+      ],
+      "sources": {
+        "vitamin D deficiency": "llm",
+        "lack of vitamin D": "llm"
+      }
+    },
+    "odontogenic cyst": {
+      "terms": [
+        "dental cyst"
+      ],
+      "sources": {
+        "dental cyst": "llm"
+      }
+    },
+    "oral candidiasis": {
+      "terms": [
+        "oral thrush",
+        "mouth thrush"
+      ],
+      "sources": {
+        "oral thrush": "llm",
+        "mouth thrush": "llm"
+      }
+    },
+    "osteoarthritis": {
+      "terms": [
+        "wear and tear arthritis"
+      ],
+      "sources": {
+        "wear and tear arthritis": "llm"
+      }
+    },
+    "osteoradionecrosis of the mandible": {
+      "terms": [
+        "jaw osteoradionecrosis"
+      ],
+      "sources": {
+        "jaw osteoradionecrosis": "llm"
+      }
+    },
+    "otitis externa": {
+      "terms": [
+        "swimmer's ear",
+        "outer ear infection"
+      ],
+      "sources": {
+        "swimmer's ear": "llm",
+        "outer ear infection": "llm"
+      }
+    },
+    "papillary conjunctivitis": {
+      "terms": [
+        "giant papillary conjunctivitis"
+      ],
+      "sources": {
+        "giant papillary conjunctivitis": "llm"
+      }
+    },
+    "paralysis agitans, juvenile, of hunt": {
+      "terms": [
+        "juvenile Parkinson's disease",
+        "juvenile parkinsonism"
+      ],
+      "sources": {
+        "juvenile Parkinson's disease": "llm",
+        "juvenile parkinsonism": "llm"
+      }
+    },
+    "parasitic eyelid infestation": {
+      "terms": [
+        "eyelash lice",
+        "eyelash mites"
+      ],
+      "sources": {
+        "eyelash lice": "llm",
+        "eyelash mites": "llm"
+      }
+    },
+    "paratyphoid fever": {
+      "terms": [
+        "paratyphoid"
+      ],
+      "sources": {
+        "paratyphoid": "llm"
+      }
+    },
+    "pediatric systemic lupus erythematosus": {
+      "terms": [
+        "childhood lupus",
+        "juvenile lupus"
+      ],
+      "sources": {
+        "childhood lupus": "llm",
+        "juvenile lupus": "llm"
+      }
+    },
+    "peptic ulcer disease": {
+      "terms": [
+        "stomach ulcer",
+        "peptic ulcer",
+        "gastric ulcer",
+        "duodenal ulcer"
+      ],
+      "sources": {
+        "stomach ulcer": "llm",
+        "peptic ulcer": "llm",
+        "gastric ulcer": "llm",
+        "duodenal ulcer": "llm"
+      }
+    },
+    "peptic ulcer perforation": {
+      "terms": [
+        "perforated ulcer",
+        "perforated stomach ulcer"
+      ],
+      "sources": {
+        "perforated ulcer": "llm",
+        "perforated stomach ulcer": "llm"
+      }
+    },
+    "persistent fetal circulation syndrome": {
+      "terms": [
+        "persistent pulmonary hypertension of the newborn",
+        "PPHN"
+      ],
+      "sources": {
+        "persistent pulmonary hypertension of the newborn": "llm",
+        "PPHN": "llm"
+      }
+    },
+    "peyronie disease": {
+      "terms": [
+        "Peyronies disease",
+        "bent penis"
+      ],
+      "sources": {
+        "Peyronies disease": "llm",
+        "bent penis": "llm"
+      }
+    },
+    "pharyngitis": {
+      "terms": [
+        "sore throat"
+      ],
+      "sources": {
+        "sore throat": "llm"
+      }
+    },
+    "phelan-mcdermid syndrome": {
+      "terms": [
+        "Phelan McDermid syndrome"
+      ],
+      "sources": {
+        "Phelan McDermid syndrome": "llm"
+      }
+    },
+    "phobic disorder": {
+      "terms": [
+        "phobia",
+        "phobias"
+      ],
+      "sources": {
+        "phobia": "llm",
+        "phobias": "llm"
+      }
+    },
+    "photosensitivity disease": {
+      "terms": [
+        "sun allergy",
+        "photosensitivity"
+      ],
+      "sources": {
+        "sun allergy": "llm",
+        "photosensitivity": "llm"
+      }
+    },
+    "pituitary cancer": {
+      "terms": [
+        "pituitary carcinoma"
+      ],
+      "sources": {
+        "pituitary carcinoma": "llm"
+      }
+    },
+    "pityriasis simplex": {
+      "terms": [
+        "dandruff"
+      ],
+      "sources": {
+        "dandruff": "llm"
+      }
+    },
+    "plasmodium falciparum malaria": {
+      "terms": [
+        "falciparum malaria"
+      ],
+      "sources": {
+        "falciparum malaria": "llm"
+      }
+    },
+    "pneumocystosis": {
+      "terms": [
+        "pneumocystis pneumonia"
+      ],
+      "sources": {
+        "pneumocystis pneumonia": "llm"
+      }
+    },
+    "polyp of vocal cord": {
+      "terms": [
+        "vocal cord polyp"
+      ],
+      "sources": {
+        "vocal cord polyp": "llm"
+      }
+    },
+    "post-traumatic stress disorder": {
+      "terms": [
+        "PTSD",
+        "post-traumatic stress",
+        "shell shock"
+      ],
+      "sources": {
+        "PTSD": "llm",
+        "post-traumatic stress": "llm",
+        "shell shock": "llm"
+      }
+    },
+    "postgastrectomy syndrome": {
+      "terms": [
+        "dumping syndrome"
+      ],
+      "sources": {
+        "dumping syndrome": "llm"
+      }
+    },
+    "postmenopausal atrophic vaginitis": {
+      "terms": [
+        "vaginal atrophy",
+        "vaginal dryness",
+        "genitourinary syndrome of menopause"
+      ],
+      "sources": {
+        "vaginal atrophy": "llm",
+        "vaginal dryness": "llm",
+        "genitourinary syndrome of menopause": "llm"
+      }
+    },
+    "postural orthostatic tachycardia syndrome": {
+      "terms": [
+        "PoTS"
+      ],
+      "sources": {
+        "PoTS": "llm"
+      }
+    },
+    "pre-malignant neoplasm": {
+      "terms": [
+        "precancerous growth",
+        "precancerous lesion"
+      ],
+      "sources": {
+        "precancerous growth": "llm",
+        "precancerous lesion": "llm"
+      }
+    },
+    "priapism": {
+      "terms": [
+        "prolonged erection"
+      ],
+      "sources": {
+        "prolonged erection": "llm"
+      }
+    },
+    "primary amyloidosis": {
+      "terms": [
+        "AL amyloidosis"
+      ],
+      "sources": {
+        "AL amyloidosis": "llm"
+      }
+    },
+    "primary cutaneous t-cell lymphoma": {
+      "terms": [
+        "mycosis fungoides"
+      ],
+      "sources": {
+        "mycosis fungoides": "llm"
+      }
+    },
+    "primary orthostatic tremor": {
+      "terms": [
+        "orthostatic tremor"
+      ],
+      "sources": {
+        "orthostatic tremor": "llm"
+      }
+    },
+    "primary ovarian failure": {
+      "terms": [
+        "premature ovarian insufficiency",
+        "premature menopause",
+        "early menopause"
+      ],
+      "sources": {
+        "premature ovarian insufficiency": "llm",
+        "premature menopause": "llm",
+        "early menopause": "llm"
+      }
+    },
+    "prinzmetal angina": {
+      "terms": [
+        "variant angina",
+        "vasospastic angina",
+        "coronary artery spasm"
+      ],
+      "sources": {
+        "variant angina": "llm",
+        "vasospastic angina": "llm",
+        "coronary artery spasm": "llm"
+      }
+    },
+    "proximal 16p11.2 microdeletion syndrome": {
+      "terms": [
+        "16p11.2 deletion"
+      ],
+      "sources": {
+        "16p11.2 deletion": "llm"
+      }
+    },
+    "pseudo-von willebrand disease": {
+      "terms": [
+        "platelet-type von Willebrand disease"
+      ],
+      "sources": {
+        "platelet-type von Willebrand disease": "llm"
+      }
+    },
+    "psoriasis": {
+      "terms": [
+        "plaque psoriasis"
+      ],
+      "sources": {
+        "plaque psoriasis": "llm"
+      }
+    },
+    "psychogenic movement disorders": {
+      "terms": [
+        "functional movement disorder",
+        "functional neurological disorder"
+      ],
+      "sources": {
+        "functional movement disorder": "llm",
+        "functional neurological disorder": "llm"
+      }
+    },
+    "pudendal neuralgia": {
+      "terms": [
+        "pudendal nerve entrapment"
+      ],
+      "sources": {
+        "pudendal nerve entrapment": "llm"
+      }
+    },
+    "pulmonary hypertension": {
+      "terms": [
+        "high blood pressure in the lungs"
+      ],
+      "sources": {
+        "high blood pressure in the lungs": "llm"
+      }
+    },
+    "pulmonary sulcus neoplasm": {
+      "terms": [
+        "Pancoast tumour"
+      ],
+      "sources": {
+        "Pancoast tumour": "llm"
+      }
+    },
+    "pyruvate kinase deficiency of red cells": {
+      "terms": [
+        "pyruvate kinase deficiency",
+        "PK deficiency"
+      ],
+      "sources": {
+        "pyruvate kinase deficiency": "llm",
+        "PK deficiency": "llm"
+      }
+    },
+    "quinquaud's folliculitis decalvans": {
+      "terms": [
+        "folliculitis decalvans"
+      ],
+      "sources": {
+        "folliculitis decalvans": "llm"
+      }
+    },
+    "rasmussen subacute encephalitis": {
+      "terms": [
+        "Rasmussen's encephalitis"
+      ],
+      "sources": {
+        "Rasmussen's encephalitis": "llm"
+      }
+    },
+    "raynaud disease": {
+      "terms": [
+        "Raynaud's",
+        "Raynaud's phenomenon",
+        "Raynaud's disease"
+      ],
+      "sources": {
+        "Raynaud's": "llm",
+        "Raynaud's phenomenon": "llm",
+        "Raynaud's disease": "llm"
+      }
+    },
+    "relapsing-remitting multiple sclerosis": {
+      "terms": [
+        "relapsing remitting MS",
+        "RRMS"
+      ],
+      "sources": {
+        "relapsing remitting MS": "llm",
+        "RRMS": "llm"
+      }
+    },
+    "renin-angiotensin-aldosterone system-blocker-induced angioedema": {
+      "terms": [
+        "ACE inhibitor angioedema"
+      ],
+      "sources": {
+        "ACE inhibitor angioedema": "llm"
+      }
+    },
+    "restless legs syndrome": {
+      "terms": [
+        "restless legs",
+        "Willis-Ekbom disease"
+      ],
+      "sources": {
+        "restless legs": "llm",
+        "Willis-Ekbom disease": "llm"
+      }
+    },
+    "rosacea conjunctivitis": {
+      "terms": [
+        "ocular rosacea"
+      ],
+      "sources": {
+        "ocular rosacea": "llm"
+      }
+    },
+    "salmonellosis": {
+      "terms": [
+        "salmonella",
+        "salmonella poisoning",
+        "salmonella infection"
+      ],
+      "sources": {
+        "salmonella": "llm",
+        "salmonella poisoning": "llm",
+        "salmonella infection": "llm"
+      }
+    },
+    "sclerosing cholangitis": {
+      "terms": [
+        "primary sclerosing cholangitis"
+      ],
+      "sources": {
+        "primary sclerosing cholangitis": "llm"
+      }
+    },
+    "seborrheic dermatitis": {
+      "terms": [
+        "seborrhoeic dermatitis",
+        "seborrhoeic eczema",
+        "cradle cap"
+      ],
+      "sources": {
+        "seborrhoeic dermatitis": "llm",
+        "seborrhoeic eczema": "llm",
+        "cradle cap": "llm"
+      }
+    },
+    "seborrheic keratosis": {
+      "terms": [
+        "seborrhoeic keratosis",
+        "seborrhoeic warts"
+      ],
+      "sources": {
+        "seborrhoeic keratosis": "llm",
+        "seborrhoeic warts": "llm"
+      }
+    },
+    "semicircular canal dehiscence syndrome": {
+      "terms": [
+        "superior canal dehiscence"
+      ],
+      "sources": {
+        "superior canal dehiscence": "llm"
+      }
+    },
+    "senile cataract": {
+      "terms": [
+        "age related cataract"
+      ],
+      "sources": {
+        "age related cataract": "llm"
+      }
+    },
+    "septicemic plague": {
+      "terms": [
+        "septicaemic plague"
+      ],
+      "sources": {
+        "septicaemic plague": "llm"
+      }
+    },
+    "sequela of covid-19": {
+      "terms": [
+        "long covid",
+        "post covid condition"
+      ],
+      "sources": {
+        "long covid": "llm",
+        "post covid condition": "llm"
+      }
+    },
+    "sickle cell-beta-thalassemia disease syndrome": {
+      "terms": [
+        "sickle beta thalassaemia"
+      ],
+      "sources": {
+        "sickle beta thalassaemia": "llm"
+      }
+    },
+    "sickle cell-hemoglobin c disease syndrome": {
+      "terms": [
+        "haemoglobin SC disease",
+        "HbSC disease"
+      ],
+      "sources": {
+        "haemoglobin SC disease": "llm",
+        "HbSC disease": "llm"
+      }
+    },
+    "sinoatrial node disease": {
+      "terms": [
+        "sick sinus syndrome"
+      ],
+      "sources": {
+        "sick sinus syndrome": "llm"
+      }
+    },
+    "sleep disorder, initiating and maintaining sleep": {
+      "terms": [
+        "insomnia",
+        "sleeplessness"
+      ],
+      "sources": {
+        "insomnia": "llm",
+        "sleeplessness": "llm"
+      }
+    },
+    "small cell lung carcinoma": {
+      "terms": [
+        "small cell lung cancer",
+        "SCLC"
+      ],
+      "sources": {
+        "small cell lung cancer": "llm",
+        "SCLC": "llm"
+      }
+    },
+    "staphylococcal scalded skin syndrome": {
+      "terms": [
+        "scalded skin syndrome"
+      ],
+      "sources": {
+        "scalded skin syndrome": "llm"
+      }
+    },
+    "staphylococcus aureus pneumonia": {
+      "terms": [
+        "staph pneumonia"
+      ],
+      "sources": {
+        "staph pneumonia": "llm"
+      }
+    },
+    "streptococcal pneumonia": {
+      "terms": [
+        "pneumococcal pneumonia"
+      ],
+      "sources": {
+        "pneumococcal pneumonia": "llm"
+      }
+    },
+    "stroke disorder": {
+      "terms": [
+        "stroke"
+      ],
+      "sources": {
+        "stroke": "llm"
+      }
+    },
+    "strongyloidiasis": {
+      "terms": [
+        "threadworm infection"
+      ],
+      "sources": {
+        "threadworm infection": "llm"
+      }
+    },
+    "telogen effluvium": {
+      "terms": [
+        "stress hair loss"
+      ],
+      "sources": {
+        "stress hair loss": "llm"
+      }
+    },
+    "tendinitis": {
+      "terms": [
+        "tendonitis",
+        "tennis elbow",
+        "Achilles tendonitis"
+      ],
+      "sources": {
+        "tendonitis": "llm",
+        "tennis elbow": "llm",
+        "Achilles tendonitis": "llm"
+      }
+    },
+    "thrombophilia": {
+      "terms": [
+        "sticky blood"
+      ],
+      "sources": {
+        "sticky blood": "llm"
+      }
+    },
+    "thrombotic disease": {
+      "terms": [
+        "blood clots"
+      ],
+      "sources": {
+        "blood clots": "llm"
+      }
+    },
+    "tinea corporis": {
+      "terms": [
+        "ringworm"
+      ],
+      "sources": {
+        "ringworm": "llm"
+      }
+    },
+    "tourette syndrome": {
+      "terms": [
+        "Tourettes",
+        "Tourette's"
+      ],
+      "sources": {
+        "Tourettes": "llm",
+        "Tourette's": "llm"
+      }
+    },
+    "toxin-mediated infectious botulism": {
+      "terms": [
+        "botulism"
+      ],
+      "sources": {
+        "botulism": "llm"
+      }
+    },
+    "toxoplasmosis": {
+      "terms": [
+        "toxo"
+      ],
+      "sources": {
+        "toxo": "llm"
+      }
+    },
+    "tracheal stenosis": {
+      "terms": [
+        "narrowed windpipe"
+      ],
+      "sources": {
+        "narrowed windpipe": "llm"
+      }
+    },
+    "transient tic disorder": {
+      "terms": [
+        "childhood tics"
+      ],
+      "sources": {
+        "childhood tics": "llm"
+      }
+    },
+    "trichotillomania": {
+      "terms": [
+        "hair pulling disorder",
+        "compulsive hair pulling"
+      ],
+      "sources": {
+        "hair pulling disorder": "llm",
+        "compulsive hair pulling": "llm"
+      }
+    },
+    "trigeminal autonomic cephalalgia": {
+      "terms": [
+        "cluster headache"
+      ],
+      "sources": {
+        "cluster headache": "llm"
+      }
+    },
+    "trigeminal neuralgia": {
+      "terms": [
+        "suicide disease"
+      ],
+      "sources": {
+        "suicide disease": "llm"
+      }
+    },
+    "typhoid fever": {
+      "terms": [
+        "typhoid",
+        "enteric fever"
+      ],
+      "sources": {
+        "typhoid": "llm",
+        "enteric fever": "llm"
+      }
+    },
+    "ulceration of vulva": {
+      "terms": [
+        "vulval ulcers",
+        "vulval ulceration"
+      ],
+      "sources": {
+        "vulval ulcers": "llm",
+        "vulval ulceration": "llm"
+      }
+    },
+    "urogenital tuberculosis": {
+      "terms": [
+        "genitourinary tuberculosis",
+        "genitourinary TB"
+      ],
+      "sources": {
+        "genitourinary tuberculosis": "llm",
+        "genitourinary TB": "llm"
+      }
+    },
+    "uterine polyp": {
+      "terms": [
+        "womb polyps",
+        "uterine polyps",
+        "endometrial polyps"
+      ],
+      "sources": {
+        "womb polyps": "llm",
+        "uterine polyps": "llm",
+        "endometrial polyps": "llm"
+      }
+    },
+    "venous thoracic outlet syndrome": {
+      "terms": [
+        "Paget-Schroetter syndrome",
+        "effort thrombosis"
+      ],
+      "sources": {
+        "Paget-Schroetter syndrome": "llm",
+        "effort thrombosis": "llm"
+      }
+    },
+    "vernal conjunctivitis": {
+      "terms": [
+        "vernal keratoconjunctivitis",
+        "spring catarrh"
+      ],
+      "sources": {
+        "vernal keratoconjunctivitis": "llm",
+        "spring catarrh": "llm"
+      }
+    },
+    "vitreous detachment": {
+      "terms": [
+        "posterior vitreous detachment"
+      ],
+      "sources": {
+        "posterior vitreous detachment": "llm"
+      }
+    },
+    "vulvar neoplasm": {
+      "terms": [
+        "vulval cancer",
+        "vulvar cancer",
+        "cancer of the vulva"
+      ],
+      "sources": {
+        "vulval cancer": "llm",
+        "vulvar cancer": "llm",
+        "cancer of the vulva": "llm"
+      }
+    },
+    "vulvovaginal candidiasis": {
+      "terms": [
+        "vaginal thrush",
+        "vaginal yeast infection"
+      ],
+      "sources": {
+        "vaginal thrush": "llm",
+        "vaginal yeast infection": "llm"
+      }
+    },
+    "wernicke-korsakoff syndrome": {
+      "terms": [
+        "Korsakoff syndrome",
+        "wet brain",
+        "alcohol-related brain damage"
+      ],
+      "sources": {
+        "Korsakoff syndrome": "llm",
+        "wet brain": "llm",
+        "alcohol-related brain damage": "llm"
+      }
+    },
+    "wilson disease": {
+      "terms": [
+        "Wilson's disease"
+      ],
+      "sources": {
+        "Wilson's disease": "llm"
+      }
+    }
+  },
+  "rejected": {
+    "acquired aplastic anemia": {
+      "aplastic anaemia": "同一個詞指到 2 個預測病名（['acquired aplastic anemia', 'aregenerative anemia']）"
+    },
+    "acute contagious conjunctivitis": {
+      "pink eye": "同一個詞指到 2 個預測病名（['acute contagious conjunctivitis', 'conjunctivitis']）"
+    },
+    "agoraphobia": {
+      "agoraphobia": "跟英文標準名相同（已是比對鍵）"
+    },
+    "aids": {
+      "AIDS": "跟英文標準名相同（已是比對鍵）；人工同義詞表已把這個詞給「hiv/aids」"
+    },
+    "allergic asthma": {
+      "allergic asthma": "跟英文標準名相同（已是比對鍵）"
+    },
+    "allergic otitis media": {
+      "glue ear": "同一個詞指到 5 個預測病名（['allergic otitis media', 'chronic otitis media', 'infectious otitis media']）"
+    },
+    "alopecia areata": {
+      "alopecia areata": "跟英文標準名相同（已是比對鍵）"
+    },
+    "angle-closure glaucoma": {
+      "acute glaucoma": "同一個詞指到 2 個預測病名（['angle-closure glaucoma', 'closed-angle glaucoma']）"
+    },
+    "ankylosing spondylitis": {
+      "axial spondyloarthritis": "同一個詞指到 2 個預測病名（['ankylosing spondylitis', 'inflammatory spondylopathy']）"
+    },
+    "anxiety disorder": {
+      "GAD": "長度不在 4～60 字或超過 6 個詞"
+    },
+    "aregenerative anemia": {
+      "aplastic anaemia": "同一個詞指到 2 個預測病名（['acquired aplastic anemia', 'aregenerative anemia']）"
+    },
+    "atopic eczema": {
+      "atopic dermatitis": "人工同義詞表已把這個詞給「eczema」"
+    },
+    "attention deficit hyperactivity disorder, inattentive type": {
+      "ADD": "長度不在 4～60 字或超過 6 個詞"
+    },
+    "autosomal dominant cerebellar ataxia": {
+      "SCA": "長度不在 4～60 字或超過 6 個詞"
+    },
+    "benign mammary dysplasia": {
+      "fibrocystic breasts": "同一個詞指到 2 個預測病名（['benign mammary dysplasia', 'breast fibrocystic disease']）",
+      "fibrocystic breast changes": "同一個詞指到 2 個預測病名（['benign mammary dysplasia', 'breast fibrocystic disease']）"
+    },
+    "bilateral renal agenesis": {
+      "Potter syndrome": "同一個詞指到 2 個預測病名（['bilateral renal agenesis', 'potter sequence']）"
+    },
+    "blepharophimosis - intellectual disability syndrome, ohdo type": {
+      "Ohdo syndrome": "同一個詞指到 2 個預測病名（['blepharophimosis - intellectual disability syndrome, ohdo type', 'ohdo syndrome and variants']）"
+    },
+    "blood group incompatibility": {
+      "rhesus disease": "同一個詞指到 2 個預測病名（['blood group incompatibility', 'fetal erythroblastosis']）",
+      "haemolytic disease of the newborn": "同一個詞指到 2 個預測病名（['blood group incompatibility', 'fetal erythroblastosis']）"
+    },
+    "blue toe syndrome": {
+      "blue toe syndrome": "跟英文標準名相同（已是比對鍵）"
+    },
+    "brain aneurysm": {
+      "brain aneurysm": "跟英文標準名相同（已是比對鍵）"
+    },
+    "breast abscess": {
+      "breast abscess": "跟英文標準名相同（已是比對鍵）"
+    },
+    "breast fibrocystic disease": {
+      "fibrocystic breasts": "同一個詞指到 2 個預測病名（['benign mammary dysplasia', 'breast fibrocystic disease']）",
+      "fibrocystic breast changes": "同一個詞指到 2 個預測病名（['benign mammary dysplasia', 'breast fibrocystic disease']）"
+    },
+    "bronchitis": {
+      "bronchitis": "跟英文標準名相同（已是比對鍵）",
+      "chest infection": "人工同義詞表已把這個詞給「pneumonia」"
+    },
+    "bullous impetigo": {
+      "bullous impetigo": "跟英文標準名相同（已是比對鍵）"
+    },
+    "burning mouth syndrome": {
+      "burning mouth syndrome": "跟英文標準名相同（已是比對鍵）；同一個詞指到 2 個預測病名（['burning mouth syndrome', 'glossodynia']）"
+    },
+    "c1 inhibitor deficiency": {
+      "hereditary angioedema": "同一個詞指到 2 個預測病名（['c1 inhibitor deficiency', 'hereditary angioedema']）",
+      "HAE": "長度不在 4～60 字或超過 6 個詞；同一個詞指到 2 個預測病名（['c1 inhibitor deficiency', 'hereditary angioedema']）"
+    },
+    "candidiasis": {
+      "thrush": "同一個詞指到 2 個預測病名（['candidiasis', 'vulvovaginal candidiasis']）",
+      "candidiasis": "跟英文標準名相同（已是比對鍵）"
+    },
+    "cardiomyopathy": {
+      "cardiomyopathy": "跟英文標準名相同（已是比對鍵）"
+    },
+    "cardiovascular disease": {
+      "cardiovascular disease": "跟英文標準名相同（已是比對鍵）",
+      "heart disease": "通用大類或太泛的詞；人工同義詞表已把這個詞給「coronary artery disease」",
+      "CVD": "長度不在 4～60 字或超過 6 個詞"
+    },
+    "carney complex": {
+      "Carney complex": "跟英文標準名相同（已是比對鍵）"
+    },
+    "cauda equina syndrome": {
+      "cauda equina syndrome": "跟英文標準名相同（已是比對鍵）"
+    },
+    "cavernous sinus thrombosis": {
+      "cavernous sinus thrombosis": "跟英文標準名相同（已是比對鍵）"
+    },
+    "cerebellar ataxia": {
+      "cerebellar ataxia": "跟英文標準名相同（已是比對鍵）"
+    },
+    "chickenpox": {
+      "chickenpox": "跟英文標準名相同（已是比對鍵）"
+    },
+    "chronic hepatitis b virus infection": {
+      "chronic hepatitis B": "人工同義詞表已把這個詞給「hepatitis b」"
+    },
+    "chronic hepatitis c virus infection": {
+      "chronic hepatitis C": "人工同義詞表已把這個詞給「hepatitis c」"
+    },
+    "chronic otitis media": {
+      "glue ear": "同一個詞指到 5 個預測病名（['allergic otitis media', 'chronic otitis media', 'infectious otitis media']）"
+    },
+    "closed-angle glaucoma": {
+      "acute glaucoma": "同一個詞指到 2 個預測病名（['angle-closure glaucoma', 'closed-angle glaucoma']）"
+    },
+    "common cold": {
+      "common cold": "跟英文標準名相同（已是比對鍵）"
+    },
+    "congestive heart failure": {
+      "congestive heart failure": "跟英文標準名相同（已是比對鍵）；人工同義詞表已把這個詞給「heart failure」"
+    },
+    "conjunctivitis": {
+      "pink eye": "同一個詞指到 2 個預測病名（['acute contagious conjunctivitis', 'conjunctivitis']）"
+    },
+    "contact dermatitis": {
+      "contact dermatitis": "跟英文標準名相同（已是比對鍵）"
+    },
+    "coronary artery disease": {
+      "CHD": "長度不在 4～60 字或超過 6 個詞"
+    },
+    "cryptococcal meningitis": {
+      "cryptococcal meningitis": "跟英文標準名相同（已是比對鍵）"
+    },
+    "cytomegalovirus infection": {
+      "CMV": "長度不在 4～60 字或超過 6 個詞"
+    },
+    "dependent personality disorder": {
+      "dependent personality disorder": "跟英文標準名相同（已是比對鍵）"
+    },
+    "ewing sarcoma": {
+      "Ewing sarcoma": "跟英文標準名相同（已是比對鍵）"
+    },
+    "feline acquired immunodeficiency syndrome": {
+      "FIV": "長度不在 4～60 字或超過 6 個詞"
+    },
+    "fetal erythroblastosis": {
+      "haemolytic disease of the newborn": "同一個詞指到 2 個預測病名（['blood group incompatibility', 'fetal erythroblastosis']）",
+      "rhesus disease": "同一個詞指到 2 個預測病名（['blood group incompatibility', 'fetal erythroblastosis']）"
+    },
+    "fibromyalgia": {
+      "fibromyalgia": "跟英文標準名相同（已是比對鍵）"
+    },
+    "fraser syndrome": {
+      "Fraser syndrome": "跟英文標準名相同（已是比對鍵）"
+    },
+    "gingivitis": {
+      "gingivitis": "跟英文標準名相同（已是比對鍵）"
+    },
+    "glanzmann thrombasthenia": {
+      "Glanzmann thrombasthenia": "跟英文標準名相同（已是比對鍵）"
+    },
+    "glaucoma": {
+      "glaucoma": "跟英文標準名相同（已是比對鍵）"
+    },
+    "glaucoma 1, open angle": {
+      "chronic glaucoma": "同一個詞指到 2 個預測病名（['glaucoma 1, open angle', 'open-angle glaucoma']）"
+    },
+    "glossodynia": {
+      "burning mouth syndrome": "同一個詞指到 2 個預測病名（['burning mouth syndrome', 'glossodynia']）"
+    },
+    "glycogen storage disease": {
+      "glycogen storage disease": "跟英文標準名相同（已是比對鍵）"
+    },
+    "gout": {
+      "gout": "跟英文標準名相同（已是比對鍵）"
+    },
+    "griscelli syndrome": {
+      "Griscelli syndrome": "跟英文標準名相同（已是比對鍵）"
+    },
+    "head and neck cancer": {
+      "head and neck cancer": "跟英文標準名相同（已是比對鍵）"
+    },
+    "hematopoietic and lymphoid system neoplasm": {
+      "blood cancer": "人工同義詞表已把這個詞給「leukaemia」"
+    },
+    "hemosiderosis": {
+      "iron overload": "同一個詞指到 2 個預測病名（['hemosiderosis', 'hereditary hemochromatosis']）"
+    },
+    "hepatitis c virus infection": {
+      "hep C": "人工同義詞表已把這個詞給「hepatitis c」"
+    },
+    "hereditary angioedema": {
+      "hereditary angioedema": "跟英文標準名相同（已是比對鍵）；同一個詞指到 2 個預測病名（['c1 inhibitor deficiency', 'hereditary angioedema']）",
+      "HAE": "長度不在 4～60 字或超過 6 個詞；同一個詞指到 2 個預測病名（['c1 inhibitor deficiency', 'hereditary angioedema']）"
+    },
+    "hereditary hemochromatosis": {
+      "iron overload": "同一個詞指到 2 個預測病名（['hemosiderosis', 'hereditary hemochromatosis']）"
+    },
+    "hiv infectious disease": {
+      "HIV": "長度不在 4～60 字或超過 6 個詞；人工同義詞表已把這個詞給「hiv/aids」"
+    },
+    "hodgkins lymphoma": {
+      "Hodgkin's lymphoma": "人工同義詞表已把這個詞給「lymphoma」"
+    },
+    "hordeolum": {
+      "sty": "長度不在 4～60 字或超過 6 個詞"
+    },
+    "hypertrophic cardiomyopathy": {
+      "HCM": "長度不在 4～60 字或超過 6 個詞"
+    },
+    "impaired renal function disease": {
+      "kidney failure": "人工同義詞表已把這個詞給「chronic kidney disease」"
+    },
+    "impetigo": {
+      "impetigo": "跟英文標準名相同（已是比對鍵）"
+    },
+    "inclusion body myositis": {
+      "inclusion body myositis": "跟英文標準名相同（已是比對鍵）",
+      "IBM": "長度不在 4～60 字或超過 6 個詞"
+    },
+    "infection-related hemolytic uremic syndrome": {
+      "HUS": "長度不在 4～60 字或超過 6 個詞"
+    },
+    "infectious otitis media": {
+      "ear infection": "同一個詞指到 2 個預測病名（['infectious otitis media', 'suppurative otitis media']）",
+      "glue ear": "同一個詞指到 5 個預測病名（['allergic otitis media', 'chronic otitis media', 'infectious otitis media']）"
+    },
+    "inflammatory spondylopathy": {
+      "axial spondyloarthritis": "同一個詞指到 2 個預測病名（['ankylosing spondylitis', 'inflammatory spondylopathy']）"
+    },
+    "iron deficiency anemia": {
+      "anaemia": "通用大類或太泛的詞"
+    },
+    "irritable bowel syndrome": {
+      "IBS": "長度不在 4～60 字或超過 6 個詞"
+    },
+    "juvenile idiopathic arthritis": {
+      "JIA": "長度不在 4～60 字或超過 6 個詞"
+    },
+    "laryngitis": {
+      "laryngitis": "跟英文標準名相同（已是比對鍵）"
+    },
+    "leprosy": {
+      "leprosy": "跟英文標準名相同（已是比對鍵）"
+    },
+    "lesch-nyhan syndrome": {
+      "Lesch-Nyhan syndrome": "跟英文標準名相同（已是比對鍵）"
+    },
+    "lewy body dementia": {
+      "Lewy body dementia": "跟英文標準名相同（已是比對鍵）"
+    },
+    "liposarcoma": {
+      "liposarcoma": "跟英文標準名相同（已是比對鍵）"
+    },
+    "lyme disease": {
+      "Lyme disease": "跟英文標準名相同（已是比對鍵）"
+    },
+    "lymphogranuloma venereum": {
+      "LGV": "長度不在 4～60 字或超過 6 個詞"
+    },
+    "malaria": {
+      "malaria": "跟英文標準名相同（已是比對鍵）"
+    },
+    "may-thurner syndrome": {
+      "May-Thurner syndrome": "跟英文標準名相同（已是比對鍵）"
+    },
+    "meningococcal infection": {
+      "meningococcal septicaemia": "同一個詞指到 2 個預測病名（['meningococcal infection', 'meningococcemia']）"
+    },
+    "meningococcemia": {
+      "meningococcal septicaemia": "同一個詞指到 2 個預測病名（['meningococcal infection', 'meningococcemia']）"
+    },
+    "migraine disorder": {
+      "migraines": "人工同義詞表已把這個詞給「migraine」"
+    },
+    "multiple sclerosis": {
+      "MS": "長度不在 4～60 字或超過 6 個詞"
+    },
+    "multiple system atrophy": {
+      "MSA": "長度不在 4～60 字或超過 6 個詞"
+    },
+    "myelodysplastic syndrome": {
+      "MDS": "長度不在 4～60 字或超過 6 個詞"
+    },
+    "myiasis": {
+      "maggot infestation": "同一個詞指到 2 個預測病名（['myiasis', 'wound myiasis']）"
+    },
+    "narcissistic personality disorder": {
+      "NPD": "長度不在 4～60 字或超過 6 個詞"
+    },
+    "non-suppurative otitis media": {
+      "glue ear": "同一個詞指到 5 個預測病名（['allergic otitis media', 'chronic otitis media', 'infectious otitis media']）"
+    },
+    "obsessive-compulsive disorder": {
+      "OCD": "長度不在 4～60 字或超過 6 個詞"
+    },
+    "ohdo syndrome and variants": {
+      "Ohdo syndrome": "同一個詞指到 2 個預測病名（['blepharophimosis - intellectual disability syndrome, ohdo type', 'ohdo syndrome and variants']）"
+    },
+    "open-angle glaucoma": {
+      "chronic glaucoma": "同一個詞指到 2 個預測病名（['glaucoma 1, open angle', 'open-angle glaucoma']）"
+    },
+    "osteoarthritis": {
+      "OA": "長度不在 4～60 字或超過 6 個詞"
+    },
+    "paranoid personality disorder": {
+      "PPD": "長度不在 4～60 字或超過 6 個詞"
+    },
+    "pendred syndrome": {
+      "Pendred syndrome": "跟英文標準名相同（已是比對鍵）"
+    },
+    "pericoronitis": {
+      "pericoronitis": "跟英文標準名相同（已是比對鍵）"
+    },
+    "peritonitis": {
+      "peritonitis": "跟英文標準名相同（已是比對鍵）"
+    },
+    "pharyngitis": {
+      "pharyngitis": "跟英文標準名相同（已是比對鍵）"
+    },
+    "pneumocystosis": {
+      "PCP": "長度不在 4～60 字或超過 6 個詞"
+    },
+    "potter sequence": {
+      "Potter syndrome": "同一個詞指到 2 個預測病名（['bilateral renal agenesis', 'potter sequence']）"
+    },
+    "primary cutaneous t-cell lymphoma": {
+      "cutaneous T-cell lymphoma": "同一個詞指到 2 個預測病名（['primary cutaneous t-cell lymphoma', 'primary cutaneous t-cell non-hodgkin lymphoma']）"
+    },
+    "primary cutaneous t-cell non-hodgkin lymphoma": {
+      "cutaneous T-cell lymphoma": "同一個詞指到 2 個預測病名（['primary cutaneous t-cell lymphoma', 'primary cutaneous t-cell non-hodgkin lymphoma']）"
+    },
+    "pudendal neuralgia": {
+      "pudendal neuralgia": "跟英文標準名相同（已是比對鍵）"
+    },
+    "pulmonary arterial hypertension": {
+      "pulmonary arterial hypertension": "跟英文標準名相同（已是比對鍵）",
+      "PAH": "長度不在 4～60 字或超過 6 個詞"
+    },
+    "pulmonary blastoma": {
+      "pulmonary blastoma": "跟英文標準名相同（已是比對鍵）"
+    },
+    "pulmonary hypertension": {
+      "pulmonary hypertension": "跟英文標準名相同（已是比對鍵）"
+    },
+    "pulmonary valve disease": {
+      "pulmonary valve disease": "跟英文標準名相同（已是比對鍵）"
+    },
+    "pyelitis": {
+      "pyelitis": "跟英文標準名相同（已是比對鍵）"
+    },
+    "pyelonephritis": {
+      "kidney infection": "人工同義詞表已把這個詞給「urinary tract infection」",
+      "pyelonephritis": "跟英文標準名相同（已是比對鍵）"
+    },
+    "renal osteodystrophy": {
+      "renal osteodystrophy": "跟英文標準名相同（已是比對鍵）"
+    },
+    "renal tubular acidosis": {
+      "renal tubular acidosis": "跟英文標準名相同（已是比對鍵）"
+    },
+    "respiratory failure": {
+      "respiratory failure": "跟英文標準名相同（已是比對鍵）"
+    },
+    "restless legs syndrome": {
+      "restless legs syndrome": "跟英文標準名相同（已是比對鍵）",
+      "RLS": "長度不在 4～60 字或超過 6 個詞"
+    },
+    "rheumatoid arthritis": {
+      "RA": "長度不在 4～60 字或超過 6 個詞"
+    },
+    "sclerosing cholangitis": {
+      "PSC": "長度不在 4～60 字或超過 6 個詞"
+    },
+    "simian immunodeficiency virus infection": {
+      "SIV": "長度不在 4～60 字或超過 6 個詞"
+    },
+    "suppurative otitis media": {
+      "glue ear": "同一個詞指到 5 個預測病名（['allergic otitis media', 'chronic otitis media', 'infectious otitis media']）",
+      "ear infection": "同一個詞指到 2 個預測病名（['infectious otitis media', 'suppurative otitis media']）"
+    },
+    "trigeminal neuralgia": {
+      "trigeminal neuralgia": "跟英文標準名相同（已是比對鍵）"
+    },
+    "typhoid fever": {
+      "typhoid fever": "跟英文標準名相同（已是比對鍵）"
+    },
+    "uveitis": {
+      "uveitis": "跟英文標準名相同（已是比對鍵）"
+    },
+    "ventricular tachycardia": {
+      "ventricular tachycardia": "跟英文標準名相同（已是比對鍵）",
+      "VT": "長度不在 4～60 字或超過 6 個詞"
+    },
+    "vitreous detachment": {
+      "PVD": "長度不在 4～60 字或超過 6 個詞"
+    },
+    "vulvitis": {
+      "vulvitis": "跟英文標準名相同（已是比對鍵）"
+    },
+    "vulvovaginal candidiasis": {
+      "thrush": "同一個詞指到 2 個預測病名（['candidiasis', 'vulvovaginal candidiasis']）"
+    },
+    "vulvovaginitis": {
+      "vulvovaginitis": "跟英文標準名相同（已是比對鍵）"
+    },
+    "wernicke-korsakoff syndrome": {
+      "Wernicke-Korsakoff syndrome": "跟英文標準名相同（已是比對鍵）"
+    },
+    "whim syndrome": {
+      "WHIM syndrome": "跟英文標準名相同（已是比對鍵）"
+    },
+    "wilson disease": {
+      "Wilson disease": "跟英文標準名相同（已是比對鍵）"
+    },
+    "wound myiasis": {
+      "maggot infestation": "同一個詞指到 2 個預測病名（['myiasis', 'wound myiasis']）"
+    },
+    "x-linked lymphoproliferative syndrome": {
+      "XLP": "長度不在 4～60 字或超過 6 個詞"
+    }
+  },
+  "done": {
+    "2-hydroxyethyl methacrylate sensitization": "2026-12-02",
+    "abdominal cystic lymphangioma": "2026-12-02",
+    "abdominal ectopic pregnancy": "2026-12-02",
+    "abducens nerve neoplasm": "2026-12-02",
+    "abnormality of glucagon secretion": "2026-12-02",
+    "abri amyloidosis": "2026-12-02",
+    "acne keloid": "2026-12-02",
+    "acquired amyloid peripheral neuropathy": "2026-12-02",
+    "acquired angioedema": "2026-12-02",
+    "acquired aplastic anemia": "2026-12-02",
+    "acquired hemophagocytic lymphohistiocytosis associated with malignant disease": "2026-12-02",
+    "acrodermatitis chronica atrophicans": "2026-12-02",
+    "acrodysostosis with or without hormone resistance": "2026-12-02",
+    "acromesomelic dysplasia, campailla martinelli type": "2026-12-02",
+    "acromesomelic dysplasia, hunter-thompson type": "2026-12-02",
+    "acute contagious conjunctivitis": "2026-12-02",
+    "acute hemorrhagic conjunctivitis": "2026-12-02",
+    "acute intermittent porphyria": "2026-12-02",
+    "acute laryngopharyngitis": "2026-12-02",
+    "acute pulmonary heart disease": "2026-12-02",
+    "acute urate nephropathy": "2026-12-02",
+    "adult familial nephronophthisis-spastic quadriparesia syndrome": "2026-12-02",
+    "adult germ cell tumor": "2026-12-02",
+    "adult polyglucosan body disease": "2026-12-02",
+    "african iron overload": "2026-12-02",
+    "aggressive systemic mastocytosis": "2026-12-02",
+    "agoraphobia": "2026-12-02",
+    "aids": "2026-12-02",
+    "aids related complex": "2026-12-02",
+    "aids-related disorder": "2026-12-02",
+    "alcohol withdrawal delirium": "2026-12-02",
+    "alk-positive large b-cell lymphoma": "2026-12-02",
+    "allergic asthma": "2026-12-02",
+    "allergic otitis media": "2026-12-02",
+    "allergic urticaria": "2026-12-02",
+    "alopecia": "2026-12-02",
+    "alopecia antibody deficiency": "2026-12-02",
+    "alopecia areata": "2026-12-02",
+    "alopecia mucinosa": "2026-12-02",
+    "alopecia universalis onychodystrophy vitiligo": "2026-12-02",
+    "alopecia-intellectual disability-hypergonadotropic hypogonadism syndrome": "2026-12-02",
+    "ambras type hypertrichosis universalis congenita": "2026-12-02",
+    "amebic dysentery": "2026-12-02",
+    "amelocerebrohypohidrotic syndrome": "2026-12-02",
+    "amyopathic dermatomyositis": "2026-12-02",
+    "anaphylaxis": "2026-12-02",
+    "angelucci syndrome": "2026-12-02",
+    "angiodysplasia": "2026-12-02",
+    "angiodysplasia of stomach": "2026-12-02",
+    "angioedema": "2026-12-02",
+    "angiolipoma": "2026-12-02",
+    "angiomyxoma": "2026-12-02",
+    "angle-closure glaucoma": "2026-12-02",
+    "ankylosing spondylitis": "2026-12-02",
+    "anomaly of the tricuspid subvalvular apparatus": "2026-12-02",
+    "anorectal stricture": "2026-12-02",
+    "antidepressant type abuse": "2026-12-02",
+    "antisynthetase syndrome": "2026-12-02",
+    "antithrombin deficiency type 2": "2026-12-02",
+    "anxiety": "2026-12-02",
+    "anxiety disorder": "2026-12-02",
+    "aortic malformation": "2026-12-02",
+    "apocrine adenosis of breast": "2026-12-02",
+    "aqueous misdirection": "2026-12-02",
+    "aregenerative anemia": "2026-12-02",
+    "aromatase excess syndrome": "2026-12-02",
+    "arrhythmogenic right ventricular cardiomyopathy": "2026-12-02",
+    "arterial thoracic outlet syndrome": "2026-12-02",
+    "atopic conjunctivitis": "2026-12-02",
+    "atopic eczema": "2026-12-02",
+    "atrichia with papular lesions": "2026-12-02",
+    "atrophoderma vermiculata": "2026-12-02",
+    "attention deficit hyperactivity disorder, inattentive type": "2026-12-02",
+    "attention deficit-hyperactivity disorder": "2026-12-02",
+    "atypical childhood epilepsy with centrotemporal spikes": "2026-12-02",
+    "atypical coarctation of aorta": "2026-12-02",
+    "atypical glycine encephalopathy": "2026-12-02",
+    "autoimmune hemolytic anemia": "2026-12-02",
+    "autonomic nervous system disease": "2026-12-02",
+    "autosomal dominant cerebellar ataxia": "2026-12-02",
+    "autosomal dominant familial hematuria-retinal arteriolar tortuosity-contractures syndrome": "2026-12-02",
+    "autosomal dominant mitochondrial myopathy with exercise intolerance": "2026-12-02",
+    "autosomal dominant neovascular inflammatory vitreoretinopathy": "2026-12-02",
+    "autosomal recessive nonsyndromic deafness": "2026-12-02",
+    "axial spondylometaphyseal dysplasia": "2026-12-02",
+    "bacterial arthritis": "2026-12-02",
+    "barbiturate abuse": "2026-12-02",
+    "benign mammary dysplasia": "2026-12-02",
+    "benign neoplasm of buccal mucosa": "2026-12-02",
+    "benign neoplasm of ciliary body": "2026-12-02",
+    "benign neoplasm of floor of mouth": "2026-12-02",
+    "benign neoplasm of hypopharynx": "2026-12-02",
+    "benign neoplasm of tongue": "2026-12-02",
+    "benign occipital epilepsy": "2026-12-02",
+    "benign paroxysmal tonic upgaze of childhood with ataxia": "2026-12-02",
+    "benign paroxysmal torticollis of infancy": "2026-12-02",
+    "benign pecoma": "2026-12-02",
+    "benign prostate phyllodes tumor": "2026-12-02",
+    "benign reproductive system neoplasm": "2026-12-02",
+    "benign shuddering attacks": "2026-12-02",
+    "beta-ketothiolase deficiency": "2026-12-02",
+    "bilateral parasagittal parieto-occipital polymicrogyria": "2026-12-02",
+    "bilateral renal agenesis": "2026-12-02",
+    "bile duct disease": "2026-12-02",
+    "bile duct neoplasm": "2026-12-02",
+    "biliary tract disease": "2026-12-02",
+    "biotin metabolic disease": "2026-12-02",
+    "bipolar disorder": "2026-12-02",
+    "bleeding diathesis due to a collagen receptor defect": "2026-12-02",
+    "blepharoconjunctivitis": "2026-12-02",
+    "blepharophimosis - intellectual disability syndrome, ohdo type": "2026-12-02",
+    "blepharophimosis-epicanthus inversus-ptosis": "2026-12-02",
+    "blepharophimosis-epicanthus inversus-ptosis due to 3q23 rearrangement syndrome": "2026-12-02",
+    "blood group incompatibility": "2026-12-02",
+    "blue toe syndrome": "2026-12-02",
+    "blunt duct adenosis of breast": "2026-12-02",
+    "bone paget disease": "2026-12-02",
+    "botryoid-type embryonal rhabdomyosarcoma of the vagina": "2026-12-02",
+    "brachydactyly-syndactyly syndrome": "2026-12-02",
+    "brachyolmia": "2026-12-02",
+    "brachyolmia-amelogenesis imperfecta syndrome": "2026-12-02",
+    "braddock syndrome": "2026-12-02",
+    "brain aneurysm": "2026-12-02",
+    "brain small vessel disease 1 with or without ocular anomalies": "2026-12-02",
+    "brain stem infarction": "2026-12-02",
+    "breast abscess": "2026-12-02",
+    "breast adenosis": "2026-12-02",
+    "breast fibrocystic disease": "2026-12-02",
+    "brenner tumor": "2026-12-02",
+    "bronchial adenomas/carcinoids childhood": "2026-12-02",
+    "bronchitis": "2026-12-02",
+    "bullous impetigo": "2026-12-02",
+    "burning mouth syndrome": "2026-12-02",
+    "c1 inhibitor deficiency": "2026-12-02",
+    "calcium-alkali syndrome": "2026-12-02",
+    "candidiasis": "2026-12-02",
+    "cap polyposis": "2026-12-02",
+    "carbamoyl phosphate synthetase i deficiency disease": "2026-12-02",
+    "cardioencephalomyopathy, fatal infantile, due to cytochrome c oxidase deficiency": "2026-12-02",
+    "cardiomyopathy": "2026-12-02",
+    "cardiovascular disease": "2026-12-02",
+    "carney complex": "2026-12-02",
+    "catecholaminergic polymorphic ventricular tachycardia": "2026-12-02",
+    "cauda equina neoplasm": "2026-12-02",
+    "cauda equina syndrome": "2026-12-02",
+    "cavernous sinus thrombosis": "2026-12-02",
+    "celiac trunk compression syndrome": "2026-12-02",
+    "centra precocious puberty 1": "2026-12-02",
+    "central core myopathy": "2026-12-02",
+    "centrifugal lipodystrophy": "2026-12-02",
+    "cerebellar ataxia": "2026-12-02",
+    "cerebral artery occlusion": "2026-12-02",
+    "cerebral palsy, spastic quadriplegic": "2026-12-02",
+    "cerebrovascular disorder": "2026-12-02",
+    "cervical adenosarcoma": "2026-12-02",
+    "cervical disc degenerative disorder": "2026-12-02",
+    "cervical mucinous adenocarcinoma": "2026-12-02",
+    "cervical neuroblastoma": "2026-12-02",
+    "chagas cardiomyopathy": "2026-12-02",
+    "charcot-marie-tooth disease, demyelinating, type 1g": "2026-12-02",
+    "chickenpox": "2026-12-02",
+    "childhood onset epileptic encephalopathy": "2026-12-02",
+    "cholesterol-ester transfer protein deficiency": "2026-12-02",
+    "chondroid hamartoma": "2026-12-02",
+    "chondroma": "2026-12-02",
+    "chondromyxoid fibroma": "2026-12-02",
+    "chronic ethmoidal sinusitis": "2026-12-02",
+    "chronic follicular conjunctivitis": "2026-12-02",
+    "chronic gingivitis": "2026-12-02",
+    "chronic hepatitis b virus infection": "2026-12-02",
+    "chronic hepatitis c virus infection": "2026-12-02",
+    "chronic lymphocytic leukemia/small lymphocytic lymphoma with immunoglobulin heavy chain variable-region gene somatic hypermutation": "2026-12-02",
+    "chronic otitis media": "2026-12-02",
+    "chronic pulmonary heart disease": "2026-12-02",
+    "chronic rhinosinusitis": "2026-12-02",
+    "chronic tic disorder": "2026-12-02",
+    "ciliary body cancer": "2026-12-02",
+    "ciliary body disease": "2026-12-02",
+    "cirrhotic cardiomyopathy": "2026-12-02",
+    "classic stiff person syndrome": "2026-12-02",
+    "closed-angle glaucoma": "2026-12-02",
+    "coccygodynia": "2026-12-02",
+    "coenurosis": "2026-12-02",
+    "cold urticaria": "2026-12-02",
+    "colobomatous microphthalmia-rhizomelic dysplasia syndrome": "2026-12-02",
+    "colon mucinous adenocarcinoma": "2026-12-02",
+    "combined immunodeficiency due to moesin deficiency": "2026-12-02",
+    "commissural lip fistula": "2026-12-02",
+    "common cold": "2026-12-02",
+    "common wart": "2026-12-02",
+    "complement component 4a deficiency": "2026-12-02",
+    "complement component c1s deficiency": "2026-12-02",
+    "congenital analbuminemia": "2026-12-02",
+    "congenital coronary artery anomaly": "2026-12-02",
+    "congenital disorder of glycosylation with defective fucosylation": "2026-12-02",
+    "congenital hematological disorder": "2026-12-02",
+    "congenital human immunodeficiency virus": "2026-12-02",
+    "congenital hypotrichosis milia": "2026-12-02",
+    "congenital hypotrichosis with juvenile macular dystrophy": "2026-12-02",
+    "congenital ichthyosiform erythroderma": "2026-12-02",
+    "congenital multicore myopathy with external ophthalmoplegia": "2026-12-02",
+    "congenital myopathy with excess of thin filaments": "2026-12-02",
+    "congenital prothrombin deficiency": "2026-12-02",
+    "congenital tricuspid stenosis": "2026-12-02",
+    "congenital valvular dysplasia": "2026-12-02",
+    "congestive heart failure": "2026-12-02",
+    "conjunctival degeneration": "2026-12-02",
+    "conjunctival folliculosis": "2026-12-02",
+    "conjunctivitis": "2026-12-02",
+    "contact dermatitis": "2026-12-02",
+    "continuous spikes and waves during sleep": "2026-12-02",
+    "coronary artery disease": "2026-12-02",
+    "coronary stenosis": "2026-12-02",
+    "cortical cataract": "2026-12-02",
+    "craniofacial conodysplasia": "2026-12-02",
+    "craniostenosis cataract": "2026-12-02",
+    "creeping myiasis": "2026-12-02",
+    "cryptococcal meningitis": "2026-12-02",
+    "cryptogenic late-onset epileptic spasms": "2026-12-02",
+    "cystic neoplasm": "2026-12-02",
+    "cystic teratoma": "2026-12-02",
+    "cytomegalovirus infection": "2026-12-02",
+    "dependent personality disorder": "2026-12-02",
+    "dermatitis": "2026-12-02",
+    "dermatitis, atopic": "2026-12-02",
+    "dermatofibrosarcoma protuberans": "2026-12-02",
+    "diabetes mellitus type 2 associated cataract": "2026-12-02",
+    "diabetic cataract": "2026-12-02",
+    "diabetic nephropathy": "2026-12-02",
+    "diabetic retinopathy": "2026-12-02",
+    "diffuse alopecia areata": "2026-12-02",
+    "diffuse scleroderma": "2026-12-02",
+    "disease": "2026-12-02",
+    "disease by subcellular system affected": "2026-12-02",
+    "disease of orbital part of eye adnexa": "2026-12-02",
+    "disease of orbital region": "2026-12-02",
+    "disease of retroperitoneum": "2026-12-02",
+    "disease of transporter activity": "2026-12-02",
+    "disease of uterine broad ligament": "2026-12-02",
+    "disorder of fucoglycosan synthesis": "2026-12-02",
+    "disorder of gpi anchor biosynthesis": "2026-12-02",
+    "disorder of phenylalanine metabolism": "2026-12-02",
+    "disorder of tyrosine metabolism": "2026-12-02",
+    "distal 17p13.3 microdeletion syndrome": "2026-12-02",
+    "distal myopathy, tateyama type": "2026-12-02",
+    "double outlet right ventricle with atrioventricular septal defect, pulmonary stenosis, heterotaxy": "2026-12-02",
+    "drug-induced localized lipodystrophy": "2026-12-02",
+    "drug-induced osteoporosis": "2026-12-02",
+    "dry eye syndrome": "2026-12-02",
+    "ductal or ductular proliferation": "2026-12-02",
+    "duodenal obstruction": "2026-12-02",
+    "duodenogastric reflux": "2026-12-02",
+    "dyspepsia": "2026-12-02",
+    "dysthymic disorder": "2026-12-02",
+    "early-onset epileptic encephalopathy and intellectual disability due to grin2a mutation": "2026-12-02",
+    "early-onset familial noncirrhotic portal hypertension": "2026-12-02",
+    "echinococcus granulosus infectious disease": "2026-12-02",
+    "ectomesenchymoma": "2026-12-02",
+    "ectothrix infectious disease": "2026-12-02",
+    "ehrlich tumor carcinoma": "2026-12-02",
+    "elastoma": "2026-12-02",
+    "embryonal extrahepatic bile duct rhabdomyosarcoma": "2026-12-02",
+    "endemic goiter": "2026-12-02",
+    "endocarditis": "2026-12-02",
+    "endometrial mucinous adenocarcinoma": "2026-12-02",
+    "endothrix infectious disease": "2026-12-02",
+    "eosinophilic angiocentric fibrosis": "2026-12-02",
+    "eosinophilic pustular folliculitis": "2026-12-02",
+    "epidemic keratoconjunctivitis": "2026-12-02",
+    "epiglottis neoplasm": "2026-12-02",
+    "epiglottitis": "2026-12-02",
+    "epulis": "2026-12-02",
+    "ermine phenotype": "2026-12-02",
+    "esophageal disease": "2026-12-02",
+    "esophageal varices with bleeding": "2026-12-02",
+    "esophageal varices without bleeding": "2026-12-02",
+    "esotropia": "2026-12-02",
+    "ewing sarcoma": "2026-12-02",
+    "exercise-induced malignant hyperthermia": "2026-12-02",
+    "exostosis": "2026-12-02",
+    "exposure keratitis": "2026-12-02",
+    "extracutaneous mastocytoma": "2026-12-02",
+    "extrahepatic bile duct rhabdomyosarcoma": "2026-12-02",
+    "extrapyramidal and movement disease": "2026-12-02",
+    "eye disease": "2026-12-02",
+    "faciodigitogenital syndrome": "2026-12-02",
+    "factor 5 excess with spontaneous thrombosis": "2026-12-02",
+    "familial cutaneous telangiectasia and oropharyngeal predisposition cancer syndrome": "2026-12-02",
+    "familial isolated trichomegaly": "2026-12-02",
+    "familial male-limited precocious puberty": "2026-12-02",
+    "familial mitral valve prolapse": "2026-12-02",
+    "familial nasal acilia": "2026-12-02",
+    "familial periodic paralysis": "2026-12-02",
+    "fascioliasis": "2026-12-02",
+    "fat necrosis of breast": "2026-12-02",
+    "faucial diphtheria": "2026-12-02",
+    "febrile infection-related epilepsy syndrome": "2026-12-02",
+    "feline acquired immunodeficiency syndrome": "2026-12-02",
+    "female breast carcinoma": "2026-12-02",
+    "fetal and neonatal alloimmune thrombocytopenia": "2026-12-02",
+    "fetal erythroblastosis": "2026-12-02",
+    "fibroblastic neoplasm": "2026-12-02",
+    "fibrocartilaginous embolism": "2026-12-02",
+    "fibroepithelial polyp": "2026-12-02",
+    "fibroma of lung": "2026-12-02",
+    "fibroma of prostate": "2026-12-02",
+    "fibromatosis, gingival": "2026-12-02",
+    "fibromyalgia": "2026-12-02",
+    "florid cemento-osseous dysplasia": "2026-12-02",
+    "focal myositis": "2026-12-02",
+    "focal stiff limb syndrome": "2026-12-02",
+    "food-dependent exercise-induced anaphylaxis": "2026-12-02",
+    "fraser syndrome": "2026-12-02",
+    "frontorhiny": "2026-12-02",
+    "fructose-1,6-bisphosphatase deficiency": "2026-12-02",
+    "furuncular myiasis": "2026-12-02",
+    "galactosemia": "2026-12-02",
+    "gallbladder mucinous adenocarcinoma": "2026-12-02",
+    "gastric adenocarcinoma and proximal polyposis of the stomach": "2026-12-02",
+    "gastrin secretion abnormality": "2026-12-02",
+    "gastroduodenitis": "2026-12-02",
+    "gaze palsy, familial horizontal, with progressive scoliosis": "2026-12-02",
+    "genetic alopecia": "2026-12-02",
+    "genetic otorhinolaryngological malformation": "2026-12-02",
+    "genetic syndromic pierre robin syndrome": "2026-12-02",
+    "gingivitis": "2026-12-02",
+    "glanzmann thrombasthenia": "2026-12-02",
+    "glaucoma": "2026-12-02",
+    "glaucoma 1, open angle": "2026-12-02",
+    "glossodynia": "2026-12-02",
+    "glycogen storage disease": "2026-12-02",
+    "glycogen storage disease due to acid maltase deficiency, late-onset": "2026-12-02",
+    "glycogen storage disease due to glucose-6-phosphatase deficiency": "2026-12-02",
+    "glycogen storage disease due to hepatic glycogen synthase deficiency": "2026-12-02",
+    "gonococcal urethritis": "2026-12-02",
+    "gout": "2026-12-02",
+    "granulomatous disease with defect in neutrophil chemotaxis": "2026-12-02",
+    "granulomatous disease, chronic, autosomal recessive": "2026-12-02",
+    "granulomatous disease, chronic, autosomal recessive, 5": "2026-12-02",
+    "granulomatous disease, chronic, x-linked": "2026-12-02",
+    "griscelli syndrome": "2026-12-02",
+    "hallucinogen abuse": "2026-12-02",
+    "hamartoma of lung": "2026-12-02",
+    "head and neck cancer": "2026-12-02",
+    "headache disorder": "2026-12-02",
+    "heart fibrosarcoma": "2026-12-02",
+    "heart septal defect": "2026-12-02",
+    "heiner syndrome": "2026-12-02",
+    "hemangioendothelioma": "2026-12-02",
+    "hematological disease associated with an acquired peripheral neuropathy": "2026-12-02",
+    "hematopoietic and lymphoid system neoplasm": "2026-12-02",
+    "hemoglobinopathy": "2026-12-02",
+    "hemoglobinuria": "2026-12-02",
+    "hemophagocytic syndrome associated with an infection": "2026-12-02",
+    "hemorrhagic disease of newborn": "2026-12-02",
+    "hemorrhagic disorder due to a constitutional thrombocytopenia": "2026-12-02",
+    "hemosiderosis": "2026-12-02",
+    "heparin cofactor 2 deficiency": "2026-12-02",
+    "hepatic infarction": "2026-12-02",
+    "hepatic porphyria": "2026-12-02",
+    "hepatic veno-occlusive disease": "2026-12-02",
+    "hepatitis a virus infection": "2026-12-02",
+    "hepatitis c induced liver cirrhosis": "2026-12-02",
+    "hepatitis c virus infection": "2026-12-02",
+    "hepatitis e virus infection": "2026-12-02",
+    "hepatitis, viral, animal": "2026-12-02",
+    "hepatoportal sclerosis": "2026-12-02",
+    "hepatopulmonary syndrome": "2026-12-02",
+    "her2 positive breast carcinoma": "2026-12-02",
+    "hereditary angioedema": "2026-12-02",
+    "hereditary angioedema with c1inh deficiency": "2026-12-02",
+    "hereditary hemochromatosis": "2026-12-02",
+    "hereditary hypophosphatemic rickets": "2026-12-02",
+    "hereditary hypotrichosis with recurrent skin vesicles": "2026-12-02",
+    "herpes zoster": "2026-12-02",
+    "his bundle tachycardia": "2026-12-02",
+    "hiv infectious disease": "2026-12-02",
+    "hodgkins lymphoma": "2026-12-02",
+    "homozygous familial hypercholesterolemia": "2026-12-02",
+    "hordeolum": "2026-12-02",
+    "human herpesvirus 8-related tumor": "2026-12-02",
+    "hydroa vacciniforme, familial": "2026-12-02",
+    "hyperamylasemia": "2026-12-02",
+    "hyperlucent lung": "2026-12-02",
+    "hypermobility of coccyx": "2026-12-02",
+    "hyperthyroidism": "2026-12-02",
+    "hyperthyroxinemia": "2026-12-02",
+    "hypertrophic cardiomyopathy": "2026-12-02",
+    "hypertrophic cardiomyopathy due to intensive athletic training": "2026-12-02",
+    "hypervitaminosis": "2026-12-02",
+    "hypoalphalipoproteinemia": "2026-12-02",
+    "hypogonadotropic hypogonadism with or without anosmia": "2026-12-02",
+    "hypogonadotropic hypogonadism-frontoparietal alopecia syndrome": "2026-12-02",
+    "hypophosphatemic rickets": "2026-12-02",
+    "hypotensive disorder": "2026-12-02",
+    "hypotrichosis simplex of the scalp": "2026-12-02",
+    "hypouricemia, renal": "2026-12-02",
+    "hypoxanthine guanine phosphoribosyltransferase partial deficiency": "2026-12-02",
+    "idiopathic bilateral vestibulopathy": "2026-12-02",
+    "idiopathic copper-associated cirrhosis": "2026-12-02",
+    "idiopathic eosinophilic myositis": "2026-12-02",
+    "idiopathic granulomatous myositis": "2026-12-02",
+    "idiopathic localized lipodystrophy": "2026-12-02",
+    "idiopathic neonatal atrial flutter": "2026-12-02",
+    "idiopathic spontaneous coronary artery dissection": "2026-12-02",
+    "ige responsiveness, atopic": "2026-12-02",
+    "igg4-related mesenteritis": "2026-12-02",
+    "igg4-related pachymeningitis": "2026-12-02",
+    "immature cataract": "2026-12-02",
+    "immune-mediated necrotizing myopathy": "2026-12-02",
+    "impaired renal function disease": "2026-12-02",
+    "impetigo": "2026-12-02",
+    "inborn disorder of fatty acid oxidation and ketone body metabolism": "2026-12-02",
+    "incessant infant ventricular tachycardia": "2026-12-02",
+    "inclusion body myopathy with early-onset paget disease with or without frontotemporal dementia": "2026-12-02",
+    "inclusion body myositis": "2026-12-02",
+    "infection-related hemolytic uremic syndrome": "2026-12-02",
+    "infectious anterior uveitis": "2026-12-02",
+    "infectious otitis interna": "2026-12-02",
+    "infectious otitis media": "2026-12-02",
+    "infective urethral stricture": "2026-12-02",
+    "inflammatory myopathy with abundant macrophages": "2026-12-02",
+    "inflammatory spondylopathy": "2026-12-02",
+    "inhalational botulism": "2026-12-02",
+    "injury": "2026-12-02",
+    "inner ear neoplasm": "2026-12-02",
+    "interventricular septum aneurysm": "2026-12-02",
+    "intestinal obstruction": "2026-12-02",
+    "intracerebral hemorrhage": "2026-12-02",
+    "intracranial arteriosclerosis": "2026-12-02",
+    "inverse klippel-trenaunay syndrome": "2026-12-02",
+    "iris disease": "2026-12-02",
+    "iron deficiency anemia": "2026-12-02",
+    "iron metabolism disease": "2026-12-02",
+    "irritable bowel syndrome": "2026-12-02",
+    "ischemic disease": "2026-12-02",
+    "isolated genetic hair shaft abnormality": "2026-12-02",
+    "isolated growth hormone deficiency": "2026-12-02",
+    "jeune syndrome situs inversus": "2026-12-02",
+    "joubert syndrome with renal defect": "2026-12-02",
+    "junctional epidermolysis bullosa": "2026-12-02",
+    "juvenile arthritis due to defect in lacc1": "2026-12-02",
+    "juvenile chronic polyarthritis": "2026-12-02",
+    "juvenile idiopathic arthritis": "2026-12-02",
+    "karyomegalic interstitial nephritis": "2026-12-02",
+    "keppen-lubinsky syndrome": "2026-12-02",
+    "kidney fibrosarcoma": "2026-12-02",
+    "kidney pelvis sarcomatoid transitional cell carcinoma": "2026-12-02",
+    "king-denborough syndrome": "2026-12-02",
+    "kummell disease": "2026-12-02",
+    "kyphoscoliotic heart disease": "2026-12-02",
+    "lactation disease": "2026-12-02",
+    "lagophthalmos": "2026-12-02",
+    "laryngitis": "2026-12-02",
+    "laryngotracheitis": "2026-12-02",
+    "lateral sinus thrombosis": "2026-12-02",
+    "laubry-pezzi syndrome": "2026-12-02",
+    "leishmaniasis, diffuse cutaneous": "2026-12-02",
+    "leprosy": "2026-12-02",
+    "lesch-nyhan syndrome": "2026-12-02",
+    "lethal arthrogryposis-anterior horn cell disease syndrome": "2026-12-02",
+    "lethal infantile mitochondrial myopathy": "2026-12-02",
+    "lethal polymalformative syndrome, boissel type": "2026-12-02",
+    "leukocyte adhesion deficiency": "2026-12-02",
+    "leukomelanoderma-infantilism-intellectual disability-hypodontia-hypotrichosis syndrome": "2026-12-02",
+    "lewy body dementia": "2026-12-02",
+    "lichen disease": "2026-12-02",
+    "ligneous conjunctivitis": "2026-12-02",
+    "lingual-facial-buccal dyskinesia": "2026-12-02",
+    "liposarcoma": "2026-12-02",
+    "livedo reticularis": "2026-12-02",
+    "liver sarcoma": "2026-12-02",
+    "lower motor neuron syndrome with late-adult onset": "2026-12-02",
+    "lumbar spinal stenosis": "2026-12-02",
+    "lung benign neoplasm": "2026-12-02",
+    "lung germ cell tumor": "2026-12-02",
+    "lung pecoma": "2026-12-02",
+    "luxation of globe": "2026-12-02",
+    "lyme disease": "2026-12-02",
+    "lymph node palisaded myofibroblastoma": "2026-12-02",
+    "lymphangiectasis": "2026-12-02",
+    "lymphoadenopathic mastocytosis with eosinophilia": "2026-12-02",
+    "lymphogranuloma venereum": "2026-12-02",
+    "macrocephaly, dysmorphic facies, and psychomotor retardation": "2026-12-02",
+    "major affective disorder": "2026-12-02",
+    "malan overgrowth syndrome": "2026-12-02",
+    "malaria": "2026-12-02",
+    "malformation syndrome with odontal and/or periodontal component": "2026-12-02",
+    "malignant cutaneous granular cell skin tumor": "2026-12-02",
+    "malignant epithelioid mesothelioma": "2026-12-02",
+    "malignant hypertensive renal disease": "2026-12-02",
+    "malignant hyperthermia of anesthesia": "2026-12-02",
+    "malignant pleural mesothelioma": "2026-12-02",
+    "malignant visceral pleura tumor": "2026-12-02",
+    "manic bipolar affective disorder": "2026-12-02",
+    "mature cataract": "2026-12-02",
+    "may-thurner syndrome": "2026-12-02",
+    "mcpherson robertson cammarano syndrome": "2026-12-02",
+    "meningococcal infection": "2026-12-02",
+    "meningococcemia": "2026-12-02",
+    "mesenchymoma": "2026-12-02",
+    "methemoglobin reductase deficiency": "2026-12-02",
+    "methemoglobinemia": "2026-12-02",
+    "methemoglobinemia, alpha type": "2026-12-02",
+    "microblepharon-ablephara syndrome": "2026-12-02",
+    "middle ear cholesterol granuloma": "2026-12-02",
+    "middle ear disease": "2026-12-02",
+    "middle ear neuroendocrine tumor": "2026-12-02",
+    "migraine disorder": "2026-12-02",
+    "migraine with brainstem aura": "2026-12-02",
+    "mills syndrome": "2026-12-02",
+    "moderate multiminicore disease with hand involvement": "2026-12-02",
+    "monckeberg arteriosclerosis": "2026-12-02",
+    "monoclonal gammopathy": "2026-12-02",
+    "monocytic leukemia": "2026-12-02",
+    "monogenic obesity": "2026-12-02",
+    "monomelic amyotrophy": "2026-12-02",
+    "monosomy x": "2026-12-02",
+    "mri defined brain infarct": "2026-12-02",
+    "mucocutaneous leishmaniasis": "2026-12-02",
+    "multiple endocrine neoplasia": "2026-12-02",
+    "multiple sclerosis": "2026-12-02",
+    "multiple system atrophy": "2026-12-02",
+    "mvp1": "2026-12-02",
+    "myelitis": "2026-12-02",
+    "myelodysplastic syndrome": "2026-12-02",
+    "myeloid leukemia": "2026-12-02",
+    "myiasis": "2026-12-02",
+    "myocardial ischemia": "2026-12-02",
+    "myofascial pain syndrome": "2026-12-02",
+    "myopathy, centronuclear": "2026-12-02",
+    "myopia 26, x-linked, female-limited": "2026-12-02",
+    "myopia x-linked": "2026-12-02",
+    "myosclerosis": "2026-12-02",
+    "myositis fibrosa": "2026-12-02",
+    "myxoma": "2026-12-02",
+    "narcissistic personality disorder": "2026-12-02",
+    "nasal cavity disease": "2026-12-02",
+    "nasal cavity inverting papilloma": "2026-12-02",
+    "nasopharyngeal teratoma": "2026-12-02",
+    "necrotizing ulcerative gingivitis": "2026-12-02",
+    "neonatal dermatomyositis": "2026-12-02",
+    "neonatal epileptic encephalopathy due to glutaminase deficiency": "2026-12-02",
+    "neonatal hemochromatosis": "2026-12-02",
+    "neoplasm of major salivary gland": "2026-12-02",
+    "neovascular glaucoma": "2026-12-02",
+    "nephrogenic syndrome of inappropriate antidiuresis": "2026-12-02",
+    "nephrolithiasis": "2026-12-02",
+    "neuralgia": "2026-12-02",
+    "neuroblastoma": "2026-12-02",
+    "neurocirculatory asthenia": "2026-12-02",
+    "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter": "2026-12-02",
+    "neurogenic thoracic outlet syndrome": "2026-12-02",
+    "neurotic disorder": "2026-12-02",
+    "neurotrophic keratopathy": "2026-12-02",
+    "nicotine dependence": "2026-12-02",
+    "nipple carcinoma": "2026-12-02",
+    "nocardiosis": "2026-12-02",
+    "non-acquired combined pituitary hormone deficiencies without extra-pituitary malformations": "2026-12-02",
+    "non-human animal disease": "2026-12-02",
+    "non-renal secondary hyperparathyroidism": "2026-12-02",
+    "non-seminomatous lesion": "2026-12-02",
+    "non-suppurative otitis media": "2026-12-02",
+    "non-syndromic esophageal malformation": "2026-12-02",
+    "nuclear senile cataract": "2026-12-02",
+    "obesity disorder": "2026-12-02",
+    "obsessive-compulsive disorder": "2026-12-02",
+    "obsolete bundle branch block": "2026-12-02",
+    "obsolete familial combined hyperlipidemia": "2026-12-02",
+    "obsolete vitamin d deficiency": "2026-12-02",
+    "obstructive jaundice": "2026-12-02",
+    "odontogenic cyst": "2026-12-02",
+    "ohdo syndrome and variants": "2026-12-02",
+    "oligoarticular juvenile idiopathic arthritis with anti-nuclear antibodies": "2026-12-02",
+    "oligoarticular juvenile idiopathic arthritis without anti-nuclear antibodies": "2026-12-02",
+    "open-angle glaucoma": "2026-12-02",
+    "opsismodysplasia": "2026-12-02",
+    "optic papillitis": "2026-12-02",
+    "oral candidiasis": "2026-12-02",
+    "oral leukoedema": "2026-12-02",
+    "orofacial clefting syndrome": "2026-12-02",
+    "osteoarthritis": "2026-12-02",
+    "osteogenesis imperfecta-retinopathy-seizures-intellectual disability syndrome": "2026-12-02",
+    "osteoradionecrosis of the mandible": "2026-12-02",
+    "otitis externa": "2026-12-02",
+    "otosalpingitis": "2026-12-02",
+    "ovarian myxoid liposarcoma": "2026-12-02",
+    "pancreatic agenesis": "2026-12-02",
+    "papillary conjunctivitis": "2026-12-02",
+    "papular urticaria": "2026-12-02",
+    "paralysis agitans, juvenile, of hunt": "2026-12-02",
+    "parameningeal embryonal rhabdomyosarcoma": "2026-12-02",
+    "paranoid personality disorder": "2026-12-02",
+    "parapsoriasis": "2026-12-02",
+    "parasitic conjunctivitis": "2026-12-02",
+    "parasitic eyelid infestation": "2026-12-02",
+    "paratyphoid fever": "2026-12-02",
+    "partial deletion of the long arm of chromosome 22": "2026-12-02",
+    "partial deletion of the long arm of chromosome 5": "2026-12-02",
+    "partial deletion of the long arm of chromosome 7": "2026-12-02",
+    "partial trisomy/tetrasomy of the short arm of chromosome 18": "2026-12-02",
+    "partial trisomy/tetrasomy of the short arm of chromosome 5": "2026-12-02",
+    "pediatric systemic lupus erythematosus": "2026-12-02",
+    "peliosis hepatis": "2026-12-02",
+    "pendred syndrome": "2026-12-02",
+    "pentosuria": "2026-12-02",
+    "peptic ulcer disease": "2026-12-02",
+    "peptic ulcer perforation": "2026-12-02",
+    "peptostreptococcus infectious disease": "2026-12-02",
+    "pericoronitis": "2026-12-02",
+    "perinatal disease": "2026-12-02",
+    "periodic paralysis with transient compartment-like syndrome": "2026-12-02",
+    "perioral myoclonia with absences": "2026-12-02",
+    "peripheral dysostosis": "2026-12-02",
+    "peritonitis": "2026-12-02",
+    "persistent fetal circulation syndrome": "2026-12-02",
+    "peyronie disease": "2026-12-02",
+    "pharyngitis": "2026-12-02",
+    "phelan-mcdermid syndrome": "2026-12-02",
+    "phobic disorder": "2026-12-02",
+    "photosensitive occipital lobe epilepsy": "2026-12-02",
+    "photosensitivity disease": "2026-12-02",
+    "pierre robin syndrome associated with a chromosomal anomaly": "2026-12-02",
+    "pituitary cancer": "2026-12-02",
+    "pituitary hormone defiency from vascular origin": "2026-12-02",
+    "pityriasis lichenoides": "2026-12-02",
+    "pityriasis simplex": "2026-12-02",
+    "pla2g6-associated neurodegeneration": "2026-12-02",
+    "plasmodium falciparum malaria": "2026-12-02",
+    "platelet-type bleeding disorder": "2026-12-02",
+    "pneumocystosis": "2026-12-02",
+    "polyclonal hyperviscosity syndrome": "2026-12-02",
+    "polycystic kidney disease 3 with or without polycystic liver disease": "2026-12-02",
+    "polymicrogyria with optic nerve hypoplasia": "2026-12-02",
+    "polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis": "2026-12-02",
+    "polyp of external auditory canal": "2026-12-02",
+    "polyp of frontal sinus": "2026-12-02",
+    "polyp of middle ear": "2026-12-02",
+    "polyp of vocal cord": "2026-12-02",
+    "post-bacterial disorder": "2026-12-02",
+    "post-infectious neuralgia": "2026-12-02",
+    "post-infectious syndrome": "2026-12-02",
+    "post-traumatic stress disorder": "2026-12-02",
+    "postgastrectomy syndrome": "2026-12-02",
+    "postinfectious vasculitis": "2026-12-02",
+    "postmenopausal atrophic vaginitis": "2026-12-02",
+    "postmenopausal osteoporosis": "2026-12-02",
+    "postural orthostatic tachycardia syndrome": "2026-12-02",
+    "potter sequence": "2026-12-02",
+    "pre-malignant neoplasm": "2026-12-02",
+    "pregerminal center chronic lymphocytic leukemia/small lymphocytic lymphoma": "2026-12-02",
+    "pregnancy associated osteoporosis": "2026-12-02",
+    "premalignant hematological system disease": "2026-12-02",
+    "pressure-induced localized lipoatrophy": "2026-12-02",
+    "priapism": "2026-12-02",
+    "primary amyloidosis": "2026-12-02",
+    "primary cutaneous b-cell lymphoma": "2026-12-02",
+    "primary cutaneous t-cell lymphoma": "2026-12-02",
+    "primary cutaneous t-cell non-hodgkin lymphoma": "2026-12-02",
+    "primary hereditary glaucoma": "2026-12-02",
+    "primary orthostatic tremor": "2026-12-02",
+    "primary ovarian failure": "2026-12-02",
+    "primary pulmonary lymphoma": "2026-12-02",
+    "primary release disorder of platelets": "2026-12-02",
+    "primitive portal vein thrombosis": "2026-12-02",
+    "prinzmetal angina": "2026-12-02",
+    "progeria-short stature-pigmented nevi syndrome": "2026-12-02",
+    "progressive supranuclear palsy-corticobasal syndrome": "2026-12-02",
+    "prolapse of lacrimal gland": "2026-12-02",
+    "prostate embryonal rhabdomyosarcoma": "2026-12-02",
+    "prostate leiomyoma": "2026-12-02",
+    "prostatic urethra urothelial carcinoma": "2026-12-02",
+    "proximal 16p11.2 microdeletion syndrome": "2026-12-02",
+    "pseudo-von willebrand disease": "2026-12-02",
+    "pseudoachondroplasia": "2026-12-02",
+    "pseudomembranous conjunctivitis": "2026-12-02",
+    "pseudopelade of brocq": "2026-12-02",
+    "pseudoxanthoma elasticum, forme fruste": "2026-12-02",
+    "psoriasis": "2026-12-02",
+    "psychogenic movement disorders": "2026-12-02",
+    "pudendal neuralgia": "2026-12-02",
+    "pulmonary arterial hypertension": "2026-12-02",
+    "pulmonary arterial hypertension associated with chronic hemolytic anemia": "2026-12-02",
+    "pulmonary arterial hypertension associated with congenital heart disease": "2026-12-02",
+    "pulmonary arterial hypertension associated with connective tissue disease": "2026-12-02",
+    "pulmonary blastoma": "2026-12-02",
+    "pulmonary hypertension": "2026-12-02",
+    "pulmonary hypertension owing to lung disease and/or hypoxia": "2026-12-02",
+    "pulmonary hypertension with unclear multifactorial mechanism": "2026-12-02",
+    "pulmonary sulcus neoplasm": "2026-12-02",
+    "pulmonary valve disease": "2026-12-02",
+    "punctate epithelial keratoconjunctivitis": "2026-12-02",
+    "pyelitis": "2026-12-02",
+    "pyelonephritis": "2026-12-02",
+    "pyogenic autoinflammatory syndrome": "2026-12-02",
+    "pyropoikilocytosis, hereditary": "2026-12-02",
+    "pyruvate kinase deficiency of red cells": "2026-12-02",
+    "pyruvate metabolism disorder": "2026-12-02",
+    "quinquaud's folliculitis decalvans": "2026-12-02",
+    "rasmussen subacute encephalitis": "2026-12-02",
+    "raynaud disease": "2026-12-02",
+    "reactive thrombocytosis": "2026-12-02",
+    "recalcitrant atopic dermatitis": "2026-12-02",
+    "rectum mucinous adenocarcinoma": "2026-12-02",
+    "refractory cytopenia of childhood": "2026-12-02",
+    "relapsing-remitting multiple sclerosis": "2026-12-02",
+    "renal hypodysplasia/aplasia": "2026-12-02",
+    "renal hypoplasia, bilateral": "2026-12-02",
+    "renal osteodystrophy": "2026-12-02",
+    "renal pelvis carcinoma": "2026-12-02",
+    "renal tubular acidosis": "2026-12-02",
+    "renal-hepatic-pancreatic dysplasia": "2026-12-02",
+    "renin-angiotensin-aldosterone system-blocker-induced angioedema": "2026-12-02",
+    "resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta": "2026-12-02",
+    "respiratory failure": "2026-12-02",
+    "respiratory malformation": "2026-12-02",
+    "restless legs syndrome": "2026-12-02",
+    "retinal dystrophy with or without extraocular anomalies": "2026-12-02",
+    "retroperitoneal neoplasm": "2026-12-02",
+    "rett syndrome, congenital variant": "2026-12-02",
+    "rheumatoid arthritis": "2026-12-02",
+    "rheumatoid factor-positive polyarticular juvenile idiopathic arthritis": "2026-12-02",
+    "rheumatoid nodulosis": "2026-12-02",
+    "rhinitis": "2026-12-02",
+    "rienhoff syndrome": "2026-12-02",
+    "rosacea conjunctivitis": "2026-12-02",
+    "sacrum chordoma": "2026-12-02",
+    "salmonellosis": "2026-12-02",
+    "sarcoglycanopathy": "2026-12-02",
+    "sarcomatoid mesothelioma": "2026-12-02",
+    "schizoid personality disorder": "2026-12-02",
+    "schizophrenia": "2026-12-02",
+    "schizophreniform disorder": "2026-12-02",
+    "schizotypal personality disorder": "2026-12-02",
+    "schwannoma of jugular foramen": "2026-12-02",
+    "sciatic neuropathy": "2026-12-02",
+    "sclerosing cholangitis": "2026-12-02",
+    "scott syndrome": "2026-12-02",
+    "seborrheic dermatitis": "2026-12-02",
+    "seborrheic keratosis": "2026-12-02",
+    "secondary interstitial lung disease specific to childhood associated with a connective tissue disease": "2026-12-02",
+    "segmental odontomaxillary dysplasia": "2026-12-02",
+    "semicircular canal dehiscence syndrome": "2026-12-02",
+    "senile cataract": "2026-12-02",
+    "septicemic plague": "2026-12-02",
+    "sequela of covid-19": "2026-12-02",
+    "serous conjunctivitis except viral": "2026-12-02",
+    "serpinopathy with toxic serpin polymerization": "2026-12-02",
+    "severe congenital hypochromic anemia with ringed sideroblasts": "2026-12-02",
+    "severe nonproliferative diabetic retinopathy": "2026-12-02",
+    "sick sinus syndrome 2, autosomal dominant": "2026-12-02",
+    "sickle cell-beta-thalassemia disease syndrome": "2026-12-02",
+    "sickle cell-hemoglobin c disease syndrome": "2026-12-02",
+    "sickle cell-hemoglobin e disease syndrome": "2026-12-02",
+    "simian immunodeficiency virus infection": "2026-12-02",
+    "sinoatrial block": "2026-12-02",
+    "sinoatrial node disease": "2026-12-02",
+    "sleep disorder, initiating and maintaining sleep": "2026-12-02",
+    "small cell lung carcinoma": "2026-12-02",
+    "smouldering systemic mastocytosis": "2026-12-02",
+    "specific developmental disorder": "2026-12-02",
+    "spinal cord dermoid cyst": "2026-12-02",
+    "staphylococcal scalded skin syndrome": "2026-12-02",
+    "staphylococcus aureus pneumonia": "2026-12-02",
+    "stomach disease": "2026-12-02",
+    "straddling or overriding tricuspid valve": "2026-12-02",
+    "streptococcal pneumonia": "2026-12-02",
+    "stroke disorder": "2026-12-02",
+    "strongyloidiasis": "2026-12-02",
+    "succinyl-coa:3-ketoacid coa transferase deficiency": "2026-12-02",
+    "suppurative otitis media": "2026-12-02",
+    "symptomatic form of fragile x syndrome in female carrier": "2026-12-02",
+    "syndrome with a dandy-walker malformation as major feature": "2026-12-02",
+    "syndromic myopia": "2026-12-02",
+    "telogen effluvium": "2026-12-02",
+    "temtamy preaxial brachydactyly syndrome": "2026-12-02",
+    "tendinitis": "2026-12-02",
+    "tetanic cataract": "2026-12-02",
+    "tetrahydrobiopterin-responsive hyperphenylalaninemia/phenylketonuria": "2026-12-02",
+    "thiamine-responsive dysfunction syndrome": "2026-12-02",
+    "thoracic malformation": "2026-12-02",
+    "thrombophilia": "2026-12-02",
+    "thrombophilia due to protein c deficiency, autosomal recessive": "2026-12-02",
+    "thrombophilia due to protein s deficiency, autosomal recessive": "2026-12-02",
+    "thrombotic disease": "2026-12-02",
+    "thyroglossal duct cyst": "2026-12-02",
+    "tinea corporis": "2026-12-02",
+    "tourette syndrome": "2026-12-02",
+    "toxin-mediated infectious botulism": "2026-12-02",
+    "toxoplasmosis": "2026-12-02",
+    "tracheal disease": "2026-12-02",
+    "tracheal stenosis": "2026-12-02",
+    "transaldolase deficiency": "2026-12-02",
+    "transient tic disorder": "2026-12-02",
+    "traumatic glaucoma": "2026-12-02",
+    "tremor-nystagmus-duodenal ulcer syndrome": "2026-12-02",
+    "tricarboxylic acid cycle disorder": "2026-12-02",
+    "trichomegaly-retina pigmentary degeneration-dwarfism syndrome": "2026-12-02",
+    "trichotillomania": "2026-12-02",
+    "trigeminal autonomic cephalalgia": "2026-12-02",
+    "trigeminal nerve neoplasm": "2026-12-02",
+    "trigeminal neuralgia": "2026-12-02",
+    "trigonitis": "2026-12-02",
+    "tumor of testis and paratestis": "2026-12-02",
+    "typhoid fever": "2026-12-02",
+    "ulceration of vulva": "2026-12-02",
+    "ulcerative proctosigmoiditis": "2026-12-02",
+    "ulerythema ophryogenesis": "2026-12-02",
+    "unclassified autoinflammatory syndrome": "2026-12-02",
+    "unclassified intestinal pseudoobstruction": "2026-12-02",
+    "unclassified myelodysplastic syndrome": "2026-12-02",
+    "upper aerodigestive tract neoplasm": "2026-12-02",
+    "ureaplasma urethritis": "2026-12-02",
+    "urethral disease": "2026-12-02",
+    "urogenital tuberculosis": "2026-12-02",
+    "uterine corpus perivascular epithelioid cell tumor": "2026-12-02",
+    "uterine inflammatory disease": "2026-12-02",
+    "uterine polyp": "2026-12-02",
+    "uveitis": "2026-12-02",
+    "variably protease-sensitive prionopathy": "2026-12-02",
+    "vascular disease": "2026-12-02",
+    "vascular ectasia": "2026-12-02",
+    "vein disease": "2026-12-02",
+    "venous thoracic outlet syndrome": "2026-12-02",
+    "ventricular tachycardia": "2026-12-02",
+    "vernal conjunctivitis": "2026-12-02",
+    "vertebral anomalies and variable endocrine and t-cell dysfunction": "2026-12-02",
+    "vertebral disease": "2026-12-02",
+    "visceral calciphylaxis": "2026-12-02",
+    "vitamin deficiency disorder": "2026-12-02",
+    "vitreous detachment": "2026-12-02",
+    "von hippel anomaly": "2026-12-02",
+    "vulva sarcoma": "2026-12-02",
+    "vulvar inverted follicular keratosis": "2026-12-02",
+    "vulvar neoplasm": "2026-12-02",
+    "vulvar squamous neoplasm": "2026-12-02",
+    "vulvitis": "2026-12-02",
+    "vulvovaginal candidiasis": "2026-12-02",
+    "vulvovaginitis": "2026-12-02",
+    "well-differentiated fetal adenocarcinoma of the lung": "2026-12-02",
+    "wernicke-korsakoff syndrome": "2026-12-02",
+    "whim syndrome": "2026-12-02",
+    "wildervanck syndrome": "2026-12-02",
+    "wilson disease": "2026-12-02",
+    "wolman disease with hypolipoproteinemia and acanthocytosis": "2026-12-02",
+    "worth syndrome": "2026-12-02",
+    "wound myiasis": "2026-12-02",
+    "x-linked intellectual disability-ataxia-apraxia syndrome": "2026-12-02",
+    "x-linked intellectual disability-cerebellar hypoplasia syndrome": "2026-12-02",
+    "x-linked lymphoproliferative syndrome": "2026-12-02",
+    "xanthogranulomatous pyelonephritis": "2026-12-02",
+    "zinc, elevated plasma": "2026-12-02"
+  }
+}
