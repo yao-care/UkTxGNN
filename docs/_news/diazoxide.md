@@ -1,0 +1,16 @@
+---
+layout: id_redirect
+permalink: /news/diazoxide/
+sitemap: false
+search_exclude: true
+nav_exclude: true
+---
+<!DOCTYPE html>
+<html>
+<meta charset="utf-8">
+<title>Redirecting&hellip;</title>
+<link rel="canonical" href="{{ site.url }}/drugs/diazoxide/">
+<meta http-equiv="refresh" content="0; url=/drugs/diazoxide/">
+<script>location="/drugs/diazoxide/"</script>
+<a href="/drugs/diazoxide/">/drugs/diazoxide/</a>
+</html>

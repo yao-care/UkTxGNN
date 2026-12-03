@@ -1,0 +1,99 @@
+---
+layout: default
+title: "blood pressure (hypertension) News"
+parent: Health News
+nav_exclude: true
+description: "Health news about blood pressure (hypertension). 6 articles, 14 related drugs."
+permalink: /news/hypertension/
+last_modified_at: 2026-12-03
+---
+
+# blood pressure (hypertension) News
+
+[← Back to News Overview]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="What news is there about blood pressure (hypertension)?">
+<strong>blood pressure (hypertension)</strong> currently has <strong>6 news articles</strong> and 14 related drugs.
+</p>
+
+<div class="key-takeaway">
+This page brings together the latest health news about “blood pressure” and lists the drugs in the UkTxGNN database whose predicted indications include this disease.
+</div>
+
+<div class="related-drugs-card">
+<strong>Drugs whose approved use mentions this disease</strong>
+<p>The approved-use text of the following drugs mentions this disease. This is an existing use, not a prediction:</p>
+<ul>
+<li><a href="{{ '/drugs/atenolol/' | relative_url }}">Atenolol</a></li>
+<li><a href="{{ '/drugs/bimatoprost/' | relative_url }}">Bimatoprost</a></li>
+<li><a href="{{ '/drugs/captopril/' | relative_url }}">Captopril</a></li>
+<li><a href="{{ '/drugs/eplerenone/' | relative_url }}">Eplerenone</a></li>
+<li><a href="{{ '/drugs/felodipine/' | relative_url }}">Felodipine</a></li>
+<li><a href="{{ '/drugs/labetalol/' | relative_url }}">Labetalol</a></li>
+<li><a href="{{ '/drugs/minoxidil/' | relative_url }}">Minoxidil</a></li>
+<li><a href="{{ '/drugs/nadolol/' | relative_url }}">Nadolol</a></li>
+<li><a href="{{ '/drugs/nebivolol/' | relative_url }}">Nebivolol</a></li>
+<li><a href="{{ '/drugs/nicardipine/' | relative_url }}">Nicardipine</a></li>
+<li><a href="{{ '/drugs/nisoldipine/' | relative_url }}">Nisoldipine</a></li>
+<li><a href="{{ '/drugs/ramipril/' | relative_url }}">Ramipril</a></li>
+<li><a href="{{ '/drugs/travoprost/' | relative_url }}">Travoprost</a></li>
+<li><a href="{{ '/drugs/verapamil/' | relative_url }}">Verapamil</a></li>
+</ul>
+</div>
+
+## Related News (6)
+
+### [A study of an implant for blood pressure problems after spinal cord injury has enrolled 34 people. - Stock Titan](https://news.google.com/rss/articles/CBMitgFBVV95cUxNbXJmcVpsTmR2d2NMd3hzNXFOS1pLNEFGRWo3NW9DTFJONTNacnF6d3lOQzdkQlc3VEc3STRnMmM1LUNBV1lOZG1xSm5jdGk2T2l4dWlvel96bUM4Sm1LVmxhY2dLZkdWVFA4RWNSTDFjYXE0Sy1HMHlCZjNDWG43eEx6SlNDSDdpdWtZejJVTWVva2NBSFUxM1NoaHVNcnJkWEVVMzFVMlRkeU5fRzlJV3JXY2xsQQ?oc=5)
+
+2026-12-03
+
+Source: [Stock Titan](https://news.google.com/rss/articles/CBMitgFBVV95cUxNbXJmcVpsTmR2d2NMd3hzNXFOS1pLNEFGRWo3NW9DTFJONTNacnF6d3lOQzdkQlc3VEc3STRnMmM1LUNBV1lOZG1xSm5jdGk2T2l4dWlvel96bUM4Sm1LVmxhY2dLZkdWVFA4RWNSTDFjYXE0Sy1HMHlCZjNDWG43eEx6SlNDSDdpdWtZejJVTWVva2NBSFUxM1NoaHVNcnJkWEVVMzFVMlRkeU5fRzlJV3JXY2xsQQ?oc=5)
+
+---
+
+### [Blood Pressure Meds Significantly Lower Risk of Heart Attack, Stroke](https://news.google.com/rss/articles/CBMilwFBVV95cUxOZUlQT2JLWGJudEh1Q2hlSkNONHdlbEdLTGJWZ0RlcFp4c0RST2w5S0hXTm1Odk5XSE9rTE94WXMydllQaGpUMDFyc3p0OW9rMjhnZFF2UFlaY001NnJyb19hV1lvMW9uMm9kcUpyMi1ZQmsydDlUbFVYaVZuZ3N0UFg3enp1dXA3LVlvcHVrRjdEelE2ajY4?oc=5)
+
+2026-12-02
+
+Source: [Healthline](https://news.google.com/rss/articles/CBMilwFBVV95cUxOZUlQT2JLWGJudEh1Q2hlSkNONHdlbEdLTGJWZ0RlcFp4c0RST2w5S0hXTm1Odk5XSE9rTE94WXMydllQaGpUMDFyc3p0OW9rMjhnZFF2UFlaY001NnJyb19hV1lvMW9uMm9kcUpyMi1ZQmsydDlUbFVYaVZuZ3N0UFg3enp1dXA3LVlvcHVrRjdEelE2ajY4?oc=5)
+
+---
+
+### [Blood Pressure: Are the Medical Goal Posts Moving, or Is the Pharmaceutical Industry Calling the Shots? - Modern Ghana](https://news.google.com/rss/articles/CBMimgFBVV95cUxNYWVvWEFoOGgxWkZESV9xbW1WVTZVUVh4YnI0Uks4bFhPaG15MU9LekVCSUJMdEhlYU9keWFhQmdlbFRDZlBVVmItenROOHZyVkE1X3JqbkFJM3RoeXlyUWc3aFh3TUZzZzF2ekIwZ0h1MVExcVdXT2duc1hESDJkMy1aN0wwdnNiM0RYaHJjWTlnc1dBUW52SWJR0gGYAUFVX3lxTE0tU0FlajJEWUhSN0NqMGlIeW9la29xTUdMQS03bl9RcEtNcU9TNDBRSkd5S01qVlhtSEhnTUh2NWQ0ZDRmaWZGTE9aa2pmOTh5WmxFQm12NThlbDI4aVNnMmlnZW9NN2xrczJUelJjbWxHbXlHWTZtdTJvSWV4TkFmVFB5aXR5Q1VNQ3hfVXF0UDRkdmJJRU13?oc=5)
+
+2026-12-02
+
+Source: [Modern Ghana](https://news.google.com/rss/articles/CBMimgFBVV95cUxNYWVvWEFoOGgxWkZESV9xbW1WVTZVUVh4YnI0Uks4bFhPaG15MU9LekVCSUJMdEhlYU9keWFhQmdlbFRDZlBVVmItenROOHZyVkE1X3JqbkFJM3RoeXlyUWc3aFh3TUZzZzF2ekIwZ0h1MVExcVdXT2duc1hESDJkMy1aN0wwdnNiM0RYaHJjWTlnc1dBUW52SWJR0gGYAUFVX3lxTE0tU0FlajJEWUhSN0NqMGlIeW9la29xTUdMQS03bl9RcEtNcU9TNDBRSkd5S01qVlhtSEhnTUh2NWQ0ZDRmaWZGTE9aa2pmOTh5WmxFQm12NThlbDI4aVNnMmlnZW9NN2xrczJUelJjbWxHbXlHWTZtdTJvSWV4TkFmVFB5aXR5Q1VNQ3hfVXF0UDRkdmJJRU13?oc=5)
+
+---
+
+### [If I'm already taking blood pressure medication, is it beneficial to take magnesium supplements?](https://news.google.com/rss/articles/CBMiigFBVV95cUxQcHB6STd3V2Z6UlhwX3JaU24zaXVGZnp4ZDlFbmx0TExycndfcjJIR2VwaFQ1SW9TWld1ZE5ZOWIyZkdOTTRSdWdsM05fSnJTa0xWMjd4ZVpJWUQ4Ry1KcDFFZXZlM2pnMmd5QXdoSmtveDJXTG1NTV9OQkVLbDNiYVNRbENKNk1UZFE?oc=5)
+
+2026-12-02
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiigFBVV95cUxQcHB6STd3V2Z6UlhwX3JaU24zaXVGZnp4ZDlFbmx0TExycndfcjJIR2VwaFQ1SW9TWld1ZE5ZOWIyZkdOTTRSdWdsM05fSnJTa0xWMjd4ZVpJWUQ4Ry1KcDFFZXZlM2pnMmd5QXdoSmtveDJXTG1NTV9OQkVLbDNiYVNRbENKNk1UZFE?oc=5)
+
+---
+
+### [Unexplained Bleeding Around Both Kidneys Pushed Up a Healthy 25-Year-Old's Blood Pressure - Medical Daily](https://news.google.com/rss/articles/CBMijgFBVV95cUxPNzBxVVFCZzI0dmhKNHBOcnhwMGllb1VYdkZvM2tZWS0zYlZkQTBwWmc4VS1COHpDc3RhRWxKZllSU1VSRGgzS2lJTGhYRWNGdE1xT2UzV0tVTVBBSHBXeHItVzhCU0c0UjlxVjQ5RV9fQ2dvTk5oYm4zbklJS0hLQlI0dnRIWGNMeWhDUllB?oc=5)
+
+2026-12-01
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMijgFBVV95cUxPNzBxVVFCZzI0dmhKNHBOcnhwMGllb1VYdkZvM2tZWS0zYlZkQTBwWmc4VS1COHpDc3RhRWxKZllSU1VSRGgzS2lJTGhYRWNGdE1xT2UzV0tVTVBBSHBXeHItVzhCU0c0UjlxVjQ5RV9fQ2dvTk5oYm4zbklJS0hLQlI0dnRIWGNMeWhDUllB?oc=5)
+
+---
+
+### [Glaucoma, Steroid Use Increase Pediatric Ocular Hypertension Risk - Optometry Advisor](https://news.google.com/rss/articles/CBMipgFBVV95cUxPN1VSbDVTX0kxczV4cjJ3Um55Ymd4NXM3QVh3YnRvbVNKcHlBdVhUZTE2OGpOVG9hVThuSXNHRHJOQXNONkc0QlUwOEV6TzhvcVdTQ2Q1RXpuRDFiUjVSRXpWMVZGWU9EdHplSXdnUG1SX1lxQ3Y4RnlaRWZHLXJvTFdvNHFIUUZOaDlDd1NjTGVFLVk2aXNhUDBxUzk0cDlxbWw2bHFn?oc=5)
+
+2026-12-01
+
+Source: [Optometry Advisor](https://news.google.com/rss/articles/CBMipgFBVV95cUxPN1VSbDVTX0kxczV4cjJ3Um55Ymd4NXM3QVh3YnRvbVNKcHlBdVhUZTE2OGpOVG9hVThuSXNHRHJOQXNONkc0QlUwOEV6TzhvcVdTQ2Q1RXpuRDFiUjVSRXpWMVZGWU9EdHplSXdnUG1SX1lxQ3Y4RnlaRWZHLXJvTFdvNHFIUUZOaDlDd1NjTGVFLVk2aXNhUDBxUzk0cDlxbWw2bHFn?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Disclaimer</strong>: The news on this page is collected automatically and is for research reference only; it does not constitute medical advice.
+</div>
