@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Yohimbine?">
-<strong>Yohimbine</strong> currently has <strong>9 news articles</strong>, with 9 predicted indications.
+<strong>Yohimbine</strong> currently has <strong>11 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -29,7 +29,7 @@ This page combines the AI-predicted indications for Yohimbine with the latest he
 <li><strong>Predicted indications (9)</strong>:<ul>
 <li class="indication-matched">migraine disorder<span class="indication-tag">📰 migraine</span></li>
 <li>migraine with brainstem aura</li>
-<li>attention deficit-hyperactivity disorder</li>
+<li class="indication-matched">attention deficit-hyperactivity disorder<span class="indication-tag">📰 ADHD</span></li>
 <li>faciodigitogenital syndrome</li>
 <li>primary hereditary glaucoma</li>
 <li>headache disorder</li>
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Yohimbine with the latest he
 <p><a href="{{ '/drugs/yohimbine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (11)
+
+### [ADHD signs women overlook for years and what actually helps - Rolling Out](https://news.google.com/rss/articles/CBMigAFBVV95cUxPdGZIM1JzX3dxMGp2VUNsclZ5Wnlodkk4SnpBYWVwdklGSnc5NS1qbUdvY1dxd1BCYmU3anp6Rk0teEdZdW9FbWhXTTdrZGtjQjdza3RqVTE1S3NtSW5hcHJMenVOMjM4bkpJRmZ1bU1VMzl0cHpIQWtDcFN5YXZyVw?oc=5)
+
+2026-12-03 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [Rolling Out](https://news.google.com/rss/articles/CBMigAFBVV95cUxPdGZIM1JzX3dxMGp2VUNsclZ5Wnlodkk4SnpBYWVwdklGSnc5NS1qbUdvY1dxd1BCYmU3anp6Rk0teEdZdW9FbWhXTTdrZGtjQjdza3RqVTE1S3NtSW5hcHJMenVOMjM4bkpJRmZ1bU1VMzl0cHpIQWtDcFN5YXZyVw?oc=5)
+
+---
 
 ### [AbbVie (NYSE:ABBV) Advances UBRELVY With Positive Migraine Trial Results - Kalkine Media](https://news.google.com/rss/articles/CBMitgFBVV95cUxOY0FLUzluZXJKaEZTZmw3VnJwMzgxMnJpRXBFQWNISHl5T0VtazJicTJJXzVxUkNyX01XWnRfWThrdUdnRjM0cDFFSUItWjBhTGxrQ3hjaFZLRWxqMHVWdzB4YU43MGM3TUJFWHZTNjNZZ2JEMzg5X3pyUW5LaGx0NTZ4aExKZERrbUJ5RmtPN3VPWjM0RE5wRThFTkNSdXZWdjVrZzQ1MDQ5WkRzRjJHX1p3NWpvQQ?oc=5)
 
@@ -120,6 +130,16 @@ Source: [MedWatch](https://news.google.com/rss/articles/CBMib0FVX3lxTE5JZ1VPejQx
 <span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L4)</span>
 
 Source: [2 Minute Medicine](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQW9GUUJQUUxfRTR6Ry14cjV6YXg1cEE3dW1oeWdpOW91UnllUGNHalJRT095d05RaUVhb2ZjQVVUZUpkd0lLZ09uYzlIMExfZUFUcm96SUQ4Z3FMRDNqTjY3bnZFWVJWbHczZENLa0NRUkFUT3BVcllMWHp5THBBeFROV0RCWGhORXV4R1p5RzZYWHRPTFBTTXktUXJNckhzSmc0eXl4NU43cHc1TzJRaGFSQVFKTXp4?oc=5)
+
+---
+
+### [Review proposes task-feature framework for physical activity in pediatric ADHD](https://news.google.com/rss/articles/CBMipgFBVV95cUxQT3JVLW5jYk8yVWlpX1dDQU9zMnFudHJNRlllOXR1ZzNybWRDQjBfUnZIbnctQ2ZxdmhDOE1VN0kzNTduOEQxQkdSLWhIbW5BblR1VjExZUFlRGVqWnctb3U3cWNTTE9ZOTA3eWQ0Q0FUbkU2bUk2NWgtSWotQXU1SGdlSkVBa2lQSEpQWElWcVRld0hZN2h6QU1UdEJ5bld2TjZHOWJ3?oc=5)
+
+2026-12-01 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipgFBVV95cUxQT3JVLW5jYk8yVWlpX1dDQU9zMnFudHJNRlllOXR1ZzNybWRDQjBfUnZIbnctQ2ZxdmhDOE1VN0kzNTduOEQxQkdSLWhIbW5BblR1VjExZUFlRGVqWnctb3U3cWNTTE9ZOTA3eWQ0Q0FUbkU2bUk2NWgtSWotQXU1SGdlSkVBa2lQSEpQWElWcVRld0hZN2h6QU1UdEJ5bld2TjZHOWJ3?oc=5)
 
 ---
 

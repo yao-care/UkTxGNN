@@ -3,9 +3,9 @@ layout: default
 title: "stroke News"
 parent: Health News
 nav_exclude: true
-description: "Health news about stroke. 8 articles, 1 related drugs."
+description: "Health news about stroke. 12 articles, 1 related drugs."
 permalink: /news/stroke/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # stroke News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about stroke?">
-<strong>stroke</strong> currently has <strong>8 news articles</strong> and 1 related drugs.
+<strong>stroke</strong> currently has <strong>12 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “stroke” and lists th
 </ul>
 </div>
 
-## Related News (8)
+## Related News (12)
 
 ### [Blood Pressure Meds Significantly Lower Risk of Heart Attack, Stroke](https://news.google.com/rss/articles/CBMilwFBVV95cUxOZUlQT2JLWGJudEh1Q2hlSkNONHdlbEdLTGJWZ0RlcFp4c0RST2w5S0hXTm1Odk5XSE9rTE94WXMydllQaGpUMDFyc3p0OW9rMjhnZFF2UFlaY001NnJyb19hV1lvMW9uMm9kcUpyMi1ZQmsydDlUbFVYaVZuZ3N0UFg3enp1dXA3LVlvcHVrRjdEelE2ajY4?oc=5)
 
@@ -56,6 +56,30 @@ Source: [Pharmaceutical Technology](https://news.google.com/rss/articles/CBMihAF
 
 ---
 
+### [Stroke Survivors Still Face Elevated Dementia Risk](https://news.google.com/rss/articles/CBMijwFBVV95cUxPUExsWGtUVGdjczZ2dFdSSldOb01pbmhwYVVkRE5oWGhoZGJ2MmNvMER4VE50Q0xtY1FmdlpBaHplbDVCUlJUMjJlUEYwRnd6Z3U4MGE1cGNwV2M3RFEyV3FwcUMteWVzWDEyZER4RW9WWjhTVXdLWEtpVkZManAzVEJ3bzNzSHhnRTg4a2t1RQ?oc=5)
+
+2026-12-02
+
+Source: [Wisevoter](https://news.google.com/rss/articles/CBMijwFBVV95cUxPUExsWGtUVGdjczZ2dFdSSldOb01pbmhwYVVkRE5oWGhoZGJ2MmNvMER4VE50Q0xtY1FmdlpBaHplbDVCUlJUMjJlUEYwRnd6Z3U4MGE1cGNwV2M3RFEyV3FwcUMteWVzWDEyZER4RW9WWjhTVXdLWEtpVkZManAzVEJ3bzNzSHhnRTg4a2t1RQ?oc=5)
+
+---
+
+### [CatBoost Tops External Evaluation for MAKE30 in Hemorrhagic Stroke ICU Patients](https://news.google.com/rss/articles/CBMipwFBVV95cUxOQ1dsQ1A4QThOaGh2VTJ1dzZjTTNNMzg2Zkw4RVRpbDZXQVZhYnp6OFZvdDROdXBJTm5qUG5Lb0pmdXNFNkNhS3ZUM1IyZ2F4UEVWdjhjY1FGb2diNktwT1l1NTRfV2NOUWl4WWJnSWRRcW4zemRrWFhzVDRQaVZyQ2NFV2pQTU1JdHdDcXM4cTh6aGJhelAtTHctQjhsTTRFMWJ2dmZQVQ?oc=5)
+
+2026-12-02
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipwFBVV95cUxOQ1dsQ1A4QThOaGh2VTJ1dzZjTTNNMzg2Zkw4RVRpbDZXQVZhYnp6OFZvdDROdXBJTm5qUG5Lb0pmdXNFNkNhS3ZUM1IyZ2F4UEVWdjhjY1FGb2diNktwT1l1NTRfV2NOUWl4WWJnSWRRcW4zemRrWFhzVDRQaVZyQ2NFV2pQTU1JdHdDcXM4cTh6aGJhelAtTHctQjhsTTRFMWJ2dmZQVQ?oc=5)
+
+---
+
+### [Dual Antiplatelet Therapy Offers Optimal Benefit-Risk Balance in Minor Ischemic Stroke: JAMA - Medical Dialogues](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOY2VpaWxsZF9tYjRtamlMVlNHVTFQM0xKd190cG1STThucFROYkZBWmFadzdLei0xQlpUVTNGYk1qMTEya3AwTUFIUWFwTHhIZmctZDItRThzQjJqZjk0R2pCcmYyU0dtSnhfVmZpcVdoZERUeHhhRTNpTmhDeWRFMV9hTjFYTllRQXhkYTlNVFNybXJLbjNVSFRNbUtFM3ZDNVlNUXJZVl9xSEJQNlY0Ynl1c19wdWdqMmd2YWNPQWpxX2lXN1N1OW44RnlhN0FzTDRPY3dDanY4UU1nbnl1MnVLNFlONU5Ob2poTkFyc9IB7wFBVV95cUxOY2VpaWxsZF9tYjRtamlMVlNHVTFQM0xKd190cG1STThucFROYkZBWmFadzdLei0xQlpUVTNGYk1qMTEya3AwTUFIUWFwTHhIZmctZDItRThzQjJqZjk0R2pCcmYyU0dtSnhfVmZpcVdoZERUeHhhRTNpTmhDeWRFMV9hTjFYTllRQXhkYTlNVFNybXJLbjNVSFRNbUtFM3ZDNVlNUXJZVl9xSEJQNlY0Ynl1c19wdWdqMmd2YWNPQWpxX2lXN1N1OW44RnlhN0FzTDRPY3dDanY4UU1nbnl1MnVLNFlONU5Ob2poTkFycw?oc=5)
+
+2026-12-01
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOY2VpaWxsZF9tYjRtamlMVlNHVTFQM0xKd190cG1STThucFROYkZBWmFadzdLei0xQlpUVTNGYk1qMTEya3AwTUFIUWFwTHhIZmctZDItRThzQjJqZjk0R2pCcmYyU0dtSnhfVmZpcVdoZERUeHhhRTNpTmhDeWRFMV9hTjFYTllRQXhkYTlNVFNybXJLbjNVSFRNbUtFM3ZDNVlNUXJZVl9xSEJQNlY0Ynl1c19wdWdqMmd2YWNPQWpxX2lXN1N1OW44RnlhN0FzTDRPY3dDanY4UU1nbnl1MnVLNFlONU5Ob2poTkFyc9IB7wFBVV95cUxOY2VpaWxsZF9tYjRtamlMVlNHVTFQM0xKd190cG1STThucFROYkZBWmFadzdLei0xQlpUVTNGYk1qMTEya3AwTUFIUWFwTHhIZmctZDItRThzQjJqZjk0R2pCcmYyU0dtSnhfVmZpcVdoZERUeHhhRTNpTmhDeWRFMV9hTjFYTllRQXhkYTlNVFNybXJLbjNVSFRNbUtFM3ZDNVlNUXJZVl9xSEJQNlY0Ynl1c19wdWdqMmd2YWNPQWpxX2lXN1N1OW44RnlhN0FzTDRPY3dDanY4UU1nbnl1MnVLNFlONU5Ob2poTkFycw?oc=5)
+
+---
+
 ### [Post-Stroke Lysine Lactylation Governs Context-Dependent Brain Injury and Neural Repair Pathways](https://news.google.com/rss/articles/CBMivgFBVV95cUxQQkZZVkdZT2JZaFg2cklkUXNtWTF1MGVLaXBRT0doOXhtc3EtUGIwbXNWRWo5cVlQZjNZaTAwMmxsRUdFR3ZkXzd1dkZWY3hRZ0dBeWdkRWRtcWpOMGFjUTFoUXZHcGNQejNDU05Cc1I1RUxDaWlwM3VGUjRVQmVLdGtuUnBqMjRsVGhYeFVqT28yNXhEUkpYczhFQnRNNEFxemtTRTU4OEFXYkdZRnhMN1lwTlM0Q3JoUWFuXzRn?oc=5)
 
 2026-11-30
@@ -77,6 +101,14 @@ Source: [LincsOnline](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPanhQY
 2026-11-28
 
 Source: [Irish Medical Times](https://news.google.com/rss/articles/CBMiigFBVV95cUxNMzFhekJCZ0YtZ1BTOGx2eU5WQ29jaUxmN05BRDdZZ2FfQmFRaldGUkVqWVV0S0RBRFRlaXBKVXp6U3E4SGNmeWpSOXRnWndxeTlsWmFhMWRmbzcyRFc2Q3ZXcjB5Zk5ad0J6Uk5DSVRVM2V5WmQ1WC1icG5CUzh4UERacHcyNjlDYXc?oc=5)
+
+---
+
+### [Machine Learning Model Predicts Sepsis in Intensive Care Stroke Patients](https://news.google.com/rss/articles/CBMingFBVV95cUxQanhZRXM5Z2cteVM1YlUyblozRElTa2ZpNmJmeTRieWhCb0ZvRkdacktQSEpmYTBxcGZPNzgtMG1iQkZTQ214RzY2anFJaUhrbjVPR3RaQ1k4YjFUcFdidk5rQUNBRW9XVHRUMGRybnJyZy1ibHRRSE1CdF9xQ1RwNGlkQlRRZHBUV3hSbTh4b3duOVJ5dW13aDZDZF9XZw?oc=5)
+
+2026-11-28
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxQanhZRXM5Z2cteVM1YlUyblozRElTa2ZpNmJmeTRieWhCb0ZvRkdacktQSEpmYTBxcGZPNzgtMG1iQkZTQ214RzY2anFJaUhrbjVPR3RaQ1k4YjFUcFdidk5rQUNBRW9XVHRUMGRybnJyZy1ibHRRSE1CdF9xQ1RwNGlkQlRRZHBUV3hSbTh4b3duOVJ5dW13aDZDZF9XZw?oc=5)
 
 ---
 

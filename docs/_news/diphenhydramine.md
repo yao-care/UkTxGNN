@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Diphenhydramine?">
-<strong>Diphenhydramine</strong> currently has <strong>1 news articles</strong>, with 1 predicted indications.
+<strong>Diphenhydramine</strong> currently has <strong>6 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,57 @@ This page combines the AI-predicted indications for Diphenhydramine with the lat
 <p><a href="{{ '/drugs/diphenhydramine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (6)
+
+### [Insomnia Cookies Celebrates National Cookie Day With a New Flavor and It's Only Available for 24 Hours - Parade Magazine](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNHJwN3Z2Y3ZTQ25iWkVfNm9yTlBfNDZWbWpZNXdtazlFRFoxcmprVDNBemx4YmFCckFIUWY0VFh6VlVqQkhZenJSVVVHUlRCUzJQV2N1WGVIckl2cXRtTXk0N0RLb0k4MGc1OXNrb3hSUXlhckMwYjlCVm96blpaMWJUakRVdG1zQzB6VUUyWjZTVkRsck5NX3pXTUFKVENmUVRkVVhxakZHTzJzazY1RG9GejJDRXp0OU5jYXh0UXhHLW8?oc=5)
+
+2026-12-04 <span class="news-indication-tag">insomnia</span>
+
+<span class="news-basis">Link: “insomnia” → original (approved) indication</span>
+
+Source: [Parade Magazine](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNHJwN3Z2Y3ZTQ25iWkVfNm9yTlBfNDZWbWpZNXdtazlFRFoxcmprVDNBemx4YmFCckFIUWY0VFh6VlVqQkhZenJSVVVHUlRCUzJQV2N1WGVIckl2cXRtTXk0N0RLb0k4MGc1OXNrb3hSUXlhckMwYjlCVm96blpaMWJUakRVdG1zQzB6VUUyWjZTVkRsck5NX3pXTUFKVENmUVRkVVhxakZHTzJzazY1RG9GejJDRXp0OU5jYXh0UXhHLW8?oc=5)
+
+---
+
+### [Najm – INSOMNIA HOTEL](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1fSVRjbXc0U1IyZzBELXhPdGdWeWFVaWNqYkJEV0dLT0RMQ3AteU5rR0RRdHE5eFp2RkV0MWRNRmJ4bHM5VS1mQXRlZ1FvemRNQjZRZFhneEVNU3NlSnJfcFo5UzJIYTQ?oc=5)
+
+2026-12-04 <span class="news-indication-tag">insomnia</span>
+
+<span class="news-basis">Link: “insomnia” → original (approved) indication</span>
+
+Source: [TrendyHipHop](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1fSVRjbXc0U1IyZzBELXhPdGdWeWFVaWNqYkJEV0dLT0RMQ3AteU5rR0RRdHE5eFp2RkV0MWRNRmJ4bHM5VS1mQXRlZ1FvemRNQjZRZFhneEVNU3NlSnJfcFo5UzJIYTQ?oc=5)
+
+---
+
+### [What Does Avecho Biotechnology's (ASX:AVE) Interim Analysis Mean for Its CBD Insomnia Program?](https://news.google.com/rss/articles/CBMiygFBVV95cUxQekUyZEVuOWRleHlnLWdGeS1hWE9jQkJSVlQzYzE0bDRWa0MtdGZHcV8tQm9xbDhkekFyN1UydXJBM3dvczhPN2F3ek1YZHpDQWlPU0hqRkM3cnIwaHhBT2E0ZHEzZldfcWJwTWpvYjNtNk1HZEpVVG5feWVYaVF5RG90cG9rMUV0QkNiaXA4QU9ZUzJBcTVwUHRGQV9RQ0k4UUx3VHVrSDhpNWFQaVFQYWRRbHo3bGJ0NWpBeVhKSVd1b2F5aW1zSGpn?oc=5)
+
+2026-12-04 <span class="news-indication-tag">insomnia</span>
+
+<span class="news-basis">Link: “insomnia” → original (approved) indication</span>
+
+Source: [Kalkine](https://news.google.com/rss/articles/CBMiygFBVV95cUxQekUyZEVuOWRleHlnLWdGeS1hWE9jQkJSVlQzYzE0bDRWa0MtdGZHcV8tQm9xbDhkekFyN1UydXJBM3dvczhPN2F3ek1YZHpDQWlPU0hqRkM3cnIwaHhBT2E0ZHEzZldfcWJwTWpvYjNtNk1HZEpVVG5feWVYaVF5RG90cG9rMUV0QkNiaXA4QU9ZUzJBcTVwUHRGQV9RQ0k4UUx3VHVrSDhpNWFQaVFQYWRRbHo3bGJ0NWpBeVhKSVd1b2F5aW1zSGpn?oc=5)
+
+---
+
+### [Five health centers to pilot insomnia clinics next year - macau daily times 澳門每日時報](https://news.google.com/rss/articles/CBMilgFBVV95cUxPWC1fejBsb0JlR0JabFluQmN3a2pTSF80WkxLSjVPYkJreE5pcV9GeXZSNDFCSEw2V1o0TTVIWXhDS3dTU3BtWW14Zkp3SkNkRGZHZ1I4V2JxQ2Z3UDdkd2EyRjlCNVlRMUlmZXV6dXVZaEVGRkZUSFNlNTRibTNzSkdZR2xkdDNjOWtDNHkxQUlLemVFTkE?oc=5)
+
+2026-12-04 <span class="news-indication-tag">insomnia</span>
+
+<span class="news-basis">Link: “insomnia” → original (approved) indication</span>
+
+Source: [macau daily times 澳門每日時報](https://news.google.com/rss/articles/CBMilgFBVV95cUxPWC1fejBsb0JlR0JabFluQmN3a2pTSF80WkxLSjVPYkJreE5pcV9GeXZSNDFCSEw2V1o0TTVIWXhDS3dTU3BtWW14Zkp3SkNkRGZHZ1I4V2JxQ2Z3UDdkd2EyRjlCNVlRMUlmZXV6dXVZaEVGRkZUSFNlNTRibTNzSkdZR2xkdDNjOWtDNHkxQUlLemVFTkE?oc=5)
+
+---
+
+### [In Lviv, a pensioner ordered narcotic tea to treat insomnia — was she punished by the court - Судово-юридична газета](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPMUU0c0pEa1VPbGtwU09CU29QY0s0bEI5eE5DMTZ0YV9YZzlJOUdBTzZRckVxMXh1U1ktTXc3Nms1QXd4R3c3M1pqMzg5a2dZSkpjdVR3NTJxQnVjQ05TVkZ2YWh1RVJkd0o3NVpZQ1Vpa21RbHBQUkwzaTJKWDRLeFpGbjVJX2c4N3NDWlZ4YUtQbFRxWk0wZnljNmxtdzZQczFPQlJNT1Z3U0JlV24taVJMSHNCYVhsdlpTQkphTkJ2cGdqWUlfRWhOdjAxZC1LakZHQWRB?oc=5)
+
+2026-12-03 <span class="news-indication-tag">insomnia</span>
+
+<span class="news-basis">Link: “insomnia” → original (approved) indication</span>
+
+Source: [Судово-юридична газета](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPMUU0c0pEa1VPbGtwU09CU29QY0s0bEI5eE5DMTZ0YV9YZzlJOUdBTzZRckVxMXh1U1ktTXc3Nms1QXd4R3c3M1pqMzg5a2dZSkpjdVR3NTJxQnVjQ05TVkZ2YWh1RVJkd0o3NVpZQ1Vpa21RbHBQUkwzaTJKWDRLeFpGbjVJX2c4N3NDWlZ4YUtQbFRxWk0wZnljNmxtdzZQczFPQlJNT1Z3U0JlV24taVJMSHNCYVhsdlpTQkphTkJ2cGdqWUlfRWhOdjAxZC1LakZHQWRB?oc=5)
+
+---
 
 ### [Health Talk: Dual Use of Cigarettes and E-Cigarettes Linked to Higher Rhinitis Risk](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1keXdTRjRCVlJ2cldLTEd2VnlBRHZLWm5zQV9fZXVMbWdFbjFId0x6bFc1SHZZeFhLdGhET3dWd2ZZa095bkJxRXExSzM0c04ycUtXQk9jR18?oc=5)
 

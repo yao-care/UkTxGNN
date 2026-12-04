@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Procyclidine?">
-<strong>Procyclidine</strong> currently has <strong>4 news articles</strong>, with 10 predicted indications.
+<strong>Procyclidine</strong> currently has <strong>6 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Procyclidine with the latest
 <li>Rasmussen subacute encephalitis</li>
 <li>myelitis</li>
 <li>PLA2G6-associated neurodegeneration</li>
-<li>attention deficit-hyperactivity disorder</li>
+<li class="indication-matched">attention deficit-hyperactivity disorder<span class="indication-tag">📰 ADHD</span></li>
 <li>faciodigitogenital syndrome</li>
 <li>transaldolase deficiency</li>
 <li>progressive supranuclear palsy-corticobasal syndrome</li>
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Procyclidine with the latest
 <p><a href="{{ '/drugs/procyclidine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (6)
+
+### [ADHD signs women overlook for years and what actually helps - Rolling Out](https://news.google.com/rss/articles/CBMigAFBVV95cUxPdGZIM1JzX3dxMGp2VUNsclZ5Wnlodkk4SnpBYWVwdklGSnc5NS1qbUdvY1dxd1BCYmU3anp6Rk0teEdZdW9FbWhXTTdrZGtjQjdza3RqVTE1S3NtSW5hcHJMenVOMjM4bkpJRmZ1bU1VMzl0cHpIQWtDcFN5YXZyVw?oc=5)
+
+2026-12-03 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [Rolling Out](https://news.google.com/rss/articles/CBMigAFBVV95cUxPdGZIM1JzX3dxMGp2VUNsclZ5Wnlodkk4SnpBYWVwdklGSnc5NS1qbUdvY1dxd1BCYmU3anp6Rk0teEdZdW9FbWhXTTdrZGtjQjdza3RqVTE1S3NtSW5hcHJMenVOMjM4bkpJRmZ1bU1VMzl0cHpIQWtDcFN5YXZyVw?oc=5)
+
+---
 
 ### [More Timely Access to VYALEV® for Eligible Quebecers Living with Advanced Parkinson's Disease - Investing News Network](https://news.google.com/rss/articles/CBMivgFBVV95cUxPblFxSWhWN01zdjVtUkJEY2dOY2JiNUtETGtESTIwMXdsM044ZkZjVTk1MXFnQlJNWlhNeGpHeTVHNEh4ZERtZFBwN3BSbHNRRVdfTUVUVXZudUxGd01WUUZPY3dnZVFZeTVhRjlFQTNuSmw2VHlTSEdOSmZRSkVPX2lpalZtLTRMendtd2JUQzNFWEZqQzBkTUdFU04yTGxpcE1XaDFZbnJLQXQtUy1NSW5JNXFnTi16ODVreDFB?oc=5)
 
@@ -71,6 +81,16 @@ Source: [Mid-Day](https://news.google.com/rss/articles/CBMipgJBVV95cUxNSEhVWlpna
 <span class="news-basis">Link: “parkinson's disease” → original (approved) indication</span>
 
 Source: [Rutland Herald](https://news.google.com/rss/articles/CBMingJBVV95cUxOYWMxcGhxSmM0Y1BORjVVUmMyZ253Sk4zTTVTMkRlUWQ3WVBPcTR4WjAwaWxKSlNGdlJybFNOalMza2VXZ2pFYnVoYncyNjRFQWRkQWE4XzN6aGN0b1cycE45c24tVTdiNU13bWsyZzJwUWgyQy1CNm9sZFFwUGhRREhZeFdNU3RONm5LR19MemFGYkFLbE5SRVVpaGU5U2NBUk9Fa1NLOG0wcUxWbXA1cE1vSS1TckxlMFJ5VmVKZXRKbkpkMFl6aW1SQV9EQ3ZMSDB4eFE5ZTNfSG9vd2ZhbllfSFM1WnA0YTBGQ2lpUHREcnozeUNkd3U0Z0FicDBZbmNvdUxQZm5JMHZjcVluZWRCR0FwS0tYMXA2QnNR?oc=5)
+
+---
+
+### [Review proposes task-feature framework for physical activity in pediatric ADHD](https://news.google.com/rss/articles/CBMipgFBVV95cUxQT3JVLW5jYk8yVWlpX1dDQU9zMnFudHJNRlllOXR1ZzNybWRDQjBfUnZIbnctQ2ZxdmhDOE1VN0kzNTduOEQxQkdSLWhIbW5BblR1VjExZUFlRGVqWnctb3U3cWNTTE9ZOTA3eWQ0Q0FUbkU2bUk2NWgtSWotQXU1SGdlSkVBa2lQSEpQWElWcVRld0hZN2h6QU1UdEJ5bld2TjZHOWJ3?oc=5)
+
+2026-12-01 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipgFBVV95cUxQT3JVLW5jYk8yVWlpX1dDQU9zMnFudHJNRlllOXR1ZzNybWRDQjBfUnZIbnctQ2ZxdmhDOE1VN0kzNTduOEQxQkdSLWhIbW5BblR1VjExZUFlRGVqWnctb3U3cWNTTE9ZOTA3eWQ0Q0FUbkU2bUk2NWgtSWotQXU1SGdlSkVBa2lQSEpQWElWcVRld0hZN2h6QU1UdEJ5bld2TjZHOWJ3?oc=5)
 
 ---
 

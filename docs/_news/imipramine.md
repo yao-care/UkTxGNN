@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Imipramine. 7 predicted indications."
 permalink: /news/imipramine/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # Imipramine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Imipramine?">
-<strong>Imipramine</strong> currently has <strong>2 news articles</strong>, with 7 predicted indications.
+<strong>Imipramine</strong> currently has <strong>4 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Imipramine with the latest h
 <ul>
 <li><strong>Evidence level</strong>: L3</li>
 <li><strong>Predicted indications (7)</strong>:<ul>
-<li>attention deficit-hyperactivity disorder</li>
+<li class="indication-matched">attention deficit-hyperactivity disorder<span class="indication-tag">📰 ADHD</span></li>
 <li>attention deficit hyperactivity disorder, inattentive type</li>
 <li>faciodigitogenital syndrome</li>
 <li>specific developmental disorder</li>
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Imipramine with the latest h
 <p><a href="{{ '/drugs/imipramine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (4)
+
+### [ADHD signs women overlook for years and what actually helps - Rolling Out](https://news.google.com/rss/articles/CBMigAFBVV95cUxPdGZIM1JzX3dxMGp2VUNsclZ5Wnlodkk4SnpBYWVwdklGSnc5NS1qbUdvY1dxd1BCYmU3anp6Rk0teEdZdW9FbWhXTTdrZGtjQjdza3RqVTE1S3NtSW5hcHJMenVOMjM4bkpJRmZ1bU1VMzl0cHpIQWtDcFN5YXZyVw?oc=5)
+
+2026-12-03 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [Rolling Out](https://news.google.com/rss/articles/CBMigAFBVV95cUxPdGZIM1JzX3dxMGp2VUNsclZ5Wnlodkk4SnpBYWVwdklGSnc5NS1qbUdvY1dxd1BCYmU3anp6Rk0teEdZdW9FbWhXTTdrZGtjQjdza3RqVTE1S3NtSW5hcHJMenVOMjM4bkpJRmZ1bU1VMzl0cHpIQWtDcFN5YXZyVw?oc=5)
+
+---
 
 ### [Long COVID: Depression, Anxiety Linked To Higher Brain White Matter Volume, Study Finds - Health and Me](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWUNMUGM4aVNjMUkxYXFzM00zaEhPZnY3el9MTWhCaVpuZnhrWU8zYUZ1eVk0TkJHWjhpVlRFdXptUGZMYktZMUtBNUNPcG1KMEtTVGJQT3BrV0cwd2QtMzJZRnl1a3FyUjl4YnpFN2d3TkdhTVBDdWxKZDM5T3VLWHdIaURoLTZ3ZGZPMUFsRTZQdWNSUWdZbU53SzBmUDdaVTVtR3BMQlprdEVncnNvZ1hHRkktcDhzbks2TmQzSFdLM0JHVnpoZEF4N1F0c0wtN0NtZjkyS1Axdw?oc=5)
 
@@ -48,6 +58,16 @@ This page combines the AI-predicted indications for Imipramine with the latest h
 <span class="news-basis">Link: “anxiety” → original (approved) indication</span>
 
 Source: [Health and Me](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWUNMUGM4aVNjMUkxYXFzM00zaEhPZnY3el9MTWhCaVpuZnhrWU8zYUZ1eVk0TkJHWjhpVlRFdXptUGZMYktZMUtBNUNPcG1KMEtTVGJQT3BrV0cwd2QtMzJZRnl1a3FyUjl4YnpFN2d3TkdhTVBDdWxKZDM5T3VLWHdIaURoLTZ3ZGZPMUFsRTZQdWNSUWdZbU53SzBmUDdaVTVtR3BMQlprdEVncnNvZ1hHRkktcDhzbks2TmQzSFdLM0JHVnpoZEF4N1F0c0wtN0NtZjkyS1Axdw?oc=5)
+
+---
+
+### [Review proposes task-feature framework for physical activity in pediatric ADHD](https://news.google.com/rss/articles/CBMipgFBVV95cUxQT3JVLW5jYk8yVWlpX1dDQU9zMnFudHJNRlllOXR1ZzNybWRDQjBfUnZIbnctQ2ZxdmhDOE1VN0kzNTduOEQxQkdSLWhIbW5BblR1VjExZUFlRGVqWnctb3U3cWNTTE9ZOTA3eWQ0Q0FUbkU2bUk2NWgtSWotQXU1SGdlSkVBa2lQSEpQWElWcVRld0hZN2h6QU1UdEJ5bld2TjZHOWJ3?oc=5)
+
+2026-12-01 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipgFBVV95cUxQT3JVLW5jYk8yVWlpX1dDQU9zMnFudHJNRlllOXR1ZzNybWRDQjBfUnZIbnctQ2ZxdmhDOE1VN0kzNTduOEQxQkdSLWhIbW5BblR1VjExZUFlRGVqWnctb3U3cWNTTE9ZOTA3eWQ0Q0FUbkU2bUk2NWgtSWotQXU1SGdlSkVBa2lQSEpQWElWcVRld0hZN2h6QU1UdEJ5bld2TjZHOWJ3?oc=5)
 
 ---
 

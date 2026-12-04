@@ -1,0 +1,79 @@
+---
+layout: default
+title: "ADHD (attention deficit-hyperactivity disorder) News"
+parent: Health News
+nav_exclude: true
+description: "Health news about ADHD (attention deficit-hyperactivity disorder). 2 articles, 19 related drugs."
+permalink: /news/attention-deficit-hyperactivity-disorder/
+last_modified_at: 2026-12-04
+---
+
+# ADHD (attention deficit-hyperactivity disorder) News
+
+[← Back to News Overview]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="What news is there about ADHD (attention deficit-hyperactivity disorder)?">
+<strong>ADHD (attention deficit-hyperactivity disorder)</strong> currently has <strong>2 news articles</strong> and 19 related drugs.
+</p>
+
+<div class="key-takeaway">
+This page brings together the latest health news about “ADHD” and lists the drugs in the UkTxGNN database whose predicted indications include this disease.
+</div>
+
+<div class="related-drugs-card">
+<strong>Drugs with a related predicted indication</strong>
+<p>The AI-predicted indications of the following drugs include this disease. Predictions have not been clinically validated:</p>
+<ul>
+<li><a href="{{ '/drugs/baclofen/' | relative_url }}">Baclofen</a></li>
+<li><a href="{{ '/drugs/bupropion/' | relative_url }}">Bupropion</a></li>
+<li><a href="{{ '/drugs/clomipramine/' | relative_url }}">Clomipramine</a></li>
+<li><a href="{{ '/drugs/clozapine/' | relative_url }}">Clozapine</a></li>
+<li><a href="{{ '/drugs/diazepam/' | relative_url }}">Diazepam</a></li>
+<li><a href="{{ '/drugs/disopyramide/' | relative_url }}">Disopyramide</a></li>
+<li><a href="{{ '/drugs/flavoxate/' | relative_url }}">Flavoxate</a></li>
+<li><a href="{{ '/drugs/imipramine/' | relative_url }}">Imipramine</a></li>
+<li><a href="{{ '/drugs/midodrine/' | relative_url }}">Midodrine</a></li>
+<li><a href="{{ '/drugs/nortriptyline/' | relative_url }}">Nortriptyline</a></li>
+<li><a href="{{ '/drugs/pimozide/' | relative_url }}">Pimozide</a></li>
+<li><a href="{{ '/drugs/pramipexole/' | relative_url }}">Pramipexole</a></li>
+<li><a href="{{ '/drugs/procyclidine/' | relative_url }}">Procyclidine</a></li>
+<li><a href="{{ '/drugs/ropinirole/' | relative_url }}">Ropinirole</a></li>
+<li><a href="{{ '/drugs/rotigotine/' | relative_url }}">Rotigotine</a></li>
+<li><a href="{{ '/drugs/thioridazine/' | relative_url }}">Thioridazine</a></li>
+<li><a href="{{ '/drugs/trihexyphenidyl/' | relative_url }}">Trihexyphenidyl</a></li>
+<li><a href="{{ '/drugs/yohimbine/' | relative_url }}">Yohimbine</a></li>
+</ul>
+</div>
+
+<div class="related-drugs-card">
+<strong>Drugs whose approved use mentions this disease</strong>
+<p>The approved-use text of the following drugs mentions this disease. This is an existing use, not a prediction:</p>
+<ul>
+<li><a href="{{ '/drugs/methylphenidate/' | relative_url }}">Methylphenidate</a></li>
+</ul>
+</div>
+
+## Related News (2)
+
+### [ADHD signs women overlook for years and what actually helps - Rolling Out](https://news.google.com/rss/articles/CBMigAFBVV95cUxPdGZIM1JzX3dxMGp2VUNsclZ5Wnlodkk4SnpBYWVwdklGSnc5NS1qbUdvY1dxd1BCYmU3anp6Rk0teEdZdW9FbWhXTTdrZGtjQjdza3RqVTE1S3NtSW5hcHJMenVOMjM4bkpJRmZ1bU1VMzl0cHpIQWtDcFN5YXZyVw?oc=5)
+
+2026-12-03
+
+Source: [Rolling Out](https://news.google.com/rss/articles/CBMigAFBVV95cUxPdGZIM1JzX3dxMGp2VUNsclZ5Wnlodkk4SnpBYWVwdklGSnc5NS1qbUdvY1dxd1BCYmU3anp6Rk0teEdZdW9FbWhXTTdrZGtjQjdza3RqVTE1S3NtSW5hcHJMenVOMjM4bkpJRmZ1bU1VMzl0cHpIQWtDcFN5YXZyVw?oc=5)
+
+---
+
+### [Review proposes task-feature framework for physical activity in pediatric ADHD](https://news.google.com/rss/articles/CBMipgFBVV95cUxQT3JVLW5jYk8yVWlpX1dDQU9zMnFudHJNRlllOXR1ZzNybWRDQjBfUnZIbnctQ2ZxdmhDOE1VN0kzNTduOEQxQkdSLWhIbW5BblR1VjExZUFlRGVqWnctb3U3cWNTTE9ZOTA3eWQ0Q0FUbkU2bUk2NWgtSWotQXU1SGdlSkVBa2lQSEpQWElWcVRld0hZN2h6QU1UdEJ5bld2TjZHOWJ3?oc=5)
+
+2026-12-01
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipgFBVV95cUxQT3JVLW5jYk8yVWlpX1dDQU9zMnFudHJNRlllOXR1ZzNybWRDQjBfUnZIbnctQ2ZxdmhDOE1VN0kzNTduOEQxQkdSLWhIbW5BblR1VjExZUFlRGVqWnctb3U3cWNTTE9ZOTA3eWQ0Q0FUbkU2bUk2NWgtSWotQXU1SGdlSkVBa2lQSEpQWElWcVRld0hZN2h6QU1UdEJ5bld2TjZHOWJ3?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Disclaimer</strong>: The news on this page is collected automatically and is for research reference only; it does not constitute medical advice.
+</div>

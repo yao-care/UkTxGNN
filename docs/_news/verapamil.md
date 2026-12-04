@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Verapamil. 6 predicted indications."
 permalink: /news/verapamil/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # Verapamil News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Verapamil?">
-<strong>Verapamil</strong> currently has <strong>6 news articles</strong>, with 6 predicted indications.
+<strong>Verapamil</strong> currently has <strong>7 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page combines the AI-predicted indications for Verapamil with the latest he
 <p><a href="{{ '/drugs/verapamil/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (7)
 
 ### [A study of an implant for blood pressure problems after spinal cord injury has enrolled 34 people. - Stock Titan](https://news.google.com/rss/articles/CBMitgFBVV95cUxNbXJmcVpsTmR2d2NMd3hzNXFOS1pLNEFGRWo3NW9DTFJONTNacnF6d3lOQzdkQlc3VEc3STRnMmM1LUNBV1lOZG1xSm5jdGk2T2l4dWlvel96bUM4Sm1LVmxhY2dLZkdWVFA4RWNSTDFjYXE0Sy1HMHlCZjNDWG43eEx6SlNDSDdpdWtZejJVTWVva2NBSFUxM1NoaHVNcnJkWEVVMzFVMlRkeU5fRzlJV3JXY2xsQQ?oc=5)
 
@@ -77,6 +77,16 @@ Source: [Modern Ghana](https://news.google.com/rss/articles/CBMimgFBVV95cUxNYWVv
 <span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiigFBVV95cUxQcHB6STd3V2Z6UlhwX3JaU24zaXVGZnp4ZDlFbmx0TExycndfcjJIR2VwaFQ1SW9TWld1ZE5ZOWIyZkdOTTRSdWdsM05fSnJTa0xWMjd4ZVpJWUQ4Ry1KcDFFZXZlM2pnMmd5QXdoSmtveDJXTG1NTV9OQkVLbDNiYVNRbENKNk1UZFE?oc=5)
+
+---
+
+### [Machine Learning Model Internally Validated for Postoperative Atrial Fibrillation After Valve Surgery](https://news.google.com/rss/articles/CBMixAFBVV95cUxPTm9haVpBdlFqbzBTUVczMXBfLTZuS045UmhrY1FUazByWVB6WlZaNHpicU5JNHA1WHA4dUdvM2EyMGptbWNkZnVGaVZlYUUyWm5KdFZzYkpodWxWS1BocW5mOGhXUnFRR2lDZXBJRVRxRG5IaEFIVXFfVTd2TXpabWpIZlR6dElzcE5ydzVrcTVKVkJzTGl3UHBtUTE0UFNCdW9PbUs0MGNsWmNYSUZyM0xEdmlad2FlUHBDbFNzeGk3WXJj?oc=5)
+
+2026-12-02 <span class="news-indication-tag">atrial fibrillation</span>
+
+<span class="news-basis">Link: “atrial fibrillation” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMixAFBVV95cUxPTm9haVpBdlFqbzBTUVczMXBfLTZuS045UmhrY1FUazByWVB6WlZaNHpicU5JNHA1WHA4dUdvM2EyMGptbWNkZnVGaVZlYUUyWm5KdFZzYkpodWxWS1BocW5mOGhXUnFRR2lDZXBJRVRxRG5IaEFIVXFfVTd2TXpabWpIZlR6dElzcE5ydzVrcTVKVkJzTGl3UHBtUTE0UFNCdW9PbUs0MGNsWmNYSUZyM0xEdmlad2FlUHBDbFNzeGk3WXJj?oc=5)
 
 ---
 

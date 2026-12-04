@@ -1,7 +1,1445 @@
 {
-  "generated": "2026-12-04T00:17:22.558892+00:00",
-  "count": 114,
+  "generated": "2026-12-04T15:18:09.217470+00:00",
+  "count": 152,
   "news": [
+    {
+      "id": "02ef426c06b7",
+      "title": "Insomnia Cookies Celebrates National Cookie Day With a New Flavor and It's Only Available for 24 Hours - Parade Magazine",
+      "published": "2026-12-04T12:31:12+00:00",
+      "sources": [
+        {
+          "name": "Parade Magazine",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNHJwN3Z2Y3ZTQ25iWkVfNm9yTlBfNDZWbWpZNXdtazlFRFoxcmprVDNBemx4YmFCckFIUWY0VFh6VlVqQkhZenJSVVVHUlRCUzJQV2N1WGVIckl2cXRtTXk0N0RLb0k4MGc1OXNrb3hSUXlhckMwYjlCVm96blpaMWJUakRVdG1zQzB6VUUyWjZTVkRsck5NX3pXTUFKVENmUVRkVVhxakZHTzJzazY1RG9GejJDRXp0OU5jYXh0UXhHLW8?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sleep disorder, initiating and maintaining sleep",
+          "keyword": "insomnia",
+          "related_drugs": [
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3995cf6ff5fc",
+      "title": "Keisha joins Kygo and The Hives on Skellefteå’s HIT! Festival bill",
+      "published": "2026-12-04T11:48:47+00:00",
+      "sources": [
+        {
+          "name": "Popzine",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOW5UYkhINUVjM1JnS1JyakFDYzBMdXgtd3JLM2NKaVFKZzFBYXhjZ283LVJWT0FhcmhwUXlhWHZQV185NUtlX096TjR5T1VEU1VicTFvTXJ5VjZJSFcwTTBPVWdaTDFkNkk1MTlQT1hTTVhqUVh4SC1XVXBqRGMyZHpkbVJNSTJPbUY3UU16ZzZjTGNNVWxlXzhyMjQtckE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "allergic urticaria",
+          "keyword": "hives",
+          "related_drugs": [
+            {
+              "slug": "alfuzosin",
+              "name": "Alfuzosin",
+              "url": "/drugs/alfuzosin/"
+            },
+            {
+              "slug": "codeine",
+              "name": "Codeine",
+              "url": "/drugs/codeine/"
+            },
+            {
+              "slug": "cyclizine",
+              "name": "Cyclizine",
+              "url": "/drugs/cyclizine/"
+            },
+            {
+              "slug": "degarelix",
+              "name": "Degarelix",
+              "url": "/drugs/degarelix/"
+            },
+            {
+              "slug": "dihydrocodeine",
+              "name": "Dihydrocodeine",
+              "url": "/drugs/dihydrocodeine/"
+            },
+            {
+              "slug": "dimenhydrinate",
+              "name": "Dimenhydrinate",
+              "url": "/drugs/dimenhydrinate/"
+            },
+            {
+              "slug": "epinastine",
+              "name": "Epinastine",
+              "url": "/drugs/epinastine/"
+            },
+            {
+              "slug": "granisetron",
+              "name": "Granisetron",
+              "url": "/drugs/granisetron/"
+            },
+            {
+              "slug": "hydromorphone",
+              "name": "Hydromorphone",
+              "url": "/drugs/hydromorphone/"
+            },
+            {
+              "slug": "meclizine",
+              "name": "Meclizine",
+              "url": "/drugs/meclizine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8548326c5184",
+      "title": "Hypertrophic Cardiomyopathy Market Size, Epidemiology,",
+      "published": "2026-12-04T11:20:36+00:00",
+      "sources": [
+        {
+          "name": "openPR.com",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOamZGNE95WGpPRnZlZm13WVRteEFld1k3cTk1TFZ0V2Z0cVNUb2MwSFk2bUlxNFpKYmJhakpLM1JlYkE5Mko2OGRGMDYwZ2ZqSy1nY0FvRDF4T01KTTlHblkxQjFadF9DY2FhWGpUNHZRYkEwMkxpdjJQOHFyS0Nvam1acU5OVFV4QW5tMUZrY3lxdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertrophic cardiomyopathy",
+          "keyword": "hypertrophic cardiomyopathy",
+          "related_drugs": [
+            {
+              "slug": "acetazolamide",
+              "name": "Acetazolamide",
+              "url": "/drugs/acetazolamide/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "cardiomyopathy",
+          "keyword": "cardiomyopathy",
+          "related_drugs": [
+            {
+              "slug": "acetazolamide",
+              "name": "Acetazolamide",
+              "url": "/drugs/acetazolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "23760a25097d",
+      "title": "Bee hives found to be ‘living immune systems’ that protect bees - Technology Org",
+      "published": "2026-12-04T11:00:17+00:00",
+      "sources": [
+        {
+          "name": "Technology Org",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSUhXSXNZZ0JRRTFRVm5iQnBjRm5kc25XQmk3MkZSTF9USUYwT0Z6ZmdRT2NMMDFPVEJOeUNCbXd1N09YRV9zUjNqNThEcXN3em5vTFZvM3RxVmd5X0ZlRGpqOUp1YkFPdEJINldGTHN0Wl9tOTJyRmItMXpKT2c4Yjhra24wWG9JZlNWdUh0OC1DeUo1c3RmY01icXBIeVZQRmc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "allergic urticaria",
+          "keyword": "hives",
+          "related_drugs": [
+            {
+              "slug": "alfuzosin",
+              "name": "Alfuzosin",
+              "url": "/drugs/alfuzosin/"
+            },
+            {
+              "slug": "codeine",
+              "name": "Codeine",
+              "url": "/drugs/codeine/"
+            },
+            {
+              "slug": "cyclizine",
+              "name": "Cyclizine",
+              "url": "/drugs/cyclizine/"
+            },
+            {
+              "slug": "degarelix",
+              "name": "Degarelix",
+              "url": "/drugs/degarelix/"
+            },
+            {
+              "slug": "dihydrocodeine",
+              "name": "Dihydrocodeine",
+              "url": "/drugs/dihydrocodeine/"
+            },
+            {
+              "slug": "dimenhydrinate",
+              "name": "Dimenhydrinate",
+              "url": "/drugs/dimenhydrinate/"
+            },
+            {
+              "slug": "epinastine",
+              "name": "Epinastine",
+              "url": "/drugs/epinastine/"
+            },
+            {
+              "slug": "granisetron",
+              "name": "Granisetron",
+              "url": "/drugs/granisetron/"
+            },
+            {
+              "slug": "hydromorphone",
+              "name": "Hydromorphone",
+              "url": "/drugs/hydromorphone/"
+            },
+            {
+              "slug": "meclizine",
+              "name": "Meclizine",
+              "url": "/drugs/meclizine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d33a53829511",
+      "title": "Najm – INSOMNIA HOTEL",
+      "published": "2026-12-04T11:00:00+00:00",
+      "sources": [
+        {
+          "name": "TrendyHipHop",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1fSVRjbXc0U1IyZzBELXhPdGdWeWFVaWNqYkJEV0dLT0RMQ3AteU5rR0RRdHE5eFp2RkV0MWRNRmJ4bHM5VS1mQXRlZ1FvemRNQjZRZFhneEVNU3NlSnJfcFo5UzJIYTQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sleep disorder, initiating and maintaining sleep",
+          "keyword": "insomnia",
+          "related_drugs": [
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "36c1e43abbb8",
+      "title": "This is little Josh from Urmston. His family were told three times by doctors that his aching legs and tiredness were just a virus or an iron deficiency before blood tests revealed an aggressive form of leukaemia 💔 When Josh began feeling unwell in 2021 aged ei",
+      "published": "2026-12-04T08:32:01+00:00",
+      "sources": [
+        {
+          "name": "Facebook",
+          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOQjB0Y045czNxOW9yNWd2djRfNTVOdzJWVDRYUG1TdU9nTmtCUkNKYklZTTFIdklVaGNjOWFrWHFkbkxkVjNhVVJKcWt0dGI5THJPUENBX2N6eXctb2hSekRPaC1TMlZQQjNycWJWUGhrLXAyZmtUTktmaDdKZUlVejhxT3EyRzJoLUZmc2FFdVlqYmRVN3VIaTk2bDVDN3BMYWllMVhlOEJmcTdrOTllWURDNVVlUGdmY0dIbklVSnB5SzhrZ1QxeFVCanczaDl4bU0xNVNmb3BpVkcxWEJwdEdQeDVGcEE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leukaemia",
+          "keyword": "leukaemia",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "709d3d8e43a8",
+      "title": "What Does Avecho Biotechnology's (ASX:AVE) Interim Analysis Mean for Its CBD Insomnia Program?",
+      "published": "2026-12-04T04:09:00+00:00",
+      "sources": [
+        {
+          "name": "Kalkine",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQekUyZEVuOWRleHlnLWdGeS1hWE9jQkJSVlQzYzE0bDRWa0MtdGZHcV8tQm9xbDhkekFyN1UydXJBM3dvczhPN2F3ek1YZHpDQWlPU0hqRkM3cnIwaHhBT2E0ZHEzZldfcWJwTWpvYjNtNk1HZEpVVG5feWVYaVF5RG90cG9rMUV0QkNiaXA4QU9ZUzJBcTVwUHRGQV9RQ0k4UUx3VHVrSDhpNWFQaVFQYWRRbHo3bGJ0NWpBeVhKSVd1b2F5aW1zSGpn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sleep disorder, initiating and maintaining sleep",
+          "keyword": "insomnia",
+          "related_drugs": [
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7294becfca72",
+      "title": "Five health centers to pilot insomnia clinics next year - macau daily times 澳門每日時報",
+      "published": "2026-12-04T01:01:12+00:00",
+      "sources": [
+        {
+          "name": "macau daily times 澳門每日時報",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWC1fejBsb0JlR0JabFluQmN3a2pTSF80WkxLSjVPYkJreE5pcV9GeXZSNDFCSEw2V1o0TTVIWXhDS3dTU3BtWW14Zkp3SkNkRGZHZ1I4V2JxQ2Z3UDdkd2EyRjlCNVlRMUlmZXV6dXVZaEVGRkZUSFNlNTRibTNzSkdZR2xkdDNjOWtDNHkxQUlLemVFTkE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sleep disorder, initiating and maintaining sleep",
+          "keyword": "insomnia",
+          "related_drugs": [
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5fff34c8748a",
+      "title": "ADHD signs women overlook for years and what actually helps - Rolling Out",
+      "published": "2026-12-03T21:16:05+00:00",
+      "sources": [
+        {
+          "name": "Rolling Out",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdGZIM1JzX3dxMGp2VUNsclZ5Wnlodkk4SnpBYWVwdklGSnc5NS1qbUdvY1dxd1BCYmU3anp6Rk0teEdZdW9FbWhXTTdrZGtjQjdza3RqVTE1S3NtSW5hcHJMenVOMjM4bkpJRmZ1bU1VMzl0cHpIQWtDcFN5YXZyVw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            },
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "disopyramide",
+              "name": "Disopyramide",
+              "url": "/drugs/disopyramide/"
+            },
+            {
+              "slug": "flavoxate",
+              "name": "Flavoxate",
+              "url": "/drugs/flavoxate/"
+            },
+            {
+              "slug": "imipramine",
+              "name": "Imipramine",
+              "url": "/drugs/imipramine/"
+            },
+            {
+              "slug": "midodrine",
+              "name": "Midodrine",
+              "url": "/drugs/midodrine/"
+            },
+            {
+              "slug": "nortriptyline",
+              "name": "Nortriptyline",
+              "url": "/drugs/nortriptyline/"
+            },
+            {
+              "slug": "pimozide",
+              "name": "Pimozide",
+              "url": "/drugs/pimozide/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "procyclidine",
+              "name": "Procyclidine",
+              "url": "/drugs/procyclidine/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "thioridazine",
+              "name": "Thioridazine",
+              "url": "/drugs/thioridazine/"
+            },
+            {
+              "slug": "trihexyphenidyl",
+              "name": "Trihexyphenidyl",
+              "url": "/drugs/trihexyphenidyl/"
+            },
+            {
+              "slug": "yohimbine",
+              "name": "Yohimbine",
+              "url": "/drugs/yohimbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fe653f8c38a9",
+      "title": "American allergists update chronic hives treatment recommendations",
+      "published": "2026-12-03T20:38:31+00:00",
+      "sources": [
+        {
+          "name": "UA.NEWS",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVGY5UlhnazY5VXpNMWVmaXB2bk9PODdJWENBbzhjZmtBcGdxNWhDRzFUSUpiLWJjLTFzS3FuUGJFdi1Dblo4Vm51ZUplS0hvdE9ZbXJhckM0S21EelAyblp3RkdUX2VTNzA1THEtSWREdk5vU09BZVlLYjFnRVBJRFdnTWJMeGxmcV9Tbmt4NDVIdGJyNmE1S1ZKNmNxOVYwc0o3VEQ4XzJmY2EyV2I5dVhLR1RYZmpCam91V0VLRQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "allergic urticaria",
+          "keyword": "hives",
+          "related_drugs": [
+            {
+              "slug": "alfuzosin",
+              "name": "Alfuzosin",
+              "url": "/drugs/alfuzosin/"
+            },
+            {
+              "slug": "codeine",
+              "name": "Codeine",
+              "url": "/drugs/codeine/"
+            },
+            {
+              "slug": "cyclizine",
+              "name": "Cyclizine",
+              "url": "/drugs/cyclizine/"
+            },
+            {
+              "slug": "degarelix",
+              "name": "Degarelix",
+              "url": "/drugs/degarelix/"
+            },
+            {
+              "slug": "dihydrocodeine",
+              "name": "Dihydrocodeine",
+              "url": "/drugs/dihydrocodeine/"
+            },
+            {
+              "slug": "dimenhydrinate",
+              "name": "Dimenhydrinate",
+              "url": "/drugs/dimenhydrinate/"
+            },
+            {
+              "slug": "epinastine",
+              "name": "Epinastine",
+              "url": "/drugs/epinastine/"
+            },
+            {
+              "slug": "granisetron",
+              "name": "Granisetron",
+              "url": "/drugs/granisetron/"
+            },
+            {
+              "slug": "hydromorphone",
+              "name": "Hydromorphone",
+              "url": "/drugs/hydromorphone/"
+            },
+            {
+              "slug": "meclizine",
+              "name": "Meclizine",
+              "url": "/drugs/meclizine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "606cdb68b2d3",
+      "title": "Leading allergist groups release updated guidelines for treating chronic hives",
+      "published": "2026-12-03T20:11:00+00:00",
+      "sources": [
+        {
+          "name": "News-Medical",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRWM0TjJPbHNBQzRuNnBleTJ6Ujltd3kyazdQc1F5ekdJU1Rmcy1SRG1rZFBhRzJBaWktc0lRdTg1bnpOVDZqRGFEeDhBZmdfWFFHUG8zX2NoNFdnVkQwcm9QN09MMG9sSXZ6Q1oxLVdwNUNJUVMtRGMxRFBfZnZTUUdWaTE5Nkw2UjNtaXlsaVBHOGtyRERENk5zNW5iVUNGLU5MRk8tZ2lzR1Nid0NQOVkxR05oMkctLUZJdXpjMkNVcDh1?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "allergic urticaria",
+          "keyword": "hives",
+          "related_drugs": [
+            {
+              "slug": "alfuzosin",
+              "name": "Alfuzosin",
+              "url": "/drugs/alfuzosin/"
+            },
+            {
+              "slug": "codeine",
+              "name": "Codeine",
+              "url": "/drugs/codeine/"
+            },
+            {
+              "slug": "cyclizine",
+              "name": "Cyclizine",
+              "url": "/drugs/cyclizine/"
+            },
+            {
+              "slug": "degarelix",
+              "name": "Degarelix",
+              "url": "/drugs/degarelix/"
+            },
+            {
+              "slug": "dihydrocodeine",
+              "name": "Dihydrocodeine",
+              "url": "/drugs/dihydrocodeine/"
+            },
+            {
+              "slug": "dimenhydrinate",
+              "name": "Dimenhydrinate",
+              "url": "/drugs/dimenhydrinate/"
+            },
+            {
+              "slug": "epinastine",
+              "name": "Epinastine",
+              "url": "/drugs/epinastine/"
+            },
+            {
+              "slug": "granisetron",
+              "name": "Granisetron",
+              "url": "/drugs/granisetron/"
+            },
+            {
+              "slug": "hydromorphone",
+              "name": "Hydromorphone",
+              "url": "/drugs/hydromorphone/"
+            },
+            {
+              "slug": "meclizine",
+              "name": "Meclizine",
+              "url": "/drugs/meclizine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cf78ec3f8b9e",
+      "title": "In Lviv, a pensioner ordered narcotic tea to treat insomnia — was she punished by the court - Судово-юридична газета",
+      "published": "2026-12-03T17:23:00+00:00",
+      "sources": [
+        {
+          "name": "Судово-юридична газета",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPMUU0c0pEa1VPbGtwU09CU29QY0s0bEI5eE5DMTZ0YV9YZzlJOUdBTzZRckVxMXh1U1ktTXc3Nms1QXd4R3c3M1pqMzg5a2dZSkpjdVR3NTJxQnVjQ05TVkZ2YWh1RVJkd0o3NVpZQ1Vpa21RbHBQUkwzaTJKWDRLeFpGbjVJX2c4N3NDWlZ4YUtQbFRxWk0wZnljNmxtdzZQczFPQlJNT1Z3U0JlV24taVJMSHNCYVhsdlpTQkphTkJ2cGdqWUlfRWhOdjAxZC1LakZHQWRB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sleep disorder, initiating and maintaining sleep",
+          "keyword": "insomnia",
+          "related_drugs": [
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "15db7064b8c4",
+      "title": "New Professional Guidelines Offer Better Ways to Treat Chronic Hives - PR Newswire",
+      "published": "2026-12-03T17:00:00+00:00",
+      "sources": [
+        {
+          "name": "PR Newswire",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOa3VKN2RTSTh6anRPOGpVY3MtbjNFWGtQdmZTR3pBUnR5ZTItN0tad1BXN0FuSmJxbnZGcWk5LS1zbWVfajlNQ1JkVUgxOVhIdU1PaTBaVkdZcDR4Qng3MXpCVDBwcmtmWDZ2UzF1OXktQldlclNMb0g4QkozNDhXV3BsZzdzY0RJWkpNV1p1V1A5a2tabUpQQUtQbWNxTm9BekdBb2J0OU9PX1FBNGowVUt6TlZsV0Fqdk1JYTFSSUtSUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "allergic urticaria",
+          "keyword": "hives",
+          "related_drugs": [
+            {
+              "slug": "alfuzosin",
+              "name": "Alfuzosin",
+              "url": "/drugs/alfuzosin/"
+            },
+            {
+              "slug": "codeine",
+              "name": "Codeine",
+              "url": "/drugs/codeine/"
+            },
+            {
+              "slug": "cyclizine",
+              "name": "Cyclizine",
+              "url": "/drugs/cyclizine/"
+            },
+            {
+              "slug": "degarelix",
+              "name": "Degarelix",
+              "url": "/drugs/degarelix/"
+            },
+            {
+              "slug": "dihydrocodeine",
+              "name": "Dihydrocodeine",
+              "url": "/drugs/dihydrocodeine/"
+            },
+            {
+              "slug": "dimenhydrinate",
+              "name": "Dimenhydrinate",
+              "url": "/drugs/dimenhydrinate/"
+            },
+            {
+              "slug": "epinastine",
+              "name": "Epinastine",
+              "url": "/drugs/epinastine/"
+            },
+            {
+              "slug": "granisetron",
+              "name": "Granisetron",
+              "url": "/drugs/granisetron/"
+            },
+            {
+              "slug": "hydromorphone",
+              "name": "Hydromorphone",
+              "url": "/drugs/hydromorphone/"
+            },
+            {
+              "slug": "meclizine",
+              "name": "Meclizine",
+              "url": "/drugs/meclizine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9370980522c3",
+      "title": "A drug trial is testing both forms of a heart muscle disease. Results are expected in Q1 2027. - Stock Titan",
+      "published": "2026-12-03T13:30:00+00:00",
+      "sources": [
+        {
+          "name": "Stock Titan",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZDRNQ2ZyUlRuT1Yxb01sX2FlUjlueUxEdWp5R2pCMVBwbXgzYXUyTktmQzNMeWJNMThKZU1VVUh6dnUzT2JzSWotVjFuS3FiM2dKVDFQNVd2QzJ2WV81RkxhOEpQM2ZCMFU2Wlh5c3NEa0VHTnE4SVh3b0hnYXVWa3R1emxENzhUMEFZV01UNnl5SmE1R29sMkg3STU2cFpMQ25mZ1JLaUtMU0dERnZTSmVB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cardiomyopathy",
+          "keyword": "heart muscle disease",
+          "related_drugs": [
+            {
+              "slug": "acetazolamide",
+              "name": "Acetazolamide",
+              "url": "/drugs/acetazolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2927d65b95cc",
+      "title": "New chronic hives guidelines recommend fewer unnecessary tests, less reliance on steroids, and new advanced therapies - Faculty of Health Sciences - McMaster University",
+      "published": "2026-12-03T13:27:41+00:00",
+      "sources": [
+        {
+          "name": "Faculty of Health Sciences - McMaster University",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNaDEtLXlYTDdvWU9hYVJINFpycTRTSVRsTFh0cThtSHo5eVFJVXBtb1dDcnhDVHJwal9hV1U1bnJSYTZ1M0lTcGpQUXdsUjl6b3lLeW1hb2JBVHpuSGZLUkJIa1MzTjREdXpTMGxQSzZ3ZmpUU2JoZHlDeXQ5QzNhbEFLc21ZMk9NQ1dQakNQZ1BHNDJ6ZVpRc1lHcUxPdDl6anY3clpCd3l4Und5eGNCY2hJQnpMRHMwQkFfaDBBOTQ1NTJ6X3lkdzc5OUM2OUNKMFRIUlBHWXM3cGtacE93?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "allergic urticaria",
+          "keyword": "hives",
+          "related_drugs": [
+            {
+              "slug": "alfuzosin",
+              "name": "Alfuzosin",
+              "url": "/drugs/alfuzosin/"
+            },
+            {
+              "slug": "codeine",
+              "name": "Codeine",
+              "url": "/drugs/codeine/"
+            },
+            {
+              "slug": "cyclizine",
+              "name": "Cyclizine",
+              "url": "/drugs/cyclizine/"
+            },
+            {
+              "slug": "degarelix",
+              "name": "Degarelix",
+              "url": "/drugs/degarelix/"
+            },
+            {
+              "slug": "dihydrocodeine",
+              "name": "Dihydrocodeine",
+              "url": "/drugs/dihydrocodeine/"
+            },
+            {
+              "slug": "dimenhydrinate",
+              "name": "Dimenhydrinate",
+              "url": "/drugs/dimenhydrinate/"
+            },
+            {
+              "slug": "epinastine",
+              "name": "Epinastine",
+              "url": "/drugs/epinastine/"
+            },
+            {
+              "slug": "granisetron",
+              "name": "Granisetron",
+              "url": "/drugs/granisetron/"
+            },
+            {
+              "slug": "hydromorphone",
+              "name": "Hydromorphone",
+              "url": "/drugs/hydromorphone/"
+            },
+            {
+              "slug": "meclizine",
+              "name": "Meclizine",
+              "url": "/drugs/meclizine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f6b24e3ff5ba",
+      "title": "O’Connor High School reports highly contagious impetigo cases among athletes",
+      "published": "2026-12-03T09:40:12+00:00",
+      "sources": [
+        {
+          "name": "WOAI",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOcUc1NnpTREY5d2lNYXFDQmNXWko2N1FKREVOMEhRM0dqU1VLNHF3TDZwaF9HYnBYQXZHazVpWXF5V1dzcWhwZDBYM0lmdm1VRXc5Uks5dmJRUnl6OHZ2YWJPZlZhZkVDd1BtVk5tY2FqeEFzUUdaRkJMSXUwLVE5djA2M2E4T2hhWGVnUDRCRHZkWDF0NHN6MVpyeWpFeWJZVC1mLWNsQWhmUm5IeU5FZkxYZ29BMURITVNFY3hQb25tc1ZWOTRKbXpaTlJtSzhrYkNPYlZKNXl1Zw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "impetigo",
+          "keyword": "impetigo",
+          "related_drugs": [
+            {
+              "slug": "fidaxomicin",
+              "name": "Fidaxomicin",
+              "url": "/drugs/fidaxomicin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3a7492a5c2cf",
+      "title": "Clinical and Radiological Factors Associated With Hematoma Expansion in Spontaneous Intracerebral Hemorrhage",
+      "published": "2026-12-03T09:01:21+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOc1FMLWRZa3dRQjk4c3prVUJFMThBYlpadW9GZkVoY2g3TTY5RGN5NVQzRER1NXFYdU5YVFFxdEJ3cmNKUHVWMU54RDBzZDFpQUptaTYxejJadHgxc2Q2MmVtRTdEUUJCT29RenlsU3U5R01pMU5EY01CbWdJYXBBQzJTNVZNdldJbzkxZmJ3UDItZ0VyWlZISHNjVUJMdzRsWHdrTnAzd0FqczRHT0Q3NGVOaGwzMElFT0QtajZITjNZdEZ2RHlZNXlZSnF0YVo0cG4tRTlDM3pxeXRiZXJITA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intracerebral hemorrhage",
+          "keyword": "intracerebral hemorrhage",
+          "related_drugs": [
+            {
+              "slug": "amlodipine",
+              "name": "Amlodipine",
+              "url": "/drugs/amlodipine/"
+            },
+            {
+              "slug": "ramipril",
+              "name": "Ramipril",
+              "url": "/drugs/ramipril/"
+            },
+            {
+              "slug": "telmisartan",
+              "name": "Telmisartan",
+              "url": "/drugs/telmisartan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1b5635be85be",
+      "title": "Case report details nasal NUT carcinoma mimicking benign inverted papilloma",
+      "published": "2026-12-02T21:16:47+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWDVyemMwaThPWTROeVZxd0tWdDNucVRMeGlKSlhPTkstRG4weW5sWXFmbjRsYUJwS2FyREFZbWMwOWU4V010T2dEdWJlMmxTRHFFWGJ2V3liVTFuUExoMloyTFJPakxrdzJfeWhmaC1pQm1DZzUwajg4aEt2Qk9zWVdid0NKcWFnU2hjUHhFZnI4Um1HUkdqd0llZ3ZpWVY2WHc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "nasal cavity inverting papilloma",
+          "keyword": "inverted papilloma",
+          "related_drugs": [
+            {
+              "slug": "podofilox",
+              "name": "Podofilox",
+              "url": "/drugs/podofilox/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05dbee6f2f05",
+      "title": "How less than Sh200,000 grew into a multi-million shilling honey, hives business - Business Daily",
+      "published": "2026-12-02T15:45:00+00:00",
+      "sources": [
+        {
+          "name": "Business Daily",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQ1N5Tkg5eV9wLVBEb0hNQ2hiWm9oQ3ZTdlJuRldQM2kwbVljblhkektWYkIyakwxUXlzX3NBLXBrYTVrcXg3UTkwQnl4QmVZTHBIa2tPMC02bmdCOWwwZTRxZWFzUVhPTE1qY25BR1lNLTZKOTRnV2dwcjJPVjg4MmJkTEI2Smx0bUFnRDVPV0dvU0U2c09ZdnZWMFhtYmNlUHFGQlU1WTBHNUVwSFJMYzBydmxxc3BJcFE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "allergic urticaria",
+          "keyword": "hives",
+          "related_drugs": [
+            {
+              "slug": "alfuzosin",
+              "name": "Alfuzosin",
+              "url": "/drugs/alfuzosin/"
+            },
+            {
+              "slug": "codeine",
+              "name": "Codeine",
+              "url": "/drugs/codeine/"
+            },
+            {
+              "slug": "cyclizine",
+              "name": "Cyclizine",
+              "url": "/drugs/cyclizine/"
+            },
+            {
+              "slug": "degarelix",
+              "name": "Degarelix",
+              "url": "/drugs/degarelix/"
+            },
+            {
+              "slug": "dihydrocodeine",
+              "name": "Dihydrocodeine",
+              "url": "/drugs/dihydrocodeine/"
+            },
+            {
+              "slug": "dimenhydrinate",
+              "name": "Dimenhydrinate",
+              "url": "/drugs/dimenhydrinate/"
+            },
+            {
+              "slug": "epinastine",
+              "name": "Epinastine",
+              "url": "/drugs/epinastine/"
+            },
+            {
+              "slug": "granisetron",
+              "name": "Granisetron",
+              "url": "/drugs/granisetron/"
+            },
+            {
+              "slug": "hydromorphone",
+              "name": "Hydromorphone",
+              "url": "/drugs/hydromorphone/"
+            },
+            {
+              "slug": "meclizine",
+              "name": "Meclizine",
+              "url": "/drugs/meclizine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e82d7f9d0c68",
+      "title": "Variant Reclassification Lowers Genetic Yield in Pediatric Hypertrophic Cardiomyopathy Cohort",
+      "published": "2026-12-02T14:51:46+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUkV6clZDQkwzaDdCQ1k2azBSVHpzNmJ1RTZpR19UbHJETXZyamQyOGFUY2ZITzM4RFFfTnA4Z0xQLVREYlRGbTVWN0Roc0hJcXlxUTBaS0JXcGNFS3NoOC05cDVDeFE3d3BDM1VTcjBxWFpiTGFmRDUwbmgtUVYtMWpsYldBMXpJS1NRUi0xZ09yLXJza0tlaFlWd1VyMlhqbmxzcTN2dGZCOWZtTjJHUThfdlVKR3VOWmc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertrophic cardiomyopathy",
+          "keyword": "hypertrophic cardiomyopathy",
+          "related_drugs": [
+            {
+              "slug": "acetazolamide",
+              "name": "Acetazolamide",
+              "url": "/drugs/acetazolamide/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "cardiomyopathy",
+          "keyword": "cardiomyopathy",
+          "related_drugs": [
+            {
+              "slug": "acetazolamide",
+              "name": "Acetazolamide",
+              "url": "/drugs/acetazolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6a700c7ee7e6",
+      "title": "A medical research support minigame incorporated into 'Borderlands 3' successfully identified bacteria associated with inflammatory bowel disease.",
+      "published": "2026-12-02T10:00:00+00:00",
+      "sources": [
+        {
+          "name": "GIGAZINE",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUkptSjFjU29yblJMSGlCal9TaWFFbE81X3d2WFkzWVViWHg3SVNEa3NERlFFbFNac1c0WHF0OGxna1JiY01yTERvWld6RXE5UXRPSlhFYTlXNXNjcWZoMVJQNmdpOEVGZDJJb3RzX2xuRjZQRjJRR1Z1VGF5cmxoV19n?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "inflammatory bowel disease",
+          "keyword": "inflammatory bowel disease",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "e0e6815ec577",
+      "title": "Case report details infectious cerebral aneurysm found two days after normal MRI",
+      "published": "2026-12-02T08:02:00+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNby1fbkI5a0hFbVcyTGdpd1FiYzVTakpLSXlINjZiZlNIcGhiRm02VEJLcEY2Q3BBTkQ2QjRNTjVqMVlYU0JMa0hkMWNDM19wLVAyOWJDRlJ5Nk9YRzVLZ0JTRGRsaGNVaU9fUzU3ZVlnSVF2SmVPUEd4X19RcmFETGpQdE9fS0Nlb2l0aHBiRy1UYjVUazV4aW1FbGRhNW13bHdPN0djVEU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "brain aneurysm",
+          "keyword": "cerebral aneurysm",
+          "related_drugs": [
+            {
+              "slug": "cyclosporine",
+              "name": "Cyclosporine",
+              "url": "/drugs/cyclosporine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6763e41770b3",
+      "title": "Stroke Survivors Still Face Elevated Dementia Risk",
+      "published": "2026-12-02T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Wisevoter",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUExsWGtUVGdjczZ2dFdSSldOb01pbmhwYVVkRE5oWGhoZGJ2MmNvMER4VE50Q0xtY1FmdlpBaHplbDVCUlJUMjJlUEYwRnd6Z3U4MGE1cGNwV2M3RFEyV3FwcUMteWVzWDEyZER4RW9WWjhTVXdLWEtpVkZManAzVEJ3bzNzSHhnRTg4a2t1RQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "stroke",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "310ee27730b5",
+      "title": "CatBoost Tops External Evaluation for MAKE30 in Hemorrhagic Stroke ICU Patients",
+      "published": "2026-12-02T07:00:38+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQ1dsQ1A4QThOaGh2VTJ1dzZjTTNNMzg2Zkw4RVRpbDZXQVZhYnp6OFZvdDROdXBJTm5qUG5Lb0pmdXNFNkNhS3ZUM1IyZ2F4UEVWdjhjY1FGb2diNktwT1l1NTRfV2NOUWl4WWJnSWRRcW4zemRrWFhzVDRQaVZyQ2NFV2pQTU1JdHdDcXM4cTh6aGJhelAtTHctQjhsTTRFMWJ2dmZQVQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "stroke",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4e3372f809f4",
+      "title": "Evolocumab Reduces Myocardial Infarction Risk Compared With Ezetimibe: Study - Medical Dialogues",
+      "published": "2026-12-02T03:30:33+00:00",
+      "sources": [
+        {
+          "name": "Medical Dialogues",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVU1lTlNWZ280aW04RkRPUTFfbVBFQVE3dEhVQnhJWkM2Y2Q5c1NtNGpuRmk4VmM0OGVXenZuN3ZlZmY3elJvdV9iXzBXcEpPTllLUU9abElyWlJzbm9mUldNdGViVzJ1eVRQeTJTeDdmMHFIb3ZIRmRTby1jMDNILUhFTmM1ODV0X0tqUFp4TzhzaGdlNHBLNEF2X2ZvR1VKVGVObU9XZTlEOTlpODNKNWNQN3FRam9BWXFRVURyZFROWnFNdzI2UE9YcVRPV0st0gHQAUFVX3lxTE5VTWVOU1ZnbzRpbThGRE9RMV9tUEVBUTd0SFVCeElaQzZjZDlzU200am5GaThWYzQ4ZVd6dm43dmVmZjd6Um91X2JfMFdwSk9OWUtRT1psSXJaUnNub2ZSV010ZWJXMnV5VFB5MlN4N2YwcUhvdkhGZFNvLWMwM0gtSEVOYzU4NXRfS2pQWnhPOHNoZ2U0cEs0QXZfZm9HVUpUZU5tT1dlOUQ5OWk4M0o1Y1A3cVFqb0FZcVFVRHJkVE5acU13MjZQT1hxVE9XSy0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "ezetimibe",
+          "name": "Ezetimibe",
+          "slug": "ezetimibe",
+          "url": "/drugs/ezetimibe/"
+        }
+      ]
+    },
+    {
+      "id": "d4a5fb4d06d0",
+      "title": "Machine Learning Model Internally Validated for Postoperative Atrial Fibrillation After Valve Surgery",
+      "published": "2026-12-02T01:44:39+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTm9haVpBdlFqbzBTUVczMXBfLTZuS045UmhrY1FUazByWVB6WlZaNHpicU5JNHA1WHA4dUdvM2EyMGptbWNkZnVGaVZlYUUyWm5KdFZzYkpodWxWS1BocW5mOGhXUnFRR2lDZXBJRVRxRG5IaEFIVXFfVTd2TXpabWpIZlR6dElzcE5ydzVrcTVKVkJzTGl3UHBtUTE0UFNCdW9PbUs0MGNsWmNYSUZyM0xEdmlad2FlUHBDbFNzeGk3WXJj?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "atrial fibrillation",
+          "keyword": "atrial fibrillation",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "1199126d95a7",
+      "title": "Review proposes task-feature framework for physical activity in pediatric ADHD",
+      "published": "2026-12-01T23:47:46+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQT3JVLW5jYk8yVWlpX1dDQU9zMnFudHJNRlllOXR1ZzNybWRDQjBfUnZIbnctQ2ZxdmhDOE1VN0kzNTduOEQxQkdSLWhIbW5BblR1VjExZUFlRGVqWnctb3U3cWNTTE9ZOTA3eWQ0Q0FUbkU2bUk2NWgtSWotQXU1SGdlSkVBa2lQSEpQWElWcVRld0hZN2h6QU1UdEJ5bld2TjZHOWJ3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            },
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "disopyramide",
+              "name": "Disopyramide",
+              "url": "/drugs/disopyramide/"
+            },
+            {
+              "slug": "flavoxate",
+              "name": "Flavoxate",
+              "url": "/drugs/flavoxate/"
+            },
+            {
+              "slug": "imipramine",
+              "name": "Imipramine",
+              "url": "/drugs/imipramine/"
+            },
+            {
+              "slug": "midodrine",
+              "name": "Midodrine",
+              "url": "/drugs/midodrine/"
+            },
+            {
+              "slug": "nortriptyline",
+              "name": "Nortriptyline",
+              "url": "/drugs/nortriptyline/"
+            },
+            {
+              "slug": "pimozide",
+              "name": "Pimozide",
+              "url": "/drugs/pimozide/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "procyclidine",
+              "name": "Procyclidine",
+              "url": "/drugs/procyclidine/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "thioridazine",
+              "name": "Thioridazine",
+              "url": "/drugs/thioridazine/"
+            },
+            {
+              "slug": "trihexyphenidyl",
+              "name": "Trihexyphenidyl",
+              "url": "/drugs/trihexyphenidyl/"
+            },
+            {
+              "slug": "yohimbine",
+              "name": "Yohimbine",
+              "url": "/drugs/yohimbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0df2de6e8ae1",
+      "title": "Health Talk: Persimmon-Related Obstruction Can Be Mistaken for Indigestion",
+      "published": "2026-12-01T21:00:00+00:00",
+      "sources": [
+        {
+          "name": "파이낸셜뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE56WVBlYzFsVW5tYkVtNngwa0VnRjNvcjhidEpIOG5rYmF6ZGlVYnRlQi1kTGViX280ekZQbnFMTnJsUjdXV3RPeWo0dlBUZHNBVU5iQ2ZLWjU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dyspepsia",
+          "keyword": "indigestion",
+          "related_drugs": [
+            {
+              "slug": "biotin",
+              "name": "Biotin",
+              "url": "/drugs/biotin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "744da3cd5f75",
+      "title": "Intestinal Obstruction | Bowel Obstruction Causes and Pathophysiology #medicine #surgery #nurses",
+      "published": "2026-12-01T17:27:46+00:00",
+      "sources": [
+        {
+          "name": "YouTube",
+          "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9SbmkzMk53TWphTzdJQm9Fc3lGbmJuVW91OGFPbndBQW5GSFJiMFd5cjgtOFVQYkk5V2JzYXJBSnJmdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intestinal obstruction",
+          "keyword": "intestinal obstruction",
+          "related_drugs": [
+            {
+              "slug": "acetazolamide",
+              "name": "Acetazolamide",
+              "url": "/drugs/acetazolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "611d78d33aec",
+      "title": "Dual Antiplatelet Therapy Offers Optimal Benefit-Risk Balance in Minor Ischemic Stroke: JAMA - Medical Dialogues",
+      "published": "2026-12-01T15:15:38+00:00",
+      "sources": [
+        {
+          "name": "Medical Dialogues",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOY2VpaWxsZF9tYjRtamlMVlNHVTFQM0xKd190cG1STThucFROYkZBWmFadzdLei0xQlpUVTNGYk1qMTEya3AwTUFIUWFwTHhIZmctZDItRThzQjJqZjk0R2pCcmYyU0dtSnhfVmZpcVdoZERUeHhhRTNpTmhDeWRFMV9hTjFYTllRQXhkYTlNVFNybXJLbjNVSFRNbUtFM3ZDNVlNUXJZVl9xSEJQNlY0Ynl1c19wdWdqMmd2YWNPQWpxX2lXN1N1OW44RnlhN0FzTDRPY3dDanY4UU1nbnl1MnVLNFlONU5Ob2poTkFyc9IB7wFBVV95cUxOY2VpaWxsZF9tYjRtamlMVlNHVTFQM0xKd190cG1STThucFROYkZBWmFadzdLei0xQlpUVTNGYk1qMTEya3AwTUFIUWFwTHhIZmctZDItRThzQjJqZjk0R2pCcmYyU0dtSnhfVmZpcVdoZERUeHhhRTNpTmhDeWRFMV9hTjFYTllRQXhkYTlNVFNybXJLbjNVSFRNbUtFM3ZDNVlNUXJZVl9xSEJQNlY0Ynl1c19wdWdqMmd2YWNPQWpxX2lXN1N1OW44RnlhN0FzTDRPY3dDanY4UU1nbnl1MnVLNFlONU5Ob2poTkFycw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "stroke",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5688e8366f9a",
+      "title": "‘Indigestion not over in tech,’ says Baird Strategas’s Jason Trennert",
+      "published": "2026-12-01T13:53:00+00:00",
+      "sources": [
+        {
+          "name": "TradingView",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVUw3ajdpZ0NrNFA0S0pMdVNPODNzWVZMZUZGWm94TWVYQTk4RDhUV1lqczA1WmJkeVZkcVlpenFpQUFfSkZRc3c5ajhpb0xPYzlKNGNlOHIwQ3d4NnFiQVJReklPWGV1b3dSZDlnX3pqUzdsSmxZRGhIQWZySmoyUmZJNTRqTFpuRkZiSloybkF5UkxWdVZfT2dxQWhmd3k1TmtySVNWa2M1ZWlEY0NJUTJjd0FoTmMxQjBSMEJkSlcwSV8tRmZSVA?oc=5"
+        },
+        {
+          "name": "CNBC",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQOXJZa3JnTkRvaDRKdEpnZjhRQkNiMmw5cV9DX08yVWVXdHoyWENuOTE1anJUM0ZxbDBGNXJMQ3VkSUstVjM4bkloN0l1WmJVUllqQkw3UVZDbTYwRHhsUFEwTk5nVzhYWmlNb1JoQmpySGtKUTJwMUkzcW5kSTRmbmNkSGJERTg0VExQY0JrYmNzWDlfV3lFWjVlcE5DYlIzRHd4N3FVaktfVkZ3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dyspepsia",
+          "keyword": "indigestion",
+          "related_drugs": [
+            {
+              "slug": "biotin",
+              "name": "Biotin",
+              "url": "/drugs/biotin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d18c0e1e7dcb",
+      "title": "Single-Dose Oral Ketorolac Reduces Pain During Double J Stent Removal, suggests study - Medical Dialogues",
+      "published": "2026-12-01T14:45:15+00:00",
+      "sources": [
+        {
+          "name": "Medical Dialogues",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOanBtRXpEcE52ZE92bGVZRzlmXzB1cUNBb3RxZ1k2YmU5MjF5X2NFXzBuRGZNYkV4SkduRE5CZURXbC1abmxWWHl4cDdidUdMS2RYOVQ0R1k1MjlaZWd4OWxkQmxwTGdIY3ZwaWNMQzJyWnhFdFdVcVhlX0w0NW9lbG1ybHZtZG1JUk9WVF9UNVhOMERENWU0YWFzZGJoS3QwYUJsZnZ0UDMyVldTeVNaQXM3UEN0UC0wbkRVdTNvaTNnd1lETjloWEU2ZFY0d19LbWfSAdIBQVVfeXFMTmpwbUV6RHBOdmRPdmxlWUc5Zl8wdXFDQW90cWdZNmJlOTIxeV9jRV8wbkRmTWJFeEpHbkROQmVEV2wtWm5sVlh5eHA3YnVHTEtkWDlUNEdZNTI5WmVneDlsZEJscExnSGN2cGljTEMyclp4RXRXVXFYZV9MNDVvZWxtcmx2bWRtSVJPVlRfVDVYTjBERDVlNGFhc2RiaEt0MGFCbGZ2dFAzMlZXU3lTWkFzN1BDdFAtMG5EVXUzb2kzZ3dZRE45aFhFNmRWNHdfS21n?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "ketorolac",
+          "name": "Ketorolac",
+          "slug": "ketorolac",
+          "url": "/drugs/ketorolac/"
+        }
+      ]
+    },
+    {
+      "id": "cdfa4d353ab9",
+      "title": "Avenacy Announces Launch of Vancomycin Hydrochloride for Injection in the U.S. Market - Business Wire",
+      "published": "2026-12-01T13:00:00+00:00",
+      "sources": [
+        {
+          "name": "Business Wire",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPaC0wQUduQXRDbkpyRGRVbnlkdWt0M3B2blRDSlFrX0Y0ZGlVYlJwMnNRU2NlaTV1MnZpT2FaMVFtdFVnQzU4ZnhQenFQYlc2Tm01WE9BOFVHZnJXTGczTTA2dzQybGo0bUltbkw4UHRVTWpZS1ZYdHUweGMySTJmTXR0YmswQ0J0UmJlUFZ5UmdmWlJhNkdkeko3V2hRa1JmNWhVZzZPTEVDa2ZfSVI1R21yamxEQUc0ckc2R2FOT1ZNU3pqQXZRdWJqRlhfQnQzMy1NUEdzN0tndw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "vancomycin",
+          "name": "Vancomycin",
+          "slug": "vancomycin",
+          "url": "/drugs/vancomycin/"
+        }
+      ]
+    },
+    {
+      "id": "2fa51b62d5c2",
+      "title": "Daily Compression Stocking Duration Linked to Reduced Clot Risk After Brain Bleed",
+      "published": "2026-11-30T10:50:05+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNGNfRzZQQ0ZfR0JzdEdKa1BYV0N5RUVwUFMxRkxTWk5lVXhIcEFtdTM1VlRLUFdqVURsS0E1QzduWWlCaHRCb0h6dW9iTGUtSlY3OE1MTDQ3a1ZKc1ZpcVlsSmxIbmRYOXNvRERLdy1YTld5b1k4NlkxeGtMa2RxX0pCT0RyUjN0ZjBZRVBRdGpkVFlLR3lHRVA2cE5hbXZvMEtYY3JzLWtoZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intracerebral hemorrhage",
+          "keyword": "brain bleed",
+          "related_drugs": [
+            {
+              "slug": "amlodipine",
+              "name": "Amlodipine",
+              "url": "/drugs/amlodipine/"
+            },
+            {
+              "slug": "ramipril",
+              "name": "Ramipril",
+              "url": "/drugs/ramipril/"
+            },
+            {
+              "slug": "telmisartan",
+              "name": "Telmisartan",
+              "url": "/drugs/telmisartan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6848552c8c8a",
+      "title": "Darlington teen with blood cancer raises £8,000 after -5C mountain challenge - Darlington & Stockton Times",
+      "published": "2026-11-29T16:00:00+00:00",
+      "sources": [
+        {
+          "name": "Darlington & Stockton Times",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZVB4OW9ma3B2bXFBRUxXaU5KQXBPcXNzWkEtODMyWVRuY2VlVUMzVlRsQ3Qzc3A2cU1DRmRTM1hPZk1BWERfazhlYU9fSEdhMFY1SFhKOTd5Z3FCd3RZdHo3YWJpWnY1RXdkeFQzcnF2azlkQ21ZeHVMRV80dUJpcE9SbDZ3YlBjLWhMcXlyLU1nVjI2TWZIaTZLUmNfU241Wk1GbmtmeXZMQ0xyZGl5Si1ZQ0ZXa2s?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leukaemia",
+          "keyword": "blood cancer",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "6a7635c99fd4",
+      "title": "Invasive Pasteurella multocida Infection: A Case Report of Endocarditis and C1-C2 Atlantoaxial Osteomyelitis Presenting Following a Cat Bite",
+      "published": "2026-11-29T09:10:14+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQc3NiNjd1bnpiT2hrWmZOcTcwMmtBa0RHTHNKTl9rOHdIeHR5SDR5eHFXVmVUczIxSURMYmFsVDZ4SUhxTElhM1RMZFV1SUh0ZWl2di1OTDE5VWc1OHQxamE0TWdSWDFHRU9zS3BZVFpUd3QtU3NrWkt2dTdhamwzRkp0VlRIWXdPa09IeWIxenFBcW9HVEdSWVlfelM2V0RCZm9TcTVBMGJmNVNWS0xZN3RaTUl5a1Rob0NXMmhzRDVaYmpwRi1fVGpWaE51UmdXbUlyRTZPcVVEUWppeFdoSndsc2kza3YwY0NrTlZLdjVSZnRicXN4bUVxOTF5SUE3MXF4RS02blh4dw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "endocarditis",
+          "keyword": "endocarditis",
+          "related_drugs": [
+            {
+              "slug": "rifabutin",
+              "name": "Rifabutin",
+              "url": "/drugs/rifabutin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9334ae0164d0",
+      "title": "Christmas appeal backed by Basingstoke mum whose baby had heart failure",
+      "published": "2026-11-28T07:24:40+00:00",
+      "sources": [
+        {
+          "name": "BBC",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9yM1lxZHNZWDJYWkQ1cjVXajVfZlk1NGJFbjRuMVljQlBvM2hpbXlWWTc1bFc5Uy12ZmNXbEhSTU41aGFSXzZrSnNRcFdadkMzX2Y4SDVvbS1lT0Fkamc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart failure",
+          "keyword": "heart failure",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "ce827a2a3ec3",
+      "title": "Machine Learning Model Predicts Sepsis in Intensive Care Stroke Patients",
+      "published": "2026-11-28T04:33:10+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQanhZRXM5Z2cteVM1YlUyblozRElTa2ZpNmJmeTRieWhCb0ZvRkdacktQSEpmYTBxcGZPNzgtMG1iQkZTQ214RzY2anFJaUhrbjVPR3RaQ1k4YjFUcFdidk5rQUNBRW9XVHRUMGRybnJyZy1ibHRRSE1CdF9xQ1RwNGlkQlRRZHBUV3hSbTh4b3duOVJ5dW13aDZDZF9XZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "stroke",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "85df3a30f199",
       "title": "Cal Poly student hospitalized with meningococcal disease - Mustang News",

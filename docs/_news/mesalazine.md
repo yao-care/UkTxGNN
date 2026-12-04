@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Mesalazine. 6 predicted indications."
 permalink: /news/mesalazine/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # Mesalazine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Mesalazine?">
-<strong>Mesalazine</strong> currently has <strong>6 news articles</strong>, with 6 predicted indications.
+<strong>Mesalazine</strong> currently has <strong>7 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page combines the AI-predicted indications for Mesalazine with the latest h
 <p><a href="{{ '/drugs/mesalazine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (7)
 
 ### [Groundbreaking PolyU research uncovers vascular mechanism behind osteoarthritis, opening up new therapeutic targets - The National Tribune](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQelZ0R0xuZjRjUktJd2FEMGJCOWNybWR4d2Y5Wk4xamxYT0l1bmNIWW9OWm9WLVVjRW9fX3hYajl1WHZJcU1VdWpSbko1Y3MxRmkwMzNjZG9PVzBacmF2TVpMOG9WdktGRlg0X29acHl5UjRrOGVNSkRrcXBOS1VSeDdjR2lpYm9RZDl4M0pYSjgyUFVyVmFBbHZHU19LRlRTME5VbzUya0F0S1hCYjBEb2h5Wkl3Z0I5TkRUMGFUQV9Td0dUN2Z0OFdjSnF0UTRUbDhJOWYwR0pXT3ZCdXFvVWx4RU0?oc=5)
 
@@ -47,6 +47,16 @@ This page combines the AI-predicted indications for Mesalazine with the latest h
 <span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
 
 Source: [The National Tribune](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQelZ0R0xuZjRjUktJd2FEMGJCOWNybWR4d2Y5Wk4xamxYT0l1bmNIWW9OWm9WLVVjRW9fX3hYajl1WHZJcU1VdWpSbko1Y3MxRmkwMzNjZG9PVzBacmF2TVpMOG9WdktGRlg0X29acHl5UjRrOGVNSkRrcXBOS1VSeDdjR2lpYm9RZDl4M0pYSjgyUFVyVmFBbHZHU19LRlRTME5VbzUya0F0S1hCYjBEb2h5Wkl3Z0I5TkRUMGFUQV9Td0dUN2Z0OFdjSnF0UTRUbDhJOWYwR0pXT3ZCdXFvVWx4RU0?oc=5)
+
+---
+
+### [A medical research support minigame incorporated into 'Borderlands 3' successfully identified bacteria associated with inflammatory bowel disease.](https://news.google.com/rss/articles/CBMiggFBVV95cUxPUkptSjFjU29yblJMSGlCal9TaWFFbE81X3d2WFkzWVViWHg3SVNEa3NERlFFbFNac1c0WHF0OGxna1JiY01yTERvWld6RXE5UXRPSlhFYTlXNXNjcWZoMVJQNmdpOEVGZDJJb3RzX2xuRjZQRjJRR1Z1VGF5cmxoV19n?oc=5)
+
+2026-12-02 <span class="news-indication-tag">inflammatory bowel disease</span>
+
+<span class="news-basis">Link: “inflammatory bowel disease” → original (approved) indication</span>
+
+Source: [GIGAZINE](https://news.google.com/rss/articles/CBMiggFBVV95cUxPUkptSjFjU29yblJMSGlCal9TaWFFbE81X3d2WFkzWVViWHg3SVNEa3NERlFFbFNac1c0WHF0OGxna1JiY01yTERvWld6RXE5UXRPSlhFYTlXNXNjcWZoMVJQNmdpOEVGZDJJb3RzX2xuRjZQRjJRR1Z1VGF5cmxoV19n?oc=5)
 
 ---
 

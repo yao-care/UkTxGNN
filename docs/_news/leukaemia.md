@@ -3,7 +3,7 @@ layout: default
 title: "leukemia (leukaemia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about leukemia (leukaemia). 9 articles, 3 related drugs."
+description: "Health news about leukemia (leukaemia). 11 articles, 3 related drugs."
 permalink: /news/leukaemia/
 last_modified_at: 2026-12-04
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about leukemia (leukaemia)?">
-<strong>leukemia (leukaemia)</strong> currently has <strong>9 news articles</strong> and 3 related drugs.
+<strong>leukemia (leukaemia)</strong> currently has <strong>11 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ This page brings together the latest health news about “leukemia” and lists 
 </ul>
 </div>
 
-## Related News (9)
+## Related News (11)
+
+### [This is little Josh from Urmston. His family were told three times by doctors that his aching legs and tiredness were just a virus or an iron deficiency before blood tests revealed an aggressive form of leukaemia 💔 When Josh began feeling unwell in 2021 aged ei](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOQjB0Y045czNxOW9yNWd2djRfNTVOdzJWVDRYUG1TdU9nTmtCUkNKYklZTTFIdklVaGNjOWFrWHFkbkxkVjNhVVJKcWt0dGI5THJPUENBX2N6eXctb2hSekRPaC1TMlZQQjNycWJWUGhrLXAyZmtUTktmaDdKZUlVejhxT3EyRzJoLUZmc2FFdVlqYmRVN3VIaTk2bDVDN3BMYWllMVhlOEJmcTdrOTllWURDNVVlUGdmY0dIbklVSnB5SzhrZ1QxeFVCanczaDl4bU0xNVNmb3BpVkcxWEJwdEdQeDVGcEE?oc=5)
+
+2026-12-04
+
+Source: [Facebook](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOQjB0Y045czNxOW9yNWd2djRfNTVOdzJWVDRYUG1TdU9nTmtCUkNKYklZTTFIdklVaGNjOWFrWHFkbkxkVjNhVVJKcWt0dGI5THJPUENBX2N6eXctb2hSekRPaC1TMlZQQjNycWJWUGhrLXAyZmtUTktmaDdKZUlVejhxT3EyRzJoLUZmc2FFdVlqYmRVN3VIaTk2bDVDN3BMYWllMVhlOEJmcTdrOTllWURDNVVlUGdmY0dIbklVSnB5SzhrZ1QxeFVCanczaDl4bU0xNVNmb3BpVkcxWEJwdEdQeDVGcEE?oc=5)
+
+---
 
 ### [Antioxidants shift KRAS-mutant mouse myeloid disease toward T-cell leukemia](https://news.google.com/rss/articles/CBMiogFBVV95cUxPRDdIOEJSamFnUnU2UFpOMGt3SDNBUmJhSUtPVWJrMktTRWVpQWtjaG03WHRZSVkwZ1loZnh6TGRCTkRWM2tMdGoyZUp6bzNQa0tnNDdXc1BOcWpZdW9QS18zMUFmNTRQcWhlX3BiNVhCa25TOVczQW1sM3ppdlk3QnRqVERQZ0pyRlpyWmhiQjZHRnRiVDdVMUF2SmVaelVSdGc?oc=5)
 
@@ -103,6 +111,14 @@ Source: [Health and Me](https://news.google.com/rss/articles/CBMi7wFBVV95cUxQU05
 2026-11-30
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMiugJBVV95cUxPbzA5a1FFalBjZkt6anE3RlFCeXNGZ0g4Y2doRU1CaFdyaHgtMHhKUk5JOUFadHd6UU05RmtEakhyb1JqNTAybFlJYWFmYmsxSmNEQXFYY2xKVTU4azdrM1c3VlZoWWJXTnJMbk1oSG9vOEEwYzlCbVlBd1RfckNrQ2lObmhmLWFqLUQzT19LSGZZTE5kQi1OVlp5Sl9reF9ITnNXLWNyYmx4V0oxVUNFZVRsQXV0b3p5REVBbE8yV2FWd3Z3Mk1VZTFqSGtFc2puS3NiZzU5VkJqN1lMdWF6ODhJUTNiSFo5RTd0RGtrMHFOSnlTa2IyZXpqZG10YXo4amVIQ043ZVNHSEdRaTdVemN6MndKYTY4d1h5aDZOUm1NbVQtQkxMMkFqbTBuLURRcmwxZE5jZnhmdw?oc=5)
+
+---
+
+### [Darlington teen with blood cancer raises £8,000 after -5C mountain challenge - Darlington & Stockton Times](https://news.google.com/rss/articles/CBMitwFBVV95cUxOZVB4OW9ma3B2bXFBRUxXaU5KQXBPcXNzWkEtODMyWVRuY2VlVUMzVlRsQ3Qzc3A2cU1DRmRTM1hPZk1BWERfazhlYU9fSEdhMFY1SFhKOTd5Z3FCd3RZdHo3YWJpWnY1RXdkeFQzcnF2azlkQ21ZeHVMRV80dUJpcE9SbDZ3YlBjLWhMcXlyLU1nVjI2TWZIaTZLUmNfU241Wk1GbmtmeXZMQ0xyZGl5Si1ZQ0ZXa2s?oc=5)
+
+2026-11-29
+
+Source: [Darlington & Stockton Times](https://news.google.com/rss/articles/CBMitwFBVV95cUxOZVB4OW9ma3B2bXFBRUxXaU5KQXBPcXNzWkEtODMyWVRuY2VlVUMzVlRsQ3Qzc3A2cU1DRmRTM1hPZk1BWERfazhlYU9fSEdhMFY1SFhKOTd5Z3FCd3RZdHo3YWJpWnY1RXdkeFQzcnF2azlkQ21ZeHVMRV80dUJpcE9SbDZ3YlBjLWhMcXlyLU1nVjI2TWZIaTZLUmNfU241Wk1GbmtmeXZMQ0xyZGl5Si1ZQ0ZXa2s?oc=5)
 
 ---
 

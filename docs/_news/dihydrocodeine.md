@@ -1,16 +1,159 @@
 ---
-layout: id_redirect
-permalink: /news/dihydrocodeine/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Dihydrocodeine News"
+parent: Health News
 nav_exclude: true
+description: "Health news related to Dihydrocodeine. 8 predicted indications."
+permalink: /news/dihydrocodeine/
+last_modified_at: 2026-12-04
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/dihydrocodeine/">
-<meta http-equiv="refresh" content="0; url=/drugs/dihydrocodeine/">
-<script>location="/drugs/dihydrocodeine/"</script>
-<a href="/drugs/dihydrocodeine/">/drugs/dihydrocodeine/</a>
-</html>
+
+# Dihydrocodeine News
+
+[← Back to News Overview]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="What news is there about Dihydrocodeine?">
+<strong>Dihydrocodeine</strong> currently has <strong>7 news articles</strong>, with 8 predicted indications.
+</p>
+
+<div class="key-takeaway">
+This page combines the AI-predicted indications for Dihydrocodeine with the latest health news. Indications highlighted in orange have recent news coverage.
+</div>
+
+<div class="drug-info-card">
+<strong>Drug Information</strong>
+<ul>
+<li><strong>Evidence level</strong>: L5</li>
+<li><strong>Predicted indications (8)</strong>:<ul>
+<li>nasal cavity disease</li>
+<li class="indication-matched">allergic urticaria<span class="indication-tag">📰 hives</span></li>
+<li>papillary conjunctivitis</li>
+<li>faucial diphtheria</li>
+<li>cervical disc degenerative disorder</li>
+<li>headache disorder</li>
+<li>cold urticaria</li>
+<li>trigeminal autonomic cephalalgia</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/dihydrocodeine/' | relative_url }}">View full drug report →</a></p>
+</div>
+
+## Related News (7)
+
+### [Keisha joins Kygo and The Hives on Skellefteå’s HIT! Festival bill](https://news.google.com/rss/articles/CBMinwFBVV95cUxQOW5UYkhINUVjM1JnS1JyakFDYzBMdXgtd3JLM2NKaVFKZzFBYXhjZ283LVJWT0FhcmhwUXlhWHZQV185NUtlX096TjR5T1VEU1VicTFvTXJ5VjZJSFcwTTBPVWdaTDFkNkk1MTlQT1hTTVhqUVh4SC1XVXBqRGMyZHpkbVJNSTJPbUY3UU16ZzZjTGNNVWxlXzhyMjQtckE?oc=5)
+
+2026-12-04 <span class="news-indication-tag">hives</span>
+
+<span class="news-basis">Link: “hives” → predicted indication “allergic urticaria” (L5)</span>
+
+Source: [Popzine](https://news.google.com/rss/articles/CBMinwFBVV95cUxQOW5UYkhINUVjM1JnS1JyakFDYzBMdXgtd3JLM2NKaVFKZzFBYXhjZ283LVJWT0FhcmhwUXlhWHZQV185NUtlX096TjR5T1VEU1VicTFvTXJ5VjZJSFcwTTBPVWdaTDFkNkk1MTlQT1hTTVhqUVh4SC1XVXBqRGMyZHpkbVJNSTJPbUY3UU16ZzZjTGNNVWxlXzhyMjQtckE?oc=5)
+
+---
+
+### [Bee hives found to be ‘living immune systems’ that protect bees - Technology Org](https://news.google.com/rss/articles/CBMiogFBVV95cUxQSUhXSXNZZ0JRRTFRVm5iQnBjRm5kc25XQmk3MkZSTF9USUYwT0Z6ZmdRT2NMMDFPVEJOeUNCbXd1N09YRV9zUjNqNThEcXN3em5vTFZvM3RxVmd5X0ZlRGpqOUp1YkFPdEJINldGTHN0Wl9tOTJyRmItMXpKT2c4Yjhra24wWG9JZlNWdUh0OC1DeUo1c3RmY01icXBIeVZQRmc?oc=5)
+
+2026-12-04 <span class="news-indication-tag">hives</span>
+
+<span class="news-basis">Link: “hives” → predicted indication “allergic urticaria” (L5)</span>
+
+Source: [Technology Org](https://news.google.com/rss/articles/CBMiogFBVV95cUxQSUhXSXNZZ0JRRTFRVm5iQnBjRm5kc25XQmk3MkZSTF9USUYwT0Z6ZmdRT2NMMDFPVEJOeUNCbXd1N09YRV9zUjNqNThEcXN3em5vTFZvM3RxVmd5X0ZlRGpqOUp1YkFPdEJINldGTHN0Wl9tOTJyRmItMXpKT2c4Yjhra24wWG9JZlNWdUh0OC1DeUo1c3RmY01icXBIeVZQRmc?oc=5)
+
+---
+
+### [American allergists update chronic hives treatment recommendations](https://news.google.com/rss/articles/CBMivwFBVV95cUxQVGY5UlhnazY5VXpNMWVmaXB2bk9PODdJWENBbzhjZmtBcGdxNWhDRzFUSUpiLWJjLTFzS3FuUGJFdi1Dblo4Vm51ZUplS0hvdE9ZbXJhckM0S21EelAyblp3RkdUX2VTNzA1THEtSWREdk5vU09BZVlLYjFnRVBJRFdnTWJMeGxmcV9Tbmt4NDVIdGJyNmE1S1ZKNmNxOVYwc0o3VEQ4XzJmY2EyV2I5dVhLR1RYZmpCam91V0VLRQ?oc=5)
+
+2026-12-03 <span class="news-indication-tag">hives</span>
+
+<span class="news-basis">Link: “hives” → predicted indication “allergic urticaria” (L5)</span>
+
+Source: [UA.NEWS](https://news.google.com/rss/articles/CBMivwFBVV95cUxQVGY5UlhnazY5VXpNMWVmaXB2bk9PODdJWENBbzhjZmtBcGdxNWhDRzFUSUpiLWJjLTFzS3FuUGJFdi1Dblo4Vm51ZUplS0hvdE9ZbXJhckM0S21EelAyblp3RkdUX2VTNzA1THEtSWREdk5vU09BZVlLYjFnRVBJRFdnTWJMeGxmcV9Tbmt4NDVIdGJyNmE1S1ZKNmNxOVYwc0o3VEQ4XzJmY2EyV2I5dVhLR1RYZmpCam91V0VLRQ?oc=5)
+
+---
+
+### [Leading allergist groups release updated guidelines for treating chronic hives](https://news.google.com/rss/articles/CBMixAFBVV95cUxNRWM0TjJPbHNBQzRuNnBleTJ6Ujltd3kyazdQc1F5ekdJU1Rmcy1SRG1rZFBhRzJBaWktc0lRdTg1bnpOVDZqRGFEeDhBZmdfWFFHUG8zX2NoNFdnVkQwcm9QN09MMG9sSXZ6Q1oxLVdwNUNJUVMtRGMxRFBfZnZTUUdWaTE5Nkw2UjNtaXlsaVBHOGtyRERENk5zNW5iVUNGLU5MRk8tZ2lzR1Nid0NQOVkxR05oMkctLUZJdXpjMkNVcDh1?oc=5)
+
+2026-12-03 <span class="news-indication-tag">hives</span>
+
+<span class="news-basis">Link: “hives” → predicted indication “allergic urticaria” (L5)</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMixAFBVV95cUxNRWM0TjJPbHNBQzRuNnBleTJ6Ujltd3kyazdQc1F5ekdJU1Rmcy1SRG1rZFBhRzJBaWktc0lRdTg1bnpOVDZqRGFEeDhBZmdfWFFHUG8zX2NoNFdnVkQwcm9QN09MMG9sSXZ6Q1oxLVdwNUNJUVMtRGMxRFBfZnZTUUdWaTE5Nkw2UjNtaXlsaVBHOGtyRERENk5zNW5iVUNGLU5MRk8tZ2lzR1Nid0NQOVkxR05oMkctLUZJdXpjMkNVcDh1?oc=5)
+
+---
+
+### [New Professional Guidelines Offer Better Ways to Treat Chronic Hives - PR Newswire](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOa3VKN2RTSTh6anRPOGpVY3MtbjNFWGtQdmZTR3pBUnR5ZTItN0tad1BXN0FuSmJxbnZGcWk5LS1zbWVfajlNQ1JkVUgxOVhIdU1PaTBaVkdZcDR4Qng3MXpCVDBwcmtmWDZ2UzF1OXktQldlclNMb0g4QkozNDhXV3BsZzdzY0RJWkpNV1p1V1A5a2tabUpQQUtQbWNxTm9BekdBb2J0OU9PX1FBNGowVUt6TlZsV0Fqdk1JYTFSSUtSUQ?oc=5)
+
+2026-12-03 <span class="news-indication-tag">hives</span>
+
+<span class="news-basis">Link: “hives” → predicted indication “allergic urticaria” (L5)</span>
+
+Source: [PR Newswire](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOa3VKN2RTSTh6anRPOGpVY3MtbjNFWGtQdmZTR3pBUnR5ZTItN0tad1BXN0FuSmJxbnZGcWk5LS1zbWVfajlNQ1JkVUgxOVhIdU1PaTBaVkdZcDR4Qng3MXpCVDBwcmtmWDZ2UzF1OXktQldlclNMb0g4QkozNDhXV3BsZzdzY0RJWkpNV1p1V1A5a2tabUpQQUtQbWNxTm9BekdBb2J0OU9PX1FBNGowVUt6TlZsV0Fqdk1JYTFSSUtSUQ?oc=5)
+
+---
+
+### [New chronic hives guidelines recommend fewer unnecessary tests, less reliance on steroids, and new advanced therapies - Faculty of Health Sciences - McMaster University](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNaDEtLXlYTDdvWU9hYVJINFpycTRTSVRsTFh0cThtSHo5eVFJVXBtb1dDcnhDVHJwal9hV1U1bnJSYTZ1M0lTcGpQUXdsUjl6b3lLeW1hb2JBVHpuSGZLUkJIa1MzTjREdXpTMGxQSzZ3ZmpUU2JoZHlDeXQ5QzNhbEFLc21ZMk9NQ1dQakNQZ1BHNDJ6ZVpRc1lHcUxPdDl6anY3clpCd3l4Und5eGNCY2hJQnpMRHMwQkFfaDBBOTQ1NTJ6X3lkdzc5OUM2OUNKMFRIUlBHWXM3cGtacE93?oc=5)
+
+2026-12-03 <span class="news-indication-tag">hives</span>
+
+<span class="news-basis">Link: “hives” → predicted indication “allergic urticaria” (L5)</span>
+
+Source: [Faculty of Health Sciences - McMaster University](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNaDEtLXlYTDdvWU9hYVJINFpycTRTSVRsTFh0cThtSHo5eVFJVXBtb1dDcnhDVHJwal9hV1U1bnJSYTZ1M0lTcGpQUXdsUjl6b3lLeW1hb2JBVHpuSGZLUkJIa1MzTjREdXpTMGxQSzZ3ZmpUU2JoZHlDeXQ5QzNhbEFLc21ZMk9NQ1dQakNQZ1BHNDJ6ZVpRc1lHcUxPdDl6anY3clpCd3l4Und5eGNCY2hJQnpMRHMwQkFfaDBBOTQ1NTJ6X3lkdzc5OUM2OUNKMFRIUlBHWXM3cGtacE93?oc=5)
+
+---
+
+### [How less than Sh200,000 grew into a multi-million shilling honey, hives business - Business Daily](https://news.google.com/rss/articles/CBMiugFBVV95cUxPQ1N5Tkg5eV9wLVBEb0hNQ2hiWm9oQ3ZTdlJuRldQM2kwbVljblhkektWYkIyakwxUXlzX3NBLXBrYTVrcXg3UTkwQnl4QmVZTHBIa2tPMC02bmdCOWwwZTRxZWFzUVhPTE1qY25BR1lNLTZKOTRnV2dwcjJPVjg4MmJkTEI2Smx0bUFnRDVPV0dvU0U2c09ZdnZWMFhtYmNlUHFGQlU1WTBHNUVwSFJMYzBydmxxc3BJcFE?oc=5)
+
+2026-12-02 <span class="news-indication-tag">hives</span>
+
+<span class="news-basis">Link: “hives” → predicted indication “allergic urticaria” (L5)</span>
+
+Source: [Business Daily](https://news.google.com/rss/articles/CBMiugFBVV95cUxPQ1N5Tkg5eV9wLVBEb0hNQ2hiWm9oQ3ZTdlJuRldQM2kwbVljblhkektWYkIyakwxUXlzX3NBLXBrYTVrcXg3UTkwQnl4QmVZTHBIa2tPMC02bmdCOWwwZTRxZWFzUVhPTE1qY25BR1lNLTZKOTRnV2dwcjJPVjg4MmJkTEI2Smx0bUFnRDVPV0dvU0U2c09ZdnZWMFhtYmNlUHFGQlU1WTBHNUVwSFJMYzBydmxxc3BJcFE?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Disclaimer</strong>: The news on this page is collected automatically and is for research reference only; it does not constitute medical advice.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>
