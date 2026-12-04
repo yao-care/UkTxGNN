@@ -3,9 +3,9 @@ layout: default
 title: "depression News"
 parent: Health News
 nav_exclude: true
-description: "Health news about depression. 2 articles, 3 related drugs."
+description: "Health news about depression. 3 articles, 3 related drugs."
 permalink: /news/depression/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # depression News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about depression?">
-<strong>depression</strong> currently has <strong>2 news articles</strong> and 3 related drugs.
+<strong>depression</strong> currently has <strong>3 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ This page brings together the latest health news about “depression” and list
 </ul>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [New pilot study demonstrates effectiveness in treating depression in patients with multiple sclerosis - Sunnybrook Health Sciences Centre](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOM0k4ZnFMdGtwS1N3VExOaWJJeWxzTk9VTng1N3dpZWw1a3NxNV83UWtOd0M2bEJVeXlQODVJQ25uZEhXZERXempUS2xQTDBjYmE0TkMtZmdfQUxDZEgtLVh3Z3YxZHgwRHRGVUduMnN0VFVNZ2NHaVA0TWRCWmo0aFhnSkpfQkRQOXBJZDBUOW8yX1JuRzEteFpiNjdrTFQ5TWtndjZPN1VRX3pSOWdraGVseHRLOW1ua0I2LU9EWjg3WDBZWkh6R2VNalRYNmlnUWxvSWgydF8?oc=5)
+
+2026-12-03
+
+Source: [Sunnybrook Health Sciences Centre](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOM0k4ZnFMdGtwS1N3VExOaWJJeWxzTk9VTng1N3dpZWw1a3NxNV83UWtOd0M2bEJVeXlQODVJQ25uZEhXZERXempUS2xQTDBjYmE0TkMtZmdfQUxDZEgtLVh3Z3YxZHgwRHRGVUduMnN0VFVNZ2NHaVA0TWRCWmo0aFhnSkpfQkRQOXBJZDBUOW8yX1JuRzEteFpiNjdrTFQ5TWtndjZPN1VRX3pSOWdraGVseHRLOW1ua0I2LU9EWjg3WDBZWkh6R2VNalRYNmlnUWxvSWgydF8?oc=5)
+
+---
 
 ### [Long COVID: Depression, Anxiety Linked To Higher Brain White Matter Volume, Study Finds - Health and Me](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWUNMUGM4aVNjMUkxYXFzM00zaEhPZnY3el9MTWhCaVpuZnhrWU8zYUZ1eVk0TkJHWjhpVlRFdXptUGZMYktZMUtBNUNPcG1KMEtTVGJQT3BrV0cwd2QtMzJZRnl1a3FyUjl4YnpFN2d3TkdhTVBDdWxKZDM5T3VLWHdIaURoLTZ3ZGZPMUFsRTZQdWNSUWdZbU53SzBmUDdaVTVtR3BMQlprdEVncnNvZ1hHRkktcDhzbks2TmQzSFdLM0JHVnpoZEF4N1F0c0wtN0NtZjkyS1Axdw?oc=5)
 

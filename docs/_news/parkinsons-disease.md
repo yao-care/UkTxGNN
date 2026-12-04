@@ -3,9 +3,9 @@ layout: default
 title: "parkinson's disease (Parkinson's disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about parkinson's disease (Parkinson's disease). 1 articles, 3 related drugs."
+description: "Health news about parkinson's disease (Parkinson's disease). 4 articles, 3 related drugs."
 permalink: /news/parkinsons-disease/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # parkinson's disease (Parkinson's disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about parkinson's disease (Parkinson's disease)?">
-<strong>parkinson's disease (Parkinson's disease)</strong> currently has <strong>1 news articles</strong> and 3 related drugs.
+<strong>parkinson's disease (Parkinson's disease)</strong> currently has <strong>4 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,13 +32,37 @@ This page brings together the latest health news about “parkinson's disease”
 </ul>
 </div>
 
-## Related News (1)
+## Related News (4)
+
+### [More Timely Access to VYALEV® for Eligible Quebecers Living with Advanced Parkinson's Disease - Investing News Network](https://news.google.com/rss/articles/CBMivgFBVV95cUxPblFxSWhWN01zdjVtUkJEY2dOY2JiNUtETGtESTIwMXdsM044ZkZjVTk1MXFnQlJNWlhNeGpHeTVHNEh4ZERtZFBwN3BSbHNRRVdfTUVUVXZudUxGd01WUUZPY3dnZVFZeTVhRjlFQTNuSmw2VHlTSEdOSmZRSkVPX2lpalZtLTRMendtd2JUQzNFWEZqQzBkTUdFU04yTGxpcE1XaDFZbnJLQXQtUy1NSW5JNXFnTi16ODVreDFB?oc=5)
+
+2026-12-03
+
+Source: [Investing News Network](https://news.google.com/rss/articles/CBMivgFBVV95cUxPblFxSWhWN01zdjVtUkJEY2dOY2JiNUtETGtESTIwMXdsM044ZkZjVTk1MXFnQlJNWlhNeGpHeTVHNEh4ZERtZFBwN3BSbHNRRVdfTUVUVXZudUxGd01WUUZPY3dnZVFZeTVhRjlFQTNuSmw2VHlTSEdOSmZRSkVPX2lpalZtLTRMendtd2JUQzNFWEZqQzBkTUdFU04yTGxpcE1XaDFZbnJLQXQtUy1NSW5JNXFnTi16ODVreDFB?oc=5)
+
+---
+
+### [International Day of Persons with Disabilities 2026: This sports carnival in Mumbai will bring together people with Parkinson's Disease](https://news.google.com/rss/articles/CBMipgJBVV95cUxNSEhVWlpna1ZiZlVnWXUxYWtCU0xKcFlkWUtHaDRJbldsNFhRUHNlMUZBQUJvSnVURFN0WmkyZlYycElMbmZJbUFVQ0tVVzdtQlpFaXlGOUpDSU1fdUh1aUdILU1VdC1JcHB5ZDg3dHd0NnUxSkxWdXBvU3pGRTRYcnhKTmNOSE56TDY1UGhDT2trVjN5MnVwaUh3enU4bUtibklHQkg0S1Rkckt3WmtJWWVjUmFVS281T0pFclMxQktHN3NqcHFxekxSazFrWGVtOHpTcXU2dUsxaGt5bTV4SjA2MU1LbktRTmhSY1dka0g3OXh4dHp4a2liY3loams2T3BGU0czMktsMnpaSVgtdDl2TTUyamZ2S3kwQ2xZajZxWF9tVWc?oc=5)
+
+2026-12-02
+
+Source: [Mid-Day](https://news.google.com/rss/articles/CBMipgJBVV95cUxNSEhVWlpna1ZiZlVnWXUxYWtCU0xKcFlkWUtHaDRJbldsNFhRUHNlMUZBQUJvSnVURFN0WmkyZlYycElMbmZJbUFVQ0tVVzdtQlpFaXlGOUpDSU1fdUh1aUdILU1VdC1JcHB5ZDg3dHd0NnUxSkxWdXBvU3pGRTRYcnhKTmNOSE56TDY1UGhDT2trVjN5MnVwaUh3enU4bUtibklHQkg0S1Rkckt3WmtJWWVjUmFVS281T0pFclMxQktHN3NqcHFxekxSazFrWGVtOHpTcXU2dUsxaGt5bTV4SjA2MU1LbktRTmhSY1dka0g3OXh4dHp4a2liY3loams2T3BGU0czMktsMnpaSVgtdDl2TTUyamZ2S3kwQ2xZajZxWF9tVWc?oc=5)
+
+---
 
 ### [Join BioVie's Live Investor Webinar: Advancing a First-in-Class Therapeutic Across Parkinson's Disease, Long COVID, and Alzheimer's Disease - Rutland Herald](https://news.google.com/rss/articles/CBMingJBVV95cUxOYWMxcGhxSmM0Y1BORjVVUmMyZ253Sk4zTTVTMkRlUWQ3WVBPcTR4WjAwaWxKSlNGdlJybFNOalMza2VXZ2pFYnVoYncyNjRFQWRkQWE4XzN6aGN0b1cycE45c24tVTdiNU13bWsyZzJwUWgyQy1CNm9sZFFwUGhRREhZeFdNU3RONm5LR19MemFGYkFLbE5SRVVpaGU5U2NBUk9Fa1NLOG0wcUxWbXA1cE1vSS1TckxlMFJ5VmVKZXRKbkpkMFl6aW1SQV9EQ3ZMSDB4eFE5ZTNfSG9vd2ZhbllfSFM1WnA0YTBGQ2lpUHREcnozeUNkd3U0Z0FicDBZbmNvdUxQZm5JMHZjcVluZWRCR0FwS0tYMXA2QnNR?oc=5)
 
 2026-12-02
 
 Source: [Rutland Herald](https://news.google.com/rss/articles/CBMingJBVV95cUxOYWMxcGhxSmM0Y1BORjVVUmMyZ253Sk4zTTVTMkRlUWQ3WVBPcTR4WjAwaWxKSlNGdlJybFNOalMza2VXZ2pFYnVoYncyNjRFQWRkQWE4XzN6aGN0b1cycE45c24tVTdiNU13bWsyZzJwUWgyQy1CNm9sZFFwUGhRREhZeFdNU3RONm5LR19MemFGYkFLbE5SRVVpaGU5U2NBUk9Fa1NLOG0wcUxWbXA1cE1vSS1TckxlMFJ5VmVKZXRKbkpkMFl6aW1SQV9EQ3ZMSDB4eFE5ZTNfSG9vd2ZhbllfSFM1WnA0YTBGQ2lpUHREcnozeUNkd3U0Z0FicDBZbmNvdUxQZm5JMHZjcVluZWRCR0FwS0tYMXA2QnNR?oc=5)
+
+---
+
+### [How AIIMS Achieved India's First Robotic DBS For Parkinson's](https://news.google.com/rss/articles/CBMirAFBVV95cUxNQlE2UkhVRmFJSTVYRmp3MVBBZHFSUmI5cm5XdmVwd1hXN2E0TzRWNWJCRWJSVGRQWkxsNXg3N3JjV3J0YS1HeG92ektOWXA4X2djR3Y0S0M1aEtCenJocUE4ZUN0WFdmY3RHM1VINjFadTNQY2h4R1RJcnVDM2V0ZkljMVotdnBnVEY1TG1iR0lCQzU3RHR0SnkxUkkzQXZHNXJBOVU1ZnBIYURC0gGvAUFVX3lxTFBidXRTWGN5bGtlSFVBWEx0ejhEMklQX3VGeFlrVF93emYzTkprc2FtVWFfUWdXdVRKSlh3cDVMQnE2aHhPR2Z3S29MZFZQMHRtdDB1RE9oZ2ZhRS1teXNpT2R2UGRQQTVsaHduNzQ2ZE5sbi01WU43MlFDdTk4OE5qNnZSYmNBTzFoU1lEbHRMODY2UEVjN0d3TkJqdnFoQ1cwZ2lUOEhnQXptTHd1N1E?oc=5)
+
+2026-11-28
+
+Source: [Rediff.com](https://news.google.com/rss/articles/CBMirAFBVV95cUxNQlE2UkhVRmFJSTVYRmp3MVBBZHFSUmI5cm5XdmVwd1hXN2E0TzRWNWJCRWJSVGRQWkxsNXg3N3JjV3J0YS1HeG92ektOWXA4X2djR3Y0S0M1aEtCenJocUE4ZUN0WFdmY3RHM1VINjFadTNQY2h4R1RJcnVDM2V0ZkljMVotdnBnVEY1TG1iR0lCQzU3RHR0SnkxUkkzQXZHNXJBOVU1ZnBIYURC0gGvAUFVX3lxTFBidXRTWGN5bGtlSFVBWEx0ejhEMklQX3VGeFlrVF93emYzTkprc2FtVWFfUWdXdVRKSlh3cDVMQnE2aHhPR2Z3S29MZFZQMHRtdDB1RE9oZ2ZhRS1teXNpT2R2UGRQQTVsaHduNzQ2ZE5sbi01WU43MlFDdTk4OE5qNnZSYmNBTzFoU1lEbHRMODY2UEVjN0d3TkJqdnFoQ1cwZ2lUOEhnQXptTHd1N1E?oc=5)
 
 ---
 

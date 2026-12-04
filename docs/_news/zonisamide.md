@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Zonisamide. 9 predicted indications."
 permalink: /news/zonisamide/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # Zonisamide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Zonisamide?">
-<strong>Zonisamide</strong> currently has <strong>1 news articles</strong>, with 9 predicted indications.
+<strong>Zonisamide</strong> currently has <strong>2 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Zonisamide with the latest h
 <li>Tourette syndrome</li>
 <li>trichotillomania</li>
 <li>methemoglobinemia, alpha type</li>
-<li>methemoglobinemia</li>
+<li class="indication-matched">methemoglobinemia<span class="indication-tag">📰 methemoglobinemia</span></li>
 <li>Prinzmetal angina</li>
 <li>methemoglobin reductase deficiency</li>
 <li>manic bipolar affective disorder</li>
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Zonisamide with the latest h
 <p><a href="{{ '/drugs/zonisamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [A Common Presentation With an Uncommon Twist in a Neonate: A Case Report of Acquired Methemoglobinemia](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPQW9ZSXZMUDJYalJvVmFJWm9WOTdOTlFhMUJfNTJHUDY3TTExXzVxOWhKRWJCUHhPVmVHOFVjM0I5STZWR1hpcGNBVmYxc19CZDc2N2l6QWc1NVhFeDVUR0R2bWlVUE5LUk1uNVExREttM1hJXzRVWVcyTWF6N3NkeXFyZmZHalkxT3Y0WlpaTFU3SFRMT2hPdzVvdUR0aWFMVkt5RWU3Rkx3YzAxX3dOc09pc1JkaGNxWExnel9GbHVzb2lBVEVVZ2k3bXU2ZVF4aXoyU19sTQ?oc=5)
+
+2026-12-03 <span class="news-indication-tag">methemoglobinemia</span>
+
+<span class="news-basis">Link: “methemoglobinemia” → predicted indication “methemoglobinemia” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPQW9ZSXZMUDJYalJvVmFJWm9WOTdOTlFhMUJfNTJHUDY3TTExXzVxOWhKRWJCUHhPVmVHOFVjM0I5STZWR1hpcGNBVmYxc19CZDc2N2l6QWc1NVhFeDVUR0R2bWlVUE5LUk1uNVExREttM1hJXzRVWVcyTWF6N3NkeXFyZmZHalkxT3Y0WlpaTFU3SFRMT2hPdzVvdUR0aWFMVkt5RWU3Rkx3YzAxX3dOc09pc1JkaGNxWExnel9GbHVzb2lBVEVVZ2k3bXU2ZVF4aXoyU19sTQ?oc=5)
+
+---
 
 ### [What Keep Blood Sugar Low Is and Who It Fits Best - Comité Asesor de Vacunas de la AEP](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNMTc1SUdMMGo0cUdTOHpxOXVXVzFrTUpwZVZ5SmxNSHJIQzV3U0J4SXJONnprM21GWWZtX3hyb0tEeVlTem8yUmdCUTFnX1BmOGNpLWhLdFNCNHFFcXNJWWtfN0VacjduUFVuckZRMWZyck5HUWNVR2FKUXQ4RE1yX0duZ2VzdnFSVEdsTEs1QlN2VERxN21Sa2JQNUozZDNxeGlSY3ppQ3BmRlZYTlB1dEF2RXhudkc5S2hJeV9XLXRQTkNxSzIwVmZPV2hOdkR2V1pQLVg1X2FOYlNHS2l4Z2FDYmhHZXc?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Capreomycin. 9 predicted indications."
 permalink: /news/capreomycin/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # Capreomycin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Capreomycin?">
-<strong>Capreomycin</strong> currently has <strong>6 news articles</strong>, with 9 predicted indications.
+<strong>Capreomycin</strong> currently has <strong>18 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Capreomycin with the latest 
 <li>sclerosing cholangitis</li>
 <li>brachydactyly-syndactyly syndrome</li>
 <li>colobomatous microphthalmia-rhizomelic dysplasia syndrome</li>
-<li>meningococcal infection</li>
+<li class="indication-matched">meningococcal infection<span class="indication-tag">📰 meningococcal disease</span></li>
 <li>pseudoachondroplasia</li>
 <li>acromesomelic dysplasia, Hunter-Thompson type</li>
 </ul></li>
@@ -41,7 +41,37 @@ This page combines the AI-predicted indications for Capreomycin with the latest 
 <p><a href="{{ '/drugs/capreomycin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (18)
+
+### [Cal Poly student hospitalized with meningococcal disease - Mustang News](https://news.google.com/rss/articles/CBMid0FVX3lxTE02T0x1M0lMalZNcUFhb0hmcGVFZm8tOWxoeHFhLVhuTGJfRHZFeHlSenQ1ZkxYcERuVTVJbHFuaE1rYUg4WEJISEhxMGJQdlVYZS1DaFRFNlpKRmxpVGx6Rkx0THQ5MUw5amdLUHpJcEdnWkdmZWFZ?oc=5)
+
+2026-12-03 <span class="news-indication-tag">meningococcal disease</span>
+
+<span class="news-basis">Link: “meningococcal disease” → predicted indication “meningococcal infection” (L5)</span>
+
+Source: [Mustang News](https://news.google.com/rss/articles/CBMid0FVX3lxTE02T0x1M0lMalZNcUFhb0hmcGVFZm8tOWxoeHFhLVhuTGJfRHZFeHlSenQ1ZkxYcERuVTVJbHFuaE1rYUg4WEJISEhxMGJQdlVYZS1DaFRFNlpKRmxpVGx6Rkx0THQ5MUw5amdLUHpJcEdnWkdmZWFZ?oc=5)
+
+---
+
+### [Vietnam Isolates 33 Classmates Over Suspected Meningococcal Disease; Rapid Enterovirus Test Positive - Tech Times](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQR2xLY2Rpbk5JOVFJVEZHVjMyVHVxcFVnSC1wbmoyOExlSTBlV2ZpbjhBMGV5TTlDNGxRUGJHdzF5c3A4emxuWGlKaW1fZl85V3dCUk84V2plR0dBQnJRSFF1dnJteWs2bzc2ZXlFSVF2MEJib05pS3JNMy1pMnN4TXk1TXhDQzcyZF9oUEJvTDBlSXlEM3RSZFNmanl4Yzgyeml2bVB1RkNOYTdCRW91LXlBdXpmc3dpUm04MklSdzZWT2dUNU54d2UwZE5yYlZkSTZqQ1pDd1ozR0pBRzZ2SlZDZk9mMXRidkE?oc=5)
+
+2026-12-03 <span class="news-indication-tag">meningococcal disease</span>
+
+<span class="news-basis">Link: “meningococcal disease” → predicted indication “meningococcal infection” (L5)</span>
+
+Source: [Tech Times](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQR2xLY2Rpbk5JOVFJVEZHVjMyVHVxcFVnSC1wbmoyOExlSTBlV2ZpbjhBMGV5TTlDNGxRUGJHdzF5c3A4emxuWGlKaW1fZl85V3dCUk84V2plR0dBQnJRSFF1dnJteWs2bzc2ZXlFSVF2MEJib05pS3JNMy1pMnN4TXk1TXhDQzcyZF9oUEJvTDBlSXlEM3RSZFNmanl4Yzgyeml2bVB1RkNOYTdCRW91LXlBdXpmc3dpUm04MklSdzZWT2dUNU54d2UwZE5yYlZkSTZqQ1pDd1ozR0pBRzZ2SlZDZk9mMXRidkE?oc=5)
+
+---
+
+### [Free MenB jabs offered to young people for limited time across Cumbria - Cumbria Crack](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdG85bzVaZUJQWXJGRzl4MGhpNVVpTmJaT1BDeUZsMGtZb0tidjBjeExhdkM1TWZoUjEtX19yOHZRUUFNc3AzM2dqaG1IWUVVeVFZZU12b0E5Z1JieUVOcENTS0hfa1J5MzdhRlp0QXBvblowbUNZRWZ2eGppT3ZtYV9pNm5wSkREWWhlLWpoV0lkN0p0Yy1jSG52a0twTGhhRXlsT1dBQU05VFE?oc=5)
+
+2026-12-03 <span class="news-indication-tag">MenB</span>
+
+<span class="news-basis">Link: “MenB” → predicted indication “meningococcal infection” (L5)</span>
+
+Source: [Cumbria Crack](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdG85bzVaZUJQWXJGRzl4MGhpNVVpTmJaT1BDeUZsMGtZb0tidjBjeExhdkM1TWZoUjEtX19yOHZRUUFNc3AzM2dqaG1IWUVVeVFZZU12b0E5Z1JieUVOcENTS0hfa1J5MzdhRlp0QXBvblowbUNZRWZ2eGppT3ZtYV9pNm5wSkREWWhlLWpoV0lkN0p0Yy1jSG52a0twTGhhRXlsT1dBQU05VFE?oc=5)
+
+---
 
 ### [Groundbreaking PolyU research uncovers vascular mechanism behind osteoarthritis, opening up new therapeutic targets - The National Tribune](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQelZ0R0xuZjRjUktJd2FEMGJCOWNybWR4d2Y5Wk4xamxYT0l1bmNIWW9OWm9WLVVjRW9fX3hYajl1WHZJcU1VdWpSbko1Y3MxRmkwMzNjZG9PVzBacmF2TVpMOG9WdktGRlg0X29acHl5UjRrOGVNSkRrcXBOS1VSeDdjR2lpYm9RZDl4M0pYSjgyUFVyVmFBbHZHU19LRlRTME5VbzUya0F0S1hCYjBEb2h5Wkl3Z0I5TkRUMGFUQV9Td0dUN2Z0OFdjSnF0UTRUbDhJOWYwR0pXT3ZCdXFvVWx4RU0?oc=5)
 
@@ -53,6 +83,46 @@ Source: [The National Tribune](https://news.google.com/rss/articles/CBMi5AFBVV95
 
 ---
 
+### [Rare meningococcal disease case confirmed at Ontario school — Here’s what you need to know - Inside Halton](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNVl0UDVQTDd1WXRsRFhUUHhXZXY1Y0xEVmFab2dkVnVqd1VXSlJ2TWpnMzJHaV9STUtkQUFiS0dacVZSYUFZdnM5Smo2TGVUZ1Q5bGJJMHNZdTNHOTdPMXBiNEE1WkdtRnp1d0RPeHpNaE9lNUE3QWlYMURxWks4X2RiTVF3LWp0djlDS25CaFpzeEhUMkE2S2tYdXF4X0RXeEhMeWQ5T0c1dkVJRnduem1LVzFKSVFY?oc=5)
+
+2026-12-02 <span class="news-indication-tag">meningococcal disease</span>
+
+<span class="news-basis">Link: “meningococcal disease” → predicted indication “meningococcal infection” (L5)</span>
+
+Source: [Inside Halton](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNVl0UDVQTDd1WXRsRFhUUHhXZXY1Y0xEVmFab2dkVnVqd1VXSlJ2TWpnMzJHaV9STUtkQUFiS0dacVZSYUFZdnM5Smo2TGVUZ1Q5bGJJMHNZdTNHOTdPMXBiNEE1WkdtRnp1d0RPeHpNaE9lNUE3QWlYMURxWks4X2RiTVF3LWp0djlDS25CaFpzeEhUMkE2S2tYdXF4X0RXeEhMeWQ5T0c1dkVJRnduem1LVzFKSVFY?oc=5)
+
+---
+
+### [Community risk 'low' following student's meningococcal disease diagnosis - Guelph News](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNlhDSVctZ2hmWEtrLXZOSlpCMXlmTElBTTdZQW5mSkdwdFloTG9rSFhDOUMwUHBZSHlGTTI4aURlSzY3cDVLRVY4UVBRQmZTYV9EZVdiTXd6c0V6QlJSZGdfamFlOTZzem1kS0g1XzlmSjZDeUQxMGRmQ19LelBqM2lmSFJFbU5lNHZEM3VqWGlnR2Y5RTFrQ21EbUc0cklBb3dfQkRaOFNCZGN3Rzl3RnJHb21mRTVl?oc=5)
+
+2026-12-02 <span class="news-indication-tag">meningococcal disease</span>
+
+<span class="news-basis">Link: “meningococcal disease” → predicted indication “meningococcal infection” (L5)</span>
+
+Source: [Guelph News](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNlhDSVctZ2hmWEtrLXZOSlpCMXlmTElBTTdZQW5mSkdwdFloTG9rSFhDOUMwUHBZSHlGTTI4aURlSzY3cDVLRVY4UVBRQmZTYV9EZVdiTXd6c0V6QlJSZGdfamFlOTZzem1kS0g1XzlmSjZDeUQxMGRmQ19LelBqM2lmSFJFbU5lNHZEM3VqWGlnR2Y5RTFrQ21EbUc0cklBb3dfQkRaOFNCZGN3Rzl3RnJHb21mRTVl?oc=5)
+
+---
+
+### [UKHSA reports five meningitis cases in South East London, four confirmed as MenB - News Anyway](https://news.google.com/rss/articles/CBMiogFBVV95cUxNQXN0d1U0TzV3dHdyUGVXVDJxcEdqbTBKVXpBekdBM3NET19Dbm5jcG1OUjB6b3NqR29ZZWpIcEVXb2dMNWhSbk1CZFFLRUlnMTIxMU9TcmdwVk9oLWVJWHh0UVdKT2c1c0FFRVRkcTRjVWxuTDdiT0stMmlTQm9WcjluUExSa3ZOZ3dNOVUzc0JSY2ZGOTg4NlR0RzM1VHNxZ0E?oc=5)
+
+2026-12-02 <span class="news-indication-tag">MenB</span>
+
+<span class="news-basis">Link: “MenB” → predicted indication “meningococcal infection” (L5)</span>
+
+Source: [News Anyway](https://news.google.com/rss/articles/CBMiogFBVV95cUxNQXN0d1U0TzV3dHdyUGVXVDJxcEdqbTBKVXpBekdBM3NET19Dbm5jcG1OUjB6b3NqR29ZZWpIcEVXb2dMNWhSbk1CZFFLRUlnMTIxMU9TcmdwVk9oLWVJWHh0UVdKT2c1c0FFRVRkcTRjVWxuTDdiT0stMmlTQm9WcjluUExSa3ZOZ3dNOVUzc0JSY2ZGOTg4NlR0RzM1VHNxZ0E?oc=5)
+
+---
+
+### [UK Detects Meningococcal Disease Outbreak in Southeast London - Tempo.co English](https://news.google.com/rss/articles/CBMimgFBVV95cUxOcWVfTDlHZlRUMTZybl9DcWV3bHJsNFNLR3pldXVqdEoza2FLRFB3ajlBSzM0MWZTY2pwcFJ5U05jbUdsdUJjSnVUZmlpLU91elpPYjVSejhsbDVJaWh6LUgwaHFFOXhkM3JpN3M1dWF4RmJhbXpfY0tNNkNNZHgwNl9tZU1BSjhUblRFcmZwRGpaM3RpekI3X1dR?oc=5)
+
+2026-12-02 <span class="news-indication-tag">meningococcal disease</span>
+
+<span class="news-basis">Link: “meningococcal disease” → predicted indication “meningococcal infection” (L5)</span>
+
+Source: [Tempo.co English](https://news.google.com/rss/articles/CBMimgFBVV95cUxOcWVfTDlHZlRUMTZybl9DcWV3bHJsNFNLR3pldXVqdEoza2FLRFB3ajlBSzM0MWZTY2pwcFJ5U05jbUdsdUJjSnVUZmlpLU91elpPYjVSejhsbDVJaWh6LUgwaHFFOXhkM3JpN3M1dWF4RmJhbXpfY0tNNkNNZHgwNl9tZU1BSjhUblRFcmZwRGpaM3RpekI3X1dR?oc=5)
+
+---
+
 ### [Jingle Bell Run returns to Columbus Saturday to raise funds and awareness for arthritis - The Lantern](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNemI5WDBZUjNHUm5WUlRNSXJ0UkpxX2dqWU1DT1RSR0kycXA0Yy1IaW9xbFpFQVZKOHFPU0pQelVCazFOZVRrVGpLcnF5MXpOUXZfMV9rRERsYUJDcXNTNHE2UHNacUxNMHZPWUJwWnMxbkwzRkl6cmgxSG5jYXhBSVZfa09CaVg1N3JydUF5dEVFZUZBTWE3R2taUHJxeW02TmxHcGVTR1d1d05HSW5qcTdPeF9GQVJSWldpVm9BaTY?oc=5)
 
 2026-12-02 <span class="news-indication-tag">arthritis</span>
@@ -60,6 +130,26 @@ Source: [The National Tribune](https://news.google.com/rss/articles/CBMi5AFBVV95
 <span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
 
 Source: [The Lantern](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNemI5WDBZUjNHUm5WUlRNSXJ0UkpxX2dqWU1DT1RSR0kycXA0Yy1IaW9xbFpFQVZKOHFPU0pQelVCazFOZVRrVGpLcnF5MXpOUXZfMV9rRERsYUJDcXNTNHE2UHNacUxNMHZPWUJwWnMxbkwzRkl6cmgxSG5jYXhBSVZfa09CaVg1N3JydUF5dEVFZUZBTWE3R2taUHJxeW02TmxHcGVTR1d1d05HSW5qcTdPeF9GQVJSWldpVm9BaTY?oc=5)
+
+---
+
+### [UKHSA Confirms MenB Meningitis Cluster in Southeast London](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ZNFQ1Uzc4QVhETWpvckRpNXFzYmFRSmxSNUgxalc5c1lJYTNGMllsV19NaC1KOVo3QVU1V1ZTRmVybHJURXVEc3JKakpHNThfM05ORzNMblhTSkV3QnJkTEh3VDh0SEVF?oc=5)
+
+2026-12-01 <span class="news-indication-tag">MenB</span>
+
+<span class="news-basis">Link: “MenB” → predicted indication “meningococcal infection” (L5)</span>
+
+Source: [cwibc.co.id](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ZNFQ1Uzc4QVhETWpvckRpNXFzYmFRSmxSNUgxalc5c1lJYTNGMllsV19NaC1KOVo3QVU1V1ZTRmVybHJURXVEc3JKakpHNThfM05ORzNMblhTSkV3QnJkTEh3VDh0SEVF?oc=5)
+
+---
+
+### [UKHSA Confirms Four MenB Cases in South East London](https://news.google.com/rss/articles/CBMiYEFVX3lxTFA1TlYzenVhOUsycVNndklUZjVydnZuakVZQW5YWjVWajVoempnWG9DRHJtX0FOc2pnZFRReGJBYTlTeVh0MVIzOVFZYTN0UTBsbHJOS2hneVNKendGRVBmWA?oc=5)
+
+2026-12-01 <span class="news-indication-tag">MenB</span>
+
+<span class="news-basis">Link: “MenB” → predicted indication “meningococcal infection” (L5)</span>
+
+Source: [Demokratis.co.id](https://news.google.com/rss/articles/CBMiYEFVX3lxTFA1TlYzenVhOUsycVNndklUZjVydnZuakVZQW5YWjVWajVoempnWG9DRHJtX0FOc2pnZFRReGJBYTlTeVh0MVIzOVFZYTN0UTBsbHJOS2hneVNKendGRVBmWA?oc=5)
 
 ---
 
@@ -83,6 +173,16 @@ Source: [Swansea Bay News](https://news.google.com/rss/articles/CBMimwFBVV95cUxO
 
 ---
 
+### [Washington County meningococcal disease cases rise](https://news.google.com/rss/articles/CBMiigFBVV95cUxPVW0wZjZTY3ZIOU9IazQ4aGduZjVJVkhxYkxIZ0k3OUlCbVVtaDA0M3Y4WWtxSlhxc3VjVUo4N05TblVQM29xcEtXaUhRSnhvSXRXOGJJaVNwUjU4UkhGUXpuYjdnTFJxMC1jNE5URC1UWFVwWnIxZjdQWUotRXREYUhRaW5yOVlBbkHSAZ4BQVVfeXFMTTN1cUJseHItTWhjMkpTbHIwOGlNeGRTYk12bFNlcFZycHgxaVk2UTNTVWV0Q05mWjhhOHZyMUpfMjFSOU13c2NNSUQtV0F0Z04xZzc3UUtwOUY4Qjc2RnN6TVFWZTVzYWxraXB4YnlENHRUQURIZDJqZE4weW4wRnlkZ1ZsZGVHZnJ2YlQ3UGI1NFZNUXU1cGgyVW9RY2c?oc=5)
+
+2026-11-30 <span class="news-indication-tag">meningococcal disease</span>
+
+<span class="news-basis">Link: “meningococcal disease” → predicted indication “meningococcal infection” (L5)</span>
+
+Source: [WABI](https://news.google.com/rss/articles/CBMiigFBVV95cUxPVW0wZjZTY3ZIOU9IazQ4aGduZjVJVkhxYkxIZ0k3OUlCbVVtaDA0M3Y4WWtxSlhxc3VjVUo4N05TblVQM29xcEtXaUhRSnhvSXRXOGJJaVNwUjU4UkhGUXpuYjdnTFJxMC1jNE5URC1UWFVwWnIxZjdQWUotRXREYUhRaW5yOVlBbkHSAZ4BQVVfeXFMTTN1cUJseHItTWhjMkpTbHIwOGlNeGRTYk12bFNlcFZycHgxaVk2UTNTVWV0Q05mWjhhOHZyMUpfMjFSOU13c2NNSUQtV0F0Z04xZzc3UUtwOUY4Qjc2RnN6TVFWZTVzYWxraXB4YnlENHRUQURIZDJqZE4weW4wRnlkZ1ZsZGVHZnJ2YlQ3UGI1NFZNUXU1cGgyVW9RY2c?oc=5)
+
+---
+
 ### [Early Life Infections Linked to Juvenile Idiopathic Arthritis Risk](https://news.google.com/rss/articles/CBMisgFBVV95cUxNUWI5S1RFQm91aVRwQUdRWXJJZ2E1S2dRY0NrbGx0TFNxSWxTX3pYeGhtNm9zeXRtUVA4c21VTF9JdWdraGpuOHF0VkJzTTA0UTNkd0dfclRZeks2RWFfWEs3QUdqZU5WUm12bkFvbG4weGxUODF6cW9WLW5EdFFFVzlWamtoNnZxbzVzOWVMcUJBLUZIYlpOR05LWDhtQUVFWDRDb3RWZy0yOElSQVN3Y25B?oc=5)
 
 2026-11-30 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">juvenile idiopathic arthritis</span>
@@ -100,6 +200,26 @@ Source: [EMJ](https://news.google.com/rss/articles/CBMisgFBVV95cUxNUWI5S1RFQm91a
 <span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5); “arthritis” → predicted indication “osteoarthritis” (L5)</span>
 
 Source: [Healio](https://news.google.com/rss/articles/CBMixAFBVV95cUxQTV9DRlJ1UE1ncGVoZUo5ZTdfVk03eFFUVkhmMFRUN0ZnZWR2ejFTclZDREFRWFJQZFduZS1veUFzWFpBSVd3eThZNTZWWHBKT2Jyc1daNFZMYkZpbFdPclN6aDgycjBaVWVQSGprQWE1cVc3WUR3MjRvNTI0TzdGTDdTc0JTeDlWUGg0VUpCVWQ1SGJQaWhMbHhnMlppbzNGZlhuckRQeHd6clVNMkJaa0NtaEhxV3kxdmRmdzMxbUZZR3Js?oc=5)
+
+---
+
+### [Update on Meningococcal Disease in Washington County](https://news.google.com/rss/articles/CBMizgFBVV95cUxQSmVyd1pyLUdINnlxejRBLWhPWUsxb2s0Y3VlTEptRFRGdVVsTWwwWGZVV0sxNnB4TURaSnlERXZ2Yjh5QklCcXJ6YzdjemZ0T1hGY2JTQ0RxeThhWDNXUXJBaWJHNmZxa2xzVzY1RmR5YU95dzFnSUhCNTYxRy1QM1JzMWVWSW9uOWZtVHRxNDZQckFST1BBdDFBUHdEbXZnX1JLY1NMazRURXBTaVRfUmstVnJBVWdzTERoYlBVT2J5UDF4Q2lES0VYaTg3Zw?oc=5)
+
+2026-11-27 <span class="news-indication-tag">meningococcal disease</span>
+
+<span class="news-basis">Link: “meningococcal disease” → predicted indication “meningococcal infection” (L5)</span>
+
+Source: [foxbangor.com](https://news.google.com/rss/articles/CBMizgFBVV95cUxQSmVyd1pyLUdINnlxejRBLWhPWUsxb2s0Y3VlTEptRFRGdVVsTWwwWGZVV0sxNnB4TURaSnlERXZ2Yjh5QklCcXJ6YzdjemZ0T1hGY2JTQ0RxeThhWDNXUXJBaWJHNmZxa2xzVzY1RmR5YU95dzFnSUhCNTYxRy1QM1JzMWVWSW9uOWZtVHRxNDZQckFST1BBdDFBUHdEbXZnX1JLY1NMazRURXBTaVRfUmstVnJBVWdzTERoYlBVT2J5UDF4Q2lES0VYaTg3Zw?oc=5)
+
+---
+
+### [2 more infected with meningococcal disease in Washington County - Bangor Daily News](https://news.google.com/rss/articles/CBMixAFBVV95cUxOWnk5Tmlmc1BrSFI4SS01WThvTzh1VmczckFzUFNiMVA3bWZWNkF4dWdobk9xOVFmdWVMMS0zRWxpUVVSVWt2b0VIRmduQzlaWUpmenoxSXM3d3F4aFVOYUtiQi1qTlZ4eXJzd1hvWlhNdVZJZXFhRG8xX3JldkpHOXM4UDRtdDFtTmhHVWlMNW9PdFBDc01OMkJTWDU5MXhUalBhd0F3dDZuZDhhVl9FRVNWOWJtcVdSZnhsaVB1V2h6d0pZ?oc=5)
+
+2026-11-27 <span class="news-indication-tag">meningococcal disease</span>
+
+<span class="news-basis">Link: “meningococcal disease” → predicted indication “meningococcal infection” (L5)</span>
+
+Source: [Bangor Daily News](https://news.google.com/rss/articles/CBMixAFBVV95cUxOWnk5Tmlmc1BrSFI4SS01WThvTzh1VmczckFzUFNiMVA3bWZWNkF4dWdobk9xOVFmdWVMMS0zRWxpUVVSVWt2b0VIRmduQzlaWUpmenoxSXM3d3F4aFVOYUtiQi1qTlZ4eXJzd1hvWlhNdVZJZXFhRG8xX3JldkpHOXM4UDRtdDFtTmhHVWlMNW9PdFBDc01OMkJTWDU5MXhUalBhd0F3dDZuZDhhVl9FRVNWOWJtcVdSZnhsaVB1V2h6d0pZ?oc=5)
 
 ---
 
