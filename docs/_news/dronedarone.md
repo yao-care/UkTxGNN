@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dronedarone. 9 predicted indications."
 permalink: /news/dronedarone/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Dronedarone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Dronedarone?">
-<strong>Dronedarone</strong> currently has <strong>13 news articles</strong>, with 9 predicted indications.
+<strong>Dronedarone</strong> currently has <strong>22 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,97 @@ This page combines the AI-predicted indications for Dronedarone with the latest 
 <p><a href="{{ '/drugs/dronedarone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (13)
+## Related News (22)
+
+### [Elon Musk’s father Errol hospitalized in Rome after suspected mini-stroke](https://news.google.com/rss/articles/CBMid0FVX3lxTFB1SkIxdm95SExMSXNxSmhCYWNmNUtPekxIUXo3cmV1NWJRU3lHbG5lbk1qT084RW1SM05LdnIxNC1xdkdhb3dPQzhDNkFWandPOXdFUy1kc0Jrckd4cVljSEpoZGp3NEZHQkMzRXpfNjlFaUhyZmFr?oc=5)
+
+2026-12-05 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
+
+Source: [CNN](https://news.google.com/rss/articles/CBMid0FVX3lxTFB1SkIxdm95SExMSXNxSmhCYWNmNUtPekxIUXo3cmV1NWJRU3lHbG5lbk1qT084RW1SM05LdnIxNC1xdkdhb3dPQzhDNkFWandPOXdFUy1kc0Jrckd4cVljSEpoZGp3NEZHQkMzRXpfNjlFaUhyZmFr?oc=5) · [Reuters](https://news.google.com/rss/articles/CBMiugFBVV95cUxQOXdUcVk3QXZjSUQxcDFfV3JGVXR0OC1sQ0VBWTdGSFJHZE11ZVBTU19wOWxTR3IwODBpSTFWMFNIRm5DX2QtcGJHQlhvekpVdGRsZ2QzZnRSWGFHWHIwYTh3NndwelBqeDRPeExYU2xGMkVCSV9vYUFOZGR5ZzAzNVp2VDBvaDZKTFg0cnpUN09EamdLNlRRSzNDODY1M1BrVTQ1dEVqWS1oVTVHRldWMHRBMnZaWlkxdnc?oc=5)
+
+---
+
+### [Bodybuilder Josue Fabiano in coma after stroke as family ask fans for prayers - The Sun](https://news.google.com/rss/articles/CBMimgFBVV95cUxPVGRQYlZrQUlpVWxrTFFlVUR3b3ZIX3lxTzVkQm5nN29fQm1MbEZHZFJEOXVCSmJfd18yZDFZdFJGa1FiT0w4dnE3Y0NKVDlTLTJsbnNXWG5yMWYzNkxHM1RMcXpaTmd3WG1SU0NGbHBFZ3h3X3BTRC1CWW5FbU9BN2tDeGU1enFwNkZXUDZDNk9vcVNDYWRpUXJn?oc=5)
+
+2026-12-05 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
+
+Source: [The Sun](https://news.google.com/rss/articles/CBMimgFBVV95cUxPVGRQYlZrQUlpVWxrTFFlVUR3b3ZIX3lxTzVkQm5nN29fQm1MbEZHZFJEOXVCSmJfd18yZDFZdFJGa1FiT0w4dnE3Y0NKVDlTLTJsbnNXWG5yMWYzNkxHM1RMcXpaTmd3WG1SU0NGbHBFZ3h3X3BTRC1CWW5FbU9BN2tDeGU1enFwNkZXUDZDNk9vcVNDYWRpUXJn?oc=5)
+
+---
+
+### [Eamonn Holmes’ son shares tough message as star remains in hospital after stroke - London Evening Standard](https://news.google.com/rss/articles/CBMiigFBVV95cUxQRHhrVUNjVkhzU3B1UU1jN0otbnVoSVpzNG5IRDM4VWNWQ0FwT2FjUVpkTFFZZEduTGZVV25WVXpNdEdYdDZrcHp2MVFEWFAyRG1JaHdPTXpPdWNrdUszeHJUSTNrbGNLa1VRS3ltQ3dMOVh4VjdKSFE2akZuS1dGeUdWRzdTLTkyTUE?oc=5)
+
+2026-12-05 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
+
+Source: [London Evening Standard](https://news.google.com/rss/articles/CBMiigFBVV95cUxQRHhrVUNjVkhzU3B1UU1jN0otbnVoSVpzNG5IRDM4VWNWQ0FwT2FjUVpkTFFZZEduTGZVV25WVXpNdEdYdDZrcHp2MVFEWFAyRG1JaHdPTXpPdWNrdUszeHJUSTNrbGNLa1VRS3ltQ3dMOVh4VjdKSFE2akZuS1dGeUdWRzdTLTkyTUE?oc=5)
+
+---
+
+### [Women with high blood pressure during pregnancy are twice as likely to have a heart attack or stroke in later life - Queen Mary University of London](https://news.google.com/rss/articles/CBMimwJBVV95cUxPazZtNVA3Q3NmaEJDUVAwQkhsRnN6Vm1mRkdRUHJqb21lX2tHaEYyWmJIV2tPemZYTy01djF2VkkwbEpPekNoZlNrTi1oUHdrZzl2bFZKZmowU1NqU1pKMlhzQTgwd20zZGZQTHc2Vm9ISFdYRDl2T0pmcVd2VVlQVF9IWF80dU1JZGh0T2ZVMWowZkNCbGdxNlBlMGZ6YlNXSEp3em9KNHZGdl9MYTZaOW9KU3hkbklaSlpHdmozaHk3WEhrNHlYY285YjZXTXJaVTlOMkFzSHVaRXN6WnNXZklLelR0d0JMRkNVMnQzVmpFYkoycTdtLW5CVU9fMlhwNkRCTkp5a1pIQnhXel8tTGFEbmpBMllWYm80?oc=5)
+
+2026-12-05 <span class="news-indication-tag">high blood pressure</span> <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
+
+Source: [Queen Mary University of London](https://news.google.com/rss/articles/CBMimwJBVV95cUxPazZtNVA3Q3NmaEJDUVAwQkhsRnN6Vm1mRkdRUHJqb21lX2tHaEYyWmJIV2tPemZYTy01djF2VkkwbEpPekNoZlNrTi1oUHdrZzl2bFZKZmowU1NqU1pKMlhzQTgwd20zZGZQTHc2Vm9ISFdYRDl2T0pmcVd2VVlQVF9IWF80dU1JZGh0T2ZVMWowZkNCbGdxNlBlMGZ6YlNXSEp3em9KNHZGdl9MYTZaOW9KU3hkbklaSlpHdmozaHk3WEhrNHlYY285YjZXTXJaVTlOMkFzSHVaRXN6WnNXZklLelR0d0JMRkNVMnQzVmpFYkoycTdtLW5CVU9fMlhwNkRCTkp5a1pIQnhXel8tTGFEbmpBMllWYm80?oc=5)
+
+---
+
+### [This Bonkers 750cc Six-Cylinder 2-Stroke GP Replica Is Going Into Limited Production](https://news.google.com/rss/articles/CBMimwFBVV95cUxOQWc5anZwdnV5a0dOWk5VNmhkNmM4SUoyNVNZSF9wQzNsS3VZQXdJdlZiWGJKX2swX1pMU2l2MEtMNURqUkJ5TnJuc0tqYkk1djIxaERSRzBuTXN1T21HMVVUcTVpS0h0dDRVaXdXZ0tDRHQ1TWNCMHAxZnNvdFM0RkhROVhqSzhxSVM3LVJrSzcyQ255Q1VoR1hwRQ?oc=5)
+
+2026-12-05 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
+
+Source: [RideApart.com](https://news.google.com/rss/articles/CBMimwFBVV95cUxOQWc5anZwdnV5a0dOWk5VNmhkNmM4SUoyNVNZSF9wQzNsS3VZQXdJdlZiWGJKX2swX1pMU2l2MEtMNURqUkJ5TnJuc0tqYkk1djIxaERSRzBuTXN1T21HMVVUcTVpS0h0dDRVaXdXZ0tDRHQ1TWNCMHAxZnNvdFM0RkhROVhqSzhxSVM3LVJrSzcyQ255Q1VoR1hwRQ?oc=5)
+
+---
+
+### [Preventing Stroke with AI Blood Pressure Monitoring](https://news.google.com/rss/articles/CBMiigFBVV95cUxQQkFMbWI4aXdwOU5YYXo5ZW56RWZuY1lKbjc3aldiT29QTXpjLURsekxVWE5fYjllZVdYLW04YU0wUEZYZkt3UEZQSjlMeXEtOWM3U3VsOFpXR0FwVXhzckdnVWpUVVRHZjhaQVJUMGNyemthWFNycFFZLUxKUW9fYVhpeElHT2NrOXc?oc=5)
+
+2026-12-04 <span class="news-indication-tag">blood pressure</span> <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
+
+Source: [HCPLive](https://news.google.com/rss/articles/CBMiigFBVV95cUxQQkFMbWI4aXdwOU5YYXo5ZW56RWZuY1lKbjc3aldiT29QTXpjLURsekxVWE5fYjllZVdYLW04YU0wUEZYZkt3UEZQSjlMeXEtOWM3U3VsOFpXR0FwVXhzckdnVWpUVVRHZjhaQVJUMGNyemthWFNycFFZLUxKUW9fYVhpeElHT2NrOXc?oc=5)
+
+---
+
+### [Retreat & Refresh: UNM Hospital Hosts Stroke Camp for New Mexico Stroke Survivors and Caregivers - UNM HSC Newsroom](https://news.google.com/rss/articles/CBMivwFBVV95cUxPSk9EVURaVVhQQlFPRzJkanJ1QjBTNHpRaGozdnN6amdPa3pqdnJtdXlaVTZFZGY4dWZyZzBKYWVsaUpHdjZ1eF9sQ1lRaDdSWWlvMDFWSkt4M0cyb3AyelYxemFIcDZFdHllS2ZGVVBmc285MDFmNnlMd2RZVnZXaldScS1hTnVnSTdMNm0ydmZ1Uk1mNWRJTjcwSWdBOFdtRURMX3ZSRklOZmE0MnhYejJReW4wZ2pRakNlQ1ZqTQ?oc=5)
+
+2026-12-04 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
+
+Source: [UNM HSC Newsroom](https://news.google.com/rss/articles/CBMivwFBVV95cUxPSk9EVURaVVhQQlFPRzJkanJ1QjBTNHpRaGozdnN6amdPa3pqdnJtdXlaVTZFZGY4dWZyZzBKYWVsaUpHdjZ1eF9sQ1lRaDdSWWlvMDFWSkt4M0cyb3AyelYxemFIcDZFdHllS2ZGVVBmc285MDFmNnlMd2RZVnZXaldScS1hTnVnSTdMNm0ydmZ1Uk1mNWRJTjcwSWdBOFdtRURMX3ZSRklOZmE0MnhYejJReW4wZ2pRakNlQ1ZqTQ?oc=5)
+
+---
+
+### [Health board confirms Withybush will not retain specialist stroke rehabilitation beds - The Pembrokeshire Herald](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSmVvYmh2WFU1amx3ZV9ybjc3SERlWnVYdTJMY3FELWVwX2NHNzlfcGQ2UGg4Y0JuQXJuMTJJMUlkYl9vMjRVeFBTVzQzOGRCbU1NQWJCQmNjN3FXNjVsU1lMeXp5NUlsTVVuWDlWM3JuNjlhbkFlc0tkQUQyN1pMRlpON3Z3a1c0SlRxZUV6c0cyaWhCRmVpeUp3MDhTczhLaGRLOElaX25NZw?oc=5)
+
+2026-12-04 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
+
+Source: [The Pembrokeshire Herald](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSmVvYmh2WFU1amx3ZV9ybjc3SERlWnVYdTJMY3FELWVwX2NHNzlfcGQ2UGg4Y0JuQXJuMTJJMUlkYl9vMjRVeFBTVzQzOGRCbU1NQWJCQmNjN3FXNjVsU1lMeXp5NUlsTVVuWDlWM3JuNjlhbkFlc0tkQUQyN1pMRlpON3Z3a1c0SlRxZUV6c0cyaWhCRmVpeUp3MDhTczhLaGRLOElaX25NZw?oc=5)
+
+---
+
+### [Bristol Charity Advent Calendar 2026, day 5: Bristol After Stroke](https://news.google.com/rss/articles/CBMitAFBVV95cUxOOHpnRDRsV0xaMlQ4Z2NKUFktSFFmcXNDcjdHOVBGLTRmUi15TVU1MzVyOW9YWXFvVWtRS3pXZlI2dHBIMURSVml6ZUktWE13UkJoSVNFbVB3bnBrTEVnUkoyYkRrcWt0dXBZUldyVUNJbFRsenFMdUFRZlJvcFllTUZzNFhNQkRQemFFQ3NPMXA0akhVaFUzQVpXTWRna0llQmlYUkdiajFUQndGb3hsTFZhX1M?oc=5)
+
+2026-12-04 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
+
+Source: [Bristol24/7](https://news.google.com/rss/articles/CBMitAFBVV95cUxOOHpnRDRsV0xaMlQ4Z2NKUFktSFFmcXNDcjdHOVBGLTRmUi15TVU1MzVyOW9YWXFvVWtRS3pXZlI2dHBIMURSVml6ZUktWE13UkJoSVNFbVB3bnBrTEVnUkoyYkRrcWt0dXBZUldyVUNJbFRsenFMdUFRZlJvcFllTUZzNFhNQkRQemFFQ3NPMXA0akhVaFUzQVpXTWRna0llQmlYUkdiajFUQndGb3hsTFZhX1M?oc=5)
+
+---
 
 ### [Blood Pressure Meds Significantly Lower Risk of Heart Attack, Stroke](https://news.google.com/rss/articles/CBMilwFBVV95cUxOZUlQT2JLWGJudEh1Q2hlSkNONHdlbEdLTGJWZ0RlcFp4c0RST2w5S0hXTm1Odk5XSE9rTE94WXMydllQaGpUMDFyc3p0OW9rMjhnZFF2UFlaY001NnJyb19hV1lvMW9uMm9kcUpyMi1ZQmsydDlUbFVYaVZuZ3N0UFg3enp1dXA3LVlvcHVrRjdEelE2ajY4?oc=5)
 

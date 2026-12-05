@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Imipramine?">
-<strong>Imipramine</strong> currently has <strong>5 news articles</strong>, with 7 predicted indications.
+<strong>Imipramine</strong> currently has <strong>6 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ This page combines the AI-predicted indications for Imipramine with the latest h
 <p><a href="{{ '/drugs/imipramine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (6)
 
 ### [Anxiety attack? No. She was having a heart attack at age 31](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9SYkc3dmR4MXBDc2dhZk9LdkVhcGFuWEotVkt3ZEdRaXp4QmFKM1puQU1SNkpBeDRnNmVWQmFDN0Q4enF4SXhGbm1FRWpXYWx0ZUVBY3NKNXF4M0RKZW1yNnRoV2pwUQ?oc=5)
 
@@ -68,6 +68,16 @@ Source: [Rolling Out](https://news.google.com/rss/articles/CBMigAFBVV95cUxPdGZIM
 <span class="news-basis">Link: “anxiety” → original (approved) indication</span>
 
 Source: [Health and Me](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWUNMUGM4aVNjMUkxYXFzM00zaEhPZnY3el9MTWhCaVpuZnhrWU8zYUZ1eVk0TkJHWjhpVlRFdXptUGZMYktZMUtBNUNPcG1KMEtTVGJQT3BrV0cwd2QtMzJZRnl1a3FyUjl4YnpFN2d3TkdhTVBDdWxKZDM5T3VLWHdIaURoLTZ3ZGZPMUFsRTZQdWNSUWdZbU53SzBmUDdaVTVtR3BMQlprdEVncnNvZ1hHRkktcDhzbks2TmQzSFdLM0JHVnpoZEF4N1F0c0wtN0NtZjkyS1Axdw?oc=5)
+
+---
+
+### [Anxiety, Depression Understudied in Trigeminal Neuralgia - Pain Medicine News](https://news.google.com/rss/articles/CBMiywFBVV95cUxQN2FWNGwzN1JvOGU0VlpuUTlmWXJmaU91UGd5VnJrUWp4bHlSN25sR3dxbTByV1RPZ0kweUtXanoxYzZjeENrbjFtUm1ubkNnM3F4dFp0ZHRhalJVaWd4N3Q1dnpkTG1ObXhFSmJrbkFQQ3Rid1hrbTVLbVBQY25aZjhqZ29HY09BZ2htOE1adjlRT2o4OHIzYjN3T3hTdFRfamljaTZzNmZwRmJqM3ZrRDY3blV6YnZLdGtaQTZLRlVBWGdJS3VLX1p6Yw?oc=5)
+
+2026-12-02 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">neuralgia</span> <span class="news-indication-tag">trigeminal neuralgia</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [Pain Medicine News](https://news.google.com/rss/articles/CBMiywFBVV95cUxQN2FWNGwzN1JvOGU0VlpuUTlmWXJmaU91UGd5VnJrUWp4bHlSN25sR3dxbTByV1RPZ0kweUtXanoxYzZjeENrbjFtUm1ubkNnM3F4dFp0ZHRhalJVaWd4N3Q1dnpkTG1ObXhFSmJrbkFQQ3Rid1hrbTVLbVBQY25aZjhqZ29HY09BZ2htOE1adjlRT2o4OHIzYjN3T3hTdFRfamljaTZzNmZwRmJqM3ZrRDY3blV6YnZLdGtaQTZLRlVBWGdJS3VLX1p6Yw?oc=5)
 
 ---
 

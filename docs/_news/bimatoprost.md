@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Bimatoprost?">
-<strong>Bimatoprost</strong> currently has <strong>17 news articles</strong>, with 10 predicted indications.
+<strong>Bimatoprost</strong> currently has <strong>20 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Bimatoprost with the latest 
 <li>hypotrichosis simplex of the scalp</li>
 <li>congenital hypotrichosis milia</li>
 <li>diffuse alopecia areata</li>
-<li class="indication-matched">alopecia<span class="indication-tag">📰 alopecia</span></li>
+<li class="indication-matched">alopecia<span class="indication-tag">📰 hair loss</span></li>
 <li>genetic alopecia</li>
 <li>pulmonary arteriovenous malformation (disease)</li>
 </ul></li>
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Bimatoprost with the latest 
 <p><a href="{{ '/drugs/bimatoprost/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (17)
+## Related News (20)
+
+### [Women with high blood pressure during pregnancy are twice as likely to have a heart attack or stroke in later life - Queen Mary University of London](https://news.google.com/rss/articles/CBMimwJBVV95cUxPazZtNVA3Q3NmaEJDUVAwQkhsRnN6Vm1mRkdRUHJqb21lX2tHaEYyWmJIV2tPemZYTy01djF2VkkwbEpPekNoZlNrTi1oUHdrZzl2bFZKZmowU1NqU1pKMlhzQTgwd20zZGZQTHc2Vm9ISFdYRDl2T0pmcVd2VVlQVF9IWF80dU1JZGh0T2ZVMWowZkNCbGdxNlBlMGZ6YlNXSEp3em9KNHZGdl9MYTZaOW9KU3hkbklaSlpHdmozaHk3WEhrNHlYY285YjZXTXJaVTlOMkFzSHVaRXN6WnNXZklLelR0d0JMRkNVMnQzVmpFYkoycTdtLW5CVU9fMlhwNkRCTkp5a1pIQnhXel8tTGFEbmpBMllWYm80?oc=5)
+
+2026-12-05 <span class="news-indication-tag">high blood pressure</span> <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
+
+Source: [Queen Mary University of London](https://news.google.com/rss/articles/CBMimwJBVV95cUxPazZtNVA3Q3NmaEJDUVAwQkhsRnN6Vm1mRkdRUHJqb21lX2tHaEYyWmJIV2tPemZYTy01djF2VkkwbEpPekNoZlNrTi1oUHdrZzl2bFZKZmowU1NqU1pKMlhzQTgwd20zZGZQTHc2Vm9ISFdYRDl2T0pmcVd2VVlQVF9IWF80dU1JZGh0T2ZVMWowZkNCbGdxNlBlMGZ6YlNXSEp3em9KNHZGdl9MYTZaOW9KU3hkbklaSlpHdmozaHk3WEhrNHlYY285YjZXTXJaVTlOMkFzSHVaRXN6WnNXZklLelR0d0JMRkNVMnQzVmpFYkoycTdtLW5CVU9fMlhwNkRCTkp5a1pIQnhXel8tTGFEbmpBMllWYm80?oc=5)
+
+---
+
+### [Preventing Stroke with AI Blood Pressure Monitoring](https://news.google.com/rss/articles/CBMiigFBVV95cUxQQkFMbWI4aXdwOU5YYXo5ZW56RWZuY1lKbjc3aldiT29QTXpjLURsekxVWE5fYjllZVdYLW04YU0wUEZYZkt3UEZQSjlMeXEtOWM3U3VsOFpXR0FwVXhzckdnVWpUVVRHZjhaQVJUMGNyemthWFNycFFZLUxKUW9fYVhpeElHT2NrOXc?oc=5)
+
+2026-12-04 <span class="news-indication-tag">blood pressure</span> <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
+
+Source: [HCPLive](https://news.google.com/rss/articles/CBMiigFBVV95cUxQQkFMbWI4aXdwOU5YYXo5ZW56RWZuY1lKbjc3aldiT29QTXpjLURsekxVWE5fYjllZVdYLW04YU0wUEZYZkt3UEZQSjlMeXEtOWM3U3VsOFpXR0FwVXhzckdnVWpUVVRHZjhaQVJUMGNyemthWFNycFFZLUxKUW9fYVhpeElHT2NrOXc?oc=5)
+
+---
 
 ### [WWE NXT Star Thea Hail Gets Candid About Hair Loss, Mental Health And Shaving Her Head - Wrestling Headlines](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaHJHRjFtRTNtU2l4X0tYZ2xkdlhFM0pCcFByZXBPNFpMb05tc1JjLUxFTElhMFg2MkpiWVhzc2E1OHQ0NWEzVnlZRWpMRWRISFJjcG9zTms0UjhFX09TSHBIVkxVOHpReVJSc2IweGF6dnd0cUptNjNBLU1paUkyaHhSdi1CLTdtTFltMklBWkdNcEE5VjhLbWZPbW1FQnpxZkhpWUNhcURQZHE3clI2Q0VGYTRsWnA00gG-AUFVX3lxTE1XMDRpQUNNem5QaXd3UUpORDhNbzR4LWhoTV9RZ0laNWk2N1NGQlpQRGZsYkx3aWVlLXQ0ZVRuY190RTI2bDB6eGJNZk1jSEtKX3p3MXc3dVczOWxhYkFmcGhDZEFjYklMN2JQWEtGWC0yb3dfVHN4ZkhHOUU2TDlTVHRaT0tCbkJfR0ljVFFvQjZaR3RSZnVJTjJwaVBmLUZyZ2FTVzVfRWZ6cktjTmhQWi1jMWpxVkhlSm0xZEE?oc=5)
 
@@ -211,6 +231,16 @@ Source: [Medical Daily](https://news.google.com/rss/articles/CBMijgFBVV95cUxPNzB
 <span class="news-basis">Link: “hypertension” → original (approved) indication; “glaucoma” → original (approved) indication</span>
 
 Source: [Optometry Advisor](https://news.google.com/rss/articles/CBMipgFBVV95cUxPN1VSbDVTX0kxczV4cjJ3Um55Ymd4NXM3QVh3YnRvbVNKcHlBdVhUZTE2OGpOVG9hVThuSXNHRHJOQXNONkc0QlUwOEV6TzhvcVdTQ2Q1RXpuRDFiUjVSRXpWMVZGWU9EdHplSXdnUG1SX1lxQ3Y4RnlaRWZHLXJvTFdvNHFIUUZOaDlDd1NjTGVFLVk2aXNhUDBxUzk0cDlxbWw2bHFn?oc=5)
+
+---
+
+### [Best Products for Postpartum Hair Loss in 2026](https://news.google.com/rss/articles/CBMifkFVX3lxTE42WkJDYjBJZ1JrRnZvQndGNDVKYWoyRjlQZ2llNFNLaE00dzZzODNqakE5QndaZW0zcFJ3NFFQV1l4cGdYTFZDZTJrT0R3VURKSWFyMnpZS1hyN1VxNi1WZlRGZWY0dmdYOFM0eXhOTkRoQjBzZWRDLU5OMVJ4Zw?oc=5)
+
+2026-11-30 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [Healthline](https://news.google.com/rss/articles/CBMifkFVX3lxTE42WkJDYjBJZ1JrRnZvQndGNDVKYWoyRjlQZ2llNFNLaE00dzZzODNqakE5QndaZW0zcFJ3NFFQV1l4cGdYTFZDZTJrT0R3VURKSWFyMnpZS1hyN1VxNi1WZlRGZWY0dmdYOFM0eXhOTkRoQjBzZWRDLU5OMVJ4Zw?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Nicorandil?">
-<strong>Nicorandil</strong> currently has <strong>15 news articles</strong>, with 6 predicted indications.
+<strong>Nicorandil</strong> currently has <strong>16 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -28,7 +28,7 @@ This page combines the AI-predicted indications for Nicorandil with the latest h
 <li><strong>Evidence level</strong>: L4</li>
 <li><strong>Predicted indications (6)</strong>:<ul>
 <li>benign prostatic hyperplasia (disease)</li>
-<li class="indication-matched">alopecia<span class="indication-tag">📰 alopecia</span></li>
+<li class="indication-matched">alopecia<span class="indication-tag">📰 hair loss</span></li>
 <li>hypotrichosis simplex of the scalp</li>
 <li>congenital hypotrichosis milia</li>
 <li>diffuse alopecia areata</li>
@@ -38,7 +38,7 @@ This page combines the AI-predicted indications for Nicorandil with the latest h
 <p><a href="{{ '/drugs/nicorandil/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (15)
+## Related News (16)
 
 ### [WWE NXT Star Thea Hail Gets Candid About Hair Loss, Mental Health And Shaving Her Head - Wrestling Headlines](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaHJHRjFtRTNtU2l4X0tYZ2xkdlhFM0pCcFByZXBPNFpMb05tc1JjLUxFTElhMFg2MkpiWVhzc2E1OHQ0NWEzVnlZRWpMRWRISFJjcG9zTms0UjhFX09TSHBIVkxVOHpReVJSc2IweGF6dnd0cUptNjNBLU1paUkyaHhSdi1CLTdtTFltMklBWkdNcEE5VjhLbWZPbW1FQnpxZkhpWUNhcURQZHE3clI2Q0VGYTRsWnA00gG-AUFVX3lxTE1XMDRpQUNNem5QaXd3UUpORDhNbzR4LWhoTV9RZ0laNWk2N1NGQlpQRGZsYkx3aWVlLXQ0ZVRuY190RTI2bDB6eGJNZk1jSEtKX3p3MXc3dVczOWxhYkFmcGhDZEFjYklMN2JQWEtGWC0yb3dfVHN4ZkhHOUU2TDlTVHRaT0tCbkJfR0ljVFFvQjZaR3RSZnVJTjJwaVBmLUZyZ2FTVzVfRWZ6cktjTmhQWi1jMWpxVkhlSm0xZEE?oc=5)
 
@@ -187,6 +187,16 @@ Source: [EMJ](https://news.google.com/rss/articles/CBMisgFBVV95cUxNUWI5S1RFQm91a
 <span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
 
 Source: [Healio](https://news.google.com/rss/articles/CBMixAFBVV95cUxQTV9DRlJ1UE1ncGVoZUo5ZTdfVk03eFFUVkhmMFRUN0ZnZWR2ejFTclZDREFRWFJQZFduZS1veUFzWFpBSVd3eThZNTZWWHBKT2Jyc1daNFZMYkZpbFdPclN6aDgycjBaVWVQSGprQWE1cVc3WUR3MjRvNTI0TzdGTDdTc0JTeDlWUGg0VUpCVWQ1SGJQaWhMbHhnMlppbzNGZlhuckRQeHd6clVNMkJaa0NtaEhxV3kxdmRmdzMxbUZZR3Js?oc=5)
+
+---
+
+### [Best Products for Postpartum Hair Loss in 2026](https://news.google.com/rss/articles/CBMifkFVX3lxTE42WkJDYjBJZ1JrRnZvQndGNDVKYWoyRjlQZ2llNFNLaE00dzZzODNqakE5QndaZW0zcFJ3NFFQV1l4cGdYTFZDZTJrT0R3VURKSWFyMnpZS1hyN1VxNi1WZlRGZWY0dmdYOFM0eXhOTkRoQjBzZWRDLU5OMVJ4Zw?oc=5)
+
+2026-11-30 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [Healthline](https://news.google.com/rss/articles/CBMifkFVX3lxTE42WkJDYjBJZ1JrRnZvQndGNDVKYWoyRjlQZ2llNFNLaE00dzZzODNqakE5QndaZW0zcFJ3NFFQV1l4cGdYTFZDZTJrT0R3VURKSWFyMnpZS1hyN1VxNi1WZlRGZWY0dmdYOFM0eXhOTkRoQjBzZWRDLU5OMVJ4Zw?oc=5)
 
 ---
 

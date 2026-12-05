@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Felbamate. 2 predicted indications."
 permalink: /news/felbamate/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-05
 ---
 
 # Felbamate News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Felbamate?">
-<strong>Felbamate</strong> currently has <strong>1 news articles</strong>, with 2 predicted indications.
+<strong>Felbamate</strong> currently has <strong>2 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -28,13 +28,23 @@ This page combines the AI-predicted indications for Felbamate with the latest he
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (2)</strong>:<ul>
 <li>trigeminal nerve neoplasm</li>
-<li>trigeminal neuralgia</li>
+<li class="indication-matched">trigeminal neuralgia<span class="indication-tag">📰 trigeminal neuralgia</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/felbamate/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Anxiety, Depression Understudied in Trigeminal Neuralgia - Pain Medicine News](https://news.google.com/rss/articles/CBMiywFBVV95cUxQN2FWNGwzN1JvOGU0VlpuUTlmWXJmaU91UGd5VnJrUWp4bHlSN25sR3dxbTByV1RPZ0kweUtXanoxYzZjeENrbjFtUm1ubkNnM3F4dFp0ZHRhalJVaWd4N3Q1dnpkTG1ObXhFSmJrbkFQQ3Rid1hrbTVLbVBQY25aZjhqZ29HY09BZ2htOE1adjlRT2o4OHIzYjN3T3hTdFRfamljaTZzNmZwRmJqM3ZrRDY3blV6YnZLdGtaQTZLRlVBWGdJS3VLX1p6Yw?oc=5)
+
+2026-12-02 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">neuralgia</span> <span class="news-indication-tag">trigeminal neuralgia</span>
+
+<span class="news-basis">Link: “trigeminal neuralgia” → predicted indication “trigeminal neuralgia” (L5)</span>
+
+Source: [Pain Medicine News](https://news.google.com/rss/articles/CBMiywFBVV95cUxQN2FWNGwzN1JvOGU0VlpuUTlmWXJmaU91UGd5VnJrUWp4bHlSN25sR3dxbTByV1RPZ0kweUtXanoxYzZjeENrbjFtUm1ubkNnM3F4dFp0ZHRhalJVaWd4N3Q1dnpkTG1ObXhFSmJrbkFQQ3Rid1hrbTVLbVBQY25aZjhqZ29HY09BZ2htOE1adjlRT2o4OHIzYjN3T3hTdFRfamljaTZzNmZwRmJqM3ZrRDY3blV6YnZLdGtaQTZLRlVBWGdJS3VLX1p6Yw?oc=5)
+
+---
 
 ### [What Keep Blood Sugar Low Is and Who It Fits Best - Comité Asesor de Vacunas de la AEP](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNMTc1SUdMMGo0cUdTOHpxOXVXVzFrTUpwZVZ5SmxNSHJIQzV3U0J4SXJONnprM21GWWZtX3hyb0tEeVlTem8yUmdCUTFnX1BmOGNpLWhLdFNCNHFFcXNJWWtfN0VacjduUFVuckZRMWZyck5HUWNVR2FKUXQ4RE1yX0duZ2VzdnFSVEdsTEs1QlN2VERxN21Sa2JQNUozZDNxeGlSY3ppQ3BmRlZYTlB1dEF2RXhudkc5S2hJeV9XLXRQTkNxSzIwVmZPV2hOdkR2V1pQLVg1X2FOYlNHS2l4Z2FDYmhHZXc?oc=5)
 

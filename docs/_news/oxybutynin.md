@@ -1,16 +1,124 @@
 ---
-layout: id_redirect
-permalink: /news/oxybutynin/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Oxybutynin News"
+parent: Health News
 nav_exclude: true
+description: "Health news related to Oxybutynin. 3 predicted indications."
+permalink: /news/oxybutynin/
+last_modified_at: 2026-12-05
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/oxybutynin/">
-<meta http-equiv="refresh" content="0; url=/drugs/oxybutynin/">
-<script>location="/drugs/oxybutynin/"</script>
-<a href="/drugs/oxybutynin/">/drugs/oxybutynin/</a>
-</html>
+
+# Oxybutynin News
+
+[← Back to News Overview]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="What news is there about Oxybutynin?">
+<strong>Oxybutynin</strong> currently has <strong>4 news articles</strong>, with 3 predicted indications.
+</p>
+
+<div class="key-takeaway">
+This page combines the AI-predicted indications for Oxybutynin with the latest health news. Indications highlighted in orange have recent news coverage.
+</div>
+
+<div class="drug-info-card">
+<strong>Drug Information</strong>
+<ul>
+<li><strong>Evidence level</strong>: L5</li>
+<li><strong>Predicted indications (3)</strong>:<ul>
+<li>restless legs syndrome</li>
+<li>gastroduodenitis</li>
+<li class="indication-matched">peptic ulcer disease<span class="indication-tag">📰 ulcer</span></li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/oxybutynin/' | relative_url }}">View full drug report →</a></p>
+</div>
+
+## Related News (4)
+
+### [Compact Plasma Protein Panels Classify Diabetic Foot Ulcer Healing in Small Study](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVXdwdURHdDhrSk1nZ1BLTXFwOFVyU1VNRWVhV0VXS0hIODZTUTZSaThuS21pTENyTnQ3WHhQTjFwZVpQeXNfREZiSXNkV3RRdnhDdVlhV1l1U0hibGZFTmtSTzEwTzBfc21wMDVkczVtaE04MVR1VGh5bDNQVnZKdFpOTUFxcGoxNmMzLV9yQmVURnpCSTMwUWhjU29lWHhHUjV3R3BGMUoydw?oc=5)
+
+2026-12-04 <span class="news-indication-tag">ulcer</span>
+
+<span class="news-basis">Link: “ulcer” → predicted indication “peptic ulcer disease” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVXdwdURHdDhrSk1nZ1BLTXFwOFVyU1VNRWVhV0VXS0hIODZTUTZSaThuS21pTENyTnQ3WHhQTjFwZVpQeXNfREZiSXNkV3RRdnhDdVlhV1l1U0hibGZFTmtSTzEwTzBfc21wMDVkczVtaE04MVR1VGh5bDNQVnZKdFpOTUFxcGoxNmMzLV9yQmVURnpCSTMwUWhjU29lWHhHUjV3R3BGMUoydw?oc=5)
+
+---
+
+### [Mouth Ulcer Treatment Market Size, Share & Forecast 2036](https://news.google.com/rss/articles/CBMiakFVX3lxTE5ybnh4UzNtQWtqczZyZkZSRlZwTE5MOGdVdU5ocFlDS3VKTDVJVktDS3pKVC13eGludUcteFNtOURHYWd6VXNQNFF4OEJsREFLV2JsS2g0RUpST2R2VE1kemdNSUV4MGRRQmc?oc=5)
+
+2026-12-03 <span class="news-indication-tag">ulcer</span>
+
+<span class="news-basis">Link: “ulcer” → predicted indication “peptic ulcer disease” (L5)</span>
+
+Source: [Fact.MR](https://news.google.com/rss/articles/CBMiakFVX3lxTE5ybnh4UzNtQWtqczZyZkZSRlZwTE5MOGdVdU5ocFlDS3VKTDVJVktDS3pKVC13eGludUcteFNtOURHYWd6VXNQNFF4OEJsREFLV2JsS2g0RUpST2R2VE1kemdNSUV4MGRRQmc?oc=5)
+
+---
+
+### [The Diabetic Foot Ulcer Biologics Market is Expected to Experience Steady Growth at a CAGR of 8.3% Through 2030 - EIN Presswire](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOQ01EZFRncmFZTjViUUVmWl9Qb1BsSDN1SkcxZzdaZVBXREYyQUJSVVF3VFhHUDRzWW5ZQ25uZEdDNENGN09HelhuQkk5LWZwZk5NX3doa2lEaTFLanFzV2NKM2RFSl9wNHc3YUxiSkdOVUF2VzV2VHBaeXl3eTVFTEFKMkZYTnNGVEladWVCSzhJMTlWZ0VuQlNqUDc5RDdTVHU1WmhOSUp0WVR2T2d3cG5QeG5vQTdraWREdmpkQXhweUR0UHotZzZkQUtpMXBWd0tjTDY2bG1ET2R5U0pyNmI4Q3dVTlZBT2F0V0hn?oc=5)
+
+2026-12-03 <span class="news-indication-tag">ulcer</span>
+
+<span class="news-basis">Link: “ulcer” → predicted indication “peptic ulcer disease” (L5)</span>
+
+Source: [EIN Presswire](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOQ01EZFRncmFZTjViUUVmWl9Qb1BsSDN1SkcxZzdaZVBXREYyQUJSVVF3VFhHUDRzWW5ZQ25uZEdDNENGN09HelhuQkk5LWZwZk5NX3doa2lEaTFLanFzV2NKM2RFSl9wNHc3YUxiSkdOVUF2VzV2VHBaeXl3eTVFTEFKMkZYTnNGVEladWVCSzhJMTlWZ0VuQlNqUDc5RDdTVHU1WmhOSUp0WVR2T2d3cG5QeG5vQTdraWREdmpkQXhweUR0UHotZzZkQUtpMXBWd0tjTDY2bG1ET2R5U0pyNmI4Q3dVTlZBT2F0V0hn?oc=5)
+
+---
+
+### [Key Drivers of the Diabetic Foot Ulcer Market: Impact of the Aging](https://news.google.com/rss/articles/CBMiowFBVV95cUxNTjhaSUdVOElPN1BLdzc3NkNkTVBXNHVEajNUekxZQmFNUzc3a3pnMjV2bU1kVVhlbHZlekw4LVU2dl9uV25CdzdkYTVrRUg4RDBXUEpDNlFPNHZHQWM0el93azZVSWdxb1RjZmlWOHJXXzctSnlhemlHMU9NMTlZOXRiNjlvODBTUHI1ZFlvYXJRMXZNZXRNVnppZW1WOERHbnln?oc=5)
+
+2026-12-03 <span class="news-indication-tag">ulcer</span>
+
+<span class="news-basis">Link: “ulcer” → predicted indication “peptic ulcer disease” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMiowFBVV95cUxNTjhaSUdVOElPN1BLdzc3NkNkTVBXNHVEajNUekxZQmFNUzc3a3pnMjV2bU1kVVhlbHZlekw4LVU2dl9uV25CdzdkYTVrRUg4RDBXUEpDNlFPNHZHQWM0el93azZVSWdxb1RjZmlWOHJXXzctSnlhemlHMU9NMTlZOXRiNjlvODBTUHI1ZFlvYXJRMXZNZXRNVnppZW1WOERHbnln?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Disclaimer</strong>: The news on this page is collected automatically and is for research reference only; it does not constitute medical advice.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

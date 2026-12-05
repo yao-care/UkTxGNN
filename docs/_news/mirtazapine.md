@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Mirtazapine. 3 predicted indications."
 permalink: /news/mirtazapine/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Mirtazapine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Mirtazapine?">
-<strong>Mirtazapine</strong> currently has <strong>3 news articles</strong>, with 3 predicted indications.
+<strong>Mirtazapine</strong> currently has <strong>4 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ This page combines the AI-predicted indications for Mirtazapine with the latest 
 <p><a href="{{ '/drugs/mirtazapine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
 
 ### [New pilot study demonstrates effectiveness in treating depression in patients with multiple sclerosis - Sunnybrook Health Sciences Centre](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOM0k4ZnFMdGtwS1N3VExOaWJJeWxzTk9VTng1N3dpZWw1a3NxNV83UWtOd0M2bEJVeXlQODVJQ25uZEhXZERXempUS2xQTDBjYmE0TkMtZmdfQUxDZEgtLVh3Z3YxZHgwRHRGVUduMnN0VFVNZ2NHaVA0TWRCWmo0aFhnSkpfQkRQOXBJZDBUOW8yX1JuRzEteFpiNjdrTFQ5TWtndjZPN1VRX3pSOWdraGVseHRLOW1ua0I2LU9EWjg3WDBZWkh6R2VNalRYNmlnUWxvSWgydF8?oc=5)
 
@@ -54,6 +54,16 @@ Source: [Sunnybrook Health Sciences Centre](https://news.google.com/rss/articles
 <span class="news-basis">Link: “depression” → original (approved) indication</span>
 
 Source: [Health and Me](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWUNMUGM4aVNjMUkxYXFzM00zaEhPZnY3el9MTWhCaVpuZnhrWU8zYUZ1eVk0TkJHWjhpVlRFdXptUGZMYktZMUtBNUNPcG1KMEtTVGJQT3BrV0cwd2QtMzJZRnl1a3FyUjl4YnpFN2d3TkdhTVBDdWxKZDM5T3VLWHdIaURoLTZ3ZGZPMUFsRTZQdWNSUWdZbU53SzBmUDdaVTVtR3BMQlprdEVncnNvZ1hHRkktcDhzbks2TmQzSFdLM0JHVnpoZEF4N1F0c0wtN0NtZjkyS1Axdw?oc=5)
+
+---
+
+### [Anxiety, Depression Understudied in Trigeminal Neuralgia - Pain Medicine News](https://news.google.com/rss/articles/CBMiywFBVV95cUxQN2FWNGwzN1JvOGU0VlpuUTlmWXJmaU91UGd5VnJrUWp4bHlSN25sR3dxbTByV1RPZ0kweUtXanoxYzZjeENrbjFtUm1ubkNnM3F4dFp0ZHRhalJVaWd4N3Q1dnpkTG1ObXhFSmJrbkFQQ3Rid1hrbTVLbVBQY25aZjhqZ29HY09BZ2htOE1adjlRT2o4OHIzYjN3T3hTdFRfamljaTZzNmZwRmJqM3ZrRDY3blV6YnZLdGtaQTZLRlVBWGdJS3VLX1p6Yw?oc=5)
+
+2026-12-02 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">neuralgia</span> <span class="news-indication-tag">trigeminal neuralgia</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [Pain Medicine News](https://news.google.com/rss/articles/CBMiywFBVV95cUxQN2FWNGwzN1JvOGU0VlpuUTlmWXJmaU91UGd5VnJrUWp4bHlSN25sR3dxbTByV1RPZ0kweUtXanoxYzZjeENrbjFtUm1ubkNnM3F4dFp0ZHRhalJVaWd4N3Q1dnpkTG1ObXhFSmJrbkFQQ3Rid1hrbTVLbVBQY25aZjhqZ29HY09BZ2htOE1adjlRT2o4OHIzYjN3T3hTdFRfamljaTZzNmZwRmJqM3ZrRDY3blV6YnZLdGtaQTZLRlVBWGdJS3VLX1p6Yw?oc=5)
 
 ---
 

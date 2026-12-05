@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Clomipramine?">
-<strong>Clomipramine</strong> currently has <strong>7 news articles</strong>, with 8 predicted indications.
+<strong>Clomipramine</strong> currently has <strong>8 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ This page combines the AI-predicted indications for Clomipramine with the latest
 <p><a href="{{ '/drugs/clomipramine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (8)
 
 ### [The Girl teaser explores a young woman's struggle with agoraphobia - Cinema Express](https://news.google.com/rss/articles/CBMivAFBVV95cUxOUEd2c1ZxX3R1bjd5czBmNHhFd25LTDJJNmZyTXMxU3AyeWNqSzA2WXJaZEJ2cGxXVTRBRWw5ZWxxOUJSeFZqU3ltYzh3bDhyVGl4bzFPV2VjTnRuNGlMbURwY1d3bjlmSm5tTl9hNi0yT3BLX21LVmZabHVrV0VNeDFYMmNpLW4tamVpRHN2T19LajZ0djBFNG1PWWtvTlQ4VUpkTk5hVkNxZ3JjbWFJTTZnTmVEVUI2R3h4ctIBygFBVV95cUxQeTZkbUVuRnNCZ2pvQk0yM19hUTZqS1Q5R2h0eEVhR0lWRURPLTk3X3BuYXo2ZGJKc283eTJlY0pwRHJKUkR3Vk1IRm5aNTJEemRQaTd3OFpPcmliQnN3N0trb2hwSkJCZUxBNTY0TEl5VU5jaUI4d24zS0NqYmRwMi1pQWR5YmVSNGRLNDNjOGs5S0ZmdnpzR09WMElUakVWUlpFYUdLQXZSQlRneFBCT3pMUzcySVktWDN2M01MUkEzWVpwWkJubEhn?oc=5)
 
@@ -79,6 +79,16 @@ Source: [Rolling Out](https://news.google.com/rss/articles/CBMigAFBVV95cUxPdGZIM
 <span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L1)</span>
 
 Source: [Health and Me](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWUNMUGM4aVNjMUkxYXFzM00zaEhPZnY3el9MTWhCaVpuZnhrWU8zYUZ1eVk0TkJHWjhpVlRFdXptUGZMYktZMUtBNUNPcG1KMEtTVGJQT3BrV0cwd2QtMzJZRnl1a3FyUjl4YnpFN2d3TkdhTVBDdWxKZDM5T3VLWHdIaURoLTZ3ZGZPMUFsRTZQdWNSUWdZbU53SzBmUDdaVTVtR3BMQlprdEVncnNvZ1hHRkktcDhzbks2TmQzSFdLM0JHVnpoZEF4N1F0c0wtN0NtZjkyS1Axdw?oc=5)
+
+---
+
+### [Anxiety, Depression Understudied in Trigeminal Neuralgia - Pain Medicine News](https://news.google.com/rss/articles/CBMiywFBVV95cUxQN2FWNGwzN1JvOGU0VlpuUTlmWXJmaU91UGd5VnJrUWp4bHlSN25sR3dxbTByV1RPZ0kweUtXanoxYzZjeENrbjFtUm1ubkNnM3F4dFp0ZHRhalJVaWd4N3Q1dnpkTG1ObXhFSmJrbkFQQ3Rid1hrbTVLbVBQY25aZjhqZ29HY09BZ2htOE1adjlRT2o4OHIzYjN3T3hTdFRfamljaTZzNmZwRmJqM3ZrRDY3blV6YnZLdGtaQTZLRlVBWGdJS3VLX1p6Yw?oc=5)
+
+2026-12-02 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">neuralgia</span> <span class="news-indication-tag">trigeminal neuralgia</span>
+
+<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L1)</span>
+
+Source: [Pain Medicine News](https://news.google.com/rss/articles/CBMiywFBVV95cUxQN2FWNGwzN1JvOGU0VlpuUTlmWXJmaU91UGd5VnJrUWp4bHlSN25sR3dxbTByV1RPZ0kweUtXanoxYzZjeENrbjFtUm1ubkNnM3F4dFp0ZHRhalJVaWd4N3Q1dnpkTG1ObXhFSmJrbkFQQ3Rid1hrbTVLbVBQY25aZjhqZ29HY09BZ2htOE1adjlRT2o4OHIzYjN3T3hTdFRfamljaTZzNmZwRmJqM3ZrRDY3blV6YnZLdGtaQTZLRlVBWGdJS3VLX1p6Yw?oc=5)
 
 ---
 
