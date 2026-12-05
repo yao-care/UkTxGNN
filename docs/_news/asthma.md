@@ -1,0 +1,64 @@
+---
+layout: default
+title: "asthma News"
+parent: Health News
+nav_exclude: true
+description: "Health news about asthma. 3 articles, 3 related drugs."
+permalink: /news/asthma/
+last_modified_at: 2026-12-05
+---
+
+# asthma News
+
+[← Back to News Overview]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="What news is there about asthma?">
+<strong>asthma</strong> currently has <strong>3 news articles</strong> and 3 related drugs.
+</p>
+
+<div class="key-takeaway">
+This page brings together the latest health news about “asthma” and lists the drugs in the UkTxGNN database whose predicted indications include this disease.
+</div>
+
+<div class="related-drugs-card">
+<strong>Drugs whose approved use mentions this disease</strong>
+<p>The approved-use text of the following drugs mentions this disease. This is an existing use, not a prediction:</p>
+<ul>
+<li><a href="{{ '/drugs/ciclesonide/' | relative_url }}">Ciclesonide</a></li>
+<li><a href="{{ '/drugs/flunisolide/' | relative_url }}">Flunisolide</a></li>
+<li><a href="{{ '/drugs/theophylline/' | relative_url }}">Theophylline</a></li>
+</ul>
+</div>
+
+## Related News (3)
+
+### [Five questions answered about asthma by a TXST respiratory therapist : Newsroom - Texas State University](https://news.google.com/rss/articles/CBMijAFBVV95cUxPcHpPck1qNmx1Q1ZYT1EtS0ZuY1dhR3Fydm8tS0hqWFZ5ZUJqbmJTYURjQmJBVGRZcklSRWUwZk1YaEFCY0tuMzVCaTdDcXdMSm9uc0RtZ0k0TVREZ1RodGw3QUVZU2Nybk01bnA5amRvSEt4T05rNm9SRi12QVZIWFFaNm1DVEFHMHJJbA?oc=5)
+
+2026-12-01
+
+Source: [Texas State University](https://news.google.com/rss/articles/CBMijAFBVV95cUxPcHpPck1qNmx1Q1ZYT1EtS0ZuY1dhR3Fydm8tS0hqWFZ5ZUJqbmJTYURjQmJBVGRZcklSRWUwZk1YaEFCY0tuMzVCaTdDcXdMSm9uc0RtZ0k0TVREZ1RodGw3QUVZU2Nybk01bnA5amRvSEt4T05rNm9SRi12QVZIWFFaNm1DVEFHMHJJbA?oc=5)
+
+---
+
+### [Scientists discover why colds can trigger severe asthma attacks - Kursiv Media](https://news.google.com/rss/articles/CBMisgFBVV95cUxQcDBzS0lNcE9sV2xfTGlBT2ViWUxSTk1mZXV3SWZoaDBfUElzMzVHTHFTc1Y4VEN5YmdDbWU3enV0d2xlRHRBTEVtYmRrczBRSno0LWFsOTRKOFc5ZzFYVXJzcWtxMUFSenhMQmhRMnItWGdfZHpJMkFlb0U1WHRna0hYWHhjUFpuc25hQTVsdkR1ZWFuUktLQTRWQVdyUjFROEQzVl9Yam1hc3lYZ29ZMjBB?oc=5)
+
+2026-11-30
+
+Source: [Kursiv Media](https://news.google.com/rss/articles/CBMisgFBVV95cUxQcDBzS0lNcE9sV2xfTGlBT2ViWUxSTk1mZXV3SWZoaDBfUElzMzVHTHFTc1Y4VEN5YmdDbWU3enV0d2xlRHRBTEVtYmRrczBRSno0LWFsOTRKOFc5ZzFYVXJzcWtxMUFSenhMQmhRMnItWGdfZHpJMkFlb0U1WHRna0hYWHhjUFpuc25hQTVsdkR1ZWFuUktLQTRWQVdyUjFROEQzVl9Yam1hc3lYZ29ZMjBB?oc=5)
+
+---
+
+### [Why a common cold can trigger an asthma flare: A single protein may fuel two kinds of inflammation - Medical Xpress](https://news.google.com/rss/articles/CBMiggFBVV95cUxOM1RsQk43UlhkbGZyLXQ2SHd5a3dSSlJ0OUFsMm1iVVd5OTdfS2M2eUQteHlGRjB0eVo3cTJGRFRKTTl5cldxUGM1dDlQVW5jSkpxeGkxb2xIa05TX1JBQ29CdFIwRkdOZmlqTzFQQmJoSHQ1bGRKLXFsMURLMWo1X253?oc=5)
+
+2026-11-28
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiggFBVV95cUxOM1RsQk43UlhkbGZyLXQ2SHd5a3dSSlJ0OUFsMm1iVVd5OTdfS2M2eUQteHlGRjB0eVo3cTJGRFRKTTl5cldxUGM1dDlQVW5jSkpxeGkxb2xIa05TX1JBQ29CdFIwRkdOZmlqTzFQQmJoSHQ1bGRKLXFsMURLMWo1X253?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Disclaimer</strong>: The news on this page is collected automatically and is for research reference only; it does not constitute medical advice.
+</div>

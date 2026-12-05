@@ -1,0 +1,55 @@
+---
+layout: default
+title: "allergies (allergic rhinitis) News"
+parent: Health News
+nav_exclude: true
+description: "Health news about allergies (allergic rhinitis). 2 articles, 2 related drugs."
+permalink: /news/allergic-rhinitis/
+last_modified_at: 2026-12-05
+---
+
+# allergies (allergic rhinitis) News
+
+[← Back to News Overview]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="What news is there about allergies (allergic rhinitis)?">
+<strong>allergies (allergic rhinitis)</strong> currently has <strong>2 news articles</strong> and 2 related drugs.
+</p>
+
+<div class="key-takeaway">
+This page brings together the latest health news about “allergies” and lists the drugs in the UkTxGNN database whose predicted indications include this disease.
+</div>
+
+<div class="related-drugs-card">
+<strong>Drugs whose approved use mentions this disease</strong>
+<p>The approved-use text of the following drugs mentions this disease. This is an existing use, not a prediction:</p>
+<ul>
+<li><a href="{{ '/drugs/acrivastine/' | relative_url }}">Acrivastine</a></li>
+<li><a href="{{ '/drugs/diphenhydramine/' | relative_url }}">Diphenhydramine</a></li>
+</ul>
+</div>
+
+## Related News (2)
+
+### [Teen with dairy allergies dies after eating pizza in Italy, prosecutors open probe - New York Post](https://news.google.com/rss/articles/CBMivwFBVV95cUxNY3IzM292THA3anZfTHVFcVY4c2Q0TnBWMHFaTmJzNE1MMEdMTF9ISHc3ck9teWpFLUhyTTBkanVqNzc2N3llOEh3U01Hazd3VF9mcHdLdnk5UFpkM1hoT3djNExsYlRLQTJfMkNKcDBfTUN6QXM2SkFwTl85TG9ESzFMT3M3ZG9hbTZqWEFZYWZkN2ZmRzVub0NNLWg3bU45LVB2bmNrZ1QtRFN3SzNhWlBQM3JSbXMycDlzNU9MYw?oc=5)
+
+2026-12-02
+
+Source: [New York Post](https://news.google.com/rss/articles/CBMivwFBVV95cUxNY3IzM292THA3anZfTHVFcVY4c2Q0TnBWMHFaTmJzNE1MMEdMTF9ISHc3ck9teWpFLUhyTTBkanVqNzc2N3llOEh3U01Hazd3VF9mcHdLdnk5UFpkM1hoT3djNExsYlRLQTJfMkNKcDBfTUN6QXM2SkFwTl85TG9ESzFMT3M3ZG9hbTZqWEFZYWZkN2ZmRzVub0NNLWg3bU45LVB2bmNrZ1QtRFN3SzNhWlBQM3JSbXMycDlzNU9MYw?oc=5)
+
+---
+
+### [Analysis of the Allergic Rhinitis Market Highlights Industry Growth and Potential Opportunities](https://news.google.com/rss/articles/CBMinAFBVV95cUxQUFBsOTVpYTFERWJwc3ZOOTBmeHBSZmxucno2NXNiaGNfQlBIdmp3TnpDV3pFWWJyQmt3Uy1lYmQtOXhDcVlySVhTc3NabVFLRlZuN2N3S2xCc0FYWkl5TW5pS25WUmZRN0JxN1hYZjhWcnJhSFo4S0lMcGg2ZWZLTXRBMVQtMkVSOHFucFpQVUhSTm9ZMl9GLTRTVjA?oc=5)
+
+2026-12-01
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxQUFBsOTVpYTFERWJwc3ZOOTBmeHBSZmxucno2NXNiaGNfQlBIdmp3TnpDV3pFWWJyQmt3Uy1lYmQtOXhDcVlySVhTc3NabVFLRlZuN2N3S2xCc0FYWkl5TW5pS25WUmZRN0JxN1hYZjhWcnJhSFo4S0lMcGg2ZWZLTXRBMVQtMkVSOHFucFpQVUhSTm9ZMl9GLTRTVjA?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Disclaimer</strong>: The news on this page is collected automatically and is for research reference only; it does not constitute medical advice.
+</div>

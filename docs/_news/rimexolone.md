@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Rimexolone. 2 predicted indications."
 permalink: /news/rimexolone/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Rimexolone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Rimexolone?">
-<strong>Rimexolone</strong> currently has <strong>1 news articles</strong>, with 2 predicted indications.
+<strong>Rimexolone</strong> currently has <strong>2 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ This page combines the AI-predicted indications for Rimexolone with the latest h
 <p><a href="{{ '/drugs/rimexolone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Dupilumab Effective and Safe for Pediatric Atopic Dermatitis: JAMA - Medical Dialogues](https://news.google.com/rss/articles/CBMixwFBVV95cUxOenhGNmhhNjRUZG4tOHRENUI1dlZ2NzRCeTRnRTk5VkFKeDI0eVltM3BPdE5WUU9RNHlUVEF2VTJrX0RVMUdMaGVWWWYwaTU5Q1dZM2ZNV3lyZ0F2SDVKVXFxYXhXWV8wWjFGWTAxajEwN3lfa0cyR0prcmRCUjZwSkRxTENyM2FJQUdJSlN3R0ExQnVUZkJla0lJV2pVanNLZExqY2ZFSkFQQW9pNGhjckM5Tmx4Y0VzaWc0Yl9PdXVJb3BkN2ZV0gHMAUFVX3lxTFBCUDV3QzVLRzhiR3NDYXhZSkRScGJWNXptZ01USkxZZ0ZoWEFCdzdRSzdwRENJb1k4MVE2Y1lOSTJTVFFVTzFQNTNkRTNfNUdPRzVxRlE3STVvbHhBRkhHd1pSTkdyc0x5SlI3cFRTZGNibFVzZm85SzZTRVJUak1MaVRkRkZOeXhCSkVTWGVaODJMNGwxbnVZMkk5QU9wdGZMRFRyTm45YUJuc1E3Y2d0cXBtUzdORmZmMGEtZDhhMzZpRmFZSy1aZV85Sw?oc=5)
+
+2026-12-04 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L5)</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMixwFBVV95cUxOenhGNmhhNjRUZG4tOHRENUI1dlZ2NzRCeTRnRTk5VkFKeDI0eVltM3BPdE5WUU9RNHlUVEF2VTJrX0RVMUdMaGVWWWYwaTU5Q1dZM2ZNV3lyZ0F2SDVKVXFxYXhXWV8wWjFGWTAxajEwN3lfa0cyR0prcmRCUjZwSkRxTENyM2FJQUdJSlN3R0ExQnVUZkJla0lJV2pVanNLZExqY2ZFSkFQQW9pNGhjckM5Tmx4Y0VzaWc0Yl9PdXVJb3BkN2ZV0gHMAUFVX3lxTFBCUDV3QzVLRzhiR3NDYXhZSkRScGJWNXptZ01USkxZZ0ZoWEFCdzdRSzdwRENJb1k4MVE2Y1lOSTJTVFFVTzFQNTNkRTNfNUdPRzVxRlE3STVvbHhBRkhHd1pSTkdyc0x5SlI3cFRTZGNibFVzZm85SzZTRVJUak1MaVRkRkZOeXhCSkVTWGVaODJMNGwxbnVZMkk5QU9wdGZMRFRyTm45YUJuc1E3Y2d0cXBtUzdORmZmMGEtZDhhMzZpRmFZSy1aZV85Sw?oc=5)
+
+---
 
 ### [Considerations for Systemic Therapy in Adolescent Atopic Dermatitis](https://news.google.com/rss/articles/CBMinwFBVV95cUxQT1N5bS1Bb2EtbGl1UlhIc19jMEdiLU14VzVvMGtoU3BMNDVQX1VIQ3hUV2Z2V1N6YjJxN3p0dk9TQ3BuNF90bW9WVjllN1AxdDY5YnpneWR6Ny1EZUlja21IamFoTlBCRlpzY2VXazlPLWlTeC1uME1tS3dBQXV5dDJDXzhRSm1NWkRrb1JoN2EydWJGWWFyeEpKa0didmc?oc=5)
 

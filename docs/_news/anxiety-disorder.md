@@ -3,9 +3,9 @@ layout: default
 title: "anxiety (anxiety disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about anxiety (anxiety disorder). 2 articles, 6 related drugs."
+description: "Health news about anxiety (anxiety disorder). 3 articles, 6 related drugs."
 permalink: /news/anxiety-disorder/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-05
 ---
 
 # anxiety (anxiety disorder) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about anxiety (anxiety disorder)?">
-<strong>anxiety (anxiety disorder)</strong> currently has <strong>2 news articles</strong> and 6 related drugs.
+<strong>anxiety (anxiety disorder)</strong> currently has <strong>3 news articles</strong> and 6 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,15 @@ This page brings together the latest health news about “anxiety” and lists t
 </ul>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Anxiety attack? No. She was having a heart attack at age 31](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9SYkc3dmR4MXBDc2dhZk9LdkVhcGFuWEotVkt3ZEdRaXp4QmFKM1puQU1SNkpBeDRnNmVWQmFDN0Q4enF4SXhGbm1FRWpXYWx0ZUVBY3NKNXF4M0RKZW1yNnRoV2pwUQ?oc=5)
+
+2026-12-04
+
+Source: [www.heart.org](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9SYkc3dmR4MXBDc2dhZk9LdkVhcGFuWEotVkt3ZEdRaXp4QmFKM1puQU1SNkpBeDRnNmVWQmFDN0Q4enF4SXhGbm1FRWpXYWx0ZUVBY3NKNXF4M0RKZW1yNnRoV2pwUQ?oc=5)
+
+---
 
 ### [Long COVID: Depression, Anxiety Linked To Higher Brain White Matter Volume, Study Finds - Health and Me](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWUNMUGM4aVNjMUkxYXFzM00zaEhPZnY3el9MTWhCaVpuZnhrWU8zYUZ1eVk0TkJHWjhpVlRFdXptUGZMYktZMUtBNUNPcG1KMEtTVGJQT3BrV0cwd2QtMzJZRnl1a3FyUjl4YnpFN2d3TkdhTVBDdWxKZDM5T3VLWHdIaURoLTZ3ZGZPMUFsRTZQdWNSUWdZbU53SzBmUDdaVTVtR3BMQlprdEVncnNvZ1hHRkktcDhzbks2TmQzSFdLM0JHVnpoZEF4N1F0c0wtN0NtZjkyS1Axdw?oc=5)
 

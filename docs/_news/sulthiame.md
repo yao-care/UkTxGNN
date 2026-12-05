@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Sulthiame. 10 predicted indications."
 permalink: /news/sulthiame/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-05
 ---
 
 # Sulthiame News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Sulthiame?">
-<strong>Sulthiame</strong> currently has <strong>1 news articles</strong>, with 10 predicted indications.
+<strong>Sulthiame</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page combines the AI-predicted indications for Sulthiame with the latest he
 <li>obsolete neurogenic bladder (disease)</li>
 <li class="indication-matched">irritable bowel syndrome<span class="indication-tag">📰 irritable bowel syndrome</span></li>
 <li>neurocirculatory asthenia</li>
-<li>anaphylaxis</li>
+<li class="indication-matched">anaphylaxis<span class="indication-tag">📰 anaphylactic shock</span></li>
 <li>food-dependent exercise-induced anaphylaxis</li>
 <li>familial mitral valve prolapse</li>
 <li>mitral valve prolapse (disease)</li>
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Sulthiame with the latest he
 <p><a href="{{ '/drugs/sulthiame/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
 
 ### [UEG Week 2026: Highlights in Irritable Bowel Syndrome Research](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcXpKWmk5Z09FR2lmMnJNS3IzY2s5UlZsLXRUV2c2V0JJRkotU3g2cmxhUmRwNmdsYWYxVnJFMTFHNXJ1Q1Y5SFM0UVJlcGo1MTU3WURpX3NvLUJ2RnJPb1NTQlVEMjNGeklaNXdWcjJfZldHV2dZMEhiOS1OSUIzcm0xRE15OGg1Ql9QSS1rQXA1X29MdHVPanltZjF0UEpTNHdyZEl2dkp5d3hfT25GdW93Q2J3RUhJYXByWGtoZTZQWWJqbHRTNw?oc=5)
 
@@ -51,6 +51,16 @@ This page combines the AI-predicted indications for Sulthiame with the latest he
 <span class="news-basis">Link: “irritable bowel syndrome” → predicted indication “irritable bowel syndrome” (L5)</span>
 
 Source: [EMJ](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcXpKWmk5Z09FR2lmMnJNS3IzY2s5UlZsLXRUV2c2V0JJRkotU3g2cmxhUmRwNmdsYWYxVnJFMTFHNXJ1Q1Y5SFM0UVJlcGo1MTU3WURpX3NvLUJ2RnJPb1NTQlVEMjNGeklaNXdWcjJfZldHV2dZMEhiOS1OSUIzcm0xRE15OGg1Ql9QSS1rQXA1X29MdHVPanltZjF0UEpTNHdyZEl2dkp5d3hfT25GdW93Q2J3RUhJYXByWGtoZTZQWWJqbHRTNw?oc=5)
+
+---
+
+### [Fatal Anaphylactic Shock After Pizza: The Case of Michelle Valentino - Il Mattino](https://news.google.com/rss/articles/CBMirAFBVV95cUxQUldSeDlQYVVvNFJkV1k4Q0syWUliSHRFbnBMMUI2LXlrMWpSQWp6MV8yRUJmQmtGdHVsOGRBMjZMdDZhV01fRjZZT1d5czFESnRJZjM3TEQtbUxRMHk0a2ZuTW9lSnRkYWRKVE1vN3N6VmxhZXRYOFd5SEdDT083d0RuX0p6d242dXpydW1JcVgyU205Ti00dE9SM19fUnZrSTFWNDBjLWI0bXFP0gGyAUFVX3lxTE5HaVlEVmpSOW01MlozMFpfM19GRGlHMDZESjl4Uk15bVBlWDZ4QThXR0tMQnMyeWt3ckpYeGpLODYwMnh5TGRnV3pRRTJ0cE1PclZILTl3eG1NRnlfdFplUjB5WUMyS09pTkl6Z3ZmRnk4VHk4NVVxU1dPX3FBN1hBbjBCcDV5RjA1elY1d3pzaVhtalpERGRvd2xkSlpHd1BkelowVXlnRHBkUndaZ2NFSmc?oc=5)
+
+2026-11-29 <span class="news-indication-tag">anaphylactic shock</span>
+
+<span class="news-basis">Link: “anaphylactic shock” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [Il Mattino](https://news.google.com/rss/articles/CBMirAFBVV95cUxQUldSeDlQYVVvNFJkV1k4Q0syWUliSHRFbnBMMUI2LXlrMWpSQWp6MV8yRUJmQmtGdHVsOGRBMjZMdDZhV01fRjZZT1d5czFESnRJZjM3TEQtbUxRMHk0a2ZuTW9lSnRkYWRKVE1vN3N6VmxhZXRYOFd5SEdDT083d0RuX0p6d242dXpydW1JcVgyU205Ti00dE9SM19fUnZrSTFWNDBjLWI0bXFP0gGyAUFVX3lxTE5HaVlEVmpSOW01MlozMFpfM19GRGlHMDZESjl4Uk15bVBlWDZ4QThXR0tMQnMyeWt3ckpYeGpLODYwMnh5TGRnV3pRRTJ0cE1PclZILTl3eG1NRnlfdFplUjB5WUMyS09pTkl6Z3ZmRnk4VHk4NVVxU1dPX3FBN1hBbjBCcDV5RjA1elY1d3pzaVhtalpERGRvd2xkSlpHd1BkelowVXlnRHBkUndaZ2NFSmc?oc=5)
 
 ---
 

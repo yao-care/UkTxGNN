@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tretinoin. 9 predicted indications."
 permalink: /news/tretinoin/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Tretinoin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Tretinoin?">
-<strong>Tretinoin</strong> currently has <strong>17 news articles</strong>, with 9 predicted indications.
+<strong>Tretinoin</strong> currently has <strong>18 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Tretinoin with the latest he
 <p><a href="{{ '/drugs/tretinoin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (17)
+## Related News (18)
 
 ### [This is little Josh from Urmston. His family were told three times by doctors that his aching legs and tiredness were just a virus or an iron deficiency before blood tests revealed an aggressive form of leukaemia 💔 When Josh began feeling unwell in 2021 aged ei](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOQjB0Y045czNxOW9yNWd2djRfNTVOdzJWVDRYUG1TdU9nTmtCUkNKYklZTTFIdklVaGNjOWFrWHFkbkxkVjNhVVJKcWt0dGI5THJPUENBX2N6eXctb2hSekRPaC1TMlZQQjNycWJWUGhrLXAyZmtUTktmaDdKZUlVejhxT3EyRzJoLUZmc2FFdVlqYmRVN3VIaTk2bDVDN3BMYWllMVhlOEJmcTdrOTllWURDNVVlUGdmY0dIbklVSnB5SzhrZ1QxeFVCanczaDl4bU0xNVNmb3BpVkcxWEJwdEdQeDVGcEE?oc=5)
 
@@ -100,6 +100,16 @@ Source: [The Manila Times](https://news.google.com/rss/articles/CBMigANBVV95cUxQ
 <span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
 
 Source: [The National Tribune](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQelZ0R0xuZjRjUktJd2FEMGJCOWNybWR4d2Y5Wk4xamxYT0l1bmNIWW9OWm9WLVVjRW9fX3hYajl1WHZJcU1VdWpSbko1Y3MxRmkwMzNjZG9PVzBacmF2TVpMOG9WdktGRlg0X29acHl5UjRrOGVNSkRrcXBOS1VSeDdjR2lpYm9RZDl4M0pYSjgyUFVyVmFBbHZHU19LRlRTME5VbzUya0F0S1hCYjBEb2h5Wkl3Z0I5TkRUMGFUQV9Td0dUN2Z0OFdjSnF0UTRUbDhJOWYwR0pXT3ZCdXFvVWx4RU0?oc=5)
+
+---
+
+### [Celltrion’s blood cancer drug Truxima holds US lead as newer biosimilars gain ground - Korea Biomedical Review](https://news.google.com/rss/articles/CBMickFVX3lxTE92WUFTcGVUWmROaFhERW4yaDNxMG1HZW1iYkd1enByOTdraVhNQ2JTdkFaZl9RNGZGOFpHZVFiWU5RTE1NVVhuWUM2YzJ3cXYyVlhJV3VFbHhwUUJ4OTlvMGxveFJyRmt6S2tmWTl3SHVsUdIBckFVX3lxTE92WUFTcGVUWmROaFhERW4yaDNxMG1HZW1iYkd1enByOTdraVhNQ2JTdkFaZl9RNGZGOFpHZVFiWU5RTE1NVVhuWUM2YzJ3cXYyVlhJV3VFbHhwUUJ4OTlvMGxveFJyRmt6S2tmWTl3SHVsUQ?oc=5)
+
+2026-12-03 <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
+
+Source: [Korea Biomedical Review](https://news.google.com/rss/articles/CBMickFVX3lxTE92WUFTcGVUWmROaFhERW4yaDNxMG1HZW1iYkd1enByOTdraVhNQ2JTdkFaZl9RNGZGOFpHZVFiWU5RTE1NVVhuWUM2YzJ3cXYyVlhJV3VFbHhwUUJ4OTlvMGxveFJyRmt6S2tmWTl3SHVsUdIBckFVX3lxTE92WUFTcGVUWmROaFhERW4yaDNxMG1HZW1iYkd1enByOTdraVhNQ2JTdkFaZl9RNGZGOFpHZVFiWU5RTE1NVVhuWUM2YzJ3cXYyVlhJV3VFbHhwUUJ4OTlvMGxveFJyRmt6S2tmWTl3SHVsUQ?oc=5)
 
 ---
 

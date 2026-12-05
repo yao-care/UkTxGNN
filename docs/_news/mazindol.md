@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Mazindol. 7 predicted indications."
 permalink: /news/mazindol/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Mazindol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Mazindol?">
-<strong>Mazindol</strong> currently has <strong>1 news articles</strong>, with 7 predicted indications.
+<strong>Mazindol</strong> currently has <strong>2 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ This page combines the AI-predicted indications for Mazindol with the latest hea
 <p><a href="{{ '/drugs/mazindol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
 
 ### [Review Examines How Exercise Training May Influence Molecular and Endocrine Mechanisms in Obesity](https://news.google.com/rss/articles/CBMivwFBVV95cUxOZG1RYXpZSi1CVnJJTVY2ZEtybkpHc3RtTjNWa0VfZU9YMFMwaFg3M0NzaFFPS3hjdTBEQ0ZpM2t2Q19EOWFuVkN6V3FNS0VOcG5PUVpuVXpCaXBOd19FeFc0NFdtWm00UER0dlpwclVVaVc4UWNiX1VhRE5PdzM4UkVCVnhGNElkZm1hcFVlRE9RY0VHLTd3U2E3Z3JiMnhoS1NVQ1Z6Tmx1VVRHQW9EQUhaMmswUkNNOHo5X1hyRQ?oc=5)
 
@@ -48,6 +48,16 @@ This page combines the AI-predicted indications for Mazindol with the latest hea
 <span class="news-basis">Link: “obesity” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMivwFBVV95cUxOZG1RYXpZSi1CVnJJTVY2ZEtybkpHc3RtTjNWa0VfZU9YMFMwaFg3M0NzaFFPS3hjdTBEQ0ZpM2t2Q19EOWFuVkN6V3FNS0VOcG5PUVpuVXpCaXBOd19FeFc0NFdtWm00UER0dlpwclVVaVc4UWNiX1VhRE5PdzM4UkVCVnhGNElkZm1hcFVlRE9RY0VHLTd3U2E3Z3JiMnhoS1NVQ1Z6Tmx1VVRHQW9EQUhaMmswUkNNOHo5X1hyRQ?oc=5)
+
+---
+
+### [Sogroya Label Expands; New Diabetic Ketoacidosis Algorithm; Brain Stim for Obesity? - MedPage Today](https://news.google.com/rss/articles/CBMiekFVX3lxTE9HMlY0SnRwcXk3TDBuMlc3S0l6cTVFaldfckIybDRPdTU1emdaNVVsOTBKYlloWWFCT05WT002dTJfQ3A1VzhoRkRvaVo1eGNpRTJPVDc4RWZ1QlNaUzNfQjlJRGl6U01Ec1lyRW95RnlsSGI0M2hrMTR3?oc=5)
+
+2026-12-01 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [MedPage Today](https://news.google.com/rss/articles/CBMiekFVX3lxTE9HMlY0SnRwcXk3TDBuMlc3S0l6cTVFaldfckIybDRPdTU1emdaNVVsOTBKYlloWWFCT05WT002dTJfQ3A1VzhoRkRvaVo1eGNpRTJPVDc4RWZ1QlNaUzNfQjlJRGl6U01Ec1lyRW95RnlsSGI0M2hrMTR3?oc=5)
 
 ---
 

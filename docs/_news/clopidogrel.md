@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clopidogrel. 7 predicted indications."
 permalink: /news/clopidogrel/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Clopidogrel News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Clopidogrel?">
-<strong>Clopidogrel</strong> currently has <strong>15 news articles</strong>, with 7 predicted indications.
+<strong>Clopidogrel</strong> currently has <strong>16 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ This page combines the AI-predicted indications for Clopidogrel with the latest 
 <p><a href="{{ '/drugs/clopidogrel/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (15)
+## Related News (16)
 
 ### [AbbVie (NYSE:ABBV) Advances UBRELVY With Positive Migraine Trial Results - Kalkine Media](https://news.google.com/rss/articles/CBMitgFBVV95cUxOY0FLUzluZXJKaEZTZmw3VnJwMzgxMnJpRXBFQWNISHl5T0VtazJicTJJXzVxUkNyX01XWnRfWThrdUdnRjM0cDFFSUItWjBhTGxrQ3hjaFZLRWxqMHVWdzB4YU43MGM3TUJFWHZTNjNZZ2JEMzg5X3pyUW5LaGx0NTZ4aExKZERrbUJ5RmtPN3VPWjM0RE5wRThFTkNSdXZWdjVrZzQ1MDQ5WkRzRjJHX1p3NWpvQQ?oc=5)
 
@@ -118,6 +118,16 @@ Source: [MedWatch](https://news.google.com/rss/articles/CBMib0FVX3lxTE5JZ1VPejQx
 <span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
 
 Source: [2 Minute Medicine](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQW9GUUJQUUxfRTR6Ry14cjV6YXg1cEE3dW1oeWdpOW91UnllUGNHalJRT095d05RaUVhb2ZjQVVUZUpkd0lLZ09uYzlIMExfZUFUcm96SUQ4Z3FMRDNqTjY3bnZFWVJWbHczZENLa0NRUkFUT3BVcllMWHp5THBBeFROV0RCWGhORXV4R1p5RzZYWHRPTFBTTXktUXJNckhzSmc0eXl4NU43cHc1TzJRaGFSQVFKTXp4?oc=5)
+
+---
+
+### [The efficacy and safety of ticagrelor and prasugrel versus clopidogrel in post-PCI dual antiplatelet therapy in chronic coronary syndrome: a systematic review and meta-analysis](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOcnNOeGpjX3BUU19nNGxzUW9CX2dGM2UtZC1sTzMxVHRfRF8xS295cE5aZFJpVnZlcU44T3Q0dE9UcmEtNHFLLTUtWHVqSmlEd2tEaXozLVlMRzhwbFM4UDV4SlMxMFVscUNTaUVmcTNmRFkxa05XenFrMVJXa1hwMFJkTHBFdDF2QjI5YVF3SE9ESFM0VHBNWjNxQ0VnVjR0blladVduSEcwVWJWZ0NSd3U1anVUTElqcXpiRkZack8tczljTEJxWUdZUFpfNk42YjFna2o0dw?oc=5)
+
+2026-12-03 <span class="news-drug-tag">Clopidogrel</span> <span class="news-drug-tag">Prasugrel</span> <span class="news-drug-tag">Ticagrelor</span>
+
+<span class="news-basis">Link: “clopidogrel” → the news mentions this drug</span>
+
+Source: [springermedicine.com](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOcnNOeGpjX3BUU19nNGxzUW9CX2dGM2UtZC1sTzMxVHRfRF8xS295cE5aZFJpVnZlcU44T3Q0dE9UcmEtNHFLLTUtWHVqSmlEd2tEaXozLVlMRzhwbFM4UDV4SlMxMFVscUNTaUVmcTNmRFkxa05XenFrMVJXa1hwMFJkTHBFdDF2QjI5YVF3SE9ESFM0VHBNWjNxQ0VnVjR0blladVduSEcwVWJWZ0NSd3U1anVUTElqcXpiRkZack8tczljTEJxWUdZUFpfNk42YjFna2o0dw?oc=5)
 
 ---
 

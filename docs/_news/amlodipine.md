@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Amlodipine. 9 predicted indications."
 permalink: /news/amlodipine/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Amlodipine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Amlodipine?">
-<strong>Amlodipine</strong> currently has <strong>4 news articles</strong>, with 9 predicted indications.
+<strong>Amlodipine</strong> currently has <strong>6 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Amlodipine with the latest h
 <p><a href="{{ '/drugs/amlodipine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (6)
 
 ### [Clinical and Radiological Factors Associated With Hematoma Expansion in Spontaneous Intracerebral Hemorrhage](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOc1FMLWRZa3dRQjk4c3prVUJFMThBYlpadW9GZkVoY2g3TTY5RGN5NVQzRER1NXFYdU5YVFFxdEJ3cmNKUHVWMU54RDBzZDFpQUptaTYxejJadHgxc2Q2MmVtRTdEUUJCT29RenlsU3U5R01pMU5EY01CbWdJYXBBQzJTNVZNdldJbzkxZmJ3UDItZ0VyWlZISHNjVUJMdzRsWHdrTnAzd0FqczRHT0Q3NGVOaGwzMElFT0QtajZITjNZdEZ2RHlZNXlZSnF0YVo0cG4tRTlDM3pxeXRiZXJITA?oc=5)
 
@@ -60,6 +60,26 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOc1FMLWRZa3
 <span class="news-basis">Link: “amlodipine” → the news mentions this drug</span>
 
 Source: [Irish Mirror](https://news.google.com/rss/articles/CBMiogFBVV95cUxNSmlpcGxvWTFPVEJlaklCWEY1RVhuN0N3eURJdF9xV3dyVXJWM0JXZ1o0R0c2QzNKVzJaVVZjWFdwYjAyXzRsMEVQMGUtUzU4MDBZMWVUMGNjVURRcmpCOTlOTkhwZFhIVk9uOV9IbnFyMEMyUmhpRnlSZXBieWdZa2dYcTA0OFRVZVQ2VzUzSjdyWFU1Z2R2RXFWTWV1d2Z2SlHSAacBQVVfeXFMUDhweGFaZldNY2lfTmtETHlnNnZocHR5Wk9BTlR2aHdQMk9HQWxnYnZ6R2NiSm01SEtsb3FVZkpkQWFteVN2dk5BeDFIOS0yYkJBc19SNXd1dTNXdko0Y3djZFhocjZvWm1BNlVzemE2a0RaSm5mV2hVNEVBTjZPQXBBTHdkcXNQNkxJNUxjRXk2clZORVJiVGx2N25IVmRZVEI1Yk1iVnc?oc=5)
+
+---
+
+### [Amlodipine: Uses, benefits, side effects - Harvard Health](https://news.google.com/rss/articles/CBMimgFBVV95cUxNcVVvbWc0SHdDOU02RmROTjRoTjNMcnRQb2xjM1BKV1BDYWpaQW1rZjNZMUxRLWZJR2dSM3NscktsbHVrT0ppYW96Y08tVFB3RHRnUE9neDVKdFZIbXk2YUxiblc5ckx4YlpFWmdyWTVSZl9IUXdycmpmZnRmQmdMdVZ6eE9vdWZmLXppVmxnaG5FTFBuejR5U2F3?oc=5)
+
+2026-12-01 <span class="news-drug-tag">Amlodipine</span>
+
+<span class="news-basis">Link: “amlodipine” → the news mentions this drug</span>
+
+Source: [Harvard Health](https://news.google.com/rss/articles/CBMimgFBVV95cUxNcVVvbWc0SHdDOU02RmROTjRoTjNMcnRQb2xjM1BKV1BDYWpaQW1rZjNZMUxRLWZJR2dSM3NscktsbHVrT0ppYW96Y08tVFB3RHRnUE9neDVKdFZIbXk2YUxiblc5ckx4YlpFWmdyWTVSZl9IUXdycmpmZnRmQmdMdVZ6eE9vdWZmLXppVmxnaG5FTFBuejR5U2F3?oc=5)
+
+---
+
+### [Pharmacist's 'sock test' warning for anyone taking amlodipine - and when to dial 999 - The Mirror](https://news.google.com/rss/articles/CBMiigFBVV95cUxOQmRrODAzU1VLS1Q1OUpJbVhzNUJnTVp0Sm11SjRmaWJBTl9fUnctNjJHaXB4ZkJNbVY2UVV0azJOZmdvb1NyNnBFNDVLaGV5U3hsSXlaNlN1bTRPQVBzTUI2RGg5VGNXZzAzYW5odHRra1VaWV9tN0NSTk5kaTY3Si1ISEk0ZUR4ZlHSAY8BQVVfeXFMUHZZRF9zXzRtMFBkT3pQWWJPckN4R0JnY0pyQ3p5Znc3WlNoS2laY01iaS1nVlRXem1QaGh1Um9RQXN2ejlpRUdwX2NSVU9RLUFCRzZsR2xyRGpxZTFwRkNjRExOemxiY2Npc1JnQTAyUjZHUWdESl9xVDFJWlhjdUwzR3RKVTAyRjhRZXNLdjQ?oc=5)
+
+2026-11-30 <span class="news-drug-tag">Amlodipine</span>
+
+<span class="news-basis">Link: “amlodipine” → the news mentions this drug</span>
+
+Source: [The Mirror](https://news.google.com/rss/articles/CBMiigFBVV95cUxOQmRrODAzU1VLS1Q1OUpJbVhzNUJnTVp0Sm11SjRmaWJBTl9fUnctNjJHaXB4ZkJNbVY2UVV0azJOZmdvb1NyNnBFNDVLaGV5U3hsSXlaNlN1bTRPQVBzTUI2RGg5VGNXZzAzYW5odHRra1VaWV9tN0NSTk5kaTY3Si1ISEk0ZUR4ZlHSAY8BQVVfeXFMUHZZRF9zXzRtMFBkT3pQWWJPckN4R0JnY0pyQ3p5Znc3WlNoS2laY01iaS1nVlRXem1QaGh1Um9RQXN2ejlpRUdwX2NSVU9RLUFCRzZsR2xyRGpxZTFwRkNjRExOemxiY2Npc1JnQTAyUjZHUWdESl9xVDFJWlhjdUwzR3RKVTAyRjhRZXNLdjQ?oc=5)
 
 ---
 

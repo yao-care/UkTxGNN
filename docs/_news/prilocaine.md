@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Prilocaine. 10 predicted indications."
 permalink: /news/prilocaine/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Prilocaine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Prilocaine?">
-<strong>Prilocaine</strong> currently has <strong>10 news articles</strong>, with 10 predicted indications.
+<strong>Prilocaine</strong> currently has <strong>11 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Prilocaine with the latest h
 <p><a href="{{ '/drugs/prilocaine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (11)
 
 ### [AbbVie (NYSE:ABBV) Advances UBRELVY With Positive Migraine Trial Results - Kalkine Media](https://news.google.com/rss/articles/CBMitgFBVV95cUxOY0FLUzluZXJKaEZTZmw3VnJwMzgxMnJpRXBFQWNISHl5T0VtazJicTJJXzVxUkNyX01XWnRfWThrdUdnRjM0cDFFSUItWjBhTGxrQ3hjaFZLRWxqMHVWdzB4YU43MGM3TUJFWHZTNjNZZ2JEMzg5X3pyUW5LaGx0NTZ4aExKZERrbUJ5RmtPN3VPWjM0RE5wRThFTkNSdXZWdjVrZzQ1MDQ5WkRzRjJHX1p3NWpvQQ?oc=5)
 
@@ -141,6 +141,16 @@ Source: [파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWEFVX3lxTE
 <span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
 
 Source: [grafa.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxQYV9VMlRsYWFUQzFQX2ZPUjZ0RVY2dkdVclRNVldZX0FWR1BzSmpxOW5lLUdhR3R2dlNiUEprVk9YWDdGVUdTVURvYkNKS0tnZjZzT1d1ai1hTnNrVmhUT2VyUF8tM205LUV1U0JhbXh5TWE2S2NZSEk3ay1KQzYyWmN5ZHlnTUx2cTBKaHFPWTlla1M1QlRaWFJqSFE?oc=5)
+
+---
+
+### [Analysis of the Allergic Rhinitis Market Highlights Industry Growth and Potential Opportunities](https://news.google.com/rss/articles/CBMinAFBVV95cUxQUFBsOTVpYTFERWJwc3ZOOTBmeHBSZmxucno2NXNiaGNfQlBIdmp3TnpDV3pFWWJyQmt3Uy1lYmQtOXhDcVlySVhTc3NabVFLRlZuN2N3S2xCc0FYWkl5TW5pS25WUmZRN0JxN1hYZjhWcnJhSFo4S0lMcGg2ZWZLTXRBMVQtMkVSOHFucFpQVUhSTm9ZMl9GLTRTVjA?oc=5)
+
+2026-12-01 <span class="news-indication-tag">allergic rhinitis</span> <span class="news-indication-tag">rhinitis</span>
+
+<span class="news-basis">Link: “rhinitis” → predicted indication “rhinitis” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxQUFBsOTVpYTFERWJwc3ZOOTBmeHBSZmxucno2NXNiaGNfQlBIdmp3TnpDV3pFWWJyQmt3Uy1lYmQtOXhDcVlySVhTc3NabVFLRlZuN2N3S2xCc0FYWkl5TW5pS25WUmZRN0JxN1hYZjhWcnJhSFo4S0lMcGg2ZWZLTXRBMVQtMkVSOHFucFpQVUhSTm9ZMl9GLTRTVjA?oc=5)
 
 ---
 

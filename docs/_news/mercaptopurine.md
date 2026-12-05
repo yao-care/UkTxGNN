@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Mercaptopurine. 8 predicted indications."
 permalink: /news/mercaptopurine/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Mercaptopurine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Mercaptopurine?">
-<strong>Mercaptopurine</strong> currently has <strong>4 news articles</strong>, with 8 predicted indications.
+<strong>Mercaptopurine</strong> currently has <strong>11 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,14 +33,44 @@ This page combines the AI-predicted indications for Mercaptopurine with the late
 <li>pulmonary blastoma</li>
 <li>Hodgkins lymphoma</li>
 <li>primary pulmonary lymphoma</li>
-<li>small cell lung carcinoma</li>
+<li class="indication-matched">small cell lung carcinoma<span class="indication-tag">📰 SCLC</span></li>
 <li>well-differentiated fetal adenocarcinoma of the lung</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/mercaptopurine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (11)
+
+### [Patient-Reported Outcomes Support Lurbinectedin/Atezolizumab in ES-SCLC](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUGFzSlQ3c1B6amdoNzBwZG50VVhUazRQbzZ5U3BJWHNfbVhWYnRyOGMwRGVqZUVSZUR6dzhqaWo2cWI4MEViMHl5VGhSelZEdWhLdk80aTdRWHlLVHBxaTRtVHNmREQwdkVZbTQ4M0YybFQwaFdQUE1OOEktTURMRExPQXBHWXRwZjZ1dzJZRjJXaDVGNFhVVGNHbi0yYS1ZdlFpenVWUXczdw?oc=5)
+
+2026-12-04 <span class="news-indication-tag">SCLC</span>
+
+<span class="news-basis">Link: “SCLC” → predicted indication “small cell lung carcinoma” (L5)</span>
+
+Source: [CancerNetwork](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUGFzSlQ3c1B6amdoNzBwZG50VVhUazRQbzZ5U3BJWHNfbVhWYnRyOGMwRGVqZUVSZUR6dzhqaWo2cWI4MEViMHl5VGhSelZEdWhLdk80aTdRWHlLVHBxaTRtVHNmREQwdkVZbTQ4M0YybFQwaFdQUE1OOEktTURMRExPQXBHWXRwZjZ1dzJZRjJXaDVGNFhVVGNHbi0yYS1ZdlFpenVWUXczdw?oc=5)
+
+---
+
+### [Molecular Partners Reports Encouraging Initial Safety Data for MP0712 in Phase 1/2a Study in Small Cell Lung Cancer - Quiver Quantitative](https://news.google.com/rss/articles/CBMi5AFBVV95cUxONEJnckMyUFM5VUNyTUNjQWVLQjlIWEZiQTYtR2lPVlI1dEZIdDRDc25SdWFfZFYzUjZtMVd5WVZ4SFRZd1V4RkhIc19xNHRjVGNlTGlZZmxPbzJySGVGZnhHLWZDREZNdE9wVnN4Rm5Jc3Z6T0d0MDRrVVBnQk5MSGtzMmNWaVBFcjRZdnZUZUdMNUNWMEJqa3J3S0I2QmZ6ejQ0TmtQXzdKemg0U1poeEIwU051Yk9RdGp4YTBlMXRLRTBOR2ZLdDlIYURzcVZkcHBNYldNNm9tN2h5X19VLWtsSi0?oc=5)
+
+2026-12-04 <span class="news-indication-tag">small cell lung cancer</span>
+
+<span class="news-basis">Link: “small cell lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
+
+Source: [Quiver Quantitative](https://news.google.com/rss/articles/CBMi5AFBVV95cUxONEJnckMyUFM5VUNyTUNjQWVLQjlIWEZiQTYtR2lPVlI1dEZIdDRDc25SdWFfZFYzUjZtMVd5WVZ4SFRZd1V4RkhIc19xNHRjVGNlTGlZZmxPbzJySGVGZnhHLWZDREZNdE9wVnN4Rm5Jc3Z6T0d0MDRrVVBnQk5MSGtzMmNWaVBFcjRZdnZUZUdMNUNWMEJqa3J3S0I2QmZ6ejQ0TmtQXzdKemg0U1poeEIwU051Yk9RdGp4YTBlMXRLRTBOR2ZLdDlIYURzcVZkcHBNYldNNm9tN2h5X19VLWtsSi0?oc=5)
+
+---
+
+### [Martin Reck: Whether Chemoimmunotherapy Works Better in Asian Patients With Extensive-Stage SCLC](https://news.google.com/rss/articles/CBMibEFVX3lxTE9yU1hVV1prMDlpZTNFMnpGZ0d0S0pqSUhMcWo0N0tRZmhRem5mTUx3dGViN3JTbXptTnpXVDFwTTRVVFlVUFRCcllvUHZaR2xmUmhOaThEMVV5V0hTa24xWTRpNUtGb1FQbGNmaQ?oc=5)
+
+2026-12-03 <span class="news-indication-tag">SCLC</span>
+
+<span class="news-basis">Link: “SCLC” → predicted indication “small cell lung carcinoma” (L5)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMibEFVX3lxTE9yU1hVV1prMDlpZTNFMnpGZ0d0S0pqSUhMcWo0N0tRZmhRem5mTUx3dGViN3JTbXptTnpXVDFwTTRVVFlVUFRCcllvUHZaR2xmUmhOaThEMVV5V0hTa24xWTRpNUtGb1FQbGNmaQ?oc=5)
+
+---
 
 ### [Revumenib Shows Higher Response Rates in Patients With Hard-to-Treat Acute Myeloid Leukemia](https://news.google.com/rss/articles/CBMiXkFVX3lxTFB6RnRGaEdwR3NlQWhUb0NIX0RmYWF5NkNsaks5aFphVGNDQ3JOZW9fRWJxVXBERXNhUk5HQmVBR3FsT0JINHBZMlRPZDA3WEt0SUpRWWJubkoxRnVkZmc?oc=5)
 
@@ -49,6 +79,16 @@ This page combines the AI-predicted indications for Mercaptopurine with the late
 <span class="news-basis">Link: “myeloid leukemia” → predicted indication “myeloid leukemia” (L3)</span>
 
 Source: [Oncodaily](https://news.google.com/rss/articles/CBMiXkFVX3lxTFB6RnRGaEdwR3NlQWhUb0NIX0RmYWF5NkNsaks5aFphVGNDQ3JOZW9fRWJxVXBERXNhUk5HQmVBR3FsT0JINHBZMlRPZDA3WEt0SUpRWWJubkoxRnVkZmc?oc=5)
+
+---
+
+### [Low-Dose CT Screening May Improve Outcomes in Small Cell Lung Cancer - The ASCO Post](https://news.google.com/rss/articles/CBMitwFBVV95cUxNSHBUZ1o0ZzFzT2pTZTZmdDdYVXJCdXRxRDlZeUtDbUViWExEUVNJMHRJektsLVZSRTgtS0J3enlIVmNkdGpTT3VHRUpLa2ZCN0NCTU01SC1kMF9DVUtCalZ6ckZNUmZ5dlBVRW5lc0VqWDRkNVJEb0ZWcVRIVFJTbTFoaGhja1ZXa2otUEE2aVEtby1yRjEybEEyUzNhV0VCaUl3VGZuRWdwZi1MY0RrQmpjWDhkSW8?oc=5)
+
+2026-12-03 <span class="news-indication-tag">small cell lung cancer</span>
+
+<span class="news-basis">Link: “small cell lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
+
+Source: [The ASCO Post](https://news.google.com/rss/articles/CBMitwFBVV95cUxNSHBUZ1o0ZzFzT2pTZTZmdDdYVXJCdXRxRDlZeUtDbUViWExEUVNJMHRJektsLVZSRTgtS0J3enlIVmNkdGpTT3VHRUpLa2ZCN0NCTU01SC1kMF9DVUtCalZ6ckZNUmZ5dlBVRW5lc0VqWDRkNVJEb0ZWcVRIVFJTbTFoaGhja1ZXa2otUEE2aVEtby1yRjEybEEyUzNhV0VCaUl3VGZuRWdwZi1MY0RrQmpjWDhkSW8?oc=5)
 
 ---
 
@@ -69,6 +109,36 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9xdTZ5anRYOF
 <span class="news-basis">Link: “myeloid leukemia” → predicted indication “myeloid leukemia” (L3)</span>
 
 Source: [The Manila Times](https://news.google.com/rss/articles/CBMigANBVV95cUxQQkx4VndsT29uYzByU0pTMXlxR2ROY0NzcThhaFMwU216NVFuZnFhYVhiTEJaNl9idHdVY0RKWFRJN2tzRjZfUG1jYWQ4dHA4bTJwa0pFeVJsWFZhYzUtQjJTYU9tRU1jeGtTQUFtN0R1N3lYWVBPaEtFZzdXVjNoLWJsLWZMRlp0bkFnUHZZY2o0OGtZWHpCUm10UDNQR2VWR0Nud1J5X0tKelF1WjVIbzV3dkV0ZDk0bGIxdFFRNG1EOXFCclFlNWhLX2JJMmlmbkZ0OUlTM2hzY3diVlU0UDBMM2JHLU5ESEpwemlmNTBaQzFDeHM5czZBWndQSzQ2WkdRbVg1WkJUTkZMajFnNk5Da2hvdElSQ0U4MG1yY09nYU1iOExfcGE2UlZXTFlLODlEUXZrbEMyWFAyZmo3RG55QU5iaEc4V0VENF9EQVhic09Jd3otWmwyNFZNckM0MVZrc2ZleGVsNERobHJpNEwwaHdUel9TMXg0N3RSd0LSAYYDQVVfeXFMUHNuY05PMFJYS0prTHk2SXV6dkJNUlpCd1gwUjF0bFFTQTdsLWJIVmE5a0JuZXNuS1NwVGdFY0lSUy01VS1iaTBxRERDNzJDck5Eb2VBcHc2aXVRSWpYVmpsVFBzckJOMHFLN1hEcXF3UDFGNk1mR1lDMUhtNU9fSklDS0F1R1FPSzdkM3JhUmhkZEliS1A1MTFJZTlVbFpUeHVjQzZDUFZZTGxwNUl6Z0dJaVZFMDZIRTM0T0ZWWk96eG1ic2V1eWh3OUlqMTViMXZMLU9QRlJiQ3htR09waE44WFdJcm9sam54STItcHBMZkFUV2RxbXM4QzhnMVhkMDJrellNal9qbk1NZktuVjNDbWNYYlJlb3lVQVZFdUZmTDl0WEh0endaZVprdThac0lMV0Q0R2pJNXNpQVozbE00M2JNTXlyTHN2dV8tSlM0cWxGT0R4cFlBd2pTWFB2NWh2RHY5ZEdsdGxfaVBpVFlXd3dRb2FjNllfMEM3bmRxVnlHaldn?oc=5)
+
+---
+
+### [Austria Completes EU JCA-Based HTAs of Imdylltra and Zepzelca for ES-SCLC - NAVLIN DAILY](https://news.google.com/rss/articles/CBMitgFBVV95cUxObXRjT3VaVUswNzVjWFJvd09pRHRLZ25sMFhGaktkRUFjQk01MElrQVZ3UHRIdHJMS1F1NEtuWEw4MTlkaWdSWXFWM3VfclVPdk9uOWlhdzBrczJfelVZNjFQcG9LTWl6blR6TnBuTDY2cE9VVWRqbzlIUWl3OFBoWTZTb1VwajJLam9yUkhRVENaSjJuWVVjNVhMUDhMNXF3blpYRGRLZXdSWS01UWd3eEVCSktRQQ?oc=5)
+
+2026-12-02 <span class="news-indication-tag">SCLC</span>
+
+<span class="news-basis">Link: “SCLC” → predicted indication “small cell lung carcinoma” (L5)</span>
+
+Source: [NAVLIN DAILY](https://news.google.com/rss/articles/CBMitgFBVV95cUxObXRjT3VaVUswNzVjWFJvd09pRHRLZ25sMFhGaktkRUFjQk01MElrQVZ3UHRIdHJMS1F1NEtuWEw4MTlkaWdSWXFWM3VfclVPdk9uOWlhdzBrczJfelVZNjFQcG9LTWl6blR6TnBuTDY2cE9VVWRqbzlIUWl3OFBoWTZTb1VwajJLam9yUkhRVENaSjJuWVVjNVhMUDhMNXF3blpYRGRLZXdSWS01UWd3eEVCSktRQQ?oc=5)
+
+---
+
+### [Martin Luther King, Jr. - Civil Rights, SCLC, Nonviolence](https://news.google.com/rss/articles/CBMipgFBVV95cUxObFY3cHlORWNuWWgyRTB0cEwxYjI5T1VyQXQyNDBqQUpUVHRTSlhCQjMyS0JOR250OUtBa0ZBbF9TR3gwZkktV0RKQ2l6Z2ZXaERTV3RETVJHSEw1Qk5vWlFxakhTWnRpS1h1VTZCcndhMHV6QzJ5Zm9aTTZaMHo0S1VWampUbWh5ZDRLekVLaEJOTDc3cGNib3h0cGREVXNGOG5VWnNn?oc=5)
+
+2026-12-02 <span class="news-indication-tag">SCLC</span>
+
+<span class="news-basis">Link: “SCLC” → predicted indication “small cell lung carcinoma” (L5)</span>
+
+Source: [Britannica](https://news.google.com/rss/articles/CBMipgFBVV95cUxObFY3cHlORWNuWWgyRTB0cEwxYjI5T1VyQXQyNDBqQUpUVHRTSlhCQjMyS0JOR250OUtBa0ZBbF9TR3gwZkktV0RKQ2l6Z2ZXaERTV3RETVJHSEw1Qk5vWlFxakhTWnRpS1h1VTZCcndhMHV6QzJ5Zm9aTTZaMHo0S1VWampUbWh5ZDRLekVLaEJOTDc3cGNib3h0cGREVXNGOG5VWnNn?oc=5)
+
+---
+
+### [Misty Shields Marks First Small Cell SMASHERS Day to Unite the SCLC Community](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBWZ0kzNWJoTmpWS1BWMjdqUE5FRWt2MDVXZmZ6MnpCZHJYdE1fMDNkVDNBbnFJWTFsYmZjLUdOWTBGRVJVd1FQVXVLRnQwbURqTVlVLUI3LUx0c1cteXc?oc=5)
+
+2026-12-01 <span class="news-indication-tag">SCLC</span>
+
+<span class="news-basis">Link: “SCLC” → predicted indication “small cell lung carcinoma” (L5)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBWZ0kzNWJoTmpWS1BWMjdqUE5FRWt2MDVXZmZ6MnpCZHJYdE1fMDNkVDNBbnFJWTFsYmZjLUdOWTBGRVJVd1FQVXVLRnQwbURqTVlVLUI3LUx0c1cteXc?oc=5)
 
 ---
 
