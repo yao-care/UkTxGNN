@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Meclizine. 6 predicted indications."
 permalink: /news/meclizine/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Meclizine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Meclizine?">
-<strong>Meclizine</strong> currently has <strong>9 news articles</strong>, with 6 predicted indications.
+<strong>Meclizine</strong> currently has <strong>10 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Meclizine with the latest he
 <li class="indication-matched">allergic urticaria<span class="indication-tag">📰 hives</span></li>
 <li class="indication-matched">common cold<span class="indication-tag">📰 common cold</span></li>
 <li>nasal cavity disease</li>
-<li>pharyngitis</li>
+<li class="indication-matched">pharyngitis<span class="indication-tag">📰 sore throat</span></li>
 <li>acute laryngopharyngitis</li>
 <li>cold urticaria</li>
 </ul></li>
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Meclizine with the latest he
 <p><a href="{{ '/drugs/meclizine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (10)
+
+### [Cold, Cough & Sore Throat: How To Identify When Antibiotics Are Actually Needed & When They Are Not - Health and Me](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNZGxDYmpYUzRGb0dQY3RMUmZEZnlpWFl1ckdsaDFMT1ctcHNJNl9qWmVjcEdjY0k5UVhQeThhRURGREQyZGwyVnlORmNsUkFveEZnWk1wNlNmRlV6dEN5Uk0tMWptWmdGdWF1VC1NSkNzZzFIZjJ3QW0zZHZ2RDV5dFRObi1DekdCQlRRM2t4R2NoNFBSeUxSV3dDck9JX1RHMC1IajN5U3dlZ2hrUjgySVcyN0pXOW5UTERnZURxNkFWX1c0bElLMlBIdW9weVBUbjZ5eHdsOXY2dFhlTmJIN3VzampqTnJJUzFv?oc=5)
+
+2026-12-05 <span class="news-indication-tag">sore throat</span>
+
+<span class="news-basis">Link: “sore throat” → predicted indication “pharyngitis” (L5)</span>
+
+Source: [Health and Me](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNZGxDYmpYUzRGb0dQY3RMUmZEZnlpWFl1ckdsaDFMT1ctcHNJNl9qWmVjcEdjY0k5UVhQeThhRURGREQyZGwyVnlORmNsUkFveEZnWk1wNlNmRlV6dEN5Uk0tMWptWmdGdWF1VC1NSkNzZzFIZjJ3QW0zZHZ2RDV5dFRObi1DekdCQlRRM2t4R2NoNFBSeUxSV3dDck9JX1RHMC1IajN5U3dlZ2hrUjgySVcyN0pXOW5UTERnZURxNkFWX1c0bElLMlBIdW9weVBUbjZ5eHdsOXY2dFhlTmJIN3VzampqTnJJUzFv?oc=5)
+
+---
 
 ### [Keisha joins Kygo and The Hives on Skellefteå’s HIT! Festival bill](https://news.google.com/rss/articles/CBMinwFBVV95cUxQOW5UYkhINUVjM1JnS1JyakFDYzBMdXgtd3JLM2NKaVFKZzFBYXhjZ283LVJWT0FhcmhwUXlhWHZQV185NUtlX096TjR5T1VEU1VicTFvTXJ5VjZJSFcwTTBPVWdaTDFkNkk1MTlQT1hTTVhqUVh4SC1XVXBqRGMyZHpkbVJNSTJPbUY3UU16ZzZjTGNNVWxlXzhyMjQtckE?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Theophylline. 6 predicted indications."
 permalink: /news/theophylline/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Theophylline News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Theophylline?">
-<strong>Theophylline</strong> currently has <strong>4 news articles</strong>, with 6 predicted indications.
+<strong>Theophylline</strong> currently has <strong>5 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -31,14 +31,24 @@ This page combines the AI-predicted indications for Theophylline with the latest
 <li>nasal cavity disease</li>
 <li>laryngotracheitis</li>
 <li>tracheal disease</li>
-<li>pharyngitis</li>
+<li class="indication-matched">pharyngitis<span class="indication-tag">📰 sore throat</span></li>
 <li>acute laryngopharyngitis</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/theophylline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [Cold, Cough & Sore Throat: How To Identify When Antibiotics Are Actually Needed & When They Are Not - Health and Me](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNZGxDYmpYUzRGb0dQY3RMUmZEZnlpWFl1ckdsaDFMT1ctcHNJNl9qWmVjcEdjY0k5UVhQeThhRURGREQyZGwyVnlORmNsUkFveEZnWk1wNlNmRlV6dEN5Uk0tMWptWmdGdWF1VC1NSkNzZzFIZjJ3QW0zZHZ2RDV5dFRObi1DekdCQlRRM2t4R2NoNFBSeUxSV3dDck9JX1RHMC1IajN5U3dlZ2hrUjgySVcyN0pXOW5UTERnZURxNkFWX1c0bElLMlBIdW9weVBUbjZ5eHdsOXY2dFhlTmJIN3VzampqTnJJUzFv?oc=5)
+
+2026-12-05 <span class="news-indication-tag">sore throat</span>
+
+<span class="news-basis">Link: “sore throat” → predicted indication “pharyngitis” (L5)</span>
+
+Source: [Health and Me](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNZGxDYmpYUzRGb0dQY3RMUmZEZnlpWFl1ckdsaDFMT1ctcHNJNl9qWmVjcEdjY0k5UVhQeThhRURGREQyZGwyVnlORmNsUkFveEZnWk1wNlNmRlV6dEN5Uk0tMWptWmdGdWF1VC1NSkNzZzFIZjJ3QW0zZHZ2RDV5dFRObi1DekdCQlRRM2t4R2NoNFBSeUxSV3dDck9JX1RHMC1IajN5U3dlZ2hrUjgySVcyN0pXOW5UTERnZURxNkFWX1c0bElLMlBIdW9weVBUbjZ5eHdsOXY2dFhlTmJIN3VzampqTnJJUzFv?oc=5)
+
+---
 
 ### [Five questions answered about asthma by a TXST respiratory therapist : Newsroom - Texas State University](https://news.google.com/rss/articles/CBMijAFBVV95cUxPcHpPck1qNmx1Q1ZYT1EtS0ZuY1dhR3Fydm8tS0hqWFZ5ZUJqbmJTYURjQmJBVGRZcklSRWUwZk1YaEFCY0tuMzVCaTdDcXdMSm9uc0RtZ0k0TVREZ1RodGw3QUVZU2Nybk01bnA5amRvSEt4T05rNm9SRi12QVZIWFFaNm1DVEFHMHJJbA?oc=5)
 

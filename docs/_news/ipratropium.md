@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Ipratropium?">
-<strong>Ipratropium</strong> currently has <strong>2 news articles</strong>, with 9 predicted indications.
+<strong>Ipratropium</strong> currently has <strong>3 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -28,7 +28,7 @@ This page combines the AI-predicted indications for Ipratropium with the latest 
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (9)</strong>:<ul>
 <li>nasal cavity disease</li>
-<li>pharyngitis</li>
+<li class="indication-matched">pharyngitis<span class="indication-tag">📰 sore throat</span></li>
 <li>acute laryngopharyngitis</li>
 <li>respiratory malformation</li>
 <li>papillary conjunctivitis</li>
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Ipratropium with the latest 
 <p><a href="{{ '/drugs/ipratropium/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Cold, Cough & Sore Throat: How To Identify When Antibiotics Are Actually Needed & When They Are Not - Health and Me](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNZGxDYmpYUzRGb0dQY3RMUmZEZnlpWFl1ckdsaDFMT1ctcHNJNl9qWmVjcEdjY0k5UVhQeThhRURGREQyZGwyVnlORmNsUkFveEZnWk1wNlNmRlV6dEN5Uk0tMWptWmdGdWF1VC1NSkNzZzFIZjJ3QW0zZHZ2RDV5dFRObi1DekdCQlRRM2t4R2NoNFBSeUxSV3dDck9JX1RHMC1IajN5U3dlZ2hrUjgySVcyN0pXOW5UTERnZURxNkFWX1c0bElLMlBIdW9weVBUbjZ5eHdsOXY2dFhlTmJIN3VzampqTnJJUzFv?oc=5)
+
+2026-12-05 <span class="news-indication-tag">sore throat</span>
+
+<span class="news-basis">Link: “sore throat” → predicted indication “pharyngitis” (L5)</span>
+
+Source: [Health and Me](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNZGxDYmpYUzRGb0dQY3RMUmZEZnlpWFl1ckdsaDFMT1ctcHNJNl9qWmVjcEdjY0k5UVhQeThhRURGREQyZGwyVnlORmNsUkFveEZnWk1wNlNmRlV6dEN5Uk0tMWptWmdGdWF1VC1NSkNzZzFIZjJ3QW0zZHZ2RDV5dFRObi1DekdCQlRRM2t4R2NoNFBSeUxSV3dDck9JX1RHMC1IajN5U3dlZ2hrUjgySVcyN0pXOW5UTERnZURxNkFWX1c0bElLMlBIdW9weVBUbjZ5eHdsOXY2dFhlTmJIN3VzampqTnJJUzFv?oc=5)
+
+---
 
 ### [Allergy Drug Pipeline 2026: Top 5 FDA, Clinical Trial Updates in Anaphylaxis, HAE](https://news.google.com/rss/articles/CBMijwFBVV95cUxQMkJYRDJuVjhLaGQ0aFpUMkNKVHBfUHFvYmF0UkN3QUkwTkFvSm1BSXlwWC1YZndpZm9EWU9mT0h6UjFPa1g4eUJhaGRobHJ4bFR4MDdvLS1HT2hBNEhXRTNfWHR3ZVNTSEcxVktSYjZBWV8yRkliOVJuU2NfMTF2WmlrVHU5VVoyaXVuSDJWcw?oc=5)
 

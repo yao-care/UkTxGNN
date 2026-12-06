@@ -1,7 +1,1011 @@
 {
-  "generated": "2026-12-06T00:31:02.015183+00:00",
-  "count": 273,
+  "generated": "2026-12-06T08:04:45.025108+00:00",
+  "count": 283,
   "news": [
+    {
+      "id": "24b41c2b82c2",
+      "title": "Potential needle-free vaccine for typhoid fever - Gympie Today",
+      "published": "2026-12-05T18:15:17+00:00",
+      "sources": [
+        {
+          "name": "Gympie Today",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSE5xSVBoUFBxY1labDJYMmxZYzl6QmtqZnRzYzNaVEFYVFphOENwUDQ0MkozcHpXRTl1TWxKNndIUTZXT3dyZ3cwXzl6dVRYTS1ueWp3UlpUNXhHdUxndkMzYm9rbTM3RjJVYlkyR3BwUGpKNDkxYnB6RGo5UGhRNWt6SFR5UHhWRU1TeUZfV2w3WENWQ0E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "typhoid fever",
+          "keyword": "typhoid fever",
+          "related_drugs": [
+            {
+              "slug": "amikacin",
+              "name": "Amikacin",
+              "url": "/drugs/amikacin/"
+            },
+            {
+              "slug": "vancomycin",
+              "name": "Vancomycin",
+              "url": "/drugs/vancomycin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7df8931f16fa",
+      "title": "Cold, Cough & Sore Throat: How To Identify When Antibiotics Are Actually Needed & When They Are Not - Health and Me",
+      "published": "2026-12-05T17:30:00+00:00",
+      "sources": [
+        {
+          "name": "Health and Me",
+          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNZGxDYmpYUzRGb0dQY3RMUmZEZnlpWFl1ckdsaDFMT1ctcHNJNl9qWmVjcEdjY0k5UVhQeThhRURGREQyZGwyVnlORmNsUkFveEZnWk1wNlNmRlV6dEN5Uk0tMWptWmdGdWF1VC1NSkNzZzFIZjJ3QW0zZHZ2RDV5dFRObi1DekdCQlRRM2t4R2NoNFBSeUxSV3dDck9JX1RHMC1IajN5U3dlZ2hrUjgySVcyN0pXOW5UTERnZURxNkFWX1c0bElLMlBIdW9weVBUbjZ5eHdsOXY2dFhlTmJIN3VzampqTnJJUzFv?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pharyngitis",
+          "keyword": "sore throat",
+          "related_drugs": [
+            {
+              "slug": "cocaine",
+              "name": "Cocaine",
+              "url": "/drugs/cocaine/"
+            },
+            {
+              "slug": "cycloserine",
+              "name": "Cycloserine",
+              "url": "/drugs/cycloserine/"
+            },
+            {
+              "slug": "cysteine",
+              "name": "Cysteine",
+              "url": "/drugs/cysteine/"
+            },
+            {
+              "slug": "hydromorphone",
+              "name": "Hydromorphone",
+              "url": "/drugs/hydromorphone/"
+            },
+            {
+              "slug": "ipratropium",
+              "name": "Ipratropium",
+              "url": "/drugs/ipratropium/"
+            },
+            {
+              "slug": "meclizine",
+              "name": "Meclizine",
+              "url": "/drugs/meclizine/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            },
+            {
+              "slug": "theophylline",
+              "name": "Theophylline",
+              "url": "/drugs/theophylline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a48900587a8f",
+      "title": "How can poorly managed landfills contribute to typhoid and cholera in India?",
+      "published": "2026-12-05T16:37:10+00:00",
+      "sources": [
+        {
+          "name": "Britannica",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZk45MmJ0YmszYjVTTDl6MEp2aHgteDd6Z3J6YmphWHJlNGlVQWxKSGNNM2lFNnpWU1lrUXA1eG9xSThnVHdOWFBkNUpEc2twS2hvVlBtUngtSGNIZU5kcUl6R3NGZkt5TndtRkNJbk91bVpqYXY0eVc3M3ZUWlhoc3ViUlpCOTRERURNZXdjQmhPdGpKczNRaC1jZEZqRzZNSXdRSVB0SWt2TEZ4Q0N1a19GUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "typhoid fever",
+          "keyword": "typhoid",
+          "related_drugs": [
+            {
+              "slug": "amikacin",
+              "name": "Amikacin",
+              "url": "/drugs/amikacin/"
+            },
+            {
+              "slug": "vancomycin",
+              "name": "Vancomycin",
+              "url": "/drugs/vancomycin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8e37354d2909",
+      "title": "This Coach Rested Tendinitis for Months and It Came Right Back. What Finally Fixed It Was the Opposite of Rest (5 Slow Movements) - BoxLife Magazine",
+      "published": "2026-12-05T15:06:07+00:00",
+      "sources": [
+        {
+          "name": "BoxLife Magazine",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1jX3VoT0pOMDByc002aTZaVEpCWnZtNHVMQ05CUE1pb25vVmJoZ2F3TjNzOGhnbGhSanVDQlNXLUpBNHNfaDJ4Vmw0clRZRjEyXzhZb2VULU41czZ0ZHNCaXg0TlEwbE8wb3U1YmVwYlN4SGNOa2c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "tendinitis",
+          "keyword": "tendinitis",
+          "related_drugs": [
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "pregabalin",
+              "name": "Pregabalin",
+              "url": "/drugs/pregabalin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "920304e6573a",
+      "title": "Why Dermatologists Say Biotin Is Not the Hair Growth Solution Most People Think It Is - Trend Hunter",
+      "published": "2026-12-05T06:40:21+00:00",
+      "sources": [
+        {
+          "name": "Trend Hunter",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQakk1RHI0Z3VVbTNCRXNRV19PRkJoLTBXTXF5bjAwVkNIZmctQlkzbXdKeE5tWjRiS2ZnVDVmLUVQVGVUOW50c2dka0h6VG5sWUpOd0lNMndiSkZ5aUd3czh5UjJCY01iRlhXajI3azZGT0tJcVplOUZxcl9NNzNLcC1tcGdfNUNCSVdqbWl0NnlTX2gyM185Mzlad28tbVlJQlROUmtJTk5OYjBhaEZGYkRKYXc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "biotin",
+          "name": "Biotin",
+          "slug": "biotin",
+          "url": "/drugs/biotin/"
+        }
+      ]
+    },
+    {
+      "id": "84b0d50af5e6",
+      "title": "Warriors' Gui Santos nearing return after left knee soreness, tendinitis - NBC Sports Bay Area & California",
+      "published": "2026-12-04T22:12:06+00:00",
+      "sources": [
+        {
+          "name": "NBC Sports Bay Area & California",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOF9BRGRBM3kzUWtFUWlCcURjWnpPOV9RQTJxYmVnek5SbVN6OTRxSmpVeEo5TEstaFZ6c2k1RF9sYTBqMHVDSkZIZkgySTVfeklzNkNzeEw2Ulkyemdjeng4RDFGVHFWVUFHV2tDVW5NVVZUeDJsRkpHcTB4cFp1Ulg0bjVjalFKdDR3aWZsUW5fS2Ntam9iMHduUFdEaFZBZGc3ckNGQWhEUlozSzFxWmh1R3pkUdIBvgFBVV95cUxNSTVrc3F3b0t5RWtDd3doS0NfODZyUER4dmZfVmZrcEdWcEcyTTBxZ1dIeE82QkREZzdkaGVkSUwzejQxUlc5WTJJdWFMckxsc1FmS2FGajRpNC0zeDBzOTJWOTBPNHlVUEZxcWgyeEVUOEtlSENtVlFrbGtYRVc4YWJYc19qalJjUDhjLU1GZTJ5a3VuQ1ROQzhtWG9VWUxsampxRTAyUDRkTjlpRi1rVTdNYmJ6MW1RM0lNYnZn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "tendinitis",
+          "keyword": "tendinitis",
+          "related_drugs": [
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "pregabalin",
+              "name": "Pregabalin",
+              "url": "/drugs/pregabalin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cee61af73bdd",
+      "title": "FLORetina-ICOOR 2026: When inherited retinal dystrophies mimic uveitis - Ophthalmology Times",
+      "published": "2026-12-04T10:01:19+00:00",
+      "sources": [
+        {
+          "name": "Ophthalmology Times",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObFJZdHFmUXMyV2tGaFhJVHp6dHVRMWkzenJUNE5jNnMwNFZDZUxhcnh4ZUFraWtDeG96UlVhcEV2WjVGblJ4TnBvQVBDQnhPMS11cGlOd3ptYVVBUXlJdUUwSzNoSTVZejk1QThtQjhHT2dSN21RWHZmM0llamw3ZW5HSVUybFduS1J2REF4TnFzd3E5elpHOENyLUIxeXNOc180dzN1WXkySjU2U0E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "uveitis",
+          "keyword": "uveitis",
+          "related_drugs": [
+            {
+              "slug": "amylmetacresol",
+              "name": "Amylmetacresol",
+              "url": "/drugs/amylmetacresol/"
+            },
+            {
+              "slug": "methocarbamol",
+              "name": "Methocarbamol",
+              "url": "/drugs/methocarbamol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "115c0cfe91e6",
+      "title": "Mum with Tourette's battling to raise cash for life-changing watch after watching I Swear - Daily Record",
+      "published": "2026-12-04T04:30:00+00:00",
+      "sources": [
+        {
+          "name": "Daily Record",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcjJseUp4MGZiaERJUlF2cG5UQUZJc21Dbkg0RDAxWTRBODNLZHBoN0dkTjVGV2tldDd5Ny1EbjctWGZqMkZVQ3pxUHU2ZmdXRkNndmEwWnhzS210dG1rR0NuUGpKTWlpWUN3Z3hHM1RGTzQzT3I0SlhGRktaNkhwYnlmOW1EYm5WWUhKVUdab0NiR21EY0xHQWw2MNIBmwFBVV95cUxPcjJseUp4MGZiaERJUlF2cG5UQUZJc21Dbkg0RDAxWTRBODNLZHBoN0dkTjVGV2tldDd5Ny1EbjctWGZqMkZVQ3pxUHU2ZmdXRkNndmEwWnhzS210dG1rR0NuUGpKTWlpWUN3Z3hHM1RGTzQzT3I0SlhGRktaNkhwYnlmOW1EYm5WWUhKVUdab0NiR21EY0xHQWw2MA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "tourette syndrome",
+          "keyword": "Tourette's",
+          "related_drugs": [
+            {
+              "slug": "atomoxetine",
+              "name": "Atomoxetine",
+              "url": "/drugs/atomoxetine/"
+            },
+            {
+              "slug": "camphor",
+              "name": "Camphor",
+              "url": "/drugs/camphor/"
+            },
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "disopyramide",
+              "name": "Disopyramide",
+              "url": "/drugs/disopyramide/"
+            },
+            {
+              "slug": "fentanyl",
+              "name": "Fentanyl",
+              "url": "/drugs/fentanyl/"
+            },
+            {
+              "slug": "granisetron",
+              "name": "Granisetron",
+              "url": "/drugs/granisetron/"
+            },
+            {
+              "slug": "lacosamide",
+              "name": "Lacosamide",
+              "url": "/drugs/lacosamide/"
+            },
+            {
+              "slug": "methadone",
+              "name": "Methadone",
+              "url": "/drugs/methadone/"
+            },
+            {
+              "slug": "nabilone",
+              "name": "Nabilone",
+              "url": "/drugs/nabilone/"
+            },
+            {
+              "slug": "thioridazine",
+              "name": "Thioridazine",
+              "url": "/drugs/thioridazine/"
+            },
+            {
+              "slug": "tizanidine",
+              "name": "Tizanidine",
+              "url": "/drugs/tizanidine/"
+            },
+            {
+              "slug": "ziprasidone",
+              "name": "Ziprasidone",
+              "url": "/drugs/ziprasidone/"
+            },
+            {
+              "slug": "zonisamide",
+              "name": "Zonisamide",
+              "url": "/drugs/zonisamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6379bf088c0a",
+      "title": "Compact Plasma Protein Panels Classify Diabetic Foot Ulcer Healing in Small Study",
+      "published": "2026-12-04T01:57:48+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVXdwdURHdDhrSk1nZ1BLTXFwOFVyU1VNRWVhV0VXS0hIODZTUTZSaThuS21pTENyTnQ3WHhQTjFwZVpQeXNfREZiSXNkV3RRdnhDdVlhV1l1U0hibGZFTmtSTzEwTzBfc21wMDVkczVtaE04MVR1VGh5bDNQVnZKdFpOTUFxcGoxNmMzLV9yQmVURnpCSTMwUWhjU29lWHhHUjV3R3BGMUoydw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "peptic ulcer disease",
+          "keyword": "ulcer",
+          "related_drugs": [
+            {
+              "slug": "flavoxate",
+              "name": "Flavoxate",
+              "url": "/drugs/flavoxate/"
+            },
+            {
+              "slug": "oxybutynin",
+              "name": "Oxybutynin",
+              "url": "/drugs/oxybutynin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "80608c8a380f",
+      "title": "Addressing Fear of Movement Paramount in Juvenile Fibromyalgia Care - Pain Medicine News",
+      "published": "2026-12-03T21:29:57+00:00",
+      "sources": [
+        {
+          "name": "Pain Medicine News",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQUjdmWHZiY0hiUGNfYnNtQ3NiS3FVd1RJUUVwaUtHSWlFWWFTc2dvUU9vZXh4STZoMVppeEFHVDBtSDJaRGxUSlVfWG5RSEY2a2o1TTdwdEx1eXl4VUhLdjMweGczRzZVeHFIQktqUUNpQW1XYThPZUt3Y1ljdDVwRUlhY2FOVkowTERWYXlkeHFPTWNZT3pWMERhNmFWcHVvR3JvYWt5TXlxVFhjVEhaME51TEYxUFNfWGtfd3RKc2Q0ZWVwV2JIcmJzMGw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fibromyalgia",
+          "keyword": "fibromyalgia",
+          "related_drugs": [
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "zonisamide",
+              "name": "Zonisamide",
+              "url": "/drugs/zonisamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "91467226a894",
+      "title": "Trichotillomania Linked to Higher Hospital Use",
+      "published": "2026-12-03T19:20:27+00:00",
+      "sources": [
+        {
+          "name": "Wisevoter",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWml5MGZEdzU0STZIM2o5dHZfekhmQkxkOENoVTY3Ynp6MGZ6WVlqRmpkYVMzakFEQUpPZUhlSFN5a04tcVRYbzh4d0NsVG9fODZyb284VW03WmY2MjNYU3QtTEhZSXhpQXNuLUZEQjdPSTNRaWkwS2QxWFZRZ2JYdnZjRXowUkRVWW5aN3BCdXkzdlNRXzRBRnduaw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "trichotillomania",
+          "keyword": "trichotillomania",
+          "related_drugs": [
+            {
+              "slug": "amiodarone",
+              "name": "Amiodarone",
+              "url": "/drugs/amiodarone/"
+            },
+            {
+              "slug": "aripiprazole",
+              "name": "Aripiprazole",
+              "url": "/drugs/aripiprazole/"
+            },
+            {
+              "slug": "atomoxetine",
+              "name": "Atomoxetine",
+              "url": "/drugs/atomoxetine/"
+            },
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "disopyramide",
+              "name": "Disopyramide",
+              "url": "/drugs/disopyramide/"
+            },
+            {
+              "slug": "granisetron",
+              "name": "Granisetron",
+              "url": "/drugs/granisetron/"
+            },
+            {
+              "slug": "lacosamide",
+              "name": "Lacosamide",
+              "url": "/drugs/lacosamide/"
+            },
+            {
+              "slug": "methadone",
+              "name": "Methadone",
+              "url": "/drugs/methadone/"
+            },
+            {
+              "slug": "pimozide",
+              "name": "Pimozide",
+              "url": "/drugs/pimozide/"
+            },
+            {
+              "slug": "propafenone",
+              "name": "Propafenone",
+              "url": "/drugs/propafenone/"
+            },
+            {
+              "slug": "quetiapine",
+              "name": "Quetiapine",
+              "url": "/drugs/quetiapine/"
+            },
+            {
+              "slug": "risperidone",
+              "name": "Risperidone",
+              "url": "/drugs/risperidone/"
+            },
+            {
+              "slug": "thioridazine",
+              "name": "Thioridazine",
+              "url": "/drugs/thioridazine/"
+            },
+            {
+              "slug": "ziprasidone",
+              "name": "Ziprasidone",
+              "url": "/drugs/ziprasidone/"
+            },
+            {
+              "slug": "zonisamide",
+              "name": "Zonisamide",
+              "url": "/drugs/zonisamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1006058736d9",
+      "title": "Study Ties Trichotillomania Hair-Pulling Diagnosis to 2.3 Times Likelier Hospital and ER Use - Tech Times",
+      "published": "2026-12-03T18:32:32+00:00",
+      "sources": [
+        {
+          "name": "Tech Times",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOU01kTGZuZ1lzUWN6Ukk0dUdFRnhMOWEzTnh5Um9hMjlxWFA0dEZlZk9MdXQ1RWxfUjZYX2YwR2xpS2N5dVdBLWZPWjRTY0J3VGl3MUxFWG5xdU1EOG54dU1OdV9xZDJCVmtxREFMTnFzMGhfZ1dFY0QzV1lPMHFWbGtlSVhpdDY0SGNrTkhJY0RNRGktYXVES3JjRUFyT3NGMnkzRE1IcVF1OXJKdFZKWEhibTNacXJOMU1GQ2VqUVAyTmtrY0k5blVXV2Zhem05UVRkMU13?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "trichotillomania",
+          "keyword": "trichotillomania",
+          "related_drugs": [
+            {
+              "slug": "amiodarone",
+              "name": "Amiodarone",
+              "url": "/drugs/amiodarone/"
+            },
+            {
+              "slug": "aripiprazole",
+              "name": "Aripiprazole",
+              "url": "/drugs/aripiprazole/"
+            },
+            {
+              "slug": "atomoxetine",
+              "name": "Atomoxetine",
+              "url": "/drugs/atomoxetine/"
+            },
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "disopyramide",
+              "name": "Disopyramide",
+              "url": "/drugs/disopyramide/"
+            },
+            {
+              "slug": "granisetron",
+              "name": "Granisetron",
+              "url": "/drugs/granisetron/"
+            },
+            {
+              "slug": "lacosamide",
+              "name": "Lacosamide",
+              "url": "/drugs/lacosamide/"
+            },
+            {
+              "slug": "methadone",
+              "name": "Methadone",
+              "url": "/drugs/methadone/"
+            },
+            {
+              "slug": "pimozide",
+              "name": "Pimozide",
+              "url": "/drugs/pimozide/"
+            },
+            {
+              "slug": "propafenone",
+              "name": "Propafenone",
+              "url": "/drugs/propafenone/"
+            },
+            {
+              "slug": "quetiapine",
+              "name": "Quetiapine",
+              "url": "/drugs/quetiapine/"
+            },
+            {
+              "slug": "risperidone",
+              "name": "Risperidone",
+              "url": "/drugs/risperidone/"
+            },
+            {
+              "slug": "thioridazine",
+              "name": "Thioridazine",
+              "url": "/drugs/thioridazine/"
+            },
+            {
+              "slug": "ziprasidone",
+              "name": "Ziprasidone",
+              "url": "/drugs/ziprasidone/"
+            },
+            {
+              "slug": "zonisamide",
+              "name": "Zonisamide",
+              "url": "/drugs/zonisamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "94e9f5a29cbf",
+      "title": "Mouth Ulcer Treatment Market Size, Share & Forecast 2036",
+      "published": "2026-12-03T18:30:00+00:00",
+      "sources": [
+        {
+          "name": "Fact.MR",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ybnh4UzNtQWtqczZyZkZSRlZwTE5MOGdVdU5ocFlDS3VKTDVJVktDS3pKVC13eGludUcteFNtOURHYWd6VXNQNFF4OEJsREFLV2JsS2g0RUpST2R2VE1kemdNSUV4MGRRQmc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "peptic ulcer disease",
+          "keyword": "ulcer",
+          "related_drugs": [
+            {
+              "slug": "flavoxate",
+              "name": "Flavoxate",
+              "url": "/drugs/flavoxate/"
+            },
+            {
+              "slug": "oxybutynin",
+              "name": "Oxybutynin",
+              "url": "/drugs/oxybutynin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2d673a5d1c83",
+      "title": "PXG Associated with Higher Hazard of Anterior Uveitis Than POAG - Review of Optometry",
+      "published": "2026-12-03T15:02:08+00:00",
+      "sources": [
+        {
+          "name": "Review of Optometry",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYUI1YnVsd2stNzdvQlVacy1YdmFrbEFvVnVBcnpPemV1aGJsbDNsRkRMelYwbUpub2p2azlkSDB6Z1ZIM0xXTXNiLWVBOVkzSlFKWFV0NFNKTmc2eTNGTzBZRVhTQUVIc2NpMGxDbDBFZHFObWZDUFpYQTdSc1k3Y0FWZE1UUWdzaXVVblBINTV6NmNmTGRXVnYwa2ppQkUxaEZVbFdXT05DQzkwQXZr?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "uveitis",
+          "keyword": "uveitis",
+          "related_drugs": [
+            {
+              "slug": "amylmetacresol",
+              "name": "Amylmetacresol",
+              "url": "/drugs/amylmetacresol/"
+            },
+            {
+              "slug": "methocarbamol",
+              "name": "Methocarbamol",
+              "url": "/drugs/methocarbamol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1aecf16630ad",
+      "title": "FLORetina-ICOOR 2026: Brepocitinib and advanced imaging outcomes in noninfectious uveitis - Ophthalmology Times",
+      "published": "2026-12-03T14:04:18+00:00",
+      "sources": [
+        {
+          "name": "Ophthalmology Times",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYWtaUVg1U3pFZHo3MXk3TXZtRFpLMWN5bEZ1S0N4bmI1N1dPMVE1M1hPNXp2bkM1RlJFM0ZTZmdheHNpSnl3TVdqeVB5RnRpeFo1RVZPb2V2SWJ2YlZQZ2szb2NyM1Z6eW9EZnUwb01sU3JMNGZ3RzdHSk9abDhCMEYwcGtLLWF5LVBPZ280QjI3bHlhSTZXQTAzV3paZWxIclE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "uveitis",
+          "keyword": "uveitis",
+          "related_drugs": [
+            {
+              "slug": "amylmetacresol",
+              "name": "Amylmetacresol",
+              "url": "/drugs/amylmetacresol/"
+            },
+            {
+              "slug": "methocarbamol",
+              "name": "Methocarbamol",
+              "url": "/drugs/methocarbamol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ecbd9e00ada4",
+      "title": "Duodenal Ulcer Treatment Market Report Focuses on Key Segments, Regional Developments, and Leading Competitors - EIN Presswire",
+      "published": "2026-12-02T17:00:00+00:00",
+      "sources": [
+        {
+          "name": "EIN Presswire",
+          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNSWkyU2dGN2k5RXJsRDJPMHRpenVabTJzZzIyaWdxa09pT29mMXpIOG1Ud3NGNFdNSHMyMmxaaW5hUWZUQzBHOFFyNEVPZVYxd21sbjZvZ3pzOVkxUlFRNEg4MzlSSktjU0QtamhBZlNpYUxuVnMwVHdPU1ppTFFKajh2TW5xbnpnRU9IQ1poclFSTzY1bkJKOGpoWVRQeXFrVHo5czdqTmZtaklHbmRxMXNONnhQVU5WSG13ZFFLMHNkOThDNlFaOTFNbFBIbWZEemVVMTlGazZvX195V2Jiak1keGVJeGlmdXlr?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "peptic ulcer disease",
+          "keyword": "ulcer",
+          "related_drugs": [
+            {
+              "slug": "flavoxate",
+              "name": "Flavoxate",
+              "url": "/drugs/flavoxate/"
+            },
+            {
+              "slug": "oxybutynin",
+              "name": "Oxybutynin",
+              "url": "/drugs/oxybutynin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bcc02a67d6c1",
+      "title": "Anxiety, Depression Understudied in Trigeminal Neuralgia - Pain Medicine News",
+      "published": "2026-12-02T15:54:46+00:00",
+      "sources": [
+        {
+          "name": "Pain Medicine News",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQN2FWNGwzN1JvOGU0VlpuUTlmWXJmaU91UGd5VnJrUWp4bHlSN25sR3dxbTByV1RPZ0kweUtXanoxYzZjeENrbjFtUm1ubkNnM3F4dFp0ZHRhalJVaWd4N3Q1dnpkTG1ObXhFSmJrbkFQQ3Rid1hrbTVLbVBQY25aZjhqZ29HY09BZ2htOE1adjlRT2o4OHIzYjN3T3hTdFRfamljaTZzNmZwRmJqM3ZrRDY3blV6YnZLdGtaQTZLRlVBWGdJS3VLX1p6Yw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "depression",
+          "keyword": "depression",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "anxiety",
+          "related_drugs": [
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "lormetazepam",
+              "name": "Lormetazepam",
+              "url": "/drugs/lormetazepam/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "neuralgia",
+          "keyword": "neuralgia",
+          "related_drugs": [
+            {
+              "slug": "caffeine",
+              "name": "Caffeine",
+              "url": "/drugs/caffeine/"
+            },
+            {
+              "slug": "prilocaine",
+              "name": "Prilocaine",
+              "url": "/drugs/prilocaine/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "trigeminal neuralgia",
+          "keyword": "trigeminal neuralgia",
+          "related_drugs": [
+            {
+              "slug": "felbamate",
+              "name": "Felbamate",
+              "url": "/drugs/felbamate/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "phenytoin",
+              "name": "Phenytoin",
+              "url": "/drugs/phenytoin/"
+            },
+            {
+              "slug": "primidone",
+              "name": "Primidone",
+              "url": "/drugs/primidone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "329b0b983fad",
+      "title": "Five ways to beat tennis elbow - Herald Sun",
+      "published": "2026-12-01T18:00:00+00:00",
+      "sources": [
+        {
+          "name": "Herald Sun",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOVJCajRlM2FZWThMWTA2bzU4LXRwc0NKTHo2ejZ3akc4LWdoOTJzTG5VM0tZd05maUh6UlhlcUhJTC02dWh0X2JRbXhjYkdfTVc5T3dERW9oTzA4WjM2cTZRdjRKOWs5ZXFXTmxydmdiWVNMb2JlR29tZ2tqMnNJZTBrU296VjlEZmtDOVRBSmtDbVNwWHl0RTBVb3JSbHpLcExadjZDTFE?oc=5"
+        },
+        {
+          "name": "Gold Coast Bulletin",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTlp3TjRBN2RrM2ozWWl0N3JuOTBzbENSREpwREt1NWhtZXU5U21UQ1R0OXFsMU5UT1FWUUt5aHkyNkJoS2lUckQyWFdlb1JSM0h0VkF2eExneTg5dzI0WUxRNHhCV3NmOGlGaE9uRjl2Ml81eEJlV2huNzl2Y2JsRXI3b1lwQnlJSk9FbndSUkhRaEpkTWU1VjBQdDY0UUdua2c1aUFBS1RPdnFoSGVVR3ZHTQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "tendinitis",
+          "keyword": "tennis elbow",
+          "related_drugs": [
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "pregabalin",
+              "name": "Pregabalin",
+              "url": "/drugs/pregabalin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bc23d87c2568",
+      "title": "Five ways to bear tennis elbow - Gold Coast Bulletin",
+      "published": "2026-12-01T18:00:00+00:00",
+      "sources": [
+        {
+          "name": "Gold Coast Bulletin",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSjZ4bWp5U3pyVUJ2d0c0aVhrbXdEVDlwQkNKcmJ3VHFLMzEtWThKMG5UTjJzNTd6ckQ3RHNybnRZMkVGVVI2OV9mcGoxS3M3UzR4UXFTTHQtX0dpb0xsUFZ4SnZ0Rm9GTFpNNnFzTy1FV095d0s1ZmFQdmY3WlNhUTJTeERvZExtY1ZweVY1aTBWZldfb2pjMUJxOThJMkR6TS14R20xNmFLTDJaM3phWmJVNUhNelFJR1hMQg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "tendinitis",
+          "keyword": "tennis elbow",
+          "related_drugs": [
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "pregabalin",
+              "name": "Pregabalin",
+              "url": "/drugs/pregabalin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8d9d31a0e174",
+      "title": "Growth in the Anterior Uveitis Market Driven by Increasing Applications and Rising Demand",
+      "published": "2026-12-01T13:05:52+00:00",
+      "sources": [
+        {
+          "name": "openPR.com",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZDNGc01uZjVuNkNPZWhnXy1jekpuTV83djZ5QjJyQmF6MUZmRUNRQ1N2S1kyQTd5OXo2d2FxSkZ4emk0a1FqeWluOGk1SDZVQjlTZnQtbmZibVc1VjhiSHdBa2tHQ3o2Y0JpLXN5SDdGTkpmSEdtMHJIQXRiNWJ5UWVWd3cyc245eG5Tcks4WnBBZ2M5bVlwRmd3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "uveitis",
+          "keyword": "uveitis",
+          "related_drugs": [
+            {
+              "slug": "amylmetacresol",
+              "name": "Amylmetacresol",
+              "url": "/drugs/amylmetacresol/"
+            },
+            {
+              "slug": "methocarbamol",
+              "name": "Methocarbamol",
+              "url": "/drugs/methocarbamol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6c3e8c8c44b6",
+      "title": "What happened to the dentist who died of meningitis after a swimmer's ear diagnosis? - Attack of the Fanboy",
+      "published": "2026-12-01T00:15:00+00:00",
+      "sources": [
+        {
+          "name": "Attack of the Fanboy",
+          "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOVFFyellfUnA3R1ZKZmxlSEE1TFpfSkR3TlJWR0h3SmFLa0xmN04zaTB4bXhaOERxOUY1eDYwRHNYSDlzM21NNURZelBYZm1XRzR0TzRRYnpJUjVmeVNOdTllLXI2U2NRZ0xiemFDVmNmNXNGRncwcG1iMGlvcjJKZXJyeU00M1pHUjZocGVXYk9ObGhHLW1GSUZBTnlRNDlrdk9renYwLTdsaFJtcEsyVldqVDh5YTQwMDg3LUJRdDhPZVRFRDdtbWpJSTlOWTNpdTJnaEFuMUpmWlZzMl80MUYzdk43b05CenlTRDgxV1BNUnVhTnhrc2tkRG8?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "otitis externa",
+          "keyword": "swimmer's ear",
+          "related_drugs": [
+            {
+              "slug": "bacitracin",
+              "name": "Bacitracin",
+              "url": "/drugs/bacitracin/"
+            },
+            {
+              "slug": "doxycycline",
+              "name": "Doxycycline",
+              "url": "/drugs/doxycycline/"
+            },
+            {
+              "slug": "oxytetracycline",
+              "name": "Oxytetracycline",
+              "url": "/drugs/oxytetracycline/"
+            },
+            {
+              "slug": "tobramycin",
+              "name": "Tobramycin",
+              "url": "/drugs/tobramycin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1cc4b35f3013",
+      "title": "Best Products for Postpartum Hair Loss in 2026",
+      "published": "2026-11-30T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Healthline",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE42WkJDYjBJZ1JrRnZvQndGNDVKYWoyRjlQZ2llNFNLaE00dzZzODNqakE5QndaZW0zcFJ3NFFQV1l4cGdYTFZDZTJrT0R3VURKSWFyMnpZS1hyN1VxNi1WZlRGZWY0dmdYOFM0eXhOTkRoQjBzZWRDLU5OMVJ4Zw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "hair loss",
+          "related_drugs": [
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "diazoxide",
+              "name": "Diazoxide",
+              "url": "/drugs/diazoxide/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "moxonidine",
+              "name": "Moxonidine",
+              "url": "/drugs/moxonidine/"
+            },
+            {
+              "slug": "naphazoline",
+              "name": "Naphazoline",
+              "url": "/drugs/naphazoline/"
+            },
+            {
+              "slug": "nicorandil",
+              "name": "Nicorandil",
+              "url": "/drugs/nicorandil/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            },
+            {
+              "slug": "tenoxicam",
+              "name": "Tenoxicam",
+              "url": "/drugs/tenoxicam/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "151f4ae35513",
       "title": "Treating hair loss ongoing mission for Amorepacific - The Korea Times",
@@ -1047,106 +2051,6 @@
       ]
     },
     {
-      "id": "91467226a894",
-      "title": "Trichotillomania Linked to Higher Hospital Use",
-      "published": "2026-12-03T19:20:27+00:00",
-      "sources": [
-        {
-          "name": "Wisevoter",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWml5MGZEdzU0STZIM2o5dHZfekhmQkxkOENoVTY3Ynp6MGZ6WVlqRmpkYVMzakFEQUpPZUhlSFN5a04tcVRYbzh4d0NsVG9fODZyb284VW03WmY2MjNYU3QtTEhZSXhpQXNuLUZEQjdPSTNRaWkwS2QxWFZRZ2JYdnZjRXowUkRVWW5aN3BCdXkzdlNRXzRBRnduaw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "trichotillomania",
-          "keyword": "trichotillomania",
-          "related_drugs": [
-            {
-              "slug": "amiodarone",
-              "name": "Amiodarone",
-              "url": "/drugs/amiodarone/"
-            },
-            {
-              "slug": "aripiprazole",
-              "name": "Aripiprazole",
-              "url": "/drugs/aripiprazole/"
-            },
-            {
-              "slug": "atomoxetine",
-              "name": "Atomoxetine",
-              "url": "/drugs/atomoxetine/"
-            },
-            {
-              "slug": "clonidine",
-              "name": "Clonidine",
-              "url": "/drugs/clonidine/"
-            },
-            {
-              "slug": "clozapine",
-              "name": "Clozapine",
-              "url": "/drugs/clozapine/"
-            },
-            {
-              "slug": "disopyramide",
-              "name": "Disopyramide",
-              "url": "/drugs/disopyramide/"
-            },
-            {
-              "slug": "granisetron",
-              "name": "Granisetron",
-              "url": "/drugs/granisetron/"
-            },
-            {
-              "slug": "lacosamide",
-              "name": "Lacosamide",
-              "url": "/drugs/lacosamide/"
-            },
-            {
-              "slug": "methadone",
-              "name": "Methadone",
-              "url": "/drugs/methadone/"
-            },
-            {
-              "slug": "pimozide",
-              "name": "Pimozide",
-              "url": "/drugs/pimozide/"
-            },
-            {
-              "slug": "propafenone",
-              "name": "Propafenone",
-              "url": "/drugs/propafenone/"
-            },
-            {
-              "slug": "quetiapine",
-              "name": "Quetiapine",
-              "url": "/drugs/quetiapine/"
-            },
-            {
-              "slug": "risperidone",
-              "name": "Risperidone",
-              "url": "/drugs/risperidone/"
-            },
-            {
-              "slug": "thioridazine",
-              "name": "Thioridazine",
-              "url": "/drugs/thioridazine/"
-            },
-            {
-              "slug": "ziprasidone",
-              "name": "Ziprasidone",
-              "url": "/drugs/ziprasidone/"
-            },
-            {
-              "slug": "zonisamide",
-              "name": "Zonisamide",
-              "url": "/drugs/zonisamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "045d41c4cd6b",
       "title": "Blood Test Model Helps Sort Childhood Glycogen Storage Disease",
       "published": "2026-12-03T18:59:51+00:00",
@@ -1196,106 +2100,6 @@
               "slug": "granisetron",
               "name": "Granisetron",
               "url": "/drugs/granisetron/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "1006058736d9",
-      "title": "Study Ties Trichotillomania Hair-Pulling Diagnosis to 2.3 Times Likelier Hospital and ER Use - Tech Times",
-      "published": "2026-12-03T18:32:32+00:00",
-      "sources": [
-        {
-          "name": "Tech Times",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOU01kTGZuZ1lzUWN6Ukk0dUdFRnhMOWEzTnh5Um9hMjlxWFA0dEZlZk9MdXQ1RWxfUjZYX2YwR2xpS2N5dVdBLWZPWjRTY0J3VGl3MUxFWG5xdU1EOG54dU1OdV9xZDJCVmtxREFMTnFzMGhfZ1dFY0QzV1lPMHFWbGtlSVhpdDY0SGNrTkhJY0RNRGktYXVES3JjRUFyT3NGMnkzRE1IcVF1OXJKdFZKWEhibTNacXJOMU1GQ2VqUVAyTmtrY0k5blVXV2Zhem05UVRkMU13?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "trichotillomania",
-          "keyword": "trichotillomania",
-          "related_drugs": [
-            {
-              "slug": "amiodarone",
-              "name": "Amiodarone",
-              "url": "/drugs/amiodarone/"
-            },
-            {
-              "slug": "aripiprazole",
-              "name": "Aripiprazole",
-              "url": "/drugs/aripiprazole/"
-            },
-            {
-              "slug": "atomoxetine",
-              "name": "Atomoxetine",
-              "url": "/drugs/atomoxetine/"
-            },
-            {
-              "slug": "clonidine",
-              "name": "Clonidine",
-              "url": "/drugs/clonidine/"
-            },
-            {
-              "slug": "clozapine",
-              "name": "Clozapine",
-              "url": "/drugs/clozapine/"
-            },
-            {
-              "slug": "disopyramide",
-              "name": "Disopyramide",
-              "url": "/drugs/disopyramide/"
-            },
-            {
-              "slug": "granisetron",
-              "name": "Granisetron",
-              "url": "/drugs/granisetron/"
-            },
-            {
-              "slug": "lacosamide",
-              "name": "Lacosamide",
-              "url": "/drugs/lacosamide/"
-            },
-            {
-              "slug": "methadone",
-              "name": "Methadone",
-              "url": "/drugs/methadone/"
-            },
-            {
-              "slug": "pimozide",
-              "name": "Pimozide",
-              "url": "/drugs/pimozide/"
-            },
-            {
-              "slug": "propafenone",
-              "name": "Propafenone",
-              "url": "/drugs/propafenone/"
-            },
-            {
-              "slug": "quetiapine",
-              "name": "Quetiapine",
-              "url": "/drugs/quetiapine/"
-            },
-            {
-              "slug": "risperidone",
-              "name": "Risperidone",
-              "url": "/drugs/risperidone/"
-            },
-            {
-              "slug": "thioridazine",
-              "name": "Thioridazine",
-              "url": "/drugs/thioridazine/"
-            },
-            {
-              "slug": "ziprasidone",
-              "name": "Ziprasidone",
-              "url": "/drugs/ziprasidone/"
-            },
-            {
-              "slug": "zonisamide",
-              "name": "Zonisamide",
-              "url": "/drugs/zonisamide/"
             }
           ]
         }
@@ -1673,41 +2477,6 @@
       ]
     },
     {
-      "id": "8e37354d2909",
-      "title": "This Coach Rested Tendinitis for Months and It Came Right Back. What Finally Fixed It Was the Opposite of Rest (5 Slow Movements) - BoxLife Magazine",
-      "published": "2026-12-05T15:06:07+00:00",
-      "sources": [
-        {
-          "name": "BoxLife Magazine",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1jX3VoT0pOMDByc002aTZaVEpCWnZtNHVMQ05CUE1pb25vVmJoZ2F3TjNzOGhnbGhSanVDQlNXLUpBNHNfaDJ4Vmw0clRZRjEyXzhZb2VULU41czZ0ZHNCaXg0TlEwbE8wb3U1YmVwYlN4SGNOa2c?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "tendinitis",
-          "keyword": "tendinitis",
-          "related_drugs": [
-            {
-              "slug": "clopidogrel",
-              "name": "Clopidogrel",
-              "url": "/drugs/clopidogrel/"
-            },
-            {
-              "slug": "dexketoprofen",
-              "name": "Dexketoprofen",
-              "url": "/drugs/dexketoprofen/"
-            },
-            {
-              "slug": "pregabalin",
-              "name": "Pregabalin",
-              "url": "/drugs/pregabalin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "ecf25807d2c3",
       "title": "Bodybuilder Josue Fabiano in coma after stroke as family ask fans for prayers - The Sun",
       "published": "2026-12-05T12:55:00+00:00",
@@ -1955,186 +2724,6 @@
       ]
     },
     {
-      "id": "115c0cfe91e6",
-      "title": "Mum with Tourette's battling to raise cash for life-changing watch after watching I Swear - Daily Record",
-      "published": "2026-12-04T04:30:00+00:00",
-      "sources": [
-        {
-          "name": "Daily Record",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcjJseUp4MGZiaERJUlF2cG5UQUZJc21Dbkg0RDAxWTRBODNLZHBoN0dkTjVGV2tldDd5Ny1EbjctWGZqMkZVQ3pxUHU2ZmdXRkNndmEwWnhzS210dG1rR0NuUGpKTWlpWUN3Z3hHM1RGTzQzT3I0SlhGRktaNkhwYnlmOW1EYm5WWUhKVUdab0NiR21EY0xHQWw2MNIBmwFBVV95cUxPcjJseUp4MGZiaERJUlF2cG5UQUZJc21Dbkg0RDAxWTRBODNLZHBoN0dkTjVGV2tldDd5Ny1EbjctWGZqMkZVQ3pxUHU2ZmdXRkNndmEwWnhzS210dG1rR0NuUGpKTWlpWUN3Z3hHM1RGTzQzT3I0SlhGRktaNkhwYnlmOW1EYm5WWUhKVUdab0NiR21EY0xHQWw2MA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "tourette syndrome",
-          "keyword": "Tourette's",
-          "related_drugs": [
-            {
-              "slug": "atomoxetine",
-              "name": "Atomoxetine",
-              "url": "/drugs/atomoxetine/"
-            },
-            {
-              "slug": "camphor",
-              "name": "Camphor",
-              "url": "/drugs/camphor/"
-            },
-            {
-              "slug": "clonidine",
-              "name": "Clonidine",
-              "url": "/drugs/clonidine/"
-            },
-            {
-              "slug": "clozapine",
-              "name": "Clozapine",
-              "url": "/drugs/clozapine/"
-            },
-            {
-              "slug": "disopyramide",
-              "name": "Disopyramide",
-              "url": "/drugs/disopyramide/"
-            },
-            {
-              "slug": "fentanyl",
-              "name": "Fentanyl",
-              "url": "/drugs/fentanyl/"
-            },
-            {
-              "slug": "granisetron",
-              "name": "Granisetron",
-              "url": "/drugs/granisetron/"
-            },
-            {
-              "slug": "lacosamide",
-              "name": "Lacosamide",
-              "url": "/drugs/lacosamide/"
-            },
-            {
-              "slug": "methadone",
-              "name": "Methadone",
-              "url": "/drugs/methadone/"
-            },
-            {
-              "slug": "nabilone",
-              "name": "Nabilone",
-              "url": "/drugs/nabilone/"
-            },
-            {
-              "slug": "thioridazine",
-              "name": "Thioridazine",
-              "url": "/drugs/thioridazine/"
-            },
-            {
-              "slug": "tizanidine",
-              "name": "Tizanidine",
-              "url": "/drugs/tizanidine/"
-            },
-            {
-              "slug": "ziprasidone",
-              "name": "Ziprasidone",
-              "url": "/drugs/ziprasidone/"
-            },
-            {
-              "slug": "zonisamide",
-              "name": "Zonisamide",
-              "url": "/drugs/zonisamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "6379bf088c0a",
-      "title": "Compact Plasma Protein Panels Classify Diabetic Foot Ulcer Healing in Small Study",
-      "published": "2026-12-04T01:57:48+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVXdwdURHdDhrSk1nZ1BLTXFwOFVyU1VNRWVhV0VXS0hIODZTUTZSaThuS21pTENyTnQ3WHhQTjFwZVpQeXNfREZiSXNkV3RRdnhDdVlhV1l1U0hibGZFTmtSTzEwTzBfc21wMDVkczVtaE04MVR1VGh5bDNQVnZKdFpOTUFxcGoxNmMzLV9yQmVURnpCSTMwUWhjU29lWHhHUjV3R3BGMUoydw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "peptic ulcer disease",
-          "keyword": "ulcer",
-          "related_drugs": [
-            {
-              "slug": "flavoxate",
-              "name": "Flavoxate",
-              "url": "/drugs/flavoxate/"
-            },
-            {
-              "slug": "oxybutynin",
-              "name": "Oxybutynin",
-              "url": "/drugs/oxybutynin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "80608c8a380f",
-      "title": "Addressing Fear of Movement Paramount in Juvenile Fibromyalgia Care - Pain Medicine News",
-      "published": "2026-12-03T21:29:57+00:00",
-      "sources": [
-        {
-          "name": "Pain Medicine News",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQUjdmWHZiY0hiUGNfYnNtQ3NiS3FVd1RJUUVwaUtHSWlFWWFTc2dvUU9vZXh4STZoMVppeEFHVDBtSDJaRGxUSlVfWG5RSEY2a2o1TTdwdEx1eXl4VUhLdjMweGczRzZVeHFIQktqUUNpQW1XYThPZUt3Y1ljdDVwRUlhY2FOVkowTERWYXlkeHFPTWNZT3pWMERhNmFWcHVvR3JvYWt5TXlxVFhjVEhaME51TEYxUFNfWGtfd3RKc2Q0ZWVwV2JIcmJzMGw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "fibromyalgia",
-          "keyword": "fibromyalgia",
-          "related_drugs": [
-            {
-              "slug": "dexketoprofen",
-              "name": "Dexketoprofen",
-              "url": "/drugs/dexketoprofen/"
-            },
-            {
-              "slug": "zonisamide",
-              "name": "Zonisamide",
-              "url": "/drugs/zonisamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "94e9f5a29cbf",
-      "title": "Mouth Ulcer Treatment Market Size, Share & Forecast 2036",
-      "published": "2026-12-03T18:30:00+00:00",
-      "sources": [
-        {
-          "name": "Fact.MR",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ybnh4UzNtQWtqczZyZkZSRlZwTE5MOGdVdU5ocFlDS3VKTDVJVktDS3pKVC13eGludUcteFNtOURHYWd6VXNQNFF4OEJsREFLV2JsS2g0RUpST2R2VE1kemdNSUV4MGRRQmc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "peptic ulcer disease",
-          "keyword": "ulcer",
-          "related_drugs": [
-            {
-              "slug": "flavoxate",
-              "name": "Flavoxate",
-              "url": "/drugs/flavoxate/"
-            },
-            {
-              "slug": "oxybutynin",
-              "name": "Oxybutynin",
-              "url": "/drugs/oxybutynin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "ac1fc44cadd0",
       "title": "The Diabetic Foot Ulcer Biologics Market is Expected to Experience Steady Growth at a CAGR of 8.3% Through 2030 - EIN Presswire",
       "published": "2026-12-03T17:15:00+00:00",
@@ -2189,86 +2778,6 @@
               "slug": "oxybutynin",
               "name": "Oxybutynin",
               "url": "/drugs/oxybutynin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "bcc02a67d6c1",
-      "title": "Anxiety, Depression Understudied in Trigeminal Neuralgia - Pain Medicine News",
-      "published": "2026-12-02T15:54:46+00:00",
-      "sources": [
-        {
-          "name": "Pain Medicine News",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQN2FWNGwzN1JvOGU0VlpuUTlmWXJmaU91UGd5VnJrUWp4bHlSN25sR3dxbTByV1RPZ0kweUtXanoxYzZjeENrbjFtUm1ubkNnM3F4dFp0ZHRhalJVaWd4N3Q1dnpkTG1ObXhFSmJrbkFQQ3Rid1hrbTVLbVBQY25aZjhqZ29HY09BZ2htOE1adjlRT2o4OHIzYjN3T3hTdFRfamljaTZzNmZwRmJqM3ZrRDY3blV6YnZLdGtaQTZLRlVBWGdJS3VLX1p6Yw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "depression",
-          "keyword": "depression",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "anxiety disorder",
-          "keyword": "anxiety",
-          "related_drugs": [
-            {
-              "slug": "clomipramine",
-              "name": "Clomipramine",
-              "url": "/drugs/clomipramine/"
-            },
-            {
-              "slug": "lormetazepam",
-              "name": "Lormetazepam",
-              "url": "/drugs/lormetazepam/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "neuralgia",
-          "keyword": "neuralgia",
-          "related_drugs": [
-            {
-              "slug": "caffeine",
-              "name": "Caffeine",
-              "url": "/drugs/caffeine/"
-            },
-            {
-              "slug": "prilocaine",
-              "name": "Prilocaine",
-              "url": "/drugs/prilocaine/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "trigeminal neuralgia",
-          "keyword": "trigeminal neuralgia",
-          "related_drugs": [
-            {
-              "slug": "felbamate",
-              "name": "Felbamate",
-              "url": "/drugs/felbamate/"
-            },
-            {
-              "slug": "lamotrigine",
-              "name": "Lamotrigine",
-              "url": "/drugs/lamotrigine/"
-            },
-            {
-              "slug": "phenytoin",
-              "name": "Phenytoin",
-              "url": "/drugs/phenytoin/"
-            },
-            {
-              "slug": "primidone",
-              "name": "Primidone",
-              "url": "/drugs/primidone/"
             }
           ]
         }
@@ -2499,49 +3008,6 @@
       ]
     },
     {
-      "id": "329b0b983fad",
-      "title": "Five ways to beat tennis elbow - Herald Sun",
-      "published": "2026-12-01T18:00:00+00:00",
-      "sources": [
-        {
-          "name": "Herald Sun",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOVJCajRlM2FZWThMWTA2bzU4LXRwc0NKTHo2ejZ3akc4LWdoOTJzTG5VM0tZd05maUh6UlhlcUhJTC02dWh0X2JRbXhjYkdfTVc5T3dERW9oTzA4WjM2cTZRdjRKOWs5ZXFXTmxydmdiWVNMb2JlR29tZ2tqMnNJZTBrU296VjlEZmtDOVRBSmtDbVNwWHl0RTBVb3JSbHpLcExadjZDTFE?oc=5"
-        },
-        {
-          "name": "Gold Coast Bulletin",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTlp3TjRBN2RrM2ozWWl0N3JuOTBzbENSREpwREt1NWhtZXU5U21UQ1R0OXFsMU5UT1FWUUt5aHkyNkJoS2lUckQyWFdlb1JSM0h0VkF2eExneTg5dzI0WUxRNHhCV3NmOGlGaE9uRjl2Ml81eEJlV2huNzl2Y2JsRXI3b1lwQnlJSk9FbndSUkhRaEpkTWU1VjBQdDY0UUdua2c1aUFBS1RPdnFoSGVVR3ZHTQ?oc=5"
-        },
-        {
-          "name": "Herald Sun",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZTJJT2RiZFBvOFNkcUNtbzZjOTZreEdsbUJBUnloSUt4RjRiVnZvSURCLXUzdF8xRUdLZkZxbUlOaWg3dWpJQ3R0UWxKNFN0b3lDNnBKMXdQOW44dlI4eUhWWF9vX016NmpjZ1R3TVJKV2xvU2R2MUE0UXdVb3BTRDZQRi0tNlo2RTdnMzRZdWRmeUx2Yk5oQ3NGaHlleVJ3N1lZNm4zZFlVbk8zRmREREV3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "tendinitis",
-          "keyword": "tennis elbow",
-          "related_drugs": [
-            {
-              "slug": "clopidogrel",
-              "name": "Clopidogrel",
-              "url": "/drugs/clopidogrel/"
-            },
-            {
-              "slug": "dexketoprofen",
-              "name": "Dexketoprofen",
-              "url": "/drugs/dexketoprofen/"
-            },
-            {
-              "slug": "pregabalin",
-              "name": "Pregabalin",
-              "url": "/drugs/pregabalin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "0b7b73f469fb",
       "title": "Five ways to bear tennis elbow - The Cairns Post",
       "published": "2026-12-01T18:00:00+00:00",
@@ -2571,151 +3037,6 @@
               "slug": "pregabalin",
               "name": "Pregabalin",
               "url": "/drugs/pregabalin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "bc23d87c2568",
-      "title": "Five ways to bear tennis elbow - Gold Coast Bulletin",
-      "published": "2026-12-01T18:00:00+00:00",
-      "sources": [
-        {
-          "name": "Gold Coast Bulletin",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSjZ4bWp5U3pyVUJ2d0c0aVhrbXdEVDlwQkNKcmJ3VHFLMzEtWThKMG5UTjJzNTd6ckQ3RHNybnRZMkVGVVI2OV9mcGoxS3M3UzR4UXFTTHQtX0dpb0xsUFZ4SnZ0Rm9GTFpNNnFzTy1FV095d0s1ZmFQdmY3WlNhUTJTeERvZExtY1ZweVY1aTBWZldfb2pjMUJxOThJMkR6TS14R20xNmFLTDJaM3phWmJVNUhNelFJR1hMQg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "tendinitis",
-          "keyword": "tennis elbow",
-          "related_drugs": [
-            {
-              "slug": "clopidogrel",
-              "name": "Clopidogrel",
-              "url": "/drugs/clopidogrel/"
-            },
-            {
-              "slug": "dexketoprofen",
-              "name": "Dexketoprofen",
-              "url": "/drugs/dexketoprofen/"
-            },
-            {
-              "slug": "pregabalin",
-              "name": "Pregabalin",
-              "url": "/drugs/pregabalin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "6c3e8c8c44b6",
-      "title": "What happened to the dentist who died of meningitis after a swimmer's ear diagnosis? - Attack of the Fanboy",
-      "published": "2026-12-01T00:15:00+00:00",
-      "sources": [
-        {
-          "name": "Attack of the Fanboy",
-          "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOVFFyellfUnA3R1ZKZmxlSEE1TFpfSkR3TlJWR0h3SmFLa0xmN04zaTB4bXhaOERxOUY1eDYwRHNYSDlzM21NNURZelBYZm1XRzR0TzRRYnpJUjVmeVNOdTllLXI2U2NRZ0xiemFDVmNmNXNGRncwcG1iMGlvcjJKZXJyeU00M1pHUjZocGVXYk9ObGhHLW1GSUZBTnlRNDlrdk9renYwLTdsaFJtcEsyVldqVDh5YTQwMDg3LUJRdDhPZVRFRDdtbWpJSTlOWTNpdTJnaEFuMUpmWlZzMl80MUYzdk43b05CenlTRDgxV1BNUnVhTnhrc2tkRG8?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "otitis externa",
-          "keyword": "swimmer's ear",
-          "related_drugs": [
-            {
-              "slug": "bacitracin",
-              "name": "Bacitracin",
-              "url": "/drugs/bacitracin/"
-            },
-            {
-              "slug": "doxycycline",
-              "name": "Doxycycline",
-              "url": "/drugs/doxycycline/"
-            },
-            {
-              "slug": "oxytetracycline",
-              "name": "Oxytetracycline",
-              "url": "/drugs/oxytetracycline/"
-            },
-            {
-              "slug": "tobramycin",
-              "name": "Tobramycin",
-              "url": "/drugs/tobramycin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "1cc4b35f3013",
-      "title": "Best Products for Postpartum Hair Loss in 2026",
-      "published": "2026-11-30T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "Healthline",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE42WkJDYjBJZ1JrRnZvQndGNDVKYWoyRjlQZ2llNFNLaE00dzZzODNqakE5QndaZW0zcFJ3NFFQV1l4cGdYTFZDZTJrT0R3VURKSWFyMnpZS1hyN1VxNi1WZlRGZWY0dmdYOFM0eXhOTkRoQjBzZWRDLU5OMVJ4Zw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "alopecia",
-          "keyword": "hair loss",
-          "related_drugs": [
-            {
-              "slug": "bimatoprost",
-              "name": "Bimatoprost",
-              "url": "/drugs/bimatoprost/"
-            },
-            {
-              "slug": "diazoxide",
-              "name": "Diazoxide",
-              "url": "/drugs/diazoxide/"
-            },
-            {
-              "slug": "dorzolamide",
-              "name": "Dorzolamide",
-              "url": "/drugs/dorzolamide/"
-            },
-            {
-              "slug": "moxonidine",
-              "name": "Moxonidine",
-              "url": "/drugs/moxonidine/"
-            },
-            {
-              "slug": "naphazoline",
-              "name": "Naphazoline",
-              "url": "/drugs/naphazoline/"
-            },
-            {
-              "slug": "nicorandil",
-              "name": "Nicorandil",
-              "url": "/drugs/nicorandil/"
-            },
-            {
-              "slug": "olmesartan",
-              "name": "Olmesartan",
-              "url": "/drugs/olmesartan/"
-            },
-            {
-              "slug": "tamsulosin",
-              "name": "Tamsulosin",
-              "url": "/drugs/tamsulosin/"
-            },
-            {
-              "slug": "tenoxicam",
-              "name": "Tenoxicam",
-              "url": "/drugs/tenoxicam/"
-            },
-            {
-              "slug": "terazosin",
-              "name": "Terazosin",
-              "url": "/drugs/terazosin/"
             }
           ]
         }

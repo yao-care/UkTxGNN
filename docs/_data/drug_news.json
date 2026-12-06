@@ -127,6 +127,18 @@
       "count": 4
     }
   ],
+  "/drugs/amikacin/": [
+    {
+      "url": "/news/amikacin/",
+      "title": "Amikacin News",
+      "count": 2
+    },
+    {
+      "url": "/news/typhoid-fever/",
+      "title": "typhoid (typhoid fever) News",
+      "count": 2
+    }
+  ],
   "/drugs/aminophylline/": [
     {
       "url": "/news/aminophylline/",
@@ -211,7 +223,12 @@
     {
       "url": "/news/amylmetacresol/",
       "title": "Amylmetacresol News",
-      "count": 1
+      "count": 5
+    },
+    {
+      "url": "/news/uveitis/",
+      "title": "uveitis News",
+      "count": 4
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
@@ -460,7 +477,7 @@
     {
       "url": "/news/biotin/",
       "title": "Biotin News",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/dyspepsia/",
@@ -840,7 +857,7 @@
     {
       "url": "/news/clopidogrel/",
       "title": "Clopidogrel News",
-      "count": 22
+      "count": 23
     },
     {
       "url": "/news/migraine-disorder/",
@@ -848,14 +865,14 @@
       "count": 10
     },
     {
-      "url": "/news/osteoarthritis/",
-      "title": "arthritis (osteoarthritis) News",
+      "url": "/news/tendinitis/",
+      "title": "tennis elbow (tendinitis) News",
       "count": 6
     },
     {
-      "url": "/news/tendinitis/",
-      "title": "tennis elbow (tendinitis) News",
-      "count": 5
+      "url": "/news/osteoarthritis/",
+      "title": "arthritis (osteoarthritis) News",
+      "count": 6
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -894,7 +911,7 @@
     {
       "url": "/news/cocaine/",
       "title": "Cocaine News",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/anaphylaxis/",
@@ -905,6 +922,11 @@
       "url": "/news/rhinitis/",
       "title": "rhinitis News",
       "count": 2
+    },
+    {
+      "url": "/news/pharyngitis/",
+      "title": "sore throat (pharyngitis) News",
+      "count": 1
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
@@ -964,7 +986,12 @@
     {
       "url": "/news/cycloserine/",
       "title": "Cycloserine News",
-      "count": 2
+      "count": 3
+    },
+    {
+      "url": "/news/pharyngitis/",
+      "title": "sore throat (pharyngitis) News",
+      "count": 1
     },
     {
       "url": "/news/conjunctivitis/",
@@ -986,6 +1013,18 @@
     {
       "url": "/news/brain-aneurysm/",
       "title": "cerebral aneurysm (brain aneurysm) News",
+      "count": 1
+    }
+  ],
+  "/drugs/cysteine/": [
+    {
+      "url": "/news/cysteine/",
+      "title": "Cysteine News",
+      "count": 1
+    },
+    {
+      "url": "/news/pharyngitis/",
+      "title": "sore throat (pharyngitis) News",
       "count": 1
     }
   ],
@@ -1117,7 +1156,7 @@
     {
       "url": "/news/dexketoprofen/",
       "title": "Dexketoprofen News",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/migraine-disorder/",
@@ -1127,7 +1166,7 @@
     {
       "url": "/news/tendinitis/",
       "title": "tennis elbow (tendinitis) News",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/fibromyalgia/",
@@ -1612,12 +1651,12 @@
     {
       "url": "/news/flavoxate/",
       "title": "Flavoxate News",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/peptic-ulcer-disease/",
       "title": "ulcer (peptic ulcer disease) News",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -1779,12 +1818,17 @@
     {
       "url": "/news/hydromorphone/",
       "title": "Hydromorphone News",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/allergic-urticaria/",
       "title": "hives (allergic urticaria) News",
       "count": 7
+    },
+    {
+      "url": "/news/pharyngitis/",
+      "title": "sore throat (pharyngitis) News",
+      "count": 1
     }
   ],
   "/drugs/imipramine/": [
@@ -1820,12 +1864,17 @@
     {
       "url": "/news/ipratropium/",
       "title": "Ipratropium News",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/anaphylaxis/",
       "title": "anaphylactic shock (anaphylaxis) News",
       "count": 2
+    },
+    {
+      "url": "/news/pharyngitis/",
+      "title": "sore throat (pharyngitis) News",
+      "count": 1
     }
   ],
   "/drugs/isocarboxazid/": [
@@ -2097,7 +2146,7 @@
     {
       "url": "/news/meclizine/",
       "title": "Meclizine News",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/allergic-urticaria/",
@@ -2108,6 +2157,11 @@
       "url": "/news/common-cold/",
       "title": "common cold News",
       "count": 2
+    },
+    {
+      "url": "/news/pharyngitis/",
+      "title": "sore throat (pharyngitis) News",
+      "count": 1
     }
   ],
   "/drugs/meloxicam/": [
@@ -2216,6 +2270,11 @@
     {
       "url": "/news/methocarbamol/",
       "title": "Methocarbamol News",
+      "count": 8
+    },
+    {
+      "url": "/news/uveitis/",
+      "title": "uveitis News",
       "count": 4
     },
     {
@@ -2660,12 +2719,12 @@
     {
       "url": "/news/oxybutynin/",
       "title": "Oxybutynin News",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/peptic-ulcer-disease/",
       "title": "ulcer (peptic ulcer disease) News",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/oxytetracycline/": [
@@ -2834,12 +2893,12 @@
     {
       "url": "/news/pirenzepine/",
       "title": "Pirenzepine News",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/peptic-ulcer-disease/",
       "title": "ulcer (peptic ulcer disease) News",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
@@ -2943,7 +3002,7 @@
     {
       "url": "/news/pregabalin/",
       "title": "Pregabalin News",
-      "count": 20
+      "count": 21
     },
     {
       "url": "/news/migraine-disorder/",
@@ -2953,7 +3012,7 @@
     {
       "url": "/news/tendinitis/",
       "title": "tennis elbow (tendinitis) News",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/anxiety-disorder/",
@@ -3256,7 +3315,7 @@
     {
       "url": "/news/salbutamol/",
       "title": "Salbutamol News",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/anaphylaxis/",
@@ -3267,6 +3326,11 @@
       "url": "/news/common-cold/",
       "title": "common cold News",
       "count": 2
+    },
+    {
+      "url": "/news/pharyngitis/",
+      "title": "sore throat (pharyngitis) News",
+      "count": 1
     }
   ],
   "/drugs/sirolimus/": [
@@ -3297,12 +3361,12 @@
     {
       "url": "/news/sucralfate/",
       "title": "Sucralfate News",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/peptic-ulcer-disease/",
       "title": "ulcer (peptic ulcer disease) News",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/sulfapyridine/": [
@@ -3476,12 +3540,17 @@
     {
       "url": "/news/theophylline/",
       "title": "Theophylline News",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/asthma/",
       "title": "asthma News",
       "count": 3
+    },
+    {
+      "url": "/news/pharyngitis/",
+      "title": "sore throat (pharyngitis) News",
+      "count": 1
     },
     {
       "url": "/news/thrombotic-disease/",
@@ -3708,7 +3777,12 @@
     {
       "url": "/news/vancomycin/",
       "title": "Vancomycin News",
-      "count": 1
+      "count": 3
+    },
+    {
+      "url": "/news/typhoid-fever/",
+      "title": "typhoid (typhoid fever) News",
+      "count": 2
     }
   ],
   "/drugs/verapamil/": [

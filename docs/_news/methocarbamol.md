@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Methocarbamol?">
-<strong>Methocarbamol</strong> currently has <strong>4 news articles</strong>, with 10 predicted indications.
+<strong>Methocarbamol</strong> currently has <strong>8 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ This page combines the AI-predicted indications for Methocarbamol with the lates
 <li>panuveitis (disease)</li>
 <li class="indication-matched">anaphylaxis<span class="indication-tag">📰 anaphylactic shock</span></li>
 <li>iris disease</li>
-<li>uveitis</li>
+<li class="indication-matched">uveitis<span class="indication-tag">📰 uveitis</span></li>
 <li>ventricular tachycardia</li>
 <li>food-dependent exercise-induced anaphylaxis</li>
 <li class="indication-matched">conjunctivitis<span class="indication-tag">📰 conjunctivitis</span></li>
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Methocarbamol with the lates
 <p><a href="{{ '/drugs/methocarbamol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (8)
 
 ### [Allergy Drug Pipeline 2026: Top 5 FDA, Clinical Trial Updates in Anaphylaxis, HAE](https://news.google.com/rss/articles/CBMijwFBVV95cUxQMkJYRDJuVjhLaGQ0aFpUMkNKVHBfUHFvYmF0UkN3QUkwTkFvSm1BSXlwWC1YZndpZm9EWU9mT0h6UjFPa1g4eUJhaGRobHJ4bFR4MDdvLS1HT2hBNEhXRTNfWHR3ZVNTSEcxVktSYjZBWV8yRkliOVJuU2NfMTF2WmlrVHU5VVoyaXVuSDJWcw?oc=5)
 
@@ -51,6 +51,36 @@ This page combines the AI-predicted indications for Methocarbamol with the lates
 <span class="news-basis">Link: “anaphylaxis” → predicted indication “anaphylaxis” (L5)</span>
 
 Source: [HCPLive](https://news.google.com/rss/articles/CBMijwFBVV95cUxQMkJYRDJuVjhLaGQ0aFpUMkNKVHBfUHFvYmF0UkN3QUkwTkFvSm1BSXlwWC1YZndpZm9EWU9mT0h6UjFPa1g4eUJhaGRobHJ4bFR4MDdvLS1HT2hBNEhXRTNfWHR3ZVNTSEcxVktSYjZBWV8yRkliOVJuU2NfMTF2WmlrVHU5VVoyaXVuSDJWcw?oc=5)
+
+---
+
+### [FLORetina-ICOOR 2026: When inherited retinal dystrophies mimic uveitis - Ophthalmology Times](https://news.google.com/rss/articles/CBMirgFBVV95cUxObFJZdHFmUXMyV2tGaFhJVHp6dHVRMWkzenJUNE5jNnMwNFZDZUxhcnh4ZUFraWtDeG96UlVhcEV2WjVGblJ4TnBvQVBDQnhPMS11cGlOd3ptYVVBUXlJdUUwSzNoSTVZejk1QThtQjhHT2dSN21RWHZmM0llamw3ZW5HSVUybFduS1J2REF4TnFzd3E5elpHOENyLUIxeXNOc180dzN1WXkySjU2U0E?oc=5)
+
+2026-12-04 <span class="news-indication-tag">uveitis</span>
+
+<span class="news-basis">Link: “uveitis” → predicted indication “uveitis” (L5)</span>
+
+Source: [Ophthalmology Times](https://news.google.com/rss/articles/CBMirgFBVV95cUxObFJZdHFmUXMyV2tGaFhJVHp6dHVRMWkzenJUNE5jNnMwNFZDZUxhcnh4ZUFraWtDeG96UlVhcEV2WjVGblJ4TnBvQVBDQnhPMS11cGlOd3ptYVVBUXlJdUUwSzNoSTVZejk1QThtQjhHT2dSN21RWHZmM0llamw3ZW5HSVUybFduS1J2REF4TnFzd3E5elpHOENyLUIxeXNOc180dzN1WXkySjU2U0E?oc=5)
+
+---
+
+### [PXG Associated with Higher Hazard of Anterior Uveitis Than POAG - Review of Optometry](https://news.google.com/rss/articles/CBMirwFBVV95cUxQYUI1YnVsd2stNzdvQlVacy1YdmFrbEFvVnVBcnpPemV1aGJsbDNsRkRMelYwbUpub2p2azlkSDB6Z1ZIM0xXTXNiLWVBOVkzSlFKWFV0NFNKTmc2eTNGTzBZRVhTQUVIc2NpMGxDbDBFZHFObWZDUFpYQTdSc1k3Y0FWZE1UUWdzaXVVblBINTV6NmNmTGRXVnYwa2ppQkUxaEZVbFdXT05DQzkwQXZr?oc=5)
+
+2026-12-03 <span class="news-indication-tag">uveitis</span>
+
+<span class="news-basis">Link: “uveitis” → predicted indication “uveitis” (L5)</span>
+
+Source: [Review of Optometry](https://news.google.com/rss/articles/CBMirwFBVV95cUxQYUI1YnVsd2stNzdvQlVacy1YdmFrbEFvVnVBcnpPemV1aGJsbDNsRkRMelYwbUpub2p2azlkSDB6Z1ZIM0xXTXNiLWVBOVkzSlFKWFV0NFNKTmc2eTNGTzBZRVhTQUVIc2NpMGxDbDBFZHFObWZDUFpYQTdSc1k3Y0FWZE1UUWdzaXVVblBINTV6NmNmTGRXVnYwa2ppQkUxaEZVbFdXT05DQzkwQXZr?oc=5)
+
+---
+
+### [FLORetina-ICOOR 2026: Brepocitinib and advanced imaging outcomes in noninfectious uveitis - Ophthalmology Times](https://news.google.com/rss/articles/CBMiogFBVV95cUxQYWtaUVg1U3pFZHo3MXk3TXZtRFpLMWN5bEZ1S0N4bmI1N1dPMVE1M1hPNXp2bkM1RlJFM0ZTZmdheHNpSnl3TVdqeVB5RnRpeFo1RVZPb2V2SWJ2YlZQZ2szb2NyM1Z6eW9EZnUwb01sU3JMNGZ3RzdHSk9abDhCMEYwcGtLLWF5LVBPZ280QjI3bHlhSTZXQTAzV3paZWxIclE?oc=5)
+
+2026-12-03 <span class="news-indication-tag">uveitis</span>
+
+<span class="news-basis">Link: “uveitis” → predicted indication “uveitis” (L5)</span>
+
+Source: [Ophthalmology Times](https://news.google.com/rss/articles/CBMiogFBVV95cUxQYWtaUVg1U3pFZHo3MXk3TXZtRFpLMWN5bEZ1S0N4bmI1N1dPMVE1M1hPNXp2bkM1RlJFM0ZTZmdheHNpSnl3TVdqeVB5RnRpeFo1RVZPb2V2SWJ2YlZQZ2szb2NyM1Z6eW9EZnUwb01sU3JMNGZ3RzdHSk9abDhCMEYwcGtLLWF5LVBPZ280QjI3bHlhSTZXQTAzV3paZWxIclE?oc=5)
 
 ---
 
@@ -71,6 +101,16 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMinwFBVV95cUxOQUR6bk
 <span class="news-basis">Link: “irritable bowel syndrome” → predicted indication “irritable bowel syndrome” (L5)</span>
 
 Source: [EMJ](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcXpKWmk5Z09FR2lmMnJNS3IzY2s5UlZsLXRUV2c2V0JJRkotU3g2cmxhUmRwNmdsYWYxVnJFMTFHNXJ1Q1Y5SFM0UVJlcGo1MTU3WURpX3NvLUJ2RnJPb1NTQlVEMjNGeklaNXdWcjJfZldHV2dZMEhiOS1OSUIzcm0xRE15OGg1Ql9QSS1rQXA1X29MdHVPanltZjF0UEpTNHdyZEl2dkp5d3hfT25GdW93Q2J3RUhJYXByWGtoZTZQWWJqbHRTNw?oc=5)
+
+---
+
+### [Growth in the Anterior Uveitis Market Driven by Increasing Applications and Rising Demand](https://news.google.com/rss/articles/CBMimgFBVV95cUxPZDNGc01uZjVuNkNPZWhnXy1jekpuTV83djZ5QjJyQmF6MUZmRUNRQ1N2S1kyQTd5OXo2d2FxSkZ4emk0a1FqeWluOGk1SDZVQjlTZnQtbmZibVc1VjhiSHdBa2tHQ3o2Y0JpLXN5SDdGTkpmSEdtMHJIQXRiNWJ5UWVWd3cyc245eG5Tcks4WnBBZ2M5bVlwRmd3?oc=5)
+
+2026-12-01 <span class="news-indication-tag">uveitis</span>
+
+<span class="news-basis">Link: “uveitis” → predicted indication “uveitis” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimgFBVV95cUxPZDNGc01uZjVuNkNPZWhnXy1jekpuTV83djZ5QjJyQmF6MUZmRUNRQ1N2S1kyQTd5OXo2d2FxSkZ4emk0a1FqeWluOGk1SDZVQjlTZnQtbmZibVc1VjhiSHdBa2tHQ3o2Y0JpLXN5SDdGTkpmSEdtMHJIQXRiNWJ5UWVWd3cyc245eG5Tcks4WnBBZ2M5bVlwRmd3?oc=5)
 
 ---
 

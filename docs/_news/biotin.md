@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Biotin. 2 predicted indications."
 permalink: /news/biotin/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-06
 ---
 
 # Biotin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Biotin?">
-<strong>Biotin</strong> currently has <strong>2 news articles</strong>, with 2 predicted indications.
+<strong>Biotin</strong> currently has <strong>3 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ This page combines the AI-predicted indications for Biotin with the latest healt
 <p><a href="{{ '/drugs/biotin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Why Dermatologists Say Biotin Is Not the Hair Growth Solution Most People Think It Is - Trend Hunter](https://news.google.com/rss/articles/CBMitAFBVV95cUxQakk1RHI0Z3VVbTNCRXNRV19PRkJoLTBXTXF5bjAwVkNIZmctQlkzbXdKeE5tWjRiS2ZnVDVmLUVQVGVUOW50c2dka0h6VG5sWUpOd0lNMndiSkZ5aUd3czh5UjJCY01iRlhXajI3azZGT0tJcVplOUZxcl9NNzNLcC1tcGdfNUNCSVdqbWl0NnlTX2gyM185Mzlad28tbVlJQlROUmtJTk5OYjBhaEZGYkRKYXc?oc=5)
+
+2026-12-05 <span class="news-drug-tag">Biotin</span>
+
+<span class="news-basis">Link: “biotin” → the news mentions this drug</span>
+
+Source: [Trend Hunter](https://news.google.com/rss/articles/CBMitAFBVV95cUxQakk1RHI0Z3VVbTNCRXNRV19PRkJoLTBXTXF5bjAwVkNIZmctQlkzbXdKeE5tWjRiS2ZnVDVmLUVQVGVUOW50c2dka0h6VG5sWUpOd0lNMndiSkZ5aUd3czh5UjJCY01iRlhXajI3azZGT0tJcVplOUZxcl9NNzNLcC1tcGdfNUNCSVdqbWl0NnlTX2gyM185Mzlad28tbVlJQlROUmtJTk5OYjBhaEZGYkRKYXc?oc=5)
+
+---
 
 ### [Health Talk: Persimmon-Related Obstruction Can Be Mistaken for Indigestion](https://news.google.com/rss/articles/CBMiWEFVX3lxTE56WVBlYzFsVW5tYkVtNngwa0VnRjNvcjhidEpIOG5rYmF6ZGlVYnRlQi1kTGViX280ekZQbnFMTnJsUjdXV3RPeWo0dlBUZHNBVU5iQ2ZLWjU?oc=5)
 
