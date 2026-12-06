@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Imipramine. 7 predicted indications."
 permalink: /news/imipramine/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Imipramine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Imipramine?">
-<strong>Imipramine</strong> currently has <strong>6 news articles</strong>, with 7 predicted indications.
+<strong>Imipramine</strong> currently has <strong>7 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Imipramine with the latest h
 <p><a href="{{ '/drugs/imipramine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (7)
+
+### [Anti-anxiety drug prescribed to millions is ‘far from safe’ warns pharmacist - Cambridge News](https://news.google.com/rss/articles/CBMilgFBVV95cUxNTnA0Y0lCcENneXRobFh5VWFTS3FkYmpTeXItY05XRkFXV1N3YlNKcXFMaHVQQ2lUNlV3R2Y1T3ZEWGtMZl9hT3RqY2dMVnJURDRZeVNiNmExdlhpN2hfZ21rNGlVMi1ZbVVHMThBS0FwOG4xWGRIZGdSbjhqTzJCN1dmWHJEalhlSHVUZDZCZ0RLNW5WOUE?oc=5)
+
+2026-12-05 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [Cambridge News](https://news.google.com/rss/articles/CBMilgFBVV95cUxNTnA0Y0lCcENneXRobFh5VWFTS3FkYmpTeXItY05XRkFXV1N3YlNKcXFMaHVQQ2lUNlV3R2Y1T3ZEWGtMZl9hT3RqY2dMVnJURDRZeVNiNmExdlhpN2hfZ21rNGlVMi1ZbVVHMThBS0FwOG4xWGRIZGdSbjhqTzJCN1dmWHJEalhlSHVUZDZCZ0RLNW5WOUE?oc=5) · [Leeds Live](https://news.google.com/rss/articles/CBMimgFBVV95cUxQX0lkbFJPSml0LUI0TzNKLXgzSHJ6ZGJ2ZmRXcmRxcnVSbUN2SUFhOHJHWkVFd012R3BMdVpNY1JVZ1JvcDUtT2dlWG9YdW03VF9YakJOZkMwMFMzS3A1V3FDU083NFN0QUZqWnNFZG9vRjJEOXRzNUJMUnBDX2lWeGFfNl8zZk04MUN4OW9MYVNhWExWakVqeENB?oc=5)
+
+---
 
 ### [Anxiety attack? No. She was having a heart attack at age 31](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9SYkc3dmR4MXBDc2dhZk9LdkVhcGFuWEotVkt3ZEdRaXp4QmFKM1puQU1SNkpBeDRnNmVWQmFDN0Q4enF4SXhGbm1FRWpXYWx0ZUVBY3NKNXF4M0RKZW1yNnRoV2pwUQ?oc=5)
 

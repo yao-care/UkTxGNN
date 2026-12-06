@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Pregabalin?">
-<strong>Pregabalin</strong> currently has <strong>21 news articles</strong>, with 6 predicted indications.
+<strong>Pregabalin</strong> currently has <strong>29 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,37 @@ This page combines the AI-predicted indications for Pregabalin with the latest h
 <p><a href="{{ '/drugs/pregabalin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (21)
+## Related News (29)
+
+### [Zavegepant Safety Appears Similar Across Dosing Frequencies in Migraine Trial Analysis](https://news.google.com/rss/articles/CBMisAFBVV95cUxQdlJzdnFDbmdLdGhsS0YzWjgwR05UWWhQMkR6cFZhU0xBaDFrTV83a1AzOHk3TGJpTXhCVzlSeUp5dWpReS0waDdHdVNudkhpZ1lJMmRqaHFtQ014R2hwSnpMRS0zOTdfODM1UDl4OVZwc3hjbnpmMVE5dWFhU1FlRThYbGJqSEFNUVZpV1o1eFBsLTNtck5rNnN1bEo3R0JIc0U4SGo5U2gtanZEQzB1TA?oc=5)
+
+2026-12-06 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMisAFBVV95cUxQdlJzdnFDbmdLdGhsS0YzWjgwR05UWWhQMkR6cFZhU0xBaDFrTV83a1AzOHk3TGJpTXhCVzlSeUp5dWpReS0waDdHdVNudkhpZ1lJMmRqaHFtQ014R2hwSnpMRS0zOTdfODM1UDl4OVZwc3hjbnpmMVE5dWFhU1FlRThYbGJqSEFNUVZpV1o1eFBsLTNtck5rNnN1bEo3R0JIc0U4SGo5U2gtanZEQzB1TA?oc=5)
+
+---
+
+### [Anti-anxiety drug prescribed to millions is ‘far from safe’ warns pharmacist - Cambridge News](https://news.google.com/rss/articles/CBMilgFBVV95cUxNTnA0Y0lCcENneXRobFh5VWFTS3FkYmpTeXItY05XRkFXV1N3YlNKcXFMaHVQQ2lUNlV3R2Y1T3ZEWGtMZl9hT3RqY2dMVnJURDRZeVNiNmExdlhpN2hfZ21rNGlVMi1ZbVVHMThBS0FwOG4xWGRIZGdSbjhqTzJCN1dmWHJEalhlSHVUZDZCZ0RLNW5WOUE?oc=5)
+
+2026-12-05 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [Cambridge News](https://news.google.com/rss/articles/CBMilgFBVV95cUxNTnA0Y0lCcENneXRobFh5VWFTS3FkYmpTeXItY05XRkFXV1N3YlNKcXFMaHVQQ2lUNlV3R2Y1T3ZEWGtMZl9hT3RqY2dMVnJURDRZeVNiNmExdlhpN2hfZ21rNGlVMi1ZbVVHMThBS0FwOG4xWGRIZGdSbjhqTzJCN1dmWHJEalhlSHVUZDZCZ0RLNW5WOUE?oc=5) · [Leeds Live](https://news.google.com/rss/articles/CBMimgFBVV95cUxQX0lkbFJPSml0LUI0TzNKLXgzSHJ6ZGJ2ZmRXcmRxcnVSbUN2SUFhOHJHWkVFd012R3BMdVpNY1JVZ1JvcDUtT2dlWG9YdW03VF9YakJOZkMwMFMzS3A1V3FDU083NFN0QUZqWnNFZG9vRjJEOXRzNUJMUnBDX2lWeGFfNl8zZk04MUN4OW9MYVNhWExWakVqeENB?oc=5)
+
+---
+
+### [Pharmacist issues ‘far from safe’ warning for anyone on pregabalin - The Mirror](https://news.google.com/rss/articles/CBMihwFBVV95cUxQM2RsMkVIZERxaDNVNzd6cHRwd2UtZUYwX0lmOFdZX2lMS1BKczNLM0hKN0hwY0JuUjBFYzQ2c19veWRISm1BaWE1ZXVST0RYTi1rUVpmLTY0VTFSV0l0TnhscmtEVG13SVRoQm9WMzdFbkttaExJTHRhd2pWelBta2ZNX1NUNDDSAYwBQVVfeXFMT0NJYzA4R1EzcHdxeURfVXU4bWhZQ1UyVmZ3ZkJzSjZxYnpHLXRuN0puMTNwVDhVTmY2LW1xQ2JDajdIM1ZmTEIzV01PUWtyVmtXQVprR3hYREV6bG9MRy0xNzZ4N1RGdGRsY1NFcll1WmtfQ21nUHdmeFVBLVlYZUs1QmZlTzVLSVRhREg?oc=5)
+
+2026-12-05 <span class="news-drug-tag">Pregabalin</span>
+
+<span class="news-basis">Link: “pregabalin” → the news mentions this drug</span>
+
+Source: [The Mirror](https://news.google.com/rss/articles/CBMihwFBVV95cUxQM2RsMkVIZERxaDNVNzd6cHRwd2UtZUYwX0lmOFdZX2lMS1BKczNLM0hKN0hwY0JuUjBFYzQ2c19veWRISm1BaWE1ZXVST0RYTi1rUVpmLTY0VTFSV0l0TnhscmtEVG13SVRoQm9WMzdFbkttaExJTHRhd2pWelBta2ZNX1NUNDDSAYwBQVVfeXFMT0NJYzA4R1EzcHdxeURfVXU4bWhZQ1UyVmZ3ZkJzSjZxYnpHLXRuN0puMTNwVDhVTmY2LW1xQ2JDajdIM1ZmTEIzV01PUWtyVmtXQVprR3hYREV6bG9MRy0xNzZ4N1RGdGRsY1NFcll1WmtfQ21nUHdmeFVBLVlYZUs1QmZlTzVLSVRhREg?oc=5)
+
+---
 
 ### [This Coach Rested Tendinitis for Months and It Came Right Back. What Finally Fixed It Was the Opposite of Rest (5 Slow Movements) - BoxLife Magazine](https://news.google.com/rss/articles/CBMidkFVX3lxTE1jX3VoT0pOMDByc002aTZaVEpCWnZtNHVMQ05CUE1pb25vVmJoZ2F3TjNzOGhnbGhSanVDQlNXLUpBNHNfaDJ4Vmw0clRZRjEyXzhZb2VULU41czZ0ZHNCaXg0TlEwbE8wb3U1YmVwYlN4SGNOa2c?oc=5)
 
@@ -47,6 +77,26 @@ This page combines the AI-predicted indications for Pregabalin with the latest h
 <span class="news-basis">Link: “tendinitis” → predicted indication “tendinitis” (L5)</span>
 
 Source: [BoxLife Magazine](https://news.google.com/rss/articles/CBMidkFVX3lxTE1jX3VoT0pOMDByc002aTZaVEpCWnZtNHVMQ05CUE1pb25vVmJoZ2F3TjNzOGhnbGhSanVDQlNXLUpBNHNfaDJ4Vmw0clRZRjEyXzhZb2VULU41czZ0ZHNCaXg0TlEwbE8wb3U1YmVwYlN4SGNOa2c?oc=5)
+
+---
+
+### [App-Based Biofeedback Reduces Migraine Days, Norwegian Trial Finds - News and Statistics](https://news.google.com/rss/articles/CBMinwFBVV95cUxQcTIySWtNdTAtemhwYTJrZ1pqWnFTcjR5emxmcmRBZU9GM1NDVVo1V1paQ2NPU0xsMzRlMGNuQjd1UHNWVXJCQ1JBWDR4YU9SbTVqZXdVUGdyMWpIRVRlclI3NWY3SHZXUUM3cGJDbnkzZ0pGc2tkZUprVTdKMXNaV3hUN01uRVppRTMzZHJlaE42SW9aaE1maWhoejdDVjQ?oc=5)
+
+2026-12-05 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [IndexBox](https://news.google.com/rss/articles/CBMinwFBVV95cUxQcTIySWtNdTAtemhwYTJrZ1pqWnFTcjR5emxmcmRBZU9GM1NDVVo1V1paQ2NPU0xsMzRlMGNuQjd1UHNWVXJCQ1JBWDR4YU9SbTVqZXdVUGdyMWpIRVRlclI3NWY3SHZXUUM3cGJDbnkzZ0pGc2tkZUprVTdKMXNaV3hUN01uRVppRTMzZHJlaE42SW9aaE1maWhoejdDVjQ?oc=5)
+
+---
+
+### [Dr Abir Lal Nath Announces Free Botox Treatment for Migraine, Facial Spasm Patients at AGMC - Northeast Today](https://news.google.com/rss/articles/CBMixgFBVV95cUxOR1VvemRQaGxfNlBKWE9Mem8wcENwb0xUYzF6Q205OENrT3NoeXpGbUh0QmtLU1dMckZ2Y19ZeHRvNERERHJMekdmQXpCZS0wZGNobzNGRU9tZVZwV1I5bHVYcWJwUmRYVWdENHllUzlSdkpRaG5WU0pSUHg4SnlrdDNNMTJ6YzdZZjlBQWZxX0VUbkQwQmVtdGFNeFlYVzB5TG5HZXlMMXgtaUFCYjZ0VE5ISU5aY3pzaU5HS1Y1MVlKclBrenc?oc=5)
+
+2026-12-05 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Northeast Today](https://news.google.com/rss/articles/CBMixgFBVV95cUxOR1VvemRQaGxfNlBKWE9Mem8wcENwb0xUYzF6Q205OENrT3NoeXpGbUh0QmtLU1dMckZ2Y19ZeHRvNERERHJMekdmQXpCZS0wZGNobzNGRU9tZVZwV1I5bHVYcWJwUmRYVWdENHllUzlSdkpRaG5WU0pSUHg4SnlrdDNNMTJ6YzdZZjlBQWZxX0VUbkQwQmVtdGFNeFlYVzB5TG5HZXlMMXgtaUFCYjZ0VE5ISU5aY3pzaU5HS1Y1MVlKclBrenc?oc=5)
 
 ---
 
@@ -60,6 +110,16 @@ Source: [Yahoo Sports](https://news.google.com/rss/articles/CBMikwFBVV95cUxOVDdy
 
 ---
 
+### [Can your practice afford to keep Botox on hand for chronic migraine?](https://news.google.com/rss/articles/CBMivgFBVV95cUxNLTRBb3UxN1NoMFRKLWF4YnhaTmcwZFhMSTZLWDRlRjNUc09Tckh4Q0w5eWhZRks5TG4xMUw2S1dYN0hlZ3lza0lwY3cyV1VzQk11ZTlIOVN5a1ZwZHFPNmpLQzM1eTdxeEJBQzdWTDI5MFdWRWlPTUJtVGoyYVZZckxNUDJ3QmMzYWFKTjh0YjQyQXFnWjRjVTRYNVlVdTdBNUNaSmpnblVyY2xTa1ZaRmE2VmZ4aVZLMGV5REFR?oc=5)
+
+2026-12-05 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [MDLinx](https://news.google.com/rss/articles/CBMivgFBVV95cUxNLTRBb3UxN1NoMFRKLWF4YnhaTmcwZFhMSTZLWDRlRjNUc09Tckh4Q0w5eWhZRks5TG4xMUw2S1dYN0hlZ3lza0lwY3cyV1VzQk11ZTlIOVN5a1ZwZHFPNmpLQzM1eTdxeEJBQzdWTDI5MFdWRWlPTUJtVGoyYVZZckxNUDJ3QmMzYWFKTjh0YjQyQXFnWjRjVTRYNVlVdTdBNUNaSmpnblVyY2xTa1ZaRmE2VmZ4aVZLMGV5REFR?oc=5)
+
+---
+
 ### [Warriors' Gui Santos nearing return after left knee soreness, tendinitis - NBC Sports Bay Area & California](https://news.google.com/rss/articles/CBMitgFBVV95cUxQOF9BRGRBM3kzUWtFUWlCcURjWnpPOV9RQTJxYmVnek5SbVN6OTRxSmpVeEo5TEstaFZ6c2k1RF9sYTBqMHVDSkZIZkgySTVfeklzNkNzeEw2Ulkyemdjeng4RDFGVHFWVUFHV2tDVW5NVVZUeDJsRkpHcTB4cFp1Ulg0bjVjalFKdDR3aWZsUW5fS2Ntam9iMHduUFdEaFZBZGc3ckNGQWhEUlozSzFxWmh1R3pkUdIBvgFBVV95cUxNSTVrc3F3b0t5RWtDd3doS0NfODZyUER4dmZfVmZrcEdWcEcyTTBxZ1dIeE82QkREZzdkaGVkSUwzejQxUlc5WTJJdWFMckxsc1FmS2FGajRpNC0zeDBzOTJWOTBPNHlVUEZxcWgyeEVUOEtlSENtVlFrbGtYRVc4YWJYc19qalJjUDhjLU1GZTJ5a3VuQ1ROQzhtWG9VWUxsampxRTAyUDRkTjlpRi1rVTdNYmJ6MW1RM0lNYnZn?oc=5)
 
 2026-12-04 <span class="news-indication-tag">tendinitis</span>
@@ -70,13 +130,23 @@ Source: [NBC Sports Bay Area & California](https://news.google.com/rss/articles/
 
 ---
 
-### [American Headache Society Launches “Just Ask” Campaign to Empower Clinicians to Start the Conversation About Migraine - Business Wire](https://news.google.com/rss/articles/CBMiggJBVV95cUxPQTFBaFROSVhEZmlva1VFVHRLRThtaG9PS2hoTTFfYTVOMnI2Mk9kTjBKWElQdkxQcUsyM0gtckdFLVR6cXROb01uRXFyT2RTMEthdk1HY2NYYnNJc1FLaTM2Smt0cHMyNDd0c3ZCNmdnN0VfNkZEZHNMWnVVUlkwT3hBQzFiX2c0UHRyXzNlNm1LT2llWGFNV3h6eDZoSEtZejgxdjhVVDFjOGpGS0FiM2FDM1A5WTc5MnZMZ3RHU1RQdlU4U2hFR1Fhd3lScVhkdUc1YVpPYmRnQ1RGVkItT0FhYzVETE9ENTBwUWZWSlVkcnNRNEVwWjRLS0N4d01OT0E?oc=5)
+### [What Is Behind AbbVie (NYSE:ABBV) Edging Up 1.09% After Positive Phase 3 UBRELVY Menstrual Migraine Data?](https://news.google.com/rss/articles/CBMizwFBVV95cUxOWFhYWjNHOFdLcmlCSXkyRUIweVNfSVYtM0sxMndGWndmS0otNXN0c0kzcW8zb3NIMWFzUDJiRnlobDNTMXVRTk1BZjU2M0o1RzVTNE1qcGx1NWEyazJVU1VZMFJqRWJlMGQ0Sjg4dWJ4Q0dEUEx4R0g1Mklzd2Voa0syOWpNXzRRTUhYUkZoUXFkZUlPcVQ1OEh0NGc1UUFMTi1xbmVtckFUTHVwbzBKR0ZMZGhQOHNSRFZRaktjeEpvTnZvejlSWmlyUU1RNE0?oc=5)
 
 2026-12-04 <span class="news-indication-tag">migraine</span>
 
 <span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
 
-Source: [Business Wire](https://news.google.com/rss/articles/CBMiggJBVV95cUxPQTFBaFROSVhEZmlva1VFVHRLRThtaG9PS2hoTTFfYTVOMnI2Mk9kTjBKWElQdkxQcUsyM0gtckdFLVR6cXROb01uRXFyT2RTMEthdk1HY2NYYnNJc1FLaTM2Smt0cHMyNDd0c3ZCNmdnN0VfNkZEZHNMWnVVUlkwT3hBQzFiX2c0UHRyXzNlNm1LT2llWGFNV3h6eDZoSEtZejgxdjhVVDFjOGpGS0FiM2FDM1A5WTc5MnZMZ3RHU1RQdlU4U2hFR1Fhd3lScVhkdUc1YVpPYmRnQ1RGVkItT0FhYzVETE9ENTBwUWZWSlVkcnNRNEVwWjRLS0N4d01OT0E?oc=5)
+Source: [kalkine.ca](https://news.google.com/rss/articles/CBMizwFBVV95cUxOWFhYWjNHOFdLcmlCSXkyRUIweVNfSVYtM0sxMndGWndmS0otNXN0c0kzcW8zb3NIMWFzUDJiRnlobDNTMXVRTk1BZjU2M0o1RzVTNE1qcGx1NWEyazJVU1VZMFJqRWJlMGQ0Sjg4dWJ4Q0dEUEx4R0g1Mklzd2Voa0syOWpNXzRRTUhYUkZoUXFkZUlPcVQ1OEh0NGc1UUFMTi1xbmVtckFUTHVwbzBKR0ZMZGhQOHNSRFZRaktjeEpvTnZvejlSWmlyUU1RNE0?oc=5)
+
+---
+
+### [American Headache Society Launches “Just Ask” Campaign to Empower Clinicians to Start the Conversation About Migraine - The Joplin Globe](https://news.google.com/rss/articles/CBMiswJBVV95cUxOSUdORGY1SWRCY0FoQkxMUWVWRk53SlM1dUJjbzVBNE1fZ1R3RGZvRkVMTkpadTVvcC1wb2FGblFmVVduVnVzdTBvdXlNdHBETzNVaHRtMWZFM0RpVVBLdlUwWWloOEF6TEpVRVZ6YXBJVXlSdlRJNHVrRWJ3NDBCSXItbnRHaFJpM1JpeXczUFlMYXBMWk5QczJQUGFUa3YwdWNYY3E1aUVtVjhDckxnblRYQlVTRUIyNEFLcDFLNzZtamRNcEg3eVp5OWpYcjNQTnB2UmRhdkNUMVl0VDljNXU1R2w4WmJFMHlNbWluOFpIY1B5aDFTMFAwNTByenpWUkhfM0twX2p0LWdILU03VWFtUVRFNDNhanRJazRCenp4N3RqeVJFX3BWVzJwMjB6QzFB?oc=5)
+
+2026-12-04 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [The Joplin Globe](https://news.google.com/rss/articles/CBMiswJBVV95cUxOSUdORGY1SWRCY0FoQkxMUWVWRk53SlM1dUJjbzVBNE1fZ1R3RGZvRkVMTkpadTVvcC1wb2FGblFmVVduVnVzdTBvdXlNdHBETzNVaHRtMWZFM0RpVVBLdlUwWWloOEF6TEpVRVZ6YXBJVXlSdlRJNHVrRWJ3NDBCSXItbnRHaFJpM1JpeXczUFlMYXBMWk5QczJQUGFUa3YwdWNYY3E1aUVtVjhDckxnblRYQlVTRUIyNEFLcDFLNzZtamRNcEg3eVp5OWpYcjNQTnB2UmRhdkNUMVl0VDljNXU1R2w4WmJFMHlNbWluOFpIY1B5aDFTMFAwNTByenpWUkhfM0twX2p0LWdILU03VWFtUVRFNDNhanRJazRCenp4N3RqeVJFX3BWVzJwMjB6QzFB?oc=5) · [Business Wire](https://news.google.com/rss/articles/CBMiggJBVV95cUxPQTFBaFROSVhEZmlva1VFVHRLRThtaG9PS2hoTTFfYTVOMnI2Mk9kTjBKWElQdkxQcUsyM0gtckdFLVR6cXROb01uRXFyT2RTMEthdk1HY2NYYnNJc1FLaTM2Smt0cHMyNDd0c3ZCNmdnN0VfNkZEZHNMWnVVUlkwT3hBQzFiX2c0UHRyXzNlNm1LT2llWGFNV3h6eDZoSEtZejgxdjhVVDFjOGpGS0FiM2FDM1A5WTc5MnZMZ3RHU1RQdlU4U2hFR1Fhd3lScVhkdUc1YVpPYmRnQ1RGVkItT0FhYzVETE9ENTBwUWZWSlVkcnNRNEVwWjRLS0N4d01OT0E?oc=5)
 
 ---
 
@@ -87,6 +157,16 @@ Source: [Business Wire](https://news.google.com/rss/articles/CBMiggJBVV95cUxPQTF
 <span class="news-basis">Link: “anxiety” → original (approved) indication</span>
 
 Source: [www.heart.org](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9SYkc3dmR4MXBDc2dhZk9LdkVhcGFuWEotVkt3ZEdRaXp4QmFKM1puQU1SNkpBeDRnNmVWQmFDN0Q4enF4SXhGbm1FRWpXYWx0ZUVBY3NKNXF4M0RKZW1yNnRoV2pwUQ?oc=5)
+
+---
+
+### [Beyond triptans: Rethinking migraine rescue therapy in patients with vascular disease](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMGNKWkxBbVRicnpJaFBXUmlCMms4elBfVUxkYnh1RnpOWkhYODg0ZlhtVkJlSTB2VHVHRzBscXd6TGNGaTRwRzgzRDNSbWZnSEsyZVlqa2dYbkpDRVhxMTJkMF85b1prTjkwYllJTFpSWk9Mb1VOemhGQklvbWdyYzFCTmRQbXlsSjdFb2RiUURFRnJqNWxXUWRVYXdwS2hXMG1nVzRoLTVYa2lLMnZjR3JNWHZZTUZrR3hTZ0R3TlJFa0tjZkZhLTNCdkVmNnE1VmQ4cQ?oc=5)
+
+2026-12-04 <span class="news-indication-tag">migraine</span> <span class="news-indication-tag">vascular disease</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [MDLinx](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMGNKWkxBbVRicnpJaFBXUmlCMms4elBfVUxkYnh1RnpOWkhYODg0ZlhtVkJlSTB2VHVHRzBscXd6TGNGaTRwRzgzRDNSbWZnSEsyZVlqa2dYbkpDRVhxMTJkMF85b1prTjkwYllJTFpSWk9Mb1VOemhGQklvbWdyYzFCTmRQbXlsSjdFb2RiUURFRnJqNWxXUWRVYXdwS2hXMG1nVzRoLTVYa2lLMnZjR3JNWHZZTUZrR3hTZ0R3TlJFa0tjZkZhLTNCdkVmNnE1VmQ4cQ?oc=5)
 
 ---
 

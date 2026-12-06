@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Mercaptopurine. 8 predicted indications."
 permalink: /news/mercaptopurine/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Mercaptopurine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Mercaptopurine?">
-<strong>Mercaptopurine</strong> currently has <strong>11 news articles</strong>, with 8 predicted indications.
+<strong>Mercaptopurine</strong> currently has <strong>12 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ This page combines the AI-predicted indications for Mercaptopurine with the late
 <p><a href="{{ '/drugs/mercaptopurine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (12)
 
 ### [Patient-Reported Outcomes Support Lurbinectedin/Atezolizumab in ES-SCLC](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUGFzSlQ3c1B6amdoNzBwZG50VVhUazRQbzZ5U3BJWHNfbVhWYnRyOGMwRGVqZUVSZUR6dzhqaWo2cWI4MEViMHl5VGhSelZEdWhLdk80aTdRWHlLVHBxaTRtVHNmREQwdkVZbTQ4M0YybFQwaFdQUE1OOEktTURMRExPQXBHWXRwZjZ1dzJZRjJXaDVGNFhVVGNHbi0yYS1ZdlFpenVWUXczdw?oc=5)
 
@@ -49,6 +49,16 @@ This page combines the AI-predicted indications for Mercaptopurine with the late
 <span class="news-basis">Link: “SCLC” → predicted indication “small cell lung carcinoma” (L5)</span>
 
 Source: [CancerNetwork](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUGFzSlQ3c1B6amdoNzBwZG50VVhUazRQbzZ5U3BJWHNfbVhWYnRyOGMwRGVqZUVSZUR6dzhqaWo2cWI4MEViMHl5VGhSelZEdWhLdk80aTdRWHlLVHBxaTRtVHNmREQwdkVZbTQ4M0YybFQwaFdQUE1OOEktTURMRExPQXBHWXRwZjZ1dzJZRjJXaDVGNFhVVGNHbi0yYS1ZdlFpenVWUXczdw?oc=5)
+
+---
+
+### [NICE Recommends New At-Home Treatment Option for Acute Myeloid Leukaemia Patients - National Health Executive](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbURMYzkyLXRITXVXNUdqR3hUZ19PRzRkOFJ0NDFMTWNKTTN6MWUwdk1JdlJGUzhpa0pIQ3VfcDFTUG1TME0tMjU1djBNVGMyUy1aMjQyY0ZYejBONTgyb1gtcDZXV0JDaXdnWmk4b2VRRTkzWEtCVVQzUUpXWmF0U0M5WGRTVjlWbWZiaHFaNEo3LWNJUlRhZ25URDlyQW1OZ2VlM0RaV1JYeWMyb1hKYTRqUGZwdHhBUGQtVmhZaDU?oc=5)
+
+2026-12-04 <span class="news-indication-tag">leukaemia</span> <span class="news-indication-tag">myeloid leukaemia</span>
+
+<span class="news-basis">Link: “myeloid leukaemia” → predicted indication “myeloid leukemia” (L3)</span>
+
+Source: [National Health Executive](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbURMYzkyLXRITXVXNUdqR3hUZ19PRzRkOFJ0NDFMTWNKTTN6MWUwdk1JdlJGUzhpa0pIQ3VfcDFTUG1TME0tMjU1djBNVGMyUy1aMjQyY0ZYejBONTgyb1gtcDZXV0JDaXdnWmk4b2VRRTkzWEtCVVQzUUpXWmF0U0M5WGRTVjlWbWZiaHFaNEo3LWNJUlRhZ25URDlyQW1OZ2VlM0RaV1JYeWMyb1hKYTRqUGZwdHhBUGQtVmhZaDU?oc=5)
 
 ---
 

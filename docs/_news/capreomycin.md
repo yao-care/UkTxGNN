@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Capreomycin?">
-<strong>Capreomycin</strong> currently has <strong>21 news articles</strong>, with 9 predicted indications.
+<strong>Capreomycin</strong> currently has <strong>25 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Capreomycin with the latest 
 <p><a href="{{ '/drugs/capreomycin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (21)
+## Related News (25)
+
+### [Hundreds of people have to take prophylactic antibiotics to prevent meningococcal disease, raising concerns about the risk of infection.](https://news.google.com/rss/articles/CBMitAFBVV95cUxNb0NSaF9pSU1jTjZKXzFWSWtXQXJVYUFIbUVpSmFMQ29LVTJBQlhSZFctU0xFSF9RYzlfZDFqYV9tS2t1aXJDSnRFa1hreEU0UWQ1aGxWcE5hTU9TRFBMX2ZpVWZZR3c2V2Z1T0FaeDJ3bzQ4LVlNNXNUb0xfeS1lT2tpcUF6S2RrQ29ndnBwNFdEaDhzSzI1aXc1dV9QX2trOXd4ZVZvYkxSZmVRbGtNMDhwZUs?oc=5)
+
+2026-12-05 <span class="news-indication-tag">meningococcal disease</span>
+
+<span class="news-basis">Link: “meningococcal disease” → predicted indication “meningococcal infection” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMitAFBVV95cUxNb0NSaF9pSU1jTjZKXzFWSWtXQXJVYUFIbUVpSmFMQ29LVTJBQlhSZFctU0xFSF9RYzlfZDFqYV9tS2t1aXJDSnRFa1hreEU0UWQ1aGxWcE5hTU9TRFBMX2ZpVWZZR3c2V2Z1T0FaeDJ3bzQ4LVlNNXNUb0xfeS1lT2tpcUF6S2RrQ29ndnBwNFdEaDhzSzI1aXc1dV9QX2trOXd4ZVZvYkxSZmVRbGtNMDhwZUs?oc=5)
+
+---
 
 ### [Even if gout patients only eat vegetables in hot pot broth, they still risk a relapse.](https://news.google.com/rss/articles/CBMilAFBVV95cUxQYndrc3ZlbnBnOTYwanZFNXVpUWZaNFR0aHM0TG9nRElHa0VjbkhDbGVXV2M1NU9hSnNRRHRDdlVXTmQ4S0dZZHlRU0VvdC1mRTFMdHpZVW1ncWVTanEyVGZrOTZKUjlwWlpRY1pkdHhMTkJWbkdFZDJZS1FxbEdiS05rUWdsdnVUT3padmFCMGFVWkpB?oc=5)
 
@@ -73,6 +83,16 @@ Source: [Yahoo News Australia](https://news.google.com/rss/articles/CBMi2wFBVV95
 
 ---
 
+### [A male student in Ca Mau is suspected of having meningococcal meningitis, causing the entire class to stay home from school.](https://news.google.com/rss/articles/CBMijAFBVV95cUxNQU9FNWdFbGpMMFBSWndiWkdjcmRTek5ac21WNHVBVDRvX3dKQWJsM0VOWEVpOTJCUE1Ea3VLd1kwTklSM2Vobk5DSzFaODlJTjFpWktXRWlkSG9DbE0zQTBRdzFGcnNHTFRkT2laYjFpZGNrbHBqYVo1T1BCNlhTMHgwRHoxUnR3NFE4Ug?oc=5)
+
+2026-12-04 <span class="news-indication-tag">meningococcal meningitis</span>
+
+<span class="news-basis">Link: “meningococcal meningitis” → predicted indication “meningococcal infection” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxNQU9FNWdFbGpMMFBSWndiWkdjcmRTek5ac21WNHVBVDRvX3dKQWJsM0VOWEVpOTJCUE1Ea3VLd1kwTklSM2Vobk5DSzFaODlJTjFpWktXRWlkSG9DbE0zQTBRdzFGcnNHTFRkT2laYjFpZGNrbHBqYVo1T1BCNlhTMHgwRHoxUnR3NFE4Ug?oc=5)
+
+---
+
 ### [Cal Poly student hospitalized with meningococcal disease - Mustang News](https://news.google.com/rss/articles/CBMid0FVX3lxTE02T0x1M0lMalZNcUFhb0hmcGVFZm8tOWxoeHFhLVhuTGJfRHZFeHlSenQ1ZkxYcERuVTVJbHFuaE1rYUg4WEJISEhxMGJQdlVYZS1DaFRFNlpKRmxpVGx6Rkx0THQ5MUw5amdLUHpJcEdnWkdmZWFZ?oc=5)
 
 2026-12-03 <span class="news-indication-tag">meningococcal disease</span>
@@ -100,6 +120,16 @@ Source: [Tech Times](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQR2xLY2
 <span class="news-basis">Link: “MenB” → predicted indication “meningococcal infection” (L5)</span>
 
 Source: [Cumbria Crack](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdG85bzVaZUJQWXJGRzl4MGhpNVVpTmJaT1BDeUZsMGtZb0tidjBjeExhdkM1TWZoUjEtX19yOHZRUUFNc3AzM2dqaG1IWUVVeVFZZU12b0E5Z1JieUVOcENTS0hfa1J5MzdhRlp0QXBvblowbUNZRWZ2eGppT3ZtYV9pNm5wSkREWWhlLWpoV0lkN0p0Yy1jSG52a0twTGhhRXlsT1dBQU05VFE?oc=5)
+
+---
+
+### [Free MenB vaccine available to young people for a limited time - Westmorland and Furness Council](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX3o3ZTZJTENtalk0dlpoOF9uNDBKZGktdEVSbXVCVi00d3Bzbk45M0NjakFuT2wyblo2akxvbkVROGF0Slhpa0JwZTV3QmRwU0Y3TFcwUTBzdy11Z1RQMGcxMFJZenkyUkNtMy1MMTAyM240S3pyNXdJbmQ2XzE3dUVoek1FakNINXRFeTRtMkt2Z3RvNHRwSjhvUGNBaVIwdHpSd2NKaGhMODExNjlnME1zR2JEdXJzOHNyZjFfNGpTT3BIbExZbDBodjZ5eDRWOEE?oc=5)
+
+2026-12-03 <span class="news-indication-tag">MenB</span>
+
+<span class="news-basis">Link: “MenB” → predicted indication “meningococcal infection” (L5)</span>
+
+Source: [Westmorland and Furness Council](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX3o3ZTZJTENtalk0dlpoOF9uNDBKZGktdEVSbXVCVi00d3Bzbk45M0NjakFuT2wyblo2akxvbkVROGF0Slhpa0JwZTV3QmRwU0Y3TFcwUTBzdy11Z1RQMGcxMFJZenkyUkNtMy1MMTAyM240S3pyNXdJbmQ2XzE3dUVoek1FakNINXRFeTRtMkt2Z3RvNHRwSjhvUGNBaVIwdHpSd2NKaGhMODExNjlnME1zR2JEdXJzOHNyZjFfNGpTT3BIbExZbDBodjZ5eDRWOEE?oc=5)
 
 ---
 
@@ -163,16 +193,6 @@ Source: [The Lantern](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNemI5W
 
 ---
 
-### [UKHSA Confirms MenB Meningitis Cluster in Southeast London](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ZNFQ1Uzc4QVhETWpvckRpNXFzYmFRSmxSNUgxalc5c1lJYTNGMllsV19NaC1KOVo3QVU1V1ZTRmVybHJURXVEc3JKakpHNThfM05ORzNMblhTSkV3QnJkTEh3VDh0SEVF?oc=5)
-
-2026-12-01 <span class="news-indication-tag">MenB</span>
-
-<span class="news-basis">Link: “MenB” → predicted indication “meningococcal infection” (L5)</span>
-
-Source: [cwibc.co.id](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ZNFQ1Uzc4QVhETWpvckRpNXFzYmFRSmxSNUgxalc5c1lJYTNGMllsV19NaC1KOVo3QVU1V1ZTRmVybHJURXVEc3JKakpHNThfM05ORzNMblhTSkV3QnJkTEh3VDh0SEVF?oc=5)
-
----
-
 ### [UKHSA Confirms Four MenB Cases in South East London](https://news.google.com/rss/articles/CBMiYEFVX3lxTFA1TlYzenVhOUsycVNndklUZjVydnZuakVZQW5YWjVWajVoempnWG9DRHJtX0FOc2pnZFRReGJBYTlTeVh0MVIzOVFZYTN0UTBsbHJOS2hneVNKendGRVBmWA?oc=5)
 
 2026-12-01 <span class="news-indication-tag">MenB</span>
@@ -180,6 +200,16 @@ Source: [cwibc.co.id](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ZNFQ1U
 <span class="news-basis">Link: “MenB” → predicted indication “meningococcal infection” (L5)</span>
 
 Source: [Demokratis.co.id](https://news.google.com/rss/articles/CBMiYEFVX3lxTFA1TlYzenVhOUsycVNndklUZjVydnZuakVZQW5YWjVWajVoempnWG9DRHJtX0FOc2pnZFRReGJBYTlTeVh0MVIzOVFZYTN0UTBsbHJOS2hneVNKendGRVBmWA?oc=5)
+
+---
+
+### [UKHSA Confirms MenB Meningitis Cluster in Southeast London](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ZNFQ1Uzc4QVhETWpvckRpNXFzYmFRSmxSNUgxalc5c1lJYTNGMllsV19NaC1KOVo3QVU1V1ZTRmVybHJURXVEc3JKakpHNThfM05ORzNMblhTSkV3QnJkTEh3VDh0SEVF?oc=5)
+
+2026-12-01 <span class="news-indication-tag">MenB</span>
+
+<span class="news-basis">Link: “MenB” → predicted indication “meningococcal infection” (L5)</span>
+
+Source: [cwibc.co.id](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ZNFQ1Uzc4QVhETWpvckRpNXFzYmFRSmxSNUgxalc5c1lJYTNGMllsV19NaC1KOVo3QVU1V1ZTRmVybHJURXVEc3JKakpHNThfM05ORzNMblhTSkV3QnJkTEh3VDh0SEVF?oc=5)
 
 ---
 
@@ -210,6 +240,16 @@ Source: [Swansea Bay News](https://news.google.com/rss/articles/CBMimwFBVV95cUxO
 <span class="news-basis">Link: “meningococcal disease” → predicted indication “meningococcal infection” (L5)</span>
 
 Source: [WABI](https://news.google.com/rss/articles/CBMiigFBVV95cUxPVW0wZjZTY3ZIOU9IazQ4aGduZjVJVkhxYkxIZ0k3OUlCbVVtaDA0M3Y4WWtxSlhxc3VjVUo4N05TblVQM29xcEtXaUhRSnhvSXRXOGJJaVNwUjU4UkhGUXpuYjdnTFJxMC1jNE5URC1UWFVwWnIxZjdQWUotRXREYUhRaW5yOVlBbkHSAZ4BQVVfeXFMTTN1cUJseHItTWhjMkpTbHIwOGlNeGRTYk12bFNlcFZycHgxaVk2UTNTVWV0Q05mWjhhOHZyMUpfMjFSOU13c2NNSUQtV0F0Z04xZzc3UUtwOUY4Qjc2RnN6TVFWZTVzYWxraXB4YnlENHRUQURIZDJqZE4weW4wRnlkZ1ZsZGVHZnJ2YlQ3UGI1NFZNUXU1cGgyVW9RY2c?oc=5)
+
+---
+
+### [High school student diagnosed with meningococcal infection - Guelph News](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQY2VDZXlydi1JcTkxU0R2RFdfVGk3dUJBN3FEbU9BWFFGb2Q5NHh3S0E2T0pYX3Uwd3ZZbDd1Vm1xNjZfNmY4cjhOb1JiQ1d2Y0NHQmp4bzFqckRET3JJX3hTcjlZMHFGUEsxRmctVkhPTVNicXgyTi1aSklXZVZyX2M4Z3NHQnZuVHM0eGFoRkhBc2R2MEpkSkR1NGJoUUtmU2cxRTdfbzJMQQ?oc=5)
+
+2026-11-30 <span class="news-indication-tag">meningococcal infection</span>
+
+<span class="news-basis">Link: “meningococcal infection” → predicted indication “meningococcal infection” (L5)</span>
+
+Source: [Guelph News](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQY2VDZXlydi1JcTkxU0R2RFdfVGk3dUJBN3FEbU9BWFFGb2Q5NHh3S0E2T0pYX3Uwd3ZZbDd1Vm1xNjZfNmY4cjhOb1JiQ1d2Y0NHQmp4bzFqckRET3JJX3hTcjlZMHFGUEsxRmctVkhPTVNicXgyTi1aSklXZVZyX2M4Z3NHQnZuVHM0eGFoRkhBc2R2MEpkSkR1NGJoUUtmU2cxRTdfbzJMQQ?oc=5)
 
 ---
 

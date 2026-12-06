@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Azithromycin. 10 predicted indications."
 permalink: /news/azithromycin/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-06
 ---
 
 # Azithromycin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Azithromycin?">
-<strong>Azithromycin</strong> currently has <strong>1 news articles</strong>, with 10 predicted indications.
+<strong>Azithromycin</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Azithromycin with the latest
 <p><a href="{{ '/drugs/azithromycin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Necrotizing Pneumonia in a Child With Situs Inversus Totalis and Primary Ciliary Dyskinesia: A Case Report and Literature Review](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPV0NIZVR6cTdEM25kT2RZbWMyY1RWUkhYVVpjVm1OOHdRNzBzYlNXYmJYNlhGc3NlcWZ2RnVEUGZ5NWxpd2RqWm04N29wX2drbTlyT2JMZE4zbUhISjBQU3Z6U0ZJUHhKb2g0NmNxVkREbFUtMjZIOHc0MmoySzlVaTEzdGd3NThYb3ZDeE9JZGlQMWVYUURmUEdseGQtcDR1X19mODRtN3plb0RKU3Z6cEx2WlZYWUFCQU1iaE9qbE8zQmxqZWdhQTNJaTVydDBMWDdGbHZFMkJTemljUGJHQzVMSy1Qb1FlTTFkLVE4NndaWFFxbEdXX3BR?oc=5)
+
+2026-12-05 <span class="news-indication-tag">pneumonia</span>
+
+<span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPV0NIZVR6cTdEM25kT2RZbWMyY1RWUkhYVVpjVm1OOHdRNzBzYlNXYmJYNlhGc3NlcWZ2RnVEUGZ5NWxpd2RqWm04N29wX2drbTlyT2JMZE4zbUhISjBQU3Z6U0ZJUHhKb2g0NmNxVkREbFUtMjZIOHc0MmoySzlVaTEzdGd3NThYb3ZDeE9JZGlQMWVYUURmUEdseGQtcDR1X19mODRtN3plb0RKU3Z6cEx2WlZYWUFCQU1iaE9qbE8zQmxqZWdhQTNJaTVydDBMWDdGbHZFMkJTemljUGJHQzVMSy1Qb1FlTTFkLVE4NndaWFFxbEdXX3BR?oc=5)
+
+---
 
 ### [Is It Time to Screen for Monoclonal Gammopathy of Undetermined Significance? - MedPage Today](https://news.google.com/rss/articles/CBMib0FVX3lxTFBheTQ0VUxHMDJjWDZGdnhxNHRVZDFMYndXS29SZEk1MnBKblNmSWszU2JnWGJ6LURHaVJjclNZaU1pTEg2VUJKN2VwTlhycElOZWl3anFzQnJ4OXdaRDZ2VDlIRlJidWZuYWNYSWdqaw?oc=5)
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Amikacin?">
-<strong>Amikacin</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
+<strong>Amikacin</strong> currently has <strong>3 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Amikacin with the latest hea
 <p><a href="{{ '/drugs/amikacin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
 
 ### [Potential needle-free vaccine for typhoid fever - Gympie Today](https://news.google.com/rss/articles/CBMilgFBVV95cUxQSE5xSVBoUFBxY1labDJYMmxZYzl6QmtqZnRzYzNaVEFYVFphOENwUDQ0MkozcHpXRTl1TWxKNndIUTZXT3dyZ3cwXzl6dVRYTS1ueWp3UlpUNXhHdUxndkMzYm9rbTM3RjJVYlkyR3BwUGpKNDkxYnB6RGo5UGhRNWt6SFR5UHhWRU1TeUZfV2w3WENWQ0E?oc=5)
 
@@ -61,6 +61,16 @@ Source: [Gympie Today](https://news.google.com/rss/articles/CBMilgFBVV95cUxQSE5x
 <span class="news-basis">Link: “typhoid” → predicted indication “typhoid fever” (L5)</span>
 
 Source: [Britannica](https://news.google.com/rss/articles/CBMiswFBVV95cUxQZk45MmJ0YmszYjVTTDl6MEp2aHgteDd6Z3J6YmphWHJlNGlVQWxKSGNNM2lFNnpWU1lrUXA1eG9xSThnVHdOWFBkNUpEc2twS2hvVlBtUngtSGNIZU5kcUl6R3NGZkt5TndtRkNJbk91bVpqYXY0eVc3M3ZUWlhoc3ViUlpCOTRERURNZXdjQmhPdGpKczNRaC1jZEZqRzZNSXdRSVB0SWt2TEZ4Q0N1a19GUQ?oc=5)
+
+---
+
+### [Necrotizing Pneumonia in a Child With Situs Inversus Totalis and Primary Ciliary Dyskinesia: A Case Report and Literature Review](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPV0NIZVR6cTdEM25kT2RZbWMyY1RWUkhYVVpjVm1OOHdRNzBzYlNXYmJYNlhGc3NlcWZ2RnVEUGZ5NWxpd2RqWm04N29wX2drbTlyT2JMZE4zbUhISjBQU3Z6U0ZJUHhKb2g0NmNxVkREbFUtMjZIOHc0MmoySzlVaTEzdGd3NThYb3ZDeE9JZGlQMWVYUURmUEdseGQtcDR1X19mODRtN3plb0RKU3Z6cEx2WlZYWUFCQU1iaE9qbE8zQmxqZWdhQTNJaTVydDBMWDdGbHZFMkJTemljUGJHQzVMSy1Qb1FlTTFkLVE4NndaWFFxbEdXX3BR?oc=5)
+
+2026-12-05 <span class="news-indication-tag">pneumonia</span>
+
+<span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPV0NIZVR6cTdEM25kT2RZbWMyY1RWUkhYVVpjVm1OOHdRNzBzYlNXYmJYNlhGc3NlcWZ2RnVEUGZ5NWxpd2RqWm04N29wX2drbTlyT2JMZE4zbUhISjBQU3Z6U0ZJUHhKb2g0NmNxVkREbFUtMjZIOHc0MmoySzlVaTEzdGd3NThYb3ZDeE9JZGlQMWVYUURmUEdseGQtcDR1X19mODRtN3plb0RKU3Z6cEx2WlZYWUFCQU1iaE9qbE8zQmxqZWdhQTNJaTVydDBMWDdGbHZFMkJTemljUGJHQzVMSy1Qb1FlTTFkLVE4NndaWFFxbEdXX3BR?oc=5)
 
 ---
 

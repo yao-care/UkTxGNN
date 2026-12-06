@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tretinoin. 9 predicted indications."
 permalink: /news/tretinoin/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Tretinoin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Tretinoin?">
-<strong>Tretinoin</strong> currently has <strong>18 news articles</strong>, with 9 predicted indications.
+<strong>Tretinoin</strong> currently has <strong>22 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,47 @@ This page combines the AI-predicted indications for Tretinoin with the latest he
 <p><a href="{{ '/drugs/tretinoin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (18)
+## Related News (22)
+
+### [Stem cells from Texas umbilical cord to help 12-year-old fight leukaemia - St Helens Star](https://news.google.com/rss/articles/CBMimwFBVV95cUxNejZmY0NYbEk2bDU0REJBbEVyeFZDQ3V6NUhTZXV5UzlianlNSzlEV05hQWNYZjVHbFlqcUFnbFVzbEJncmFETW9PUnpTazdtSGxnSlhPNVJvNHZuWTV0dHd4dGpuaGpaS1ZCckFtVHBpbVFJTC1id25jcF9oWGZQcGQwVWNjYnFRclFJbjJlZzlQUl9fckwzNWI5OA?oc=5)
+
+2026-12-05 <span class="news-indication-tag">leukaemia</span>
+
+<span class="news-basis">Link: “leukaemia” → original (approved) indication</span>
+
+Source: [St Helens Star](https://news.google.com/rss/articles/CBMimwFBVV95cUxNejZmY0NYbEk2bDU0REJBbEVyeFZDQ3V6NUhTZXV5UzlianlNSzlEV05hQWNYZjVHbFlqcUFnbFVzbEJncmFETW9PUnpTazdtSGxnSlhPNVJvNHZuWTV0dHd4dGpuaGpaS1ZCckFtVHBpbVFJTC1id25jcF9oWGZQcGQwVWNjYnFRclFJbjJlZzlQUl9fckwzNWI5OA?oc=5)
+
+---
+
+### [Leukaemia testing breakthrough: One scan of the genome could replace multiple tests - Mathrubhumi English](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQS10MmxRYUFOT3RfNnZmSmZrRmNiTDhhUHBiSmdfeUI1Q3RyVGtoWk91UlQ3QlpzSUZJSmxnQTEtcEtjSjZnV2lpbkkwNDJQTElKSUlBYTZ0MkIzbWVrdjZkYVJ0UlRudlF1MzkxcVlFVTByank1SWJ0STB2M3Jmb1cxSV9uQ2RWT3dlaHhtWG8xOG5JRllET3AyMTZabXc4aGtQMUtFa3bSAagBQVVfeXFMTkEtdDJsUWFBTk90XzZ2Zkpma0ZjYkw4YVBwYkpnX3lCNUN0clRraFpPdVJUN0Jac0lGSUpsZ0ExLXBLY0o2Z1dpaW5JMDQyUExJSklJQWE2dDJCM21la3Y2ZGFSdFJUbnZRdTM5MXFZRVUwcmp5NUlidEkwdjNyZm9XMUlfbkNkVk93ZWh4bVhvMThuSUZZRE9wMjE2Wm13OGhrUDFLRWt2?oc=5)
+
+2026-12-05 <span class="news-indication-tag">leukaemia</span>
+
+<span class="news-basis">Link: “leukaemia” → original (approved) indication</span>
+
+Source: [Mathrubhumi English](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQS10MmxRYUFOT3RfNnZmSmZrRmNiTDhhUHBiSmdfeUI1Q3RyVGtoWk91UlQ3QlpzSUZJSmxnQTEtcEtjSjZnV2lpbkkwNDJQTElKSUlBYTZ0MkIzbWVrdjZkYVJ0UlRudlF1MzkxcVlFVTByank1SWJ0STB2M3Jmb1cxSV9uQ2RWT3dlaHhtWG8xOG5JRllET3AyMTZabXc4aGtQMUtFa3bSAagBQVVfeXFMTkEtdDJsUWFBTk90XzZ2Zkpma0ZjYkw4YVBwYkpnX3lCNUN0clRraFpPdVJUN0Jac0lGSUpsZ0ExLXBLY0o2Z1dpaW5JMDQyUExJSklJQWE2dDJCM21la3Y2ZGFSdFJUbnZRdTM5MXFZRVUwcmp5NUlidEkwdjNyZm9XMUlfbkNkVk93ZWh4bVhvMThuSUZZRE9wMjE2Wm13OGhrUDFLRWt2?oc=5)
+
+---
+
+### [Genome Sequencing Finds Missed Leukemia Mutations](https://news.google.com/rss/articles/CBMimgFBVV95cUxONFR2djFpeDRLWlBIWjlQUE1zVmJmb3I4MF8wMFRVZnpWbE1QRGx1Q00zaF9wLTNmVUJqdEFqUGpkbmYxbElLaTBhMGJiQ3ZYSVRCX2VRc25EUDB4b2NZNGY1V05nYVFRX3Bqc0VIN2lweF9wcjNDcENmOGstTUY2VXY1amRFSGpmZXBTQmQ3UHVKcUxXTVpnbFR3?oc=5)
+
+2026-12-04 <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
+
+Source: [Wisevoter](https://news.google.com/rss/articles/CBMimgFBVV95cUxONFR2djFpeDRLWlBIWjlQUE1zVmJmb3I4MF8wMFRVZnpWbE1QRGx1Q00zaF9wLTNmVUJqdEFqUGpkbmYxbElLaTBhMGJiQ3ZYSVRCX2VRc25EUDB4b2NZNGY1V05nYVFRX3Bqc0VIN2lweF9wcjNDcENmOGstTUY2VXY1amRFSGpmZXBTQmQ3UHVKcUxXTVpnbFR3?oc=5)
+
+---
+
+### [NICE Recommends New At-Home Treatment Option for Acute Myeloid Leukaemia Patients - National Health Executive](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbURMYzkyLXRITXVXNUdqR3hUZ19PRzRkOFJ0NDFMTWNKTTN6MWUwdk1JdlJGUzhpa0pIQ3VfcDFTUG1TME0tMjU1djBNVGMyUy1aMjQyY0ZYejBONTgyb1gtcDZXV0JDaXdnWmk4b2VRRTkzWEtCVVQzUUpXWmF0U0M5WGRTVjlWbWZiaHFaNEo3LWNJUlRhZ25URDlyQW1OZ2VlM0RaV1JYeWMyb1hKYTRqUGZwdHhBUGQtVmhZaDU?oc=5)
+
+2026-12-04 <span class="news-indication-tag">leukaemia</span> <span class="news-indication-tag">myeloid leukaemia</span>
+
+<span class="news-basis">Link: “leukaemia” → original (approved) indication</span>
+
+Source: [National Health Executive](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbURMYzkyLXRITXVXNUdqR3hUZ19PRzRkOFJ0NDFMTWNKTTN6MWUwdk1JdlJGUzhpa0pIQ3VfcDFTUG1TME0tMjU1djBNVGMyUy1aMjQyY0ZYejBONTgyb1gtcDZXV0JDaXdnWmk4b2VRRTkzWEtCVVQzUUpXWmF0U0M5WGRTVjlWbWZiaHFaNEo3LWNJUlRhZ25URDlyQW1OZ2VlM0RaV1JYeWMyb1hKYTRqUGZwdHhBUGQtVmhZaDU?oc=5)
+
+---
 
 ### [This is little Josh from Urmston. His family were told three times by doctors that his aching legs and tiredness were just a virus or an iron deficiency before blood tests revealed an aggressive form of leukaemia 💔 When Josh began feeling unwell in 2021 aged ei](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOQjB0Y045czNxOW9yNWd2djRfNTVOdzJWVDRYUG1TdU9nTmtCUkNKYklZTTFIdklVaGNjOWFrWHFkbkxkVjNhVVJKcWt0dGI5THJPUENBX2N6eXctb2hSekRPaC1TMlZQQjNycWJWUGhrLXAyZmtUTktmaDdKZUlVejhxT3EyRzJoLUZmc2FFdVlqYmRVN3VIaTk2bDVDN3BMYWllMVhlOEJmcTdrOTllWURDNVVlUGdmY0dIbklVSnB5SzhrZ1QxeFVCanczaDl4bU0xNVNmb3BpVkcxWEJwdEdQeDVGcEE?oc=5)
 

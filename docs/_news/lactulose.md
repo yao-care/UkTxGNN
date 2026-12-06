@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lactulose. 8 predicted indications."
 permalink: /news/lactulose/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-06
 ---
 
 # Lactulose News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Lactulose?">
-<strong>Lactulose</strong> currently has <strong>11 news articles</strong>, with 8 predicted indications.
+<strong>Lactulose</strong> currently has <strong>12 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ This page combines the AI-predicted indications for Lactulose with the latest he
 <p><a href="{{ '/drugs/lactulose/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (12)
 
 ### [Hyderabad doctors remove 272 kidney stones from Meghalaya man - Hub News](https://news.google.com/rss/articles/CBMijAFBVV95cUxOZTdDZGRzdF9IblZmYXpuRk9fWWxkcmdwZWI4QTN3M3FPd1dTRE5nU19sV3Z3dzFVVnhaRTRBSFlXM2JsbHBzazFPOWZJTTd3TVdqLVc2eGYzelRfUW9pNFg0TzdKeTRfX254RE5meHhtOEVDX1ZONnlhYjVBa2ZfdUgzZ25oNEo3RDYzdA?oc=5)
 
@@ -89,6 +89,16 @@ Source: [Golf Channel](https://news.google.com/rss/articles/CBMimgFBVV95cUxNTUJq
 <span class="news-basis">Link: “kidney stone” → predicted indication “nephrolithiasis” (L5)</span>
 
 Source: [Big Island Now](https://news.google.com/rss/articles/CBMizgFBVV95cUxPRVBKX2htQ0NJUVZhbk5lWlRsdm9hV3ExbHBwNnVqaG1QenkxXzdZUEFzeW1pYWZDOHY4MjRaZXV2ZjhVNE96N0ZHM2VicGhhWWFKYlI3QzJQOUh6c19nWDZhWlBRMmJvNUtocW5zSk1aZjhiVHNadFNDYURyQURURVRSUC0xaVNRb0ZhbzF5RU5qNUxhRFFIdTMtNlN0X2xmZk1Fc1kxNUhIMFM2YjVxTU4yd09WWGg1M1pYTmVnS1RfdHg3VGp2MFQzRF85QQ?oc=5)
+
+---
+
+### [A Large Polymicrobial Retroperitoneal Abscess With Psoas Involvement Masquerading as Nephrolithiasis in a 44-Year-Old Woman: A Case Report](https://news.google.com/rss/articles/CBMihwJBVV95cUxQVUJoQmEtNnh2SGcwRlF2bkVaNGQweEowc3kzOVFXOU5sRW5Wb042bTM2dkoyVjBERG1SSTNydEY1bzljNXFrb2d2MXlGbHN0VS14ZXBvWFZxUGZBbGlLNWY5aVZaaUZEdXpzOXhUaWlyeFAzb0E1QnlaS1htTXNoYTNudDZRcEpydksyYUMxTXpnS0ZQeWFIQ0twbHJJRFJvT2RIVVNvWDAzWUo3V0xFdXlVQzNhLTZCWFJILU5NZmt1U01RdnpuTjBJTW01SzlYWGU5QnZ4SVlDd1NjYjJiSUdvYTJLa21pMi13a0w4djB4Y0NYcTZOdjZKQ2o5X2llZ0pBUDZaaw?oc=5)
+
+2026-12-02 <span class="news-indication-tag">nephrolithiasis</span>
+
+<span class="news-basis">Link: “nephrolithiasis” → predicted indication “nephrolithiasis” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMihwJBVV95cUxQVUJoQmEtNnh2SGcwRlF2bkVaNGQweEowc3kzOVFXOU5sRW5Wb042bTM2dkoyVjBERG1SSTNydEY1bzljNXFrb2d2MXlGbHN0VS14ZXBvWFZxUGZBbGlLNWY5aVZaaUZEdXpzOXhUaWlyeFAzb0E1QnlaS1htTXNoYTNudDZRcEpydksyYUMxTXpnS0ZQeWFIQ0twbHJJRFJvT2RIVVNvWDAzWUo3V0xFdXlVQzNhLTZCWFJILU5NZmt1U01RdnpuTjBJTW01SzlYWGU5QnZ4SVlDd1NjYjJiSUdvYTJLa21pMi13a0w4djB4Y0NYcTZOdjZKQ2o5X2llZ0pBUDZaaw?oc=5)
 
 ---
 
