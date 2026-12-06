@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Methocarbamol. 10 predicted indications."
 permalink: /news/methocarbamol/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Methocarbamol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Methocarbamol?">
-<strong>Methocarbamol</strong> currently has <strong>3 news articles</strong>, with 10 predicted indications.
+<strong>Methocarbamol</strong> currently has <strong>4 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Methocarbamol with the lates
 <p><a href="{{ '/drugs/methocarbamol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Allergy Drug Pipeline 2026: Top 5 FDA, Clinical Trial Updates in Anaphylaxis, HAE](https://news.google.com/rss/articles/CBMijwFBVV95cUxQMkJYRDJuVjhLaGQ0aFpUMkNKVHBfUHFvYmF0UkN3QUkwTkFvSm1BSXlwWC1YZndpZm9EWU9mT0h6UjFPa1g4eUJhaGRobHJ4bFR4MDdvLS1HT2hBNEhXRTNfWHR3ZVNTSEcxVktSYjZBWV8yRkliOVJuU2NfMTF2WmlrVHU5VVoyaXVuSDJWcw?oc=5)
+
+2026-12-05 <span class="news-indication-tag">anaphylaxis</span>
+
+<span class="news-basis">Link: “anaphylaxis” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [HCPLive](https://news.google.com/rss/articles/CBMijwFBVV95cUxQMkJYRDJuVjhLaGQ0aFpUMkNKVHBfUHFvYmF0UkN3QUkwTkFvSm1BSXlwWC1YZndpZm9EWU9mT0h6UjFPa1g4eUJhaGRobHJ4bFR4MDdvLS1HT2hBNEhXRTNfWHR3ZVNTSEcxVktSYjZBWV8yRkliOVJuU2NfMTF2WmlrVHU5VVoyaXVuSDJWcw?oc=5)
+
+---
 
 ### [The Bacterial Conjunctivitis Market Is Projected to Reach $5.61 Billion by 2030](https://news.google.com/rss/articles/CBMinwFBVV95cUxOQUR6bk1Xc2tlRDE3QU02M25BaEgwOVlRSkpSMVVBVGEta0RVdFNiWDMtdnBoem9mV2V0RGtrNlh2aHlKSURFcUd5b1VKS3pSUDNfLVJFUVpzU2I2MC1DRFNWaUhSY2JCZDZzSnJjN202amNzNUlXQ2pERFZCMHNfU214WUlyc0NHRWJneW9VdE9uMVk4dHpuOEpnc2wtMnM?oc=5)
 

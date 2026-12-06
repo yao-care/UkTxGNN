@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ampicillin. 9 predicted indications."
 permalink: /news/ampicillin/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Ampicillin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Ampicillin?">
-<strong>Ampicillin</strong> currently has <strong>1 news articles</strong>, with 9 predicted indications.
+<strong>Ampicillin</strong> currently has <strong>4 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page combines the AI-predicted indications for Ampicillin with the latest h
 <li>Ureaplasma urethritis</li>
 <li>chronic rhinosinusitis</li>
 <li>chronic ethmoidal sinusitis</li>
-<li>gingivitis</li>
+<li class="indication-matched">gingivitis<span class="indication-tag">📰 gingivitis</span></li>
 <li>paranasal sinus neoplasm (disease)</li>
 <li>bacterial arthritis</li>
 <li class="indication-matched">conjunctivitis<span class="indication-tag">📰 conjunctivitis</span></li>
@@ -41,7 +41,37 @@ This page combines the AI-predicted indications for Ampicillin with the latest h
 <p><a href="{{ '/drugs/ampicillin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (4)
+
+### [Scientists Are Using Chicken Egg Yolks and Lasers to Fight Gum Disease - ZME Science](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTS0yLU9zajFVSldvNTgxWHFaOTNSWm8wY2V3N0lDbWNQYVZHYjA3eDY5N1dRUE1vU0s0WHhZMzlRZ2E5T01ERTV2ZUZkdXZ5TmhrZl90Q1QwMmNhQ2ZXQXhMd1RSaEtCUTd5MlZPbngyZ0FpampEakJNWjBSRFhka3JLdWNqWFpqQkhueEtwZUl4S1llUFhKVUVFUWdyeUM4YjMtdlpaMG9FaTg?oc=5)
+
+2026-12-04 <span class="news-indication-tag">gum disease</span>
+
+<span class="news-basis">Link: “gum disease” → predicted indication “gingivitis” (L5)</span>
+
+Source: [ZME Science](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTS0yLU9zajFVSldvNTgxWHFaOTNSWm8wY2V3N0lDbWNQYVZHYjA3eDY5N1dRUE1vU0s0WHhZMzlRZ2E5T01ERTV2ZUZkdXZ5TmhrZl90Q1QwMmNhQ2ZXQXhMd1RSaEtCUTd5MlZPbngyZ0FpampEakJNWjBSRFhka3JLdWNqWFpqQkhueEtwZUl4S1llUFhKVUVFUWdyeUM4YjMtdlpaMG9FaTg?oc=5)
+
+---
+
+### [Oral health: how to prevent tooth decay and gum disease (WHO guide) - Head Topics](https://news.google.com/rss/articles/CBMinwFBVV95cUxQVXp1dUtDSTZidGJPNmpxWVNFRm9FQXpEanpvY0d5d19KVDhzQktkdXBmNmNGZ2RmaVBhM0MyamFoUVlpTkExdVRoUFdYdXBvVFNfQ19pUkdCSTZlVlFsU1VqYWlmN3ZYQm1neVFlUnc0Yk9YRVdNeFo3WjNWY1FyTDVkWDBsMnpPU2UyNkhYdXlRN0EyODBDZjc5Q0VOWjQ?oc=5)
+
+2026-12-04 <span class="news-indication-tag">gum disease</span>
+
+<span class="news-basis">Link: “gum disease” → predicted indication “gingivitis” (L5)</span>
+
+Source: [Head Topics](https://news.google.com/rss/articles/CBMinwFBVV95cUxQVXp1dUtDSTZidGJPNmpxWVNFRm9FQXpEanpvY0d5d19KVDhzQktkdXBmNmNGZ2RmaVBhM0MyamFoUVlpTkExdVRoUFdYdXBvVFNfQ19pUkdCSTZlVlFsU1VqYWlmN3ZYQm1neVFlUnc0Yk9YRVdNeFo3WjNWY1FyTDVkWDBsMnpPU2UyNkhYdXlRN0EyODBDZjc5Q0VOWjQ?oc=5)
+
+---
+
+### [Ostia Sciences Announces OSTIA SALI-10™ New Oral Probiotic Meets Primary Endpoint in Phase 2 Clinical Gingivitis Study - The Manila Times](https://news.google.com/rss/articles/CBMimwJBVV95cUxQNnVEZlE2SU14cTc0SGd5NEtwV0NVUXNac1FVNVZGc3Ffc0lHcGh3c3FzdThaVjFXczdmSnlPem5EX3dvMk9PUENjeGd2Nnk0R19PYmlxdUV4b0ljd3V3R09nSjZpVXRualdyS01OajE2aTJ3aEFqNDNad3VocnRnTUlWOWRWeDZHb25YMnBlalRtY09FTlUwVUVJbENOQ1NmUC11SEd5T3VPamVETmNHSEtaTnFhSTdNSGd1YkdTa1Q0MENZS2o4aXRwQ05PYVlpOWhSU0lBYUlyczh4bnh5bTZEeVRncU93bDFqTG5DbERhUWdONjQ3Uzh4OUUzSElIMXljRzh6S1NKMU9LYm52aXplWGdIbXA2TTBF0gGgAkFVX3lxTFBkYTVBTk1kZjVQaVcxZ0wxYkNpeVpCVEw1RVZsMzJ4OGVRX2wwNWIyRHdtTTh5dWVXbHJLY2hsSzhla2FQUm0yRkdGc2U1YW13MUZoNFFFOTFyS1FCRkVyV3BlVTB5VWc4SmVCaTI5RlllQS1ISXBrUW5KcGwyM2dxT1UtZGNPbWx4ckZ1bHZJelpDb0JXX2J5R1c1NEo5SjJiRmNKbzRyakRLYUJVNktMYnAyb0ZDbVlpd2ZHRnZOZ1VqMEVPVDE4VVVtSS16WEZqb0Fad0JReS1jZFptSTJmNk9hN1pKRUEwaWxlVjVrMlVYenVjMzB0RFpMVzRtaDVsMlRvbUsteWdsNXFxQkM0bDZJMjQ3M2pPTWhtdzBXYQ?oc=5)
+
+2026-12-03 <span class="news-indication-tag">gingivitis</span>
+
+<span class="news-basis">Link: “gingivitis” → predicted indication “gingivitis” (L5)</span>
+
+Source: [The Manila Times](https://news.google.com/rss/articles/CBMimwJBVV95cUxQNnVEZlE2SU14cTc0SGd5NEtwV0NVUXNac1FVNVZGc3Ffc0lHcGh3c3FzdThaVjFXczdmSnlPem5EX3dvMk9PUENjeGd2Nnk0R19PYmlxdUV4b0ljd3V3R09nSjZpVXRualdyS01OajE2aTJ3aEFqNDNad3VocnRnTUlWOWRWeDZHb25YMnBlalRtY09FTlUwVUVJbENOQ1NmUC11SEd5T3VPamVETmNHSEtaTnFhSTdNSGd1YkdTa1Q0MENZS2o4aXRwQ05PYVlpOWhSU0lBYUlyczh4bnh5bTZEeVRncU93bDFqTG5DbERhUWdONjQ3Uzh4OUUzSElIMXljRzh6S1NKMU9LYm52aXplWGdIbXA2TTBF0gGgAkFVX3lxTFBkYTVBTk1kZjVQaVcxZ0wxYkNpeVpCVEw1RVZsMzJ4OGVRX2wwNWIyRHdtTTh5dWVXbHJLY2hsSzhla2FQUm0yRkdGc2U1YW13MUZoNFFFOTFyS1FCRkVyV3BlVTB5VWc4SmVCaTI5RlllQS1ISXBrUW5KcGwyM2dxT1UtZGNPbWx4ckZ1bHZJelpDb0JXX2J5R1c1NEo5SjJiRmNKbzRyakRLYUJVNktMYnAyb0ZDbVlpd2ZHRnZOZ1VqMEVPVDE4VVVtSS16WEZqb0Fad0JReS1jZFptSTJmNk9hN1pKRUEwaWxlVjVrMlVYenVjMzB0RFpMVzRtaDVsMlRvbUsteWdsNXFxQkM0bDZJMjQ3M2pPTWhtdzBXYQ?oc=5)
+
+---
 
 ### [The Bacterial Conjunctivitis Market Is Projected to Reach $5.61 Billion by 2030](https://news.google.com/rss/articles/CBMinwFBVV95cUxOQUR6bk1Xc2tlRDE3QU02M25BaEgwOVlRSkpSMVVBVGEta0RVdFNiWDMtdnBoem9mV2V0RGtrNlh2aHlKSURFcUd5b1VKS3pSUDNfLVJFUVpzU2I2MC1DRFNWaUhSY2JCZDZzSnJjN202amNzNUlXQ2pERFZCMHNfU214WUlyc0NHRWJneW9VdE9uMVk4dHpuOEpnc2wtMnM?oc=5)
 

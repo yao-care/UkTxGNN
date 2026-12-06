@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Acrivastine. 1 predicted indications."
 permalink: /news/acrivastine/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Acrivastine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Acrivastine?">
-<strong>Acrivastine</strong> currently has <strong>3 news articles</strong>, with 1 predicted indications.
+<strong>Acrivastine</strong> currently has <strong>4 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Acrivastine with the latest 
 <p><a href="{{ '/drugs/acrivastine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Brittany Mahomes Blasts Paige DeSorbo Over Her Comments on Food Allergies: "It's Not a Joke" - Reality Blurb](https://news.google.com/rss/articles/CBMivgFBVV95cUxQTFJ1MzBmY05UT3hQSVRueC1hdmo5bWdfN0Y5VjlSQjV6R0RERjE3ekM1RVRWdm5YMzN5NlBoOWl4YjJkSzlteW1JS1dlVDBERTRCLWJHM2NCQkNvSjFfbjVQdWx0czhoSVdwU1c5dEM4MDVWNkprZ21CZHEzUE51cER6ZHdRLVBkSEYtc0xNazJ0cGN5eTh3VjNpU09Ld29RX0lYcE1Yd29idjBNZEdXNngtWnZjVmluR0xZckNR?oc=5)
+
+2026-12-04 <span class="news-indication-tag">allergies</span>
+
+<span class="news-basis">Link: “allergies” → original (approved) indication</span>
+
+Source: [Reality Blurb](https://news.google.com/rss/articles/CBMivgFBVV95cUxQTFJ1MzBmY05UT3hQSVRueC1hdmo5bWdfN0Y5VjlSQjV6R0RERjE3ekM1RVRWdm5YMzN5NlBoOWl4YjJkSzlteW1JS1dlVDBERTRCLWJHM2NCQkNvSjFfbjVQdWx0czhoSVdwU1c5dEM4MDVWNkprZ21CZHEzUE51cER6ZHdRLVBkSEYtc0xNazJ0cGN5eTh3VjNpU09Ld29RX0lYcE1Yd29idjBNZEdXNngtWnZjVmluR0xZckNR?oc=5)
+
+---
 
 ### [Health Talk: Dual Use of Cigarettes and E-Cigarettes Linked to Higher Rhinitis Risk](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1keXdTRjRCVlJ2cldLTEd2VnlBRHZLWm5zQV9fZXVMbWdFbjFId0x6bFc1SHZZeFhLdGhET3dWd2ZZa095bkJxRXExSzM0c04ycUtXQk9jR18?oc=5)
 

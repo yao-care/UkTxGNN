@@ -1,16 +1,121 @@
 ---
-layout: id_redirect
-permalink: /news/allopurinol/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Allopurinol News"
+parent: Health News
 nav_exclude: true
+description: "Health news related to Allopurinol. 10 predicted indications."
+permalink: /news/allopurinol/
+last_modified_at: 2026-12-06
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/allopurinol/">
-<meta http-equiv="refresh" content="0; url=/drugs/allopurinol/">
-<script>location="/drugs/allopurinol/"</script>
-<a href="/drugs/allopurinol/">/drugs/allopurinol/</a>
-</html>
+
+# Allopurinol News
+
+[← Back to News Overview]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="What news is there about Allopurinol?">
+<strong>Allopurinol</strong> currently has <strong>3 news articles</strong>, with 10 predicted indications.
+</p>
+
+<div class="key-takeaway">
+This page combines the AI-predicted indications for Allopurinol with the latest health news. Indications highlighted in orange have recent news coverage.
+</div>
+
+<div class="drug-info-card">
+<strong>Drug Information</strong>
+<ul>
+<li><strong>Evidence level</strong>: L5</li>
+<li><strong>Predicted indications (10)</strong>:<ul>
+<li>hepatic porphyria</li>
+<li>hepatoportal sclerosis</li>
+<li>primitive portal vein thrombosis</li>
+<li>idiopathic copper-associated cirrhosis</li>
+<li>hepatopulmonary syndrome</li>
+<li>early-onset familial noncirrhotic portal hypertension</li>
+<li>disorder of phenylalanine metabolism</li>
+<li>immune-mediated necrotizing myopathy</li>
+<li>antisynthetase syndrome</li>
+<li>inflammatory myopathy with abundant macrophages</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/allopurinol/' | relative_url }}">View full drug report →</a></p>
+</div>
+
+## Related News (3)
+
+### [Even if gout patients only eat vegetables in hot pot broth, they still risk a relapse.](https://news.google.com/rss/articles/CBMilAFBVV95cUxQYndrc3ZlbnBnOTYwanZFNXVpUWZaNFR0aHM0TG9nRElHa0VjbkhDbGVXV2M1NU9hSnNRRHRDdlVXTmQ4S0dZZHlRU0VvdC1mRTFMdHpZVW1ncWVTanEyVGZrOTZKUjlwWlpRY1pkdHhMTkJWbkdFZDJZS1FxbEdiS05rUWdsdnVUT3padmFCMGFVWkpB?oc=5)
+
+2026-12-05 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → original (approved) indication</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxQYndrc3ZlbnBnOTYwanZFNXVpUWZaNFR0aHM0TG9nRElHa0VjbkhDbGVXV2M1NU9hSnNRRHRDdlVXTmQ4S0dZZHlRU0VvdC1mRTFMdHpZVW1ncWVTanEyVGZrOTZKUjlwWlpRY1pkdHhMTkJWbkdFZDJZS1FxbEdiS05rUWdsdnVUT3padmFCMGFVWkpB?oc=5)
+
+---
+
+### [Gout research leads to uncovering of Hawaiʻi’s health disparities - John A. Burns School of Medicine](https://news.google.com/rss/articles/CBMigwFBVV95cUxNdGktMm9VNWs2aE5zemVpNlFQUTl4Y1hKWEs2bHpPN2ozY0lFNVR5X1RjS0F3dXFKWnpmRnFkN2dSVjVaTHRtUkRYT0YtSGVqaUkweFQ0UWJsOWZkNUNuSnBIajFjeEtzaW5ObmVMMVlkcEctZVlabXM3MlJxMWJVQ2RFQQ?oc=5)
+
+2026-12-05 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → original (approved) indication</span>
+
+Source: [John A. Burns School of Medicine](https://news.google.com/rss/articles/CBMigwFBVV95cUxNdGktMm9VNWs2aE5zemVpNlFQUTl4Y1hKWEs2bHpPN2ozY0lFNVR5X1RjS0F3dXFKWnpmRnFkN2dSVjVaTHRtUkRYT0YtSGVqaUkweFQ0UWJsOWZkNUNuSnBIajFjeEtzaW5ObmVMMVlkcEctZVlabXM3MlJxMWJVQ2RFQQ?oc=5)
+
+---
+
+### [Athletics fans rocked as 15yo Aussie sprint star joins Gout Gout after record feat - Yahoo News Australia](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNREV0dkdQNzl3TzNydFlJSVh3cmo0REpQbnEyaGtlbHZfeGN3UUNENTdYMDYtZUJMUHpoeHh4MWZTUm5DVFFEeklBdHhYMmM3ZW1lV2wwdHRaMEZGM21uN19NQUQxQi14NThySUhRLTJQUS0zUm4tS1VKVmtDS3YtS1NPLWVNT01hcWlfVmlEdkg0eTZxX0hDb3p0a2FhbHQtLXppZ1g5NHVMR2tmdXdJbnpFYk1PZHQwQzl2TVIxeG5VQzVNQ1hpSkczLXRmclFBMEtuM3ZNMkxrM1U?oc=5)
+
+2026-12-04 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → original (approved) indication</span>
+
+Source: [Yahoo News Australia](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNREV0dkdQNzl3TzNydFlJSVh3cmo0REpQbnEyaGtlbHZfeGN3UUNENTdYMDYtZUJMUHpoeHh4MWZTUm5DVFFEeklBdHhYMmM3ZW1lV2wwdHRaMEZGM21uN19NQUQxQi14NThySUhRLTJQUS0zUm4tS1VKVmtDS3YtS1NPLWVNT01hcWlfVmlEdkg0eTZxX0hDb3p0a2FhbHQtLXppZ1g5NHVMR2tmdXdJbnpFYk1PZHQwQzl2TVIxeG5VQzVNQ1hpSkczLXRmclFBMEtuM3ZNMkxrM1U?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Disclaimer</strong>: The news on this page is collected automatically and is for research reference only; it does not constitute medical advice.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

@@ -3,9 +3,9 @@ layout: default
 title: "stroke News"
 parent: Health News
 nav_exclude: true
-description: "Health news about stroke. 21 articles, 1 related drugs."
+description: "Health news about stroke. 22 articles, 1 related drugs."
 permalink: /news/stroke/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # stroke News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about stroke?">
-<strong>stroke</strong> currently has <strong>21 news articles</strong> and 1 related drugs.
+<strong>stroke</strong> currently has <strong>22 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “stroke” and lists th
 </ul>
 </div>
 
-## Related News (21)
+## Related News (22)
 
 ### [Elon Musk’s father Errol hospitalized in Rome after suspected mini-stroke](https://news.google.com/rss/articles/CBMid0FVX3lxTFB1SkIxdm95SExMSXNxSmhCYWNmNUtPekxIUXo3cmV1NWJRU3lHbG5lbk1qT084RW1SM05LdnIxNC1xdkdhb3dPQzhDNkFWandPOXdFUy1kc0Jrckd4cVljSEpoZGp3NEZHQkMzRXpfNjlFaUhyZmFr?oc=5)
 
@@ -149,6 +149,14 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipwFBVV95cUxOQ
 2026-12-01
 
 Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOY2VpaWxsZF9tYjRtamlMVlNHVTFQM0xKd190cG1STThucFROYkZBWmFadzdLei0xQlpUVTNGYk1qMTEya3AwTUFIUWFwTHhIZmctZDItRThzQjJqZjk0R2pCcmYyU0dtSnhfVmZpcVdoZERUeHhhRTNpTmhDeWRFMV9hTjFYTllRQXhkYTlNVFNybXJLbjNVSFRNbUtFM3ZDNVlNUXJZVl9xSEJQNlY0Ynl1c19wdWdqMmd2YWNPQWpxX2lXN1N1OW44RnlhN0FzTDRPY3dDanY4UU1nbnl1MnVLNFlONU5Ob2poTkFyc9IB7wFBVV95cUxOY2VpaWxsZF9tYjRtamlMVlNHVTFQM0xKd190cG1STThucFROYkZBWmFadzdLei0xQlpUVTNGYk1qMTEya3AwTUFIUWFwTHhIZmctZDItRThzQjJqZjk0R2pCcmYyU0dtSnhfVmZpcVdoZERUeHhhRTNpTmhDeWRFMV9hTjFYTllRQXhkYTlNVFNybXJLbjNVSFRNbUtFM3ZDNVlNUXJZVl9xSEJQNlY0Ynl1c19wdWdqMmd2YWNPQWpxX2lXN1N1OW44RnlhN0FzTDRPY3dDanY4UU1nbnl1MnVLNFlONU5Ob2poTkFycw?oc=5)
+
+---
+
+### [Stroke Survivor Terence Ang Calls for Aphasia Mental Health Recognition](https://news.google.com/rss/articles/CBMiygFBVV95cUxQQUlqeXd0NnFodzBsd3Zqc2pwUWp5WjlKSFNBbHktRDl6dDJJajF6UWdDVnlmdldMbkJTVjFoT05ISkJmdXZsdU8xZjJNcU1HUi12VVhlNFlmRXBfb216UkUwNHVvb1JVOV9TcEUtTXNEcFV4WHhXWFpTS1pESE0xVy13ZF8zZEZzTFlRYTJxa2oyUGlsYlcxbUs1NnM4Zl9jd1BuNzh3aFVfbzZKbUpXZlJzX25aYWNKUWhtMWZ5anNkbW9KX3dIWk9R?oc=5)
+
+2026-12-01
+
+Source: [Delawareonline.com](https://news.google.com/rss/articles/CBMiygFBVV95cUxQQUlqeXd0NnFodzBsd3Zqc2pwUWp5WjlKSFNBbHktRDl6dDJJajF6UWdDVnlmdldMbkJTVjFoT05ISkJmdXZsdU8xZjJNcU1HUi12VVhlNFlmRXBfb216UkUwNHVvb1JVOV9TcEUtTXNEcFV4WHhXWFpTS1pESE0xVy13ZF8zZEZzTFlRYTJxa2oyUGlsYlcxbUs1NnM4Zl9jd1BuNzh3aFVfbzZKbUpXZlJzX25aYWNKUWhtMWZ5anNkbW9KX3dIWk9R?oc=5)
 
 ---
 

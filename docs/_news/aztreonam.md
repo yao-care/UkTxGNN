@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Aztreonam. 10 predicted indications."
 permalink: /news/aztreonam/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-06
 ---
 
 # Aztreonam News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Aztreonam?">
-<strong>Aztreonam</strong> currently has <strong>1 news articles</strong>, with 10 predicted indications.
+<strong>Aztreonam</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Aztreonam with the latest he
 <li>hyperamylasemia</li>
 <li>polyclonal hyperviscosity syndrome</li>
 <li>congenital analbuminemia</li>
-<li>gonococcal urethritis</li>
+<li class="indication-matched">gonococcal urethritis<span class="indication-tag">📰 gonorrhoea</span></li>
 <li>Ureaplasma urethritis</li>
 <li>blood group incompatibility</li>
 <li>premalignant hematological system disease</li>
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Aztreonam with the latest he
 <p><a href="{{ '/drugs/aztreonam/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Gonorrhoea: how it spreads, symptoms, testing, treatment and prevention - Head Topics](https://news.google.com/rss/articles/CBMinAFBVV95cUxPSHYxajVVbWdUTFpGV2FyVFR3WjhQV25VbDZaNVlsbHUxZURoX1pqUTJoM0xTd011UGFVckdaQnFHZWZrcV80aWNRV214cXkzZTZMSmp4TGFjVmFhT2V0ZU5xMEh1c1lzY1BtYnhDWFVjYXo3bk1DWktsclY4N3RsSFZzYjcxOVVXeGJEYTU4djdjNUVVQmIwV1FiSjc?oc=5)
+
+2026-12-04 <span class="news-indication-tag">gonorrhoea</span>
+
+<span class="news-basis">Link: “gonorrhoea” → predicted indication “gonococcal urethritis” (L5)</span>
+
+Source: [Head Topics](https://news.google.com/rss/articles/CBMinAFBVV95cUxPSHYxajVVbWdUTFpGV2FyVFR3WjhQV25VbDZaNVlsbHUxZURoX1pqUTJoM0xTd011UGFVckdaQnFHZWZrcV80aWNRV214cXkzZTZMSmp4TGFjVmFhT2V0ZU5xMEh1c1lzY1BtYnhDWFVjYXo3bk1DWktsclY4N3RsSFZzYjcxOVVXeGJEYTU4djdjNUVVQmIwV1FiSjc?oc=5)
+
+---
 
 ### [Is It Time to Screen for Monoclonal Gammopathy of Undetermined Significance? - MedPage Today](https://news.google.com/rss/articles/CBMib0FVX3lxTFBheTQ0VUxHMDJjWDZGdnhxNHRVZDFMYndXS29SZEk1MnBKblNmSWszU2JnWGJ6LURHaVJjclNZaU1pTEg2VUJKN2VwTlhycElOZWl3anFzQnJ4OXdaRDZ2VDlIRlJidWZuYWNYSWdqaw?oc=5)
 

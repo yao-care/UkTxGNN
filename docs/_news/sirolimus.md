@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Sirolimus. 6 predicted indications."
 permalink: /news/sirolimus/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-06
 ---
 
 # Sirolimus News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Sirolimus?">
-<strong>Sirolimus</strong> currently has <strong>1 news articles</strong>, with 6 predicted indications.
+<strong>Sirolimus</strong> currently has <strong>2 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Sirolimus with the latest he
 <p><a href="{{ '/drugs/sirolimus/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Multidisciplinary panel issues consensus protocol for sirolimus in kaposiform hemangioendothelioma](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSGZWOG9LVjlhQ1RUa0xxVzdJaGJTWXRKcjREa3JuODZJQmZFSXpFTHdjMDBnN2p4UTFYTkdpSlBOQWRBRzNyNzExMktobTdjbWlMY01ua0RVN01nRkVrMGlCR05TcDhGWjVzN1JlQUdhbVZDZVQ3b1Y1YTZnUHA0cml6V2VkSEtGaHA3WnlrZ0t4R1ZuTzRWZnhVcWZ5V3drQ1JOX2R3Q3ZHWWtZUndhMmJmLXViZVRPd3dsbnhLbXE?oc=5)
+
+2026-12-02 <span class="news-drug-tag">Sirolimus</span> <span class="news-indication-tag">hemangioendothelioma</span>
+
+<span class="news-basis">Link: “sirolimus” → the news mentions this drug</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSGZWOG9LVjlhQ1RUa0xxVzdJaGJTWXRKcjREa3JuODZJQmZFSXpFTHdjMDBnN2p4UTFYTkdpSlBOQWRBRzNyNzExMktobTdjbWlMY01ua0RVN01nRkVrMGlCR05TcDhGWjVzN1JlQUdhbVZDZVQ3b1Y1YTZnUHA0cml6V2VkSEtGaHA3WnlrZ0t4R1ZuTzRWZnhVcWZ5V3drQ1JOX2R3Q3ZHWWtZUndhMmJmLXViZVRPd3dsbnhLbXE?oc=5)
+
+---
 
 ### [Lifileucel Shows 50% Response Rate in Refractory UPS and Liposarcoma - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimAFBVV95cUxOaEctdTNTNzJFcGdDSE9VWVgtMXlEMzQ5SnBCMXhnbVBwUjZlRWtwY1pMV2Z6SElvMTNaWEc4SERkMUpZWE41SUZ5ajNwZUFDTlpjNVVxNUM4ck9Pem1rdXNHZGFhV3hFMV9IamUxMzlfSEhGM3h2cWJsbUl4V0VJQnM2TmNQLUhQWGVJcGR1cXU2TUpyVW9vMg?oc=5)
 

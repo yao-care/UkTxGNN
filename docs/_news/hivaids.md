@@ -3,9 +3,9 @@ layout: default
 title: "AIDS (HIV/AIDS) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about AIDS (HIV/AIDS). 9 articles, 10 related drugs."
+description: "Health news about AIDS (HIV/AIDS). 10 articles, 10 related drugs."
 permalink: /news/hivaids/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # AIDS (HIV/AIDS) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about AIDS (HIV/AIDS)?">
-<strong>AIDS (HIV/AIDS)</strong> currently has <strong>9 news articles</strong> and 10 related drugs.
+<strong>AIDS (HIV/AIDS)</strong> currently has <strong>10 news articles</strong> and 10 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ This page brings together the latest health news about “AIDS” and lists the 
 </ul>
 </div>
 
-## Related News (9)
+## Related News (10)
 
 ### [JIAS viewpoint for World AIDS Day | The end of AIDS exceptionalism: What must survive? - European AIDS Treatment Group](https://news.google.com/rss/articles/CBMiswFBVV95cUxOSjJybXhiTHdPdE1xQlJBRVFMZ2ZmcUVRTzh2V3NWTXd5Y29TLU82SzQyaGt4bXlyeU5fVWp6UnZZSzJTWkVWU0c5UkZ6N3JFN1ktYnpNNkNJQW5ka3JRbTNsNm10NnlidWQwOHkxcDRGV25JTlVhbGdrT2RFVUFPOTBsZURXSHlqamRldkpMdEJaMEtPb0YtUWxCZm5kVnhVQndxZGhXY203UFFpT0xTV2hEOA?oc=5)
 
@@ -110,6 +110,14 @@ Source: [African Commission on Human and Peoples' Rights](https://news.google.co
 2026-12-04
 
 Source: [The Atlantic](https://news.google.com/rss/articles/CBMikgFBVV95cUxNbHI2VnZ6b05tUl9QdUFxSlVGVU8wT1NWd19QbFRUMmp0cXdNUFdtMWtJQVNPOWs0cktvUDd0TVhNMk90WWxCTHk1VGo4VEJGTGl6R29QdXdXdGFZaEVyNDREZEljNDc3NVVaNkxQRUhnXzgtRF9ueFpOUVZXUEZMVHJsQk0wTnEyYU1QM0YxM0ZNZw?oc=5)
+
+---
+
+### [﻿World AIDS Day: AHF raises concerns over rising HIV infection - Head Topics](https://news.google.com/rss/articles/CBMilAFBVV95cUxQY2p4VmEyUDFsYzcwM0EwMEkwc3Y4MDJ1OG42RnZrazRIVmhSdXMyMmVUbWRBWExkYVQzbEZkU1RJVmhYZDZfaFdsRkYyUWxrckVsRnlyNGtDYmhzeHNUU1RaYkdBamhkazB3cTE4SXdKLUtBZngxU2l2dDhwc0hJMWR4Mm40OWE3WGlXYWM1MXdjRkY3?oc=5)
+
+2026-12-02
+
+Source: [Head Topics](https://news.google.com/rss/articles/CBMilAFBVV95cUxQY2p4VmEyUDFsYzcwM0EwMEkwc3Y4MDJ1OG42RnZrazRIVmhSdXMyMmVUbWRBWExkYVQzbEZkU1RJVmhYZDZfaFdsRkYyUWxrckVsRnlyNGtDYmhzeHNUU1RaYkdBamhkazB3cTE4SXdKLUtBZngxU2l2dDhwc0hJMWR4Mm40OWE3WGlXYWM1MXdjRkY3?oc=5)
 
 ---
 

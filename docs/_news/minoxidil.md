@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Minoxidil. 10 predicted indications."
 permalink: /news/minoxidil/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Minoxidil News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Minoxidil?">
-<strong>Minoxidil</strong> currently has <strong>21 news articles</strong>, with 10 predicted indications.
+<strong>Minoxidil</strong> currently has <strong>27 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,57 @@ This page combines the AI-predicted indications for Minoxidil with the latest he
 <p><a href="{{ '/drugs/minoxidil/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (21)
+## Related News (27)
+
+### [Treating hair loss ongoing mission for Amorepacific - The Korea Times](https://news.google.com/rss/articles/CBMisgFBVV95cUxOendMRE1tMXpJX21nN2FIRkNhQ1pFX1hTZndib080ZzI5QUZKR2otOGo4QUtlZkd5RXlhRzl1d093VjYwNjN5T1Zkdi00TGVTZXpFWmk1aVlhc0NxWWpVZjhxaEtjdWRTMlNHM2JVOTZVcl9OQ1lwZ3hZWE5OVzM3eVpSdXF6NnRJanRweVV4ci1ubTI0Mml6V0tXUWE2WWZwbTRvTnVLYTJpOVNFVW5KRWN30gGyAUFVX3lxTE56d0xETW0xeklfbWc3YUhGQ2FDWkVfWFNmd2JvTzRnMjlBRkpHai04ajhBS2VmR3lFeWFHOXV3T3dWNjA2M3lPVmR2LTRMZVNlekVaaTVpWWFzQ3FZalVmOHFoS2N1ZFMyU0czYlU5NlVyX05DWXBneFlYTk5XMzd5WlJ1cXo2dElqdHB5VXhyLW5tMjQyaXpXS1dRYTZZZnBtNG9OdUthMmk5U0VVbkpFY3c?oc=5)
+
+2026-12-05 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → original (approved) indication</span>
+
+Source: [The Korea Times](https://news.google.com/rss/articles/CBMisgFBVV95cUxOendMRE1tMXpJX21nN2FIRkNhQ1pFX1hTZndib080ZzI5QUZKR2otOGo4QUtlZkd5RXlhRzl1d093VjYwNjN5T1Zkdi00TGVTZXpFWmk1aVlhc0NxWWpVZjhxaEtjdWRTMlNHM2JVOTZVcl9OQ1lwZ3hZWE5OVzM3eVpSdXF6NnRJanRweVV4ci1ubTI0Mml6V0tXUWE2WWZwbTRvTnVLYTJpOVNFVW5KRWN30gGyAUFVX3lxTE56d0xETW0xeklfbWc3YUhGQ2FDWkVfWFNmd2JvTzRnMjlBRkpHai04ajhBS2VmR3lFeWFHOXV3T3dWNjA2M3lPVmR2LTRMZVNlekVaaTVpWWFzQ3FZalVmOHFoS2N1ZFMyU0czYlU5NlVyX05DWXBneFlYTk5XMzd5WlJ1cXo2dElqdHB5VXhyLW5tMjQyaXpXS1dRYTZZZnBtNG9OdUthMmk5U0VVbkpFY3c?oc=5)
+
+---
+
+### [CNA938 Rewind - The Wellness Hour - When hair loss points to underlying health conditions](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOS2cxU2NfMU5yejBqZ1owbDlhdXRkdU5XMU14VUZjVGIxX3Vpd2ozVEl3VUVjWUJaSGxZWmp2TmVpMEtDZ0pDLWI5bk9PM3pPNzNwdG5LbHdSYkwtX19wamlfTHdHUUlwVnpsUVE5UzlZSGhQekh2RVJBYndURDNmVVZ0bmJ4WXNqb1FwRWhpajZDSU5uNk5hLWI2c3lEZ2ZMQ1kyR210cjNlRFBCcjFlY3RZSjBMd0JXa1hMRjREUmREYzlsVWdYQnc2SWtFREpzbktoUnNSVDZvWkRSTWU3WTZRSkFmYkRoSlRWdzZiOA?oc=5)
+
+2026-12-05 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → original (approved) indication</span>
+
+Source: [CNA](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOS2cxU2NfMU5yejBqZ1owbDlhdXRkdU5XMU14VUZjVGIxX3Vpd2ozVEl3VUVjWUJaSGxZWmp2TmVpMEtDZ0pDLWI5bk9PM3pPNzNwdG5LbHdSYkwtX19wamlfTHdHUUlwVnpsUVE5UzlZSGhQekh2RVJBYndURDNmVVZ0bmJ4WXNqb1FwRWhpajZDSU5uNk5hLWI2c3lEZ2ZMQ1kyR210cjNlRFBCcjFlY3RZSjBMd0JXa1hMRjREUmREYzlsVWdYQnc2SWtFREpzbktoUnNSVDZvWkRSTWU3WTZRSkFmYkRoSlRWdzZiOA?oc=5)
+
+---
+
+### [WWE Star Reveals How Bullying Affected Her While She Was Dealing With Alopecia And Hair Loss - NDTV Sports](https://news.google.com/rss/articles/CBMizAFBVV95cUxPeWIyb0RNaDU0TGpteFkwVENIdXpuMlY5Ri1hTTRfeW9LMi1kSWNiQ0NSbWY1cTM1VW1wWVVwMW9wT0R2MjJJdGd0QjRGdUo2X3hmT3dERUx3aU1aekZ6OE1wUUZLcURKTVA5S0VTb3B1OWNzbHRXODhDTmZ5bDBIUHJFU25ZeEhiV2NxSW1LZXp1UHQ0bkZlWHFfM1ZyUjljVUZQUkRkMGx2eWlMTUFVWm5BZ3JsMTBVdkI5b2x5dHNqVzhrTWp0TDc5YUU?oc=5)
+
+2026-12-05 <span class="news-indication-tag">alopecia</span>
+
+<span class="news-basis">Link: “alopecia” → original (approved) indication</span>
+
+Source: [NDTV Sports](https://news.google.com/rss/articles/CBMizAFBVV95cUxPeWIyb0RNaDU0TGpteFkwVENIdXpuMlY5Ri1hTTRfeW9LMi1kSWNiQ0NSbWY1cTM1VW1wWVVwMW9wT0R2MjJJdGd0QjRGdUo2X3hmT3dERUx3aU1aekZ6OE1wUUZLcURKTVA5S0VTb3B1OWNzbHRXODhDTmZ5bDBIUHJFU25ZeEhiV2NxSW1LZXp1UHQ0bkZlWHFfM1ZyUjljVUZQUkRkMGx2eWlMTUFVWm5BZ3JsMTBVdkI5b2x5dHNqVzhrTWp0TDc5YUU?oc=5)
+
+---
+
+### [Postpartum mum battling hair loss hails 'amazing' £14 serum for 'quick and thick growth' - Yorkshire Live](https://news.google.com/rss/articles/CBMilgFBVV95cUxONXZXX0JqdTFsclVqREZyaXI4a1otWUJ5WHZMUEFJX1pPWFUyN3RIeFhXNVNERm1YRkgxRUZtUU5SU3EtVlp2bXNaNkZZeF9EaXBrVWRZM09vR0JOTGd5Q1hFMGVCLXJ4QWxwSTBUV1RSa0lJU2ZtMHA1RmpPOVh1dDJhS3VPeDEzMFpXTVFVX1F1ckc2MFHSAZsBQVVfeXFMTmJRREtIeGotN2Rqbk45ZFZaRlRXZXNHeDEyQ1U2ZWVEUTQ5VXdFQzZvSERxVno3Z1BpZWpRbE9tNy1Da1JkNnJTQmQ2cm15Rno4TWJ6bjVNTjl3d0NCOVZZUzlDUWVGQ2hRSTVIZXc5dUNFTHd3aFRxVlkyRGFGUFo5a3VraVJ5Qi02dWxmM3F4a2pIRkxCUUZ3NFE?oc=5)
+
+2026-12-05 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → original (approved) indication</span>
+
+Source: [Yorkshire Live](https://news.google.com/rss/articles/CBMilgFBVV95cUxONXZXX0JqdTFsclVqREZyaXI4a1otWUJ5WHZMUEFJX1pPWFUyN3RIeFhXNVNERm1YRkgxRUZtUU5SU3EtVlp2bXNaNkZZeF9EaXBrVWRZM09vR0JOTGd5Q1hFMGVCLXJ4QWxwSTBUV1RSa0lJU2ZtMHA1RmpPOVh1dDJhS3VPeDEzMFpXTVFVX1F1ckc2MFHSAZsBQVVfeXFMTmJRREtIeGotN2Rqbk45ZFZaRlRXZXNHeDEyQ1U2ZWVEUTQ5VXdFQzZvSERxVno3Z1BpZWpRbE9tNy1Da1JkNnJTQmQ2cm15Rno4TWJ6bjVNTjl3d0NCOVZZUzlDUWVGQ2hRSTVIZXc5dUNFTHd3aFRxVlkyRGFGUFo5a3VraVJ5Qi02dWxmM3F4a2pIRkxCUUZ3NFE?oc=5)
+
+---
+
+### [Over 154,000 People Living With Hypertension in Bono Region, Says Cardiologist - Modern Ghana](https://news.google.com/rss/articles/CBMilgFBVV95cUxPekI3NEtDanhERE5GWXIweVJwN3V1VDdpNUEzTDlraVdGUzJhWTJ5cDg2UHp6dDFCaUlmRTVLdENVXzUtYUNtRkpwZERKdGdhajhQM3N5ajV2YVZoYVlaN1FpcWFyWEdCRkp2cGJTLVRzQVV6bGxJNFM0UDhKZUdZRy1URTdCQnpkZWJsNzFDbzh6UURZVWfSAZYBQVVfeXFMT3pCNzRLQ2p4RERORllyMHlScDd1dVQ3aTVBM0w5a2lXRlMyYVkyeXA4NlB6enQxQmlJZkU1S3RDVV81LWFDbUZKcGRESnRnYWo4UDNzeWo1dmFWaGFZWjdRaXFhclhHQkZKdnBiUy1Uc0FVemxsSTRTNFA4SmVHWUctVEU3QkJ6ZGVibDcxQ284elFEWVVn?oc=5)
+
+2026-12-05 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Modern Ghana](https://news.google.com/rss/articles/CBMilgFBVV95cUxPekI3NEtDanhERE5GWXIweVJwN3V1VDdpNUEzTDlraVdGUzJhWTJ5cDg2UHp6dDFCaUlmRTVLdENVXzUtYUNtRkpwZERKdGdhajhQM3N5ajV2YVZoYVlaN1FpcWFyWEdCRkp2cGJTLVRzQVV6bGxJNFM0UDhKZUdZRy1URTdCQnpkZWJsNzFDbzh6UURZVWfSAZYBQVVfeXFMT3pCNzRLQ2p4RERORllyMHlScDd1dVQ3aTVBM0w5a2lXRlMyYVkyeXA4NlB6enQxQmlJZkU1S3RDVV81LWFDbUZKcGRESnRnYWo4UDNzeWo1dmFWaGFZWjdRaXFhclhHQkZKdnBiUy1Uc0FVemxsSTRTNFA4SmVHWUctVEU3QkJ6ZGVibDcxQ284elFEWVVn?oc=5)
+
+---
 
 ### [Women with high blood pressure during pregnancy are twice as likely to have a heart attack or stroke in later life - Queen Mary University of London](https://news.google.com/rss/articles/CBMimwJBVV95cUxPazZtNVA3Q3NmaEJDUVAwQkhsRnN6Vm1mRkdRUHJqb21lX2tHaEYyWmJIV2tPemZYTy01djF2VkkwbEpPekNoZlNrTi1oUHdrZzl2bFZKZmowU1NqU1pKMlhzQTgwd20zZGZQTHc2Vm9ISFdYRDl2T0pmcVd2VVlQVF9IWF80dU1JZGh0T2ZVMWowZkNCbGdxNlBlMGZ6YlNXSEp3em9KNHZGdl9MYTZaOW9KU3hkbklaSlpHdmozaHk3WEhrNHlYY285YjZXTXJaVTlOMkFzSHVaRXN6WnNXZklLelR0d0JMRkNVMnQzVmpFYkoycTdtLW5CVU9fMlhwNkRCTkp5a1pIQnhXel8tTGFEbmpBMllWYm80?oc=5)
 
@@ -51,6 +101,16 @@ This page combines the AI-predicted indications for Minoxidil with the latest he
 <span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
 
 Source: [Queen Mary University of London](https://news.google.com/rss/articles/CBMimwJBVV95cUxPazZtNVA3Q3NmaEJDUVAwQkhsRnN6Vm1mRkdRUHJqb21lX2tHaEYyWmJIV2tPemZYTy01djF2VkkwbEpPekNoZlNrTi1oUHdrZzl2bFZKZmowU1NqU1pKMlhzQTgwd20zZGZQTHc2Vm9ISFdYRDl2T0pmcVd2VVlQVF9IWF80dU1JZGh0T2ZVMWowZkNCbGdxNlBlMGZ6YlNXSEp3em9KNHZGdl9MYTZaOW9KU3hkbklaSlpHdmozaHk3WEhrNHlYY285YjZXTXJaVTlOMkFzSHVaRXN6WnNXZklLelR0d0JMRkNVMnQzVmpFYkoycTdtLW5CVU9fMlhwNkRCTkp5a1pIQnhXel8tTGFEbmpBMllWYm80?oc=5)
+
+---
+
+### [Vegetarian diets offer no clear advantage against diabetes, hypertension or heart disease, study finds - The South First](https://news.google.com/rss/articles/CBMizwFBVV95cUxNeEVOOUlMRnlDcExRR3ZYaGdKcXQwSHFwWEc2blVqZDFOb210VFdjVlNqNkRId3owUFdfM0s1ZGJmVHhkd0Y1R1d1VWs1Z3JFd2VrVktsYlhyLUpsOUZRbnY0ektaUEpnTFBsS0hlNzFBM3A5OFF2TUdWSF91NGtwa1J6eWpueXkxd0FLMzhSSXJKOHpadHV1UjA4N09ZZ3QybjRSNnpzdXFnbUJtcHlLMm5FQ1k0QkRSYVd3NXZoTWZUbmt1Z1loWTh0SVBwbG8?oc=5)
+
+2026-12-05 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [The South First](https://news.google.com/rss/articles/CBMizwFBVV95cUxNeEVOOUlMRnlDcExRR3ZYaGdKcXQwSHFwWEc2blVqZDFOb210VFdjVlNqNkRId3owUFdfM0s1ZGJmVHhkd0Y1R1d1VWs1Z3JFd2VrVktsYlhyLUpsOUZRbnY0ektaUEpnTFBsS0hlNzFBM3A5OFF2TUdWSF91NGtwa1J6eWpueXkxd0FLMzhSSXJKOHpadHV1UjA4N09ZZ3QybjRSNnpzdXFnbUJtcHlLMm5FQ1k0QkRSYVd3NXZoTWZUbmt1Z1loWTh0SVBwbG8?oc=5)
 
 ---
 

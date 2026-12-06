@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Capreomycin. 9 predicted indications."
 permalink: /news/capreomycin/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-06
 ---
 
 # Capreomycin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Capreomycin?">
-<strong>Capreomycin</strong> currently has <strong>18 news articles</strong>, with 9 predicted indications.
+<strong>Capreomycin</strong> currently has <strong>21 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Capreomycin with the latest 
 <ul>
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (9)</strong>:<ul>
-<li>gout</li>
+<li class="indication-matched">gout<span class="indication-tag">📰 gout</span></li>
 <li class="indication-matched">rheumatoid arthritis<span class="indication-tag">📰 rheumatoid arthritis</span></li>
 <li class="indication-matched">osteoarthritis<span class="indication-tag">📰 arthritis</span></li>
 <li>sclerosing cholangitis</li>
@@ -41,7 +41,37 @@ This page combines the AI-predicted indications for Capreomycin with the latest 
 <p><a href="{{ '/drugs/capreomycin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (18)
+## Related News (21)
+
+### [Even if gout patients only eat vegetables in hot pot broth, they still risk a relapse.](https://news.google.com/rss/articles/CBMilAFBVV95cUxQYndrc3ZlbnBnOTYwanZFNXVpUWZaNFR0aHM0TG9nRElHa0VjbkhDbGVXV2M1NU9hSnNRRHRDdlVXTmQ4S0dZZHlRU0VvdC1mRTFMdHpZVW1ncWVTanEyVGZrOTZKUjlwWlpRY1pkdHhMTkJWbkdFZDJZS1FxbEdiS05rUWdsdnVUT3padmFCMGFVWkpB?oc=5)
+
+2026-12-05 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxQYndrc3ZlbnBnOTYwanZFNXVpUWZaNFR0aHM0TG9nRElHa0VjbkhDbGVXV2M1NU9hSnNRRHRDdlVXTmQ4S0dZZHlRU0VvdC1mRTFMdHpZVW1ncWVTanEyVGZrOTZKUjlwWlpRY1pkdHhMTkJWbkdFZDJZS1FxbEdiS05rUWdsdnVUT3padmFCMGFVWkpB?oc=5)
+
+---
+
+### [Gout research leads to uncovering of Hawaiʻi’s health disparities - John A. Burns School of Medicine](https://news.google.com/rss/articles/CBMigwFBVV95cUxNdGktMm9VNWs2aE5zemVpNlFQUTl4Y1hKWEs2bHpPN2ozY0lFNVR5X1RjS0F3dXFKWnpmRnFkN2dSVjVaTHRtUkRYT0YtSGVqaUkweFQ0UWJsOWZkNUNuSnBIajFjeEtzaW5ObmVMMVlkcEctZVlabXM3MlJxMWJVQ2RFQQ?oc=5)
+
+2026-12-05 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
+
+Source: [John A. Burns School of Medicine](https://news.google.com/rss/articles/CBMigwFBVV95cUxNdGktMm9VNWs2aE5zemVpNlFQUTl4Y1hKWEs2bHpPN2ozY0lFNVR5X1RjS0F3dXFKWnpmRnFkN2dSVjVaTHRtUkRYT0YtSGVqaUkweFQ0UWJsOWZkNUNuSnBIajFjeEtzaW5ObmVMMVlkcEctZVlabXM3MlJxMWJVQ2RFQQ?oc=5)
+
+---
+
+### [Athletics fans rocked as 15yo Aussie sprint star joins Gout Gout after record feat - Yahoo News Australia](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNREV0dkdQNzl3TzNydFlJSVh3cmo0REpQbnEyaGtlbHZfeGN3UUNENTdYMDYtZUJMUHpoeHh4MWZTUm5DVFFEeklBdHhYMmM3ZW1lV2wwdHRaMEZGM21uN19NQUQxQi14NThySUhRLTJQUS0zUm4tS1VKVmtDS3YtS1NPLWVNT01hcWlfVmlEdkg0eTZxX0hDb3p0a2FhbHQtLXppZ1g5NHVMR2tmdXdJbnpFYk1PZHQwQzl2TVIxeG5VQzVNQ1hpSkczLXRmclFBMEtuM3ZNMkxrM1U?oc=5)
+
+2026-12-04 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
+
+Source: [Yahoo News Australia](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNREV0dkdQNzl3TzNydFlJSVh3cmo0REpQbnEyaGtlbHZfeGN3UUNENTdYMDYtZUJMUHpoeHh4MWZTUm5DVFFEeklBdHhYMmM3ZW1lV2wwdHRaMEZGM21uN19NQUQxQi14NThySUhRLTJQUS0zUm4tS1VKVmtDS3YtS1NPLWVNT01hcWlfVmlEdkg0eTZxX0hDb3p0a2FhbHQtLXppZ1g5NHVMR2tmdXdJbnpFYk1PZHQwQzl2TVIxeG5VQzVNQ1hpSkczLXRmclFBMEtuM3ZNMkxrM1U?oc=5)
+
+---
 
 ### [Cal Poly student hospitalized with meningococcal disease - Mustang News](https://news.google.com/rss/articles/CBMid0FVX3lxTE02T0x1M0lMalZNcUFhb0hmcGVFZm8tOWxoeHFhLVhuTGJfRHZFeHlSenQ1ZkxYcERuVTVJbHFuaE1rYUg4WEJISEhxMGJQdlVYZS1DaFRFNlpKRmxpVGx6Rkx0THQ5MUw5amdLUHpJcEdnWkdmZWFZ?oc=5)
 

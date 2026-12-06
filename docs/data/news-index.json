@@ -1,7 +1,1648 @@
 {
-  "generated": "2026-12-05T15:55:43.582637+00:00",
-  "count": 237,
+  "generated": "2026-12-06T00:31:02.015183+00:00",
+  "count": 273,
   "news": [
+    {
+      "id": "151f4ae35513",
+      "title": "Treating hair loss ongoing mission for Amorepacific - The Korea Times",
+      "published": "2026-12-05T22:00:05+00:00",
+      "sources": [
+        {
+          "name": "The Korea Times",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOendMRE1tMXpJX21nN2FIRkNhQ1pFX1hTZndib080ZzI5QUZKR2otOGo4QUtlZkd5RXlhRzl1d093VjYwNjN5T1Zkdi00TGVTZXpFWmk1aVlhc0NxWWpVZjhxaEtjdWRTMlNHM2JVOTZVcl9OQ1lwZ3hZWE5OVzM3eVpSdXF6NnRJanRweVV4ci1ubTI0Mml6V0tXUWE2WWZwbTRvTnVLYTJpOVNFVW5KRWN30gGyAUFVX3lxTE56d0xETW0xeklfbWc3YUhGQ2FDWkVfWFNmd2JvTzRnMjlBRkpHai04ajhBS2VmR3lFeWFHOXV3T3dWNjA2M3lPVmR2LTRMZVNlekVaaTVpWWFzQ3FZalVmOHFoS2N1ZFMyU0czYlU5NlVyX05DWXBneFlYTk5XMzd5WlJ1cXo2dElqdHB5VXhyLW5tMjQyaXpXS1dRYTZZZnBtNG9OdUthMmk5U0VVbkpFY3c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "hair loss",
+          "related_drugs": [
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "diazoxide",
+              "name": "Diazoxide",
+              "url": "/drugs/diazoxide/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "moxonidine",
+              "name": "Moxonidine",
+              "url": "/drugs/moxonidine/"
+            },
+            {
+              "slug": "naphazoline",
+              "name": "Naphazoline",
+              "url": "/drugs/naphazoline/"
+            },
+            {
+              "slug": "nicorandil",
+              "name": "Nicorandil",
+              "url": "/drugs/nicorandil/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            },
+            {
+              "slug": "tenoxicam",
+              "name": "Tenoxicam",
+              "url": "/drugs/tenoxicam/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "11178bca6782",
+      "title": "Allergy Drug Pipeline 2026: Top 5 FDA, Clinical Trial Updates in Anaphylaxis, HAE",
+      "published": "2026-12-05T16:04:40+00:00",
+      "sources": [
+        {
+          "name": "HCPLive",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMkJYRDJuVjhLaGQ0aFpUMkNKVHBfUHFvYmF0UkN3QUkwTkFvSm1BSXlwWC1YZndpZm9EWU9mT0h6UjFPa1g4eUJhaGRobHJ4bFR4MDdvLS1HT2hBNEhXRTNfWHR3ZVNTSEcxVktSYjZBWV8yRkliOVJuU2NfMTF2WmlrVHU5VVoyaXVuSDJWcw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anaphylaxis",
+          "keyword": "anaphylaxis",
+          "related_drugs": [
+            {
+              "slug": "cocaine",
+              "name": "Cocaine",
+              "url": "/drugs/cocaine/"
+            },
+            {
+              "slug": "ipratropium",
+              "name": "Ipratropium",
+              "url": "/drugs/ipratropium/"
+            },
+            {
+              "slug": "methocarbamol",
+              "name": "Methocarbamol",
+              "url": "/drugs/methocarbamol/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            },
+            {
+              "slug": "sulthiame",
+              "name": "Sulthiame",
+              "url": "/drugs/sulthiame/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4b211a65181d",
+      "title": "CNA938 Rewind - The Wellness Hour - When hair loss points to underlying health conditions",
+      "published": "2026-12-05T15:42:39+00:00",
+      "sources": [
+        {
+          "name": "CNA",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOS2cxU2NfMU5yejBqZ1owbDlhdXRkdU5XMU14VUZjVGIxX3Vpd2ozVEl3VUVjWUJaSGxZWmp2TmVpMEtDZ0pDLWI5bk9PM3pPNzNwdG5LbHdSYkwtX19wamlfTHdHUUlwVnpsUVE5UzlZSGhQekh2RVJBYndURDNmVVZ0bmJ4WXNqb1FwRWhpajZDSU5uNk5hLWI2c3lEZ2ZMQ1kyR210cjNlRFBCcjFlY3RZSjBMd0JXa1hMRjREUmREYzlsVWdYQnc2SWtFREpzbktoUnNSVDZvWkRSTWU3WTZRSkFmYkRoSlRWdzZiOA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "hair loss",
+          "related_drugs": [
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "diazoxide",
+              "name": "Diazoxide",
+              "url": "/drugs/diazoxide/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "moxonidine",
+              "name": "Moxonidine",
+              "url": "/drugs/moxonidine/"
+            },
+            {
+              "slug": "naphazoline",
+              "name": "Naphazoline",
+              "url": "/drugs/naphazoline/"
+            },
+            {
+              "slug": "nicorandil",
+              "name": "Nicorandil",
+              "url": "/drugs/nicorandil/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            },
+            {
+              "slug": "tenoxicam",
+              "name": "Tenoxicam",
+              "url": "/drugs/tenoxicam/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "32730fa8bcba",
+      "title": "WWE Star Reveals How Bullying Affected Her While She Was Dealing With Alopecia And Hair Loss - NDTV Sports",
+      "published": "2026-12-05T14:16:33+00:00",
+      "sources": [
+        {
+          "name": "NDTV Sports",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPeWIyb0RNaDU0TGpteFkwVENIdXpuMlY5Ri1hTTRfeW9LMi1kSWNiQ0NSbWY1cTM1VW1wWVVwMW9wT0R2MjJJdGd0QjRGdUo2X3hmT3dERUx3aU1aekZ6OE1wUUZLcURKTVA5S0VTb3B1OWNzbHRXODhDTmZ5bDBIUHJFU25ZeEhiV2NxSW1LZXp1UHQ0bkZlWHFfM1ZyUjljVUZQUkRkMGx2eWlMTUFVWm5BZ3JsMTBVdkI5b2x5dHNqVzhrTWp0TDc5YUU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "alopecia",
+          "related_drugs": [
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "diazoxide",
+              "name": "Diazoxide",
+              "url": "/drugs/diazoxide/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "moxonidine",
+              "name": "Moxonidine",
+              "url": "/drugs/moxonidine/"
+            },
+            {
+              "slug": "naphazoline",
+              "name": "Naphazoline",
+              "url": "/drugs/naphazoline/"
+            },
+            {
+              "slug": "nicorandil",
+              "name": "Nicorandil",
+              "url": "/drugs/nicorandil/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            },
+            {
+              "slug": "tenoxicam",
+              "name": "Tenoxicam",
+              "url": "/drugs/tenoxicam/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ba33b7f632e2",
+      "title": "QAU Hosts Free Hepatitis C Screening Camp Under National Elimination Programme",
+      "published": "2026-12-05T13:10:08+00:00",
+      "sources": [
+        {
+          "name": "UrduPoint",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdGNjQm9jRjJmUlE5U2FPZE4xeGVZd281ai1CeVVCZ3ZicE42Z2xjeVhBSVh4ZnYzd2huYVRiUnBRMzI3ZXB4U2p3WS04Z1loWm8td3VKSDlpYTQ3OE9HbEpCMUNPRXdPWFhHdm85NnR3VXZIQ24zZjBFaXQzVWc5UXhFSTlzS0hfVWRDNVpSNXBQYUhfa0w4?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis C",
+          "keyword": "hepatitis c",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "2737567da18a",
+      "title": "Postpartum mum battling hair loss hails 'amazing' £14 serum for 'quick and thick growth' - Yorkshire Live",
+      "published": "2026-12-05T10:07:00+00:00",
+      "sources": [
+        {
+          "name": "Yorkshire Live",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONXZXX0JqdTFsclVqREZyaXI4a1otWUJ5WHZMUEFJX1pPWFUyN3RIeFhXNVNERm1YRkgxRUZtUU5SU3EtVlp2bXNaNkZZeF9EaXBrVWRZM09vR0JOTGd5Q1hFMGVCLXJ4QWxwSTBUV1RSa0lJU2ZtMHA1RmpPOVh1dDJhS3VPeDEzMFpXTVFVX1F1ckc2MFHSAZsBQVVfeXFMTmJRREtIeGotN2Rqbk45ZFZaRlRXZXNHeDEyQ1U2ZWVEUTQ5VXdFQzZvSERxVno3Z1BpZWpRbE9tNy1Da1JkNnJTQmQ2cm15Rno4TWJ6bjVNTjl3d0NCOVZZUzlDUWVGQ2hRSTVIZXc5dUNFTHd3aFRxVlkyRGFGUFo5a3VraVJ5Qi02dWxmM3F4a2pIRkxCUUZ3NFE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "hair loss",
+          "related_drugs": [
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "diazoxide",
+              "name": "Diazoxide",
+              "url": "/drugs/diazoxide/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "moxonidine",
+              "name": "Moxonidine",
+              "url": "/drugs/moxonidine/"
+            },
+            {
+              "slug": "naphazoline",
+              "name": "Naphazoline",
+              "url": "/drugs/naphazoline/"
+            },
+            {
+              "slug": "nicorandil",
+              "name": "Nicorandil",
+              "url": "/drugs/nicorandil/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            },
+            {
+              "slug": "tenoxicam",
+              "name": "Tenoxicam",
+              "url": "/drugs/tenoxicam/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9204ede213ee",
+      "title": "Over 154,000 People Living With Hypertension in Bono Region, Says Cardiologist - Modern Ghana",
+      "published": "2026-12-05T09:49:00+00:00",
+      "sources": [
+        {
+          "name": "Modern Ghana",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPekI3NEtDanhERE5GWXIweVJwN3V1VDdpNUEzTDlraVdGUzJhWTJ5cDg2UHp6dDFCaUlmRTVLdENVXzUtYUNtRkpwZERKdGdhajhQM3N5ajV2YVZoYVlaN1FpcWFyWEdCRkp2cGJTLVRzQVV6bGxJNFM0UDhKZUdZRy1URTdCQnpkZWJsNzFDbzh6UURZVWfSAZYBQVVfeXFMT3pCNzRLQ2p4RERORllyMHlScDd1dVQ3aTVBM0w5a2lXRlMyYVkyeXA4NlB6enQxQmlJZkU1S3RDVV81LWFDbUZKcGRESnRnYWo4UDNzeWo1dmFWaGFZWjdRaXFhclhHQkZKdnBiUy1Uc0FVemxsSTRTNFA4SmVHWUctVEU3QkJ6ZGVibDcxQ284elFEWVVn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "hypertension",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "d7bad1b3bfae",
+      "title": "Vegetarian Diet Does Not Guarantee Protection From Diabetes or Heart Disease, Study Finds",
+      "published": "2026-12-05T09:42:30+00:00",
+      "sources": [
+        {
+          "name": "Onlymyhealth",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOU3E5LVA3bTdnS2VtUDdZWVg5cGdMX3RWN3hYelFXN29tQVMzV2xaTnc1Q3g5LTA3c1BsLUhYMjdnM0I5NnRIc01ycWtfdTk0WmliMVQ3bTh0cjZ0UXRNTFFVX0J1WS1Telc5SHRadXFaZzJ6anBSRWxzMTltNjhvS2FiSlQyV3I0bTUzV3pkckUxMVg0Rk16VkYxVmFiR0RKNlZRRjI1cWxfd3dYWkNFSm02RDViYlI5YlQzbUhjZVQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "5f353fed726a",
+      "title": "Even if gout patients only eat vegetables in hot pot broth, they still risk a relapse.",
+      "published": "2026-12-05T06:07:39+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYndrc3ZlbnBnOTYwanZFNXVpUWZaNFR0aHM0TG9nRElHa0VjbkhDbGVXV2M1NU9hSnNRRHRDdlVXTmQ4S0dZZHlRU0VvdC1mRTFMdHpZVW1ncWVTanEyVGZrOTZKUjlwWlpRY1pkdHhMTkJWbkdFZDJZS1FxbEdiS05rUWdsdnVUT3padmFCMGFVWkpB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "gout",
+          "keyword": "gout",
+          "related_drugs": [
+            {
+              "slug": "amiodarone",
+              "name": "Amiodarone",
+              "url": "/drugs/amiodarone/"
+            },
+            {
+              "slug": "bosentan",
+              "name": "Bosentan",
+              "url": "/drugs/bosentan/"
+            },
+            {
+              "slug": "capreomycin",
+              "name": "Capreomycin",
+              "url": "/drugs/capreomycin/"
+            },
+            {
+              "slug": "carbocisteine",
+              "name": "Carbocisteine",
+              "url": "/drugs/carbocisteine/"
+            },
+            {
+              "slug": "daptomycin",
+              "name": "Daptomycin",
+              "url": "/drugs/daptomycin/"
+            },
+            {
+              "slug": "levocarnitine",
+              "name": "Levocarnitine",
+              "url": "/drugs/levocarnitine/"
+            },
+            {
+              "slug": "nitrofurantoin",
+              "name": "Nitrofurantoin",
+              "url": "/drugs/nitrofurantoin/"
+            },
+            {
+              "slug": "rivaroxaban",
+              "name": "Rivaroxaban",
+              "url": "/drugs/rivaroxaban/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c5e248088f78",
+      "title": "Perimenopause may be key window to spot heart failure risk, study suggests - The Eastleigh Voice",
+      "published": "2026-12-05T03:34:36+00:00",
+      "sources": [
+        {
+          "name": "The Eastleigh Voice",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxORjk1TmtwdzhjUGRwVWtfa1NCYXFKajFadnNoaXJ3Sm9JNlJtSWVxcm80OVB2ZlFoVmRoQU9SQ1R4TE5MZ3RuQUhjRjZjTk50UHFvV0Y1a0VEVmlXSEFlcVNrdnppNFlfYmRTTmdHcGx2M3JfcmpQZWlsRGpvSjZFSmFiSWNTa0N1X2o4VUhFNFlxVXB4cUxEaGpXaFRUZ2xJSURUNWtQeHFmeWwxTkFsV3pReFczVW5XU2tLVmdmUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart failure",
+          "keyword": "heart failure",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "11d850173ab0",
+      "title": "Vegetarian diets offer no clear advantage against diabetes, hypertension or heart disease, study finds - The South First",
+      "published": "2026-12-05T01:33:20+00:00",
+      "sources": [
+        {
+          "name": "The South First",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNeEVOOUlMRnlDcExRR3ZYaGdKcXQwSHFwWEc2blVqZDFOb210VFdjVlNqNkRId3owUFdfM0s1ZGJmVHhkd0Y1R1d1VWs1Z3JFd2VrVktsYlhyLUpsOUZRbnY0ektaUEpnTFBsS0hlNzFBM3A5OFF2TUdWSF91NGtwa1J6eWpueXkxd0FLMzhSSXJKOHpadHV1UjA4N09ZZ3QybjRSNnpzdXFnbUJtcHlLMm5FQ1k0QkRSYVd3NXZoTWZUbmt1Z1loWTh0SVBwbG8?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "hypertension",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "e0025c0338a9",
+      "title": "Gout research leads to uncovering of Hawaiʻi’s health disparities - John A. Burns School of Medicine",
+      "published": "2026-12-05T00:20:55+00:00",
+      "sources": [
+        {
+          "name": "John A. Burns School of Medicine",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdGktMm9VNWs2aE5zemVpNlFQUTl4Y1hKWEs2bHpPN2ozY0lFNVR5X1RjS0F3dXFKWnpmRnFkN2dSVjVaTHRtUkRYT0YtSGVqaUkweFQ0UWJsOWZkNUNuSnBIajFjeEtzaW5ObmVMMVlkcEctZVlabXM3MlJxMWJVQ2RFQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "gout",
+          "keyword": "gout",
+          "related_drugs": [
+            {
+              "slug": "amiodarone",
+              "name": "Amiodarone",
+              "url": "/drugs/amiodarone/"
+            },
+            {
+              "slug": "bosentan",
+              "name": "Bosentan",
+              "url": "/drugs/bosentan/"
+            },
+            {
+              "slug": "capreomycin",
+              "name": "Capreomycin",
+              "url": "/drugs/capreomycin/"
+            },
+            {
+              "slug": "carbocisteine",
+              "name": "Carbocisteine",
+              "url": "/drugs/carbocisteine/"
+            },
+            {
+              "slug": "daptomycin",
+              "name": "Daptomycin",
+              "url": "/drugs/daptomycin/"
+            },
+            {
+              "slug": "levocarnitine",
+              "name": "Levocarnitine",
+              "url": "/drugs/levocarnitine/"
+            },
+            {
+              "slug": "nitrofurantoin",
+              "name": "Nitrofurantoin",
+              "url": "/drugs/nitrofurantoin/"
+            },
+            {
+              "slug": "rivaroxaban",
+              "name": "Rivaroxaban",
+              "url": "/drugs/rivaroxaban/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "65148d1d002a",
+      "title": "Saliva test predicts odds of glaucoma across diverse ancestries",
+      "published": "2026-12-04T21:39:28+00:00",
+      "sources": [
+        {
+          "name": "Healio",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbHdnYnNMOVZzS0poQVNQcjVVbDVZMEMtRFpaWmtaX2FqWFZaWEhNeUZ1eVVCakdGQW9NeU5NRjJNel9HY09sa2ZCalVTQ3N2RTkzbjZ3MDZvdHc5aUxXU1JYRHZLdVpfaWRQSEpKQnVzUTYwQjlnaEdnYzg4bjJrRjZ0bzN4aWhyWmlsNjYtV3I5eDR3QmVHaC02T1hwVXNJMGpOU29ZdVMwcEZwWW9V?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "glaucoma",
+          "keyword": "glaucoma",
+          "related_drugs": [
+            {
+              "slug": "amifampridine",
+              "name": "Amifampridine",
+              "url": "/drugs/amifampridine/"
+            },
+            {
+              "slug": "cabergoline",
+              "name": "Cabergoline",
+              "url": "/drugs/cabergoline/"
+            },
+            {
+              "slug": "rivastigmine",
+              "name": "Rivastigmine",
+              "url": "/drugs/rivastigmine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08764a9d7285",
+      "title": "Athletics fans rocked as 15yo Aussie sprint star joins Gout Gout after record feat - Yahoo News Australia",
+      "published": "2026-12-04T20:58:51+00:00",
+      "sources": [
+        {
+          "name": "Yahoo News Australia",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNREV0dkdQNzl3TzNydFlJSVh3cmo0REpQbnEyaGtlbHZfeGN3UUNENTdYMDYtZUJMUHpoeHh4MWZTUm5DVFFEeklBdHhYMmM3ZW1lV2wwdHRaMEZGM21uN19NQUQxQi14NThySUhRLTJQUS0zUm4tS1VKVmtDS3YtS1NPLWVNT01hcWlfVmlEdkg0eTZxX0hDb3p0a2FhbHQtLXppZ1g5NHVMR2tmdXdJbnpFYk1PZHQwQzl2TVIxeG5VQzVNQ1hpSkczLXRmclFBMEtuM3ZNMkxrM1U?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "gout",
+          "keyword": "gout",
+          "related_drugs": [
+            {
+              "slug": "amiodarone",
+              "name": "Amiodarone",
+              "url": "/drugs/amiodarone/"
+            },
+            {
+              "slug": "bosentan",
+              "name": "Bosentan",
+              "url": "/drugs/bosentan/"
+            },
+            {
+              "slug": "capreomycin",
+              "name": "Capreomycin",
+              "url": "/drugs/capreomycin/"
+            },
+            {
+              "slug": "carbocisteine",
+              "name": "Carbocisteine",
+              "url": "/drugs/carbocisteine/"
+            },
+            {
+              "slug": "daptomycin",
+              "name": "Daptomycin",
+              "url": "/drugs/daptomycin/"
+            },
+            {
+              "slug": "levocarnitine",
+              "name": "Levocarnitine",
+              "url": "/drugs/levocarnitine/"
+            },
+            {
+              "slug": "nitrofurantoin",
+              "name": "Nitrofurantoin",
+              "url": "/drugs/nitrofurantoin/"
+            },
+            {
+              "slug": "rivaroxaban",
+              "name": "Rivaroxaban",
+              "url": "/drugs/rivaroxaban/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a76104d89b82",
+      "title": "New Imaging Tool Shows Potential for Earlier, More Precise Monitoring of Glaucoma - The University of Maryland, Baltimore",
+      "published": "2026-12-04T20:35:33+00:00",
+      "sources": [
+        {
+          "name": "The University of Maryland, Baltimore",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPY2JtTmU1ZWs3bDg5WmRLWTFOVXNSbS1nWC1TNVgyMXItMXd2MUJOc00wWEpLclF5SUdLX21Ub0huR3lpZDBjRHZkRnBhZGlmT2NxM21MTVVubHQ0Rkw4UVhXWC0yQWRCVUl4OF9QV3lhSlV2NkhXN3ZOelRKMkdjRnc3Z3d1QlN5WExTZlRHdWdEQ0lsMVUtRl90YzdIcG9Jc1ZZRWI2emxxRUt0T3dGVWc0T3c0MXRZZ214eTY1VnZfbkxxS01DNnRtSGlzZ2JwaFJQVnNfQXJHUXc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "glaucoma",
+          "keyword": "glaucoma",
+          "related_drugs": [
+            {
+              "slug": "amifampridine",
+              "name": "Amifampridine",
+              "url": "/drugs/amifampridine/"
+            },
+            {
+              "slug": "cabergoline",
+              "name": "Cabergoline",
+              "url": "/drugs/cabergoline/"
+            },
+            {
+              "slug": "rivastigmine",
+              "name": "Rivastigmine",
+              "url": "/drugs/rivastigmine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cee30eaf5c9e",
+      "title": "Gonorrhoea: how it spreads, symptoms, testing, treatment and prevention - Head Topics",
+      "published": "2026-12-04T20:24:00+00:00",
+      "sources": [
+        {
+          "name": "Head Topics",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSHYxajVVbWdUTFpGV2FyVFR3WjhQV25VbDZaNVlsbHUxZURoX1pqUTJoM0xTd011UGFVckdaQnFHZWZrcV80aWNRV214cXkzZTZMSmp4TGFjVmFhT2V0ZU5xMEh1c1lzY1BtYnhDWFVjYXo3bk1DWktsclY4N3RsSFZzYjcxOVVXeGJEYTU4djdjNUVVQmIwV1FiSjc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "gonococcal urethritis",
+          "keyword": "gonorrhoea",
+          "related_drugs": [
+            {
+              "slug": "aztreonam",
+              "name": "Aztreonam",
+              "url": "/drugs/aztreonam/"
+            },
+            {
+              "slug": "meropenem",
+              "name": "Meropenem",
+              "url": "/drugs/meropenem/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fa0285d80976",
+      "title": "American Headache Society Launches “Just Ask” Campaign to Empower Clinicians to Start the Conversation About Migraine - Business Wire",
+      "published": "2026-12-04T18:25:00+00:00",
+      "sources": [
+        {
+          "name": "Business Wire",
+          "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPQTFBaFROSVhEZmlva1VFVHRLRThtaG9PS2hoTTFfYTVOMnI2Mk9kTjBKWElQdkxQcUsyM0gtckdFLVR6cXROb01uRXFyT2RTMEthdk1HY2NYYnNJc1FLaTM2Smt0cHMyNDd0c3ZCNmdnN0VfNkZEZHNMWnVVUlkwT3hBQzFiX2c0UHRyXzNlNm1LT2llWGFNV3h6eDZoSEtZejgxdjhVVDFjOGpGS0FiM2FDM1A5WTc5MnZMZ3RHU1RQdlU4U2hFR1Fhd3lScVhkdUc1YVpPYmRnQ1RGVkItT0FhYzVETE9ENTBwUWZWSlVkcnNRNEVwWjRLS0N4d01OT0E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "migraine disorder",
+          "keyword": "migraine",
+          "related_drugs": [
+            {
+              "slug": "aminophylline",
+              "name": "Aminophylline",
+              "url": "/drugs/aminophylline/"
+            },
+            {
+              "slug": "apixaban",
+              "name": "Apixaban",
+              "url": "/drugs/apixaban/"
+            },
+            {
+              "slug": "camphor",
+              "name": "Camphor",
+              "url": "/drugs/camphor/"
+            },
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "dapoxetine",
+              "name": "Dapoxetine",
+              "url": "/drugs/dapoxetine/"
+            },
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "ethanol",
+              "name": "Ethanol",
+              "url": "/drugs/ethanol/"
+            },
+            {
+              "slug": "etoricoxib",
+              "name": "Etoricoxib",
+              "url": "/drugs/etoricoxib/"
+            },
+            {
+              "slug": "exemestane",
+              "name": "Exemestane",
+              "url": "/drugs/exemestane/"
+            },
+            {
+              "slug": "fluticasone",
+              "name": "Fluticasone",
+              "url": "/drugs/fluticasone/"
+            },
+            {
+              "slug": "lacosamide",
+              "name": "Lacosamide",
+              "url": "/drugs/lacosamide/"
+            },
+            {
+              "slug": "lofexidine",
+              "name": "Lofexidine",
+              "url": "/drugs/lofexidine/"
+            },
+            {
+              "slug": "memantine",
+              "name": "Memantine",
+              "url": "/drugs/memantine/"
+            },
+            {
+              "slug": "mexiletine",
+              "name": "Mexiletine",
+              "url": "/drugs/mexiletine/"
+            },
+            {
+              "slug": "nabilone",
+              "name": "Nabilone",
+              "url": "/drugs/nabilone/"
+            },
+            {
+              "slug": "nefazodone",
+              "name": "Nefazodone",
+              "url": "/drugs/nefazodone/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "periciazine",
+              "name": "Periciazine",
+              "url": "/drugs/periciazine/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "pregabalin",
+              "name": "Pregabalin",
+              "url": "/drugs/pregabalin/"
+            },
+            {
+              "slug": "prilocaine",
+              "name": "Prilocaine",
+              "url": "/drugs/prilocaine/"
+            },
+            {
+              "slug": "ropivacaine",
+              "name": "Ropivacaine",
+              "url": "/drugs/ropivacaine/"
+            },
+            {
+              "slug": "tapentadol",
+              "name": "Tapentadol",
+              "url": "/drugs/tapentadol/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            },
+            {
+              "slug": "tizanidine",
+              "name": "Tizanidine",
+              "url": "/drugs/tizanidine/"
+            },
+            {
+              "slug": "urofollitropin",
+              "name": "Urofollitropin",
+              "url": "/drugs/urofollitropin/"
+            },
+            {
+              "slug": "yohimbine",
+              "name": "Yohimbine",
+              "url": "/drugs/yohimbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "15e99f1834ca",
+      "title": "Brittany Mahomes Blasts Paige DeSorbo Over Her Comments on Food Allergies: \"It's Not a Joke\" - Reality Blurb",
+      "published": "2026-12-04T16:30:34+00:00",
+      "sources": [
+        {
+          "name": "Reality Blurb",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTFJ1MzBmY05UT3hQSVRueC1hdmo5bWdfN0Y5VjlSQjV6R0RERjE3ekM1RVRWdm5YMzN5NlBoOWl4YjJkSzlteW1JS1dlVDBERTRCLWJHM2NCQkNvSjFfbjVQdWx0czhoSVdwU1c5dEM4MDVWNkprZ21CZHEzUE51cER6ZHdRLVBkSEYtc0xNazJ0cGN5eTh3VjNpU09Ld29RX0lYcE1Yd29idjBNZEdXNngtWnZjVmluR0xZckNR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "allergic rhinitis",
+          "keyword": "allergies",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "a61139abeb41",
+      "title": "AJK launches workplace hepatitis C screening campaign; 117 Nobel Foam workers test negative",
+      "published": "2026-12-04T16:25:09+00:00",
+      "sources": [
+        {
+          "name": "UrduPoint",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMDdrM2lEYmpET2dESDcydGZ6RG5OY216ZzNESm5zU0VzTC1zSWJySTFXMEp4WHlvdzdLR1BLUWlDV3lBakhjaHBUc1VXalMxNkpxeElXME5va3lZSE9GRjFrZm4xd0pUUHhsVmFtRURhOXBjdGhTUUg3N1Qxa2FKdFFrb2s5RXh3LUpKQkhobUNRcGg1ZVl5NFNR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis C",
+          "keyword": "hepatitis c",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "hepatitis c virus infection",
+          "keyword": "hepatitis C",
+          "related_drugs": [
+            {
+              "slug": "entecavir",
+              "name": "Entecavir",
+              "url": "/drugs/entecavir/"
+            },
+            {
+              "slug": "telbivudine",
+              "name": "Telbivudine",
+              "url": "/drugs/telbivudine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04ec42f80376",
+      "title": "Scientists Are Using Chicken Egg Yolks and Lasers to Fight Gum Disease - ZME Science",
+      "published": "2026-12-04T11:07:38+00:00",
+      "sources": [
+        {
+          "name": "ZME Science",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTS0yLU9zajFVSldvNTgxWHFaOTNSWm8wY2V3N0lDbWNQYVZHYjA3eDY5N1dRUE1vU0s0WHhZMzlRZ2E5T01ERTV2ZUZkdXZ5TmhrZl90Q1QwMmNhQ2ZXQXhMd1RSaEtCUTd5MlZPbngyZ0FpampEakJNWjBSRFhka3JLdWNqWFpqQkhueEtwZUl4S1llUFhKVUVFUWdyeUM4YjMtdlpaMG9FaTg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "gingivitis",
+          "keyword": "gum disease",
+          "related_drugs": [
+            {
+              "slug": "ampicillin",
+              "name": "Ampicillin",
+              "url": "/drugs/ampicillin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a4bf9c4da90d",
+      "title": "Oral health: how to prevent tooth decay and gum disease (WHO guide) - Head Topics",
+      "published": "2026-12-04T07:24:00+00:00",
+      "sources": [
+        {
+          "name": "Head Topics",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVXp1dUtDSTZidGJPNmpxWVNFRm9FQXpEanpvY0d5d19KVDhzQktkdXBmNmNGZ2RmaVBhM0MyamFoUVlpTkExdVRoUFdYdXBvVFNfQ19pUkdCSTZlVlFsU1VqYWlmN3ZYQm1neVFlUnc0Yk9YRVdNeFo3WjNWY1FyTDVkWDBsMnpPU2UyNkhYdXlRN0EyODBDZjc5Q0VOWjQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "gingivitis",
+          "keyword": "gum disease",
+          "related_drugs": [
+            {
+              "slug": "ampicillin",
+              "name": "Ampicillin",
+              "url": "/drugs/ampicillin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4f9ec0ba1278",
+      "title": "Oral care and diabetes go hand in hand - Rolling Out",
+      "published": "2026-12-04T05:21:11+00:00",
+      "sources": [
+        {
+          "name": "Rolling Out",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBJLVFxNVpBczN1UVZOZkg4S1FTYUQ4QWpBUUZPU2Ezb2RXUi10SWRHTG9tb002eUdaZDU0U3FRSWtxUFJRMGIyM2U5aE15LWU1NVM4cTlqRWlyRlFpeUEtd3MzUWxIdlg4RE9n?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "d5bc9530253a",
+      "title": "Ambient Air Pollution May Threaten Post-Glaucoma Surgery Healing - Ophthalmology Advisor",
+      "published": "2026-12-04T05:00:00+00:00",
+      "sources": [
+        {
+          "name": "Ophthalmology Advisor",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWElHQ3BqRlczOEFBV3BROFpES0s1bmtfUGxlMjJGQTVmelNMQ01CRmIydVBMNHpaTkhwOFdkTmJPMG44MzBzb3dtamNLcGVBU1h5Z2E5c1A1MlZCRlc3RUc4SW94cW9XVVhNVkI1SW01MVhOV21pTW04Z2xLTHIwb0RSZ0s3VWdib01KckdhQ0JsN2dnbVVUQUhoOWdyVmR5R3VXUlR3SWRiUXM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "glaucoma",
+          "keyword": "glaucoma",
+          "related_drugs": [
+            {
+              "slug": "amifampridine",
+              "name": "Amifampridine",
+              "url": "/drugs/amifampridine/"
+            },
+            {
+              "slug": "cabergoline",
+              "name": "Cabergoline",
+              "url": "/drugs/cabergoline/"
+            },
+            {
+              "slug": "rivastigmine",
+              "name": "Rivastigmine",
+              "url": "/drugs/rivastigmine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "47276964b2bb",
+      "title": "Screening Gaps for Hepatitis C Persist for Pregnant Patients and Infants | Gastro Today",
+      "published": "2026-12-03T22:03:57+00:00",
+      "sources": [
+        {
+          "name": "DocWireNews",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTTJ5MWlibkc4a0JMV1NyVjdHWUQ5QkZZYWZHUXYwTVpjakdmbmx4WXZ2RXI4V296Q1V3bUFZVkZzeXA1Qkp4TFRRemYxbTMyVzItZ3hCYklMWmFlMWljOG1WaWdZNXJQNlRUSjFiMFNsY05OMUJtLW4tZDNyZ3M5TmVlNzFIU3h0LUhNMGN4N216aW9POFFUVVZKVVFBRUlmME1j?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis C",
+          "keyword": "hepatitis c",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "91467226a894",
+      "title": "Trichotillomania Linked to Higher Hospital Use",
+      "published": "2026-12-03T19:20:27+00:00",
+      "sources": [
+        {
+          "name": "Wisevoter",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWml5MGZEdzU0STZIM2o5dHZfekhmQkxkOENoVTY3Ynp6MGZ6WVlqRmpkYVMzakFEQUpPZUhlSFN5a04tcVRYbzh4d0NsVG9fODZyb284VW03WmY2MjNYU3QtTEhZSXhpQXNuLUZEQjdPSTNRaWkwS2QxWFZRZ2JYdnZjRXowUkRVWW5aN3BCdXkzdlNRXzRBRnduaw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "trichotillomania",
+          "keyword": "trichotillomania",
+          "related_drugs": [
+            {
+              "slug": "amiodarone",
+              "name": "Amiodarone",
+              "url": "/drugs/amiodarone/"
+            },
+            {
+              "slug": "aripiprazole",
+              "name": "Aripiprazole",
+              "url": "/drugs/aripiprazole/"
+            },
+            {
+              "slug": "atomoxetine",
+              "name": "Atomoxetine",
+              "url": "/drugs/atomoxetine/"
+            },
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "disopyramide",
+              "name": "Disopyramide",
+              "url": "/drugs/disopyramide/"
+            },
+            {
+              "slug": "granisetron",
+              "name": "Granisetron",
+              "url": "/drugs/granisetron/"
+            },
+            {
+              "slug": "lacosamide",
+              "name": "Lacosamide",
+              "url": "/drugs/lacosamide/"
+            },
+            {
+              "slug": "methadone",
+              "name": "Methadone",
+              "url": "/drugs/methadone/"
+            },
+            {
+              "slug": "pimozide",
+              "name": "Pimozide",
+              "url": "/drugs/pimozide/"
+            },
+            {
+              "slug": "propafenone",
+              "name": "Propafenone",
+              "url": "/drugs/propafenone/"
+            },
+            {
+              "slug": "quetiapine",
+              "name": "Quetiapine",
+              "url": "/drugs/quetiapine/"
+            },
+            {
+              "slug": "risperidone",
+              "name": "Risperidone",
+              "url": "/drugs/risperidone/"
+            },
+            {
+              "slug": "thioridazine",
+              "name": "Thioridazine",
+              "url": "/drugs/thioridazine/"
+            },
+            {
+              "slug": "ziprasidone",
+              "name": "Ziprasidone",
+              "url": "/drugs/ziprasidone/"
+            },
+            {
+              "slug": "zonisamide",
+              "name": "Zonisamide",
+              "url": "/drugs/zonisamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "045d41c4cd6b",
+      "title": "Blood Test Model Helps Sort Childhood Glycogen Storage Disease",
+      "published": "2026-12-03T18:59:51+00:00",
+      "sources": [
+        {
+          "name": "Wisevoter",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSVJlc3VWTE9odjVLbXVlUDcxRVFYTHpfaUpvVHgyTjdKWjZIV3pjSkxrcG5xZUItUDRWTTBvNHhqcWVkMUFzc2RNR2tJZnhUZTM0VlhNMGxEdC05ZVFUb2ZnSmZxVDN6d1NXVFhUMVo4aDR6LVl1c0FYQUJBRHhTWmREaXo3QWt2RXJCSE13WGNhekRE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "glycogen storage disease",
+          "keyword": "glycogen storage disease",
+          "related_drugs": [
+            {
+              "slug": "nitisinone",
+              "name": "Nitisinone",
+              "url": "/drugs/nitisinone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e49f5ca3cd17",
+      "title": "Production pause may limit US supplies of acute HAE treatment - Angioedema News",
+      "published": "2026-12-03T18:50:06+00:00",
+      "sources": [
+        {
+          "name": "Angioedema News",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOY3FscW5JVVdlVEhta3BqT0R0Mmc4QmVSNG5pYUJyVl9wQmZMbk5KRldZWWFfVTNjdlBsSzE0eEJXaDVyMlMzLVlPQkFlanpUTWJ2RlZ4WW1pVWdvSHF4NU1IRVdMakRLdmhESm9fRkhjak85MVZWR3ZjUGphLUdfSnRCbDhXWWJURDhFUUVPTk0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "angioedema",
+          "keyword": "angioedema",
+          "related_drugs": [
+            {
+              "slug": "artemether",
+              "name": "Artemether",
+              "url": "/drugs/artemether/"
+            },
+            {
+              "slug": "granisetron",
+              "name": "Granisetron",
+              "url": "/drugs/granisetron/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1006058736d9",
+      "title": "Study Ties Trichotillomania Hair-Pulling Diagnosis to 2.3 Times Likelier Hospital and ER Use - Tech Times",
+      "published": "2026-12-03T18:32:32+00:00",
+      "sources": [
+        {
+          "name": "Tech Times",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOU01kTGZuZ1lzUWN6Ukk0dUdFRnhMOWEzTnh5Um9hMjlxWFA0dEZlZk9MdXQ1RWxfUjZYX2YwR2xpS2N5dVdBLWZPWjRTY0J3VGl3MUxFWG5xdU1EOG54dU1OdV9xZDJCVmtxREFMTnFzMGhfZ1dFY0QzV1lPMHFWbGtlSVhpdDY0SGNrTkhJY0RNRGktYXVES3JjRUFyT3NGMnkzRE1IcVF1OXJKdFZKWEhibTNacXJOMU1GQ2VqUVAyTmtrY0k5blVXV2Zhem05UVRkMU13?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "trichotillomania",
+          "keyword": "trichotillomania",
+          "related_drugs": [
+            {
+              "slug": "amiodarone",
+              "name": "Amiodarone",
+              "url": "/drugs/amiodarone/"
+            },
+            {
+              "slug": "aripiprazole",
+              "name": "Aripiprazole",
+              "url": "/drugs/aripiprazole/"
+            },
+            {
+              "slug": "atomoxetine",
+              "name": "Atomoxetine",
+              "url": "/drugs/atomoxetine/"
+            },
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "disopyramide",
+              "name": "Disopyramide",
+              "url": "/drugs/disopyramide/"
+            },
+            {
+              "slug": "granisetron",
+              "name": "Granisetron",
+              "url": "/drugs/granisetron/"
+            },
+            {
+              "slug": "lacosamide",
+              "name": "Lacosamide",
+              "url": "/drugs/lacosamide/"
+            },
+            {
+              "slug": "methadone",
+              "name": "Methadone",
+              "url": "/drugs/methadone/"
+            },
+            {
+              "slug": "pimozide",
+              "name": "Pimozide",
+              "url": "/drugs/pimozide/"
+            },
+            {
+              "slug": "propafenone",
+              "name": "Propafenone",
+              "url": "/drugs/propafenone/"
+            },
+            {
+              "slug": "quetiapine",
+              "name": "Quetiapine",
+              "url": "/drugs/quetiapine/"
+            },
+            {
+              "slug": "risperidone",
+              "name": "Risperidone",
+              "url": "/drugs/risperidone/"
+            },
+            {
+              "slug": "thioridazine",
+              "name": "Thioridazine",
+              "url": "/drugs/thioridazine/"
+            },
+            {
+              "slug": "ziprasidone",
+              "name": "Ziprasidone",
+              "url": "/drugs/ziprasidone/"
+            },
+            {
+              "slug": "zonisamide",
+              "name": "Zonisamide",
+              "url": "/drugs/zonisamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d51e0c6ea648",
+      "title": "Kamal reviews expansion of hepatitis C screening - | Associated Press Of Pakistan",
+      "published": "2026-12-03T16:55:45+00:00",
+      "sources": [
+        {
+          "name": "| Associated Press Of Pakistan",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVkJmN2w4ckRfc3dLM0lMRUllQnlxX1kxNE9NdnFZaGZzLTVneFVyelhhZmFyVUFiRXBPclAwZ0NrTm05UGNNaGRYdFRtMHVvckNVVks5dzc1cDZaY0dLZFhUTzQxdmxZUjZ5THFFaUZIa210V2s2TE94Q3pYVkQwY1lzM1gteEJr?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis C",
+          "keyword": "hepatitis c",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "hepatitis c virus infection",
+          "keyword": "hepatitis C",
+          "related_drugs": [
+            {
+              "slug": "entecavir",
+              "name": "Entecavir",
+              "url": "/drugs/entecavir/"
+            },
+            {
+              "slug": "telbivudine",
+              "name": "Telbivudine",
+              "url": "/drugs/telbivudine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5ee1265ee2a5",
+      "title": "Ostia Sciences Announces OSTIA SALI-10™ New Oral Probiotic Meets Primary Endpoint in Phase 2 Clinical Gingivitis Study - The Manila Times",
+      "published": "2026-12-03T16:14:04+00:00",
+      "sources": [
+        {
+          "name": "The Manila Times",
+          "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQNnVEZlE2SU14cTc0SGd5NEtwV0NVUXNac1FVNVZGc3Ffc0lHcGh3c3FzdThaVjFXczdmSnlPem5EX3dvMk9PUENjeGd2Nnk0R19PYmlxdUV4b0ljd3V3R09nSjZpVXRualdyS01OajE2aTJ3aEFqNDNad3VocnRnTUlWOWRWeDZHb25YMnBlalRtY09FTlUwVUVJbENOQ1NmUC11SEd5T3VPamVETmNHSEtaTnFhSTdNSGd1YkdTa1Q0MENZS2o4aXRwQ05PYVlpOWhSU0lBYUlyczh4bnh5bTZEeVRncU93bDFqTG5DbERhUWdONjQ3Uzh4OUUzSElIMXljRzh6S1NKMU9LYm52aXplWGdIbXA2TTBF0gGgAkFVX3lxTFBkYTVBTk1kZjVQaVcxZ0wxYkNpeVpCVEw1RVZsMzJ4OGVRX2wwNWIyRHdtTTh5dWVXbHJLY2hsSzhla2FQUm0yRkdGc2U1YW13MUZoNFFFOTFyS1FCRkVyV3BlVTB5VWc4SmVCaTI5RlllQS1ISXBrUW5KcGwyM2dxT1UtZGNPbWx4ckZ1bHZJelpDb0JXX2J5R1c1NEo5SjJiRmNKbzRyakRLYUJVNktMYnAyb0ZDbVlpd2ZHRnZOZ1VqMEVPVDE4VVVtSS16WEZqb0Fad0JReS1jZFptSTJmNk9hN1pKRUEwaWxlVjVrMlVYenVjMzB0RFpMVzRtaDVsMlRvbUsteWdsNXFxQkM0bDZJMjQ3M2pPTWhtdzBXYQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "gingivitis",
+          "keyword": "gingivitis",
+          "related_drugs": [
+            {
+              "slug": "ampicillin",
+              "name": "Ampicillin",
+              "url": "/drugs/ampicillin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "81e27944dad6",
+      "title": "Rs68bn programme launched to tackle hepatitis C across Pakistan - samaa tv",
+      "published": "2026-12-03T14:13:13+00:00",
+      "sources": [
+        {
+          "name": "samaa tv",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWmJIMjBxYjdLUmdwZm9JVHpJcmZuU3ctcHR6Y2pMZk84V0V5WDVlamdCazBIdXhYZ3RQakxaMXBZbW1KSENFZ2pXdkNzajVfMVRYUkJJbGV6dXQwWm4xbGd2eDFBYXpNV21FTnllVlJaQ01EVUhOTmtjOFg3ekVOUjVjdmpDbFRnWW90bGtJZG1wR19PUURFUk55Y09SZE5icVVFSVNtc2ptVXhYTnc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis C",
+          "keyword": "hepatitis c",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "hepatitis c virus infection",
+          "keyword": "hepatitis C",
+          "related_drugs": [
+            {
+              "slug": "entecavir",
+              "name": "Entecavir",
+              "url": "/drugs/entecavir/"
+            },
+            {
+              "slug": "telbivudine",
+              "name": "Telbivudine",
+              "url": "/drugs/telbivudine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f3e97d581928",
+      "title": "Neuraxial Anesthesia for Vaginal Hysterectomy in a Patient With Angioedema of Uncertain Mechanism: A Case Report",
+      "published": "2026-12-03T13:04:45+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOd25EOU9hU2FnU1E1Z0dWMV95R2daSWg0MGQteDhhZHJEY3FRdy1lRDRzcloyZzV1MGVXX0RlcHRTZzBNdkRHYVNjYVVvVERLY3F5NWRyR3Z3LWhfeE1XMDBhVTdTWS1QTDM5RS1FOGJGM0NHY3h1MDRrN1NLOTkzLXRmMEZlQlZ4cFJoVm1BelVmeDhaSl9xNkM4RFIwNzdGdlFTZGhLZGxyUmUzNlFfaXU2ODAxSThzZVR1eEc0RmFKQVNnNm1UNUVnNHRCNlJrUHNBT0V3RFlrZWZLNG04dFNVUWo?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "angioedema",
+          "keyword": "angioedema",
+          "related_drugs": [
+            {
+              "slug": "artemether",
+              "name": "Artemether",
+              "url": "/drugs/artemether/"
+            },
+            {
+              "slug": "granisetron",
+              "name": "Granisetron",
+              "url": "/drugs/granisetron/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "da15d6feef6a",
+      "title": "Islamabad offers free hepatitis C screening and treatment",
+      "published": "2026-12-03T12:40:26+00:00",
+      "sources": [
+        {
+          "name": "UrduPoint",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMUNYVDctYnE3WjkyZkVrY0Mwd0h5ZVJ0WkhGLUd4N1RTc2pzMmV3anlwUWhoTndkQWljck9Eb0ZYNmF4a21XbmZ6OTRtQ2FLbDBIUVN4X1NwUHpfcXZlLVk5bFgtSjBXWlYxTTNueTN4MnNDN2JzRjRCNFRZM0lTdjVXc2o0ZzR5V1RXYUJwOEtESnl2VGFkLWFn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis C",
+          "keyword": "hepatitis c",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "hepatitis c virus infection",
+          "keyword": "hepatitis C",
+          "related_drugs": [
+            {
+              "slug": "entecavir",
+              "name": "Entecavir",
+              "url": "/drugs/entecavir/"
+            },
+            {
+              "slug": "telbivudine",
+              "name": "Telbivudine",
+              "url": "/drugs/telbivudine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7f5e48c4bd1d",
+      "title": "Hereditary Angioedema (HAE) Market to Reach US$9.7 Billion",
+      "published": "2026-12-03T06:10:39+00:00",
+      "sources": [
+        {
+          "name": "openPR.com",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOc1k2TnlUY0VRVlg4d1lDZHh1dVgwSFlDQUJ4OHBOQnUwWEtVbVF4NWJqRWJFM1JsMTJ2ZWFoMjRXNVdRZmE3RlgwN0NJOE1CVWtub0NiUTdwVjRTcHRqUnRmdmFsS1hDbmRraU12cU8zX3lwR3U5Wmt2dDBHSDFFZ1JHYkNPUEQ5ZklXRU5UVG9uRTVtWVdZ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "angioedema",
+          "keyword": "angioedema",
+          "related_drugs": [
+            {
+              "slug": "artemether",
+              "name": "Artemether",
+              "url": "/drugs/artemether/"
+            },
+            {
+              "slug": "granisetron",
+              "name": "Granisetron",
+              "url": "/drugs/granisetron/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "hereditary angioedema",
+          "keyword": "hereditary angioedema",
+          "related_drugs": [
+            {
+              "slug": "artemether",
+              "name": "Artemether",
+              "url": "/drugs/artemether/"
+            },
+            {
+              "slug": "sulfapyridine",
+              "name": "Sulfapyridine",
+              "url": "/drugs/sulfapyridine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "20b12ef21ee9",
+      "title": "Multidisciplinary panel issues consensus protocol for sirolimus in kaposiform hemangioendothelioma",
+      "published": "2026-12-02T16:03:01+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSGZWOG9LVjlhQ1RUa0xxVzdJaGJTWXRKcjREa3JuODZJQmZFSXpFTHdjMDBnN2p4UTFYTkdpSlBOQWRBRzNyNzExMktobTdjbWlMY01ua0RVN01nRkVrMGlCR05TcDhGWjVzN1JlQUdhbVZDZVQ3b1Y1YTZnUHA0cml6V2VkSEtGaHA3WnlrZ0t4R1ZuTzRWZnhVcWZ5V3drQ1JOX2R3Q3ZHWWtZUndhMmJmLXViZVRPd3dsbnhLbXE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "sirolimus",
+          "name": "Sirolimus",
+          "slug": "sirolimus",
+          "url": "/drugs/sirolimus/"
+        },
+        {
+          "type": "indication",
+          "name": "hemangioendothelioma",
+          "keyword": "hemangioendothelioma",
+          "related_drugs": [
+            {
+              "slug": "travoprost",
+              "name": "Travoprost",
+              "url": "/drugs/travoprost/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5c02129596e3",
+      "title": "Malaria prevention drug can clear common sexually transmitted infections in 28 days - The London School of Hygiene & Tropical Medicine",
+      "published": "2026-12-02T10:40:39+00:00",
+      "sources": [
+        {
+          "name": "The London School of Hygiene & Tropical Medicine",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPd0tjMFVnZ2dOeGVRTmg2ZmVtLWhWSFk0dV9nc2hYbVR2X2dwWWxiLVAtMkdDSGZHNTJta2lGNVV0VE9FelJCVjBIUXlCckRMdlA0Z2tUbk1jQWtEdk9jZUhEZU95S3ZQNVE1TFVvaXRIV2ZHSjliWjRiT1Jpb0owRlZZYkdxb011UEllY3JOa2JfalVRWkJ4V0UwQUcwVG5rRnlYOWNiNHJBNXQ1NmpJTXc2MW5ZdjlKYUNleg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "malaria",
+          "keyword": "malaria",
+          "related_drugs": [
+            {
+              "slug": "clofazimine",
+              "name": "Clofazimine",
+              "url": "/drugs/clofazimine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3aaf3d14752f",
+      "title": "﻿World AIDS Day: AHF raises concerns over rising HIV infection - Head Topics",
+      "published": "2026-12-02T05:44:00+00:00",
+      "sources": [
+        {
+          "name": "Head Topics",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQY2p4VmEyUDFsYzcwM0EwMEkwc3Y4MDJ1OG42RnZrazRIVmhSdXMyMmVUbWRBWExkYVQzbEZkU1RJVmhYZDZfaFdsRkYyUWxrckVsRnlyNGtDYmhzeHNUU1RaYkdBamhkazB3cTE4SXdKLUtBZngxU2l2dDhwc0hJMWR4Mm40OWE3WGlXYWM1MXdjRkY3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "HIV/AIDS",
+          "keyword": "AIDS",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "aids",
+          "keyword": "aids",
+          "related_drugs": [
+            {
+              "slug": "tinidazole",
+              "name": "Tinidazole",
+              "url": "/drugs/tinidazole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "68efd4d49207",
+      "title": "Stroke Survivor Terence Ang Calls for Aphasia Mental Health Recognition",
+      "published": "2026-12-01T00:52:16+00:00",
+      "sources": [
+        {
+          "name": "Delawareonline.com",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQUlqeXd0NnFodzBsd3Zqc2pwUWp5WjlKSFNBbHktRDl6dDJJajF6UWdDVnlmdldMbkJTVjFoT05ISkJmdXZsdU8xZjJNcU1HUi12VVhlNFlmRXBfb216UkUwNHVvb1JVOV9TcEUtTXNEcFV4WHhXWFpTS1pESE0xVy13ZF8zZEZzTFlRYTJxa2oyUGlsYlcxbUs1NnM4Zl9jd1BuNzh3aFVfbzZKbUpXZlJzX25aYWNKUWhtMWZ5anNkbW9KX3dIWk9R?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "stroke",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f23e00fa6d9c",
+      "title": "Korea expands insurance support for rare diseases and severe diabetes",
+      "published": "2026-11-30T03:00:00+00:00",
+      "sources": [
+        {
+          "name": "Chosunbiz",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNM3JKUDlGbjZmTUNwZVRVSTNtV1FacDZDY1c5T01Cd29UMjRnN0lLMzBubDdqekRVSDJGYzVtQ0FCSlRDc0k2YjN5SjRNbmpWYmN2ZUdOX0JGT0pPV09lVkxvMHRlQXF6TUI3MFVuanpNY1BQdFlZMWsyOEZBRURxZ9IBlAFBVV95cUxQN0pkMURodVk0a01oOXRNWVRtWVAzX0pRMkc5NDVFaHdqMC1vLW9qS0VsbjRDbXAxaVU1enMtWkRkSlRTYk1KUkJ5Q1hYcWpXRmFDWmc1QzRrZjJwb0NnU3NFejlIaDVIOGthU04xZTB4eGFnd2hJcEJuSlRUMzlPUFoxXzVReGZWcHVrMzZnaVMycndl?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
     {
       "id": "a4c8b3c1fa0c",
       "title": "Elon Musk’s father Errol hospitalized in Rome after suspected mini-stroke",
@@ -453,206 +2094,6 @@
               "slug": "dexketoprofen",
               "name": "Dexketoprofen",
               "url": "/drugs/dexketoprofen/"
-            },
-            {
-              "slug": "zonisamide",
-              "name": "Zonisamide",
-              "url": "/drugs/zonisamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "91467226a894",
-      "title": "Trichotillomania Linked to Higher Hospital Use",
-      "published": "2026-12-03T19:20:27+00:00",
-      "sources": [
-        {
-          "name": "Wisevoter",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWml5MGZEdzU0STZIM2o5dHZfekhmQkxkOENoVTY3Ynp6MGZ6WVlqRmpkYVMzakFEQUpPZUhlSFN5a04tcVRYbzh4d0NsVG9fODZyb284VW03WmY2MjNYU3QtTEhZSXhpQXNuLUZEQjdPSTNRaWkwS2QxWFZRZ2JYdnZjRXowUkRVWW5aN3BCdXkzdlNRXzRBRnduaw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "trichotillomania",
-          "keyword": "trichotillomania",
-          "related_drugs": [
-            {
-              "slug": "amiodarone",
-              "name": "Amiodarone",
-              "url": "/drugs/amiodarone/"
-            },
-            {
-              "slug": "aripiprazole",
-              "name": "Aripiprazole",
-              "url": "/drugs/aripiprazole/"
-            },
-            {
-              "slug": "atomoxetine",
-              "name": "Atomoxetine",
-              "url": "/drugs/atomoxetine/"
-            },
-            {
-              "slug": "clonidine",
-              "name": "Clonidine",
-              "url": "/drugs/clonidine/"
-            },
-            {
-              "slug": "clozapine",
-              "name": "Clozapine",
-              "url": "/drugs/clozapine/"
-            },
-            {
-              "slug": "disopyramide",
-              "name": "Disopyramide",
-              "url": "/drugs/disopyramide/"
-            },
-            {
-              "slug": "granisetron",
-              "name": "Granisetron",
-              "url": "/drugs/granisetron/"
-            },
-            {
-              "slug": "lacosamide",
-              "name": "Lacosamide",
-              "url": "/drugs/lacosamide/"
-            },
-            {
-              "slug": "methadone",
-              "name": "Methadone",
-              "url": "/drugs/methadone/"
-            },
-            {
-              "slug": "pimozide",
-              "name": "Pimozide",
-              "url": "/drugs/pimozide/"
-            },
-            {
-              "slug": "propafenone",
-              "name": "Propafenone",
-              "url": "/drugs/propafenone/"
-            },
-            {
-              "slug": "quetiapine",
-              "name": "Quetiapine",
-              "url": "/drugs/quetiapine/"
-            },
-            {
-              "slug": "risperidone",
-              "name": "Risperidone",
-              "url": "/drugs/risperidone/"
-            },
-            {
-              "slug": "thioridazine",
-              "name": "Thioridazine",
-              "url": "/drugs/thioridazine/"
-            },
-            {
-              "slug": "ziprasidone",
-              "name": "Ziprasidone",
-              "url": "/drugs/ziprasidone/"
-            },
-            {
-              "slug": "zonisamide",
-              "name": "Zonisamide",
-              "url": "/drugs/zonisamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "1006058736d9",
-      "title": "Study Ties Trichotillomania Hair-Pulling Diagnosis to 2.3 Times Likelier Hospital and ER Use - Tech Times",
-      "published": "2026-12-03T18:32:32+00:00",
-      "sources": [
-        {
-          "name": "Tech Times",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOU01kTGZuZ1lzUWN6Ukk0dUdFRnhMOWEzTnh5Um9hMjlxWFA0dEZlZk9MdXQ1RWxfUjZYX2YwR2xpS2N5dVdBLWZPWjRTY0J3VGl3MUxFWG5xdU1EOG54dU1OdV9xZDJCVmtxREFMTnFzMGhfZ1dFY0QzV1lPMHFWbGtlSVhpdDY0SGNrTkhJY0RNRGktYXVES3JjRUFyT3NGMnkzRE1IcVF1OXJKdFZKWEhibTNacXJOMU1GQ2VqUVAyTmtrY0k5blVXV2Zhem05UVRkMU13?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "trichotillomania",
-          "keyword": "trichotillomania",
-          "related_drugs": [
-            {
-              "slug": "amiodarone",
-              "name": "Amiodarone",
-              "url": "/drugs/amiodarone/"
-            },
-            {
-              "slug": "aripiprazole",
-              "name": "Aripiprazole",
-              "url": "/drugs/aripiprazole/"
-            },
-            {
-              "slug": "atomoxetine",
-              "name": "Atomoxetine",
-              "url": "/drugs/atomoxetine/"
-            },
-            {
-              "slug": "clonidine",
-              "name": "Clonidine",
-              "url": "/drugs/clonidine/"
-            },
-            {
-              "slug": "clozapine",
-              "name": "Clozapine",
-              "url": "/drugs/clozapine/"
-            },
-            {
-              "slug": "disopyramide",
-              "name": "Disopyramide",
-              "url": "/drugs/disopyramide/"
-            },
-            {
-              "slug": "granisetron",
-              "name": "Granisetron",
-              "url": "/drugs/granisetron/"
-            },
-            {
-              "slug": "lacosamide",
-              "name": "Lacosamide",
-              "url": "/drugs/lacosamide/"
-            },
-            {
-              "slug": "methadone",
-              "name": "Methadone",
-              "url": "/drugs/methadone/"
-            },
-            {
-              "slug": "pimozide",
-              "name": "Pimozide",
-              "url": "/drugs/pimozide/"
-            },
-            {
-              "slug": "propafenone",
-              "name": "Propafenone",
-              "url": "/drugs/propafenone/"
-            },
-            {
-              "slug": "quetiapine",
-              "name": "Quetiapine",
-              "url": "/drugs/quetiapine/"
-            },
-            {
-              "slug": "risperidone",
-              "name": "Risperidone",
-              "url": "/drugs/risperidone/"
-            },
-            {
-              "slug": "thioridazine",
-              "name": "Thioridazine",
-              "url": "/drugs/thioridazine/"
-            },
-            {
-              "slug": "ziprasidone",
-              "name": "Ziprasidone",
-              "url": "/drugs/ziprasidone/"
             },
             {
               "slug": "zonisamide",
@@ -2716,36 +4157,6 @@
               "slug": "mercaptopurine",
               "name": "Mercaptopurine",
               "url": "/drugs/mercaptopurine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f3e97d581928",
-      "title": "Neuraxial Anesthesia for Vaginal Hysterectomy in a Patient With Angioedema of Uncertain Mechanism: A Case Report",
-      "published": "2026-12-03T13:04:45+00:00",
-      "sources": [
-        {
-          "name": "Cureus",
-          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOd25EOU9hU2FnU1E1Z0dWMV95R2daSWg0MGQteDhhZHJEY3FRdy1lRDRzcloyZzV1MGVXX0RlcHRTZzBNdkRHYVNjYVVvVERLY3F5NWRyR3Z3LWhfeE1XMDBhVTdTWS1QTDM5RS1FOGJGM0NHY3h1MDRrN1NLOTkzLXRmMEZlQlZ4cFJoVm1BelVmeDhaSl9xNkM4RFIwNzdGdlFTZGhLZGxyUmUzNlFfaXU2ODAxSThzZVR1eEc0RmFKQVNnNm1UNUVnNHRCNlJrUHNBT0V3RFlrZWZLNG04dFNVUWo?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "angioedema",
-          "keyword": "angioedema",
-          "related_drugs": [
-            {
-              "slug": "artemether",
-              "name": "Artemether",
-              "url": "/drugs/artemether/"
-            },
-            {
-              "slug": "granisetron",
-              "name": "Granisetron",
-              "url": "/drugs/granisetron/"
             }
           ]
         }

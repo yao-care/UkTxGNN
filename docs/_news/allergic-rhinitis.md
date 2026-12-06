@@ -3,9 +3,9 @@ layout: default
 title: "allergies (allergic rhinitis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about allergies (allergic rhinitis). 2 articles, 2 related drugs."
+description: "Health news about allergies (allergic rhinitis). 3 articles, 2 related drugs."
 permalink: /news/allergic-rhinitis/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # allergies (allergic rhinitis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about allergies (allergic rhinitis)?">
-<strong>allergies (allergic rhinitis)</strong> currently has <strong>2 news articles</strong> and 2 related drugs.
+<strong>allergies (allergic rhinitis)</strong> currently has <strong>3 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “allergies” and lists
 </ul>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Brittany Mahomes Blasts Paige DeSorbo Over Her Comments on Food Allergies: "It's Not a Joke" - Reality Blurb](https://news.google.com/rss/articles/CBMivgFBVV95cUxQTFJ1MzBmY05UT3hQSVRueC1hdmo5bWdfN0Y5VjlSQjV6R0RERjE3ekM1RVRWdm5YMzN5NlBoOWl4YjJkSzlteW1JS1dlVDBERTRCLWJHM2NCQkNvSjFfbjVQdWx0czhoSVdwU1c5dEM4MDVWNkprZ21CZHEzUE51cER6ZHdRLVBkSEYtc0xNazJ0cGN5eTh3VjNpU09Ld29RX0lYcE1Yd29idjBNZEdXNngtWnZjVmluR0xZckNR?oc=5)
+
+2026-12-04
+
+Source: [Reality Blurb](https://news.google.com/rss/articles/CBMivgFBVV95cUxQTFJ1MzBmY05UT3hQSVRueC1hdmo5bWdfN0Y5VjlSQjV6R0RERjE3ekM1RVRWdm5YMzN5NlBoOWl4YjJkSzlteW1JS1dlVDBERTRCLWJHM2NCQkNvSjFfbjVQdWx0czhoSVdwU1c5dEM4MDVWNkprZ21CZHEzUE51cER6ZHdRLVBkSEYtc0xNazJ0cGN5eTh3VjNpU09Ld29RX0lYcE1Yd29idjBNZEdXNngtWnZjVmluR0xZckNR?oc=5)
+
+---
 
 ### [Teen with dairy allergies dies after eating pizza in Italy, prosecutors open probe - New York Post](https://news.google.com/rss/articles/CBMivwFBVV95cUxNY3IzM292THA3anZfTHVFcVY4c2Q0TnBWMHFaTmJzNE1MMEdMTF9ISHc3ck9teWpFLUhyTTBkanVqNzc2N3llOEh3U01Hazd3VF9mcHdLdnk5UFpkM1hoT3djNExsYlRLQTJfMkNKcDBfTUN6QXM2SkFwTl85TG9ESzFMT3M3ZG9hbTZqWEFZYWZkN2ZmRzVub0NNLWg3bU45LVB2bmNrZ1QtRFN3SzNhWlBQM3JSbXMycDlzNU9MYw?oc=5)
 

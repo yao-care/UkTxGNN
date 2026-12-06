@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Diphenhydramine. 1 predicted indications."
 permalink: /news/diphenhydramine/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Diphenhydramine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Diphenhydramine?">
-<strong>Diphenhydramine</strong> currently has <strong>8 news articles</strong>, with 1 predicted indications.
+<strong>Diphenhydramine</strong> currently has <strong>9 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Diphenhydramine with the lat
 <p><a href="{{ '/drugs/diphenhydramine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (9)
+
+### [Brittany Mahomes Blasts Paige DeSorbo Over Her Comments on Food Allergies: "It's Not a Joke" - Reality Blurb](https://news.google.com/rss/articles/CBMivgFBVV95cUxQTFJ1MzBmY05UT3hQSVRueC1hdmo5bWdfN0Y5VjlSQjV6R0RERjE3ekM1RVRWdm5YMzN5NlBoOWl4YjJkSzlteW1JS1dlVDBERTRCLWJHM2NCQkNvSjFfbjVQdWx0czhoSVdwU1c5dEM4MDVWNkprZ21CZHEzUE51cER6ZHdRLVBkSEYtc0xNazJ0cGN5eTh3VjNpU09Ld29RX0lYcE1Yd29idjBNZEdXNngtWnZjVmluR0xZckNR?oc=5)
+
+2026-12-04 <span class="news-indication-tag">allergies</span>
+
+<span class="news-basis">Link: “allergies” → original (approved) indication</span>
+
+Source: [Reality Blurb](https://news.google.com/rss/articles/CBMivgFBVV95cUxQTFJ1MzBmY05UT3hQSVRueC1hdmo5bWdfN0Y5VjlSQjV6R0RERjE3ekM1RVRWdm5YMzN5NlBoOWl4YjJkSzlteW1JS1dlVDBERTRCLWJHM2NCQkNvSjFfbjVQdWx0czhoSVdwU1c5dEM4MDVWNkprZ21CZHEzUE51cER6ZHdRLVBkSEYtc0xNazJ0cGN5eTh3VjNpU09Ld29RX0lYcE1Yd29idjBNZEdXNngtWnZjVmluR0xZckNR?oc=5)
+
+---
 
 ### [Insomnia Cookies Celebrates National Cookie Day With a New Flavor and It's Only Available for 24 Hours - Parade Magazine](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNHJwN3Z2Y3ZTQ25iWkVfNm9yTlBfNDZWbWpZNXdtazlFRFoxcmprVDNBemx4YmFCckFIUWY0VFh6VlVqQkhZenJSVVVHUlRCUzJQV2N1WGVIckl2cXRtTXk0N0RLb0k4MGc1OXNrb3hSUXlhckMwYjlCVm96blpaMWJUakRVdG1zQzB6VUUyWjZTVkRsck5NX3pXTUFKVENmUVRkVVhxakZHTzJzazY1RG9GejJDRXp0OU5jYXh0UXhHLW8?oc=5)
 

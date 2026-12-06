@@ -3,9 +3,9 @@ layout: default
 title: "heart failure News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart failure. 3 articles, 1 related drugs."
+description: "Health news about heart failure. 4 articles, 1 related drugs."
 permalink: /news/heart-failure/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-06
 ---
 
 # heart failure News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about heart failure?">
-<strong>heart failure</strong> currently has <strong>3 news articles</strong> and 1 related drugs.
+<strong>heart failure</strong> currently has <strong>4 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “heart failure” and l
 </ul>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Perimenopause may be key window to spot heart failure risk, study suggests - The Eastleigh Voice](https://news.google.com/rss/articles/CBMivwFBVV95cUxORjk1TmtwdzhjUGRwVWtfa1NCYXFKajFadnNoaXJ3Sm9JNlJtSWVxcm80OVB2ZlFoVmRoQU9SQ1R4TE5MZ3RuQUhjRjZjTk50UHFvV0Y1a0VEVmlXSEFlcVNrdnppNFlfYmRTTmdHcGx2M3JfcmpQZWlsRGpvSjZFSmFiSWNTa0N1X2o4VUhFNFlxVXB4cUxEaGpXaFRUZ2xJSURUNWtQeHFmeWwxTkFsV3pReFczVW5XU2tLVmdmUQ?oc=5)
+
+2026-12-05
+
+Source: [The Eastleigh Voice](https://news.google.com/rss/articles/CBMivwFBVV95cUxORjk1TmtwdzhjUGRwVWtfa1NCYXFKajFadnNoaXJ3Sm9JNlJtSWVxcm80OVB2ZlFoVmRoQU9SQ1R4TE5MZ3RuQUhjRjZjTk50UHFvV0Y1a0VEVmlXSEFlcVNrdnppNFlfYmRTTmdHcGx2M3JfcmpQZWlsRGpvSjZFSmFiSWNTa0N1X2o4VUhFNFlxVXB4cUxEaGpXaFRUZ2xJSURUNWtQeHFmeWwxTkFsV3pReFczVW5XU2tLVmdmUQ?oc=5)
+
+---
 
 ### [A hormone that warns of heart failure may also fuel life-threatening blood clots - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9BMER5aG05c1luMUZHTjl6NnRsNzJVNGVtMjB0SXRyY2dhOXNHR1pVbDhxZzRDQi04MGt5b3lTR3oybHNtSnJxVmpMRHRnU25zcmY2VGpFaHhJMnJaVGFfSEdYT1c3N2NyOFc2RW9mTQ?oc=5)
 

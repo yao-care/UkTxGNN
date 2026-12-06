@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Travoprost. 10 predicted indications."
 permalink: /news/travoprost/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Travoprost News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Travoprost?">
-<strong>Travoprost</strong> currently has <strong>11 news articles</strong>, with 10 predicted indications.
+<strong>Travoprost</strong> currently has <strong>17 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,13 +36,23 @@ This page combines the AI-predicted indications for Travoprost with the latest h
 <li>blue toe syndrome</li>
 <li class="indication-matched">idiopathic spontaneous coronary artery dissection<span class="indication-tag">📰 SCAD</span></li>
 <li>lymphangiectasis</li>
-<li>hemangioendothelioma</li>
+<li class="indication-matched">hemangioendothelioma<span class="indication-tag">📰 hemangioendothelioma</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/travoprost/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (17)
+
+### [Over 154,000 People Living With Hypertension in Bono Region, Says Cardiologist - Modern Ghana](https://news.google.com/rss/articles/CBMilgFBVV95cUxPekI3NEtDanhERE5GWXIweVJwN3V1VDdpNUEzTDlraVdGUzJhWTJ5cDg2UHp6dDFCaUlmRTVLdENVXzUtYUNtRkpwZERKdGdhajhQM3N5ajV2YVZoYVlaN1FpcWFyWEdCRkp2cGJTLVRzQVV6bGxJNFM0UDhKZUdZRy1URTdCQnpkZWJsNzFDbzh6UURZVWfSAZYBQVVfeXFMT3pCNzRLQ2p4RERORllyMHlScDd1dVQ3aTVBM0w5a2lXRlMyYVkyeXA4NlB6enQxQmlJZkU1S3RDVV81LWFDbUZKcGRESnRnYWo4UDNzeWo1dmFWaGFZWjdRaXFhclhHQkZKdnBiUy1Uc0FVemxsSTRTNFA4SmVHWUctVEU3QkJ6ZGVibDcxQ284elFEWVVn?oc=5)
+
+2026-12-05 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Modern Ghana](https://news.google.com/rss/articles/CBMilgFBVV95cUxPekI3NEtDanhERE5GWXIweVJwN3V1VDdpNUEzTDlraVdGUzJhWTJ5cDg2UHp6dDFCaUlmRTVLdENVXzUtYUNtRkpwZERKdGdhajhQM3N5ajV2YVZoYVlaN1FpcWFyWEdCRkp2cGJTLVRzQVV6bGxJNFM0UDhKZUdZRy1URTdCQnpkZWJsNzFDbzh6UURZVWfSAZYBQVVfeXFMT3pCNzRLQ2p4RERORllyMHlScDd1dVQ3aTVBM0w5a2lXRlMyYVkyeXA4NlB6enQxQmlJZkU1S3RDVV81LWFDbUZKcGRESnRnYWo4UDNzeWo1dmFWaGFZWjdRaXFhclhHQkZKdnBiUy1Uc0FVemxsSTRTNFA4SmVHWUctVEU3QkJ6ZGVibDcxQ284elFEWVVn?oc=5)
+
+---
 
 ### [Women with high blood pressure during pregnancy are twice as likely to have a heart attack or stroke in later life - Queen Mary University of London](https://news.google.com/rss/articles/CBMimwJBVV95cUxPazZtNVA3Q3NmaEJDUVAwQkhsRnN6Vm1mRkdRUHJqb21lX2tHaEYyWmJIV2tPemZYTy01djF2VkkwbEpPekNoZlNrTi1oUHdrZzl2bFZKZmowU1NqU1pKMlhzQTgwd20zZGZQTHc2Vm9ISFdYRDl2T0pmcVd2VVlQVF9IWF80dU1JZGh0T2ZVMWowZkNCbGdxNlBlMGZ6YlNXSEp3em9KNHZGdl9MYTZaOW9KU3hkbklaSlpHdmozaHk3WEhrNHlYY285YjZXTXJaVTlOMkFzSHVaRXN6WnNXZklLelR0d0JMRkNVMnQzVmpFYkoycTdtLW5CVU9fMlhwNkRCTkp5a1pIQnhXel8tTGFEbmpBMllWYm80?oc=5)
 
@@ -51,6 +61,16 @@ This page combines the AI-predicted indications for Travoprost with the latest h
 <span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
 
 Source: [Queen Mary University of London](https://news.google.com/rss/articles/CBMimwJBVV95cUxPazZtNVA3Q3NmaEJDUVAwQkhsRnN6Vm1mRkdRUHJqb21lX2tHaEYyWmJIV2tPemZYTy01djF2VkkwbEpPekNoZlNrTi1oUHdrZzl2bFZKZmowU1NqU1pKMlhzQTgwd20zZGZQTHc2Vm9ISFdYRDl2T0pmcVd2VVlQVF9IWF80dU1JZGh0T2ZVMWowZkNCbGdxNlBlMGZ6YlNXSEp3em9KNHZGdl9MYTZaOW9KU3hkbklaSlpHdmozaHk3WEhrNHlYY285YjZXTXJaVTlOMkFzSHVaRXN6WnNXZklLelR0d0JMRkNVMnQzVmpFYkoycTdtLW5CVU9fMlhwNkRCTkp5a1pIQnhXel8tTGFEbmpBMllWYm80?oc=5)
+
+---
+
+### [Vegetarian diets offer no clear advantage against diabetes, hypertension or heart disease, study finds - The South First](https://news.google.com/rss/articles/CBMizwFBVV95cUxNeEVOOUlMRnlDcExRR3ZYaGdKcXQwSHFwWEc2blVqZDFOb210VFdjVlNqNkRId3owUFdfM0s1ZGJmVHhkd0Y1R1d1VWs1Z3JFd2VrVktsYlhyLUpsOUZRbnY0ektaUEpnTFBsS0hlNzFBM3A5OFF2TUdWSF91NGtwa1J6eWpueXkxd0FLMzhSSXJKOHpadHV1UjA4N09ZZ3QybjRSNnpzdXFnbUJtcHlLMm5FQ1k0QkRSYVd3NXZoTWZUbmt1Z1loWTh0SVBwbG8?oc=5)
+
+2026-12-05 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [The South First](https://news.google.com/rss/articles/CBMizwFBVV95cUxNeEVOOUlMRnlDcExRR3ZYaGdKcXQwSHFwWEc2blVqZDFOb210VFdjVlNqNkRId3owUFdfM0s1ZGJmVHhkd0Y1R1d1VWs1Z3JFd2VrVktsYlhyLUpsOUZRbnY0ektaUEpnTFBsS0hlNzFBM3A5OFF2TUdWSF91NGtwa1J6eWpueXkxd0FLMzhSSXJKOHpadHV1UjA4N09ZZ3QybjRSNnpzdXFnbUJtcHlLMm5FQ1k0QkRSYVd3NXZoTWZUbmt1Z1loWTh0SVBwbG8?oc=5)
 
 ---
 
@@ -64,6 +84,26 @@ Source: [HCPLive](https://news.google.com/rss/articles/CBMiigFBVV95cUxQQkFMbWI4a
 
 ---
 
+### [Saliva test predicts odds of glaucoma across diverse ancestries](https://news.google.com/rss/articles/CBMirwFBVV95cUxNbHdnYnNMOVZzS0poQVNQcjVVbDVZMEMtRFpaWmtaX2FqWFZaWEhNeUZ1eVVCakdGQW9NeU5NRjJNel9HY09sa2ZCalVTQ3N2RTkzbjZ3MDZvdHc5aUxXU1JYRHZLdVpfaWRQSEpKQnVzUTYwQjlnaEdnYzg4bjJrRjZ0bzN4aWhyWmlsNjYtV3I5eDR3QmVHaC02T1hwVXNJMGpOU29ZdVMwcEZwWW9V?oc=5)
+
+2026-12-04 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [Healio](https://news.google.com/rss/articles/CBMirwFBVV95cUxNbHdnYnNMOVZzS0poQVNQcjVVbDVZMEMtRFpaWmtaX2FqWFZaWEhNeUZ1eVVCakdGQW9NeU5NRjJNel9HY09sa2ZCalVTQ3N2RTkzbjZ3MDZvdHc5aUxXU1JYRHZLdVpfaWRQSEpKQnVzUTYwQjlnaEdnYzg4bjJrRjZ0bzN4aWhyWmlsNjYtV3I5eDR3QmVHaC02T1hwVXNJMGpOU29ZdVMwcEZwWW9V?oc=5)
+
+---
+
+### [New Imaging Tool Shows Potential for Earlier, More Precise Monitoring of Glaucoma - The University of Maryland, Baltimore](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPY2JtTmU1ZWs3bDg5WmRLWTFOVXNSbS1nWC1TNVgyMXItMXd2MUJOc00wWEpLclF5SUdLX21Ub0huR3lpZDBjRHZkRnBhZGlmT2NxM21MTVVubHQ0Rkw4UVhXWC0yQWRCVUl4OF9QV3lhSlV2NkhXN3ZOelRKMkdjRnc3Z3d1QlN5WExTZlRHdWdEQ0lsMVUtRl90YzdIcG9Jc1ZZRWI2emxxRUt0T3dGVWc0T3c0MXRZZ214eTY1VnZfbkxxS01DNnRtSGlzZ2JwaFJQVnNfQXJHUXc?oc=5)
+
+2026-12-04 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [The University of Maryland, Baltimore](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPY2JtTmU1ZWs3bDg5WmRLWTFOVXNSbS1nWC1TNVgyMXItMXd2MUJOc00wWEpLclF5SUdLX21Ub0huR3lpZDBjRHZkRnBhZGlmT2NxM21MTVVubHQ0Rkw4UVhXWC0yQWRCVUl4OF9QV3lhSlV2NkhXN3ZOelRKMkdjRnc3Z3d1QlN5WExTZlRHdWdEQ0lsMVUtRl90YzdIcG9Jc1ZZRWI2emxxRUt0T3dGVWc0T3c0MXRZZ214eTY1VnZfbkxxS01DNnRtSGlzZ2JwaFJQVnNfQXJHUXc?oc=5)
+
+---
+
 ### [Warning for anyone taking 23 common meds as two blood pressure pills axed - full list](https://news.google.com/rss/articles/CBMigwFBVV95cUxQY0JVdHFYWlNIMXJVQ3pxZ2pQRHJfcnEzTEwwUUo4NXQxWUJuRnJEOW1ubVQ1YnFqandGZ3Jtb3lfUk01ZlBNbkNBMXg4N3ZHNVl2NWxFZmJWY2JJNUk1NnJPS0VpUnkycTRhS1ItR2Nzek5pNFVPY1hVUlphUmNVT2tWSQ?oc=5)
 
 2026-12-04 <span class="news-indication-tag">blood pressure</span>
@@ -71,6 +111,16 @@ Source: [HCPLive](https://news.google.com/rss/articles/CBMiigFBVV95cUxQQkFMbWI4a
 <span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
 
 Source: [AOL.co.uk](https://news.google.com/rss/articles/CBMigwFBVV95cUxQY0JVdHFYWlNIMXJVQ3pxZ2pQRHJfcnEzTEwwUUo4NXQxWUJuRnJEOW1ubVQ1YnFqandGZ3Jtb3lfUk01ZlBNbkNBMXg4N3ZHNVl2NWxFZmJWY2JJNUk1NnJPS0VpUnkycTRhS1ItR2Nzek5pNFVPY1hVUlphUmNVT2tWSQ?oc=5)
+
+---
+
+### [Ambient Air Pollution May Threaten Post-Glaucoma Surgery Healing - Ophthalmology Advisor](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWElHQ3BqRlczOEFBV3BROFpES0s1bmtfUGxlMjJGQTVmelNMQ01CRmIydVBMNHpaTkhwOFdkTmJPMG44MzBzb3dtamNLcGVBU1h5Z2E5c1A1MlZCRlc3RUc4SW94cW9XVVhNVkI1SW01MVhOV21pTW04Z2xLTHIwb0RSZ0s3VWdib01KckdhQ0JsN2dnbVVUQUhoOWdyVmR5R3VXUlR3SWRiUXM?oc=5)
+
+2026-12-04 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [Ophthalmology Advisor](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWElHQ3BqRlczOEFBV3BROFpES0s1bmtfUGxlMjJGQTVmelNMQ01CRmIydVBMNHpaTkhwOFdkTmJPMG44MzBzb3dtamNLcGVBU1h5Z2E5c1A1MlZCRlc3RUc4SW94cW9XVVhNVkI1SW01MVhOV21pTW04Z2xLTHIwb0RSZ0s3VWdib01KckdhQ0JsN2dnbVVUQUhoOWdyVmR5R3VXUlR3SWRiUXM?oc=5)
 
 ---
 
@@ -101,6 +151,16 @@ Source: [Stock Titan](https://news.google.com/rss/articles/CBMitgFBVV95cUxNbXJmc
 <span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
 
 Source: [Healthline](https://news.google.com/rss/articles/CBMilwFBVV95cUxOZUlQT2JLWGJudEh1Q2hlSkNONHdlbEdLTGJWZ0RlcFp4c0RST2w5S0hXTm1Odk5XSE9rTE94WXMydllQaGpUMDFyc3p0OW9rMjhnZFF2UFlaY001NnJyb19hV1lvMW9uMm9kcUpyMi1ZQmsydDlUbFVYaVZuZ3N0UFg3enp1dXA3LVlvcHVrRjdEelE2ajY4?oc=5)
+
+---
+
+### [Multidisciplinary panel issues consensus protocol for sirolimus in kaposiform hemangioendothelioma](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSGZWOG9LVjlhQ1RUa0xxVzdJaGJTWXRKcjREa3JuODZJQmZFSXpFTHdjMDBnN2p4UTFYTkdpSlBOQWRBRzNyNzExMktobTdjbWlMY01ua0RVN01nRkVrMGlCR05TcDhGWjVzN1JlQUdhbVZDZVQ3b1Y1YTZnUHA0cml6V2VkSEtGaHA3WnlrZ0t4R1ZuTzRWZnhVcWZ5V3drQ1JOX2R3Q3ZHWWtZUndhMmJmLXViZVRPd3dsbnhLbXE?oc=5)
+
+2026-12-02 <span class="news-drug-tag">Sirolimus</span> <span class="news-indication-tag">hemangioendothelioma</span>
+
+<span class="news-basis">Link: “hemangioendothelioma” → predicted indication “hemangioendothelioma” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSGZWOG9LVjlhQ1RUa0xxVzdJaGJTWXRKcjREa3JuODZJQmZFSXpFTHdjMDBnN2p4UTFYTkdpSlBOQWRBRzNyNzExMktobTdjbWlMY01ua0RVN01nRkVrMGlCR05TcDhGWjVzN1JlQUdhbVZDZVQ3b1Y1YTZnUHA0cml6V2VkSEtGaHA3WnlrZ0t4R1ZuTzRWZnhVcWZ5V3drQ1JOX2R3Q3ZHWWtZUndhMmJmLXViZVRPd3dsbnhLbXE?oc=5)
 
 ---
 

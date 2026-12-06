@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Bumetanide. 1 predicted indications."
 permalink: /news/bumetanide/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-06
 ---
 
 # Bumetanide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Bumetanide?">
-<strong>Bumetanide</strong> currently has <strong>3 news articles</strong>, with 1 predicted indications.
+<strong>Bumetanide</strong> currently has <strong>4 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Bumetanide with the latest h
 <p><a href="{{ '/drugs/bumetanide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Perimenopause may be key window to spot heart failure risk, study suggests - The Eastleigh Voice](https://news.google.com/rss/articles/CBMivwFBVV95cUxORjk1TmtwdzhjUGRwVWtfa1NCYXFKajFadnNoaXJ3Sm9JNlJtSWVxcm80OVB2ZlFoVmRoQU9SQ1R4TE5MZ3RuQUhjRjZjTk50UHFvV0Y1a0VEVmlXSEFlcVNrdnppNFlfYmRTTmdHcGx2M3JfcmpQZWlsRGpvSjZFSmFiSWNTa0N1X2o4VUhFNFlxVXB4cUxEaGpXaFRUZ2xJSURUNWtQeHFmeWwxTkFsV3pReFczVW5XU2tLVmdmUQ?oc=5)
+
+2026-12-05 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → original (approved) indication</span>
+
+Source: [The Eastleigh Voice](https://news.google.com/rss/articles/CBMivwFBVV95cUxORjk1TmtwdzhjUGRwVWtfa1NCYXFKajFadnNoaXJ3Sm9JNlJtSWVxcm80OVB2ZlFoVmRoQU9SQ1R4TE5MZ3RuQUhjRjZjTk50UHFvV0Y1a0VEVmlXSEFlcVNrdnppNFlfYmRTTmdHcGx2M3JfcmpQZWlsRGpvSjZFSmFiSWNTa0N1X2o4VUhFNFlxVXB4cUxEaGpXaFRUZ2xJSURUNWtQeHFmeWwxTkFsV3pReFczVW5XU2tLVmdmUQ?oc=5)
+
+---
 
 ### [A hormone that warns of heart failure may also fuel life-threatening blood clots - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9BMER5aG05c1luMUZHTjl6NnRsNzJVNGVtMjB0SXRyY2dhOXNHR1pVbDhxZzRDQi04MGt5b3lTR3oybHNtSnJxVmpMRHRnU25zcmY2VGpFaHhJMnJaVGFfSEdYT1c3N2NyOFc2RW9mTQ?oc=5)
 
