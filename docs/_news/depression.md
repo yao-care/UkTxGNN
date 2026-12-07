@@ -3,9 +3,9 @@ layout: default
 title: "depression News"
 parent: Health News
 nav_exclude: true
-description: "Health news about depression. 4 articles, 3 related drugs."
+description: "Health news about depression. 9 articles, 3 related drugs."
 permalink: /news/depression/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-07
 ---
 
 # depression News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about depression?">
-<strong>depression</strong> currently has <strong>4 news articles</strong> and 3 related drugs.
+<strong>depression</strong> currently has <strong>9 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,13 +32,29 @@ This page brings together the latest health news about “depression” and list
 </ul>
 </div>
 
-## Related News (4)
+## Related News (9)
+
+### [Depression in teens linked to genetics, diet - Lab + Life Scientist](https://news.google.com/rss/articles/CBMiswFBVV95cUxOTjBnZW9ZOGozN2VwbFRrY2dnWldHVmhlcC1Dc3VHc1V4R05hT2JhZ0c3WDJuZ25pSlZiSktQWUVXRHdxcXEtUVA4MWpzUUFtZHo2c3oyM3M3MXczemdKbENucG9IQW9FZlV4aUxyV2YxQVdPbHRmWGRpUDZ4Y29DaTZzbUJKVk9rU1Bxa05LQjNUd0RRcXlkV1lUaUdKM0EtU0RvZFcwbmtmUnh3Mlc3dzgyRQ?oc=5)
+
+2026-12-03
+
+Source: [Lab + Life Scientist](https://news.google.com/rss/articles/CBMiswFBVV95cUxOTjBnZW9ZOGozN2VwbFRrY2dnWldHVmhlcC1Dc3VHc1V4R05hT2JhZ0c3WDJuZ25pSlZiSktQWUVXRHdxcXEtUVA4MWpzUUFtZHo2c3oyM3M3MXczemdKbENucG9IQW9FZlV4aUxyV2YxQVdPbHRmWGRpUDZ4Y29DaTZzbUJKVk9rU1Bxa05LQjNUd0RRcXlkV1lUaUdKM0EtU0RvZFcwbmtmUnh3Mlc3dzgyRQ?oc=5)
+
+---
 
 ### [New pilot study demonstrates effectiveness in treating depression in patients with multiple sclerosis - Sunnybrook Health Sciences Centre](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOM0k4ZnFMdGtwS1N3VExOaWJJeWxzTk9VTng1N3dpZWw1a3NxNV83UWtOd0M2bEJVeXlQODVJQ25uZEhXZERXempUS2xQTDBjYmE0TkMtZmdfQUxDZEgtLVh3Z3YxZHgwRHRGVUduMnN0VFVNZ2NHaVA0TWRCWmo0aFhnSkpfQkRQOXBJZDBUOW8yX1JuRzEteFpiNjdrTFQ5TWtndjZPN1VRX3pSOWdraGVseHRLOW1ua0I2LU9EWjg3WDBZWkh6R2VNalRYNmlnUWxvSWgydF8?oc=5)
 
 2026-12-03
 
 Source: [Sunnybrook Health Sciences Centre](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOM0k4ZnFMdGtwS1N3VExOaWJJeWxzTk9VTng1N3dpZWw1a3NxNV83UWtOd0M2bEJVeXlQODVJQ25uZEhXZERXempUS2xQTDBjYmE0TkMtZmdfQUxDZEgtLVh3Z3YxZHgwRHRGVUduMnN0VFVNZ2NHaVA0TWRCWmo0aFhnSkpfQkRQOXBJZDBUOW8yX1JuRzEteFpiNjdrTFQ5TWtndjZPN1VRX3pSOWdraGVseHRLOW1ua0I2LU9EWjg3WDBZWkh6R2VNalRYNmlnUWxvSWgydF8?oc=5)
+
+---
+
+### [Teen-Onset Depression Was Tied to 66 Genetic Variants in a Study Comparing 106,684 Patients With 451,042 Others - Medical Daily](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOc2FEYURYRHVTTVZrSXhhSGlJLVJYOWlUcHRxRURobmlLcF9adWhWZTdNTE8yTi1xTzh0UXdMa1plRzhPbS0yWmVpY0FTNFJoQnZwNGhXNUxjT3RZZWY2M0djcWhBQmJwVFhERTYyWlVmM1N4ajFibFp2RDZhRjk1RlEyazVJZ3NqMnpZ?oc=5)
+
+2026-12-03
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOc2FEYURYRHVTTVZrSXhhSGlJLVJYOWlUcHRxRURobmlLcF9adWhWZTdNTE8yTi1xTzh0UXdMa1plRzhPbS0yWmVpY0FTNFJoQnZwNGhXNUxjT3RZZWY2M0djcWhBQmJwVFhERTYyWlVmM1N4ajFibFp2RDZhRjk1RlEyazVJZ3NqMnpZ?oc=5)
 
 ---
 
@@ -63,6 +79,30 @@ Source: [Pain Medicine News](https://news.google.com/rss/articles/CBMiywFBVV95cU
 2026-12-01
 
 Source: [CIDRAP](https://news.google.com/rss/articles/CBMilgFBVV95cUxNMnFUNnF0OXNuSDZVSndCT0xWajM0V25ZSWRtTEZUX3U3YW1uekxrTUp1WV95cm5SR2hMM1IxbGN2c09SM3hrOEVKQ0R4Z1lzTmswTnZPb0p3VGRreEVzWlpnb3dHZVYxOXdkUHI2eHRGa0Q4b2I5NkJmV3Z0TzZqelV6Sm53YTc3aEdFZHFUcVpURG5EcGc?oc=5)
+
+---
+
+### [DNA research reveals teenage depression has its own unique genetic profile different to adults](https://news.google.com/rss/articles/CBMiywFBVV95cUxPeXk2aW13UDFENVI0U28wc0xqM1d0Z2V1Q09pbFBWUVVtY2VsVm4zbm9Vb0hoZXFaRDBzY3Z1Y3NjNjZyMHp0azgtS0tqeHROSVVqcGU2dWstbl9nWWJKbHdWaFh6NzMtbnR1bGpBWWt5cTd4NU5VR19Oa0JTNmxxaFE2d2xWN1lya096Q21FVE42MmJxYWwtVU9ZMmlYWDhiODZpWkVVY0VtTDNXY0dMUGN5OVZkb1hSRlpZZkNWU0gxcDcyREhseFkyQdIB0AFBVV95cUxQbDBlOEw2R3BPOWlKLThwd2xPSkhIX1FVcS1JV0liVTBRX3hLR1hyd05ZYmhWbGthM3ppWk9ZY2hBb1RybUxsZExaYVYwU09WQUNiVThqUXNaVGpxS2NZbG45Mm1WUzMwNkF5aFZIR1VuQng5WHlhZW9zLUZHc054d2R2RGo2eEdlc3dzand1cEEwYkllUGlqOVB0NV80ZTAwMVJOQ2F1WHkxcFdKN3NrT3Fzbzl1c2p0RkdXNU9KUW4yZFpNZmNJNXJHLWZ0Wmtt?oc=5)
+
+2026-12-01
+
+Source: [7NEWS](https://news.google.com/rss/articles/CBMiywFBVV95cUxPeXk2aW13UDFENVI0U28wc0xqM1d0Z2V1Q09pbFBWUVVtY2VsVm4zbm9Vb0hoZXFaRDBzY3Z1Y3NjNjZyMHp0azgtS0tqeHROSVVqcGU2dWstbl9nWWJKbHdWaFh6NzMtbnR1bGpBWWt5cTd4NU5VR19Oa0JTNmxxaFE2d2xWN1lya096Q21FVE42MmJxYWwtVU9ZMmlYWDhiODZpWkVVY0VtTDNXY0dMUGN5OVZkb1hSRlpZZkNWU0gxcDcyREhseFkyQdIB0AFBVV95cUxQbDBlOEw2R3BPOWlKLThwd2xPSkhIX1FVcS1JV0liVTBRX3hLR1hyd05ZYmhWbGthM3ppWk9ZY2hBb1RybUxsZExaYVYwU09WQUNiVThqUXNaVGpxS2NZbG45Mm1WUzMwNkF5aFZIR1VuQng5WHlhZW9zLUZHc054d2R2RGo2eEdlc3dzand1cEEwYkllUGlqOVB0NV80ZTAwMVJOQ2F1WHkxcFdKN3NrT3Fzbzl1c2p0RkdXNU9KUW4yZFpNZmNJNXJHLWZ0Wmtt?oc=5)
+
+---
+
+### [New Genetic Clues Into Teenage Depression - Mirage News](https://news.google.com/rss/articles/CBMigwFBVV95cUxQM0hsdk1fbEtRMjlYM1VsV3BJa1dDN1N0S1hzZVVyQ1ljenNpX3M2RFkxZWpudjRNTnc0amU0R1hRVTUzbzNkQnlwaURYdXFqT0I3M0VVdGdLWnJiLTNyU25pdTVGZHRERzBzRm1HVTU4R01xb1I3dUtPWXhGT1RSNVhYaw?oc=5)
+
+2026-11-30
+
+Source: [Mirage News](https://news.google.com/rss/articles/CBMigwFBVV95cUxQM0hsdk1fbEtRMjlYM1VsV3BJa1dDN1N0S1hzZVVyQ1ljenNpX3M2RFkxZWpudjRNTnc0amU0R1hRVTUzbzNkQnlwaURYdXFqT0I3M0VVdGdLWnJiLTNyU25pdTVGZHRERzBzRm1HVTU4R01xb1I3dUtPWXhGT1RSNVhYaw?oc=5)
+
+---
+
+### [Multi-Ancestry GWAS Finds Distinct Variants Contribute to Adolescent-Onset Depression](https://news.google.com/rss/articles/CBMilwFBVV95cUxOcm01TmtmMm5RTlBGazhHakZ0ckNwS0VpUFgyRkZsanF0MnYwRUpoQ1V1N2g0bE1fYXRkVVhteXNsWXBvUjVVWERjZ090eEM5Zi1HOEtyZnZBaTJxbzdTRmFqV3hIXzVxQ18tU3NxX01rUDZqNHRvbkNVOVB1elFPSVlpTlBZVnVOc3JlQkp5WUl3Y2JEdUxJ?oc=5)
+
+2026-11-30
+
+Source: [GenomeWeb](https://news.google.com/rss/articles/CBMilwFBVV95cUxOcm01TmtmMm5RTlBGazhHakZ0ckNwS0VpUFgyRkZsanF0MnYwRUpoQ1V1N2g0bE1fYXRkVVhteXNsWXBvUjVVWERjZ090eEM5Zi1HOEtyZnZBaTJxbzdTRmFqV3hIXzVxQ18tU3NxX01rUDZqNHRvbkNVOVB1elFPSVlpTlBZVnVOc3JlQkp5WUl3Y2JEdUxJ?oc=5)
 
 ---
 

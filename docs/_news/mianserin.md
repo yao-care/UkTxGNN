@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Mianserin. 4 predicted indications."
 permalink: /news/mianserin/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-07
 ---
 
 # Mianserin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Mianserin?">
-<strong>Mianserin</strong> currently has <strong>6 news articles</strong>, with 4 predicted indications.
+<strong>Mianserin</strong> currently has <strong>11 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ This page combines the AI-predicted indications for Mianserin with the latest he
 <p><a href="{{ '/drugs/mianserin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (11)
 
 ### [The Girl teaser explores a young woman's struggle with agoraphobia - Cinema Express](https://news.google.com/rss/articles/CBMivAFBVV95cUxOUEd2c1ZxX3R1bjd5czBmNHhFd25LTDJJNmZyTXMxU3AyeWNqSzA2WXJaZEJ2cGxXVTRBRWw5ZWxxOUJSeFZqU3ltYzh3bDhyVGl4bzFPV2VjTnRuNGlMbURwY1d3bjlmSm5tTl9hNi0yT3BLX21LVmZabHVrV0VNeDFYMmNpLW4tamVpRHN2T19LajZ0djBFNG1PWWtvTlQ4VUpkTk5hVkNxZ3JjbWFJTTZnTmVEVUI2R3h4ctIBygFBVV95cUxQeTZkbUVuRnNCZ2pvQk0yM19hUTZqS1Q5R2h0eEVhR0lWRURPLTk3X3BuYXo2ZGJKc283eTJlY0pwRHJKUkR3Vk1IRm5aNTJEemRQaTd3OFpPcmliQnN3N0trb2hwSkJCZUxBNTY0TEl5VU5jaUI4d24zS0NqYmRwMi1pQWR5YmVSNGRLNDNjOGs5S0ZmdnpzR09WMElUakVWUlpFYUdLQXZSQlRneFBCT3pMUzcySVktWDN2M01MUkEzWVpwWkJubEhn?oc=5)
 
@@ -48,6 +48,16 @@ Source: [Cinema Express](https://news.google.com/rss/articles/CBMivAFBVV95cUxOUE
 
 ---
 
+### [Depression in teens linked to genetics, diet - Lab + Life Scientist](https://news.google.com/rss/articles/CBMiswFBVV95cUxOTjBnZW9ZOGozN2VwbFRrY2dnWldHVmhlcC1Dc3VHc1V4R05hT2JhZ0c3WDJuZ25pSlZiSktQWUVXRHdxcXEtUVA4MWpzUUFtZHo2c3oyM3M3MXczemdKbENucG9IQW9FZlV4aUxyV2YxQVdPbHRmWGRpUDZ4Y29DaTZzbUJKVk9rU1Bxa05LQjNUd0RRcXlkV1lUaUdKM0EtU0RvZFcwbmtmUnh3Mlc3dzgyRQ?oc=5)
+
+2026-12-03 <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [Lab + Life Scientist](https://news.google.com/rss/articles/CBMiswFBVV95cUxOTjBnZW9ZOGozN2VwbFRrY2dnWldHVmhlcC1Dc3VHc1V4R05hT2JhZ0c3WDJuZ25pSlZiSktQWUVXRHdxcXEtUVA4MWpzUUFtZHo2c3oyM3M3MXczemdKbENucG9IQW9FZlV4aUxyV2YxQVdPbHRmWGRpUDZ4Y29DaTZzbUJKVk9rU1Bxa05LQjNUd0RRcXlkV1lUaUdKM0EtU0RvZFcwbmtmUnh3Mlc3dzgyRQ?oc=5)
+
+---
+
 ### [New pilot study demonstrates effectiveness in treating depression in patients with multiple sclerosis - Sunnybrook Health Sciences Centre](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOM0k4ZnFMdGtwS1N3VExOaWJJeWxzTk9VTng1N3dpZWw1a3NxNV83UWtOd0M2bEJVeXlQODVJQ25uZEhXZERXempUS2xQTDBjYmE0TkMtZmdfQUxDZEgtLVh3Z3YxZHgwRHRGVUduMnN0VFVNZ2NHaVA0TWRCWmo0aFhnSkpfQkRQOXBJZDBUOW8yX1JuRzEteFpiNjdrTFQ5TWtndjZPN1VRX3pSOWdraGVseHRLOW1ua0I2LU9EWjg3WDBZWkh6R2VNalRYNmlnUWxvSWgydF8?oc=5)
 
 2026-12-03 <span class="news-indication-tag">depression</span>
@@ -55,6 +65,16 @@ Source: [Cinema Express](https://news.google.com/rss/articles/CBMivAFBVV95cUxOUE
 <span class="news-basis">Link: “depression” → original (approved) indication</span>
 
 Source: [Sunnybrook Health Sciences Centre](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOM0k4ZnFMdGtwS1N3VExOaWJJeWxzTk9VTng1N3dpZWw1a3NxNV83UWtOd0M2bEJVeXlQODVJQ25uZEhXZERXempUS2xQTDBjYmE0TkMtZmdfQUxDZEgtLVh3Z3YxZHgwRHRGVUduMnN0VFVNZ2NHaVA0TWRCWmo0aFhnSkpfQkRQOXBJZDBUOW8yX1JuRzEteFpiNjdrTFQ5TWtndjZPN1VRX3pSOWdraGVseHRLOW1ua0I2LU9EWjg3WDBZWkh6R2VNalRYNmlnUWxvSWgydF8?oc=5)
+
+---
+
+### [Teen-Onset Depression Was Tied to 66 Genetic Variants in a Study Comparing 106,684 Patients With 451,042 Others - Medical Daily](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOc2FEYURYRHVTTVZrSXhhSGlJLVJYOWlUcHRxRURobmlLcF9adWhWZTdNTE8yTi1xTzh0UXdMa1plRzhPbS0yWmVpY0FTNFJoQnZwNGhXNUxjT3RZZWY2M0djcWhBQmJwVFhERTYyWlVmM1N4ajFibFp2RDZhRjk1RlEyazVJZ3NqMnpZ?oc=5)
+
+2026-12-03 <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOc2FEYURYRHVTTVZrSXhhSGlJLVJYOWlUcHRxRURobmlLcF9adWhWZTdNTE8yTi1xTzh0UXdMa1plRzhPbS0yWmVpY0FTNFJoQnZwNGhXNUxjT3RZZWY2M0djcWhBQmJwVFhERTYyWlVmM1N4ajFibFp2RDZhRjk1RlEyazVJZ3NqMnpZ?oc=5)
 
 ---
 
@@ -85,6 +105,36 @@ Source: [Pain Medicine News](https://news.google.com/rss/articles/CBMiywFBVV95cU
 <span class="news-basis">Link: “depression” → original (approved) indication</span>
 
 Source: [CIDRAP](https://news.google.com/rss/articles/CBMilgFBVV95cUxNMnFUNnF0OXNuSDZVSndCT0xWajM0V25ZSWRtTEZUX3U3YW1uekxrTUp1WV95cm5SR2hMM1IxbGN2c09SM3hrOEVKQ0R4Z1lzTmswTnZPb0p3VGRreEVzWlpnb3dHZVYxOXdkUHI2eHRGa0Q4b2I5NkJmV3Z0TzZqelV6Sm53YTc3aEdFZHFUcVpURG5EcGc?oc=5)
+
+---
+
+### [DNA research reveals teenage depression has its own unique genetic profile different to adults](https://news.google.com/rss/articles/CBMiywFBVV95cUxPeXk2aW13UDFENVI0U28wc0xqM1d0Z2V1Q09pbFBWUVVtY2VsVm4zbm9Vb0hoZXFaRDBzY3Z1Y3NjNjZyMHp0azgtS0tqeHROSVVqcGU2dWstbl9nWWJKbHdWaFh6NzMtbnR1bGpBWWt5cTd4NU5VR19Oa0JTNmxxaFE2d2xWN1lya096Q21FVE42MmJxYWwtVU9ZMmlYWDhiODZpWkVVY0VtTDNXY0dMUGN5OVZkb1hSRlpZZkNWU0gxcDcyREhseFkyQdIB0AFBVV95cUxQbDBlOEw2R3BPOWlKLThwd2xPSkhIX1FVcS1JV0liVTBRX3hLR1hyd05ZYmhWbGthM3ppWk9ZY2hBb1RybUxsZExaYVYwU09WQUNiVThqUXNaVGpxS2NZbG45Mm1WUzMwNkF5aFZIR1VuQng5WHlhZW9zLUZHc054d2R2RGo2eEdlc3dzand1cEEwYkllUGlqOVB0NV80ZTAwMVJOQ2F1WHkxcFdKN3NrT3Fzbzl1c2p0RkdXNU9KUW4yZFpNZmNJNXJHLWZ0Wmtt?oc=5)
+
+2026-12-01 <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [7NEWS](https://news.google.com/rss/articles/CBMiywFBVV95cUxPeXk2aW13UDFENVI0U28wc0xqM1d0Z2V1Q09pbFBWUVVtY2VsVm4zbm9Vb0hoZXFaRDBzY3Z1Y3NjNjZyMHp0azgtS0tqeHROSVVqcGU2dWstbl9nWWJKbHdWaFh6NzMtbnR1bGpBWWt5cTd4NU5VR19Oa0JTNmxxaFE2d2xWN1lya096Q21FVE42MmJxYWwtVU9ZMmlYWDhiODZpWkVVY0VtTDNXY0dMUGN5OVZkb1hSRlpZZkNWU0gxcDcyREhseFkyQdIB0AFBVV95cUxQbDBlOEw2R3BPOWlKLThwd2xPSkhIX1FVcS1JV0liVTBRX3hLR1hyd05ZYmhWbGthM3ppWk9ZY2hBb1RybUxsZExaYVYwU09WQUNiVThqUXNaVGpxS2NZbG45Mm1WUzMwNkF5aFZIR1VuQng5WHlhZW9zLUZHc054d2R2RGo2eEdlc3dzand1cEEwYkllUGlqOVB0NV80ZTAwMVJOQ2F1WHkxcFdKN3NrT3Fzbzl1c2p0RkdXNU9KUW4yZFpNZmNJNXJHLWZ0Wmtt?oc=5)
+
+---
+
+### [New Genetic Clues Into Teenage Depression - Mirage News](https://news.google.com/rss/articles/CBMigwFBVV95cUxQM0hsdk1fbEtRMjlYM1VsV3BJa1dDN1N0S1hzZVVyQ1ljenNpX3M2RFkxZWpudjRNTnc0amU0R1hRVTUzbzNkQnlwaURYdXFqT0I3M0VVdGdLWnJiLTNyU25pdTVGZHRERzBzRm1HVTU4R01xb1I3dUtPWXhGT1RSNVhYaw?oc=5)
+
+2026-11-30 <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [Mirage News](https://news.google.com/rss/articles/CBMigwFBVV95cUxQM0hsdk1fbEtRMjlYM1VsV3BJa1dDN1N0S1hzZVVyQ1ljenNpX3M2RFkxZWpudjRNTnc0amU0R1hRVTUzbzNkQnlwaURYdXFqT0I3M0VVdGdLWnJiLTNyU25pdTVGZHRERzBzRm1HVTU4R01xb1I3dUtPWXhGT1RSNVhYaw?oc=5)
+
+---
+
+### [Multi-Ancestry GWAS Finds Distinct Variants Contribute to Adolescent-Onset Depression](https://news.google.com/rss/articles/CBMilwFBVV95cUxOcm01TmtmMm5RTlBGazhHakZ0ckNwS0VpUFgyRkZsanF0MnYwRUpoQ1V1N2g0bE1fYXRkVVhteXNsWXBvUjVVWERjZ090eEM5Zi1HOEtyZnZBaTJxbzdTRmFqV3hIXzVxQ18tU3NxX01rUDZqNHRvbkNVOVB1elFPSVlpTlBZVnVOc3JlQkp5WUl3Y2JEdUxJ?oc=5)
+
+2026-11-30 <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [GenomeWeb](https://news.google.com/rss/articles/CBMilwFBVV95cUxOcm01TmtmMm5RTlBGazhHakZ0ckNwS0VpUFgyRkZsanF0MnYwRUpoQ1V1N2g0bE1fYXRkVVhteXNsWXBvUjVVWERjZ090eEM5Zi1HOEtyZnZBaTJxbzdTRmFqV3hIXzVxQ18tU3NxX01rUDZqNHRvbkNVOVB1elFPSVlpTlBZVnVOc3JlQkp5WUl3Y2JEdUxJ?oc=5)
 
 ---
 

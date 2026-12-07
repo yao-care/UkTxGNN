@@ -1,0 +1,103 @@
+---
+layout: default
+title: "dry eye (dry eye syndrome) News"
+parent: Health News
+nav_exclude: true
+description: "Health news about dry eye (dry eye syndrome). 7 articles, 5 related drugs."
+permalink: /news/dry-eye-syndrome/
+last_modified_at: 2026-12-07
+---
+
+# dry eye (dry eye syndrome) News
+
+[← Back to News Overview]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="What news is there about dry eye (dry eye syndrome)?">
+<strong>dry eye (dry eye syndrome)</strong> currently has <strong>7 news articles</strong> and 5 related drugs.
+</p>
+
+<div class="key-takeaway">
+This page brings together the latest health news about “dry eye” and lists the drugs in the UkTxGNN database whose predicted indications include this disease.
+</div>
+
+<div class="related-drugs-card">
+<strong>Drugs with a related predicted indication</strong>
+<p>The AI-predicted indications of the following drugs include this disease. Predictions have not been clinically validated:</p>
+<ul>
+<li><a href="{{ '/drugs/cysteine/' | relative_url }}">Cysteine</a></li>
+<li><a href="{{ '/drugs/phenol/' | relative_url }}">Phenol</a></li>
+</ul>
+</div>
+
+<div class="related-drugs-card">
+<strong>Drugs whose approved use mentions this disease</strong>
+<p>The approved-use text of the following drugs mentions this disease. This is an existing use, not a prediction:</p>
+<ul>
+<li><a href="{{ '/drugs/povidone/' | relative_url }}">Povidone</a></li>
+</ul>
+</div>
+
+## Related News (7)
+
+### [Over Half of Indonesian Community Survey Participants Report Symptomatic Dry Eye](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUzgyWXJ6NGRRZUpqMW9NbFpzbDR3WDNWVUw2b3c0LW9IaXlZMmNKZk83cHlpbVV2cXE1YkpuOWUwcjBzVnF6S2htWmtQTjloaWRvUk1Lejc2ZDNPV1ZOWmZqR2ZMdnMwVjZZTHhGQzk4VnlaLWZ6OE1NX1NSeXJQUV83V2g0dWxRR2dJeFNCLWtReXpyeWs4X0NlWnJaYlN3dzJSM3RlX0o?oc=5)
+
+2026-12-06
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUzgyWXJ6NGRRZUpqMW9NbFpzbDR3WDNWVUw2b3c0LW9IaXlZMmNKZk83cHlpbVV2cXE1YkpuOWUwcjBzVnF6S2htWmtQTjloaWRvUk1Lejc2ZDNPV1ZOWmZqR2ZMdnMwVjZZTHhGQzk4VnlaLWZ6OE1NX1NSeXJQUV83V2g0dWxRR2dJeFNCLWtReXpyeWs4X0NlWnJaYlN3dzJSM3RlX0o?oc=5)
+
+---
+
+### [SPONSORED The Place: Missouri Eye Institute shares information about dry eye syndrome](https://news.google.com/rss/articles/CBMisgFBVV95cUxNOVJtWUdCenhPZHk5QS1RSGhpeU81S1oxWW82aXkxOHUwWVJwdnplVWtZZVhhbDF1SkR4dmZfanVlODBJNHJNV2RjYUVUSVhUSDRueW9BeVR3ajJpcXliei1qMlFrbjlfbHhPQ3RkNk5seGJBY2pUTE1iblhqR3BKWEYzOEt1ZGh4WU1aZmhGankyX0hPTVR3Z0tlQTByNDhyaGF0VXQtWk0xcWtscTZIOVJn0gHGAUFVX3lxTE9zSUV4Ti00bUVCYnVmT0NlZ2hTNDd1cWxqU3dNMUU2V245TUNNQnM0UHI1MnhQZTVTQUlveUo3YUZNcWVKYklpcWt2YnhoMHNmY3MyTVVqSTJVT1JPY080ZTBPeFdHa2NJWjlhZGZ6Y0R0N1ZIcDNLbWhqaHRnNUkxWEM1VG5zbVA5MkV5T1UzUWNoaElNUjZaRVpta0xpdzhRYVQyb29hN0dHMy1NRXpmdjlFYnpvSFdrTUh4bENfMV9GWjVxUQ?oc=5)
+
+2026-12-03
+
+Source: [KY3](https://news.google.com/rss/articles/CBMisgFBVV95cUxNOVJtWUdCenhPZHk5QS1RSGhpeU81S1oxWW82aXkxOHUwWVJwdnplVWtZZVhhbDF1SkR4dmZfanVlODBJNHJNV2RjYUVUSVhUSDRueW9BeVR3ajJpcXliei1qMlFrbjlfbHhPQ3RkNk5seGJBY2pUTE1iblhqR3BKWEYzOEt1ZGh4WU1aZmhGankyX0hPTVR3Z0tlQTByNDhyaGF0VXQtWk0xcWtscTZIOVJn0gHGAUFVX3lxTE9zSUV4Ti00bUVCYnVmT0NlZ2hTNDd1cWxqU3dNMUU2V245TUNNQnM0UHI1MnhQZTVTQUlveUo3YUZNcWVKYklpcWt2YnhoMHNmY3MyTVVqSTJVT1JPY080ZTBPeFdHa2NJWjlhZGZ6Y0R0N1ZIcDNLbWhqaHRnNUkxWEM1VG5zbVA5MkV5T1UzUWNoaElNUjZaRVpta0xpdzhRYVQyb29hN0dHMy1NRXpmdjlFYnpvSFdrTUh4bENfMV9GWjVxUQ?oc=5)
+
+---
+
+### [Trends and Forecast Analysis of the Dry Eye Syndrome Market Indicate Significant Long-Term Growth Potential - EIN News](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQi1LbFNjSGd1Z1kxTGJLY2ZaT1hnX0hXSVNWdVBYN3REb1hCZGE0dUxsUlI3T3FMRUM2UjA3RWNYNElmTGRFUUh3V2lWakRMQXBFYmlEZTRfMzhic1N0emVSUnk3RlkzSXlXYk5VZG5kcnNIZ0NBT3pubFNfQmNjS3BlbGthVkxUeGJNY1F4YnI3WXVHVkk1M0c1WFREeDJSNVpudUtJalBfdEt1V0RESnloR2JNNW1FdXozU0pHeXNKdnhBUjAxWlgwN3NGMkpqU3Zib3huZlhacEZhVWVmcGVpdw?oc=5)
+
+2026-12-03
+
+Source: [EIN News](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQi1LbFNjSGd1Z1kxTGJLY2ZaT1hnX0hXSVNWdVBYN3REb1hCZGE0dUxsUlI3T3FMRUM2UjA3RWNYNElmTGRFUUh3V2lWakRMQXBFYmlEZTRfMzhic1N0emVSUnk3RlkzSXlXYk5VZG5kcnNIZ0NBT3pubFNfQmNjS3BlbGthVkxUeGJNY1F4YnI3WXVHVkk1M0c1WFREeDJSNVpudUtJalBfdEt1V0RESnloR2JNNW1FdXozU0pHeXNKdnhBUjAxWlgwN3NGMkpqU3Zib3huZlhacEZhVWVmcGVpdw?oc=5)
+
+---
+
+### [Dry Eye Disease Market Outlook 2036: Growth Trends, Competitive Landscape, and Future Opportunities - DelveInsight](https://news.google.com/rss/articles/CBMingFBVV95cUxQa1Zydk9HaVJENUNnNlZsY0l2eWlqM1NjMDZfaVpOUVFtMXQ1YURablk5RmhWTk1BX2VESmRpY3NhZGRvME1HczlqUDkwOGE0TTZpcFFUaEs4U3RDdmQ3Zk9FMEprZkRrMUdubkFQa3dvNEdfQ3RjTHo4Y2QzVDVJSkFtdXR5aGdDRVpIY0RzTkVydmZUdDlILWdPbU8tUQ?oc=5)
+
+2026-12-03
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMingFBVV95cUxQa1Zydk9HaVJENUNnNlZsY0l2eWlqM1NjMDZfaVpOUVFtMXQ1YURablk5RmhWTk1BX2VESmRpY3NhZGRvME1HczlqUDkwOGE0TTZpcFFUaEs4U3RDdmQ3Zk9FMEprZkRrMUdubkFQa3dvNEdfQ3RjTHo4Y2QzVDVJSkFtdXR5aGdDRVpIY0RzTkVydmZUdDlILWdPbU8tUQ?oc=5)
+
+---
+
+### [Dry Eye Disease Market Forecast to Grow at a 7% CAGR Through 2036, Fueled by Innovative Treatments and Emerging Pipeline Drugs | DelveInsight - PR Newswire](https://news.google.com/rss/articles/CBMinwJBVV95cUxPVzFSNk5Zc0xvWWJrYlFUYmFpUWxGVGNnMlFHOWg4bVU4TVg0WXdyS0o3VkxxV1o0dWRIRjI0NDNKMGFWYWNuYXhKZDBwcDdCaUl1TlFOaGZPcWk4bVgyZ3BtSnZFZlI0Ukk1dGhSRXUydHpZY0lBM1VIb2Nab2Q0elRLeW13dEtRZnJZZV9jYmhIWnBOVm8zang3REJkQXB5bGwzRU1PeWFaSWtVaDNGTTF2UjJNYWdnYWRKU3F1YzkxaTV4S3ZxaVFDSnBBMFJNTUY4Y0JSSGd6R21xWWdWWFB0NGQ0SjhqT1A2d054QllNV3FpTGp2eHhxTFdGN2V2Qi0wVnhUUkxueWFzMms4MF9ldWMyUVpoQm0yZFRRUQ?oc=5)
+
+2026-12-02
+
+Source: [PR Newswire](https://news.google.com/rss/articles/CBMinwJBVV95cUxPVzFSNk5Zc0xvWWJrYlFUYmFpUWxGVGNnMlFHOWg4bVU4TVg0WXdyS0o3VkxxV1o0dWRIRjI0NDNKMGFWYWNuYXhKZDBwcDdCaUl1TlFOaGZPcWk4bVgyZ3BtSnZFZlI0Ukk1dGhSRXUydHpZY0lBM1VIb2Nab2Q0elRLeW13dEtRZnJZZV9jYmhIWnBOVm8zang3REJkQXB5bGwzRU1PeWFaSWtVaDNGTTF2UjJNYWdnYWRKU3F1YzkxaTV4S3ZxaVFDSnBBMFJNTUY4Y0JSSGd6R21xWWdWWFB0NGQ0SjhqT1A2d054QllNV3FpTGp2eHhxTFdGN2V2Qi0wVnhUUkxueWFzMms4MF9ldWMyUVpoQm0yZFRRUQ?oc=5)
+
+---
+
+### [Sequencing dry eye treatment around cataract and refractive surgery - Ophthalmology Times](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQS1kxdnJjcUY3TldXS1FIb05zaHRiSnpvNEZjRzRlTDlxazdOU2Jra1hUYV94cUROa1NXQVJueGVvWmZzei1vYndqbWpVd213ZXVDc3lJekpfdG55TXZsa0ctVHU2RGJxR1FNa2pqZjNZOU90NklzWlVOOVZHX0VhUDhZUVJ1OVV5OGMyb205eGROdzQ5dnY5MGZHRC1naF9vXzR5UzcxT19MSkU?oc=5)
+
+2026-12-01
+
+Source: [Ophthalmology Times](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQS1kxdnJjcUY3TldXS1FIb05zaHRiSnpvNEZjRzRlTDlxazdOU2Jra1hUYV94cUROa1NXQVJueGVvWmZzei1vYndqbWpVd213ZXVDc3lJekpfdG55TXZsa0ctVHU2RGJxR1FNa2pqZjNZOU90NklzWlVOOVZHX0VhUDhZUVJ1OVV5OGMyb205eGROdzQ5dnY5MGZHRC1naF9vXzR5UzcxT19MSkU?oc=5)
+
+---
+
+### [When Could the Revised Dry Eye Trial Begin for Cambium Bio Ltd (ASX:CMB)?](https://news.google.com/rss/articles/CBMirAFBVV95cUxObmlRTl9ieUs4cEE2MkFBTUtzTlloRGhjOU9kcmtZd1VYaEhpT3l4ZXZhaWtrTUhkb1RDVmtXTnNZQWlzckdPQ0lCWFpYRjZzMkJBeXNfSzNfdG1tWjNHVkZlUEZ6Rm9Hd05PcHUyam5rU2xoa3gweWhmaE13V0tEdzB5VmRXNmNQQnpWeGJZX3RFZEtDU1FITVNpZDdKcUwxNUtnaF9VMm5hNm53?oc=5)
+
+2026-12-01
+
+Source: [Kalkine](https://news.google.com/rss/articles/CBMirAFBVV95cUxObmlRTl9ieUs4cEE2MkFBTUtzTlloRGhjOU9kcmtZd1VYaEhpT3l4ZXZhaWtrTUhkb1RDVmtXTnNZQWlzckdPQ0lCWFpYRjZzMkJBeXNfSzNfdG1tWjNHVkZlUEZ6Rm9Hd05PcHUyam5rU2xoa3gweWhmaE13V0tEdzB5VmRXNmNQQnpWeGJZX3RFZEtDU1FITVNpZDdKcUwxNUtnaF9VMm5hNm53?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Disclaimer</strong>: The news on this page is collected automatically and is for research reference only; it does not constitute medical advice.
+</div>

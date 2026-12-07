@@ -3,9 +3,9 @@ layout: default
 title: "diabetes (diabetes mellitus) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about diabetes (diabetes mellitus). 7 articles, 3 related drugs."
+description: "Health news about diabetes (diabetes mellitus). 15 articles, 3 related drugs."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # diabetes (diabetes mellitus) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about diabetes (diabetes mellitus)?">
-<strong>diabetes (diabetes mellitus)</strong> currently has <strong>7 news articles</strong> and 3 related drugs.
+<strong>diabetes (diabetes mellitus)</strong> currently has <strong>15 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,13 +32,53 @@ This page brings together the latest health news about “diabetes” and lists 
 </ul>
 </div>
 
-## Related News (7)
+## Related News (15)
+
+### [Longer Sleep Duration May Be Associated With Increased Risk of Diabetic Nephropathy in Type 2 Diabetes:... - Medical Dialogues](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQSW1lTnRldHRadmpXdm9UcXV1clNHRUhzTGtoeTY2bDJMendrSUotakZPcEFDRklVM0lDWEdQYVJhd2M2SHZqSS1QZkJpa2YtTDhsaWdzdW5Jcm5KaVBtQU9qMHBtVG1SMDIwR2cyTEpjS2RmVVNRVFF4NUtpMnRqTFp1SF9zOUF3WVZGdjVybEFyT1ZEUElWZlptTVBlVTFSS0Vpcm45LXU1bkU1QjJOWm9tTF9tNTh5NWxXRmhfWXd5cmJ0ZkhDOWVOMDZTVWhWd05MUk9BV1JRaVFHcl9taDJxLUtXTWg5bDBjZWFSaHjSAfYBQVVfeXFMTlp2dWQzZnJIUFVNbFVJdEd2Skw0cTlxYnRuZDVvQmRyd1k3ZV9aRkd4QXV3M0tVanpzeVFoaFV0aF9ldW1NWkdLMUl1QXZTZzdXQXpCb0FfUkxmVUFuZlhRSFlRSElTOERFQVNjMTdlN3RCRXhIQlozaG03VWZWeEJWTHRVUjJYa2lCYjY1a3BDandJNDJwSDU5Y1Z4M2lQQXhaaTVFN0tURmhhcmFxMnl2bVotZGgzRmJVZFVWTUVXbzBBZFlXRFBTSWtBejZlX21NWHVXVktVQUg3Q3hsNGtRSUhtNmxjaUJrSUcxcDR4UXpRX3hn?oc=5)
+
+2026-12-07
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQSW1lTnRldHRadmpXdm9UcXV1clNHRUhzTGtoeTY2bDJMendrSUotakZPcEFDRklVM0lDWEdQYVJhd2M2SHZqSS1QZkJpa2YtTDhsaWdzdW5Jcm5KaVBtQU9qMHBtVG1SMDIwR2cyTEpjS2RmVVNRVFF4NUtpMnRqTFp1SF9zOUF3WVZGdjVybEFyT1ZEUElWZlptTVBlVTFSS0Vpcm45LXU1bkU1QjJOWm9tTF9tNTh5NWxXRmhfWXd5cmJ0ZkhDOWVOMDZTVWhWd05MUk9BV1JRaVFHcl9taDJxLUtXTWg5bDBjZWFSaHjSAfYBQVVfeXFMTlp2dWQzZnJIUFVNbFVJdEd2Skw0cTlxYnRuZDVvQmRyd1k3ZV9aRkd4QXV3M0tVanpzeVFoaFV0aF9ldW1NWkdLMUl1QXZTZzdXQXpCb0FfUkxmVUFuZlhRSFlRSElTOERFQVNjMTdlN3RCRXhIQlozaG03VWZWeEJWTHRVUjJYa2lCYjY1a3BDandJNDJwSDU5Y1Z4M2lQQXhaaTVFN0tURmhhcmFxMnl2bVotZGgzRmJVZFVWTUVXbzBBZFlXRFBTSWtBejZlX21NWHVXVktVQUg3Q3hsNGtRSUhtNmxjaUJrSUcxcDR4UXpRX3hn?oc=5)
+
+---
+
+### [Recorded Charcot foot rare in primary care diabetes, Spanish database study finds](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSldESS1jLWhCalJjZl9uOEJqeUNKRGw3dHYxcWFHal9JLTkzWEMzdUI3RkJQY1FrR080QndzTWo5ZWsxcjZoRHlYZ004SFV0R2JORkZnZHVqZTVmVjVySmR5UFlsaEY2WGN2YmRZM0NvZm9rb1lQVEZKQzdGNjV2blRSSGR5N0VGa093eDdFNmwyVDNtU2RSWm5BWFhGelNxYXpSRlFSQlI?oc=5)
+
+2026-12-06
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSldESS1jLWhCalJjZl9uOEJqeUNKRGw3dHYxcWFHal9JLTkzWEMzdUI3RkJQY1FrR080QndzTWo5ZWsxcjZoRHlYZ004SFV0R2JORkZnZHVqZTVmVjVySmR5UFlsaEY2WGN2YmRZM0NvZm9rb1lQVEZKQzdGNjV2blRSSGR5N0VGa093eDdFNmwyVDNtU2RSWm5BWFhGelNxYXpSRlFSQlI?oc=5)
+
+---
+
+### [Updates on immunotherapy for type 1 diabetes - Mayo Clinic](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZTZYMmRNUHRmS2Z0VmFOTmlCQ1hXN2hQdWxYaFlZTFg4WjFLYkFSZWhZcko0dm0zemV0QjljdHI5MW91TWRZakE1UXJyUGwtM2doQ2sxLTJUcUd6SThENzlPS3hTbENEelhFSnZ2RDhOa001WjNaNFJLbzlIVHQ5VlliWGN0czFKbFJpVjZvaUx0OVVzQ1I3anVFMkkzd2ZRX25rc0E1V08tTElrN2JaV2U0ajhSZVUxU1M2LXY0QkYxZDA?oc=5)
+
+2026-12-06
+
+Source: [Mayo Clinic](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZTZYMmRNUHRmS2Z0VmFOTmlCQ1hXN2hQdWxYaFlZTFg4WjFLYkFSZWhZcko0dm0zemV0QjljdHI5MW91TWRZakE1UXJyUGwtM2doQ2sxLTJUcUd6SThENzlPS3hTbENEelhFSnZ2RDhOa001WjNaNFJLbzlIVHQ5VlliWGN0czFKbFJpVjZvaUx0OVVzQ1I3anVFMkkzd2ZRX25rc0E1V08tTElrN2JaV2U0ajhSZVUxU1M2LXY0QkYxZDA?oc=5)
+
+---
+
+### [A 35-year-old man discovered he had diabetes complications from a symptom many people overlook.](https://news.google.com/rss/articles/CBMirwFBVV95cUxPZ3ZMTUZrektjSnlxZlRuUTllTUhFcDJVOTY2TUgxUlNjaGJGazNKOWNOTjNmNGVESUxib1RNMUt2U0V0cTN1YkJXSnQ5X2thc0dyNVFpRk9yTTVaUDJheVpoandReks3ZXlzRGdHVkRCOGNMajBWRDY3SlVobUNQLTVKQTF1Z2YxOXlVNFM4Rm5veWR0dlk2OU9ELWRCNEs3SndRS3hDYW1QdFJIeEYw?oc=5)
+
+2026-12-06
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMirwFBVV95cUxPZ3ZMTUZrektjSnlxZlRuUTllTUhFcDJVOTY2TUgxUlNjaGJGazNKOWNOTjNmNGVESUxib1RNMUt2U0V0cTN1YkJXSnQ5X2thc0dyNVFpRk9yTTVaUDJheVpoandReks3ZXlzRGdHVkRCOGNMajBWRDY3SlVobUNQLTVKQTF1Z2YxOXlVNFM4Rm5veWR0dlk2OU9ELWRCNEs3SndRS3hDYW1QdFJIeEYw?oc=5)
+
+---
 
 ### [Vegetarian Diet Does Not Guarantee Protection From Diabetes or Heart Disease, Study Finds](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOU3E5LVA3bTdnS2VtUDdZWVg5cGdMX3RWN3hYelFXN29tQVMzV2xaTnc1Q3g5LTA3c1BsLUhYMjdnM0I5NnRIc01ycWtfdTk0WmliMVQ3bTh0cjZ0UXRNTFFVX0J1WS1Telc5SHRadXFaZzJ6anBSRWxzMTltNjhvS2FiSlQyV3I0bTUzV3pkckUxMVg0Rk16VkYxVmFiR0RKNlZRRjI1cWxfd3dYWkNFSm02RDViYlI5YlQzbUhjZVQ?oc=5)
 
 2026-12-05
 
 Source: [Onlymyhealth](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOU3E5LVA3bTdnS2VtUDdZWVg5cGdMX3RWN3hYelFXN29tQVMzV2xaTnc1Q3g5LTA3c1BsLUhYMjdnM0I5NnRIc01ycWtfdTk0WmliMVQ3bTh0cjZ0UXRNTFFVX0J1WS1Telc5SHRadXFaZzJ6anBSRWxzMTltNjhvS2FiSlQyV3I0bTUzV3pkckUxMVg0Rk16VkYxVmFiR0RKNlZRRjI1cWxfd3dYWkNFSm02RDViYlI5YlQzbUhjZVQ?oc=5)
+
+---
+
+### [Diabetes-Related Vision Difficulty in US Adults Stalls After 2006 - India News Network](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQ212UVVST0dDanh5NER6dDl1YXBIbEhaSlhTZnVEUF9LNXcwZnE1akw5QUpZQkFFUFc2eTNlVEk2T2dBcW9BOVNYRDVMc2xOZmpGSVhsYzdYeGxnWnVXSHJpdnF3TDlRLTZ5WnpzYVZ6ekV1RkpyRnpmd3NYVjVkNVVvSUZ5VW03bzdvcGlDM0VYZ3NHX3JFVVVqTTJfTkFWalFQY056YUJQRnc?oc=5)
+
+2026-12-05
+
+Source: [India News Network](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQ212UVVST0dDanh5NER6dDl1YXBIbEhaSlhTZnVEUF9LNXcwZnE1akw5QUpZQkFFUFc2eTNlVEk2T2dBcW9BOVNYRDVMc2xOZmpGSVhsYzdYeGxnWnVXSHJpdnF3TDlRLTZ5WnpzYVZ6ekV1RkpyRnpmd3NYVjVkNVVvSUZ5VW03bzdvcGlDM0VYZ3NHX3JFVVVqTTJfTkFWalFQY056YUJQRnc?oc=5)
 
 ---
 
@@ -50,11 +90,35 @@ Source: [The South First](https://news.google.com/rss/articles/CBMizwFBVV95cUxNe
 
 ---
 
+### [Diabetes Vision Trouble Drops, Then Plateaus](https://news.google.com/rss/articles/CBMijgFBVV95cUxPSEJmRTVjMi1DamNZSjVWbjB6RFhQLW1nM241Q0loWGRuX0VFLW5PbXc2eWRKRFlaOUdHcGhWV0NadjhEeWRUM3NoVVRqZ1VsVm1TZTVBOTJWcW5pQ1JHRFZkMmQ3b19RSnhZWldrWWprcU9FbFFLdmJ6dzJZR280T3VHd1NxUmVIVkxnZDNB?oc=5)
+
+2026-12-04
+
+Source: [Wisevoter](https://news.google.com/rss/articles/CBMijgFBVV95cUxPSEJmRTVjMi1DamNZSjVWbjB6RFhQLW1nM241Q0loWGRuX0VFLW5PbXc2eWRKRFlaOUdHcGhWV0NadjhEeWRUM3NoVVRqZ1VsVm1TZTVBOTJWcW5pQ1JHRFZkMmQ3b19RSnhZWldrWWprcU9FbFFLdmJ6dzJZR280T3VHd1NxUmVIVkxnZDNB?oc=5)
+
+---
+
+### [Diabetes drug could hold promise for treating autoimmune disorder - Duncan Banner](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQSzdlRnctUkhMbWRsY1JMel9zb2VoUHpJTUpud1QzbWFTTEtGNUtuek4xbGJ3MXRmdDFGWkZzYWgwTGFTLXlkekQ1R2RuQ0hTWW1YOHBTUXhrQTIwMnFUd2FNNGtCWU12YUl5SFh3OHlKeE5Tc1FLVGNmQjBUa2FKNUR5czVpcFJTeVppZ0xJMEpuZnlKamUwbG1xTlFiLWV0cFNPUU1QRXhkaWdnM1dKRy1iTFJYODZVa29QVmMxMldpbm9kenZZZDVkSXAzbUdDc2RIZjFtVEdIbTFwWTR4UmN5Yw?oc=5)
+
+2026-12-04
+
+Source: [Duncan Banner](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQSzdlRnctUkhMbWRsY1JMel9zb2VoUHpJTUpud1QzbWFTTEtGNUtuek4xbGJ3MXRmdDFGWkZzYWgwTGFTLXlkekQ1R2RuQ0hTWW1YOHBTUXhrQTIwMnFUd2FNNGtCWU12YUl5SFh3OHlKeE5Tc1FLVGNmQjBUa2FKNUR5czVpcFJTeVppZ0xJMEpuZnlKamUwbG1xTlFiLWV0cFNPUU1QRXhkaWdnM1dKRy1iTFJYODZVa29QVmMxMldpbm9kenZZZDVkSXAzbUdDc2RIZjFtVEdIbTFwWTR4UmN5Yw?oc=5)
+
+---
+
 ### [Oral care and diabetes go hand in hand - Rolling Out](https://news.google.com/rss/articles/CBMia0FVX3lxTFBJLVFxNVpBczN1UVZOZkg4S1FTYUQ4QWpBUUZPU2Ezb2RXUi10SWRHTG9tb002eUdaZDU0U3FRSWtxUFJRMGIyM2U5aE15LWU1NVM4cTlqRWlyRlFpeUEtd3MzUWxIdlg4RE9n?oc=5)
 
 2026-12-04
 
 Source: [Rolling Out](https://news.google.com/rss/articles/CBMia0FVX3lxTFBJLVFxNVpBczN1UVZOZkg4S1FTYUQ4QWpBUUZPU2Ezb2RXUi10SWRHTG9tb002eUdaZDU0U3FRSWtxUFJRMGIyM2U5aE15LWU1NVM4cTlqRWlyRlFpeUEtd3MzUWxIdlg4RE9n?oc=5)
+
+---
+
+### [Updated dialysis guideline recommends wider use of continuous glucose monitoring - The Diabetes Times](https://news.google.com/rss/articles/CBMirgFBVV95cUxQd3duekdXNmNPUHJVU1MwYUNkZEdMRWJVTm0tYXlrMkZYT2JDZTBtRXJubUZjUlVBbkg2LTZOd2d0SklET2tBWWhRdlhtZ2VWTGllcTY0S0Vhc3JhLXpfcTVCUllTNUFVXzF6QUdaRW1MdGNzZ0FoUm83Ym9fNkN1OE5VT3otTlJyUFRPY0l4NlN2aTZQeXMxZ2UyNk53djA5anBYWG5Tbk1peC1saGc?oc=5)
+
+2026-12-03
+
+Source: [The Diabetes Times](https://news.google.com/rss/articles/CBMirgFBVV95cUxQd3duekdXNmNPUHJVU1MwYUNkZEdMRWJVTm0tYXlrMkZYT2JDZTBtRXJubUZjUlVBbkg2LTZOd2d0SklET2tBWWhRdlhtZ2VWTGllcTY0S0Vhc3JhLXpfcTVCUllTNUFVXzF6QUdaRW1MdGNzZ0FoUm83Ym9fNkN1OE5VT3otTlJyUFRPY0l4NlN2aTZQeXMxZ2UyNk53djA5anBYWG5Tbk1peC1saGc?oc=5)
 
 ---
 

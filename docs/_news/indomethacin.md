@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Indomethacin. 10 predicted indications."
 permalink: /news/indomethacin/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-07
 ---
 
 # Indomethacin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Indomethacin?">
-<strong>Indomethacin</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
+<strong>Indomethacin</strong> currently has <strong>3 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Indomethacin with the latest
 <p><a href="{{ '/drugs/indomethacin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Nifuroxazide and Famotidine Prevent Indomethacin-Induced Gastric Ulcers in Rats](https://news.google.com/rss/articles/CBMipwFBVV95cUxQQkgxRlZieEFnNE91Ry1vZWNVakd2Q1d4RE8xeFlwc3c1Um96R0VaVjJDcW44OGw1NHE2aDlqalFsYmJrU2dITEkxS2Z3VkdkOVBTeHJXVVRORmhhUWRKS2lYN1RWQTdaTW9wa1FrYTgteWY3MGRyQ1o2czROSXd4eGpqMElQZWs0VzdfZ3Z3N1N3b3hWdkJuRTVWbFI3ZWVkVnB0Qm5QVQ?oc=5)
+
+2026-12-07 <span class="news-drug-tag">Famotidine</span> <span class="news-drug-tag">Indomethacin</span>
+
+<span class="news-basis">Link: “indomethacin” → the news mentions this drug</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipwFBVV95cUxQQkgxRlZieEFnNE91Ry1vZWNVakd2Q1d4RE8xeFlwc3c1Um96R0VaVjJDcW44OGw1NHE2aDlqalFsYmJrU2dITEkxS2Z3VkdkOVBTeHJXVVRORmhhUWRKS2lYN1RWQTdaTW9wa1FrYTgteWY3MGRyQ1o2czROSXd4eGpqMElQZWs0VzdfZ3Z3N1N3b3hWdkJuRTVWbFI3ZWVkVnB0Qm5QVQ?oc=5)
+
+---
 
 ### [Juvenile Idiopathic Arthritis Market Size, Epidemiology, Emerging Therapies, and Forecast Through 2036 - DelveInsight](https://news.google.com/rss/articles/CBMilAFBVV95cUxOWWhFVXFQeHhXY2xkcXFEa2xYUnd0XzZ5dzJ6OUxlZVIwM2EyUlFBYi1HbnB0dWtQZEJfVHM5ZEtjd0c4aGxXVUFrU2lvQ3NQS1hWM1dsRWVwblBIMUEtejR2RU9KZ2k3RnpDWnlEaFVqTGptUWpKazJ0YUFzSzVzZUxSMS1RRm5DSHo4bjRncmJONmxh?oc=5)
 

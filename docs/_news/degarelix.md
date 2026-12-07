@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Degarelix. 10 predicted indications."
 permalink: /news/degarelix/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-07
 ---
 
 # Degarelix News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Degarelix?">
-<strong>Degarelix</strong> currently has <strong>7 news articles</strong>, with 10 predicted indications.
+<strong>Degarelix</strong> currently has <strong>8 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,14 +35,24 @@ This page combines the AI-predicted indications for Degarelix with the latest he
 <li class="indication-matched">allergic urticaria<span class="indication-tag">📰 hives</span></li>
 <li>cold urticaria</li>
 <li>familial male-limited precocious puberty</li>
-<li>centra precocious puberty 1</li>
+<li class="indication-matched">centra precocious puberty 1<span class="indication-tag">📰 early puberty</span></li>
 <li>familial isolated trichomegaly</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/degarelix/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (8)
+
+### [Gut microbiota and early puberty: is there a link? - The Hindu](https://news.google.com/rss/articles/CBMirgFBVV95cUxPaW5hWFpIclkxOG16cTJpRENvZGM3TGU4SEIwQXBEdVZBYTZvRHBmZjBQZ1BqaXZjTjdSMEZ2LXIzY0tJcFN3WXR1RUowYVpWeVdLZk9HVlFZZmc0WFBMNVpYVDlQdnQ4Mlh3eHpqR05PVmhGczFHMjg2VEhDTV9hQWg1N053clZoUmtVcV9mX3pJNGRHbWs2aWRVblloYW5iV0ZLci0zZFdXN1ROYnfSAbQBQVVfeXFMTjFicEFfVDI2RkhELTgweU1zb2NsYThTVmRYQTNDRjJsdTI4VGJKM0VLdUNqVlM2Ul9uLU5oR1FiVy1CMjc4emY3dno3NU94RjhWb0lEQ0Q3cDFScDItRHpMOGVmZkV1SzM0a3l5M0hlZ1k0VE5zNHJoNHpkdmc5cjBVdTNsYnBreS1qSktDYW84Smw5bElpOFdob2ZsVUFaMTU3aEVIUEJnQ2tfeldiUTQ5eWFs?oc=5)
+
+2026-12-06 <span class="news-indication-tag">early puberty</span>
+
+<span class="news-basis">Link: “early puberty” → predicted indication “centra precocious puberty 1” (L5)</span>
+
+Source: [The Hindu](https://news.google.com/rss/articles/CBMirgFBVV95cUxPaW5hWFpIclkxOG16cTJpRENvZGM3TGU4SEIwQXBEdVZBYTZvRHBmZjBQZ1BqaXZjTjdSMEZ2LXIzY0tJcFN3WXR1RUowYVpWeVdLZk9HVlFZZmc0WFBMNVpYVDlQdnQ4Mlh3eHpqR05PVmhGczFHMjg2VEhDTV9hQWg1N053clZoUmtVcV9mX3pJNGRHbWs2aWRVblloYW5iV0ZLci0zZFdXN1ROYnfSAbQBQVVfeXFMTjFicEFfVDI2RkhELTgweU1zb2NsYThTVmRYQTNDRjJsdTI4VGJKM0VLdUNqVlM2Ul9uLU5oR1FiVy1CMjc4emY3dno3NU94RjhWb0lEQ0Q3cDFScDItRHpMOGVmZkV1SzM0a3l5M0hlZ1k0VE5zNHJoNHpkdmc5cjBVdTNsYnBreS1qSktDYW84Smw5bElpOFdob2ZsVUFaMTU3aEVIUEJnQ2tfeldiUTQ5eWFs?oc=5)
+
+---
 
 ### [Keisha joins Kygo and The Hives on Skellefteå’s HIT! Festival bill](https://news.google.com/rss/articles/CBMinwFBVV95cUxQOW5UYkhINUVjM1JnS1JyakFDYzBMdXgtd3JLM2NKaVFKZzFBYXhjZ283LVJWT0FhcmhwUXlhWHZQV185NUtlX096TjR5T1VEU1VicTFvTXJ5VjZJSFcwTTBPVWdaTDFkNkk1MTlQT1hTTVhqUVh4SC1XVXBqRGMyZHpkbVJNSTJPbUY3UU16ZzZjTGNNVWxlXzhyMjQtckE?oc=5)
 
