@@ -3,9 +3,9 @@ layout: default
 title: "eye disease News"
 parent: Health News
 nav_exclude: true
-description: "Health news about eye disease. 2 articles, 2 related drugs."
+description: "Health news about eye disease. 4 articles, 2 related drugs."
 permalink: /news/eye-disease/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # eye disease News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about eye disease?">
-<strong>eye disease</strong> currently has <strong>2 news articles</strong> and 2 related drugs.
+<strong>eye disease</strong> currently has <strong>4 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,23 @@ This page brings together the latest health news about “eye disease” and lis
 </ul>
 </div>
 
-## Related News (2)
+## Related News (4)
+
+### [Ocugen gets Bahamas approval to supply OCU400 for eye disease](https://news.google.com/rss/articles/CBMivAFBVV95cUxORTVZUFFyMU1PSFNMbjZGVUx4U0d0YVIwU2VRMGZfSS13bl96ajZGc3pMTFdqcS1wc2RWUlJKcXBRd2txMlFDLUNoS25xbFdpb2oxQjZVLTJEWUJvMHE5eENkTDdTUlZSLTBXc3I1S0ItZDBGV05Ccm1yb29GRHVTOXZlcjZkNmwtSTFDeFJjOGhiNDRkcHQ2bEZQSmFpQ0dMZk1Md1d1NXpVYjliUzU2UlUtZ3BUTzZDT2pMVQ?oc=5)
+
+2026-12-07
+
+Source: [StreetInsider](https://news.google.com/rss/articles/CBMivAFBVV95cUxORTVZUFFyMU1PSFNMbjZGVUx4U0d0YVIwU2VRMGZfSS13bl96ajZGc3pMTFdqcS1wc2RWUlJKcXBRd2txMlFDLUNoS25xbFdpb2oxQjZVLTJEWUJvMHE5eENkTDdTUlZSLTBXc3I1S0ItZDBGV05Ccm1yb29GRHVTOXZlcjZkNmwtSTFDeFJjOGhiNDRkcHQ2bEZQSmFpQ0dMZk1Md1d1NXpVYjliUzU2UlUtZ3BUTzZDT2pMVQ?oc=5)
+
+---
+
+### [Tramadol Eye Drops May Ease Pain in Stubborn Dry Eye Disease](https://news.google.com/rss/articles/CBMirgFBVV95cUxPcmJubVdsdUFzYkJGZzBWLWJha2ptd1FIMzlzamZacU1BaG1NWDVhd1hDc2NRNHJwNGpPTzRZNVRWNlhNdzVLR2d6cTN6TWJrUkZZZ0pPcXJoSFRqOFBJWmoxMDFveTN5Ym0yMVMzWjBfbjhzSnJZWkhrUWEtQWtJTElOMktnZVh1UjJCQkRNdzVWaTJ0VFpnMTNKZkpqTElsX0lqdUl5TF9DS3VWcnc?oc=5)
+
+2026-12-07
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMirgFBVV95cUxPcmJubVdsdUFzYkJGZzBWLWJha2ptd1FIMzlzamZacU1BaG1NWDVhd1hDc2NRNHJwNGpPTzRZNVRWNlhNdzVLR2d6cTN6TWJrUkZZZ0pPcXJoSFRqOFBJWmoxMDFveTN5Ym0yMVMzWjBfbjhzSnJZWkhrUWEtQWtJTElOMktnZVh1UjJCQkRNdzVWaTJ0VFpnMTNKZkpqTElsX0lqdUl5TF9DS3VWcnc?oc=5)
+
+---
 
 ### [Dry Eye Disease Market Outlook 2036: Growth Trends, Competitive Landscape, and Future Opportunities - DelveInsight](https://news.google.com/rss/articles/CBMingFBVV95cUxQa1Zydk9HaVJENUNnNlZsY0l2eWlqM1NjMDZfaVpOUVFtMXQ1YURablk5RmhWTk1BX2VESmRpY3NhZGRvME1HczlqUDkwOGE0TTZpcFFUaEs4U3RDdmQ3Zk9FMEprZkRrMUdubkFQa3dvNEdfQ3RjTHo4Y2QzVDVJSkFtdXR5aGdDRVpIY0RzTkVydmZUdDlILWdPbU8tUQ?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Prilocaine. 10 predicted indications."
 permalink: /news/prilocaine/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # Prilocaine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Prilocaine?">
-<strong>Prilocaine</strong> currently has <strong>20 news articles</strong>, with 10 predicted indications.
+<strong>Prilocaine</strong> currently has <strong>21 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Prilocaine with the latest h
 <p><a href="{{ '/drugs/prilocaine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (20)
+## Related News (21)
+
+### [Allergic Rhinitis Linked to Sex-Specific Corneal and Pupil Differences in Children](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUHVnSm9FUFdhNllIdEx0Z0E4YnlSZ0xFZ2NvZ2JpSU1ycGFkUTEtdDlJRXBxYkM1algxYkV5WW1feGtCV3dxOVNtUVlLRWRIZzNSWWxhYXVJNVQ0OFJOeXQzQV84bmh5UjVncmJVMEhDcGhCRzV1SlRnQ01qbGNMTkw3Q2JCRS0zaE53ZEVHbXN5ZnhnUG1LX0RSUTFPVmw4by1mWDJ5UWlGQTA?oc=5)
+
+2026-12-06 <span class="news-indication-tag">allergic rhinitis</span> <span class="news-indication-tag">rhinitis</span>
+
+<span class="news-basis">Link: “rhinitis” → predicted indication “rhinitis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUHVnSm9FUFdhNllIdEx0Z0E4YnlSZ0xFZ2NvZ2JpSU1ycGFkUTEtdDlJRXBxYkM1algxYkV5WW1feGtCV3dxOVNtUVlLRWRIZzNSWWxhYXVJNVQ0OFJOeXQzQV84bmh5UjVncmJVMEhDcGhCRzV1SlRnQ01qbGNMTkw3Q2JCRS0zaE53ZEVHbXN5ZnhnUG1LX0RSUTFPVmw4by1mWDJ5UWlGQTA?oc=5)
+
+---
 
 ### [Duloxetine eases oxaliplatin nerve pain more than black seed oil in trial](https://news.google.com/rss/articles/CBMinwFBVV95cUxNMHhuaWdZdG15N19aZXFteG4zcFhzcTlXUXk5UG1YQnJmVVBzdUFxUHBDTEtjMUliN09XTC1SZUFiMVQ3MHlLdkJFNWd2VEFINW44SVZydTlSbHVsVkxrNVV2NEktNmowM084MnhjaDBqNjZwQ2lFNzI0dkoweE1BRTVybEY4dUhrUDFqczEyVnFucDZIUEp4TzZZU2duamM?oc=5)
 

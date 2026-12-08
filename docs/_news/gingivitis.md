@@ -3,9 +3,9 @@ layout: default
 title: "gum disease (gingivitis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about gum disease (gingivitis). 3 articles, 1 related drugs."
+description: "Health news about gum disease (gingivitis). 4 articles, 1 related drugs."
 permalink: /news/gingivitis/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # gum disease (gingivitis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about gum disease (gingivitis)?">
-<strong>gum disease (gingivitis)</strong> currently has <strong>3 news articles</strong> and 1 related drugs.
+<strong>gum disease (gingivitis)</strong> currently has <strong>4 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “gum disease” and lis
 </ul>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [The Gingivitis Market Is Projected to Grow at a 4.5% CAGR Through 2030 - EIN News](https://news.google.com/rss/articles/CBMisAFBVV95cUxOVnA5c0tEUnZZWWZBNlhaNm1WQ2x5VHdWVVMwaGxva0R6Q0JGNHhWWGxvZmJTazBKNGd4SmlrZXVhbWFnWFdCYURXSUJrUkx0a3R6cUswM3B5N0VZYlVRMjhYZGFnNUJYYkI5dkhHTnFrWlRfVkhXeE9qNmZtdmhnNWtuNHFCNi1wNWhVZG9nVUd6eWVIM2pZMGNRdURaNDVyN0tGU29fNklndmlCbWJQZg?oc=5)
+
+2026-12-07
+
+Source: [EIN News](https://news.google.com/rss/articles/CBMisAFBVV95cUxOVnA5c0tEUnZZWWZBNlhaNm1WQ2x5VHdWVVMwaGxva0R6Q0JGNHhWWGxvZmJTazBKNGd4SmlrZXVhbWFnWFdCYURXSUJrUkx0a3R6cUswM3B5N0VZYlVRMjhYZGFnNUJYYkI5dkhHTnFrWlRfVkhXeE9qNmZtdmhnNWtuNHFCNi1wNWhVZG9nVUd6eWVIM2pZMGNRdURaNDVyN0tGU29fNklndmlCbWJQZg?oc=5)
+
+---
 
 ### [Scientists Are Using Chicken Egg Yolks and Lasers to Fight Gum Disease - ZME Science](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTS0yLU9zajFVSldvNTgxWHFaOTNSWm8wY2V3N0lDbWNQYVZHYjA3eDY5N1dRUE1vU0s0WHhZMzlRZ2E5T01ERTV2ZUZkdXZ5TmhrZl90Q1QwMmNhQ2ZXQXhMd1RSaEtCUTd5MlZPbngyZ0FpampEakJNWjBSRFhka3JLdWNqWFpqQkhueEtwZUl4S1llUFhKVUVFUWdyeUM4YjMtdlpaMG9FaTg?oc=5)
 

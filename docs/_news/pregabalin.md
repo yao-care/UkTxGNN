@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Pregabalin. 6 predicted indications."
 permalink: /news/pregabalin/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # Pregabalin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Pregabalin?">
-<strong>Pregabalin</strong> currently has <strong>29 news articles</strong>, with 6 predicted indications.
+<strong>Pregabalin</strong> currently has <strong>33 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,37 @@ This page combines the AI-predicted indications for Pregabalin with the latest h
 <p><a href="{{ '/drugs/pregabalin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (29)
+## Related News (33)
+
+### [Whole-body cryotherapy linked to short-term pain reduction in fibromyalgia review](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZWlmQ2JULWw0Z3VPbThxYllvRkhrRWVCYXJ5ZWVJMWRvVktLOHJ1OWZ3aXBFcTdseGpXOWFUR1pvSEVSSzI2SjBOU29yNllpRU1icUdxSkVXY2xYcjRkNjdvak53cnFreTQzUnNYeHd2OXlOclJvdlRJamVLQml3XzFwbjA2alA0NDBIcjZTS2pSTlZOR3FVT2NZa043dUJzWGtoT2oxS1Y3QQ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">fibromyalgia</span>
+
+<span class="news-basis">Link: “fibromyalgia” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZWlmQ2JULWw0Z3VPbThxYllvRkhrRWVCYXJ5ZWVJMWRvVktLOHJ1OWZ3aXBFcTdseGpXOWFUR1pvSEVSSzI2SjBOU29yNllpRU1icUdxSkVXY2xYcjRkNjdvak53cnFreTQzUnNYeHd2OXlOclJvdlRJamVLQml3XzFwbjA2alA0NDBIcjZTS2pSTlZOR3FVT2NZa043dUJzWGtoT2oxS1Y3QQ?oc=5)
+
+---
+
+### [Elfira diagnosed with generalised anxiety disorder - NST Online](https://news.google.com/rss/articles/CBMitgFBVV95cUxNY0d0TTdRN3JITE80aDdYdUw5M2VwTll3WnZOck1hVnhjWWw0blltWWFyZHd3TkdNLWpsSzdvWWktZzg3SVowSnZRSkZibF9hSm9oNzFuWlpMUU1kTlZiejlzQWNtZjVsNGVuZHZZN1RxQnIwc3NIQkZZNF8weFJKa1lHZFBYNVYxNlU2T2RzN1NJblRaNG16RHduMVFKbVB5dGJrTTIzRlhNM2NtbzVtUUEtaFRyd9IBqAFBVV95cUxPTHVBbG5JbWhBbUF0YXd2RGtQV3MtU2pkUlRoaHh4dnh6cFdVU0VMSUNHeU5yYTNhZnBqS3ZxdVRGbnJXZE9KUFQ3eVUwMm1RcWNVVkljbFpRbkJZNnFzd25yd0puMUIxVnRXdXBKY3NtS256S0tXU1NURW9QU0VvdDE0TDB2UE05Ujc3MW1Kemx4NkNfX2c2VVV1OG83NDMwckx1d3hrazc?oc=5)
+
+2026-12-06 <span class="news-indication-tag">anxiety disorder</span> <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety disorder” → original (approved) indication; “anxiety” → original (approved) indication</span>
+
+Source: [NST Online](https://news.google.com/rss/articles/CBMitgFBVV95cUxNY0d0TTdRN3JITE80aDdYdUw5M2VwTll3WnZOck1hVnhjWWw0blltWWFyZHd3TkdNLWpsSzdvWWktZzg3SVowSnZRSkZibF9hSm9oNzFuWlpMUU1kTlZiejlzQWNtZjVsNGVuZHZZN1RxQnIwc3NIQkZZNF8weFJKa1lHZFBYNVYxNlU2T2RzN1NJblRaNG16RHduMVFKbVB5dGJrTTIzRlhNM2NtbzVtUUEtaFRyd9IBqAFBVV95cUxPTHVBbG5JbWhBbUF0YXd2RGtQV3MtU2pkUlRoaHh4dnh6cFdVU0VMSUNHeU5yYTNhZnBqS3ZxdVRGbnJXZE9KUFQ3eVUwMm1RcWNVVkljbFpRbkJZNnFzd25yd0puMUIxVnRXdXBKY3NtS256S0tXU1NURW9QU0VvdDE0TDB2UE05Ujc3MW1Kemx4NkNfX2c2VVV1OG83NDMwckx1d3hrazc?oc=5)
+
+---
+
+### [The trouble with togetherness: When family gatherings become a source of anxiety - Deccan Herald](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdFItaHBMSF9KZGJyOXl4RmtLODBETkkwRlZqd01QMDJ4S0QwcC0wME52dDRUbUlwckcwZUhHT2VSQURzNVpqT0I3dUlpOVhORG4tNTZYMDkzN1F5QjNVMk9oNF9Pa0ViVS1WZ2NMY3U1NUVvNWYtV1JlWDdYTXZGc0o1bmdVS29XNmNJbF9qSDl4ZnNaanpVc3lnOFdSTklkaWNpRXdOd292dFlLX05CZVhrYlpwN2x6ZG0zMmFFeVhBUGc?oc=5)
+
+2026-12-06 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [Deccan Herald](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdFItaHBMSF9KZGJyOXl4RmtLODBETkkwRlZqd01QMDJ4S0QwcC0wME52dDRUbUlwckcwZUhHT2VSQURzNVpqT0I3dUlpOVhORG4tNTZYMDkzN1F5QjNVMk9oNF9Pa0ViVS1WZ2NMY3U1NUVvNWYtV1JlWDdYTXZGc0o1bmdVS29XNmNJbF9qSDl4ZnNaanpVc3lnOFdSTklkaWNpRXdOd292dFlLX05CZVhrYlpwN2x6ZG0zMmFFeVhBUGc?oc=5)
+
+---
 
 ### [Zavegepant Safety Appears Similar Across Dosing Frequencies in Migraine Trial Analysis](https://news.google.com/rss/articles/CBMisAFBVV95cUxQdlJzdnFDbmdLdGhsS0YzWjgwR05UWWhQMkR6cFZhU0xBaDFrTV83a1AzOHk3TGJpTXhCVzlSeUp5dWpReS0waDdHdVNudkhpZ1lJMmRqaHFtQ014R2hwSnpMRS0zOTdfODM1UDl4OVZwc3hjbnpmMVE5dWFhU1FlRThYbGJqSEFNUVZpV1o1eFBsLTNtck5rNnN1bEo3R0JIc0U4SGo5U2gtanZEQzB1TA?oc=5)
 
@@ -56,7 +86,7 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMisAFBVV95cUxQd
 
 <span class="news-basis">Link: “anxiety” → original (approved) indication</span>
 
-Source: [Cambridge News](https://news.google.com/rss/articles/CBMilgFBVV95cUxNTnA0Y0lCcENneXRobFh5VWFTS3FkYmpTeXItY05XRkFXV1N3YlNKcXFMaHVQQ2lUNlV3R2Y1T3ZEWGtMZl9hT3RqY2dMVnJURDRZeVNiNmExdlhpN2hfZ21rNGlVMi1ZbVVHMThBS0FwOG4xWGRIZGdSbjhqTzJCN1dmWHJEalhlSHVUZDZCZ0RLNW5WOUE?oc=5) · [Leeds Live](https://news.google.com/rss/articles/CBMimgFBVV95cUxQX0lkbFJPSml0LUI0TzNKLXgzSHJ6ZGJ2ZmRXcmRxcnVSbUN2SUFhOHJHWkVFd012R3BMdVpNY1JVZ1JvcDUtT2dlWG9YdW03VF9YakJOZkMwMFMzS3A1V3FDU083NFN0QUZqWnNFZG9vRjJEOXRzNUJMUnBDX2lWeGFfNl8zZk04MUN4OW9MYVNhWExWakVqeENB?oc=5)
+Source: [Cambridge News](https://news.google.com/rss/articles/CBMilgFBVV95cUxNTnA0Y0lCcENneXRobFh5VWFTS3FkYmpTeXItY05XRkFXV1N3YlNKcXFMaHVQQ2lUNlV3R2Y1T3ZEWGtMZl9hT3RqY2dMVnJURDRZeVNiNmExdlhpN2hfZ21rNGlVMi1ZbVVHMThBS0FwOG4xWGRIZGdSbjhqTzJCN1dmWHJEalhlSHVUZDZCZ0RLNW5WOUE?oc=5)
 
 ---
 
@@ -77,6 +107,16 @@ Source: [The Mirror](https://news.google.com/rss/articles/CBMihwFBVV95cUxQM2RsMk
 <span class="news-basis">Link: “tendinitis” → predicted indication “tendinitis” (L5)</span>
 
 Source: [BoxLife Magazine](https://news.google.com/rss/articles/CBMidkFVX3lxTE1jX3VoT0pOMDByc002aTZaVEpCWnZtNHVMQ05CUE1pb25vVmJoZ2F3TjNzOGhnbGhSanVDQlNXLUpBNHNfaDJ4Vmw0clRZRjEyXzhZb2VULU41czZ0ZHNCaXg0TlEwbE8wb3U1YmVwYlN4SGNOa2c?oc=5)
+
+---
+
+### [Charity Christmas concert at La Mercè in Palma for fibromyalgia](https://news.google.com/rss/articles/CBMisgFBVV95cUxOemtzUUQtZjN1U2JfaHZMRFZGY3VzNmNQX1FYVjJuWFd3QTZLaGxRUVNGdkFzNmE2ODJsNFVhOTY5b3lGdThaYUxkSVRaT0pieHYzVHE0R2tOaUU2bjVIbVFqN2s5THQ0WDBCTWRZd2p4R1IzQmVoYXFfVVItQ2U5bmJGTTBpUjBRYjFyMUI1ZUJLUFFPUEh0cS1uWENPYnBuMHNqTEUwV0kwYUdadllFUUR3?oc=5)
+
+2026-12-05 <span class="news-indication-tag">fibromyalgia</span>
+
+<span class="news-basis">Link: “fibromyalgia” → original (approved) indication</span>
+
+Source: [Foro3D](https://news.google.com/rss/articles/CBMisgFBVV95cUxOemtzUUQtZjN1U2JfaHZMRFZGY3VzNmNQX1FYVjJuWFd3QTZLaGxRUVNGdkFzNmE2ODJsNFVhOTY5b3lGdThaYUxkSVRaT0pieHYzVHE0R2tOaUU2bjVIbVFqN2s5THQ0WDBCTWRZd2p4R1IzQmVoYXFfVVItQ2U5bmJGTTBpUjBRYjFyMUI1ZUJLUFFPUEh0cS1uWENPYnBuMHNqTEUwV0kwYUdadllFUUR3?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Bromfenac. 10 predicted indications."
 permalink: /news/bromfenac/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Bromfenac News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about Bromfenac?">
-<strong>Bromfenac</strong> currently has <strong>3 news articles</strong>, with 10 predicted indications.
+<strong>Bromfenac</strong> currently has <strong>5 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Bromfenac with the latest he
 <p><a href="{{ '/drugs/bromfenac/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (5)
+
+### [Ocugen gets Bahamas approval to supply OCU400 for eye disease](https://news.google.com/rss/articles/CBMivAFBVV95cUxORTVZUFFyMU1PSFNMbjZGVUx4U0d0YVIwU2VRMGZfSS13bl96ajZGc3pMTFdqcS1wc2RWUlJKcXBRd2txMlFDLUNoS25xbFdpb2oxQjZVLTJEWUJvMHE5eENkTDdTUlZSLTBXc3I1S0ItZDBGV05Ccm1yb29GRHVTOXZlcjZkNmwtSTFDeFJjOGhiNDRkcHQ2bEZQSmFpQ0dMZk1Md1d1NXpVYjliUzU2UlUtZ3BUTzZDT2pMVQ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">eye disease</span>
+
+<span class="news-basis">Link: “eye disease” → predicted indication “eye disease” (L1)</span>
+
+Source: [StreetInsider](https://news.google.com/rss/articles/CBMivAFBVV95cUxORTVZUFFyMU1PSFNMbjZGVUx4U0d0YVIwU2VRMGZfSS13bl96ajZGc3pMTFdqcS1wc2RWUlJKcXBRd2txMlFDLUNoS25xbFdpb2oxQjZVLTJEWUJvMHE5eENkTDdTUlZSLTBXc3I1S0ItZDBGV05Ccm1yb29GRHVTOXZlcjZkNmwtSTFDeFJjOGhiNDRkcHQ2bEZQSmFpQ0dMZk1Md1d1NXpVYjliUzU2UlUtZ3BUTzZDT2pMVQ?oc=5)
+
+---
+
+### [Tramadol Eye Drops May Ease Pain in Stubborn Dry Eye Disease](https://news.google.com/rss/articles/CBMirgFBVV95cUxPcmJubVdsdUFzYkJGZzBWLWJha2ptd1FIMzlzamZacU1BaG1NWDVhd1hDc2NRNHJwNGpPTzRZNVRWNlhNdzVLR2d6cTN6TWJrUkZZZ0pPcXJoSFRqOFBJWmoxMDFveTN5Ym0yMVMzWjBfbjhzSnJZWkhrUWEtQWtJTElOMktnZVh1UjJCQkRNdzVWaTJ0VFpnMTNKZkpqTElsX0lqdUl5TF9DS3VWcnc?oc=5)
+
+2026-12-07 <span class="news-drug-tag">Tramadol</span> <span class="news-indication-tag">eye disease</span> <span class="news-indication-tag">dry eye</span>
+
+<span class="news-basis">Link: “eye disease” → predicted indication “eye disease” (L1)</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMirgFBVV95cUxPcmJubVdsdUFzYkJGZzBWLWJha2ptd1FIMzlzamZacU1BaG1NWDVhd1hDc2NRNHJwNGpPTzRZNVRWNlhNdzVLR2d6cTN6TWJrUkZZZ0pPcXJoSFRqOFBJWmoxMDFveTN5Ym0yMVMzWjBfbjhzSnJZWkhrUWEtQWtJTElOMktnZVh1UjJCQkRNdzVWaTJ0VFpnMTNKZkpqTElsX0lqdUl5TF9DS3VWcnc?oc=5)
+
+---
 
 ### [Dry Eye Disease Market Outlook 2036: Growth Trends, Competitive Landscape, and Future Opportunities - DelveInsight](https://news.google.com/rss/articles/CBMingFBVV95cUxQa1Zydk9HaVJENUNnNlZsY0l2eWlqM1NjMDZfaVpOUVFtMXQ1YURablk5RmhWTk1BX2VESmRpY3NhZGRvME1HczlqUDkwOGE0TTZpcFFUaEs4U3RDdmQ3Zk9FMEprZkRrMUdubkFQa3dvNEdfQ3RjTHo4Y2QzVDVJSkFtdXR5aGdDRVpIY0RzTkVydmZUdDlILWdPbU8tUQ?oc=5)
 

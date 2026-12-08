@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Phenol. 8 predicted indications."
 permalink: /news/phenol/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Phenol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about Phenol?">
-<strong>Phenol</strong> currently has <strong>20 news articles</strong>, with 8 predicted indications.
+<strong>Phenol</strong> currently has <strong>21 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ This page combines the AI-predicted indications for Phenol with the latest healt
 <p><a href="{{ '/drugs/phenol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (20)
+## Related News (21)
+
+### [Tramadol Eye Drops May Ease Pain in Stubborn Dry Eye Disease](https://news.google.com/rss/articles/CBMirgFBVV95cUxPcmJubVdsdUFzYkJGZzBWLWJha2ptd1FIMzlzamZacU1BaG1NWDVhd1hDc2NRNHJwNGpPTzRZNVRWNlhNdzVLR2d6cTN6TWJrUkZZZ0pPcXJoSFRqOFBJWmoxMDFveTN5Ym0yMVMzWjBfbjhzSnJZWkhrUWEtQWtJTElOMktnZVh1UjJCQkRNdzVWaTJ0VFpnMTNKZkpqTElsX0lqdUl5TF9DS3VWcnc?oc=5)
+
+2026-12-07 <span class="news-drug-tag">Tramadol</span> <span class="news-indication-tag">eye disease</span> <span class="news-indication-tag">dry eye</span>
+
+<span class="news-basis">Link: “dry eye” → predicted indication “dry eye syndrome” (L5)</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMirgFBVV95cUxPcmJubVdsdUFzYkJGZzBWLWJha2ptd1FIMzlzamZacU1BaG1NWDVhd1hDc2NRNHJwNGpPTzRZNVRWNlhNdzVLR2d6cTN6TWJrUkZZZ0pPcXJoSFRqOFBJWmoxMDFveTN5Ym0yMVMzWjBfbjhzSnJZWkhrUWEtQWtJTElOMktnZVh1UjJCQkRNdzVWaTJ0VFpnMTNKZkpqTElsX0lqdUl5TF9DS3VWcnc?oc=5)
+
+---
 
 ### [Childhood Eczema Linked to Higher Odds of Sleep Problems](https://news.google.com/rss/articles/CBMioAFBVV95cUxNQ1RUZFk4TWhrOW1FNzNFYmZSQ0VWb0xWX01jWXFhMFlPS1JZaVdPOTMzWW92ZjI4YU1WV2FEb0ZOeHlWSUVDOWNua29KSmJwbkh6b1dMQklEZ1ZUUHVHWmhwWk5sc0VZWEU1bjZuNzVYMnJXUHJ6QlZpd0psdkdiek5SNWdILUpQMHRLYW9pVlV1MGNXUVMtajcxVXhyMEdP0gGgAUFVX3lxTE1DVFRkWThNaGs5bUU3M0ViZlJDRVZvTFZfTWNZcWEwWU9LUllpV085MzNZb3ZmMjhhTVZXYURvRk54eVZJRUM5Y25rb0pKYnBuSHpvV0xCSURnVlRQdUdaaHBaTmxzRVlYRTVuNm43NVgycldQcnpCVml3Smx2R2J6TlI1Z0gtSlAwdEthb2lWVXUwY1dRUy1qNzFVeHIwR08?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Meropenem. 7 predicted indications."
 permalink: /news/meropenem/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Meropenem News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about Meropenem?">
-<strong>Meropenem</strong> currently has <strong>2 news articles</strong>, with 7 predicted indications.
+<strong>Meropenem</strong> currently has <strong>3 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Meropenem with the latest he
 <p><a href="{{ '/drugs/meropenem/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Tonix Secures FDA Alignment for Lyme Disease Trial](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPVTlpYW5OREp0NEd5UEl0RExuSjlTWTlHUWJvNTlZWjVXRzUtbzJXVlB3Nzg1b2dSZkhuS0d2bkhtTVIwMTR5RkI3NkxRYVFWRTI4ekxVZW5abVVBM3FTOUpXOVRHUUNjUXlUOHV1aHctUUVOaHU4S2JxY21QSTUtZkpQVHNOU3cwbE5oVmZNSF9ITnEteGFBZDhIY1JCVFVOQzFNRnNrYjZVQVR5Q0pqRzhCVHJtVFJaenBtaTFkODhFOTZ2bHVBSHIzMWRaaGFIS1dYOC00bXJGbk5JRkE?oc=5)
+
+2026-12-07 <span class="news-indication-tag">lyme disease</span>
+
+<span class="news-basis">Link: “lyme disease” → predicted indication “Lyme disease” (L5)</span>
+
+Source: [grafa.com](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPVTlpYW5OREp0NEd5UEl0RExuSjlTWTlHUWJvNTlZWjVXRzUtbzJXVlB3Nzg1b2dSZkhuS0d2bkhtTVIwMTR5RkI3NkxRYVFWRTI4ekxVZW5abVVBM3FTOUpXOVRHUUNjUXlUOHV1aHctUUVOaHU4S2JxY21QSTUtZkpQVHNOU3cwbE5oVmZNSF9ITnEteGFBZDhIY1JCVFVOQzFNRnNrYjZVQVR5Q0pqRzhCVHJtVFJaenBtaTFkODhFOTZ2bHVBSHIzMWRaaGFIS1dYOC00bXJGbk5JRkE?oc=5)
+
+---
 
 ### [Methicillin-Resistant Staphylococcus aureus Bacteremia and Septic Arthritis Complicated by Eustachian Valve Endocarditis in a Neonate](https://news.google.com/rss/articles/CBMiggJBVV95cUxQVC14NGpVWEk0NU9WYk4wMks2NjI0OUlJYWFLQkk5YmJRQ0JhWmU1V0RoLWJYM1otbGY3TTlFWmpsZFdoOTV2T0xPM2pUZm5EQTJyWjBwdlM0d2dKa2liNjNFNzhlc3lyRnZaVjRNWm1LVzNHZ19vbTMwYmh4UHVZVC1NeXdyekNjZjFfeDFsX2Q1UkY5Tl9XUkdxNHFISFJGUFZpakFqSlRqZlZFdDVIQzNoXzNjcGZQVVRmcFJHTkFVNDMzRUtnVlF2MV9UMUNDaXNmRm1JMGNRekE0WS16R0F0RDhKaGRSVFhrYjZ4a0NER1BNTEhsSWVpLWtlMmxwY2c?oc=5)
 

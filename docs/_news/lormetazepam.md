@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lormetazepam. 8 predicted indications."
 permalink: /news/lormetazepam/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # Lormetazepam News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Lormetazepam?">
-<strong>Lormetazepam</strong> currently has <strong>5 news articles</strong>, with 8 predicted indications.
+<strong>Lormetazepam</strong> currently has <strong>7 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page combines the AI-predicted indications for Lormetazepam with the latest
 <li>hallucinogen abuse</li>
 <li>barbiturate abuse</li>
 <li>antidepressant type abuse</li>
-<li>anxiety</li>
+<li class="indication-matched">anxiety<span class="indication-tag">📰 anxiety</span></li>
 <li>cauda equina syndrome</li>
 <li class="indication-matched">anxiety disorder<span class="indication-tag">📰 anxiety</span></li>
 <li>benign paroxysmal torticollis of infancy</li>
@@ -40,7 +40,27 @@ This page combines the AI-predicted indications for Lormetazepam with the latest
 <p><a href="{{ '/drugs/lormetazepam/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (7)
+
+### [Elfira diagnosed with generalised anxiety disorder - NST Online](https://news.google.com/rss/articles/CBMitgFBVV95cUxNY0d0TTdRN3JITE80aDdYdUw5M2VwTll3WnZOck1hVnhjWWw0blltWWFyZHd3TkdNLWpsSzdvWWktZzg3SVowSnZRSkZibF9hSm9oNzFuWlpMUU1kTlZiejlzQWNtZjVsNGVuZHZZN1RxQnIwc3NIQkZZNF8weFJKa1lHZFBYNVYxNlU2T2RzN1NJblRaNG16RHduMVFKbVB5dGJrTTIzRlhNM2NtbzVtUUEtaFRyd9IBqAFBVV95cUxPTHVBbG5JbWhBbUF0YXd2RGtQV3MtU2pkUlRoaHh4dnh6cFdVU0VMSUNHeU5yYTNhZnBqS3ZxdVRGbnJXZE9KUFQ3eVUwMm1RcWNVVkljbFpRbkJZNnFzd25yd0puMUIxVnRXdXBKY3NtS256S0tXU1NURW9QU0VvdDE0TDB2UE05Ujc3MW1Kemx4NkNfX2c2VVV1OG83NDMwckx1d3hrazc?oc=5)
+
+2026-12-06 <span class="news-indication-tag">anxiety disorder</span> <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety disorder” → predicted indication “anxiety disorder” (L5); “anxiety” → predicted indication “anxiety” (L5), predicted indication “anxiety disorder” (L5)</span>
+
+Source: [NST Online](https://news.google.com/rss/articles/CBMitgFBVV95cUxNY0d0TTdRN3JITE80aDdYdUw5M2VwTll3WnZOck1hVnhjWWw0blltWWFyZHd3TkdNLWpsSzdvWWktZzg3SVowSnZRSkZibF9hSm9oNzFuWlpMUU1kTlZiejlzQWNtZjVsNGVuZHZZN1RxQnIwc3NIQkZZNF8weFJKa1lHZFBYNVYxNlU2T2RzN1NJblRaNG16RHduMVFKbVB5dGJrTTIzRlhNM2NtbzVtUUEtaFRyd9IBqAFBVV95cUxPTHVBbG5JbWhBbUF0YXd2RGtQV3MtU2pkUlRoaHh4dnh6cFdVU0VMSUNHeU5yYTNhZnBqS3ZxdVRGbnJXZE9KUFQ3eVUwMm1RcWNVVkljbFpRbkJZNnFzd25yd0puMUIxVnRXdXBKY3NtS256S0tXU1NURW9QU0VvdDE0TDB2UE05Ujc3MW1Kemx4NkNfX2c2VVV1OG83NDMwckx1d3hrazc?oc=5)
+
+---
+
+### [The trouble with togetherness: When family gatherings become a source of anxiety - Deccan Herald](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdFItaHBMSF9KZGJyOXl4RmtLODBETkkwRlZqd01QMDJ4S0QwcC0wME52dDRUbUlwckcwZUhHT2VSQURzNVpqT0I3dUlpOVhORG4tNTZYMDkzN1F5QjNVMk9oNF9Pa0ViVS1WZ2NMY3U1NUVvNWYtV1JlWDdYTXZGc0o1bmdVS29XNmNJbF9qSDl4ZnNaanpVc3lnOFdSTklkaWNpRXdOd292dFlLX05CZVhrYlpwN2x6ZG0zMmFFeVhBUGc?oc=5)
+
+2026-12-06 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L5)</span>
+
+Source: [Deccan Herald](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdFItaHBMSF9KZGJyOXl4RmtLODBETkkwRlZqd01QMDJ4S0QwcC0wME52dDRUbUlwckcwZUhHT2VSQURzNVpqT0I3dUlpOVhORG4tNTZYMDkzN1F5QjNVMk9oNF9Pa0ViVS1WZ2NMY3U1NUVvNWYtV1JlWDdYTXZGc0o1bmdVS29XNmNJbF9qSDl4ZnNaanpVc3lnOFdSTklkaWNpRXdOd292dFlLX05CZVhrYlpwN2x6ZG0zMmFFeVhBUGc?oc=5)
+
+---
 
 ### [Anti-anxiety drug prescribed to millions is ‘far from safe’ warns pharmacist - Cambridge News](https://news.google.com/rss/articles/CBMilgFBVV95cUxNTnA0Y0lCcENneXRobFh5VWFTS3FkYmpTeXItY05XRkFXV1N3YlNKcXFMaHVQQ2lUNlV3R2Y1T3ZEWGtMZl9hT3RqY2dMVnJURDRZeVNiNmExdlhpN2hfZ21rNGlVMi1ZbVVHMThBS0FwOG4xWGRIZGdSbjhqTzJCN1dmWHJEalhlSHVUZDZCZ0RLNW5WOUE?oc=5)
 
@@ -48,7 +68,7 @@ This page combines the AI-predicted indications for Lormetazepam with the latest
 
 <span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L5)</span>
 
-Source: [Cambridge News](https://news.google.com/rss/articles/CBMilgFBVV95cUxNTnA0Y0lCcENneXRobFh5VWFTS3FkYmpTeXItY05XRkFXV1N3YlNKcXFMaHVQQ2lUNlV3R2Y1T3ZEWGtMZl9hT3RqY2dMVnJURDRZeVNiNmExdlhpN2hfZ21rNGlVMi1ZbVVHMThBS0FwOG4xWGRIZGdSbjhqTzJCN1dmWHJEalhlSHVUZDZCZ0RLNW5WOUE?oc=5) · [Leeds Live](https://news.google.com/rss/articles/CBMimgFBVV95cUxQX0lkbFJPSml0LUI0TzNKLXgzSHJ6ZGJ2ZmRXcmRxcnVSbUN2SUFhOHJHWkVFd012R3BMdVpNY1JVZ1JvcDUtT2dlWG9YdW03VF9YakJOZkMwMFMzS3A1V3FDU083NFN0QUZqWnNFZG9vRjJEOXRzNUJMUnBDX2lWeGFfNl8zZk04MUN4OW9MYVNhWExWakVqeENB?oc=5)
+Source: [Cambridge News](https://news.google.com/rss/articles/CBMilgFBVV95cUxNTnA0Y0lCcENneXRobFh5VWFTS3FkYmpTeXItY05XRkFXV1N3YlNKcXFMaHVQQ2lUNlV3R2Y1T3ZEWGtMZl9hT3RqY2dMVnJURDRZeVNiNmExdlhpN2hfZ21rNGlVMi1ZbVVHMThBS0FwOG4xWGRIZGdSbjhqTzJCN1dmWHJEalhlSHVUZDZCZ0RLNW5WOUE?oc=5)
 
 ---
 

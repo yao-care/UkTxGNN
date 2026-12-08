@@ -1,7 +1,781 @@
 {
-  "generated": "2026-12-07T08:52:31.780770+00:00",
-  "count": 357,
+  "generated": "2026-12-08T02:31:55.307389+00:00",
+  "count": 377,
   "news": [
+    {
+      "id": "ae947c6a31b4",
+      "title": "Pickleball eye injury linked to glaucoma risk - Insight News",
+      "published": "2026-12-07T23:45:16+00:00",
+      "sources": [
+        {
+          "name": "Insight News",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdHBvelZOTENaZ2t4RlRDRXRObXliSDBONkU5V2tibDZYdkN3NmE0cnN0ZFR1TDJnR1MxTWpYYzhoSkJLQVpxNllYVDB6R3RHcmJlbXVWTEcxeXN4ZmV5YUxKMGRZQ0xoLUtTZ1V1MnpvcW5qSG9fVnNmb2hSWUgyNmRJYw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "glaucoma",
+          "keyword": "glaucoma",
+          "related_drugs": [
+            {
+              "slug": "amifampridine",
+              "name": "Amifampridine",
+              "url": "/drugs/amifampridine/"
+            },
+            {
+              "slug": "cabergoline",
+              "name": "Cabergoline",
+              "url": "/drugs/cabergoline/"
+            },
+            {
+              "slug": "rivastigmine",
+              "name": "Rivastigmine",
+              "url": "/drugs/rivastigmine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bcc257e53e58",
+      "title": "Genetic Score Improves Glaucoma Risk Prediction",
+      "published": "2026-12-07T22:26:00+00:00",
+      "sources": [
+        {
+          "name": "Wisevoter",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNjFiYXViZWZxX0FpeVhCSTZaODFUX0FMQ1lETDFfWkJYdUJ1UXpldU5fb3hER1VYc1c5aDhsVzI5VVl0V0NZQnBWRUFGbE5mcmx3YjVIVEVUOTQzNGloM0xRVlF4VmY3TWxyeVk1SWJ4RGM5WTU0MEhaSS1RbHQ1bUo2MTc2THBDYmhRMFBLdXh3OWM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "glaucoma",
+          "keyword": "glaucoma",
+          "related_drugs": [
+            {
+              "slug": "amifampridine",
+              "name": "Amifampridine",
+              "url": "/drugs/amifampridine/"
+            },
+            {
+              "slug": "cabergoline",
+              "name": "Cabergoline",
+              "url": "/drugs/cabergoline/"
+            },
+            {
+              "slug": "rivastigmine",
+              "name": "Rivastigmine",
+              "url": "/drugs/rivastigmine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d3aff380863a",
+      "title": "Genetic test sharpens glaucoma risk prediction - NZ Optics",
+      "published": "2026-12-07T20:20:39+00:00",
+      "sources": [
+        {
+          "name": "NZ Optics",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbHNyaE1kUlVIQ09KQVl1WEhOX2NJeHk2bUg1WjV6QVFLX3hhNERFUjZYTHVRTkNsMFpTSjhCOXZzcU1lR0owMDkxRmZ2aWpyZ3BXcEx0R1R4V19NWnN6RGlXdjNPZmljaXJBNnFPOGtoZGJsaEJ1RzBqZElnYW1JdVFvRkZWZTJnNW9nMw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "glaucoma",
+          "keyword": "glaucoma",
+          "related_drugs": [
+            {
+              "slug": "amifampridine",
+              "name": "Amifampridine",
+              "url": "/drugs/amifampridine/"
+            },
+            {
+              "slug": "cabergoline",
+              "name": "Cabergoline",
+              "url": "/drugs/cabergoline/"
+            },
+            {
+              "slug": "rivastigmine",
+              "name": "Rivastigmine",
+              "url": "/drugs/rivastigmine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9ba90215cb44",
+      "title": "Hard domestic water linked to higher glaucoma risk in UK Biobank study - Optometry Times",
+      "published": "2026-12-07T19:35:50+00:00",
+      "sources": [
+        {
+          "name": "Optometry Times",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZGo5YXBFUTVtX0FKbERIOUZOc0RzVHJUMUtYenR0eW1YSHhaRzlDRFRpLS1pLUVRRmlUX0dNRElRRVNIeVJHSmdXSjNwTWZITGw0RmNlaVFmVHBaWE1ReUdkSWtnUVJnTVhnUEVsU3JOMXRfN0d2bGFYU0VCS3JFNm03eDUwbGlrU0JGZExoRURyM1hfVDNxZG5vZnZjV2JfOGphVVB3MmthQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "glaucoma",
+          "keyword": "glaucoma",
+          "related_drugs": [
+            {
+              "slug": "amifampridine",
+              "name": "Amifampridine",
+              "url": "/drugs/amifampridine/"
+            },
+            {
+              "slug": "cabergoline",
+              "name": "Cabergoline",
+              "url": "/drugs/cabergoline/"
+            },
+            {
+              "slug": "rivastigmine",
+              "name": "Rivastigmine",
+              "url": "/drugs/rivastigmine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f9b6c303f960",
+      "title": "Glaucoma Market Expected to Experience Steady Growth at a 5.3% CAGR Until 2030 - EIN News",
+      "published": "2026-12-07T19:30:00+00:00",
+      "sources": [
+        {
+          "name": "EIN News",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdWM3V2oySElXaVdEQ09ibUNkOXRXeTgwQ3JicTc5MnhGNlpUXzRXaFl3WC04NXFIRkpDVGl0RVBvanN1U0xGbFdLaHM4ampZbmxkd1JudHIxNWNHN3pjZHd0UlFSTFkwcWhYbDNTT0UyemxZQmFFU2tULTh1Q3kzd2diNTE5QmhBRF9ENUJiUFcyYkJzdnhGdDFUUk4wSlNsUy1WdTE0ZkNmY2RqcVR4WHlybkNMajJrX1hF?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "glaucoma",
+          "keyword": "glaucoma",
+          "related_drugs": [
+            {
+              "slug": "amifampridine",
+              "name": "Amifampridine",
+              "url": "/drugs/amifampridine/"
+            },
+            {
+              "slug": "cabergoline",
+              "name": "Cabergoline",
+              "url": "/drugs/cabergoline/"
+            },
+            {
+              "slug": "rivastigmine",
+              "name": "Rivastigmine",
+              "url": "/drugs/rivastigmine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1b9a2eb0b081",
+      "title": "The Gingivitis Market Is Projected to Grow at a 4.5% CAGR Through 2030 - EIN News",
+      "published": "2026-12-07T18:15:00+00:00",
+      "sources": [
+        {
+          "name": "EIN News",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVnA5c0tEUnZZWWZBNlhaNm1WQ2x5VHdWVVMwaGxva0R6Q0JGNHhWWGxvZmJTazBKNGd4SmlrZXVhbWFnWFdCYURXSUJrUkx0a3R6cUswM3B5N0VZYlVRMjhYZGFnNUJYYkI5dkhHTnFrWlRfVkhXeE9qNmZtdmhnNWtuNHFCNi1wNWhVZG9nVUd6eWVIM2pZMGNRdURaNDVyN0tGU29fNklndmlCbWJQZg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "gingivitis",
+          "keyword": "gingivitis",
+          "related_drugs": [
+            {
+              "slug": "ampicillin",
+              "name": "Ampicillin",
+              "url": "/drugs/ampicillin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eba9cdc7b544",
+      "title": "Whole-body cryotherapy linked to short-term pain reduction in fibromyalgia review",
+      "published": "2026-12-07T18:07:41+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZWlmQ2JULWw0Z3VPbThxYllvRkhrRWVCYXJ5ZWVJMWRvVktLOHJ1OWZ3aXBFcTdseGpXOWFUR1pvSEVSSzI2SjBOU29yNllpRU1icUdxSkVXY2xYcjRkNjdvak53cnFreTQzUnNYeHd2OXlOclJvdlRJamVLQml3XzFwbjA2alA0NDBIcjZTS2pSTlZOR3FVT2NZa043dUJzWGtoT2oxS1Y3QQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fibromyalgia",
+          "keyword": "fibromyalgia",
+          "related_drugs": [
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "zonisamide",
+              "name": "Zonisamide",
+              "url": "/drugs/zonisamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "75ed9079b5f9",
+      "title": "Higher Prevalence of Glaucoma in Adults with Sjögren’s Disease",
+      "published": "2026-12-07T17:38:09+00:00",
+      "sources": [
+        {
+          "name": "EMJ",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZVRlYnRYV0tLMmFONWl1MGRabXNhUHg2dEZ2ZlN0RGtFVWJIR2Zmc0ZiU1RFN3QzVVI2WVY4VWhkNmplRk9CcjVETXAtZjZzNEk0VjJ1amJJa2dDTk1xQUR1UW9RZG1VM1dSZzNpR2M2UEdUYURlQldHNVlFYzVVOVYydjRHY096d1NvQjduMVVBeFhmSnVSSlB0Yy1EbE84X0FOamxDRnRKQ2s?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "glaucoma",
+          "keyword": "glaucoma",
+          "related_drugs": [
+            {
+              "slug": "amifampridine",
+              "name": "Amifampridine",
+              "url": "/drugs/amifampridine/"
+            },
+            {
+              "slug": "cabergoline",
+              "name": "Cabergoline",
+              "url": "/drugs/cabergoline/"
+            },
+            {
+              "slug": "rivastigmine",
+              "name": "Rivastigmine",
+              "url": "/drugs/rivastigmine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "236ca182741f",
+      "title": "Tonix Secures FDA Alignment for Lyme Disease Trial",
+      "published": "2026-12-07T14:40:58+00:00",
+      "sources": [
+        {
+          "name": "grafa.com",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPVTlpYW5OREp0NEd5UEl0RExuSjlTWTlHUWJvNTlZWjVXRzUtbzJXVlB3Nzg1b2dSZkhuS0d2bkhtTVIwMTR5RkI3NkxRYVFWRTI4ekxVZW5abVVBM3FTOUpXOVRHUUNjUXlUOHV1aHctUUVOaHU4S2JxY21QSTUtZkpQVHNOU3cwbE5oVmZNSF9ITnEteGFBZDhIY1JCVFVOQzFNRnNrYjZVQVR5Q0pqRzhCVHJtVFJaenBtaTFkODhFOTZ2bHVBSHIzMWRaaGFIS1dYOC00bXJGbk5JRkE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "lyme disease",
+          "keyword": "lyme disease",
+          "related_drugs": [
+            {
+              "slug": "meropenem",
+              "name": "Meropenem",
+              "url": "/drugs/meropenem/"
+            },
+            {
+              "slug": "pyrazinamide",
+              "name": "Pyrazinamide",
+              "url": "/drugs/pyrazinamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2529af32a6d8",
+      "title": "Ocugen gets Bahamas approval to supply OCU400 for eye disease",
+      "published": "2026-12-07T12:50:14+00:00",
+      "sources": [
+        {
+          "name": "StreetInsider",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORTVZUFFyMU1PSFNMbjZGVUx4U0d0YVIwU2VRMGZfSS13bl96ajZGc3pMTFdqcS1wc2RWUlJKcXBRd2txMlFDLUNoS25xbFdpb2oxQjZVLTJEWUJvMHE5eENkTDdTUlZSLTBXc3I1S0ItZDBGV05Ccm1yb29GRHVTOXZlcjZkNmwtSTFDeFJjOGhiNDRkcHQ2bEZQSmFpQ0dMZk1Md1d1NXpVYjliUzU2UlUtZ3BUTzZDT2pMVQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eye disease",
+          "keyword": "eye disease",
+          "related_drugs": [
+            {
+              "slug": "bromfenac",
+              "name": "Bromfenac",
+              "url": "/drugs/bromfenac/"
+            },
+            {
+              "slug": "nepafenac",
+              "name": "Nepafenac",
+              "url": "/drugs/nepafenac/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c204eab79350",
+      "title": "Conceptual analysis proposes three epistemological shifts from peptic ulcer cohort model",
+      "published": "2026-12-07T11:52:10+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUmZZNmZqSHJRV2hpSElYN2QzLW5KNW9jMlRfNEVvcjhIVU02aHNkbU9CczROZ01CSTBheV9FNGhLWjVjd0tvR3d6emVpSFBEdHpzT25HMmhMVDRmRjZqdUdpOGl0MmdsR1p1SkV5NjgwVWhhdWMzNXhLVGpFb3JBZlFYcWloMC14R25HQWR4TndlMjN3NUdZYnlXTWFSMzFzSmltNnU4T3FKb3lKXzBHUHZKUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "peptic ulcer disease",
+          "keyword": "ulcer",
+          "related_drugs": [
+            {
+              "slug": "flavoxate",
+              "name": "Flavoxate",
+              "url": "/drugs/flavoxate/"
+            },
+            {
+              "slug": "oxybutynin",
+              "name": "Oxybutynin",
+              "url": "/drugs/oxybutynin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ddae77be6cdb",
+      "title": "Tramadol Eye Drops May Ease Pain in Stubborn Dry Eye Disease",
+      "published": "2026-12-07T09:45:01+00:00",
+      "sources": [
+        {
+          "name": "Medscape",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcmJubVdsdUFzYkJGZzBWLWJha2ptd1FIMzlzamZacU1BaG1NWDVhd1hDc2NRNHJwNGpPTzRZNVRWNlhNdzVLR2d6cTN6TWJrUkZZZ0pPcXJoSFRqOFBJWmoxMDFveTN5Ym0yMVMzWjBfbjhzSnJZWkhrUWEtQWtJTElOMktnZVh1UjJCQkRNdzVWaTJ0VFpnMTNKZkpqTElsX0lqdUl5TF9DS3VWcnc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "tramadol",
+          "name": "Tramadol",
+          "slug": "tramadol",
+          "url": "/drugs/tramadol/"
+        },
+        {
+          "type": "indication",
+          "name": "eye disease",
+          "keyword": "eye disease",
+          "related_drugs": [
+            {
+              "slug": "bromfenac",
+              "name": "Bromfenac",
+              "url": "/drugs/bromfenac/"
+            },
+            {
+              "slug": "nepafenac",
+              "name": "Nepafenac",
+              "url": "/drugs/nepafenac/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "dry eye syndrome",
+          "keyword": "dry eye",
+          "related_drugs": [
+            {
+              "slug": "cysteine",
+              "name": "Cysteine",
+              "url": "/drugs/cysteine/"
+            },
+            {
+              "slug": "phenol",
+              "name": "Phenol",
+              "url": "/drugs/phenol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8bf14d09c59b",
+      "title": "Nifuroxazide and Famotidine Prevent Indomethacin-Induced Gastric Ulcers in Rats",
+      "published": "2026-12-07T04:26:56+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQkgxRlZieEFnNE91Ry1vZWNVakd2Q1d4RE8xeFlwc3c1Um96R0VaVjJDcW44OGw1NHE2aDlqalFsYmJrU2dITEkxS2Z3VkdkOVBTeHJXVVRORmhhUWRKS2lYN1RWQTdaTW9wa1FrYTgteWY3MGRyQ1o2czROSXd4eGpqMElQZWs0VzdfZ3Z3N1N3b3hWdkJuRTVWbFI3ZWVkVnB0Qm5QVQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "famotidine",
+          "name": "Famotidine",
+          "slug": "famotidine",
+          "url": "/drugs/famotidine/"
+        },
+        {
+          "type": "drug",
+          "keyword": "indomethacin",
+          "name": "Indomethacin",
+          "slug": "indomethacin",
+          "url": "/drugs/indomethacin/"
+        }
+      ]
+    },
+    {
+      "id": "dfe5fcff902d",
+      "title": "Live Chat: Top Experts Explain Food Allergies — Symptoms, Tests, Treatment and Rare Triggers - Times Now",
+      "published": "2026-12-07T01:30:00+00:00",
+      "sources": [
+        {
+          "name": "Times Now",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPTnhHVTFUcE1vUXBSaVk1VlZ3VHV5SjVyd2ZZOXVvQUlWUFgwNUx1czNDek8wU1dkdlNRa29BLUFWZW5xYk5HUUdwM0p4eUtyajRiZDdRdmlFTHdqa0dMbnI0cHB3TEVud042X1UtMDhKOERINHdfcEZyODNHLWl3d2dyYWw5TFBVb1B2UlkyemZwamh2WG9Uc3VfSWtkNTNIeURtZFU5Vy01aEFLdmkwVWFNRzcxRGliZ3F0RXJBaF9hQmMyY3plZlBJWkJ1TjYtMmNwVXdYQ08?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "allergic rhinitis",
+          "keyword": "allergies",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "eb2b85704ba7",
+      "title": "Elfira diagnosed with generalised anxiety disorder - NST Online",
+      "published": "2026-12-06T22:05:11+00:00",
+      "sources": [
+        {
+          "name": "NST Online",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNY0d0TTdRN3JITE80aDdYdUw5M2VwTll3WnZOck1hVnhjWWw0blltWWFyZHd3TkdNLWpsSzdvWWktZzg3SVowSnZRSkZibF9hSm9oNzFuWlpMUU1kTlZiejlzQWNtZjVsNGVuZHZZN1RxQnIwc3NIQkZZNF8weFJKa1lHZFBYNVYxNlU2T2RzN1NJblRaNG16RHduMVFKbVB5dGJrTTIzRlhNM2NtbzVtUUEtaFRyd9IBqAFBVV95cUxPTHVBbG5JbWhBbUF0YXd2RGtQV3MtU2pkUlRoaHh4dnh6cFdVU0VMSUNHeU5yYTNhZnBqS3ZxdVRGbnJXZE9KUFQ3eVUwMm1RcWNVVkljbFpRbkJZNnFzd25yd0puMUIxVnRXdXBKY3NtS256S0tXU1NURW9QU0VvdDE0TDB2UE05Ujc3MW1Kemx4NkNfX2c2VVV1OG83NDMwckx1d3hrazc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "anxiety disorder",
+          "related_drugs": [
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "lormetazepam",
+              "name": "Lormetazepam",
+              "url": "/drugs/lormetazepam/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "anxiety",
+          "related_drugs": [
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "lormetazepam",
+              "name": "Lormetazepam",
+              "url": "/drugs/lormetazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "16e46a4e4164",
+      "title": "Allergic Rhinitis Linked to Sex-Specific Corneal and Pupil Differences in Children",
+      "published": "2026-12-06T10:55:35+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUHVnSm9FUFdhNllIdEx0Z0E4YnlSZ0xFZ2NvZ2JpSU1ycGFkUTEtdDlJRXBxYkM1algxYkV5WW1feGtCV3dxOVNtUVlLRWRIZzNSWWxhYXVJNVQ0OFJOeXQzQV84bmh5UjVncmJVMEhDcGhCRzV1SlRnQ01qbGNMTkw3Q2JCRS0zaE53ZEVHbXN5ZnhnUG1LX0RSUTFPVmw4by1mWDJ5UWlGQTA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "allergic rhinitis",
+          "keyword": "allergic rhinitis",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "rhinitis",
+          "keyword": "rhinitis",
+          "related_drugs": [
+            {
+              "slug": "cocaine",
+              "name": "Cocaine",
+              "url": "/drugs/cocaine/"
+            },
+            {
+              "slug": "paraldehyde",
+              "name": "Paraldehyde",
+              "url": "/drugs/paraldehyde/"
+            },
+            {
+              "slug": "prilocaine",
+              "name": "Prilocaine",
+              "url": "/drugs/prilocaine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c0b866e0492f",
+      "title": "The trouble with togetherness: When family gatherings become a source of anxiety - Deccan Herald",
+      "published": "2026-12-06T02:34:00+00:00",
+      "sources": [
+        {
+          "name": "Deccan Herald",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdFItaHBMSF9KZGJyOXl4RmtLODBETkkwRlZqd01QMDJ4S0QwcC0wME52dDRUbUlwckcwZUhHT2VSQURzNVpqT0I3dUlpOVhORG4tNTZYMDkzN1F5QjNVMk9oNF9Pa0ViVS1WZ2NMY3U1NUVvNWYtV1JlWDdYTXZGc0o1bmdVS29XNmNJbF9qSDl4ZnNaanpVc3lnOFdSTklkaWNpRXdOd292dFlLX05CZVhrYlpwN2x6ZG0zMmFFeVhBUGc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "anxiety",
+          "related_drugs": [
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "lormetazepam",
+              "name": "Lormetazepam",
+              "url": "/drugs/lormetazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5a73fd1d0ff8",
+      "title": "Anti-anxiety drug prescribed to millions is ‘far from safe’ warns pharmacist - Cambridge News",
+      "published": "2026-12-05T15:19:00+00:00",
+      "sources": [
+        {
+          "name": "Cambridge News",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTnA0Y0lCcENneXRobFh5VWFTS3FkYmpTeXItY05XRkFXV1N3YlNKcXFMaHVQQ2lUNlV3R2Y1T3ZEWGtMZl9hT3RqY2dMVnJURDRZeVNiNmExdlhpN2hfZ21rNGlVMi1ZbVVHMThBS0FwOG4xWGRIZGdSbjhqTzJCN1dmWHJEalhlSHVUZDZCZ0RLNW5WOUE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "anxiety",
+          "related_drugs": [
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "lormetazepam",
+              "name": "Lormetazepam",
+              "url": "/drugs/lormetazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c38c52b192d2",
+      "title": "Charity Christmas concert at La Mercè in Palma for fibromyalgia",
+      "published": "2026-12-05T12:42:01+00:00",
+      "sources": [
+        {
+          "name": "Foro3D",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOemtzUUQtZjN1U2JfaHZMRFZGY3VzNmNQX1FYVjJuWFd3QTZLaGxRUVNGdkFzNmE2ODJsNFVhOTY5b3lGdThaYUxkSVRaT0pieHYzVHE0R2tOaUU2bjVIbVFqN2s5THQ0WDBCTWRZd2p4R1IzQmVoYXFfVVItQ2U5bmJGTTBpUjBRYjFyMUI1ZUJLUFFPUEh0cS1uWENPYnBuMHNqTEUwV0kwYUdadllFUUR3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fibromyalgia",
+          "keyword": "fibromyalgia",
+          "related_drugs": [
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "zonisamide",
+              "name": "Zonisamide",
+              "url": "/drugs/zonisamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "56793af667dd",
+      "title": "Warning for anyone taking 23 common meds as two blood pressure pills axed - full list",
+      "published": "2026-12-04T17:07:30+00:00",
+      "sources": [
+        {
+          "name": "AOL.co.uk",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQY0JVdHFYWlNIMXJVQ3pxZ2pQRHJfcnEzTEwwUUo4NXQxWUJuRnJEOW1ubVQ1YnFqandGZ3Jtb3lfUk01ZlBNbkNBMXg4N3ZHNVl2NWxFZmJWY2JJNUk1NnJPS0VpUnkycTRhS1ItR2Nzek5pNFVPY1hVUlphUmNVT2tWSQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "blood pressure",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "5ee1265ee2a5",
+      "title": "Ostia Sciences Announces OSTIA SALI-10™ New Oral Probiotic Meets Primary Endpoint in Phase 2 Clinical Gingivitis Study - The Manila Times",
+      "published": "2026-12-03T16:14:04+00:00",
+      "sources": [
+        {
+          "name": "The Manila Times",
+          "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQNnVEZlE2SU14cTc0SGd5NEtwV0NVUXNac1FVNVZGc3Ffc0lHcGh3c3FzdThaVjFXczdmSnlPem5EX3dvMk9PUENjeGd2Nnk0R19PYmlxdUV4b0ljd3V3R09nSjZpVXRualdyS01OajE2aTJ3aEFqNDNad3VocnRnTUlWOWRWeDZHb25YMnBlalRtY09FTlUwVUVJbENOQ1NmUC11SEd5T3VPamVETmNHSEtaTnFhSTdNSGd1YkdTa1Q0MENZS2o4aXRwQ05PYVlpOWhSU0lBYUlyczh4bnh5bTZEeVRncU93bDFqTG5DbERhUWdONjQ3Uzh4OUUzSElIMXljRzh6S1NKMU9LYm52aXplWGdIbXA2TTBF0gGgAkFVX3lxTFBkYTVBTk1kZjVQaVcxZ0wxYkNpeVpCVEw1RVZsMzJ4OGVRX2wwNWIyRHdtTTh5dWVXbHJLY2hsSzhla2FQUm0yRkdGc2U1YW13MUZoNFFFOTFyS1FCRkVyV3BlVTB5VWc4SmVCaTI5RlllQS1ISXBrUW5KcGwyM2dxT1UtZGNPbWx4ckZ1bHZJelpDb0JXX2J5R1c1NEo5SjJiRmNKbzRyakRLYUJVNktMYnAyb0ZDbVlpd2ZHRnZOZ1VqMEVPVDE4VVVtSS16WEZqb0Fad0JReS1jZFptSTJmNk9hN1pKRUEwaWxlVjVrMlVYenVjMzB0RFpMVzRtaDVsMlRvbUsteWdsNXFxQkM0bDZJMjQ3M2pPTWhtdzBXYQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "gingivitis",
+          "keyword": "gingivitis",
+          "related_drugs": [
+            {
+              "slug": "ampicillin",
+              "name": "Ampicillin",
+              "url": "/drugs/ampicillin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08d648099bb9",
+      "title": "Three people returning from Tanzania contracted malaria, one case of which had progressed to a malignant form.",
+      "published": "2026-12-03T10:46:05+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdnoxcFRiWGQ0c3NiUmt5ak9uRTFvYkpHSXUxZzJPdE5OOHVBWndxNnJGbG1YRk93NUhHXzVfUEdWVUU3V3FxSzByRHY1NDZpdVIybVBzUV8tQWtaaHVTdG9IVUJkYVpFb0tYQzdOZnhGbG8xSFBXSWZYOUFQUnhkc1BkdF9tR3V0bTdNUVJfNXNGb1BwRFR6b3JiMHRSOE5y?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "malaria",
+          "keyword": "malaria",
+          "related_drugs": [
+            {
+              "slug": "clofazimine",
+              "name": "Clofazimine",
+              "url": "/drugs/clofazimine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6902bfc839f0",
+      "title": "Fibrocystic Breast Disease - Contemporary OB/GYN",
+      "published": "2026-12-02T15:48:04+00:00",
+      "sources": [
+        {
+          "name": "Contemporary OB/GYN",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBwc1hUMnNrVTVxWmwwMC03cVExTXVEQTg1NWdmVE9sa2tncXd3c2VsRUpMVE84NGQ5QWlhanBOVVpiQ0J0WFFfYmF3YkhnWGlYUndhTzNNbDctY013ZTJhMmw5Y2hEYWp0UzZZSXMwMFVhOVE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "benign mammary dysplasia",
+          "keyword": "fibrocystic breast disease",
+          "related_drugs": [
+            {
+              "slug": "alitretinoin",
+              "name": "Alitretinoin",
+              "url": "/drugs/alitretinoin/"
+            },
+            {
+              "slug": "etonogestrel",
+              "name": "Etonogestrel",
+              "url": "/drugs/etonogestrel/"
+            },
+            {
+              "slug": "letrozole",
+              "name": "Letrozole",
+              "url": "/drugs/letrozole/"
+            },
+            {
+              "slug": "progesterone",
+              "name": "Progesterone",
+              "url": "/drugs/progesterone/"
+            },
+            {
+              "slug": "tinidazole",
+              "name": "Tinidazole",
+              "url": "/drugs/tinidazole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9417c69232e3",
+      "title": "Zantac (Ranitidine) & Zantac 360 (Famotidine) | Uses & How They Work",
+      "published": "2026-12-02T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Drugwatch.com",
+          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBXcjlhRVhteEVhV1NhdURZelVEdlFWVzJiTkxYeGgzTU5WZVI1Z015REpGVktZWWFiV2NzeTZLQ3REQUYzcFQ4Sw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "famotidine",
+          "name": "Famotidine",
+          "slug": "famotidine",
+          "url": "/drugs/famotidine/"
+        },
+        {
+          "type": "drug",
+          "keyword": "ranitidine",
+          "name": "Ranitidine",
+          "slug": "ranitidine",
+          "url": "/drugs/ranitidine/"
+        }
+      ]
+    },
     {
       "id": "b7fa21411e5e",
       "title": "K-Celeb Irene Reveals Indigestion Symptoms Linked to Sleep Deprivation and Stress",
@@ -105,33 +879,6 @@
               "url": "/drugs/oxybutynin/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "8bf14d09c59b",
-      "title": "Nifuroxazide and Famotidine Prevent Indomethacin-Induced Gastric Ulcers in Rats",
-      "published": "2026-12-07T04:26:56+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQkgxRlZieEFnNE91Ry1vZWNVakd2Q1d4RE8xeFlwc3c1Um96R0VaVjJDcW44OGw1NHE2aDlqalFsYmJrU2dITEkxS2Z3VkdkOVBTeHJXVVRORmhhUWRKS2lYN1RWQTdaTW9wa1FrYTgteWY3MGRyQ1o2czROSXd4eGpqMElQZWs0VzdfZ3Z3N1N3b3hWdkJuRTVWbFI3ZWVkVnB0Qm5QVQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "famotidine",
-          "name": "Famotidine",
-          "slug": "famotidine",
-          "url": "/drugs/famotidine/"
-        },
-        {
-          "type": "drug",
-          "keyword": "indomethacin",
-          "name": "Indomethacin",
-          "slug": "indomethacin",
-          "url": "/drugs/indomethacin/"
         }
       ]
     },
@@ -2064,40 +2811,6 @@
           "name": "pneumonia",
           "keyword": "pneumonia",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "5a73fd1d0ff8",
-      "title": "Anti-anxiety drug prescribed to millions is ‘far from safe’ warns pharmacist - Cambridge News",
-      "published": "2026-12-05T15:19:00+00:00",
-      "sources": [
-        {
-          "name": "Cambridge News",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTnA0Y0lCcENneXRobFh5VWFTS3FkYmpTeXItY05XRkFXV1N3YlNKcXFMaHVQQ2lUNlV3R2Y1T3ZEWGtMZl9hT3RqY2dMVnJURDRZeVNiNmExdlhpN2hfZ21rNGlVMi1ZbVVHMThBS0FwOG4xWGRIZGdSbjhqTzJCN1dmWHJEalhlSHVUZDZCZ0RLNW5WOUE?oc=5"
-        },
-        {
-          "name": "Leeds Live",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQX0lkbFJPSml0LUI0TzNKLXgzSHJ6ZGJ2ZmRXcmRxcnVSbUN2SUFhOHJHWkVFd012R3BMdVpNY1JVZ1JvcDUtT2dlWG9YdW03VF9YakJOZkMwMFMzS3A1V3FDU083NFN0QUZqWnNFZG9vRjJEOXRzNUJMUnBDX2lWeGFfNl8zZk04MUN4OW9MYVNhWExWakVqeENB?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anxiety disorder",
-          "keyword": "anxiety",
-          "related_drugs": [
-            {
-              "slug": "clomipramine",
-              "name": "Clomipramine",
-              "url": "/drugs/clomipramine/"
-            },
-            {
-              "slug": "lormetazepam",
-              "name": "Lormetazepam",
-              "url": "/drugs/lormetazepam/"
-            }
-          ]
         }
       ]
     },
@@ -5667,31 +6380,6 @@
       ]
     },
     {
-      "id": "5ee1265ee2a5",
-      "title": "Ostia Sciences Announces OSTIA SALI-10™ New Oral Probiotic Meets Primary Endpoint in Phase 2 Clinical Gingivitis Study - The Manila Times",
-      "published": "2026-12-03T16:14:04+00:00",
-      "sources": [
-        {
-          "name": "The Manila Times",
-          "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQNnVEZlE2SU14cTc0SGd5NEtwV0NVUXNac1FVNVZGc3Ffc0lHcGh3c3FzdThaVjFXczdmSnlPem5EX3dvMk9PUENjeGd2Nnk0R19PYmlxdUV4b0ljd3V3R09nSjZpVXRualdyS01OajE2aTJ3aEFqNDNad3VocnRnTUlWOWRWeDZHb25YMnBlalRtY09FTlUwVUVJbENOQ1NmUC11SEd5T3VPamVETmNHSEtaTnFhSTdNSGd1YkdTa1Q0MENZS2o4aXRwQ05PYVlpOWhSU0lBYUlyczh4bnh5bTZEeVRncU93bDFqTG5DbERhUWdONjQ3Uzh4OUUzSElIMXljRzh6S1NKMU9LYm52aXplWGdIbXA2TTBF0gGgAkFVX3lxTFBkYTVBTk1kZjVQaVcxZ0wxYkNpeVpCVEw1RVZsMzJ4OGVRX2wwNWIyRHdtTTh5dWVXbHJLY2hsSzhla2FQUm0yRkdGc2U1YW13MUZoNFFFOTFyS1FCRkVyV3BlVTB5VWc4SmVCaTI5RlllQS1ISXBrUW5KcGwyM2dxT1UtZGNPbWx4ckZ1bHZJelpDb0JXX2J5R1c1NEo5SjJiRmNKbzRyakRLYUJVNktMYnAyb0ZDbVlpd2ZHRnZOZ1VqMEVPVDE4VVVtSS16WEZqb0Fad0JReS1jZFptSTJmNk9hN1pKRUEwaWxlVjVrMlVYenVjMzB0RFpMVzRtaDVsMlRvbUsteWdsNXFxQkM0bDZJMjQ3M2pPTWhtdzBXYQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "gingivitis",
-          "keyword": "gingivitis",
-          "related_drugs": [
-            {
-              "slug": "ampicillin",
-              "name": "Ampicillin",
-              "url": "/drugs/ampicillin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "81e27944dad6",
       "title": "Rs68bn programme launched to tackle hepatitis C across Pakistan - samaa tv",
       "published": "2026-12-03T14:13:13+00:00",
@@ -6909,25 +7597,6 @@
               "url": "/drugs/lormetazepam/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "56793af667dd",
-      "title": "Warning for anyone taking 23 common meds as two blood pressure pills axed - full list",
-      "published": "2026-12-04T17:07:30+00:00",
-      "sources": [
-        {
-          "name": "AOL.co.uk",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQY0JVdHFYWlNIMXJVQ3pxZ2pQRHJfcnEzTEwwUUo4NXQxWUJuRnJEOW1ubVQ1YnFqandGZ3Jtb3lfUk01ZlBNbkNBMXg4N3ZHNVl2NWxFZmJWY2JJNUk1NnJPS0VpUnkycTRhS1ItR2Nzek5pNFVPY1hVUlphUmNVT2tWSQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hypertension",
-          "keyword": "blood pressure",
-          "related_drugs": []
         }
       ]
     },

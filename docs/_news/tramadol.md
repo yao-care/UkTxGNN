@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tramadol. 9 predicted indications."
 permalink: /news/tramadol/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-08
 ---
 
 # Tramadol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Tramadol?">
-<strong>Tramadol</strong> currently has <strong>2 news articles</strong>, with 9 predicted indications.
+<strong>Tramadol</strong> currently has <strong>3 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Tramadol with the latest hea
 <p><a href="{{ '/drugs/tramadol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Tramadol Eye Drops May Ease Pain in Stubborn Dry Eye Disease](https://news.google.com/rss/articles/CBMirgFBVV95cUxPcmJubVdsdUFzYkJGZzBWLWJha2ptd1FIMzlzamZacU1BaG1NWDVhd1hDc2NRNHJwNGpPTzRZNVRWNlhNdzVLR2d6cTN6TWJrUkZZZ0pPcXJoSFRqOFBJWmoxMDFveTN5Ym0yMVMzWjBfbjhzSnJZWkhrUWEtQWtJTElOMktnZVh1UjJCQkRNdzVWaTJ0VFpnMTNKZkpqTElsX0lqdUl5TF9DS3VWcnc?oc=5)
+
+2026-12-07 <span class="news-drug-tag">Tramadol</span> <span class="news-indication-tag">eye disease</span> <span class="news-indication-tag">dry eye</span>
+
+<span class="news-basis">Link: “tramadol” → the news mentions this drug</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMirgFBVV95cUxPcmJubVdsdUFzYkJGZzBWLWJha2ptd1FIMzlzamZacU1BaG1NWDVhd1hDc2NRNHJwNGpPTzRZNVRWNlhNdzVLR2d6cTN6TWJrUkZZZ0pPcXJoSFRqOFBJWmoxMDFveTN5Ym0yMVMzWjBfbjhzSnJZWkhrUWEtQWtJTElOMktnZVh1UjJCQkRNdzVWaTJ0VFpnMTNKZkpqTElsX0lqdUl5TF9DS3VWcnc?oc=5)
+
+---
 
 ### [Juvenile Idiopathic Arthritis Market Size, Epidemiology, Emerging Therapies, and Forecast Through 2036 - DelveInsight](https://news.google.com/rss/articles/CBMilAFBVV95cUxOWWhFVXFQeHhXY2xkcXFEa2xYUnd0XzZ5dzJ6OUxlZVIwM2EyUlFBYi1HbnB0dWtQZEJfVHM5ZEtjd0c4aGxXVUFrU2lvQ3NQS1hWM1dsRWVwblBIMUEtejR2RU9KZ2k3RnpDWnlEaFVqTGptUWpKazJ0YUFzSzVzZUxSMS1RRm5DSHo4bjRncmJONmxh?oc=5)
 

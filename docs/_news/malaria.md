@@ -3,9 +3,9 @@ layout: default
 title: "malaria News"
 parent: Health News
 nav_exclude: true
-description: "Health news about malaria. 12 articles, 1 related drugs."
+description: "Health news about malaria. 13 articles, 1 related drugs."
 permalink: /news/malaria/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # malaria News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about malaria?">
-<strong>malaria</strong> currently has <strong>12 news articles</strong> and 1 related drugs.
+<strong>malaria</strong> currently has <strong>13 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “malaria” and lists t
 </ul>
 </div>
 
-## Related News (12)
+## Related News (13)
 
 ### [Pet apes in Gabon may increase the risk of malaria spreading between humans and animals - Medical Xpress](https://news.google.com/rss/articles/CBMifkFVX3lxTE5WeHcxSTZoNTlBcGRHTnZZSFlXTHA1dFlUTHlOOTI4U0ZyNkhzYi1jTjNmeFZBWjBFX1B3UHFjZVpRbnZfNXVwVGo4VXhHdlFjMTRPRy1NdXJ3djFiNWl6bW9EY21uTnBWajBxc0oxcUFnMUFuWVNXMjM3MGFCUQ?oc=5)
 
@@ -109,6 +109,14 @@ Source: [3News](https://news.google.com/rss/articles/CBMihwFBVV95cUxQdnBoY1psU0k
 2026-12-03
 
 Source: [The Times of India](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOGJMMmMtQlotbXg2THBrMkoxcTFaM1BKM1M4a2g3X0lYT2VQamFoalRoWHFRMlBxVzdaNDJ6aklOZFJMcVRKVDZ1SklRbUw3bkF4VkVhNWVROWZRQ1FPbFpWVG44dGI3YjB1UFlNbU1FMVVKYk1mdHJUV3hUSXN0T3lsU24yWXV4cHlSekw5dzRvWFQ4dzlQTURHN0o2RFFxQTRpOWFLdXhxcVZ5LUV2dE5qRExrR0ZNUEZtVVV2OFhfcDN1VHNBb05mbU80eHhGeXEwekJRZzAtd9IB3wFBVV95cUxOY081TFc1SlZ4NENSMk15WnZmZjBjczhYUFB5SmlwakdsTXllNFRBa0lueVpvYnVvZ1lnb0FtYVdYcG5JNUg4WC1zQW1vUmhwcXl5ekxsdFFGQUdyTFdlMmRNdTV0ei1BU0RtRm1zVW5wNXJBVmZ1SDFYVHNzblFMNEhpWUN2MTVIOS1rUE12NWRfZGQxOXlscmhEY2hra2tkcmRXV040Q0Z2NWFlOGVPX0s5V3F1ZlZXYjF0b1M0Y0xoR0o3dGMtalp6STJyUDJLSVRyM1NsMDVPYng2TFJz?oc=5)
+
+---
+
+### [Three people returning from Tanzania contracted malaria, one case of which had progressed to a malignant form.](https://news.google.com/rss/articles/CBMioAFBVV95cUxPdnoxcFRiWGQ0c3NiUmt5ak9uRTFvYkpHSXUxZzJPdE5OOHVBWndxNnJGbG1YRk93NUhHXzVfUEdWVUU3V3FxSzByRHY1NDZpdVIybVBzUV8tQWtaaHVTdG9IVUJkYVpFb0tYQzdOZnhGbG8xSFBXSWZYOUFQUnhkc1BkdF9tR3V0bTdNUVJfNXNGb1BwRFR6b3JiMHRSOE5y?oc=5)
+
+2026-12-03
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxPdnoxcFRiWGQ0c3NiUmt5ak9uRTFvYkpHSXUxZzJPdE5OOHVBWndxNnJGbG1YRk93NUhHXzVfUEdWVUU3V3FxSzByRHY1NDZpdVIybVBzUV8tQWtaaHVTdG9IVUJkYVpFb0tYQzdOZnhGbG8xSFBXSWZYOUFQUnhkc1BkdF9tR3V0bTdNUVJfNXNGb1BwRFR6b3JiMHRSOE5y?oc=5)
 
 ---
 

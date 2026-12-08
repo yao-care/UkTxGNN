@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tinidazole. 10 predicted indications."
 permalink: /news/tinidazole/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # Tinidazole News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Tinidazole?">
-<strong>Tinidazole</strong> currently has <strong>10 news articles</strong>, with 10 predicted indications.
+<strong>Tinidazole</strong> currently has <strong>11 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,13 +36,13 @@ This page combines the AI-predicted indications for Tinidazole with the latest h
 <li>apocrine adenosis of breast</li>
 <li>congenital human immunodeficiency virus</li>
 <li>AIDS related complex</li>
-<li>benign mammary dysplasia</li>
+<li class="indication-matched">benign mammary dysplasia<span class="indication-tag">📰 fibrocystic breast disease</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/tinidazole/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (11)
 
 ### [JIAS viewpoint for World AIDS Day | The end of AIDS exceptionalism: What must survive? - European AIDS Treatment Group](https://news.google.com/rss/articles/CBMiswFBVV95cUxOSjJybXhiTHdPdE1xQlJBRVFMZ2ZmcUVRTzh2V3NWTXd5Y29TLU82SzQyaGt4bXlyeU5fVWp6UnZZSzJTWkVWU0c5UkZ6N3JFN1ktYnpNNkNJQW5ka3JRbTNsNm10NnlidWQwOHkxcDRGV25JTlVhbGdrT2RFVUFPOTBsZURXSHlqamRldkpMdEJaMEtPb0YtUWxCZm5kVnhVQndxZGhXY203UFFpT0xTV2hEOA?oc=5)
 
@@ -131,6 +131,16 @@ Source: [African Commission on Human and Peoples' Rights](https://news.google.co
 <span class="news-basis">Link: “aids” → predicted indication “AIDS” (L5)</span>
 
 Source: [The Atlantic](https://news.google.com/rss/articles/CBMikgFBVV95cUxNbHI2VnZ6b05tUl9QdUFxSlVGVU8wT1NWd19QbFRUMmp0cXdNUFdtMWtJQVNPOWs0cktvUDd0TVhNMk90WWxCTHk1VGo4VEJGTGl6R29QdXdXdGFZaEVyNDREZEljNDc3NVVaNkxQRUhnXzgtRF9ueFpOUVZXUEZMVHJsQk0wTnEyYU1QM0YxM0ZNZw?oc=5)
+
+---
+
+### [Fibrocystic Breast Disease - Contemporary OB/GYN](https://news.google.com/rss/articles/CBMic0FVX3lxTFBwc1hUMnNrVTVxWmwwMC03cVExTXVEQTg1NWdmVE9sa2tncXd3c2VsRUpMVE84NGQ5QWlhanBOVVpiQ0J0WFFfYmF3YkhnWGlYUndhTzNNbDctY013ZTJhMmw5Y2hEYWp0UzZZSXMwMFVhOVE?oc=5)
+
+2026-12-02 <span class="news-indication-tag">fibrocystic breast disease</span>
+
+<span class="news-basis">Link: “fibrocystic breast disease” → predicted indication “benign mammary dysplasia” (L5)</span>
+
+Source: [Contemporary OB/GYN](https://news.google.com/rss/articles/CBMic0FVX3lxTFBwc1hUMnNrVTVxWmwwMC03cVExTXVEQTg1NWdmVE9sa2tncXd3c2VsRUpMVE84NGQ5QWlhanBOVVpiQ0J0WFFfYmF3YkhnWGlYUndhTzNNbDctY013ZTJhMmw5Y2hEYWp0UzZZSXMwMFVhOVE?oc=5)
 
 ---
 

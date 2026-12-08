@@ -54,17 +54,17 @@
     {
       "url": "/news/acrivastine/",
       "title": "Acrivastine News",
-      "count": 4
+      "count": 6
     },
     {
       "url": "/news/allergic-rhinitis/",
       "title": "allergies (allergic rhinitis) News",
-      "count": 3
+      "count": 5
     },
     {
       "url": "/news/rhinitis/",
       "title": "rhinitis News",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/acyclovir/": [
@@ -103,6 +103,18 @@
       "count": 7
     }
   ],
+  "/drugs/alitretinoin/": [
+    {
+      "url": "/news/alitretinoin/",
+      "title": "Alitretinoin News",
+      "count": 1
+    },
+    {
+      "url": "/news/benign-mammary-dysplasia/",
+      "title": "fibrocystic breast disease (benign mammary dysplasia) News",
+      "count": 1
+    }
+  ],
   "/drugs/allopurinol/": [
     {
       "url": "/news/allopurinol/",
@@ -119,12 +131,12 @@
     {
       "url": "/news/amifampridine/",
       "title": "Amifampridine News",
-      "count": 4
+      "count": 10
     },
     {
       "url": "/news/glaucoma/",
       "title": "glaucoma News",
-      "count": 4
+      "count": 10
     }
   ],
   "/drugs/amikacin/": [
@@ -211,12 +223,12 @@
     {
       "url": "/news/ampicillin/",
       "title": "Ampicillin News",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/gingivitis/",
       "title": "gum disease (gingivitis) News",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/bacterial-arthritis/",
@@ -470,7 +482,7 @@
     {
       "url": "/news/bimatoprost/",
       "title": "Bimatoprost News",
-      "count": 29
+      "count": 35
     },
     {
       "url": "/news/alopecia/",
@@ -485,7 +497,7 @@
     {
       "url": "/news/glaucoma/",
       "title": "glaucoma News",
-      "count": 4
+      "count": 10
     }
   ],
   "/drugs/biotin/": [
@@ -521,12 +533,12 @@
     {
       "url": "/news/bromfenac/",
       "title": "Bromfenac News",
-      "count": 3
+      "count": 5
     },
     {
       "url": "/news/eye-disease/",
       "title": "eye disease News",
-      "count": 2
+      "count": 4
     },
     {
       "url": "/news/lagophthalmos/",
@@ -598,12 +610,12 @@
     {
       "url": "/news/cabergoline/",
       "title": "Cabergoline News",
-      "count": 4
+      "count": 10
     },
     {
       "url": "/news/glaucoma/",
       "title": "glaucoma News",
-      "count": 4
+      "count": 10
     }
   ],
   "/drugs/caffeine/": [
@@ -835,24 +847,24 @@
     {
       "url": "/news/clofazimine/",
       "title": "Clofazimine News",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/malaria/",
       "title": "malaria News",
-      "count": 12
+      "count": 13
     }
   ],
   "/drugs/clomipramine/": [
     {
       "url": "/news/clomipramine/",
       "title": "Clomipramine News",
-      "count": 9
+      "count": 11
     },
     {
       "url": "/news/anxiety-disorder/",
       "title": "anxiety (anxiety disorder) News",
-      "count": 5
+      "count": 7
     },
     {
       "url": "/news/agoraphobia/",
@@ -863,6 +875,11 @@
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "ADHD (attention deficit-hyperactivity disorder) News",
       "count": 2
+    },
+    {
+      "url": "/news/anxiety/",
+      "title": "anxiety News",
+      "count": 1
     }
   ],
   "/drugs/clonazepam/": [
@@ -962,16 +979,16 @@
     {
       "url": "/news/cocaine/",
       "title": "Cocaine News",
-      "count": 6
-    },
-    {
-      "url": "/news/anaphylaxis/",
-      "title": "anaphylactic shock (anaphylaxis) News",
-      "count": 2
+      "count": 7
     },
     {
       "url": "/news/rhinitis/",
       "title": "rhinitis News",
+      "count": 3
+    },
+    {
+      "url": "/news/anaphylaxis/",
+      "title": "anaphylactic shock (anaphylaxis) News",
       "count": 2
     },
     {
@@ -1071,12 +1088,12 @@
     {
       "url": "/news/cysteine/",
       "title": "Cysteine News",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/dry-eye-syndrome/",
       "title": "dry eye (dry eye syndrome) News",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/pharyngitis/",
@@ -1241,7 +1258,7 @@
     {
       "url": "/news/dexketoprofen/",
       "title": "Dexketoprofen News",
-      "count": 24
+      "count": 26
     },
     {
       "url": "/news/migraine-disorder/",
@@ -1256,7 +1273,7 @@
     {
       "url": "/news/fibromyalgia/",
       "title": "fibromyalgia News",
-      "count": 1
+      "count": 3
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -1369,7 +1386,12 @@
     {
       "url": "/news/diphenhydramine/",
       "title": "Diphenhydramine News",
-      "count": 9
+      "count": 11
+    },
+    {
+      "url": "/news/allergic-rhinitis/",
+      "title": "allergies (allergic rhinitis) News",
+      "count": 5
     },
     {
       "url": "/news/sleep-disorder-initiating-and-maintaining-sleep/",
@@ -1377,14 +1399,9 @@
       "count": 5
     },
     {
-      "url": "/news/allergic-rhinitis/",
-      "title": "allergies (allergic rhinitis) News",
-      "count": 3
-    },
-    {
       "url": "/news/rhinitis/",
       "title": "rhinitis News",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/disopyramide/": [
@@ -1590,6 +1607,18 @@
       "count": 3
     }
   ],
+  "/drugs/etonogestrel/": [
+    {
+      "url": "/news/etonogestrel/",
+      "title": "Etonogestrel News",
+      "count": 1
+    },
+    {
+      "url": "/news/benign-mammary-dysplasia/",
+      "title": "fibrocystic breast disease (benign mammary dysplasia) News",
+      "count": 1
+    }
+  ],
   "/drugs/etoricoxib/": [
     {
       "url": "/news/etoricoxib/",
@@ -1671,7 +1700,7 @@
     {
       "url": "/news/famotidine/",
       "title": "Famotidine News",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/felbamate/": [
@@ -1767,12 +1796,12 @@
     {
       "url": "/news/flavoxate/",
       "title": "Flavoxate News",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/peptic-ulcer-disease/",
       "title": "ulcer (peptic ulcer disease) News",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -1980,17 +2009,22 @@
     {
       "url": "/news/imipramine/",
       "title": "Imipramine News",
-      "count": 7
+      "count": 9
     },
     {
       "url": "/news/anxiety-disorder/",
       "title": "anxiety (anxiety disorder) News",
-      "count": 5
+      "count": 7
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "ADHD (attention deficit-hyperactivity disorder) News",
       "count": 2
+    },
+    {
+      "url": "/news/anxiety/",
+      "title": "anxiety News",
+      "count": 1
     }
   ],
   "/drugs/indomethacin/": [
@@ -2169,6 +2203,18 @@
       "count": 5
     }
   ],
+  "/drugs/letrozole/": [
+    {
+      "url": "/news/letrozole/",
+      "title": "Letrozole News",
+      "count": 1
+    },
+    {
+      "url": "/news/benign-mammary-dysplasia/",
+      "title": "fibrocystic breast disease (benign mammary dysplasia) News",
+      "count": 1
+    }
+  ],
   "/drugs/levocarnitine/": [
     {
       "url": "/news/levocarnitine/",
@@ -2272,12 +2318,17 @@
     {
       "url": "/news/lormetazepam/",
       "title": "Lormetazepam News",
-      "count": 5
+      "count": 7
     },
     {
       "url": "/news/anxiety-disorder/",
       "title": "anxiety (anxiety disorder) News",
-      "count": 5
+      "count": 7
+    },
+    {
+      "url": "/news/anxiety/",
+      "title": "anxiety News",
+      "count": 1
     }
   ],
   "/drugs/mazindol/": [
@@ -2376,7 +2427,12 @@
     {
       "url": "/news/meropenem/",
       "title": "Meropenem News",
-      "count": 2
+      "count": 3
+    },
+    {
+      "url": "/news/lyme-disease/",
+      "title": "lyme disease News",
+      "count": 1
     },
     {
       "url": "/news/bacterial-arthritis/",
@@ -2664,12 +2720,12 @@
     {
       "url": "/news/nepafenac/",
       "title": "Nepafenac News",
-      "count": 3
+      "count": 5
     },
     {
       "url": "/news/eye-disease/",
       "title": "eye disease News",
-      "count": 2
+      "count": 4
     },
     {
       "url": "/news/lagophthalmos/",
@@ -2901,24 +2957,29 @@
     {
       "url": "/news/oxazepam/",
       "title": "Oxazepam News",
-      "count": 5
+      "count": 7
     },
     {
       "url": "/news/anxiety-disorder/",
       "title": "anxiety (anxiety disorder) News",
-      "count": 5
+      "count": 7
+    },
+    {
+      "url": "/news/anxiety/",
+      "title": "anxiety News",
+      "count": 1
     }
   ],
   "/drugs/oxybutynin/": [
     {
       "url": "/news/oxybutynin/",
       "title": "Oxybutynin News",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/peptic-ulcer-disease/",
       "title": "ulcer (peptic ulcer disease) News",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/oxytetracycline/": [
@@ -2937,12 +2998,12 @@
     {
       "url": "/news/paraldehyde/",
       "title": "Paraldehyde News",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/rhinitis/",
       "title": "rhinitis News",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
@@ -2995,12 +3056,17 @@
     {
       "url": "/news/perphenazine/",
       "title": "Perphenazine News",
-      "count": 6
+      "count": 8
     },
     {
       "url": "/news/anxiety-disorder/",
       "title": "anxiety (anxiety disorder) News",
-      "count": 5
+      "count": 7
+    },
+    {
+      "url": "/news/anxiety/",
+      "title": "anxiety News",
+      "count": 1
     },
     {
       "url": "/news/schizophrenia/",
@@ -3012,7 +3078,7 @@
     {
       "url": "/news/phenol/",
       "title": "Phenol News",
-      "count": 20
+      "count": 21
     },
     {
       "url": "/news/eczema/",
@@ -3022,7 +3088,7 @@
     {
       "url": "/news/dry-eye-syndrome/",
       "title": "dry eye (dry eye syndrome) News",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/dermatitis/",
@@ -3107,12 +3173,12 @@
     {
       "url": "/news/pirenzepine/",
       "title": "Pirenzepine News",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/peptic-ulcer-disease/",
       "title": "ulcer (peptic ulcer disease) News",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
@@ -3158,12 +3224,12 @@
     {
       "url": "/news/povidone/",
       "title": "Povidone News",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/dry-eye-syndrome/",
       "title": "dry eye (dry eye syndrome) News",
-      "count": 7
+      "count": 8
     }
   ],
   "/drugs/pramipexole/": [
@@ -3233,12 +3299,17 @@
     {
       "url": "/news/pregabalin/",
       "title": "Pregabalin News",
-      "count": 29
+      "count": 33
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "migraine (migraine disorder) News",
       "count": 16
+    },
+    {
+      "url": "/news/anxiety-disorder/",
+      "title": "anxiety (anxiety disorder) News",
+      "count": 7
     },
     {
       "url": "/news/tendinitis/",
@@ -3246,13 +3317,13 @@
       "count": 6
     },
     {
-      "url": "/news/anxiety-disorder/",
-      "title": "anxiety (anxiety disorder) News",
-      "count": 5
-    },
-    {
       "url": "/news/fibromyalgia/",
       "title": "fibromyalgia News",
+      "count": 3
+    },
+    {
+      "url": "/news/anxiety/",
+      "title": "anxiety News",
       "count": 1
     }
   ],
@@ -3260,7 +3331,7 @@
     {
       "url": "/news/prilocaine/",
       "title": "Prilocaine News",
-      "count": 20
+      "count": 21
     },
     {
       "url": "/news/migraine-disorder/",
@@ -3268,13 +3339,13 @@
       "count": 16
     },
     {
-      "url": "/news/neuralgia/",
-      "title": "nerve pain (neuralgia) News",
-      "count": 2
-    },
-    {
       "url": "/news/rhinitis/",
       "title": "rhinitis News",
+      "count": 3
+    },
+    {
+      "url": "/news/neuralgia/",
+      "title": "nerve pain (neuralgia) News",
       "count": 2
     }
   ],
@@ -3319,6 +3390,18 @@
       "count": 2
     }
   ],
+  "/drugs/progesterone/": [
+    {
+      "url": "/news/progesterone/",
+      "title": "Progesterone News",
+      "count": 1
+    },
+    {
+      "url": "/news/benign-mammary-dysplasia/",
+      "title": "fibrocystic breast disease (benign mammary dysplasia) News",
+      "count": 1
+    }
+  ],
   "/drugs/propafenone/": [
     {
       "url": "/news/propafenone/",
@@ -3329,6 +3412,18 @@
       "url": "/news/trichotillomania/",
       "title": "trichotillomania News",
       "count": 2
+    }
+  ],
+  "/drugs/pyrazinamide/": [
+    {
+      "url": "/news/pyrazinamide/",
+      "title": "Pyrazinamide News",
+      "count": 1
+    },
+    {
+      "url": "/news/lyme-disease/",
+      "title": "lyme disease News",
+      "count": 1
     }
   ],
   "/drugs/quetiapine/": [
@@ -3384,6 +3479,13 @@
     {
       "url": "/news/cerebral-artery-occlusion/",
       "title": "ischaemic stroke (cerebral artery occlusion) News",
+      "count": 1
+    }
+  ],
+  "/drugs/ranitidine/": [
+    {
+      "url": "/news/ranitidine/",
+      "title": "Ranitidine News",
       "count": 1
     }
   ],
@@ -3505,12 +3607,12 @@
     {
       "url": "/news/rivastigmine/",
       "title": "Rivastigmine News",
-      "count": 4
+      "count": 10
     },
     {
       "url": "/news/glaucoma/",
       "title": "glaucoma News",
-      "count": 4
+      "count": 10
     }
   ],
   "/drugs/ropinirole/": [
@@ -3626,12 +3728,12 @@
     {
       "url": "/news/sucralfate/",
       "title": "Sucralfate News",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/peptic-ulcer-disease/",
       "title": "ulcer (peptic ulcer disease) News",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/sulfapyridine/": [
@@ -3878,12 +3980,17 @@
     {
       "url": "/news/tinidazole/",
       "title": "Tinidazole News",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/aids/",
       "title": "aids News",
       "count": 10
+    },
+    {
+      "url": "/news/benign-mammary-dysplasia/",
+      "title": "fibrocystic breast disease (benign mammary dysplasia) News",
+      "count": 1
     }
   ],
   "/drugs/tizanidine/": [
@@ -3931,7 +4038,7 @@
     {
       "url": "/news/tramadol/",
       "title": "Tramadol News",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/juvenile-idiopathic-arthritis/",
@@ -3943,7 +4050,7 @@
     {
       "url": "/news/travoprost/",
       "title": "Travoprost News",
-      "count": 18
+      "count": 24
     },
     {
       "url": "/news/hypertension/",
@@ -3953,7 +4060,7 @@
     {
       "url": "/news/glaucoma/",
       "title": "glaucoma News",
-      "count": 4
+      "count": 10
     },
     {
       "url": "/news/vascular-disease/",
@@ -4168,12 +4275,17 @@
     {
       "url": "/news/zonisamide/",
       "title": "Zonisamide News",
-      "count": 16
+      "count": 18
     },
     {
       "url": "/news/tourette-syndrome/",
       "title": "Tourette's (tourette syndrome) News",
       "count": 7
+    },
+    {
+      "url": "/news/fibromyalgia/",
+      "title": "fibromyalgia News",
+      "count": 3
     },
     {
       "url": "/news/epilepsy/",
@@ -4189,11 +4301,6 @@
       "url": "/news/trichotillomania/",
       "title": "trichotillomania News",
       "count": 2
-    },
-    {
-      "url": "/news/fibromyalgia/",
-      "title": "fibromyalgia News",
-      "count": 1
     },
     {
       "url": "/news/conjunctivitis/",
