@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Clomipramine?">
-<strong>Clomipramine</strong> currently has <strong>11 news articles</strong>, with 8 predicted indications.
+<strong>Clomipramine</strong> currently has <strong>12 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ This page combines the AI-predicted indications for Clomipramine with the latest
 <p><a href="{{ '/drugs/clomipramine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (12)
 
 ### [Elfira diagnosed with generalised anxiety disorder - NST Online](https://news.google.com/rss/articles/CBMitgFBVV95cUxNY0d0TTdRN3JITE80aDdYdUw5M2VwTll3WnZOck1hVnhjWWw0blltWWFyZHd3TkdNLWpsSzdvWWktZzg3SVowSnZRSkZibF9hSm9oNzFuWlpMUU1kTlZiejlzQWNtZjVsNGVuZHZZN1RxQnIwc3NIQkZZNF8weFJKa1lHZFBYNVYxNlU2T2RzN1NJblRaNG16RHduMVFKbVB5dGJrTTIzRlhNM2NtbzVtUUEtaFRyd9IBqAFBVV95cUxPTHVBbG5JbWhBbUF0YXd2RGtQV3MtU2pkUlRoaHh4dnh6cFdVU0VMSUNHeU5yYTNhZnBqS3ZxdVRGbnJXZE9KUFQ3eVUwMm1RcWNVVkljbFpRbkJZNnFzd25yd0puMUIxVnRXdXBKY3NtS256S0tXU1NURW9QU0VvdDE0TDB2UE05Ujc3MW1Kemx4NkNfX2c2VVV1OG83NDMwckx1d3hrazc?oc=5)
 
@@ -59,6 +59,16 @@ Source: [NST Online](https://news.google.com/rss/articles/CBMitgFBVV95cUxNY0d0TT
 <span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L1)</span>
 
 Source: [Deccan Herald](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdFItaHBMSF9KZGJyOXl4RmtLODBETkkwRlZqd01QMDJ4S0QwcC0wME52dDRUbUlwckcwZUhHT2VSQURzNVpqT0I3dUlpOVhORG4tNTZYMDkzN1F5QjNVMk9oNF9Pa0ViVS1WZ2NMY3U1NUVvNWYtV1JlWDdYTXZGc0o1bmdVS29XNmNJbF9qSDl4ZnNaanpVc3lnOFdSTklkaWNpRXdOd292dFlLX05CZVhrYlpwN2x6ZG0zMmFFeVhBUGc?oc=5)
+
+---
+
+### [Beyond Stimulants for ADHD: Orexin Agonists - Psychiatric Times](https://news.google.com/rss/articles/CBMiigFBVV95cUxPanlibV9LSTdkc2lqVHZ5WlFjNlFCMk9nclhsRnQ1dHpKd2JOTDhPalpYOWZRTDJPb1VyTW5LLUtzdEdrT1R3ZlVacXAwd0tKcFZlNmZLdnlJbVQwVzRwX29fdGd6bm52eWpoenhvYTRSVFJmZlFrdEx4QTVISHFEUGw4OGVNS0ltS2c?oc=5)
+
+2026-12-05 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMiigFBVV95cUxPanlibV9LSTdkc2lqVHZ5WlFjNlFCMk9nclhsRnQ1dHpKd2JOTDhPalpYOWZRTDJPb1VyTW5LLUtzdEdrT1R3ZlVacXAwd0tKcFZlNmZLdnlJbVQwVzRwX29fdGd6bm52eWpoenhvYTRSVFJmZlFrdEx4QTVISHFEUGw4OGVNS0ltS2c?oc=5)
 
 ---
 

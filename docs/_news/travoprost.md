@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Travoprost?">
-<strong>Travoprost</strong> currently has <strong>24 news articles</strong>, with 10 predicted indications.
+<strong>Travoprost</strong> currently has <strong>25 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Travoprost with the latest h
 <p><a href="{{ '/drugs/travoprost/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (24)
+## Related News (25)
+
+### [AI Glaucoma Screening Shows High Accuracy in Labs, Weakens in Real World](https://news.google.com/rss/articles/CBMinAFBVV95cUxNT1V5VEJuM2dxZE0xSEtNRjdJcjBlVGd6UXgtRjZlb0NJNWUzVUlXVWVvMWNjQmJCM0ZlcTZ3S1h3UEtWbWNtQVZET2JCZ1MySURyak1WcGtiWWM4R1BSNEtNTnUtTDhIcWlWSDNIU3dVUkxtRlNSb0ZlMWNBdS1NTVRmM3RVZzBBNVpYX0FSWE5CTHZtN201c3J2U2o?oc=5)
+
+2026-12-08 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxNT1V5VEJuM2dxZE0xSEtNRjdJcjBlVGd6UXgtRjZlb0NJNWUzVUlXVWVvMWNjQmJCM0ZlcTZ3S1h3UEtWbWNtQVZET2JCZ1MySURyak1WcGtiWWM4R1BSNEtNTnUtTDhIcWlWSDNIU3dVUkxtRlNSb0ZlMWNBdS1NTVRmM3RVZzBBNVpYX0FSWE5CTHZtN201c3J2U2o?oc=5)
+
+---
 
 ### [Pickleball eye injury linked to glaucoma risk - Insight News](https://news.google.com/rss/articles/CBMigwFBVV95cUxNdHBvelZOTENaZ2t4RlRDRXRObXliSDBONkU5V2tibDZYdkN3NmE0cnN0ZFR1TDJnR1MxTWpYYzhoSkJLQVpxNllYVDB6R3RHcmJlbXVWTEcxeXN4ZmV5YUxKMGRZQ0xoLUtTZ1V1MnpvcW5qSG9fVnNmb2hSWUgyNmRJYw?oc=5)
 

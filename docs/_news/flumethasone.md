@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Flumethasone. 10 predicted indications."
 permalink: /news/flumethasone/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Flumethasone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about Flumethasone?">
-<strong>Flumethasone</strong> currently has <strong>16 news articles</strong>, with 10 predicted indications.
+<strong>Flumethasone</strong> currently has <strong>26 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,107 @@ This page combines the AI-predicted indications for Flumethasone with the latest
 <p><a href="{{ '/drugs/flumethasone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (16)
+## Related News (26)
+
+### [Chronic Hand Eczema Burden Peaks With Poor Topical Steroid Response](https://news.google.com/rss/articles/CBMimAFBVV95cUxNTU5ucm5kdnY4S1lwMUxDUmhuclgzcEdMVUpXZjBySnE3em9Hek0xZG5CQ0JVREFBRkI2OVhrdmh3eUZ0Um84TGFrZ0RVNVEzY0V2QVpGMDREQ19rSlBRWEkydVZwam5hdTUwWk04RnFfWnR4bnBBeFJLYnh2LUY4S3pfbzBPRV9fX2tMQnVaZ1Q5cGVhcks5aQ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">eczema</span>
+
+<span class="news-basis">Link: “eczema” → original (approved) indication</span>
+
+Source: [AJMC](https://news.google.com/rss/articles/CBMimAFBVV95cUxNTU5ucm5kdnY4S1lwMUxDUmhuclgzcEdMVUpXZjBySnE3em9Hek0xZG5CQ0JVREFBRkI2OVhrdmh3eUZ0Um84TGFrZ0RVNVEzY0V2QVpGMDREQ19rSlBRWEkydVZwam5hdTUwWk04RnFfWnR4bnBBeFJLYnh2LUY4S3pfbzBPRV9fX2tMQnVaZ1Q5cGVhcks5aQ?oc=5)
+
+---
+
+### [Atopic Dermatitis Can Reach Symptom '0' With Active Treatment](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUlpkcjQ2cmhrcUphOWhnaGRhSXZBajN2cnItTXQzLTBnVng2TDRyTnY0anJmSEJOZDNza1J1OVZyLWR2eTdGRmEwYXQ5M1Zld010bkFtR2J1eTR4aXhxLXZ0dWZBTy1fTTFIcklrV3c3aHRNeDlGQzNuNUJvQnhzbFc5cWM3cDE2?oc=5)
+
+2026-12-08 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “atopic dermatitis” → original (approved) indication</span>
+
+Source: [조선일보](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUlpkcjQ2cmhrcUphOWhnaGRhSXZBajN2cnItTXQzLTBnVng2TDRyTnY0anJmSEJOZDNza1J1OVZyLWR2eTdGRmEwYXQ5M1Zld010bkFtR2J1eTR4aXhxLXZ0dWZBTy1fTTFIcklrV3c3aHRNeDlGQzNuNUJvQnhzbFc5cWM3cDE2?oc=5)
+
+---
+
+### [Meet The Future of Biologic Therapy in Atopic Dermatitis: Extended Half-life Antibodies - The Dermatology Digest](https://news.google.com/rss/articles/CBMiswFBVV95cUxPd1pMYXFwZUVMMmp5X0FDYWNnT3cyNnRHRTNZY0diSHNyYVAyNFM0WEd3R19UVlJWdjZ1MkhsNkNWcUdMLWJXZmdBUEVRTE1YVlViYUdLaE5uaTk4ejQ0aGNSRm5oV0VfMzQzNEFvRDdabjRzQmtheXhxQV9mUGl0RDNJMTdIcGF2X1BpNWttMWlkTk1ROFdRbUZLdEhmUXgweUwyZXg1UlJ2ZnkxX2lYRjYwRQ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “atopic dermatitis” → original (approved) indication</span>
+
+Source: [The Dermatology Digest](https://news.google.com/rss/articles/CBMiswFBVV95cUxPd1pMYXFwZUVMMmp5X0FDYWNnT3cyNnRHRTNZY0diSHNyYVAyNFM0WEd3R19UVlJWdjZ1MkhsNkNWcUdMLWJXZmdBUEVRTE1YVlViYUdLaE5uaTk4ejQ0aGNSRm5oV0VfMzQzNEFvRDdabjRzQmtheXhxQV9mUGl0RDNJMTdIcGF2X1BpNWttMWlkTk1ROFdRbUZLdEhmUXgweUwyZXg1UlJ2ZnkxX2lYRjYwRQ?oc=5)
+
+---
+
+### [Physician Views Results: Dermatologists and primary care physicians weigh in on potential role of Kymera's KT-621 in atopic dermatitis - FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTE15YksxUzFFN29FQWpHeU1ONTJoSEtoR2M0N2JSRmxTcGhMV2p6THdQaDI4UjAyWUk5V3hnSDNuT2p5cy1QSzlxbjFzTHVwOGpoTHEw?oc=5)
+
+2026-12-08 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “atopic dermatitis” → original (approved) indication</span>
+
+Source: [FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTE15YksxUzFFN29FQWpHeU1ONTJoSEtoR2M0N2JSRmxTcGhMV2p6THdQaDI4UjAyWUk5V3hnSDNuT2p5cy1QSzlxbjFzTHVwOGpoTHEw?oc=5)
+
+---
+
+### [Almirall enrols first patient in ADface study for face and neck atopic dermatitis](https://news.google.com/rss/articles/CBMiswFBVV95cUxPa1U2M1huaDhja2dsNUdOZktrbmdsT0VyYWRsRUpmVkNRblAtX1g4VGxOUnVCdW5mb1pUUVY5VUlfenp3SXVzajN0OW8wUVpldXNwVTV6ZnhoTVhoVC1mZXR4Nl9ZZko0WGJuVzE0R2ZqUm16OUMxcWVSLW9lb0cxbld6ckIyZHE2TTVZcWZaX2pDLVk3TFBscjhJYjR4SXJDQThnOGRRUlNxU050b2JJWGFURQ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “atopic dermatitis” → original (approved) indication</span>
+
+Source: [PMLiVE](https://news.google.com/rss/articles/CBMiswFBVV95cUxPa1U2M1huaDhja2dsNUdOZktrbmdsT0VyYWRsRUpmVkNRblAtX1g4VGxOUnVCdW5mb1pUUVY5VUlfenp3SXVzajN0OW8wUVpldXNwVTV6ZnhoTVhoVC1mZXR4Nl9ZZko0WGJuVzE0R2ZqUm16OUMxcWVSLW9lb0cxbld6ckIyZHE2TTVZcWZaX2pDLVk3TFBscjhJYjR4SXJDQThnOGRRUlNxU050b2JJWGFURQ?oc=5)
+
+---
+
+### [Getting to the bottom of it: what the Sheep Poo Study tells us about facial eczema - Beef + Lamb New Zealand](https://news.google.com/rss/articles/CBMirwFBVV95cUxPaGM1emxJQWo4S2EtZUNIdWdPU19iSHE5VzZtTDRlZl9pRTJQZzNrRWFGVElfQkVMMkxIMUZ6TEMwRHI0cFNJVlotTHdvaUdkVjg1SUJXdHU0QUFkdHFNV3FZYXNfRUY2UzhzZzZrNm5lWlI5R3c4TmRVZTdNdFZWMGpFbGRDQS1ISm5xRzlBVnlRanNkNzJNVFBuVFczdHc3YlJmRDBXanlKajQ2dmlJ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">eczema</span>
+
+<span class="news-basis">Link: “eczema” → original (approved) indication</span>
+
+Source: [Beef + Lamb New Zealand](https://news.google.com/rss/articles/CBMirwFBVV95cUxPaGM1emxJQWo4S2EtZUNIdWdPU19iSHE5VzZtTDRlZl9pRTJQZzNrRWFGVElfQkVMMkxIMUZ6TEMwRHI0cFNJVlotTHdvaUdkVjg1SUJXdHU0QUFkdHFNV3FZYXNfRUY2UzhzZzZrNm5lWlI5R3c4TmRVZTdNdFZWMGpFbGRDQS1ISm5xRzlBVnlRanNkNzJNVFBuVFczdHc3YlJmRDBXanlKajQ2dmlJ?oc=5)
+
+---
+
+### [Study debunks myth of South Island and facial eczema - Farmers Weekly](https://news.google.com/rss/articles/CBMirgFBVV95cUxNYU44ZDBrQ1NyQUVtbUNjOHN4TUlRbnlhSGpqWU9mRjhDcW1reEkyZDFEd0J2c2FIQ2x2YjEtQS1GcXVBcGZGN2x1enZjVEtEYzc5cVN2MFl6cWRVS0g3UjlyUWVJdXAwNE9lSkpUS3ZhQ0ZheHJGaVN0SEZBZ19mTXpmSWdScUY2ZnJSRF9ObVVwaC12aFY4d2hzT0gtWms3NHVuRGZGYkQ3RlJ3bGc?oc=5)
+
+2026-12-08 <span class="news-indication-tag">eczema</span>
+
+<span class="news-basis">Link: “eczema” → original (approved) indication</span>
+
+Source: [Farmers Weekly](https://news.google.com/rss/articles/CBMirgFBVV95cUxNYU44ZDBrQ1NyQUVtbUNjOHN4TUlRbnlhSGpqWU9mRjhDcW1reEkyZDFEd0J2c2FIQ2x2YjEtQS1GcXVBcGZGN2x1enZjVEtEYzc5cVN2MFl6cWRVS0g3UjlyUWVJdXAwNE9lSkpUS3ZhQ0ZheHJGaVN0SEZBZ19mTXpmSWdScUY2ZnJSRF9ObVVwaC12aFY4d2hzT0gtWms3NHVuRGZGYkQ3RlJ3bGc?oc=5)
+
+---
+
+### [Top 12 Best Ear Drops for Eczema in Ear Canal Revealed!](https://news.google.com/rss/articles/CBMifkFVX3lxTE9jcDRuNzBlZXdKQm5jU0hjOHpMWEozM2VWQ1JTdDlyUUF2NnJjd0xwWERidUJGaE9xckZ2aGNaNEFWMlBuNGZDLXA5T0FtMm13ZUpkNTg5b29DUF9JNVJjM3RtcVdFdGlfOHlsUWFoQkRuYnNET1pvVl9BVHg5QQ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">eczema</span>
+
+<span class="news-basis">Link: “eczema” → original (approved) indication</span>
+
+Source: [capefearinvestigative.com](https://news.google.com/rss/articles/CBMifkFVX3lxTE9jcDRuNzBlZXdKQm5jU0hjOHpMWEozM2VWQ1JTdDlyUUF2NnJjd0xwWERidUJGaE9xckZ2aGNaNEFWMlBuNGZDLXA5T0FtMm13ZUpkNTg5b29DUF9JNVJjM3RtcVdFdGlfOHlsUWFoQkRuYnNET1pvVl9BVHg5QQ?oc=5)
+
+---
+
+### [JNJ-7528: Two-Target Eczema Shot Meets Key Trial Goal](https://news.google.com/rss/articles/CBMiggFBVV95cUxON2VHeXlnbm9CbklrQnlpc0tUMF9GUW1kQ1ZmYXVNX0hOcnpzRktUT2hpS0cyWHRfQzQ1cUEwN3VqMWZyaHE5UklfVzFYSDA3UlpWNFUyc2lfYXNlVGdhNTdWSkVYVmhGY3FuZjJ5VFJqVXlMcEpRWGYxRUYwYTNrX2VB?oc=5)
+
+2026-12-07 <span class="news-indication-tag">eczema</span>
+
+<span class="news-basis">Link: “eczema” → original (approved) indication</span>
+
+Source: [NewBeauty](https://news.google.com/rss/articles/CBMiggFBVV95cUxON2VHeXlnbm9CbklrQnlpc0tUMF9GUW1kQ1ZmYXVNX0hOcnpzRktUT2hpS0cyWHRfQzQ1cUEwN3VqMWZyaHE5UklfVzFYSDA3UlpWNFUyc2lfYXNlVGdhNTdWSkVYVmhGY3FuZjJ5VFJqVXlMcEpRWGYxRUYwYTNrX2VB?oc=5)
+
+---
+
+### [Kelly Rowland Says Her Eczema Has a Mind of Its Own](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5hVzdEVThERFFlWHhHMlJMb0Q5aXdRSW9XLTZfdlZ3ZlpLN3A4YVgyYjcxQVlDQlRibXhXcWJpbC1kelRISlZuTV9iTklnYTBWYlZfaXBKQUxhNmZnZmhKeg?oc=5)
+
+2026-12-07 <span class="news-indication-tag">eczema</span>
+
+<span class="news-basis">Link: “eczema” → original (approved) indication</span>
+
+Source: [NewBeauty](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5hVzdEVThERFFlWHhHMlJMb0Q5aXdRSW9XLTZfdlZ3ZlpLN3A4YVgyYjcxQVlDQlRibXhXcWJpbC1kelRISlZuTV9iTklnYTBWYlZfaXBKQUxhNmZnZmhKeg?oc=5)
+
+---
 
 ### [Childhood Eczema Linked to Higher Odds of Sleep Problems](https://news.google.com/rss/articles/CBMioAFBVV95cUxNQ1RUZFk4TWhrOW1FNzNFYmZSQ0VWb0xWX01jWXFhMFlPS1JZaVdPOTMzWW92ZjI4YU1WV2FEb0ZOeHlWSUVDOWNua29KSmJwbkh6b1dMQklEZ1ZUUHVHWmhwWk5sc0VZWEU1bjZuNzVYMnJXUHJ6QlZpd0psdkdiek5SNWdILUpQMHRLYW9pVlV1MGNXUVMtajcxVXhyMEdP0gGgAUFVX3lxTE1DVFRkWThNaGs5bUU3M0ViZlJDRVZvTFZfTWNZcWEwWU9LUllpV085MzNZb3ZmMjhhTVZXYURvRk54eVZJRUM5Y25rb0pKYnBuSHpvV0xCSURnVlRQdUdaaHBaTmxzRVlYRTVuNm43NVgycldQcnpCVml3Smx2R2J6TlI1Z0gtSlAwdEthb2lWVXUwY1dRUy1qNzFVeHIwR08?oc=5)
 

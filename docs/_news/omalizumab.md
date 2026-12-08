@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Omalizumab. 9 predicted indications."
 permalink: /news/omalizumab/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Omalizumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about Omalizumab?">
-<strong>Omalizumab</strong> currently has <strong>5 news articles</strong>, with 9 predicted indications.
+<strong>Omalizumab</strong> currently has <strong>9 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,47 @@ This page combines the AI-predicted indications for Omalizumab with the latest h
 <p><a href="{{ '/drugs/omalizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (9)
+
+### [Atopic Dermatitis Can Reach Symptom '0' With Active Treatment](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUlpkcjQ2cmhrcUphOWhnaGRhSXZBajN2cnItTXQzLTBnVng2TDRyTnY0anJmSEJOZDNza1J1OVZyLWR2eTdGRmEwYXQ5M1Zld010bkFtR2J1eTR4aXhxLXZ0dWZBTy1fTTFIcklrV3c3aHRNeDlGQzNuNUJvQnhzbFc5cWM3cDE2?oc=5)
+
+2026-12-08 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L5)</span>
+
+Source: [조선일보](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUlpkcjQ2cmhrcUphOWhnaGRhSXZBajN2cnItTXQzLTBnVng2TDRyTnY0anJmSEJOZDNza1J1OVZyLWR2eTdGRmEwYXQ5M1Zld010bkFtR2J1eTR4aXhxLXZ0dWZBTy1fTTFIcklrV3c3aHRNeDlGQzNuNUJvQnhzbFc5cWM3cDE2?oc=5)
+
+---
+
+### [Meet The Future of Biologic Therapy in Atopic Dermatitis: Extended Half-life Antibodies - The Dermatology Digest](https://news.google.com/rss/articles/CBMiswFBVV95cUxPd1pMYXFwZUVMMmp5X0FDYWNnT3cyNnRHRTNZY0diSHNyYVAyNFM0WEd3R19UVlJWdjZ1MkhsNkNWcUdMLWJXZmdBUEVRTE1YVlViYUdLaE5uaTk4ejQ0aGNSRm5oV0VfMzQzNEFvRDdabjRzQmtheXhxQV9mUGl0RDNJMTdIcGF2X1BpNWttMWlkTk1ROFdRbUZLdEhmUXgweUwyZXg1UlJ2ZnkxX2lYRjYwRQ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L5)</span>
+
+Source: [The Dermatology Digest](https://news.google.com/rss/articles/CBMiswFBVV95cUxPd1pMYXFwZUVMMmp5X0FDYWNnT3cyNnRHRTNZY0diSHNyYVAyNFM0WEd3R19UVlJWdjZ1MkhsNkNWcUdMLWJXZmdBUEVRTE1YVlViYUdLaE5uaTk4ejQ0aGNSRm5oV0VfMzQzNEFvRDdabjRzQmtheXhxQV9mUGl0RDNJMTdIcGF2X1BpNWttMWlkTk1ROFdRbUZLdEhmUXgweUwyZXg1UlJ2ZnkxX2lYRjYwRQ?oc=5)
+
+---
+
+### [Physician Views Results: Dermatologists and primary care physicians weigh in on potential role of Kymera's KT-621 in atopic dermatitis - FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTE15YksxUzFFN29FQWpHeU1ONTJoSEtoR2M0N2JSRmxTcGhMV2p6THdQaDI4UjAyWUk5V3hnSDNuT2p5cy1QSzlxbjFzTHVwOGpoTHEw?oc=5)
+
+2026-12-08 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L5)</span>
+
+Source: [FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTE15YksxUzFFN29FQWpHeU1ONTJoSEtoR2M0N2JSRmxTcGhMV2p6THdQaDI4UjAyWUk5V3hnSDNuT2p5cy1QSzlxbjFzTHVwOGpoTHEw?oc=5)
+
+---
+
+### [Almirall enrols first patient in ADface study for face and neck atopic dermatitis](https://news.google.com/rss/articles/CBMiswFBVV95cUxPa1U2M1huaDhja2dsNUdOZktrbmdsT0VyYWRsRUpmVkNRblAtX1g4VGxOUnVCdW5mb1pUUVY5VUlfenp3SXVzajN0OW8wUVpldXNwVTV6ZnhoTVhoVC1mZXR4Nl9ZZko0WGJuVzE0R2ZqUm16OUMxcWVSLW9lb0cxbld6ckIyZHE2TTVZcWZaX2pDLVk3TFBscjhJYjR4SXJDQThnOGRRUlNxU050b2JJWGFURQ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L5)</span>
+
+Source: [PMLiVE](https://news.google.com/rss/articles/CBMiswFBVV95cUxPa1U2M1huaDhja2dsNUdOZktrbmdsT0VyYWRsRUpmVkNRblAtX1g4VGxOUnVCdW5mb1pUUVY5VUlfenp3SXVzajN0OW8wUVpldXNwVTV6ZnhoTVhoVC1mZXR4Nl9ZZko0WGJuVzE0R2ZqUm16OUMxcWVSLW9lb0cxbld6ckIyZHE2TTVZcWZaX2pDLVk3TFBscjhJYjR4SXJDQThnOGRRUlNxU050b2JJWGFURQ?oc=5)
+
+---
 
 ### [US Adults Continuing Tralokinumab Reported 52-Week Atopic Dermatitis Improvements in Uncontrolled Cohort](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcjNYU0M4RC1YUjgxZjhKT2ZKVjYtY1ZLeHpjY3ZydnRVRlNNU1RfM1JZd2FrSmhscUxoSWFlQlY5Y1NqcC1zbGdFcURSRWxIOG01NEpzaEhaQWtNMnFpQlJ3NUl2bFVfRmF6bHFmRm1McjhFMW9rbkRzc2JZS1U5bllpdzhDN1hRRUZBd2s2OW1KaFJ2aGtnWkQwS0ZJOTFsU1ZncmFoRkpKakxrNHlnWVpGdkhUQUVEYVhHUmNyU0ZlME5McEhaYw?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Mirtazapine. 3 predicted indications."
 permalink: /news/mirtazapine/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Mirtazapine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about Mirtazapine?">
-<strong>Mirtazapine</strong> currently has <strong>9 news articles</strong>, with 3 predicted indications.
+<strong>Mirtazapine</strong> currently has <strong>10 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ This page combines the AI-predicted indications for Mirtazapine with the latest 
 <p><a href="{{ '/drugs/mirtazapine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (10)
+
+### [Pollution Linked To Skin Problems, Depression, Memory Loss](https://news.google.com/rss/articles/CBMirwFBVV95cUxOZGx0MG5oS1cyenV1Qk1RTFFIYWtJS0dDRzRHQmNVUHNiQ2hMdTZlVUNsYWdMaUppbi1jNGZQbGxDMTh6endzT1U3U1A0aUIwcGtOUjR3dHZSeUNWOV9pU083dHdORXNTYk9HQi1lczV4TTNaZjduRl9KZVF3OVhHUlRRSk12X3pDdnpXV3JNbFhUZEtUVWtfTXBHZzF0U0JMdEtIeWFjN201UWJUZUdj0gGvAUFVX3lxTE5kbHQwbmhLVzJ6dXVCTVFMUUhha0lLR0NHNEdCY1VQc2JDaEx1NmVVQ2xhZ0xpSmluLWM0ZlBsbEMxOHp6d3NPVTdTUDRpQjBwa05SNHd0dlJ5Q1Y5X2lTTzd0d05Fc1NiT0dCLWVzNXhNM1pmN25GX0plUXc5WEdSVFFKTXZfekN2eldXck1sWFRkS1RVa19NcEdnMXRTQkx0S0h5YWM3bTVRYlRlR2M?oc=5)
+
+2026-12-08 <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [Rediff.com](https://news.google.com/rss/articles/CBMirwFBVV95cUxOZGx0MG5oS1cyenV1Qk1RTFFIYWtJS0dDRzRHQmNVUHNiQ2hMdTZlVUNsYWdMaUppbi1jNGZQbGxDMTh6endzT1U3U1A0aUIwcGtOUjR3dHZSeUNWOV9pU083dHdORXNTYk9HQi1lczV4TTNaZjduRl9KZVF3OVhHUlRRSk12X3pDdnpXV3JNbFhUZEtUVWtfTXBHZzF0U0JMdEtIeWFjN201UWJUZUdj0gGvAUFVX3lxTE5kbHQwbmhLVzJ6dXVCTVFMUUhha0lLR0NHNEdCY1VQc2JDaEx1NmVVQ2xhZ0xpSmluLWM0ZlBsbEMxOHp6d3NPVTdTUDRpQjBwa05SNHd0dlJ5Q1Y5X2lTTzd0d05Fc1NiT0dCLWVzNXhNM1pmN25GX0plUXc5WEdSVFFKTXZfekN2eldXck1sWFRkS1RVa19NcEdnMXRTQkx0S0h5YWM3bTVRYlRlR2M?oc=5)
+
+---
 
 ### [Depression in teens linked to genetics, diet - Lab + Life Scientist](https://news.google.com/rss/articles/CBMiswFBVV95cUxOTjBnZW9ZOGozN2VwbFRrY2dnWldHVmhlcC1Dc3VHc1V4R05hT2JhZ0c3WDJuZ25pSlZiSktQWUVXRHdxcXEtUVA4MWpzUUFtZHo2c3oyM3M3MXczemdKbENucG9IQW9FZlV4aUxyV2YxQVdPbHRmWGRpUDZ4Y29DaTZzbUJKVk9rU1Bxa05LQjNUd0RRcXlkV1lUaUdKM0EtU0RvZFcwbmtmUnh3Mlc3dzgyRQ?oc=5)
 

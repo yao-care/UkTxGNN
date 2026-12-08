@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Cysteine?">
-<strong>Cysteine</strong> currently has <strong>9 news articles</strong>, with 7 predicted indications.
+<strong>Cysteine</strong> currently has <strong>14 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,67 @@ This page combines the AI-predicted indications for Cysteine with the latest hea
 <p><a href="{{ '/drugs/cysteine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (14)
+
+### [Big Bend Family Eye Care Expands Dry Eye and Periocular Skin Care with Tixel Technology - ACCESS Newswire](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOUm55Uzh5bWstTFE5eGw0TjVKVkttODVPQnJicDY5YlRjYjBDcUg3eHVZRzJkb2tyX3JtVjBqY1cwbVRINHNNSzNOZWpFTTd5Vk9mWE5NVHJJWTVzd3VvZlBzYkVzNmFtU3lHTERpOUlIS0o1ZmJ2UUNTMG1JZThJME5PLVZrTGlScDdCRWNTQXplYmItUlJDOWtRdjVucE9feHhud3AyYXgtMDdwNEFjTmc3MEh5bG9Tbzhsemp0d21RcmIzZnBWYUtiMFliRmR2WllNWHlBcVgyakR2TFVnYmZ5S3Y?oc=5)
+
+2026-12-08 <span class="news-indication-tag">dry eye</span>
+
+<span class="news-basis">Link: “dry eye” → predicted indication “dry eye syndrome” (L5)</span>
+
+Source: [ACCESS Newswire](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOUm55Uzh5bWstTFE5eGw0TjVKVkttODVPQnJicDY5YlRjYjBDcUg3eHVZRzJkb2tyX3JtVjBqY1cwbVRINHNNSzNOZWpFTTd5Vk9mWE5NVHJJWTVzd3VvZlBzYkVzNmFtU3lHTERpOUlIS0o1ZmJ2UUNTMG1JZThJME5PLVZrTGlScDdCRWNTQXplYmItUlJDOWtRdjVucE9feHhud3AyYXgtMDdwNEFjTmc3MEh5bG9Tbzhsemp0d21RcmIzZnBWYUtiMFliRmR2WllNWHlBcVgyakR2TFVnYmZ5S3Y?oc=5)
+
+---
+
+### [Review finds blood-derived eye products best supported in severe dry eye](https://news.google.com/rss/articles/CBMingFBVV95cUxOM3lxZHo5ZFM5eGNHWThCMHhmOEI3RW1CdFNjNkFrOE1zaVVCVDRhbFNJMVRCSzhMOUJuNGhydUN0MnFESXo2RW5CMVFXMWxIbHI3RW1mN3gwOV9lSVpuYzU2WlpNVXVHak4tRHZDc3RYWU5IaUtlVklBZ24xTVRtclQ2RVMwMDRNaWNTa1dCaHZTQVoyUXlTSGdwNGJfUQ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">dry eye</span>
+
+<span class="news-basis">Link: “dry eye” → predicted indication “dry eye syndrome” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxOM3lxZHo5ZFM5eGNHWThCMHhmOEI3RW1CdFNjNkFrOE1zaVVCVDRhbFNJMVRCSzhMOUJuNGhydUN0MnFESXo2RW5CMVFXMWxIbHI3RW1mN3gwOV9lSVpuYzU2WlpNVXVHak4tRHZDc3RYWU5IaUtlVklBZ24xTVRtclQ2RVMwMDRNaWNTa1dCaHZTQVoyUXlTSGdwNGJfUQ?oc=5)
+
+---
+
+### [R&D Day Highlights Advances in Precision Dry Eye Treatment and Eye-to-Brain Neuroprotection](https://news.google.com/rss/articles/CBMi9gFBVV95cUxObjhiaXlhbDFUUktrcnJJR216S0gwVmxwanNXWnpQMl9DcVp5SE9fQld3U3Jjam5MM3V0bXdXTGRKNDM4WGx6elFPd2ppNWlhMVVSLVdGVGtsSHhpSlNCWTdjMnVZa3laTlY3WlZPQW1mX3o5THdyNnZERDN4VzBlaGVtdkt3Z2NCX0QyRlBITDdZYkkzSjdqRW9YZFA4aDJ0NVlqTU5BNEpVdUpCTC16Tm9RTW5pMlZHM2phRWpMSGtKZDlEdm8tNjM4YTdaZDNZcmRHMnNSWTZjTk9qel9uN191ZktZZHMzTEttWUxKN2NHLWc0Q3c?oc=5)
+
+2026-12-08 <span class="news-indication-tag">dry eye</span>
+
+<span class="news-basis">Link: “dry eye” → predicted indication “dry eye syndrome” (L5)</span>
+
+Source: [GlobeNewswire](https://news.google.com/rss/articles/CBMi9gFBVV95cUxObjhiaXlhbDFUUktrcnJJR216S0gwVmxwanNXWnpQMl9DcVp5SE9fQld3U3Jjam5MM3V0bXdXTGRKNDM4WGx6elFPd2ppNWlhMVVSLVdGVGtsSHhpSlNCWTdjMnVZa3laTlY3WlZPQW1mX3o5THdyNnZERDN4VzBlaGVtdkt3Z2NCX0QyRlBITDdZYkkzSjdqRW9YZFA4aDJ0NVlqTU5BNEpVdUpCTC16Tm9RTW5pMlZHM2phRWpMSGtKZDlEdm8tNjM4YTdaZDNZcmRHMnNSWTZjTk9qel9uN191ZktZZHMzTEttWUxKN2NHLWc0Q3c?oc=5)
+
+---
+
+### [Sequencing dry eye treatment around cataract and refractive surgery - Ophthalmology Times](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQS1kxdnJjcUY3TldXS1FIb05zaHRiSnpvNEZjRzRlTDlxazdOU2Jra1hUYV94cUROa1NXQVJueGVvWmZzei1vYndqbWpVd213ZXVDc3lJekpfdG55TXZsa0ctVHU2RGJxR1FNa2pqZjNZOU90NklzWlVOOVZHX0VhUDhZUVJ1OVV5OGMyb205eGROdzQ5dnY5MGZHRC1naF9vXzR5UzcxT19MSkU?oc=5)
+
+2026-12-08 <span class="news-indication-tag">dry eye</span>
+
+<span class="news-basis">Link: “dry eye” → predicted indication “dry eye syndrome” (L5)</span>
+
+Source: [Ophthalmology Times](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQS1kxdnJjcUY3TldXS1FIb05zaHRiSnpvNEZjRzRlTDlxazdOU2Jra1hUYV94cUROa1NXQVJueGVvWmZzei1vYndqbWpVd213ZXVDc3lJekpfdG55TXZsa0ctVHU2RGJxR1FNa2pqZjNZOU90NklzWlVOOVZHX0VhUDhZUVJ1OVV5OGMyb205eGROdzQ5dnY5MGZHRC1naF9vXzR5UzcxT19MSkU?oc=5)
+
+---
+
+### [A Rs 30 lakh machine that offers relief from chronic dry eye has been lying defunct at Chandigarh PGI for - The Times of India](https://news.google.com/rss/articles/CBMihwNBVV95cUxNUWdvTmVSMWVwb01pcnBmZkhiWWRzb3BJMzFkYlVfWkI4S3JUZF91ZzNOdFJkTDJvM01CMEtWbVluSXMxNEIxQW9Uc2I4eWhsWEtfTXRtUHdET0RYbU01V0lIekZzcGYybFZuVUU5NGNfajJXLVZ0UE9NcjhPWmt4Zm9jOWVKTE5sRW8xQVF2TFFrczJVV1R2RXFDUXNUNzVYZVctbjBwclhVMFAyS3BFNGc3QzRWOWx2elR6Y2JVT2lfN19Ici05WHJGNUFsYUZmV0ZxR2NSN0h6ellfTTZ5WWppYnFFU3ZCdEwtLWxoUWY1TUs3Z0RZRjhsRzNyei1pZ2htN3lzSnNfYmdhbFVDZGJhazRPSnotLW5CMnBYR2pUMEtreV9zenlBckk3UnVfRkhfdlc3MXNRTFNNNHhkbVNWQ2RhZnZtZ0NVNkF3S1gzWC1tNlo2RkdIMXYtUThtVzE3OE1KUTNOMXVJeWdpRUthRkV6WXNQWmlmaDkyTDI5RkFTTDU40gGMA0FVX3lxTE01RHVqSjBOS0ltV2d2TXVmZGN2ek5RSXBIb18tTXh6T2NIemNyam1TTGVzeGliZzdLRDVCSllBdlktaUh1aWpjUjVRYWNzZHRDdEUyLWU5YV9oZG1pQUNlVEJFUWk4STh5U21vTEFBY3JNMkNjckxoaktxLXUwSXc4MlJYUWtQTzZoM0NxTmxQR2tiTXAxVmxsOW90WUNWNzd4ejRONHU2aTA1MW8ydFpYN1RzSWZHbmc1RUtVNXBsRTdPRV92cS00cmVvTGF0R0xBdW5PQkI5SE9FUnllMEw3aWExWVZqeENRX21hcHg4a0hSY3owU2FyTldtVU9rYS1qWDZFUmVoNFJDVTdiWFMwVkpnM3VXNl8tM01rU2lweHNHY1lsLTVXMjZ2a0VKLUpKUldJQURoZUoyLXI5YUE3UTFmcF9XbzBfdExVYy1NU0dkQ0VwbmZFS2k3U3hzdzNIZ2hjVHpZdWo0SVF0REVfdVJWWElTeUNQU1ctYzEwcTBxR2RlemRDMklTZg?oc=5)
+
+2026-12-08 <span class="news-indication-tag">dry eye</span>
+
+<span class="news-basis">Link: “dry eye” → predicted indication “dry eye syndrome” (L5)</span>
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMihwNBVV95cUxNUWdvTmVSMWVwb01pcnBmZkhiWWRzb3BJMzFkYlVfWkI4S3JUZF91ZzNOdFJkTDJvM01CMEtWbVluSXMxNEIxQW9Uc2I4eWhsWEtfTXRtUHdET0RYbU01V0lIekZzcGYybFZuVUU5NGNfajJXLVZ0UE9NcjhPWmt4Zm9jOWVKTE5sRW8xQVF2TFFrczJVV1R2RXFDUXNUNzVYZVctbjBwclhVMFAyS3BFNGc3QzRWOWx2elR6Y2JVT2lfN19Ici05WHJGNUFsYUZmV0ZxR2NSN0h6ellfTTZ5WWppYnFFU3ZCdEwtLWxoUWY1TUs3Z0RZRjhsRzNyei1pZ2htN3lzSnNfYmdhbFVDZGJhazRPSnotLW5CMnBYR2pUMEtreV9zenlBckk3UnVfRkhfdlc3MXNRTFNNNHhkbVNWQ2RhZnZtZ0NVNkF3S1gzWC1tNlo2RkdIMXYtUThtVzE3OE1KUTNOMXVJeWdpRUthRkV6WXNQWmlmaDkyTDI5RkFTTDU40gGMA0FVX3lxTE01RHVqSjBOS0ltV2d2TXVmZGN2ek5RSXBIb18tTXh6T2NIemNyam1TTGVzeGliZzdLRDVCSllBdlktaUh1aWpjUjVRYWNzZHRDdEUyLWU5YV9oZG1pQUNlVEJFUWk4STh5U21vTEFBY3JNMkNjckxoaktxLXUwSXc4MlJYUWtQTzZoM0NxTmxQR2tiTXAxVmxsOW90WUNWNzd4ejRONHU2aTA1MW8ydFpYN1RzSWZHbmc1RUtVNXBsRTdPRV92cS00cmVvTGF0R0xBdW5PQkI5SE9FUnllMEw3aWExWVZqeENRX21hcHg4a0hSY3owU2FyTldtVU9rYS1qWDZFUmVoNFJDVTdiWFMwVkpnM3VXNl8tM01rU2lweHNHY1lsLTVXMjZ2a0VKLUpKUldJQURoZUoyLXI5YUE3UTFmcF9XbzBfdExVYy1NU0dkQ0VwbmZFS2k3U3hzdzNIZ2hjVHpZdWo0SVF0REVfdVJWWElTeUNQU1ctYzEwcTBxR2RlemRDMklTZg?oc=5) · [The Times of India](https://news.google.com/rss/articles/CBMijANBVV95cUxNNUR1akowTktJbVdndk11ZmRjdnpOUUlwSG9fLU14ek9jSHpjcmptU0xlc3hpYmc3S0Q1QkpZQXZZLWlIdWlqY1I1UWFjc2R0Q3RFMi1lOWFfaGRtaUFDZVRCRVFpOEk4eVNtb0xBQWNyTTJDY3JMaGpLcS11MEl3ODJSWFFrUE82aDNDcU5sUEdrYk1wMVZsbDlvdFlDVjc3eHo0TjR1NmkwNTFvMnRaWDdUc0lmR25nNUVLVTVwbEU3T0VfdnEtNHJlb0xhdEdMQXVuT0JCOUhPRVJ5ZTBMN2lhMVlWanhDUV9tYXB4OGtIUmN6MFNhck5XbVVPa2Etalg2RVJlaDRSQ1U3YlhTMFZKZzN1VzZfLTNNa1NpcHhzR2NZbC01VzI2dmtFSi1KSlJXSUFEaGVKMi1yOWFBN1ExZnBfV28wX3RMVWMtTVNHZENFcG5mRUtpN1N4c3czSGdoY1R6WXVqNElRdERFX3VSVlhJU3lDUFNXLWMxMHEwcUdkZXpkQzJJU2bSAYwDQVVfeXFMTTVEdWpKME5LSW1XZ3ZNdWZkY3Z6TlFJcEhvXy1NeHpPY0h6Y3JqbVNMZXN4aWJnN0tENUJKWUF2WS1pSHVpamNSNVFhY3NkdEN0RTItZTlhX2hkbWlBQ2VUQkVRaThJOHlTbW9MQUFjck0yQ2NyTGhqS3EtdTBJdzgyUlhRa1BPNmgzQ3FObFBHa2JNcDFWbGw5b3RZQ1Y3N3h6NE40dTZpMDUxbzJ0Wlg3VHNJZkduZzVFS1U1cGxFN09FX3ZxLTRyZW9MYXRHTEF1bk9CQjlIT0VSeWUwTDdpYTFZVmp4Q1FfbWFweDhrSFJjejBTYXJOV21VT2thLWpYNkVSZWg0UkNVN2JYUzBWSmczdVc2Xy0zTWtTaXB4c0djWWwtNVcyNnZrRUotSkpSV0lBRGhlSjItcjlhQTdRMWZwX1dvMF90TFVjLU1TR2RDRXBuZkVLaTdTeHN3M0hnaGNUell1ajRJUXRERV91UlZYSVN5Q1BTVy1jMTBxMHFHZGV6ZEMySVNm?oc=5)
+
+---
+
+### [Cyclosporine May Ease Dry Eye Symptoms After Vitrectomy - Optometry Advisor](https://news.google.com/rss/articles/CBMilwFBVV95cUxQenNGbkg2OTJxZWZUNkF5STBGYmRpTHN3bG9VZmZtSnluZldiQndoOGJvZEVfaExqZHZxZkZ2NTV4S3huVUY4Y0JXMS13Vzd6Qk9GTDhoanFHQ1p6RTNqZXFVOVZVdVlIbEZGb3ZmZXpiQUtSX0RBeG1KOE9EeUFYaWVPdTlta0NBZzVjRzJSZGt6bkN4SG9F?oc=5)
+
+2026-12-08 <span class="news-drug-tag">Cyclosporine</span> <span class="news-indication-tag">dry eye</span>
+
+<span class="news-basis">Link: “dry eye” → predicted indication “dry eye syndrome” (L5)</span>
+
+Source: [Optometry Advisor](https://news.google.com/rss/articles/CBMilwFBVV95cUxQenNGbkg2OTJxZWZUNkF5STBGYmRpTHN3bG9VZmZtSnluZldiQndoOGJvZEVfaExqZHZxZkZ2NTV4S3huVUY4Y0JXMS13Vzd6Qk9GTDhoanFHQ1p6RTNqZXFVOVZVdVlIbEZGb3ZmZXpiQUtSX0RBeG1KOE9EeUFYaWVPdTlta0NBZzVjRzJSZGt6bkN4SG9F?oc=5)
+
+---
 
 ### [Tramadol Eye Drops May Ease Pain in Stubborn Dry Eye Disease](https://news.google.com/rss/articles/CBMirgFBVV95cUxPcmJubVdsdUFzYkJGZzBWLWJha2ptd1FIMzlzamZacU1BaG1NWDVhd1hDc2NRNHJwNGpPTzRZNVRWNlhNdzVLR2d6cTN6TWJrUkZZZ0pPcXJoSFRqOFBJWmoxMDFveTN5Ym0yMVMzWjBfbjhzSnJZWkhrUWEtQWtJTElOMktnZVh1UjJCQkRNdzVWaTJ0VFpnMTNKZkpqTElsX0lqdUl5TF9DS3VWcnc?oc=5)
 
@@ -108,16 +168,6 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMingFBVV95cUxQa1Zydk
 <span class="news-basis">Link: “dry eye” → predicted indication “dry eye syndrome” (L5)</span>
 
 Source: [PR Newswire](https://news.google.com/rss/articles/CBMinwJBVV95cUxPVzFSNk5Zc0xvWWJrYlFUYmFpUWxGVGNnMlFHOWg4bVU4TVg0WXdyS0o3VkxxV1o0dWRIRjI0NDNKMGFWYWNuYXhKZDBwcDdCaUl1TlFOaGZPcWk4bVgyZ3BtSnZFZlI0Ukk1dGhSRXUydHpZY0lBM1VIb2Nab2Q0elRLeW13dEtRZnJZZV9jYmhIWnBOVm8zang3REJkQXB5bGwzRU1PeWFaSWtVaDNGTTF2UjJNYWdnYWRKU3F1YzkxaTV4S3ZxaVFDSnBBMFJNTUY4Y0JSSGd6R21xWWdWWFB0NGQ0SjhqT1A2d054QllNV3FpTGp2eHhxTFdGN2V2Qi0wVnhUUkxueWFzMms4MF9ldWMyUVpoQm0yZFRRUQ?oc=5)
-
----
-
-### [Sequencing dry eye treatment around cataract and refractive surgery - Ophthalmology Times](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQS1kxdnJjcUY3TldXS1FIb05zaHRiSnpvNEZjRzRlTDlxazdOU2Jra1hUYV94cUROa1NXQVJueGVvWmZzei1vYndqbWpVd213ZXVDc3lJekpfdG55TXZsa0ctVHU2RGJxR1FNa2pqZjNZOU90NklzWlVOOVZHX0VhUDhZUVJ1OVV5OGMyb205eGROdzQ5dnY5MGZHRC1naF9vXzR5UzcxT19MSkU?oc=5)
-
-2026-12-01 <span class="news-indication-tag">dry eye</span>
-
-<span class="news-basis">Link: “dry eye” → predicted indication “dry eye syndrome” (L5)</span>
-
-Source: [Ophthalmology Times](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQS1kxdnJjcUY3TldXS1FIb05zaHRiSnpvNEZjRzRlTDlxazdOU2Jra1hUYV94cUROa1NXQVJueGVvWmZzei1vYndqbWpVd213ZXVDc3lJekpfdG55TXZsa0ctVHU2RGJxR1FNa2pqZjNZOU90NklzWlVOOVZHX0VhUDhZUVJ1OVV5OGMyb205eGROdzQ5dnY5MGZHRC1naF9vXzR5UzcxT19MSkU?oc=5)
 
 ---
 

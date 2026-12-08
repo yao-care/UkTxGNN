@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dihydrotachysterol. 6 predicted indications."
 permalink: /news/dihydrotachysterol/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Dihydrotachysterol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about Dihydrotachysterol?">
-<strong>Dihydrotachysterol</strong> currently has <strong>8 news articles</strong>, with 6 predicted indications.
+<strong>Dihydrotachysterol</strong> currently has <strong>9 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Dihydrotachysterol with the 
 <p><a href="{{ '/drugs/dihydrotachysterol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (9)
+
+### [Evaluation and Management of Chronic Kidney Disease at the Primary Care Level in Kuwait: Experts’ Perspectives](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOM0ZaSHQ2dGpJbDlpTjA2UFNvLXNVZWpQT0l6c3AzemdWY2hpUEg3Y1JLM3Q5RUpQaE9NZkdrb2wtOUVQeEJkWmRyT1U5YWJISF9QamRnNGhhTnRxTUdqbDZra2xNbFNhY09jSVlHZGcxdzVRS0w1MU9MMVVFZ0k2MmpzRXpyeGtwSFhOcDNTTjMzYXVHUjJIbzlLNHhiaVp4T3c2ZV9BWWpkbEJYYy04TFJLSS1RbXlWc0ZlZFN6aFVPbm1FdzNURExPOS1yN05FVk5tekdVbnNUZUdCY2tsSw?oc=5)
+
+2026-12-08 <span class="news-indication-tag">kidney disease</span>
+
+<span class="news-basis">Link: “kidney disease” → predicted indication “impaired renal function disease” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOM0ZaSHQ2dGpJbDlpTjA2UFNvLXNVZWpQT0l6c3AzemdWY2hpUEg3Y1JLM3Q5RUpQaE9NZkdrb2wtOUVQeEJkWmRyT1U5YWJISF9QamRnNGhhTnRxTUdqbDZra2xNbFNhY09jSVlHZGcxdzVRS0w1MU9MMVVFZ0k2MmpzRXpyeGtwSFhOcDNTTjMzYXVHUjJIbzlLNHhiaVp4T3c2ZV9BWWpkbEJYYy04TFJLSS1RbXlWc0ZlZFN6aFVPbm1FdzNURExPOS1yN05FVk5tekdVbnNUZUdCY2tsSw?oc=5)
+
+---
 
 ### [Editorial reviewing 28 diabetic kidney disease articles finds no treatment trials](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMHlkYmRHM0hVdlRLUzBQSENZMUdiOGFDNU1maXRkU0I1QnZ1Z2pYZDlkT2FsS2J5MXdqRjlQenptZDlJX2pVbnE5X3E1QTNsT2F6djNsUUVfaE9ZQ2FOVGdTdVhtcGN2X3NjNTlGNUJUNU9iNzFuU0Vnenl0VzJGU3dsejROOThPTWp1MndHcHNvS1pJUS0wY2p6NVF0UEJ4LVZXZnBKV1VGdw?oc=5)
 
