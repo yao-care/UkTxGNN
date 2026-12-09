@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dihydrotachysterol. 6 predicted indications."
 permalink: /news/dihydrotachysterol/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Dihydrotachysterol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Dihydrotachysterol?">
-<strong>Dihydrotachysterol</strong> currently has <strong>9 news articles</strong>, with 6 predicted indications.
+<strong>Dihydrotachysterol</strong> currently has <strong>10 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Dihydrotachysterol with the 
 <p><a href="{{ '/drugs/dihydrotachysterol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (10)
+
+### [AI kidney disease models show 99-100% accuracy on benchmarks, 72-95% on hospital data](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOd2liakVLYkZTeGxrWXhBTTcyWUFFRkFnZUEwVGdSa0dwaXdpYjVMVmR4c1FaZlcwOWNkbkpXdGxjOVRNRFEteE9ORWpJS1RpckFCTnZ2VHJtWU1uOUVRMnFjLWVnbWkxRDFZSzlsWjNUaTQwRG9VcHVZTS1NbUFLMEtBdVVzOGstcWowQXBMdXBOVnJRQjlXSThtS0VHZG1keEpkdWZYY2VvbXM?oc=5)
+
+2026-12-09 <span class="news-indication-tag">kidney disease</span>
+
+<span class="news-basis">Link: “kidney disease” → predicted indication “impaired renal function disease” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOd2liakVLYkZTeGxrWXhBTTcyWUFFRkFnZUEwVGdSa0dwaXdpYjVMVmR4c1FaZlcwOWNkbkpXdGxjOVRNRFEteE9ORWpJS1RpckFCTnZ2VHJtWU1uOUVRMnFjLWVnbWkxRDFZSzlsWjNUaTQwRG9VcHVZTS1NbUFLMEtBdVVzOGstcWowQXBMdXBOVnJRQjlXSThtS0VHZG1keEpkdWZYY2VvbXM?oc=5)
+
+---
 
 ### [Evaluation and Management of Chronic Kidney Disease at the Primary Care Level in Kuwait: Experts’ Perspectives](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOM0ZaSHQ2dGpJbDlpTjA2UFNvLXNVZWpQT0l6c3AzemdWY2hpUEg3Y1JLM3Q5RUpQaE9NZkdrb2wtOUVQeEJkWmRyT1U5YWJISF9QamRnNGhhTnRxTUdqbDZra2xNbFNhY09jSVlHZGcxdzVRS0w1MU9MMVVFZ0k2MmpzRXpyeGtwSFhOcDNTTjMzYXVHUjJIbzlLNHhiaVp4T3c2ZV9BWWpkbEJYYy04TFJLSS1RbXlWc0ZlZFN6aFVPbm1FdzNURExPOS1yN05FVk5tekdVbnNUZUdCY2tsSw?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Acarbose. 9 predicted indications."
 permalink: /news/acarbose/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Acarbose News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Acarbose?">
-<strong>Acarbose</strong> currently has <strong>20 news articles</strong>, with 9 predicted indications.
+<strong>Acarbose</strong> currently has <strong>23 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,37 @@ This page combines the AI-predicted indications for Acarbose with the latest hea
 <p><a href="{{ '/drugs/acarbose/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (20)
+## Related News (23)
+
+### [Retrospective kidney injury score shows modest discrimination in type 2 diabetes](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOb29MMXFkLS1LVEFBUUhrekdmVWd4SXJ4NFJXWDlKOXZjQ0pLVEV2ZmNxNlZOR3FGaDR4Q1dqRkwwck1FVnhUOEVuanp5SzJQQXFVSFRiNW45bktuMU5PSjRqNEdEN2VDUDFsNE1nRDg4ZURiQUVCelZaOENLbW9NTThxSHRXZDd4MFdrUGFHdC1tNlEzc2JGYmlfNm1YM1JpUkc3VVBEYWI?oc=5)
+
+2026-12-09 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOb29MMXFkLS1LVEFBUUhrekdmVWd4SXJ4NFJXWDlKOXZjQ0pLVEV2ZmNxNlZOR3FGaDR4Q1dqRkwwck1FVnhUOEVuanp5SzJQQXFVSFRiNW45bktuMU5PSjRqNEdEN2VDUDFsNE1nRDg4ZURiQUVCelZaOENLbW9NTThxSHRXZDd4MFdrUGFHdC1tNlEzc2JGYmlfNm1YM1JpUkc3VVBEYWI?oc=5)
+
+---
+
+### [Review finds AI diabetes tools promising but rarely validated for clinics](https://news.google.com/rss/articles/CBMinwFBVV95cUxNVmlNN2RaeDFES1VxY0JpaElzbEh3T1pTaHA3RFZuaDg2Y0FGR3RYeUN3R2ZSUkVVY0xUNTI3SWRIVlE4TzktOTlYdmVGd21WTlJvd3BEU0F4cVZqOEpyN3luN0o4Ui04bzd2ZVQyc2FkdXR5b3U0dENtelhubVk4MEwxc2M2YXloYzViWldPYWtSbjN6eC1TVDhvVUdVOXM?oc=5)
+
+2026-12-08 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxNVmlNN2RaeDFES1VxY0JpaElzbEh3T1pTaHA3RFZuaDg2Y0FGR3RYeUN3R2ZSUkVVY0xUNTI3SWRIVlE4TzktOTlYdmVGd21WTlJvd3BEU0F4cVZqOEpyN3luN0o4Ui04bzd2ZVQyc2FkdXR5b3U0dENtelhubVk4MEwxc2M2YXloYzViWldPYWtSbjN6eC1TVDhvVUdVOXM?oc=5)
+
+---
+
+### [Optometrists invited to take part in diabetes eye disease survey - Insight News](https://news.google.com/rss/articles/CBMinAFBVV95cUxPSGdTTWZPV2FaN1BHaXFCME5IUFhMN1hyTV83Y3VaendWb3dTbkNZclFDLU5CZlFMdzRHLVdZR3BKdmFjdEo3VkFmbEJhUjdUekF4RkRWZ3VPUzV6UHR5NFVDN21Udzd4bVBTYjQwWl9BdmFPSnl2VThKUmRUQUZhZjdMZ19uTEtHaUVDLUpoLTJEem9kX0xLUVR6clA?oc=5)
+
+2026-12-08 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">eye disease</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Insight News](https://news.google.com/rss/articles/CBMinAFBVV95cUxPSGdTTWZPV2FaN1BHaXFCME5IUFhMN1hyTV83Y3VaendWb3dTbkNZclFDLU5CZlFMdzRHLVdZR3BKdmFjdEo3VkFmbEJhUjdUekF4RkRWZ3VPUzV6UHR5NFVDN21Udzd4bVBTYjQwWl9BdmFPSnl2VThKUmRUQUZhZjdMZ19uTEtHaUVDLUpoLTJEem9kX0xLUVR6clA?oc=5)
+
+---
 
 ### [Three insulin resistance formulae reveal contrasting risks in type 1 diabetes](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOS1JHc2p1bFBzdmdkN3FqRVBnbTdXUVJsQjZZTTFZSGgxUVhTdVpETWg2Yy1obm4tS0IySFZoS2djZjRhbjFPenNENmtWVUI3aDBsUDZZdTRGZFpvTzdPT2p0aGRqeE9xcHFNVHB5Vl9JZk9GZU10NmpWSjJnd3JtV3RxbFA5ek5mcmF4NnNXaERoTzRHaUxaX3FJVldNRnZZZFpQTk1IZFA2ZVF4eVdGYzd5OXpKNl9ON2ZFZ05TdUN6Umc?oc=5)
 

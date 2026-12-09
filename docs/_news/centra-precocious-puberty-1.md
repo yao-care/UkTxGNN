@@ -3,9 +3,9 @@ layout: default
 title: "early puberty (centra precocious puberty 1) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about early puberty (centra precocious puberty 1). 5 articles, 3 related drugs."
+description: "Health news about early puberty (centra precocious puberty 1). 6 articles, 3 related drugs."
 permalink: /news/centra-precocious-puberty-1/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # early puberty (centra precocious puberty 1) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about early puberty (centra precocious puberty 1)?">
-<strong>early puberty (centra precocious puberty 1)</strong> currently has <strong>5 news articles</strong> and 3 related drugs.
+<strong>early puberty (centra precocious puberty 1)</strong> currently has <strong>6 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ This page brings together the latest health news about “early puberty” and l
 </ul>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [Scientists find potential early puberty trigger in cheap fragrances - Daily Mail](https://news.google.com/rss/articles/CBMinwFBVV95cUxPTFpsWHlzZGJ1eURZNG5WY3JkdDBrRHBDMEVVa1d3dTNNN3JVcmswRlpIcGE1dm0yZzhWR0JkNDJvRzdwMUxpMkVhMktRckROTXlNdkxhcjRlRXVmWjNoR3h4N3lKOW5NNTdvdXQ0a1drQU9FOGtlWUNSMlczRG5leWxGaEs4SkRIZXdrdGRKUnlDMGpmcFE2QllVT3h2aGM?oc=5)
+
+2026-12-08
+
+Source: [Daily Mail](https://news.google.com/rss/articles/CBMinwFBVV95cUxPTFpsWHlzZGJ1eURZNG5WY3JkdDBrRHBDMEVVa1d3dTNNN3JVcmswRlpIcGE1dm0yZzhWR0JkNDJvRzdwMUxpMkVhMktRckROTXlNdkxhcjRlRXVmWjNoR3h4N3lKOW5NNTdvdXQ0a1drQU9FOGtlWUNSMlczRG5leWxGaEs4SkRIZXdrdGRKUnlDMGpmcFE2QllVT3h2aGM?oc=5)
+
+---
 
 ### [Growing up too soon: Are everyday soaps and perfumes triggering early puberty in girls?](https://news.google.com/rss/articles/CBMiogFBVV95cUxQT0Q1enQwSXlQSlp4N3NpT2hlanQ4bzN4MUZfVmhDS0dycVEtNnhub3VlRVY0dzZwaGxvd3gzRWxRemV3dkZjdjJlRUFzSDF5MmVmY0VTeUNUemZvWGlpalM3azlQcXNycjdKWXBBclBLbHZlQ19acUxicEtPdG9VRmpJb0VHdm9kMHEtQnNXWHlEaEE5a3J6bFI3R3QybFVDN1HSAacBQVVfeXFMTlFENVlKWHhsOWY3U3lFdklGcElTeC1SNGtTZnhXYXNUQzREVlVTTTljSDhROTdfT1NZVEhRdkVOWEloRm1EbUNDZlI5dGVfRHpUQy1iUjRLVmswZ0xreUZwY2FLcUh6Z05FNDg5QmowNDZ1Sk43NUl5dWZrdHJ4QU41YzlETW9zX05weUZLc25pZkI4enE1NU80ZjNJTEhxa1VSSUNSWjg?oc=5)
 

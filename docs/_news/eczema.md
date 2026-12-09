@@ -3,9 +3,9 @@ layout: default
 title: "atopic dermatitis (eczema) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about atopic dermatitis (eczema). 23 articles, 4 related drugs."
+description: "Health news about atopic dermatitis (eczema). 29 articles, 4 related drugs."
 permalink: /news/eczema/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # atopic dermatitis (eczema) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about atopic dermatitis (eczema)?">
-<strong>atopic dermatitis (eczema)</strong> currently has <strong>23 news articles</strong> and 4 related drugs.
+<strong>atopic dermatitis (eczema)</strong> currently has <strong>29 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,55 @@ This page brings together the latest health news about “atopic dermatitis” a
 </ul>
 </div>
 
-## Related News (23)
+## Related News (29)
+
+### [Mum’s gut health and biology during pregnancy help predict child’s eczema risk, NUS study shows | Newswise](https://news.google.com/rss/articles/CBMixwFBVV95cUxQWHo1QUVZVWczcDhKVkZZTXg1ajZEZkozZXNzclQ1TElHYk92MnM4LUMyQ2NaYjJoTVEtQXNteFhLaE5jMEw4SEM5RjAyaEp6TTlBMkh2NnY5M196dGdhMFRYbE5ZaWJIMFpOQ3lwSmlNMDZHVEdSMl9IbDZkTUdZbkd3cm1WQmJtbEYyWmNZUzc1RnJvajRaTUtPckxaeDUxMUZqenlCbnNmcThEeWRYdVpKUHBBSUVTUktBblV6elNxaFVpeXRB0gHHAUFVX3lxTFBYejVBRVlVZzNwOEpWRllNeDVqNkRmSjNlc3NyVDVMSUdiT3YyczgtQzJDY1piMmhNUS1Bc214WEtoTmMwTDhIQzlGMDJoSnpNOUEySHY2djkzX3p0Z2EwVFhsTllpYkgwWk5DeXBKaU0wNkdUR1IyX0hsNmRNR1luR3dybVZCYm1sRjJaY1lTNzVGcm9qNFpNS09yTFp4NTExRmp6eUJuc2ZxOER5ZFh1WkpQcEFJRVNSS0FuVXp6U3FoVWl5dEE?oc=5)
+
+2026-12-09
+
+Source: [Newswise](https://news.google.com/rss/articles/CBMixwFBVV95cUxQWHo1QUVZVWczcDhKVkZZTXg1ajZEZkozZXNzclQ1TElHYk92MnM4LUMyQ2NaYjJoTVEtQXNteFhLaE5jMEw4SEM5RjAyaEp6TTlBMkh2NnY5M196dGdhMFRYbE5ZaWJIMFpOQ3lwSmlNMDZHVEdSMl9IbDZkTUdZbkd3cm1WQmJtbEYyWmNZUzc1RnJvajRaTUtPckxaeDUxMUZqenlCbnNmcThEeWRYdVpKUHBBSUVTUktBblV6elNxaFVpeXRB0gHHAUFVX3lxTFBYejVBRVlVZzNwOEpWRllNeDVqNkRmSjNlc3NyVDVMSUdiT3YyczgtQzJDY1piMmhNUS1Bc214WEtoTmMwTDhIQzlGMDJoSnpNOUEySHY2djkzX3p0Z2EwVFhsTllpYkgwWk5DeXBKaU0wNkdUR1IyX0hsNmRNR1luR3dybVZCYm1sRjJaY1lTNzVGcm9qNFpNS09yTFp4NTExRmp6eUJuc2ZxOER5ZFh1WkpQcEFJRVNSS0FuVXp6U3FoVWl5dEE?oc=5)
+
+---
+
+### [Beyond the Itch: Nigeria’s Eczema Education Gap](https://news.google.com/rss/articles/CBMiigFBVV95cUxQaUpaa2s5b2N3Mi1FQU9JSk1MVzlLZ0p2cGl1eXFtV3huMmxVZW9pTGp1eFhCOGtMblYyc0FvallxOHdCcWQwV0x1QVdLUExTMHJ2V2ZJcUhCTm5SaFMxSUtXU2RpcDkweEFMME1KN21sOW5iUzdYTUtHMlg1U0haYlFJR3J4bUZkaUE?oc=5)
+
+2026-12-09
+
+Source: [Countercurrents.org](https://news.google.com/rss/articles/CBMiigFBVV95cUxQaUpaa2s5b2N3Mi1FQU9JSk1MVzlLZ0p2cGl1eXFtV3huMmxVZW9pTGp1eFhCOGtMblYyc0FvallxOHdCcWQwV0x1QVdLUExTMHJ2V2ZJcUhCTm5SaFMxSUtXU2RpcDkweEFMME1KN21sOW5iUzdYTUtHMlg1U0haYlFJR3J4bUZkaUE?oc=5)
+
+---
+
+### [Talawar Raises $283.4 Million For Eczema Drug Trials Ahead Of Planned Nasdaq Debut - Pulse 2.0](https://news.google.com/rss/articles/CBMiowFBVV95cUxQczFtTE5sU2gzLUhIVGRPMElQZTM4ZERGREJmcG9HaW94Y1Fndi1jakZ0cjNsemFNcHAxbHVwWUVfalg2Q1VPZXNQTVplbkttdlR3Tk8wVjdFWHNXSGlnaDR6VXpXZXNpbU1ybWhnVl90dEJkcVNnVkQ5TGFQTzEwZWJfV1VrSWd3aDZEOERtYko5QjdfVmtlUFhkWXNESUxyZUp3?oc=5)
+
+2026-12-09
+
+Source: [Pulse 2.0](https://news.google.com/rss/articles/CBMiowFBVV95cUxQczFtTE5sU2gzLUhIVGRPMElQZTM4ZERGREJmcG9HaW94Y1Fndi1jakZ0cjNsemFNcHAxbHVwWUVfalg2Q1VPZXNQTVplbkttdlR3Tk8wVjdFWHNXSGlnaDR6VXpXZXNpbU1ybWhnVl90dEJkcVNnVkQ5TGFQTzEwZWJfV1VrSWd3aDZEOERtYko5QjdfVmtlUFhkWXNESUxyZUp3?oc=5)
+
+---
+
+### [Atopic Dermatitis Risk Rises With Early-Life Respiratory Infections - Physicians Weekly](https://news.google.com/rss/articles/CBMiqAFBVV95cUxObElsRllnaHNNMTdTZjNVcVlxRGdtdm9qQVZHd1dmdEpOdDVVdkg3bEoydHFEMmFjRzFmVWpHbXBWcnUwT2dIZnMyNjI1VDlYSnZpaFFEQjFTcWhVcm1pT3NLbUpDbXJTQVcxLWxQbV85RDZQQW9BSFJhV0ZlTlF3TTZ0ek5wb2JjWGFvVmlPeGJLdHM5YkVaVjJvbkNaWG5tcXBYRW5pOGk?oc=5)
+
+2026-12-09
+
+Source: [Physicians Weekly](https://news.google.com/rss/articles/CBMiqAFBVV95cUxObElsRllnaHNNMTdTZjNVcVlxRGdtdm9qQVZHd1dmdEpOdDVVdkg3bEoydHFEMmFjRzFmVWpHbXBWcnUwT2dIZnMyNjI1VDlYSnZpaFFEQjFTcWhVcm1pT3NLbUpDbXJTQVcxLWxQbV85RDZQQW9BSFJhV0ZlTlF3TTZ0ek5wb2JjWGFvVmlPeGJLdHM5YkVaVjJvbkNaWG5tcXBYRW5pOGk?oc=5)
+
+---
+
+### [Adults With Hand Eczema Unresponsive to Topical Steroids Report the Greatest Quality-of-Life Burden](https://news.google.com/rss/articles/CBMiigFBVV95cUxOb0VOVUR4emd4cTFUVHIxTUNhZXJlRFFJNGp4dUhpdXVFZDNPeXFCWXVEdV9NRElMYm1fS1JiV0JHa25uZnFTTWN0MkVxUTA3YklQMl90bWxBVjZjNmRYWFp3YW1Eb29tdkRuYWVDQ2hnT1phUlNHcVBDRW1FVU5ObkpqX1NabnhOenc?oc=5)
+
+2026-12-08
+
+Source: [Wisevoter](https://news.google.com/rss/articles/CBMiigFBVV95cUxOb0VOVUR4emd4cTFUVHIxTUNhZXJlRFFJNGp4dUhpdXVFZDNPeXFCWXVEdV9NRElMYm1fS1JiV0JHa25uZnFTTWN0MkVxUTA3YklQMl90bWxBVjZjNmRYWFp3YW1Eb29tdkRuYWVDQ2hnT1phUlNHcVBDRW1FVU5ObkpqX1NabnhOenc?oc=5)
+
+---
+
+### [Institutional Innovations: Atopic Dermatitis Care Team Innovations in 2026](https://news.google.com/rss/articles/CBMioAFBVV95cUxOM0NyUTJ3dzRScGRLUEQzS3p1NkkwOTdBMzVuT0FOYVNITnZsa1pLVU9jZWR3Qmh1WUVlTUhoVVhFWnlkaTJpa3VfMUREOXVwRlFRcFlpMnpwM2tWQWlBSzVrTW5uaVRlOHcyQlRaaWJ6X3JJVmpGWlF0NjNsSzhJMzhIZndvZUhuYWV2VnBISllHTnB6RXZlSmdWd2pfQnli?oc=5)
+
+2026-12-08
+
+Source: [AJMC](https://news.google.com/rss/articles/CBMioAFBVV95cUxOM0NyUTJ3dzRScGRLUEQzS3p1NkkwOTdBMzVuT0FOYVNITnZsa1pLVU9jZWR3Qmh1WUVlTUhoVVhFWnlkaTJpa3VfMUREOXVwRlFRcFlpMnpwM2tWQWlBSzVrTW5uaVRlOHcyQlRaaWJ6X3JJVmpGWlF0NjNsSzhJMzhIZndvZUhuYWV2VnBISllHTnB6RXZlSmdWd2pfQnli?oc=5)
+
+---
 
 ### [Chronic Hand Eczema Burden Peaks With Poor Topical Steroid Response](https://news.google.com/rss/articles/CBMimAFBVV95cUxNTU5ucm5kdnY4S1lwMUxDUmhuclgzcEdMVUpXZjBySnE3em9Hek0xZG5CQ0JVREFBRkI2OVhrdmh3eUZ0Um84TGFrZ0RVNVEzY0V2QVpGMDREQ19rSlBRWEkydVZwam5hdTUwWk04RnFfWnR4bnBBeFJLYnh2LUY4S3pfbzBPRV9fX2tMQnVaZ1Q5cGVhcks5aQ?oc=5)
 

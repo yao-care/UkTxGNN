@@ -3,9 +3,9 @@ layout: default
 title: "dermatitis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about dermatitis. 9 articles, 7 related drugs."
+description: "Health news about dermatitis. 11 articles, 7 related drugs."
 permalink: /news/dermatitis/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # dermatitis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about dermatitis?">
-<strong>dermatitis</strong> currently has <strong>9 news articles</strong> and 7 related drugs.
+<strong>dermatitis</strong> currently has <strong>11 news articles</strong> and 7 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,23 @@ This page brings together the latest health news about “dermatitis” and list
 </ul>
 </div>
 
-## Related News (9)
+## Related News (11)
+
+### [Atopic Dermatitis Risk Rises With Early-Life Respiratory Infections - Physicians Weekly](https://news.google.com/rss/articles/CBMiqAFBVV95cUxObElsRllnaHNNMTdTZjNVcVlxRGdtdm9qQVZHd1dmdEpOdDVVdkg3bEoydHFEMmFjRzFmVWpHbXBWcnUwT2dIZnMyNjI1VDlYSnZpaFFEQjFTcWhVcm1pT3NLbUpDbXJTQVcxLWxQbV85RDZQQW9BSFJhV0ZlTlF3TTZ0ek5wb2JjWGFvVmlPeGJLdHM5YkVaVjJvbkNaWG5tcXBYRW5pOGk?oc=5)
+
+2026-12-09
+
+Source: [Physicians Weekly](https://news.google.com/rss/articles/CBMiqAFBVV95cUxObElsRllnaHNNMTdTZjNVcVlxRGdtdm9qQVZHd1dmdEpOdDVVdkg3bEoydHFEMmFjRzFmVWpHbXBWcnUwT2dIZnMyNjI1VDlYSnZpaFFEQjFTcWhVcm1pT3NLbUpDbXJTQVcxLWxQbV85RDZQQW9BSFJhV0ZlTlF3TTZ0ek5wb2JjWGFvVmlPeGJLdHM5YkVaVjJvbkNaWG5tcXBYRW5pOGk?oc=5)
+
+---
+
+### [Institutional Innovations: Atopic Dermatitis Care Team Innovations in 2026](https://news.google.com/rss/articles/CBMioAFBVV95cUxOM0NyUTJ3dzRScGRLUEQzS3p1NkkwOTdBMzVuT0FOYVNITnZsa1pLVU9jZWR3Qmh1WUVlTUhoVVhFWnlkaTJpa3VfMUREOXVwRlFRcFlpMnpwM2tWQWlBSzVrTW5uaVRlOHcyQlRaaWJ6X3JJVmpGWlF0NjNsSzhJMzhIZndvZUhuYWV2VnBISllHTnB6RXZlSmdWd2pfQnli?oc=5)
+
+2026-12-08
+
+Source: [AJMC](https://news.google.com/rss/articles/CBMioAFBVV95cUxOM0NyUTJ3dzRScGRLUEQzS3p1NkkwOTdBMzVuT0FOYVNITnZsa1pLVU9jZWR3Qmh1WUVlTUhoVVhFWnlkaTJpa3VfMUREOXVwRlFRcFlpMnpwM2tWQWlBSzVrTW5uaVRlOHcyQlRaaWJ6X3JJVmpGWlF0NjNsSzhJMzhIZndvZUhuYWV2VnBISllHTnB6RXZlSmdWd2pfQnli?oc=5)
+
+---
 
 ### [Atopic Dermatitis Can Reach Symptom '0' With Active Treatment](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUlpkcjQ2cmhrcUphOWhnaGRhSXZBajN2cnItTXQzLTBnVng2TDRyTnY0anJmSEJOZDNza1J1OVZyLWR2eTdGRmEwYXQ5M1Zld010bkFtR2J1eTR4aXhxLXZ0dWZBTy1fTTFIcklrV3c3aHRNeDlGQzNuNUJvQnhzbFc5cWM3cDE2?oc=5)
 

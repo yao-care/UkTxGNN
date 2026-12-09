@@ -3,9 +3,9 @@ layout: default
 title: "kidney disease (impaired renal function disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about kidney disease (impaired renal function disease). 9 articles, 1 related drugs."
+description: "Health news about kidney disease (impaired renal function disease). 10 articles, 1 related drugs."
 permalink: /news/impaired-renal-function-disease/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # kidney disease (impaired renal function disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about kidney disease (impaired renal function disease)?">
-<strong>kidney disease (impaired renal function disease)</strong> currently has <strong>9 news articles</strong> and 1 related drugs.
+<strong>kidney disease (impaired renal function disease)</strong> currently has <strong>10 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “kidney disease” and 
 </ul>
 </div>
 
-## Related News (9)
+## Related News (10)
+
+### [AI kidney disease models show 99-100% accuracy on benchmarks, 72-95% on hospital data](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOd2liakVLYkZTeGxrWXhBTTcyWUFFRkFnZUEwVGdSa0dwaXdpYjVMVmR4c1FaZlcwOWNkbkpXdGxjOVRNRFEteE9ORWpJS1RpckFCTnZ2VHJtWU1uOUVRMnFjLWVnbWkxRDFZSzlsWjNUaTQwRG9VcHVZTS1NbUFLMEtBdVVzOGstcWowQXBMdXBOVnJRQjlXSThtS0VHZG1keEpkdWZYY2VvbXM?oc=5)
+
+2026-12-09
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOd2liakVLYkZTeGxrWXhBTTcyWUFFRkFnZUEwVGdSa0dwaXdpYjVMVmR4c1FaZlcwOWNkbkpXdGxjOVRNRFEteE9ORWpJS1RpckFCTnZ2VHJtWU1uOUVRMnFjLWVnbWkxRDFZSzlsWjNUaTQwRG9VcHVZTS1NbUFLMEtBdVVzOGstcWowQXBMdXBOVnJRQjlXSThtS0VHZG1keEpkdWZYY2VvbXM?oc=5)
+
+---
 
 ### [Evaluation and Management of Chronic Kidney Disease at the Primary Care Level in Kuwait: Experts’ Perspectives](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOM0ZaSHQ2dGpJbDlpTjA2UFNvLXNVZWpQT0l6c3AzemdWY2hpUEg3Y1JLM3Q5RUpQaE9NZkdrb2wtOUVQeEJkWmRyT1U5YWJISF9QamRnNGhhTnRxTUdqbDZra2xNbFNhY09jSVlHZGcxdzVRS0w1MU9MMVVFZ0k2MmpzRXpyeGtwSFhOcDNTTjMzYXVHUjJIbzlLNHhiaVp4T3c2ZV9BWWpkbEJYYy04TFJLSS1RbXlWc0ZlZFN6aFVPbm1FdzNURExPOS1yN05FVk5tekdVbnNUZUdCY2tsSw?oc=5)
 

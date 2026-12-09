@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cetrorelix. 10 predicted indications."
 permalink: /news/cetrorelix/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Cetrorelix News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Cetrorelix?">
-<strong>Cetrorelix</strong> currently has <strong>5 news articles</strong>, with 10 predicted indications.
+<strong>Cetrorelix</strong> currently has <strong>6 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Cetrorelix with the latest h
 <p><a href="{{ '/drugs/cetrorelix/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [Scientists find potential early puberty trigger in cheap fragrances - Daily Mail](https://news.google.com/rss/articles/CBMinwFBVV95cUxPTFpsWHlzZGJ1eURZNG5WY3JkdDBrRHBDMEVVa1d3dTNNN3JVcmswRlpIcGE1dm0yZzhWR0JkNDJvRzdwMUxpMkVhMktRckROTXlNdkxhcjRlRXVmWjNoR3h4N3lKOW5NNTdvdXQ0a1drQU9FOGtlWUNSMlczRG5leWxGaEs4SkRIZXdrdGRKUnlDMGpmcFE2QllVT3h2aGM?oc=5)
+
+2026-12-08 <span class="news-indication-tag">early puberty</span>
+
+<span class="news-basis">Link: “early puberty” → predicted indication “centra precocious puberty 1” (L5)</span>
+
+Source: [Daily Mail](https://news.google.com/rss/articles/CBMinwFBVV95cUxPTFpsWHlzZGJ1eURZNG5WY3JkdDBrRHBDMEVVa1d3dTNNN3JVcmswRlpIcGE1dm0yZzhWR0JkNDJvRzdwMUxpMkVhMktRckROTXlNdkxhcjRlRXVmWjNoR3h4N3lKOW5NNTdvdXQ0a1drQU9FOGtlWUNSMlczRG5leWxGaEs4SkRIZXdrdGRKUnlDMGpmcFE2QllVT3h2aGM?oc=5)
+
+---
 
 ### [Growing up too soon: Are everyday soaps and perfumes triggering early puberty in girls?](https://news.google.com/rss/articles/CBMiogFBVV95cUxQT0Q1enQwSXlQSlp4N3NpT2hlanQ4bzN4MUZfVmhDS0dycVEtNnhub3VlRVY0dzZwaGxvd3gzRWxRemV3dkZjdjJlRUFzSDF5MmVmY0VTeUNUemZvWGlpalM3azlQcXNycjdKWXBBclBLbHZlQ19acUxicEtPdG9VRmpJb0VHdm9kMHEtQnNXWHlEaEE5a3J6bFI3R3QybFVDN1HSAacBQVVfeXFMTlFENVlKWHhsOWY3U3lFdklGcElTeC1SNGtTZnhXYXNUQzREVlVTTTljSDhROTdfT1NZVEhRdkVOWEloRm1EbUNDZlI5dGVfRHpUQy1iUjRLVmswZ0xreUZwY2FLcUh6Z05FNDg5QmowNDZ1Sk43NUl5dWZrdHJ4QU41YzlETW9zX05weUZLc25pZkI4enE1NU80ZjNJTEhxa1VSSUNSWjg?oc=5)
 

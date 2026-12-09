@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dienogest. 10 predicted indications."
 permalink: /news/dienogest/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Dienogest News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Dienogest?">
-<strong>Dienogest</strong> currently has <strong>3 news articles</strong>, with 10 predicted indications.
+<strong>Dienogest</strong> currently has <strong>5 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Dienogest with the latest he
 <p><a href="{{ '/drugs/dienogest/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (5)
+
+### [Early menopause symptoms may show up before cycle changes appear](https://news.google.com/rss/articles/CBMisgFBVV95cUxPYkU4dHNnU0hDYWFQekQ5OGdEV2FLUDMxN2tsU3hpY2t0aDE4Z1Q5WWV2amZXeXNqYW9iLWZaN0ViWFZYLUw2VGJxUmJnNVl5bFktQWpsSUQ0amdzak8xcDFSYkE3YWNVQndobG80ZVJBRzNKMElGWW9yUExHTy1fN0YtMFdlUVI0TVFNYTB1S1B6N2dPMDJJbnBTTGRQTm1OUl9RMkxyWVBqd2syejZkWmR3?oc=5)
+
+2026-12-09 <span class="news-indication-tag">early menopause</span>
+
+<span class="news-basis">Link: “early menopause” → predicted indication “primary ovarian failure” (L5)</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMisgFBVV95cUxPYkU4dHNnU0hDYWFQekQ5OGdEV2FLUDMxN2tsU3hpY2t0aDE4Z1Q5WWV2amZXeXNqYW9iLWZaN0ViWFZYLUw2VGJxUmJnNVl5bFktQWpsSUQ0amdzak8xcDFSYkE3YWNVQndobG80ZVJBRzNKMElGWW9yUExHTy1fN0YtMFdlUVI0TVFNYTB1S1B6N2dPMDJJbnBTTGRQTm1OUl9RMkxyWVBqd2syejZkWmR3?oc=5)
+
+---
+
+### [CT study finds higher epicardial fat in women with premature ovarian insufficiency](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOWkyUFpXb3Vua21nODA4OE9ZOGl3TlR3cWVhckkxYVZISEphbFBEUGxGLUVhZHFyUFYzWjliVnpUZ3lCV0hFbXRwRkxzdjVnRnV3OXk0elpyNW9UYmxoTFB5dHUwSEF1UVMtc1FzR2RRc2NMR0lZdlFxN3lOVGw3dl91WFlMYkZhOEsteUktV3hxeWlISmVEN3Y0SzRpRVdZOF9NOThDQkRoeXc?oc=5)
+
+2026-12-08 <span class="news-indication-tag">premature ovarian insufficiency</span>
+
+<span class="news-basis">Link: “premature ovarian insufficiency” → predicted indication “primary ovarian failure” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOWkyUFpXb3Vua21nODA4OE9ZOGl3TlR3cWVhckkxYVZISEphbFBEUGxGLUVhZHFyUFYzWjliVnpUZ3lCV0hFbXRwRkxzdjVnRnV3OXk0elpyNW9UYmxoTFB5dHUwSEF1UVMtc1FzR2RRc2NMR0lZdlFxN3lOVGw3dl91WFlMYkZhOEsteUktV3hxeWlISmVEN3Y0SzRpRVdZOF9NOThDQkRoeXc?oc=5)
+
+---
 
 ### [Mum, 34, forced into early menopause after 14-year chronic pain battle - Belfast Live](https://news.google.com/rss/articles/CBMilAFBVV95cUxPOC1zVnN1NnYzdEstNEVKUkFycDNOdUNzdnhLV0pUSFNHZFctTlJQOTJEWHk4T3Z6OXN4TGw3Yy11UE84aTFvcTFxRVBJUWFndDhrX2RBSUZwV3RNV2QwcTBuSlpOU21LZk5LMy1LQ3E1ZUZWczRQWjBwWlp5NGVOTGxsMDJfXzlpZVJ3cHpkU05NeF9T0gGaAUFVX3lxTE5Ka0NFWmdJTFJUMS04MzVaQWtOal9lMG5vNUxwS2U2YzR3dFowSXdMaWNyZjNWZ0xNalItUWVWQ1dwZmhUSEhyUE00UV9zcDh1ay04VEtCa3RycHZHT04wck5fUWZ1QzJ5d0N1dmRNOFd1Z1dkWVNDNXJfUk5IbE80R0Y4T2VKRXFERHh1VFgyamhsQjNSbEdJZUE?oc=5)
 
