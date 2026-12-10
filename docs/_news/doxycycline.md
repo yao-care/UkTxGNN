@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Doxycycline. 10 predicted indications."
 permalink: /news/doxycycline/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-10
 ---
 
 # Doxycycline News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Doxycycline?">
-<strong>Doxycycline</strong> currently has <strong>1 news articles</strong>, with 10 predicted indications.
+<strong>Doxycycline</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Doxycycline with the latest 
 <li>post-infectious syndrome</li>
 <li>infective urethral stricture</li>
 <li>Chagas cardiomyopathy</li>
-<li>infection-related hemolytic uremic syndrome</li>
+<li class="indication-matched">infection-related hemolytic uremic syndrome<span class="indication-tag">📰 haemolytic uraemic syndrome</span></li>
 <li>exposure keratitis</li>
 <li>chronic gingivitis</li>
 </ul></li>
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Doxycycline with the latest 
 <p><a href="{{ '/drugs/doxycycline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Egypt’s Ministry of Health and Population responds to the UKHSA report on STEC and haemolytic uraemic syndrome in travellers returning from Egypt - الهيئة العامة للاستعلامات](https://news.google.com/rss/articles/CBMilAJBVV95cUxPYm9UZDdWVzdocmc0eWtwYkNHaXhXTW4xWUFxR01NMFhGdnVKYVlyT2N2cEV6WGJ2S09nZEJPOGY3eWlINVRNQ3dtbld4U2pMOEVJeU9tZFloTHRjLXdQamd0Tmw3Q2NnRzFPOTNXSDRoMncxRXV5SXU2QUxGdWZKVTcxRUU4TmROUHI2WGYwY3pCVHdpUWFuc1VMb3c2a19QVVhRRnpQaVpoV1NtcXZiVF9hcHZNb0NRT2NQeVU5eUszcERjYTJtX1lvQ2JzeHpfSklDa3czWW1EcWVhQjhnX3VRUzRfaThSM2hmOUZoeGM4TjNVUmE5RE1qZ0p1ZTZ2dWMzdmZhdnhQT09NaXZ0eEJ5eC0?oc=5)
+
+2026-12-07 <span class="news-indication-tag">haemolytic uraemic syndrome</span>
+
+<span class="news-basis">Link: “haemolytic uraemic syndrome” → predicted indication “infection-related hemolytic uremic syndrome” (L5)</span>
+
+Source: [الهيئة العامة للاستعلامات](https://news.google.com/rss/articles/CBMilAJBVV95cUxPYm9UZDdWVzdocmc0eWtwYkNHaXhXTW4xWUFxR01NMFhGdnVKYVlyT2N2cEV6WGJ2S09nZEJPOGY3eWlINVRNQ3dtbld4U2pMOEVJeU9tZFloTHRjLXdQamd0Tmw3Q2NnRzFPOTNXSDRoMncxRXV5SXU2QUxGdWZKVTcxRUU4TmROUHI2WGYwY3pCVHdpUWFuc1VMb3c2a19QVVhRRnpQaVpoV1NtcXZiVF9hcHZNb0NRT2NQeVU5eUszcERjYTJtX1lvQ2JzeHpfSklDa3czWW1EcWVhQjhnX3VRUzRfaThSM2hmOUZoeGM4TjNVUmE5RE1qZ0p1ZTZ2dWMzdmZhdnhQT09NaXZ0eEJ5eC0?oc=5)
+
+---
 
 ### [What happened to the dentist who died of meningitis after a swimmer's ear diagnosis? - Attack of the Fanboy](https://news.google.com/rss/articles/CBMi_AFBVV95cUxOVFFyellfUnA3R1ZKZmxlSEE1TFpfSkR3TlJWR0h3SmFLa0xmN04zaTB4bXhaOERxOUY1eDYwRHNYSDlzM21NNURZelBYZm1XRzR0TzRRYnpJUjVmeVNOdTllLXI2U2NRZ0xiemFDVmNmNXNGRncwcG1iMGlvcjJKZXJyeU00M1pHUjZocGVXYk9ObGhHLW1GSUZBTnlRNDlrdk9renYwLTdsaFJtcEsyVldqVDh5YTQwMDg3LUJRdDhPZVRFRDdtbWpJSTlOWTNpdTJnaEFuMUpmWlZzMl80MUYzdk43b05CenlTRDgxV1BNUnVhTnhrc2tkRG8?oc=5)
 

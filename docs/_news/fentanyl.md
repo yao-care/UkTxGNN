@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fentanyl. 2 predicted indications."
 permalink: /news/fentanyl/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-10
 ---
 
 # Fentanyl News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Fentanyl?">
-<strong>Fentanyl</strong> currently has <strong>7 news articles</strong>, with 2 predicted indications.
+<strong>Fentanyl</strong> currently has <strong>8 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ This page combines the AI-predicted indications for Fentanyl with the latest hea
 <p><a href="{{ '/drugs/fentanyl/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (8)
+
+### [Tackling Mental Health, Hep C, and Fentanyl: Sen Bill Cassidy, MD](https://news.google.com/rss/articles/CBMikAFBVV95cUxQMGltaUw0YzMwTkI1dlY0Z1JLdWxfRTREazYtb0lNZmJBVnYxVVByVFZ3dk5UM3V3Y1JoX2UtNV9oSDBObHg4QXdKTTRMemZuSExvUml3cmt6MHJXSlRWNHdwLS1zQ0VycXRTNVkwUl9LR2xVeWlsTDd2aV9uY3pjR1o4UUlPZ2trX0NlZk41SkI?oc=5)
+
+2026-12-10 <span class="news-drug-tag">Fentanyl</span>
+
+<span class="news-basis">Link: “fentanyl” → the news mentions this drug</span>
+
+Source: [AJMC](https://news.google.com/rss/articles/CBMikAFBVV95cUxQMGltaUw0YzMwTkI1dlY0Z1JLdWxfRTREazYtb0lNZmJBVnYxVVByVFZ3dk5UM3V3Y1JoX2UtNV9oSDBObHg4QXdKTTRMemZuSExvUml3cmt6MHJXSlRWNHdwLS1zQ0VycXRTNVkwUl9LR2xVeWlsTDd2aV9uY3pjR1o4UUlPZ2trX0NlZk41SkI?oc=5)
+
+---
 
 ### [Mum with Tourette's battling to raise cash for life-changing watch after watching I Swear - Daily Record](https://news.google.com/rss/articles/CBMimwFBVV95cUxPcjJseUp4MGZiaERJUlF2cG5UQUZJc21Dbkg0RDAxWTRBODNLZHBoN0dkTjVGV2tldDd5Ny1EbjctWGZqMkZVQ3pxUHU2ZmdXRkNndmEwWnhzS210dG1rR0NuUGpKTWlpWUN3Z3hHM1RGTzQzT3I0SlhGRktaNkhwYnlmOW1EYm5WWUhKVUdab0NiR21EY0xHQWw2MNIBmwFBVV95cUxPcjJseUp4MGZiaERJUlF2cG5UQUZJc21Dbkg0RDAxWTRBODNLZHBoN0dkTjVGV2tldDd5Ny1EbjctWGZqMkZVQ3pxUHU2ZmdXRkNndmEwWnhzS210dG1rR0NuUGpKTWlpWUN3Z3hHM1RGTzQzT3I0SlhGRktaNkhwYnlmOW1EYm5WWUhKVUdab0NiR21EY0xHQWw2MA?oc=5)
 

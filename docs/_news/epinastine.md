@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Epinastine?">
-<strong>Epinastine</strong> currently has <strong>9 news articles</strong>, with 2 predicted indications.
+<strong>Epinastine</strong> currently has <strong>13 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,47 @@ This page combines the AI-predicted indications for Epinastine with the latest h
 <p><a href="{{ '/drugs/epinastine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (13)
+
+### [After Hives Study Results, Can Cue Biopharma (NASDAQ:CUE) Sustain Its 23% Surge?](https://news.google.com/rss/articles/CBMiswFBVV95cUxORzBsZEZ6eW5ndXVydU5Xekc3QWhnaHdiZFd5UXZDRVZLdzI5bFB4c0t4QUd0S3ZEMDBLUGQwQ2VpcjR0eWtTTlNnanBtcEMyQWk5LVlSTl9UQzNlN0lrR1A5TElMMmZsdWU1eW92MmMtSjRZaFRYRjlyY2xDeExlaW1fUVJ0UzJXeGxVZTcyZlF3YWRsUzRCU01reGhaRmpQQ3lsTFV1d3pqSDdpOVNxZkV1NA?oc=5)
+
+2026-12-10 <span class="news-indication-tag">hives</span>
+
+<span class="news-basis">Link: “hives” → predicted indication “allergic urticaria” (L5)</span>
+
+Source: [Kalkine](https://news.google.com/rss/articles/CBMiswFBVV95cUxORzBsZEZ6eW5ndXVydU5Xekc3QWhnaHdiZFd5UXZDRVZLdzI5bFB4c0t4QUd0S3ZEMDBLUGQwQ2VpcjR0eWtTTlNnanBtcEMyQWk5LVlSTl9UQzNlN0lrR1A5TElMMmZsdWU1eW92MmMtSjRZaFRYRjlyY2xDeExlaW1fUVJ0UzJXeGxVZTcyZlF3YWRsUzRCU01reGhaRmpQQ3lsTFV1d3pqSDdpOVNxZkV1NA?oc=5)
+
+---
+
+### [Four years pass since missing man Daniel Hives was last seen in Lancaster - Lancaster Guardian](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNalItNjgwRkR3d2p6Vm5RUC1taEY4V2UySUlGbTVKRlg4N3I3NWNxd2JzTVZDTG5ra195UVZub0F6Z3ZjajNKZTlaOEU5ZjVrd0h6VkZOOVFISW1reHV6NnJoVUFlNWp3UjdMOWFNRFViTWtXY0VQWWtRWjBkRU16R0xMalE4QWZVemM2cEdaaFdPU2MzQUxJbm43b1VhZHlJb0tDR3FLWHFhUkZPUndUaGdmMDVVbEM3SU1tQTAyUko?oc=5)
+
+2026-12-10 <span class="news-indication-tag">hives</span>
+
+<span class="news-basis">Link: “hives” → predicted indication “allergic urticaria” (L5)</span>
+
+Source: [Lancaster Guardian](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNalItNjgwRkR3d2p6Vm5RUC1taEY4V2UySUlGbTVKRlg4N3I3NWNxd2JzTVZDTG5ra195UVZub0F6Z3ZjajNKZTlaOEU5ZjVrd0h6VkZOOVFISW1reHV6NnJoVUFlNWp3UjdMOWFNRFViTWtXY0VQWWtRWjBkRU16R0xMalE4QWZVemM2cEdaaFdPU2MzQUxJbm43b1VhZHlJb0tDR3FLWHFhUkZPUndUaGdmMDVVbEM3SU1tQTAyUko?oc=5)
+
+---
+
+### [Margaret Hives Obituary (2026) - Derbyshire Times - Legacy | Obituary](https://news.google.com/rss/articles/CBMinAFBVV95cUxPOUtPd1c3OWRpT1MxY0I0Zkw3TWhaRzhDUFdkYnBXQUQzY09JT1A5V2NTWWtWd1U2c3pXSDVPNExueVFPSllhMHZzNGZWbFZHbGNkTE1FSHRkUzRsT2EwSmhybHhWcGNxakhYUDk2QVM4S1p3OV9TaVEyT3MwYzdaYkZiT1N5SU40bm5wcno0YnBkcDlJWUdSOWFqeWI?oc=5)
+
+2026-12-10 <span class="news-indication-tag">hives</span>
+
+<span class="news-basis">Link: “hives” → predicted indication “allergic urticaria” (L5)</span>
+
+Source: [Legacy | Obituary](https://news.google.com/rss/articles/CBMinAFBVV95cUxPOUtPd1c3OWRpT1MxY0I0Zkw3TWhaRzhDUFdkYnBXQUQzY09JT1A5V2NTWWtWd1U2c3pXSDVPNExueVFPSllhMHZzNGZWbFZHbGNkTE1FSHRkUzRsT2EwSmhybHhWcGNxakhYUDk2QVM4S1p3OV9TaVEyT3MwYzdaYkZiT1N5SU40bm5wcno0YnBkcDlJWUdSOWFqeWI?oc=5)
+
+---
+
+### [Brooklyn beekeepers found red honey in their hives in 2010, and tests later traced it to bees collecting syrup from a nearby cherry business - The Times of India](https://news.google.com/rss/articles/CBMitwJBVV95cUxPZ0IyeUV5R0FoNV9uVG1sdzZ0d1hjUHFOcHJRZ2h6bmQ5M04ycURtWThhODVIZU9IMFl2MUFzYWdzZVNuOTB6OExudUZYZks2TFlua3phRWczekFsNzA3NjEzX1ppbmJKOENiQjFyQktTZWF6V3lCMU80TmJ1Q3FKS0NpRWlXVTFaSEg4cjI1Wm5Kdy1TRVpYSmhxSmVjSUVBMlZLRXhpb1hSZFdLcDhIckhoMjNUUWtZbE83NFJTak5nVF9xNXJGajF0S3VpbUNXSmdSRldqNVBNdEVnM1NVSlFDNTczYzlvMmpQZHRyQndZUFBRWmJNZWk3SmUtLXpkNzJVTkZXcHFUUTVJR3lKSlZSZnZILXFPOGY2VWFNOXk0VFp2aHpzeENQWkhjakZkc2ZzRFhPNA?oc=5)
+
+2026-12-09 <span class="news-indication-tag">hives</span>
+
+<span class="news-basis">Link: “hives” → predicted indication “allergic urticaria” (L5)</span>
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMitwJBVV95cUxPZ0IyeUV5R0FoNV9uVG1sdzZ0d1hjUHFOcHJRZ2h6bmQ5M04ycURtWThhODVIZU9IMFl2MUFzYWdzZVNuOTB6OExudUZYZks2TFlua3phRWczekFsNzA3NjEzX1ppbmJKOENiQjFyQktTZWF6V3lCMU80TmJ1Q3FKS0NpRWlXVTFaSEg4cjI1Wm5Kdy1TRVpYSmhxSmVjSUVBMlZLRXhpb1hSZFdLcDhIckhoMjNUUWtZbE83NFJTak5nVF9xNXJGajF0S3VpbUNXSmdSRldqNVBNdEVnM1NVSlFDNTczYzlvMmpQZHRyQndZUFBRWmJNZWk3SmUtLXpkNzJVTkZXcHFUUTVJR3lKSlZSZnZILXFPOGY2VWFNOXk0VFp2aHpzeENQWkhjakZkc2ZzRFhPNA?oc=5)
+
+---
 
 ### [Red Eye Alert: Health Experts Warn Against Misdiagnosing Conjunctivitis as Apollo - Modern Ghana](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1SbUV1UTFKZTA2MHl6U2ZSS3ZjMkZNZ0VqYmlSdlBqY0E5WHREdzQyekNnRTBESWRGSkVCbElhTkhxWjRoSlprYlJ0VnJFeWVQV0NLWFhybHQwRVRLZ1lz0gFcQVVfeXFMUHkyRXUxWXpPRnZrTUlHQktMdXJMSzhuTFRJVVVPck1sTTlZeXFnem03Q0N3SnJNOFhLRkRQMWFGRjFKVnd1OUZMZGg1QzVkUkROZ1R3eEhfLWl3dFU?oc=5)
 

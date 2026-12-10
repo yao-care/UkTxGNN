@@ -100,12 +100,12 @@
     {
       "url": "/news/alfuzosin/",
       "title": "Alfuzosin News",
-      "count": 7
+      "count": 11
     },
     {
       "url": "/news/allergic-urticaria/",
       "title": "hives (allergic urticaria) News",
-      "count": 7
+      "count": 11
     }
   ],
   "/drugs/alitretinoin/": [
@@ -130,6 +130,18 @@
       "url": "/news/gout/",
       "title": "gout News",
       "count": 3
+    }
+  ],
+  "/drugs/alprostadil/": [
+    {
+      "url": "/news/alprostadil/",
+      "title": "Alprostadil News",
+      "count": 1
+    },
+    {
+      "url": "/news/heart-septal-defect/",
+      "title": "hole in the heart (heart septal defect) News",
+      "count": 1
     }
   ],
   "/drugs/amifampridine/": [
@@ -165,12 +177,17 @@
     {
       "url": "/news/aminophylline/",
       "title": "Aminophylline News",
-      "count": 16
+      "count": 17
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "migraine (migraine disorder) News",
       "count": 16
+    },
+    {
+      "url": "/news/hyperthyroidism/",
+      "title": "hyperthyroidism News",
+      "count": 1
     }
   ],
   "/drugs/amiodarone/": [
@@ -308,22 +325,22 @@
     {
       "url": "/news/artemether/",
       "title": "Artemether News",
-      "count": 5
+      "count": 8
     },
     {
       "url": "/news/angioedema/",
       "title": "angioedema News",
-      "count": 3
+      "count": 6
+    },
+    {
+      "url": "/news/hereditary-angioedema/",
+      "title": "hereditary angioedema News",
+      "count": 2
     },
     {
       "url": "/news/conjunctivitis/",
       "title": "conjunctivitis News",
       "count": 2
-    },
-    {
-      "url": "/news/hereditary-angioedema/",
-      "title": "hereditary angioedema News",
-      "count": 1
     }
   ],
   "/drugs/atazanavir/": [
@@ -444,6 +461,11 @@
     {
       "url": "/news/bacitracin/",
       "title": "Bacitracin News",
+      "count": 2
+    },
+    {
+      "url": "/news/infection-related-hemolytic-uremic-syndrome/",
+      "title": "haemolytic uraemic syndrome (infection-related hemolytic uremic syndrome) News",
       "count": 1
     },
     {
@@ -492,17 +514,17 @@
     {
       "url": "/news/bimatoprost/",
       "title": "Bimatoprost News",
-      "count": 42
+      "count": 47
+    },
+    {
+      "url": "/news/alopecia/",
+      "title": "hair loss (alopecia) News",
+      "count": 19
     },
     {
       "url": "/news/hypertension/",
       "title": "high blood pressure (hypertension) News",
       "count": 18
-    },
-    {
-      "url": "/news/alopecia/",
-      "title": "hair loss (alopecia) News",
-      "count": 14
     },
     {
       "url": "/news/glaucoma/",
@@ -1028,12 +1050,12 @@
     {
       "url": "/news/codeine/",
       "title": "Codeine News",
-      "count": 7
+      "count": 11
     },
     {
       "url": "/news/allergic-urticaria/",
       "title": "hives (allergic urticaria) News",
-      "count": 7
+      "count": 11
     }
   ],
   "/drugs/colchicine/": [
@@ -1052,12 +1074,12 @@
     {
       "url": "/news/cyclizine/",
       "title": "Cyclizine News",
-      "count": 7
+      "count": 11
     },
     {
       "url": "/news/allergic-urticaria/",
       "title": "hives (allergic urticaria) News",
-      "count": 7
+      "count": 11
     }
   ],
   "/drugs/cyclopentolate/": [
@@ -1222,12 +1244,12 @@
     {
       "url": "/news/degarelix/",
       "title": "Degarelix News",
-      "count": 13
+      "count": 17
     },
     {
       "url": "/news/allergic-urticaria/",
       "title": "hives (allergic urticaria) News",
-      "count": 7
+      "count": 11
     },
     {
       "url": "/news/centra-precocious-puberty-1/",
@@ -1336,12 +1358,12 @@
     {
       "url": "/news/diazoxide/",
       "title": "Diazoxide News",
-      "count": 14
+      "count": 19
     },
     {
       "url": "/news/alopecia/",
       "title": "hair loss (alopecia) News",
-      "count": 14
+      "count": 19
     }
   ],
   "/drugs/didanosine/": [
@@ -1377,24 +1399,24 @@
     {
       "url": "/news/dihydrocodeine/",
       "title": "Dihydrocodeine News",
-      "count": 7
+      "count": 11
     },
     {
       "url": "/news/allergic-urticaria/",
       "title": "hives (allergic urticaria) News",
-      "count": 7
+      "count": 11
     }
   ],
   "/drugs/dihydrotachysterol/": [
     {
       "url": "/news/dihydrotachysterol/",
       "title": "Dihydrotachysterol News",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/impaired-renal-function-disease/",
       "title": "kidney disease (impaired renal function disease) News",
-      "count": 10
+      "count": 11
     }
   ],
   "/drugs/diltiazem/": [
@@ -1408,12 +1430,12 @@
     {
       "url": "/news/dimenhydrinate/",
       "title": "Dimenhydrinate News",
-      "count": 7
+      "count": 11
     },
     {
       "url": "/news/allergic-urticaria/",
       "title": "hives (allergic urticaria) News",
-      "count": 7
+      "count": 11
     }
   ],
   "/drugs/diphenhydramine/": [
@@ -1476,18 +1498,23 @@
     {
       "url": "/news/dorzolamide/",
       "title": "Dorzolamide News",
-      "count": 14
+      "count": 19
     },
     {
       "url": "/news/alopecia/",
       "title": "hair loss (alopecia) News",
-      "count": 14
+      "count": 19
     }
   ],
   "/drugs/doxycycline/": [
     {
       "url": "/news/doxycycline/",
       "title": "Doxycycline News",
+      "count": 2
+    },
+    {
+      "url": "/news/infection-related-hemolytic-uremic-syndrome/",
+      "title": "haemolytic uraemic syndrome (infection-related hemolytic uremic syndrome) News",
       "count": 1
     },
     {
@@ -1500,12 +1527,12 @@
     {
       "url": "/news/dronedarone/",
       "title": "Dronedarone News",
-      "count": 23
+      "count": 26
     },
     {
       "url": "/news/stroke/",
       "title": "stroke News",
-      "count": 22
+      "count": 25
     },
     {
       "url": "/news/atrial-fibrillation/",
@@ -1568,24 +1595,34 @@
     {
       "url": "/news/entecavir/",
       "title": "Entecavir News",
-      "count": 4
+      "count": 9
     },
     {
       "url": "/news/hepatitis-c-virus-infection/",
       "title": "hepatitis C (hepatitis c virus infection) News",
-      "count": 4
+      "count": 7
+    },
+    {
+      "url": "/news/hepatitis-e-virus-infection/",
+      "title": "hepatitis E (hepatitis e virus infection) News",
+      "count": 1
+    },
+    {
+      "url": "/news/hepatitis-a-virus-infection/",
+      "title": "hepatitis A (hepatitis a virus infection) News",
+      "count": 1
     }
   ],
   "/drugs/epinastine/": [
     {
       "url": "/news/epinastine/",
       "title": "Epinastine News",
-      "count": 9
+      "count": 13
     },
     {
       "url": "/news/allergic-urticaria/",
       "title": "hives (allergic urticaria) News",
-      "count": 7
+      "count": 11
     },
     {
       "url": "/news/conjunctivitis/",
@@ -1806,7 +1843,7 @@
     {
       "url": "/news/fentanyl/",
       "title": "Fentanyl News",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -1977,7 +2014,12 @@
     {
       "url": "/news/granisetron/",
       "title": "Granisetron News",
-      "count": 21
+      "count": 28
+    },
+    {
+      "url": "/news/allergic-urticaria/",
+      "title": "hives (allergic urticaria) News",
+      "count": 11
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -1985,14 +2027,9 @@
       "count": 7
     },
     {
-      "url": "/news/allergic-urticaria/",
-      "title": "hives (allergic urticaria) News",
-      "count": 7
-    },
-    {
       "url": "/news/angioedema/",
       "title": "angioedema News",
-      "count": 3
+      "count": 6
     },
     {
       "url": "/news/conjunctivitis/",
@@ -2026,12 +2063,12 @@
     {
       "url": "/news/hydromorphone/",
       "title": "Hydromorphone News",
-      "count": 8
+      "count": 12
     },
     {
       "url": "/news/allergic-urticaria/",
       "title": "hives (allergic urticaria) News",
-      "count": 7
+      "count": 11
     },
     {
       "url": "/news/pharyngitis/",
@@ -2205,6 +2242,18 @@
     {
       "url": "/news/bile-duct-neoplasm/",
       "title": "cholangiocarcinoma (bile duct neoplasm) News",
+      "count": 1
+    }
+  ],
+  "/drugs/lamivudine/": [
+    {
+      "url": "/news/lamivudine/",
+      "title": "Lamivudine News",
+      "count": 1
+    },
+    {
+      "url": "/news/hepatitis-b/",
+      "title": "hepatitis b (hepatitis B) News",
       "count": 1
     }
   ],
@@ -2405,12 +2454,12 @@
     {
       "url": "/news/meclizine/",
       "title": "Meclizine News",
-      "count": 11
+      "count": 15
     },
     {
       "url": "/news/allergic-urticaria/",
       "title": "hives (allergic urticaria) News",
-      "count": 7
+      "count": 11
     },
     {
       "url": "/news/common-cold/",
@@ -2619,17 +2668,17 @@
     {
       "url": "/news/minoxidil/",
       "title": "Minoxidil News",
-      "count": 33
+      "count": 38
+    },
+    {
+      "url": "/news/alopecia/",
+      "title": "hair loss (alopecia) News",
+      "count": 19
     },
     {
       "url": "/news/hypertension/",
       "title": "high blood pressure (hypertension) News",
       "count": 18
-    },
-    {
-      "url": "/news/alopecia/",
-      "title": "hair loss (alopecia) News",
-      "count": 14
     },
     {
       "url": "/news/pulmonary-arterial-hypertension/",
@@ -2689,12 +2738,12 @@
     {
       "url": "/news/moxonidine/",
       "title": "Moxonidine News",
-      "count": 14
+      "count": 19
     },
     {
       "url": "/news/alopecia/",
       "title": "hair loss (alopecia) News",
-      "count": 14
+      "count": 19
     }
   ],
   "/drugs/nabilone/": [
@@ -2730,12 +2779,12 @@
     {
       "url": "/news/naphazoline/",
       "title": "Naphazoline News",
-      "count": 14
+      "count": 19
     },
     {
       "url": "/news/alopecia/",
       "title": "hair loss (alopecia) News",
-      "count": 14
+      "count": 19
     }
   ],
   "/drugs/nebivolol/": [
@@ -2812,12 +2861,12 @@
     {
       "url": "/news/nicorandil/",
       "title": "Nicorandil News",
-      "count": 26
+      "count": 31
     },
     {
       "url": "/news/alopecia/",
       "title": "hair loss (alopecia) News",
-      "count": 14
+      "count": 19
     },
     {
       "url": "/news/osteoarthritis/",
@@ -2835,6 +2884,18 @@
       "url": "/news/leukaemia/",
       "title": "leukemia (leukaemia) News",
       "count": 16
+    }
+  ],
+  "/drugs/nimodipine/": [
+    {
+      "url": "/news/nimodipine/",
+      "title": "Nimodipine News",
+      "count": 1
+    },
+    {
+      "url": "/news/homozygous-familial-hypercholesterolemia/",
+      "title": "homozygous familial hypercholesterolemia News",
+      "count": 1
     }
   ],
   "/drugs/nisoldipine/": [
@@ -2950,17 +3011,17 @@
     {
       "url": "/news/olmesartan/",
       "title": "Olmesartan News",
-      "count": 30
+      "count": 35
+    },
+    {
+      "url": "/news/alopecia/",
+      "title": "hair loss (alopecia) News",
+      "count": 19
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "migraine (migraine disorder) News",
       "count": 16
-    },
-    {
-      "url": "/news/alopecia/",
-      "title": "hair loss (alopecia) News",
-      "count": 14
     }
   ],
   "/drugs/omalizumab/": [
@@ -3304,7 +3365,7 @@
     {
       "url": "/news/prasugrel/",
       "title": "Prasugrel News",
-      "count": 21
+      "count": 22
     },
     {
       "url": "/news/migraine-disorder/",
@@ -3315,6 +3376,11 @@
       "url": "/news/leprosy/",
       "title": "leprosy News",
       "count": 3
+    },
+    {
+      "url": "/news/homozygous-familial-hypercholesterolemia/",
+      "title": "homozygous familial hypercholesterolemia News",
+      "count": 1
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -3465,6 +3531,18 @@
       "count": 2
     }
   ],
+  "/drugs/prucalopride/": [
+    {
+      "url": "/news/prucalopride/",
+      "title": "Prucalopride News",
+      "count": 1
+    },
+    {
+      "url": "/news/homozygous-familial-hypercholesterolemia/",
+      "title": "homozygous familial hypercholesterolemia News",
+      "count": 1
+    }
+  ],
   "/drugs/pyrazinamide/": [
     {
       "url": "/news/pyrazinamide/",
@@ -3561,17 +3639,17 @@
     {
       "url": "/news/ribavirin/",
       "title": "Ribavirin News",
-      "count": 6
+      "count": 12
     },
     {
       "url": "/news/hepatitis-c/",
       "title": "hepatitis c (hepatitis C) News",
-      "count": 6
+      "count": 12
     },
     {
       "url": "/news/hepatitis-c-virus-infection/",
       "title": "hepatitis C (hepatitis c virus infection) News",
-      "count": 4
+      "count": 7
     }
   ],
   "/drugs/rifabutin/": [
@@ -3791,7 +3869,7 @@
     {
       "url": "/news/sulfapyridine/",
       "title": "Sulfapyridine News",
-      "count": 36
+      "count": 39
     },
     {
       "url": "/news/eczema/",
@@ -3804,9 +3882,14 @@
       "count": 12
     },
     {
+      "url": "/news/hemoglobinuria/",
+      "title": "hemoglobinuria News",
+      "count": 2
+    },
+    {
       "url": "/news/hereditary-angioedema/",
       "title": "hereditary angioedema News",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/sulfasalazine/": [
@@ -3876,12 +3959,12 @@
     {
       "url": "/news/tamsulosin/",
       "title": "Tamsulosin News",
-      "count": 14
+      "count": 19
     },
     {
       "url": "/news/alopecia/",
       "title": "hair loss (alopecia) News",
-      "count": 14
+      "count": 19
     }
   ],
   "/drugs/tapentadol/": [
@@ -3900,12 +3983,12 @@
     {
       "url": "/news/telbivudine/",
       "title": "Telbivudine News",
-      "count": 4
+      "count": 7
     },
     {
       "url": "/news/hepatitis-c-virus-infection/",
       "title": "hepatitis C (hepatitis c virus infection) News",
-      "count": 4
+      "count": 7
     }
   ],
   "/drugs/telithromycin/": [
@@ -3942,33 +4025,45 @@
       "count": 1
     }
   ],
+  "/drugs/tenofovir/": [
+    {
+      "url": "/news/tenofovir/",
+      "title": "Tenofovir News",
+      "count": 1
+    },
+    {
+      "url": "/news/hepatitis-b/",
+      "title": "hepatitis b (hepatitis B) News",
+      "count": 1
+    }
+  ],
   "/drugs/tenoxicam/": [
     {
       "url": "/news/tenoxicam/",
       "title": "Tenoxicam News",
-      "count": 14
+      "count": 19
     },
     {
       "url": "/news/alopecia/",
       "title": "hair loss (alopecia) News",
-      "count": 14
+      "count": 19
     }
   ],
   "/drugs/terazosin/": [
     {
       "url": "/news/terazosin/",
       "title": "Terazosin News",
-      "count": 30
+      "count": 35
+    },
+    {
+      "url": "/news/alopecia/",
+      "title": "hair loss (alopecia) News",
+      "count": 19
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "migraine (migraine disorder) News",
       "count": 16
-    },
-    {
-      "url": "/news/alopecia/",
-      "title": "hair loss (alopecia) News",
-      "count": 14
     }
   ],
   "/drugs/tetracycline/": [
@@ -4082,6 +4177,11 @@
     {
       "url": "/news/tobramycin/",
       "title": "Tobramycin News",
+      "count": 2
+    },
+    {
+      "url": "/news/infection-related-hemolytic-uremic-syndrome/",
+      "title": "haemolytic uraemic syndrome (infection-related hemolytic uremic syndrome) News",
       "count": 1
     },
     {
@@ -4220,6 +4320,11 @@
     {
       "url": "/news/tyrosine/",
       "title": "Tyrosine News",
+      "count": 2
+    },
+    {
+      "url": "/news/hyperthyroidism/",
+      "title": "hyperthyroidism News",
       "count": 1
     }
   ],

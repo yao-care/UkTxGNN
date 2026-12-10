@@ -3,9 +3,9 @@ layout: default
 title: "stroke News"
 parent: Health News
 nav_exclude: true
-description: "Health news about stroke. 22 articles, 1 related drugs."
+description: "Health news about stroke. 25 articles, 1 related drugs."
 permalink: /news/stroke/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-10
 ---
 
 # stroke News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about stroke?">
-<strong>stroke</strong> currently has <strong>22 news articles</strong> and 1 related drugs.
+<strong>stroke</strong> currently has <strong>25 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,31 @@ This page brings together the latest health news about “stroke” and lists th
 </ul>
 </div>
 
-## Related News (22)
+## Related News (25)
+
+### [Eamonn Holmes death at 67 - doctor's stroke symptom warning to over-35s - Yorkshire Live](https://news.google.com/rss/articles/CBMilAFBVV95cUxQRDdhSGxVNl9hNEl3dXZqaXl0RTlpeDhKSlBJcE1Nc2QzbFN0V0oyWDJ2WXV1MnpyWk1US1VLdDhZMVdGbGNSMWs2dG1hU3M5cERTWkc2Ym1uTl9qbWdvc1hPbVF3dHVqT2h3SVNVTkttLUw3LWhxaVJVaXVCcG95aW9mcFhOQ05qSU5Nc24wWUJmaHRa0gGUAUFVX3lxTFBEN2FIbFU2X2E0SXd1dmppeXRFOWl4OEpKUElwTU1zZDNsU3RXSjJYMnZZdXUyenJaTVRLVUt0OFkxV0ZsY1IxazZ0bWFTczlwRFNaRzZibW5OX2ptZ29zWE9tUXd0dWpPaHdJU1VOS20tTDctaHFpUlVpdUJwb3lpb2ZwWE5DTmpJTk1zbjBZQmZodFo?oc=5)
+
+2026-12-10
+
+Source: [Yorkshire Live](https://news.google.com/rss/articles/CBMilAFBVV95cUxQRDdhSGxVNl9hNEl3dXZqaXl0RTlpeDhKSlBJcE1Nc2QzbFN0V0oyWDJ2WXV1MnpyWk1US1VLdDhZMVdGbGNSMWs2dG1hU3M5cERTWkc2Ym1uTl9qbWdvc1hPbVF3dHVqT2h3SVNVTkttLUw3LWhxaVJVaXVCcG95aW9mcFhOQ05qSU5Nc24wWUJmaHRa0gGUAUFVX3lxTFBEN2FIbFU2X2E0SXd1dmppeXRFOWl4OEpKUElwTU1zZDNsU3RXSjJYMnZZdXUyenJaTVRLVUt0OFkxV0ZsY1IxazZ0bWFTczlwRFNaRzZibW5OX2ptZ29zWE9tUXd0dWpPaHdJU1VOS20tTDctaHFpUlVpdUJwb3lpb2ZwWE5DTmpJTk1zbjBZQmZodFo?oc=5)
+
+---
+
+### [Stroke explained: warning signs, risk factors and prevention (WHO) - Head Topics](https://news.google.com/rss/articles/CBMinwFBVV95cUxNWTF3NXhfM2pHaXcxa3BtcTFGanhRNkl5WVJmTlplSUZtejF6SG5xRnFLd05BSTJwMUFZZVVHdWdWeXpBYm5VTndQVEJRZ3BiR3VHWXNWSVM4QlZDQXhRQWIzU0tTUExrRmlXdm91a0lhNTBPRXNwRS15WG5JSWV3ak1MczNvSjMxUDJVRnoxMEgtcVRFenZwWFlMbEZ1d3M?oc=5)
+
+2026-12-10
+
+Source: [Head Topics](https://news.google.com/rss/articles/CBMinwFBVV95cUxNWTF3NXhfM2pHaXcxa3BtcTFGanhRNkl5WVJmTlplSUZtejF6SG5xRnFLd05BSTJwMUFZZVVHdWdWeXpBYm5VTndQVEJRZ3BiR3VHWXNWSVM4QlZDQXhRQWIzU0tTUExrRmlXdm91a0lhNTBPRXNwRS15WG5JSWV3ak1MczNvSjMxUDJVRnoxMEgtcVRFenZwWFlMbEZ1d3M?oc=5)
+
+---
+
+### [Non-invasive brain stimulation therapy attempting to ‘break the stroke recovery plateau’ lands US$125,000 SVINnovation prize - NeuroNews International](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPdlFHV1l4OFNxOUpxaWJKY2hwLXpEN3VnZlZ4Z1h5OUxJaUZEeks0dXduc1VORms5TFJVMmVwbVNwclN1dkItb2F2eVRyVHJ2bzBJYmpzSFpQOVpYSzZmbVVid3ZLRVZ4T3VycGZXS2VBdWhPb0tlMnRaZEhNLUZuRklKeXFEdDluZkp1LXdscEJXWFV2ZHMtOVJGTkFTemVLcF9IYzlGMkJndUdic2QxTUJteFVFYmdxbXpoS3BLZ2VDMmF6T0ZQRjduWmhqTWhtSmpzbTh2MVhqdTJERDlHVnRtaXpmUlpCWjc3Qg?oc=5)
+
+2026-12-07
+
+Source: [NeuroNews International](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPdlFHV1l4OFNxOUpxaWJKY2hwLXpEN3VnZlZ4Z1h5OUxJaUZEeks0dXduc1VORms5TFJVMmVwbVNwclN1dkItb2F2eVRyVHJ2bzBJYmpzSFpQOVpYSzZmbVVid3ZLRVZ4T3VycGZXS2VBdWhPb0tlMnRaZEhNLUZuRklKeXFEdDluZkp1LXdscEJXWFV2ZHMtOVJGTkFTemVLcF9IYzlGMkJndUdic2QxTUJteFVFYmdxbXpoS3BLZ2VDMmF6T0ZQRjduWmhqTWhtSmpzbTh2MVhqdTJERDlHVnRtaXpmUlpCWjc3Qg?oc=5)
+
+---
 
 ### [Elon Musk’s father Errol hospitalized in Rome after suspected mini-stroke](https://news.google.com/rss/articles/CBMid0FVX3lxTFB1SkIxdm95SExMSXNxSmhCYWNmNUtPekxIUXo3cmV1NWJRU3lHbG5lbk1qT084RW1SM05LdnIxNC1xdkdhb3dPQzhDNkFWandPOXdFUy1kc0Jrckd4cVljSEpoZGp3NEZHQkMzRXpfNjlFaUhyZmFr?oc=5)
 

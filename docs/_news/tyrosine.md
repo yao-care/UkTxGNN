@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tyrosine. 10 predicted indications."
 permalink: /news/tyrosine/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-10
 ---
 
 # Tyrosine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Tyrosine?">
-<strong>Tyrosine</strong> currently has <strong>1 news articles</strong>, with 10 predicted indications.
+<strong>Tyrosine</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Tyrosine with the latest hea
 <li>cauda equina syndrome</li>
 <li>obsolete neurogenic bladder (disease)</li>
 <li>angle-closure glaucoma</li>
-<li>hyperthyroidism</li>
+<li class="indication-matched">hyperthyroidism<span class="indication-tag">📰 hyperthyroidism</span></li>
 <li>postural orthostatic tachycardia syndrome</li>
 <li>hyperthyroxinemia</li>
 <li>resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta</li>
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Tyrosine with the latest hea
 <p><a href="{{ '/drugs/tyrosine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [The goiter spread deep into the chest cavity after many years of hyperthyroidism.](https://news.google.com/rss/articles/CBMijAFBVV95cUxNN3JleHhDb3ZVU0dOZ2ZXVTlFVVdzRGVqZkZsd21SNVllNDdsanFCR3BjNlc2bDZhT283MlFqY19rUm9aa3M1ZFlaSlhDTUl3bUQzbFMybll5RFgyN3E5dUJ6XzJDdy1ZRkJKcjJ2UF9TRkxMM0VaQkp6UjJIYmYwMEJOZjQ1N0RhTmU4Nw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">hyperthyroidism</span>
+
+<span class="news-basis">Link: “hyperthyroidism” → predicted indication “hyperthyroidism” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxNN3JleHhDb3ZVU0dOZ2ZXVTlFVVdzRGVqZkZsd21SNVllNDdsanFCR3BjNlc2bDZhT283MlFqY19rUm9aa3M1ZFlaSlhDTUl3bUQzbFMybll5RFgyN3E5dUJ6XzJDdy1ZRkJKcjJ2UF9TRkxMM0VaQkp6UjJIYmYwMEJOZjQ1N0RhTmU4Nw?oc=5)
+
+---
 
 ### [Optimising Frontline Tyrosine Kinase Inhibitor Selection in Chronic Myeloid Leukaemia in Chronic Phase: An Expert Panel Consensus Using Patient Profile-Based Voting Methodology](https://news.google.com/rss/articles/CBMiugJBVV95cUxPbzA5a1FFalBjZkt6anE3RlFCeXNGZ0g4Y2doRU1CaFdyaHgtMHhKUk5JOUFadHd6UU05RmtEakhyb1JqNTAybFlJYWFmYmsxSmNEQXFYY2xKVTU4azdrM1c3VlZoWWJXTnJMbk1oSG9vOEEwYzlCbVlBd1RfckNrQ2lObmhmLWFqLUQzT19LSGZZTE5kQi1OVlp5Sl9reF9ITnNXLWNyYmx4V0oxVUNFZVRsQXV0b3p5REVBbE8yV2FWd3Z3Mk1VZTFqSGtFc2puS3NiZzU5VkJqN1lMdWF6ODhJUTNiSFo5RTd0RGtrMHFOSnlTa2IyZXpqZG10YXo4amVIQ043ZVNHSEdRaTdVemN6MndKYTY4d1h5aDZOUm1NbVQtQkxMMkFqbTBuLURRcmwxZE5jZnhmdw?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "hepatitis C (hepatitis c virus infection) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about hepatitis C (hepatitis c virus infection). 4 articles, 4 related drugs."
+description: "Health news about hepatitis C (hepatitis c virus infection). 7 articles, 4 related drugs."
 permalink: /news/hepatitis-c-virus-infection/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-10
 ---
 
 # hepatitis C (hepatitis c virus infection) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about hepatitis C (hepatitis c virus infection)?">
-<strong>hepatitis C (hepatitis c virus infection)</strong> currently has <strong>4 news articles</strong> and 4 related drugs.
+<strong>hepatitis C (hepatitis c virus infection)</strong> currently has <strong>7 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,31 @@ This page brings together the latest health news about “hepatitis C” and lis
 </ul>
 </div>
 
-## Related News (4)
+## Related News (7)
+
+### [His father died of hepatitis C. Four years later, its cure rate had reached 95%. How that loss shaped TIME - The Economic Times](https://news.google.com/rss/articles/CBMixgJBVV95cUxQdzl0amdQVnc3d25MSGk2VDQ0MFV6NnpzdDZOTUNoV29UV2pSd2dsLWhxQ2ZOU3hOQ1lzWHQ0MUtpN2tzc2RRb1FaWmI4N19iRXE4aF9xVkZscTE0LUxpM2Fmb01UdGJ6OURETjJKMDRZOHJjRm1ZeGJ6Z1pjWFNmbVVHYlFicklvUWxTaFJ1djJPd0VVRXAyWXJseHVpM3hOYmlZRHRjdTB1Wkg4V2FXWUwwdTFVRU11NVlYbzhXLXN0aTlHRm1qZ1o1NHRuVk1fU1BtMDZacnJmYXAxUW9fZEhra3V0WmQxYlZjMURkZEpVcnpuUUo5X3kzUk1OLV9kcUduUWVfSkpkQXVCZzVFS1pxUk4tZkNPRXVPVjA4MlZ4Yk9CTEZJOFpRVVZkSEtlYjRJZlR6RVh4VjktQS1teUlhLTZWd9IBywJBVV95cUxNcjNwYWEyRUI3WmF1UUdhOGtaX3VFbnB0VEo0Z1Q1YUJIRk04alFjNWFzazVkR3RlbTZzbzdGQ0hSWXo3MnZCOW9NRkVncnNXczUyYXNiak03QzVPdEMzRS1FRDhZVHN0MDdxREw2YW80Wmoyc05YY0V0dDZHZ0J3MW9XckUtc2h6WDNIcFZvWF9heHlEcTRJbGNjQWpxQTFSemhKX1YweG51OHBOb204X1o4aElIU203WnI4UjJLVjBUdVZQU25Vd1NhdTNUSmg2andGeGdxUFRjdFJPakZlbW1scUpTc1RDd2MxcFYyWmlfbXZFYnM1ZmFTMHNmNnAzUGlvLXB1SHo2bWc0V0lvWG9hQ2FvaUNDcFFIdWoyTnExVl8xZDl1MGFKVmtJbFhTUFlxajctUmlReEFkbnlkMmVCR2ZlY19ZQ3JN?oc=5)
+
+2026-12-10
+
+Source: [The Economic Times](https://news.google.com/rss/articles/CBMixgJBVV95cUxQdzl0amdQVnc3d25MSGk2VDQ0MFV6NnpzdDZOTUNoV29UV2pSd2dsLWhxQ2ZOU3hOQ1lzWHQ0MUtpN2tzc2RRb1FaWmI4N19iRXE4aF9xVkZscTE0LUxpM2Fmb01UdGJ6OURETjJKMDRZOHJjRm1ZeGJ6Z1pjWFNmbVVHYlFicklvUWxTaFJ1djJPd0VVRXAyWXJseHVpM3hOYmlZRHRjdTB1Wkg4V2FXWUwwdTFVRU11NVlYbzhXLXN0aTlHRm1qZ1o1NHRuVk1fU1BtMDZacnJmYXAxUW9fZEhra3V0WmQxYlZjMURkZEpVcnpuUUo5X3kzUk1OLV9kcUduUWVfSkpkQXVCZzVFS1pxUk4tZkNPRXVPVjA4MlZ4Yk9CTEZJOFpRVVZkSEtlYjRJZlR6RVh4VjktQS1teUlhLTZWd9IBywJBVV95cUxNcjNwYWEyRUI3WmF1UUdhOGtaX3VFbnB0VEo0Z1Q1YUJIRk04alFjNWFzazVkR3RlbTZzbzdGQ0hSWXo3MnZCOW9NRkVncnNXczUyYXNiak03QzVPdEMzRS1FRDhZVHN0MDdxREw2YW80Wmoyc05YY0V0dDZHZ0J3MW9XckUtc2h6WDNIcFZvWF9heHlEcTRJbGNjQWpxQTFSemhKX1YweG51OHBOb204X1o4aElIU203WnI4UjJLVjBUdVZQU25Vd1NhdTNUSmg2andGeGdxUFRjdFJPakZlbW1scUpTc1RDd2MxcFYyWmlfbXZFYnM1ZmFTMHNmNnAzUGlvLXB1SHo2bWc0V0lvWG9hQ2FvaUNDcFFIdWoyTnExVl8xZDl1MGFKVmtJbFhTUFlxajctUmlReEFkbnlkMmVCR2ZlY19ZQ3JN?oc=5)
+
+---
+
+### [Free hepatitis C screening camps held in Islamabad UCs - | Associated Press Of Pakistan](https://news.google.com/rss/articles/CBMikAFBVV95cUxOWElOVHY1NHRUX3hvVzduV0djWUZVVEtYLWs0OTd0X2kyQnB2SFhJQ2I2TFZSbTBHWm1KZnN6dm9lMDF3alkyc1FvYWg5QzZPcFJGYlVrZlpUWllaTEdBRmRDbHR6YkJxbWxwaFRsT1Z5RGJfd0wyWUZoWkFxbU1xYnc2VGFpUGsxUGs5X2hwVlk?oc=5)
+
+2026-12-10
+
+Source: [| Associated Press Of Pakistan](https://news.google.com/rss/articles/CBMikAFBVV95cUxOWElOVHY1NHRUX3hvVzduV0djWUZVVEtYLWs0OTd0X2kyQnB2SFhJQ2I2TFZSbTBHWm1KZnN6dm9lMDF3alkyc1FvYWg5QzZPcFJGYlVrZlpUWllaTEdBRmRDbHR6YkJxbWxwaFRsT1Z5RGJfd0wyWUZoWkFxbU1xYnc2VGFpUGsxUGs5X2hwVlk?oc=5)
+
+---
+
+### [KDCA, Gilead Sciences Korea sign agreement to support HIV and hepatitis C prevention and management](https://news.google.com/rss/articles/CBMibkFVX3lxTE9Id3FsSkFuT1ExR1M4Rkw3V0JMT0YxSU5hMXA5WHd4WVZFQ3pRYm9URHFqa1BwYklzeHVuWm5RTFFMQW9CeTY1VzZ2U1MyaXJsYWZDeEdua3g0dURjZjBNNlZLV1Y2ajFFcEV1M1Vn?oc=5)
+
+2026-12-10
+
+Source: [머니투데이](https://news.google.com/rss/articles/CBMibkFVX3lxTE9Id3FsSkFuT1ExR1M4Rkw3V0JMT0YxSU5hMXA5WHd4WVZFQ3pRYm9URHFqa1BwYklzeHVuWm5RTFFMQW9CeTY1VzZ2U1MyaXJsYWZDeEdua3g0dURjZjBNNlZLV1Y2ajFFcEV1M1Vn?oc=5)
+
+---
 
 ### [AJK launches workplace hepatitis C screening campaign; 117 Nobel Foam workers test negative](https://news.google.com/rss/articles/CBMimgFBVV95cUxOMDdrM2lEYmpET2dESDcydGZ6RG5OY216ZzNESm5zU0VzTC1zSWJySTFXMEp4WHlvdzdLR1BLUWlDV3lBakhjaHBUc1VXalMxNkpxeElXME5va3lZSE9GRjFrZm4xd0pUUHhsVmFtRURhOXBjdGhTUUg3N1Qxa2FKdFFrb2s5RXh3LUpKQkhobUNRcGg1ZVl5NFNR?oc=5)
 

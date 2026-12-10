@@ -3,9 +3,9 @@ layout: default
 title: "kidney disease (impaired renal function disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about kidney disease (impaired renal function disease). 10 articles, 1 related drugs."
+description: "Health news about kidney disease (impaired renal function disease). 11 articles, 1 related drugs."
 permalink: /news/impaired-renal-function-disease/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # kidney disease (impaired renal function disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about kidney disease (impaired renal function disease)?">
-<strong>kidney disease (impaired renal function disease)</strong> currently has <strong>10 news articles</strong> and 1 related drugs.
+<strong>kidney disease (impaired renal function disease)</strong> currently has <strong>11 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “kidney disease” and 
 </ul>
 </div>
 
-## Related News (10)
+## Related News (11)
 
 ### [AI kidney disease models show 99-100% accuracy on benchmarks, 72-95% on hospital data](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOd2liakVLYkZTeGxrWXhBTTcyWUFFRkFnZUEwVGdSa0dwaXdpYjVMVmR4c1FaZlcwOWNkbkpXdGxjOVRNRFEteE9ORWpJS1RpckFCTnZ2VHJtWU1uOUVRMnFjLWVnbWkxRDFZSzlsWjNUaTQwRG9VcHVZTS1NbUFLMEtBdVVzOGstcWowQXBMdXBOVnJRQjlXSThtS0VHZG1keEpkdWZYY2VvbXM?oc=5)
 
@@ -61,6 +61,14 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPM
 2026-12-05
 
 Source: [Canadian Healthcare Network](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZmhDRGNyUlhqdGVjWjU2cW9hRlJtSXNoanZERm1acGdpdjE4TkNkMUdRV3E2NDUwdHpWbVMzQ1BTVEdYLVdKS2lITVBUbXdoaXhTeXpTeEpla05lMEI1c3d3VzVHQ1BtSWFMeVRHMlVJOXZEZnR4TTY5MDF6YTZCM1p5UjZGV3l4Mk1qTVM5SnRMYlhyTkJ3bDgwbkNjWWFYc05KUzZfWGVpSk0?oc=5)
+
+---
+
+### [Can kidney disease trigger cardiac arrest? Doctors explain after Madan Mitra's death - Mathrubhumi English](https://news.google.com/rss/articles/CBMirAFBVV95cUxQbWFIWlNaeHZUX2dRLVhaMjFXX0JUbnpDSXRxZFFiZDUzRjNhblpHanZUaWU2T2NZMXNLYXJ3TlJmZmVhNkxDRDBpN0U1UjExdWFIYnBzNFBmZWRVMXowNG8yWDVxZ2ROSDZ5MFFXV1JXYmJKX3B6QTRkdUNTZktCWDBGLV9NOGt6MEZnNUVVTEg4OXFvMnBOQ3Zqb3JOVjQ2bmlUNkYxXzBNVDJE0gGyAUFVX3lxTE9CVTdXSlJ5Z3dmbzNxZTdZUDdzUndTNzQ0MWdDdHFqVmNhZnY0X1RvQzJFZmd3aTBGa3BmcGJhOURidGRUZWZSVkxBa1EtSzJzNlFrcEJsZk9KVEVQeGpyUDhaaWp4blg4VXd4SlVwWEdNRjdKb05LRU4zeXVTeElVdVUwcmNxS3NQVkxSZDROemlkamVFV3FELWRzUTY4MnZYQTNfWmgtZmdvS1pUMjI5Wmc?oc=5)
+
+2026-12-04
+
+Source: [Mathrubhumi English](https://news.google.com/rss/articles/CBMirAFBVV95cUxQbWFIWlNaeHZUX2dRLVhaMjFXX0JUbnpDSXRxZFFiZDUzRjNhblpHanZUaWU2T2NZMXNLYXJ3TlJmZmVhNkxDRDBpN0U1UjExdWFIYnBzNFBmZWRVMXowNG8yWDVxZ2ROSDZ5MFFXV1JXYmJKX3B6QTRkdUNTZktCWDBGLV9NOGt6MEZnNUVVTEg4OXFvMnBOQ3Zqb3JOVjQ2bmlUNkYxXzBNVDJE0gGyAUFVX3lxTE9CVTdXSlJ5Z3dmbzNxZTdZUDdzUndTNzQ0MWdDdHFqVmNhZnY0X1RvQzJFZmd3aTBGa3BmcGJhOURidGRUZWZSVkxBa1EtSzJzNlFrcEJsZk9KVEVQeGpyUDhaaWp4blg4VXd4SlVwWEdNRjdKb05LRU4zeXVTeElVdVUwcmNxS3NQVkxSZDROemlkamVFV3FELWRzUTY4MnZYQTNfWmgtZmdvS1pUMjI5Wmc?oc=5)
 
 ---
 
