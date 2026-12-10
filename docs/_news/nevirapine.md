@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Nevirapine. 3 predicted indications."
 permalink: /news/nevirapine/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-10
 ---
 
 # Nevirapine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Nevirapine?">
-<strong>Nevirapine</strong> currently has <strong>10 news articles</strong>, with 3 predicted indications.
+<strong>Nevirapine</strong> currently has <strong>12 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,27 @@ This page combines the AI-predicted indications for Nevirapine with the latest h
 <p><a href="{{ '/drugs/nevirapine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (12)
+
+### [Narrative Review Finds AI Aids Coronary Microvascular Assessment Yet Needs Validation](https://news.google.com/rss/articles/CBMirwFBVV95cUxQY0E3MVRMbGNlMVNjLThyOERMSUdrVHJuQ0t6OGxfYW14Y05DaXptcnE1dlZFUXZqOUV6aVJXSms1UDZYU1lLV0lCWlplek9CZ1BMZTVRckdHbDhNWDlJLVU4MTl3RFFDQUtXZ2J0Wk1DR1F4Z0pKTXNiTzhFd2x2dGZ1Q0RleWsxRFgyQWRES25kbUJnN3VwMWZMTlhtXzVJdFFqZkd1Z1FhWGlwVF9V?oc=5)
+
+2026-12-09 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirwFBVV95cUxQY0E3MVRMbGNlMVNjLThyOERMSUdrVHJuQ0t6OGxfYW14Y05DaXptcnE1dlZFUXZqOUV6aVJXSms1UDZYU1lLV0lCWlplek9CZ1BMZTVRckdHbDhNWDlJLVU4MTl3RFFDQUtXZ2J0Wk1DR1F4Z0pKTXNiTzhFd2x2dGZ1Q0RleWsxRFgyQWRES25kbUJnN3VwMWZMTlhtXzVJdFFqZkd1Z1FhWGlwVF9V?oc=5)
+
+---
+
+### [Craig Mack Cause of Death: Bad Boy Rapper Died of HIV/AIDS at 47, Death Certificate Revealed](https://news.google.com/rss/articles/CBMitwFBVV95cUxOZlpVNTJqbmdwTHRLMFRnTW5CalNOVlk5ZGhTbjFGRnp5UWZwQU93Wk4zamViU054UW01UGQwQU01dXhxeFBJRVZncm9sN2hxOEl6elJNU2ZzeXY3eUxaR3ZEdXZhX1lCQURYOW82bXd3bWFsSkhXWUV5dGd2Z1ZQMFZXTXFsVDlzVncxdU01QWFWMWhMUHRCS1ZpUUpuYThrWExNR2YxVklVWlVndW9QaXBQdnJycUU?oc=5)
+
+2026-12-08 <span class="news-indication-tag">hiv/aids</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “hiv/aids” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [www.mcgoo.com.au](https://news.google.com/rss/articles/CBMitwFBVV95cUxOZlpVNTJqbmdwTHRLMFRnTW5CalNOVlk5ZGhTbjFGRnp5UWZwQU93Wk4zamViU054UW01UGQwQU01dXhxeFBJRVZncm9sN2hxOEl6elJNU2ZzeXY3eUxaR3ZEdXZhX1lCQURYOW82bXd3bWFsSkhXWUV5dGd2Z1ZQMFZXTXFsVDlzVncxdU01QWFWMWhMUHRCS1ZpUUpuYThrWExNR2YxVklVWlVndW9QaXBQdnJycUU?oc=5)
+
+---
 
 ### [JIAS viewpoint for World AIDS Day | The end of AIDS exceptionalism: What must survive? - European AIDS Treatment Group](https://news.google.com/rss/articles/CBMiswFBVV95cUxOSjJybXhiTHdPdE1xQlJBRVFMZ2ZmcUVRTzh2V3NWTXd5Y29TLU82SzQyaGt4bXlyeU5fVWp6UnZZSzJTWkVWU0c5UkZ6N3JFN1ktYnpNNkNJQW5ka3JRbTNsNm10NnlidWQwOHkxcDRGV25JTlVhbGdrT2RFVUFPOTBsZURXSHlqamRldkpMdEJaMEtPb0YtUWxCZm5kVnhVQndxZGhXY203UFFpT0xTV2hEOA?oc=5)
 

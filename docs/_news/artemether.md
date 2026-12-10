@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Artemether. 8 predicted indications."
 permalink: /news/artemether/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-10
 ---
 
 # Artemether News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Artemether?">
-<strong>Artemether</strong> currently has <strong>4 news articles</strong>, with 8 predicted indications.
+<strong>Artemether</strong> currently has <strong>5 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ This page combines the AI-predicted indications for Artemether with the latest h
 <p><a href="{{ '/drugs/artemether/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [Red Eye Alert: Health Experts Warn Against Misdiagnosing Conjunctivitis as Apollo - Modern Ghana](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1SbUV1UTFKZTA2MHl6U2ZSS3ZjMkZNZ0VqYmlSdlBqY0E5WHREdzQyekNnRTBESWRGSkVCbElhTkhxWjRoSlprYlJ0VnJFeWVQV0NLWFhybHQwRVRLZ1lz0gFcQVVfeXFMUHkyRXUxWXpPRnZrTUlHQktMdXJMSzhuTFRJVVVPck1sTTlZeXFnem03Q0N3SnJNOFhLRkRQMWFGRjFKVnd1OUZMZGg1QzVkUkROZ1R3eEhfLWl3dFU?oc=5)
+
+2026-12-07 <span class="news-indication-tag">conjunctivitis</span>
+
+<span class="news-basis">Link: “conjunctivitis” → predicted indication “conjunctivitis” (L5)</span>
+
+Source: [Modern Ghana](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1SbUV1UTFKZTA2MHl6U2ZSS3ZjMkZNZ0VqYmlSdlBqY0E5WHREdzQyekNnRTBESWRGSkVCbElhTkhxWjRoSlprYlJ0VnJFeWVQV0NLWFhybHQwRVRLZ1lz0gFcQVVfeXFMUHkyRXUxWXpPRnZrTUlHQktMdXJMSzhuTFRJVVVPck1sTTlZeXFnem03Q0N3SnJNOFhLRkRQMWFGRjFKVnd1OUZMZGg1QzVkUkROZ1R3eEhfLWl3dFU?oc=5) · [Modern Ghana](https://news.google.com/rss/articles/CBMiXEFVX3lxTFB5MkV1MVl6T0Z2a01JR0JLTHVyTEs4bkxUSVVVT3JNbE05WXlxZ3ptN0NDd0pyTThYS0ZEUDFhRkYxSlZ3dTlGTGRoNUM1ZFJETmdUd3hIXy1pd3RV0gFcQVVfeXFMUHkyRXUxWXpPRnZrTUlHQktMdXJMSzhuTFRJVVVPck1sTTlZeXFnem03Q0N3SnJNOFhLRkRQMWFGRjFKVnd1OUZMZGg1QzVkUkROZ1R3eEhfLWl3dFU?oc=5)
+
+---
 
 ### [Production pause may limit US supplies of acute HAE treatment - Angioedema News](https://news.google.com/rss/articles/CBMikAFBVV95cUxOY3FscW5JVVdlVEhta3BqT0R0Mmc4QmVSNG5pYUJyVl9wQmZMbk5KRldZWWFfVTNjdlBsSzE0eEJXaDVyMlMzLVlPQkFlanpUTWJ2RlZ4WW1pVWdvSHF4NU1IRVdMakRLdmhESm9fRkhjak85MVZWR3ZjUGphLUdfSnRCbDhXWWJURDhFUUVPTk0?oc=5)
 

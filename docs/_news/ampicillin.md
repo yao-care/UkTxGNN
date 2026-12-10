@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ampicillin. 9 predicted indications."
 permalink: /news/ampicillin/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # Ampicillin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about Ampicillin?">
-<strong>Ampicillin</strong> currently has <strong>7 news articles</strong>, with 9 predicted indications.
+<strong>Ampicillin</strong> currently has <strong>9 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -29,7 +29,7 @@ This page combines the AI-predicted indications for Ampicillin with the latest h
 <li><strong>Predicted indications (9)</strong>:<ul>
 <li>laryngitis</li>
 <li>Ureaplasma urethritis</li>
-<li>chronic rhinosinusitis</li>
+<li class="indication-matched">chronic rhinosinusitis<span class="indication-tag">📰 chronic rhinosinusitis</span></li>
 <li>chronic ethmoidal sinusitis</li>
 <li class="indication-matched">gingivitis<span class="indication-tag">📰 gingivitis</span></li>
 <li>paranasal sinus neoplasm (disease)</li>
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Ampicillin with the latest h
 <p><a href="{{ '/drugs/ampicillin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (9)
 
 ### [The Gingivitis Market Is Projected to Grow at a 4.5% CAGR Through 2030 - EIN News](https://news.google.com/rss/articles/CBMisAFBVV95cUxOVnA5c0tEUnZZWWZBNlhaNm1WQ2x5VHdWVVMwaGxva0R6Q0JGNHhWWGxvZmJTazBKNGd4SmlrZXVhbWFnWFdCYURXSUJrUkx0a3R6cUswM3B5N0VZYlVRMjhYZGFnNUJYYkI5dkhHTnFrWlRfVkhXeE9qNmZtdmhnNWtuNHFCNi1wNWhVZG9nVUd6eWVIM2pZMGNRdURaNDVyN0tGU29fNklndmlCbWJQZg?oc=5)
 
@@ -50,6 +50,16 @@ This page combines the AI-predicted indications for Ampicillin with the latest h
 <span class="news-basis">Link: “gingivitis” → predicted indication “gingivitis” (L5)</span>
 
 Source: [EIN News](https://news.google.com/rss/articles/CBMisAFBVV95cUxOVnA5c0tEUnZZWWZBNlhaNm1WQ2x5VHdWVVMwaGxva0R6Q0JGNHhWWGxvZmJTazBKNGd4SmlrZXVhbWFnWFdCYURXSUJrUkx0a3R6cUswM3B5N0VZYlVRMjhYZGFnNUJYYkI5dkhHTnFrWlRfVkhXeE9qNmZtdmhnNWtuNHFCNi1wNWhVZG9nVUd6eWVIM2pZMGNRdURaNDVyN0tGU29fNklndmlCbWJQZg?oc=5)
+
+---
+
+### [Red Eye Alert: Health Experts Warn Against Misdiagnosing Conjunctivitis as Apollo - Modern Ghana](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1SbUV1UTFKZTA2MHl6U2ZSS3ZjMkZNZ0VqYmlSdlBqY0E5WHREdzQyekNnRTBESWRGSkVCbElhTkhxWjRoSlprYlJ0VnJFeWVQV0NLWFhybHQwRVRLZ1lz0gFcQVVfeXFMUHkyRXUxWXpPRnZrTUlHQktMdXJMSzhuTFRJVVVPck1sTTlZeXFnem03Q0N3SnJNOFhLRkRQMWFGRjFKVnd1OUZMZGg1QzVkUkROZ1R3eEhfLWl3dFU?oc=5)
+
+2026-12-07 <span class="news-indication-tag">conjunctivitis</span>
+
+<span class="news-basis">Link: “conjunctivitis” → predicted indication “conjunctivitis” (L5)</span>
+
+Source: [Modern Ghana](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1SbUV1UTFKZTA2MHl6U2ZSS3ZjMkZNZ0VqYmlSdlBqY0E5WHREdzQyekNnRTBESWRGSkVCbElhTkhxWjRoSlprYlJ0VnJFeWVQV0NLWFhybHQwRVRLZ1lz0gFcQVVfeXFMUHkyRXUxWXpPRnZrTUlHQktMdXJMSzhuTFRJVVVPck1sTTlZeXFnem03Q0N3SnJNOFhLRkRQMWFGRjFKVnd1OUZMZGg1QzVkUkROZ1R3eEhfLWl3dFU?oc=5) · [Modern Ghana](https://news.google.com/rss/articles/CBMiXEFVX3lxTFB5MkV1MVl6T0Z2a01JR0JLTHVyTEs4bkxUSVVVT3JNbE05WXlxZ3ptN0NDd0pyTThYS0ZEUDFhRkYxSlZ3dTlGTGRoNUM1ZFJETmdUd3hIXy1pd3RV0gFcQVVfeXFMUHkyRXUxWXpPRnZrTUlHQktMdXJMSzhuTFRJVVVPck1sTTlZeXFnem03Q0N3SnJNOFhLRkRQMWFGRjFKVnd1OUZMZGg1QzVkUkROZ1R3eEhfLWl3dFU?oc=5)
 
 ---
 
@@ -90,6 +100,16 @@ Source: [ZME Science](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTS0yL
 <span class="news-basis">Link: “gum disease” → predicted indication “gingivitis” (L5)</span>
 
 Source: [Head Topics](https://news.google.com/rss/articles/CBMinwFBVV95cUxQVXp1dUtDSTZidGJPNmpxWVNFRm9FQXpEanpvY0d5d19KVDhzQktkdXBmNmNGZ2RmaVBhM0MyamFoUVlpTkExdVRoUFdYdXBvVFNfQ19pUkdCSTZlVlFsU1VqYWlmN3ZYQm1neVFlUnc0Yk9YRVdNeFo3WjNWY1FyTDVkWDBsMnpPU2UyNkhYdXlRN0EyODBDZjc5Q0VOWjQ?oc=5)
+
+---
+
+### [New-Onset Vitiligo Associated With Dupilumab Therapy in a Patient With Chronic Rhinosinusitis With Nasal Polyps: A Case Report](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQUEJXWHVWYnZUal9wVnU0UzRPd3h4R05EcTZQaVVQckowcmtLT1dJOERuaWk2cG9xaXVWRlFjczN4VEJVVV9NNFBUQXlSWHZkSHZVVkg1dVkxWXVmVURaZml4WHRnNVl5a3Y1OXRRcEZ3anhPU3Bxb2lfWUY4NDg2ZU12cmZ1c1hRbm5iM0NWaFBMQ0lTUHFxcktqS280Q2dmY09MNnJWWkRYMk1WY0FMYTdiNHg5ZWZGME5BdUJDb3pNWnk1Y0M2M3VONXFuTGN4V3JDeXgtT2lnVE9HeGpBa1oxcW0wcTJ6cnJaalRadDZDbnlsTFlR?oc=5)
+
+2026-12-03 <span class="news-indication-tag">chronic rhinosinusitis</span>
+
+<span class="news-basis">Link: “chronic rhinosinusitis” → predicted indication “chronic rhinosinusitis” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQUEJXWHVWYnZUal9wVnU0UzRPd3h4R05EcTZQaVVQckowcmtLT1dJOERuaWk2cG9xaXVWRlFjczN4VEJVVV9NNFBUQXlSWHZkSHZVVkg1dVkxWXVmVURaZml4WHRnNVl5a3Y1OXRRcEZ3anhPU3Bxb2lfWUY4NDg2ZU12cmZ1c1hRbm5iM0NWaFBMQ0lTUHFxcktqS280Q2dmY09MNnJWWkRYMk1WY0FMYTdiNHg5ZWZGME5BdUJDb3pNWnk1Y0M2M3VONXFuTGN4V3JDeXgtT2lnVE9HeGpBa1oxcW0wcTJ6cnJaalRadDZDbnlsTFlR?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Yohimbine. 9 predicted indications."
 permalink: /news/yohimbine/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # Yohimbine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about Yohimbine?">
-<strong>Yohimbine</strong> currently has <strong>22 news articles</strong>, with 9 predicted indications.
+<strong>Yohimbine</strong> currently has <strong>23 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Yohimbine with the latest he
 <p><a href="{{ '/drugs/yohimbine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (22)
+## Related News (23)
+
+### [Mystery virus may just be common cold - ABC Columbia](https://news.google.com/rss/articles/CBMigwFBVV95cUxPYmJieTdZcW5TQkxZNFdxdUVuTDhteVRjdnRDWEllY21hM0x5ZE40OG51UVE3ZXhmNkhZLVAwY1pIX19DNW1sMnExUWVzZE9MNS1sRFdLM2duY21ob3RGcWFpMDBWVFRhYzcxMG96YlFnYlZPZ3JGUnJJNUl6RnlVM0dzcw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">common cold</span>
+
+<span class="news-basis">Link: “common cold” → predicted indication “common cold” (L5)</span>
+
+Source: [ABC Columbia](https://news.google.com/rss/articles/CBMigwFBVV95cUxPYmJieTdZcW5TQkxZNFdxdUVuTDhteVRjdnRDWEllY21hM0x5ZE40OG51UVE3ZXhmNkhZLVAwY1pIX19DNW1sMnExUWVzZE9MNS1sRFdLM2duY21ob3RGcWFpMDBWVFRhYzcxMG96YlFnYlZPZ3JGUnJJNUl6RnlVM0dzcw?oc=5)
+
+---
 
 ### [A New Pathway for ADHD Treatment - Psychiatric Times](https://news.google.com/rss/articles/CBMifEFVX3lxTFBwbU1Za2g5YTFfY21ULUZPTWVzeVl2eUV2a0xIN2lmcmdmaTFjaG5DaWhHd2xvMHBrajdfam9PLVAxMzJZSWxNQzFucnhja3ZiQ29pWlVJeWlxQlNjWkE0b0tfeHZ4clQtNlJ0NE1pOVhGU294cWJyb09RLWo?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "heart failure News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart failure. 4 articles, 1 related drugs."
+description: "Health news about heart failure. 10 articles, 1 related drugs."
 permalink: /news/heart-failure/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-10
 ---
 
 # heart failure News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about heart failure?">
-<strong>heart failure</strong> currently has <strong>4 news articles</strong> and 1 related drugs.
+<strong>heart failure</strong> currently has <strong>10 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,55 @@ This page brings together the latest health news about “heart failure” and l
 </ul>
 </div>
 
-## Related News (4)
+## Related News (10)
+
+### [Oura heart failure AI: what ARPA-H's CONDUIT-HF project plans to build](https://news.google.com/rss/articles/CBMimgFBVV95cUxORFVXSHQ2MjdpN0tZZkZQZVduVmlKbXJySElPOXFMWTg3ZDdIZTRqaTJYOHVRMGtYU0lRckR3aHZnM2M4RUJsMWRkVW1BTm03OWR4SHJTQWU0cmwxbU83aFozNTdSSy1GSUJzckl6cktQZEViQmg0WGdkRzItYVpldmQzUHIwYWVtWFdmTnk2bzJpT2hnak9mZmZR?oc=5)
+
+2026-12-09
+
+Source: [NeoTeo](https://news.google.com/rss/articles/CBMimgFBVV95cUxORFVXSHQ2MjdpN0tZZkZQZVduVmlKbXJySElPOXFMWTg3ZDdIZTRqaTJYOHVRMGtYU0lRckR3aHZnM2M4RUJsMWRkVW1BTm03OWR4SHJTQWU0cmwxbU83aFozNTdSSy1GSUJzckl6cktQZEViQmg0WGdkRzItYVpldmQzUHIwYWVtWFdmTnk2bzJpT2hnak9mZmZR?oc=5)
+
+---
+
+### [Incident heart failure prediction in older adults with coexisting diabetes and coronary heart disease: an interpretable retrospective cohort model](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQczZoTk9OQzkwVGp6T2MwWDFYUmJ6bFhNZFZMVzVCRzlNNzJ3OFM4dXVQWklvSURCa2RXdnpJREpDNy1Hc2V0QnhzRjhndmhwNWp3TTlMQTN1b0xNOEJSclRyZ0xnRmhBMTItbklOMW1BWUEyQTVyOGZvbFJjSU5MM3ZvOWFFOFpZYVJlRFR1WXp2UGZIRXgydk50SnItcjZZMXpEUGIwcnA3QQ?oc=5)
+
+2026-12-09
+
+Source: [springermedicine.com](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQczZoTk9OQzkwVGp6T2MwWDFYUmJ6bFhNZFZMVzVCRzlNNzJ3OFM4dXVQWklvSURCa2RXdnpJREpDNy1Hc2V0QnhzRjhndmhwNWp3TTlMQTN1b0xNOEJSclRyZ0xnRmhBMTItbklOMW1BWUEyQTVyOGZvbFJjSU5MM3ZvOWFFOFpZYVJlRFR1WXp2UGZIRXgydk50SnItcjZZMXpEUGIwcnA3QQ?oc=5)
+
+---
+
+### [BNP fell and frailty grades shifted in 100 older heart failure patients](https://news.google.com/rss/articles/CBMinAFBVV95cUxOb05VZm4wOHVJNkx2RkNQVlJleXRiUkdmSnNhM2Q5dWJ5cEFYdUJRMm5WU0VBX0lwanQzS181ZHhsTngtQXFoX2N3SjVwS0pnWWpuQjhjRXBrUHNKR3JoMF84OUtaeEVnazlpSS1Yb1plc1ozZ2FSUlhLdUxEMlgzcmhKNVRwSWc5TXFwRm5naHdxQ0ZDZDlxVGp2SXc?oc=5)
+
+2026-12-09
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxOb05VZm4wOHVJNkx2RkNQVlJleXRiUkdmSnNhM2Q5dWJ5cEFYdUJRMm5WU0VBX0lwanQzS181ZHhsTngtQXFoX2N3SjVwS0pnWWpuQjhjRXBrUHNKR3JoMF84OUtaeEVnazlpSS1Yb1plc1ozZ2FSUlhLdUxEMlgzcmhKNVRwSWc5TXFwRm5naHdxQ0ZDZDlxVGp2SXc?oc=5)
+
+---
+
+### [Blood transfusion strategy in ischemic heart failure with preserved ejection fraction and residual diffuse coronary artery disease - Baishideng Publishing Group](https://news.google.com/rss/articles/CBMiakFVX3lxTE42OWplc3ZxNmNGTUVUNXR4YTJ4c2h4THRFTG85YzBlbjJ4d1ZDSGdhZWNQcEJsZXZUOUtPd0lFRUhuOVFMLVNkdHljeHc3VTVFV0lmTzVvejRaT3JpaUJkYkllSFV2Nzh1OFE?oc=5)
+
+2026-12-09
+
+Source: [Baishideng Publishing Group](https://news.google.com/rss/articles/CBMiakFVX3lxTE42OWplc3ZxNmNGTUVUNXR4YTJ4c2h4THRFTG85YzBlbjJ4d1ZDSGdhZWNQcEJsZXZUOUtPd0lFRUhuOVFMLVNkdHljeHc3VTVFV0lmTzVvejRaT3JpaUJkYkllSFV2Nzh1OFE?oc=5)
+
+---
+
+### [Relief Cardiovascular raises $62M to develop smart heart failure implant](https://news.google.com/rss/articles/CBMioAFBVV95cUxPSXhwbmx5SlZ3aVdxQm9SM2xNSy1JN2dzcmRMNFg1MmdoZUdFNHpzVWRLRFRWdkNGNGFZT0taQkF6Rk1Xb0xjOTl0RkNKcWVQWWhwdjF3ckljZS1rT04xNEtocVVOekR0dy1BTGFJZ09Mc0RHRk4wYjJQUWk2Q2JUUnpuUEZfbGRpZzBDRmtjSDNPTUk3LU92ZWYzMThvcHU1?oc=5)
+
+2026-12-07
+
+Source: [MassDevice](https://news.google.com/rss/articles/CBMioAFBVV95cUxPSXhwbmx5SlZ3aVdxQm9SM2xNSy1JN2dzcmRMNFg1MmdoZUdFNHpzVWRLRFRWdkNGNGFZT0taQkF6Rk1Xb0xjOTl0RkNKcWVQWWhwdjF3ckljZS1rT04xNEtocVVOekR0dy1BTGFJZ09Mc0RHRk4wYjJQUWk2Q2JUUnpuUEZfbGRpZzBDRmtjSDNPTUk3LU92ZWYzMThvcHU1?oc=5)
+
+---
+
+### [Sleep apnea test signals flag heart failure without ECG in new study](https://news.google.com/rss/articles/CBMimAFBVV95cUxNcHloX2FjUGdnNER2LVNsWjVIU3Nqc3JqOVdNYTE0MF9VN0lXWE9ocGZLVmtHeDFDRkxUWjVPNVo3SmUxQy10VTN0RXBRSlNqQkRNMmZycXl4Z25USVp6cGRuVkhJRnQ2M3VKVkJVZk5qWldOY1FzWGpqclE5RmJ5TmxSb0thZ0xpcno5SnJXSXl4MmUxYjJPMA?oc=5)
+
+2026-12-06
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxNcHloX2FjUGdnNER2LVNsWjVIU3Nqc3JqOVdNYTE0MF9VN0lXWE9ocGZLVmtHeDFDRkxUWjVPNVo3SmUxQy10VTN0RXBRSlNqQkRNMmZycXl4Z25USVp6cGRuVkhJRnQ2M3VKVkJVZk5qWldOY1FzWGpqclE5RmJ5TmxSb0thZ0xpcno5SnJXSXl4MmUxYjJPMA?oc=5)
+
+---
 
 ### [Perimenopause may be key window to spot heart failure risk, study suggests - The Eastleigh Voice](https://news.google.com/rss/articles/CBMivwFBVV95cUxORjk1TmtwdzhjUGRwVWtfa1NCYXFKajFadnNoaXJ3Sm9JNlJtSWVxcm80OVB2ZlFoVmRoQU9SQ1R4TE5MZ3RuQUhjRjZjTk50UHFvV0Y1a0VEVmlXSEFlcVNrdnppNFlfYmRTTmdHcGx2M3JfcmpQZWlsRGpvSjZFSmFiSWNTa0N1X2o4VUhFNFlxVXB4cUxEaGpXaFRUZ2xJSURUNWtQeHFmeWwxTkFsV3pReFczVW5XU2tLVmdmUQ?oc=5)
 

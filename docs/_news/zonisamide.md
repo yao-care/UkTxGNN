@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Zonisamide. 9 predicted indications."
 permalink: /news/zonisamide/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-10
 ---
 
 # Zonisamide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Zonisamide?">
-<strong>Zonisamide</strong> currently has <strong>18 news articles</strong>, with 9 predicted indications.
+<strong>Zonisamide</strong> currently has <strong>19 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Zonisamide with the latest h
 <p><a href="{{ '/drugs/zonisamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (18)
+## Related News (19)
 
 ### [Whole-body cryotherapy linked to short-term pain reduction in fibromyalgia review](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZWlmQ2JULWw0Z3VPbThxYllvRkhrRWVCYXJ5ZWVJMWRvVktLOHJ1OWZ3aXBFcTdseGpXOWFUR1pvSEVSSzI2SjBOU29yNllpRU1icUdxSkVXY2xYcjRkNjdvak53cnFreTQzUnNYeHd2OXlOclJvdlRJamVLQml3XzFwbjA2alA0NDBIcjZTS2pSTlZOR3FVT2NZa043dUJzWGtoT2oxS1Y3QQ?oc=5)
 
@@ -50,6 +50,16 @@ This page combines the AI-predicted indications for Zonisamide with the latest h
 <span class="news-basis">Link: “fibromyalgia” → predicted indication “fibromyalgia” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZWlmQ2JULWw0Z3VPbThxYllvRkhrRWVCYXJ5ZWVJMWRvVktLOHJ1OWZ3aXBFcTdseGpXOWFUR1pvSEVSSzI2SjBOU29yNllpRU1icUdxSkVXY2xYcjRkNjdvak53cnFreTQzUnNYeHd2OXlOclJvdlRJamVLQml3XzFwbjA2alA0NDBIcjZTS2pSTlZOR3FVT2NZa043dUJzWGtoT2oxS1Y3QQ?oc=5)
+
+---
+
+### [Red Eye Alert: Health Experts Warn Against Misdiagnosing Conjunctivitis as Apollo - Modern Ghana](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1SbUV1UTFKZTA2MHl6U2ZSS3ZjMkZNZ0VqYmlSdlBqY0E5WHREdzQyekNnRTBESWRGSkVCbElhTkhxWjRoSlprYlJ0VnJFeWVQV0NLWFhybHQwRVRLZ1lz0gFcQVVfeXFMUHkyRXUxWXpPRnZrTUlHQktMdXJMSzhuTFRJVVVPck1sTTlZeXFnem03Q0N3SnJNOFhLRkRQMWFGRjFKVnd1OUZMZGg1QzVkUkROZ1R3eEhfLWl3dFU?oc=5)
+
+2026-12-07 <span class="news-indication-tag">conjunctivitis</span>
+
+<span class="news-basis">Link: “conjunctivitis” → predicted indication “conjunctivitis” (L5)</span>
+
+Source: [Modern Ghana](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1SbUV1UTFKZTA2MHl6U2ZSS3ZjMkZNZ0VqYmlSdlBqY0E5WHREdzQyekNnRTBESWRGSkVCbElhTkhxWjRoSlprYlJ0VnJFeWVQV0NLWFhybHQwRVRLZ1lz0gFcQVVfeXFMUHkyRXUxWXpPRnZrTUlHQktMdXJMSzhuTFRJVVVPck1sTTlZeXFnem03Q0N3SnJNOFhLRkRQMWFGRjFKVnd1OUZMZGg1QzVkUkROZ1R3eEhfLWl3dFU?oc=5) · [Modern Ghana](https://news.google.com/rss/articles/CBMiXEFVX3lxTFB5MkV1MVl6T0Z2a01JR0JLTHVyTEs4bkxUSVVVT3JNbE05WXlxZ3ptN0NDd0pyTThYS0ZEUDFhRkYxSlZ3dTlGTGRoNUM1ZFJETmdUd3hIXy1pd3RV0gFcQVVfeXFMUHkyRXUxWXpPRnZrTUlHQktMdXJMSzhuTFRJVVVPck1sTTlZeXFnem03Q0N3SnJNOFhLRkRQMWFGRjFKVnd1OUZMZGg1QzVkUkROZ1R3eEhfLWl3dFU?oc=5)
 
 ---
 

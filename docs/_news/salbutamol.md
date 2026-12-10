@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Salbutamol. 8 predicted indications."
 permalink: /news/salbutamol/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-10
 ---
 
 # Salbutamol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Salbutamol?">
-<strong>Salbutamol</strong> currently has <strong>5 news articles</strong>, with 8 predicted indications.
+<strong>Salbutamol</strong> currently has <strong>6 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ This page combines the AI-predicted indications for Salbutamol with the latest h
 <p><a href="{{ '/drugs/salbutamol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [Mystery virus may just be common cold - ABC Columbia](https://news.google.com/rss/articles/CBMigwFBVV95cUxPYmJieTdZcW5TQkxZNFdxdUVuTDhteVRjdnRDWEllY21hM0x5ZE40OG51UVE3ZXhmNkhZLVAwY1pIX19DNW1sMnExUWVzZE9MNS1sRFdLM2duY21ob3RGcWFpMDBWVFRhYzcxMG96YlFnYlZPZ3JGUnJJNUl6RnlVM0dzcw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">common cold</span>
+
+<span class="news-basis">Link: “common cold” → predicted indication “common cold” (L5)</span>
+
+Source: [ABC Columbia](https://news.google.com/rss/articles/CBMigwFBVV95cUxPYmJieTdZcW5TQkxZNFdxdUVuTDhteVRjdnRDWEllY21hM0x5ZE40OG51UVE3ZXhmNkhZLVAwY1pIX19DNW1sMnExUWVzZE9MNS1sRFdLM2duY21ob3RGcWFpMDBWVFRhYzcxMG96YlFnYlZPZ3JGUnJJNUl6RnlVM0dzcw?oc=5)
+
+---
 
 ### [Cold, Cough & Sore Throat: How To Identify When Antibiotics Are Actually Needed & When They Are Not - Health and Me](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNZGxDYmpYUzRGb0dQY3RMUmZEZnlpWFl1ckdsaDFMT1ctcHNJNl9qWmVjcEdjY0k5UVhQeThhRURGREQyZGwyVnlORmNsUkFveEZnWk1wNlNmRlV6dEN5Uk0tMWptWmdGdWF1VC1NSkNzZzFIZjJ3QW0zZHZ2RDV5dFRObi1DekdCQlRRM2t4R2NoNFBSeUxSV3dDck9JX1RHMC1IajN5U3dlZ2hrUjgySVcyN0pXOW5UTERnZURxNkFWX1c0bElLMlBIdW9weVBUbjZ5eHdsOXY2dFhlTmJIN3VzampqTnJJUzFv?oc=5)
 

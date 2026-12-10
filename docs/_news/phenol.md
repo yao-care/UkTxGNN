@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Phenol. 8 predicted indications."
 permalink: /news/phenol/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # Phenol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about Phenol?">
-<strong>Phenol</strong> currently has <strong>43 news articles</strong>, with 8 predicted indications.
+<strong>Phenol</strong> currently has <strong>49 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,47 @@ This page combines the AI-predicted indications for Phenol with the latest healt
 <p><a href="{{ '/drugs/phenol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (43)
+## Related News (49)
+
+### [Opzelura and Dupixent Together: What 101 Eczema Patients Tell Us](https://news.google.com/rss/articles/CBMif0FVX3lxTFBkaXFZQm82MDJNa1Jha1h3aEUxN0xCc2tscW0xV0VUTTJncmVjWFN2QkpBWVF3ZGZkaGpLX2J1ZUVYNlloZGVjMzdFbWc1UnZVdnhqMkZPQnA3SEhYbmhDWnJrcnZCMWlVM1FuLS1VVkxOSXlNdDNQSnU5NEhFU2s?oc=5)
+
+2026-12-09 <span class="news-indication-tag">eczema</span>
+
+<span class="news-basis">Link: “eczema” → original (approved) indication</span>
+
+Source: [NewBeauty](https://news.google.com/rss/articles/CBMif0FVX3lxTFBkaXFZQm82MDJNa1Jha1h3aEUxN0xCc2tscW0xV0VUTTJncmVjWFN2QkpBWVF3ZGZkaGpLX2J1ZUVYNlloZGVjMzdFbWc1UnZVdnhqMkZPQnA3SEhYbmhDWnJrcnZCMWlVM1FuLS1VVkxOSXlNdDNQSnU5NEhFU2s?oc=5)
+
+---
+
+### [Maternal biological signature during pregnancy predicts offspring eczema risk - Medical Xpress](https://news.google.com/rss/articles/CBMimAFBVV95cUxQZXNZekx0RzJBOHg2eWZZZGlzUFlxRGdfM0N0ZzJOTkNnb1ZTMlU4eC1kVUR5cEtBdExzVThCMWhVUkNGempITzhlSDU4VXJRakdiRllMRVVOYmp4WHhCQ19qMnJtbXNVQUg3UzJJbXZjZzVybGVWdGxnbkM5S05aQ1BXNTdUaWptY0g5cWl6MFh0ZC11cVJKeQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">eczema</span>
+
+<span class="news-basis">Link: “eczema” → original (approved) indication</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMimAFBVV95cUxQZXNZekx0RzJBOHg2eWZZZGlzUFlxRGdfM0N0ZzJOTkNnb1ZTMlU4eC1kVUR5cEtBdExzVThCMWhVUkNGempITzhlSDU4VXJRakdiRllMRVVOYmp4WHhCQ19qMnJtbXNVQUg3UzJJbXZjZzVybGVWdGxnbkM5S05aQ1BXNTdUaWptY0g5cWl6MFh0ZC11cVJKeQ?oc=5)
+
+---
+
+### [Large-scale study finds strong link between childhood eczema and allergic contact rashes - Medical Xpress](https://news.google.com/rss/articles/CBMigwFBVV95cUxPSjNOQVRVQklpam1yVjRaVUNCQXRseFh3NHpTdk5qWEVXeVdmSW9CaEtleENpYVdnZEVNUEFyb2pjOWZkU3RHQ19aRUtlaFRnVW5QMVFvVXd0RVBpMHV5dWl2c19oamZ3UnJPQVV6TFd0ZENZSzhLQmk2RFVxalJYbDZETQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">eczema</span>
+
+<span class="news-basis">Link: “eczema” → original (approved) indication</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMigwFBVV95cUxPSjNOQVRVQklpam1yVjRaVUNCQXRseFh3NHpTdk5qWEVXeVdmSW9CaEtleENpYVdnZEVNUEFyb2pjOWZkU3RHQ19aRUtlaFRnVW5QMVFvVXd0RVBpMHV5dWl2c19oamZ3UnJPQVV6TFd0ZENZSzhLQmk2RFVxalJYbDZETQ?oc=5)
+
+---
+
+### [Kuwait’s Farwaniya Hospital earns international accreditation for eczema care - Times Kuwait](https://news.google.com/rss/articles/CBMiowFBVV95cUxOTFh1c2NhZDhIaTRQVnVKTjU0S1d5WGVCdzVuekNMLUFUQjVhQVE4N1pNWXkxckduTV9ub3BlZmhadUdsSC15SUtYeXBiSjNzdFJuczQ1V3hKU09ZRjhyOFU5NTRTNEtpNXFOc1hXbHNXN2I1dkxJZWZ4QUxUUDlxcl9HS1RDX09TRUkwWUZlRmdMN0RZM0tHOGR4bGZhM0xnMzY0?oc=5)
+
+2026-12-09 <span class="news-indication-tag">eczema</span>
+
+<span class="news-basis">Link: “eczema” → original (approved) indication</span>
+
+Source: [Times Kuwait](https://news.google.com/rss/articles/CBMiowFBVV95cUxOTFh1c2NhZDhIaTRQVnVKTjU0S1d5WGVCdzVuekNMLUFUQjVhQVE4N1pNWXkxckduTV9ub3BlZmhadUdsSC15SUtYeXBiSjNzdFJuczQ1V3hKU09ZRjhyOFU5NTRTNEtpNXFOc1hXbHNXN2I1dkxJZWZ4QUxUUDlxcl9HS1RDX09TRUkwWUZlRmdMN0RZM0tHOGR4bGZhM0xnMzY0?oc=5)
+
+---
 
 ### [Mum’s gut health and biology during pregnancy help predict child’s eczema risk, NUS study shows | Newswise](https://news.google.com/rss/articles/CBMixwFBVV95cUxQWHo1QUVZVWczcDhKVkZZTXg1ajZEZkozZXNzclQ1TElHYk92MnM4LUMyQ2NaYjJoTVEtQXNteFhLaE5jMEw4SEM5RjAyaEp6TTlBMkh2NnY5M196dGdhMFRYbE5ZaWJIMFpOQ3lwSmlNMDZHVEdSMl9IbDZkTUdZbkd3cm1WQmJtbEYyWmNZUzc1RnJvajRaTUtPckxaeDUxMUZqenlCbnNmcThEeWRYdVpKUHBBSUVTUktBblV6elNxaFVpeXRB0gHHAUFVX3lxTFBYejVBRVlVZzNwOEpWRllNeDVqNkRmSjNlc3NyVDVMSUdiT3YyczgtQzJDY1piMmhNUS1Bc214WEtoTmMwTDhIQzlGMDJoSnpNOUEySHY2djkzX3p0Z2EwVFhsTllpYkgwWk5DeXBKaU0wNkdUR1IyX0hsNmRNR1luR3dybVZCYm1sRjJaY1lTNzVGcm9qNFpNS09yTFp4NTExRmp6eUJuc2ZxOER5ZFh1WkpQcEFJRVNSS0FuVXp6U3FoVWl5dEE?oc=5)
 
@@ -272,6 +312,16 @@ Source: [NewBeauty](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5hVzdEVTh
 
 ---
 
+### [Kids' Eczema May Come With a Second Skin Problem](https://news.google.com/rss/articles/CBMilAFBVV95cUxQM0c5MTN5VG1TQmxPQjdvaGRZVmlPWEZoRHotSmFUV1FvV1o0bVY1eW41SDY0WFVySVNKaFU4OF90UkFrS0JYZXJ6d1FjVHZNTEtaMHRIdmg4MndORkRjT0tKdVFoUTJYdXlaS0FMZ2VOalJaSmI5R3A2S1Bpc1B4Q0RTcXNJcHBpWktIRjBYcWhzR0FO?oc=5)
+
+2026-12-07 <span class="news-indication-tag">eczema</span>
+
+<span class="news-basis">Link: “eczema” → original (approved) indication</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMilAFBVV95cUxQM0c5MTN5VG1TQmxPQjdvaGRZVmlPWEZoRHotSmFUV1FvV1o0bVY1eW41SDY0WFVySVNKaFU4OF90UkFrS0JYZXJ6d1FjVHZNTEtaMHRIdmg4MndORkRjT0tKdVFoUTJYdXlaS0FMZ2VOalJaSmI5R3A2S1Bpc1B4Q0RTcXNJcHBpWktIRjBYcWhzR0FO?oc=5)
+
+---
+
 ### [Tramadol Eye Drops May Ease Pain in Refractory Dry Eye Disease and Chronic Ocular Pain](https://news.google.com/rss/articles/CBMirgFBVV95cUxPcmJubVdsdUFzYkJGZzBWLWJha2ptd1FIMzlzamZacU1BaG1NWDVhd1hDc2NRNHJwNGpPTzRZNVRWNlhNdzVLR2d6cTN6TWJrUkZZZ0pPcXJoSFRqOFBJWmoxMDFveTN5Ym0yMVMzWjBfbjhzSnJZWkhrUWEtQWtJTElOMktnZVh1UjJCQkRNdzVWaTJ0VFpnMTNKZkpqTElsX0lqdUl5TF9DS3VWcnc?oc=5)
 
 2026-12-07 <span class="news-drug-tag">Tramadol</span> <span class="news-indication-tag">eye disease</span> <span class="news-indication-tag">dry eye</span>
@@ -399,6 +449,16 @@ Source: [Allure](https://news.google.com/rss/articles/CBMid0FVX3lxTE9fX3UzTjdESW
 <span class="news-basis">Link: “eczema” → original (approved) indication</span>
 
 Source: [Hospital Healthcare Europe](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUHlZUWNqYk0zSDFCVGtOREFtek5BdlFtalNtV1R0dm9wUExDWC16VEVqcnhBdm04ZW9fdjZrRDJuaEx6QmVQOC1lZUlFN09ZWFlzSmZOUk40eXNkWm80VXVBbjBHZWh4aFVLMi14ZnE4S3dmU0ZQNW9YRG41cHpTY1ZQM21rd1UtbkxfTF9QeEF5WEZrTDhMTDRYRUNueURYclFuVVlaQmV4RF9vcTZWX0ptOF9xRVFGc1p4aW9pc2RhOElYbGdYa05sWGxKTlEw?oc=5)
+
+---
+
+### [Expert Consensus: Managing Pediatric Atopic Dermatitis in Primary Care - Patient Care Online](https://news.google.com/rss/articles/CBMirAFBVV95cUxOYUV4eGhPT3ROVExPbjF5OW1rM1hTWDNvVDg4VWdMTm51THQ1VTdab194c0trb2NPRzN0RGJNcy1JbWZvbzEyenROZ2ZoWVV0bnBDOXhMallKQXRkSDR3R1N5bkZfeWJCdlYzc1J3enVua0VPajFwOHc4N1h5N2h0bzZVSk5rMUNZWTEyaWViOG5hd3lfcXFHNjJJYVBlblNVVHl4WVVvZVBCVG1L?oc=5)
+
+2026-12-03 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “atopic dermatitis” → original (approved) indication; “dermatitis” → original (approved) indication</span>
+
+Source: [Patient Care Online](https://news.google.com/rss/articles/CBMirAFBVV95cUxOYUV4eGhPT3ROVExPbjF5OW1rM1hTWDNvVDg4VWdMTm51THQ1VTdab194c0trb2NPRzN0RGJNcy1JbWZvbzEyenROZ2ZoWVV0bnBDOXhMallKQXRkSDR3R1N5bkZfeWJCdlYzc1J3enVua0VPajFwOHc4N1h5N2h0bzZVSk5rMUNZWTEyaWViOG5hd3lfcXFHNjJJYVBlblNVVHl4WVVvZVBCVG1L?oc=5)
 
 ---
 
