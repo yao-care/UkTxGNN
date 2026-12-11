@@ -1,7 +1,1423 @@
 {
-  "generated": "2026-12-10T23:27:19.971541+00:00",
-  "count": 491,
+  "generated": "2026-12-11T15:42:42.847450+00:00",
+  "count": 525,
   "news": [
+    {
+      "id": "deee6e8d3e0e",
+      "title": "UK cohort: self-reported gum disease associated with 5.3% higher cardiovascular risk",
+      "published": "2026-12-11T12:18:41+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbktTaEJ4MFBJaHo3T0FKeHlXYzhXTzB0VUM3WHFhc0hsRWpEdmZ4amdvX2stejhuRUp4TkNmUFlTRlNoTU42R1dQMDRCTHlfd2d2b05nSE1wZ19RR2xwOFphNjFua0o3NmhZQVhuRlBYQllNMTBIanVwdlJrNmwtQmJ6ZWZONDM1NG9fVEhDVzlZcWpPeE54SWxmeFFhMnVoMlJVSTRnV1BGWHc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "gingivitis",
+          "keyword": "gum disease",
+          "related_drugs": [
+            {
+              "slug": "ampicillin",
+              "name": "Ampicillin",
+              "url": "/drugs/ampicillin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e44f502d032e",
+      "title": "Run of late-stage study failures for Otsuka's ulotaront in schizophrenia continues - FirstWord Pharma",
+      "published": "2026-12-11T11:43:51+00:00",
+      "sources": [
+        {
+          "name": "FirstWord Pharma",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBqM01LVm1PR3NTNGtJdE1CdHYyOFE5Ujc3OUN1MnlDUTd3Vm9qeTRSMjA1VEt5bW8zNFRhOXQ5blZpd292UnVxUGpTY3FqVngtanN3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "schizophrenia",
+          "related_drugs": [
+            {
+              "slug": "orphenadrine",
+              "name": "Orphenadrine",
+              "url": "/drugs/orphenadrine/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "selegiline",
+              "name": "Selegiline",
+              "url": "/drugs/selegiline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a61c1317eab6",
+      "title": "Doctors warn: Man suffers joint deformity from self-medication for gout.",
+      "published": "2026-12-11T10:56:10+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVVlTd0FKU0d5ZnJrVnNuSUg0Z05zbDk1alVrTHVMM2Q4X0lFQ2kzc0hBbWRubDBwZlJlblNHNW1JYzlMMV9UWXkzOE9hYzgzWEZIckNWWEhDOGxwNlJXeHJhNjBWYjJDdDQ1alBZY2RHdGNHX2g3RjVNXzhRUkh6RTNQUEdKZzcyNV9mT1ZfZUZxci03Rll6ZmxLZlo?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "gout",
+          "keyword": "gout",
+          "related_drugs": [
+            {
+              "slug": "amiodarone",
+              "name": "Amiodarone",
+              "url": "/drugs/amiodarone/"
+            },
+            {
+              "slug": "bosentan",
+              "name": "Bosentan",
+              "url": "/drugs/bosentan/"
+            },
+            {
+              "slug": "capreomycin",
+              "name": "Capreomycin",
+              "url": "/drugs/capreomycin/"
+            },
+            {
+              "slug": "carbocisteine",
+              "name": "Carbocisteine",
+              "url": "/drugs/carbocisteine/"
+            },
+            {
+              "slug": "daptomycin",
+              "name": "Daptomycin",
+              "url": "/drugs/daptomycin/"
+            },
+            {
+              "slug": "levocarnitine",
+              "name": "Levocarnitine",
+              "url": "/drugs/levocarnitine/"
+            },
+            {
+              "slug": "nitrofurantoin",
+              "name": "Nitrofurantoin",
+              "url": "/drugs/nitrofurantoin/"
+            },
+            {
+              "slug": "rivaroxaban",
+              "name": "Rivaroxaban",
+              "url": "/drugs/rivaroxaban/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7b4afaeb83c5",
+      "title": "New hope for babies suffering from glaucoma - Hyderabad Mail",
+      "published": "2026-12-11T07:30:10+00:00",
+      "sources": [
+        {
+          "name": "Hyderabad Mail",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYl9jbFg0Rl9zZEI2RWw1YXRNRUFlaVlJYk9SZ1ZTUXpVRl8wdUdpVEhsdkJPQ01DcExDdEprOGo0NEREQ05LbnVuUWM0dzF5SWo0WUxPTmk3bjYxRm9paXFtSS1NSUxlZkpkM0FsdEo3eTlQN2FOMW9hV29COExLdmwzMXdnMktGRFNWTjdwRndCMzA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "glaucoma",
+          "keyword": "glaucoma",
+          "related_drugs": [
+            {
+              "slug": "amifampridine",
+              "name": "Amifampridine",
+              "url": "/drugs/amifampridine/"
+            },
+            {
+              "slug": "cabergoline",
+              "name": "Cabergoline",
+              "url": "/drugs/cabergoline/"
+            },
+            {
+              "slug": "rivastigmine",
+              "name": "Rivastigmine",
+              "url": "/drugs/rivastigmine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7b7eaa310bf5",
+      "title": "Growth in the Smart Contact Lenses Market Fueled by Expected Increase in Glaucoma Cases",
+      "published": "2026-12-11T06:44:23+00:00",
+      "sources": [
+        {
+          "name": "openPR.com",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMEcwOVMycEpuZVI3dVlnWHhSd04xR2NqclJ1bGVyUVpoMUdIZUNRbC15MmpMNDdaX0tJWnZ2dFVEVnhjbXVBQlYwSldJNHByMGNIdG5Uc25xSFBfajRFNnBRNmg3VEgwaV93dDV3eTAxaXFwZEVlQW5nX3FWVzhpaHdIZlJkXzZTd09ZMlVaN3ZsNmJCV08tU2w0aEw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "glaucoma",
+          "keyword": "glaucoma",
+          "related_drugs": [
+            {
+              "slug": "amifampridine",
+              "name": "Amifampridine",
+              "url": "/drugs/amifampridine/"
+            },
+            {
+              "slug": "cabergoline",
+              "name": "Cabergoline",
+              "url": "/drugs/cabergoline/"
+            },
+            {
+              "slug": "rivastigmine",
+              "name": "Rivastigmine",
+              "url": "/drugs/rivastigmine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "be17d8a41eac",
+      "title": "Gene Therapy Eases the Daily Burden of Glycogen Storage Disease - Cleveland Clinic",
+      "published": "2026-12-11T06:34:41+00:00",
+      "sources": [
+        {
+          "name": "Cleveland Clinic",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOX1ZicjQ3UmJuNUdWbXVNay1JZWNVeTFENmotRXJmSDlGRU5jWU1GdVRlUzdnN1JkZ0FPS25CdU56cEkyYjM2YThaU05Sbk1Jb3RuUFNHRlpodS1ZN01CUFU2VFZJMXVEenhFNHZVdnE3alU2MVRfeHcwa2tGaUdUMDhMVTRRanhYcjB1XzdPcjhTdFI3a0NTUnRPMA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "glycogen storage disease",
+          "keyword": "glycogen storage disease",
+          "related_drugs": [
+            {
+              "slug": "nitisinone",
+              "name": "Nitisinone",
+              "url": "/drugs/nitisinone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4e1330090739",
+      "title": "McAvaney’s shock Ch.9 defection to call Gout’s Olympic debut - The Australian",
+      "published": "2026-12-11T03:30:57+00:00",
+      "sources": [
+        {
+          "name": "The Australian",
+          "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNQUt5ckluUGtqUEZERXZDelpOQkxIbWlqSzlhektGMVE5SVBQejhRbS1oQWIwSk1mTEctQi1qQVphV1VjU1FqOFpwVXBtTFN1MVFtSHY1WWlJdVJLdkFlNnQzSW82aWVrQkt5SWo4SF83MmI4TXJLRmpSdEVUNWZHVVFUR3gwbEtoUTItZ1pVMEs4OS16N09qNDJBOEVLS25XRnVSaWZGQ0RsTWw4a0NsOTZ2OXVMTWFEZDk3R204anVTZWF1anA1ekJyTF9vUFJJcVkxZjJQQjI3SHYwZnMxakN3WGFFVnpjbVl4dGROMXlJTEJqZ0xsMGh4TVl4TFJzcEtWNg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "gout",
+          "keyword": "gout",
+          "related_drugs": [
+            {
+              "slug": "amiodarone",
+              "name": "Amiodarone",
+              "url": "/drugs/amiodarone/"
+            },
+            {
+              "slug": "bosentan",
+              "name": "Bosentan",
+              "url": "/drugs/bosentan/"
+            },
+            {
+              "slug": "capreomycin",
+              "name": "Capreomycin",
+              "url": "/drugs/capreomycin/"
+            },
+            {
+              "slug": "carbocisteine",
+              "name": "Carbocisteine",
+              "url": "/drugs/carbocisteine/"
+            },
+            {
+              "slug": "daptomycin",
+              "name": "Daptomycin",
+              "url": "/drugs/daptomycin/"
+            },
+            {
+              "slug": "levocarnitine",
+              "name": "Levocarnitine",
+              "url": "/drugs/levocarnitine/"
+            },
+            {
+              "slug": "nitrofurantoin",
+              "name": "Nitrofurantoin",
+              "url": "/drugs/nitrofurantoin/"
+            },
+            {
+              "slug": "rivaroxaban",
+              "name": "Rivaroxaban",
+              "url": "/drugs/rivaroxaban/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02c363774141",
+      "title": "Hands and feet deformed after 10 years of taking traditional gout medicine bought online.",
+      "published": "2026-12-11T00:34:15+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNVU5Z2JnSDRmQ3RScUVRSzM0S25pVmtCQWVlQTVVZURabFA4NFAwVC1RX0ZrMlRYVTVCUWlLenVXUlBIdERBb1pJckVlRVgxWjVtVjdBUU1sMEc1TTRaMnNRdHVGeG5jZy1GeW5YZW5rY085WTRGN09uNXBkWnpWd09tbG5DT2dpNlk3N0tkVjJTdVhDTDNmUWhzREo?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "gout",
+          "keyword": "gout",
+          "related_drugs": [
+            {
+              "slug": "amiodarone",
+              "name": "Amiodarone",
+              "url": "/drugs/amiodarone/"
+            },
+            {
+              "slug": "bosentan",
+              "name": "Bosentan",
+              "url": "/drugs/bosentan/"
+            },
+            {
+              "slug": "capreomycin",
+              "name": "Capreomycin",
+              "url": "/drugs/capreomycin/"
+            },
+            {
+              "slug": "carbocisteine",
+              "name": "Carbocisteine",
+              "url": "/drugs/carbocisteine/"
+            },
+            {
+              "slug": "daptomycin",
+              "name": "Daptomycin",
+              "url": "/drugs/daptomycin/"
+            },
+            {
+              "slug": "levocarnitine",
+              "name": "Levocarnitine",
+              "url": "/drugs/levocarnitine/"
+            },
+            {
+              "slug": "nitrofurantoin",
+              "name": "Nitrofurantoin",
+              "url": "/drugs/nitrofurantoin/"
+            },
+            {
+              "slug": "rivaroxaban",
+              "name": "Rivaroxaban",
+              "url": "/drugs/rivaroxaban/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "36078adfe1b9",
+      "title": "Cold weather, what to eat for people with gout to avoid joint pain?",
+      "published": "2026-12-10T23:00:00+00:00",
+      "sources": [
+        {
+          "name": "Laodong.vn",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZGFjWXRzeEUzY3ViNE0ybXZVdWZ1S3QwVl9UMXdTWlhNTlF4Rm15R29lNm1Jalh3S1FPS09qdGFnSHFnNUh5SjFtbGRab0ZydHlJM1p0dnhSS1hkSjllSTg2dXRWMGhhTFQtMlZseG1ZZVExMHNsVHNpVDV3SmRacnpUUmFOMnljNU1zeTFROGtDbDN2bjRCbTBrWEdtcWlxaWdyV0hESXJnLUU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "gout",
+          "keyword": "gout",
+          "related_drugs": [
+            {
+              "slug": "amiodarone",
+              "name": "Amiodarone",
+              "url": "/drugs/amiodarone/"
+            },
+            {
+              "slug": "bosentan",
+              "name": "Bosentan",
+              "url": "/drugs/bosentan/"
+            },
+            {
+              "slug": "capreomycin",
+              "name": "Capreomycin",
+              "url": "/drugs/capreomycin/"
+            },
+            {
+              "slug": "carbocisteine",
+              "name": "Carbocisteine",
+              "url": "/drugs/carbocisteine/"
+            },
+            {
+              "slug": "daptomycin",
+              "name": "Daptomycin",
+              "url": "/drugs/daptomycin/"
+            },
+            {
+              "slug": "levocarnitine",
+              "name": "Levocarnitine",
+              "url": "/drugs/levocarnitine/"
+            },
+            {
+              "slug": "nitrofurantoin",
+              "name": "Nitrofurantoin",
+              "url": "/drugs/nitrofurantoin/"
+            },
+            {
+              "slug": "rivaroxaban",
+              "name": "Rivaroxaban",
+              "url": "/drugs/rivaroxaban/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8e42ee3f5c51",
+      "title": "Review Finds Venlafaxine and Duloxetine Effective First-Line Treatments for Generalised Anxiety Disorder",
+      "published": "2026-12-10T22:45:27+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdjkxNjY2dGVrTUltV3dDbm5iVmNwQ2FqZXhnXzVhQXk1UjRWdWgtTEtfblhGdHhmYi1FdWFUb3Z4VXJaUVdwVFRGcWtvTnRCYlBDaXBYWnVsdVJYRUlNVXhORi0wSjRDQzZSU0pmbzJiZmtHdGdTTUE3ZGUwNjZUOUc1b3Y5cGlqNWJGSlVrcE1tT1Uzd2czcG0wZGtVSkR3ZG5fOUh4OGt1NE02SXRuNVBkLWNCTmlETjl6dVpwcGdjV3VnV2EzeQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "duloxetine",
+          "name": "Duloxetine",
+          "slug": "duloxetine",
+          "url": "/drugs/duloxetine/"
+        },
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "anxiety disorder",
+          "related_drugs": [
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "lormetazepam",
+              "name": "Lormetazepam",
+              "url": "/drugs/lormetazepam/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "anxiety",
+          "related_drugs": [
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "lormetazepam",
+              "name": "Lormetazepam",
+              "url": "/drugs/lormetazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a47d326cd5b3",
+      "title": "Glaukos' iDose TR Glaucoma Implant Gains Medicare Coverage From Five of Seven Contractors",
+      "published": "2026-12-10T22:31:00+00:00",
+      "sources": [
+        {
+          "name": "Wisevoter",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTUlNSW1FOWIzSC0tTThUMW5FQTNLNUdwQzZvdzFzYWZOWUI1ejlXaGlwMkcyM0dnV2pHeVBtamFQM0I3TVFrYzhLR1VyVjFCNUZEbzNNV3JpLTZLZzhSdVZyRFlOeHphZWd3cDNBeVFqV0lJT3Jqa1B4UEVyZjRadVFWNVA0UVBkS1JoLVc5OG05eUFodEE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "glaucoma",
+          "keyword": "glaucoma",
+          "related_drugs": [
+            {
+              "slug": "amifampridine",
+              "name": "Amifampridine",
+              "url": "/drugs/amifampridine/"
+            },
+            {
+              "slug": "cabergoline",
+              "name": "Cabergoline",
+              "url": "/drugs/cabergoline/"
+            },
+            {
+              "slug": "rivastigmine",
+              "name": "Rivastigmine",
+              "url": "/drugs/rivastigmine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3ec6ac4829d3",
+      "title": "AI models outperform human graders for predicting glaucoma status - Medical Xpress",
+      "published": "2026-12-10T21:40:07+00:00",
+      "sources": [
+        {
+          "name": "Medical Xpress",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTTRyUkc0dHhURXdvSnBvNEpDcmpfUzg2czF6UkxvMEpnb0RORDZGZUVaeW4xbzNpbHFHRFJuNEJObzRGRklGU2VSYno1cllPR213SlBSUXd0THJpNlRyN2ZXRzdvejAxcDdGVkNUWmlYbHZlSl85U0hVTzVqem9ncDc3ZE9HN00?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "glaucoma",
+          "keyword": "glaucoma",
+          "related_drugs": [
+            {
+              "slug": "amifampridine",
+              "name": "Amifampridine",
+              "url": "/drugs/amifampridine/"
+            },
+            {
+              "slug": "cabergoline",
+              "name": "Cabergoline",
+              "url": "/drugs/cabergoline/"
+            },
+            {
+              "slug": "rivastigmine",
+              "name": "Rivastigmine",
+              "url": "/drugs/rivastigmine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0f587df4c7c9",
+      "title": "Five Medicare contractors approve coverage for Glaukos iDose TR glaucoma implant",
+      "published": "2026-12-10T20:39:43+00:00",
+      "sources": [
+        {
+          "name": "StreetInsider",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPNFdwdHc1RmdRRTNJQ1E5alZzNnBJYTJHLWR0RzgzTEdtY05mOW1oaFdHQXNURDVKekE5RW1PQUNSM3JUWVJ6ZzNPTnBQVU1YZ1g3SEZCcmNpRThieTlCMERyejR4VFVhT1U3UmJud19oTjdSYWozck9sREZWNS1XaXZVUTBIUlY0M1JuSDU4UnZfcUxIZHVldzg0VERTQzVUUFJzTnVURHRhZFZTeGlNZU5RNmh6Nm5jdkZVd250M2N2OXdBSzJHc2lXRkwyeFBZcF94MEVB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "glaucoma",
+          "keyword": "glaucoma",
+          "related_drugs": [
+            {
+              "slug": "amifampridine",
+              "name": "Amifampridine",
+              "url": "/drugs/amifampridine/"
+            },
+            {
+              "slug": "cabergoline",
+              "name": "Cabergoline",
+              "url": "/drugs/cabergoline/"
+            },
+            {
+              "slug": "rivastigmine",
+              "name": "Rivastigmine",
+              "url": "/drugs/rivastigmine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b1a5f2eb0540",
+      "title": "Enniskillen woman sets up Fibromyalgia support group - The Fermanagh Herald",
+      "published": "2026-12-10T17:00:00+00:00",
+      "sources": [
+        {
+          "name": "The Fermanagh Herald",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWG9Zam5xMm1pVXJwOXpLU3NsUnRaSTRHV1lwbGg0bXprcERmb242X2t1TXRzRldRY1hDZDZXd3BDa214YzZ1ajdyQ2hIM3piQ09OOFpiS3RhcThzNEM2cWtfZFhNRk5GNUdBNFdhc2FKcG1vY2s2djljQVRqVkdGanB4YnBPc3ctUDdwOWpiTUkzZWc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fibromyalgia",
+          "keyword": "fibromyalgia",
+          "related_drugs": [
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "zonisamide",
+              "name": "Zonisamide",
+              "url": "/drugs/zonisamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1a1af6d0de6f",
+      "title": "Monte Rosa Therapeutics (GLUE) Stock Is Soaring 15.4% Today: Gout Trial Begins Enrolling",
+      "published": "2026-12-10T16:50:14+00:00",
+      "sources": [
+        {
+          "name": "GuruFocus",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxORVBoc3FuSm1ONjN0RjI0T1pPX3YwUXdTUDBUaGoyUlRDSjFvUE5XUkM2Q0YxVjRzUzF0Y0VPNzZEc3g4QThubkE5SnJBWGx2TDNvLWlkalVTd0Y0MzR2ZGVFMlJfbXI5cE5SbTZxNlNBMVU0RzlfWlhvSXByYm9uMXRnSm1RYklsZ1lJSkZybVJQMHVIc2F0dW9RWlFSam9zQm5feHgxbmVuN09SNU5URkcwLV9YblpWMnlrUkNKMA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "gout",
+          "keyword": "gout",
+          "related_drugs": [
+            {
+              "slug": "amiodarone",
+              "name": "Amiodarone",
+              "url": "/drugs/amiodarone/"
+            },
+            {
+              "slug": "bosentan",
+              "name": "Bosentan",
+              "url": "/drugs/bosentan/"
+            },
+            {
+              "slug": "capreomycin",
+              "name": "Capreomycin",
+              "url": "/drugs/capreomycin/"
+            },
+            {
+              "slug": "carbocisteine",
+              "name": "Carbocisteine",
+              "url": "/drugs/carbocisteine/"
+            },
+            {
+              "slug": "daptomycin",
+              "name": "Daptomycin",
+              "url": "/drugs/daptomycin/"
+            },
+            {
+              "slug": "levocarnitine",
+              "name": "Levocarnitine",
+              "url": "/drugs/levocarnitine/"
+            },
+            {
+              "slug": "nitrofurantoin",
+              "name": "Nitrofurantoin",
+              "url": "/drugs/nitrofurantoin/"
+            },
+            {
+              "slug": "rivaroxaban",
+              "name": "Rivaroxaban",
+              "url": "/drugs/rivaroxaban/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5ce00bc3bac0",
+      "title": "Monte Rosa Therapeutics (GLUE) Jumps 17% as GEMINI-1 Gout Trial Enrolls First Patients",
+      "published": "2026-12-10T16:08:00+00:00",
+      "sources": [
+        {
+          "name": "GuruFocus",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWDliLTBpbWhoN3V1WTg0UnBNY0NMcEZzSFJOS3FMZ1haYnRxNTFDcWRDZzY5UklxY1ROSzZzTDdyTzNUWlVkR1pCdGJBSGhQRlpkckh3UU1GRDMwOE9ISkxQeVRMalY2NHIta2N5MDRTcDl2T000UkZweW5JNWVDQUl2eEpYU183eUtCbGc3dmJJSGhodF9FbXFLaVV6WU5rVjV3UFo3SExZUno2cVlXS0FSbmVmR2gtT09jNFln?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "gout",
+          "keyword": "gout",
+          "related_drugs": [
+            {
+              "slug": "amiodarone",
+              "name": "Amiodarone",
+              "url": "/drugs/amiodarone/"
+            },
+            {
+              "slug": "bosentan",
+              "name": "Bosentan",
+              "url": "/drugs/bosentan/"
+            },
+            {
+              "slug": "capreomycin",
+              "name": "Capreomycin",
+              "url": "/drugs/capreomycin/"
+            },
+            {
+              "slug": "carbocisteine",
+              "name": "Carbocisteine",
+              "url": "/drugs/carbocisteine/"
+            },
+            {
+              "slug": "daptomycin",
+              "name": "Daptomycin",
+              "url": "/drugs/daptomycin/"
+            },
+            {
+              "slug": "levocarnitine",
+              "name": "Levocarnitine",
+              "url": "/drugs/levocarnitine/"
+            },
+            {
+              "slug": "nitrofurantoin",
+              "name": "Nitrofurantoin",
+              "url": "/drugs/nitrofurantoin/"
+            },
+            {
+              "slug": "rivaroxaban",
+              "name": "Rivaroxaban",
+              "url": "/drugs/rivaroxaban/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03c7e515a64c",
+      "title": "Allopurinol Dose Escalation Safe Despite Mild Liver Enzyme Elevation in Gout: Study - Medical Dialogues",
+      "published": "2026-12-10T14:45:40+00:00",
+      "sources": [
+        {
+          "name": "Medical Dialogues",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPeFBsVmlnS2ZrRUNaX1A0Z3BWNnp5UEE4U1M3UWtHd3gyRkdacXplX0VXZ2h3Tk11VlhoTEtZMlA3YnFBaVcteU0xcktfWkxVY0FQNTFSUkRiMW1RbWRCSjZGZVNIYUhrSnpaYkIzU3o0TnpRRDE2QXgzN0E5alR2QmNHajdlZWNBLVBtcTA4TjJuRXBGc2dRTjdGTDFQcVUtYTA1N19Fd3hBZnFjdi1CT3ZFejhGOVNyRkw1T2hlWnV6dHFmczVrTWE3R252aW5F0gHWAUFVX3lxTE5MN1ZhYnMwVzhGei1Xb0JMSGtPaVI4VEJ2RGY3ZE5SZXJ4bHdQSmloYlgxOWd3eENwYkd5Z004SkZIdm04bjRndDlRd0Z3LUFPNkROZU1FYUp1MUNXVlpKSzI4RU50SkMxMkVoWUdVdXZ2LWdKb3RYRGZSLVJIWWpfT19MbjNzeEFPRjdvSDJ1MGpjWnpEZlZwSHFzWHNFbmI5azgtZ1dpN3RfdXJxSVJiUWMwT3NRbWNkbG1adlZNb0I0NmZnNEVEUWlkdnlkLUxxZWpqNlE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "allopurinol",
+          "name": "Allopurinol",
+          "slug": "allopurinol",
+          "url": "/drugs/allopurinol/"
+        },
+        {
+          "type": "indication",
+          "name": "gout",
+          "keyword": "gout",
+          "related_drugs": [
+            {
+              "slug": "amiodarone",
+              "name": "Amiodarone",
+              "url": "/drugs/amiodarone/"
+            },
+            {
+              "slug": "bosentan",
+              "name": "Bosentan",
+              "url": "/drugs/bosentan/"
+            },
+            {
+              "slug": "capreomycin",
+              "name": "Capreomycin",
+              "url": "/drugs/capreomycin/"
+            },
+            {
+              "slug": "carbocisteine",
+              "name": "Carbocisteine",
+              "url": "/drugs/carbocisteine/"
+            },
+            {
+              "slug": "daptomycin",
+              "name": "Daptomycin",
+              "url": "/drugs/daptomycin/"
+            },
+            {
+              "slug": "levocarnitine",
+              "name": "Levocarnitine",
+              "url": "/drugs/levocarnitine/"
+            },
+            {
+              "slug": "nitrofurantoin",
+              "name": "Nitrofurantoin",
+              "url": "/drugs/nitrofurantoin/"
+            },
+            {
+              "slug": "rivaroxaban",
+              "name": "Rivaroxaban",
+              "url": "/drugs/rivaroxaban/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "62eed229b852",
+      "title": "Bleeding Gums While Brushing: An Early Warning Sign of Dental Issues",
+      "published": "2026-12-10T09:29:27+00:00",
+      "sources": [
+        {
+          "name": "JurnalPost",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPOG4ycTFqaVlqeDdyeFg1WnhBODNDM2ZpYmhlM193RFFuUTVJd0tPQmdmUDg2eVBjdG9oOUc0a2lpTHF5eUNfdUM4NW1RRTF3QkhZUUZ0Mzl3S1JuVk41VkR4R3drUVZXT0pxbmk4NVE4d1ZwVlQ2RHRPcUg4WXlWcVUzazNRR0U?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "gingivitis",
+          "keyword": "bleeding gums",
+          "related_drugs": [
+            {
+              "slug": "ampicillin",
+              "name": "Ampicillin",
+              "url": "/drugs/ampicillin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2c1b7c4e388b",
+      "title": "Forecast and Industry Outlook for the Pediatric Growth Hormone Deficiency Market Through 2030",
+      "published": "2026-12-10T06:02:27+00:00",
+      "sources": [
+        {
+          "name": "openPR.com",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdXd5THp6dENXOFkxdEYyWFRFckNtMUNyZDE2N19xZF8wMkJvdTF4Y1dkVkcyZUV1ZFFSNWFybkdXREU4QzdEV01uQ0hseGllNFJiT0lVa0R6aGo4cFB5QUpNcWJFbW42cERWOVVNQm1GTFROUkpGQXAzZkJsa1N4UWRScWJEcEJHYjVBSGNlazFWWG0xdkRqTDFqMVlxeHM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "isolated growth hormone deficiency",
+          "keyword": "growth hormone deficiency",
+          "related_drugs": [
+            {
+              "slug": "dienogest",
+              "name": "Dienogest",
+              "url": "/drugs/dienogest/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9dafc2cbcd2f",
+      "title": "Fibromyalgia Diagnosis Then and Now: From Exclusion to Inclusion - The American Journal of Managed Care",
+      "published": "2026-12-09T23:17:42+00:00",
+      "sources": [
+        {
+          "name": "The American Journal of Managed Care",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOamVSb21LTlpLNUJkNloyc0pTSEVpbU9WMnYwb2hiVXpOcTZOZW5yWHA0RmJldS1mdmZTSjJxUmcyNjdkNm1jSEdhTzBqMTE3MDV5OFoxMVBFZnl1YW1sdVBiR0dVR0swaU5pS29Dc3dWdDFVVXVJRmx2eDZNUHZwU1c5V3p3YUxaNmFQZFMxM1lDVjg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fibromyalgia",
+          "keyword": "fibromyalgia",
+          "related_drugs": [
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "zonisamide",
+              "name": "Zonisamide",
+              "url": "/drugs/zonisamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8ac8b3b1854d",
+      "title": "Fibromyalgia, Nonrestorative Sleep, and Persistent Clinical Myths",
+      "published": "2026-12-09T23:17:36+00:00",
+      "sources": [
+        {
+          "name": "AJMC",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSWNacURmMkxmV0M5Rmt2MVJ4dXJkVDBXc0dfancwVDd1Sm5YR2J0TmtMZmN5YkEyV2FtY21NdWM2UVNwdEpSTlplbmRydWhZM0l4bmlmc1JuQ0ZNTEd5eG0zVENsc2JEOWx4LTFoWHBiaDU4R29vcGNpNmxNU1ZHbU9JSy1aNnRJaFZFMS14emhjWkU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fibromyalgia",
+          "keyword": "fibromyalgia",
+          "related_drugs": [
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "zonisamide",
+              "name": "Zonisamide",
+              "url": "/drugs/zonisamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "24376699c7d4",
+      "title": "Bleeding Gums, Systemic Signal: Cloud-Clone Maps Periodontitis as a Model of Chronic Inflammation",
+      "published": "2026-12-09T16:49:47+00:00",
+      "sources": [
+        {
+          "name": "IndyStar",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNZUR5dHFlRXhjVy1YMTdqVW5EVEIwaVJiRG1mOUFTZ1d2QzZMUDEwZVJSOTVRQlBLa1FyeXY0ZHMwVlk0c083Zy1NVTdlc3FPTHNqeHpLQjAxeXRjNTJYVnN0QmJpNGpYb1lZMjd0TnBzekNCWTdGdUNtbzdmTV9lYUFhRngwNXpEV0M2WmV4OEFoZmRnRFN0WlNPM0RsMFpLR21sZ3pLU2pfZGh1bmJ5UEtFN2VXQUpaQXF2Nk82VXNVaWJGWUdpQlJDYnE2SmVRSmJSZG1JUFJVbzlFT1JuSDFR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "gingivitis",
+          "keyword": "bleeding gums",
+          "related_drugs": [
+            {
+              "slug": "ampicillin",
+              "name": "Ampicillin",
+              "url": "/drugs/ampicillin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "666de4c27ddd",
+      "title": "Data Support Genetic Variant Screening Before Starting Allopurinol for Gout - MedPage Today",
+      "published": "2026-12-09T16:34:30+00:00",
+      "sources": [
+        {
+          "name": "MedPage Today",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE11WlRXYVNRTWZQT0ttNjRDaVI3TGxkaFkzN0JHb05NQ1dBbXFqUWZtNVp5YkptWGo4Vk5CVXZGTEUxWk1IdmdiSnVNbHZvclVkVmVBeVZ3cFFKWE5sa0pHdEp4SWVfUmVQbUZyTmdCLUFzVVB2?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "allopurinol",
+          "name": "Allopurinol",
+          "slug": "allopurinol",
+          "url": "/drugs/allopurinol/"
+        },
+        {
+          "type": "indication",
+          "name": "gout",
+          "keyword": "gout",
+          "related_drugs": [
+            {
+              "slug": "amiodarone",
+              "name": "Amiodarone",
+              "url": "/drugs/amiodarone/"
+            },
+            {
+              "slug": "bosentan",
+              "name": "Bosentan",
+              "url": "/drugs/bosentan/"
+            },
+            {
+              "slug": "capreomycin",
+              "name": "Capreomycin",
+              "url": "/drugs/capreomycin/"
+            },
+            {
+              "slug": "carbocisteine",
+              "name": "Carbocisteine",
+              "url": "/drugs/carbocisteine/"
+            },
+            {
+              "slug": "daptomycin",
+              "name": "Daptomycin",
+              "url": "/drugs/daptomycin/"
+            },
+            {
+              "slug": "levocarnitine",
+              "name": "Levocarnitine",
+              "url": "/drugs/levocarnitine/"
+            },
+            {
+              "slug": "nitrofurantoin",
+              "name": "Nitrofurantoin",
+              "url": "/drugs/nitrofurantoin/"
+            },
+            {
+              "slug": "rivaroxaban",
+              "name": "Rivaroxaban",
+              "url": "/drugs/rivaroxaban/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f65bb89bfdec",
+      "title": "Children with galactosemia lose access to govorestat after FDA rejection",
+      "published": "2026-12-09T12:22:07+00:00",
+      "sources": [
+        {
+          "name": "MLQ.ai",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbjRfLVV6YVN0UVdaU0xEaDFaWThQYkp1SWI4VDVXTjdYUGtIX1R5N1VWM2JHY2RyQzdhMW1vTXRPRW1XdGt3Z19aRUtaOVMyVmVLOGt4TEtYbzZ5S180RnRpalVFQ3A3UVFsTkJWb2NBaEREeG0xWWNmcDhkZG0zeEFwZzBhVXhfS1FCT2RuZ3FvLXJoRENOZA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "galactosemia",
+          "keyword": "galactosemia",
+          "related_drugs": [
+            {
+              "slug": "nitisinone",
+              "name": "Nitisinone",
+              "url": "/drugs/nitisinone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c466fd156b51",
+      "title": "The impact of growth hormone deficiency on bone health in hypopituitarism: a scoping review with consideration of secondary hypogonadism",
+      "published": "2026-12-09T11:42:12+00:00",
+      "sources": [
+        {
+          "name": "springermedicine.com",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTHZHdVpUTjRqb2ZYU0hZS3RUZjFlMVpmeW5IODJ6dzQtQVAzanZSVjFSeG56cFYwZ1lZLWJrMUhUMThzTGJRcjk1WFBXbnVGZ1hqbFVYYTFMM054eXFKWUI0eHU2U2lETG9UaHFXM1VBaTRKcWo3cUFMdjJOLUtTUXQ4Y1ZBRHJmcEJiX1VkMVc2Y3duZmpsNGpid1U1UlNSaGk0LUY5aHFZQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "isolated growth hormone deficiency",
+          "keyword": "growth hormone deficiency",
+          "related_drugs": [
+            {
+              "slug": "dienogest",
+              "name": "Dienogest",
+              "url": "/drugs/dienogest/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b0a502b98dac",
+      "title": "Applied Therapeutics rare disease drug setback leaves galactosemia families without access - Traders Union",
+      "published": "2026-12-09T11:26:32+00:00",
+      "sources": [
+        {
+          "name": "Traders Union",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOX1hUS0l4UzVIOEotOGZVbWF1Z3JnUG1JbE4xYVFWaDM3YkhVLVFoTXlyR0ZqYUJlSDFFaTlGN3JOMnVtMEE3WHZvN000MUdNb0twS1I2OXlWdElnVFozbXd2dDRhbkFNX1FRd0lTb0hwWjFyUTNabDl2NmRteWV1ajFodEdONDdlTThlaThicm1PRzUyQjBhOEQ3RHhqQWRFZzJFQnB2andUdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "galactosemia",
+          "keyword": "galactosemia",
+          "related_drugs": [
+            {
+              "slug": "nitisinone",
+              "name": "Nitisinone",
+              "url": "/drugs/nitisinone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3bead4f7991d",
+      "title": "FDA did not approve galactosemia drug, children lost access — CNBC",
+      "published": "2026-12-09T11:25:15+00:00",
+      "sources": [
+        {
+          "name": "UA.NEWS",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTUVVQ2lPUnQ5a29mdmtKbUVQNGR2ZlNWcUI2ME1tUGY4T2FyWXlRUFBfQUhScjBuMzk4U3dMSV9lUC11NE52cFhiN0NTQXFTdzV4MXZsd2NDRTd1MHVTQkppWXB6Ny1kdkJmUmU1MThtajF3YTRRUThaSHZrUlAzWXB3SVpWUDJ4bmpSUVNtTGg3Q2VxRDhvSVN3SlZNNmpCOFVYRQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "galactosemia",
+          "keyword": "galactosemia",
+          "related_drugs": [
+            {
+              "slug": "nitisinone",
+              "name": "Nitisinone",
+              "url": "/drugs/nitisinone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "914045cab043",
+      "title": "Children with galactosemia saw gains from a potential treatment that fell short of FDA approval. Now they can't access it",
+      "published": "2026-12-09T11:00:01+00:00",
+      "sources": [
+        {
+          "name": "CNBC",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNY08yeHFENlpBVkNkU0dUbHRGUWN2ZzZFcmppUUZYR2wxRGdJbEY0cGtMb1RqWmVEaXFqNUZ6UGVzcTJaalJqZlpQUldaZjZyZW1QZ3dZczRCMzBXSkcyY0dBa2xRSk1KYmJFSXlzemtHRU1reXphd3Rncl8yU3JvMExtQmROZGx3VHh2Z0hheEhVT3ktTW1Idnk4eEcwcWxMdzMxbnFn0gGrAUFVX3lxTE90SkxrbXNuRGx1VTdzeDdNMkpKeXJybEhNVC1KT2QteXQyR2Eyc2VLbjd4NElqM0J6V0NESGVtTnI4Z2JiRmNVMG5rcjJQTXlHUzBxdEN0aWNDNWRmQTJudVExZl9CZHBHRHhZcXMwTm5HQnA4c3dXX0F6TTQ4UjVjNWhDVlh4UkNuMXNhSUhLcGJIVWZpcVROTHJGbVhUZlFFX1MxR0tQdXd1TQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "galactosemia",
+          "keyword": "galactosemia",
+          "related_drugs": [
+            {
+              "slug": "nitisinone",
+              "name": "Nitisinone",
+              "url": "/drugs/nitisinone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "575713570b12",
+      "title": "Peptic Ulcer Market Expansion Fueled by Rising Industry Utilization",
+      "published": "2026-12-09T09:39:04+00:00",
+      "sources": [
+        {
+          "name": "openPR.com",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdEpab0d0dVlFWTVsMDh0ZnpUWi1NOWJQQ045OG1VakExYUt1djlzamJJTmZsN3RSVVpwYTljckhxZFQzTk9iV2t6cTVjLVgwZm51U2FwY3BzTHlIWjNRX2dlNHExbFZGV0tiODAzdTVZbmZ5cDJpVmtFSWgzclJhbGFNV3VfSmRjc2ZyNDhmZjZPTTE0Zmc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "peptic ulcer disease",
+          "keyword": "ulcer",
+          "related_drugs": [
+            {
+              "slug": "flavoxate",
+              "name": "Flavoxate",
+              "url": "/drugs/flavoxate/"
+            },
+            {
+              "slug": "oxybutynin",
+              "name": "Oxybutynin",
+              "url": "/drugs/oxybutynin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "28c5fd04b872",
+      "title": "Advancements in Omeprazole Formulations Drive Growth in",
+      "published": "2026-12-09T06:58:48+00:00",
+      "sources": [
+        {
+          "name": "openPR.com",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaElpRVVuTmc2X216SE9tVWRHUTUtbGpBNklMamNRUExQTHVhblJmZTZobTNZbTFtRlRDemdBLUhfZmh6TFJwSzZ6aTlBU0V6NDVnd25MaVNQaFJCeTE4OUhrUFlQa0lIbEVfU0xzNkx5RGdtcWw4SGNtMDdLNlpxZGUtTS1PT1JoX3dQZ2QwUWdXNGw5MlE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "omeprazole",
+          "name": "Omeprazole",
+          "slug": "omeprazole",
+          "url": "/drugs/omeprazole/"
+        }
+      ]
+    },
+    {
+      "id": "00fc1efa156f",
+      "title": "Hot Summers and Obesity; Retatrutide Tops Tirzepatide; Vaginal Menopause Devices - MedPage Today",
+      "published": "2026-12-08T19:12:53+00:00",
+      "sources": [
+        {
+          "name": "MedPage Today",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBYTVpQUEpXNTFnVjdONVNvRHdwLTZiT0NXaVRaaU9HQWZxS0JBa1hGMFM4dVdKNTF3cmk5QlRWdUVLZnFzMVNGWDBVNm9FdDdqV0trcW5QakhndmdpX0lNcVhBaHJreWN3SmNvdXB4U1JLb3B2NEhJQmR3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity disorder",
+          "keyword": "obesity",
+          "related_drugs": [
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ab21a4a6b1e7",
+      "title": "Growth hormone deficiency: To treat or not to treat? - Medical Independent",
+      "published": "2026-12-08T08:37:43+00:00",
+      "sources": [
+        {
+          "name": "Medical Independent",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNb2VIdzM3MGx1QWhoMVgtbnpYTDI5aVE4YXpIYmp2YWliQkUwOVlyR2xlaHN6ZVJBSGtfcGtPR3c3TVc2QWZLYURHOGxiaXNJTXg3S1NlaW9VTEpJUy0zblpkOHhBbHp3WGJscDNRdXp5SWhLWWlTeEtlR0FkZU1vX0x4bS10cVBqUXZqWmJ6THItbXFWTnhzWkFCSHRoNEhtT3V1a3Fla01hcGhR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "isolated growth hormone deficiency",
+          "keyword": "growth hormone deficiency",
+          "related_drugs": [
+            {
+              "slug": "dienogest",
+              "name": "Dienogest",
+              "url": "/drugs/dienogest/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a9c5f9460c4a",
+      "title": "Udupi: Free Fibro Scan screening for liver health at Adarsha Hospital on Dec 10",
+      "published": "2026-12-08T06:37:24+00:00",
+      "sources": [
+        {
+          "name": "Daijiworld",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1hem9Nd2FSVF9nYlkwdlBlX3NZZ0pXLWJGeHR3YkVDalBsbEs1aEFTV3FqanV6OVFfMDhsNkt4ZFEzYzlla2k5aVRPc3hVU2JsNmFFek1mbnRsSjNDTkJWbEZfWlBYbDY2Wmc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fibromyalgia",
+          "keyword": "fibro",
+          "related_drugs": [
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "zonisamide",
+              "name": "Zonisamide",
+              "url": "/drugs/zonisamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1b9a2eb0b081",
+      "title": "The Gingivitis Market Is Projected to Grow at a 4.5% CAGR Through 2030 - EIN News",
+      "published": "2026-12-07T18:15:00+00:00",
+      "sources": [
+        {
+          "name": "EIN News",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVnA5c0tEUnZZWWZBNlhaNm1WQ2x5VHdWVVMwaGxva0R6Q0JGNHhWWGxvZmJTazBKNGd4SmlrZXVhbWFnWFdCYURXSUJrUkx0a3R6cUswM3B5N0VZYlVRMjhYZGFnNUJYYkI5dkhHTnFrWlRfVkhXeE9qNmZtdmhnNWtuNHFCNi1wNWhVZG9nVUd6eWVIM2pZMGNRdURaNDVyN0tGU29fNklndmlCbWJQZg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "gingivitis",
+          "keyword": "gingivitis",
+          "related_drugs": [
+            {
+              "slug": "ampicillin",
+              "name": "Ampicillin",
+              "url": "/drugs/ampicillin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cac459c2bdbc",
+      "title": "Glycogen Storage Disease Market to Expand During the Forecast Period (2026-2036) on the Back of Novel Therapeutic Developments | DelveInsight - Yahoo Finance",
+      "published": "2026-12-07T15:31:00+00:00",
+      "sources": [
+        {
+          "name": "Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSTJNUkpuazNMa0ZuSVM4MFV4b2MtYndOZkh6OE9wQmcyYXVWZmQ0azNpcFFBcGVoMElkYkVaYlVtckpBX1I3S0ZNbTZiUWdySk81TEVCNE45cldPZ0tRYXVDVFhQdVJxa2VnLUVGNXZPWGlrQXpLVTFnWWg2QXE3Rld3bjVYWlpNT2hJeWZxM3QzZF9tQVQ4ZUdQaUExUXhP?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "glycogen storage disease",
+          "keyword": "glycogen storage disease",
+          "related_drugs": [
+            {
+              "slug": "nitisinone",
+              "name": "Nitisinone",
+              "url": "/drugs/nitisinone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c204eab79350",
+      "title": "Conceptual analysis proposes three epistemological shifts from peptic ulcer cohort model",
+      "published": "2026-12-07T11:52:10+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUmZZNmZqSHJRV2hpSElYN2QzLW5KNW9jMlRfNEVvcjhIVU02aHNkbU9CczROZ01CSTBheV9FNGhLWjVjd0tvR3d6emVpSFBEdHpzT25HMmhMVDRmRjZqdUdpOGl0MmdsR1p1SkV5NjgwVWhhdWMzNXhLVGpFb3JBZlFYcWloMC14R25HQWR4TndlMjN3NUdZYnlXTWFSMzFzSmltNnU4T3FKb3lKXzBHUHZKUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "peptic ulcer disease",
+          "keyword": "ulcer",
+          "related_drugs": [
+            {
+              "slug": "flavoxate",
+              "name": "Flavoxate",
+              "url": "/drugs/flavoxate/"
+            },
+            {
+              "slug": "oxybutynin",
+              "name": "Oxybutynin",
+              "url": "/drugs/oxybutynin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dfe5fcff902d",
+      "title": "Live Chat: Top Experts Explain Food Allergies — Symptoms, Tests, Treatment and Rare Triggers - Times Now",
+      "published": "2026-12-07T01:30:00+00:00",
+      "sources": [
+        {
+          "name": "Times Now",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPTnhHVTFUcE1vUXBSaVk1VlZ3VHV5SjVyd2ZZOXVvQUlWUFgwNUx1czNDek8wU1dkdlNRa29BLUFWZW5xYk5HUUdwM0p4eUtyajRiZDdRdmlFTHdqa0dMbnI0cHB3TEVud042X1UtMDhKOERINHdfcEZyODNHLWl3d2dyYWw5TFBVb1B2UlkyemZwamh2WG9Uc3VfSWtkNTNIeURtZFU5Vy01aEFLdmkwVWFNRzcxRGliZ3F0RXJBaF9hQmMyY3plZlBJWkJ1TjYtMmNwVXdYQ08?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "allergic rhinitis",
+          "keyword": "allergies",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "984bcf5f492c",
+      "title": "New oral drug approved as gonorrhoea resistance threatens existing treatments - Daily Nation",
+      "published": "2026-12-06T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Daily Nation",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQajV5VjJqaWdmaHdqYUNLeFd1OXpyUzF4bGdCRnhJRTZkOThkMVFTb0hPV3BFSzFORk1fbmNnM1VVdXlPNkxNZHhvckN1Q2owSTBvbEFXM2NmcUZfVEJnUlY4Mk5EbkluUW5EMWR6YVd0ZDAwSHNPRk5QQllzTkQzU0JUMWpyR3FmMFpQUlpMTERwdzNNSFdHTnQxT0dFRTQwVXhnMmFDM0dqbjY2WHBqWUVweGtLRWM3LTRFSVBn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "gonococcal urethritis",
+          "keyword": "gonorrhoea",
+          "related_drugs": [
+            {
+              "slug": "aztreonam",
+              "name": "Aztreonam",
+              "url": "/drugs/aztreonam/"
+            },
+            {
+              "slug": "meropenem",
+              "name": "Meropenem",
+              "url": "/drugs/meropenem/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c0b866e0492f",
+      "title": "The trouble with togetherness: When family gatherings become a source of anxiety - Deccan Herald",
+      "published": "2026-12-06T02:34:00+00:00",
+      "sources": [
+        {
+          "name": "Deccan Herald",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdFItaHBMSF9KZGJyOXl4RmtLODBETkkwRlZqd01QMDJ4S0QwcC0wME52dDRUbUlwckcwZUhHT2VSQURzNVpqT0I3dUlpOVhORG4tNTZYMDkzN1F5QjNVMk9oNF9Pa0ViVS1WZ2NMY3U1NUVvNWYtV1JlWDdYTXZGc0o1bmdVS29XNmNJbF9qSDl4ZnNaanpVc3lnOFdSTklkaWNpRXdOd292dFlLX05CZVhrYlpwN2x6ZG0zMmFFeVhBUGc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "anxiety",
+          "related_drugs": [
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "lormetazepam",
+              "name": "Lormetazepam",
+              "url": "/drugs/lormetazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "56793af667dd",
+      "title": "Warning for anyone taking 23 common meds as two blood pressure pills axed - full list",
+      "published": "2026-12-04T17:07:30+00:00",
+      "sources": [
+        {
+          "name": "AOL.co.uk",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQY0JVdHFYWlNIMXJVQ3pxZ2pQRHJfcnEzTEwwUUo4NXQxWUJuRnJEOW1ubVQ1YnFqandGZ3Jtb3lfUk01ZlBNbkNBMXg4N3ZHNVl2NWxFZmJWY2JJNUk1NnJPS0VpUnkycTRhS1ItR2Nzek5pNFVPY1hVUlphUmNVT2tWSQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "blood pressure",
+          "related_drugs": []
+        }
+      ]
+    },
     {
       "id": "7b637669462f",
       "title": "Lee Yoon-seok opens up about hair loss and wearing a wig at 54",
@@ -2445,36 +3861,6 @@
       ]
     },
     {
-      "id": "575713570b12",
-      "title": "Peptic Ulcer Market Expansion Fueled by Rising Industry Utilization",
-      "published": "2026-12-09T09:39:04+00:00",
-      "sources": [
-        {
-          "name": "openPR.com",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdEpab0d0dVlFWTVsMDh0ZnpUWi1NOWJQQ045OG1VakExYUt1djlzamJJTmZsN3RSVVpwYTljckhxZFQzTk9iV2t6cTVjLVgwZm51U2FwY3BzTHlIWjNRX2dlNHExbFZGV0tiODAzdTVZbmZ5cDJpVmtFSWgzclJhbGFNV3VfSmRjc2ZyNDhmZjZPTTE0Zmc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "peptic ulcer disease",
-          "keyword": "ulcer",
-          "related_drugs": [
-            {
-              "slug": "flavoxate",
-              "name": "Flavoxate",
-              "url": "/drugs/flavoxate/"
-            },
-            {
-              "slug": "oxybutynin",
-              "name": "Oxybutynin",
-              "url": "/drugs/oxybutynin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "4b8d78b71368",
       "title": "Beyond the Itch: Nigeria’s Eczema Education Gap",
       "published": "2026-12-09T07:51:15+00:00",
@@ -3770,36 +5156,6 @@
       ]
     },
     {
-      "id": "c204eab79350",
-      "title": "Conceptual analysis proposes three epistemological shifts from peptic ulcer cohort model",
-      "published": "2026-12-07T11:52:10+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUmZZNmZqSHJRV2hpSElYN2QzLW5KNW9jMlRfNEVvcjhIVU02aHNkbU9CczROZ01CSTBheV9FNGhLWjVjd0tvR3d6emVpSFBEdHpzT25HMmhMVDRmRjZqdUdpOGl0MmdsR1p1SkV5NjgwVWhhdWMzNXhLVGpFb3JBZlFYcWloMC14R25HQWR4TndlMjN3NUdZYnlXTWFSMzFzSmltNnU4T3FKb3lKXzBHUHZKUQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "peptic ulcer disease",
-          "keyword": "ulcer",
-          "related_drugs": [
-            {
-              "slug": "flavoxate",
-              "name": "Flavoxate",
-              "url": "/drugs/flavoxate/"
-            },
-            {
-              "slug": "oxybutynin",
-              "name": "Oxybutynin",
-              "url": "/drugs/oxybutynin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "45517f2f8396",
       "title": "Corrie's Catherine Tyldesley Announces Pregnancy After Fearing Early Menopause",
       "published": "2026-12-07T11:14:14+00:00",
@@ -5042,31 +6398,6 @@
       ]
     },
     {
-      "id": "1b9a2eb0b081",
-      "title": "The Gingivitis Market Is Projected to Grow at a 4.5% CAGR Through 2030 - EIN News",
-      "published": "2026-12-07T18:15:00+00:00",
-      "sources": [
-        {
-          "name": "EIN News",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVnA5c0tEUnZZWWZBNlhaNm1WQ2x5VHdWVVMwaGxva0R6Q0JGNHhWWGxvZmJTazBKNGd4SmlrZXVhbWFnWFdCYURXSUJrUkx0a3R6cUswM3B5N0VZYlVRMjhYZGFnNUJYYkI5dkhHTnFrWlRfVkhXeE9qNmZtdmhnNWtuNHFCNi1wNWhVZG9nVUd6eWVIM2pZMGNRdURaNDVyN0tGU29fNklndmlCbWJQZg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "gingivitis",
-          "keyword": "gingivitis",
-          "related_drugs": [
-            {
-              "slug": "ampicillin",
-              "name": "Ampicillin",
-              "url": "/drugs/ampicillin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "eba9cdc7b544",
       "title": "Whole-body cryotherapy linked to short-term pain reduction in fibromyalgia review",
       "published": "2026-12-07T18:07:41+00:00",
@@ -5184,25 +6515,6 @@
       ]
     },
     {
-      "id": "dfe5fcff902d",
-      "title": "Live Chat: Top Experts Explain Food Allergies — Symptoms, Tests, Treatment and Rare Triggers - Times Now",
-      "published": "2026-12-07T01:30:00+00:00",
-      "sources": [
-        {
-          "name": "Times Now",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPTnhHVTFUcE1vUXBSaVk1VlZ3VHV5SjVyd2ZZOXVvQUlWUFgwNUx1czNDek8wU1dkdlNRa29BLUFWZW5xYk5HUUdwM0p4eUtyajRiZDdRdmlFTHdqa0dMbnI0cHB3TEVud042X1UtMDhKOERINHdfcEZyODNHLWl3d2dyYWw5TFBVb1B2UlkyemZwamh2WG9Uc3VfSWtkNTNIeURtZFU5Vy01aEFLdmkwVWFNRzcxRGliZ3F0RXJBaF9hQmMyY3plZlBJWkJ1TjYtMmNwVXdYQ08?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "allergic rhinitis",
-          "keyword": "allergies",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
       "id": "eb2b85704ba7",
       "title": "Elfira diagnosed with generalised anxiety disorder - NST Online",
       "published": "2026-12-06T22:05:11+00:00",
@@ -5291,36 +6603,6 @@
       ]
     },
     {
-      "id": "c0b866e0492f",
-      "title": "The trouble with togetherness: When family gatherings become a source of anxiety - Deccan Herald",
-      "published": "2026-12-06T02:34:00+00:00",
-      "sources": [
-        {
-          "name": "Deccan Herald",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdFItaHBMSF9KZGJyOXl4RmtLODBETkkwRlZqd01QMDJ4S0QwcC0wME52dDRUbUlwckcwZUhHT2VSQURzNVpqT0I3dUlpOVhORG4tNTZYMDkzN1F5QjNVMk9oNF9Pa0ViVS1WZ2NMY3U1NUVvNWYtV1JlWDdYTXZGc0o1bmdVS29XNmNJbF9qSDl4ZnNaanpVc3lnOFdSTklkaWNpRXdOd292dFlLX05CZVhrYlpwN2x6ZG0zMmFFeVhBUGc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anxiety disorder",
-          "keyword": "anxiety",
-          "related_drugs": [
-            {
-              "slug": "clomipramine",
-              "name": "Clomipramine",
-              "url": "/drugs/clomipramine/"
-            },
-            {
-              "slug": "lormetazepam",
-              "name": "Lormetazepam",
-              "url": "/drugs/lormetazepam/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "5a73fd1d0ff8",
       "title": "Anti-anxiety drug prescribed to millions is ‘far from safe’ warns pharmacist - Cambridge News",
       "published": "2026-12-05T15:19:00+00:00",
@@ -5377,25 +6659,6 @@
               "url": "/drugs/zonisamide/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "56793af667dd",
-      "title": "Warning for anyone taking 23 common meds as two blood pressure pills axed - full list",
-      "published": "2026-12-04T17:07:30+00:00",
-      "sources": [
-        {
-          "name": "AOL.co.uk",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQY0JVdHFYWlNIMXJVQ3pxZ2pQRHJfcnEzTEwwUUo4NXQxWUJuRnJEOW1ubVQ1YnFqandGZ3Jtb3lfUk01ZlBNbkNBMXg4N3ZHNVl2NWxFZmJWY2JJNUk1NnJPS0VpUnkycTRhS1ItR2Nzek5pNFVPY1hVUlphUmNVT2tWSQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hypertension",
-          "keyword": "blood pressure",
-          "related_drugs": []
         }
       ]
     },

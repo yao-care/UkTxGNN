@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Rotigotine. 10 predicted indications."
 permalink: /news/rotigotine/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-11
 ---
 
 # Rotigotine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about Rotigotine?">
-<strong>Rotigotine</strong> currently has <strong>9 news articles</strong>, with 10 predicted indications.
+<strong>Rotigotine</strong> currently has <strong>10 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Rotigotine with the latest h
 <p><a href="{{ '/drugs/rotigotine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (10)
+
+### [Run of late-stage study failures for Otsuka's ulotaront in schizophrenia continues - FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBqM01LVm1PR3NTNGtJdE1CdHYyOFE5Ujc3OUN1MnlDUTd3Vm9qeTRSMjA1VEt5bW8zNFRhOXQ5blZpd292UnVxUGpTY3FqVngtanN3?oc=5)
+
+2026-12-11 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBqM01LVm1PR3NTNGtJdE1CdHYyOFE5Ujc3OUN1MnlDUTd3Vm9qeTRSMjA1VEt5bW8zNFRhOXQ5blZpd292UnVxUGpTY3FqVngtanN3?oc=5)
+
+---
 
 ### [A New Pathway for ADHD Treatment - Psychiatric Times](https://news.google.com/rss/articles/CBMifEFVX3lxTFBwbU1Za2g5YTFfY21ULUZPTWVzeVl2eUV2a0xIN2lmcmdmaTFjaG5DaWhHd2xvMHBrajdfam9PLVAxMzJZSWxNQzFucnhja3ZiQ29pWlVJeWlxQlNjWkE0b0tfeHZ4clQtNlJ0NE1pOVhGU294cWJyb09RLWo?oc=5)
 

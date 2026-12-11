@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ampicillin. 9 predicted indications."
 permalink: /news/ampicillin/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # Ampicillin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Ampicillin?">
-<strong>Ampicillin</strong> currently has <strong>9 news articles</strong>, with 9 predicted indications.
+<strong>Ampicillin</strong> currently has <strong>12 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,37 @@ This page combines the AI-predicted indications for Ampicillin with the latest h
 <p><a href="{{ '/drugs/ampicillin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (12)
+
+### [UK cohort: self-reported gum disease associated with 5.3% higher cardiovascular risk](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbktTaEJ4MFBJaHo3T0FKeHlXYzhXTzB0VUM3WHFhc0hsRWpEdmZ4amdvX2stejhuRUp4TkNmUFlTRlNoTU42R1dQMDRCTHlfd2d2b05nSE1wZ19RR2xwOFphNjFua0o3NmhZQVhuRlBYQllNMTBIanVwdlJrNmwtQmJ6ZWZONDM1NG9fVEhDVzlZcWpPeE54SWxmeFFhMnVoMlJVSTRnV1BGWHc?oc=5)
+
+2026-12-11 <span class="news-indication-tag">gum disease</span>
+
+<span class="news-basis">Link: “gum disease” → predicted indication “gingivitis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbktTaEJ4MFBJaHo3T0FKeHlXYzhXTzB0VUM3WHFhc0hsRWpEdmZ4amdvX2stejhuRUp4TkNmUFlTRlNoTU42R1dQMDRCTHlfd2d2b05nSE1wZ19RR2xwOFphNjFua0o3NmhZQVhuRlBYQllNMTBIanVwdlJrNmwtQmJ6ZWZONDM1NG9fVEhDVzlZcWpPeE54SWxmeFFhMnVoMlJVSTRnV1BGWHc?oc=5)
+
+---
+
+### [Bleeding Gums While Brushing: An Early Warning Sign of Dental Issues](https://news.google.com/rss/articles/CBMihwFBVV95cUxPOG4ycTFqaVlqeDdyeFg1WnhBODNDM2ZpYmhlM193RFFuUTVJd0tPQmdmUDg2eVBjdG9oOUc0a2lpTHF5eUNfdUM4NW1RRTF3QkhZUUZ0Mzl3S1JuVk41VkR4R3drUVZXT0pxbmk4NVE4d1ZwVlQ2RHRPcUg4WXlWcVUzazNRR0U?oc=5)
+
+2026-12-10 <span class="news-indication-tag">bleeding gums</span>
+
+<span class="news-basis">Link: “bleeding gums” → predicted indication “gingivitis” (L5)</span>
+
+Source: [JurnalPost](https://news.google.com/rss/articles/CBMihwFBVV95cUxPOG4ycTFqaVlqeDdyeFg1WnhBODNDM2ZpYmhlM193RFFuUTVJd0tPQmdmUDg2eVBjdG9oOUc0a2lpTHF5eUNfdUM4NW1RRTF3QkhZUUZ0Mzl3S1JuVk41VkR4R3drUVZXT0pxbmk4NVE4d1ZwVlQ2RHRPcUg4WXlWcVUzazNRR0U?oc=5)
+
+---
+
+### [Bleeding Gums, Systemic Signal: Cloud-Clone Maps Periodontitis as a Model of Chronic Inflammation](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNZUR5dHFlRXhjVy1YMTdqVW5EVEIwaVJiRG1mOUFTZ1d2QzZMUDEwZVJSOTVRQlBLa1FyeXY0ZHMwVlk0c083Zy1NVTdlc3FPTHNqeHpLQjAxeXRjNTJYVnN0QmJpNGpYb1lZMjd0TnBzekNCWTdGdUNtbzdmTV9lYUFhRngwNXpEV0M2WmV4OEFoZmRnRFN0WlNPM0RsMFpLR21sZ3pLU2pfZGh1bmJ5UEtFN2VXQUpaQXF2Nk82VXNVaWJGWUdpQlJDYnE2SmVRSmJSZG1JUFJVbzlFT1JuSDFR?oc=5)
+
+2026-12-09 <span class="news-indication-tag">bleeding gums</span>
+
+<span class="news-basis">Link: “bleeding gums” → predicted indication “gingivitis” (L5)</span>
+
+Source: [IndyStar](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNZUR5dHFlRXhjVy1YMTdqVW5EVEIwaVJiRG1mOUFTZ1d2QzZMUDEwZVJSOTVRQlBLa1FyeXY0ZHMwVlk0c083Zy1NVTdlc3FPTHNqeHpLQjAxeXRjNTJYVnN0QmJpNGpYb1lZMjd0TnBzekNCWTdGdUNtbzdmTV9lYUFhRngwNXpEV0M2WmV4OEFoZmRnRFN0WlNPM0RsMFpLR21sZ3pLU2pfZGh1bmJ5UEtFN2VXQUpaQXF2Nk82VXNVaWJGWUdpQlJDYnE2SmVRSmJSZG1JUFJVbzlFT1JuSDFR?oc=5)
+
+---
 
 ### [The Gingivitis Market Is Projected to Grow at a 4.5% CAGR Through 2030 - EIN News](https://news.google.com/rss/articles/CBMisAFBVV95cUxOVnA5c0tEUnZZWWZBNlhaNm1WQ2x5VHdWVVMwaGxva0R6Q0JGNHhWWGxvZmJTazBKNGd4SmlrZXVhbWFnWFdCYURXSUJrUkx0a3R6cUswM3B5N0VZYlVRMjhYZGFnNUJYYkI5dkhHTnFrWlRfVkhXeE9qNmZtdmhnNWtuNHFCNi1wNWhVZG9nVUd6eWVIM2pZMGNRdURaNDVyN0tGU29fNklndmlCbWJQZg?oc=5)
 

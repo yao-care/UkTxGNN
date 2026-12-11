@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Pramipexole. 10 predicted indications."
 permalink: /news/pramipexole/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-11
 ---
 
 # Pramipexole News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about Pramipexole?">
-<strong>Pramipexole</strong> currently has <strong>5 news articles</strong>, with 10 predicted indications.
+<strong>Pramipexole</strong> currently has <strong>6 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Pramipexole with the latest 
 <p><a href="{{ '/drugs/pramipexole/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [Run of late-stage study failures for Otsuka's ulotaront in schizophrenia continues - FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBqM01LVm1PR3NTNGtJdE1CdHYyOFE5Ujc3OUN1MnlDUTd3Vm9qeTRSMjA1VEt5bW8zNFRhOXQ5blZpd292UnVxUGpTY3FqVngtanN3?oc=5)
+
+2026-12-11 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBqM01LVm1PR3NTNGtJdE1CdHYyOFE5Ujc3OUN1MnlDUTd3Vm9qeTRSMjA1VEt5bW8zNFRhOXQ5blZpd292UnVxUGpTY3FqVngtanN3?oc=5)
+
+---
 
 ### [A New Pathway for ADHD Treatment - Psychiatric Times](https://news.google.com/rss/articles/CBMifEFVX3lxTFBwbU1Za2g5YTFfY21ULUZPTWVzeVl2eUV2a0xIN2lmcmdmaTFjaG5DaWhHd2xvMHBrajdfam9PLVAxMzJZSWxNQzFucnhja3ZiQ29pWlVJeWlxQlNjWkE0b0tfeHZ4clQtNlJ0NE1pOVhGU294cWJyb09RLWo?oc=5)
 

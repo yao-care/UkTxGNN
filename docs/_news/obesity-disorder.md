@@ -3,9 +3,9 @@ layout: default
 title: "obesity (obesity disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about obesity (obesity disorder). 2 articles, 3 related drugs."
+description: "Health news about obesity (obesity disorder). 3 articles, 3 related drugs."
 permalink: /news/obesity-disorder/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-11
 ---
 
 # obesity (obesity disorder) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about obesity (obesity disorder)?">
-<strong>obesity (obesity disorder)</strong> currently has <strong>2 news articles</strong> and 3 related drugs.
+<strong>obesity (obesity disorder)</strong> currently has <strong>3 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,15 @@ This page brings together the latest health news about “obesity” and lists t
 </ul>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Hot Summers and Obesity; Retatrutide Tops Tirzepatide; Vaginal Menopause Devices - MedPage Today](https://news.google.com/rss/articles/CBMiekFVX3lxTFBYTVpQUEpXNTFnVjdONVNvRHdwLTZiT0NXaVRaaU9HQWZxS0JBa1hGMFM4dVdKNTF3cmk5QlRWdUVLZnFzMVNGWDBVNm9FdDdqV0trcW5QakhndmdpX0lNcVhBaHJreWN3SmNvdXB4U1JLb3B2NEhJQmR3?oc=5)
+
+2026-12-08
+
+Source: [MedPage Today](https://news.google.com/rss/articles/CBMiekFVX3lxTFBYTVpQUEpXNTFnVjdONVNvRHdwLTZiT0NXaVRaaU9HQWZxS0JBa1hGMFM4dVdKNTF3cmk5QlRWdUVLZnFzMVNGWDBVNm9FdDdqV0trcW5QakhndmdpX0lNcVhBaHJreWN3SmNvdXB4U1JLb3B2NEhJQmR3?oc=5)
+
+---
 
 ### [Review Examines How Exercise Training May Influence Molecular and Endocrine Mechanisms in Obesity](https://news.google.com/rss/articles/CBMivwFBVV95cUxOZG1RYXpZSi1CVnJJTVY2ZEtybkpHc3RtTjNWa0VfZU9YMFMwaFg3M0NzaFFPS3hjdTBEQ0ZpM2t2Q19EOWFuVkN6V3FNS0VOcG5PUVpuVXpCaXBOd19FeFc0NFdtWm00UER0dlpwclVVaVc4UWNiX1VhRE5PdzM4UkVCVnhGNElkZm1hcFVlRE9RY0VHLTd3U2E3Z3JiMnhoS1NVQ1Z6Tmx1VVRHQW9EQUhaMmswUkNNOHo5X1hyRQ?oc=5)
 

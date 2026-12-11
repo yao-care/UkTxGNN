@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dienogest. 10 predicted indications."
 permalink: /news/dienogest/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-11
 ---
 
 # Dienogest News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about Dienogest?">
-<strong>Dienogest</strong> currently has <strong>5 news articles</strong>, with 10 predicted indications.
+<strong>Dienogest</strong> currently has <strong>8 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Dienogest with the latest he
 <li>amenorrhea (disease)</li>
 <li class="indication-matched">primary ovarian failure<span class="indication-tag">📰 early menopause</span></li>
 <li>breast fibrocystic disease</li>
-<li>isolated growth hormone deficiency</li>
+<li class="indication-matched">isolated growth hormone deficiency<span class="indication-tag">📰 growth hormone deficiency</span></li>
 <li>symptomatic form of fragile X syndrome in female carrier</li>
 <li>blepharophimosis-epicanthus inversus-ptosis</li>
 <li>hypogonadotropic hypogonadism with or without anosmia</li>
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Dienogest with the latest he
 <p><a href="{{ '/drugs/dienogest/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (8)
+
+### [Forecast and Industry Outlook for the Pediatric Growth Hormone Deficiency Market Through 2030](https://news.google.com/rss/articles/CBMinwFBVV95cUxNdXd5THp6dENXOFkxdEYyWFRFckNtMUNyZDE2N19xZF8wMkJvdTF4Y1dkVkcyZUV1ZFFSNWFybkdXREU4QzdEV01uQ0hseGllNFJiT0lVa0R6aGo4cFB5QUpNcWJFbW42cERWOVVNQm1GTFROUkpGQXAzZkJsa1N4UWRScWJEcEJHYjVBSGNlazFWWG0xdkRqTDFqMVlxeHM?oc=5)
+
+2026-12-10 <span class="news-indication-tag">growth hormone deficiency</span>
+
+<span class="news-basis">Link: “growth hormone deficiency” → predicted indication “isolated growth hormone deficiency” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMinwFBVV95cUxNdXd5THp6dENXOFkxdEYyWFRFckNtMUNyZDE2N19xZF8wMkJvdTF4Y1dkVkcyZUV1ZFFSNWFybkdXREU4QzdEV01uQ0hseGllNFJiT0lVa0R6aGo4cFB5QUpNcWJFbW42cERWOVVNQm1GTFROUkpGQXAzZkJsa1N4UWRScWJEcEJHYjVBSGNlazFWWG0xdkRqTDFqMVlxeHM?oc=5)
+
+---
+
+### [The impact of growth hormone deficiency on bone health in hypopituitarism: a scoping review with consideration of secondary hypogonadism](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTHZHdVpUTjRqb2ZYU0hZS3RUZjFlMVpmeW5IODJ6dzQtQVAzanZSVjFSeG56cFYwZ1lZLWJrMUhUMThzTGJRcjk1WFBXbnVGZ1hqbFVYYTFMM054eXFKWUI0eHU2U2lETG9UaHFXM1VBaTRKcWo3cUFMdjJOLUtTUXQ4Y1ZBRHJmcEJiX1VkMVc2Y3duZmpsNGpid1U1UlNSaGk0LUY5aHFZQQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">growth hormone deficiency</span>
+
+<span class="news-basis">Link: “growth hormone deficiency” → predicted indication “isolated growth hormone deficiency” (L5)</span>
+
+Source: [springermedicine.com](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTHZHdVpUTjRqb2ZYU0hZS3RUZjFlMVpmeW5IODJ6dzQtQVAzanZSVjFSeG56cFYwZ1lZLWJrMUhUMThzTGJRcjk1WFBXbnVGZ1hqbFVYYTFMM054eXFKWUI0eHU2U2lETG9UaHFXM1VBaTRKcWo3cUFMdjJOLUtTUXQ4Y1ZBRHJmcEJiX1VkMVc2Y3duZmpsNGpid1U1UlNSaGk0LUY5aHFZQQ?oc=5)
+
+---
 
 ### [Early menopause symptoms may show up before cycle changes appear](https://news.google.com/rss/articles/CBMisgFBVV95cUxPYkU4dHNnU0hDYWFQekQ5OGdEV2FLUDMxN2tsU3hpY2t0aDE4Z1Q5WWV2amZXeXNqYW9iLWZaN0ViWFZYLUw2VGJxUmJnNVl5bFktQWpsSUQ0amdzak8xcDFSYkE3YWNVQndobG80ZVJBRzNKMElGWW9yUExHTy1fN0YtMFdlUVI0TVFNYTB1S1B6N2dPMDJJbnBTTGRQTm1OUl9RMkxyWVBqd2syejZkWmR3?oc=5)
 
@@ -61,6 +81,16 @@ Source: [News-Medical](https://news.google.com/rss/articles/CBMisgFBVV95cUxPYkU4
 <span class="news-basis">Link: “premature ovarian insufficiency” → predicted indication “primary ovarian failure” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOWkyUFpXb3Vua21nODA4OE9ZOGl3TlR3cWVhckkxYVZISEphbFBEUGxGLUVhZHFyUFYzWjliVnpUZ3lCV0hFbXRwRkxzdjVnRnV3OXk0elpyNW9UYmxoTFB5dHUwSEF1UVMtc1FzR2RRc2NMR0lZdlFxN3lOVGw3dl91WFlMYkZhOEsteUktV3hxeWlISmVEN3Y0SzRpRVdZOF9NOThDQkRoeXc?oc=5)
+
+---
+
+### [Growth hormone deficiency: To treat or not to treat? - Medical Independent](https://news.google.com/rss/articles/CBMirAFBVV95cUxNb2VIdzM3MGx1QWhoMVgtbnpYTDI5aVE4YXpIYmp2YWliQkUwOVlyR2xlaHN6ZVJBSGtfcGtPR3c3TVc2QWZLYURHOGxiaXNJTXg3S1NlaW9VTEpJUy0zblpkOHhBbHp3WGJscDNRdXp5SWhLWWlTeEtlR0FkZU1vX0x4bS10cVBqUXZqWmJ6THItbXFWTnhzWkFCSHRoNEhtT3V1a3Fla01hcGhR?oc=5)
+
+2026-12-08 <span class="news-indication-tag">growth hormone deficiency</span>
+
+<span class="news-basis">Link: “growth hormone deficiency” → predicted indication “isolated growth hormone deficiency” (L5)</span>
+
+Source: [Medical Independent](https://news.google.com/rss/articles/CBMirAFBVV95cUxNb2VIdzM3MGx1QWhoMVgtbnpYTDI5aVE4YXpIYmp2YWliQkUwOVlyR2xlaHN6ZVJBSGtfcGtPR3c3TVc2QWZLYURHOGxiaXNJTXg3S1NlaW9VTEpJUy0zblpkOHhBbHp3WGJscDNRdXp5SWhLWWlTeEtlR0FkZU1vX0x4bS10cVBqUXZqWmJ6THItbXFWTnhzWkFCSHRoNEhtT3V1a3Fla01hcGhR?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Nitisinone. 10 predicted indications."
 permalink: /news/nitisinone/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-11
 ---
 
 # Nitisinone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Nitisinone?">
-<strong>Nitisinone</strong> currently has <strong>1 news articles</strong>, with 10 predicted indications.
+<strong>Nitisinone</strong> currently has <strong>7 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -28,7 +28,7 @@ This page combines the AI-predicted indications for Nitisinone with the latest h
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (10)</strong>:<ul>
 <li>renal tubular acidosis</li>
-<li>galactosemia</li>
+<li class="indication-matched">galactosemia<span class="indication-tag">📰 galactosemia</span></li>
 <li>serpinopathy with toxic serpin polymerization</li>
 <li>C1 inhibitor deficiency</li>
 <li class="indication-matched">glycogen storage disease<span class="indication-tag">📰 glycogen storage disease</span></li>
@@ -42,7 +42,67 @@ This page combines the AI-predicted indications for Nitisinone with the latest h
 <p><a href="{{ '/drugs/nitisinone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (7)
+
+### [Gene Therapy Eases the Daily Burden of Glycogen Storage Disease - Cleveland Clinic](https://news.google.com/rss/articles/CBMimwFBVV95cUxOX1ZicjQ3UmJuNUdWbXVNay1JZWNVeTFENmotRXJmSDlGRU5jWU1GdVRlUzdnN1JkZ0FPS25CdU56cEkyYjM2YThaU05Sbk1Jb3RuUFNHRlpodS1ZN01CUFU2VFZJMXVEenhFNHZVdnE3alU2MVRfeHcwa2tGaUdUMDhMVTRRanhYcjB1XzdPcjhTdFI3a0NTUnRPMA?oc=5)
+
+2026-12-11 <span class="news-indication-tag">glycogen storage disease</span>
+
+<span class="news-basis">Link: “glycogen storage disease” → predicted indication “glycogen storage disease” (L5)</span>
+
+Source: [Cleveland Clinic](https://news.google.com/rss/articles/CBMimwFBVV95cUxOX1ZicjQ3UmJuNUdWbXVNay1JZWNVeTFENmotRXJmSDlGRU5jWU1GdVRlUzdnN1JkZ0FPS25CdU56cEkyYjM2YThaU05Sbk1Jb3RuUFNHRlpodS1ZN01CUFU2VFZJMXVEenhFNHZVdnE3alU2MVRfeHcwa2tGaUdUMDhMVTRRanhYcjB1XzdPcjhTdFI3a0NTUnRPMA?oc=5)
+
+---
+
+### [Children with galactosemia lose access to govorestat after FDA rejection](https://news.google.com/rss/articles/CBMimAFBVV95cUxNbjRfLVV6YVN0UVdaU0xEaDFaWThQYkp1SWI4VDVXTjdYUGtIX1R5N1VWM2JHY2RyQzdhMW1vTXRPRW1XdGt3Z19aRUtaOVMyVmVLOGt4TEtYbzZ5S180RnRpalVFQ3A3UVFsTkJWb2NBaEREeG0xWWNmcDhkZG0zeEFwZzBhVXhfS1FCT2RuZ3FvLXJoRENOZA?oc=5)
+
+2026-12-09 <span class="news-indication-tag">galactosemia</span>
+
+<span class="news-basis">Link: “galactosemia” → predicted indication “galactosemia” (L5)</span>
+
+Source: [MLQ.ai](https://news.google.com/rss/articles/CBMimAFBVV95cUxNbjRfLVV6YVN0UVdaU0xEaDFaWThQYkp1SWI4VDVXTjdYUGtIX1R5N1VWM2JHY2RyQzdhMW1vTXRPRW1XdGt3Z19aRUtaOVMyVmVLOGt4TEtYbzZ5S180RnRpalVFQ3A3UVFsTkJWb2NBaEREeG0xWWNmcDhkZG0zeEFwZzBhVXhfS1FCT2RuZ3FvLXJoRENOZA?oc=5)
+
+---
+
+### [Applied Therapeutics rare disease drug setback leaves galactosemia families without access - Traders Union](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOX1hUS0l4UzVIOEotOGZVbWF1Z3JnUG1JbE4xYVFWaDM3YkhVLVFoTXlyR0ZqYUJlSDFFaTlGN3JOMnVtMEE3WHZvN000MUdNb0twS1I2OXlWdElnVFozbXd2dDRhbkFNX1FRd0lTb0hwWjFyUTNabDl2NmRteWV1ajFodEdONDdlTThlaThicm1PRzUyQjBhOEQ3RHhqQWRFZzJFQnB2andUdw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">galactosemia</span>
+
+<span class="news-basis">Link: “galactosemia” → predicted indication “galactosemia” (L5)</span>
+
+Source: [Traders Union](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOX1hUS0l4UzVIOEotOGZVbWF1Z3JnUG1JbE4xYVFWaDM3YkhVLVFoTXlyR0ZqYUJlSDFFaTlGN3JOMnVtMEE3WHZvN000MUdNb0twS1I2OXlWdElnVFozbXd2dDRhbkFNX1FRd0lTb0hwWjFyUTNabDl2NmRteWV1ajFodEdONDdlTThlaThicm1PRzUyQjBhOEQ3RHhqQWRFZzJFQnB2andUdw?oc=5)
+
+---
+
+### [FDA did not approve galactosemia drug, children lost access — CNBC](https://news.google.com/rss/articles/CBMipAFBVV95cUxQTUVVQ2lPUnQ5a29mdmtKbUVQNGR2ZlNWcUI2ME1tUGY4T2FyWXlRUFBfQUhScjBuMzk4U3dMSV9lUC11NE52cFhiN0NTQXFTdzV4MXZsd2NDRTd1MHVTQkppWXB6Ny1kdkJmUmU1MThtajF3YTRRUThaSHZrUlAzWXB3SVpWUDJ4bmpSUVNtTGg3Q2VxRDhvSVN3SlZNNmpCOFVYRQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">galactosemia</span>
+
+<span class="news-basis">Link: “galactosemia” → predicted indication “galactosemia” (L5)</span>
+
+Source: [UA.NEWS](https://news.google.com/rss/articles/CBMipAFBVV95cUxQTUVVQ2lPUnQ5a29mdmtKbUVQNGR2ZlNWcUI2ME1tUGY4T2FyWXlRUFBfQUhScjBuMzk4U3dMSV9lUC11NE52cFhiN0NTQXFTdzV4MXZsd2NDRTd1MHVTQkppWXB6Ny1kdkJmUmU1MThtajF3YTRRUThaSHZrUlAzWXB3SVpWUDJ4bmpSUVNtTGg3Q2VxRDhvSVN3SlZNNmpCOFVYRQ?oc=5)
+
+---
+
+### [Children with galactosemia saw gains from a potential treatment that fell short of FDA approval. Now they can't access it](https://news.google.com/rss/articles/CBMipgFBVV95cUxNY08yeHFENlpBVkNkU0dUbHRGUWN2ZzZFcmppUUZYR2wxRGdJbEY0cGtMb1RqWmVEaXFqNUZ6UGVzcTJaalJqZlpQUldaZjZyZW1QZ3dZczRCMzBXSkcyY0dBa2xRSk1KYmJFSXlzemtHRU1reXphd3Rncl8yU3JvMExtQmROZGx3VHh2Z0hheEhVT3ktTW1Idnk4eEcwcWxMdzMxbnFn0gGrAUFVX3lxTE90SkxrbXNuRGx1VTdzeDdNMkpKeXJybEhNVC1KT2QteXQyR2Eyc2VLbjd4NElqM0J6V0NESGVtTnI4Z2JiRmNVMG5rcjJQTXlHUzBxdEN0aWNDNWRmQTJudVExZl9CZHBHRHhZcXMwTm5HQnA4c3dXX0F6TTQ4UjVjNWhDVlh4UkNuMXNhSUhLcGJIVWZpcVROTHJGbVhUZlFFX1MxR0tQdXd1TQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">galactosemia</span>
+
+<span class="news-basis">Link: “galactosemia” → predicted indication “galactosemia” (L5)</span>
+
+Source: [CNBC](https://news.google.com/rss/articles/CBMipgFBVV95cUxNY08yeHFENlpBVkNkU0dUbHRGUWN2ZzZFcmppUUZYR2wxRGdJbEY0cGtMb1RqWmVEaXFqNUZ6UGVzcTJaalJqZlpQUldaZjZyZW1QZ3dZczRCMzBXSkcyY0dBa2xRSk1KYmJFSXlzemtHRU1reXphd3Rncl8yU3JvMExtQmROZGx3VHh2Z0hheEhVT3ktTW1Idnk4eEcwcWxMdzMxbnFn0gGrAUFVX3lxTE90SkxrbXNuRGx1VTdzeDdNMkpKeXJybEhNVC1KT2QteXQyR2Eyc2VLbjd4NElqM0J6V0NESGVtTnI4Z2JiRmNVMG5rcjJQTXlHUzBxdEN0aWNDNWRmQTJudVExZl9CZHBHRHhZcXMwTm5HQnA4c3dXX0F6TTQ4UjVjNWhDVlh4UkNuMXNhSUhLcGJIVWZpcVROTHJGbVhUZlFFX1MxR0tQdXd1TQ?oc=5)
+
+---
+
+### [Glycogen Storage Disease Market to Expand During the Forecast Period (2026-2036) on the Back of Novel Therapeutic Developments | DelveInsight - Yahoo Finance](https://news.google.com/rss/articles/CBMioAFBVV95cUxPSTJNUkpuazNMa0ZuSVM4MFV4b2MtYndOZkh6OE9wQmcyYXVWZmQ0azNpcFFBcGVoMElkYkVaYlVtckpBX1I3S0ZNbTZiUWdySk81TEVCNE45cldPZ0tRYXVDVFhQdVJxa2VnLUVGNXZPWGlrQXpLVTFnWWg2QXE3Rld3bjVYWlpNT2hJeWZxM3QzZF9tQVQ4ZUdQaUExUXhP?oc=5)
+
+2026-12-07 <span class="news-indication-tag">glycogen storage disease</span>
+
+<span class="news-basis">Link: “glycogen storage disease” → predicted indication “glycogen storage disease” (L5)</span>
+
+Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMioAFBVV95cUxPSTJNUkpuazNMa0ZuSVM4MFV4b2MtYndOZkh6OE9wQmcyYXVWZmQ0azNpcFFBcGVoMElkYkVaYlVtckpBX1I3S0ZNbTZiUWdySk81TEVCNE45cldPZ0tRYXVDVFhQdVJxa2VnLUVGNXZPWGlrQXpLVTFnWWg2QXE3Rld3bjVYWlpNT2hJeWZxM3QzZF9tQVQ4ZUdQaUExUXhP?oc=5)
+
+---
 
 ### [Blood Test Model Helps Sort Childhood Glycogen Storage Disease](https://news.google.com/rss/articles/CBMilAFBVV95cUxOSVJlc3VWTE9odjVLbXVlUDcxRVFYTHpfaUpvVHgyTjdKWjZIV3pjSkxrcG5xZUItUDRWTTBvNHhqcWVkMUFzc2RNR2tJZnhUZTM0VlhNMGxEdC05ZVFUb2ZnSmZxVDN6d1NXVFhUMVo4aDR6LVl1c0FYQUJBRHhTWmREaXo3QWt2RXJCSE13WGNhekRE?oc=5)
 
