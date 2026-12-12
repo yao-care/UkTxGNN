@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Entecavir. 9 predicted indications."
 permalink: /news/entecavir/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-12
 ---
 
 # Entecavir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Entecavir?">
-<strong>Entecavir</strong> currently has <strong>9 news articles</strong>, with 9 predicted indications.
+<strong>Entecavir</strong> currently has <strong>12 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,37 @@ This page combines the AI-predicted indications for Entecavir with the latest he
 <p><a href="{{ '/drugs/entecavir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (12)
+
+### [Chai Wan woman contracts rat hepatitis E as rodent traces found in four eateries - Dimsum Daily](https://news.google.com/rss/articles/CBMirAFBVV95cUxQbmxuRjJtNDMyX3dYZXBqa3NCZjZvcDdFejNzMEpPaUxhVDJMSkhObl9Cc3pKN3Nab2dJMk9jOEo0eUhYSkViNmprNjdsZ2Q4Y1prWjVQamFxemI3LUJLSWFGcEtTT3g2d2lOUUlVT1J1VVFWQXhnYTFfMkk4WHpCc3piWjRCNzYyRWpJSmpzRERNSnRFcHRiQWFiVGt1QzVSZk9Hc1ZYVlRyUHJQ?oc=5)
+
+2026-12-12 <span class="news-indication-tag">hepatitis E</span>
+
+<span class="news-basis">Link: “hepatitis E” → predicted indication “hepatitis E virus infection” (L5)</span>
+
+Source: [Dimsum Daily](https://news.google.com/rss/articles/CBMirAFBVV95cUxQbmxuRjJtNDMyX3dYZXBqa3NCZjZvcDdFejNzMEpPaUxhVDJMSkhObl9Cc3pKN3Nab2dJMk9jOEo0eUhYSkViNmprNjdsZ2Q4Y1prWjVQamFxemI3LUJLSWFGcEtTT3g2d2lOUUlVT1J1VVFWQXhnYTFfMkk4WHpCc3piWjRCNzYyRWpJSmpzRERNSnRFcHRiQWFiVGt1QzVSZk9Hc1ZYVlRyUHJQ?oc=5)
+
+---
+
+### [British scientist aims to develop first vaccine for hepatitis C in Hong Kong - South China Morning Post](https://news.google.com/rss/articles/CBMizwFBVV95cUxQSkhORUl2QU9xRzJSaC16c1dGTHAwYnNkeW5obVhvYzZJRjdYTlRVTm9rTW1WQ1RsZzNlOTNiZE1zb29LTV9RTE1ZLWFzYllReGlwcUVNTHh3cUhWeHdDd3I3SXMxcS1rSHNUV2F3S0tFOWVQYncxNEVuekJ2MHcyek9lUDJ5alU0VkdwaTN3MW1Kd25FYk9Ob1JFZ2p5TXhveF9tNFM3UnN0TlJxTXh0Q3E5WTN6Yk1MamFvRnZKaWphZkVTajJOQ1U1ZEsxakE?oc=5)
+
+2026-12-10 <span class="news-indication-tag">hepatitis c</span> <span class="news-indication-tag">hepatitis C</span>
+
+<span class="news-basis">Link: “hepatitis C” → predicted indication “hepatitis C virus infection” (L5)</span>
+
+Source: [South China Morning Post](https://news.google.com/rss/articles/CBMizwFBVV95cUxQSkhORUl2QU9xRzJSaC16c1dGTHAwYnNkeW5obVhvYzZJRjdYTlRVTm9rTW1WQ1RsZzNlOTNiZE1zb29LTV9RTE1ZLWFzYllReGlwcUVNTHh3cUhWeHdDd3I3SXMxcS1rSHNUV2F3S0tFOWVQYncxNEVuekJ2MHcyek9lUDJ5alU0VkdwaTN3MW1Kd25FYk9Ob1JFZ2p5TXhveF9tNFM3UnN0TlJxTXh0Q3E5WTN6Yk1MamFvRnZKaWphZkVTajJOQ1U1ZEsxakE?oc=5)
+
+---
+
+### [British Nobel winner launches hepatitis C vaccine research in Hong Kong - South China Morning Post](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZEg2VFhCVkJIRFU4ZDZmQzc3bjgyaV9jUTl5Q2d6YnVvMU5ZZ1g1eEVGdGI4YUdubGU1T3Y2SWRPbjB5MFkzVV9XSU9XSmtLQmU2M3NIZkxJSm83ZTJ1Uk44UDBaYzR6X1o5WDNpREM5ajQ0VkNiSk5CMFQxMTF0SVZEU1pIVmRKdk13S0xNeEtFc2tmb204YlNnZ0s4X1pqRjJMZVVkQzFfYkJsRlVQckZZNUJsUjZZS3JZSF90Rkg?oc=5)
+
+2026-12-10 <span class="news-indication-tag">hepatitis c</span> <span class="news-indication-tag">hepatitis C</span>
+
+<span class="news-basis">Link: “hepatitis C” → predicted indication “hepatitis C virus infection” (L5)</span>
+
+Source: [South China Morning Post](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZEg2VFhCVkJIRFU4ZDZmQzc3bjgyaV9jUTl5Q2d6YnVvMU5ZZ1g1eEVGdGI4YUdubGU1T3Y2SWRPbjB5MFkzVV9XSU9XSmtLQmU2M3NIZkxJSm83ZTJ1Uk44UDBaYzR6X1o5WDNpREM5ajQ0VkNiSk5CMFQxMTF0SVZEU1pIVmRKdk13S0xNeEtFc2tmb204YlNnZ0s4X1pqRjJMZVVkQzFfYkJsRlVQckZZNUJsUjZZS3JZSF90Rkg?oc=5)
+
+---
 
 ### [His father died of hepatitis C. Four years later, its cure rate had reached 95%. How that loss shaped TIME - The Economic Times](https://news.google.com/rss/articles/CBMixgJBVV95cUxQdzl0amdQVnc3d25MSGk2VDQ0MFV6NnpzdDZOTUNoV29UV2pSd2dsLWhxQ2ZOU3hOQ1lzWHQ0MUtpN2tzc2RRb1FaWmI4N19iRXE4aF9xVkZscTE0LUxpM2Fmb01UdGJ6OURETjJKMDRZOHJjRm1ZeGJ6Z1pjWFNmbVVHYlFicklvUWxTaFJ1djJPd0VVRXAyWXJseHVpM3hOYmlZRHRjdTB1Wkg4V2FXWUwwdTFVRU11NVlYbzhXLXN0aTlHRm1qZ1o1NHRuVk1fU1BtMDZacnJmYXAxUW9fZEhra3V0WmQxYlZjMURkZEpVcnpuUUo5X3kzUk1OLV9kcUduUWVfSkpkQXVCZzVFS1pxUk4tZkNPRXVPVjA4MlZ4Yk9CTEZJOFpRVVZkSEtlYjRJZlR6RVh4VjktQS1teUlhLTZWd9IBywJBVV95cUxNcjNwYWEyRUI3WmF1UUdhOGtaX3VFbnB0VEo0Z1Q1YUJIRk04alFjNWFzazVkR3RlbTZzbzdGQ0hSWXo3MnZCOW9NRkVncnNXczUyYXNiak03QzVPdEMzRS1FRDhZVHN0MDdxREw2YW80Wmoyc05YY0V0dDZHZ0J3MW9XckUtc2h6WDNIcFZvWF9heHlEcTRJbGNjQWpxQTFSemhKX1YweG51OHBOb204X1o4aElIU203WnI4UjJLVjBUdVZQU25Vd1NhdTNUSmg2andGeGdxUFRjdFJPakZlbW1scUpTc1RDd2MxcFYyWmlfbXZFYnM1ZmFTMHNmNnAzUGlvLXB1SHo2bWc0V0lvWG9hQ2FvaUNDcFFIdWoyTnExVl8xZDl1MGFKVmtJbFhTUFlxajctUmlReEFkbnlkMmVCR2ZlY19ZQ3JN?oc=5)
 

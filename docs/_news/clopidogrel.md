@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clopidogrel. 7 predicted indications."
 permalink: /news/clopidogrel/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-12
 ---
 
 # Clopidogrel News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Clopidogrel?">
-<strong>Clopidogrel</strong> currently has <strong>35 news articles</strong>, with 7 predicted indications.
+<strong>Clopidogrel</strong> currently has <strong>36 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Clopidogrel with the latest 
 <p><a href="{{ '/drugs/clopidogrel/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (35)
+## Related News (36)
+
+### [Migraine: Contributing Factors; Healing Factors - TrialSite News](https://news.google.com/rss/articles/CBMijwFBVV95cUxPdnNlV3V4MVdQSG9wbnFtWUFrOURRRmlTUmM2X29Ga2lVcm1lc1I4QTZ4cGEyZlZycUlPVFZST1FVOWJDekZ4WVVYblI2X2ZvTk5xajRFdzlEa1c3czh0QnY0ekZHdnBDVFZNSjB1cmE5OWpsNEs1Vi1yZ0wtVzNyMUNTSVNoaUQtQjdtNWotSQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [TrialSite News](https://news.google.com/rss/articles/CBMijwFBVV95cUxPdnNlV3V4MVdQSG9wbnFtWUFrOURRRmlTUmM2X29Ga2lVcm1lc1I4QTZ4cGEyZlZycUlPVFZST1FVOWJDekZ4WVVYblI2X2ZvTk5xajRFdzlEa1c3czh0QnY0ekZHdnBDVFZNSjB1cmE5OWpsNEs1Vi1yZ0wtVzNyMUNTSVNoaUQtQjdtNWotSQ?oc=5)
+
+---
 
 ### [Methicillin-Resistant Staphylococcus aureus Bacteremia and Septic Arthritis Complicated by Eustachian Valve Endocarditis in a Neonate](https://news.google.com/rss/articles/CBMiggJBVV95cUxQVC14NGpVWEk0NU9WYk4wMks2NjI0OUlJYWFLQkk5YmJRQ0JhWmU1V0RoLWJYM1otbGY3TTlFWmpsZFdoOTV2T0xPM2pUZm5EQTJyWjBwdlM0d2dKa2liNjNFNzhlc3lyRnZaVjRNWm1LVzNHZ19vbTMwYmh4UHVZVC1NeXdyekNjZjFfeDFsX2Q1UkY5Tl9XUkdxNHFISFJGUFZpakFqSlRqZlZFdDVIQzNoXzNjcGZQVVRmcFJHTkFVNDMzRUtnVlF2MV9UMUNDaXNmRm1JMGNRekE0WS16R0F0RDhKaGRSVFhrYjZ4a0NER1BNTEhsSWVpLWtlMmxwY2c?oc=5)
 

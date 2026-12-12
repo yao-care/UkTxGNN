@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clonidine. 10 predicted indications."
 permalink: /news/clonidine/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # Clonidine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about Clonidine?">
-<strong>Clonidine</strong> currently has <strong>28 news articles</strong>, with 10 predicted indications.
+<strong>Clonidine</strong> currently has <strong>29 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Clonidine with the latest he
 <p><a href="{{ '/drugs/clonidine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (28)
+## Related News (29)
+
+### [Migraine: Contributing Factors; Healing Factors - TrialSite News](https://news.google.com/rss/articles/CBMijwFBVV95cUxPdnNlV3V4MVdQSG9wbnFtWUFrOURRRmlTUmM2X29Ga2lVcm1lc1I4QTZ4cGEyZlZycUlPVFZST1FVOWJDekZ4WVVYblI2X2ZvTk5xajRFdzlEa1c3czh0QnY0ekZHdnBDVFZNSjB1cmE5OWpsNEs1Vi1yZ0wtVzNyMUNTSVNoaUQtQjdtNWotSQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [TrialSite News](https://news.google.com/rss/articles/CBMijwFBVV95cUxPdnNlV3V4MVdQSG9wbnFtWUFrOURRRmlTUmM2X29Ga2lVcm1lc1I4QTZ4cGEyZlZycUlPVFZST1FVOWJDekZ4WVVYblI2X2ZvTk5xajRFdzlEa1c3czh0QnY0ekZHdnBDVFZNSjB1cmE5OWpsNEs1Vi1yZ0wtVzNyMUNTSVNoaUQtQjdtNWotSQ?oc=5)
+
+---
 
 ### [Hot Summers and Obesity; Retatrutide Tops Tirzepatide; Vaginal Menopause Devices - MedPage Today](https://news.google.com/rss/articles/CBMiekFVX3lxTFBYTVpQUEpXNTFnVjdONVNvRHdwLTZiT0NXaVRaaU9HQWZxS0JBa1hGMFM4dVdKNTF3cmk5QlRWdUVLZnFzMVNGWDBVNm9FdDdqV0trcW5QakhndmdpX0lNcVhBaHJreWN3SmNvdXB4U1JLb3B2NEhJQmR3?oc=5)
 

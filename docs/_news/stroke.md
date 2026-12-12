@@ -3,7 +3,7 @@ layout: default
 title: "stroke News"
 parent: Health News
 nav_exclude: true
-description: "Health news about stroke. 27 articles, 1 related drugs."
+description: "Health news about stroke. 30 articles, 1 related drugs."
 permalink: /news/stroke/
 last_modified_at: 2026-12-12
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about stroke?">
-<strong>stroke</strong> currently has <strong>27 news articles</strong> and 1 related drugs.
+<strong>stroke</strong> currently has <strong>30 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,31 @@ This page brings together the latest health news about “stroke” and lists th
 </ul>
 </div>
 
-## Related News (27)
+## Related News (30)
+
+### [30-year alert of heart attack or stroke, scientists find - Cambridge News](https://news.google.com/rss/articles/CBMikAFBVV95cUxNSHg3OGU5Y3pneUhsd2lNWTl3V211WTdwTG1sSDE2RkJfMUNrcDVlS1VrdXJEVk1vSk1iUmw0WlFjZEhiSU01SXlEbHRJaHhOakVoQVB1T3daQjRMVGg3am9JVlZ2VDExeTdGRjAyV253bHlpMnJZSzJiX3JybkdBX3VFZzlfQlRrLTR5QWdRVGQ?oc=5)
+
+2026-12-12
+
+Source: [Cambridge News](https://news.google.com/rss/articles/CBMikAFBVV95cUxNSHg3OGU5Y3pneUhsd2lNWTl3V211WTdwTG1sSDE2RkJfMUNrcDVlS1VrdXJEVk1vSk1iUmw0WlFjZEhiSU01SXlEbHRJaHhOakVoQVB1T3daQjRMVGg3am9JVlZ2VDExeTdGRjAyV253bHlpMnJZSzJiX3JybkdBX3VFZzlfQlRrLTR5QWdRVGQ?oc=5) · [Surrey Live](https://news.google.com/rss/articles/CBMiigFBVV95cUxNWnNVVzVvNWphNU9sUlQ0NE1PSnFnTUFEUVVEbGdnTnhRVG12WVhIbEpVb3ZibW9YMjJ1ejVJWnV5dDVaZG9heFhtWHdhekNEQkZuSldHekhKcnZBeno1a0hZck8weHlCajlacFRjajhFRkRwcFdmanFFc2pxcXVUR3p6NjV3dk9TLXc?oc=5)
+
+---
+
+### [The 'normal' blood pressure reading that can show heart attack and stroke risk 30 years in advance' - Wales Online](https://news.google.com/rss/articles/CBMijAFBVV95cUxPa0JuMkhITTI4X2xxQmhSREZKbldJVnNmRTU4SWdoVmpwXzk2WDQ3YWlfUURfYjZLSmZpelJmZWpsMkE3UExDdnE0QXk3SUZ0X0tYWXVNQUhBTVlDcjVuTnh6VFR5VHBZaEZ4Z1EzV3I4TUNvQm8tZXNpZE1xZVdORmtpUFQyZVJKc19LWNIBkgFBVV95cUxPZkxQVF8xdDlHN0ZiNUd6bkVaN3hvNnFSYVE0TWF6RVFmOTZNamNsOFBLdHVVRVVrbmFWMTdrRC1MQzNjVGhkWWJSUWxUNHlNSFhJRVkyWHlrZk5FdkJ1bmJzRWdOUm5BbmpoZzhiWi02NHNHMG95cUoyazFaUEFxYm01M3puNkpicFZBNWoxZUNXZw?oc=5)
+
+2026-12-12
+
+Source: [Wales Online](https://news.google.com/rss/articles/CBMijAFBVV95cUxPa0JuMkhITTI4X2xxQmhSREZKbldJVnNmRTU4SWdoVmpwXzk2WDQ3YWlfUURfYjZLSmZpelJmZWpsMkE3UExDdnE0QXk3SUZ0X0tYWXVNQUhBTVlDcjVuTnh6VFR5VHBZaEZ4Z1EzV3I4TUNvQm8tZXNpZE1xZVdORmtpUFQyZVJKc19LWNIBkgFBVV95cUxPZkxQVF8xdDlHN0ZiNUd6bkVaN3hvNnFSYVE0TWF6RVFmOTZNamNsOFBLdHVVRVVrbmFWMTdrRC1MQzNjVGhkWWJSUWxUNHlNSFhJRVkyWHlrZk5FdkJ1bmJzRWdOUm5BbmpoZzhiWi02NHNHMG95cUoyazFaUEFxYm01M3puNkpicFZBNWoxZUNXZw?oc=5)
+
+---
+
+### [BBC doctor's 3am stroke advice after teen's holiday nightmare - Cambridge News](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOd0VISTBnNjRvTFlBQ1Y5ek9iRDB5S3pXVF9xWkdEVlEwMm5qTnZIOHpLeWVLYlRwbTFkYnZId1ZZdk1CbGI2SjRHaWs2LUx2UFNpYWM1dGJ3Q0kyV0NLRHhQZGxtMjZiNXU2eTNBSGQ4bWR2V2w1MnJ0N2U5R0xqSTNKaWRBR3JZc2Rj?oc=5)
+
+2026-12-11
+
+Source: [Cambridge News](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOd0VISTBnNjRvTFlBQ1Y5ek9iRDB5S3pXVF9xWkdEVlEwMm5qTnZIOHpLeWVLYlRwbTFkYnZId1ZZdk1CbGI2SjRHaWs2LUx2UFNpYWM1dGJ3Q0kyV0NLRHhQZGxtMjZiNXU2eTNBSGQ4bWR2V2w1MnJ0N2U5R0xqSTNKaWRBR3JZc2Rj?oc=5)
+
+---
 
 ### [Eamonn Holmes death - doctor's stroke symptom warning to over-35s - Cambridge News](https://news.google.com/rss/articles/CBMikgFBVV95cUxQcm9aTWlpcjRMYTFOSnJIa3c2YTBoQ21WblEyNTlLc1Y2V203SVozdFlVM19fRXc1VzlreUZXRm00S2RCUU4wLURRTk9UbVNfVEtvQlRCc3FCVE5lOFNIREYwLXltdndpc1pwbXduXy1FdTF6bFU3QkNKUFRGX3pIM3EtZV9Xd080NnRlamRTWGhxQQ?oc=5)
 

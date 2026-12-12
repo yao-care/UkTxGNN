@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Codeine. 3 predicted indications."
 permalink: /news/codeine/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-12
 ---
 
 # Codeine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Codeine?">
-<strong>Codeine</strong> currently has <strong>11 news articles</strong>, with 3 predicted indications.
+<strong>Codeine</strong> currently has <strong>13 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,27 @@ This page combines the AI-predicted indications for Codeine with the latest heal
 <p><a href="{{ '/drugs/codeine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (13)
+
+### [Tours: The Hives announce Sweden shows](https://news.google.com/rss/articles/CBMiggFBVV95cUxPd29fN2Y0LXpPa05LWDF5cVQyNnNJcmVoMmliZk5ISU1aMWxfR0NxTEdYc21oQ2JvdnAzNGNyTWcwb3BTQ1ZhckpDdE1DQ2pGMmJPNjgxdW9GaXFpX091T3dLdnh4ZzE0NGpYcEk1SWFiMXNVeTFnQXhHb1R3Q1Fvc3pB?oc=5)
+
+2026-12-11 <span class="news-indication-tag">hives</span>
+
+<span class="news-basis">Link: “hives” → predicted indication “allergic urticaria” (L5)</span>
+
+Source: [Punknews](https://news.google.com/rss/articles/CBMiggFBVV95cUxPd29fN2Y0LXpPa05LWDF5cVQyNnNJcmVoMmliZk5ISU1aMWxfR0NxTEdYc21oQ2JvdnAzNGNyTWcwb3BTQ1ZhckpDdE1DQ2pGMmJPNjgxdW9GaXFpX091T3dLdnh4ZzE0NGpYcEk1SWFiMXNVeTFnQXhHb1R3Q1Fvc3pB?oc=5)
+
+---
+
+### [Some Patients With Chronic Hives Respond Early to Omalizumab](https://news.google.com/rss/articles/CBMipAFBVV95cUxNcUxyTS1ram0tbE9jN0J5aU9aY3FkNjJpS1FxT1BuejAzb01BekktZVgySmV4NFBGUV9INkQ2eU90djVLRXp1WHg3NWo2RFdHVE5PVnN1RnNmZllzUnpRNXhqTXN2aGRudkFtamZBdHFLbkktRXN6X3RVQXV3ZWdBTFhZUnJrbVhDTmdMWUJXWFA0ZDQyWGdYM0VUWFQ3WXJfRzBqQw?oc=5)
+
+2026-12-11 <span class="news-drug-tag">Omalizumab</span> <span class="news-indication-tag">hives</span>
+
+<span class="news-basis">Link: “hives” → predicted indication “allergic urticaria” (L5)</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMipAFBVV95cUxNcUxyTS1ram0tbE9jN0J5aU9aY3FkNjJpS1FxT1BuejAzb01BekktZVgySmV4NFBGUV9INkQ2eU90djVLRXp1WHg3NWo2RFdHVE5PVnN1RnNmZllzUnpRNXhqTXN2aGRudkFtamZBdHFLbkktRXN6X3RVQXV3ZWdBTFhZUnJrbVhDTmdMWUJXWFA0ZDQyWGdYM0VUWFQ3WXJfRzBqQw?oc=5)
+
+---
 
 ### [After Hives Study Results, Can Cue Biopharma (NASDAQ:CUE) Sustain Its 23% Surge?](https://news.google.com/rss/articles/CBMiswFBVV95cUxORzBsZEZ6eW5ndXVydU5Xekc3QWhnaHdiZFd5UXZDRVZLdzI5bFB4c0t4QUd0S3ZEMDBLUGQwQ2VpcjR0eWtTTlNnanBtcEMyQWk5LVlSTl9UQzNlN0lrR1A5TElMMmZsdWU1eW92MmMtSjRZaFRYRjlyY2xDeExlaW1fUVJ0UzJXeGxVZTcyZlF3YWRsUzRCU01reGhaRmpQQ3lsTFV1d3pqSDdpOVNxZkV1NA?oc=5)
 

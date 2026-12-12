@@ -1,7 +1,951 @@
 {
-  "generated": "2026-12-12T08:29:29.040195+00:00",
-  "count": 535,
+  "generated": "2026-12-12T09:55:06.381281+00:00",
+  "count": 553,
   "news": [
+    {
+      "id": "14f8891b5eca",
+      "title": "Winter and heart health: Why cold weather can raise blood pressure, increase the heart's workload and tri - The Times of India",
+      "published": "2026-12-12T08:07:00+00:00",
+      "sources": [
+        {
+          "name": "The Times of India",
+          "link": "https://news.google.com/rss/articles/CBMirANBVV95cUxQUnlFU2g1eWo5bk5Oams2UU00elZYdExjcmlCdElOWGpsdktubzZaOXlvWkRoTGFTVXNFQlJ2WVl3LUJ2RENCS2tHNnBTLXlKMElNS2UzakRDYmMwYTZuS2ttVkFUc0JDOEVNSkp0VEZ5cXpSNnJ3UG5wcVlQZTczbUdkbklQbHpCcE84T2N6bC1ZWkNuSWVSZHB6X05INmtWSWlkNWZyTFJpUkZSQWNINlNkcnkxeEljUnNkd1podWFha2dJNjZUR1RaUWcyUjZBOVVPQnJubEhFTkgtR2xYV2dMUGdjakNKcDdzalNwUEdzYmhHd20zeWV3TEFQUG5EVGVLUWV2U3ZXNW5CUDVVSEJRems4YVdZakJQREZlRHdZVWZHcW9wc1c4WWRUMmF0eUJHYWhZVk9paEJiZjJKSGpQd25yWXVNNkJCUjdiMGRjMTBKX0FmZndpaEFDVm15TkNEblAtRUVjNk9WRVljTmhxWlNtTS1VbDV5Y2ZpTGRvMFJqNDZOUWtGQXVvYzZSNVBpR1lVT1dKSm1LTU81eUhRczR5aVo5S2tIb9IBsgNBVV95cUxOZFFrY25ULXNkQ0F4N1Qtc0tWWTlOWVhaXzB5R3piN3lpVVdyTFZUUEVPMGlmS2JkMzVUSTNLR19rcVo5RDVETWxwWmlqU3lLemdqQTdKTFE3cU96MWJuZE9oNER0RVdEMDQyS1BBRXVPc09HRU5LbDNDcGs0bElWTGpiSXNkNVQtejVRVHlSQUxfV29OUk9aaWNNa3B3RHFaUFJSZm5oaVpPcmxkZ1hXaDFCbFhxQThKcTVIVTUxczhWTjFoV3pWSXFJaGFaTWc1OEd1dTYwLTVPMF9HQXhCUlo5VEFOSE9VdmljQkFCeFRqZGpET1RHcUNoZ09JTW1rSkNzeUlzc21VTUF4V2IzNjZCQXpKU0UxTW1LZ3Y5a0hqVjFJSU5WTjMyTXJ0cEE5X2piT3prRFYyWDd3S2dEX1RRb2t2YU1tY2pyTGEyd1drYzJXa3d6dUdtdG14elVreFE1amNHUm55T1pVLUd6d0RLX0JiUVFFSExLa1RkSTRqZG1yTTVpcFZ2SktUNGwxYl9hcTdjQmd1Q1JYck81dGFuNWtXQmx4Y01tMUYxQkFTdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "blood pressure",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "d5d9101f7551",
+      "title": "30-year alert of heart attack or stroke, scientists find - Cambridge News",
+      "published": "2026-12-12T07:00:00+00:00",
+      "sources": [
+        {
+          "name": "Cambridge News",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSHg3OGU5Y3pneUhsd2lNWTl3V211WTdwTG1sSDE2RkJfMUNrcDVlS1VrdXJEVk1vSk1iUmw0WlFjZEhiSU01SXlEbHRJaHhOakVoQVB1T3daQjRMVGg3am9JVlZ2VDExeTdGRjAyV253bHlpMnJZSzJiX3JybkdBX3VFZzlfQlRrLTR5QWdRVGQ?oc=5"
+        },
+        {
+          "name": "Surrey Live",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWnNVVzVvNWphNU9sUlQ0NE1PSnFnTUFEUVVEbGdnTnhRVG12WVhIbEpVb3ZibW9YMjJ1ejVJWnV5dDVaZG9heFhtWHdhekNEQkZuSldHekhKcnZBeno1a0hZck8weHlCajlacFRjajhFRkRwcFdmanFFc2pxcXVUR3p6NjV3dk9TLXc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "stroke",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ecf66f264268",
+      "title": "The 'normal' blood pressure reading that can show heart attack and stroke risk 30 years in advance' - Wales Online",
+      "published": "2026-12-12T07:00:00+00:00",
+      "sources": [
+        {
+          "name": "Wales Online",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPa0JuMkhITTI4X2xxQmhSREZKbldJVnNmRTU4SWdoVmpwXzk2WDQ3YWlfUURfYjZLSmZpelJmZWpsMkE3UExDdnE0QXk3SUZ0X0tYWXVNQUhBTVlDcjVuTnh6VFR5VHBZaEZ4Z1EzV3I4TUNvQm8tZXNpZE1xZVdORmtpUFQyZVJKc19LWNIBkgFBVV95cUxPZkxQVF8xdDlHN0ZiNUd6bkVaN3hvNnFSYVE0TWF6RVFmOTZNamNsOFBLdHVVRVVrbmFWMTdrRC1MQzNjVGhkWWJSUWxUNHlNSFhJRVkyWHlrZk5FdkJ1bmJzRWdOUm5BbmpoZzhiWi02NHNHMG95cUoyazFaUEFxYm01M3puNkpicFZBNWoxZUNXZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "blood pressure",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "stroke",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "48c13e5c110a",
+      "title": "Chai Wan woman contracts rat hepatitis E as rodent traces found in four eateries - Dimsum Daily",
+      "published": "2026-12-12T06:04:49+00:00",
+      "sources": [
+        {
+          "name": "Dimsum Daily",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbmxuRjJtNDMyX3dYZXBqa3NCZjZvcDdFejNzMEpPaUxhVDJMSkhObl9Cc3pKN3Nab2dJMk9jOEo0eUhYSkViNmprNjdsZ2Q4Y1prWjVQamFxemI3LUJLSWFGcEtTT3g2d2lOUUlVT1J1VVFWQXhnYTFfMkk4WHpCc3piWjRCNzYyRWpJSmpzRERNSnRFcHRiQWFiVGt1QzVSZk9Hc1ZYVlRyUHJQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis e virus infection",
+          "keyword": "hepatitis E",
+          "related_drugs": [
+            {
+              "slug": "entecavir",
+              "name": "Entecavir",
+              "url": "/drugs/entecavir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "928bd1778c83",
+      "title": "Winter heart attack risk: Why cold weather can raise blood pressure, increase the heart's workload and put people with diabetes, high cholesterol or existing heart disease at greater risk, and what precautions can help protect your heart during the colder month - The Times of India",
+      "published": "2026-12-12T04:42:16+00:00",
+      "sources": [
+        {
+          "name": "The Times of India",
+          "link": "https://news.google.com/rss/articles/CBMizgNBVV95cUxPUmlwMVZqX0Z4bEdtbVpRQjlQNTJxRzd2cmtDdjNYSFQ2a2RXTDN4R0w0MDBvUVFhQUlGcUgtWTd5TUltcUltdFJTc3c0d3MyWnd2NEs2aXhSUWh4TVVCUFFWODR1QkpzWkNZUFF6dTRLTXYzeVB5UVdlQ1MxcW91bHdzX1VXOHl2c0NrWGxweWhUU1dyRzNWOGxEUVlPcHh1QzVWQ1ctSXRpUWxlQ1otaURKSkQzb2h0ZlA4T0ZSRXIxcmNrU3pJUEt0Y2dYck5SNlY0WEhIMjM2YlNGbUZHcjgzYTc1Vk9ONEhsdkZpWnZJSUFKM3VCTng1Q2xadmZOQmdSRUdQUU92ZklaellJZ0VqSlowREhMZFJpSDh1TnA3S25teF9JbzV1MmpEcnBfZ0ZaNWRGYUFjdkphYi1BYzZaRWFEb3Z6MjhVaTdqZ2VaT3l0eVhvYUc0UjNZU1YxeUtGOVRldEhqdGU5MW5fQmtMRWhHZFFzOGVaZzRnN2NqNUFscHMzVDlxbnE0dkxsdW5FRERFWjU2d3NSY3VCWm1GMDAySkNhLTY1TkdIY1RnYi1leFU0MGk4eHpleHM2N0hfVEoyRGdYZVVwdmfSAdYDQVVfeXFMTkxhNWlQT1NoaEpxNTJtb2xldG5uNG0xMEVPU3dISjBzREdPcTNLNjNveG9RbXpvNVV5bGxPUUVjcUJGdl9temI3dGlSQmtJZlp2NzJQS2JEMnBmQTJVWFV3UUd6eElUZUVucGdvdGZtS0pnanNPN09WZktDdVpyYUlYVlhESDM0ZmpwaEJWdmlwMHN0RFZCOXFiOEk1cFRUbWl6bE9WNnVvd3I4ODJDSTlWZlNJLWxZMHJjVnc2angtT29DWlJ5bzlFT1c5aUprTGp3dm9NWWRyRlY1M2JuMWdHNksweVJ6cWdlTjN3dWVwYUwzZUluRGQ3eVZuUmhfZmdtQnFzSkl4ZVNaNkE1Vl9ncnNPRFN6ZXM1a0VPRldJTlMzc2JvSGRHSUVfaDBnR0pjZWtwWmcyS1BJVGUzS0hEaG9JcF9Yb1B6aXdWVXM2cFhyNF9fLU5YZ205YnBWZERjd296NS1NSEd5Qm1jR3lENTVCMDZrMmhuZkpKUmU1VXNEaS0xZzJ1OV93UnRkWWlTc21icGdjbC1BM3ZiaXA2bGlkT1U5bjBGMk91MHMxNjZkSEFTeDJJeDMzcnZVOG5PdFg0ZDRabEpvdlRNUzd1dlp3LXc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "cholesterol",
+          "name": "Cholesterol",
+          "slug": "cholesterol",
+          "url": "/drugs/cholesterol/"
+        },
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "blood pressure",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "hyperlipidaemia",
+          "keyword": "high cholesterol",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "bac299b21495",
+      "title": "Tours: The Hives announce Sweden shows",
+      "published": "2026-12-11T18:16:38+00:00",
+      "sources": [
+        {
+          "name": "Punknews",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPd29fN2Y0LXpPa05LWDF5cVQyNnNJcmVoMmliZk5ISU1aMWxfR0NxTEdYc21oQ2JvdnAzNGNyTWcwb3BTQ1ZhckpDdE1DQ2pGMmJPNjgxdW9GaXFpX091T3dLdnh4ZzE0NGpYcEk1SWFiMXNVeTFnQXhHb1R3Q1Fvc3pB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "allergic urticaria",
+          "keyword": "hives",
+          "related_drugs": [
+            {
+              "slug": "alfuzosin",
+              "name": "Alfuzosin",
+              "url": "/drugs/alfuzosin/"
+            },
+            {
+              "slug": "codeine",
+              "name": "Codeine",
+              "url": "/drugs/codeine/"
+            },
+            {
+              "slug": "cyclizine",
+              "name": "Cyclizine",
+              "url": "/drugs/cyclizine/"
+            },
+            {
+              "slug": "degarelix",
+              "name": "Degarelix",
+              "url": "/drugs/degarelix/"
+            },
+            {
+              "slug": "dihydrocodeine",
+              "name": "Dihydrocodeine",
+              "url": "/drugs/dihydrocodeine/"
+            },
+            {
+              "slug": "dimenhydrinate",
+              "name": "Dimenhydrinate",
+              "url": "/drugs/dimenhydrinate/"
+            },
+            {
+              "slug": "epinastine",
+              "name": "Epinastine",
+              "url": "/drugs/epinastine/"
+            },
+            {
+              "slug": "granisetron",
+              "name": "Granisetron",
+              "url": "/drugs/granisetron/"
+            },
+            {
+              "slug": "hydromorphone",
+              "name": "Hydromorphone",
+              "url": "/drugs/hydromorphone/"
+            },
+            {
+              "slug": "meclizine",
+              "name": "Meclizine",
+              "url": "/drugs/meclizine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d1d209472880",
+      "title": "Hepatitis C Market Set to Expand Rapidly, Projected to Reach $153.67 Billion by 2030 - EIN Presswire",
+      "published": "2026-12-11T15:45:00+00:00",
+      "sources": [
+        {
+          "name": "EIN Presswire",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNk93VTBWVU9scmNXdzAxUDlDSUIyay05OUNmZXhwYkxSVnplX1lUbXNrekNZN2tTUzMzNnAydUJMOGFKX2JzRnZCcGRITm10SnlFWVA3VlcwOWVSWU5JR2VSZVdvYWF2SW5GNFBaVkF6OTQ1cDBVWWlYZUpCaGhPLUJQY1hpN2VJaUJMNjlOcENRaEdGb3M2T2VNNTFYOHd5ZklHMUVHYUN0eUctZmkyZmFIV3RsTEE5b21WNm5QRzluellfNURSUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis C",
+          "keyword": "hepatitis c",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "3a6a74197f97",
+      "title": "His Father Died When Hepatitis C’s Cure Rate Was 50%: Now Anthropic’s Dario Amodei Wants AI To Save Millions - NDTV Profit",
+      "published": "2026-12-11T14:54:52+00:00",
+      "sources": [
+        {
+          "name": "NDTV Profit",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPYldMdmxUNk1PeEVEUGY1cmpwdURkeThWOE04M09qQVQ3OGxzUFR3VUlzTWJmTGRvSFBLXzQtclhKU0tRd29sSEtkV09SRGJaX0FLVVo0Qm1waGE0aGxDT0RuZHdsNWNBM3JoNk14a25vb3d4VTdRZ2doWDhlMG8zRWwwWGdEZVlVNTRkZW1kLVNSQUxMY3EycGtsa3BUTS1tYUJ0TjBTMVNfdkJJUTFobDRBaGlJY1ZySzdHb0Z6TmVPY3dqSlFnU0k0bDBVZl82N09HbUl4dER1V1NmcDBJR3d1RUo2VTRz?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis C",
+          "keyword": "hepatitis c",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "e881ad117e91",
+      "title": "Some Patients With Chronic Hives Respond Early to Omalizumab",
+      "published": "2026-12-11T14:13:53+00:00",
+      "sources": [
+        {
+          "name": "Medscape",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcUxyTS1ram0tbE9jN0J5aU9aY3FkNjJpS1FxT1BuejAzb01BekktZVgySmV4NFBGUV9INkQ2eU90djVLRXp1WHg3NWo2RFdHVE5PVnN1RnNmZllzUnpRNXhqTXN2aGRudkFtamZBdHFLbkktRXN6X3RVQXV3ZWdBTFhZUnJrbVhDTmdMWUJXWFA0ZDQyWGdYM0VUWFQ3WXJfRzBqQw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "omalizumab",
+          "name": "Omalizumab",
+          "slug": "omalizumab",
+          "url": "/drugs/omalizumab/"
+        },
+        {
+          "type": "indication",
+          "name": "allergic urticaria",
+          "keyword": "hives",
+          "related_drugs": [
+            {
+              "slug": "alfuzosin",
+              "name": "Alfuzosin",
+              "url": "/drugs/alfuzosin/"
+            },
+            {
+              "slug": "codeine",
+              "name": "Codeine",
+              "url": "/drugs/codeine/"
+            },
+            {
+              "slug": "cyclizine",
+              "name": "Cyclizine",
+              "url": "/drugs/cyclizine/"
+            },
+            {
+              "slug": "degarelix",
+              "name": "Degarelix",
+              "url": "/drugs/degarelix/"
+            },
+            {
+              "slug": "dihydrocodeine",
+              "name": "Dihydrocodeine",
+              "url": "/drugs/dihydrocodeine/"
+            },
+            {
+              "slug": "dimenhydrinate",
+              "name": "Dimenhydrinate",
+              "url": "/drugs/dimenhydrinate/"
+            },
+            {
+              "slug": "epinastine",
+              "name": "Epinastine",
+              "url": "/drugs/epinastine/"
+            },
+            {
+              "slug": "granisetron",
+              "name": "Granisetron",
+              "url": "/drugs/granisetron/"
+            },
+            {
+              "slug": "hydromorphone",
+              "name": "Hydromorphone",
+              "url": "/drugs/hydromorphone/"
+            },
+            {
+              "slug": "meclizine",
+              "name": "Meclizine",
+              "url": "/drugs/meclizine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dbcdfed747a3",
+      "title": "Infected Blood Memorial Committee update - The Hepatitis C Trust",
+      "published": "2026-12-11T13:51:56+00:00",
+      "sources": [
+        {
+          "name": "The Hepatitis C Trust",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdEtRdVYyOUdKdG1tTUo5bm5SWWlzUFQwc0hENjM5Q3F4cWNRYzFCOVlObkhPUExZa3ZOcm1mTzlhVUFKbEpEX3p4Ym41dmdBTlBqMmFjMm1rdEYzVURLcFpUS1NXNl8tVVRGX2MwNVh1Z2FCdXV0QjRUeFJNblgzaTd1NUEyZVVFNGQ4?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis C",
+          "keyword": "hepatitis c",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "87e2332b15c4",
+      "title": "Lexicon aims for heart muscle disorder win for FDA-rejected diabetes drug - Endpoints News",
+      "published": "2026-12-11T13:00:00+00:00",
+      "sources": [
+        {
+          "name": "Endpoints News",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbF8yUkhJZC1GOTM0UlFkZndZanlET0pHRHRkRk8wUFREbmNWMGcyeF9nMkNaMktFZVlHSG5kOFNhUEM4RG9zcjYyOGN6REVISmJIZ3p5aTNmQzQ4WUlIQ2dFZjA5R0thU0VEaDRQXy1RZWZqRXJ4aWFSNmhtM2twVTg5Ml9vQlBVY3BLM1pjMEJlWnhNV1NLSVFzS3Rkdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "3b4f8d9a0c35",
+      "title": "BBC doctor's 3am stroke advice after teen's holiday nightmare - Cambridge News",
+      "published": "2026-12-11T10:56:00+00:00",
+      "sources": [
+        {
+          "name": "Cambridge News",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOd0VISTBnNjRvTFlBQ1Y5ek9iRDB5S3pXVF9xWkdEVlEwMm5qTnZIOHpLeWVLYlRwbTFkYnZId1ZZdk1CbGI2SjRHaWs2LUx2UFNpYWM1dGJ3Q0kyV0NLRHhQZGxtMjZiNXU2eTNBSGQ4bWR2V2w1MnJ0N2U5R0xqSTNKaWRBR3JZc2Rj?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "stroke",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c9217241644f",
+      "title": "Hereditary Angioedema Market Analysis Report Providing Insights on Growth, Segmentation, and Key Players - EIN Presswire",
+      "published": "2026-12-11T09:45:00+00:00",
+      "sources": [
+        {
+          "name": "EIN Presswire",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPVGVINUxzTDN6Z1V3UVdkX0RyYmhQbzRPTTlNMlRnVzN4VEVpM2tYUUxpRlhXR0lYVTd0VFBjY0ZQbkwwcDVEZVRLdWE3bE8xR2tKckNfU1ZvRy1FZzhfYjFNS1cyaXp0RDBjU1pQend0RTFhOTZIOGJBUkkydktaUUtkVkRGTC1uODFQYUxxWC10NWFMb1pVeHA4dmdlc1daekNCSm11SWhBMVkxZnlfYm9OYlpidzY1RGtQdnYwYURqeVlsVUVfS3VnOUJXWW5wSVk0RW9iMGNDZnlDZGd1ZHhHbw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "angioedema",
+          "keyword": "angioedema",
+          "related_drugs": [
+            {
+              "slug": "artemether",
+              "name": "Artemether",
+              "url": "/drugs/artemether/"
+            },
+            {
+              "slug": "granisetron",
+              "name": "Granisetron",
+              "url": "/drugs/granisetron/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "hereditary angioedema",
+          "keyword": "hereditary angioedema",
+          "related_drugs": [
+            {
+              "slug": "artemether",
+              "name": "Artemether",
+              "url": "/drugs/artemether/"
+            },
+            {
+              "slug": "sulfapyridine",
+              "name": "Sulfapyridine",
+              "url": "/drugs/sulfapyridine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "82a2b48f0924",
+      "title": "Hepatitis C Testing Market Forecast to 2030: Size, Growth Rate, Trends, and Analysis - EIN News",
+      "published": "2026-12-11T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "EIN News",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQV1V6QXBqTnNoU3BZZ254Z3ROYjdHQUl0QmhoTGE5RTBzejZTT1Zmcm1lcHdUWTV6ZG9raWFkRDc4R3VUeGdVYjF5dzZNOGVPVGdaRU9MT3VtSmRJYTJYZmdReWM2S1N5elN2a1NJYjFGME5QMlltWlBsZXE0VWVVQ0dwVll5bnBPWVV3WF9JaWktOXF6ZWlhVlJUckZoLUN5VVd0eC1yM2FCOVVBWDB6V2Z3LTNtS0dUY3lTOThiVQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis C",
+          "keyword": "hepatitis c",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "a3b3bf8823af",
+      "title": "Tackling Mental Health, Hep C, and Fentanyl: Sen Bill Cassidy, MD - The American Journal of Managed Care",
+      "published": "2026-12-11T00:40:29+00:00",
+      "sources": [
+        {
+          "name": "The American Journal of Managed Care",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMGltaUw0YzMwTkI1dlY0Z1JLdWxfRTREazYtb0lNZmJBVnYxVVByVFZ3dk5UM3V3Y1JoX2UtNV9oSDBObHg4QXdKTTRMemZuSExvUml3cmt6MHJXSlRWNHdwLS1zQ0VycXRTNVkwUl9LR2xVeWlsTDd2aV9uY3pjR1o4UUlPZ2trX0NlZk41SkI?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "fentanyl",
+          "name": "Fentanyl",
+          "slug": "fentanyl",
+          "url": "/drugs/fentanyl/"
+        }
+      ]
+    },
+    {
+      "id": "ead76272d90b",
+      "title": "British scientist aims to develop first vaccine for hepatitis C in Hong Kong - South China Morning Post",
+      "published": "2026-12-10T22:00:00+00:00",
+      "sources": [
+        {
+          "name": "South China Morning Post",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQSkhORUl2QU9xRzJSaC16c1dGTHAwYnNkeW5obVhvYzZJRjdYTlRVTm9rTW1WQ1RsZzNlOTNiZE1zb29LTV9RTE1ZLWFzYllReGlwcUVNTHh3cUhWeHdDd3I3SXMxcS1rSHNUV2F3S0tFOWVQYncxNEVuekJ2MHcyek9lUDJ5alU0VkdwaTN3MW1Kd25FYk9Ob1JFZ2p5TXhveF9tNFM3UnN0TlJxTXh0Q3E5WTN6Yk1MamFvRnZKaWphZkVTajJOQ1U1ZEsxakE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis C",
+          "keyword": "hepatitis c",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "hepatitis c virus infection",
+          "keyword": "hepatitis C",
+          "related_drugs": [
+            {
+              "slug": "entecavir",
+              "name": "Entecavir",
+              "url": "/drugs/entecavir/"
+            },
+            {
+              "slug": "telbivudine",
+              "name": "Telbivudine",
+              "url": "/drugs/telbivudine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "834e86dbc52a",
+      "title": "British Nobel winner launches hepatitis C vaccine research in Hong Kong - South China Morning Post",
+      "published": "2026-12-10T18:00:00+00:00",
+      "sources": [
+        {
+          "name": "South China Morning Post",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZEg2VFhCVkJIRFU4ZDZmQzc3bjgyaV9jUTl5Q2d6YnVvMU5ZZ1g1eEVGdGI4YUdubGU1T3Y2SWRPbjB5MFkzVV9XSU9XSmtLQmU2M3NIZkxJSm83ZTJ1Uk44UDBaYzR6X1o5WDNpREM5ajQ0VkNiSk5CMFQxMTF0SVZEU1pIVmRKdk13S0xNeEtFc2tmb204YlNnZ0s4X1pqRjJMZVVkQzFfYkJsRlVQckZZNUJsUjZZS3JZSF90Rkg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis C",
+          "keyword": "hepatitis c",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "hepatitis c virus infection",
+          "keyword": "hepatitis C",
+          "related_drugs": [
+            {
+              "slug": "entecavir",
+              "name": "Entecavir",
+              "url": "/drugs/entecavir/"
+            },
+            {
+              "slug": "telbivudine",
+              "name": "Telbivudine",
+              "url": "/drugs/telbivudine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "971a51cc36f6",
+      "title": "HAE survey in Colombia reveals long diagnostic delays, treatment gaps - Angioedema News",
+      "published": "2026-12-10T16:13:11+00:00",
+      "sources": [
+        {
+          "name": "Angioedema News",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZ1d6bWdnR0dNS2ZyRTdGWDJJVkEyam5qbUNWdVFHUlBTb1ktWjVRdWxEN1Y3ZWV0Z1RvLTU4cjZQRlYwMnBYbzkzTWw2ZHZTNG5La3hOZDNpMlB3bW1ZbVdidUx3clhZbXdQRXZvbktLZU0wQW9aMXJqY1pMYzVkNVFiRmtNb2dBejVWaWYxS2N3OGlvT0pYeg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "angioedema",
+          "keyword": "angioedema",
+          "related_drugs": [
+            {
+              "slug": "artemether",
+              "name": "Artemether",
+              "url": "/drugs/artemether/"
+            },
+            {
+              "slug": "granisetron",
+              "name": "Granisetron",
+              "url": "/drugs/granisetron/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b99875cdceea",
+      "title": "Celebrity Come Cheat With Me South Africa burns a hole in the heart",
+      "published": "2026-12-09T21:29:55+00:00",
+      "sources": [
+        {
+          "name": "TVSA",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBROGJhY2Y1YnV3dVVfei1WOUtaV19xRDh5Mmp0dHlRWDhhU3Q1bHhIcVFBNFJnZ3FJcFpNTExKRExCOWdsb3BCcGNYQ1NLWkRESkxOUlFPamdlemQ0YnFfTlZEYl9uWFIyQkc5ZVhKblBsOE1NV3R3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart septal defect",
+          "keyword": "hole in the heart",
+          "related_drugs": [
+            {
+              "slug": "alprostadil",
+              "name": "Alprostadil",
+              "url": "/drugs/alprostadil/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1f80eab1e6fc",
+      "title": "Doctor Speak: Who should get new hepatitis E vaccine - The Tribune",
+      "published": "2026-12-09T15:36:28+00:00",
+      "sources": [
+        {
+          "name": "The Tribune",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRlJNWTc2a2hvMFBUODdxX3RRc1d1RjRXcmdOWHA2RXdDcFc1UkY3cE5uM1FyRVR6VHZTbU5YV000MUlDWDZSVHdGWWNHLUtPelprNUZ5WW5aN3Q1RHd3QW1zQmg3UkI1Ymg2ZUxjbU52V2N1WnJ3RW9QTXdMUFdEZ0NmSHAxUkM0ZUxLa3prMFpiOGZndWRKYtIBnAFBVV95cUxQcTFiWEFIX2NIZ0cyZ1I0M3hBTF93dFN6czhfSWotejRoN0hGZFZFaTRlQUNSSkU1dFpyUHhxVE0xVDBmM0lzWHFacUppVTBiQ2RINEVOaHdKZ1dKWE9oOWNib3JDS2VfMlJXWkU0LU1WcC1uUTJfWjRia3BEY1BRaUlGeDgwQWVFSjFtYkdwM1Vjelo5ampwV0x6NUI?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis e virus infection",
+          "keyword": "hepatitis E",
+          "related_drugs": [
+            {
+              "slug": "entecavir",
+              "name": "Entecavir",
+              "url": "/drugs/entecavir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0b8344eaf494",
+      "title": "Market Outlook for Paroxysmal Nocturnal Hemoglobinuria (PNH)",
+      "published": "2026-12-09T12:02:51+00:00",
+      "sources": [
+        {
+          "name": "openPR.com",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMW9nVUhyeUZIRjFWMkNrWFlvYWpXY1ZiSEZMWlV6YUV6bW82d0NwdGdpcno3YXBQSVBlekdWcXNyYWxCeUllY0dST1RtLXFJZXFnRWljcVVNanZYVGxVd29oQTEzdHllSDcwZlUzM0pJeFYtNm1vZEhrODRHSVIzMWhaTF9lX0JDWmpmVFZmSU43eV9fVFFsQ3B3?oc=5"
+        },
+        {
+          "name": "openPR.com",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQY3dBdnFwS3QzN1hrb003UlVJQlUzQXNzOG5tdVZuMU9Hem1sZ2F2SFhrVXFWcDNkNXd2dUR5Y2FBLV8zQV9JeGU5d3pRazUwWnh4OW5XLU9YNlhxZG1wajRyV0NDMGVCcnRmUzJrQmd6RWpjLU1FZnB4RDllaEpaNHY5SDItVjBkbWh2d2pJYWpQQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hemoglobinuria",
+          "keyword": "hemoglobinuria",
+          "related_drugs": [
+            {
+              "slug": "sulfapyridine",
+              "name": "Sulfapyridine",
+              "url": "/drugs/sulfapyridine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5c74f15feedd",
+      "title": "The Hereditary Angioedema Therapeutics Market Is Projected to Experience Robust Growth at a 19.7% CAGR Through 2030 - EIN News",
+      "published": "2026-12-09T09:45:00+00:00",
+      "sources": [
+        {
+          "name": "EIN News",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNOHFzTTB5WUh4ZGxLbkx5dEE4SU96UTRndGQteVNDQkoyWGhPZHB3bnZqVlFoMDJIZHdjdmFvdHJVSUQzX3I3bFEzM0ZIYVZ1MFpidUlWMks3RGswTXE4bUNnRGhOR1E4NmF0NFJvU1FPNHY0WW9XX29XZlVNUEt2d1FOVHhXMzRBOXVBZ3NyQUpqdnBSUW0zSmlqZlRDUkJYTmdIcG4wUGNUN3phMEJSV21ia0Q4WWV5Vmgxa2d5cnVvMmhlTGhFYWtUd1B6NEhHaE5sOURyeV9mXzdCNnRZRkJVd2lVVUszekYtdg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "angioedema",
+          "keyword": "angioedema",
+          "related_drugs": [
+            {
+              "slug": "artemether",
+              "name": "Artemether",
+              "url": "/drugs/artemether/"
+            },
+            {
+              "slug": "granisetron",
+              "name": "Granisetron",
+              "url": "/drugs/granisetron/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "hereditary angioedema",
+          "keyword": "hereditary angioedema",
+          "related_drugs": [
+            {
+              "slug": "artemether",
+              "name": "Artemether",
+              "url": "/drugs/artemether/"
+            },
+            {
+              "slug": "sulfapyridine",
+              "name": "Sulfapyridine",
+              "url": "/drugs/sulfapyridine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7dc9c00c54c4",
+      "title": "Growth of the Paroxysmal Nocturnal Hemoglobinuria (PNH) Market",
+      "published": "2026-12-09T09:32:38+00:00",
+      "sources": [
+        {
+          "name": "openPR.com",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPaEVFUnZaa1NkYkJxcGlxQzZQQjdzbnVLd1VtZWtxSmU5QmVBM1hLR3F1NzZKdUp2X29FMjFyZnVzMHJsVUZhajZvZDNFdFgtYWVjU1Y3QnQ2LVlYbVpOeThyNDFmVVJYVDJMdHRxT21WZ1Zyb1ZkTng0TjhUYnl4a1M3c2tFaDZPOEhWSFZ0TXNMYkZTWjZRT0x6T1A?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hemoglobinuria",
+          "keyword": "hemoglobinuria",
+          "related_drugs": [
+            {
+              "slug": "sulfapyridine",
+              "name": "Sulfapyridine",
+              "url": "/drugs/sulfapyridine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fc090e899caa",
+      "title": "Migraine: Contributing Factors; Healing Factors - TrialSite News",
+      "published": "2026-12-09T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "TrialSite News",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdnNlV3V4MVdQSG9wbnFtWUFrOURRRmlTUmM2X29Ga2lVcm1lc1I4QTZ4cGEyZlZycUlPVFZST1FVOWJDekZ4WVVYblI2X2ZvTk5xajRFdzlEa1c3czh0QnY0ekZHdnBDVFZNSjB1cmE5OWpsNEs1Vi1yZ0wtVzNyMUNTSVNoaUQtQjdtNWotSQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "migraine disorder",
+          "keyword": "migraine",
+          "related_drugs": [
+            {
+              "slug": "aminophylline",
+              "name": "Aminophylline",
+              "url": "/drugs/aminophylline/"
+            },
+            {
+              "slug": "apixaban",
+              "name": "Apixaban",
+              "url": "/drugs/apixaban/"
+            },
+            {
+              "slug": "camphor",
+              "name": "Camphor",
+              "url": "/drugs/camphor/"
+            },
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "dapoxetine",
+              "name": "Dapoxetine",
+              "url": "/drugs/dapoxetine/"
+            },
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "ethanol",
+              "name": "Ethanol",
+              "url": "/drugs/ethanol/"
+            },
+            {
+              "slug": "etoricoxib",
+              "name": "Etoricoxib",
+              "url": "/drugs/etoricoxib/"
+            },
+            {
+              "slug": "exemestane",
+              "name": "Exemestane",
+              "url": "/drugs/exemestane/"
+            },
+            {
+              "slug": "fluticasone",
+              "name": "Fluticasone",
+              "url": "/drugs/fluticasone/"
+            },
+            {
+              "slug": "lacosamide",
+              "name": "Lacosamide",
+              "url": "/drugs/lacosamide/"
+            },
+            {
+              "slug": "lofexidine",
+              "name": "Lofexidine",
+              "url": "/drugs/lofexidine/"
+            },
+            {
+              "slug": "memantine",
+              "name": "Memantine",
+              "url": "/drugs/memantine/"
+            },
+            {
+              "slug": "mexiletine",
+              "name": "Mexiletine",
+              "url": "/drugs/mexiletine/"
+            },
+            {
+              "slug": "nabilone",
+              "name": "Nabilone",
+              "url": "/drugs/nabilone/"
+            },
+            {
+              "slug": "nefazodone",
+              "name": "Nefazodone",
+              "url": "/drugs/nefazodone/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "periciazine",
+              "name": "Periciazine",
+              "url": "/drugs/periciazine/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "pregabalin",
+              "name": "Pregabalin",
+              "url": "/drugs/pregabalin/"
+            },
+            {
+              "slug": "prilocaine",
+              "name": "Prilocaine",
+              "url": "/drugs/prilocaine/"
+            },
+            {
+              "slug": "ropivacaine",
+              "name": "Ropivacaine",
+              "url": "/drugs/ropivacaine/"
+            },
+            {
+              "slug": "tapentadol",
+              "name": "Tapentadol",
+              "url": "/drugs/tapentadol/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            },
+            {
+              "slug": "tizanidine",
+              "name": "Tizanidine",
+              "url": "/drugs/tizanidine/"
+            },
+            {
+              "slug": "urofollitropin",
+              "name": "Urofollitropin",
+              "url": "/drugs/urofollitropin/"
+            },
+            {
+              "slug": "yohimbine",
+              "name": "Yohimbine",
+              "url": "/drugs/yohimbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "504f7e89540b",
+      "title": "The goiter spread deep into the chest cavity after many years of hyperthyroidism.",
+      "published": "2026-12-09T03:22:39+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNN3JleHhDb3ZVU0dOZ2ZXVTlFVVdzRGVqZkZsd21SNVllNDdsanFCR3BjNlc2bDZhT283MlFqY19rUm9aa3M1ZFlaSlhDTUl3bUQzbFMybll5RFgyN3E5dUJ6XzJDdy1ZRkJKcjJ2UF9TRkxMM0VaQkp6UjJIYmYwMEJOZjQ1N0RhTmU4Nw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hyperthyroidism",
+          "keyword": "hyperthyroidism",
+          "related_drugs": [
+            {
+              "slug": "aminophylline",
+              "name": "Aminophylline",
+              "url": "/drugs/aminophylline/"
+            },
+            {
+              "slug": "tyrosine",
+              "name": "Tyrosine",
+              "url": "/drugs/tyrosine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "be63eeca0130",
+      "title": "Cases of hepatitis A more than double in Poland - TVP World",
+      "published": "2026-12-07T10:54:00+00:00",
+      "sources": [
+        {
+          "name": "TVP World",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNeFZBZW5VZHhBNm1rNXJ0NFdfZjFyQWxIRXlQR0JGbFVSVFFTdGFNU0xnZ21fUUd2dEp0TzNyeVRhOW85RS1nZ3lsaUoyTzF6TVJnUVd5VDZiT2Fodk1Zcm9YeG1BeFVFTVYyWUw5c0lFYVlJUW1sWi1LYmx3UGhTQWRxOG92LVNtOG9sd1NUcWQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis a virus infection",
+          "keyword": "hepatitis A",
+          "related_drugs": [
+            {
+              "slug": "entecavir",
+              "name": "Entecavir",
+              "url": "/drugs/entecavir/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "3d9393f9552b",
       "title": "Game-Based Anxiety Intervention Linked to Fewer Flashforwards in Early Study",
@@ -2246,26 +3190,6 @@
       ]
     },
     {
-      "id": "9db86b3c14b8",
-      "title": "Tackling Mental Health, Hep C, and Fentanyl: Sen Bill Cassidy, MD",
-      "published": "2026-12-10T20:47:08+00:00",
-      "sources": [
-        {
-          "name": "AJMC",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMGltaUw0YzMwTkI1dlY0Z1JLdWxfRTREazYtb0lNZmJBVnYxVVByVFZ3dk5UM3V3Y1JoX2UtNV9oSDBObHg4QXdKTTRMemZuSExvUml3cmt6MHJXSlRWNHdwLS1zQ0VycXRTNVkwUl9LR2xVeWlsTDd2aV9uY3pjR1o4UUlPZ2trX0NlZk41SkI?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "fentanyl",
-          "name": "Fentanyl",
-          "slug": "fentanyl",
-          "url": "/drugs/fentanyl/"
-        }
-      ]
-    },
-    {
       "id": "6ac2150f2ef4",
       "title": "His father died of hepatitis C. Four years later, its cure rate had reached 95%. How that loss shaped TIME - The Economic Times",
       "published": "2026-12-10T17:38:58+00:00",
@@ -2317,36 +3241,6 @@
           "name": "hepatitis C",
           "keyword": "hepatitis c",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "971a51cc36f6",
-      "title": "HAE survey in Colombia reveals long diagnostic delays, treatment gaps - Angioedema News",
-      "published": "2026-12-10T16:13:11+00:00",
-      "sources": [
-        {
-          "name": "Angioedema News",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZ1d6bWdnR0dNS2ZyRTdGWDJJVkEyam5qbUNWdVFHUlBTb1ktWjVRdWxEN1Y3ZWV0Z1RvLTU4cjZQRlYwMnBYbzkzTWw2ZHZTNG5La3hOZDNpMlB3bW1ZbVdidUx3clhZbXdQRXZvbktLZU0wQW9aMXJqY1pMYzVkNVFiRmtNb2dBejVWaWYxS2N3OGlvT0pYeg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "angioedema",
-          "keyword": "angioedema",
-          "related_drugs": [
-            {
-              "slug": "artemether",
-              "name": "Artemether",
-              "url": "/drugs/artemether/"
-            },
-            {
-              "slug": "granisetron",
-              "name": "Granisetron",
-              "url": "/drugs/granisetron/"
-            }
-          ]
         }
       ]
     },
@@ -2715,31 +3609,6 @@
       ]
     },
     {
-      "id": "b99875cdceea",
-      "title": "Celebrity Come Cheat With Me South Africa burns a hole in the heart",
-      "published": "2026-12-09T21:29:55+00:00",
-      "sources": [
-        {
-          "name": "TVSA",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBROGJhY2Y1YnV3dVVfei1WOUtaV19xRDh5Mmp0dHlRWDhhU3Q1bHhIcVFBNFJnZ3FJcFpNTExKRExCOWdsb3BCcGNYQ1NLWkRESkxOUlFPamdlemQ0YnFfTlZEYl9uWFIyQkc5ZVhKblBsOE1NV3R3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "heart septal defect",
-          "keyword": "hole in the heart",
-          "related_drugs": [
-            {
-              "slug": "alprostadil",
-              "name": "Alprostadil",
-              "url": "/drugs/alprostadil/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "be4639a985a2",
       "title": "Brooklyn beekeepers found red honey in their hives in 2010, and tests later traced it to bees collecting syrup from a nearby cherry business - The Times of India",
       "published": "2026-12-09T17:50:00+00:00",
@@ -2804,60 +3673,6 @@
               "slug": "meclizine",
               "name": "Meclizine",
               "url": "/drugs/meclizine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "1f80eab1e6fc",
-      "title": "Doctor Speak: Who should get new hepatitis E vaccine - The Tribune",
-      "published": "2026-12-09T15:36:28+00:00",
-      "sources": [
-        {
-          "name": "The Tribune",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRlJNWTc2a2hvMFBUODdxX3RRc1d1RjRXcmdOWHA2RXdDcFc1UkY3cE5uM1FyRVR6VHZTbU5YV000MUlDWDZSVHdGWWNHLUtPelprNUZ5WW5aN3Q1RHd3QW1zQmg3UkI1Ymg2ZUxjbU52V2N1WnJ3RW9QTXdMUFdEZ0NmSHAxUkM0ZUxLa3prMFpiOGZndWRKYtIBnAFBVV95cUxQcTFiWEFIX2NIZ0cyZ1I0M3hBTF93dFN6czhfSWotejRoN0hGZFZFaTRlQUNSSkU1dFpyUHhxVE0xVDBmM0lzWHFacUppVTBiQ2RINEVOaHdKZ1dKWE9oOWNib3JDS2VfMlJXWkU0LU1WcC1uUTJfWjRia3BEY1BRaUlGeDgwQWVFSjFtYkdwM1Vjelo5ampwV0x6NUI?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hepatitis e virus infection",
-          "keyword": "hepatitis E",
-          "related_drugs": [
-            {
-              "slug": "entecavir",
-              "name": "Entecavir",
-              "url": "/drugs/entecavir/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "0b8344eaf494",
-      "title": "Market Outlook for Paroxysmal Nocturnal Hemoglobinuria (PNH)",
-      "published": "2026-12-09T12:02:51+00:00",
-      "sources": [
-        {
-          "name": "openPR.com",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMW9nVUhyeUZIRjFWMkNrWFlvYWpXY1ZiSEZMWlV6YUV6bW82d0NwdGdpcno3YXBQSVBlekdWcXNyYWxCeUllY0dST1RtLXFJZXFnRWljcVVNanZYVGxVd29oQTEzdHllSDcwZlUzM0pJeFYtNm1vZEhrODRHSVIzMWhaTF9lX0JDWmpmVFZmSU43eV9fVFFsQ3B3?oc=5"
-        },
-        {
-          "name": "openPR.com",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQY3dBdnFwS3QzN1hrb003UlVJQlUzQXNzOG5tdVZuMU9Hem1sZ2F2SFhrVXFWcDNkNXd2dUR5Y2FBLV8zQV9JeGU5d3pRazUwWnh4OW5XLU9YNlhxZG1wajRyV0NDMGVCcnRmUzJrQmd6RWpjLU1FZnB4RDllaEpaNHY5SDItVjBkbWh2d2pJYWpQQQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hemoglobinuria",
-          "keyword": "hemoglobinuria",
-          "related_drugs": [
-            {
-              "slug": "sulfapyridine",
-              "name": "Sulfapyridine",
-              "url": "/drugs/sulfapyridine/"
             }
           ]
         }
@@ -2946,61 +3761,6 @@
       ]
     },
     {
-      "id": "7dc9c00c54c4",
-      "title": "Growth of the Paroxysmal Nocturnal Hemoglobinuria (PNH) Market",
-      "published": "2026-12-09T09:32:38+00:00",
-      "sources": [
-        {
-          "name": "openPR.com",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPaEVFUnZaa1NkYkJxcGlxQzZQQjdzbnVLd1VtZWtxSmU5QmVBM1hLR3F1NzZKdUp2X29FMjFyZnVzMHJsVUZhajZvZDNFdFgtYWVjU1Y3QnQ2LVlYbVpOeThyNDFmVVJYVDJMdHRxT21WZ1Zyb1ZkTng0TjhUYnl4a1M3c2tFaDZPOEhWSFZ0TXNMYkZTWjZRT0x6T1A?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hemoglobinuria",
-          "keyword": "hemoglobinuria",
-          "related_drugs": [
-            {
-              "slug": "sulfapyridine",
-              "name": "Sulfapyridine",
-              "url": "/drugs/sulfapyridine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "504f7e89540b",
-      "title": "The goiter spread deep into the chest cavity after many years of hyperthyroidism.",
-      "published": "2026-12-09T03:22:39+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNN3JleHhDb3ZVU0dOZ2ZXVTlFVVdzRGVqZkZsd21SNVllNDdsanFCR3BjNlc2bDZhT283MlFqY19rUm9aa3M1ZFlaSlhDTUl3bUQzbFMybll5RFgyN3E5dUJ6XzJDdy1ZRkJKcjJ2UF9TRkxMM0VaQkp6UjJIYmYwMEJOZjQ1N0RhTmU4Nw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hyperthyroidism",
-          "keyword": "hyperthyroidism",
-          "related_drugs": [
-            {
-              "slug": "aminophylline",
-              "name": "Aminophylline",
-              "url": "/drugs/aminophylline/"
-            },
-            {
-              "slug": "tyrosine",
-              "name": "Tyrosine",
-              "url": "/drugs/tyrosine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "4bda462f41de",
       "title": "One of the worst parts of chronic illness is the parental guilt over not being there - Angioedema News",
       "published": "2026-12-08T19:56:47+00:00",
@@ -3060,31 +3820,6 @@
               "slug": "tobramycin",
               "name": "Tobramycin",
               "url": "/drugs/tobramycin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "be63eeca0130",
-      "title": "Cases of hepatitis A more than double in Poland - TVP World",
-      "published": "2026-12-07T10:54:00+00:00",
-      "sources": [
-        {
-          "name": "TVP World",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNeFZBZW5VZHhBNm1rNXJ0NFdfZjFyQWxIRXlQR0JGbFVSVFFTdGFNU0xnZ21fUUd2dEp0TzNyeVRhOW85RS1nZ3lsaUoyTzF6TVJnUVd5VDZiT2Fodk1Zcm9YeG1BeFVFTVYyWUw5c0lFYVlJUW1sWi1LYmx3UGhTQWRxOG92LVNtOG9sd1NUcWQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hepatitis a virus infection",
-          "keyword": "hepatitis A",
-          "related_drugs": [
-            {
-              "slug": "entecavir",
-              "name": "Entecavir",
-              "url": "/drugs/entecavir/"
             }
           ]
         }

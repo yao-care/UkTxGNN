@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Omalizumab. 9 predicted indications."
 permalink: /news/omalizumab/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-12
 ---
 
 # Omalizumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Omalizumab?">
-<strong>Omalizumab</strong> currently has <strong>14 news articles</strong>, with 9 predicted indications.
+<strong>Omalizumab</strong> currently has <strong>15 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Omalizumab with the latest h
 <p><a href="{{ '/drugs/omalizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (14)
+## Related News (15)
+
+### [Some Patients With Chronic Hives Respond Early to Omalizumab](https://news.google.com/rss/articles/CBMipAFBVV95cUxNcUxyTS1ram0tbE9jN0J5aU9aY3FkNjJpS1FxT1BuejAzb01BekktZVgySmV4NFBGUV9INkQ2eU90djVLRXp1WHg3NWo2RFdHVE5PVnN1RnNmZllzUnpRNXhqTXN2aGRudkFtamZBdHFLbkktRXN6X3RVQXV3ZWdBTFhZUnJrbVhDTmdMWUJXWFA0ZDQyWGdYM0VUWFQ3WXJfRzBqQw?oc=5)
+
+2026-12-11 <span class="news-drug-tag">Omalizumab</span> <span class="news-indication-tag">hives</span>
+
+<span class="news-basis">Link: “omalizumab” → the news mentions this drug</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMipAFBVV95cUxNcUxyTS1ram0tbE9jN0J5aU9aY3FkNjJpS1FxT1BuejAzb01BekktZVgySmV4NFBGUV9INkQ2eU90djVLRXp1WHg3NWo2RFdHVE5PVnN1RnNmZllzUnpRNXhqTXN2aGRudkFtamZBdHFLbkktRXN6X3RVQXV3ZWdBTFhZUnJrbVhDTmdMWUJXWFA0ZDQyWGdYM0VUWFQ3WXJfRzBqQw?oc=5)
+
+---
 
 ### [CIndU Treatment Selection: Omalizumab, Dupilumab, and BTK Inhibitor Options - Dermatology Times](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUTZyeUVtWndWa1lOS05xaXdaRkw2Q0U1c3FfYWprNWNZU2xyQTZHM2lUZXRya2l6MTM0ZzdsNzg1NTJiWkNBc2VHbTMxeTluQTV3S2sxdmxQRE02Sk9Zbl92cEljU0tTbDdBRzRiUXJ0Wnh3WUswT0c2LTFIWS1DVWFZbDU5NHZ5UWg3WmxVNF9nZzhVYTFKVjV4UW96SEUwQ0ZtTzZVWkM?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Sulfapyridine. 10 predicted indications."
 permalink: /news/sulfapyridine/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-12
 ---
 
 # Sulfapyridine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Sulfapyridine?">
-<strong>Sulfapyridine</strong> currently has <strong>39 news articles</strong>, with 10 predicted indications.
+<strong>Sulfapyridine</strong> currently has <strong>41 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Sulfapyridine with the lates
 <p><a href="{{ '/drugs/sulfapyridine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (39)
+## Related News (41)
+
+### [Hereditary Angioedema Market Analysis Report Providing Insights on Growth, Segmentation, and Key Players - EIN Presswire](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPVGVINUxzTDN6Z1V3UVdkX0RyYmhQbzRPTTlNMlRnVzN4VEVpM2tYUUxpRlhXR0lYVTd0VFBjY0ZQbkwwcDVEZVRLdWE3bE8xR2tKckNfU1ZvRy1FZzhfYjFNS1cyaXp0RDBjU1pQend0RTFhOTZIOGJBUkkydktaUUtkVkRGTC1uODFQYUxxWC10NWFMb1pVeHA4dmdlc1daekNCSm11SWhBMVkxZnlfYm9OYlpidzY1RGtQdnYwYURqeVlsVUVfS3VnOUJXWW5wSVk0RW9iMGNDZnlDZGd1ZHhHbw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">angioedema</span> <span class="news-indication-tag">hereditary angioedema</span>
+
+<span class="news-basis">Link: “hereditary angioedema” → predicted indication “hereditary angioedema” (L5)</span>
+
+Source: [EIN Presswire](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPVGVINUxzTDN6Z1V3UVdkX0RyYmhQbzRPTTlNMlRnVzN4VEVpM2tYUUxpRlhXR0lYVTd0VFBjY0ZQbkwwcDVEZVRLdWE3bE8xR2tKckNfU1ZvRy1FZzhfYjFNS1cyaXp0RDBjU1pQend0RTFhOTZIOGJBUkkydktaUUtkVkRGTC1uODFQYUxxWC10NWFMb1pVeHA4dmdlc1daekNCSm11SWhBMVkxZnlfYm9OYlpidzY1RGtQdnYwYURqeVlsVUVfS3VnOUJXWW5wSVk0RW9iMGNDZnlDZGd1ZHhHbw?oc=5)
+
+---
 
 ### [Opzelura and Dupixent Together: What 101 Eczema Patients Tell Us](https://news.google.com/rss/articles/CBMif0FVX3lxTFBkaXFZQm82MDJNa1Jha1h3aEUxN0xCc2tscW0xV0VUTTJncmVjWFN2QkpBWVF3ZGZkaGpLX2J1ZUVYNlloZGVjMzdFbWc1UnZVdnhqMkZPQnA3SEhYbmhDWnJrcnZCMWlVM1FuLS1VVkxOSXlNdDNQSnU5NEhFU2s?oc=5)
 
@@ -101,6 +111,16 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMimgFBVV95cUxOMW9nVU
 <span class="news-basis">Link: “eczema” → original (approved) indication</span>
 
 Source: [Newswise](https://news.google.com/rss/articles/CBMixwFBVV95cUxQWHo1QUVZVWczcDhKVkZZTXg1ajZEZkozZXNzclQ1TElHYk92MnM4LUMyQ2NaYjJoTVEtQXNteFhLaE5jMEw4SEM5RjAyaEp6TTlBMkh2NnY5M196dGdhMFRYbE5ZaWJIMFpOQ3lwSmlNMDZHVEdSMl9IbDZkTUdZbkd3cm1WQmJtbEYyWmNZUzc1RnJvajRaTUtPckxaeDUxMUZqenlCbnNmcThEeWRYdVpKUHBBSUVTUktBblV6elNxaFVpeXRB0gHHAUFVX3lxTFBYejVBRVlVZzNwOEpWRllNeDVqNkRmSjNlc3NyVDVMSUdiT3YyczgtQzJDY1piMmhNUS1Bc214WEtoTmMwTDhIQzlGMDJoSnpNOUEySHY2djkzX3p0Z2EwVFhsTllpYkgwWk5DeXBKaU0wNkdUR1IyX0hsNmRNR1luR3dybVZCYm1sRjJaY1lTNzVGcm9qNFpNS09yTFp4NTExRmp6eUJuc2ZxOER5ZFh1WkpQcEFJRVNSS0FuVXp6U3FoVWl5dEE?oc=5)
+
+---
+
+### [The Hereditary Angioedema Therapeutics Market Is Projected to Experience Robust Growth at a 19.7% CAGR Through 2030 - EIN News](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNOHFzTTB5WUh4ZGxLbkx5dEE4SU96UTRndGQteVNDQkoyWGhPZHB3bnZqVlFoMDJIZHdjdmFvdHJVSUQzX3I3bFEzM0ZIYVZ1MFpidUlWMks3RGswTXE4bUNnRGhOR1E4NmF0NFJvU1FPNHY0WW9XX29XZlVNUEt2d1FOVHhXMzRBOXVBZ3NyQUpqdnBSUW0zSmlqZlRDUkJYTmdIcG4wUGNUN3phMEJSV21ia0Q4WWV5Vmgxa2d5cnVvMmhlTGhFYWtUd1B6NEhHaE5sOURyeV9mXzdCNnRZRkJVd2lVVUszekYtdg?oc=5)
+
+2026-12-09 <span class="news-indication-tag">angioedema</span> <span class="news-indication-tag">hereditary angioedema</span>
+
+<span class="news-basis">Link: “hereditary angioedema” → predicted indication “hereditary angioedema” (L5)</span>
+
+Source: [EIN News](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNOHFzTTB5WUh4ZGxLbkx5dEE4SU96UTRndGQteVNDQkoyWGhPZHB3bnZqVlFoMDJIZHdjdmFvdHJVSUQzX3I3bFEzM0ZIYVZ1MFpidUlWMks3RGswTXE4bUNnRGhOR1E4NmF0NFJvU1FPNHY0WW9XX29XZlVNUEt2d1FOVHhXMzRBOXVBZ3NyQUpqdnBSUW0zSmlqZlRDUkJYTmdIcG4wUGNUN3phMEJSV21ia0Q4WWV5Vmgxa2d5cnVvMmhlTGhFYWtUd1B6NEhHaE5sOURyeV9mXzdCNnRZRkJVd2lVVUszekYtdg?oc=5)
 
 ---
 
