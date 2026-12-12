@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "hair loss (alopecia) News"
+title: "baldness (alopecia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about hair loss (alopecia). 19 articles, 11 related drugs."
+description: "Health news about baldness (alopecia). 21 articles, 11 related drugs."
 permalink: /news/alopecia/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-12
 ---
 
-# hair loss (alopecia) News
+# baldness (alopecia) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about hair loss (alopecia)?">
-<strong>hair loss (alopecia)</strong> currently has <strong>19 news articles</strong> and 11 related drugs.
+<p class="key-answer" data-question="What news is there about baldness (alopecia)?">
+<strong>baldness (alopecia)</strong> currently has <strong>21 news articles</strong> and 11 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “hair loss” and lists the drugs in the UkTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “baldness” and lists the drugs in the UkTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -47,7 +47,23 @@ This page brings together the latest health news about “hair loss” and lists
 </ul>
 </div>
 
-## Related News (19)
+## Related News (21)
+
+### [This $5 Billion Company Wants Its Anti-Baldness Pill To Be The ‘GLP-1 Of Hair’](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYzBaT1EyYmN1VlU2Qk55Zy1PSm94ZUNyMWJLSFlQNlI5bjktMEQtdElTV2hQQ0tqZTRscU15LVZ6ZUx2YmpXTko4VUZVVmc0dUx4bk56Y0t5bkRhT1ZKU1V2NmRjZHhpZ0RkMEl2YXQ2OFV5OEpkX19udjQ0LVJUNXRJZlliaGZKYmxZYzJqczJNYXVOVTRnblRWTGI1RWtueXdha0hfcU0?oc=5)
+
+2026-12-11
+
+Source: [RamaOnHealthcare](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYzBaT1EyYmN1VlU2Qk55Zy1PSm94ZUNyMWJLSFlQNlI5bjktMEQtdElTV2hQQ0tqZTRscU15LVZ6ZUx2YmpXTko4VUZVVmc0dUx4bk56Y0t5bkRhT1ZKU1V2NmRjZHhpZ0RkMEl2YXQ2OFV5OEpkX19udjQ0LVJUNXRJZlliaGZKYmxZYzJqczJNYXVOVTRnblRWTGI1RWtueXdha0hfcU0?oc=5)
+
+---
+
+### [Does creatine cause hair loss? Experts break down the biggest creatine myths - Yahoo Health](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTjU2c1pNSGFmajBlSUNHYnZNLWdHOTBZd0tWNzQyT1ZGT3o3SnpBWUl1dWJxQktqUDQtbEFnM2NtZEJWcnNkakhKU2VFSHNNcnRtWDhnR3V1dUh3WHExRG5YZ1RQdXFtVmRkdnQ1NDBHdFFlYjRxdUcxcHoyMzBVS29tdTN4T3ExWnU0Z21DRW1vQk1SMllMOWd3RnNmTm01LUpPOE5Zdm55clpwR1F4eUZSY0NZVXo5?oc=5)
+
+2026-12-11
+
+Source: [Yahoo Health](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTjU2c1pNSGFmajBlSUNHYnZNLWdHOTBZd0tWNzQyT1ZGT3o3SnpBWUl1dWJxQktqUDQtbEFnM2NtZEJWcnNkakhKU2VFSHNNcnRtWDhnR3V1dUh3WHExRG5YZ1RQdXFtVmRkdnQ1NDBHdFFlYjRxdUcxcHoyMzBVS29tdTN4T3ExWnU0Z21DRW1vQk1SMllMOWd3RnNmTm01LUpPOE5Zdm55clpwR1F4eUZSY0NZVXo5?oc=5)
+
+---
 
 ### [Lee Yoon-seok opens up about hair loss and wearing a wig at 54](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVm5ZRVFmOWNaeGlQTjhrNU5OdEpsWTZXMTZXV1RJWGxJUEJsTW02dW1rREc2Y3JPOExqWW10MjZaUWhWX3pDakI0VkY4QjYwYmx1bl9LZy0zOC1qQmZMM1Y1NXRqUGpFbUhqa0IxVkhlN3pyM1lxQjdwVHl3M0RwM0lhb1BNVU5G0gGcAUFVX3lxTE01eDA1OEcyNksxQkhDUzJHWElueldELTRfNlVKVHMydFNyUWdGNWxkNG9CYldTMWxrT0JPMWxSQ05OV0tub1BxSmZOdjVmUlJxd3UwazRFaUptM3pId3hfLXlFdEVZUUt2ZzYxVWZMeEc1eHdoUWJUYzdFTERXOHJha1kxUVVySm9PQ3hIYk5YRjFHNXZHM3N6WGhVbg?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "stroke News"
 parent: Health News
 nav_exclude: true
-description: "Health news about stroke. 25 articles, 1 related drugs."
+description: "Health news about stroke. 27 articles, 1 related drugs."
 permalink: /news/stroke/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-12
 ---
 
 # stroke News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about stroke?">
-<strong>stroke</strong> currently has <strong>25 news articles</strong> and 1 related drugs.
+<strong>stroke</strong> currently has <strong>27 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,29 @@ This page brings together the latest health news about “stroke” and lists th
 </ul>
 </div>
 
-## Related News (25)
+## Related News (27)
+
+### [Eamonn Holmes death - doctor's stroke symptom warning to over-35s - Cambridge News](https://news.google.com/rss/articles/CBMikgFBVV95cUxQcm9aTWlpcjRMYTFOSnJIa3c2YTBoQ21WblEyNTlLc1Y2V203SVozdFlVM19fRXc1VzlreUZXRm00S2RCUU4wLURRTk9UbVNfVEtvQlRCc3FCVE5lOFNIREYwLXltdndpc1pwbXduXy1FdTF6bFU3QkNKUFRGX3pIM3EtZV9Xd080NnRlamRTWGhxQQ?oc=5)
+
+2026-12-10
+
+Source: [Cambridge News](https://news.google.com/rss/articles/CBMikgFBVV95cUxQcm9aTWlpcjRMYTFOSnJIa3c2YTBoQ21WblEyNTlLc1Y2V203SVozdFlVM19fRXc1VzlreUZXRm00S2RCUU4wLURRTk9UbVNfVEtvQlRCc3FCVE5lOFNIREYwLXltdndpc1pwbXduXy1FdTF6bFU3QkNKUFRGX3pIM3EtZV9Xd080NnRlamRTWGhxQQ?oc=5)
+
+---
 
 ### [Eamonn Holmes death at 67 - doctor's stroke symptom warning to over-35s - Yorkshire Live](https://news.google.com/rss/articles/CBMilAFBVV95cUxQRDdhSGxVNl9hNEl3dXZqaXl0RTlpeDhKSlBJcE1Nc2QzbFN0V0oyWDJ2WXV1MnpyWk1US1VLdDhZMVdGbGNSMWs2dG1hU3M5cERTWkc2Ym1uTl9qbWdvc1hPbVF3dHVqT2h3SVNVTkttLUw3LWhxaVJVaXVCcG95aW9mcFhOQ05qSU5Nc24wWUJmaHRa0gGUAUFVX3lxTFBEN2FIbFU2X2E0SXd1dmppeXRFOWl4OEpKUElwTU1zZDNsU3RXSjJYMnZZdXUyenJaTVRLVUt0OFkxV0ZsY1IxazZ0bWFTczlwRFNaRzZibW5OX2ptZ29zWE9tUXd0dWpPaHdJU1VOS20tTDctaHFpUlVpdUJwb3lpb2ZwWE5DTmpJTk1zbjBZQmZodFo?oc=5)
 
 2026-12-10
 
 Source: [Yorkshire Live](https://news.google.com/rss/articles/CBMilAFBVV95cUxQRDdhSGxVNl9hNEl3dXZqaXl0RTlpeDhKSlBJcE1Nc2QzbFN0V0oyWDJ2WXV1MnpyWk1US1VLdDhZMVdGbGNSMWs2dG1hU3M5cERTWkc2Ym1uTl9qbWdvc1hPbVF3dHVqT2h3SVNVTkttLUw3LWhxaVJVaXVCcG95aW9mcFhOQ05qSU5Nc24wWUJmaHRa0gGUAUFVX3lxTFBEN2FIbFU2X2E0SXd1dmppeXRFOWl4OEpKUElwTU1zZDNsU3RXSjJYMnZZdXUyenJaTVRLVUt0OFkxV0ZsY1IxazZ0bWFTczlwRFNaRzZibW5OX2ptZ29zWE9tUXd0dWpPaHdJU1VOS20tTDctaHFpUlVpdUJwb3lpb2ZwWE5DTmpJTk1zbjBZQmZodFo?oc=5)
+
+---
+
+### [Stroke awareness and prevention - Diabetes Australia](https://news.google.com/rss/articles/CBMif0FVX3lxTE9hYU8wSjltZnJzbnVIX1pyTUpkQk85RDFucWc1MlpGQWFBX2t6ajliSmN6Nzl2Yk90MTFTT1NrUUw2MzQ2V2JyV1liUmdsTnJ4TjFyN1ZhYlN3cFZ2Xy1NdnRfZkQ5eUVFU01iSlhzZU1lME1CbEdHMm14dklYb3c?oc=5)
+
+2026-12-10
+
+Source: [Diabetes Australia](https://news.google.com/rss/articles/CBMif0FVX3lxTE9hYU8wSjltZnJzbnVIX1pyTUpkQk85RDFucWc1MlpGQWFBX2t6ajliSmN6Nzl2Yk90MTFTT1NrUUw2MzQ2V2JyV1liUmdsTnJ4TjFyN1ZhYlN3cFZ2Xy1NdnRfZkQ5eUVFU01iSlhzZU1lME1CbEdHMm14dklYb3c?oc=5)
 
 ---
 

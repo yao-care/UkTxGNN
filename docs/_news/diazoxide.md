@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Diazoxide. 9 predicted indications."
 permalink: /news/diazoxide/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-12
 ---
 
 # Diazoxide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Diazoxide?">
-<strong>Diazoxide</strong> currently has <strong>19 news articles</strong>, with 9 predicted indications.
+<strong>Diazoxide</strong> currently has <strong>21 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ This page combines the AI-predicted indications for Diazoxide with the latest he
 <p><a href="{{ '/drugs/diazoxide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (19)
+## Related News (21)
+
+### [This $5 Billion Company Wants Its Anti-Baldness Pill To Be The ‘GLP-1 Of Hair’](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYzBaT1EyYmN1VlU2Qk55Zy1PSm94ZUNyMWJLSFlQNlI5bjktMEQtdElTV2hQQ0tqZTRscU15LVZ6ZUx2YmpXTko4VUZVVmc0dUx4bk56Y0t5bkRhT1ZKU1V2NmRjZHhpZ0RkMEl2YXQ2OFV5OEpkX19udjQ0LVJUNXRJZlliaGZKYmxZYzJqczJNYXVOVTRnblRWTGI1RWtueXdha0hfcU0?oc=5)
+
+2026-12-11 <span class="news-indication-tag">baldness</span>
+
+<span class="news-basis">Link: “baldness” → predicted indication “alopecia” (L5)</span>
+
+Source: [RamaOnHealthcare](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYzBaT1EyYmN1VlU2Qk55Zy1PSm94ZUNyMWJLSFlQNlI5bjktMEQtdElTV2hQQ0tqZTRscU15LVZ6ZUx2YmpXTko4VUZVVmc0dUx4bk56Y0t5bkRhT1ZKU1V2NmRjZHhpZ0RkMEl2YXQ2OFV5OEpkX19udjQ0LVJUNXRJZlliaGZKYmxZYzJqczJNYXVOVTRnblRWTGI1RWtueXdha0hfcU0?oc=5)
+
+---
+
+### [Does creatine cause hair loss? Experts break down the biggest creatine myths - Yahoo Health](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTjU2c1pNSGFmajBlSUNHYnZNLWdHOTBZd0tWNzQyT1ZGT3o3SnpBWUl1dWJxQktqUDQtbEFnM2NtZEJWcnNkakhKU2VFSHNNcnRtWDhnR3V1dUh3WHExRG5YZ1RQdXFtVmRkdnQ1NDBHdFFlYjRxdUcxcHoyMzBVS29tdTN4T3ExWnU0Z21DRW1vQk1SMllMOWd3RnNmTm01LUpPOE5Zdm55clpwR1F4eUZSY0NZVXo5?oc=5)
+
+2026-12-11 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [Yahoo Health](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTjU2c1pNSGFmajBlSUNHYnZNLWdHOTBZd0tWNzQyT1ZGT3o3SnpBWUl1dWJxQktqUDQtbEFnM2NtZEJWcnNkakhKU2VFSHNNcnRtWDhnR3V1dUh3WHExRG5YZ1RQdXFtVmRkdnQ1NDBHdFFlYjRxdUcxcHoyMzBVS29tdTN4T3ExWnU0Z21DRW1vQk1SMllMOWd3RnNmTm01LUpPOE5Zdm55clpwR1F4eUZSY0NZVXo5?oc=5)
+
+---
 
 ### [Lee Yoon-seok opens up about hair loss and wearing a wig at 54](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVm5ZRVFmOWNaeGlQTjhrNU5OdEpsWTZXMTZXV1RJWGxJUEJsTW02dW1rREc2Y3JPOExqWW10MjZaUWhWX3pDakI0VkY4QjYwYmx1bl9LZy0zOC1qQmZMM1Y1NXRqUGpFbUhqa0IxVkhlN3pyM1lxQjdwVHl3M0RwM0lhb1BNVU5G0gGcAUFVX3lxTE01eDA1OEcyNksxQkhDUzJHWElueldELTRfNlVKVHMydFNyUWdGNWxkNG9CYldTMWxrT0JPMWxSQ05OV0tub1BxSmZOdjVmUlJxd3UwazRFaUptM3pId3hfLXlFdEVZUUt2ZzYxVWZMeEc1eHdoUWJUYzdFTERXOHJha1kxUVVySm9PQ3hIYk5YRjFHNXZHM3N6WGhVbg?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "anxiety (anxiety disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about anxiety (anxiety disorder). 8 articles, 6 related drugs."
+description: "Health news about anxiety (anxiety disorder). 9 articles, 6 related drugs."
 permalink: /news/anxiety-disorder/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # anxiety (anxiety disorder) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about anxiety (anxiety disorder)?">
-<strong>anxiety (anxiety disorder)</strong> currently has <strong>8 news articles</strong> and 6 related drugs.
+<strong>anxiety (anxiety disorder)</strong> currently has <strong>9 news articles</strong> and 6 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,15 @@ This page brings together the latest health news about “anxiety” and lists t
 </ul>
 </div>
 
-## Related News (8)
+## Related News (9)
+
+### [Game-Based Anxiety Intervention Linked to Fewer Flashforwards in Early Study](https://news.google.com/rss/articles/CBMiowFBVV95cUxOc0VUWmJWMkFZMUdtUFBucV9wbVdxbXdMMjk1cmF1WXJnOS1zTURmN1J0MVQ1eG9yN3h6RVoyR2IxQzZmOVZSWXZxUXNWTWtWOTJRQk8zQXYwa2thYTlUSVdzdXZaUHVTcndPSmppd1IxaU9ZdHV6dWdpRC1fb2ctUWtiZXJXb3d2SzY4d044UmNXbHFsS2hrMUJ1TkhCM21YVGk0?oc=5)
+
+2026-12-12
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiowFBVV95cUxOc0VUWmJWMkFZMUdtUFBucV9wbVdxbXdMMjk1cmF1WXJnOS1zTURmN1J0MVQ1eG9yN3h6RVoyR2IxQzZmOVZSWXZxUXNWTWtWOTJRQk8zQXYwa2thYTlUSVdzdXZaUHVTcndPSmppd1IxaU9ZdHV6dWdpRC1fb2ctUWtiZXJXb3d2SzY4d044UmNXbHFsS2hrMUJ1TkhCM21YVGk0?oc=5)
+
+---
 
 ### [Review Finds Venlafaxine and Duloxetine Effective First-Line Treatments for Generalised Anxiety Disorder](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdjkxNjY2dGVrTUltV3dDbm5iVmNwQ2FqZXhnXzVhQXk1UjRWdWgtTEtfblhGdHhmYi1FdWFUb3Z4VXJaUVdwVFRGcWtvTnRCYlBDaXBYWnVsdVJYRUlNVXhORi0wSjRDQzZSU0pmbzJiZmtHdGdTTUE3ZGUwNjZUOUc1b3Y5cGlqNWJGSlVrcE1tT1Uzd2czcG0wZGtVSkR3ZG5fOUh4OGt1NE02SXRuNVBkLWNCTmlETjl6dVpwcGdjV3VnV2EzeQ?oc=5)
 

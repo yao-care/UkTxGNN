@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Bimatoprost. 10 predicted indications."
 permalink: /news/bimatoprost/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # Bimatoprost News
@@ -43,6 +43,46 @@ This page combines the AI-predicted indications for Bimatoprost with the latest 
 </div>
 
 ## Related News (50)
+
+### [New study supports Seonix Bio’s genetic test for glaucoma risk prediction - Glance by Eyes On Eyecare](https://news.google.com/rss/articles/CBMixAFBVV95cUxNWlBNRTRrWDNWbnhicjJjV1Y2bXJQdzBkX3p3b2tTS3NaSlRxWTRkd2EwQTFWQ2VvYmlZa24xdGZBT1pYYUJHZmhhU3VTaFlpV29UUlY5Z1JYaDBHZlFDN25xSFUxT0h4aWlabFJfODF4VDBQMXplVVkxZWRqNEVoYU5ablJCMTRTMzNkcUVoUFN0MUhqV0RBUDVCRG5Odnc0Z3VsaVc3cXdGVHhtR2k4cU1wUjFNdGR6VjVVdG45b3NmN1dH?oc=5)
+
+2026-12-11 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [Glance by Eyes On Eyecare](https://news.google.com/rss/articles/CBMixAFBVV95cUxNWlBNRTRrWDNWbnhicjJjV1Y2bXJQdzBkX3p3b2tTS3NaSlRxWTRkd2EwQTFWQ2VvYmlZa24xdGZBT1pYYUJHZmhhU3VTaFlpV29UUlY5Z1JYaDBHZlFDN25xSFUxT0h4aWlabFJfODF4VDBQMXplVVkxZWRqNEVoYU5ablJCMTRTMzNkcUVoUFN0MUhqV0RBUDVCRG5Odnc0Z3VsaVc3cXdGVHhtR2k4cU1wUjFNdGR6VjVVdG45b3NmN1dH?oc=5)
+
+---
+
+### [Glaucoma Surgery Devices Market in Australia: Size, Trends and Forecast to 2035](https://news.google.com/rss/articles/CBMitgFBVV95cUxNNEVLYTBTdGhIUFpmWEgzZmdlUW9FR2Z3RjdaWjF3TkxCbWlxSDVmVWs3VUVnMDJha0VqQmgxeW82Q3hpSEg3ellzV0pScXlHUkNGM2JzMzdfTk9RVWtEVlpZTUwyVUk0Y2hjaExwM015ZHA2OVNlSnJXMU5TM0l0RW9UTHNLdE85S1NXVDZqazd3cGxRTm9OcWxfbDgtYmdscGN0TGMwMkR3Sy1POTJ3NDg1MDQzUQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [IndexBox](https://news.google.com/rss/articles/CBMitgFBVV95cUxNNEVLYTBTdGhIUFpmWEgzZmdlUW9FR2Z3RjdaWjF3TkxCbWlxSDVmVWs3VUVnMDJha0VqQmgxeW82Q3hpSEg3ellzV0pScXlHUkNGM2JzMzdfTk9RVWtEVlpZTUwyVUk0Y2hjaExwM015ZHA2OVNlSnJXMU5TM0l0RW9UTHNLdE85S1NXVDZqazd3cGxRTm9OcWxfbDgtYmdscGN0TGMwMkR3Sy1POTJ3NDg1MDQzUQ?oc=5)
+
+---
+
+### [This $5 Billion Company Wants Its Anti-Baldness Pill To Be The ‘GLP-1 Of Hair’](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYzBaT1EyYmN1VlU2Qk55Zy1PSm94ZUNyMWJLSFlQNlI5bjktMEQtdElTV2hQQ0tqZTRscU15LVZ6ZUx2YmpXTko4VUZVVmc0dUx4bk56Y0t5bkRhT1ZKU1V2NmRjZHhpZ0RkMEl2YXQ2OFV5OEpkX19udjQ0LVJUNXRJZlliaGZKYmxZYzJqczJNYXVOVTRnblRWTGI1RWtueXdha0hfcU0?oc=5)
+
+2026-12-11 <span class="news-indication-tag">baldness</span>
+
+<span class="news-basis">Link: “baldness” → predicted indication “alopecia” (L5)</span>
+
+Source: [RamaOnHealthcare](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYzBaT1EyYmN1VlU2Qk55Zy1PSm94ZUNyMWJLSFlQNlI5bjktMEQtdElTV2hQQ0tqZTRscU15LVZ6ZUx2YmpXTko4VUZVVmc0dUx4bk56Y0t5bkRhT1ZKU1V2NmRjZHhpZ0RkMEl2YXQ2OFV5OEpkX19udjQ0LVJUNXRJZlliaGZKYmxZYzJqczJNYXVOVTRnblRWTGI1RWtueXdha0hfcU0?oc=5)
+
+---
+
+### [Does creatine cause hair loss? Experts break down the biggest creatine myths - Yahoo Health](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTjU2c1pNSGFmajBlSUNHYnZNLWdHOTBZd0tWNzQyT1ZGT3o3SnpBWUl1dWJxQktqUDQtbEFnM2NtZEJWcnNkakhKU2VFSHNNcnRtWDhnR3V1dUh3WHExRG5YZ1RQdXFtVmRkdnQ1NDBHdFFlYjRxdUcxcHoyMzBVS29tdTN4T3ExWnU0Z21DRW1vQk1SMllMOWd3RnNmTm01LUpPOE5Zdm55clpwR1F4eUZSY0NZVXo5?oc=5)
+
+2026-12-11 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [Yahoo Health](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTjU2c1pNSGFmajBlSUNHYnZNLWdHOTBZd0tWNzQyT1ZGT3o3SnpBWUl1dWJxQktqUDQtbEFnM2NtZEJWcnNkakhKU2VFSHNNcnRtWDhnR3V1dUh3WHExRG5YZ1RQdXFtVmRkdnQ1NDBHdFFlYjRxdUcxcHoyMzBVS29tdTN4T3ExWnU0Z21DRW1vQk1SMllMOWd3RnNmTm01LUpPOE5Zdm55clpwR1F4eUZSY0NZVXo5?oc=5)
+
+---
 
 ### [New hope for babies suffering from glaucoma - Hyderabad Mail](https://news.google.com/rss/articles/CBMikwFBVV95cUxOYl9jbFg0Rl9zZEI2RWw1YXRNRUFlaVlJYk9SZ1ZTUXpVRl8wdUdpVEhsdkJPQ01DcExDdEprOGo0NEREQ05LbnVuUWM0dzF5SWo0WUxPTmk3bjYxRm9paXFtSS1NSUxlZkpkM0FsdEo3eTlQN2FOMW9hV29COExLdmwzMXdnMktGRFNWTjdwRndCMzA?oc=5)
 
@@ -501,46 +541,6 @@ Source: [Stock Titan](https://news.google.com/rss/articles/CBMitgFBVV95cUxNbXJmc
 <span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
 
 Source: [Healthline](https://news.google.com/rss/articles/CBMilwFBVV95cUxOZUlQT2JLWGJudEh1Q2hlSkNONHdlbEdLTGJWZ0RlcFp4c0RST2w5S0hXTm1Odk5XSE9rTE94WXMydllQaGpUMDFyc3p0OW9rMjhnZFF2UFlaY001NnJyb19hV1lvMW9uMm9kcUpyMi1ZQmsydDlUbFVYaVZuZ3N0UFg3enp1dXA3LVlvcHVrRjdEelE2ajY4?oc=5)
-
----
-
-### [Narrative Review Maps Copper Imbalance Mechanisms in Pulmonary Arterial Hypertension](https://news.google.com/rss/articles/CBMirgFBVV95cUxPdFI3Zjd0THhCOGM2VGNzMUpWX002TFFhbG80V2N2WHJuTWc2OVo2d0xuamZtbDBDU2Izd1B4VWxyYzZjNlNpcmF5ZXJwYlp3Nm9aMUloZEVZU0V0YzM4bU1vV3g3YUYwQWo3Vi1LSy1NeDdVOU9kemJsdDFuYVVYOFJBT09lN0JhVXd1d2dXVUFzVEZ0RzhZbWtlMnhqTEczQlV6cG03ZjVDc01fbEE?oc=5)
-
-2026-12-02 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary arterial hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirgFBVV95cUxPdFI3Zjd0THhCOGM2VGNzMUpWX002TFFhbG80V2N2WHJuTWc2OVo2d0xuamZtbDBDU2Izd1B4VWxyYzZjNlNpcmF5ZXJwYlp3Nm9aMUloZEVZU0V0YzM4bU1vV3g3YUYwQWo3Vi1LSy1NeDdVOU9kemJsdDFuYVVYOFJBT09lN0JhVXd1d2dXVUFzVEZ0RzhZbWtlMnhqTEczQlV6cG03ZjVDc01fbEE?oc=5)
-
----
-
-### [Blood Pressure: Are the Medical Goal Posts Moving, or Is the Pharmaceutical Industry Calling the Shots? - Modern Ghana](https://news.google.com/rss/articles/CBMimgFBVV95cUxNYWVvWEFoOGgxWkZESV9xbW1WVTZVUVh4YnI0Uks4bFhPaG15MU9LekVCSUJMdEhlYU9keWFhQmdlbFRDZlBVVmItenROOHZyVkE1X3JqbkFJM3RoeXlyUWc3aFh3TUZzZzF2ekIwZ0h1MVExcVdXT2duc1hESDJkMy1aN0wwdnNiM0RYaHJjWTlnc1dBUW52SWJR0gGYAUFVX3lxTE0tU0FlajJEWUhSN0NqMGlIeW9la29xTUdMQS03bl9RcEtNcU9TNDBRSkd5S01qVlhtSEhnTUh2NWQ0ZDRmaWZGTE9aa2pmOTh5WmxFQm12NThlbDI4aVNnMmlnZW9NN2xrczJUelJjbWxHbXlHWTZtdTJvSWV4TkFmVFB5aXR5Q1VNQ3hfVXF0UDRkdmJJRU13?oc=5)
-
-2026-12-02 <span class="news-indication-tag">blood pressure</span>
-
-<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
-
-Source: [Modern Ghana](https://news.google.com/rss/articles/CBMimgFBVV95cUxNYWVvWEFoOGgxWkZESV9xbW1WVTZVUVh4YnI0Uks4bFhPaG15MU9LekVCSUJMdEhlYU9keWFhQmdlbFRDZlBVVmItenROOHZyVkE1X3JqbkFJM3RoeXlyUWc3aFh3TUZzZzF2ekIwZ0h1MVExcVdXT2duc1hESDJkMy1aN0wwdnNiM0RYaHJjWTlnc1dBUW52SWJR0gGYAUFVX3lxTE0tU0FlajJEWUhSN0NqMGlIeW9la29xTUdMQS03bl9RcEtNcU9TNDBRSkd5S01qVlhtSEhnTUh2NWQ0ZDRmaWZGTE9aa2pmOTh5WmxFQm12NThlbDI4aVNnMmlnZW9NN2xrczJUelJjbWxHbXlHWTZtdTJvSWV4TkFmVFB5aXR5Q1VNQ3hfVXF0UDRkdmJJRU13?oc=5)
-
----
-
-### [If I'm already taking blood pressure medication, is it beneficial to take magnesium supplements?](https://news.google.com/rss/articles/CBMiigFBVV95cUxQcHB6STd3V2Z6UlhwX3JaU24zaXVGZnp4ZDlFbmx0TExycndfcjJIR2VwaFQ1SW9TWld1ZE5ZOWIyZkdOTTRSdWdsM05fSnJTa0xWMjd4ZVpJWUQ4Ry1KcDFFZXZlM2pnMmd5QXdoSmtveDJXTG1NTV9OQkVLbDNiYVNRbENKNk1UZFE?oc=5)
-
-2026-12-02 <span class="news-indication-tag">blood pressure</span>
-
-<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiigFBVV95cUxQcHB6STd3V2Z6UlhwX3JaU24zaXVGZnp4ZDlFbmx0TExycndfcjJIR2VwaFQ1SW9TWld1ZE5ZOWIyZkdOTTRSdWdsM05fSnJTa0xWMjd4ZVpJWUQ4Ry1KcDFFZXZlM2pnMmd5QXdoSmtveDJXTG1NTV9OQkVLbDNiYVNRbENKNk1UZFE?oc=5)
-
----
-
-### [Unexplained Bleeding Around Both Kidneys Pushed Up a Healthy 25-Year-Old's Blood Pressure - Medical Daily](https://news.google.com/rss/articles/CBMijgFBVV95cUxPNzBxVVFCZzI0dmhKNHBOcnhwMGllb1VYdkZvM2tZWS0zYlZkQTBwWmc4VS1COHpDc3RhRWxKZllSU1VSRGgzS2lJTGhYRWNGdE1xT2UzV0tVTVBBSHBXeHItVzhCU0c0UjlxVjQ5RV9fQ2dvTk5oYm4zbklJS0hLQlI0dnRIWGNMeWhDUllB?oc=5)
-
-2026-12-01 <span class="news-indication-tag">blood pressure</span>
-
-<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
-
-Source: [Medical Daily](https://news.google.com/rss/articles/CBMijgFBVV95cUxPNzBxVVFCZzI0dmhKNHBOcnhwMGllb1VYdkZvM2tZWS0zYlZkQTBwWmc4VS1COHpDc3RhRWxKZllSU1VSRGgzS2lJTGhYRWNGdE1xT2UzV0tVTVBBSHBXeHItVzhCU0c0UjlxVjQ5RV9fQ2dvTk5oYm4zbklJS0hLQlI0dnRIWGNMeWhDUllB?oc=5)
 
 ---
 

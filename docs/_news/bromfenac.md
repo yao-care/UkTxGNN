@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Bromfenac. 10 predicted indications."
 permalink: /news/bromfenac/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-12
 ---
 
 # Bromfenac News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about Bromfenac?">
-<strong>Bromfenac</strong> currently has <strong>7 news articles</strong>, with 10 predicted indications.
+<strong>Bromfenac</strong> currently has <strong>8 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Bromfenac with the latest he
 <p><a href="{{ '/drugs/bromfenac/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (8)
+
+### [Q&A: Veterinary ophthalmologist debunks common myths about eye disease and discusses diagnostic tips](https://news.google.com/rss/articles/CBMixgFBVV95cUxQam10MThYdmhhcmMyYXY2NC0teTRlRWppQ0lIQkoyV1J2SXJvdUc3eEItb3Z5bnFGbVFMb2R6bVI2U0pQNkxzSkZCb3haSjcycFVOVmpyT2JKYk0yeGNCV0lRR3ZlZHZFaDdDRXhtd1ZTXzFoSzllOHlzRkRoNEt2QkdHRHFFUEs5NU5GSnZaUHNZSmpIZkQxVnZYQngyNkJKZ20yc0xvUU52eHVRUm1qSmdFVHZtMGJ3SnJQTVZPYXBYU3Q3R1E?oc=5)
+
+2026-12-11 <span class="news-indication-tag">eye disease</span>
+
+<span class="news-basis">Link: “eye disease” → predicted indication “eye disease” (L1)</span>
+
+Source: [DVM360](https://news.google.com/rss/articles/CBMixgFBVV95cUxQam10MThYdmhhcmMyYXY2NC0teTRlRWppQ0lIQkoyV1J2SXJvdUc3eEItb3Z5bnFGbVFMb2R6bVI2U0pQNkxzSkZCb3haSjcycFVOVmpyT2JKYk0yeGNCV0lRR3ZlZHZFaDdDRXhtd1ZTXzFoSzllOHlzRkRoNEt2QkdHRHFFUEs5NU5GSnZaUHNZSmpIZkQxVnZYQngyNkJKZ20yc0xvUU52eHVRUm1qSmdFVHZtMGJ3SnJQTVZPYXBYU3Q3R1E?oc=5)
+
+---
 
 ### [UAE joins $250 million global pledge to 'finish the job' in quest to eradicate infectious eye disease - The National](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOM2pYN3lJQlVIa01WNkpCWUlUMzZUX2UzZWc5ZjZwRkpUNUdDVEV2d3RmVndsRlJtQnM3bVZMNnN0c1hlS2dHUHAtZVRQaG9iNEZ6S096R25YZjUzU0JnNWg5MVVQbzdXb2JYRVI4c29aZ3VheEs1Qm5JMHl6SnR2bUJKRm1tdS1vQlowTE5VNU84X2ZCT0JDcXZ2RW5ZM3NzWkhUVm4yeUZyTEE2RUJVempGeWJBczRvRkpzRC1zcV92SXZBSVBUMTg5N05vQ3RWSnp4bzdPWEpzQ1BIaDliWElfRzVvZw?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Reboxetine. 7 predicted indications."
 permalink: /news/reboxetine/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-12
 ---
 
 # Reboxetine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Reboxetine?">
-<strong>Reboxetine</strong> currently has <strong>12 news articles</strong>, with 7 predicted indications.
+<strong>Reboxetine</strong> currently has <strong>13 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Reboxetine with the latest h
 <p><a href="{{ '/drugs/reboxetine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (12)
+## Related News (13)
+
+### [Depression And Diabetes: A Two-Way Health Crisis - Outlook India](https://news.google.com/rss/articles/CBMingFBVV95cUxOa1M2emVRMzVWVmxROFc4U0hxM1JnNjhiVzh0LWdqX25ybUJQNUR1V0FXSVdRYUcxdmlmYzBnWExwN0lvaUpXSEpZSGJES0FSVWE1LW0ybDJmZDlCUjZoVXJ2V0ktR2Fpb2N6Z3FFQllRUUF5WE9hOXBFZXREU3RZS295U3N1ZVUxVUtTVk92YW04cjJDZVZEcnNWVFBwUQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [Outlook India](https://news.google.com/rss/articles/CBMingFBVV95cUxOa1M2emVRMzVWVmxROFc4U0hxM1JnNjhiVzh0LWdqX25ybUJQNUR1V0FXSVdRYUcxdmlmYzBnWExwN0lvaUpXSEpZSGJES0FSVWE1LW0ybDJmZDlCUjZoVXJ2V0ktR2Fpb2N6Z3FFQllRUUF5WE9hOXBFZXREU3RZS295U3N1ZVUxVUtTVk92YW04cjJDZVZEcnNWVFBwUQ?oc=5)
+
+---
 
 ### [Pollution Linked To Skin Problems, Depression, Memory Loss](https://news.google.com/rss/articles/CBMirwFBVV95cUxOZGx0MG5oS1cyenV1Qk1RTFFIYWtJS0dDRzRHQmNVUHNiQ2hMdTZlVUNsYWdMaUppbi1jNGZQbGxDMTh6endzT1U3U1A0aUIwcGtOUjR3dHZSeUNWOV9pU083dHdORXNTYk9HQi1lczV4TTNaZjduRl9KZVF3OVhHUlRRSk12X3pDdnpXV3JNbFhUZEtUVWtfTXBHZzF0U0JMdEtIeWFjN201UWJUZUdj0gGvAUFVX3lxTE5kbHQwbmhLVzJ6dXVCTVFMUUhha0lLR0NHNEdCY1VQc2JDaEx1NmVVQ2xhZ0xpSmluLWM0ZlBsbEMxOHp6d3NPVTdTUDRpQjBwa05SNHd0dlJ5Q1Y5X2lTTzd0d05Fc1NiT0dCLWVzNXhNM1pmN25GX0plUXc5WEdSVFFKTXZfekN2eldXck1sWFRkS1RVa19NcEdnMXRTQkx0S0h5YWM3bTVRYlRlR2M?oc=5)
 

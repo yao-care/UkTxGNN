@@ -1,11 +1,8 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-11T15:40:28.946000+00:00",
-  "count": 132,
+  "fetched_at": "2026-12-12T08:27:51.524013+00:00",
+  "count": 144,
   "queries": [
-    "fascioliasis",
-    "faucial diphtheria",
-    "feline AIDS",
     "feline immunodeficiency virus",
     "female breast carcinoma",
     "fetal erythroblastosis",
@@ -62,49 +59,13 @@
     "haemoglobinuria",
     "haemolytic uraemic syndrome",
     "haemorrhagic conjunctivitis",
-    "haemorrhagic disease of the newborn"
+    "haemorrhagic disease of the newborn",
+    "haemorrhagic stroke",
+    "haemosiderosis",
+    "hair loss"
   ],
-  "failed": 1,
+  "failed": 0,
   "news": [
-    {
-      "id": "6d8aaf37d856",
-      "title": "Persian Kittens For Sale in Pennsylvania: Breeders List 2026 - Catster",
-      "published": "2026-12-08T21:01:38+00:00",
-      "summary": "Persian Kittens For Sale in Pennsylvania: Breeders List 2026&nbsp;&nbsp;Catster",
-      "sources": [
-        {
-          "name": "Catster",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxON3hnZlZkUF9DbUl4QUN5WmxMUlFQVDdWVXZuQ3ROTy1OUm1ZRVRyLWZJZU9kZG4wSmpXeDBtRlREb2YxbzdDOUw2SWFFakxDaUN4dXgzckRUUVJfd29lUmxaTHRkeUxuU0hnRzlQWTJSV0JKOUxsajJKZGxNV0ZiVUludktMZnZGNl9BbA?oc=5"
-        }
-      ],
-      "query": "feline AIDS"
-    },
-    {
-      "id": "6192a8dc3395",
-      "title": "19 kittens left crammed in one cage outside Lee County diner; 2 people charged - WALB.com",
-      "published": "2026-12-07T19:57:00+00:00",
-      "summary": "19 kittens left crammed in one cage outside Lee County diner; 2 people charged&nbsp;&nbsp;WALB.com",
-      "sources": [
-        {
-          "name": "WALB.com",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaHhJRVhhTUdIelJ4eWJuc3V5RmRFbFJiRlViNWVZT3JWdXpCS1dSSnhRaDZwQzYyTkVkSDJ1c25oSzc4SGl1NHd5WW9xMl9wQkQtNndaR25mRkZFazItVTNTbkNUUm4tZEo0U1MyakFsY3ZqNkR4eFRaRExlRE84LVZlVVFmMTh5NXpXYVZMeVpYcW5oYXE4aFJNNEhhMk5pMkVYejctY0I5bUXSAb8BQVVfeXFMTnBrclBuZmdGcnRzYzdOQjRsb1U3OU5uR1JiUEJSOHZQbVVLY1J3M0ZEcGFja281QkdkYlNRQ3lnQ0ktWlY5Z2oxMnVXRHBvQWNGOEdtLWpsOHhhQy1MYmZmNElYRnZCZEo2dHVxN2Z6YlVuV3puYnJFRThud1dsOWdudHVBeS1MSnZkc0VPNXZWb3FCckJ4anlIRTFWRV9ydlhMalEwVHIyenhUMzlqMlpHTTlkMmFLWmtsUTg2NGc?oc=5"
-        }
-      ],
-      "query": "feline AIDS"
-    },
-    {
-      "id": "598f8964b2b8",
-      "title": "Clarion County Adoptable Pet of the Day: Larold - exploreClarion",
-      "published": "2026-12-10T19:58:30+00:00",
-      "summary": "Clarion County Adoptable Pet of the Day: Larold&nbsp;&nbsp;exploreClarion",
-      "sources": [
-        {
-          "name": "exploreClarion",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUG1RM0xYb2hqMEJtWU81Um42Q01yMWFqek1xTU9QcmZhS1Y4bHdUMjR5NzJSY21NeUpoQWhva1R4ejRYSE1IVXYxNDVuRTZmYTR1MkxhcFJzVVlVdVptYmxyOTVfZE5feWk3WGdLaVltOGwyYU1INzBLR3NFdWQ2QUlxQnR5NTM5RVhoOE1OeTRBMDVlSmlQZlBOUWRWTEFzbUp5UWY5QWtQcVRy?oc=5"
-        }
-      ],
-      "query": "feline immunodeficiency virus"
-    },
     {
       "id": "14026076d783",
       "title": "Their Mom Never Returned — Now Sonny And Cher Need A Home Together: Northport Kitties of The Week - Patch",
@@ -153,6 +114,19 @@
         {
           "name": "Fort Mill Sun",
           "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOVhBY3V2QlBjRUNBSGUweHVQa2hXN21oZUstOVRaM2p1dy1McjBfMjlFdl9ja1J1d25EVk1MYk5FSkljUHVrWk1LVlVwdjJCU2VlQzdnTVpobEItWHBQREx6Z0FJcHFPMHZQMVhicTFHZm1GR2w0dE9ITXo4UDh0OVdQV1hLZ3JXa3h2Um5pelJLUF8wMWc3SzJjbl9WQnM5VWRaWXVvUkVOUGM?oc=5"
+        }
+      ],
+      "query": "feline immunodeficiency virus"
+    },
+    {
+      "id": "e60c3bb82845",
+      "title": "PCR Detects Hepatozoon felis in 5.7% of Sampled Cats in Southwestern Iran - Bioengineer.org",
+      "published": "2026-12-05T21:25:48+00:00",
+      "summary": "PCR Detects Hepatozoon felis in 5.7% of Sampled Cats in Southwestern Iran&nbsp;&nbsp;Bioengineer.org",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPeS1xbW9WQmxCOEpaQ21YRDBLWlAtUUJkY3BMNTdORTZiOEQteDhUMGJ1TnIyLUM4WHFrSFlBNW1sXzN4QTNiZE9lQ3ZLM215bFY3MktFTl9ObHNaalJvTkYxTnhmU1pCdW1YNko4bnd0d1NIeGczZVVSY2huYWJFVHV0ekJXT0pac2pqQzRTZXI5VXFzRzk1SDEtcXJBZw?oc=5"
         }
       ],
       "query": "feline immunodeficiency virus"
@@ -210,6 +184,19 @@
       "query": "fibro"
     },
     {
+      "id": "859d6a9a2ec7",
+      "title": "Christmas Winter Wonderland planned by Earlestown support group - St Helens Star",
+      "published": "2026-12-05T14:00:00+00:00",
+      "summary": "Christmas Winter Wonderland planned by Earlestown support group&nbsp;&nbsp;St Helens Star",
+      "sources": [
+        {
+          "name": "St Helens Star",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOalMxUXllTncyT1k3NHc2Nnl6cEJXTmdpa2dqVTgwWDF6MDkyM3dVOFdXYUR3STY2djBfWTN6UGctNEZHemRmV0ZKcERfR2Z5cUZEQVBFUldNOUotOTlGVDQ1OHE1S3pVUkl5Q2lPMEEwRmItQWMtZm1JSzd0QmdCS3F5c2RjVDQyNnNueHJsZDYwOTJLN1BIYW5GMHgxNndi?oc=5"
+        }
+      ],
+      "query": "fibro"
+    },
+    {
       "id": "c3bc20da0d1f",
       "title": "Suspected Peripheral Ossifying Fibroma of the Hard Palate With Cortical Attachment: A Case Report - Cureus",
       "published": "2026-12-09T15:36:47+00:00",
@@ -223,14 +210,27 @@
       "query": "fibroepithelial polyp"
     },
     {
-      "id": "11bb1b18519d",
+      "id": "c0e840994b0c",
+      "title": "Ministers urged to 'get a grip' on wellness industry - BBC",
+      "published": "2026-12-12T01:24:32+00:00",
+      "summary": "Ministers urged to 'get a grip' on wellness industry&nbsp;&nbsp;BBC",
+      "sources": [
+        {
+          "name": "BBC",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBSelY5eUwtVG92MENLdWU1bW85elZuaDdTOG1CT0JlTjZFSENnVmszaWxvMWQ0R1lsV3JicmJxWTgxb1A3dkVPRVJkelJZZE9RYmJnUmRQOFd4bTVCdkE?oc=5"
+        }
+      ],
+      "query": "fibromyalgia"
+    },
+    {
+      "id": "774d4e19f0ee",
       "title": "For Whom the Bell Tolls: Hemingway and Chronic Pain - RealClearHealth",
-      "published": "2026-12-11T13:58:26+00:00",
+      "published": "2026-12-11T15:52:24+00:00",
       "summary": "For Whom the Bell Tolls: Hemingway and Chronic Pain&nbsp;&nbsp;RealClearHealth",
       "sources": [
         {
           "name": "RealClearHealth",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdDZvZzFqQW5zem1SMGU3WnZQTWhhY1oyQm1ZUUdjQUU2YkRrR1phWFMzMEUwbWxPMm5LeFNjLXJaUlotT2MtVDFnbWVUN2hHeXdZQ085eHNPbjZ3ejZCX3F3OHEtNS1WTkw4eWF3Q1MxVnNlU0lEMVo3bHRCaFQ3aVlTdDdqS2dYSUdJVHZvcW1hUTBWSloydUdOZjNvOU1vR3JpQXAyNXEyOXNjSDR1Y25MT0ZEQQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQemZjV3dmZTJYbTRqRk9hXzJVV2NScmlTMFVNd0JPQlRtVXd4bmg5TmVqU2xvRzA0SEl6NzlhSWdCMWpHZi1IWk9jV1JuZEFiMUhqS05qeGdiSE9hWGI0NVdUN2l4TXhoQnVUbk1tSVJiMXVQZWYzNVZxRHBjbnN3T2M2LWVWYnJWMzdWeDdkQ2pQaXNjeVAtNG5wMjdVaTBSQnhzTnN6UEVrZw?oc=5"
         }
       ],
       "query": "fibromyalgia"
@@ -262,19 +262,6 @@
       "query": "fibromyalgia"
     },
     {
-      "id": "bf2c12894ff1",
-      "title": "Tonix Pharmaceuticals Holding Corp. (TNXP) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-      "published": "2026-12-10T12:32:25+00:00",
-      "summary": "Tonix Pharmaceuticals Holding Corp. (TNXP) Stock Price, News, Quote & History&nbsp;&nbsp;Yahoo! Finance Canada",
-      "sources": [
-        {
-          "name": "Yahoo! Finance Canada",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9DQVdTVnQwOXN4UG5zM3p0SHVSY3FhcFU3TEsycm1Pc3dfYklWbjNBTV9XOXVLZ2RkNEZJMlBfUFEzeU5uRVVmNUpHeC1oR0paemc?oc=5"
-        }
-      ],
-      "query": "fibromyalgia"
-    },
-    {
       "id": "03dfc918302b",
       "title": "Apprentice star raked in ‘millions’ peddling bogus ‘cure’ for cancer & Alzheimer’s that left woman ‘waking up screaming’ - The Sun",
       "published": "2026-12-10T11:15:00+00:00",
@@ -290,7 +277,7 @@
     {
       "id": "3dad7929a28a",
       "title": "Who will replace Lauren Laverne on Desert Island Discs? - London Evening Standard",
-      "published": "2026-12-10T11:04:13+00:00",
+      "published": "2026-12-10T10:04:49+00:00",
       "summary": "Who will replace Lauren Laverne on Desert Island Discs?&nbsp;&nbsp;London Evening Standard",
       "sources": [
         {
@@ -314,6 +301,32 @@
       "query": "fibromyalgia"
     },
     {
+      "id": "bf2c12894ff1",
+      "title": "Tonix Pharmaceuticals Holding Corp. (TNXP) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "published": "2026-12-10T03:30:28+00:00",
+      "summary": "Tonix Pharmaceuticals Holding Corp. (TNXP) Stock Price, News, Quote & History&nbsp;&nbsp;Yahoo! Finance Canada",
+      "sources": [
+        {
+          "name": "Yahoo! Finance Canada",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9DQVdTVnQwOXN4UG5zM3p0SHVSY3FhcFU3TEsycm1Pc3dfYklWbjNBTV9XOXVLZ2RkNEZJMlBfUFEzeU5uRVVmNUpHeC1oR0paemc?oc=5"
+        }
+      ],
+      "query": "fibromyalgia"
+    },
+    {
+      "id": "5a76fea00790",
+      "title": "Tonix Pharmaceuticals Holding Corp. (TNXP) stock price, news, quote and history - Yahoo Finance Australia",
+      "published": "2026-12-10T01:22:31+00:00",
+      "summary": "Tonix Pharmaceuticals Holding Corp. (TNXP) stock price, news, quote and history&nbsp;&nbsp;Yahoo Finance Australia",
+      "sources": [
+        {
+          "name": "Yahoo Finance Australia",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBNNXI4QmxfZE5NU2pGRXhMbUJvYXljQWxkZzUxcXpRRGs3OExCdURhbDhramIzTENYVWxXQl9lMmtycEN1RXRVT053aGhRUENBVHc?oc=5"
+        }
+      ],
+      "query": "fibromyalgia"
+    },
+    {
       "id": "fe46067930dc",
       "title": "Apprentice star made 'millions' selling unproven treatment for illness and disease - BBC",
       "published": "2026-12-10T00:54:07+00:00",
@@ -322,32 +335,6 @@
         {
           "name": "BBC",
           "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5CbmR1bnNWRFZCZkFiQkRTVU14ckdWX2c1TWhGU1FjY00tZU1aR1prMjNTNmtfRTNuWUVlTHBvcGxDVENqN3JzSTRoM2MyRHRDdGF3cHlFb3dXM2FT?oc=5"
-        }
-      ],
-      "query": "fibromyalgia"
-    },
-    {
-      "id": "9dafc2cbcd2f",
-      "title": "Fibromyalgia Diagnosis Then and Now: From Exclusion to Inclusion - The American Journal of Managed Care",
-      "published": "2026-12-09T23:17:42+00:00",
-      "summary": "Fibromyalgia Diagnosis Then and Now: From Exclusion to Inclusion&nbsp;&nbsp;The American Journal of Managed Care",
-      "sources": [
-        {
-          "name": "The American Journal of Managed Care",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOamVSb21LTlpLNUJkNloyc0pTSEVpbU9WMnYwb2hiVXpOcTZOZW5yWHA0RmJldS1mdmZTSjJxUmcyNjdkNm1jSEdhTzBqMTE3MDV5OFoxMVBFZnl1YW1sdVBiR0dVR0swaU5pS29Dc3dWdDFVVXVJRmx2eDZNUHZwU1c5V3p3YUxaNmFQZFMxM1lDVjg?oc=5"
-        }
-      ],
-      "query": "fibromyalgia"
-    },
-    {
-      "id": "8ac8b3b1854d",
-      "title": "Fibromyalgia, Nonrestorative Sleep, and Persistent Clinical Myths - AJMC",
-      "published": "2026-12-09T23:17:36+00:00",
-      "summary": "Fibromyalgia, Nonrestorative Sleep, and Persistent Clinical Myths&nbsp;&nbsp;AJMC",
-      "sources": [
-        {
-          "name": "AJMC",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSWNacURmMkxmV0M5Rmt2MVJ4dXJkVDBXc0dfancwVDd1Sm5YR2J0TmtMZmN5YkEyV2FtY21NdWM2UVNwdEpSTlplbmRydWhZM0l4bmlmc1JuQ0ZNTEd5eG0zVENsc2JEOWx4LTFoWHBiaDU4R29vcGNpNmxNU1ZHbU9JSy1aNnRJaFZFMS14emhjWkU?oc=5"
         }
       ],
       "query": "fibromyalgia"
@@ -366,14 +353,14 @@
       "query": "food-dependent exercise-induced anaphylaxis"
     },
     {
-      "id": "fca04788631a",
-      "title": "New guidance helps neurologists respond to mistrust in medicine - www.brainhealth.com",
-      "published": "2026-12-09T21:00:11+00:00",
-      "summary": "New guidance helps neurologists respond to mistrust in medicine&nbsp;&nbsp;www.brainhealth.com",
+      "id": "533e22d2c8f8",
+      "title": "UCHealth on Misunderstood Neurological Disorders - UCHealth",
+      "published": "2026-12-11T21:09:00+00:00",
+      "summary": "UCHealth on Misunderstood Neurological Disorders&nbsp;&nbsp;UCHealth",
       "sources": [
         {
-          "name": "www.brainhealth.com",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMllidlFIVWNHYks1QkxLM3I5QUs4WXlNeHN2VkpUWEk2aHl6WEtKZ1BvT0NUN3FGU0JaZGM3VmZTMHlIanlxYldlUFNKNWNfYk1iTmhuTHlDQ1BMY0k4WVhSWVJxalRrRS1Obm9vLTFFR1Q1aWd5Ti1QVVQzcEtuT2w2dEpSTWx2dS1mb245NA?oc=5"
+          "name": "UCHealth",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcTAwb0QyalhIU1JFaFdxb3BtT0FkSWNreVBxWUhub3djZ2NUQW14SGpJRGEtZGd4U2FQZHNIQmtHRHpCcWhuczRYdTRuQXpfSlJnZ3FBczM2X01aQ2RhQzhxMEhYUzg0SGpNb0pvWS1GTFQtR0lmc3NuYkpJT0xGYkhhaWc0b2tDa3ZUMy1udW02UnpvaTVlR2htLXhxcXZX?oc=5"
         }
       ],
       "query": "functional neurological disorder"
@@ -418,6 +405,19 @@
       "query": "functional neurological disorder"
     },
     {
+      "id": "30ff66981e8f",
+      "title": "Nottingham grandfather takes steps again after seven weeks of NHS rehabilitation - West Bridgford Wire",
+      "published": "2026-12-07T11:56:59+00:00",
+      "summary": "Nottingham grandfather takes steps again after seven weeks of NHS rehabilitation&nbsp;&nbsp;West Bridgford Wire",
+      "sources": [
+        {
+          "name": "West Bridgford Wire",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxON1RsVFhNczEtVlVtbUZMZWNTcTk3MlJab0Q0Y2lBZzlkUlhkeEtsUS16Ykc1MUdvWFlESlZjX1RtWGVOdlN2STU1MFBOLVhSNUVDbEhBLVdpa2ZxY0hjbmlITzkyMzJQYzJWZXVyUEtHbGVlSkV4ajNtQWNoVVNseDBseDdZNmQtUV9tNGhEVWxJVUVBNk1hcFM2QVhFR2hISGFVamNNYWhHWnJIUUYyTg?oc=5"
+        }
+      ],
+      "query": "functional neurological disorder"
+    },
+    {
       "id": "2f2b166eb2ba",
       "title": "Supporting Cassidy’s Journey to Healing 💜 - GiveSendGo",
       "published": "2026-12-07T00:03:51+00:00",
@@ -426,6 +426,19 @@
         {
           "name": "GiveSendGo",
           "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB1eEFGRHo0a2tGeGRvYVRVNC0xbVlvSVh0T25qaUFfNlNwWFNnTmJQekxzZVF4WGx1anFFMkxFU2R3cDJsODgwTndWOXV4eHB4UTlKRnVZUGE4Mi04VVlJUGxyUXJJU3BXVVdVNlhSYVpPMTQ?oc=5"
+        }
+      ],
+      "query": "functional neurological disorder"
+    },
+    {
+      "id": "01412ddb4a44",
+      "title": "Christmas with chronic illnesses - how we enjoy the festive period - BBC",
+      "published": "2026-12-06T07:22:43+00:00",
+      "summary": "Christmas with chronic illnesses - how we enjoy the festive period&nbsp;&nbsp;BBC",
+      "sources": [
+        {
+          "name": "BBC",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1T1RrbmlVTjBwZC1icFNqbFAxWlhNNnVMeTRJbmw3VkhLeTMyT0I2TlR6ZnlPNVJsbEZpZW5ZZThPbVZkMkl0RHFvYm1xSlNDcGRINzFiNXVFOFU?oc=5"
         }
       ],
       "query": "functional neurological disorder"
@@ -465,32 +478,6 @@
         {
           "name": "Cureus",
           "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQdWZ0MnBQdVRqaHF5c2tuT2wxeUJfUGVwV21fcVAwbzRHc3JjRVdneUFfQlpCQ0dEUlp3dlYzWE1QRnRFdDVGaGd0eEFNX0ktVk55TTdxZEpFT1RTQ1VtODVQRzBSNkI0djJ4Q2t4YzZjTXZReWp2MU5rb0xNeERCajM4S0NWOWQ1YU02N3VNa1dNZWhWR181bjZjZFFqVU5VN05kUEx2X2ZoLTFpU3U0bVUwQjVMRTM5Mk1CMzBBZ0NEcWxIekV1QTZRSUNVWmJCb1VBRzJRb3JMaWRlbk5UdWRDWVM0MmNXcXY3b0E0MG9JeTRRRXUxUXZ2VQ?oc=5"
-        }
-      ],
-      "query": "functional neurological disorder"
-    },
-    {
-      "id": "a98d6738599c",
-      "title": "Liverpool teen diagnosed with rare neurological disorder after shower fall - Liverpool Echo",
-      "published": "2026-12-05T08:13:00+00:00",
-      "summary": "Liverpool teen diagnosed with rare neurological disorder after shower fall&nbsp;&nbsp;Liverpool Echo",
-      "sources": [
-        {
-          "name": "Liverpool Echo",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVzFtbG9tdEhsZ3ZubjVUYXpQcFBWY1E0VFFTRm1YVXBCVGw5UEI3V2l6SXhLQ1hsMHNlTEdtY0lnZy1RWmZrZC1vTUQ2SU03MTUtbjd6dzRpUzVPVDJSM1ROdHhMRkN1VU9UdGJUdkE1STBPT3NsUnlNRXpyYldINUhNTENYMUZhOTF2Z0NUVFptQ0Z3?oc=5"
-        }
-      ],
-      "query": "functional neurological disorder"
-    },
-    {
-      "id": "cee484af3367",
-      "title": "A Mom With FND Says She Felt a Seizure Coming While Nursing Her 14-Month-Old, So She Held Still for All 3 Minutes, and Her Daughter Was Spared Any Distress - AOL.com",
-      "published": "2026-12-04T19:30:00+00:00",
-      "summary": "A Mom With FND Says She Felt a Seizure Coming While Nursing Her 14-Month-Old, So She Held Still for All 3 Minutes, and Her Daughter Was Spared Any Distress&nbsp;&nbsp;AOL.com",
-      "sources": [
-        {
-          "name": "AOL.com",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9tMmpjQ2JCVjh6ZU5iXzFfeFh2blQ5d3dadmpabFhkYU5HQzBxQ0VFNGNnTlEwOFhCOXZYR1NIOHRRU3B2UUJPXzhUSmZjRm5EejY3RkNiVTlFdUE1VGdaSHp2VE11Ml9sNXg2YWV5QU9falU?oc=5"
         }
       ],
       "query": "functional neurological disorder"
@@ -600,9 +587,22 @@
       "query": "gastric ulcer"
     },
     {
+      "id": "3d9393f9552b",
+      "title": "Game-Based Anxiety Intervention Linked to Fewer Flashforwards in Early Study - Bioengineer.org",
+      "published": "2026-12-12T02:23:42+00:00",
+      "summary": "Game-Based Anxiety Intervention Linked to Fewer Flashforwards in Early Study&nbsp;&nbsp;Bioengineer.org",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOc0VUWmJWMkFZMUdtUFBucV9wbVdxbXdMMjk1cmF1WXJnOS1zTURmN1J0MVQ1eG9yN3h6RVoyR2IxQzZmOVZSWXZxUXNWTWtWOTJRQk8zQXYwa2thYTlUSVdzdXZaUHVTcndPSmppd1IxaU9ZdHV6dWdpRC1fb2ctUWtiZXJXb3d2SzY4d044UmNXbHFsS2hrMUJ1TkhCM21YVGk0?oc=5"
+        }
+      ],
+      "query": "generalised anxiety"
+    },
+    {
       "id": "e44f502d032e",
       "title": "Run of late-stage study failures for Otsuka's ulotaront in schizophrenia continues - FirstWord Pharma",
-      "published": "2026-12-11T11:43:51+00:00",
+      "published": "2026-12-11T17:43:11+00:00",
       "summary": "Run of late-stage study failures for Otsuka's ulotaront in schizophrenia continues&nbsp;&nbsp;FirstWord Pharma",
       "sources": [
         {
@@ -660,19 +660,6 @@
         {
           "name": "Bioengineer.org",
           "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdjkxNjY2dGVrTUltV3dDbm5iVmNwQ2FqZXhnXzVhQXk1UjRWdWgtTEtfblhGdHhmYi1FdWFUb3Z4VXJaUVdwVFRGcWtvTnRCYlBDaXBYWnVsdVJYRUlNVXhORi0wSjRDQzZSU0pmbzJiZmtHdGdTTUE3ZGUwNjZUOUc1b3Y5cGlqNWJGSlVrcE1tT1Uzd2czcG0wZGtVSkR3ZG5fOUh4OGt1NE02SXRuNVBkLWNCTmlETjl6dVpwcGdjV3VnV2EzeQ?oc=5"
-        }
-      ],
-      "query": "generalised anxiety"
-    },
-    {
-      "id": "519c730ed690",
-      "title": "Explore UK Medical Cannabis Stocks as Boots Prescribing Launch and Patient Numbers Grow - Kalkine Media",
-      "published": "2026-12-10T11:02:00+00:00",
-      "summary": "Explore UK Medical Cannabis Stocks as Boots Prescribing Launch and Patient Numbers Grow&nbsp;&nbsp;Kalkine Media",
-      "sources": [
-        {
-          "name": "Kalkine Media",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSDE5R1lCZTI4NnZodjNJS3ZuTUkzVFdla00weE9wbDBJZXZ6eW51SmdqWGsyenJVX0RTZjk0eXZDQ1JEbFhMNE96LVJrVE5pRWs1emxXaGtCN29ydVRsZDJQa0twM1RuSEVBdEpnNVh1a2VkUFh4NTdoUk91TlA0Vkdxcm5PSUhiWXJlOHhzUmF1WHQ0cGdZRTB5ekdrTWJZbWVUcTZiVXl3ZkdPeFcxV1BHcHhEejdZNjF5Sk02YzZJWUpqV1lUYTMtNA?oc=5"
         }
       ],
       "query": "generalised anxiety"
@@ -743,6 +730,19 @@
       "query": "generalised anxiety disorder"
     },
     {
+      "id": "54f9b99ff113",
+      "title": "Depression And Diabetes: A Two-Way Health Crisis - Outlook India",
+      "published": "2026-12-10T15:16:00+00:00",
+      "summary": "Depression And Diabetes: A Two-Way Health Crisis&nbsp;&nbsp;Outlook India",
+      "sources": [
+        {
+          "name": "Outlook India",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOa1M2emVRMzVWVmxROFc4U0hxM1JnNjhiVzh0LWdqX25ybUJQNUR1V0FXSVdRYUcxdmlmYzBnWExwN0lvaUpXSEpZSGJES0FSVWE1LW0ybDJmZDlCUjZoVXJ2V0ktR2Fpb2N6Z3FFQllRUUF5WE9hOXBFZXREU3RZS295U3N1ZVUxVUtTVk92YW04cjJDZVZEcnNWVFBwUQ?oc=5"
+        }
+      ],
+      "query": "generalised anxiety disorder"
+    },
+    {
       "id": "80164bbc1255",
       "title": "ScottishPower under investigation after death of woman who was incorrectly sent £10,000 bill - The Independent",
       "published": "2026-12-08T15:02:00+00:00",
@@ -756,17 +756,17 @@
       "query": "generalised anxiety disorder"
     },
     {
-      "id": "56793af667dd",
-      "title": "Warning for anyone taking 23 common meds as two blood pressure pills axed - full list - AOL.co.uk",
-      "published": "2026-12-04T17:07:30+00:00",
-      "summary": "Warning for anyone taking 23 common meds as two blood pressure pills axed - full list&nbsp;&nbsp;AOL.co.uk",
+      "id": "3224b8634a9f",
+      "title": "The cost of not knowing: How menopause education gaps are holding back women's health innovation - pharmaphorum",
+      "published": "2026-12-10T17:21:01+00:00",
+      "summary": "The cost of not knowing: How menopause education gaps are holding back women's health innovation&nbsp;&nbsp;pharmaphorum",
       "sources": [
         {
-          "name": "AOL.co.uk",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQY0JVdHFYWlNIMXJVQ3pxZ2pQRHJfcnEzTEwwUUo4NXQxWUJuRnJEOW1ubVQ1YnFqandGZ3Jtb3lfUk01ZlBNbkNBMXg4N3ZHNVl2NWxFZmJWY2JJNUk1NnJPS0VpUnkycTRhS1ItR2Nzek5pNFVPY1hVUlphUmNVT2tWSQ?oc=5"
+          "name": "pharmaphorum",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNLUZBZ2FscG1kQUprejZqdkdkZXBIbUQwdnM4bGpSWUhkRmYwSFJEOUVHNFhkN3pZeDVxdU5BMWRDNFhUQkx1OFNvRlNISUEwWWJoTUJOSXZ2UUVFbks1R2Mzc2FoV3BHdnRkX1c1Yy0tYVZXS0lMRHhLS0lWZEt6cy1NeXVmYlBxQ1pvc01FMS02MlFMM3o5eWxFSlVONmVSWWdlUG5GbHdkeTdfTVAzRVl6YlR3T29BSm9LX09WUQ?oc=5"
         }
       ],
-      "query": "generalised anxiety disorder"
+      "query": "genitourinary syndrome of menopause"
     },
     {
       "id": "57feb6d4e67c",
@@ -777,6 +777,19 @@
         {
           "name": "UC San Diego Today",
           "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPN0NoN2xfS0ZNX3FkdWRLUzZ3dFhpWEhMSjRTYmI5c1hxdVRqbVROcDAtX1k1MkVfTGExdmlTczdiWmphbFJWU0V5MDRLaXNKMmU2MVZWNS1DcTlRSWRwZUk5MHNKZ05KalFreWo4ZFlId3FqTjJENGRfSVUzaktJMHIzR0hSZjFQRHJoeGQ4NFVFQTRBenNVU053OWxKWjA?oc=5"
+        }
+      ],
+      "query": "genitourinary syndrome of menopause"
+    },
+    {
+      "id": "e458035ce7e8",
+      "title": "Menopause symptoms may start before your periods become irregular - News-Medical",
+      "published": "2026-12-10T11:59:00+00:00",
+      "summary": "Menopause symptoms may start before your periods become irregular&nbsp;&nbsp;News-Medical",
+      "sources": [
+        {
+          "name": "News-Medical",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNjlZYWxBUlhUNXZObUFydFg0d1MtR0t2YnlZVFZpYUIwTHk4eEpzR3FnSW5sWS0yaEd5emtFRmx6Qm43dDEzM1drTHZWX0tzWGw0c3VzYUJqaFItWGV5akpGT1llQUk5WUFtaXdPdjgzQUttamNiZjhsNWtxcHRKTEI0LXkwbWpaOHhUcXZhanlnMUVhMHl2RHQ3a0VaOFNjWmVYa3ptckZrRWVXX0ExR0lrZw?oc=5"
         }
       ],
       "query": "genitourinary syndrome of menopause"
@@ -808,14 +821,14 @@
       "query": "genitourinary syndrome of menopause"
     },
     {
-      "id": "39cc000f4e44",
-      "title": "3 Wellness Trends That Could You Land You In The ER - Chatelaine",
-      "published": "2026-12-09T17:16:59+00:00",
-      "summary": "3 Wellness Trends That Could You Land You In The ER&nbsp;&nbsp;Chatelaine",
+      "id": "f470656c6ecb",
+      "title": "Vaginal Laser Devices Show No Clear Benefit for Menopausal Symptoms - Infectious Disease Advisor",
+      "published": "2026-12-09T05:00:00+00:00",
+      "summary": "Vaginal Laser Devices Show No Clear Benefit for Menopausal Symptoms&nbsp;&nbsp;Infectious Disease Advisor",
       "sources": [
         {
-          "name": "Chatelaine",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5nME1ka0tiaVhoT3NzQUZMSWQ0LUxJUm1UemIwdWJTU0ZEXzY2M0diZGhpek11c0w2UUo2NnREcU5WRUtDZ2VOTmx3OFNQcUlkVjg3dnlUMUZHS2hBVGIyTzNEZnBpQ28?oc=5"
+          "name": "Infectious Disease Advisor",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRk5wTDlTcUJXdWhWUllNM3FNcUVoSmxNRFpzSC1wcDdlY0drckF2dFdfaHRPM19XT2dJYWdwUzRSMHI5RGdYR0gtMDVwNnR4VWhVMVY3YjJERjU1ZFpWWlNrS29wV3RkN05ibGp2VnZva0NuRVhuMzRWUzhlQnNObFdOTUdXMEJiUGlKUmJSb2d0NUZaSmxlMFh2NjFlQmQtVUVseXdDRDU5OHZ5ZlJJeVVyNzQ?oc=5"
         }
       ],
       "query": "genitourinary syndrome of menopause"
@@ -829,32 +842,6 @@
         {
           "name": "MedPage Today",
           "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBYTVpQUEpXNTFnVjdONVNvRHdwLTZiT0NXaVRaaU9HQWZxS0JBa1hGMFM4dVdKNTF3cmk5QlRWdUVLZnFzMVNGWDBVNm9FdDdqV0trcW5QakhndmdpX0lNcVhBaHJreWN3SmNvdXB4U1JLb3B2NEhJQmR3?oc=5"
-        }
-      ],
-      "query": "genitourinary syndrome of menopause"
-    },
-    {
-      "id": "e987c9451291",
-      "title": "Cochrane review: Vaginal lasers offer little benefit for menopause symptoms - Doctors.net.uk",
-      "published": "2026-12-07T17:28:38+00:00",
-      "summary": "Cochrane review: Vaginal lasers offer little benefit for menopause symptoms&nbsp;&nbsp;Doctors.net.uk",
-      "sources": [
-        {
-          "name": "Doctors.net.uk",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUWVoWWYwOGVZcXVwUkw3OGNIbDFSWE15bGVxRDJrSmFmSzZjQXhzdkRWTV9MZlJNRFdIc215bDVidWJRSF8wYTRLR0pZNEdZYUZsU1FiNkFkTV9Ga1Y5V2tTN2JMWVVZdnA5SWVGNDRURkhKNjFTQnl4SmFxZlY3Q21FdE44d0MwOHBmZlIyVUZDTXY4UkpZVUhWWWNCdkNnc0NkRndDR3B5QQ?oc=5"
-        }
-      ],
-      "query": "genitourinary syndrome of menopause"
-    },
-    {
-      "id": "148d58596a45",
-      "title": "Vaginal Lasers Show Little Benefit for Menopause, Review Finds - Wisevoter",
-      "published": "2026-12-07T16:51:00+00:00",
-      "summary": "Vaginal Lasers Show Little Benefit for Menopause, Review Finds&nbsp;&nbsp;Wisevoter",
-      "sources": [
-        {
-          "name": "Wisevoter",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPaFNoZ1NHTXl0WHlKckE2OVNXY2NCbFhRTUpEd0FYbEF2cE9fVENScEhNWXJXMVNMWkdxTHlfekVac00yQWtQQnVqMjc4aUlQQVI3UWY2YUFGeTEzYUpTbC03a1hMZDg2SzZfQlZUbkVJdXlIN2RJMVpXMlFBdXdMWVNyMm12Zw?oc=5"
         }
       ],
       "query": "genitourinary syndrome of menopause"
@@ -907,19 +894,6 @@
         {
           "name": "JurnalPost",
           "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPOG4ycTFqaVlqeDdyeFg1WnhBODNDM2ZpYmhlM193RFFuUTVJd0tPQmdmUDg2eVBjdG9oOUc0a2lpTHF5eUNfdUM4NW1RRTF3QkhZUUZ0Mzl3S1JuVk41VkR4R3drUVZXT0pxbmk4NVE4d1ZwVlQ2RHRPcUg4WXlWcVUzazNRR0U?oc=5"
-        }
-      ],
-      "query": "gingivitis"
-    },
-    {
-      "id": "24376699c7d4",
-      "title": "Bleeding Gums, Systemic Signal: Cloud-Clone Maps Periodontitis as a Model of Chronic Inflammation - IndyStar",
-      "published": "2026-12-09T16:49:47+00:00",
-      "summary": "Bleeding Gums, Systemic Signal: Cloud-Clone Maps Periodontitis as a Model of Chronic Inflammation&nbsp;&nbsp;IndyStar",
-      "sources": [
-        {
-          "name": "IndyStar",
-          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNZUR5dHFlRXhjVy1YMTdqVW5EVEIwaVJiRG1mOUFTZ1d2QzZMUDEwZVJSOTVRQlBLa1FyeXY0ZHMwVlk0c083Zy1NVTdlc3FPTHNqeHpLQjAxeXRjNTJYVnN0QmJpNGpYb1lZMjd0TnBzekNCWTdGdUNtbzdmTV9lYUFhRngwNXpEV0M2WmV4OEFoZmRnRFN0WlNPM0RsMFpLR21sZ3pLU2pfZGh1bmJ5UEtFN2VXQUpaQXF2Nk82VXNVaWJGWUdpQlJDYnE2SmVRSmJSZG1JUFJVbzlFT1JuSDFR?oc=5"
         }
       ],
       "query": "gingivitis"
@@ -990,6 +964,97 @@
       "query": "glanzmann thrombasthenia"
     },
     {
+      "id": "bca20d768ec3",
+      "title": "He couldn't bear the pain he had been suffering for years! He had both of his eyes removed. - Haberler.com",
+      "published": "2026-12-12T07:57:16+00:00",
+      "summary": "He couldn't bear the pain he had been suffering for years! He had both of his eyes removed.&nbsp;&nbsp;Haberler.com",
+      "sources": [
+        {
+          "name": "Haberler.com",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNk12UnQwbm13cHpRLTVVd2F3bm5fN2VjdU1zMU5ram0xWUdRUmN1elZCUlVoTl8yb1RvUTYweUFpTktPczBOaFcwR0N4NnN1NlNiYlVIWk5sUlAtVTQyR0ZYWU1SSGcxckpqanlXYlZjMENRRW5CanNRZzBuRmlRV3ZoWDdyalk?oc=5"
+        }
+      ],
+      "query": "glaucoma"
+    },
+    {
+      "id": "7001f19c5567",
+      "title": "Q&A: Veterinary ophthalmologist debunks common myths about eye disease and discusses diagnostic tips - DVM360",
+      "published": "2026-12-11T22:05:42+00:00",
+      "summary": "Q&amp;A: Veterinary ophthalmologist debunks common myths about eye disease and discusses diagnostic tips&nbsp;&nbsp;DVM360",
+      "sources": [
+        {
+          "name": "DVM360",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQam10MThYdmhhcmMyYXY2NC0teTRlRWppQ0lIQkoyV1J2SXJvdUc3eEItb3Z5bnFGbVFMb2R6bVI2U0pQNkxzSkZCb3haSjcycFVOVmpyT2JKYk0yeGNCV0lRR3ZlZHZFaDdDRXhtd1ZTXzFoSzllOHlzRkRoNEt2QkdHRHFFUEs5NU5GSnZaUHNZSmpIZkQxVnZYQngyNkJKZ20yc0xvUU52eHVRUm1qSmdFVHZtMGJ3SnJQTVZPYXBYU3Q3R1E?oc=5"
+        }
+      ],
+      "query": "glaucoma"
+    },
+    {
+      "id": "ded1730d0505",
+      "title": "New study supports Seonix Bio’s genetic test for glaucoma risk prediction - Glance by Eyes On Eyecare",
+      "published": "2026-12-11T21:05:05+00:00",
+      "summary": "New study supports Seonix Bio’s genetic test for glaucoma risk prediction&nbsp;&nbsp;Glance by Eyes On Eyecare",
+      "sources": [
+        {
+          "name": "Glance by Eyes On Eyecare",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWlBNRTRrWDNWbnhicjJjV1Y2bXJQdzBkX3p3b2tTS3NaSlRxWTRkd2EwQTFWQ2VvYmlZa24xdGZBT1pYYUJHZmhhU3VTaFlpV29UUlY5Z1JYaDBHZlFDN25xSFUxT0h4aWlabFJfODF4VDBQMXplVVkxZWRqNEVoYU5ablJCMTRTMzNkcUVoUFN0MUhqV0RBUDVCRG5Odnc0Z3VsaVc3cXdGVHhtR2k4cU1wUjFNdGR6VjVVdG45b3NmN1dH?oc=5"
+        }
+      ],
+      "query": "glaucoma"
+    },
+    {
+      "id": "c16621d8b886",
+      "title": "Glaucoma Surgery Devices Market in Australia: Size, Trends and Forecast to 2035 - IndexBox",
+      "published": "2026-12-11T18:33:56+00:00",
+      "summary": "Glaucoma Surgery Devices Market in Australia: Size, Trends and Forecast to 2035&nbsp;&nbsp;IndexBox",
+      "sources": [
+        {
+          "name": "IndexBox",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNEVLYTBTdGhIUFpmWEgzZmdlUW9FR2Z3RjdaWjF3TkxCbWlxSDVmVWs3VUVnMDJha0VqQmgxeW82Q3hpSEg3ellzV0pScXlHUkNGM2JzMzdfTk9RVWtEVlpZTUwyVUk0Y2hjaExwM015ZHA2OVNlSnJXMU5TM0l0RW9UTHNLdE85S1NXVDZqazd3cGxRTm9OcWxfbDgtYmdscGN0TGMwMkR3Sy1POTJ3NDg1MDQzUQ?oc=5"
+        }
+      ],
+      "query": "glaucoma"
+    },
+    {
+      "id": "7fdb091311ac",
+      "title": "BBC journalist Sean Dilley shares update after eye removal surgery - The News International",
+      "published": "2026-12-11T18:30:00+00:00",
+      "summary": "BBC journalist Sean Dilley shares update after eye removal surgery&nbsp;&nbsp;The News International",
+      "sources": [
+        {
+          "name": "The News International",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQVFMbzIzLVdFc0JDREdEVnNpMkxtY0RkSXlPWGN4SFVnMGdEczR6djhTRTFZVU5ROGlXZHNUdk82QkNpVFRFTjZheGhlQ1g4eUNZVjZVWGZBdU9SOXR2ckFDUVpIc0xLM1NyeDZjXzdsTWpGUXUxR2ppUEt3WHl0djUyNmZIak51SzhMaXJVcXRzN1I3NHdLVTB3ZHhVZ0J5dFJ4c1c0SEJIRzl30gGoAUFVX3lxTE4xU3ZqWUhsQjNQV2s4ODFrOThfdVBJZnNiWE5jSG43UG9TczMwVVh2SnY2MHBOQUVyV3owSU9WTlF1Yk5Ka2FLd3I5MzdOeUlKbHhsS3RxbVFnUzFOdllEbmxHa1ZtRWdwLTRkcU9GTUR0OGRFT0VDZDhjUGhfYS1SUzVHdTJQTHZCN2dfOFJyNGRJSWdhWERjTGlxSkFqSUtJQ0xCYmlUag?oc=5"
+        }
+      ],
+      "query": "glaucoma"
+    },
+    {
+      "id": "e886c2e66f1f",
+      "title": "EyeWorld Weekly, December 11, 2026 - EyeWorld",
+      "published": "2026-12-11T17:05:40+00:00",
+      "summary": "EyeWorld Weekly, December 11, 2026&nbsp;&nbsp;EyeWorld",
+      "sources": [
+        {
+          "name": "EyeWorld",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA0WE5mSW1yNWxRdFZ1ZHR5Q19Vc2pqYWpBUnp5S3JLRHh3ZzVGMXRvQXhyaUNRaVdRazVWVVBrdENuMW9wNXBOcWZYT2JTZlpyNlA4Y3lEbDFTWHZFd244QVZZaHlPQnlYdm5BOU9TaHU?oc=5"
+        }
+      ],
+      "query": "glaucoma"
+    },
+    {
+      "id": "96d10b3dbef5",
+      "title": "Blind journalist undergoes 'horrible operation' and has both eyes removed after years of pain - LADbible",
+      "published": "2026-12-11T14:47:14+00:00",
+      "summary": "Blind journalist undergoes 'horrible operation' and has both eyes removed after years of pain&nbsp;&nbsp;LADbible",
+      "sources": [
+        {
+          "name": "LADbible",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWjdKN1c1TXFYRXRDQ05pUmUzcVprV05DcWdhb3dKOC1CZDRQSmlqN1NsSzFaQ2FodFVOTi1TQjl1cTBfZFQ5NXNfVkNzRElELXJnTVpTQmdLWDhnT0psRFhmUU10V0dTRExaekk3ZjZqVWx4dGwtYTdOaGkwa2NUdTlYR2t2OVBjWGxpZmtuMEZuUGpKcExMWkU3VFk?oc=5"
+        }
+      ],
+      "query": "glaucoma"
+    },
+    {
       "id": "7b4afaeb83c5",
       "title": "New hope for babies suffering from glaucoma - Hyderabad Mail",
       "published": "2026-12-11T07:30:10+00:00",
@@ -1029,97 +1094,6 @@
       "query": "glaucoma"
     },
     {
-      "id": "e7f5b3f4e607",
-      "title": "Study Identifies Risk Factors for Rapid Reoperation After Goniotomy - Review of Optometry",
-      "published": "2026-12-10T22:44:08+00:00",
-      "summary": "Study Identifies Risk Factors for Rapid Reoperation After Goniotomy&nbsp;&nbsp;Review of Optometry",
-      "sources": [
-        {
-          "name": "Review of Optometry",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMkFzbkE2UjJlLXVhOHllSURrc2RQUGZJQUNtdXZndVZQUGVPSURSc1pHdEtZcTJERmNDaWh5cENpZWdubGdnT2YxSmVlY2R2azVINEFkTWhOZjRIbFJvR05LNDk1WDVrcjJSVE1sRl9EUXJ2V3NjZ2o5b3RLTXM2WXdNdmNqb2dlQjdseF9SNU53RjB3Vm56NTBNQk1CYnEwZDI3NzNRRVoyejZwM1h5b0tsV0Y?oc=5"
-        }
-      ],
-      "query": "glaucoma"
-    },
-    {
-      "id": "a47d326cd5b3",
-      "title": "Glaukos' iDose TR Glaucoma Implant Gains Medicare Coverage From Five of Seven Contractors - Wisevoter",
-      "published": "2026-12-10T22:31:00+00:00",
-      "summary": "Glaukos' iDose TR Glaucoma Implant Gains Medicare Coverage From Five of Seven Contractors&nbsp;&nbsp;Wisevoter",
-      "sources": [
-        {
-          "name": "Wisevoter",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTUlNSW1FOWIzSC0tTThUMW5FQTNLNUdwQzZvdzFzYWZOWUI1ejlXaGlwMkcyM0dnV2pHeVBtamFQM0I3TVFrYzhLR1VyVjFCNUZEbzNNV3JpLTZLZzhSdVZyRFlOeHphZWd3cDNBeVFqV0lJT3Jqa1B4UEVyZjRadVFWNVA0UVBkS1JoLVc5OG05eUFodEE?oc=5"
-        }
-      ],
-      "query": "glaucoma"
-    },
-    {
-      "id": "3ec6ac4829d3",
-      "title": "AI models outperform human graders for predicting glaucoma status - Medical Xpress",
-      "published": "2026-12-10T21:40:07+00:00",
-      "summary": "AI models outperform human graders for predicting glaucoma status&nbsp;&nbsp;Medical Xpress",
-      "sources": [
-        {
-          "name": "Medical Xpress",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTTRyUkc0dHhURXdvSnBvNEpDcmpfUzg2czF6UkxvMEpnb0RORDZGZUVaeW4xbzNpbHFHRFJuNEJObzRGRklGU2VSYno1cllPR213SlBSUXd0THJpNlRyN2ZXRzdvejAxcDdGVkNUWmlYbHZlSl85U0hVTzVqem9ncDc3ZE9HN00?oc=5"
-        }
-      ],
-      "query": "glaucoma"
-    },
-    {
-      "id": "0f587df4c7c9",
-      "title": "Five Medicare contractors approve coverage for Glaukos iDose TR glaucoma implant - StreetInsider",
-      "published": "2026-12-10T20:39:43+00:00",
-      "summary": "Five Medicare contractors approve coverage for Glaukos iDose TR glaucoma implant&nbsp;&nbsp;StreetInsider",
-      "sources": [
-        {
-          "name": "StreetInsider",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPNFdwdHc1RmdRRTNJQ1E5alZzNnBJYTJHLWR0RzgzTEdtY05mOW1oaFdHQXNURDVKekE5RW1PQUNSM3JUWVJ6ZzNPTnBQVU1YZ1g3SEZCcmNpRThieTlCMERyejR4VFVhT1U3UmJud19oTjdSYWozck9sREZWNS1XaXZVUTBIUlY0M1JuSDU4UnZfcUxIZHVldzg0VERTQzVUUFJzTnVURHRhZFZTeGlNZU5RNmh6Nm5jdkZVd250M2N2OXdBSzJHc2lXRkwyeFBZcF94MEVB?oc=5"
-        }
-      ],
-      "query": "glaucoma"
-    },
-    {
-      "id": "0565f80f924e",
-      "title": "Start Your Journey to Confidence with the Hydrus® Microstent - Ophthalmology Times",
-      "published": "2026-12-10T19:05:53+00:00",
-      "summary": "Start Your Journey to Confidence with the Hydrus® Microstent&nbsp;&nbsp;Ophthalmology Times",
-      "sources": [
-        {
-          "name": "Ophthalmology Times",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMUZSNlJuSkEtc3ZQNHpRc0FuQzhQcmZpT2x0c082RmlQMjk4anJ4RHVTYUx2MHdvNk56SzhKSFJRUVhLaFRlSnNYdW5FREs5UEwzT2x3WHFwWlNTbU9yQUtPcG5EVEdQNEFjSmFjakFpaDRrRXZRN3ZISjNMbjh5dm9zWExWTWU3d0NwcG1HUkVUSm9UM1VQcHJKbW9mLUZm?oc=5"
-        }
-      ],
-      "query": "glaucoma"
-    },
-    {
-      "id": "07e4b512b21b",
-      "title": "Medicare Contractors Finalize Glaukos Implant Coverage - Orange County Business Journal",
-      "published": "2026-12-10T18:56:13+00:00",
-      "summary": "Medicare Contractors Finalize Glaukos Implant Coverage&nbsp;&nbsp;Orange County Business Journal",
-      "sources": [
-        {
-          "name": "Orange County Business Journal",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMVpPTVU3OE1qVTM0aGM4b2IwS0tVQXlFaVdHNGNCTjdzLXNLQzdQWW9lZTFJUktSQk5ZVUxYckdwZlpuMWdvaTRXMk1ibmV6dWRIMTZaTnJlMUkyZm9yUXJzZHhTalVOTFRvQnUwWFRQQWV2Y29VZF8wNFdqZ0ZvbXhEUTgwQVlkMzVxT3RXSF8?oc=5"
-        }
-      ],
-      "query": "glaucoma"
-    },
-    {
-      "id": "de466c8d0ffa",
-      "title": "Glaukos Corporation Announces Five Medicare Administrative Contractors Issue Final Local Coverage Determinations for iDose TR - Nasdaq",
-      "published": "2026-12-10T18:28:00+00:00",
-      "summary": "Glaukos Corporation Announces Five Medicare Administrative Contractors Issue Final Local Coverage Determinations for iDose TR&nbsp;&nbsp;Nasdaq",
-      "sources": [
-        {
-          "name": "Nasdaq",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYlk1ZmRzY293Zk5QRHIzRVNuYk5MbFJPUXkyQ3hZQ2U4RmJibnRKU1JtM2czaDk5TVI1Ri1lS1lCakpGbG1qY1J3cHBDRTVYOFRjMkNHZmJ4R2o5R0Q5dll6cC1YY2JHZFFZd1FxdEJhQkN1UW1QSDJwRDBqZlV3Y0xTUHdGN0xGOVY3SEszTWlRU1R6cUdVZUtiMDdTaUFoUGd2aE1OazBKcHRsdkVyYlhnbkxrV3U2dHdldw?oc=5"
-        }
-      ],
-      "query": "glaucoma"
-    },
-    {
       "id": "be17d8a41eac",
       "title": "Gene Therapy Eases the Daily Burden of Glycogen Storage Disease - Cleveland Clinic",
       "published": "2026-12-11T06:34:41+00:00",
@@ -1128,19 +1102,6 @@
         {
           "name": "Cleveland Clinic",
           "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOX1ZicjQ3UmJuNUdWbXVNay1JZWNVeTFENmotRXJmSDlGRU5jWU1GdVRlUzdnN1JkZ0FPS25CdU56cEkyYjM2YThaU05Sbk1Jb3RuUFNHRlpodS1ZN01CUFU2VFZJMXVEenhFNHZVdnE3alU2MVRfeHcwa2tGaUdUMDhMVTRRanhYcjB1XzdPcjhTdFI3a0NTUnRPMA?oc=5"
-        }
-      ],
-      "query": "glycogen storage disease"
-    },
-    {
-      "id": "184ce118d0bb",
-      "title": "Northern Gritstone backs Pencil Biosciences in £4.25m round - BusinessCloud",
-      "published": "2026-12-10T09:20:05+00:00",
-      "summary": "Northern Gritstone backs Pencil Biosciences in £4.25m round&nbsp;&nbsp;BusinessCloud",
-      "sources": [
-        {
-          "name": "BusinessCloud",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQN3RWYWN6SWlLSjJ1RjFDVTlGOGQ3S0VlX245LTIzazQ3Vk1EMzJackIyUU9wQV9sLW9JdjFKMGJuNlU3U0VUTHdzb0hFMVpkLXpta0dEX0t4OEh5eUZSa1pLSG8zY3FEUmRpdmdZWTZ0a2tSYlI0UWpqUGNPaVBJS0RXUmw5N3kzUWhvMnhUd3hHMkFBcTln?oc=5"
         }
       ],
       "query": "glycogen storage disease"
@@ -1159,19 +1120,6 @@
       "query": "glycogen storage disease"
     },
     {
-      "id": "0c83ef93f261",
-      "title": "Pharma patent pressures push PRV prices past $200M - BioSpace",
-      "published": "2026-12-09T05:39:57+00:00",
-      "summary": "Pharma patent pressures push PRV prices past $200M&nbsp;&nbsp;BioSpace",
-      "sources": [
-        {
-          "name": "BioSpace",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNa1VOdFExYWZvTTE2aVNzbDdfRW1NZlVHYnJVQTlVZy1qSzNWZm1JdlE2d2JmSHZJRVM5MXVjdUpsX1NJMGVqdkFySFlONHVQNXhaMTZ4VFU2M3pZSjg2Zl8xekVkTGR0OHdsbWRiUTZWcnoxd2RPd2RwZWl0dHI3b3JNMGI3UVNwMHM0?oc=5"
-        }
-      ],
-      "query": "glycogen storage disease"
-    },
-    {
       "id": "8411332fefd8",
       "title": "Ultragenyx founder steps down after 16 years as rare disease biotech enters new chapter - Fierce Pharma",
       "published": "2026-12-07T19:22:15+00:00",
@@ -1185,19 +1133,6 @@
       "query": "glycogen storage disease"
     },
     {
-      "id": "14ea113c7c84",
-      "title": "Ultragenyx founder Emil Kakkis retires after 16 years at helm - FirstWord Pharma",
-      "published": "2026-12-07T18:18:10+00:00",
-      "summary": "Ultragenyx founder Emil Kakkis retires after 16 years at helm&nbsp;&nbsp;FirstWord Pharma",
-      "sources": [
-        {
-          "name": "FirstWord Pharma",
-          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9qWDFHOWNuSmhhYnUxZG45Q2xxaEl5VmxMT2stSzlWNGJ5Nks0eVZZMk1WZDBPaThkcE9YT1lnQlNZMXA4SnFXVENRVDQ5NDc3UlNB?oc=5"
-        }
-      ],
-      "query": "glycogen storage disease"
-    },
-    {
       "id": "cac459c2bdbc",
       "title": "Glycogen Storage Disease Market to Expand During the Forecast Period (2026-2036) on the Back of Novel Therapeutic Developments | DelveInsight - Yahoo Finance",
       "published": "2026-12-07T15:31:00+00:00",
@@ -1206,6 +1141,19 @@
         {
           "name": "Yahoo Finance",
           "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSTJNUkpuazNMa0ZuSVM4MFV4b2MtYndOZkh6OE9wQmcyYXVWZmQ0azNpcFFBcGVoMElkYkVaYlVtckpBX1I3S0ZNbTZiUWdySk81TEVCNE45cldPZ0tRYXVDVFhQdVJxa2VnLUVGNXZPWGlrQXpLVTFnWWg2QXE3Rld3bjVYWlpNT2hJeWZxM3QzZF9tQVQ4ZUdQaUExUXhP?oc=5"
+        }
+      ],
+      "query": "glycogen storage disease"
+    },
+    {
+      "id": "a33a1a79e5db",
+      "title": "5 first approvals for rare conditions, including Sanfilippo syndrome, Alexander disease - BioSpace",
+      "published": "2026-12-07T05:14:32+00:00",
+      "summary": "5 first approvals for rare conditions, including Sanfilippo syndrome, Alexander disease&nbsp;&nbsp;BioSpace",
+      "sources": [
+        {
+          "name": "BioSpace",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQ1VxdTZnMm16RkhyUVJYU2pGOEJmd3NCbmR6ZnRFUUVPWGlxUmxoYW5WUDdJZzBfVHU5a0s3UldFME9JanNydjMzWjMxV3d3OHo5c1NrNzdYejJDTy04QXE1Y2Q1bTdZc0FMMWhwVjBvMjJwOUIyUnR2c3NyTXliV1lEZ25BbkViUW03cjBpYlB1MG9pejc3MEpSWUE4QklhTlN5VUdiRXhHSUFPTjgycloxNFM?oc=5"
         }
       ],
       "query": "glycogen storage disease"
@@ -1237,19 +1185,6 @@
       "query": "gonorrhoea"
     },
     {
-      "id": "58bfe47bb75b",
-      "title": "WHO Says Coffs Ebola Scare ‘Much Worse’ Than 1981 Urunga ‘Super Clap’ Outbreak - The Betoota Advocate",
-      "published": "2026-12-10T22:38:45+00:00",
-      "summary": "WHO Says Coffs Ebola Scare ‘Much Worse’ Than 1981 Urunga ‘Super Clap’ Outbreak&nbsp;&nbsp;The Betoota Advocate",
-      "sources": [
-        {
-          "name": "The Betoota Advocate",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSDVheVRyaW1RcmpPVU9yVVJldzlZVndZcDJpVjFpNmoxalYwTlQ3NXdheGpuYWpCZ1VpclNKTXRLYVV3NFRTNzhPRVBzWGw0YWpmQ1Bid3RsSWFGeWZpNUJ5WWxxeXBlMTBCVzNqNmNQTXU3NVFfU2ZOM2t6OFBMR3FkemtUQndmeHZVZ1dtVHpoLWhEN0JnSlBIVVZ5OWpTUFFUNQ?oc=5"
-        }
-      ],
-      "query": "gonorrhoea"
-    },
-    {
       "id": "d8eff643ada0",
       "title": "ECDC Reports Rising STI Diagnoses in Europe - Wisevoter",
       "published": "2026-12-08T14:26:00+00:00",
@@ -1274,6 +1209,71 @@
         }
       ],
       "query": "gonorrhoea"
+    },
+    {
+      "id": "75780bc6ced9",
+      "title": "Comment highlights WHO findings of likely worsening STIs amid falling aid - Bioengineer.org",
+      "published": "2026-12-06T05:26:43+00:00",
+      "summary": "Comment highlights WHO findings of likely worsening STIs amid falling aid&nbsp;&nbsp;Bioengineer.org",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTDdjNm0zLVN6dzdtU05DUE15b0lIRlN6S2pDZzdSUVgzVmFOVksxMjJVRGctSTI2VEFYSkdCQkdkbEZob3pLWHFFeXJZS01DbXNGcHVXdU0yMmlNUkdvdHdWMFo3Zzhwc2NSc0hoYTlpbHpwQ0cwQl8ydHA4UXFTXzBlRGpnaXdxVDY3WTZsQ0ZZXy1NRlBWenp0TVQ1ejQ?oc=5"
+        }
+      ],
+      "query": "gonorrhoea"
+    },
+    {
+      "id": "808d841432b4",
+      "title": "McAvaney’s shock Ch.9 signing to call Gout’s Olympic debut - The Australian",
+      "published": "2026-12-11T23:38:53+00:00",
+      "summary": "McAvaney’s shock Ch.9 signing to call Gout’s Olympic debut&nbsp;&nbsp;The Australian",
+      "sources": [
+        {
+          "name": "The Australian",
+          "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNQUt5ckluUGtqUEZERXZDelpOQkxIbWlqSzlhektGMVE5SVBQejhRbS1oQWIwSk1mTEctQi1qQVphV1VjU1FqOFpwVXBtTFN1MVFtSHY1WWlJdVJLdkFlNnQzSW82aWVrQkt5SWo4SF83MmI4TXJLRmpSdEVUNWZHVVFUR3gwbEtoUTItZ1pVMEs4OS16N09qNDJBOEVLS25XRnVSaWZGQ0RsTWw4a0NsOTZ2OXVMTWFEZDk3R204anVTZWF1anA1ekJyTF9vUFJJcVkxZjJQQjI3SHYwZnMxakN3WGFFVnpjbVl4dGROMXlJTEJqZ0xsMGh4TVl4TFJzcEtWNg?oc=5"
+        }
+      ],
+      "query": "gout"
+    },
+    {
+      "id": "4a90bd274a1c",
+      "title": "Henry Winkler Reveals Aftermath of Bizarre Medical Emergency in Ireland - LittleThings.com",
+      "published": "2026-12-11T17:58:54+00:00",
+      "summary": "Henry Winkler Reveals Aftermath of Bizarre Medical Emergency in Ireland&nbsp;&nbsp;LittleThings.com",
+      "sources": [
+        {
+          "name": "LittleThings.com",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNFJmekViUUJUd2FhaUhoNnptMEpWRDFCOFREVEx5ZE9SdnRMbzMxbjBVWDFkYmJaNmNNSTRrOXpvckJhcGg4Rm91RFJiejB2UGg1eU41TzRpd3Q2WnBHQkZmQ3hLcjlTVGJVODdpOG5qM0szNHAwOThHQ01JWFprT2xKXzY2NmJlNkpSbjhnLUFNVXc?oc=5"
+        }
+      ],
+      "query": "gout"
+    },
+    {
+      "id": "0b1be9517d0b",
+      "title": "Patients with gout develop joint deformities and adrenal insufficiency due to self-medication. - Vietnam.vn",
+      "published": "2026-12-11T15:58:29+00:00",
+      "summary": "Patients with gout develop joint deformities and adrenal insufficiency due to self-medication.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUU9Lamt3TFlVdmpjakJ6cDlkM1VsQWE3bXAwYXRRMnVSTVROcFJXb0RZTGhYRDZqUk42aDlDcll4Y1hLTWhiRWt1eXIxV2p5aWJBNWVnT0tJYkphdE5hcFdsclBVdjBkTkNOOVhlU3RvTmxxV29vY2xqM3d6eWt2VmZuVGtUeGZ4UExuYjc5YnE5LWdzcnUyMVItNA?oc=5"
+        }
+      ],
+      "query": "gout"
+    },
+    {
+      "id": "17e2aabe57c6",
+      "title": "Henry Winkler Provides Health Update After Being Hospitalized in Ireland - TV Insider",
+      "published": "2026-12-11T15:40:17+00:00",
+      "summary": "Henry Winkler Provides Health Update After Being Hospitalized in Ireland&nbsp;&nbsp;TV Insider",
+      "sources": [
+        {
+          "name": "TV Insider",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSnRGdFFPVS1SM3pmM0Y2TlNmb1ZWaXlFWVdabzUzYTAyLXl6SE5tSTBUaU9EdkwtLUhpTVNkZG03ODAwUWFvajdxY2VwUzgxQmRTcE1mVms5NW1Ec0czTzc3V1dIekJyako0RENCSURPLTVFMGMzRDRpRl9PX1BRTl9oOTMzamw4UGFGX3NTZ0t1dFhaYXQtNGYyaDk4WmVtTTFPcXlYOHdVYjg?oc=5"
+        }
+      ],
+      "query": "gout"
     },
     {
       "id": "e84fde56d489",
@@ -1310,19 +1310,6 @@
         {
           "name": "Vietnam.vn",
           "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVVlTd0FKU0d5ZnJrVnNuSUg0Z05zbDk1alVrTHVMM2Q4X0lFQ2kzc0hBbWRubDBwZlJlblNHNW1JYzlMMV9UWXkzOE9hYzgzWEZIckNWWEhDOGxwNlJXeHJhNjBWYjJDdDQ1alBZY2RHdGNHX2g3RjVNXzhRUkh6RTNQUEdKZzcyNV9mT1ZfZUZxci03Rll6ZmxLZlo?oc=5"
-        }
-      ],
-      "query": "gout"
-    },
-    {
-      "id": "4e1330090739",
-      "title": "McAvaney’s shock Ch.9 defection to call Gout’s Olympic debut - The Australian",
-      "published": "2026-12-11T03:30:57+00:00",
-      "summary": "McAvaney’s shock Ch.9 defection to call Gout’s Olympic debut&nbsp;&nbsp;The Australian",
-      "sources": [
-        {
-          "name": "The Australian",
-          "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNQUt5ckluUGtqUEZERXZDelpOQkxIbWlqSzlhektGMVE5SVBQejhRbS1oQWIwSk1mTEctQi1qQVphV1VjU1FqOFpwVXBtTFN1MVFtSHY1WWlJdVJLdkFlNnQzSW82aWVrQkt5SWo4SF83MmI4TXJLRmpSdEVUNWZHVVFUR3gwbEtoUTItZ1pVMEs4OS16N09qNDJBOEVLS25XRnVSaWZGQ0RsTWw4a0NsOTZ2OXVMTWFEZDk3R204anVTZWF1anA1ekJyTF9vUFJJcVkxZjJQQjI3SHYwZnMxakN3WGFFVnpjbVl4dGROMXlJTEJqZ0xsMGh4TVl4TFJzcEtWNg?oc=5"
         }
       ],
       "query": "gout"
@@ -1367,43 +1354,17 @@
       "query": "gout"
     },
     {
-      "id": "5ce00bc3bac0",
-      "title": "Monte Rosa Therapeutics (GLUE) Jumps 17% as GEMINI-1 Gout Trial Enrolls First Patients - GuruFocus",
-      "published": "2026-12-10T16:08:00+00:00",
-      "summary": "Monte Rosa Therapeutics (GLUE) Jumps 17% as GEMINI-1 Gout Trial Enrolls First Patients&nbsp;&nbsp;GuruFocus",
+      "id": "7448128aa6b2",
+      "title": "UAE Workshop Maps Telecare Roles and Barriers in Pediatric Growth Hormone Care - Bioengineer.org",
+      "published": "2026-12-12T00:48:41+00:00",
+      "summary": "UAE Workshop Maps Telecare Roles and Barriers in Pediatric Growth Hormone Care&nbsp;&nbsp;Bioengineer.org",
       "sources": [
         {
-          "name": "GuruFocus",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWDliLTBpbWhoN3V1WTg0UnBNY0NMcEZzSFJOS3FMZ1haYnRxNTFDcWRDZzY5UklxY1ROSzZzTDdyTzNUWlVkR1pCdGJBSGhQRlpkckh3UU1GRDMwOE9ISkxQeVRMalY2NHIta2N5MDRTcDl2T000UkZweW5JNWVDQUl2eEpYU183eUtCbGc3dmJJSGhodF9FbXFLaVV6WU5rVjV3UFo3SExZUno2cVlXS0FSbmVmR2gtT09jNFln?oc=5"
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcXUwZk5vbVJoTEt5dXBmU2dZZnNSdnRXdVlydUZsRkhnUU9GOWliYlZ3Qzh0NXhha3ozMVg4TGFRbDltT01EZUtvV2Z1a0hURm91WEFGV2xxUG92Mi01dm51R1RvZXZ4YldLWGowUnJvSHlHN3BvcGg1dWJTM1JjdE5OZGVpVkh1UTRzMDV2RTlia2pSTURLbVIzdERra1l6UFY5YTB3?oc=5"
         }
       ],
-      "query": "gout"
-    },
-    {
-      "id": "03c7e515a64c",
-      "title": "Allopurinol Dose Escalation Safe Despite Mild Liver Enzyme Elevation in Gout: Study - Medical Dialogues",
-      "published": "2026-12-10T14:45:40+00:00",
-      "summary": "Allopurinol Dose Escalation Safe Despite Mild Liver Enzyme Elevation in Gout: Study&nbsp;&nbsp;Medical Dialogues",
-      "sources": [
-        {
-          "name": "Medical Dialogues",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPeFBsVmlnS2ZrRUNaX1A0Z3BWNnp5UEE4U1M3UWtHd3gyRkdacXplX0VXZ2h3Tk11VlhoTEtZMlA3YnFBaVcteU0xcktfWkxVY0FQNTFSUkRiMW1RbWRCSjZGZVNIYUhrSnpaYkIzU3o0TnpRRDE2QXgzN0E5alR2QmNHajdlZWNBLVBtcTA4TjJuRXBGc2dRTjdGTDFQcVUtYTA1N19Fd3hBZnFjdi1CT3ZFejhGOVNyRkw1T2hlWnV6dHFmczVrTWE3R252aW5F0gHWAUFVX3lxTE5MN1ZhYnMwVzhGei1Xb0JMSGtPaVI4VEJ2RGY3ZE5SZXJ4bHdQSmloYlgxOWd3eENwYkd5Z004SkZIdm04bjRndDlRd0Z3LUFPNkROZU1FYUp1MUNXVlpKSzI4RU50SkMxMkVoWUdVdXZ2LWdKb3RYRGZSLVJIWWpfT19MbjNzeEFPRjdvSDJ1MGpjWnpEZlZwSHFzWHNFbmI5azgtZ1dpN3RfdXJxSVJiUWMwT3NRbWNkbG1adlZNb0I0NmZnNEVEUWlkdnlkLUxxZWpqNlE?oc=5"
-        }
-      ],
-      "query": "gout"
-    },
-    {
-      "id": "666de4c27ddd",
-      "title": "Data Support Genetic Variant Screening Before Starting Allopurinol for Gout - MedPage Today",
-      "published": "2026-12-09T16:34:30+00:00",
-      "summary": "Data Support Genetic Variant Screening Before Starting Allopurinol for Gout&nbsp;&nbsp;MedPage Today",
-      "sources": [
-        {
-          "name": "MedPage Today",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE11WlRXYVNRTWZQT0ttNjRDaVI3TGxkaFkzN0JHb05NQ1dBbXFqUWZtNVp5YkptWGo4Vk5CVXZGTEUxWk1IdmdiSnVNbHZvclVkVmVBeVZ3cFFKWE5sa0pHdEp4SWVfUmVQbUZyTmdCLUFzVVB2?oc=5"
-        }
-      ],
-      "query": "gout"
+      "query": "growth hormone deficiency"
     },
     {
       "id": "8809e30c3daa",
@@ -1458,32 +1419,6 @@
       "query": "growth hormone deficiency"
     },
     {
-      "id": "2c1b7c4e388b",
-      "title": "Forecast and Industry Outlook for the Pediatric Growth Hormone Deficiency Market Through 2030 - openPR.com",
-      "published": "2026-12-10T06:02:27+00:00",
-      "summary": "Forecast and Industry Outlook for the Pediatric Growth Hormone Deficiency Market Through 2030&nbsp;&nbsp;openPR.com",
-      "sources": [
-        {
-          "name": "openPR.com",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdXd5THp6dENXOFkxdEYyWFRFckNtMUNyZDE2N19xZF8wMkJvdTF4Y1dkVkcyZUV1ZFFSNWFybkdXREU4QzdEV01uQ0hseGllNFJiT0lVa0R6aGo4cFB5QUpNcWJFbW42cERWOVVNQm1GTFROUkpGQXAzZkJsa1N4UWRScWJEcEJHYjVBSGNlazFWWG0xdkRqTDFqMVlxeHM?oc=5"
-        }
-      ],
-      "query": "growth hormone deficiency"
-    },
-    {
-      "id": "122c48c50a3e",
-      "title": "Electronic Dose Counter Displays Market To 2035: Smart Pen Injectors Drive Expansion - News and Statistics - IndexBox",
-      "published": "2026-12-09T16:06:13+00:00",
-      "summary": "Electronic Dose Counter Displays Market To 2035: Smart Pen Injectors Drive Expansion - News and Statistics&nbsp;&nbsp;IndexBox",
-      "sources": [
-        {
-          "name": "IndexBox",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPS09SZDhqaXBobk1sTHR5eEdSci1CLXdaVVM5eDZVc2dSdy1Tc1NNZEowLXc0UkJxQnJ1NEJPdnFXTUp5b0h3TWNDcVFCNkZMTEg1RGVOaldaRWY5RGpjRklrOEZMbGhGc0pFbXM3eFdQamRJcHNnM1p4QVB4RHBseUdyUmszSG1xdnc0a2EyeVl4SjNfMktjZXowSHFQSzBqcjVMN3hSelpPdlNuZ3BGR1BuUk1OSU8wSjR2dk5OUUp1dGVCWFBPN0pyVjlQNG9kenc?oc=5"
-        }
-      ],
-      "query": "growth hormone deficiency"
-    },
-    {
       "id": "7b8046d175e7",
       "title": "Ascendis taps US chief for global commercial role as it expands beyond rare hormone disorders - MedWatch",
       "published": "2026-12-09T12:03:42+00:00",
@@ -1523,27 +1458,40 @@
       "query": "growth hormone deficiency"
     },
     {
-      "id": "ab21a4a6b1e7",
-      "title": "Growth hormone deficiency: To treat or not to treat? - Medical Independent",
-      "published": "2026-12-08T08:37:43+00:00",
-      "summary": "Growth hormone deficiency: To treat or not to treat?&nbsp;&nbsp;Medical Independent",
+      "id": "59bbd4273b11",
+      "title": "IGF-1 Test Results Explained: Age, High and Low Values - Kantesti - AI Blood Test Analyzer",
+      "published": "2026-12-08T08:00:00+00:00",
+      "summary": "IGF-1 Test Results Explained: Age, High and Low Values&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
       "sources": [
         {
-          "name": "Medical Independent",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNb2VIdzM3MGx1QWhoMVgtbnpYTDI5aVE4YXpIYmp2YWliQkUwOVlyR2xlaHN6ZVJBSGtfcGtPR3c3TVc2QWZLYURHOGxiaXNJTXg3S1NlaW9VTEpJUy0zblpkOHhBbHp3WGJscDNRdXp5SWhLWWlTeEtlR0FkZU1vX0x4bS10cVBqUXZqWmJ6THItbXFWTnhzWkFCSHRoNEhtT3V1a3Fla01hcGhR?oc=5"
+          "name": "Kantesti - AI Blood Test Analyzer",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1OblpUY29UVkVucnR4XzdnUF8tNDRwc3RFYWVaX0JsbzlUZkEtZHZycEdZUDR1b1VZXzczaFc3ZXZPZjlNMWhMSUFBamNYR3dKZ1g1dUR6SlZNaC1KRzdnQTctMGhkdm1QaEVOTDZxcUxuQnpEbEZfME53UEc?oc=5"
         }
       ],
       "query": "growth hormone deficiency"
     },
     {
-      "id": "fac03b66921f",
-      "title": "Smokers to be offered new help to quit at dental clinics - Daily Echo",
-      "published": "2026-12-11T13:30:00+00:00",
-      "summary": "Smokers to be offered new help to quit at dental clinics&nbsp;&nbsp;Daily Echo",
+      "id": "93fbc0de8544",
+      "title": "Hampshire smokers to be offered new help to quit at dental clinics - Rayo",
+      "published": "2026-12-12T05:39:50+00:00",
+      "summary": "Hampshire smokers to be offered new help to quit at dental clinics&nbsp;&nbsp;Rayo",
       "sources": [
         {
-          "name": "Daily Echo",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWDV4dEZGYnZsUXdfdU5iRFdDUktHa3pXS1FfSG1JNW92djdnaVZlaW04QkVQdEhIUkdEQ0lCUVFuY0luQnRNeWRVd1k4MGpsdzFqZFFSb1RDaE56N1VyWjdaNVVmc1FXcUgzQWZvVUNNclpSNm83Y1JQUUozUDI2ZTMtMVFHR3loM1R0Y2ZrdnNJbTlPc3VoQU5B?oc=5"
+          "name": "Rayo",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMGFvSG04YnFjbUhIbUk5dWtzbWdRSlZzT3hBVEN3Y0o2UzRlRFVIOHhwVm9uVE1OQ1hoZTZjUEo4U1ZZVnlwTVptUEJCN1NiUzR5MF9sQmpNV3dEVWFNWTdNMTJub2lzdFEwRVJOSVlYa1RSQjlyZXJtekxETEthOHNhRklpOU9KTnM1X1RuOFgzTVZIckE?oc=5"
+        }
+      ],
+      "query": "gum disease"
+    },
+    {
+      "id": "5dbcf6e8692e",
+      "title": "Modest progress - Panay News",
+      "published": "2026-12-11T16:48:00+00:00",
+      "summary": "Modest progress&nbsp;&nbsp;Panay News",
+      "sources": [
+        {
+          "name": "Panay News",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE00WVItWVBjbUtWOURTTlBfbDYzQThNVkkxSmdHQnVLa2hTeUo4cE1Pd1U4MVVwYUdHSHl1VXYtQi1Lemhuei1iVUVsMEtEZUpobkp2MA?oc=5"
         }
       ],
       "query": "gum disease"
@@ -1583,19 +1531,6 @@
         {
           "name": "DrBicuspid.com",
           "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRERDM016UDNTQlFEM0Z4eFIyTXI0cnIyUFE2ZC1aNTdYcFlIYnA4Z0U5OXV3VUZidUFoYUNRMzAxUF9SdkN3NFlSMmVQaXVSMnIyTzBaWWpkZ0FLNGN1QlpDR2J3MDlkOS1SWVFQWjE2V1dveDlFQlFJejNYNEg2Wlk0YjhRVFYzQzhDbWxDbHpVOUE4R09zYW5ESWJlY0ZoZC1PUGY5ZGluYnNYWEo5SkM2NzlMa1MzcjJHdVE1VzV5VHUwaU5Na3NYRldlQ19C?oc=5"
-        }
-      ],
-      "query": "gum disease"
-    },
-    {
-      "id": "45ad705cc4b6",
-      "title": "Small Study Finds Distinct Immune Cell Neighborhoods in Periodontitis Gums - Bioengineer.org",
-      "published": "2026-12-11T07:28:40+00:00",
-      "summary": "Small Study Finds Distinct Immune Cell Neighborhoods in Periodontitis Gums&nbsp;&nbsp;Bioengineer.org",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOc1hLRzRTWXBkV0NybWlGSVktZXN3WWRlM2lRVEM5aUd4aU41Z1FRWjNaRFNkZG5tNGwyT0lCRWFQbDB1azFFT2d0YVYxV2ExQ1lLRWw5WTVvZVlGWkppV3FrejZrX2JFYXgwblRocGFadzRRa2xjMzExRUdrZXM2OHlBV2pNVkV2UFQxU2NNazVKVHFXMEZpdWdGQkNIY1Nu?oc=5"
         }
       ],
       "query": "gum disease"
@@ -1666,6 +1601,32 @@
       "query": "gum disease"
     },
     {
+      "id": "9aaafba023ae",
+      "title": "Sobi to present new data across haematology portfolio at ASH 2026 - TradingView",
+      "published": "2026-12-07T09:59:00+00:00",
+      "summary": "Sobi to present new data across haematology portfolio at ASH 2026&nbsp;&nbsp;TradingView",
+      "sources": [
+        {
+          "name": "TradingView",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZ2ZldnJWZldTY1VBbXc2YWp1QVd1enhqSzBVaUtGQTliVVYxZm55RW85ZGlUZmJZU2JQT19NcWxyNC02UkFzQ0c2dklianBWVEFxc1pzSGdDNnAyVEt0UDltMWFJejF1NVdYd1ViZ2VwTEowOFNDU21JelE0VFRsTDg2R1FCQUZaNFBhcW95VU9qMUM1Yk4yTnJrR1YzMTgzZXM5b1hMVnd3Qm9UbjVlNGNvSzRKYmMwUUJpNThWUWQtOURF?oc=5"
+        }
+      ],
+      "query": "haemoglobinuria"
+    },
+    {
+      "id": "a44745173840",
+      "title": "Welsh woman has her bowel removed after catching 'stomach bug' on dream holiday - Wales Online",
+      "published": "2026-12-12T04:35:00+00:00",
+      "summary": "Welsh woman has her bowel removed after catching 'stomach bug' on dream holiday&nbsp;&nbsp;Wales Online",
+      "sources": [
+        {
+          "name": "Wales Online",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNjRzbVRtci1kTDUyT050c1pnRkZ5LWJpdXRLTTZYbWQ1WjZ3S05fandjSExvZDlQeTNubkwtXzJGS1lURlZGeDB2WnVpSFJ1eE1hWmVuMzBENkxoZG82M2JNbm80Q0pmS2pQYnhOUGtOTWR6T25uR2V5bEhhMHFpa1JyZUhhVW56ZlVzd1BFMNIBlAFBVV95cUxNcElYelEydjZtc2dpcnUtS3RzRUo1eW8yQ09HSDl6WGtHQVNWNEVFZ19EcXBPdzRlOVJJOVkyTkxZRng4Q3lfWHUzMkM2Y0xtLXBna3kzd0xOeFJPY2hpSjVCRy1YcE9NbnlOUHVLNlEtek1VZURjdjdUTGJ1SkhuNkttdDBkeWdYNTZ3WFB5NkdfLURy?oc=5"
+        }
+      ],
+      "query": "haemolytic uraemic syndrome"
+    },
+    {
       "id": "ea018f49f0cc",
       "title": "Health warning to Brits travelling to Egypt after E. coli death - The Comet",
       "published": "2026-12-08T17:41:03+00:00",
@@ -1713,19 +1674,6 @@
         {
           "name": "The Mirror",
           "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTkZsTWJhMi05V3JUeFBBVmRIVHhCR3ZHTDdjaXRtcVl4ajBubm9DX1Y5RnBUWEo0MnZ4YjE1N0JVU29XU3dMZzlSN3ZoZFFoV3lPc2NLVXdiYlNJWEZXLTh5dG91NUFpaDZlNUJzRENGYWJPdk1CTDJuMXQ3VV92R251bw?oc=5"
-        }
-      ],
-      "query": "haemolytic uraemic syndrome"
-    },
-    {
-      "id": "dc6b974e40cd",
-      "title": "Egypt health warning after British holidaymakers fall ill - Liverpool Echo",
-      "published": "2026-12-04T17:54:00+00:00",
-      "summary": "Egypt health warning after British holidaymakers fall ill&nbsp;&nbsp;Liverpool Echo",
-      "sources": [
-        {
-          "name": "Liverpool Echo",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQ0k5UnJyRzgtRVN5TXRWRWFJbEJaZ2wzQXRURFA3RzIyRmtTamV1enJaNGM3N0lNZjNqTFpLMUlOX29QVUtrTmxraXdidkZvbXltejZCbmhENDMyY1JCWlUzUmo5VlFZSUpiQWlWRFd6Qkx6MFRQaTJLajlHUFRPeTk4TzdzbVYyR3fSAY8BQVVfeXFMTjlkZmx2c2lmLTB6Z3JCdG1QQjhUVDRkNTN2ZWROZTQwcHZNYnVaMG13dEZteUxPanZkNEpwa2RrTnV3Q21KQWdQNC1LUU1GUmpwSVp3SlBXTE9ORmozNk1sNVZqUnNrbmRMNzRGWXluV0JPczBQN18tdms1eE9JaUhzanhGZnVtUzJsVnFPRWs?oc=5"
         }
       ],
       "query": "haemolytic uraemic syndrome"
@@ -1781,6 +1729,214 @@
         }
       ],
       "query": "haemorrhagic disease of the newborn"
+    },
+    {
+      "id": "47de3a7930e9",
+      "title": "Eamonn Holmes death - doctor's stroke symptom warning to over-35s - Cambridge News",
+      "published": "2026-12-10T16:02:00+00:00",
+      "summary": "Eamonn Holmes death - doctor's stroke symptom warning to over-35s&nbsp;&nbsp;Cambridge News",
+      "sources": [
+        {
+          "name": "Cambridge News",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcm9aTWlpcjRMYTFOSnJIa3c2YTBoQ21WblEyNTlLc1Y2V203SVozdFlVM19fRXc1VzlreUZXRm00S2RCUU4wLURRTk9UbVNfVEtvQlRCc3FCVE5lOFNIREYwLXltdndpc1pwbXduXy1FdTF6bFU3QkNKUFRGX3pIM3EtZV9Xd080NnRlamRTWGhxQQ?oc=5"
+        }
+      ],
+      "query": "haemorrhagic stroke"
+    },
+    {
+      "id": "f4dbda01392e",
+      "title": "Stroke awareness and prevention - Diabetes Australia",
+      "published": "2026-12-10T14:10:17+00:00",
+      "summary": "Stroke awareness and prevention&nbsp;&nbsp;Diabetes Australia",
+      "sources": [
+        {
+          "name": "Diabetes Australia",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9hYU8wSjltZnJzbnVIX1pyTUpkQk85RDFucWc1MlpGQWFBX2t6ajliSmN6Nzl2Yk90MTFTT1NrUUw2MzQ2V2JyV1liUmdsTnJ4TjFyN1ZhYlN3cFZ2Xy1NdnRfZkQ5eUVFU01iSlhzZU1lME1CbEdHMm14dklYb3c?oc=5"
+        }
+      ],
+      "query": "haemorrhagic stroke"
+    },
+    {
+      "id": "961a1b84055f",
+      "title": "Stroke explained: warning signs, risk factors and prevention (WHO) - Head Topics",
+      "published": "2026-12-10T01:24:00+00:00",
+      "summary": "Stroke explained: warning signs, risk factors and prevention (WHO)&nbsp;&nbsp;Head Topics",
+      "sources": [
+        {
+          "name": "Head Topics",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWTF3NXhfM2pHaXcxa3BtcTFGanhRNkl5WVJmTlplSUZtejF6SG5xRnFLd05BSTJwMUFZZVVHdWdWeXpBYm5VTndQVEJRZ3BiR3VHWXNWSVM4QlZDQXhRQWIzU0tTUExrRmlXdm91a0lhNTBPRXNwRS15WG5JSWV3ak1MczNvSjMxUDJVRnoxMEgtcVRFenZwWFlMbEZ1d3M?oc=5"
+        }
+      ],
+      "query": "haemorrhagic stroke"
+    },
+    {
+      "id": "fef51eef90a6",
+      "title": "Berkshire coroner raises concerns about ambulance response times - BBC",
+      "published": "2026-12-09T06:04:44+00:00",
+      "summary": "Berkshire coroner raises concerns about ambulance response times&nbsp;&nbsp;BBC",
+      "sources": [
+        {
+          "name": "BBC",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9HNlpXX0F4NzZGMGhZY251MGFBLW1OU0R5UFdHckZvc1hiYmNxOTNLT25nNnQ2eFBxcjBKVmp2QUc5Sk82X0x0NUl0MXBvY0RJTUhXSGwtT1dRMWc?oc=5"
+        }
+      ],
+      "query": "haemorrhagic stroke"
+    },
+    {
+      "id": "322764b62ce8",
+      "title": "Non-invasive brain stimulation therapy attempting to ‘break the stroke recovery plateau’ lands US$125,000 SVINnovation prize - NeuroNews International",
+      "published": "2026-12-07T12:22:45+00:00",
+      "summary": "Non-invasive brain stimulation therapy attempting to ‘break the stroke recovery plateau’ lands US$125,000 SVINnovation prize&nbsp;&nbsp;NeuroNews International",
+      "sources": [
+        {
+          "name": "NeuroNews International",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPdlFHV1l4OFNxOUpxaWJKY2hwLXpEN3VnZlZ4Z1h5OUxJaUZEeks0dXduc1VORms5TFJVMmVwbVNwclN1dkItb2F2eVRyVHJ2bzBJYmpzSFpQOVpYSzZmbVVid3ZLRVZ4T3VycGZXS2VBdWhPb0tlMnRaZEhNLUZuRklKeXFEdDluZkp1LXdscEJXWFV2ZHMtOVJGTkFTemVLcF9IYzlGMkJndUdic2QxTUJteFVFYmdxbXpoS3BLZ2VDMmF6T0ZQRjduWmhqTWhtSmpzbTh2MVhqdTJERDlHVnRtaXpmUlpCWjc3Qg?oc=5"
+        }
+      ],
+      "query": "haemorrhagic stroke"
+    },
+    {
+      "id": "e449678c2ea8",
+      "title": "PINL Urges Oil Communities To Prioritise Health Checks - New Telegraph",
+      "published": "2026-12-05T08:38:34+00:00",
+      "summary": "PINL Urges Oil Communities To Prioritise Health Checks&nbsp;&nbsp;New Telegraph",
+      "sources": [
+        {
+          "name": "New Telegraph",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOd0tfTktNMkNldjl3c0lGWUVIb1NBc01oNkp3MHMtSmwyQjAxTnc5SzREeS1RbkVyMDdUUVU2dWFDdGlaRi0xaFl3b0dwcXBnRWNwWHdRMzRReHJxc1dkcGl3V3FoQW9PUlljQVRxUS12blhCT2xFQjBuQWtUOTQ2UkVfVkozemVlRlE?oc=5"
+        }
+      ],
+      "query": "haemorrhagic stroke"
+    },
+    {
+      "id": "2965dac44440",
+      "title": "Dermatologist explains dandruff and hair fall in winter, decodes home remedies, shares preventive measures | Health - Hindustan Times",
+      "published": "2026-12-12T01:29:33+00:00",
+      "summary": "Dermatologist explains dandruff and hair fall in winter, decodes home remedies, shares preventive measures | Health&nbsp;&nbsp;Hindustan Times",
+      "sources": [
+        {
+          "name": "Hindustan Times",
+          "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQajA4aWJJYk1XZFFlYzlfQmhsZW56emlpakhUOVI5Y1ZiaXpDRGdVbk56OWFyZWN4MFRWdFpKblJ6cG5HTkFBRDQzYlBxY2VGTk12MXB1NlBlTGh4Y3UtbUVNVURleG5fcjNNQmF6TG5JNVVBeG9XanE5SzVFUkZmLVdiWHNuUl91MUVZTlp6eDJ6VE9YZkNVelJyeEsyWHF0cE56YTFiX29LM3pTZnFNUUxzMFAwTGtwSWhVLUFrbFRtVGEyc0FyTkdNVjBFODlabERRWW53X1lCLXRmaVhVV215QTNFelYxQlF3d2w2aDJNSkpoMHlJRTVxY3dZb1FHS1VoS2o3QlLSAY4CQVVfeXFMUDB4elc3Sm44Mm9oTWNCbmtwVllPYmNnNGRjc0dTblBhUV8zMUJlQUx2dG9qS0Y0akVuUFl0Nzd2N0RkLXQ4TUs0ckRXNmVGWFNDWThFOXYzcEk1NEZfejNYMmtUZVhkdUFRQ0VyOWxWdVFianowcUlJRXRkSGlpcVlPMVlOTzFlWVdZTXV4NzQzTHM2OGFEdE9nZ3E2YXRpdHRsT3dtUHViN0prQl81dE5WajlwQk4wRzl4Q2ZjcF9iazlzR3J0cExkRTh1RGdIYlJodmlDLW5GUkNTRHJLdEJTVEZ5RzFRWVZyMndtMzI1MUtkZDRUeko5akdFYXkxM3Zod0xNWE93OGVLODhR?oc=5"
+        }
+      ],
+      "query": "hair loss"
+    },
+    {
+      "id": "6fae04a5bd54",
+      "title": "Veradermics Reports 43.9-Hair Gain for Men in 12-Month Hair-Loss Pill Trial - Wisevoter",
+      "published": "2026-12-12T01:26:00+00:00",
+      "summary": "Veradermics Reports 43.9-Hair Gain for Men in 12-Month Hair-Loss Pill Trial&nbsp;&nbsp;Wisevoter",
+      "sources": [
+        {
+          "name": "Wisevoter",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUmZIdUZlcThWbFJMY0F4TWdJeTdmN3hBa1BlWktFemVxc2xiVmJ1VEpmSml0M2xwWFdBTDlDWTZhTXBuNmhhOWZaWkVXdUlTQTVLTkxzd0xmYUhkNWZvQ2tfd0lQVE5IVnBEU01yOGtkcHNqeHdqVUpQcEFJNHpsX19mdk5qQ1diY2c?oc=5"
+        }
+      ],
+      "query": "hair loss"
+    },
+    {
+      "id": "9eea3d9a910e",
+      "title": "Lee Yoon-seok's Hair-Loss Video Draws 1.17 Million Views - 스포츠조선",
+      "published": "2026-12-11T22:52:12+00:00",
+      "summary": "Lee Yoon-seok's Hair-Loss Video Draws 1.17 Million Views&nbsp;&nbsp;스포츠조선",
+      "sources": [
+        {
+          "name": "스포츠조선",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOOW5ia29FUHMxcUFyWTVnS3luUkFSa09tS056Sks1UEhCU2g2Zy1FYWxqNkVvTEo3SExrZ0E5WEc4VUgtcWNMSnpIeVhXUU5UcnRSN0o1TWtYTkplMmw0dThwOS1zdDVHeW5OR2RZTkl0aU92T0Zka25wVjNaTnB5cE01Yw?oc=5"
+        }
+      ],
+      "query": "hair loss"
+    },
+    {
+      "id": "47b0ec5f7ae3",
+      "title": "Comedian Lee Yun-seok's Wig Video Surpasses 1 Million Views in a Day - 조선일보",
+      "published": "2026-12-11T22:36:13+00:00",
+      "summary": "Comedian Lee Yun-seok's Wig Video Surpasses 1 Million Views in a Day&nbsp;&nbsp;조선일보",
+      "sources": [
+        {
+          "name": "조선일보",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNTc5U0Q3WUtCUUlISFZXaS1sRGN5UTB0UmpxSjJYZlZyUkVfS3g4Ymc5VUxORXI3VzFQZ2FpWnpFS2hISzlMYThudkN2dmxKN2dNckMwLTYzRzVlZmRRY1E3SURIcDJTR1pHaXZFZldBVVRySDA2WnNsTE5xSWU4Z3VkUE5VeHA3YzlsOXJB?oc=5"
+        }
+      ],
+      "query": "hair loss"
+    },
+    {
+      "id": "7e94ce7456c1",
+      "title": "Lee Yun-seok’s candid hair-loss video surpasses 1 million views in a day - Chosunbiz",
+      "published": "2026-12-11T22:20:00+00:00",
+      "summary": "Lee Yun-seok’s candid hair-loss video surpasses 1 million views in a day&nbsp;&nbsp;Chosunbiz",
+      "sources": [
+        {
+          "name": "Chosunbiz",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZXYtV3dCY1dOZV9lc2ZjVks4WkY0R3lRS282d2FZNHNPM1VjMlc5ZXZMSHpQb2ZlY3d6Yy1OcUdEZGQ2WTQ2Wmc0WmxHekNUaFpsUWFWYWtmTXNuUDUwY0VQQm9Hbm93SktCWkFmR2F4ak9PSkxtOWRydVVFY0tNNVhXM0dmaWhS0gGcAUFVX3lxTFByNWY2WFEwWUlpaFp0WVBYNW5oYThSRGo3ajF0OXZkb0xmWk1QbkJ6MnlzTlJMaEM1WS1SMGVpTmw2QlY2SGRkc1BYbVRhNTRhLWEyY2dNczA3OVUxcjZMcU5oalRSd0RjM24yQ3BFVmFHc0FWekJtWVk0ZC0xQWRFcnNha2dzRmJpZ3hsa3kzMnFmUlFXYlZRT2RGdg?oc=5"
+        }
+      ],
+      "query": "hair loss"
+    },
+    {
+      "id": "23e5100d3075",
+      "title": "Experimental hair-loss pill could be first new oral treatment in 30 years - NewsNation",
+      "published": "2026-12-11T21:00:06+00:00",
+      "summary": "Experimental hair-loss pill could be first new oral treatment in 30 years&nbsp;&nbsp;NewsNation",
+      "sources": [
+        {
+          "name": "NewsNation",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQOWx6TXQxZlh1bjhYTDNCNmlwMUZERFBjTlRXUFZCU3N1T0g3eTRoci1BUk1nWV9KZDdjTTRXU1ZFZ1RsWU5ZYVJjaGF5eXVIdGFoSWxqR0lXUnYxZHhPSXBuVHN6a1ZnRk1yeVJ3NGNWRWFQUUl6R0FSRVZOZmdIdVd0dW15ZU3SAYwBQVVfeXFMTTlDODlSQ1k1TFQzSFpkcE5kaFU5WDlTd21mVThSUjBHcGdQVGZZTWxBOTRpN2xPTnlSSk0zZHNkRzZoNG1TaVlRcGhsOUpkRnRqMEVRd1ZwbTBxNjZfUnh3bkZJLUhpZEJPYlpoYklaS2lOb3EyQ1FOQk85eHlLazNNOG1aRVlYMWVWbHE?oc=5"
+        }
+      ],
+      "query": "hair loss"
+    },
+    {
+      "id": "0709730dace5",
+      "title": "Veradermics gains new Overweight at Piper on lead hair-loss therapy - TradingView",
+      "published": "2026-12-11T19:31:00+00:00",
+      "summary": "Veradermics gains new Overweight at Piper on lead hair-loss therapy&nbsp;&nbsp;TradingView",
+      "sources": [
+        {
+          "name": "TradingView",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNcWFhQXU1TzlNY0xHOHlSX3JaTDJSSndBc180dUxMYldVXzEtTFN1TzRoMjVYRWdUSWlFaHNBNHRwN2xoN2pqYl9rVWJrUldLTXYyQ2ZGVU00ZU5nTVZIUXpWMVpTMkRWSnhBdnVCSWM4dGJ5Tk0yOHh2RmxnV1ItcVYwakRSaVAwUXZ1aEllbklvY0FuV2tIbHBEMTc1Z0NLMHVscURJWWw0Rmt1ak9jV3BHQTJLMnJnOGdkRUd4YWs0WjFDRGZKcXAydXFMa3Iyekp6b3c0Zk9RZEUtbnZzVW5nSQ?oc=5"
+        }
+      ],
+      "query": "hair loss"
+    },
+    {
+      "id": "d184fa476e61",
+      "title": "What to Know Before Getting a Hair Transplant in 2027, According to a Doctor - Lexington Herald Leader",
+      "published": "2026-12-11T19:04:49+00:00",
+      "summary": "What to Know Before Getting a Hair Transplant in 2027, According to a Doctor&nbsp;&nbsp;Lexington Herald Leader",
+      "sources": [
+        {
+          "name": "Lexington Herald Leader",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE04a0djbGowTUtlbEdOVVZaN1pGZTVZRlJlYl81anZ1TGsxaWk0VmNFa2pmbDFYdlF4Uy1uZGdMNjVpNHVHaENlZkFtcmI4SFdtMzdvTFpqaEpUUE9WakFGUGJjSGxZZnRIUWNISF9lMWRra0x00gF0QVVfeXFMT2NkRWVrQzhCdGM0TjVqdWFPUGxoZlRDWlZCSmI4UGJHcnAwM0NLUE5NMW8wRFlKaFJiSTU3eURqMnNWWUp4cC15YUNPYzdLaGFVSHdnOVJhMmltOG1Sd0FZRTRJaDkwVVd5QjZPdlNhOWM2SFc?oc=5"
+        }
+      ],
+      "query": "hair loss"
+    },
+    {
+      "id": "8932ac8c1fd0",
+      "title": "This $5 Billion Company Wants Its Anti-Baldness Pill To Be The ‘GLP-1 Of Hair’ - RamaOnHealthcare",
+      "published": "2026-12-11T16:44:27+00:00",
+      "summary": "This $5 Billion Company Wants Its Anti-Baldness Pill To Be The ‘GLP-1 Of Hair’&nbsp;&nbsp;RamaOnHealthcare",
+      "sources": [
+        {
+          "name": "RamaOnHealthcare",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYzBaT1EyYmN1VlU2Qk55Zy1PSm94ZUNyMWJLSFlQNlI5bjktMEQtdElTV2hQQ0tqZTRscU15LVZ6ZUx2YmpXTko4VUZVVmc0dUx4bk56Y0t5bkRhT1ZKU1V2NmRjZHhpZ0RkMEl2YXQ2OFV5OEpkX19udjQ0LVJUNXRJZlliaGZKYmxZYzJqczJNYXVOVTRnblRWTGI1RWtueXdha0hfcU0?oc=5"
+        }
+      ],
+      "query": "hair loss"
+    },
+    {
+      "id": "6f0ea5f1d2d7",
+      "title": "Does creatine cause hair loss? Experts break down the biggest creatine myths - Yahoo Health",
+      "published": "2026-12-11T16:18:49+00:00",
+      "summary": "Does creatine cause hair loss? Experts break down the biggest creatine myths&nbsp;&nbsp;Yahoo Health",
+      "sources": [
+        {
+          "name": "Yahoo Health",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTjU2c1pNSGFmajBlSUNHYnZNLWdHOTBZd0tWNzQyT1ZGT3o3SnpBWUl1dWJxQktqUDQtbEFnM2NtZEJWcnNkakhKU2VFSHNNcnRtWDhnR3V1dUh3WHExRG5YZ1RQdXFtVmRkdnQ1NDBHdFFlYjRxdUcxcHoyMzBVS29tdTN4T3ExWnU0Z21DRW1vQk1SMllMOWd3RnNmTm01LUpPOE5Zdm55clpwR1F4eUZSY0NZVXo5?oc=5"
+        }
+      ],
+      "query": "hair loss"
     }
   ]
 }
