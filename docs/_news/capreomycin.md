@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Capreomycin. 9 predicted indications."
 permalink: /news/capreomycin/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Capreomycin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Capreomycin?">
-<strong>Capreomycin</strong> currently has <strong>40 news articles</strong>, with 9 predicted indications.
+<strong>Capreomycin</strong> currently has <strong>43 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Capreomycin with the latest 
 <p><a href="{{ '/drugs/capreomycin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (40)
+## Related News (43)
 
 ### [McAvaney’s shock Ch.9 signing to call Gout’s Olympic debut - The Australian](https://news.google.com/rss/articles/CBMihAJBVV95cUxNQUt5ckluUGtqUEZERXZDelpOQkxIbWlqSzlhektGMVE5SVBQejhRbS1oQWIwSk1mTEctQi1qQVphV1VjU1FqOFpwVXBtTFN1MVFtSHY1WWlJdVJLdkFlNnQzSW82aWVrQkt5SWo4SF83MmI4TXJLRmpSdEVUNWZHVVFUR3gwbEtoUTItZ1pVMEs4OS16N09qNDJBOEVLS25XRnVSaWZGQ0RsTWw4a0NsOTZ2OXVMTWFEZDk3R204anVTZWF1anA1ekJyTF9vUFJJcVkxZjJQQjI3SHYwZnMxakN3WGFFVnpjbVl4dGROMXlJTEJqZ0xsMGh4TVl4TFJzcEtWNg?oc=5)
 
@@ -123,6 +123,16 @@ Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi0AFBVV95cUx
 
 ---
 
+### [With over 300 people requiring prophylactic antibiotics to prevent meningococcal disease, what do experts recommend?](https://news.google.com/rss/articles/CBMirwFBVV95cUxQZVVweTNyYk82YzUyWVJnVzVlQWZaZUI0MDhaRUtrMTNPTlpVMG9jMnlNUk1nYkdWdEhlN20yeE9LT2c1YUMxYUpXWGRpU2w4YUhOT25CMGI5NnN0U0Z1VXVURFFmYXpMTHNiV1RDVGE1N0FxZ3AwWU9QbThHTFZJd2xHVThsYXQ3b2ZCaHJ1bmQydnFFMHdyVk1BZTlXZm02MzdSVXpIcHZEc1Y1LWlF?oc=5)
+
+2026-12-09 <span class="news-indication-tag">meningococcal disease</span>
+
+<span class="news-basis">Link: “meningococcal disease” → predicted indication “meningococcal infection” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMirwFBVV95cUxQZVVweTNyYk82YzUyWVJnVzVlQWZaZUI0MDhaRUtrMTNPTlpVMG9jMnlNUk1nYkdWdEhlN20yeE9LT2c1YUMxYUpXWGRpU2w4YUhOT25CMGI5NnN0U0Z1VXVURFFmYXpMTHNiV1RDVGE1N0FxZ3AwWU9QbThHTFZJd2xHVThsYXQ3b2ZCaHJ1bmQydnFFMHdyVk1BZTlXZm02MzdSVXpIcHZEc1Y1LWlF?oc=5)
+
+---
+
 ### [Data Support Genetic Variant Screening Before Starting Allopurinol for Gout - MedPage Today](https://news.google.com/rss/articles/CBMidEFVX3lxTE11WlRXYVNRTWZQT0ttNjRDaVI3TGxkaFkzN0JHb05NQ1dBbXFqUWZtNVp5YkptWGo4Vk5CVXZGTEUxWk1IdmdiSnVNbHZvclVkVmVBeVZ3cFFKWE5sa0pHdEp4SWVfUmVQbUZyTmdCLUFzVVB2?oc=5)
 
 2026-12-09 <span class="news-drug-tag">Allopurinol</span> <span class="news-indication-tag">gout</span>
@@ -130,6 +140,26 @@ Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi0AFBVV95cUx
 <span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
 
 Source: [MedPage Today](https://news.google.com/rss/articles/CBMidEFVX3lxTE11WlRXYVNRTWZQT0ttNjRDaVI3TGxkaFkzN0JHb05NQ1dBbXFqUWZtNVp5YkptWGo4Vk5CVXZGTEUxWk1IdmdiSnVNbHZvclVkVmVBeVZ3cFFKWE5sa0pHdEp4SWVfUmVQbUZyTmdCLUFzVVB2?oc=5)
+
+---
+
+### [Growth in the Meningococcal Disease Vaccine Market Fueled by Shifts in Industry Demand](https://news.google.com/rss/articles/CBMimAFBVV95cUxPM2M1RlI3MzRUUURPZTVyVnJVVG5meVI2OW5sY2E2V3RRMmpHSi1sNW9WNzljZ0RZd1VPYjR4Y0xRRkxmYzk2SFhNOFdCd090QmR5RHphWHRJcTNxMzhqd184amE1aWFacWMwbHV0Uy1nZVVKX2hNTUZyQndVYkFMLThIZ0FINF9fN21fOXFQb1drbE9rNlp6Tg?oc=5)
+
+2026-12-08 <span class="news-indication-tag">meningococcal disease</span>
+
+<span class="news-basis">Link: “meningococcal disease” → predicted indication “meningococcal infection” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxPM2M1RlI3MzRUUURPZTVyVnJVVG5meVI2OW5sY2E2V3RRMmpHSi1sNW9WNzljZ0RZd1VPYjR4Y0xRRkxmYzk2SFhNOFdCd090QmR5RHphWHRJcTNxMzhqd184amE1aWFacWMwbHV0Uy1nZVVKX2hNTUZyQndVYkFMLThIZ0FINF9fN21fOXFQb1drbE9rNlp6Tg?oc=5)
+
+---
+
+### [Proactively prevent the spread of meningococcal disease in the community.](https://news.google.com/rss/articles/CBMilAFBVV95cUxOb3RFektXdzgtZTBYTnpHN2xoc20xRWlhbk9Lby01a0wtMGF0LXE4dmFXdk5ObkVvUU1mRWgtdEVBQ3d1dl93VTJVaFdKSC1wN3pDaGctemxLWkVtUDkxM3BwckpXNlRvbHQwc3BpNW12bXExNl9Zc0VkNzhaWElKbURwLVctdzBBVEZUbFNoRktSU2Ex?oc=5)
+
+2026-12-08 <span class="news-indication-tag">meningococcal disease</span>
+
+<span class="news-basis">Link: “meningococcal disease” → predicted indication “meningococcal infection” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxOb3RFektXdzgtZTBYTnpHN2xoc20xRWlhbk9Lby01a0wtMGF0LXE4dmFXdk5ObkVvUU1mRWgtdEVBQ3d1dl93VTJVaFdKSC1wN3pDaGctemxLWkVtUDkxM3BwckpXNlRvbHQwc3BpNW12bXExNl9Zc0VkNzhaWElKbURwLVctdzBBVEZUbFNoRktSU2Ex?oc=5)
 
 ---
 

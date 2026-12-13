@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Pregabalin?">
-<strong>Pregabalin</strong> currently has <strong>41 news articles</strong>, with 6 predicted indications.
+<strong>Pregabalin</strong> currently has <strong>50 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,37 @@ This page combines the AI-predicted indications for Pregabalin with the latest h
 <p><a href="{{ '/drugs/pregabalin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (41)
+## Related News (50)
+
+### [The crippling migraine bills hitting women hardest - The Daily Telegraph](https://news.google.com/rss/articles/CBMingJBVV95cUxPZUZUMUM4YWc0SXdETFlueExtdDlQd2FJdHVYTGRMRTMtTGpsOEtVQkpkVUN5QTZqa2R1ZHVmZ3Q5eHpaaGQtWUFFejFDY3MzOFVvYVZqOUtYNmd4RTlwTWtyY3pKc0F2bFozYl9idnU5UDJKcFZSUUYyRTJKcU5ZUUNlTFBkVVR3SmVsbTZ0WS1EWHh0cV9WTlRKenZKeUNQOE5BckhHOWtnT2JiZ0xBUjZlMmUwbW13OGs5YUVsX0VKdHNFVDA0VVR2ZmhTSmkydk1fN2NjcEpKLXJHTWplVlFUbFFpRUpTZTc3R0h4WFh2dUNMZGFjbnhnNU1sXzJwMzh4TmxKUl9vMWlZbW1zc2pyRDE0QmxKRDdVMmhB?oc=5)
+
+2026-12-13 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [The Daily Telegraph](https://news.google.com/rss/articles/CBMingJBVV95cUxPZUZUMUM4YWc0SXdETFlueExtdDlQd2FJdHVYTGRMRTMtTGpsOEtVQkpkVUN5QTZqa2R1ZHVmZ3Q5eHpaaGQtWUFFejFDY3MzOFVvYVZqOUtYNmd4RTlwTWtyY3pKc0F2bFozYl9idnU5UDJKcFZSUUYyRTJKcU5ZUUNlTFBkVVR3SmVsbTZ0WS1EWHh0cV9WTlRKenZKeUNQOE5BckhHOWtnT2JiZ0xBUjZlMmUwbW13OGs5YUVsX0VKdHNFVDA0VVR2ZmhTSmkydk1fN2NjcEpKLXJHTWplVlFUbFFpRUpTZTc3R0h4WFh2dUNMZGFjbnhnNU1sXzJwMzh4TmxKUl9vMWlZbW1zc2pyRDE0QmxKRDdVMmhB?oc=5)
+
+---
+
+### [Lundbeck Advances PACAP-Targeting Bocunebart Into Late-Stage Migraine Trials](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTUg5aS1jN25aaGtzdGxtX2ZuSXFSZEJnRmNBWThIT2dEM0ZPSklyVGR5emY3cGlnZlpaS3UtMVl5WjBja0dyUFZadzJIcnU2TkQ1c3BwRGJaaEs3NEh4TWxFaWw3QXo2LXZ0YnJaQk5sZUM4R2pDVFNaYVBHUFJOTVFpbWh1MDJTYVhRemlMVjZDS2l4WWMtWkpXN1BVNWNnR25FaF9jY1VaZw?oc=5)
+
+2026-12-12 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [NeurologyLive](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTUg5aS1jN25aaGtzdGxtX2ZuSXFSZEJnRmNBWThIT2dEM0ZPSklyVGR5emY3cGlnZlpaS3UtMVl5WjBja0dyUFZadzJIcnU2TkQ1c3BwRGJaaEs3NEh4TWxFaWw3QXo2LXZ0YnJaQk5sZUM4R2pDVFNaYVBHUFJOTVFpbWh1MDJTYVhRemlMVjZDS2l4WWMtWkpXN1BVNWNnR25FaF9jY1VaZw?oc=5)
+
+---
+
+### [Self-Guided Migraine App Yields Milder Pain, Higher Quality Of Life, Clinical Trial Finds](https://news.google.com/rss/articles/CBMiZEFVX3lxTE80UlFPRUU2LUlldXZEcUloR3BMNm9sV21jc1kyR1h0QzdkZzFlaFZxc21ieXNmbFVXVG96RXdMelFaNXF4dVNBRF9ad01Lcm9HTDR2cXR4d0YwRmV3YksxeTJndmc?oc=5)
+
+2026-12-12 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [StudyFinds](https://news.google.com/rss/articles/CBMiZEFVX3lxTE80UlFPRUU2LUlldXZEcUloR3BMNm9sV21jc1kyR1h0QzdkZzFlaFZxc21ieXNmbFVXVG96RXdMelFaNXF4dVNBRF9ad01Lcm9HTDR2cXR4d0YwRmV3YksxeTJndmc?oc=5)
+
+---
 
 ### [Game-Based Anxiety Intervention Linked to Fewer Flashforwards in Early Study](https://news.google.com/rss/articles/CBMiowFBVV95cUxOc0VUWmJWMkFZMUdtUFBucV9wbVdxbXdMMjk1cmF1WXJnOS1zTURmN1J0MVQ1eG9yN3h6RVoyR2IxQzZmOVZSWXZxUXNWTWtWOTJRQk8zQXYwa2thYTlUSVdzdXZaUHVTcndPSmppd1IxaU9ZdHV6dWdpRC1fb2ctUWtiZXJXb3d2SzY4d044UmNXbHFsS2hrMUJ1TkhCM21YVGk0?oc=5)
 
@@ -47,6 +77,46 @@ This page combines the AI-predicted indications for Pregabalin with the latest h
 <span class="news-basis">Link: “anxiety” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiowFBVV95cUxOc0VUWmJWMkFZMUdtUFBucV9wbVdxbXdMMjk1cmF1WXJnOS1zTURmN1J0MVQ1eG9yN3h6RVoyR2IxQzZmOVZSWXZxUXNWTWtWOTJRQk8zQXYwa2thYTlUSVdzdXZaUHVTcndPSmppd1IxaU9ZdHV6dWdpRC1fb2ctUWtiZXJXb3d2SzY4d044UmNXbHFsS2hrMUJ1TkhCM21YVGk0?oc=5)
+
+---
+
+### [Migraine does not kill. That is exactly why Europe keeps overlooking it - The Brussels Times](https://news.google.com/rss/articles/CBMirAFBVV95cUxQbVNoQ0RUODFpWF9maEUzT0hia1hOSzFjb1RTaXV3WW5HeXNEakNkSUZfRUFkSERoR1VWUHVYQUlaY0VpOHFEdWI4ajVWUjVMX2xTaXFhdlV0ZjNZYko1UHNXd1BIYl9UOGx3b2VvT2tMMDJaTndpY3E1R0t4Z2t2T3RhMDlrSVpTbmRXMDhCNk1VWWlKSlo2TzgySGlfWGhNSU9GZzFvcGdYQ3Bf?oc=5)
+
+2026-12-11 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [The Brussels Times](https://news.google.com/rss/articles/CBMirAFBVV95cUxQbVNoQ0RUODFpWF9maEUzT0hia1hOSzFjb1RTaXV3WW5HeXNEakNkSUZfRUFkSERoR1VWUHVYQUlaY0VpOHFEdWI4ajVWUjVMX2xTaXFhdlV0ZjNZYko1UHNXd1BIYl9UOGx3b2VvT2tMMDJaTndpY3E1R0t4Z2t2T3RhMDlrSVpTbmRXMDhCNk1VWWlKSlo2TzgySGlfWGhNSU9GZzFvcGdYQ3Bf?oc=5)
+
+---
+
+### [Autonomic Symptoms Fell During CGRP Antibody Treatment for Migraine](https://news.google.com/rss/articles/CBMilwFBVV95cUxQakFvWEtQRHhjdDhTVXJ5ZEdGdjdCbjJZcDZMUGhmM2NLSkRNWGtTeHpyaVh4NmF2d1N3azBTMEhHZFVjT0VBdy1ReFZCY0dGeVc0bkZhaDlyT0N2aWc5a3AzWW1qRDVPVXlmSFRCN0J3eWN1blNRY3cxbEsyb09iSl9YQURrQWxuelNwVjJkSnR4N3otbmVF?oc=5)
+
+2026-12-11 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxQakFvWEtQRHhjdDhTVXJ5ZEdGdjdCbjJZcDZMUGhmM2NLSkRNWGtTeHpyaVh4NmF2d1N3azBTMEhHZFVjT0VBdy1ReFZCY0dGeVc0bkZhaDlyT0N2aWc5a3AzWW1qRDVPVXlmSFRCN0J3eWN1blNRY3cxbEsyb09iSl9YQURrQWxuelNwVjJkSnR4N3otbmVF?oc=5)
+
+---
+
+### [Dr. Egilius Spierings Challenges New Migraine Recommendations: 'Migraine Care Has Already Outgrown These Guidelines' - Cincinnati Enquirer](https://news.google.com/rss/articles/CBMi-wFBVV95cUxQUF9ocnc5SGdrWndfT2p0SF9Ud21Mc1M4d0Y5bHN3LVRFdjZVMVYyRkFCUF9BTl9Pay1Ea253UDFKTDRmQ3cyVDdOd0RGYklMeF93OTRvTlI0SWw3bnZiRWdJTlNqRmRNWDE5bWZNUkVKMHFXbklFaGJWY1dwZHRFODdQWFZhY2tEVWM5a0otZTVVLTRueTVRdjh5Y2ZuRE5CbGhyRDRaVm1YUW1OUnNpMnhoVU56VWd6eTZoT2JPdGdMY1NDTjkyT2J0LUlrb0kwajhiMzliRjdrc1hDTng5LWc3VUJ4dW1kQzF4NWNITE1tY3ZPaUMtNGhEMA?oc=5)
+
+2026-12-11 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Cincinnati Enquirer](https://news.google.com/rss/articles/CBMi-wFBVV95cUxQUF9ocnc5SGdrWndfT2p0SF9Ud21Mc1M4d0Y5bHN3LVRFdjZVMVYyRkFCUF9BTl9Pay1Ea253UDFKTDRmQ3cyVDdOd0RGYklMeF93OTRvTlI0SWw3bnZiRWdJTlNqRmRNWDE5bWZNUkVKMHFXbklFaGJWY1dwZHRFODdQWFZhY2tEVWM5a0otZTVVLTRueTVRdjh5Y2ZuRE5CbGhyRDRaVm1YUW1OUnNpMnhoVU56VWd6eTZoT2JPdGdMY1NDTjkyT2J0LUlrb0kwajhiMzliRjdrc1hDTng5LWc3VUJ4dW1kQzF4NWNITE1tY3ZPaUMtNGhEMA?oc=5)
+
+---
+
+### [Migraine and Smoking Each Raise Premature Stroke Risk, Danish Study Finds, With Highest Risk in Women With Both](https://news.google.com/rss/articles/CBMijgFBVV95cUxOYzY0ZmNfWVd3bE01VE81eXM1WmR0YVU2bl9qT3BaQ2taZjlaNW1jbTlNYk52eU5PWENMX3JnaUZ1OWNVVFg2OUZCVDZRZ2E4WmhWSHotVHFDN2RZaDVFWC1PcnVPT1AxajVFQzAzUjBfZ1VsX3Bkcm1zYUdwRjRKZ3lCS3FHRm9pOGxQdXJn?oc=5)
+
+2026-12-11 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Wisevoter](https://news.google.com/rss/articles/CBMijgFBVV95cUxOYzY0ZmNfWVd3bE01VE81eXM1WmR0YVU2bl9qT3BaQ2taZjlaNW1jbTlNYk52eU5PWENMX3JnaUZ1OWNVVFg2OUZCVDZRZ2E4WmhWSHotVHFDN2RZaDVFWC1PcnVPT1AxajVFQzAzUjBfZ1VsX3Bkcm1zYUdwRjRKZ3lCS3FHRm9pOGxQdXJn?oc=5)
 
 ---
 
@@ -77,6 +147,26 @@ Source: [Medical Daily](https://news.google.com/rss/articles/CBMilAFBVV95cUxNbTB
 <span class="news-basis">Link: “fibromyalgia” → original (approved) indication</span>
 
 Source: [The Fermanagh Herald](https://news.google.com/rss/articles/CBMikwFBVV95cUxOWG9Zam5xMm1pVXJwOXpLU3NsUnRaSTRHV1lwbGg0bXprcERmb242X2t1TXRzRldRY1hDZDZXd3BDa214YzZ1ajdyQ2hIM3piQ09OOFpiS3RhcThzNEM2cWtfZFhNRk5GNUdBNFdhc2FKcG1vY2s2djljQVRqVkdGanB4YnBPc3ctUDdwOWpiTUkzZWc?oc=5)
+
+---
+
+### [Carly Simon says she suffers from ‘depression, anxiety, and apathy’ amid Parkinson’s battle: ‘I couldn’t walk without help’](https://news.google.com/rss/articles/CBMifEFVX3lxTE9jemM0amE1MFY1Q3MydEliSzg1NDNfTXRJWmlTb2M0aTU0MTZpSjYxRW1TRjVvYVhDMzBnSGN6WjEzUE80VXhEa1ZneGpzTnFXaDRfNG8zUXdsd1gyZGFWQVhuVU1ZZnVOVzFMVzJzQklmVWNJeENNY0VhU0U?oc=5)
+
+2026-12-10 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [AOL.com](https://news.google.com/rss/articles/CBMifEFVX3lxTE9jemM0amE1MFY1Q3MydEliSzg1NDNfTXRJWmlTb2M0aTU0MTZpSjYxRW1TRjVvYVhDMzBnSGN6WjEzUE80VXhEa1ZneGpzTnFXaDRfNG8zUXdsd1gyZGFWQVhuVU1ZZnVOVzFMVzJzQklmVWNJeENNY0VhU0U?oc=5)
+
+---
+
+### [Smoking and migraine together raise stroke risk in women](https://news.google.com/rss/articles/CBMiSkFVX3lxTFA2emtma25pam1POVRKQ1dGdlJQMGhTaXJTaGRlMW9WbDJ1MmZXX214cHc2Z0M5eFBSakc2VjRfd2lKUnRNV1d4cERB?oc=5)
+
+2026-12-10 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [سانا](https://news.google.com/rss/articles/CBMiSkFVX3lxTFA2emtma25pam1POVRKQ1dGdlJQMGhTaXJTaGRlMW9WbDJ1MmZXX214cHc2Z0M5eFBSakc2VjRfd2lKUnRNV1d4cERB?oc=5)
 
 ---
 

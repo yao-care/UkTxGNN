@@ -3,9 +3,9 @@ layout: default
 title: "depression News"
 parent: Health News
 nav_exclude: true
-description: "Health news about depression. 11 articles, 3 related drugs."
+description: "Health news about depression. 12 articles, 3 related drugs."
 permalink: /news/depression/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # depression News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about depression?">
-<strong>depression</strong> currently has <strong>11 news articles</strong> and 3 related drugs.
+<strong>depression</strong> currently has <strong>12 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ This page brings together the latest health news about “depression” and list
 </ul>
 </div>
 
-## Related News (11)
+## Related News (12)
+
+### [Carly Simon says she suffers from ‘depression, anxiety, and apathy’ amid Parkinson’s battle: ‘I couldn’t walk without help’](https://news.google.com/rss/articles/CBMifEFVX3lxTE9jemM0amE1MFY1Q3MydEliSzg1NDNfTXRJWmlTb2M0aTU0MTZpSjYxRW1TRjVvYVhDMzBnSGN6WjEzUE80VXhEa1ZneGpzTnFXaDRfNG8zUXdsd1gyZGFWQVhuVU1ZZnVOVzFMVzJzQklmVWNJeENNY0VhU0U?oc=5)
+
+2026-12-10
+
+Source: [AOL.com](https://news.google.com/rss/articles/CBMifEFVX3lxTE9jemM0amE1MFY1Q3MydEliSzg1NDNfTXRJWmlTb2M0aTU0MTZpSjYxRW1TRjVvYVhDMzBnSGN6WjEzUE80VXhEa1ZneGpzTnFXaDRfNG8zUXdsd1gyZGFWQVhuVU1ZZnVOVzFMVzJzQklmVWNJeENNY0VhU0U?oc=5)
+
+---
 
 ### [Depression And Diabetes: A Two-Way Health Crisis - Outlook India](https://news.google.com/rss/articles/CBMingFBVV95cUxOa1M2emVRMzVWVmxROFc4U0hxM1JnNjhiVzh0LWdqX25ybUJQNUR1V0FXSVdRYUcxdmlmYzBnWExwN0lvaUpXSEpZSGJES0FSVWE1LW0ybDJmZDlCUjZoVXJ2V0ktR2Fpb2N6Z3FFQllRUUF5WE9hOXBFZXREU3RZS295U3N1ZVUxVUtTVk92YW04cjJDZVZEcnNWVFBwUQ?oc=5)
 

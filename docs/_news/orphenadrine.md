@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Orphenadrine. 7 predicted indications."
 permalink: /news/orphenadrine/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-13
 ---
 
 # Orphenadrine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about Orphenadrine?">
-<strong>Orphenadrine</strong> currently has <strong>2 news articles</strong>, with 7 predicted indications.
+<strong>Orphenadrine</strong> currently has <strong>3 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ This page combines the AI-predicted indications for Orphenadrine with the latest
 <p><a href="{{ '/drugs/orphenadrine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
 
 ### [Run of late-stage study failures for Otsuka's ulotaront in schizophrenia continues - FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBqM01LVm1PR3NTNGtJdE1CdHYyOFE5Ujc3OUN1MnlDUTd3Vm9qeTRSMjA1VEt5bW8zNFRhOXQ5blZpd292UnVxUGpTY3FqVngtanN3?oc=5)
 
@@ -48,6 +48,16 @@ This page combines the AI-predicted indications for Orphenadrine with the latest
 <span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
 
 Source: [FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBqM01LVm1PR3NTNGtJdE1CdHYyOFE5Ujc3OUN1MnlDUTd3Vm9qeTRSMjA1VEt5bW8zNFRhOXQ5blZpd292UnVxUGpTY3FqVngtanN3?oc=5)
+
+---
+
+### [Agitation, Hallucinations, and Psychosis: What Dementia Caregivers Need to Know - Being Patient](https://news.google.com/rss/articles/CBMihgFBVV95cUxQTHJGOU43NWNURUNOVTJMN2w1WnVndlNNQTlENnhteThRMkZtZk9mcHd0NmVlSkR4MzVjSVdkVHFoYjg2V3R3SUJqcVA4MzlpejNyLTdqczFHRlRaakNTSkFLRExVME9Ca1pFZk1QVFZQeXhEcTdXWDBWaTFQMDBybXRKVG1ZZw?oc=5)
+
+2026-12-10 <span class="news-indication-tag">psychosis</span>
+
+<span class="news-basis">Link: “psychosis” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [Being Patient](https://news.google.com/rss/articles/CBMihgFBVV95cUxQTHJGOU43NWNURUNOVTJMN2w1WnVndlNNQTlENnhteThRMkZtZk9mcHd0NmVlSkR4MzVjSVdkVHFoYjg2V3R3SUJqcVA4MzlpejNyLTdqczFHRlRaakNTSkFLRExVME9Ca1pFZk1QVFZQeXhEcTdXWDBWaTFQMDBybXRKVG1ZZw?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Midodrine. 10 predicted indications."
 permalink: /news/midodrine/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-13
 ---
 
 # Midodrine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about Midodrine?">
-<strong>Midodrine</strong> currently has <strong>4 news articles</strong>, with 10 predicted indications.
+<strong>Midodrine</strong> currently has <strong>9 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Midodrine with the latest he
 <li>variably protease-sensitive prionopathy</li>
 <li>faciodigitogenital syndrome</li>
 <li class="indication-matched">attention deficit-hyperactivity disorder<span class="indication-tag">📰 ADHD</span></li>
-<li>hypotensive disorder</li>
+<li class="indication-matched">hypotensive disorder<span class="indication-tag">📰 low blood pressure</span></li>
 <li>attention deficit hyperactivity disorder, inattentive type</li>
 <li>sinoatrial node disease</li>
 <li>monogenic obesity</li>
@@ -42,7 +42,57 @@ This page combines the AI-predicted indications for Midodrine with the latest he
 <p><a href="{{ '/drugs/midodrine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (9)
+
+### [Elderly woman dizzy with low blood pressure at home, Panama City FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWkdHTHBCTXBUM0hxdlpCY2g3NmNuREswWmxsc0pvd2V0LUx2QWRHZ192OWswUUJMYnhkeHFuRzY5bTdZdUJkRUlxYlBoV09qVW95MGdzWjNzLTJqdG5aR3cwZk82UDBtYU5mSF9ZT3VWRmJwVndqUmNXd0xtMlVFSlhSREhGME1IRl9FYnpOTkMyelVVZEpyX2RkeW5wM09Da2NUaVQzazFCME1mWWlmbTRoSFdUdlhveG5VLVhUZDBHZw?oc=5)
+
+2026-12-12 <span class="news-indication-tag">blood pressure</span> <span class="news-indication-tag">low blood pressure</span>
+
+<span class="news-basis">Link: “low blood pressure” → predicted indication “hypotensive disorder” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWkdHTHBCTXBUM0hxdlpCY2g3NmNuREswWmxsc0pvd2V0LUx2QWRHZ192OWswUUJMYnhkeHFuRzY5bTdZdUJkRUlxYlBoV09qVW95MGdzWjNzLTJqdG5aR3cwZk82UDBtYU5mSF9ZT3VWRmJwVndqUmNXd0xtMlVFSlhSREhGME1IRl9FYnpOTkMyelVVZEpyX2RkeW5wM09Da2NUaVQzazFCME1mWWlmbTRoSFdUdlhveG5VLVhUZDBHZw?oc=5)
+
+---
+
+### [69-year-old male with low blood pressure and dizziness, Antioch CA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxNdFVTMXR3bmU0cm5tdVpTWjBkX2lsQ3Q0RHJBQ0hCbkx6S2M5aXZfWWMzZG1Xc1pBcWhQTXZuMm1mTU5sUFZPX0dPLTZKT3lsQ09yc3hJMVRVNGxMcUJWWFRaN1NCYWw2bk9xYUh2dm1tQXVhRjJjX3VxU21QSWc3RGExMEhkLWc5c1FkdHRhOU5QejJHLUZLSURRS0oycDRSNlFpbzI3ZVhacW1ZTENKbG5hUno2d3l1TnpTalVjWjMtSGJkUlE?oc=5)
+
+2026-12-12 <span class="news-indication-tag">blood pressure</span> <span class="news-indication-tag">low blood pressure</span>
+
+<span class="news-basis">Link: “low blood pressure” → predicted indication “hypotensive disorder” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxNdFVTMXR3bmU0cm5tdVpTWjBkX2lsQ3Q0RHJBQ0hCbkx6S2M5aXZfWWMzZG1Xc1pBcWhQTXZuMm1mTU5sUFZPX0dPLTZKT3lsQ09yc3hJMVRVNGxMcUJWWFRaN1NCYWw2bk9xYUh2dm1tQXVhRjJjX3VxU21QSWc3RGExMEhkLWc5c1FkdHRhOU5QejJHLUZLSURRS0oycDRSNlFpbzI3ZVhacW1ZTENKbG5hUno2d3l1TnpTalVjWjMtSGJkUlE?oc=5) · [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivwFBVV95cUxQNFQxblZIOWc1ZmdkVDBPclRoUUR1cE5iWV9qMHRlQ3JyTEhKUTE1VVUzeDBNeHk2cnRWNjZia1ZRdUF4M2F6SGdTZFFiQThYb1cxelNOdTJybDIzYTduNGJyMFVuNmpTNHRhYWVuNUFNYkFKRXFjZm10WWZOTmZvaGdyOGtjWEZLU3BKT0lnZXRxZi1WOUVHaER0MUFzVVVaUkdrOS0tWVNfcktfbVllZmFoblY5aVFxSGQ4ZFp2OA?oc=5)
+
+---
+
+### [Man with low blood pressure and heart issues at college lobby, Griffin GA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxNdkVMNW0tTHI5OXQtNjlLblVSWFhjZzBJOWN5SEllaDRQWkhMOU1MSVJydnRmTzVDLTZhelE0VC1tQ2YtU2p1OFpGeXZ0Y0JMaG9CU0FuUkM5NFRCVE02X0tVdlJqNWgwV0NLdlFlRUdVVEpwMVdxVjY4d2FlZkFLbjVYc0R6NGlod1plZkY1emRoN015UkxWZTYxMUktR29INUFQOFVEWXlwVmhnb0pZYm5tbU9EamlHdzM0Mm9wd1ZBeGJiMVRxal9n?oc=5)
+
+2026-12-12 <span class="news-indication-tag">blood pressure</span> <span class="news-indication-tag">low blood pressure</span>
+
+<span class="news-basis">Link: “low blood pressure” → predicted indication “hypotensive disorder” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxNdkVMNW0tTHI5OXQtNjlLblVSWFhjZzBJOWN5SEllaDRQWkhMOU1MSVJydnRmTzVDLTZhelE0VC1tQ2YtU2p1OFpGeXZ0Y0JMaG9CU0FuUkM5NFRCVE02X0tVdlJqNWgwV0NLdlFlRUdVVEpwMVdxVjY4d2FlZkFLbjVYc0R6NGlod1plZkY1emRoN015UkxWZTYxMUktR29INUFQOFVEWXlwVmhnb0pZYm5tbU9EamlHdzM0Mm9wd1ZBeGJiMVRxal9n?oc=5)
+
+---
+
+### [Employee with low blood pressure and dizziness at Amazon, Edison NJ - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxPWXgtdU1xZWRsXzd4MFBQakZkWXBuaGRwOXpXZ2R6S21fYXpRLVlFVE5xazB3cnRMdTNBM0pqUEFDTm1ocGpFUUFIY2YwbkVvUHZzMDFfWkZ6Zzg1bGVYdGVMNWJzQXJPMy1wOHZSZmZpcnFSNnJwQ1g4UTdjTldISUtCLUFaLXdPRmU2QzM2XzhyTGJ4bV9oUUlZVng0bjlmOVo1MnF4SWdVT2Z4cFphNTA1Rm8wa0xreGZyOHI1Q2ZqbzRCYk13?oc=5)
+
+2026-12-12 <span class="news-indication-tag">blood pressure</span> <span class="news-indication-tag">low blood pressure</span>
+
+<span class="news-basis">Link: “low blood pressure” → predicted indication “hypotensive disorder” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxPWXgtdU1xZWRsXzd4MFBQakZkWXBuaGRwOXpXZ2R6S21fYXpRLVlFVE5xazB3cnRMdTNBM0pqUEFDTm1ocGpFUUFIY2YwbkVvUHZzMDFfWkZ6Zzg1bGVYdGVMNWJzQXJPMy1wOHZSZmZpcnFSNnJwQ1g4UTdjTldISUtCLUFaLXdPRmU2QzM2XzhyTGJ4bV9oUUlZVng0bjlmOVo1MnF4SWdVT2Z4cFphNTA1Rm8wa0xreGZyOHI1Q2ZqbzRCYk13?oc=5)
+
+---
+
+### [Woman with slow heart rate and low blood pressure at Newburgh, Newburgh NY - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxPYlp6YWdvbXBucW1TcjhIWFBGbWlUc1Q0NWFMRWZSVnBvcmtXZFN6UFFzNUl5S3pDMW04N3g4Tmczbzk1OUhIT1phcHVTVloxTzNMZE9MY1NhR3c5VV96VHRxV1JFU3lUZGg0T2R1LUZnVlhsME5lYWJPU0F0djI1Zlhtb0NDZkw2VFM4akJQTnNFeEZOTjBwNnlDYl9iRGhLbHBYVUZpTmFpWExpWkhOVjB3WG1FTERINm1KcTBVaks1SzFVQ2lmUEFmNA?oc=5)
+
+2026-12-11 <span class="news-indication-tag">blood pressure</span> <span class="news-indication-tag">low blood pressure</span>
+
+<span class="news-basis">Link: “low blood pressure” → predicted indication “hypotensive disorder” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxPYlp6YWdvbXBucW1TcjhIWFBGbWlUc1Q0NWFMRWZSVnBvcmtXZFN6UFFzNUl5S3pDMW04N3g4Tmczbzk1OUhIT1phcHVTVloxTzNMZE9MY1NhR3c5VV96VHRxV1JFU3lUZGg0T2R1LUZnVlhsME5lYWJPU0F0djI1Zlhtb0NDZkw2VFM4akJQTnNFeEZOTjBwNnlDYl9iRGhLbHBYVUZpTmFpWExpWkhOVjB3WG1FTERINm1KcTBVaks1SzFVQ2lmUEFmNA?oc=5)
+
+---
 
 ### [A New Pathway for ADHD Treatment - Psychiatric Times](https://news.google.com/rss/articles/CBMifEFVX3lxTFBwbU1Za2g5YTFfY21ULUZPTWVzeVl2eUV2a0xIN2lmcmdmaTFjaG5DaWhHd2xvMHBrajdfam9PLVAxMzJZSWxNQzFucnhja3ZiQ29pWlVJeWlxQlNjWkE0b0tfeHZ4clQtNlJ0NE1pOVhGU294cWJyb09RLWo?oc=5)
 

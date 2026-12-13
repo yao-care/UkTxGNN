@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Perphenazine?">
-<strong>Perphenazine</strong> currently has <strong>12 news articles</strong>, with 9 predicted indications.
+<strong>Perphenazine</strong> currently has <strong>14 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Perphenazine with the latest
 <p><a href="{{ '/drugs/perphenazine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (12)
+## Related News (14)
 
 ### [Game-Based Anxiety Intervention Linked to Fewer Flashforwards in Early Study](https://news.google.com/rss/articles/CBMiowFBVV95cUxOc0VUWmJWMkFZMUdtUFBucV9wbVdxbXdMMjk1cmF1WXJnOS1zTURmN1J0MVQ1eG9yN3h6RVoyR2IxQzZmOVZSWXZxUXNWTWtWOTJRQk8zQXYwa2thYTlUSVdzdXZaUHVTcndPSmppd1IxaU9ZdHV6dWdpRC1fb2ctUWtiZXJXb3d2SzY4d044UmNXbHFsS2hrMUJ1TkhCM21YVGk0?oc=5)
 
@@ -80,6 +80,26 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPd
 <span class="news-basis">Link: “anxiety” → original (approved) indication</span>
 
 Source: [Medical Daily](https://news.google.com/rss/articles/CBMilAFBVV95cUxNbTBhb3hGUFdUR1RtSEVnamNMQzBsSFdPV2VpZ2NuTmpTTlJ3ZTlGVGU1TjJBak1xSXJXcWRjRFd3LS1UMHF1dFBfTklBZm9qSDllMDVjRGZCVFpDNFNNXzFPOS05d1JNaU9TYnk4R3ptSzRvWDFBTkhtZ0JkQ3JJTUpFNDQwYTNuRDQ4Z0RBR1NiaXl0?oc=5)
+
+---
+
+### [Carly Simon says she suffers from ‘depression, anxiety, and apathy’ amid Parkinson’s battle: ‘I couldn’t walk without help’](https://news.google.com/rss/articles/CBMifEFVX3lxTE9jemM0amE1MFY1Q3MydEliSzg1NDNfTXRJWmlTb2M0aTU0MTZpSjYxRW1TRjVvYVhDMzBnSGN6WjEzUE80VXhEa1ZneGpzTnFXaDRfNG8zUXdsd1gyZGFWQVhuVU1ZZnVOVzFMVzJzQklmVWNJeENNY0VhU0U?oc=5)
+
+2026-12-10 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [AOL.com](https://news.google.com/rss/articles/CBMifEFVX3lxTE9jemM0amE1MFY1Q3MydEliSzg1NDNfTXRJWmlTb2M0aTU0MTZpSjYxRW1TRjVvYVhDMzBnSGN6WjEzUE80VXhEa1ZneGpzTnFXaDRfNG8zUXdsd1gyZGFWQVhuVU1ZZnVOVzFMVzJzQklmVWNJeENNY0VhU0U?oc=5)
+
+---
+
+### [Agitation, Hallucinations, and Psychosis: What Dementia Caregivers Need to Know - Being Patient](https://news.google.com/rss/articles/CBMihgFBVV95cUxQTHJGOU43NWNURUNOVTJMN2w1WnVndlNNQTlENnhteThRMkZtZk9mcHd0NmVlSkR4MzVjSVdkVHFoYjg2V3R3SUJqcVA4MzlpejNyLTdqczFHRlRaakNTSkFLRExVME9Ca1pFZk1QVFZQeXhEcTdXWDBWaTFQMDBybXRKVG1ZZw?oc=5)
+
+2026-12-10 <span class="news-indication-tag">psychosis</span>
+
+<span class="news-basis">Link: “psychosis” → original (approved) indication</span>
+
+Source: [Being Patient](https://news.google.com/rss/articles/CBMihgFBVV95cUxQTHJGOU43NWNURUNOVTJMN2w1WnVndlNNQTlENnhteThRMkZtZk9mcHd0NmVlSkR4MzVjSVdkVHFoYjg2V3R3SUJqcVA4MzlpejNyLTdqczFHRlRaakNTSkFLRExVME9Ca1pFZk1QVFZQeXhEcTdXWDBWaTFQMDBybXRKVG1ZZw?oc=5)
 
 ---
 

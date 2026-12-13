@@ -3,7 +3,7 @@ layout: default
 title: "malaria News"
 parent: Health News
 nav_exclude: true
-description: "Health news about malaria. 18 articles, 1 related drugs."
+description: "Health news about malaria. 24 articles, 1 related drugs."
 permalink: /news/malaria/
 last_modified_at: 2026-12-13
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about malaria?">
-<strong>malaria</strong> currently has <strong>18 news articles</strong> and 1 related drugs.
+<strong>malaria</strong> currently has <strong>24 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,31 @@ This page brings together the latest health news about “malaria” and lists t
 </ul>
 </div>
 
-## Related News (18)
+## Related News (24)
+
+### [Busia Governor lauds Community Health Promoters for reducing malaria cases - Kenya News Agency](https://news.google.com/rss/articles/CBMipgFBVV95cUxOblhOUlZITG1JNGU3a0doSnpERHpULXNmQkVRMWRFS2xoZ041UFVBR2hVOW1WaEwwTkRxN0hxdkFhblU3WldVN19SSFZhUHVDVXdXUnpFWURGbHFIbnBvdElRZTZrakwzbEhvUzFISlR1RzBqTTBwd3owUGRJZjA0VXM3ODJmNTJnT1RpMFo2Si1FU2lnZ0RBMEhubFZSYW1EWGRqc2pR?oc=5)
+
+2026-12-12
+
+Source: [Kenya News Agency](https://news.google.com/rss/articles/CBMipgFBVV95cUxOblhOUlZITG1JNGU3a0doSnpERHpULXNmQkVRMWRFS2xoZ041UFVBR2hVOW1WaEwwTkRxN0hxdkFhblU3WldVN19SSFZhUHVDVXdXUnpFWURGbHFIbnBvdElRZTZrakwzbEhvUzFISlR1RzBqTTBwd3owUGRJZjA0VXM3ODJmNTJnT1RpMFo2Si1FU2lnZ0RBMEhubFZSYW1EWGRqc2pR?oc=5)
+
+---
+
+### [Malaria expert wants more support for women in science - The Courier | Ballarat, VIC](https://news.google.com/rss/articles/CBMioAFBVV95cUxOcU13ZXlES1ZyYnNPdDdFeWNJMDlJUjVacGEyX3lpQVcwcTQtT09aWjhVMU5zYUsyZENSWHg0Yl9zVWdfVS1xNFMzNEdFR3ZfRnBSeDN6WWY3aGZldTVrckZjYWppd0JyUUktUjd2aUc1cDJtMXFhdnZLRGQ4Zl9DTWdoWll5b3JLUjYwVjVWc2ZNVFJabF9wNzR3YWlURWRL?oc=5)
+
+2026-12-12
+
+Source: [The Courier | Ballarat, VIC](https://news.google.com/rss/articles/CBMioAFBVV95cUxOcU13ZXlES1ZyYnNPdDdFeWNJMDlJUjVacGEyX3lpQVcwcTQtT09aWjhVMU5zYUsyZENSWHg0Yl9zVWdfVS1xNFMzNEdFR3ZfRnBSeDN6WWY3aGZldTVrckZjYWppd0JyUUktUjd2aUc1cDJtMXFhdnZLRGQ4Zl9DTWdoWll5b3JLUjYwVjVWc2ZNVFJabF9wNzR3YWlURWRL?oc=5) · [The Northern Daily Leader](https://news.google.com/rss/articles/CBMirAFBVV95cUxOZ3lnQzdWOTJ1S3RRY0h0MzFFd0I2cURVa1VPRFVlXzBuR3V5X0NPN0J0dDJEWVMzc2FSdno0Ynp1V19HXzlmZktRQmZjVkdMaVVjdGZlYkhhb3MyZlhnRGhMN1RvZl9aVHc0c1BNUV8yaUY3MHVMakY0eUhmcXNnV3hyOHBWakxoX2lHcmJ1Z0JKNG9QY2RUVC11Ul9uY0ZUb0VMSUFsM0JZUlI0?oc=5)
+
+---
+
+### [Malaria expert wants more support for women in science](https://news.google.com/rss/articles/CBMijwFBVV95cUxQTGNJOTJSWWlZVjE3cEV5d2c5RzlRLUZYcEZGWHVqckt1T2EwWktSVHlJMS0tYjhjMk9sQlJDajRUZlpIdktWZi1qVENuYUdFTTRJVll0NlZmakRUeV9JYlA2RWNvZXVWdHpRWmEyNjB2c2UyZXpLSGliNGJRdURpTkI0SWczSkp4dmltQ1BuNA?oc=5)
+
+2026-12-12
+
+Source: [aapnews.aap.com.au](https://news.google.com/rss/articles/CBMijwFBVV95cUxQTGNJOTJSWWlZVjE3cEV5d2c5RzlRLUZYcEZGWHVqckt1T2EwWktSVHlJMS0tYjhjMk9sQlJDajRUZlpIdktWZi1qVENuYUdFTTRJVll0NlZmakRUeV9JYlA2RWNvZXVWdHpRWmEyNjB2c2UyZXpLSGliNGJRdURpTkI0SWczSkp4dmltQ1BuNA?oc=5)
+
+---
 
 ### [Non-cerebral Malaria: A Case of Severe Anaemia and Acute Neurological Symptoms in Pregnancy](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdlkzdzk3a0FJb0JyLTJ0b2tDVmpSTU55ZjJyNmFIUlc5anAyVEUzd0xaalg5SjBCR1dJdjJsNzNZX21IMF9SWDdDVDFKVDVJeE45b3F0UUlvZVlOUjFUcW92bEtuaUpBY1lLb1gtTk5MT1dmQjlQZzZ5T0hHVFFESXh5bUVuR2l1a0RxTW5ONVhBdXRLeFRyS2pld2YyNnNwMzhBX0h1a0Q5cnhXMmpsYkJ1RUt1ZTVqUGw2UkdDdHhZQlRhWjhzYg?oc=5)
 
@@ -40,11 +64,35 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdlkzdzk3a0
 
 ---
 
+### [Gavi restores malaria vaccine support and puts US$100m into Congo's Ebola fight](https://news.google.com/rss/articles/CBMicEFVX3lxTE94STZrY2FzSFRRMmVkbFA5cG95eVJnWnZacVduSXZFSlJsUE13Z0s5ZDNKWS1Mb1ppUHhSSlgtUERnQ1R2OW5qMU92VWpYbUhJNEsxVHZLS1EtR3VuNUxKeE9OeGRFOE81dU9GOGZKRGY?oc=5)
+
+2026-12-12
+
+Source: [3News](https://news.google.com/rss/articles/CBMicEFVX3lxTE94STZrY2FzSFRRMmVkbFA5cG95eVJnWnZacVduSXZFSlJsUE13Z0s5ZDNKWS1Mb1ppUHhSSlgtUERnQ1R2OW5qMU92VWpYbUhJNEsxVHZLS1EtR3VuNUxKeE9OeGRFOE81dU9GOGZKRGY?oc=5)
+
+---
+
+### [WHO: Nigeria, others miss 2025 malaria targets as global deaths hit 634,000 - The Guardian Nigeria News](https://news.google.com/rss/articles/CBMinwFBVV95cUxON0hnSlREd3piZWJ0YXpJeUpqcm1aQXc4TDlXdEJyWmJXYklFOGY3Y2o1ZmRpVlRRV2x0N2o3ZXdnVlZhZkJOaHo1OXo3VEJBaHlhSnBMYVZrczdCRE5GTkJIWTMtRG5wZUJiSzVoTDVwOVVCZmNQTks5eVpyNGxrLVNUR0ViVm1xOEpwdTYwSWhMaXBObVBfQmtuN3ZMV2s?oc=5)
+
+2026-12-12
+
+Source: [The Guardian Nigeria News](https://news.google.com/rss/articles/CBMinwFBVV95cUxON0hnSlREd3piZWJ0YXpJeUpqcm1aQXc4TDlXdEJyWmJXYklFOGY3Y2o1ZmRpVlRRV2x0N2o3ZXdnVlZhZkJOaHo1OXo3VEJBaHlhSnBMYVZrczdCRE5GTkJIWTMtRG5wZUJiSzVoTDVwOVVCZmNQTks5eVpyNGxrLVNUR0ViVm1xOEpwdTYwSWhMaXBObVBfQmtuN3ZMV2s?oc=5)
+
+---
+
 ### [One Patient Had Confirmed SFTSV and Falciparum Malaria Co-infection](https://news.google.com/rss/articles/CBMilwFBVV95cUxOLUdQZmpsVUJlYi1iTFNxbHdqYlluMHpjVVJSZFd2ZFhEQ0Fkc1paQ0pVYjhrMHhGSmZ0S18xQzY4OVNGd1VCSVliaEJIeFhTM0tMeHVRazJ2dFJreFdpMmExX1dZcnRtVnQ5TnUzQ2sxVW5CZHdVbkJGaFZvZ0gtWUZqaDBlY3RYZlFqWmhqYXJpeWN3cG1R?oc=5)
 
 2026-12-12
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxOLUdQZmpsVUJlYi1iTFNxbHdqYlluMHpjVVJSZFd2ZFhEQ0Fkc1paQ0pVYjhrMHhGSmZ0S18xQzY4OVNGd1VCSVliaEJIeFhTM0tMeHVRazJ2dFJreFdpMmExX1dZcnRtVnQ5TnUzQ2sxVW5CZHdVbkJGaFZvZ0gtWUZqaDBlY3RYZlFqWmhqYXJpeWN3cG1R?oc=5)
+
+---
+
+### [District-level insecticide susceptibility and resistance intensity of malaria vectors in India.](https://news.google.com/rss/articles/CBMiigFBVV95cUxQUzhnRU40R0d1ZHlZR2d5TE15WVdfelZqaVhieFo2ZWY4eGh2OXVlUl90a0c1OWREVlRpbmQ4WkxsRk43OERfM0JRelFMcjdXV196V21KT2lzOU5CMjZvWGdvOHpiQVA0VWRJMFlEdXZhcnBUMENpU3lzSUZjdU9IRHVRdnBiUEp2U3c?oc=5)
+
+2026-12-12
+
+Source: [PLOS](https://news.google.com/rss/articles/CBMiigFBVV95cUxQUzhnRU40R0d1ZHlZR2d5TE15WVdfelZqaVhieFo2ZWY4eGh2OXVlUl90a0c1OWREVlRpbmQ4WkxsRk43OERfM0JRelFMcjdXV196V21KT2lzOU5CMjZvWGdvOHpiQVA0VWRJMFlEdXZhcnBUMENpU3lzSUZjdU9IRHVRdnBiUEp2U3c?oc=5)
 
 ---
 

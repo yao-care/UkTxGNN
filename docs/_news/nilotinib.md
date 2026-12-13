@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Nilotinib. 1 predicted indications."
 permalink: /news/nilotinib/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-13
 ---
 
 # Nilotinib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Nilotinib?">
-<strong>Nilotinib</strong> currently has <strong>16 news articles</strong>, with 1 predicted indications.
+<strong>Nilotinib</strong> currently has <strong>17 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Nilotinib with the latest he
 <p><a href="{{ '/drugs/nilotinib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (16)
+## Related News (17)
+
+### [UCLA Study Finds Elevated Blood Cancer Rates Near 2015 Aliso Canyon Gas Leak](https://news.google.com/rss/articles/CBMimAFBVV95cUxNQVUtR2l6MnlJUUp4Y3RJRGwxVGpDa1dhai14a2lBLTNncHhlN2p1eW96bE9XN2ZtbUd3QW9reHFUS1RiSjV5T0FvZkU5RzV1cmlCY1pXdm9tSk4yTkRNTXlSRTV5Z29zUW5Kb2U0N0VhRzZFT2h3ODJ2aFl5ZEpfc3BkVVBmUHlQSUw0VzhxaVFiSWxnTmhNaA?oc=5)
+
+2026-12-12 <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
+
+Source: [Wisevoter](https://news.google.com/rss/articles/CBMimAFBVV95cUxNQVUtR2l6MnlJUUp4Y3RJRGwxVGpDa1dhai14a2lBLTNncHhlN2p1eW96bE9XN2ZtbUd3QW9reHFUS1RiSjV5T0FvZkU5RzV1cmlCY1pXdm9tSk4yTkRNTXlSRTV5Z29zUW5Kb2U0N0VhRzZFT2h3ODJ2aFl5ZEpfc3BkVVBmUHlQSUw0VzhxaVFiSWxnTmhNaA?oc=5)
+
+---
 
 ### [Stem cells from Texas umbilical cord to help 12-year-old fight leukaemia - St Helens Star](https://news.google.com/rss/articles/CBMimwFBVV95cUxNejZmY0NYbEk2bDU0REJBbEVyeFZDQ3V6NUhTZXV5UzlianlNSzlEV05hQWNYZjVHbFlqcUFnbFVzbEJncmFETW9PUnpTazdtSGxnSlhPNVJvNHZuWTV0dHd4dGpuaGpaS1ZCckFtVHBpbVFJTC1id25jcF9oWGZQcGQwVWNjYnFRclFJbjJlZzlQUl9fckwzNWI5OA?oc=5)
 
