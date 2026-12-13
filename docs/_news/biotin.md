@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Biotin. 2 predicted indications."
 permalink: /news/biotin/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-13
 ---
 
 # Biotin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about Biotin?">
-<strong>Biotin</strong> currently has <strong>5 news articles</strong>, with 2 predicted indications.
+<strong>Biotin</strong> currently has <strong>8 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,37 @@ This page combines the AI-predicted indications for Biotin with the latest healt
 <p><a href="{{ '/drugs/biotin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (8)
+
+### [Review Finds Early Trial Signals for Ear Stimulation in Dyspepsia and Sleep](https://news.google.com/rss/articles/CBMiogFBVV95cUxORG53LTY3ZVF6U2kxQXB1aWtiZjljRWhrT3RJSWsxVEppMm9tQlhKeVY0OThDTUhPdEJaTmw0a2VkY2t5RVJ3WTFCT2FhQVFHaklieWNmREUtVnFvRU56UDc0eGNLLU1jNEpLTWZvZHlCUFV2aDRqQ1k5RGR6ZWxNZFFKVlI4TlpNekt1NDBma21uM284T2E4V29IZVdwc1RXZGc?oc=5)
+
+2026-12-12 <span class="news-indication-tag">dyspepsia</span>
+
+<span class="news-basis">Link: “dyspepsia” → predicted indication “dyspepsia” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxORG53LTY3ZVF6U2kxQXB1aWtiZjljRWhrT3RJSWsxVEppMm9tQlhKeVY0OThDTUhPdEJaTmw0a2VkY2t5RVJ3WTFCT2FhQVFHaklieWNmREUtVnFvRU56UDc0eGNLLU1jNEpLTWZvZHlCUFV2aDRqQ1k5RGR6ZWxNZFFKVlI4TlpNekt1NDBma21uM284T2E4V29IZVdwc1RXZGc?oc=5)
+
+---
+
+### [Postmeal Stomach Signals Differ Across Scales in Dyspepsia Study](https://news.google.com/rss/articles/CBMikwFBVV95cUxObnVtX2dxRzlIRy1LS01yT2gzNWdvWGlWTGlaTXZLcERwQUo5RFhJd2tKX0lJa3BEVGtQUHRVYVJUU0d2QVlyZ3p5SVdxRnNiSXRMMXJINW9LS0JENjZnbF9LaEJVY1h3eWVJdlZlWkc5U0pneDVZZXM0WWVXUXlxeVhqVmNmeWlUN0laTmxXWkxUYTQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">dyspepsia</span>
+
+<span class="news-basis">Link: “dyspepsia” → predicted indication “dyspepsia” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikwFBVV95cUxObnVtX2dxRzlIRy1LS01yT2gzNWdvWGlWTGlaTXZLcERwQUo5RFhJd2tKX0lJa3BEVGtQUHRVYVJUU0d2QVlyZ3p5SVdxRnNiSXRMMXJINW9LS0JENjZnbF9LaEJVY1h3eWVJdlZlWkc5U0pneDVZZXM0WWVXUXlxeVhqVmNmeWlUN0laTmxXWkxUYTQ?oc=5)
+
+---
+
+### [The Roma V guideline places certain phytotherapy treatments among the first options for functional dyspepsia](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNX01JYWRpd1NGdkdkZTlkM0ZkOGJQSDhKU1JEbGZaTFE0ZDZ1YVFMWWR5N0d0X3JSWU5QT19ob0dseFFPYXlpVWloSTNLcmw2elBwaldHQS1yQUYwT3hwMmRMNDRXeElLYmNoZmYzcFM1TW1aNi1za3NJNHg0Ry16R0ZCeVRzMTF6MlRMc0JYY0NsV3Y5SGR1dWRoU2hlbklJb1huMk5JbHFjcE00dHNyNDlKTjE0QmVQS3YxNDY3Q3lkX1J1NlJJUVZKaDcyb1VObDNYbkYzcFlLTktf0gHiAUFVX3lxTFBCZ1owTEFkY296WXVXcjQzZy15RjNLcVo2ZVZBS2ZYY3YyczgwR2VLalVhZ245UXpDbE1oNy1jWnF4Qzc3V0RVOVNMV1FGcUVrYVBVeklCQmh6aGNMeXVXN1BRWGM0eDFKVXlpY0pyRXZiZldsZGttMWl5UVJOMkIyb3VJTUd6amFmSDZtV2ozLVhXYVFLSE95RWtvN0Q5X2hTSFZ1OFJhZ2Z3R29Pc2NxVEo1VHJSUHpxS3AxNk80QlRTUXJiY203MjQ0cWkyblpaUEFfWUZ6U1o3Rm43RmZIdkE?oc=5)
+
+2026-12-10 <span class="news-indication-tag">dyspepsia</span>
+
+<span class="news-basis">Link: “dyspepsia” → predicted indication “dyspepsia” (L5)</span>
+
+Source: [Demócrata](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNX01JYWRpd1NGdkdkZTlkM0ZkOGJQSDhKU1JEbGZaTFE0ZDZ1YVFMWWR5N0d0X3JSWU5QT19ob0dseFFPYXlpVWloSTNLcmw2elBwaldHQS1yQUYwT3hwMmRMNDRXeElLYmNoZmYzcFM1TW1aNi1za3NJNHg0Ry16R0ZCeVRzMTF6MlRMc0JYY0NsV3Y5SGR1dWRoU2hlbklJb1huMk5JbHFjcE00dHNyNDlKTjE0QmVQS3YxNDY3Q3lkX1J1NlJJUVZKaDcyb1VObDNYbkYzcFlLTktf0gHiAUFVX3lxTFBCZ1owTEFkY296WXVXcjQzZy15RjNLcVo2ZVZBS2ZYY3YyczgwR2VLalVhZ245UXpDbE1oNy1jWnF4Qzc3V0RVOVNMV1FGcUVrYVBVeklCQmh6aGNMeXVXN1BRWGM0eDFKVXlpY0pyRXZiZldsZGttMWl5UVJOMkIyb3VJTUd6amFmSDZtV2ozLVhXYVFLSE95RWtvN0Q5X2hTSFZ1OFJhZ2Z3R29Pc2NxVEo1VHJSUHpxS3AxNk80QlRTUXJiY203MjQ0cWkyblpaUEFfWUZ6U1o3Rm43RmZIdkE?oc=5)
+
+---
 
 ### [K-Celeb Irene Reveals Indigestion Symptoms Linked to Sleep Deprivation and Stress](https://news.google.com/rss/articles/CBMiigFBVV95cUxPNkpSeTgwV0NaWFpwWXczWXRzQ0pFLTJ4ckVfTzNBRDdwZUZHT1N3QUVEN1RLNThFTHRXRTU0ZVE4b0FFNTE4bjU2ZENoVjdiVmdMWGI1dWUyLVY2QjR3d3JXZW1fa1dFUkNfU3Noc3VIR2tjeHBLVktqLXFzRmJsUDFjRnFjRHJmSmc?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Degarelix. 10 predicted indications."
 permalink: /news/degarelix/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Degarelix News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Degarelix?">
-<strong>Degarelix</strong> currently has <strong>19 news articles</strong>, with 10 predicted indications.
+<strong>Degarelix</strong> currently has <strong>21 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Degarelix with the latest he
 <p><a href="{{ '/drugs/degarelix/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (19)
+## Related News (21)
 
 ### [Tours: The Hives announce Sweden shows](https://news.google.com/rss/articles/CBMiggFBVV95cUxPd29fN2Y0LXpPa05LWDF5cVQyNnNJcmVoMmliZk5ISU1aMWxfR0NxTEdYc21oQ2JvdnAzNGNyTWcwb3BTQ1ZhckpDdE1DQ2pGMmJPNjgxdW9GaXFpX091T3dLdnh4ZzE0NGpYcEk1SWFiMXNVeTFnQXhHb1R3Q1Fvc3pB?oc=5)
 
@@ -94,6 +94,16 @@ Source: [Legacy | Obituary](https://news.google.com/rss/articles/CBMinAFBVV95cUx
 
 ---
 
+### [Fragrances in hygiene products may trigger early puberty in children](https://news.google.com/rss/articles/CBMirwFBVV95cUxQdVVFTnNuZUN5UkNkbUdtYXBrSE9YaWlYaDdpd0tzTk9DTVFjOE1YQnlKbHJWUG50YXJTTHc5MzlFM1JuZU1NS2txWHd1cVZubGRIWjVlM1FYMjZFTGYtSGVvVVpWZ1liaDQ1R29OZU16SUg2MGdMRE80Rkl6Tl9KWlp6Z2dYNEZuaDE0dHl3Q25ZalgySzF1eVJTVkVtdG1UYVZtcHhMZGFadm1qeWlr?oc=5)
+
+2026-12-09 <span class="news-indication-tag">early puberty</span>
+
+<span class="news-basis">Link: “early puberty” → predicted indication “centra precocious puberty 1” (L5)</span>
+
+Source: [ForumDaily](https://news.google.com/rss/articles/CBMirwFBVV95cUxQdVVFTnNuZUN5UkNkbUdtYXBrSE9YaWlYaDdpd0tzTk9DTVFjOE1YQnlKbHJWUG50YXJTTHc5MzlFM1JuZU1NS2txWHd1cVZubGRIWjVlM1FYMjZFTGYtSGVvVVpWZ1liaDQ1R29OZU16SUg2MGdMRE80Rkl6Tl9KWlp6Z2dYNEZuaDE0dHl3Q25ZalgySzF1eVJTVkVtdG1UYVZtcHhMZGFadm1qeWlr?oc=5)
+
+---
+
 ### [Brooklyn beekeepers found red honey in their hives in 2010, and tests later traced it to bees collecting syrup from a nearby cherry business - The Times of India](https://news.google.com/rss/articles/CBMitwJBVV95cUxPZ0IyeUV5R0FoNV9uVG1sdzZ0d1hjUHFOcHJRZ2h6bmQ5M04ycURtWThhODVIZU9IMFl2MUFzYWdzZVNuOTB6OExudUZYZks2TFlua3phRWczekFsNzA3NjEzX1ppbmJKOENiQjFyQktTZWF6V3lCMU80TmJ1Q3FKS0NpRWlXVTFaSEg4cjI1Wm5Kdy1TRVpYSmhxSmVjSUVBMlZLRXhpb1hSZFdLcDhIckhoMjNUUWtZbE83NFJTak5nVF9xNXJGajF0S3VpbUNXSmdSRldqNVBNdEVnM1NVSlFDNTczYzlvMmpQZHRyQndZUFBRWmJNZWk3SmUtLXpkNzJVTkZXcHFUUTVJR3lKSlZSZnZILXFPOGY2VWFNOXk0VFp2aHpzeENQWkhjakZkc2ZzRFhPNA?oc=5)
 
 2026-12-09 <span class="news-indication-tag">hives</span>
@@ -104,13 +114,23 @@ Source: [The Times of India](https://news.google.com/rss/articles/CBMitwJBVV95cU
 
 ---
 
-### [Scientists find potential early puberty trigger in cheap fragrances - Daily Mail](https://news.google.com/rss/articles/CBMinwFBVV95cUxPTFpsWHlzZGJ1eURZNG5WY3JkdDBrRHBDMEVVa1d3dTNNN3JVcmswRlpIcGE1dm0yZzhWR0JkNDJvRzdwMUxpMkVhMktRckROTXlNdkxhcjRlRXVmWjNoR3h4N3lKOW5NNTdvdXQ0a1drQU9FOGtlWUNSMlczRG5leWxGaEs4SkRIZXdrdGRKUnlDMGpmcFE2QllVT3h2aGM?oc=5)
+### [Early puberty and breast tissue development among symptoms reported in 23 children after exposure to HRT - Irish Independent](https://news.google.com/rss/articles/CBMi-gFBVV95cUxQVUJsby1kZElGZkdPVEh0SGMxVXowS3FCOFd4SDFCV1RuUVI5SE1xd1NIMDNVSy1BR2ZVZ09aMnc4cmhVSWFPR1kzVVdPWUxFUEVCT1RoOXNIbWU0TGVjZF82aGx2M1Z1SXJ3ZWk1WEVqWS1TTktBdDN1RGFldnJ5a1NEaHVFblRzeUJCY3IydEFzenFpSkNjQ0gtYl9IaFpURzkwcGdXQ1hpU1dpNHN2YjBySUp3Rm9hRUh5djhNYXpVdUFGdnlxTm41d2RLMGtjM3QteXdIUzNsNjFTeEtGb1ZjU0hNM1RhTzduLXNfVTNhaFl0WVBEb3hB?oc=5)
 
-2026-12-08 <span class="news-indication-tag">early puberty</span>
+2026-12-09 <span class="news-indication-tag">early puberty</span>
 
 <span class="news-basis">Link: “early puberty” → predicted indication “centra precocious puberty 1” (L5)</span>
 
-Source: [Daily Mail](https://news.google.com/rss/articles/CBMinwFBVV95cUxPTFpsWHlzZGJ1eURZNG5WY3JkdDBrRHBDMEVVa1d3dTNNN3JVcmswRlpIcGE1dm0yZzhWR0JkNDJvRzdwMUxpMkVhMktRckROTXlNdkxhcjRlRXVmWjNoR3h4N3lKOW5NNTdvdXQ0a1drQU9FOGtlWUNSMlczRG5leWxGaEs4SkRIZXdrdGRKUnlDMGpmcFE2QllVT3h2aGM?oc=5)
+Source: [Irish Independent](https://news.google.com/rss/articles/CBMi-gFBVV95cUxQVUJsby1kZElGZkdPVEh0SGMxVXowS3FCOFd4SDFCV1RuUVI5SE1xd1NIMDNVSy1BR2ZVZ09aMnc4cmhVSWFPR1kzVVdPWUxFUEVCT1RoOXNIbWU0TGVjZF82aGx2M1Z1SXJ3ZWk1WEVqWS1TTktBdDN1RGFldnJ5a1NEaHVFblRzeUJCY3IydEFzenFpSkNjQ0gtYl9IaFpURzkwcGdXQ1hpU1dpNHN2YjBySUp3Rm9hRUh5djhNYXpVdUFGdnlxTm41d2RLMGtjM3QteXdIUzNsNjFTeEtGb1ZjU0hNM1RhTzduLXNfVTNhaFl0WVBEb3hB?oc=5)
+
+---
+
+### [Symptoms of early puberty seen in 23 children in Ireland after suspected HRT exposure - The Irish Times](https://news.google.com/rss/articles/CBMivAFBVV95cUxPWUwwVkxMcEdoSjM2SzJXakhXb1c5RUFEZExVRlltQmZNemNqRnlzWERXWEtYRkx4dERDTm10ckdlNHUxYWRBNGVQOEN6aVk1MnU3SDdETWtLdjNGdVgyRWRrRDV2QzRnVjVLRjFkRHIyRGg1czA2REx0ZkJmeDJTcU9zajYyWnNRaDN5TWYzQjN2YVEwVVhVOTRmVkdfR255d3g1U1dnQlFvQVltUFM3M002b21VUTkwTDgyOQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">early puberty</span>
+
+<span class="news-basis">Link: “early puberty” → predicted indication “centra precocious puberty 1” (L5)</span>
+
+Source: [The Irish Times](https://news.google.com/rss/articles/CBMivAFBVV95cUxPWUwwVkxMcEdoSjM2SzJXakhXb1c5RUFEZExVRlltQmZNemNqRnlzWERXWEtYRkx4dERDTm10ckdlNHUxYWRBNGVQOEN6aVk1MnU3SDdETWtLdjNGdVgyRWRrRDV2QzRnVjVLRjFkRHIyRGg1czA2REx0ZkJmeDJTcU9zajYyWnNRaDN5TWYzQjN2YVEwVVhVOTRmVkdfR255d3g1U1dnQlFvQVltUFM3M002b21VUTkwTDgyOQ?oc=5)
 
 ---
 

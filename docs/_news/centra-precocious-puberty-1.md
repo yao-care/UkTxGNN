@@ -3,9 +3,9 @@ layout: default
 title: "early puberty (centra precocious puberty 1) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about early puberty (centra precocious puberty 1). 6 articles, 3 related drugs."
+description: "Health news about early puberty (centra precocious puberty 1). 8 articles, 3 related drugs."
 permalink: /news/centra-precocious-puberty-1/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-13
 ---
 
 # early puberty (centra precocious puberty 1) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about early puberty (centra precocious puberty 1)?">
-<strong>early puberty (centra precocious puberty 1)</strong> currently has <strong>6 news articles</strong> and 3 related drugs.
+<strong>early puberty (centra precocious puberty 1)</strong> currently has <strong>8 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,13 +32,29 @@ This page brings together the latest health news about “early puberty” and l
 </ul>
 </div>
 
-## Related News (6)
+## Related News (8)
 
-### [Scientists find potential early puberty trigger in cheap fragrances - Daily Mail](https://news.google.com/rss/articles/CBMinwFBVV95cUxPTFpsWHlzZGJ1eURZNG5WY3JkdDBrRHBDMEVVa1d3dTNNN3JVcmswRlpIcGE1dm0yZzhWR0JkNDJvRzdwMUxpMkVhMktRckROTXlNdkxhcjRlRXVmWjNoR3h4N3lKOW5NNTdvdXQ0a1drQU9FOGtlWUNSMlczRG5leWxGaEs4SkRIZXdrdGRKUnlDMGpmcFE2QllVT3h2aGM?oc=5)
+### [Fragrances in hygiene products may trigger early puberty in children](https://news.google.com/rss/articles/CBMirwFBVV95cUxQdVVFTnNuZUN5UkNkbUdtYXBrSE9YaWlYaDdpd0tzTk9DTVFjOE1YQnlKbHJWUG50YXJTTHc5MzlFM1JuZU1NS2txWHd1cVZubGRIWjVlM1FYMjZFTGYtSGVvVVpWZ1liaDQ1R29OZU16SUg2MGdMRE80Rkl6Tl9KWlp6Z2dYNEZuaDE0dHl3Q25ZalgySzF1eVJTVkVtdG1UYVZtcHhMZGFadm1qeWlr?oc=5)
 
-2026-12-08
+2026-12-09
 
-Source: [Daily Mail](https://news.google.com/rss/articles/CBMinwFBVV95cUxPTFpsWHlzZGJ1eURZNG5WY3JkdDBrRHBDMEVVa1d3dTNNN3JVcmswRlpIcGE1dm0yZzhWR0JkNDJvRzdwMUxpMkVhMktRckROTXlNdkxhcjRlRXVmWjNoR3h4N3lKOW5NNTdvdXQ0a1drQU9FOGtlWUNSMlczRG5leWxGaEs4SkRIZXdrdGRKUnlDMGpmcFE2QllVT3h2aGM?oc=5)
+Source: [ForumDaily](https://news.google.com/rss/articles/CBMirwFBVV95cUxQdVVFTnNuZUN5UkNkbUdtYXBrSE9YaWlYaDdpd0tzTk9DTVFjOE1YQnlKbHJWUG50YXJTTHc5MzlFM1JuZU1NS2txWHd1cVZubGRIWjVlM1FYMjZFTGYtSGVvVVpWZ1liaDQ1R29OZU16SUg2MGdMRE80Rkl6Tl9KWlp6Z2dYNEZuaDE0dHl3Q25ZalgySzF1eVJTVkVtdG1UYVZtcHhMZGFadm1qeWlr?oc=5)
+
+---
+
+### [Early puberty and breast tissue development among symptoms reported in 23 children after exposure to HRT - Irish Independent](https://news.google.com/rss/articles/CBMi-gFBVV95cUxQVUJsby1kZElGZkdPVEh0SGMxVXowS3FCOFd4SDFCV1RuUVI5SE1xd1NIMDNVSy1BR2ZVZ09aMnc4cmhVSWFPR1kzVVdPWUxFUEVCT1RoOXNIbWU0TGVjZF82aGx2M1Z1SXJ3ZWk1WEVqWS1TTktBdDN1RGFldnJ5a1NEaHVFblRzeUJCY3IydEFzenFpSkNjQ0gtYl9IaFpURzkwcGdXQ1hpU1dpNHN2YjBySUp3Rm9hRUh5djhNYXpVdUFGdnlxTm41d2RLMGtjM3QteXdIUzNsNjFTeEtGb1ZjU0hNM1RhTzduLXNfVTNhaFl0WVBEb3hB?oc=5)
+
+2026-12-09
+
+Source: [Irish Independent](https://news.google.com/rss/articles/CBMi-gFBVV95cUxQVUJsby1kZElGZkdPVEh0SGMxVXowS3FCOFd4SDFCV1RuUVI5SE1xd1NIMDNVSy1BR2ZVZ09aMnc4cmhVSWFPR1kzVVdPWUxFUEVCT1RoOXNIbWU0TGVjZF82aGx2M1Z1SXJ3ZWk1WEVqWS1TTktBdDN1RGFldnJ5a1NEaHVFblRzeUJCY3IydEFzenFpSkNjQ0gtYl9IaFpURzkwcGdXQ1hpU1dpNHN2YjBySUp3Rm9hRUh5djhNYXpVdUFGdnlxTm41d2RLMGtjM3QteXdIUzNsNjFTeEtGb1ZjU0hNM1RhTzduLXNfVTNhaFl0WVBEb3hB?oc=5)
+
+---
+
+### [Symptoms of early puberty seen in 23 children in Ireland after suspected HRT exposure - The Irish Times](https://news.google.com/rss/articles/CBMivAFBVV95cUxPWUwwVkxMcEdoSjM2SzJXakhXb1c5RUFEZExVRlltQmZNemNqRnlzWERXWEtYRkx4dERDTm10ckdlNHUxYWRBNGVQOEN6aVk1MnU3SDdETWtLdjNGdVgyRWRrRDV2QzRnVjVLRjFkRHIyRGg1czA2REx0ZkJmeDJTcU9zajYyWnNRaDN5TWYzQjN2YVEwVVhVOTRmVkdfR255d3g1U1dnQlFvQVltUFM3M002b21VUTkwTDgyOQ?oc=5)
+
+2026-12-09
+
+Source: [The Irish Times](https://news.google.com/rss/articles/CBMivAFBVV95cUxPWUwwVkxMcEdoSjM2SzJXakhXb1c5RUFEZExVRlltQmZNemNqRnlzWERXWEtYRkx4dERDTm10ckdlNHUxYWRBNGVQOEN6aVk1MnU3SDdETWtLdjNGdVgyRWRrRDV2QzRnVjVLRjFkRHIyRGg1czA2REx0ZkJmeDJTcU9zajYyWnNRaDN5TWYzQjN2YVEwVVhVOTRmVkdfR255d3g1U1dnQlFvQVltUFM3M002b21VUTkwTDgyOQ?oc=5)
 
 ---
 

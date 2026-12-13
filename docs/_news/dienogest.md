@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dienogest. 10 predicted indications."
 permalink: /news/dienogest/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-13
 ---
 
 # Dienogest News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about Dienogest?">
-<strong>Dienogest</strong> currently has <strong>8 news articles</strong>, with 10 predicted indications.
+<strong>Dienogest</strong> currently has <strong>9 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Dienogest with the latest he
 <p><a href="{{ '/drugs/dienogest/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (9)
 
 ### [Forecast and Industry Outlook for the Pediatric Growth Hormone Deficiency Market Through 2030](https://news.google.com/rss/articles/CBMinwFBVV95cUxNdXd5THp6dENXOFkxdEYyWFRFckNtMUNyZDE2N19xZF8wMkJvdTF4Y1dkVkcyZUV1ZFFSNWFybkdXREU4QzdEV01uQ0hseGllNFJiT0lVa0R6aGo4cFB5QUpNcWJFbW42cERWOVVNQm1GTFROUkpGQXAzZkJsa1N4UWRScWJEcEJHYjVBSGNlazFWWG0xdkRqTDFqMVlxeHM?oc=5)
 
@@ -51,6 +51,16 @@ This page combines the AI-predicted indications for Dienogest with the latest he
 <span class="news-basis">Link: “growth hormone deficiency” → predicted indication “isolated growth hormone deficiency” (L5)</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMinwFBVV95cUxNdXd5THp6dENXOFkxdEYyWFRFckNtMUNyZDE2N19xZF8wMkJvdTF4Y1dkVkcyZUV1ZFFSNWFybkdXREU4QzdEV01uQ0hseGllNFJiT0lVa0R6aGo4cFB5QUpNcWJFbW42cERWOVVNQm1GTFROUkpGQXAzZkJsa1N4UWRScWJEcEJHYjVBSGNlazFWWG0xdkRqTDFqMVlxeHM?oc=5)
+
+---
+
+### [Naomi Watts, 58, Says Intimacy Gets Better With Age After Experiencing Early Menopause in Her 30s - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPZWtaRWVoSmtyMjMxY3F6R3ZPSkMzWU9SRTRnaC1LR2RWOWdfTUFHRXROT1lIM1JfcmNieUl1ZjNjeWN0SWlkY0ZjLVNIZnVqQmQxZXNEQ0FPV2ZPbkptQi0zbFhndDZpZDYtem1VTGpmdVljOHlfejR5Qnc2Q21YeUNDR1hsbUhiYzBjUklzbXhBY1ZtRE9TT3M2SHRhVDhNSzVwbWhZaWdSOVVSZW8zdmFOMUR2VWJXV1FNWlVKYmlhY0RrS1EtamZHQTRidzNSbGdoZGQtN2Q0U0JZeXpIRnpvLW16bUl3OGc?oc=5)
+
+2026-12-09 <span class="news-indication-tag">early menopause</span>
+
+<span class="news-basis">Link: “early menopause” → predicted indication “primary ovarian failure” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPZWtaRWVoSmtyMjMxY3F6R3ZPSkMzWU9SRTRnaC1LR2RWOWdfTUFHRXROT1lIM1JfcmNieUl1ZjNjeWN0SWlkY0ZjLVNIZnVqQmQxZXNEQ0FPV2ZPbkptQi0zbFhndDZpZDYtem1VTGpmdVljOHlfejR5Qnc2Q21YeUNDR1hsbUhiYzBjUklzbXhBY1ZtRE9TT3M2SHRhVDhNSzVwbWhZaWdSOVVSZW8zdmFOMUR2VWJXV1FNWlVKYmlhY0RrS1EtamZHQTRidzNSbGdoZGQtN2Q0U0JZeXpIRnpvLW16bUl3OGc?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "eye disease News"
 parent: Health News
 nav_exclude: true
-description: "Health news about eye disease. 7 articles, 2 related drugs."
+description: "Health news about eye disease. 9 articles, 2 related drugs."
 permalink: /news/eye-disease/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # eye disease News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about eye disease?">
-<strong>eye disease</strong> currently has <strong>7 news articles</strong> and 2 related drugs.
+<strong>eye disease</strong> currently has <strong>9 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,13 +31,29 @@ This page brings together the latest health news about “eye disease” and lis
 </ul>
 </div>
 
-## Related News (7)
+## Related News (9)
 
 ### [Q&A: Veterinary ophthalmologist debunks common myths about eye disease and discusses diagnostic tips](https://news.google.com/rss/articles/CBMixgFBVV95cUxQam10MThYdmhhcmMyYXY2NC0teTRlRWppQ0lIQkoyV1J2SXJvdUc3eEItb3Z5bnFGbVFMb2R6bVI2U0pQNkxzSkZCb3haSjcycFVOVmpyT2JKYk0yeGNCV0lRR3ZlZHZFaDdDRXhtd1ZTXzFoSzllOHlzRkRoNEt2QkdHRHFFUEs5NU5GSnZaUHNZSmpIZkQxVnZYQngyNkJKZ20yc0xvUU52eHVRUm1qSmdFVHZtMGJ3SnJQTVZPYXBYU3Q3R1E?oc=5)
 
 2026-12-11
 
 Source: [DVM360](https://news.google.com/rss/articles/CBMixgFBVV95cUxQam10MThYdmhhcmMyYXY2NC0teTRlRWppQ0lIQkoyV1J2SXJvdUc3eEItb3Z5bnFGbVFMb2R6bVI2U0pQNkxzSkZCb3haSjcycFVOVmpyT2JKYk0yeGNCV0lRR3ZlZHZFaDdDRXhtd1ZTXzFoSzllOHlzRkRoNEt2QkdHRHFFUEs5NU5GSnZaUHNZSmpIZkQxVnZYQngyNkJKZ20yc0xvUU52eHVRUm1qSmdFVHZtMGJ3SnJQTVZPYXBYU3Q3R1E?oc=5)
+
+---
+
+### [Thyroid Eye Disease Treatment Market Size, Share & Growth Report, 2027-2036 - SNS Insider](https://news.google.com/rss/articles/CBMigwFBVV95cUxOaWtXOF95VWVYRlRyTEc5WUpCbFFOR0RUYS1HcmwxR01YWW9hTk1lbDBfNXloM20wS0QtTURxSEpJUVc3MXRRaXRvbHpxXzhIeGdIemhVWUQ3c0xKeTVZaHhKempJeDlSQVM4SmE5UUs4YVRRM0ZCZFNXbFVOaGJyMkkzQQ?oc=5)
+
+2026-12-11
+
+Source: [SNS Insider](https://news.google.com/rss/articles/CBMigwFBVV95cUxOaWtXOF95VWVYRlRyTEc5WUpCbFFOR0RUYS1HcmwxR01YWW9hTk1lbDBfNXloM20wS0QtTURxSEpJUVc3MXRRaXRvbHpxXzhIeGdIemhVWUQ3c0xKeTVZaHhKempJeDlSQVM4SmE5UUs4YVRRM0ZCZFNXbFVOaGJyMkkzQQ?oc=5)
+
+---
+
+### [Aldeyra Therapeutics receives FDA information request on dry eye disease drug appeal](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQdkZzLVMxU0gxQ3p1MnluUTlDNnpsTUNYTjMxNVhWdHoxek1jZFFMZXJ6MzlEOVM5YkNnLWo4UGc2aGRLSS1JYnlfZWpna3NHOGFqX3l5R1F4MjFHS0JOel9RV2JRb3ltaDlpYVQ2NlpqbkY2blhXT1psRkdvam5NRU4tMUtic05OeVRtYWZmWVFhWXJOVHNyQVdfT1Z0TjhyNG5ycWNheGhHbGo5OXRHQXZSWXNEa0NBVkxMZ3ZQc3kxZTFnVm5qTVdCcGo5VTFSZ09PQ1A3Yw?oc=5)
+
+2026-12-09
+
+Source: [Investing.com](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQdkZzLVMxU0gxQ3p1MnluUTlDNnpsTUNYTjMxNVhWdHoxek1jZFFMZXJ6MzlEOVM5YkNnLWo4UGc2aGRLSS1JYnlfZWpna3NHOGFqX3l5R1F4MjFHS0JOel9RV2JRb3ltaDlpYVQ2NlpqbkY2blhXT1psRkdvam5NRU4tMUtic05OeVRtYWZmWVFhWXJOVHNyQVdfT1Z0TjhyNG5ycWNheGhHbGo5OXRHQXZSWXNEa0NBVkxMZ3ZQc3kxZTFnVm5qTVdCcGo5VTFSZ09PQ1A3Yw?oc=5)
 
 ---
 

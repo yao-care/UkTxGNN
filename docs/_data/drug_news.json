@@ -20,12 +20,12 @@
     {
       "url": "/news/acarbose/",
       "title": "Acarbose News",
-      "count": 30
+      "count": 31
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "diabetes (diabetes mellitus) News",
-      "count": 30
+      "count": 31
     }
   ],
   "/drugs/acetazolamide/": [
@@ -536,12 +536,12 @@
     {
       "url": "/news/biotin/",
       "title": "Biotin News",
-      "count": 5
+      "count": 8
     },
     {
       "url": "/news/dyspepsia/",
       "title": "indigestion (dyspepsia) News",
-      "count": 3
+      "count": 6
     }
   ],
   "/drugs/bosentan/": [
@@ -565,12 +565,12 @@
     {
       "url": "/news/bromfenac/",
       "title": "Bromfenac News",
-      "count": 8
+      "count": 10
     },
     {
       "url": "/news/eye-disease/",
       "title": "eye disease News",
-      "count": 7
+      "count": 9
     },
     {
       "url": "/news/lagophthalmos/",
@@ -785,12 +785,12 @@
     {
       "url": "/news/cetrorelix/",
       "title": "Cetrorelix News",
-      "count": 6
+      "count": 8
     },
     {
       "url": "/news/centra-precocious-puberty-1/",
       "title": "early puberty (centra precocious puberty 1) News",
-      "count": 6
+      "count": 8
     }
   ],
   "/drugs/chlorambucil/": [
@@ -898,24 +898,24 @@
     {
       "url": "/news/clofazimine/",
       "title": "Clofazimine News",
-      "count": 13
+      "count": 18
     },
     {
       "url": "/news/malaria/",
       "title": "malaria News",
-      "count": 13
+      "count": 18
     }
   ],
   "/drugs/clomipramine/": [
     {
       "url": "/news/clomipramine/",
       "title": "Clomipramine News",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/anxiety-disorder/",
       "title": "anxiety (anxiety disorder) News",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -1069,12 +1069,17 @@
     {
       "url": "/news/colchicine/",
       "title": "Colchicine News",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/gout/",
       "title": "gout News",
       "count": 12
+    },
+    {
+      "url": "/news/plasmodium-falciparum-malaria/",
+      "title": "falciparum malaria (plasmodium falciparum malaria) News",
+      "count": 1
     }
   ],
   "/drugs/cyclizine/": [
@@ -1139,16 +1144,28 @@
     {
       "url": "/news/cysteine/",
       "title": "Cysteine News",
-      "count": 15
+      "count": 19
     },
     {
       "url": "/news/dry-eye-syndrome/",
-      "title": "dry eye (dry eye syndrome) News",
-      "count": 14
+      "title": "dry eyes (dry eye syndrome) News",
+      "count": 18
     },
     {
       "url": "/news/pharyngitis/",
       "title": "sore throat (pharyngitis) News",
+      "count": 1
+    }
+  ],
+  "/drugs/dactinomycin/": [
+    {
+      "url": "/news/dactinomycin/",
+      "title": "Dactinomycin News",
+      "count": 1
+    },
+    {
+      "url": "/news/ewing-sarcoma/",
+      "title": "ewing sarcoma News",
       "count": 1
     }
   ],
@@ -1229,7 +1246,7 @@
     {
       "url": "/news/dasatinib/",
       "title": "Dasatinib News",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/leukaemia/",
@@ -1242,6 +1259,11 @@
       "count": 5
     },
     {
+      "url": "/news/ewing-sarcoma/",
+      "title": "ewing sarcoma News",
+      "count": 1
+    },
+    {
       "url": "/news/liposarcoma/",
       "title": "liposarcoma News",
       "count": 1
@@ -1251,7 +1273,7 @@
     {
       "url": "/news/degarelix/",
       "title": "Degarelix News",
-      "count": 19
+      "count": 21
     },
     {
       "url": "/news/allergic-urticaria/",
@@ -1261,7 +1283,7 @@
     {
       "url": "/news/centra-precocious-puberty-1/",
       "title": "early puberty (centra precocious puberty 1) News",
-      "count": 6
+      "count": 8
     }
   ],
   "/drugs/demeclocycline/": [
@@ -1292,12 +1314,12 @@
     {
       "url": "/news/desogestrel/",
       "title": "Desogestrel News",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/primary-ovarian-failure/",
       "title": "early menopause (primary ovarian failure) News",
-      "count": 5
+      "count": 6
     }
   ],
   "/drugs/dexibuprofen/": [
@@ -1394,12 +1416,12 @@
     {
       "url": "/news/dienogest/",
       "title": "Dienogest News",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/primary-ovarian-failure/",
       "title": "early menopause (primary ovarian failure) News",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/isolated-growth-hormone-deficiency/",
@@ -1702,6 +1724,18 @@
       "count": 1
     }
   ],
+  "/drugs/etoposide/": [
+    {
+      "url": "/news/etoposide/",
+      "title": "Etoposide News",
+      "count": 1
+    },
+    {
+      "url": "/news/ewing-sarcoma/",
+      "title": "ewing sarcoma News",
+      "count": 1
+    }
+  ],
   "/drugs/etoricoxib/": [
     {
       "url": "/news/etoricoxib/",
@@ -1979,6 +2013,18 @@
       "count": 17
     }
   ],
+  "/drugs/formaldehyde/": [
+    {
+      "url": "/news/formaldehyde/",
+      "title": "Formaldehyde News",
+      "count": 2
+    },
+    {
+      "url": "/news/plasmodium-falciparum-malaria/",
+      "title": "falciparum malaria (plasmodium falciparum malaria) News",
+      "count": 1
+    }
+  ],
   "/drugs/fulvestrant/": [
     {
       "url": "/news/fulvestrant/",
@@ -2007,12 +2053,12 @@
     {
       "url": "/news/ganirelix/",
       "title": "Ganirelix News",
-      "count": 6
+      "count": 8
     },
     {
       "url": "/news/centra-precocious-puberty-1/",
       "title": "early puberty (centra precocious puberty 1) News",
-      "count": 6
+      "count": 8
     }
   ],
   "/drugs/gemfibrozil/": [
@@ -2109,12 +2155,12 @@
     {
       "url": "/news/imipramine/",
       "title": "Imipramine News",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/anxiety-disorder/",
       "title": "anxiety (anxiety disorder) News",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -2442,12 +2488,12 @@
     {
       "url": "/news/lormetazepam/",
       "title": "Lormetazepam News",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/anxiety-disorder/",
       "title": "anxiety (anxiety disorder) News",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/anxiety/",
@@ -2844,12 +2890,12 @@
     {
       "url": "/news/nepafenac/",
       "title": "Nepafenac News",
-      "count": 8
+      "count": 10
     },
     {
       "url": "/news/eye-disease/",
       "title": "eye disease News",
-      "count": 7
+      "count": 9
     },
     {
       "url": "/news/lagophthalmos/",
@@ -3105,12 +3151,12 @@
     {
       "url": "/news/oxazepam/",
       "title": "Oxazepam News",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/anxiety-disorder/",
       "title": "anxiety (anxiety disorder) News",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/anxiety/",
@@ -3209,12 +3255,12 @@
     {
       "url": "/news/perphenazine/",
       "title": "Perphenazine News",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/anxiety-disorder/",
       "title": "anxiety (anxiety disorder) News",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/schizophrenia/",
@@ -3231,7 +3277,7 @@
     {
       "url": "/news/phenol/",
       "title": "Phenol News",
-      "count": 49
+      "count": 50
     },
     {
       "url": "/news/eczema/",
@@ -3240,8 +3286,8 @@
     },
     {
       "url": "/news/dry-eye-syndrome/",
-      "title": "dry eye (dry eye syndrome) News",
-      "count": 14
+      "title": "dry eyes (dry eye syndrome) News",
+      "count": 18
     },
     {
       "url": "/news/dermatitis/",
@@ -3297,12 +3343,12 @@
     {
       "url": "/news/pioglitazone/",
       "title": "Pioglitazone News",
-      "count": 30
+      "count": 31
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "diabetes (diabetes mellitus) News",
-      "count": 30
+      "count": 31
     }
   ],
   "/drugs/piperacillin/": [
@@ -3377,12 +3423,12 @@
     {
       "url": "/news/povidone/",
       "title": "Povidone News",
-      "count": 14
+      "count": 18
     },
     {
       "url": "/news/dry-eye-syndrome/",
-      "title": "dry eye (dry eye syndrome) News",
-      "count": 14
+      "title": "dry eyes (dry eye syndrome) News",
+      "count": 18
     }
   ],
   "/drugs/pramipexole/": [
@@ -3457,7 +3503,7 @@
     {
       "url": "/news/pregabalin/",
       "title": "Pregabalin News",
-      "count": 40
+      "count": 41
     },
     {
       "url": "/news/migraine-disorder/",
@@ -3467,7 +3513,7 @@
     {
       "url": "/news/anxiety-disorder/",
       "title": "anxiety (anxiety disorder) News",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/fibromyalgia/",
@@ -3697,12 +3743,12 @@
     {
       "url": "/news/rifabutin/",
       "title": "Rifabutin News",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/endocarditis/",
       "title": "endocarditis News",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/leprosy/",
@@ -3898,7 +3944,7 @@
     {
       "url": "/news/sucralfate/",
       "title": "Sucralfate News",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/peptic-ulcer-disease/",
@@ -3971,12 +4017,17 @@
     {
       "url": "/news/sulthiame/",
       "title": "Sulthiame News",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/anaphylaxis/",
       "title": "anaphylactic shock (anaphylaxis) News",
       "count": 2
+    },
+    {
+      "url": "/news/autonomic-nervous-system-disease/",
+      "title": "dysautonomia (autonomic nervous system disease) News",
+      "count": 1
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
@@ -4414,12 +4465,12 @@
     {
       "url": "/news/vildagliptin/",
       "title": "Vildagliptin News",
-      "count": 30
+      "count": 31
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "diabetes (diabetes mellitus) News",
-      "count": 30
+      "count": 31
     }
   ],
   "/drugs/xylitol/": [

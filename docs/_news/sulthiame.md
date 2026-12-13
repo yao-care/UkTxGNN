@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Sulthiame. 10 predicted indications."
 permalink: /news/sulthiame/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-13
 ---
 
 # Sulthiame News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Sulthiame?">
-<strong>Sulthiame</strong> currently has <strong>3 news articles</strong>, with 10 predicted indications.
+<strong>Sulthiame</strong> currently has <strong>4 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,13 +36,23 @@ This page combines the AI-predicted indications for Sulthiame with the latest he
 <li>familial mitral valve prolapse</li>
 <li>mitral valve prolapse (disease)</li>
 <li>MVP1</li>
-<li>autonomic nervous system disease</li>
+<li class="indication-matched">autonomic nervous system disease<span class="indication-tag">📰 dysautonomia</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/sulthiame/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Norris Lab and Sequencing.com Launch the Largest Genetic Study of hEDS and Dysautonomia to Date, Powered by DNA From Over 10,000 People Living With These Conditions. - Bluefield Daily Telegraph](https://news.google.com/rss/articles/CBMigwJBVV95cUxNTWdTWW5kRUV5cXNsYnVXMnlXOEN1OVUzYS1XMUJLYUNPNmhUN2g1cVpCdldMTHVlSjZLRDRGdHVyZm5qZVJua2tnN1lnbmZsYXhKbEROLXFFVXdRN0lRbHA3NFctcEZFZF9RYkd4ZjlJaWRkdWZ6Uk83SkFLbEtsM0VRQV9ybmxLMllfV0RweWctZ0VJQ2htMW81bHo5ZGR2aE1iakxseWVpUHZSMEJpeUpWYTVIM3VfZlZpNGR5YjdPaTFndWlnVkFrc2IyaWtNd01tUVhUb2thZG5mbHRTZGNhaVJWVm5jbDlTYWhuY0JIcGJuZmQyWVhVSG9kaWxaVm0w?oc=5)
+
+2026-12-10 <span class="news-indication-tag">dysautonomia</span>
+
+<span class="news-basis">Link: “dysautonomia” → predicted indication “autonomic nervous system disease” (L5)</span>
+
+Source: [Bluefield Daily Telegraph](https://news.google.com/rss/articles/CBMigwJBVV95cUxNTWdTWW5kRUV5cXNsYnVXMnlXOEN1OVUzYS1XMUJLYUNPNmhUN2g1cVpCdldMTHVlSjZLRDRGdHVyZm5qZVJua2tnN1lnbmZsYXhKbEROLXFFVXdRN0lRbHA3NFctcEZFZF9RYkd4ZjlJaWRkdWZ6Uk83SkFLbEtsM0VRQV9ybmxLMllfV0RweWctZ0VJQ2htMW81bHo5ZGR2aE1iakxseWVpUHZSMEJpeUpWYTVIM3VfZlZpNGR5YjdPaTFndWlnVkFrc2IyaWtNd01tUVhUb2thZG5mbHRTZGNhaVJWVm5jbDlTYWhuY0JIcGJuZmQyWVhVSG9kaWxaVm0w?oc=5) · [Business Wire](https://news.google.com/rss/articles/CBMiwgJBVV95cUxPYmhpV2FUM01kYzF2T2ptX0xnZmdFaWpET0dTQzhvRU5LV1NTRzJQOVRHNVJENzlVYllwMmNDYzJBVEhraW51bE1XdXhGY3hHb0F3VzNJUUcxSDNZQkNDV29NelZPZFliS3FadDRmMTZfZVFMOEFJSmZ1X1ZldlZpSjBWYi1iVkp3R2F0MkNwRzU2cTJpaVlaRE16dFMzRFFidUlJTlV6NEloaHZRc1doUTlfc3BsRXRTaUhRdTRFbG5HZjlQLVNIdFNCM1lJSUxFOUVJSHdhTFJ3N05mN0RwRXRVWm1fN3M4b01NWklLbEJUZTM3cGxlQTVVUU0zSlI4SDVobnZDVWJUajRsRkU4NFFSR01PbGxwTVhGWGo2TzVNSE1LQS1va3ZhZjlKUVNkOGRONGo1dTVFX1RjdFNrWm1R?oc=5)
+
+---
 
 ### [Allergy Drug Pipeline 2026: Top 5 FDA, Clinical Trial Updates in Anaphylaxis, HAE](https://news.google.com/rss/articles/CBMijwFBVV95cUxQMkJYRDJuVjhLaGQ0aFpUMkNKVHBfUHFvYmF0UkN3QUkwTkFvSm1BSXlwWC1YZndpZm9EWU9mT0h6UjFPa1g4eUJhaGRobHJ4bFR4MDdvLS1HT2hBNEhXRTNfWHR3ZVNTSEcxVktSYjZBWV8yRkliOVJuU2NfMTF2WmlrVHU5VVoyaXVuSDJWcw?oc=5)
 

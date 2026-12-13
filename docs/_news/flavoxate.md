@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Flavoxate. 8 predicted indications."
 permalink: /news/flavoxate/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-13
 ---
 
 # Flavoxate News
@@ -72,16 +72,6 @@ Source: [Судово-юридична газета](https://news.google.com/rss
 
 ---
 
-### [Glenmark Launches Sucralfate Oral Suspension In US To Treat Duodenal Ulcer - Outlook India](https://news.google.com/rss/articles/CBMisgFBVV95cUxPYUNCMHFYTERFeFBFVHBnZFVlQ0tWUDdwNlhBQVZkc1Z3NThVLWJfWi12aTlvRXl3S3FpYzg2ZUFlTlJXaktjcEd4WUFHNjNNZDBWWDJmZEVvbmJFaEc0emgtNGVXNWNYVkQtZUJOZzZ4bzY0em0tYklWbkhsZDBfdENEaGZKOHMtZ2RDdGFDamtvc0thWFRoTWh4cXgtRVcxRUwxc1ZoX19tcGtTaEFTcHR30gG_AUFVX3lxTFB3UU1uem9aMzBJVkRKRElDc2RaUVZFLXFLV2dGQ21sbjNLM3U5Z2RhRWFqemJYVjFsc3NHYjBDOGhjTUF0elc3RktKQ0N1LTNQQWhUY19rb0ptbzJoc29DWnVVR1Z2d251VGtqZEd1dWxLbmlZWm5aN0t3S0RleWdPUFBDSmtmSTZtaUdwSEVDakZnSTExbDRZVkl6cW1tYUNNek9LT19OdjNjcFZ5blpObldNZlJrdTlrWmIzR0Qw?oc=5)
-
-2026-12-07 <span class="news-drug-tag">Sucralfate</span> <span class="news-indication-tag">ulcer</span>
-
-<span class="news-basis">Link: “ulcer” → predicted indication “peptic ulcer disease” (L5)</span>
-
-Source: [Outlook India](https://news.google.com/rss/articles/CBMisgFBVV95cUxPYUNCMHFYTERFeFBFVHBnZFVlQ0tWUDdwNlhBQVZkc1Z3NThVLWJfWi12aTlvRXl3S3FpYzg2ZUFlTlJXaktjcEd4WUFHNjNNZDBWWDJmZEVvbmJFaEc0emgtNGVXNWNYVkQtZUJOZzZ4bzY0em0tYklWbkhsZDBfdENEaGZKOHMtZ2RDdGFDamtvc0thWFRoTWh4cXgtRVcxRUwxc1ZoX19tcGtTaEFTcHR30gG_AUFVX3lxTFB3UU1uem9aMzBJVkRKRElDc2RaUVZFLXFLV2dGQ21sbjNLM3U5Z2RhRWFqemJYVjFsc3NHYjBDOGhjTUF0elc3RktKQ0N1LTNQQWhUY19rb0ptbzJoc29DWnVVR1Z2d251VGtqZEd1dWxLbmlZWm5aN0t3S0RleWdPUFBDSmtmSTZtaUdwSEVDakZnSTExbDRZVkl6cW1tYUNNek9LT19OdjNjcFZ5blpObldNZlJrdTlrWmIzR0Qw?oc=5)
-
----
-
 ### [Conceptual analysis proposes three epistemological shifts from peptic ulcer cohort model](https://news.google.com/rss/articles/CBMiswFBVV95cUxNUmZZNmZqSHJRV2hpSElYN2QzLW5KNW9jMlRfNEVvcjhIVU02aHNkbU9CczROZ01CSTBheV9FNGhLWjVjd0tvR3d6emVpSFBEdHpzT25HMmhMVDRmRjZqdUdpOGl0MmdsR1p1SkV5NjgwVWhhdWMzNXhLVGpFb3JBZlFYcWloMC14R25HQWR4TndlMjN3NUdZYnlXTWFSMzFzSmltNnU4T3FKb3lKXzBHUHZKUQ?oc=5)
 
 2026-12-07 <span class="news-indication-tag">ulcer</span>
@@ -99,6 +89,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiswFBVV95cUxNU
 <span class="news-basis">Link: “ulcer” → predicted indication “peptic ulcer disease” (L5)</span>
 
 Source: [Voice of Healthcare](https://news.google.com/rss/articles/CBMingFBVV95cUxPZEJMU2FsMEswNHpvekxVY0VUMzFtUG5sMmlBVE1iaXBETlV2QjdwcFZEOHdqS0lmRGtVdEc2MGtuaXhleE1JQ0VPTC1RUS0yNFdZWFN2VGdvb25jXzc4dFNLdUNWeDF1RGgwQzlNUHZydk1ZOUhMeGp0aXBLTzBLQXFDcHo5SVR1eXBRMlFvb0tEaEdrbVVRcVpVUWZNQQ?oc=5)
+
+---
+
+### [Glenmark Launches Sucralfate Oral Suspension In US To Treat Duodenal Ulcer - Outlook India](https://news.google.com/rss/articles/CBMisgFBVV95cUxPYUNCMHFYTERFeFBFVHBnZFVlQ0tWUDdwNlhBQVZkc1Z3NThVLWJfWi12aTlvRXl3S3FpYzg2ZUFlTlJXaktjcEd4WUFHNjNNZDBWWDJmZEVvbmJFaEc0emgtNGVXNWNYVkQtZUJOZzZ4bzY0em0tYklWbkhsZDBfdENEaGZKOHMtZ2RDdGFDamtvc0thWFRoTWh4cXgtRVcxRUwxc1ZoX19tcGtTaEFTcHR30gG_AUFVX3lxTFB3UU1uem9aMzBJVkRKRElDc2RaUVZFLXFLV2dGQ21sbjNLM3U5Z2RhRWFqemJYVjFsc3NHYjBDOGhjTUF0elc3RktKQ0N1LTNQQWhUY19rb0ptbzJoc29DWnVVR1Z2d251VGtqZEd1dWxLbmlZWm5aN0t3S0RleWdPUFBDSmtmSTZtaUdwSEVDakZnSTExbDRZVkl6cW1tYUNNek9LT19OdjNjcFZ5blpObldNZlJrdTlrWmIzR0Qw?oc=5)
+
+2026-12-07 <span class="news-drug-tag">Sucralfate</span> <span class="news-indication-tag">ulcer</span>
+
+<span class="news-basis">Link: “ulcer” → predicted indication “peptic ulcer disease” (L5)</span>
+
+Source: [Outlook India](https://news.google.com/rss/articles/CBMisgFBVV95cUxPYUNCMHFYTERFeFBFVHBnZFVlQ0tWUDdwNlhBQVZkc1Z3NThVLWJfWi12aTlvRXl3S3FpYzg2ZUFlTlJXaktjcEd4WUFHNjNNZDBWWDJmZEVvbmJFaEc0emgtNGVXNWNYVkQtZUJOZzZ4bzY0em0tYklWbkhsZDBfdENEaGZKOHMtZ2RDdGFDamtvc0thWFRoTWh4cXgtRVcxRUwxc1ZoX19tcGtTaEFTcHR30gG_AUFVX3lxTFB3UU1uem9aMzBJVkRKRElDc2RaUVZFLXFLV2dGQ21sbjNLM3U5Z2RhRWFqemJYVjFsc3NHYjBDOGhjTUF0elc3RktKQ0N1LTNQQWhUY19rb0ptbzJoc29DWnVVR1Z2d251VGtqZEd1dWxLbmlZWm5aN0t3S0RleWdPUFBDSmtmSTZtaUdwSEVDakZnSTExbDRZVkl6cW1tYUNNek9LT19OdjNjcFZ5blpObldNZlJrdTlrWmIzR0Qw?oc=5) · [BusinessLine](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNRzY5R3RBTEJ0ZWRJSFE5UDFzeVd0VjMzeFE3c3djTmswTllqNHN4TzRCdUpJbXhYWFpoc0hoZjNLRWdBRnIxSTZ6YUV2TW1Vb1pvWE9Ub1ZiRzJ3Q2pXbUxKRXlzM3dVQjR5SVdTNXBvSXhRNlFkNHpzS3M0eFNtZjlQa0NGcGpPWW40ellTaVRyUDZhMXllMUlYNHJPMXRCVzhtYjRrOWg0NDJtS0hBS1BxTTY1QXFLUWQzMjFrM1VPUDEzQ1VvbEdZWjE0LVk4cTZxNlFTMNIB3gFBVV95cUxQSk1rZHlxa1FzZVZCZGl3clo0YURnYS1zSmF2cy1sNjlFWk1Dbms0SWJOM3F1R2dUT3JheEJoLXJnYjBYMFM0bGZkcHdNUHVZT01HZnJPaU90WkhrSXc4VnRYUEdYY2xXWHRtY0RJVmwwU2lfMDJUOWtTWk8yal9LanpsVWtCLTJlTDdZTWU0RUsydXlMeXlZNDRPRlc2b3pDYjdSZFB5QTBFYkNlVTlhd0lEcDZkRFlkTk82alVzcDZ5blpkdVlaRlNsZGVsdzR4WFZWXzhkdHpDeUc2UGc?oc=5)
 
 ---
 

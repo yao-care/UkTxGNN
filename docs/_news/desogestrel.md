@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Desogestrel. 10 predicted indications."
 permalink: /news/desogestrel/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-13
 ---
 
 # Desogestrel News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about Desogestrel?">
-<strong>Desogestrel</strong> currently has <strong>5 news articles</strong>, with 10 predicted indications.
+<strong>Desogestrel</strong> currently has <strong>6 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Desogestrel with the latest 
 <p><a href="{{ '/drugs/desogestrel/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [Naomi Watts, 58, Says Intimacy Gets Better With Age After Experiencing Early Menopause in Her 30s - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPZWtaRWVoSmtyMjMxY3F6R3ZPSkMzWU9SRTRnaC1LR2RWOWdfTUFHRXROT1lIM1JfcmNieUl1ZjNjeWN0SWlkY0ZjLVNIZnVqQmQxZXNEQ0FPV2ZPbkptQi0zbFhndDZpZDYtem1VTGpmdVljOHlfejR5Qnc2Q21YeUNDR1hsbUhiYzBjUklzbXhBY1ZtRE9TT3M2SHRhVDhNSzVwbWhZaWdSOVVSZW8zdmFOMUR2VWJXV1FNWlVKYmlhY0RrS1EtamZHQTRidzNSbGdoZGQtN2Q0U0JZeXpIRnpvLW16bUl3OGc?oc=5)
+
+2026-12-09 <span class="news-indication-tag">early menopause</span>
+
+<span class="news-basis">Link: “early menopause” → predicted indication “primary ovarian failure” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPZWtaRWVoSmtyMjMxY3F6R3ZPSkMzWU9SRTRnaC1LR2RWOWdfTUFHRXROT1lIM1JfcmNieUl1ZjNjeWN0SWlkY0ZjLVNIZnVqQmQxZXNEQ0FPV2ZPbkptQi0zbFhndDZpZDYtem1VTGpmdVljOHlfejR5Qnc2Q21YeUNDR1hsbUhiYzBjUklzbXhBY1ZtRE9TT3M2SHRhVDhNSzVwbWhZaWdSOVVSZW8zdmFOMUR2VWJXV1FNWlVKYmlhY0RrS1EtamZHQTRidzNSbGdoZGQtN2Q0U0JZeXpIRnpvLW16bUl3OGc?oc=5)
+
+---
 
 ### [Early menopause symptoms may show up before cycle changes appear](https://news.google.com/rss/articles/CBMisgFBVV95cUxPYkU4dHNnU0hDYWFQekQ5OGdEV2FLUDMxN2tsU3hpY2t0aDE4Z1Q5WWV2amZXeXNqYW9iLWZaN0ViWFZYLUw2VGJxUmJnNVl5bFktQWpsSUQ0amdzak8xcDFSYkE3YWNVQndobG80ZVJBRzNKMElGWW9yUExHTy1fN0YtMFdlUVI0TVFNYTB1S1B6N2dPMDJJbnBTTGRQTm1OUl9RMkxyWVBqd2syejZkWmR3?oc=5)
 

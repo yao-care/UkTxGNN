@@ -3,9 +3,9 @@ layout: default
 title: "early menopause (primary ovarian failure) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about early menopause (primary ovarian failure). 5 articles, 2 related drugs."
+description: "Health news about early menopause (primary ovarian failure). 6 articles, 2 related drugs."
 permalink: /news/primary-ovarian-failure/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-13
 ---
 
 # early menopause (primary ovarian failure) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about early menopause (primary ovarian failure)?">
-<strong>early menopause (primary ovarian failure)</strong> currently has <strong>5 news articles</strong> and 2 related drugs.
+<strong>early menopause (primary ovarian failure)</strong> currently has <strong>6 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “early menopause” and
 </ul>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [Naomi Watts, 58, Says Intimacy Gets Better With Age After Experiencing Early Menopause in Her 30s - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPZWtaRWVoSmtyMjMxY3F6R3ZPSkMzWU9SRTRnaC1LR2RWOWdfTUFHRXROT1lIM1JfcmNieUl1ZjNjeWN0SWlkY0ZjLVNIZnVqQmQxZXNEQ0FPV2ZPbkptQi0zbFhndDZpZDYtem1VTGpmdVljOHlfejR5Qnc2Q21YeUNDR1hsbUhiYzBjUklzbXhBY1ZtRE9TT3M2SHRhVDhNSzVwbWhZaWdSOVVSZW8zdmFOMUR2VWJXV1FNWlVKYmlhY0RrS1EtamZHQTRidzNSbGdoZGQtN2Q0U0JZeXpIRnpvLW16bUl3OGc?oc=5)
+
+2026-12-09
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPZWtaRWVoSmtyMjMxY3F6R3ZPSkMzWU9SRTRnaC1LR2RWOWdfTUFHRXROT1lIM1JfcmNieUl1ZjNjeWN0SWlkY0ZjLVNIZnVqQmQxZXNEQ0FPV2ZPbkptQi0zbFhndDZpZDYtem1VTGpmdVljOHlfejR5Qnc2Q21YeUNDR1hsbUhiYzBjUklzbXhBY1ZtRE9TT3M2SHRhVDhNSzVwbWhZaWdSOVVSZW8zdmFOMUR2VWJXV1FNWlVKYmlhY0RrS1EtamZHQTRidzNSbGdoZGQtN2Q0U0JZeXpIRnpvLW16bUl3OGc?oc=5)
+
+---
 
 ### [Early menopause symptoms may show up before cycle changes appear](https://news.google.com/rss/articles/CBMisgFBVV95cUxPYkU4dHNnU0hDYWFQekQ5OGdEV2FLUDMxN2tsU3hpY2t0aDE4Z1Q5WWV2amZXeXNqYW9iLWZaN0ViWFZYLUw2VGJxUmJnNVl5bFktQWpsSUQ0amdzak8xcDFSYkE3YWNVQndobG80ZVJBRzNKMElGWW9yUExHTy1fN0YtMFdlUVI0TVFNYTB1S1B6N2dPMDJJbnBTTGRQTm1OUl9RMkxyWVBqd2syejZkWmR3?oc=5)
 

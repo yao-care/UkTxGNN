@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Bromfenac. 10 predicted indications."
 permalink: /news/bromfenac/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Bromfenac News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Bromfenac?">
-<strong>Bromfenac</strong> currently has <strong>8 news articles</strong>, with 10 predicted indications.
+<strong>Bromfenac</strong> currently has <strong>10 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Bromfenac with the latest he
 <p><a href="{{ '/drugs/bromfenac/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (10)
 
 ### [Q&A: Veterinary ophthalmologist debunks common myths about eye disease and discusses diagnostic tips](https://news.google.com/rss/articles/CBMixgFBVV95cUxQam10MThYdmhhcmMyYXY2NC0teTRlRWppQ0lIQkoyV1J2SXJvdUc3eEItb3Z5bnFGbVFMb2R6bVI2U0pQNkxzSkZCb3haSjcycFVOVmpyT2JKYk0yeGNCV0lRR3ZlZHZFaDdDRXhtd1ZTXzFoSzllOHlzRkRoNEt2QkdHRHFFUEs5NU5GSnZaUHNZSmpIZkQxVnZYQngyNkJKZ20yc0xvUU52eHVRUm1qSmdFVHZtMGJ3SnJQTVZPYXBYU3Q3R1E?oc=5)
 
@@ -51,6 +51,26 @@ This page combines the AI-predicted indications for Bromfenac with the latest he
 <span class="news-basis">Link: “eye disease” → predicted indication “eye disease” (L1)</span>
 
 Source: [DVM360](https://news.google.com/rss/articles/CBMixgFBVV95cUxQam10MThYdmhhcmMyYXY2NC0teTRlRWppQ0lIQkoyV1J2SXJvdUc3eEItb3Z5bnFGbVFMb2R6bVI2U0pQNkxzSkZCb3haSjcycFVOVmpyT2JKYk0yeGNCV0lRR3ZlZHZFaDdDRXhtd1ZTXzFoSzllOHlzRkRoNEt2QkdHRHFFUEs5NU5GSnZaUHNZSmpIZkQxVnZYQngyNkJKZ20yc0xvUU52eHVRUm1qSmdFVHZtMGJ3SnJQTVZPYXBYU3Q3R1E?oc=5)
+
+---
+
+### [Thyroid Eye Disease Treatment Market Size, Share & Growth Report, 2027-2036 - SNS Insider](https://news.google.com/rss/articles/CBMigwFBVV95cUxOaWtXOF95VWVYRlRyTEc5WUpCbFFOR0RUYS1HcmwxR01YWW9hTk1lbDBfNXloM20wS0QtTURxSEpJUVc3MXRRaXRvbHpxXzhIeGdIemhVWUQ3c0xKeTVZaHhKempJeDlSQVM4SmE5UUs4YVRRM0ZCZFNXbFVOaGJyMkkzQQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">eye disease</span>
+
+<span class="news-basis">Link: “eye disease” → predicted indication “eye disease” (L1)</span>
+
+Source: [SNS Insider](https://news.google.com/rss/articles/CBMigwFBVV95cUxOaWtXOF95VWVYRlRyTEc5WUpCbFFOR0RUYS1HcmwxR01YWW9hTk1lbDBfNXloM20wS0QtTURxSEpJUVc3MXRRaXRvbHpxXzhIeGdIemhVWUQ3c0xKeTVZaHhKempJeDlSQVM4SmE5UUs4YVRRM0ZCZFNXbFVOaGJyMkkzQQ?oc=5)
+
+---
+
+### [Aldeyra Therapeutics receives FDA information request on dry eye disease drug appeal](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQdkZzLVMxU0gxQ3p1MnluUTlDNnpsTUNYTjMxNVhWdHoxek1jZFFMZXJ6MzlEOVM5YkNnLWo4UGc2aGRLSS1JYnlfZWpna3NHOGFqX3l5R1F4MjFHS0JOel9RV2JRb3ltaDlpYVQ2NlpqbkY2blhXT1psRkdvam5NRU4tMUtic05OeVRtYWZmWVFhWXJOVHNyQVdfT1Z0TjhyNG5ycWNheGhHbGo5OXRHQXZSWXNEa0NBVkxMZ3ZQc3kxZTFnVm5qTVdCcGo5VTFSZ09PQ1A3Yw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">eye disease</span> <span class="news-indication-tag">dry eye</span>
+
+<span class="news-basis">Link: “eye disease” → predicted indication “eye disease” (L1)</span>
+
+Source: [Investing.com](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQdkZzLVMxU0gxQ3p1MnluUTlDNnpsTUNYTjMxNVhWdHoxek1jZFFMZXJ6MzlEOVM5YkNnLWo4UGc2aGRLSS1JYnlfZWpna3NHOGFqX3l5R1F4MjFHS0JOel9RV2JRb3ltaDlpYVQ2NlpqbkY2blhXT1psRkdvam5NRU4tMUtic05OeVRtYWZmWVFhWXJOVHNyQVdfT1Z0TjhyNG5ycWNheGhHbGo5OXRHQXZSWXNEa0NBVkxMZ3ZQc3kxZTFnVm5qTVdCcGo5VTFSZ09PQ1A3Yw?oc=5)
 
 ---
 
