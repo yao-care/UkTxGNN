@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Yohimbine?">
-<strong>Yohimbine</strong> currently has <strong>32 news articles</strong>, with 9 predicted indications.
+<strong>Yohimbine</strong> currently has <strong>34 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,13 +35,13 @@ This page combines the AI-predicted indications for Yohimbine with the latest he
 <li>headache disorder</li>
 <li>transient ischemic attack (disease)</li>
 <li class="indication-matched">common cold<span class="indication-tag">📰 common cold</span></li>
-<li>open-angle glaucoma</li>
+<li class="indication-matched">open-angle glaucoma<span class="indication-tag">📰 open-angle glaucoma</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/yohimbine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (32)
+## Related News (34)
 
 ### [The crippling migraine bills hitting women hardest - The Daily Telegraph](https://news.google.com/rss/articles/CBMingJBVV95cUxPZUZUMUM4YWc0SXdETFlueExtdDlQd2FJdHVYTGRMRTMtTGpsOEtVQkpkVUN5QTZqa2R1ZHVmZ3Q5eHpaaGQtWUFFejFDY3MzOFVvYVZqOUtYNmd4RTlwTWtyY3pKc0F2bFozYl9idnU5UDJKcFZSUUYyRTJKcU5ZUUNlTFBkVVR3SmVsbTZ0WS1EWHh0cV9WTlRKenZKeUNQOE5BckhHOWtnT2JiZ0xBUjZlMmUwbW13OGs5YUVsX0VKdHNFVDA0VVR2ZmhTSmkydk1fN2NjcEpKLXJHTWplVlFUbFFpRUpTZTc3R0h4WFh2dUNMZGFjbnhnNU1sXzJwMzh4TmxKUl9vMWlZbW1zc2pyRDE0QmxKRDdVMmhB?oc=5)
 
@@ -133,6 +133,16 @@ Source: [ABC Columbia](https://news.google.com/rss/articles/CBMigwFBVV95cUxPYmJi
 
 ---
 
+### [ViaLase reports 5-year data on incision-free FLIGHT procedure for open-angle glaucoma - Ophthalmology Times](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTTNDclZJMUxqUkxWSjczRndiOVBOci1kazUwb29BUGJpUmlnTFA5TVBjSFN2N1F3cTZoM0xyN3FmWWZKVTRYREdneVA4bVRxSGt1TmNVc3ZsSHgwUG9CdjB1VUl1ak4zbFM2UTAyQTlLMGN0QkRYLXBJTXYwamhULTVDUVhKTjFFcF9pLUFmbXBnWUh2TzhBeTVmeDI2ejhSUkI0eURSaEc2Z2t5QjQ4Mk9fVm9EOFlzZ211QURkbUN2WE0?oc=5)
+
+2026-12-09 <span class="news-indication-tag">glaucoma</span> <span class="news-indication-tag">open-angle glaucoma</span>
+
+<span class="news-basis">Link: “open-angle glaucoma” → predicted indication “open-angle glaucoma” (L5)</span>
+
+Source: [Ophthalmology Times](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTTNDclZJMUxqUkxWSjczRndiOVBOci1kazUwb29BUGJpUmlnTFA5TVBjSFN2N1F3cTZoM0xyN3FmWWZKVTRYREdneVA4bVRxSGt1TmNVc3ZsSHgwUG9CdjB1VUl1ak4zbFM2UTAyQTlLMGN0QkRYLXBJTXYwamhULTVDUVhKTjFFcF9pLUFmbXBnWUh2TzhBeTVmeDI2ejhSUkI0eURSaEc2Z2t5QjQ4Mk9fVm9EOFlzZ211QURkbUN2WE0?oc=5)
+
+---
+
 ### [Migraine: Contributing Factors; Healing Factors - TrialSite News](https://news.google.com/rss/articles/CBMijwFBVV95cUxPdnNlV3V4MVdQSG9wbnFtWUFrOURRRmlTUmM2X29Ga2lVcm1lc1I4QTZ4cGEyZlZycUlPVFZST1FVOWJDekZ4WVVYblI2X2ZvTk5xajRFdzlEa1c3czh0QnY0ekZHdnBDVFZNSjB1cmE5OWpsNEs1Vi1yZ0wtVzNyMUNTSVNoaUQtQjdtNWotSQ?oc=5)
 
 2026-12-09 <span class="news-indication-tag">migraine</span>
@@ -140,6 +150,16 @@ Source: [ABC Columbia](https://news.google.com/rss/articles/CBMigwFBVV95cUxPYmJi
 <span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L4)</span>
 
 Source: [TrialSite News](https://news.google.com/rss/articles/CBMijwFBVV95cUxPdnNlV3V4MVdQSG9wbnFtWUFrOURRRmlTUmM2X29Ga2lVcm1lc1I4QTZ4cGEyZlZycUlPVFZST1FVOWJDekZ4WVVYblI2X2ZvTk5xajRFdzlEa1c3czh0QnY0ekZHdnBDVFZNSjB1cmE5OWpsNEs1Vi1yZ0wtVzNyMUNTSVNoaUQtQjdtNWotSQ?oc=5)
+
+---
+
+### [FDA Approves Atomoxetine Oral Solution for ADHD - Drug Topics](https://news.google.com/rss/articles/CBMihgFBVV95cUxOanR0NXZIbk1XX2ZhdEdiWHVMY2tpbk93R2dQS2p4Q3J1TjlMOUU1d1M2UWlKaUQxNG9pelJ1d1Vsc0t0cVdPbkp2dndxVlV2VllnSnZuWHpCeWRZVGtkZEhuV1RVbm1xQ1FjS1dGajZlTEFOYm4xUGZqbFJFcVlTR0ZlVVZ3UQ?oc=5)
+
+2026-12-08 <span class="news-drug-tag">Atomoxetine</span> <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [Drug Topics](https://news.google.com/rss/articles/CBMihgFBVV95cUxOanR0NXZIbk1XX2ZhdEdiWHVMY2tpbk93R2dQS2p4Q3J1TjlMOUU1d1M2UWlKaUQxNG9pelJ1d1Vsc0t0cVdPbkp2dndxVlV2VllnSnZuWHpCeWRZVGtkZEhuV1RVbm1xQ1FjS1dGajZlTEFOYm4xUGZqbFJFcVlTR0ZlVVZ3UQ?oc=5)
 
 ---
 

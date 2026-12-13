@@ -284,6 +284,26 @@ Source: [StreetInsider](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPNFd
 
 ---
 
+### [Regeneron Advances Early Test of New Glaucoma Drug](https://news.google.com/rss/articles/CBMipAFBVV95cUxPUG5lZlFxaUl5eEtQeHRPN0lJU1hhRFFWZXdCZEUtcXJTZDdyNkY0WE5Id1MyaVlUbHlZZklFdHo4bEFoREgtcGdFbzdoT2F4OWdCRFA5S3JobmNvMzRJa0lELVBvODkxd3p0N0JvSmVTMzNyQ3R5dXF1TGpSbUx6TWU3ekFER3dreDVXeXBTTHFEek9zdk96NFVXUGhOMDlHSjhCSg?oc=5)
+
+2026-12-10 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [TipRanks](https://news.google.com/rss/articles/CBMipAFBVV95cUxPUG5lZlFxaUl5eEtQeHRPN0lJU1hhRFFWZXdCZEUtcXJTZDdyNkY0WE5Id1MyaVlUbHlZZklFdHo4bEFoREgtcGdFbzdoT2F4OWdCRFA5S3JobmNvMzRJa0lELVBvODkxd3p0N0JvSmVTMzNyQ3R5dXF1TGpSbUx6TWU3ekFER3dreDVXeXBTTHFEek9zdk96NFVXUGhOMDlHSjhCSg?oc=5)
+
+---
+
+### [ViaLase reports 5-year data on incision-free FLIGHT procedure for open-angle glaucoma - Ophthalmology Times](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTTNDclZJMUxqUkxWSjczRndiOVBOci1kazUwb29BUGJpUmlnTFA5TVBjSFN2N1F3cTZoM0xyN3FmWWZKVTRYREdneVA4bVRxSGt1TmNVc3ZsSHgwUG9CdjB1VUl1ak4zbFM2UTAyQTlLMGN0QkRYLXBJTXYwamhULTVDUVhKTjFFcF9pLUFmbXBnWUh2TzhBeTVmeDI2ejhSUkI0eURSaEc2Z2t5QjQ4Mk9fVm9EOFlzZ211QURkbUN2WE0?oc=5)
+
+2026-12-09 <span class="news-indication-tag">glaucoma</span> <span class="news-indication-tag">open-angle glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication; “open-angle glaucoma” → original (approved) indication</span>
+
+Source: [Ophthalmology Times](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTTNDclZJMUxqUkxWSjczRndiOVBOci1kazUwb29BUGJpUmlnTFA5TVBjSFN2N1F3cTZoM0xyN3FmWWZKVTRYREdneVA4bVRxSGt1TmNVc3ZsSHgwUG9CdjB1VUl1ak4zbFM2UTAyQTlLMGN0QkRYLXBJTXYwamhULTVDUVhKTjFFcF9pLUFmbXBnWUh2TzhBeTVmeDI2ejhSUkI0eURSaEc2Z2t5QjQ4Mk9fVm9EOFlzZ211QURkbUN2WE0?oc=5)
+
+---
+
 ### [Food Colouring, Additives Linked To High Risk Of Heart Disease, High Blood Pressure, Others - Channels Television](https://news.google.com/rss/articles/CBMixgFBVV95cUxOa2xVaThIcXFVVUhoZF9qM1JZNTdjcHFWT04wVTBXWEpmQnkwRmwxWWFfNGg4b185NnFrc1daOGMzUnpDTml0dXBCamZReUNaRnVhRjFoR1lmSGc4YmpmbE1wMHhhdHI2SkpsQW9jeFpUQWVvNDdIUEdFSExpS1lIQ1FobFRCbndHRVQzU3c2S3labEF1MWNVakY5NF9mUUlkTXg1dEcyQS1Hc1dKUVpTSTRBNUdMQmJ5Y2U4UzRpWUNuVVROc2c?oc=5)
 
 2026-12-08 <span class="news-indication-tag">high blood pressure</span>
@@ -301,6 +321,16 @@ Source: [Channels Television](https://news.google.com/rss/articles/CBMixgFBVV95c
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [MedPage Today](https://news.google.com/rss/articles/CBMickFVX3lxTE56Q3NTaVFfQU1DQVZ0TjROMndMMmFPbVd3RlFjMktabkNIU3hPcnVRcTRseGM2RTZuQmdndnJGc2c2Tl9IUURaejJjRGRZUDAycnFBeUZNYkFQUW9WMVlBTHRKX2JsXzUwOVdHWTlmVDZUUQ?oc=5)
+
+---
+
+### [ViaLase Reports Sustained IOP Reduction at 5 Years Following Incision-Free Glaucoma Procedure](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOb3E2LTBhRVNxWkZqbi1VRDFEYVdxVm1nLUxYdWZjTlo5QmVkdHJqU0JZSVV4aUtlWndhSTZnVFJ4NHdCcXpTWE9aUGRhTEdNck5OR1dpLXoxYk9GUmtPVGJ1bDZIWWQtT1VuMEVSTDJ2RWNCWlREUEpmd1lmSm5NSVJJOXFjRGVvSFVqQWt2U2MwdDY5Y3h5QUR5TWxKc2QxMHQ1MUdFaEtGTUl5b3dWUlFscWlPdERDcGh3?oc=5)
+
+2026-12-08 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [Eyewire+](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOb3E2LTBhRVNxWkZqbi1VRDFEYVdxVm1nLUxYdWZjTlo5QmVkdHJqU0JZSVV4aUtlWndhSTZnVFJ4NHdCcXpTWE9aUGRhTEdNck5OR1dpLXoxYk9GUmtPVGJ1bDZIWWQtT1VuMEVSTDJ2RWNCWlREUEpmd1lmSm5NSVJJOXFjRGVvSFVqQWt2U2MwdDY5Y3h5QUR5TWxKc2QxMHQ1MUdFaEtGTUl5b3dWUlFscWlPdERDcGh3?oc=5)
 
 ---
 
@@ -511,36 +541,6 @@ Source: [Wrestling Headlines](https://news.google.com/rss/articles/CBMiuAFBVV95c
 <span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
 
 Source: [411Mania.](https://news.google.com/rss/articles/CBMilwFBVV95cUxPWFRIWjFzSzkwOC1aYTFRRlFFemFzNzFrTWNUV0dvSldhcFpPVjFxd1B2Rmd5dEZZMG5LMWxFenZpc3VqbXpaOGFzaWRERjdDMmpYRU5kYVc1SzZfMHd1SVZNNEZpeGF1UE1tNkZQZGxnMkYtelY0WGl3d3huWnNYOW5TcG53SGpfcnA5cmtpbFV1dDNtLXFz?oc=5)
-
----
-
-### [Saliva test predicts odds of glaucoma across diverse ancestries](https://news.google.com/rss/articles/CBMirwFBVV95cUxNbHdnYnNMOVZzS0poQVNQcjVVbDVZMEMtRFpaWmtaX2FqWFZaWEhNeUZ1eVVCakdGQW9NeU5NRjJNel9HY09sa2ZCalVTQ3N2RTkzbjZ3MDZvdHc5aUxXU1JYRHZLdVpfaWRQSEpKQnVzUTYwQjlnaEdnYzg4bjJrRjZ0bzN4aWhyWmlsNjYtV3I5eDR3QmVHaC02T1hwVXNJMGpOU29ZdVMwcEZwWW9V?oc=5)
-
-2026-12-04 <span class="news-indication-tag">glaucoma</span>
-
-<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
-
-Source: [Healio](https://news.google.com/rss/articles/CBMirwFBVV95cUxNbHdnYnNMOVZzS0poQVNQcjVVbDVZMEMtRFpaWmtaX2FqWFZaWEhNeUZ1eVVCakdGQW9NeU5NRjJNel9HY09sa2ZCalVTQ3N2RTkzbjZ3MDZvdHc5aUxXU1JYRHZLdVpfaWRQSEpKQnVzUTYwQjlnaEdnYzg4bjJrRjZ0bzN4aWhyWmlsNjYtV3I5eDR3QmVHaC02T1hwVXNJMGpOU29ZdVMwcEZwWW9V?oc=5)
-
----
-
-### [New Imaging Tool Shows Potential for Earlier, More Precise Monitoring of Glaucoma - The University of Maryland, Baltimore](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPY2JtTmU1ZWs3bDg5WmRLWTFOVXNSbS1nWC1TNVgyMXItMXd2MUJOc00wWEpLclF5SUdLX21Ub0huR3lpZDBjRHZkRnBhZGlmT2NxM21MTVVubHQ0Rkw4UVhXWC0yQWRCVUl4OF9QV3lhSlV2NkhXN3ZOelRKMkdjRnc3Z3d1QlN5WExTZlRHdWdEQ0lsMVUtRl90YzdIcG9Jc1ZZRWI2emxxRUt0T3dGVWc0T3c0MXRZZ214eTY1VnZfbkxxS01DNnRtSGlzZ2JwaFJQVnNfQXJHUXc?oc=5)
-
-2026-12-04 <span class="news-indication-tag">glaucoma</span>
-
-<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
-
-Source: [The University of Maryland, Baltimore](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPY2JtTmU1ZWs3bDg5WmRLWTFOVXNSbS1nWC1TNVgyMXItMXd2MUJOc00wWEpLclF5SUdLX21Ub0huR3lpZDBjRHZkRnBhZGlmT2NxM21MTVVubHQ0Rkw4UVhXWC0yQWRCVUl4OF9QV3lhSlV2NkhXN3ZOelRKMkdjRnc3Z3d1QlN5WExTZlRHdWdEQ0lsMVUtRl90YzdIcG9Jc1ZZRWI2emxxRUt0T3dGVWc0T3c0MXRZZ214eTY1VnZfbkxxS01DNnRtSGlzZ2JwaFJQVnNfQXJHUXc?oc=5)
-
----
-
-### [Stephanie McMahon Recalls Terrifying WWE Botch, Thea Hail Details Painful Alopecia Battle - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOZEdOazJOSWtDS3NKalRYalJrRGg0ZjNjRkJrOFpJbDVNd2d3OFIzcklaNmJubjl0RHFVdTJwSW90NmQzOVdickVlZFlvWS1ubHlwcWtqOC1rMFI3SGZJTjZLRW1kXzZSTDNVT28tUFlpNWRsVTkwU1dkVXVPQWZ1UlFTNm5KLVphOVpKcndjN0xFdFVQUWRsTXZrdjNsaGtNY2FxbjJOWWp6WnJqamF5V3BJOVMxTTBOVjhQU29PcHdGV1FMWUhKZk5mdmx5dXRmYWJyaHdOeFUwdk10WVUzRjNvWXpsVXoy?oc=5)
-
-2026-12-04 <span class="news-indication-tag">alopecia</span>
-
-<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOZEdOazJOSWtDS3NKalRYalJrRGg0ZjNjRkJrOFpJbDVNd2d3OFIzcklaNmJubjl0RHFVdTJwSW90NmQzOVdickVlZFlvWS1ubHlwcWtqOC1rMFI3SGZJTjZLRW1kXzZSTDNVT28tUFlpNWRsVTkwU1dkVXVPQWZ1UlFTNm5KLVphOVpKcndjN0xFdFVQUWRsTXZrdjNsaGtNY2FxbjJOWWp6WnJqamF5V3BJOVMxTTBOVjhQU29PcHdGV1FMWUhKZk5mdmx5dXRmYWJyaHdOeFUwdk10WVUzRjNvWXpsVXoy?oc=5) · [eWrestlingNews.com](https://news.google.com/rss/articles/CBMizgFBVV95cUxNM3Q2bThMblNyeG5kd0pxVnU3RHBXZ0xYVEdqOWpDNmtWV0NWRUh2QWZzYnEtMXBIOE9BNDBZbEcydHJXcy13UFRFOXYzcHlyemE2T3REX1RoYmVxeldwNTJ2ZTFTZDFKT3BQdFZTaGV3OWF5YlNVaGlSX3hxU01MVE01LWZQTDB4bHN4MWhWY1p3ekZBTDlrdVNVMl8tU2xPMnlEbUlqQndSSzdFSGFNOF95djdTLW5fR2FGR193SDN1bWpNSkk1MHAtYnpPdw?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Procyclidine?">
-<strong>Procyclidine</strong> currently has <strong>10 news articles</strong>, with 10 predicted indications.
+<strong>Procyclidine</strong> currently has <strong>12 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -28,7 +28,7 @@ This page combines the AI-predicted indications for Procyclidine with the latest
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (10)</strong>:<ul>
 <li>Rasmussen subacute encephalitis</li>
-<li>myelitis</li>
+<li class="indication-matched">myelitis<span class="indication-tag">📰 myelitis</span></li>
 <li>PLA2G6-associated neurodegeneration</li>
 <li class="indication-matched">attention deficit-hyperactivity disorder<span class="indication-tag">📰 ADHD</span></li>
 <li>faciodigitogenital syndrome</li>
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Procyclidine with the latest
 <p><a href="{{ '/drugs/procyclidine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (12)
 
 ### [Ondansetron Trial Recruits Volunteers for Parkinson's and Lewy Body Dementia Hallucinations](https://news.google.com/rss/articles/CBMimwFBVV95cUxNeUZhejdSUU1NenRQQmN0TlV5eFpia0ZDTjJOQU9PRmdEVzh3eWlnekpLcVNpbmY0RXptM29jWUtSZmZMS3VKbTk3NmVWSjF1WjZYNFozenNlTnpMSkZfR013OWxEUjBkZ19tWU1NMDRHQzhFUkU1azdBUlZtQjZqR1lleTVod2R1c0g4ancwSFJnbmhTcnBBeFdoNA?oc=5)
 
@@ -54,6 +54,16 @@ Source: [Wisevoter](https://news.google.com/rss/articles/CBMimwFBVV95cUxNeUZhejd
 
 ---
 
+### [Simultaneous Lung and Central Nervous System Involvement in Aquaporin-4-Positive Neuromyelitis Optica Spectrum Disorder (NMOSD): A Case of Organizing Pneumonia With Optic Neuritis and Myelitis](https://news.google.com/rss/articles/CBMi5gJBVV95cUxNMEJvYzQ3Z0hBWG5tcXpYUEVyMHowTEgwVWpGNWtDc3gwVEdxMi1XZWN5aUZuRDZLNGljOXR5QnR2VVFLNEVYeEhHWXdOSG5XUjdnVU50b180UjRJbDh2V3ZCZVRhZVplV2FHSXpoMGtnemt2Tm53UnJQbTBHNjd2dTBZaEFzaWlMZ0xKSzJRenQ1SjhkUm92MXo1X1BmU2VUdllNQ0JfUjRVREYtVnIweFVtMU5Zcm5oOUhCb0pOSkt4ekJBbUp6TEZPTmpBTlo0R2FEWmlXNUdobEFVV0ZkcjN1RGZQbVkwbXFSVTZZZGNUeE9XRlJpWDE2VTR3dHlRVGZlaU5mUWZnMHZIcGMwZGdENjk5b1hEb2gwMWhoV090WnhONnd1U2RlQmw4aVl6Vk9DYUEtcXFXb0JleGk1dV9uTFlveGljUHI5bFZLXzI4UXAxRDVTX1ZacDRXMEFoM0cwNExn?oc=5)
+
+2026-12-11 <span class="news-indication-tag">pneumonia</span> <span class="news-indication-tag">myelitis</span>
+
+<span class="news-basis">Link: “myelitis” → predicted indication “myelitis” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi5gJBVV95cUxNMEJvYzQ3Z0hBWG5tcXpYUEVyMHowTEgwVWpGNWtDc3gwVEdxMi1XZWN5aUZuRDZLNGljOXR5QnR2VVFLNEVYeEhHWXdOSG5XUjdnVU50b180UjRJbDh2V3ZCZVRhZVplV2FHSXpoMGtnemt2Tm53UnJQbTBHNjd2dTBZaEFzaWlMZ0xKSzJRenQ1SjhkUm92MXo1X1BmU2VUdllNQ0JfUjRVREYtVnIweFVtMU5Zcm5oOUhCb0pOSkt4ekJBbUp6TEZPTmpBTlo0R2FEWmlXNUdobEFVV0ZkcjN1RGZQbVkwbXFSVTZZZGNUeE9XRlJpWDE2VTR3dHlRVGZlaU5mUWZnMHZIcGMwZGdENjk5b1hEb2gwMWhoV090WnhONnd1U2RlQmw4aVl6Vk9DYUEtcXFXb0JleGk1dV9uTFlveGljUHI5bFZLXzI4UXAxRDVTX1ZacDRXMEFoM0cwNExn?oc=5)
+
+---
+
 ### [Carly Simon, 'You're So Vain' singer, opens up about Parkinson's diagnosis](https://news.google.com/rss/articles/CBMiigFBVV95cUxPS2FsTTdBMmwyaENydUFWVWgtVWZLZ2pOTnp0WEswRFFsSlpTOXhZWnE3VDl1SHZWTlgtcVpobDg1NWgta0ZLUkdYZW95MWhvcnBZM3diOXJNcjVkWTlweGlmSjZKZTlKOEhGR2loR2NIUHZ1MTFEWnpZV0QxTi1fVW5mOVlHcEMxZVE?oc=5)
 
 2026-12-10 <span class="news-indication-tag">Parkinson's</span>
@@ -61,6 +71,16 @@ Source: [Wisevoter](https://news.google.com/rss/articles/CBMimwFBVV95cUxNeUZhejd
 <span class="news-basis">Link: “Parkinson's” → original (approved) indication</span>
 
 Source: [KMBC](https://news.google.com/rss/articles/CBMiigFBVV95cUxPS2FsTTdBMmwyaENydUFWVWgtVWZLZ2pOTnp0WEswRFFsSlpTOXhZWnE3VDl1SHZWTlgtcVpobDg1NWgta0ZLUkdYZW95MWhvcnBZM3diOXJNcjVkWTlweGlmSjZKZTlKOEhGR2loR2NIUHZ1MTFEWnpZV0QxTi1fVW5mOVlHcEMxZVE?oc=5)
+
+---
+
+### [FDA Approves Atomoxetine Oral Solution for ADHD - Drug Topics](https://news.google.com/rss/articles/CBMihgFBVV95cUxOanR0NXZIbk1XX2ZhdEdiWHVMY2tpbk93R2dQS2p4Q3J1TjlMOUU1d1M2UWlKaUQxNG9pelJ1d1Vsc0t0cVdPbkp2dndxVlV2VllnSnZuWHpCeWRZVGtkZEhuV1RVbm1xQ1FjS1dGajZlTEFOYm4xUGZqbFJFcVlTR0ZlVVZ3UQ?oc=5)
+
+2026-12-08 <span class="news-drug-tag">Atomoxetine</span> <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [Drug Topics](https://news.google.com/rss/articles/CBMihgFBVV95cUxOanR0NXZIbk1XX2ZhdEdiWHVMY2tpbk93R2dQS2p4Q3J1TjlMOUU1d1M2UWlKaUQxNG9pelJ1d1Vsc0t0cVdPbkp2dndxVlV2VllnSnZuWHpCeWRZVGtkZEhuV1RVbm1xQ1FjS1dGajZlTEFOYm4xUGZqbFJFcVlTR0ZlVVZ3UQ?oc=5)
 
 ---
 

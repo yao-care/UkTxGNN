@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Felbamate. 2 predicted indications."
 permalink: /news/felbamate/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-13
 ---
 
 # Felbamate News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Felbamate?">
-<strong>Felbamate</strong> currently has <strong>4 news articles</strong>, with 2 predicted indications.
+<strong>Felbamate</strong> currently has <strong>5 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ This page combines the AI-predicted indications for Felbamate with the latest he
 <p><a href="{{ '/drugs/felbamate/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [When Toothache Is Not Dental: What a New Trigeminal Neuralgia Study Shows - Gilmore Health News](https://news.google.com/rss/articles/CBMihgFBVV95cUxOM0QzUnRPM241WnM0bldVdTBicUVucklGZFk1NmxPSWFLbzdQR0FnRXE2VXlLSEozZ3FzODhPSUJuT2NWc0dscEhQZzlQMTBQb0hYNVBRaDdKekxjNWtxaDVDVmtTRVBDMU0zVVMyZ1RSY2tDRXdNYUFRNTFLVUdNVmxTOXNKZw?oc=5)
+
+2026-12-08 <span class="news-indication-tag">neuralgia</span> <span class="news-indication-tag">trigeminal neuralgia</span>
+
+<span class="news-basis">Link: “trigeminal neuralgia” → predicted indication “trigeminal neuralgia” (L5)</span>
+
+Source: [Gilmore Health News](https://news.google.com/rss/articles/CBMihgFBVV95cUxOM0QzUnRPM241WnM0bldVdTBicUVucklGZFk1NmxPSWFLbzdQR0FnRXE2VXlLSEozZ3FzODhPSUJuT2NWc0dscEhQZzlQMTBQb0hYNVBRaDdKekxjNWtxaDVDVmtTRVBDMU0zVVMyZ1RSY2tDRXdNYUFRNTFLVUdNVmxTOXNKZw?oc=5)
+
+---
 
 ### [Where Oral Azacitidine Fits in AML Maintenance - Pharmacy Times](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVU54N1hyR1prMHZFUW1TUEprdGc4U2d1VC1xblBEaVJ6ZXZhNWFfUExOeVd5dDJjbDVfemNvRTFxRDFpMGdjT3RablhMOW03TXVhem5MVFRydlF6Um5SelRsekVtcFVDLVJZQ3BBLXc4TE5NMU1aQXl3MjQxNFVHTE03Nl93Rjla?oc=5)
 

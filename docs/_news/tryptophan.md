@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tryptophan. 8 predicted indications."
 permalink: /news/tryptophan/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-13
 ---
 
 # Tryptophan News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Tryptophan?">
-<strong>Tryptophan</strong> currently has <strong>2 news articles</strong>, with 8 predicted indications.
+<strong>Tryptophan</strong> currently has <strong>3 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -29,7 +29,7 @@ This page combines the AI-predicted indications for Tryptophan with the latest h
 <li><strong>Predicted indications (8)</strong>:<ul>
 <li>restless legs syndrome</li>
 <li>primary hereditary glaucoma</li>
-<li>open-angle glaucoma</li>
+<li class="indication-matched">open-angle glaucoma<span class="indication-tag">📰 open-angle glaucoma</span></li>
 <li>insomnia (disease)</li>
 <li class="indication-matched">methemoglobinemia<span class="indication-tag">📰 methemoglobinemia</span></li>
 <li>methemoglobinemia, alpha type</li>
@@ -40,7 +40,17 @@ This page combines the AI-predicted indications for Tryptophan with the latest h
 <p><a href="{{ '/drugs/tryptophan/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [ViaLase reports 5-year data on incision-free FLIGHT procedure for open-angle glaucoma - Ophthalmology Times](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTTNDclZJMUxqUkxWSjczRndiOVBOci1kazUwb29BUGJpUmlnTFA5TVBjSFN2N1F3cTZoM0xyN3FmWWZKVTRYREdneVA4bVRxSGt1TmNVc3ZsSHgwUG9CdjB1VUl1ak4zbFM2UTAyQTlLMGN0QkRYLXBJTXYwamhULTVDUVhKTjFFcF9pLUFmbXBnWUh2TzhBeTVmeDI2ejhSUkI0eURSaEc2Z2t5QjQ4Mk9fVm9EOFlzZ211QURkbUN2WE0?oc=5)
+
+2026-12-09 <span class="news-indication-tag">glaucoma</span> <span class="news-indication-tag">open-angle glaucoma</span>
+
+<span class="news-basis">Link: “open-angle glaucoma” → predicted indication “open-angle glaucoma” (L5)</span>
+
+Source: [Ophthalmology Times](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTTNDclZJMUxqUkxWSjczRndiOVBOci1kazUwb29BUGJpUmlnTFA5TVBjSFN2N1F3cTZoM0xyN3FmWWZKVTRYREdneVA4bVRxSGt1TmNVc3ZsSHgwUG9CdjB1VUl1ak4zbFM2UTAyQTlLMGN0QkRYLXBJTXYwamhULTVDUVhKTjFFcF9pLUFmbXBnWUh2TzhBeTVmeDI2ejhSUkI0eURSaEc2Z2t5QjQ4Mk9fVm9EOFlzZ211QURkbUN2WE0?oc=5)
+
+---
 
 ### [A Pediatric Case Series of Favism-Induced Methemoglobinemia and Acute Hemolysis Highlighting Emergency Department Recognition and Management Challenges](https://news.google.com/rss/articles/CBMimgJBVV95cUxOeFdlejRqUVRaeEh6SzZiRjUxYnVXQm9remRpOTdjeUF4R1ZwcDlqZjBrdXR6RWhkNlp1Mkk1UXdZZUxJazJmMW1WSHE3b01tdjBObHJFeXV6c1VkQjg3c0l5bl94R2VvYWxpY3BydVd1dE9hY1dKR1VwT2IyaXgxd0JkaVpXRXBLeWIyeC1GSkNwQUoxR0F2TzFQS29BdE5RNGptWGxTNmJxczBUc210UnlpQ2RtNEJaLUZkVTFzblVjQmlzazJDZi0xTTMzZnFNUTdZYW0xUS1DcG9LV1RHeU5RMTJjMUt3eEpjN0d5bXdpOWVoUUlLZ0V3YzZTMTlxWTJDUzQtaEhpOHhXM2Z2YkdEWmZqMXY3V0E?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Isocarboxazid. 7 predicted indications."
 permalink: /news/isocarboxazid/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-13
 ---
 
 # Isocarboxazid News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Isocarboxazid?">
-<strong>Isocarboxazid</strong> currently has <strong>2 news articles</strong>, with 7 predicted indications.
+<strong>Isocarboxazid</strong> currently has <strong>6 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Isocarboxazid with the lates
 <li>benign paroxysmal torticollis of infancy</li>
 <li class="indication-matched">agoraphobia<span class="indication-tag">📰 agoraphobia</span></li>
 <li>obsessive-compulsive disorder</li>
-<li>neurotic disorder</li>
+<li class="indication-matched">neurotic disorder<span class="indication-tag">📰 neurosis</span></li>
 <li>phobic disorder</li>
 <li>post-traumatic stress disorder</li>
 <li>schizotypal personality disorder</li>
@@ -39,7 +39,47 @@ This page combines the AI-predicted indications for Isocarboxazid with the lates
 <p><a href="{{ '/drugs/isocarboxazid/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (6)
+
+### [Concert Review: Neurosis - Spectrum Culture](https://news.google.com/rss/articles/CBMicEFVX3lxTE0yTC1SdE1jVzNmODQyb2ZOcVlKT2p4VUhMSENnY1RZVmpIbFdxN0JYMHhzaURZa0lWaFBzUEpjY0NwNmt5LUZ6dFNqVjVsdnhCazNmMzJkTnp4T1BmNmRRbG5RTjRqbWZ3akRtLU9CYTA?oc=5)
+
+2026-12-12 <span class="news-indication-tag">neurosis</span>
+
+<span class="news-basis">Link: “neurosis” → predicted indication “neurotic disorder” (L5)</span>
+
+Source: [Spectrum Culture](https://news.google.com/rss/articles/CBMicEFVX3lxTE0yTC1SdE1jVzNmODQyb2ZOcVlKT2p4VUhMSENnY1RZVmpIbFdxN0JYMHhzaURZa0lWaFBzUEpjY0NwNmt5LUZ6dFNqVjVsdnhCazNmMzJkTnp4T1BmNmRRbG5RTjRqbWZ3akRtLU9CYTA?oc=5)
+
+---
+
+### [NEUROSIS To Play Red Rocks Amphitheatre In 2027 With GODSPEED YOU! BLACK EMPEROR & LANKUM - Sonic Perspectives](https://news.google.com/rss/articles/CBMixAFBVV95cUxQZUZMem40MnpTbUt6bFdiX0ZROFU2V3FtOGNpMTBkNUtvYWRHMm1SUDBTTXY5Uk5BQ1pXSDM0dlk3ekozLVM4Nmw3NURqaWVYSXBRLWNzSnEwNFFYc0FpN1drSThpNUgtSzhESE0tZHd4QlBQdXFkQzNCVmUyeDRfZnhheEVCM2Q1ZWY1MUVaU21NOTZtV29RM2RoYVl3aVlqMHp5dnBCN01IZXRFVnhoX1RISDFDQlJnV0pFc1FfZnVuWTU5?oc=5)
+
+2026-12-10 <span class="news-indication-tag">neurosis</span>
+
+<span class="news-basis">Link: “neurosis” → predicted indication “neurotic disorder” (L5)</span>
+
+Source: [Sonic Perspectives](https://news.google.com/rss/articles/CBMixAFBVV95cUxQZUZMem40MnpTbUt6bFdiX0ZROFU2V3FtOGNpMTBkNUtvYWRHMm1SUDBTTXY5Uk5BQ1pXSDM0dlk3ekozLVM4Nmw3NURqaWVYSXBRLWNzSnEwNFFYc0FpN1drSThpNUgtSzhESE0tZHd4QlBQdXFkQzNCVmUyeDRfZnhheEVCM2Q1ZWY1MUVaU21NOTZtV29RM2RoYVl3aVlqMHp5dnBCN01IZXRFVnhoX1RISDFDQlJnV0pFc1FfZnVuWTU5?oc=5)
+
+---
+
+### [Neurosis announce Red Rocks show with Godspeed You! Black Emperor](https://news.google.com/rss/articles/CBMijwFBVV95cUxNa1o3eGRlSzNHNXMtWjlLSk1HbWcxUVN1UW9EZW1qRERwUWJxUTBPMS03b0ViVWdaWkotcWxZY3R1NExTNUU4aTNhTDVOWVY1c0V2WHRXbklxNHkwSmNJclNENm5fZVM3QlhESXEtTEdHSWtLTFRuMUxkSmZtdlR0OU5BZmwyTnJmQ0xvSk1RTQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">neurosis</span>
+
+<span class="news-basis">Link: “neurosis” → predicted indication “neurotic disorder” (L5)</span>
+
+Source: [NextMosh](https://news.google.com/rss/articles/CBMijwFBVV95cUxNa1o3eGRlSzNHNXMtWjlLSk1HbWcxUVN1UW9EZW1qRERwUWJxUTBPMS03b0ViVWdaWkotcWxZY3R1NExTNUU4aTNhTDVOWVY1c0V2WHRXbklxNHkwSmNJclNENm5fZVM3QlhESXEtTEdHSWtLTFRuMUxkSmZtdlR0OU5BZmwyTnJmQ0xvSk1RTQ?oc=5)
+
+---
+
+### ["Neurosis Don't Exist Simply to Entertain People," but They Still Made the Year's Best Metal Album](https://news.google.com/rss/articles/CBMikAFBVV95cUxQVWpvZ3Zxb2p1M2t4NTZBSXc1UnpOaF9zUlNBZ2l3VmZaUkR1Q2FubGlKYUhJa1g5OW5UVjJCSTBhLWtRUGdEVlNCaXdobTJmSGp2MTFBdFV1Wll1eExjLUQ1ay1yMUlhUkhrWk1uWGVlY3haM1p5ZzhIR2ppeGtfNUVEdDNTeGdoX2hGWi1aTG8?oc=5)
+
+2026-12-10 <span class="news-indication-tag">neurosis</span>
+
+<span class="news-basis">Link: “neurosis” → predicted indication “neurotic disorder” (L5)</span>
+
+Source: [Exclaim!](https://news.google.com/rss/articles/CBMikAFBVV95cUxQVWpvZ3Zxb2p1M2t4NTZBSXc1UnpOaF9zUlNBZ2l3VmZaUkR1Q2FubGlKYUhJa1g5OW5UVjJCSTBhLWtRUGdEVlNCaXdobTJmSGp2MTFBdFV1Wll1eExjLUQ1ay1yMUlhUkhrWk1uWGVlY3haM1p5ZzhIR2ppeGtfNUVEdDNTeGdoX2hGWi1aTG8?oc=5)
+
+---
 
 ### [The Girl teaser explores a young woman's struggle with agoraphobia - Cinema Express](https://news.google.com/rss/articles/CBMivAFBVV95cUxOUEd2c1ZxX3R1bjd5czBmNHhFd25LTDJJNmZyTXMxU3AyeWNqSzA2WXJaZEJ2cGxXVTRBRWw5ZWxxOUJSeFZqU3ltYzh3bDhyVGl4bzFPV2VjTnRuNGlMbURwY1d3bjlmSm5tTl9hNi0yT3BLX21LVmZabHVrV0VNeDFYMmNpLW4tamVpRHN2T19LajZ0djBFNG1PWWtvTlQ4VUpkTk5hVkNxZ3JjbWFJTTZnTmVEVUI2R3h4ctIBygFBVV95cUxQeTZkbUVuRnNCZ2pvQk0yM19hUTZqS1Q5R2h0eEVhR0lWRURPLTk3X3BuYXo2ZGJKc283eTJlY0pwRHJKUkR3Vk1IRm5aNTJEemRQaTd3OFpPcmliQnN3N0trb2hwSkJCZUxBNTY0TEl5VU5jaUI4d24zS0NqYmRwMi1pQWR5YmVSNGRLNDNjOGs5S0ZmdnpzR09WMElUakVWUlpFYUdLQXZSQlRneFBCT3pMUzcySVktWDN2M01MUkEzWVpwWkJubEhn?oc=5)
 

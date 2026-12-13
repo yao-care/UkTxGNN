@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Naphazoline. 10 predicted indications."
 permalink: /news/naphazoline/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Naphazoline News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Naphazoline?">
-<strong>Naphazoline</strong> currently has <strong>21 news articles</strong>, with 10 predicted indications.
+<strong>Naphazoline</strong> currently has <strong>22 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Naphazoline with the latest 
 <li>primary hereditary glaucoma</li>
 <li>hypertrichosis (disease)</li>
 <li>Ambras type hypertrichosis universalis congenita</li>
-<li>open-angle glaucoma</li>
+<li class="indication-matched">open-angle glaucoma<span class="indication-tag">📰 open-angle glaucoma</span></li>
 <li>malformation syndrome with odontal and/or periodontal component</li>
 <li>syndrome with a Dandy-Walker malformation as major feature</li>
 </ul></li>
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Naphazoline with the latest 
 <p><a href="{{ '/drugs/naphazoline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (21)
+## Related News (22)
 
 ### [This $5 Billion Company Wants Its Anti-Baldness Pill To Be The ‘GLP-1 Of Hair’](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYzBaT1EyYmN1VlU2Qk55Zy1PSm94ZUNyMWJLSFlQNlI5bjktMEQtdElTV2hQQ0tqZTRscU15LVZ6ZUx2YmpXTko4VUZVVmc0dUx4bk56Y0t5bkRhT1ZKU1V2NmRjZHhpZ0RkMEl2YXQ2OFV5OEpkX19udjQ0LVJUNXRJZlliaGZKYmxZYzJqczJNYXVOVTRnblRWTGI1RWtueXdha0hfcU0?oc=5)
 
@@ -111,6 +111,16 @@ Source: [Greensboro News and Record](https://news.google.com/rss/articles/CBMisw
 <span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
 
 Source: [themercury.com](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbkdiWEFQQkR6UFA2ZU4tclEtYW4xdXVvVS1yYmZOVlpxdUpGTThfemlRRVAxSjh6ZDlObGhWRzJ3V1BkdnI3M0MyRG1COEU1QVZScEJwa0N4OXZQUjdGWU9pRmQzNVh2RzZuMHZsUGR3WHM1UmhGeEFFTENUbHdZTXk1LU5UVjgtY09KT2FkQUViVHM3OEMwd05KaFBST2R0cWJIN0hpbUtvLVgyUHA0YzQ0aERIajA0STVkZGhfWXJpblNtR3JjdWJKYXZSeHMwN2lRX3N6OWV2ZFBKZUE?oc=5) · [rrdailyherald.com](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQVURrdkIySjM5aDluYWc1MzVyUlZpWkI5RnQzVlRLbHQ4UVo5NDVuREdaVG9rQ3pBMkVnQmtsdlJUV25FcEFKZTdmUEh2MVVPc3kwNnJLZVI0eG9kVlVxV3QwWGpldjlZcC14NURSSDhsckJjRHZoMXdCb1ZlUFJ4c0tKMldyZ0NISWNkeE95Zkd5SWpzMmdkb1hCSnViUlVhRHVva3VmMEtxSXV6djRmcTdoT1NtMjY2S2s3ZXlUWDJxbGhvQm9QY1ROem5SbkI5TUhsTVVIMUlCVDFJSHRad0VZYU9xOTg?oc=5) · [The Elkhart Truth](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNSzlSalYyMmMxMGtzck9BdFNucllQSkRyTHU5Q1UxM2traE9LQmhPaW02RndwU01VX1ozUm5ZaWluV0FwV2JSZTVWSWJvbnFsTEkyeUR5N0UwaFBGQ0tQLU82RjF4eE4xaHhGdlBIN3RMZEFHUFZ3VjNVbGU5dV9QdkFIcUtlSnl4TUJ4bDliM1hpTjBBalhMV0c5ZHNwZ09HYXRMdHhzbnpydk85UDVRcFNuZDRWUVlGdzAxTVRHT3dFRUZHTnhQeDFfRUk3SUtpOXhRTlY4T3RkT1Z4OXUzaTdYeUEzZw?oc=5)
+
+---
+
+### [ViaLase reports 5-year data on incision-free FLIGHT procedure for open-angle glaucoma - Ophthalmology Times](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTTNDclZJMUxqUkxWSjczRndiOVBOci1kazUwb29BUGJpUmlnTFA5TVBjSFN2N1F3cTZoM0xyN3FmWWZKVTRYREdneVA4bVRxSGt1TmNVc3ZsSHgwUG9CdjB1VUl1ak4zbFM2UTAyQTlLMGN0QkRYLXBJTXYwamhULTVDUVhKTjFFcF9pLUFmbXBnWUh2TzhBeTVmeDI2ejhSUkI0eURSaEc2Z2t5QjQ4Mk9fVm9EOFlzZ211QURkbUN2WE0?oc=5)
+
+2026-12-09 <span class="news-indication-tag">glaucoma</span> <span class="news-indication-tag">open-angle glaucoma</span>
+
+<span class="news-basis">Link: “open-angle glaucoma” → predicted indication “open-angle glaucoma” (L5)</span>
+
+Source: [Ophthalmology Times](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTTNDclZJMUxqUkxWSjczRndiOVBOci1kazUwb29BUGJpUmlnTFA5TVBjSFN2N1F3cTZoM0xyN3FmWWZKVTRYREdneVA4bVRxSGt1TmNVc3ZsSHgwUG9CdjB1VUl1ak4zbFM2UTAyQTlLMGN0QkRYLXBJTXYwamhULTVDUVhKTjFFcF9pLUFmbXBnWUh2TzhBeTVmeDI2ejhSUkI0eURSaEc2Z2t5QjQ4Mk9fVm9EOFlzZ211QURkbUN2WE0?oc=5)
 
 ---
 

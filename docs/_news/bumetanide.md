@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Bumetanide. 1 predicted indications."
 permalink: /news/bumetanide/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-13
 ---
 
 # Bumetanide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Bumetanide?">
-<strong>Bumetanide</strong> currently has <strong>10 news articles</strong>, with 1 predicted indications.
+<strong>Bumetanide</strong> currently has <strong>11 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Bumetanide with the latest h
 <p><a href="{{ '/drugs/bumetanide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (11)
+
+### [AnaCardio doses first patient in Phase 2b GOAL-HF2 study of AC01 in heart failure with reduced ejection fraction - The Manila Times](https://news.google.com/rss/articles/CBMilAJBVV95cUxNRk12TVpwSTBadzU0QjE1YmRmeW9mLXNYY00yaTdXYTdqR05LT1lnbFhxS0JXZ1RUYUphTGdKdDJOSlNINWVzSHoxemtRNUc3Z1pQV3hFLWZaVDlyU2UxalpYMmJkTjlGNFY1YmRZcHY1QlNzOFNSX0h2VzdTbzY5aHp0S3IyVnNLclV3bFBpRDJRNmV6TGR6cXZxU2xFeE4tQ0tWVW1VYUJSVHIzcU5lXzROc3FJbGl1TEFuRzYxWnFMT1VYZDdReEZLZXdwSS01d28yVFRveDdOaXpGQzBTelFjNFJRWGtUa3RHREw0bTVqR1hsWXJfM3ByeTFNNzA4Z3lZMFpfMGVNLWdPRWVJRWRqNGzSAZoCQVVfeXFMTlVtbEs4d01abmw3LXFCUVhKY2FwWWVPRGo3bDl0NVRJUXQ1QjZVakxtVnZubEU3dHVGcFRyZ0V3cTVlVWl1dm1ja3l5R055bWg3NGhjNUdUX2lJbFNpWEdzSzFYNXpuTmpxLUozNUQtd2FkMFhoRmFlaGI2dlpBV3ZUN1V4Q3A0R0dtQjY5UVY4ZDRRZDBSOHFQRW92TXJVYWNqZ2tLbl9fazd1YnhKamktTjNkbGJVQWgzV1hRWmxUUmY1cDAyaTVEeVNSbkt4MUZSUng4Z21HNXBqRVFNQV9lU2JhWW5RVkFQVUFnTEtsUnZDcnJRQzZCTmZZMXhaWGZlOEIzUnRsWlc5VHJabllFXzVmMkhIa0NR?oc=5)
+
+2026-12-10 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → original (approved) indication</span>
+
+Source: [The Manila Times](https://news.google.com/rss/articles/CBMilAJBVV95cUxNRk12TVpwSTBadzU0QjE1YmRmeW9mLXNYY00yaTdXYTdqR05LT1lnbFhxS0JXZ1RUYUphTGdKdDJOSlNINWVzSHoxemtRNUc3Z1pQV3hFLWZaVDlyU2UxalpYMmJkTjlGNFY1YmRZcHY1QlNzOFNSX0h2VzdTbzY5aHp0S3IyVnNLclV3bFBpRDJRNmV6TGR6cXZxU2xFeE4tQ0tWVW1VYUJSVHIzcU5lXzROc3FJbGl1TEFuRzYxWnFMT1VYZDdReEZLZXdwSS01d28yVFRveDdOaXpGQzBTelFjNFJRWGtUa3RHREw0bTVqR1hsWXJfM3ByeTFNNzA4Z3lZMFpfMGVNLWdPRWVJRWRqNGzSAZoCQVVfeXFMTlVtbEs4d01abmw3LXFCUVhKY2FwWWVPRGo3bDl0NVRJUXQ1QjZVakxtVnZubEU3dHVGcFRyZ0V3cTVlVWl1dm1ja3l5R055bWg3NGhjNUdUX2lJbFNpWEdzSzFYNXpuTmpxLUozNUQtd2FkMFhoRmFlaGI2dlpBV3ZUN1V4Q3A0R0dtQjY5UVY4ZDRRZDBSOHFQRW92TXJVYWNqZ2tLbl9fazd1YnhKamktTjNkbGJVQWgzV1hRWmxUUmY1cDAyaTVEeVNSbkt4MUZSUng4Z21HNXBqRVFNQV9lU2JhWW5RVkFQVUFnTEtsUnZDcnJRQzZCTmZZMXhaWGZlOEIzUnRsWlc5VHJabllFXzVmMkhIa0NR?oc=5)
+
+---
 
 ### [Oura heart failure AI: what ARPA-H's CONDUIT-HF project plans to build](https://news.google.com/rss/articles/CBMimgFBVV95cUxORFVXSHQ2MjdpN0tZZkZQZVduVmlKbXJySElPOXFMWTg3ZDdIZTRqaTJYOHVRMGtYU0lRckR3aHZnM2M4RUJsMWRkVW1BTm03OWR4SHJTQWU0cmwxbU83aFozNTdSSy1GSUJzckl6cktQZEViQmg0WGdkRzItYVpldmQzUHIwYWVtWFdmTnk2bzJpT2hnak9mZmZR?oc=5)
 

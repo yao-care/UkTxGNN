@@ -3,9 +3,9 @@ layout: default
 title: "myelodysplastic syndrome News"
 parent: Health News
 nav_exclude: true
-description: "Health news about myelodysplastic syndrome. 4 articles, 1 related drugs."
+description: "Health news about myelodysplastic syndrome. 5 articles, 1 related drugs."
 permalink: /news/myelodysplastic-syndrome/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-13
 ---
 
 # myelodysplastic syndrome News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about myelodysplastic syndrome?">
-<strong>myelodysplastic syndrome</strong> currently has <strong>4 news articles</strong> and 1 related drugs.
+<strong>myelodysplastic syndrome</strong> currently has <strong>5 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “myelodysplastic syndro
 </ul>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [Rigel Pharmaceuticals Reports Updated R289 Data in Lower-Risk Myelodysplastic Syndrome at ASH Meeting](https://news.google.com/rss/articles/CBMimwFBVV95cUxOVUZ3NkpOTThjZ285TVBoZmNUeVlBWnFCVkNaWDFJczZuSVUzTDN4NTVIcHhWOXRfdG9ISDZNSGU5TXAweEVHRnJWTU1VaThTQmZPNG14a2lCQ3RkVEoySnM2dGlQamtsbHIzdEJYRmw2b0JFX3FTbm54Y3c2STA2LXZvQjZqMWRkU3kxdXBZOWt2dldZQTlPeWtxMA?oc=5)
+
+2026-12-13
+
+Source: [Wisevoter](https://news.google.com/rss/articles/CBMimwFBVV95cUxOVUZ3NkpOTThjZ285TVBoZmNUeVlBWnFCVkNaWDFJczZuSVUzTDN4NTVIcHhWOXRfdG9ISDZNSGU5TXAweEVHRnJWTU1VaThTQmZPNG14a2lCQ3RkVEoySnM2dGlQamtsbHIzdEJYRmw2b0JFX3FTbm54Y3c2STA2LXZvQjZqMWRkU3kxdXBZOWt2dldZQTlPeWtxMA?oc=5)
+
+---
 
 ### [FDA Grants Orphan Drug Designation to Lisaftoclax for Myelodysplastic Syndrome](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQlNLWFVQd0g5T0JxekNRLWpnaW5fZTNRTjFXM3ZVUHNBdHo2cUU2WERuNDdzRUxNUFVpMmJWWkdLSE4wX2V2WkVVdjRRdk1pZGNSem1aNTVKMUlFbks4MDl5TkdaWFZ4WmVxd1A4RnpDM0xtN2owZ1UwbFpTNC1EQjIzUVAxNXhiTFZmcTdSWU1Lbnlfam44RDlDemUwOWlLVWFnTHRXT3VvRWM?oc=5)
 

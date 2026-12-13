@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Dasatinib?">
-<strong>Dasatinib</strong> currently has <strong>20 news articles</strong>, with 9 predicted indications.
+<strong>Dasatinib</strong> currently has <strong>27 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,47 @@ This page combines the AI-predicted indications for Dasatinib with the latest he
 <p><a href="{{ '/drugs/dasatinib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (20)
+## Related News (27)
+
+### [New Tool Speeds Acute Leukemia Diagnosis, Shows Accuracy - Mirage News](https://news.google.com/rss/articles/CBMiigFBVV95cUxPbzlkd2pRbkxJWDVnQ1FqVG1SN1hFQWpkWE41UmU2a244QV93ZHNDdzRDSTZJVHFoV1IxMUZsTGNLb0ZPVGlKSTc3em91a1RsTXVJZ3ZRWWoyRUJOVm94YmxfUEZBZ0RSc2pDMjlTdWcwTk5palhNZElMaVFSSk5ib195UEdzcjRZemc?oc=5)
+
+2026-12-13 <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
+
+Source: [Mirage News](https://news.google.com/rss/articles/CBMiigFBVV95cUxPbzlkd2pRbkxJWDVnQ1FqVG1SN1hFQWpkWE41UmU2a244QV93ZHNDdzRDSTZJVHFoV1IxMUZsTGNLb0ZPVGlKSTc3em91a1RsTXVJZ3ZRWWoyRUJOVm94YmxfUEZBZ0RSc2pDMjlTdWcwTk5palhNZElMaVFSSk5ib195UEdzcjRZemc?oc=5)
+
+---
+
+### [ASH 2026: Triplet regimen yields strong remission rates in hard-to-treat acute myeloid leukemia | Newswise](https://news.google.com/rss/articles/CBMixwFBVV95cUxPQ0t2R3BOWFo2YnNIZ3RMWS0wT3Byd1FqMzVHM0hocWVzNWZnODNZc1VRVUFEcV94RTl4TFJqaF9aa2dtbFlDYWdhb2pkU3NKX0tYdThHZDVxNDk1TFNXNHMwQzRCcWQyUE1KaWxsZWl3dzBreTdydzJBdk5GZEl2LUZubHVRcVBsc0dpUzV2OHY4aEtlM0xtZmE0cGNDTWMzeFZjX3hxcV9renhKSUV2NlBRWHUwdXp6MEJDOWdoR3hoVk5ZRmRJ0gHHAUFVX3lxTE9DS3ZHcE5YWjZic0hndExZLTBPcHJ3UWozNUczSGhxZXM1Zmc4M1lzVVFVQURxX3hFOXhMUmpoX1prZ21sWUNhZ2FvamRTc0pfS1h1OEdkNXE0OTVMU1c0czBDNEJxZDJQTUppbGxlaXd3MGt5N3J3MkF2TkZkSXYtRm5sdVFxUGxzR2lTNXY4djhoS2UzTG1mYTRwY0NNYzN4VmNfeHFxX2t6eEpJRXY2UFFYdTB1enowQkM5Z2hHeGhWTllGZEk?oc=5)
+
+2026-12-13 <span class="news-indication-tag">leukemia</span> <span class="news-indication-tag">myeloid leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication; “myeloid leukemia” → original (approved) indication</span>
+
+Source: [Newswise](https://news.google.com/rss/articles/CBMixwFBVV95cUxPQ0t2R3BOWFo2YnNIZ3RMWS0wT3Byd1FqMzVHM0hocWVzNWZnODNZc1VRVUFEcV94RTl4TFJqaF9aa2dtbFlDYWdhb2pkU3NKX0tYdThHZDVxNDk1TFNXNHMwQzRCcWQyUE1KaWxsZWl3dzBreTdydzJBdk5GZEl2LUZubHVRcVBsc0dpUzV2OHY4aEtlM0xtZmE0cGNDTWMzeFZjX3hxcV9renhKSUV2NlBRWHUwdXp6MEJDOWdoR3hoVk5ZRmRJ0gHHAUFVX3lxTE9DS3ZHcE5YWjZic0hndExZLTBPcHJ3UWozNUczSGhxZXM1Zmc4M1lzVVFVQURxX3hFOXhMUmpoX1prZ21sWUNhZ2FvamRTc0pfS1h1OEdkNXE0OTVMU1c0czBDNEJxZDJQTUppbGxlaXd3MGt5N3J3MkF2TkZkSXYtRm5sdVFxUGxzR2lTNXY4djhoS2UzTG1mYTRwY0NNYzN4VmNfeHFxX2t6eEpJRXY2UFFYdTB1enowQkM5Z2hHeGhWTllGZEk?oc=5)
+
+---
+
+### [Flibanserin Suppresses Mitochondrial Complex I in Preclinical Leukemia Models](https://news.google.com/rss/articles/CBMipAFBVV95cUxOVm1ISFI0eHBsMFd0Mk1kajUta0pnNjBYM1A5Q09fYTNuVlM5OFRXWk9uOHdpMF9ZMzNSLVlqZ2JBalBzcTZOMkxoNDNWRmgtd1F5a0dWbXUzeUVscnlSMThlR2VRX0FaYmVlSWFCUUNRYTRuam14TmpDVVdtMWVsVUc2MGxyOTFsUWF6VHNsa0p1ODAyenlYZzB6aUhFZjRSTWtKNA?oc=5)
+
+2026-12-13 <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxOVm1ISFI0eHBsMFd0Mk1kajUta0pnNjBYM1A5Q09fYTNuVlM5OFRXWk9uOHdpMF9ZMzNSLVlqZ2JBalBzcTZOMkxoNDNWRmgtd1F5a0dWbXUzeUVscnlSMThlR2VRX0FaYmVlSWFCUUNRYTRuam14TmpDVVdtMWVsVUc2MGxyOTFsUWF6VHNsa0p1ODAyenlYZzB6aUhFZjRSTWtKNA?oc=5)
+
+---
+
+### [Optical Genome Mapping Finds Cryptic Variants in Blood Cancer Cohort](https://news.google.com/rss/articles/CBMimAFBVV95cUxNdEZnUk1uNUpFb3FNTlh5UDJUdGM1dzYtMW9LUHNITWFaQUVKR1FWQ0YzUmFvRkl3UFFoclNXekEya1RudlQxTVg4R2Z0eXdBYS1mSGgyREtaZnNNMDdXOGJ4dXRRSk9ISF9mVy03YUx0bnJiZjU2a0NScUFQclphU3RvM043c0xIWVBLS0l0Q3dyMm5tSW1sWg?oc=5)
+
+2026-12-12 <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxNdEZnUk1uNUpFb3FNTlh5UDJUdGM1dzYtMW9LUHNITWFaQUVKR1FWQ0YzUmFvRkl3UFFoclNXekEya1RudlQxTVg4R2Z0eXdBYS1mSGgyREtaZnNNMDdXOGJ4dXRRSk9ISF9mVy03YUx0bnJiZjU2a0NScUFQclphU3RvM043c0xIWVBLS0l0Q3dyMm5tSW1sWg?oc=5)
+
+---
 
 ### [Small Study Finds Short-Term Responses After All-Site Ewing Sarcoma Radiation](https://news.google.com/rss/articles/CBMipAFBVV95cUxPTng0RU1kbjhPN0N4enVZNmFfY2tMYl9LdV9wOEZMVmJaQldteHFCRGNNSkxfTHIxa0ZWX28xMC05cWc2Sk8xODZJbTkyaTc1ZUNXbXZBbEdEX1BUaU1mY3lkNGlsUjN6UXlfa0pINXZxYmdTTXBvZlFsTVpreHB2Q2pMS3Y3YVBHV0YwaVR0U04wdXlmc2NYeEJENXczUEgtQzNOcg?oc=5)
 
@@ -63,6 +103,16 @@ Source: [Wisevoter](https://news.google.com/rss/articles/CBMimAFBVV95cUxNQVUtR2l
 
 ---
 
+### [Diagnosed With Leukaemia At 9, US Woman Returns To Same Hospital As Child Cancer Doctor - Asianet Newsable](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNakhKVFVDNExEdE0zWUdzeTc2c2x5dWlKRHM0bk15clVFeW9kb1FtbDRCNFk3OTJlQUdjNlEzNzBZY2xyRVFQRHF4dk40MHRLb3FwTlVxYlpIOGgxSEU2aTUtazVZQk81Y3ltMW9WUnc2eURDVEhwd3ItU1hMRjEyRUxOVTVuZFpsVl9jQXV4TXFEaGVIOTU5Wm9zMElxdFN2V2xpWWplSXNkdkJjNURObDROUl9HeUpMb2pxV2FXZ0tqeFplLTJzdV9Odzd0VnFWNTY5RdIB2gFBVV95cUxPMExSUEljSnlJRFljcmFqczdsWEpsZFlMbzV6Wms3cnBadXFEUllZNEVkQjVHaV9hWUliNGdoNGJ1SGxvWjJMTXJZMU1Vcmdibi10X2JTX1M3VW0zZEdSMTJyZUJ6eTVnZ2lNR2dGWEc1aUZEQ0ItdlZPQXI0T3JFWUFDclpCakR3ekM4S3lGZHlQR1d4R2NxVjg2U3IwTGZ4cDVzNlhZa1huT0JPdkJ2OGxWV1hST1BXWnV6OWlDSlZXZlZYVFkwU1U2bkNHWnlieEY0ZUxLYVN2dw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">leukaemia</span>
+
+<span class="news-basis">Link: “leukaemia” → original (approved) indication</span>
+
+Source: [Asianet Newsable](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNakhKVFVDNExEdE0zWUdzeTc2c2x5dWlKRHM0bk15clVFeW9kb1FtbDRCNFk3OTJlQUdjNlEzNzBZY2xyRVFQRHF4dk40MHRLb3FwTlVxYlpIOGgxSEU2aTUtazVZQk81Y3ltMW9WUnc2eURDVEhwd3ItU1hMRjEyRUxOVTVuZFpsVl9jQXV4TXFEaGVIOTU5Wm9zMElxdFN2V2xpWWplSXNkdkJjNURObDROUl9HeUpMb2pxV2FXZ0tqeFplLTJzdV9Odzd0VnFWNTY5RdIB2gFBVV95cUxPMExSUEljSnlJRFljcmFqczdsWEpsZFlMbzV6Wms3cnBadXFEUllZNEVkQjVHaV9hWUliNGdoNGJ1SGxvWjJMTXJZMU1Vcmdibi10X2JTX1M3VW0zZEdSMTJyZUJ6eTVnZ2lNR2dGWEc1aUZEQ0ItdlZPQXI0T3JFWUFDclpCakR3ekM4S3lGZHlQR1d4R2NxVjg2U3IwTGZ4cDVzNlhZa1huT0JPdkJ2OGxWV1hST1BXWnV6OWlDSlZXZlZYVFkwU1U2bkNHWnlieEY0ZUxLYVN2dw?oc=5)
+
+---
+
 ### [Lifileucel Shows 50% Response Rate in Refractory UPS and Liposarcoma - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimAFBVV95cUxOaEctdTNTNzJFcGdDSE9VWVgtMXlEMzQ5SnBCMXhnbVBwUjZlRWtwY1pMV2Z6SElvMTNaWEc4SERkMUpZWE41SUZ5ajNwZUFDTlpjNVVxNUM4ck9Pem1rdXNHZGFhV3hFMV9IamUxMzlfSEhGM3h2cWJsbUl4V0VJQnM2TmNQLUhQWGVJcGR1cXU2TUpyVW9vMg?oc=5)
 
 2026-12-10 <span class="news-indication-tag">liposarcoma</span>
@@ -70,6 +120,26 @@ Source: [Wisevoter](https://news.google.com/rss/articles/CBMimAFBVV95cUxNQVUtR2l
 <span class="news-basis">Link: “liposarcoma” → predicted indication “liposarcoma” (L5)</span>
 
 Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimAFBVV95cUxOaEctdTNTNzJFcGdDSE9VWVgtMXlEMzQ5SnBCMXhnbVBwUjZlRWtwY1pMV2Z6SElvMTNaWEc4SERkMUpZWE41SUZ5ajNwZUFDTlpjNVVxNUM4ck9Pem1rdXNHZGFhV3hFMV9IamUxMzlfSEhGM3h2cWJsbUl4V0VJQnM2TmNQLUhQWGVJcGR1cXU2TUpyVW9vMg?oc=5)
+
+---
+
+### [Heartbreak as 'perfect' Swindon mum dies after rare leukaemia battle - Swindon Advertiser](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUFZLWDRvd2E1Z2FyTTNxWGNsdWF4dUl4X3hDSHZSRlIyMy1yWnAwcFp5YTV0S1gxVDZhLWU0M1ZoSHpDSXFydzNWSlYtTFhvckQydGtGRFBwWlg4RlRmZTl4M0p0RXg1T2FqRG1PbjJ0VnVDWkNneFFNZmFIN0ptNGo1UUhVVEhGVUotRUhURzRpQ3hkSm1ZV2cybnFFX2tNTGVRR2VRVkU2Zw?oc=5)
+
+2026-12-10 <span class="news-indication-tag">leukaemia</span>
+
+<span class="news-basis">Link: “leukaemia” → original (approved) indication</span>
+
+Source: [Swindon Advertiser](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUFZLWDRvd2E1Z2FyTTNxWGNsdWF4dUl4X3hDSHZSRlIyMy1yWnAwcFp5YTV0S1gxVDZhLWU0M1ZoSHpDSXFydzNWSlYtTFhvckQydGtGRFBwWlg4RlRmZTl4M0p0RXg1T2FqRG1PbjJ0VnVDWkNneFFNZmFIN0ptNGo1UUhVVEhGVUotRUhURzRpQ3hkSm1ZV2cybnFFX2tNTGVRR2VRVkU2Zw?oc=5)
+
+---
+
+### [Former football coach Mark Emmerton beats leukaemia and climbs Ben Nevis - Lancashire Evening Post](https://news.google.com/rss/articles/CBMimAFBVV95cUxPS0RDSlhHRjN2MXgtRW16ZUZtV2RHdTlsOFBXMmxLYm5qV1JMZnJCM0c2dTNuSFlCbXRQRExCTE9fNHNvZDMtZF8yOGFiUGFhOWtmLUg3TFgzRHlVZGVSaExuMXFOTHF2NzY2Ul9DNXdWbHU4ZUpQU29tVW5hUUppbE9NZ1VvOFlpQ2hXZFE2UVRnT0FSclBJcg?oc=5)
+
+2026-12-08 <span class="news-indication-tag">leukaemia</span>
+
+<span class="news-basis">Link: “leukaemia” → original (approved) indication</span>
+
+Source: [Lancashire Evening Post](https://news.google.com/rss/articles/CBMimAFBVV95cUxPS0RDSlhHRjN2MXgtRW16ZUZtV2RHdTlsOFBXMmxLYm5qV1JMZnJCM0c2dTNuSFlCbXRQRExCTE9fNHNvZDMtZF8yOGFiUGFhOWtmLUg3TFgzRHlVZGVSaExuMXFOTHF2NzY2Ul9DNXdWbHU4ZUpQU29tVW5hUUppbE9NZ1VvOFlpQ2hXZFE2UVRnT0FSclBJcg?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Orlistat. 1 predicted indications."
 permalink: /news/orlistat/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-13
 ---
 
 # Orlistat News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about Orlistat?">
-<strong>Orlistat</strong> currently has <strong>3 news articles</strong>, with 1 predicted indications.
+<strong>Orlistat</strong> currently has <strong>12 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,97 @@ This page combines the AI-predicted indications for Orlistat with the latest hea
 <p><a href="{{ '/drugs/orlistat/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (12)
+
+### [Cost-effectiveness analysis of mazdutide for the treatment of adult patients with overweight and obesity in China](https://news.google.com/rss/articles/CBMiX0FVX3lxTE0yZmIxU3lPUXk4Q29SeEJzMURuOExYczZxMmZfblozbnlJSVJCZmJaS0lsZHdkbVdHMmcyZ3JfUG5HUTJpaVdlQXlPSEUtSWI1U3ExTWpTeDZLMENMRUg0?oc=5)
+
+2026-12-13 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE0yZmIxU3lPUXk4Q29SeEJzMURuOExYczZxMmZfblozbnlJSVJCZmJaS0lsZHdkbVdHMmcyZ3JfUG5HUTJpaVdlQXlPSEUtSWI1U3ExTWpTeDZLMENMRUg0?oc=5)
+
+---
+
+### [Physician Views Results: Lilly's retatrutide is another breakthrough in obesity, but may demand some selective use, say clinicians - FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTE13YkF4eFdqbHlkM1lpVWlpWjBvOVllLTktdFgtYTl6b3R2U0wtaUJLS05CY0wwZEVpMDgtTjM1NXg0SXAzUFFHS1lqaF9aV3ZJTm13?oc=5)
+
+2026-12-13 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTE13YkF4eFdqbHlkM1lpVWlpWjBvOVllLTktdFgtYTl6b3R2U0wtaUJLS05CY0wwZEVpMDgtTjM1NXg0SXAzUFFHS1lqaF9aV3ZJTm13?oc=5)
+
+---
+
+### [AstraZeneca nears deal to buy obesity drugmaker Rhythm for $10 billion, FT reports - Euronext Markets: Real-time Stock Market Data | live](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQM2NCT0JOSEp4dWs4Ukg3NXdSWFdqWDFKQWY5cmdneE0xU3d5am02eTR6TnhRQTdTcTRJVGgtOHBwZHY1RC1rcEFTbUlqaHlwVlV1WVJYWXYxQzZBNEtzMmotY1lmVzJ6NHVlbUJhWFRzNUdKc29fUi1KVi1sdDAxQ0p6WHBfWk9yN0ZvbERvX0liVDJsYVl3U3ViOGwzSmlHZnN5ZkpnQktzYUt3R2hFRDNvRHQ3QlFt?oc=5)
+
+2026-12-13 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [Euronext Markets: Real-time Stock Market Data | live](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQM2NCT0JOSEp4dWs4Ukg3NXdSWFdqWDFKQWY5cmdneE0xU3d5am02eTR6TnhRQTdTcTRJVGgtOHBwZHY1RC1rcEFTbUlqaHlwVlV1WVJYWXYxQzZBNEtzMmotY1lmVzJ6NHVlbUJhWFRzNUdKc29fUi1KVi1sdDAxQ0p6WHBfWk9yN0ZvbERvX0liVDJsYVl3U3ViOGwzSmlHZnN5ZkpnQktzYUt3R2hFRDNvRHQ3QlFt?oc=5)
+
+---
+
+### [AstraZeneca nears deal to buy obesity drugmaker Rhythm for $10 billion, FT reports](https://news.google.com/rss/articles/CBMipAFBVV95cUxQTG1TSGN0Vk9rSEtNNl9Md2tqWDk5aDVUR01zVFA2VTNGSVg2UUhSTXpZSnhSWXVGUjI1S0F1cm1KWk9pRDBveHNqTU5iYmZ4ZFpFMDZBdXFZWGxVemc1RnJYdjFqdjM2VFdkNDc3MzJEeG1Jd00xZFVoSkk5aHlXOWhhbEtJeG5JbkVGUTFyMnI4azZSczJpRzJVREtIdmU2dV8yTdIBqgFBVV95cUxOUFp2S1M0aUVPMHhyVUZiS1QtX0JxWU1VTGtiSlFwQ050YXBDTllxN09TaVdkUzVfU1g2OUJyOGY3R0wxcU1lRzFhakZ1WkdGenlJa0ZHZzNJUnFYT3NGN0Ntd1pFakFiWURIeHRyMlRicURHZG9KWXRJQ0xkazQ2QzNCZ19BSHZDUDhhdERPY0VpbXRqNmNKX05xTDlpdVlwWjg2aGVydjN2dw?oc=5)
+
+2026-12-13 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [CNBC](https://news.google.com/rss/articles/CBMipAFBVV95cUxQTG1TSGN0Vk9rSEtNNl9Md2tqWDk5aDVUR01zVFA2VTNGSVg2UUhSTXpZSnhSWXVGUjI1S0F1cm1KWk9pRDBveHNqTU5iYmZ4ZFpFMDZBdXFZWGxVemc1RnJYdjFqdjM2VFdkNDc3MzJEeG1Jd00xZFVoSkk5aHlXOWhhbEtJeG5JbkVGUTFyMnI4azZSczJpRzJVREtIdmU2dV8yTdIBqgFBVV95cUxOUFp2S1M0aUVPMHhyVUZiS1QtX0JxWU1VTGtiSlFwQ050YXBDTllxN09TaVdkUzVfU1g2OUJyOGY3R0wxcU1lRzFhakZ1WkdGenlJa0ZHZzNJUnFYT3NGN0Ntd1pFakFiWURIeHRyMlRicURHZG9KWXRJQ0xkazQ2QzNCZ19BSHZDUDhhdERPY0VpbXRqNmNKX05xTDlpdVlwWjg2aGVydjN2dw?oc=5) · [TradingView](https://news.google.com/rss/articles/CBMi5AFBVV95cUxORTZkLTVVQ2hDQW5Lcm1ZRGZPZmxRcWVzTzR6UTdkM0VwenFfVHhnNHdWZDRWbF9mTnFXNFhMSmpPZlp5ZTc2QWh4NklJSWpGdTZMdFpab0dIUmc0LUFvOFVLbXlmWnphUVYtLVJheFFIeUFyNkJiMEhsNm83MlVaZC1Wajc1anVTS280SkdpZHVDSU9zYzJuM093NW5LUnVrb2I3Si1ST3RlV3FudUFXbFl5RTlaYnkweG5KZDhOWGhCVEF3UmkyLU5RX1plSUZZNkVtR3pYMUtnM3VxVkdaUFpjWEQ?oc=5)
+
+---
+
+### [Cost-utility analysis of adding a digital intervention to health behavior counseling to prevent childhood obesity](https://news.google.com/rss/articles/CBMiX0FVX3lxTE80a0drbkR4TGlEUy1GQXNGOUlTdVY1T0FPSmZRcUk2a1J2dEVhWlRqOENRZS1MbV93YV9RdVE5RlZVME1IQjRBcEdhTGNRYnJlRHlTdUdGaUZEUDY4NEU4?oc=5)
+
+2026-12-12 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE80a0drbkR4TGlEUy1GQXNGOUlTdVY1T0FPSmZRcUk2a1J2dEVhWlRqOENRZS1MbV93YV9RdVE5RlZVME1IQjRBcEdhTGNRYnJlRHlTdUdGaUZEUDY4NEU4?oc=5)
+
+---
+
+### [Born by C-section – bound for obesity?](https://news.google.com/rss/articles/CBMieEFVX3lxTFA2blZVa2l6S3JOOW43M2hmYnRPc3dPN2VFRDVjSUpzSXoyYjZZZGhoNV80WkpvbXNoZVNvYzBXRHpYUXB1amYyNHJacE9LMDd1N3hONVpPVm9WWUh5dWpWQzRMUFpudjhMbHMwWmJVdVZDUEFCR3FHMg?oc=5)
+
+2026-12-12 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [healthcare-in-europe.com](https://news.google.com/rss/articles/CBMieEFVX3lxTFA2blZVa2l6S3JOOW43M2hmYnRPc3dPN2VFRDVjSUpzSXoyYjZZZGhoNV80WkpvbXNoZVNvYzBXRHpYUXB1amYyNHJacE9LMDd1N3hONVpPVm9WWUh5dWpWQzRMUFpudjhMbHMwWmJVdVZDUEFCR3FHMg?oc=5)
+
+---
+
+### [Deepening obesity crisis: Why poor diets and processed foods threaten children’s health - Daily Nation](https://news.google.com/rss/articles/CBMiygFBVV95cUxOaUdObllrdDV1QWxNWGZaWUNuTTNqU2xNWGIwaXlhM05NZnRDOG5HRDJWTmpVR3pMTFNXeUJvVEx4YXA3eTNPM0lBRGlJSi12WkhnNEJRUXY1cXhZSS1zVFB4Q3ZqTVNBcGxaZHd5WnBLMDhfZ3JKX1NIUE5rYTZnZ2I0aGRybl95cjQ4T25QT3BYRVVYMUdDMVZXRDJNb0k5bFdUb3ZhX3lMaGNDU3pDVHE1S2JKQlZYdWhJN0pzOTRNMW0xSGRoYjVn?oc=5)
+
+2026-12-12 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [Daily Nation](https://news.google.com/rss/articles/CBMiygFBVV95cUxOaUdObllrdDV1QWxNWGZaWUNuTTNqU2xNWGIwaXlhM05NZnRDOG5HRDJWTmpVR3pMTFNXeUJvVEx4YXA3eTNPM0lBRGlJSi12WkhnNEJRUXY1cXhZSS1zVFB4Q3ZqTVNBcGxaZHd5WnBLMDhfZ3JKX1NIUE5rYTZnZ2I0aGRybl95cjQ4T25QT3BYRVVYMUdDMVZXRDJNb0k5bFdUb3ZhX3lMaGNDU3pDVHE1S2JKQlZYdWhJN0pzOTRNMW0xSGRoYjVn?oc=5)
+
+---
+
+### [FDA approves Eli Lilly's Foundayo pill for Type 2 diabetes, expanding use beyond obesity](https://news.google.com/rss/articles/CBMihAFBVV95cUxOZUNWbXBKNmFIa1dkWEhMRHB1RGFfZXBtX2dXRVpLNTVoRXVyU0JsTG94cXc5blNFcTZFakM1eWUtM2JvTUJpcTFNZ3d0cU84RW9mbkxfNTNWTlVlT1AwQUJoVmdwWEZzZm1ZOXBOVTRNMHhnYlNoa3dvaGdvUFdKYzFvajjSAYoBQVVfeXFMTm1qeTZUSTBuY0JVazJ2QVVHMkt4ZkdqVW41MHJPd25KeVNKeTJJSDRtTGZBbGMxSzRQdFZBYlp4N2x4RWtNOFFYS0pZa25Fb3Z4Q1VaZ3R0VVJuMUUybDVabnVCVnNhaE1Pdl9LZ0RGTk5Xam1MVnVYemZpcmtwTjVZVkVVZU4wNXhB?oc=5)
+
+2026-12-11 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [CNBC](https://news.google.com/rss/articles/CBMihAFBVV95cUxOZUNWbXBKNmFIa1dkWEhMRHB1RGFfZXBtX2dXRVpLNTVoRXVyU0JsTG94cXc5blNFcTZFakM1eWUtM2JvTUJpcTFNZ3d0cU84RW9mbkxfNTNWTlVlT1AwQUJoVmdwWEZzZm1ZOXBOVTRNMHhnYlNoa3dvaGdvUFdKYzFvajjSAYoBQVVfeXFMTm1qeTZUSTBuY0JVazJ2QVVHMkt4ZkdqVW41MHJPd25KeVNKeTJJSDRtTGZBbGMxSzRQdFZBYlp4N2x4RWtNOFFYS0pZa25Fb3Z4Q1VaZ3R0VVJuMUUybDVabnVCVnNhaE1Pdl9LZ0RGTk5Xam1MVnVYemZpcmtwTjVZVkVVZU4wNXhB?oc=5)
+
+---
+
+### [How to Help Patients With Obesity Navigate Plateaus and Weight Regain - Physicians Weekly](https://news.google.com/rss/articles/CBMirgFBVV95cUxQUlY2SUhLS1FfSGt4dlV2Rm84YlBOOTlzal9NWEFub3I4azI0eWxVNG1kbjNmNXpYQkgyeklzMExQNGtNVDRRN19SUTlKSUdTRk56cUNwcE1sd2liUWM3UTVKQmJGYXA2X3NQR2tyWU9Fd2Z3OHlHek9DMUZ6Z2xfang2SUx6a0Y4XzhJMmMtNWhYVTBubHRXaEhrZVYtT19kcHdBcjhHRVZPaklZRHc?oc=5)
+
+2026-12-11 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [Physicians Weekly](https://news.google.com/rss/articles/CBMirgFBVV95cUxQUlY2SUhLS1FfSGt4dlV2Rm84YlBOOTlzal9NWEFub3I4azI0eWxVNG1kbjNmNXpYQkgyeklzMExQNGtNVDRRN19SUTlKSUdTRk56cUNwcE1sd2liUWM3UTVKQmJGYXA2X3NQR2tyWU9Fd2Z3OHlHek9DMUZ6Z2xfang2SUx6a0Y4XzhJMmMtNWhYVTBubHRXaEhrZVYtT19kcHdBcjhHRVZPaklZRHc?oc=5)
+
+---
 
 ### [Hot Summers and Obesity; Retatrutide Tops Tirzepatide; Vaginal Menopause Devices - MedPage Today](https://news.google.com/rss/articles/CBMiekFVX3lxTFBYTVpQUEpXNTFnVjdONVNvRHdwLTZiT0NXaVRaaU9HQWZxS0JBa1hGMFM4dVdKNTF3cmk5QlRWdUVLZnFzMVNGWDBVNm9FdDdqV0trcW5QakhndmdpX0lNcVhBaHJreWN3SmNvdXB4U1JLb3B2NEhJQmR3?oc=5)
 
