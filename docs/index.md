@@ -76,33 +76,27 @@ Reports by evidence level:
 
 <!-- local-home:end -->
 
-## Overview
+<!-- home-lists:start（母目錄 .claude/gen_home_lists_20261214.py 產生，勿手改；清單內容由 docs/_data/local_facts.json 經 Liquid 帶入，資料檔重算後自動更新）-->
+### Medicines with the most BNF presentation codes in these data
 
-UkTxGNN uses graph neural networks to identify potential new therapeutic uses for existing drugs authorised by the UK Medicines and Healthcare products Regulatory Agency (MHRA).
+| Medicine | BNF presentation codes | Evidence level |
+|---|---|---|
+{% for d in site.data.local_facts.top_licensed %}| [{{ d.t }}]({{ d.u | relative_url }}) | {{ d.lt }} | {{ d.l }} |
+{% endfor %}
+{% if site.data.local_facts.recent_licence_reviews.size > 0 %}
+### Latest corrections in the review logs
 
-## Data Sources
+Facts on a report page that were checked against the NHSBSA BNF prescribing code data and corrected; each page lists its corrections in its Review Log.
 
-- **Drug Data**: [NHSBSA BNF code information](https://opendata.nhsbsa.net/) (BNF presentation codes)
-- **Knowledge Graph**: TxGNN biomedical knowledge graph
-- **Clinical Trials**: ClinicalTrials.gov, EU Clinical Trials Register, ISRCTN
-- **Literature**: PubMed, Google Scholar
-- **Guidelines**: NICE (National Institute for Health and Care Excellence)
+| Medicine | Corrected on |
+|---|---|
+{% for d in site.data.local_facts.recent_licence_reviews limit: 8 %}| [{{ d.t }}]({{ d.u | relative_url }}) | {{ d.d }} |
+{% endfor %}{% endif %}
+<!-- home-lists:end -->
 
-## API Access
+## More about this site
 
-### FHIR R4 API
-
-Access prediction data via FHIR R4 resources:
-
-- **Base URL**: `https://uktxgnn.yao.care/fhir`
-- **Capability Statement**: [/fhir/metadata](/fhir/metadata)
-
-#### Available Resources
-
-| Resource Type | Description |
-|--------------|-------------|
-| MedicationKnowledge | Drug information from the NHSBSA BNF code information |
-| ClinicalUseDefinition | Predicted drug-disease indications |
+How the predictions are made is on [Methodology]({{ '/methodology/' | relative_url }}); the data behind them on [Data Sources]({{ '/sources/' | relative_url }}); the FHIR R4 API and open data files on [Downloads]({{ '/downloads/' | relative_url }}); the developer and contact details on [About]({{ '/about/' | relative_url }}).
 
 ## Disclaimer
 
@@ -110,18 +104,6 @@ Access prediction data via FHIR R4 resources:
 
 This is not an MHRA-approved tool. Always consult healthcare professionals and refer to NICE guidelines for medical decisions.
 
-## Contact
-
-- Website: [yao.care](https://yao.care)
-- GitHub: [yao-care/UkTxGNN](https://github.com/yao-care/UkTxGNN)
-
 ---
 
 *Last updated: {{ page.last_modified_at | date: "%Y-%m-%d" }}*
-
----
-
-## About the Developer
-
-This platform is developed and operated by **藥提醒科技有限公司** (yao.care). See the
-<a href="{{ '/about/' | relative_url }}">About</a> page for the full company and methodology background.
