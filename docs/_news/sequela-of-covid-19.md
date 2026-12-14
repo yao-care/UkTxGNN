@@ -3,9 +3,9 @@ layout: default
 title: "long covid (sequela of covid-19) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about long covid (sequela of covid-19). 13 articles, 2 related drugs."
+description: "Health news about long covid (sequela of covid-19). 19 articles, 2 related drugs."
 permalink: /news/sequela-of-covid-19/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # long covid (sequela of covid-19) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about long covid (sequela of covid-19)?">
-<strong>long covid (sequela of covid-19)</strong> currently has <strong>13 news articles</strong> and 2 related drugs.
+<strong>long covid (sequela of covid-19)</strong> currently has <strong>19 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,55 @@ This page brings together the latest health news about “long covid” and list
 </ul>
 </div>
 
-## Related News (13)
+## Related News (19)
+
+### [Could Ozempic treat long COVID? Why scientists are testing the popular weight-loss drug](https://news.google.com/rss/articles/CBMiygFBVV95cUxNLThkNnBORDVGMzk0Y3c4Qk5xTWI3V1hoOGh0MkVYVDlDVlRSczV3R0ZHaEhROWVMMDRrUzV6Y010Vm5iV25jZjFlZmpsWG1pM29hOWFDYzNwWktUTEwycUJlT0xBQWFGeFhYeGM0MDBkRmc1SDV3V3NNblhpcGFleF9pSUZhZWduUU04eHBhd21vUERMcXBmX1otU0lFRWpNQVFsT2prV094Zmt2VDNyN1dPalJJT0t1M3pjejU5enpCa19RUC1DSmxB0gHeAUFVX3lxTE5xZnEtdGVvYlAyWGNGQUFTS3p3WWpJTzhZUjEyd3VpU0xvVE00d0V4N3FZWFVYSVNFSVVQbXdISktqcUN2LWFmOTI3T1N4VnFHdl9yQ29ub0ZPc2NXQXJhd1hhZU9scW91Vmt5ZXlwZENXUE51SldwWXJrYV9tYXZELUdzamFsaU8wWHJ5WE5MRWxXblNwNllBdHJqa0ZHSW5TOGdZcGkwUzZHZ1RmUWNMTVQ3UG1vb1duVUpmOEdTTUIwbEJ1SWtMWnkxRG9ubWVoQ2VGem1Oa0lqRGsyQQ?oc=5)
+
+2026-12-14
+
+Source: [Cleveland.com](https://news.google.com/rss/articles/CBMiygFBVV95cUxNLThkNnBORDVGMzk0Y3c4Qk5xTWI3V1hoOGh0MkVYVDlDVlRSczV3R0ZHaEhROWVMMDRrUzV6Y010Vm5iV25jZjFlZmpsWG1pM29hOWFDYzNwWktUTEwycUJlT0xBQWFGeFhYeGM0MDBkRmc1SDV3V3NNblhpcGFleF9pSUZhZWduUU04eHBhd21vUERMcXBmX1otU0lFRWpNQVFsT2prV094Zmt2VDNyN1dPalJJT0t1M3pjejU5enpCa19RUC1DSmxB0gHeAUFVX3lxTE5xZnEtdGVvYlAyWGNGQUFTS3p3WWpJTzhZUjEyd3VpU0xvVE00d0V4N3FZWFVYSVNFSVVQbXdISktqcUN2LWFmOTI3T1N4VnFHdl9yQ29ub0ZPc2NXQXJhd1hhZU9scW91Vmt5ZXlwZENXUE51SldwWXJrYV9tYXZELUdzamFsaU8wWHJ5WE5MRWxXblNwNllBdHJqa0ZHSW5TOGdZcGkwUzZHZ1RmUWNMTVQ3UG1vb1duVUpmOEdTTUIwbEJ1SWtMWnkxRG9ubWVoQ2VGem1Oa0lqRGsyQQ?oc=5)
+
+---
+
+### [Scientists are testing Ozempic for long COVID. Here’s what they hope to discover](https://news.google.com/rss/articles/CBMixAFBVV95cUxQZWhQQzBBRXZ2clo5eXpfR1E5YzhWOVkxdjFsaW9BakpucVRTa09qLUxHY3NkUGNBenFqWmhHNmZJRmtncktzSEJ5ZExxUjA4cmg1dndlbGRvVHdqYVo5bTVpTGJ6aDhIZW45Sm9Tb1d5UEZwenhhYUcxb044aDBYdTZQTWNOTjdOa001eUpleXFROUtnZmMxNE5mRlR0OGo1VmRIVFJKYnBOeF9lU2ZFVnN5RmFWaFpTT1hlTlc4b3pwNVdX?oc=5)
+
+2026-12-14
+
+Source: [MLive.com](https://news.google.com/rss/articles/CBMixAFBVV95cUxQZWhQQzBBRXZ2clo5eXpfR1E5YzhWOVkxdjFsaW9BakpucVRTa09qLUxHY3NkUGNBenFqWmhHNmZJRmtncktzSEJ5ZExxUjA4cmg1dndlbGRvVHdqYVo5bTVpTGJ6aDhIZW45Sm9Tb1d5UEZwenhhYUcxb044aDBYdTZQTWNOTjdOa001eUpleXFROUtnZmMxNE5mRlR0OGo1VmRIVFJKYnBOeF9lU2ZFVnN5RmFWaFpTT1hlTlc4b3pwNVdX?oc=5)
+
+---
+
+### [Startup raises US$3.7m to investigate long COVID and ME/CFS - Health Tech World](https://news.google.com/rss/articles/CBMimwFBVV95cUxQTzZscndhUEpTaGdGUmg4MHlpYVlLZ2ZQcUlLMXVnSlJoV2J1NkJ5QnB4VHFGVEtvelA0TFd2SG1GYWd5T29rX013QWstWlhON2c0MzZtT0Z5MWd2eDBIdHVoQTFPNlNSMEJoU1hrTkxVMkVyQjM3SjJZOWdfWFRNaGxSV0M5REZUU3ZjNkU2VFNRQ3BFMU1vUGpuRQ?oc=5)
+
+2026-12-14
+
+Source: [Health Tech World](https://news.google.com/rss/articles/CBMimwFBVV95cUxQTzZscndhUEpTaGdGUmg4MHlpYVlLZ2ZQcUlLMXVnSlJoV2J1NkJ5QnB4VHFGVEtvelA0TFd2SG1GYWd5T29rX013QWstWlhON2c0MzZtT0Z5MWd2eDBIdHVoQTFPNlNSMEJoU1hrTkxVMkVyQjM3SjJZOWdfWFRNaGxSV0M5REZUU3ZjNkU2VFNRQ3BFMU1vUGpuRQ?oc=5)
+
+---
+
+### [Semaglutide to Be Evaluated for Long COVID in NIH-Backed Trial - Infectious Disease Advisor](https://news.google.com/rss/articles/CBMirgFBVV95cUxOYXVNN0RFYnNRd0dfRHU4LWVFcy1JYld5SGJyTWEyQ1BJRjNwLTZUVXlFSGJrWmZMQ2tCem5Tem5PaVAySHNHM281X1JrTlRqZE40a1R4NzN3Q0RSLWlQcHA2bGJrUU80WkZtU19tS2d4WmxidU04NE9UZVNtOWM1UjFESGpYQUg0aUNvQTY2TjRzRWVKNFN5NHFSZFFTQzdiaFpXTnE1VzhJTHI1Qnc?oc=5)
+
+2026-12-14
+
+Source: [Infectious Disease Advisor](https://news.google.com/rss/articles/CBMirgFBVV95cUxOYXVNN0RFYnNRd0dfRHU4LWVFcy1JYld5SGJyTWEyQ1BJRjNwLTZUVXlFSGJrWmZMQ2tCem5Tem5PaVAySHNHM281X1JrTlRqZE40a1R4NzN3Q0RSLWlQcHA2bGJrUU80WkZtU19tS2d4WmxidU04NE9UZVNtOWM1UjFESGpYQUg0aUNvQTY2TjRzRWVKNFN5NHFSZFFTQzdiaFpXTnE1VzhJTHI1Qnc?oc=5)
+
+---
+
+### [Weekly Recap: Wegovy patent and price risks and NIH long COVID trial](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWWlKamtJaHZra1dGcHo4XzdhZWo1c2F3Q1VUbDdxdjllUUFLbFdMSUhmSHk2dHJtdWZBVHlkdGloS1hRSjZJbFZLajJGUHZRLU1Ebmhjd2pMZ1NEN3JZT1RDLTE1cTE5RWsxTGd2U3pfeEVNZVpNbE92MUpSTUVjYTBMSE5IYlZrTGJXaFYyQlhpcElfN0ZWZ3B4aXNLcFFJeUVnTmM5VWxubmk2cXc1Nnd2YkZZQ0ZKWnBwZUZXZXNpeEl5dVM4cw?oc=5)
+
+2026-12-14
+
+Source: [TradingView](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWWlKamtJaHZra1dGcHo4XzdhZWo1c2F3Q1VUbDdxdjllUUFLbFdMSUhmSHk2dHJtdWZBVHlkdGloS1hRSjZJbFZLajJGUHZRLU1Ebmhjd2pMZ1NEN3JZT1RDLTE1cTE5RWsxTGd2U3pfeEVNZVpNbE92MUpSTUVjYTBMSE5IYlZrTGJXaFYyQlhpcElfN0ZWZ3B4aXNLcFFJeUVnTmM5VWxubmk2cXc1Nnd2YkZZQ0ZKWnBwZUZXZXNpeEl5dVM4cw?oc=5)
+
+---
+
+### [Novo Nordisk & NIH join forces to test semaglutide as potential Long COVID treatment - Indian Pharma Post](https://news.google.com/rss/articles/CBMixAFBVV95cUxPZE5Lbkt4QzEyVkZIRHIyYTAtdGFBN3B5TGl6aVM3bjhGSFg1bU4xUXhYTHZEOVRyRUktRTNwX19qRVlDeUFnZjlXWUF2Q1dxS0xWMFdHek9kSjN4S3pmZHU1ZjJjTGxrZDcwcHFvUVJwX2d4eDcwZGp2ZHN5em1lSVVMVE1qbWM2bVQwbDBVdHVkdkJHc1JnRWs5ZDRSNWJMeWtITVhMSWJveUZodW9YZUNBNjRaeUo5cTd4X09vcUN0Rm5I0gHaAUFVX3lxTFA0cnFzd3FBQkFGT2pOUWpTVGVDZ2cwQlVkNUlSaTdXMTFxdTFFMUx1dTJ2SDRjcE9Vck1HVE5CYi1uU0hfLUpLUkNCUnBvVDFBNmR4Zy1kUHVqYTd0QUs3b29zbGZTdlJVVkxSV3g1SmxBV0lYdWlFcGV1cWI1d294aERGa0hpeTRLckdXUGJjNzNXcEZITzFVcG9XZng1aWloTTFKSHlxMVNFb0psX0hXMGgwRkZVRHhjUlZmSzlwNnUtcTlfbDcyUE4yZWo4dkJpTWVKbnYzQkdn?oc=5)
+
+2026-12-14
+
+Source: [Indian Pharma Post](https://news.google.com/rss/articles/CBMixAFBVV95cUxPZE5Lbkt4QzEyVkZIRHIyYTAtdGFBN3B5TGl6aVM3bjhGSFg1bU4xUXhYTHZEOVRyRUktRTNwX19qRVlDeUFnZjlXWUF2Q1dxS0xWMFdHek9kSjN4S3pmZHU1ZjJjTGxrZDcwcHFvUVJwX2d4eDcwZGp2ZHN5em1lSVVMVE1qbWM2bVQwbDBVdHVkdkJHc1JnRWs5ZDRSNWJMeWtITVhMSWJveUZodW9YZUNBNjRaeUo5cTd4X09vcUN0Rm5I0gHaAUFVX3lxTFA0cnFzd3FBQkFGT2pOUWpTVGVDZ2cwQlVkNUlSaTdXMTFxdTFFMUx1dTJ2SDRjcE9Vck1HVE5CYi1uU0hfLUpLUkNCUnBvVDFBNmR4Zy1kUHVqYTd0QUs3b29zbGZTdlJVVkxSV3g1SmxBV0lYdWlFcGV1cWI1d294aERGa0hpeTRLckdXUGJjNzNXcEZITzFVcG9XZng1aWloTTFKSHlxMVNFb0psX0hXMGgwRkZVRHhjUlZmSzlwNnUtcTlfbDcyUE4yZWo4dkJpTWVKbnYzQkdn?oc=5)
+
+---
 
 ### [BioVie targets 2027 launches of Phase 3 trials for Bezisterim in Parkinson’s disease and long COVID.](https://news.google.com/rss/articles/CBMihwFBVV95cUxQdmppT3VtYlpYLVlHRi1QeGpDUFFJbThnTWo1bFNYNDZmOEpmUXFWYnh5dm1seGxBU0NnQnJiQzNPVC1VaDk1V3VrdUVKTGdCQWFWNHZYbkFvY1dGc0pUOEhCNnRpajBTRkVOenNKZkxvczljV0lBbUg0NURhMWJxTUxvU2ZLekU?oc=5)
 

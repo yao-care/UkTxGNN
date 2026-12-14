@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Minoxidil. 10 predicted indications."
 permalink: /news/minoxidil/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Minoxidil News
@@ -43,6 +43,26 @@ This page combines the AI-predicted indications for Minoxidil with the latest he
 </div>
 
 ## Related News (50)
+
+### [Man vomiting with low blood pressure at home, Griffin GA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiswFBVV95cUxOY1RpdERCRlpYcno2dGpOaXVCM2F0bE1nZ2VzMjUyWXZOZkx4OXFBSEozMFE5SE1nMGR0cXlQTE40TGMwRHFxRnRIMTNsSUpJbElxeGFLVGV3TUhjZk80cDNiZUJYUEVnemtFUndCOHRMQ0ppV21tS3lqUDJ5cE5vVjFaYWdjRkVveUZEcjJPVXNRM1RleU8zXzFmWF83NjNoOVo2MWl3NW9WQUttUHJLeDZnVQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">blood pressure</span> <span class="news-indication-tag">low blood pressure</span>
+
+<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiswFBVV95cUxOY1RpdERCRlpYcno2dGpOaXVCM2F0bE1nZ2VzMjUyWXZOZkx4OXFBSEozMFE5SE1nMGR0cXlQTE40TGMwRHFxRnRIMTNsSUpJbElxeGFLVGV3TUhjZk80cDNiZUJYUEVnemtFUndCOHRMQ0ppV21tS3lqUDJ5cE5vVjFaYWdjRkVveUZEcjJPVXNRM1RleU8zXzFmWF83NjNoOVo2MWl3NW9WQUttUHJLeDZnVQ?oc=5)
+
+---
+
+### [67-year-old man with low blood pressure in Willingboro, Willingboro NJ - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxOb0E2TXRBdTJxckJSTHNnM3lNaGdLaFVNWDF2Yy1GQ3NhX0pYRndGY2V0anlqS2JvVUhfVGNYbzY4d19OWXBIR0FBX3hpd2VnNVJoX2paZkYzeTVzbVJzT244d2YyaFB5RFZYN0JOV212Q05lWFhINEdDMUNUbFVxMFVDWC1JcnBTd0NIVnFkSkdtTlRXS0ZlZE1jcGhIdWYwSy0xT1lYNWRablRjUGt5UXNBU2UzRExaLXk5R1ZxUVhNR1p6WFFEYzdlRQ?oc=5)
+
+2026-12-13 <span class="news-indication-tag">blood pressure</span> <span class="news-indication-tag">low blood pressure</span>
+
+<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxOb0E2TXRBdTJxckJSTHNnM3lNaGdLaFVNWDF2Yy1GQ3NhX0pYRndGY2V0anlqS2JvVUhfVGNYbzY4d19OWXBIR0FBX3hpd2VnNVJoX2paZkYzeTVzbVJzT244d2YyaFB5RFZYN0JOV212Q05lWFhINEdDMUNUbFVxMFVDWC1JcnBTd0NIVnFkSkdtTlRXS0ZlZE1jcGhIdWYwSy0xT1lYNWRablRjUGt5UXNBU2UzRExaLXk5R1ZxUVhNR1p6WFFEYzdlRQ?oc=5)
+
+---
 
 ### [Elderly woman dizzy with low blood pressure at home, Panama City FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWkdHTHBCTXBUM0hxdlpCY2g3NmNuREswWmxsc0pvd2V0LUx2QWRHZ192OWswUUJMYnhkeHFuRzY5bTdZdUJkRUlxYlBoV09qVW95MGdzWjNzLTJqdG5aR3cwZk82UDBtYU5mSF9ZT3VWRmJwVndqUmNXd0xtMlVFSlhSREhGME1IRl9FYnpOTkMyelVVZEpyX2RkeW5wM09Da2NUaVQzazFCME1mWWlmbTRoSFdUdlhveG5VLVhUZDBHZw?oc=5)
 
@@ -121,6 +141,16 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
 
 Source: [Medical Xpress](https://news.google.com/rss/articles/CBMigAFBVV95cUxPYUpXOTF5OWlzSE0yajhNZlpPY0RucHFIazlnaUpBN0hLT29yb1VOVVdkSldlWmdfSHdHNFFGUmo0a1hVakpLYXlWUW5QTjk5SWUyQy1nYmMzLWpyb1Q4eWlYal9jam1LSS04bnRBVXV2SGtLZEpkbkV4al83SWhXZw?oc=5)
+
+---
+
+### [Parkinson’s Disease Linked to Larger Postmeal Blood Pressure Drops](https://news.google.com/rss/articles/CBMilAFBVV95cUxONmZEZ1c3NWt6V3F0MTFGd0tBQ2EwSjNUZHpFYlN5X1c4M3gxbTgySTlRYklzUmcxU3V5OW05VUtNT3c3dXJmUjg0bHNKZ0JtZnIydUZLb21scEh1cEdYMENQall5TjF2MTRVc0lzMXY0dERhV3hsd1FjV2hXSHRaVTRTX1lVZVJ4bTB2SjlFd05DUUVF?oc=5)
+
+2026-12-12 <span class="news-indication-tag">blood pressure</span>
+
+<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilAFBVV95cUxONmZEZ1c3NWt6V3F0MTFGd0tBQ2EwSjNUZHpFYlN5X1c4M3gxbTgySTlRYklzUmcxU3V5OW05VUtNT3c3dXJmUjg0bHNKZ0JtZnIydUZLb21scEh1cEdYMENQall5TjF2MTRVc0lzMXY0dERhV3hsd1FjV2hXSHRaVTRTX1lVZVJ4bTB2SjlFd05DUUVF?oc=5)
 
 ---
 
@@ -511,36 +541,6 @@ Source: [Modern Ghana](https://news.google.com/rss/articles/CBMimgFBVV95cUxNYWVv
 <span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiigFBVV95cUxQcHB6STd3V2Z6UlhwX3JaU24zaXVGZnp4ZDlFbmx0TExycndfcjJIR2VwaFQ1SW9TWld1ZE5ZOWIyZkdOTTRSdWdsM05fSnJTa0xWMjd4ZVpJWUQ4Ry1KcDFFZXZlM2pnMmd5QXdoSmtveDJXTG1NTV9OQkVLbDNiYVNRbENKNk1UZFE?oc=5)
-
----
-
-### [Unexplained Bleeding Around Both Kidneys Pushed Up a Healthy 25-Year-Old's Blood Pressure - Medical Daily](https://news.google.com/rss/articles/CBMijgFBVV95cUxPNzBxVVFCZzI0dmhKNHBOcnhwMGllb1VYdkZvM2tZWS0zYlZkQTBwWmc4VS1COHpDc3RhRWxKZllSU1VSRGgzS2lJTGhYRWNGdE1xT2UzV0tVTVBBSHBXeHItVzhCU0c0UjlxVjQ5RV9fQ2dvTk5oYm4zbklJS0hLQlI0dnRIWGNMeWhDUllB?oc=5)
-
-2026-12-01 <span class="news-indication-tag">blood pressure</span>
-
-<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
-
-Source: [Medical Daily](https://news.google.com/rss/articles/CBMijgFBVV95cUxPNzBxVVFCZzI0dmhKNHBOcnhwMGllb1VYdkZvM2tZWS0zYlZkQTBwWmc4VS1COHpDc3RhRWxKZllSU1VSRGgzS2lJTGhYRWNGdE1xT2UzV0tVTVBBSHBXeHItVzhCU0c0UjlxVjQ5RV9fQ2dvTk5oYm4zbklJS0hLQlI0dnRIWGNMeWhDUllB?oc=5)
-
----
-
-### [Glaucoma, Steroid Use Increase Pediatric Ocular Hypertension Risk - Optometry Advisor](https://news.google.com/rss/articles/CBMipgFBVV95cUxPN1VSbDVTX0kxczV4cjJ3Um55Ymd4NXM3QVh3YnRvbVNKcHlBdVhUZTE2OGpOVG9hVThuSXNHRHJOQXNONkc0QlUwOEV6TzhvcVdTQ2Q1RXpuRDFiUjVSRXpWMVZGWU9EdHplSXdnUG1SX1lxQ3Y4RnlaRWZHLXJvTFdvNHFIUUZOaDlDd1NjTGVFLVk2aXNhUDBxUzk0cDlxbWw2bHFn?oc=5)
-
-2026-12-01 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">glaucoma</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Optometry Advisor](https://news.google.com/rss/articles/CBMipgFBVV95cUxPN1VSbDVTX0kxczV4cjJ3Um55Ymd4NXM3QVh3YnRvbVNKcHlBdVhUZTE2OGpOVG9hVThuSXNHRHJOQXNONkc0QlUwOEV6TzhvcVdTQ2Q1RXpuRDFiUjVSRXpWMVZGWU9EdHplSXdnUG1SX1lxQ3Y4RnlaRWZHLXJvTFdvNHFIUUZOaDlDd1NjTGVFLVk2aXNhUDBxUzk0cDlxbWw2bHFn?oc=5)
-
----
-
-### [Best Products for Postpartum Hair Loss in 2026](https://news.google.com/rss/articles/CBMifkFVX3lxTE42WkJDYjBJZ1JrRnZvQndGNDVKYWoyRjlQZ2llNFNLaE00dzZzODNqakE5QndaZW0zcFJ3NFFQV1l4cGdYTFZDZTJrT0R3VURKSWFyMnpZS1hyN1VxNi1WZlRGZWY0dmdYOFM0eXhOTkRoQjBzZWRDLU5OMVJ4Zw?oc=5)
-
-2026-11-30 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → original (approved) indication</span>
-
-Source: [Healthline](https://news.google.com/rss/articles/CBMifkFVX3lxTE42WkJDYjBJZ1JrRnZvQndGNDVKYWoyRjlQZ2llNFNLaE00dzZzODNqakE5QndaZW0zcFJ3NFFQV1l4cGdYTFZDZTJrT0R3VURKSWFyMnpZS1hyN1VxNi1WZlRGZWY0dmdYOFM0eXhOTkRoQjBzZWRDLU5OMVJ4Zw?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Bimatoprost. 10 predicted indications."
 permalink: /news/bimatoprost/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Bimatoprost News
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Bimatoprost with the latest 
 <li>hypotrichosis simplex of the scalp</li>
 <li>congenital hypotrichosis milia</li>
 <li>diffuse alopecia areata</li>
-<li class="indication-matched">alopecia<span class="indication-tag">📰 alopecia</span></li>
+<li class="indication-matched">alopecia<span class="indication-tag">📰 hair loss</span></li>
 <li>genetic alopecia</li>
 <li>pulmonary arteriovenous malformation (disease)</li>
 </ul></li>
@@ -43,6 +43,26 @@ This page combines the AI-predicted indications for Bimatoprost with the latest 
 </div>
 
 ## Related News (50)
+
+### [Man vomiting with low blood pressure at home, Griffin GA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiswFBVV95cUxOY1RpdERCRlpYcno2dGpOaXVCM2F0bE1nZ2VzMjUyWXZOZkx4OXFBSEozMFE5SE1nMGR0cXlQTE40TGMwRHFxRnRIMTNsSUpJbElxeGFLVGV3TUhjZk80cDNiZUJYUEVnemtFUndCOHRMQ0ppV21tS3lqUDJ5cE5vVjFaYWdjRkVveUZEcjJPVXNRM1RleU8zXzFmWF83NjNoOVo2MWl3NW9WQUttUHJLeDZnVQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">blood pressure</span> <span class="news-indication-tag">low blood pressure</span>
+
+<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiswFBVV95cUxOY1RpdERCRlpYcno2dGpOaXVCM2F0bE1nZ2VzMjUyWXZOZkx4OXFBSEozMFE5SE1nMGR0cXlQTE40TGMwRHFxRnRIMTNsSUpJbElxeGFLVGV3TUhjZk80cDNiZUJYUEVnemtFUndCOHRMQ0ppV21tS3lqUDJ5cE5vVjFaYWdjRkVveUZEcjJPVXNRM1RleU8zXzFmWF83NjNoOVo2MWl3NW9WQUttUHJLeDZnVQ?oc=5)
+
+---
+
+### [67-year-old man with low blood pressure in Willingboro, Willingboro NJ - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxOb0E2TXRBdTJxckJSTHNnM3lNaGdLaFVNWDF2Yy1GQ3NhX0pYRndGY2V0anlqS2JvVUhfVGNYbzY4d19OWXBIR0FBX3hpd2VnNVJoX2paZkYzeTVzbVJzT244d2YyaFB5RFZYN0JOV212Q05lWFhINEdDMUNUbFVxMFVDWC1JcnBTd0NIVnFkSkdtTlRXS0ZlZE1jcGhIdWYwSy0xT1lYNWRablRjUGt5UXNBU2UzRExaLXk5R1ZxUVhNR1p6WFFEYzdlRQ?oc=5)
+
+2026-12-13 <span class="news-indication-tag">blood pressure</span> <span class="news-indication-tag">low blood pressure</span>
+
+<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxOb0E2TXRBdTJxckJSTHNnM3lNaGdLaFVNWDF2Yy1GQ3NhX0pYRndGY2V0anlqS2JvVUhfVGNYbzY4d19OWXBIR0FBX3hpd2VnNVJoX2paZkYzeTVzbVJzT244d2YyaFB5RFZYN0JOV212Q05lWFhINEdDMUNUbFVxMFVDWC1JcnBTd0NIVnFkSkdtTlRXS0ZlZE1jcGhIdWYwSy0xT1lYNWRablRjUGt5UXNBU2UzRExaLXk5R1ZxUVhNR1p6WFFEYzdlRQ?oc=5)
+
+---
 
 ### [Elderly woman dizzy with low blood pressure at home, Panama City FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWkdHTHBCTXBUM0hxdlpCY2g3NmNuREswWmxsc0pvd2V0LUx2QWRHZ192OWswUUJMYnhkeHFuRzY5bTdZdUJkRUlxYlBoV09qVW95MGdzWjNzLTJqdG5aR3cwZk82UDBtYU5mSF9ZT3VWRmJwVndqUmNXd0xtMlVFSlhSREhGME1IRl9FYnpOTkMyelVVZEpyX2RkeW5wM09Da2NUaVQzazFCME1mWWlmbTRoSFdUdlhveG5VLVhUZDBHZw?oc=5)
 
@@ -121,6 +141,16 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
 
 Source: [Medical Xpress](https://news.google.com/rss/articles/CBMigAFBVV95cUxPYUpXOTF5OWlzSE0yajhNZlpPY0RucHFIazlnaUpBN0hLT29yb1VOVVdkSldlWmdfSHdHNFFGUmo0a1hVakpLYXlWUW5QTjk5SWUyQy1nYmMzLWpyb1Q4eWlYal9jam1LSS04bnRBVXV2SGtLZEpkbkV4al83SWhXZw?oc=5)
+
+---
+
+### [Parkinson’s Disease Linked to Larger Postmeal Blood Pressure Drops](https://news.google.com/rss/articles/CBMilAFBVV95cUxONmZEZ1c3NWt6V3F0MTFGd0tBQ2EwSjNUZHpFYlN5X1c4M3gxbTgySTlRYklzUmcxU3V5OW05VUtNT3c3dXJmUjg0bHNKZ0JtZnIydUZLb21scEh1cEdYMENQall5TjF2MTRVc0lzMXY0dERhV3hsd1FjV2hXSHRaVTRTX1lVZVJ4bTB2SjlFd05DUUVF?oc=5)
+
+2026-12-12 <span class="news-indication-tag">blood pressure</span>
+
+<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilAFBVV95cUxONmZEZ1c3NWt6V3F0MTFGd0tBQ2EwSjNUZHpFYlN5X1c4M3gxbTgySTlRYklzUmcxU3V5OW05VUtNT3c3dXJmUjg0bHNKZ0JtZnIydUZLb21scEh1cEdYMENQall5TjF2MTRVc0lzMXY0dERhV3hsd1FjV2hXSHRaVTRTX1lVZVJ4bTB2SjlFd05DUUVF?oc=5)
 
 ---
 
@@ -511,36 +541,6 @@ Source: [Queen Mary University of London](https://news.google.com/rss/articles/C
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [The South First](https://news.google.com/rss/articles/CBMizwFBVV95cUxNeEVOOUlMRnlDcExRR3ZYaGdKcXQwSHFwWEc2blVqZDFOb210VFdjVlNqNkRId3owUFdfM0s1ZGJmVHhkd0Y1R1d1VWs1Z3JFd2VrVktsYlhyLUpsOUZRbnY0ektaUEpnTFBsS0hlNzFBM3A5OFF2TUdWSF91NGtwa1J6eWpueXkxd0FLMzhSSXJKOHpadHV1UjA4N09ZZ3QybjRSNnpzdXFnbUJtcHlLMm5FQ1k0QkRSYVd3NXZoTWZUbmt1Z1loWTh0SVBwbG8?oc=5)
-
----
-
-### [Preventing Stroke with AI Blood Pressure Monitoring](https://news.google.com/rss/articles/CBMiigFBVV95cUxQQkFMbWI4aXdwOU5YYXo5ZW56RWZuY1lKbjc3aldiT29QTXpjLURsekxVWE5fYjllZVdYLW04YU0wUEZYZkt3UEZQSjlMeXEtOWM3U3VsOFpXR0FwVXhzckdnVWpUVVRHZjhaQVJUMGNyemthWFNycFFZLUxKUW9fYVhpeElHT2NrOXc?oc=5)
-
-2026-12-04 <span class="news-indication-tag">blood pressure</span> <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
-
-Source: [HCPLive](https://news.google.com/rss/articles/CBMiigFBVV95cUxQQkFMbWI4aXdwOU5YYXo5ZW56RWZuY1lKbjc3aldiT29QTXpjLURsekxVWE5fYjllZVdYLW04YU0wUEZYZkt3UEZQSjlMeXEtOWM3U3VsOFpXR0FwVXhzckdnVWpUVVRHZjhaQVJUMGNyemthWFNycFFZLUxKUW9fYVhpeElHT2NrOXc?oc=5)
-
----
-
-### [WWE NXT Star Thea Hail Gets Candid About Hair Loss, Mental Health And Shaving Her Head - Wrestling Headlines](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaHJHRjFtRTNtU2l4X0tYZ2xkdlhFM0pCcFByZXBPNFpMb05tc1JjLUxFTElhMFg2MkpiWVhzc2E1OHQ0NWEzVnlZRWpMRWRISFJjcG9zTms0UjhFX09TSHBIVkxVOHpReVJSc2IweGF6dnd0cUptNjNBLU1paUkyaHhSdi1CLTdtTFltMklBWkdNcEE5VjhLbWZPbW1FQnpxZkhpWUNhcURQZHE3clI2Q0VGYTRsWnA00gG-AUFVX3lxTE1XMDRpQUNNem5QaXd3UUpORDhNbzR4LWhoTV9RZ0laNWk2N1NGQlpQRGZsYkx3aWVlLXQ0ZVRuY190RTI2bDB6eGJNZk1jSEtKX3p3MXc3dVczOWxhYkFmcGhDZEFjYklMN2JQWEtGWC0yb3dfVHN4ZkhHOUU2TDlTVHRaT0tCbkJfR0ljVFFvQjZaR3RSZnVJTjJwaVBmLUZyZ2FTVzVfRWZ6cktjTmhQWi1jMWpxVkhlSm0xZEE?oc=5)
-
-2026-12-04 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [Wrestling Headlines](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaHJHRjFtRTNtU2l4X0tYZ2xkdlhFM0pCcFByZXBPNFpMb05tc1JjLUxFTElhMFg2MkpiWVhzc2E1OHQ0NWEzVnlZRWpMRWRISFJjcG9zTms0UjhFX09TSHBIVkxVOHpReVJSc2IweGF6dnd0cUptNjNBLU1paUkyaHhSdi1CLTdtTFltMklBWkdNcEE5VjhLbWZPbW1FQnpxZkhpWUNhcURQZHE3clI2Q0VGYTRsWnA00gG-AUFVX3lxTE1XMDRpQUNNem5QaXd3UUpORDhNbzR4LWhoTV9RZ0laNWk2N1NGQlpQRGZsYkx3aWVlLXQ0ZVRuY190RTI2bDB6eGJNZk1jSEtKX3p3MXc3dVczOWxhYkFmcGhDZEFjYklMN2JQWEtGWC0yb3dfVHN4ZkhHOUU2TDlTVHRaT0tCbkJfR0ljVFFvQjZaR3RSZnVJTjJwaVBmLUZyZ2FTVzVfRWZ6cktjTmhQWi1jMWpxVkhlSm0xZEE?oc=5)
-
----
-
-### [Paige Got Emotional Over Thea Hail’s Alopecia Promo In NXT, Comments On Match With Kelani Jordan](https://news.google.com/rss/articles/CBMilwFBVV95cUxPWFRIWjFzSzkwOC1aYTFRRlFFemFzNzFrTWNUV0dvSldhcFpPVjFxd1B2Rmd5dEZZMG5LMWxFenZpc3VqbXpaOGFzaWRERjdDMmpYRU5kYVc1SzZfMHd1SVZNNEZpeGF1UE1tNkZQZGxnMkYtelY0WGl3d3huWnNYOW5TcG53SGpfcnA5cmtpbFV1dDNtLXFz?oc=5)
-
-2026-12-04 <span class="news-indication-tag">alopecia</span>
-
-<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
-
-Source: [411Mania.](https://news.google.com/rss/articles/CBMilwFBVV95cUxPWFRIWjFzSzkwOC1aYTFRRlFFemFzNzFrTWNUV0dvSldhcFpPVjFxd1B2Rmd5dEZZMG5LMWxFenZpc3VqbXpaOGFzaWRERjdDMmpYRU5kYVc1SzZfMHd1SVZNNEZpeGF1UE1tNkZQZGxnMkYtelY0WGl3d3huWnNYOW5TcG53SGpfcnA5cmtpbFV1dDNtLXFz?oc=5)
 
 ---
 

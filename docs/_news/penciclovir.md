@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Penciclovir. 1 predicted indications."
 permalink: /news/penciclovir/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Penciclovir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Penciclovir?">
-<strong>Penciclovir</strong> currently has <strong>3 news articles</strong>, with 1 predicted indications.
+<strong>Penciclovir</strong> currently has <strong>4 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Penciclovir with the latest 
 <p><a href="{{ '/drugs/penciclovir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Meng Ziyi Vows to Stop Eating Raw Food after Friend’s Liver Fluke Infection](https://news.google.com/rss/articles/CBMipgFBVV95cUxQUTBDTWUzT1lVOTQxamo2eHc0UlVqb1JtQ2Fia1hFRDRnMjFPWXpQVGUwNEVzREw5U1Y4cmEyTDRnVlFTcGVoZ3RlVTZ2b0pEX3c4ZmVrcmVXUWNQSzlvRHNSaG41anRDYWFWU3VuNWxKVC1iTzBmOWVvaWpzZ19POFI5TEFOQVA4YmRVX1d4Yl9Sem1pakdWb3hfWS1lVFIzUWtfRDNR?oc=5)
+
+2026-12-13 <span class="news-indication-tag">liver fluke</span>
+
+<span class="news-basis">Link: “liver fluke” → predicted indication “fascioliasis” (L5)</span>
+
+Source: [Overseasidol](https://news.google.com/rss/articles/CBMipgFBVV95cUxQUTBDTWUzT1lVOTQxamo2eHc0UlVqb1JtQ2Fia1hFRDRnMjFPWXpQVGUwNEVzREw5U1Y4cmEyTDRnVlFTcGVoZ3RlVTZ2b0pEX3c4ZmVrcmVXUWNQSzlvRHNSaG41anRDYWFWU3VuNWxKVC1iTzBmOWVvaWpzZ19POFI5TEFOQVA4YmRVX1d4Yl9Sem1pakdWb3hfWS1lVFIzUWtfRDNR?oc=5)
+
+---
 
 ### [Meng Zi Yi responds to health concerns after Zhang Meng's liver fluke infection - MyDramaList News](https://news.google.com/rss/articles/CBMitwFBVV95cUxPZnlOX0tiV25yb3lKejhLU3pLNDRxNFY4cUhocGR2emdFXzgzN1hDUXMxZkMtYnlQXzFoVlktTXBGWTdyRVB3Z0JLTHlmSG5DOEw4ZFhTNVJZY2hIWW9jMHI0RHlOOWE1RkhxSm5Mb3ppNkZoSDZNVU5kQmtBWnhxLTdUODFXT0lmVHFGOHdqbGVQZ3g2bjRCTzRZWk5NOWJ0dEZaYUVPTjFyQW5lQk84UUhJVG1sZE0?oc=5)
 

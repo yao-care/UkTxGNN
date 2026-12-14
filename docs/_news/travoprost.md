@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Travoprost. 10 predicted indications."
 permalink: /news/travoprost/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Travoprost News
@@ -43,6 +43,26 @@ This page combines the AI-predicted indications for Travoprost with the latest h
 </div>
 
 ## Related News (50)
+
+### [Man vomiting with low blood pressure at home, Griffin GA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiswFBVV95cUxOY1RpdERCRlpYcno2dGpOaXVCM2F0bE1nZ2VzMjUyWXZOZkx4OXFBSEozMFE5SE1nMGR0cXlQTE40TGMwRHFxRnRIMTNsSUpJbElxeGFLVGV3TUhjZk80cDNiZUJYUEVnemtFUndCOHRMQ0ppV21tS3lqUDJ5cE5vVjFaYWdjRkVveUZEcjJPVXNRM1RleU8zXzFmWF83NjNoOVo2MWl3NW9WQUttUHJLeDZnVQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">blood pressure</span> <span class="news-indication-tag">low blood pressure</span>
+
+<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiswFBVV95cUxOY1RpdERCRlpYcno2dGpOaXVCM2F0bE1nZ2VzMjUyWXZOZkx4OXFBSEozMFE5SE1nMGR0cXlQTE40TGMwRHFxRnRIMTNsSUpJbElxeGFLVGV3TUhjZk80cDNiZUJYUEVnemtFUndCOHRMQ0ppV21tS3lqUDJ5cE5vVjFaYWdjRkVveUZEcjJPVXNRM1RleU8zXzFmWF83NjNoOVo2MWl3NW9WQUttUHJLeDZnVQ?oc=5)
+
+---
+
+### [67-year-old man with low blood pressure in Willingboro, Willingboro NJ - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxOb0E2TXRBdTJxckJSTHNnM3lNaGdLaFVNWDF2Yy1GQ3NhX0pYRndGY2V0anlqS2JvVUhfVGNYbzY4d19OWXBIR0FBX3hpd2VnNVJoX2paZkYzeTVzbVJzT244d2YyaFB5RFZYN0JOV212Q05lWFhINEdDMUNUbFVxMFVDWC1JcnBTd0NIVnFkSkdtTlRXS0ZlZE1jcGhIdWYwSy0xT1lYNWRablRjUGt5UXNBU2UzRExaLXk5R1ZxUVhNR1p6WFFEYzdlRQ?oc=5)
+
+2026-12-13 <span class="news-indication-tag">blood pressure</span> <span class="news-indication-tag">low blood pressure</span>
+
+<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxOb0E2TXRBdTJxckJSTHNnM3lNaGdLaFVNWDF2Yy1GQ3NhX0pYRndGY2V0anlqS2JvVUhfVGNYbzY4d19OWXBIR0FBX3hpd2VnNVJoX2paZkYzeTVzbVJzT244d2YyaFB5RFZYN0JOV212Q05lWFhINEdDMUNUbFVxMFVDWC1JcnBTd0NIVnFkSkdtTlRXS0ZlZE1jcGhIdWYwSy0xT1lYNWRablRjUGt5UXNBU2UzRExaLXk5R1ZxUVhNR1p6WFFEYzdlRQ?oc=5)
+
+---
 
 ### [Elderly woman dizzy with low blood pressure at home, Panama City FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWkdHTHBCTXBUM0hxdlpCY2g3NmNuREswWmxsc0pvd2V0LUx2QWRHZ192OWswUUJMYnhkeHFuRzY5bTdZdUJkRUlxYlBoV09qVW95MGdzWjNzLTJqdG5aR3cwZk82UDBtYU5mSF9ZT3VWRmJwVndqUmNXd0xtMlVFSlhSREhGME1IRl9FYnpOTkMyelVVZEpyX2RkeW5wM09Da2NUaVQzazFCME1mWWlmbTRoSFdUdlhveG5VLVhUZDBHZw?oc=5)
 
@@ -121,6 +141,16 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
 
 Source: [Medical Xpress](https://news.google.com/rss/articles/CBMigAFBVV95cUxPYUpXOTF5OWlzSE0yajhNZlpPY0RucHFIazlnaUpBN0hLT29yb1VOVVdkSldlWmdfSHdHNFFGUmo0a1hVakpLYXlWUW5QTjk5SWUyQy1nYmMzLWpyb1Q4eWlYal9jam1LSS04bnRBVXV2SGtLZEpkbkV4al83SWhXZw?oc=5)
+
+---
+
+### [Parkinson’s Disease Linked to Larger Postmeal Blood Pressure Drops](https://news.google.com/rss/articles/CBMilAFBVV95cUxONmZEZ1c3NWt6V3F0MTFGd0tBQ2EwSjNUZHpFYlN5X1c4M3gxbTgySTlRYklzUmcxU3V5OW05VUtNT3c3dXJmUjg0bHNKZ0JtZnIydUZLb21scEh1cEdYMENQall5TjF2MTRVc0lzMXY0dERhV3hsd1FjV2hXSHRaVTRTX1lVZVJ4bTB2SjlFd05DUUVF?oc=5)
+
+2026-12-12 <span class="news-indication-tag">blood pressure</span>
+
+<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilAFBVV95cUxONmZEZ1c3NWt6V3F0MTFGd0tBQ2EwSjNUZHpFYlN5X1c4M3gxbTgySTlRYklzUmcxU3V5OW05VUtNT3c3dXJmUjg0bHNKZ0JtZnIydUZLb21scEh1cEdYMENQall5TjF2MTRVc0lzMXY0dERhV3hsd1FjV2hXSHRaVTRTX1lVZVJ4bTB2SjlFd05DUUVF?oc=5)
 
 ---
 
@@ -511,36 +541,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPS
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirgFBVV95cUxPdFI3Zjd0THhCOGM2VGNzMUpWX002TFFhbG80V2N2WHJuTWc2OVo2d0xuamZtbDBDU2Izd1B4VWxyYzZjNlNpcmF5ZXJwYlp3Nm9aMUloZEVZU0V0YzM4bU1vV3g3YUYwQWo3Vi1LSy1NeDdVOU9kemJsdDFuYVVYOFJBT09lN0JhVXd1d2dXVUFzVEZ0RzhZbWtlMnhqTEczQlV6cG03ZjVDc01fbEE?oc=5)
-
----
-
-### [Blood Pressure: Are the Medical Goal Posts Moving, or Is the Pharmaceutical Industry Calling the Shots? - Modern Ghana](https://news.google.com/rss/articles/CBMimgFBVV95cUxNYWVvWEFoOGgxWkZESV9xbW1WVTZVUVh4YnI0Uks4bFhPaG15MU9LekVCSUJMdEhlYU9keWFhQmdlbFRDZlBVVmItenROOHZyVkE1X3JqbkFJM3RoeXlyUWc3aFh3TUZzZzF2ekIwZ0h1MVExcVdXT2duc1hESDJkMy1aN0wwdnNiM0RYaHJjWTlnc1dBUW52SWJR0gGYAUFVX3lxTE0tU0FlajJEWUhSN0NqMGlIeW9la29xTUdMQS03bl9RcEtNcU9TNDBRSkd5S01qVlhtSEhnTUh2NWQ0ZDRmaWZGTE9aa2pmOTh5WmxFQm12NThlbDI4aVNnMmlnZW9NN2xrczJUelJjbWxHbXlHWTZtdTJvSWV4TkFmVFB5aXR5Q1VNQ3hfVXF0UDRkdmJJRU13?oc=5)
-
-2026-12-02 <span class="news-indication-tag">blood pressure</span>
-
-<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
-
-Source: [Modern Ghana](https://news.google.com/rss/articles/CBMimgFBVV95cUxNYWVvWEFoOGgxWkZESV9xbW1WVTZVUVh4YnI0Uks4bFhPaG15MU9LekVCSUJMdEhlYU9keWFhQmdlbFRDZlBVVmItenROOHZyVkE1X3JqbkFJM3RoeXlyUWc3aFh3TUZzZzF2ekIwZ0h1MVExcVdXT2duc1hESDJkMy1aN0wwdnNiM0RYaHJjWTlnc1dBUW52SWJR0gGYAUFVX3lxTE0tU0FlajJEWUhSN0NqMGlIeW9la29xTUdMQS03bl9RcEtNcU9TNDBRSkd5S01qVlhtSEhnTUh2NWQ0ZDRmaWZGTE9aa2pmOTh5WmxFQm12NThlbDI4aVNnMmlnZW9NN2xrczJUelJjbWxHbXlHWTZtdTJvSWV4TkFmVFB5aXR5Q1VNQ3hfVXF0UDRkdmJJRU13?oc=5)
-
----
-
-### [If I'm already taking blood pressure medication, is it beneficial to take magnesium supplements?](https://news.google.com/rss/articles/CBMiigFBVV95cUxQcHB6STd3V2Z6UlhwX3JaU24zaXVGZnp4ZDlFbmx0TExycndfcjJIR2VwaFQ1SW9TWld1ZE5ZOWIyZkdOTTRSdWdsM05fSnJTa0xWMjd4ZVpJWUQ4Ry1KcDFFZXZlM2pnMmd5QXdoSmtveDJXTG1NTV9OQkVLbDNiYVNRbENKNk1UZFE?oc=5)
-
-2026-12-02 <span class="news-indication-tag">blood pressure</span>
-
-<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiigFBVV95cUxQcHB6STd3V2Z6UlhwX3JaU24zaXVGZnp4ZDlFbmx0TExycndfcjJIR2VwaFQ1SW9TWld1ZE5ZOWIyZkdOTTRSdWdsM05fSnJTa0xWMjd4ZVpJWUQ4Ry1KcDFFZXZlM2pnMmd5QXdoSmtveDJXTG1NTV9OQkVLbDNiYVNRbENKNk1UZFE?oc=5)
-
----
-
-### [Unexplained Bleeding Around Both Kidneys Pushed Up a Healthy 25-Year-Old's Blood Pressure - Medical Daily](https://news.google.com/rss/articles/CBMijgFBVV95cUxPNzBxVVFCZzI0dmhKNHBOcnhwMGllb1VYdkZvM2tZWS0zYlZkQTBwWmc4VS1COHpDc3RhRWxKZllSU1VSRGgzS2lJTGhYRWNGdE1xT2UzV0tVTVBBSHBXeHItVzhCU0c0UjlxVjQ5RV9fQ2dvTk5oYm4zbklJS0hLQlI0dnRIWGNMeWhDUllB?oc=5)
-
-2026-12-01 <span class="news-indication-tag">blood pressure</span>
-
-<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
-
-Source: [Medical Daily](https://news.google.com/rss/articles/CBMijgFBVV95cUxPNzBxVVFCZzI0dmhKNHBOcnhwMGllb1VYdkZvM2tZWS0zYlZkQTBwWmc4VS1COHpDc3RhRWxKZllSU1VSRGgzS2lJTGhYRWNGdE1xT2UzV0tVTVBBSHBXeHItVzhCU0c0UjlxVjQ5RV9fQ2dvTk5oYm4zbklJS0hLQlI0dnRIWGNMeWhDUllB?oc=5)
 
 ---
 

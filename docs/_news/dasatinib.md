@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dasatinib. 9 predicted indications."
 permalink: /news/dasatinib/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Dasatinib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Dasatinib?">
-<strong>Dasatinib</strong> currently has <strong>27 news articles</strong>, with 9 predicted indications.
+<strong>Dasatinib</strong> currently has <strong>29 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Dasatinib with the latest he
 <p><a href="{{ '/drugs/dasatinib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (27)
+## Related News (29)
+
+### [Norwich firefighter beats rare leukemia, returns to work - Norwich Bulletin](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPUDQ4MVhldkVRbmwwNjhBc3NpQjFfVTZlMXJBLWh1TWNyNThtWlhNSGxMN0JyN0FsWjlaSEZnYTBlVVJqQlpwUjQ2aWVuQ082M1JST1BWTUhBb1lVTERrNnc5RzlRaXoycTZXT25QdHk2TWFUMlRHRlJLcTlPTEtRME1ubGdPYUxmYXN4SllKdXEtZnVtZklsaFpPdjhqcWlCZU9nOVBaeG9vZ0pBajdadW9DRFl6NG83SDFsQnBfVVFRU0xGT1JLWS1rYUM4Z3kxRmE3TWV3UXRtZG5EaDh4ZEFxLUFkeklyTWxkem9ZandFQmVlOWtEQTh3?oc=5)
+
+2026-12-14 <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
+
+Source: [Norwich Bulletin](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPUDQ4MVhldkVRbmwwNjhBc3NpQjFfVTZlMXJBLWh1TWNyNThtWlhNSGxMN0JyN0FsWjlaSEZnYTBlVVJqQlpwUjQ2aWVuQ082M1JST1BWTUhBb1lVTERrNnc5RzlRaXoycTZXT25QdHk2TWFUMlRHRlJLcTlPTEtRME1ubGdPYUxmYXN4SllKdXEtZnVtZklsaFpPdjhqcWlCZU9nOVBaeG9vZ0pBajdadW9DRFl6NG83SDFsQnBfVVFRU0xGT1JLWS1rYUM4Z3kxRmE3TWV3UXRtZG5EaDh4ZEFxLUFkeklyTWxkem9ZandFQmVlOWtEQTh3?oc=5)
+
+---
 
 ### [New Tool Speeds Acute Leukemia Diagnosis, Shows Accuracy - Mirage News](https://news.google.com/rss/articles/CBMiigFBVV95cUxPbzlkd2pRbkxJWDVnQ1FqVG1SN1hFQWpkWE41UmU2a244QV93ZHNDdzRDSTZJVHFoV1IxMUZsTGNLb0ZPVGlKSTc3em91a1RsTXVJZ3ZRWWoyRUJOVm94YmxfUEZBZ0RSc2pDMjlTdWcwTk5palhNZElMaVFSSk5ib195UEdzcjRZemc?oc=5)
 
@@ -120,6 +130,16 @@ Source: [Asianet Newsable](https://news.google.com/rss/articles/CBMi1AFBVV95cUxN
 <span class="news-basis">Link: “liposarcoma” → predicted indication “liposarcoma” (L5)</span>
 
 Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimAFBVV95cUxOaEctdTNTNzJFcGdDSE9VWVgtMXlEMzQ5SnBCMXhnbVBwUjZlRWtwY1pMV2Z6SElvMTNaWEc4SERkMUpZWE41SUZ5ajNwZUFDTlpjNVVxNUM4ck9Pem1rdXNHZGFhV3hFMV9IamUxMzlfSEhGM3h2cWJsbUl4V0VJQnM2TmNQLUhQWGVJcGR1cXU2TUpyVW9vMg?oc=5)
+
+---
+
+### [Blood disease - Leukemia, Cancer, Treatment](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5IcGZGYm1iVGFPeThNMGZGNmgzY2V1V3VOSUNhRHJaR2Ezdno4RVRjVHVNY3NDVW9HME8wQUVBZFlFTG9kUUZwSXpzSmJFUnBSSlRWOE4tMThsWkxnVEdpdU1ncEFmVlpC?oc=5)
+
+2026-12-10 <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
+
+Source: [Britannica](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5IcGZGYm1iVGFPeThNMGZGNmgzY2V1V3VOSUNhRHJaR2Ezdno4RVRjVHVNY3NDVW9HME8wQUVBZFlFTG9kUUZwSXpzSmJFUnBSSlRWOE4tMThsWkxnVEdpdU1ncEFmVlpC?oc=5)
 
 ---
 

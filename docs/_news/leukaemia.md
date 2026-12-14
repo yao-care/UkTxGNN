@@ -3,9 +3,9 @@ layout: default
 title: "leukemia (leukaemia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about leukemia (leukaemia). 24 articles, 3 related drugs."
+description: "Health news about leukemia (leukaemia). 26 articles, 3 related drugs."
 permalink: /news/leukaemia/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # leukemia (leukaemia) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about leukemia (leukaemia)?">
-<strong>leukemia (leukaemia)</strong> currently has <strong>24 news articles</strong> and 3 related drugs.
+<strong>leukemia (leukaemia)</strong> currently has <strong>26 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ This page brings together the latest health news about “leukemia” and lists 
 </ul>
 </div>
 
-## Related News (24)
+## Related News (26)
+
+### [Norwich firefighter beats rare leukemia, returns to work - Norwich Bulletin](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPUDQ4MVhldkVRbmwwNjhBc3NpQjFfVTZlMXJBLWh1TWNyNThtWlhNSGxMN0JyN0FsWjlaSEZnYTBlVVJqQlpwUjQ2aWVuQ082M1JST1BWTUhBb1lVTERrNnc5RzlRaXoycTZXT25QdHk2TWFUMlRHRlJLcTlPTEtRME1ubGdPYUxmYXN4SllKdXEtZnVtZklsaFpPdjhqcWlCZU9nOVBaeG9vZ0pBajdadW9DRFl6NG83SDFsQnBfVVFRU0xGT1JLWS1rYUM4Z3kxRmE3TWV3UXRtZG5EaDh4ZEFxLUFkeklyTWxkem9ZandFQmVlOWtEQTh3?oc=5)
+
+2026-12-14
+
+Source: [Norwich Bulletin](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPUDQ4MVhldkVRbmwwNjhBc3NpQjFfVTZlMXJBLWh1TWNyNThtWlhNSGxMN0JyN0FsWjlaSEZnYTBlVVJqQlpwUjQ2aWVuQ082M1JST1BWTUhBb1lVTERrNnc5RzlRaXoycTZXT25QdHk2TWFUMlRHRlJLcTlPTEtRME1ubGdPYUxmYXN4SllKdXEtZnVtZklsaFpPdjhqcWlCZU9nOVBaeG9vZ0pBajdadW9DRFl6NG83SDFsQnBfVVFRU0xGT1JLWS1rYUM4Z3kxRmE3TWV3UXRtZG5EaDh4ZEFxLUFkeklyTWxkem9ZandFQmVlOWtEQTh3?oc=5)
+
+---
 
 ### [New Tool Speeds Acute Leukemia Diagnosis, Shows Accuracy - Mirage News](https://news.google.com/rss/articles/CBMiigFBVV95cUxPbzlkd2pRbkxJWDVnQ1FqVG1SN1hFQWpkWE41UmU2a244QV93ZHNDdzRDSTZJVHFoV1IxMUZsTGNLb0ZPVGlKSTc3em91a1RsTXVJZ3ZRWWoyRUJOVm94YmxfUEZBZ0RSc2pDMjlTdWcwTk5palhNZElMaVFSSk5ib195UEdzcjRZemc?oc=5)
 
@@ -79,6 +87,14 @@ Source: [Wisevoter](https://news.google.com/rss/articles/CBMimAFBVV95cUxNQVUtR2l
 2026-12-11
 
 Source: [Asianet Newsable](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNakhKVFVDNExEdE0zWUdzeTc2c2x5dWlKRHM0bk15clVFeW9kb1FtbDRCNFk3OTJlQUdjNlEzNzBZY2xyRVFQRHF4dk40MHRLb3FwTlVxYlpIOGgxSEU2aTUtazVZQk81Y3ltMW9WUnc2eURDVEhwd3ItU1hMRjEyRUxOVTVuZFpsVl9jQXV4TXFEaGVIOTU5Wm9zMElxdFN2V2xpWWplSXNkdkJjNURObDROUl9HeUpMb2pxV2FXZ0tqeFplLTJzdV9Odzd0VnFWNTY5RdIB2gFBVV95cUxPMExSUEljSnlJRFljcmFqczdsWEpsZFlMbzV6Wms3cnBadXFEUllZNEVkQjVHaV9hWUliNGdoNGJ1SGxvWjJMTXJZMU1Vcmdibi10X2JTX1M3VW0zZEdSMTJyZUJ6eTVnZ2lNR2dGWEc1aUZEQ0ItdlZPQXI0T3JFWUFDclpCakR3ekM4S3lGZHlQR1d4R2NxVjg2U3IwTGZ4cDVzNlhZa1huT0JPdkJ2OGxWV1hST1BXWnV6OWlDSlZXZlZYVFkwU1U2bkNHWnlieEY0ZUxLYVN2dw?oc=5)
+
+---
+
+### [Blood disease - Leukemia, Cancer, Treatment](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5IcGZGYm1iVGFPeThNMGZGNmgzY2V1V3VOSUNhRHJaR2Ezdno4RVRjVHVNY3NDVW9HME8wQUVBZFlFTG9kUUZwSXpzSmJFUnBSSlRWOE4tMThsWkxnVEdpdU1ncEFmVlpC?oc=5)
+
+2026-12-10
+
+Source: [Britannica](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5IcGZGYm1iVGFPeThNMGZGNmgzY2V1V3VOSUNhRHJaR2Ezdno4RVRjVHVNY3NDVW9HME8wQUVBZFlFTG9kUUZwSXpzSmJFUnBSSlRWOE4tMThsWkxnVEdpdU1ncEFmVlpC?oc=5)
 
 ---
 
