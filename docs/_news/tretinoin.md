@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tretinoin. 9 predicted indications."
 permalink: /news/tretinoin/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # Tretinoin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about Tretinoin?">
-<strong>Tretinoin</strong> currently has <strong>38 news articles</strong>, with 9 predicted indications.
+<strong>Tretinoin</strong> currently has <strong>40 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Tretinoin with the latest he
 <p><a href="{{ '/drugs/tretinoin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (38)
+## Related News (40)
+
+### [South Korean Biotechs Take On Relapsed CAR-T Patients: New Blood Cancer Drug Data Unveiled at ASH 2026 - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE11cVFFeGduZFlvRHRVZjczTThleFhWYkxwZ0RkOHpHaXBaRDBRSEJUcUVrRS14VC0tb3AtZC1naEJyaWpmSzNzcTlQQ051ZFZqaUFneE1QWmRHelUzalIxWDlGSzE4Y1dhTG1CTENVd3E4RWpRNHc?oc=5)
+
+2026-12-15 <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
+
+Source: [BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE11cVFFeGduZFlvRHRVZjczTThleFhWYkxwZ0RkOHpHaXBaRDBRSEJUcUVrRS14VC0tb3AtZC1naEJyaWpmSzNzcTlQQ051ZFZqaUFneE1QWmRHelUzalIxWDlGSzE4Y1dhTG1CTENVd3E4RWpRNHc?oc=5)
+
+---
 
 ### [Norwich firefighter beats rare leukemia, returns to work - Norwich Bulletin](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPUDQ4MVhldkVRbmwwNjhBc3NpQjFfVTZlMXJBLWh1TWNyNThtWlhNSGxMN0JyN0FsWjlaSEZnYTBlVVJqQlpwUjQ2aWVuQ082M1JST1BWTUhBb1lVTERrNnc5RzlRaXoycTZXT25QdHk2TWFUMlRHRlJLcTlPTEtRME1ubGdPYUxmYXN4SllKdXEtZnVtZklsaFpPdjhqcWlCZU9nOVBaeG9vZ0pBajdadW9DRFl6NG83SDFsQnBfVVFRU0xGT1JLWS1rYUM4Z3kxRmE3TWV3UXRtZG5EaDh4ZEFxLUFkeklyTWxkem9ZandFQmVlOWtEQTh3?oc=5)
 
@@ -130,6 +140,16 @@ Source: [Britannica](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5IcGZGYm
 <span class="news-basis">Link: “leukaemia” → original (approved) indication</span>
 
 Source: [Swindon Advertiser](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUFZLWDRvd2E1Z2FyTTNxWGNsdWF4dUl4X3hDSHZSRlIyMy1yWnAwcFp5YTV0S1gxVDZhLWU0M1ZoSHpDSXFydzNWSlYtTFhvckQydGtGRFBwWlg4RlRmZTl4M0p0RXg1T2FqRG1PbjJ0VnVDWkNneFFNZmFIN0ptNGo1UUhVVEhGVUotRUhURzRpQ3hkSm1ZV2cybnFFX2tNTGVRR2VRVkU2Zw?oc=5)
+
+---
+
+### [“Revenue From Samsung Electronics Makes Up 44% of Rainbow Robotics’ Total”... HanAll Biopharma’s Treatment-Resistant Rheumatoid Arthritis Trial Succeeds [Stocktopia]](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBwVmxmT1R2ejJBMWR1ZGNMUVZ3UHk0R2VhUG80bzhmV0tyeDZFZlFmRHo3N2xpempKb1NXTEhtajBRalFlY2hhcjNBV0dBNXQzeXptTWYteEM?oc=5)
+
+2026-12-10 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBwVmxmT1R2ejJBMWR1ZGNMUVZ3UHk0R2VhUG80bzhmV0tyeDZFZlFmRHo3N2xpempKb1NXTEhtajBRalFlY2hhcjNBV0dBNXQzeXptTWYteEM?oc=5)
 
 ---
 

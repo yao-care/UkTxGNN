@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "leukemia (leukaemia) News"
+title: "blood cancer (leukaemia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about leukemia (leukaemia). 26 articles, 3 related drugs."
+description: "Health news about blood cancer (leukaemia). 27 articles, 3 related drugs."
 permalink: /news/leukaemia/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
-# leukemia (leukaemia) News
+# blood cancer (leukaemia) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about leukemia (leukaemia)?">
-<strong>leukemia (leukaemia)</strong> currently has <strong>26 news articles</strong> and 3 related drugs.
+<p class="key-answer" data-question="What news is there about blood cancer (leukaemia)?">
+<strong>blood cancer (leukaemia)</strong> currently has <strong>27 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “leukemia” and lists the drugs in the UkTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “blood cancer” and lists the drugs in the UkTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -32,7 +32,15 @@ This page brings together the latest health news about “leukemia” and lists 
 </ul>
 </div>
 
-## Related News (26)
+## Related News (27)
+
+### [South Korean Biotechs Take On Relapsed CAR-T Patients: New Blood Cancer Drug Data Unveiled at ASH 2026 - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE11cVFFeGduZFlvRHRVZjczTThleFhWYkxwZ0RkOHpHaXBaRDBRSEJUcUVrRS14VC0tb3AtZC1naEJyaWpmSzNzcTlQQ051ZFZqaUFneE1QWmRHelUzalIxWDlGSzE4Y1dhTG1CTENVd3E4RWpRNHc?oc=5)
+
+2026-12-15
+
+Source: [BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE11cVFFeGduZFlvRHRVZjczTThleFhWYkxwZ0RkOHpHaXBaRDBRSEJUcUVrRS14VC0tb3AtZC1naEJyaWpmSzNzcTlQQ051ZFZqaUFneE1QWmRHelUzalIxWDlGSzE4Y1dhTG1CTENVd3E4RWpRNHc?oc=5)
+
+---
 
 ### [Norwich firefighter beats rare leukemia, returns to work - Norwich Bulletin](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPUDQ4MVhldkVRbmwwNjhBc3NpQjFfVTZlMXJBLWh1TWNyNThtWlhNSGxMN0JyN0FsWjlaSEZnYTBlVVJqQlpwUjQ2aWVuQ082M1JST1BWTUhBb1lVTERrNnc5RzlRaXoycTZXT25QdHk2TWFUMlRHRlJLcTlPTEtRME1ubGdPYUxmYXN4SllKdXEtZnVtZklsaFpPdjhqcWlCZU9nOVBaeG9vZ0pBajdadW9DRFl6NG83SDFsQnBfVVFRU0xGT1JLWS1rYUM4Z3kxRmE3TWV3UXRtZG5EaDh4ZEFxLUFkeklyTWxkem9ZandFQmVlOWtEQTh3?oc=5)
 

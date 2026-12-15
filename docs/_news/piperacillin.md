@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Piperacillin. 8 predicted indications."
 permalink: /news/piperacillin/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-15
 ---
 
 # Piperacillin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about Piperacillin?">
-<strong>Piperacillin</strong> currently has <strong>5 news articles</strong>, with 8 predicted indications.
+<strong>Piperacillin</strong> currently has <strong>6 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ This page combines the AI-predicted indications for Piperacillin with the latest
 <p><a href="{{ '/drugs/piperacillin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [“Revenue From Samsung Electronics Makes Up 44% of Rainbow Robotics’ Total”... HanAll Biopharma’s Treatment-Resistant Rheumatoid Arthritis Trial Succeeds [Stocktopia]](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBwVmxmT1R2ejJBMWR1ZGNMUVZ3UHk0R2VhUG80bzhmV0tyeDZFZlFmRHo3N2xpempKb1NXTEhtajBRalFlY2hhcjNBV0dBNXQzeXptTWYteEM?oc=5)
+
+2026-12-10 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBwVmxmT1R2ejJBMWR1ZGNMUVZ3UHk0R2VhUG80bzhmV0tyeDZFZlFmRHo3N2xpempKb1NXTEhtajBRalFlY2hhcjNBV0dBNXQzeXptTWYteEM?oc=5)
+
+---
 
 ### [Longer Sleep Duration May Be Associated With Increased Risk of Diabetic Nephropathy in Type 2 Diabetes:... - Medical Dialogues](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQSW1lTnRldHRadmpXdm9UcXV1clNHRUhzTGtoeTY2bDJMendrSUotakZPcEFDRklVM0lDWEdQYVJhd2M2SHZqSS1QZkJpa2YtTDhsaWdzdW5Jcm5KaVBtQU9qMHBtVG1SMDIwR2cyTEpjS2RmVVNRVFF4NUtpMnRqTFp1SF9zOUF3WVZGdjVybEFyT1ZEUElWZlptTVBlVTFSS0Vpcm45LXU1bkU1QjJOWm9tTF9tNTh5NWxXRmhfWXd5cmJ0ZkhDOWVOMDZTVWhWd05MUk9BV1JRaVFHcl9taDJxLUtXTWg5bDBjZWFSaHjSAfYBQVVfeXFMTlp2dWQzZnJIUFVNbFVJdEd2Skw0cTlxYnRuZDVvQmRyd1k3ZV9aRkd4QXV3M0tVanpzeVFoaFV0aF9ldW1NWkdLMUl1QXZTZzdXQXpCb0FfUkxmVUFuZlhRSFlRSElTOERFQVNjMTdlN3RCRXhIQlozaG03VWZWeEJWTHRVUjJYa2lCYjY1a3BDandJNDJwSDU5Y1Z4M2lQQXhaaTVFN0tURmhhcmFxMnl2bVotZGgzRmJVZFVWTUVXbzBBZFlXRFBTSWtBejZlX21NWHVXVktVQUg3Q3hsNGtRSUhtNmxjaUJrSUcxcDR4UXpRX3hn?oc=5)
 

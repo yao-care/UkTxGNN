@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Capreomycin. 9 predicted indications."
 permalink: /news/capreomycin/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # Capreomycin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about Capreomycin?">
-<strong>Capreomycin</strong> currently has <strong>45 news articles</strong>, with 9 predicted indications.
+<strong>Capreomycin</strong> currently has <strong>49 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ This page combines the AI-predicted indications for Capreomycin with the latest 
 <p><a href="{{ '/drugs/capreomycin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (45)
+## Related News (49)
+
+### [Kent Meningitis Victim Family Demands Permanent MenB Vaccine Access](https://news.google.com/rss/articles/CBMib0FVX3lxTE0wOHV2M282LUh0eHBId1NxZXRvR1I1bVdkS0hBblNvRWNlQ0gtdXRSQXVOcUVJMGVKTXJUY3ZLTkNKRzBWRGV0WUpuaVk1VUhORnU3QU5yYVZ4OGJhaEVKeUs1RFpTd0x4d3JmSU9vQQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">MenB</span>
+
+<span class="news-basis">Link: “MenB” → predicted indication “meningococcal infection” (L5)</span>
+
+Source: [BeritaJejaring.co.id](https://news.google.com/rss/articles/CBMib0FVX3lxTE0wOHV2M282LUh0eHBId1NxZXRvR1I1bVdkS0hBblNvRWNlQ0gtdXRSQXVOcUVJMGVKTXJUY3ZLTkNKRzBWRGV0WUpuaVk1VUhORnU3QU5yYVZ4OGJhaEVKeUs1RFpTd0x4d3JmSU9vQQ?oc=5)
+
+---
+
+### [Juliette Kenny Family Urges Permanent MenB Vaccine Access](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5qb3hIOXlpSWZtQkVRc19JSU1nb2pfbG5sMC1tN0JSLUZxMUQ0eThUaGVMbUxiQmhtZHhHeS1NbktTeWtDV2xVcFNPelR6NUxidW1jbERtOHNxVUlOejNCcjJ4cGFSSzZ3?oc=5)
+
+2026-12-14 <span class="news-indication-tag">MenB</span>
+
+<span class="news-basis">Link: “MenB” → predicted indication “meningococcal infection” (L5)</span>
+
+Source: [cwibc.co.id](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5qb3hIOXlpSWZtQkVRc19JSU1nb2pfbG5sMC1tN0JSLUZxMUQ0eThUaGVMbUxiQmhtZHhHeS1NbktTeWtDV2xVcFNPelR6NUxidW1jbERtOHNxVUlOejNCcjJ4cGFSSzZ3?oc=5) · [Demokratis.co.id](https://news.google.com/rss/articles/CBMia0FVX3lxTE8zbW54VjFuODYxcGRianlOa3pGTklIS3ItOC1DTFlBQXhTUWdGalJUcEpVWnVfYzM1TzVGeFo4dzhBTWxlSGxnVG12OGE1MGJzMnR1SzktQnNvNE03eGtmdk9JNzdkYmZwbTI0?oc=5)
+
+---
 
 ### [Proactive prevention of meningococcal disease helps prevent its spread in the community.](https://news.google.com/rss/articles/CBMinAFBVV95cUxPNTlJUXl1dVZxQlp2Rnc4aW93dVd1V3JQMjZPVUYtVmZ4SnU1TjdhTC00ckM4WnhHN0xzMDFOUUVVb0lnUko1SWtXXzVvaC1wdmg3TXVpRnBoaDBlbWhzd1U3SVdsYnNJdUZKTWlraFpjci1JdWxTZDA5azdJSWJCMmo3cWh6RFBHeE1KdXFiQkJKc1dsWUt2WDZtNks?oc=5)
 
@@ -50,6 +70,16 @@ This page combines the AI-predicted indications for Capreomycin with the latest 
 <span class="news-basis">Link: “meningococcal disease” → predicted indication “meningococcal infection” (L5)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxPNTlJUXl1dVZxQlp2Rnc4aW93dVd1V3JQMjZPVUYtVmZ4SnU1TjdhTC00ckM4WnhHN0xzMDFOUUVVb0lnUko1SWtXXzVvaC1wdmg3TXVpRnBoaDBlbWhzd1U3SVdsYnNJdUZKTWlraFpjci1JdWxTZDA5azdJSWJCMmo3cWh6RFBHeE1KdXFiQkJKc1dsWUt2WDZtNks?oc=5)
+
+---
+
+### [MenB Vaccine Catch-Up Programme For Students - Your Gibraltar TV](https://news.google.com/rss/articles/CBMiigFBVV95cUxNZTR0MXl6TVNzSS1rSHl5ZC1oQ3lGbklpUWhTWEVYM295MmtWTDZqQzRCbGFBVjNpYkE4UDRnUUprNFhDUUVZQXZYOHRhWWVLWGJEMVVqTFFPbDk1V2tHRk1IRC1QV1o3TVFUMGNmNnY1TVVhbWdSSWFaaUFOYlFZU04tZVJ5QnJ3ekE?oc=5)
+
+2026-12-12 <span class="news-indication-tag">MenB</span>
+
+<span class="news-basis">Link: “MenB” → predicted indication “meningococcal infection” (L5)</span>
+
+Source: [Your Gibraltar TV](https://news.google.com/rss/articles/CBMiigFBVV95cUxNZTR0MXl6TVNzSS1rSHl5ZC1oQ3lGbklpUWhTWEVYM295MmtWTDZqQzRCbGFBVjNpYkE4UDRnUUprNFhDUUVZQXZYOHRhWWVLWGJEMVVqTFFPbDk1V2tHRk1IRC1QV1o3TVFUMGNmNnY1TVVhbWdSSWFaaUFOYlFZU04tZVJ5QnJ3ekE?oc=5)
 
 ---
 
@@ -130,6 +160,16 @@ Source: [GuruFocus](https://news.google.com/rss/articles/CBMivgFBVV95cUxOWDliLTB
 <span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
 
 Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPeFBsVmlnS2ZrRUNaX1A0Z3BWNnp5UEE4U1M3UWtHd3gyRkdacXplX0VXZ2h3Tk11VlhoTEtZMlA3YnFBaVcteU0xcktfWkxVY0FQNTFSUkRiMW1RbWRCSjZGZVNIYUhrSnpaYkIzU3o0TnpRRDE2QXgzN0E5alR2QmNHajdlZWNBLVBtcTA4TjJuRXBGc2dRTjdGTDFQcVUtYTA1N19Fd3hBZnFjdi1CT3ZFejhGOVNyRkw1T2hlWnV6dHFmczVrTWE3R252aW5F0gHWAUFVX3lxTE5MN1ZhYnMwVzhGei1Xb0JMSGtPaVI4VEJ2RGY3ZE5SZXJ4bHdQSmloYlgxOWd3eENwYkd5Z004SkZIdm04bjRndDlRd0Z3LUFPNkROZU1FYUp1MUNXVlpKSzI4RU50SkMxMkVoWUdVdXZ2LWdKb3RYRGZSLVJIWWpfT19MbjNzeEFPRjdvSDJ1MGpjWnpEZlZwSHFzWHNFbmI5azgtZ1dpN3RfdXJxSVJiUWMwT3NRbWNkbG1adlZNb0I0NmZnNEVEUWlkdnlkLUxxZWpqNlE?oc=5)
+
+---
+
+### [“Revenue From Samsung Electronics Makes Up 44% of Rainbow Robotics’ Total”... HanAll Biopharma’s Treatment-Resistant Rheumatoid Arthritis Trial Succeeds [Stocktopia]](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBwVmxmT1R2ejJBMWR1ZGNMUVZ3UHk0R2VhUG80bzhmV0tyeDZFZlFmRHo3N2xpempKb1NXTEhtajBRalFlY2hhcjNBV0dBNXQzeXptTWYteEM?oc=5)
+
+2026-12-10 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5); “arthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBwVmxmT1R2ejJBMWR1ZGNMUVZ3UHk0R2VhUG80bzhmV0tyeDZFZlFmRHo3N2xpempKb1NXTEhtajBRalFlY2hhcjNBV0dBNXQzeXptTWYteEM?oc=5)
 
 ---
 

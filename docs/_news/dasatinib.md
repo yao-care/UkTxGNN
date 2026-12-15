@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dasatinib. 9 predicted indications."
 permalink: /news/dasatinib/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # Dasatinib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about Dasatinib?">
-<strong>Dasatinib</strong> currently has <strong>29 news articles</strong>, with 9 predicted indications.
+<strong>Dasatinib</strong> currently has <strong>30 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Dasatinib with the latest he
 <p><a href="{{ '/drugs/dasatinib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (29)
+## Related News (30)
+
+### [South Korean Biotechs Take On Relapsed CAR-T Patients: New Blood Cancer Drug Data Unveiled at ASH 2026 - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE11cVFFeGduZFlvRHRVZjczTThleFhWYkxwZ0RkOHpHaXBaRDBRSEJUcUVrRS14VC0tb3AtZC1naEJyaWpmSzNzcTlQQ051ZFZqaUFneE1QWmRHelUzalIxWDlGSzE4Y1dhTG1CTENVd3E4RWpRNHc?oc=5)
+
+2026-12-15 <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
+
+Source: [BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE11cVFFeGduZFlvRHRVZjczTThleFhWYkxwZ0RkOHpHaXBaRDBRSEJUcUVrRS14VC0tb3AtZC1naEJyaWpmSzNzcTlQQ051ZFZqaUFneE1QWmRHelUzalIxWDlGSzE4Y1dhTG1CTENVd3E4RWpRNHc?oc=5)
+
+---
 
 ### [Norwich firefighter beats rare leukemia, returns to work - Norwich Bulletin](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPUDQ4MVhldkVRbmwwNjhBc3NpQjFfVTZlMXJBLWh1TWNyNThtWlhNSGxMN0JyN0FsWjlaSEZnYTBlVVJqQlpwUjQ2aWVuQ082M1JST1BWTUhBb1lVTERrNnc5RzlRaXoycTZXT25QdHk2TWFUMlRHRlJLcTlPTEtRME1ubGdPYUxmYXN4SllKdXEtZnVtZklsaFpPdjhqcWlCZU9nOVBaeG9vZ0pBajdadW9DRFl6NG83SDFsQnBfVVFRU0xGT1JLWS1rYUM4Z3kxRmE3TWV3UXRtZG5EaDh4ZEFxLUFkeklyTWxkem9ZandFQmVlOWtEQTh3?oc=5)
 

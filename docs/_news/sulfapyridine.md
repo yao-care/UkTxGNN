@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Sulfapyridine. 10 predicted indications."
 permalink: /news/sulfapyridine/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-15
 ---
 
 # Sulfapyridine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Sulfapyridine?">
-<strong>Sulfapyridine</strong> currently has <strong>41 news articles</strong>, with 10 predicted indications.
+<strong>Sulfapyridine</strong> currently has <strong>44 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ This page combines the AI-predicted indications for Sulfapyridine with the lates
 <li>hereditary angioedema with C1Inh deficiency</li>
 <li>acquired aplastic anemia</li>
 <li>C1 inhibitor deficiency</li>
-<li>autoimmune hemolytic anemia</li>
+<li class="indication-matched">autoimmune hemolytic anemia<span class="indication-tag">📰 AIHA</span></li>
 <li>serpinopathy with toxic serpin polymerization</li>
 <li>disorder of GPI anchor biosynthesis</li>
 <li class="indication-matched">hemoglobinuria<span class="indication-tag">📰 hemoglobinuria</span></li>
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Sulfapyridine with the lates
 <p><a href="{{ '/drugs/sulfapyridine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (41)
+## Related News (44)
+
+### [LKFT: Lakefront shares updated gamgertamig ITP and AIHA data at ASH 2026](https://news.google.com/rss/articles/CBMilAFBVV95cUxQb0tWN1JjeUF2MHV5cE1Gc1dWZHcyYW5UTF94bUdfa0hrc01icnZEREpHbEtmS0xGQWVPeWVjeWhaYlpVMk9iR1NiTU9SdHRDcjBRazlDSTZYcThReWdYMmgtUFJxaWhSSnVPbEotbGlZZjdzN21EbnFiUFJXcGNOSGN5YWdVYzV2MHQyY1VDSzJPMlBJ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">AIHA</span>
+
+<span class="news-basis">Link: “AIHA” → predicted indication “autoimmune hemolytic anemia” (L5)</span>
+
+Source: [Quantisnow](https://news.google.com/rss/articles/CBMilAFBVV95cUxQb0tWN1JjeUF2MHV5cE1Gc1dWZHcyYW5UTF94bUdfa0hrc01icnZEREpHbEtmS0xGQWVPeWVjeWhaYlpVMk9iR1NiTU9SdHRDcjBRazlDSTZYcThReWdYMmgtUFJxaWhSSnVPbEotbGlZZjdzN21EbnFiUFJXcGNOSGN5YWdVYzV2MHQyY1VDSzJPMlBJ?oc=5)
+
+---
+
+### [Lakefront Biotherapeutics (LKFT) Reports Lasting Remissions in ITP and AIHA at ASH 2026](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNem9hLWg3RGZwTjJqRmNhcHFyUUpIMDlhblRyTTZaQnlrWWhTb3NSN21SZTdmY1JmQzA2ODRiYlZqTXc0OGhROUZ1cWlReHZqMU1PZFVydlRtYWg0cURhbGREaG9jWEd3bHJwc2s3TzhDM1ZXZ2JQbmg1QzU3RnRVQjlhbkJ0YUhhWnZwbUdwVUgxbDBrTF92U2NrYTdVdExiYjBkUFlmbjZkNDFsVUNfdUc4LVoyZG1YWjNfSGZGRWE1dw?oc=5)
+
+2026-12-13 <span class="news-indication-tag">AIHA</span>
+
+<span class="news-basis">Link: “AIHA” → predicted indication “autoimmune hemolytic anemia” (L5)</span>
+
+Source: [GuruFocus](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNem9hLWg3RGZwTjJqRmNhcHFyUUpIMDlhblRyTTZaQnlrWWhTb3NSN21SZTdmY1JmQzA2ODRiYlZqTXc0OGhROUZ1cWlReHZqMU1PZFVydlRtYWg0cURhbGREaG9jWEd3bHJwc2s3TzhDM1ZXZ2JQbmg1QzU3RnRVQjlhbkJ0YUhhWnZwbUdwVUgxbDBrTF92U2NrYTdVdExiYjBkUFlmbjZkNDFsVUNfdUc4LVoyZG1YWjNfSGZGRWE1dw?oc=5)
+
+---
 
 ### [Hereditary Angioedema Market Analysis Report Providing Insights on Growth, Segmentation, and Key Players - EIN Presswire](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPVGVINUxzTDN6Z1V3UVdkX0RyYmhQbzRPTTlNMlRnVzN4VEVpM2tYUUxpRlhXR0lYVTd0VFBjY0ZQbkwwcDVEZVRLdWE3bE8xR2tKckNfU1ZvRy1FZzhfYjFNS1cyaXp0RDBjU1pQend0RTFhOTZIOGJBUkkydktaUUtkVkRGTC1uODFQYUxxWC10NWFMb1pVeHA4dmdlc1daekNCSm11SWhBMVkxZnlfYm9OYlpidzY1RGtQdnYwYURqeVlsVUVfS3VnOUJXWW5wSVk0RW9iMGNDZnlDZGd1ZHhHbw?oc=5)
 
@@ -141,6 +161,16 @@ Source: [EIN Presswire](https://news.google.com/rss/articles/CBMi8wFBVV95cUxQQTZ
 <span class="news-basis">Link: “hemoglobinuria” → predicted indication “hemoglobinuria” (L5)</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxPaEVFUnZaa1NkYkJxcGlxQzZQQjdzbnVLd1VtZWtxSmU5QmVBM1hLR3F1NzZKdUp2X29FMjFyZnVzMHJsVUZhajZvZDNFdFgtYWVjU1Y3QnQ2LVlYbVpOeThyNDFmVVJYVDJMdHRxT21WZ1Zyb1ZkTng0TjhUYnl4a1M3c2tFaDZPOEhWSFZ0TXNMYkZTWjZRT0x6T1A?oc=5)
+
+---
+
+### [AI Readiness Guide for Hotels (by AIHA) - Hospitality Net](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcXVqaGdFNWJtdjZZaVQ1ei1kWHJhbE5IY1VGMmt1aVlicTlHNE43X0tuVTg0enhFdnU3M3pIemZaRC0tVFBGSFF4OTRGWURveWo1N1ZtcFA5dXRyVzM2UlVyZ3FOX1NBX1F2QUJFY3QwTG03WW42RFRmdFBxcHZqZ3hHMlhDbUpI?oc=5)
+
+2026-12-09 <span class="news-indication-tag">AIHA</span>
+
+<span class="news-basis">Link: “AIHA” → predicted indication “autoimmune hemolytic anemia” (L5)</span>
+
+Source: [Hospitality Net](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcXVqaGdFNWJtdjZZaVQ1ei1kWHJhbE5IY1VGMmt1aVlicTlHNE43X0tuVTg0enhFdnU3M3pIemZaRC0tVFBGSFF4OTRGWURveWo1N1ZtcFA5dXRyVzM2UlVyZ3FOX1NBX1F2QUJFY3QwTG03WW42RFRmdFBxcHZqZ3hHMlhDbUpI?oc=5)
 
 ---
 
