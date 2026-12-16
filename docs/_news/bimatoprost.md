@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Bimatoprost. 10 predicted indications."
 permalink: /news/bimatoprost/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-16
 ---
 
 # Bimatoprost News
@@ -44,6 +44,126 @@ This page combines the AI-predicted indications for Bimatoprost with the latest 
 
 ## Related News (50)
 
+### [Alopecia Medication Market to Reach US$20.49 Billion by 2033 as](https://news.google.com/rss/articles/CBMioAFBVV95cUxOemtlUnRHQUsxRzNSOVVweWNIQUtZV1lLMHdMNk1Vb0FJV0xNUV9MMzk1ekhRcmxmUjZJYVBVR1Jxdl94VWdnTklzQnZzanFHQXlBekVseURUREdUVUcyREV0NjZnX19YSzY0M1VvNks3cWw2N0NGWkVWNWxZeTVOQ1lpWEdjcmEwdGJHSW9BSFd0TGJGMHhTLWxzd3p4U0tN?oc=5)
+
+2026-12-16 <span class="news-indication-tag">alopecia</span>
+
+<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMioAFBVV95cUxOemtlUnRHQUsxRzNSOVVweWNIQUtZV1lLMHdMNk1Vb0FJV0xNUV9MMzk1ekhRcmxmUjZJYVBVR1Jxdl94VWdnTklzQnZzanFHQXlBekVseURUREdUVUcyREV0NjZnX19YSzY0M1VvNks3cWw2N0NGWkVWNWxZeTVOQ1lpWEdjcmEwdGJHSW9BSFd0TGJGMHhTLWxzd3p4U0tN?oc=5)
+
+---
+
+### [ABS-201 Shows Promising Hair Regrowth in Phase 1/2a Pattern Hair Loss Trial - Dermatology Times](https://news.google.com/rss/articles/CBMiswFBVV95cUxNNjVJUndxOGJxdVQyVTdPazJMRkY4bWlRZThYX3FFNVIySnc4Wks2ZWtGYUp3Sl9maUptdzF4R3RVRU94Q09Gd3JacnFlZjd2VjllMl9MNlg3MFB4SGJneFF4Nms4LVlWdk9nWDI4S1VJQXJmQUtMeEZFY1cwU1I4dGZJMnN5Tk1sZ0dPMGNEMlRQX29KZkZ1bHVaZG5wcGZyZ25peF8xcUxyTl9JQnNzMUhjVQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMiswFBVV95cUxNNjVJUndxOGJxdVQyVTdPazJMRkY4bWlRZThYX3FFNVIySnc4Wks2ZWtGYUp3Sl9maUptdzF4R3RVRU94Q09Gd3JacnFlZjd2VjllMl9MNlg3MFB4SGJneFF4Nms4LVlWdk9nWDI4S1VJQXJmQUtMeEZFY1cwU1I4dGZJMnN5Tk1sZ0dPMGNEMlRQX29KZkZ1bHVaZG5wcGZyZ25peF8xcUxyTl9JQnNzMUhjVQ?oc=5)
+
+---
+
+### [How Long to Wait Before Switching JAK Inhibitors in Alopecia Areata](https://news.google.com/rss/articles/CBMinAFBVV95cUxOUVBNRHk0MXc0ekIxLTlvX0szcmt0a3hCSm1UUnpIbG1fRWZWVDhnNlFnSjc0YUhmT3Y4ZHUyWXNld0tCWkRSbXl0YUJqQjlYMUUzS2dCWFhTMndJY2ZZQTVhY0s5OXE3UXBVeWhJQmxOWWlySTA2XzdLWFBoeVlKdDdSZDJCLVgwSmVVQkRkWU5ha0hyWEJjWEhRM3Q?oc=5)
+
+2026-12-15 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
+
+<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
+
+Source: [HCPLive](https://news.google.com/rss/articles/CBMinAFBVV95cUxOUVBNRHk0MXc0ekIxLTlvX0szcmt0a3hCSm1UUnpIbG1fRWZWVDhnNlFnSjc0YUhmT3Y4ZHUyWXNld0tCWkRSbXl0YUJqQjlYMUUzS2dCWFhTMndJY2ZZQTVhY0s5OXE3UXBVeWhJQmxOWWlySTA2XzdLWFBoeVlKdDdSZDJCLVgwSmVVQkRkWU5ha0hyWEJjWEhRM3Q?oc=5)
+
+---
+
+### [Long-Term JAK Inhibitor Safety and Lab Monitoring in Alopecia Areata](https://news.google.com/rss/articles/CBMingFBVV95cUxNYVBHc05tTWVKdE9hM1NVRkRCOGc0c053aWNfQkE4N3lja25SOTdqVWxvYTNzbWY1emhsWENHd2ItUlM0Y2RiOGJ6NGVlMmdJOTJNS3JDY0FwTkZxaTMxWUdwR3hPLWxyNDFIYUIxV0o3dkRSRUIxRDB3bkdXemN6cmh5NWxDMkpDMllyeF9hcTZLUWxYelE1ZWFtYzVvUQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
+
+<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
+
+Source: [HCPLive](https://news.google.com/rss/articles/CBMingFBVV95cUxNYVBHc05tTWVKdE9hM1NVRkRCOGc0c053aWNfQkE4N3lja25SOTdqVWxvYTNzbWY1emhsWENHd2ItUlM0Y2RiOGJ6NGVlMmdJOTJNS3JDY0FwTkZxaTMxWUdwR3hPLWxyNDFIYUIxV0o3dkRSRUIxRDB3bkdXemN6cmh5NWxDMkpDMllyeF9hcTZLUWxYelE1ZWFtYzVvUQ?oc=5)
+
+---
+
+### [Analysis of the Androgenetic Alopecia Treatment Market Emphasizing Major Players, Trends, and Growth Prospects](https://news.google.com/rss/articles/CBMilAFBVV95cUxPX19kdTlCR21xQmxZWnhwb0I3ZUlZRW82bEQ5Zkk1YjVqVFFGVWtuZWVRc2twcDBmeHJHMWxKRGItQUJteng2a1J3dUdWcWFGTThKb0RuT1dBeW45V2s0MVY2TG5BVHNSXzU0WjROam85NDV3NWVhQjdaOEhWSDJfNUxNOVMyRzFYVlU3RzdJTnlxUWhj?oc=5)
+
+2026-12-15 <span class="news-indication-tag">alopecia</span>
+
+<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMilAFBVV95cUxPX19kdTlCR21xQmxZWnhwb0I3ZUlZRW82bEQ5Zkk1YjVqVFFGVWtuZWVRc2twcDBmeHJHMWxKRGItQUJteng2a1J3dUdWcWFGTThKb0RuT1dBeW45V2s0MVY2TG5BVHNSXzU0WjROam85NDV3NWVhQjdaOEhWSDJfNUxNOVMyRzFYVlU3RzdJTnlxUWhj?oc=5)
+
+---
+
+### [Technological Advancements Drive Growth in the Alopecia Treatment Market](https://news.google.com/rss/articles/CBMilgFBVV95cUxPVUE5S252cm81aHA3R3dtbGNrNnZRanJNeXN6cXo1OHVXNUk1YjJFbi1UZ0xZeEl4dzZmSmo0Mkx0NkNqaTVKOUFIbTRlLXpjbzduSnl1ODJ6UEw1WEFRTkVnTlY5R1N5eVhBa3Znemt2blpHMXc1ajdkZ1Vobjg4STcwam80Q3pBMG9GSXhyVkUwTm9zWVE?oc=5)
+
+2026-12-15 <span class="news-indication-tag">alopecia</span>
+
+<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMilgFBVV95cUxPVUE5S252cm81aHA3R3dtbGNrNnZRanJNeXN6cXo1OHVXNUk1YjJFbi1UZ0xZeEl4dzZmSmo0Mkx0NkNqaTVKOUFIbTRlLXpjbzduSnl1ODJ6UEw1WEFRTkVnTlY5R1N5eVhBa3Znemt2blpHMXc1ajdkZ1Vobjg4STcwam80Q3pBMG9GSXhyVkUwTm9zWVE?oc=5)
+
+---
+
+### [At just 25 years old, he's already bald like his father in his 50s: Dermatologists warn of premature hair loss in young people.](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOY05rMl9fMms4ZVZIdG5Nbk9WRVBkTkRDelB6X3FDT3I1NElwQUFKd1drWnZZUTN2YXZkNmVUekZqY09ZQ0lwTkdQX3ZvZjJBLWhSMFRYLTQ5SnpYM3VhQkNmYU9lSUdUeFNCSldDWkkzN2Vmd3R3ZmkwcWhnX2ZmU1FCeERMeVZxWHA5OE5FNkJiOF9XQ3BnTHJWQzV6MmxMMlVtaFI2SU5hMmh0V1lnZTVFYkFXdjJZ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOY05rMl9fMms4ZVZIdG5Nbk9WRVBkTkRDelB6X3FDT3I1NElwQUFKd1drWnZZUTN2YXZkNmVUekZqY09ZQ0lwTkdQX3ZvZjJBLWhSMFRYLTQ5SnpYM3VhQkNmYU9lSUdUeFNCSldDWkkzN2Vmd3R3ZmkwcWhnX2ZmU1FCeERMeVZxWHA5OE5FNkJiOF9XQ3BnTHJWQzV6MmxMMlVtaFI2SU5hMmh0V1lnZTVFYkFXdjJZ?oc=5)
+
+---
+
+### [Sleeping in a Tight Bun: Can It Cause Hair Loss? A Dermatologist Explains](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPa1loTW13SE5McnpNVXJLZUZzNy1qSEdiOG1jX0lEdVMtWjRiY1c0aTBzR0YySXVnMXF0TkxqbG8xOEVvV1lfU3A1SUpKY1NCalR1RTN5Wm9mRmEzdzd6RXpxMmhLWHJKbmFQdXNXaGh6N2ZTN25tT2pwTFhDWUo1dmRwdms2SzVXTlNqMGkwc3VxbWVVbmNmbXRLUXdkUndubV8zTWJLUmlPQjQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [Onlymyhealth](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPa1loTW13SE5McnpNVXJLZUZzNy1qSEdiOG1jX0lEdVMtWjRiY1c0aTBzR0YySXVnMXF0TkxqbG8xOEVvV1lfU3A1SUpKY1NCalR1RTN5Wm9mRmEzdzd6RXpxMmhLWHJKbmFQdXNXaGh6N2ZTN25tT2pwTFhDWUo1dmRwdms2SzVXTlNqMGkwc3VxbWVVbmNmbXRLUXdkUndubV8zTWJLUmlPQjQ?oc=5)
+
+---
+
+### [How Likely Is an Alopecia Areata Relapse? - Cleveland Clinic Health Essentials](https://news.google.com/rss/articles/CBMib0FVX3lxTE5CUXVhUzBST0VRRWVnZlV4RmQwV25LWHRuUzRJVFhUSE16RGpYLTB5Y2RZbVFBYUJmTW1weEpVN3VHTE1mNng2bFoycXN6MzVTSEJYZEJBVENuQjhuNi1BRzZ3VUFpZlFQY253Qy0yYw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
+
+<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
+
+Source: [Cleveland Clinic Health Essentials](https://news.google.com/rss/articles/CBMib0FVX3lxTE5CUXVhUzBST0VRRWVnZlV4RmQwV25LWHRuUzRJVFhUSE16RGpYLTB5Y2RZbVFBYUJmTW1weEpVN3VHTE1mNng2bFoycXN6MzVTSEJYZEJBVENuQjhuNi1BRzZ3VUFpZlFQY253Qy0yYw?oc=5)
+
+---
+
+### [I lost many of my eyebrow hairs to alopecia. Here's how nanoblading helped me feel like myself again - New Hamburg Independent](https://news.google.com/rss/articles/CBMimgJBVV95cUxOZDN1dkhEX1JEbktkdEE1UWMwR2U3Nm0wSzlMWUpGMU9SRUN4c05XdEI5cEQ1TmNpNjg5Qy0ya0tadW5DMDJhRnpJYzVWaVdpczRjLV9uUVRQZDB4aEJuZ3lhUzMtQ1NaSFB2eDJnOEVyR2JFZ0pOVHNUdmVoZEdmeGEzS1ZUcThSbjJva0w0VVhfSUV5V2x0aE5HRHpIaUJRMkZOZm10UXFwOXBzUUtNN1oyd3NDbnF1NFV6UlhfRi1sSzE5VHRaemVjTVhnWTV5emxKdVVmRGRDcEMwbHo2VEdLTU5oSGhYeGp0ZzFKVWU2UmZMb0MtU3hqSExVSi1BeHpKYXREblBLel9KbWItcmZBcm5MbDBjUHc?oc=5)
+
+2026-12-14 <span class="news-indication-tag">alopecia</span>
+
+<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
+
+Source: [New Hamburg Independent](https://news.google.com/rss/articles/CBMimgJBVV95cUxOZDN1dkhEX1JEbktkdEE1UWMwR2U3Nm0wSzlMWUpGMU9SRUN4c05XdEI5cEQ1TmNpNjg5Qy0ya0tadW5DMDJhRnpJYzVWaVdpczRjLV9uUVRQZDB4aEJuZ3lhUzMtQ1NaSFB2eDJnOEVyR2JFZ0pOVHNUdmVoZEdmeGEzS1ZUcThSbjJva0w0VVhfSUV5V2x0aE5HRHpIaUJRMkZOZm10UXFwOXBzUUtNN1oyd3NDbnF1NFV6UlhfRi1sSzE5VHRaemVjTVhnWTV5emxKdVVmRGRDcEMwbHo2VEdLTU5oSGhYeGp0ZzFKVWU2UmZMb0MtU3hqSExVSi1BeHpKYXREblBLel9KbWItcmZBcm5MbDBjUHc?oc=5)
+
+---
+
+### [WWE NXT Star Thea Hail Opens Up About Alopecia Struggle - Wrestling Inc.](https://news.google.com/rss/articles/CBMikAFBVV95cUxPRWhqYm5EX1h5dHBDbW1Qc2hFWGIzWmNVMmoxY0EzdkYxWUpCZHo5S1FROEcxNV9OeDMyeC1TcmhnaV82Q1R3bVlqcl9kTDg0bk5RSGYtNTdsbHU5b1hra2EzZVQySUV2OC0yQm5xWEJnd0c5Q296TlVzV2FPcl9JUEh6ZkxEazJKMDljOWxITjM?oc=5)
+
+2026-12-14 <span class="news-indication-tag">alopecia</span>
+
+<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
+
+Source: [Wrestling Inc.](https://news.google.com/rss/articles/CBMikAFBVV95cUxPRWhqYm5EX1h5dHBDbW1Qc2hFWGIzWmNVMmoxY0EzdkYxWUpCZHo5S1FROEcxNV9OeDMyeC1TcmhnaV82Q1R3bVlqcl9kTDg0bk5RSGYtNTdsbHU5b1hra2EzZVQySUV2OC0yQm5xWEJnd0c5Q296TlVzV2FPcl9JUEh6ZkxEazJKMDljOWxITjM?oc=5)
+
+---
+
+### [Review Finds Limited Evidence for Mometasone in Patchy Alopecia Areata](https://news.google.com/rss/articles/CBMimwFBVV95cUxNLWdfNXc5aUtsVzRrbFNVa1ZMTlItaGZkNjZzWG5NTDRwRktOV2M0bmFVeGJSRUcwU1Ztbnp0N1dWemtVYWg5aWhrZ2o2WTZjQmxjVGx4MjQ5ZFJMaV9kMTFtMmRTTkYxVFhTNl84Ni05bnZNWDNRWHczTHJ0VF9XUWxaeXNBREY4SDVFMnJHWmY4N1EyYVg3Vm9Odw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
+
+<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxNLWdfNXc5aUtsVzRrbFNVa1ZMTlItaGZkNjZzWG5NTDRwRktOV2M0bmFVeGJSRUcwU1Ztbnp0N1dWemtVYWg5aWhrZ2o2WTZjQmxjVGx4MjQ5ZFJMaV9kMTFtMmRTTkYxVFhTNl84Ni05bnZNWDNRWHczTHJ0VF9XUWxaeXNBREY4SDVFMnJHWmY4N1EyYVg3Vm9Odw?oc=5)
+
+---
+
 ### [Man vomiting with low blood pressure at home, Griffin GA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiswFBVV95cUxOY1RpdERCRlpYcno2dGpOaXVCM2F0bE1nZ2VzMjUyWXZOZkx4OXFBSEozMFE5SE1nMGR0cXlQTE40TGMwRHFxRnRIMTNsSUpJbElxeGFLVGV3TUhjZk80cDNiZUJYUEVnemtFUndCOHRMQ0ppV21tS3lqUDJ5cE5vVjFaYWdjRkVveUZEcjJPVXNRM1RleU8zXzFmWF83NjNoOVo2MWl3NW9WQUttUHJLeDZnVQ?oc=5)
 
 2026-12-14 <span class="news-indication-tag">blood pressure</span> <span class="news-indication-tag">low blood pressure</span>
@@ -61,6 +181,36 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxOb0E2TXRBdTJxckJSTHNnM3lNaGdLaFVNWDF2Yy1GQ3NhX0pYRndGY2V0anlqS2JvVUhfVGNYbzY4d19OWXBIR0FBX3hpd2VnNVJoX2paZkYzeTVzbVJzT244d2YyaFB5RFZYN0JOV212Q05lWFhINEdDMUNUbFVxMFVDWC1JcnBTd0NIVnFkSkdtTlRXS0ZlZE1jcGhIdWYwSy0xT1lYNWRablRjUGt5UXNBU2UzRExaLXk5R1ZxUVhNR1p6WFFEYzdlRQ?oc=5)
+
+---
+
+### [Thea Hail denies faking alopecia, says she has lost about 40 percent of her hair](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1vTkx3TDNmc1ZBclNJTTBUd19MeWQ4d3EtUEtVYURia1lQbEpUSktwWWtoQXhuTEVCVDdsY0E3WHVyVWI2THJhb29uYnVqNFE?oc=5)
+
+2026-12-13 <span class="news-indication-tag">alopecia</span>
+
+<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
+
+Source: [懂球帝](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1vTkx3TDNmc1ZBclNJTTBUd19MeWQ4d3EtUEtVYURia1lQbEpUSktwWWtoQXhuTEVCVDdsY0E3WHVyVWI2THJhb29uYnVqNFE?oc=5)
+
+---
+
+### [NXT Star Thea Hail Fires Back At Claims She Faked Alopecia](https://news.google.com/rss/articles/CBMigAFBVV95cUxQNXR2dkl6OEhMZjF6cVd4UmJVazZyNzIxYjNOV3Q1VS1uRW82NUJNT3UxU3NfMUJqa000OGVZSG1QT2VBVWlTZnNPNE9jTlFQZ2ZIZmZtX25TYlEzdjJRbTREWXJySjdUSm5GLXB3NjZwWjREM1pIdk5vRHdqckl2ZQ?oc=5)
+
+2026-12-13 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
+
+Source: [SEScoops](https://news.google.com/rss/articles/CBMigAFBVV95cUxQNXR2dkl6OEhMZjF6cVd4UmJVazZyNzIxYjNOV3Q1VS1uRW82NUJNT3UxU3NfMUJqa000OGVZSG1QT2VBVWlTZnNPNE9jTlFQZ2ZIZmZtX25TYlEzdjJRbTREWXJySjdUSm5GLXB3NjZwWjREM1pIdk5vRHdqckl2ZQ?oc=5)
+
+---
+
+### [Why Did WWE Star Thea Hail Shave Her Head? Her Battle With Alopecia Explained](https://news.google.com/rss/articles/CBMic0FVX3lxTE9hLTh1bHhaU3VKMEItNlNQb2M2MjhBOUdfTzJJU21aQUpwM3ZvWHluenJXRzYxQU9sbDRuSHRfTmpyMloxNXlLVXpZRmVKY3JXNlBXQlBuOTBtdk9xT1hiRW4yTHo0U2FUUTVFT3VqTjlOaDA?oc=5)
+
+2026-12-12 <span class="news-indication-tag">alopecia</span>
+
+<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
+
+Source: [AOL.com](https://news.google.com/rss/articles/CBMic0FVX3lxTE9hLTh1bHhaU3VKMEItNlNQb2M2MjhBOUdfTzJJU21aQUpwM3ZvWHluenJXRzYxQU9sbDRuSHRfTmpyMloxNXlLVXpZRmVKY3JXNlBXQlBuOTBtdk9xT1hiRW4yTHo0U2FUUTVFT3VqTjlOaDA?oc=5)
 
 ---
 
@@ -201,6 +351,16 @@ Source: [RamaOnHealthcare](https://news.google.com/rss/articles/CBMiqAFBVV95cUxP
 <span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
 
 Source: [Yahoo Health](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTjU2c1pNSGFmajBlSUNHYnZNLWdHOTBZd0tWNzQyT1ZGT3o3SnpBWUl1dWJxQktqUDQtbEFnM2NtZEJWcnNkakhKU2VFSHNNcnRtWDhnR3V1dUh3WHExRG5YZ1RQdXFtVmRkdnQ1NDBHdFFlYjRxdUcxcHoyMzBVS29tdTN4T3ExWnU0Z21DRW1vQk1SMllMOWd3RnNmTm01LUpPOE5Zdm55clpwR1F4eUZSY0NZVXo5?oc=5)
+
+---
+
+### [Alopecia Areata Market Set for Strong Growth Through 2036 as](https://news.google.com/rss/articles/CBMinAFBVV95cUxPRnJjNWlpQWZ0Z3k0MU9oOVBZNVFtc0NDM0JLOVF4VjZsSGFTNjgtT1A3V1owbHpUeXU0RGgwWmdWNWxlb2o4MjdoOWx1V1RNUkZtWGdRVjVBSnFTbXE2dXNUMG5MRHMyMVpYZm9zNEI0eFpWR2UwS19aVkRCLXdtTEZvR2ZkRzVSN2t4MmVMY1NyRVBlMzRrRHEzZG8?oc=5)
+
+2026-12-11 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
+
+<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxPRnJjNWlpQWZ0Z3k0MU9oOVBZNVFtc0NDM0JLOVF4VjZsSGFTNjgtT1A3V1owbHpUeXU0RGgwWmdWNWxlb2o4MjdoOWx1V1RNUkZtWGdRVjVBSnFTbXE2dXNUMG5MRHMyMVpYZm9zNEI0eFpWR2UwS19aVkRCLXdtTEZvR2ZkRzVSN2t4MmVMY1NyRVBlMzRrRHEzZG8?oc=5)
 
 ---
 
@@ -381,166 +541,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxNT
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [IndexBox](https://news.google.com/rss/articles/CBMixgFBVV95cUxQckp0VHhIa19PSUZjVExfY3ZvdC1Kd3FSWVZiZXNqczFYY2hXZ0xtblhUZnB4WlBGQllINS0tOGlNZGwyN2lXQ2xWZGdxVUpjd05IV2xCUEdJaFFxdDV6bFVOSlhrNkhnWTl0VTRIMEdhUzZWcHZMSmRJeXRDRVlzVjNxTVY2VnNuSkRoQUlLdHNELTNKei1ucGhueldjNWpvOWx2UGI0SFVIVWp1c2xOM3V4NHZmVmZ6N0NaOWgxdl9LcUtyelE?oc=5)
-
----
-
-### [Study Links Food Chemicals to Hypertension and Heart Disease](https://news.google.com/rss/articles/CBMiakFVX3lxTE5oTG80dEhEbWc4LVRNQ0xXQnppSUVoNVRWUXdBWm1QSDlvWVF5T293TmtycmRmUVFPTjZROGZxZW5VZ2dYQTJjQnlabEVFa0t0STVVb3N5bVA2VjRMSTgtOWlXTmUzRWdybUE?oc=5)
-
-2026-12-08 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [cwibc.co.id](https://news.google.com/rss/articles/CBMiakFVX3lxTE5oTG80dEhEbWc4LVRNQ0xXQnppSUVoNVRWUXdBWm1QSDlvWVF5T293TmtycmRmUVFPTjZROGZxZW5VZ2dYQTJjQnlabEVFa0t0STVVb3N5bVA2VjRMSTgtOWlXTmUzRWdybUE?oc=5)
-
----
-
-### [Common chemicals in food may raise risk of hypertension and heart disease: Studies](https://news.google.com/rss/articles/CBMitgFBVV95cUxOZV9qSGV0MVh6cVpNR05tSmVULTV4R216dXk5V3NSbXJfMGhJejhRQjJkeW1VdTQxWTRYWXNRbGJHeHRtbjFPak41YkhjWFlxbDhjQkphY3ZzRWN2V1oyNWEtZlhuLWJ3R2U5QzU5Zl9PTXNKci1sMl9hQ0IxMlotcVl3cUJMWUhna0stOTFvYm5JYVhXdmVvMjFwTTlEb3dMWnhLdE96WjhmbXVXelY0LWYwbnYxQQ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [联合早报](https://news.google.com/rss/articles/CBMitgFBVV95cUxOZV9qSGV0MVh6cVpNR05tSmVULTV4R216dXk5V3NSbXJfMGhJejhRQjJkeW1VdTQxWTRYWXNRbGJHeHRtbjFPak41YkhjWFlxbDhjQkphY3ZzRWN2V1oyNWEtZlhuLWJ3R2U5QzU5Zl9PTXNKci1sMl9hQ0IxMlotcVl3cUJMWUhna0stOTFvYm5JYVhXdmVvMjFwTTlEb3dMWnhLdE96WjhmbXVXelY0LWYwbnYxQQ?oc=5)
-
----
-
-### [Chemicals in everyday foods linked to high blood pressure, diabetes and heart disease, study finds](https://news.google.com/rss/articles/CBMiigFBVV95cUxOejNtUm80QVFwU0ZQaFRuVnJyeXI1N3dOeG9HOUhsb1V0c2ZFQUplWVJYZU9jUlFmX3RQZlRZN0dkanpBUXl0MjljWkN0QktVd2tIQUhkOUFiTkFINmlKN2g2akUtZDlHNWU2VjJ2UlQyU1k5eTJzeU9PaURxNmctSFZZNmhJMGNiV2c?oc=5)
-
-2026-12-08 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">high blood pressure</span>
-
-<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
-
-Source: [AOL.co.uk](https://news.google.com/rss/articles/CBMiigFBVV95cUxOejNtUm80QVFwU0ZQaFRuVnJyeXI1N3dOeG9HOUhsb1V0c2ZFQUplWVJYZU9jUlFmX3RQZlRZN0dkanpBUXl0MjljWkN0QktVd2tIQUhkOUFiTkFINmlKN2g2akUtZDlHNWU2VjJ2UlQyU1k5eTJzeU9PaURxNmctSFZZNmhJMGNiV2c?oc=5)
-
----
-
-### [Pickleball eye injury linked to glaucoma risk - Insight News](https://news.google.com/rss/articles/CBMigwFBVV95cUxNdHBvelZOTENaZ2t4RlRDRXRObXliSDBONkU5V2tibDZYdkN3NmE0cnN0ZFR1TDJnR1MxTWpYYzhoSkJLQVpxNllYVDB6R3RHcmJlbXVWTEcxeXN4ZmV5YUxKMGRZQ0xoLUtTZ1V1MnpvcW5qSG9fVnNmb2hSWUgyNmRJYw?oc=5)
-
-2026-12-07 <span class="news-indication-tag">glaucoma</span>
-
-<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
-
-Source: [Insight News](https://news.google.com/rss/articles/CBMigwFBVV95cUxNdHBvelZOTENaZ2t4RlRDRXRObXliSDBONkU5V2tibDZYdkN3NmE0cnN0ZFR1TDJnR1MxTWpYYzhoSkJLQVpxNllYVDB6R3RHcmJlbXVWTEcxeXN4ZmV5YUxKMGRZQ0xoLUtTZ1V1MnpvcW5qSG9fVnNmb2hSWUgyNmRJYw?oc=5)
-
----
-
-### [Genetic Score Improves Glaucoma Risk Prediction](https://news.google.com/rss/articles/CBMikwFBVV95cUxNNjFiYXViZWZxX0FpeVhCSTZaODFUX0FMQ1lETDFfWkJYdUJ1UXpldU5fb3hER1VYc1c5aDhsVzI5VVl0V0NZQnBWRUFGbE5mcmx3YjVIVEVUOTQzNGloM0xRVlF4VmY3TWxyeVk1SWJ4RGM5WTU0MEhaSS1RbHQ1bUo2MTc2THBDYmhRMFBLdXh3OWM?oc=5)
-
-2026-12-07 <span class="news-indication-tag">glaucoma</span>
-
-<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
-
-Source: [Wisevoter](https://news.google.com/rss/articles/CBMikwFBVV95cUxNNjFiYXViZWZxX0FpeVhCSTZaODFUX0FMQ1lETDFfWkJYdUJ1UXpldU5fb3hER1VYc1c5aDhsVzI5VVl0V0NZQnBWRUFGbE5mcmx3YjVIVEVUOTQzNGloM0xRVlF4VmY3TWxyeVk1SWJ4RGM5WTU0MEhaSS1RbHQ1bUo2MTc2THBDYmhRMFBLdXh3OWM?oc=5)
-
----
-
-### [Genetic test sharpens glaucoma risk prediction - NZ Optics](https://news.google.com/rss/articles/CBMijAFBVV95cUxQbHNyaE1kUlVIQ09KQVl1WEhOX2NJeHk2bUg1WjV6QVFLX3hhNERFUjZYTHVRTkNsMFpTSjhCOXZzcU1lR0owMDkxRmZ2aWpyZ3BXcEx0R1R4V19NWnN6RGlXdjNPZmljaXJBNnFPOGtoZGJsaEJ1RzBqZElnYW1JdVFvRkZWZTJnNW9nMw?oc=5)
-
-2026-12-07 <span class="news-indication-tag">glaucoma</span>
-
-<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
-
-Source: [NZ Optics](https://news.google.com/rss/articles/CBMijAFBVV95cUxQbHNyaE1kUlVIQ09KQVl1WEhOX2NJeHk2bUg1WjV6QVFLX3hhNERFUjZYTHVRTkNsMFpTSjhCOXZzcU1lR0owMDkxRmZ2aWpyZ3BXcEx0R1R4V19NWnN6RGlXdjNPZmljaXJBNnFPOGtoZGJsaEJ1RzBqZElnYW1JdVFvRkZWZTJnNW9nMw?oc=5)
-
----
-
-### [Hard domestic water linked to higher glaucoma risk in UK Biobank study - Optometry Times](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZGo5YXBFUTVtX0FKbERIOUZOc0RzVHJUMUtYenR0eW1YSHhaRzlDRFRpLS1pLUVRRmlUX0dNRElRRVNIeVJHSmdXSjNwTWZITGw0RmNlaVFmVHBaWE1ReUdkSWtnUVJnTVhnUEVsU3JOMXRfN0d2bGFYU0VCS3JFNm03eDUwbGlrU0JGZExoRURyM1hfVDNxZG5vZnZjV2JfOGphVVB3MmthQQ?oc=5)
-
-2026-12-07 <span class="news-indication-tag">glaucoma</span>
-
-<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
-
-Source: [Optometry Times](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZGo5YXBFUTVtX0FKbERIOUZOc0RzVHJUMUtYenR0eW1YSHhaRzlDRFRpLS1pLUVRRmlUX0dNRElRRVNIeVJHSmdXSjNwTWZITGw0RmNlaVFmVHBaWE1ReUdkSWtnUVJnTVhnUEVsU3JOMXRfN0d2bGFYU0VCS3JFNm03eDUwbGlrU0JGZExoRURyM1hfVDNxZG5vZnZjV2JfOGphVVB3MmthQQ?oc=5)
-
----
-
-### [Glaucoma Market Expected to Experience Steady Growth at a 5.3% CAGR Until 2030 - EIN News](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdWM3V2oySElXaVdEQ09ibUNkOXRXeTgwQ3JicTc5MnhGNlpUXzRXaFl3WC04NXFIRkpDVGl0RVBvanN1U0xGbFdLaHM4ampZbmxkd1JudHIxNWNHN3pjZHd0UlFSTFkwcWhYbDNTT0UyemxZQmFFU2tULTh1Q3kzd2diNTE5QmhBRF9ENUJiUFcyYkJzdnhGdDFUUk4wSlNsUy1WdTE0ZkNmY2RqcVR4WHlybkNMajJrX1hF?oc=5)
-
-2026-12-07 <span class="news-indication-tag">glaucoma</span>
-
-<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
-
-Source: [EIN News](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdWM3V2oySElXaVdEQ09ibUNkOXRXeTgwQ3JicTc5MnhGNlpUXzRXaFl3WC04NXFIRkpDVGl0RVBvanN1U0xGbFdLaHM4ampZbmxkd1JudHIxNWNHN3pjZHd0UlFSTFkwcWhYbDNTT0UyemxZQmFFU2tULTh1Q3kzd2diNTE5QmhBRF9ENUJiUFcyYkJzdnhGdDFUUk4wSlNsUy1WdTE0ZkNmY2RqcVR4WHlybkNMajJrX1hF?oc=5)
-
----
-
-### [Higher Prevalence of Glaucoma in Adults with Sjögren’s Disease](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZVRlYnRYV0tLMmFONWl1MGRabXNhUHg2dEZ2ZlN0RGtFVWJIR2Zmc0ZiU1RFN3QzVVI2WVY4VWhkNmplRk9CcjVETXAtZjZzNEk0VjJ1amJJa2dDTk1xQUR1UW9RZG1VM1dSZzNpR2M2UEdUYURlQldHNVlFYzVVOVYydjRHY096d1NvQjduMVVBeFhmSnVSSlB0Yy1EbE84X0FOamxDRnRKQ2s?oc=5)
-
-2026-12-07 <span class="news-indication-tag">glaucoma</span>
-
-<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
-
-Source: [EMJ](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZVRlYnRYV0tLMmFONWl1MGRabXNhUHg2dEZ2ZlN0RGtFVWJIR2Zmc0ZiU1RFN3QzVVI2WVY4VWhkNmplRk9CcjVETXAtZjZzNEk0VjJ1amJJa2dDTk1xQUR1UW9RZG1VM1dSZzNpR2M2UEdUYURlQldHNVlFYzVVOVYydjRHY096d1NvQjduMVVBeFhmSnVSSlB0Yy1EbE84X0FOamxDRnRKQ2s?oc=5)
-
----
-
-### [Treating hair loss ongoing mission for Amorepacific - The Korea Times](https://news.google.com/rss/articles/CBMisgFBVV95cUxOendMRE1tMXpJX21nN2FIRkNhQ1pFX1hTZndib080ZzI5QUZKR2otOGo4QUtlZkd5RXlhRzl1d093VjYwNjN5T1Zkdi00TGVTZXpFWmk1aVlhc0NxWWpVZjhxaEtjdWRTMlNHM2JVOTZVcl9OQ1lwZ3hZWE5OVzM3eVpSdXF6NnRJanRweVV4ci1ubTI0Mml6V0tXUWE2WWZwbTRvTnVLYTJpOVNFVW5KRWN30gGyAUFVX3lxTE56d0xETW0xeklfbWc3YUhGQ2FDWkVfWFNmd2JvTzRnMjlBRkpHai04ajhBS2VmR3lFeWFHOXV3T3dWNjA2M3lPVmR2LTRMZVNlekVaaTVpWWFzQ3FZalVmOHFoS2N1ZFMyU0czYlU5NlVyX05DWXBneFlYTk5XMzd5WlJ1cXo2dElqdHB5VXhyLW5tMjQyaXpXS1dRYTZZZnBtNG9OdUthMmk5U0VVbkpFY3c?oc=5)
-
-2026-12-05 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [The Korea Times](https://news.google.com/rss/articles/CBMisgFBVV95cUxOendMRE1tMXpJX21nN2FIRkNhQ1pFX1hTZndib080ZzI5QUZKR2otOGo4QUtlZkd5RXlhRzl1d093VjYwNjN5T1Zkdi00TGVTZXpFWmk1aVlhc0NxWWpVZjhxaEtjdWRTMlNHM2JVOTZVcl9OQ1lwZ3hZWE5OVzM3eVpSdXF6NnRJanRweVV4ci1ubTI0Mml6V0tXUWE2WWZwbTRvTnVLYTJpOVNFVW5KRWN30gGyAUFVX3lxTE56d0xETW0xeklfbWc3YUhGQ2FDWkVfWFNmd2JvTzRnMjlBRkpHai04ajhBS2VmR3lFeWFHOXV3T3dWNjA2M3lPVmR2LTRMZVNlekVaaTVpWWFzQ3FZalVmOHFoS2N1ZFMyU0czYlU5NlVyX05DWXBneFlYTk5XMzd5WlJ1cXo2dElqdHB5VXhyLW5tMjQyaXpXS1dRYTZZZnBtNG9OdUthMmk5U0VVbkpFY3c?oc=5)
-
----
-
-### [CNA938 Rewind - The Wellness Hour - When hair loss points to underlying health conditions](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOS2cxU2NfMU5yejBqZ1owbDlhdXRkdU5XMU14VUZjVGIxX3Vpd2ozVEl3VUVjWUJaSGxZWmp2TmVpMEtDZ0pDLWI5bk9PM3pPNzNwdG5LbHdSYkwtX19wamlfTHdHUUlwVnpsUVE5UzlZSGhQekh2RVJBYndURDNmVVZ0bmJ4WXNqb1FwRWhpajZDSU5uNk5hLWI2c3lEZ2ZMQ1kyR210cjNlRFBCcjFlY3RZSjBMd0JXa1hMRjREUmREYzlsVWdYQnc2SWtFREpzbktoUnNSVDZvWkRSTWU3WTZRSkFmYkRoSlRWdzZiOA?oc=5)
-
-2026-12-05 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [CNA](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOS2cxU2NfMU5yejBqZ1owbDlhdXRkdU5XMU14VUZjVGIxX3Vpd2ozVEl3VUVjWUJaSGxZWmp2TmVpMEtDZ0pDLWI5bk9PM3pPNzNwdG5LbHdSYkwtX19wamlfTHdHUUlwVnpsUVE5UzlZSGhQekh2RVJBYndURDNmVVZ0bmJ4WXNqb1FwRWhpajZDSU5uNk5hLWI2c3lEZ2ZMQ1kyR210cjNlRFBCcjFlY3RZSjBMd0JXa1hMRjREUmREYzlsVWdYQnc2SWtFREpzbktoUnNSVDZvWkRSTWU3WTZRSkFmYkRoSlRWdzZiOA?oc=5)
-
----
-
-### [WWE Star Reveals How Bullying Affected Her While She Was Dealing With Alopecia And Hair Loss - NDTV Sports](https://news.google.com/rss/articles/CBMizAFBVV95cUxPeWIyb0RNaDU0TGpteFkwVENIdXpuMlY5Ri1hTTRfeW9LMi1kSWNiQ0NSbWY1cTM1VW1wWVVwMW9wT0R2MjJJdGd0QjRGdUo2X3hmT3dERUx3aU1aekZ6OE1wUUZLcURKTVA5S0VTb3B1OWNzbHRXODhDTmZ5bDBIUHJFU25ZeEhiV2NxSW1LZXp1UHQ0bkZlWHFfM1ZyUjljVUZQUkRkMGx2eWlMTUFVWm5BZ3JsMTBVdkI5b2x5dHNqVzhrTWp0TDc5YUU?oc=5)
-
-2026-12-05 <span class="news-indication-tag">alopecia</span>
-
-<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
-
-Source: [NDTV Sports](https://news.google.com/rss/articles/CBMizAFBVV95cUxPeWIyb0RNaDU0TGpteFkwVENIdXpuMlY5Ri1hTTRfeW9LMi1kSWNiQ0NSbWY1cTM1VW1wWVVwMW9wT0R2MjJJdGd0QjRGdUo2X3hmT3dERUx3aU1aekZ6OE1wUUZLcURKTVA5S0VTb3B1OWNzbHRXODhDTmZ5bDBIUHJFU25ZeEhiV2NxSW1LZXp1UHQ0bkZlWHFfM1ZyUjljVUZQUkRkMGx2eWlMTUFVWm5BZ3JsMTBVdkI5b2x5dHNqVzhrTWp0TDc5YUU?oc=5)
-
----
-
-### [Postpartum mum battling hair loss hails 'amazing' £14 serum for 'quick and thick growth' - Yorkshire Live](https://news.google.com/rss/articles/CBMilgFBVV95cUxONXZXX0JqdTFsclVqREZyaXI4a1otWUJ5WHZMUEFJX1pPWFUyN3RIeFhXNVNERm1YRkgxRUZtUU5SU3EtVlp2bXNaNkZZeF9EaXBrVWRZM09vR0JOTGd5Q1hFMGVCLXJ4QWxwSTBUV1RSa0lJU2ZtMHA1RmpPOVh1dDJhS3VPeDEzMFpXTVFVX1F1ckc2MFHSAZsBQVVfeXFMTmJRREtIeGotN2Rqbk45ZFZaRlRXZXNHeDEyQ1U2ZWVEUTQ5VXdFQzZvSERxVno3Z1BpZWpRbE9tNy1Da1JkNnJTQmQ2cm15Rno4TWJ6bjVNTjl3d0NCOVZZUzlDUWVGQ2hRSTVIZXc5dUNFTHd3aFRxVlkyRGFGUFo5a3VraVJ5Qi02dWxmM3F4a2pIRkxCUUZ3NFE?oc=5)
-
-2026-12-05 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [Yorkshire Live](https://news.google.com/rss/articles/CBMilgFBVV95cUxONXZXX0JqdTFsclVqREZyaXI4a1otWUJ5WHZMUEFJX1pPWFUyN3RIeFhXNVNERm1YRkgxRUZtUU5SU3EtVlp2bXNaNkZZeF9EaXBrVWRZM09vR0JOTGd5Q1hFMGVCLXJ4QWxwSTBUV1RSa0lJU2ZtMHA1RmpPOVh1dDJhS3VPeDEzMFpXTVFVX1F1ckc2MFHSAZsBQVVfeXFMTmJRREtIeGotN2Rqbk45ZFZaRlRXZXNHeDEyQ1U2ZWVEUTQ5VXdFQzZvSERxVno3Z1BpZWpRbE9tNy1Da1JkNnJTQmQ2cm15Rno4TWJ6bjVNTjl3d0NCOVZZUzlDUWVGQ2hRSTVIZXc5dUNFTHd3aFRxVlkyRGFGUFo5a3VraVJ5Qi02dWxmM3F4a2pIRkxCUUZ3NFE?oc=5)
-
----
-
-### [Over 154,000 People Living With Hypertension in Bono Region, Says Cardiologist - Modern Ghana](https://news.google.com/rss/articles/CBMilgFBVV95cUxPekI3NEtDanhERE5GWXIweVJwN3V1VDdpNUEzTDlraVdGUzJhWTJ5cDg2UHp6dDFCaUlmRTVLdENVXzUtYUNtRkpwZERKdGdhajhQM3N5ajV2YVZoYVlaN1FpcWFyWEdCRkp2cGJTLVRzQVV6bGxJNFM0UDhKZUdZRy1URTdCQnpkZWJsNzFDbzh6UURZVWfSAZYBQVVfeXFMT3pCNzRLQ2p4RERORllyMHlScDd1dVQ3aTVBM0w5a2lXRlMyYVkyeXA4NlB6enQxQmlJZkU1S3RDVV81LWFDbUZKcGRESnRnYWo4UDNzeWo1dmFWaGFZWjdRaXFhclhHQkZKdnBiUy1Uc0FVemxsSTRTNFA4SmVHWUctVEU3QkJ6ZGVibDcxQ284elFEWVVn?oc=5)
-
-2026-12-05 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Modern Ghana](https://news.google.com/rss/articles/CBMilgFBVV95cUxPekI3NEtDanhERE5GWXIweVJwN3V1VDdpNUEzTDlraVdGUzJhWTJ5cDg2UHp6dDFCaUlmRTVLdENVXzUtYUNtRkpwZERKdGdhajhQM3N5ajV2YVZoYVlaN1FpcWFyWEdCRkp2cGJTLVRzQVV6bGxJNFM0UDhKZUdZRy1URTdCQnpkZWJsNzFDbzh6UURZVWfSAZYBQVVfeXFMT3pCNzRLQ2p4RERORllyMHlScDd1dVQ3aTVBM0w5a2lXRlMyYVkyeXA4NlB6enQxQmlJZkU1S3RDVV81LWFDbUZKcGRESnRnYWo4UDNzeWo1dmFWaGFZWjdRaXFhclhHQkZKdnBiUy1Uc0FVemxsSTRTNFA4SmVHWUctVEU3QkJ6ZGVibDcxQ284elFEWVVn?oc=5)
-
----
-
-### [Women with high blood pressure during pregnancy are twice as likely to have a heart attack or stroke in later life - Queen Mary University of London](https://news.google.com/rss/articles/CBMimwJBVV95cUxPazZtNVA3Q3NmaEJDUVAwQkhsRnN6Vm1mRkdRUHJqb21lX2tHaEYyWmJIV2tPemZYTy01djF2VkkwbEpPekNoZlNrTi1oUHdrZzl2bFZKZmowU1NqU1pKMlhzQTgwd20zZGZQTHc2Vm9ISFdYRDl2T0pmcVd2VVlQVF9IWF80dU1JZGh0T2ZVMWowZkNCbGdxNlBlMGZ6YlNXSEp3em9KNHZGdl9MYTZaOW9KU3hkbklaSlpHdmozaHk3WEhrNHlYY285YjZXTXJaVTlOMkFzSHVaRXN6WnNXZklLelR0d0JMRkNVMnQzVmpFYkoycTdtLW5CVU9fMlhwNkRCTkp5a1pIQnhXel8tTGFEbmpBMllWYm80?oc=5)
-
-2026-12-05 <span class="news-indication-tag">high blood pressure</span> <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
-
-Source: [Queen Mary University of London](https://news.google.com/rss/articles/CBMimwJBVV95cUxPazZtNVA3Q3NmaEJDUVAwQkhsRnN6Vm1mRkdRUHJqb21lX2tHaEYyWmJIV2tPemZYTy01djF2VkkwbEpPekNoZlNrTi1oUHdrZzl2bFZKZmowU1NqU1pKMlhzQTgwd20zZGZQTHc2Vm9ISFdYRDl2T0pmcVd2VVlQVF9IWF80dU1JZGh0T2ZVMWowZkNCbGdxNlBlMGZ6YlNXSEp3em9KNHZGdl9MYTZaOW9KU3hkbklaSlpHdmozaHk3WEhrNHlYY285YjZXTXJaVTlOMkFzSHVaRXN6WnNXZklLelR0d0JMRkNVMnQzVmpFYkoycTdtLW5CVU9fMlhwNkRCTkp5a1pIQnhXel8tTGFEbmpBMllWYm80?oc=5)
-
----
-
-### [Vegetarian diets offer no clear advantage against diabetes, hypertension or heart disease, study finds - The South First](https://news.google.com/rss/articles/CBMizwFBVV95cUxNeEVOOUlMRnlDcExRR3ZYaGdKcXQwSHFwWEc2blVqZDFOb210VFdjVlNqNkRId3owUFdfM0s1ZGJmVHhkd0Y1R1d1VWs1Z3JFd2VrVktsYlhyLUpsOUZRbnY0ektaUEpnTFBsS0hlNzFBM3A5OFF2TUdWSF91NGtwa1J6eWpueXkxd0FLMzhSSXJKOHpadHV1UjA4N09ZZ3QybjRSNnpzdXFnbUJtcHlLMm5FQ1k0QkRSYVd3NXZoTWZUbmt1Z1loWTh0SVBwbG8?oc=5)
-
-2026-12-05 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [The South First](https://news.google.com/rss/articles/CBMizwFBVV95cUxNeEVOOUlMRnlDcExRR3ZYaGdKcXQwSHFwWEc2blVqZDFOb210VFdjVlNqNkRId3owUFdfM0s1ZGJmVHhkd0Y1R1d1VWs1Z3JFd2VrVktsYlhyLUpsOUZRbnY0ektaUEpnTFBsS0hlNzFBM3A5OFF2TUdWSF91NGtwa1J6eWpueXkxd0FLMzhSSXJKOHpadHV1UjA4N09ZZ3QybjRSNnpzdXFnbUJtcHlLMm5FQ1k0QkRSYVd3NXZoTWZUbmt1Z1loWTh0SVBwbG8?oc=5)
 
 ---
 

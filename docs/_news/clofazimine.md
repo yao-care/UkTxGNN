@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clofazimine. 3 predicted indications."
 permalink: /news/clofazimine/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-16
 ---
 
 # Clofazimine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about Clofazimine?">
-<strong>Clofazimine</strong> currently has <strong>30 news articles</strong>, with 3 predicted indications.
+<strong>Clofazimine</strong> currently has <strong>31 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ This page combines the AI-predicted indications for Clofazimine with the latest 
 <p><a href="{{ '/drugs/clofazimine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (30)
+## Related News (31)
+
+### [The U.S. & The Global Fund to Fight AIDS, Tuberculosis and Malaria](https://news.google.com/rss/articles/CBMipwFBVV95cUxOQlRhRzhWd2xwS09QTzF3ZWRGbW9KbG9EdGVhM3lQbndKMmNkcmVaTjN2Vm9zc1pKa3oxdWhXZm4tM2FwaGVoLXpPUDVVYmFVaUlVUkU5MDY1VlkxVnNMLVdqc09ZOU02M1JpZGtGX25GU2xTM3hqUkJlSi1fSXctOXhSdmlsR0VFaEx5eGtHVkk1WnFZMnQzQ2czRnB1aTNMc0tlU0hXRQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">malaria</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “malaria” → predicted indication “malaria” (L5)</span>
+
+Source: [KFF](https://news.google.com/rss/articles/CBMipwFBVV95cUxOQlRhRzhWd2xwS09QTzF3ZWRGbW9KbG9EdGVhM3lQbndKMmNkcmVaTjN2Vm9zc1pKa3oxdWhXZm4tM2FwaGVoLXpPUDVVYmFVaUlVUkU5MDY1VlkxVnNMLVdqc09ZOU02M1JpZGtGX25GU2xTM3hqUkJlSi1fSXctOXhSdmlsR0VFaEx5eGtHVkk1WnFZMnQzQ2czRnB1aTNMc0tlU0hXRQ?oc=5)
+
+---
 
 ### [New Vivax Malaria Research Model Paves the Way to Test Vaccines and Treatments - Genetic Engineering and Biotechnology News](https://news.google.com/rss/articles/CBMizgFBVV95cUxPczNSalhGSU0ycGlaNEd5NkJsNGlJZTBaUWNZanJUdTRvSVB5ZG1MSHlsZzU2cFM2Q1VPaENibmFDcU9QRl91TklyR3BFQjVXb3JSSXdpWTYydm4wUGdkb2o3VTUyY0pMUVduZDFJNUxWN2ZBdVFFYlZPX3V2Z1pDNDFqa0xoX0c1eWp5UlNZR2NSNHBkQUdBdDdrb2NyTnAyd0FtZmpBMm5DRGhGQjVHdWFpZ3lyUF9VY3B6Y2djWW5QWlY4ZTVJNTVheG1xZw?oc=5)
 

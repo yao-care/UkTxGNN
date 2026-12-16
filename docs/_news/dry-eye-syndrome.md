@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "dry eyes (dry eye syndrome) News"
+title: "dry eye (dry eye syndrome) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about dry eyes (dry eye syndrome). 18 articles, 5 related drugs."
+description: "Health news about dry eye (dry eye syndrome). 19 articles, 5 related drugs."
 permalink: /news/dry-eye-syndrome/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-16
 ---
 
-# dry eyes (dry eye syndrome) News
+# dry eye (dry eye syndrome) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about dry eyes (dry eye syndrome)?">
-<strong>dry eyes (dry eye syndrome)</strong> currently has <strong>18 news articles</strong> and 5 related drugs.
+<p class="key-answer" data-question="What news is there about dry eye (dry eye syndrome)?">
+<strong>dry eye (dry eye syndrome)</strong> currently has <strong>19 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “dry eyes” and lists the drugs in the UkTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “dry eye” and lists the drugs in the UkTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -39,7 +39,15 @@ This page brings together the latest health news about “dry eyes” and lists 
 </ul>
 </div>
 
-## Related News (18)
+## Related News (19)
+
+### [Dry Eye Diagnostic Insights from OSS 2026 - Review of Optometry](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVy1wMTQzWk15ODItTUI4UUFOSzlER2ZhcFNQOXZuUVk0T0dKZTRKbkRpNEVacU05aXBXS3RiU1RCZnZtZm5XbG1KQ0ZGNFNMQ1hZRm9wdnBPajJxZHcyTGJkSHU1bVBjTTVBM0J4bE1uZTBHTFRndWJSdk1TMG1GQTcxRWtMdkRCSnFR?oc=5)
+
+2026-12-15
+
+Source: [Review of Optometry](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVy1wMTQzWk15ODItTUI4UUFOSzlER2ZhcFNQOXZuUVk0T0dKZTRKbkRpNEVacU05aXBXS3RiU1RCZnZtZm5XbG1KQ0ZGNFNMQ1hZRm9wdnBPajJxZHcyTGJkSHU1bVBjTTVBM0J4bE1uZTBHTFRndWJSdk1TMG1GQTcxRWtMdkRCSnFR?oc=5)
+
+---
 
 ### [Winter can make dry eyes worse: know the symptoms and ways to protect your eyes - Kalinga TV](https://news.google.com/rss/articles/CBMisgFBVV95cUxOQi1mYkFQRWNmODRUZVNBc3hvZTF3VWVxS0RPOUhvZ3h3TzJsdkdzTnZyNTlpOE8zbUw0TFh3d0NTWGswdXpwdnBVbDdXUjBzYkhVZ0JicDQ2dU1ZVEY5VDdCbVozRmFESjhxaG8zNGJkZGF4ZWFkN1Rib2xJenJLVTljUTBtVUQ2TElESGpzQmczUXJ2MHRBVnNiT1hLZVp2dmFFY1cxcXVMSWJSV1B1d0Fn?oc=5)
 

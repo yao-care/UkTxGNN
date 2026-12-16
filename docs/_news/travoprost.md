@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Travoprost. 10 predicted indications."
 permalink: /news/travoprost/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-16
 ---
 
 # Travoprost News
@@ -36,13 +36,33 @@ This page combines the AI-predicted indications for Travoprost with the latest h
 <li>blue toe syndrome</li>
 <li class="indication-matched">idiopathic spontaneous coronary artery dissection<span class="indication-tag">📰 SCAD</span></li>
 <li>lymphangiectasis</li>
-<li class="indication-matched">hemangioendothelioma<span class="indication-tag">📰 hemangioendothelioma</span></li>
+<li>hemangioendothelioma</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/travoprost/' | relative_url }}">View full drug report →</a></p>
 </div>
 
 ## Related News (50)
+
+### [SCAD SERVE celebrates 32 Years of holiday giving](https://news.google.com/rss/articles/CBMif0FVX3lxTFBhMnI4b0lYaEk1Tk1ERVotWHFQZkN2WWtYR0dhT2ZuRVB4MEJlZ1lPNUV4aXRZSU92S2FQNVBMbjMzbWtiTDAwRG5ydGltVnlFb3BRZWZHQ25ZQ3VFSmtUWFdEcS1iSGFxMC1iSnNEaklQQllYdDVJUlNhQ0lVWVk?oc=5)
+
+2026-12-15 <span class="news-indication-tag">SCAD</span>
+
+<span class="news-basis">Link: “SCAD” → predicted indication “idiopathic spontaneous coronary artery dissection” (L5)</span>
+
+Source: [AOL.com](https://news.google.com/rss/articles/CBMif0FVX3lxTFBhMnI4b0lYaEk1Tk1ERVotWHFQZkN2WWtYR0dhT2ZuRVB4MEJlZ1lPNUV4aXRZSU92S2FQNVBMbjMzbWtiTDAwRG5ydGltVnlFb3BRZWZHQ25ZQ3VFSmtUWFdEcS1iSGFxMC1iSnNEaklQQllYdDVJUlNhQ0lVWVk?oc=5) · [WSAV-TV](https://news.google.com/rss/articles/CBMijgFBVV95cUxPU24xYUVuNm5SdGJURFJKQk0zSE04RVBZS2dzNmk0emF4djRpTEhLX3pSbWdPaXhnV1FYRHFQZGJGZWU1NnZqX3FIX1czaUh6bEpjUmdIVXU0RldSY2pwVlI3aW91M1cyUVBXenRsclZLWFNQSHRaNVlRQ1UtLU5TZTd3d1BZQVNkRmFERkhB?oc=5) · [Yahoo](https://news.google.com/rss/articles/CBMihgFBVV95cUxOUzZYMzVtOTVTaWczT1NBQUUxTE1pTmFlVXo0c2VFR0NFUHJ6aGk0UzcxRmswU05CM1VmYXBqTTRzRHRyblI2elhlUVVDZGdRMy16YThlb0d3bV9pWjk5Q1FXVW01QlU3TVdVUGlzLW04NklTUFBuWEx5bkFDeVF5Y0xHSmlHdw?oc=5)
+
+---
+
+### ['This is so heartwarming': SCAD donates gifts to Union Mission](https://news.google.com/rss/articles/CBMisgFBVV95cUxNS0ltRnhxdlNCajkwSEZxS1U2N2lmR09ZYTVJOU1KM3c5TFlPb05oSDNmXzRrM3VSNlZ0cHM0azQ2SnNFa21td0ZkemVGc2cxSE5TNF9sOUdXckRSdmZ4QUU2d0ZDYlUxWlhEYnppUTBCdWpDYU40ekFISDlvTV9KMWNlU0J4RHljcjdiYTlIUlZWMlFFUVo3b29sUUFzbmpBTjJtQ1I5VGY0MWR3c3BDTjBn?oc=5)
+
+2026-12-14 <span class="news-indication-tag">SCAD</span>
+
+<span class="news-basis">Link: “SCAD” → predicted indication “idiopathic spontaneous coronary artery dissection” (L5)</span>
+
+Source: [WJCL](https://news.google.com/rss/articles/CBMisgFBVV95cUxNS0ltRnhxdlNCajkwSEZxS1U2N2lmR09ZYTVJOU1KM3c5TFlPb05oSDNmXzRrM3VSNlZ0cHM0azQ2SnNFa21td0ZkemVGc2cxSE5TNF9sOUdXckRSdmZ4QUU2d0ZDYlUxWlhEYnppUTBCdWpDYU40ekFISDlvTV9KMWNlU0J4RHljcjdiYTlIUlZWMlFFUVo3b29sUUFzbmpBTjJtQ1I5VGY0MWR3c3BDTjBn?oc=5)
+
+---
 
 ### [Man vomiting with low blood pressure at home, Griffin GA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiswFBVV95cUxOY1RpdERCRlpYcno2dGpOaXVCM2F0bE1nZ2VzMjUyWXZOZkx4OXFBSEozMFE5SE1nMGR0cXlQTE40TGMwRHFxRnRIMTNsSUpJbElxeGFLVGV3TUhjZk80cDNiZUJYUEVnemtFUndCOHRMQ0ppV21tS3lqUDJ5cE5vVjFaYWdjRkVveUZEcjJPVXNRM1RleU8zXzFmWF83NjNoOVo2MWl3NW9WQUttUHJLeDZnVQ?oc=5)
 
@@ -521,26 +541,6 @@ Source: [Stock Titan](https://news.google.com/rss/articles/CBMitgFBVV95cUxNbXJmc
 <span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
 
 Source: [Healthline](https://news.google.com/rss/articles/CBMilwFBVV95cUxOZUlQT2JLWGJudEh1Q2hlSkNONHdlbEdLTGJWZ0RlcFp4c0RST2w5S0hXTm1Odk5XSE9rTE94WXMydllQaGpUMDFyc3p0OW9rMjhnZFF2UFlaY001NnJyb19hV1lvMW9uMm9kcUpyMi1ZQmsydDlUbFVYaVZuZ3N0UFg3enp1dXA3LVlvcHVrRjdEelE2ajY4?oc=5)
-
----
-
-### [Multidisciplinary panel issues consensus protocol for sirolimus in kaposiform hemangioendothelioma](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSGZWOG9LVjlhQ1RUa0xxVzdJaGJTWXRKcjREa3JuODZJQmZFSXpFTHdjMDBnN2p4UTFYTkdpSlBOQWRBRzNyNzExMktobTdjbWlMY01ua0RVN01nRkVrMGlCR05TcDhGWjVzN1JlQUdhbVZDZVQ3b1Y1YTZnUHA0cml6V2VkSEtGaHA3WnlrZ0t4R1ZuTzRWZnhVcWZ5V3drQ1JOX2R3Q3ZHWWtZUndhMmJmLXViZVRPd3dsbnhLbXE?oc=5)
-
-2026-12-02 <span class="news-drug-tag">Sirolimus</span> <span class="news-indication-tag">hemangioendothelioma</span>
-
-<span class="news-basis">Link: “hemangioendothelioma” → predicted indication “hemangioendothelioma” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSGZWOG9LVjlhQ1RUa0xxVzdJaGJTWXRKcjREa3JuODZJQmZFSXpFTHdjMDBnN2p4UTFYTkdpSlBOQWRBRzNyNzExMktobTdjbWlMY01ua0RVN01nRkVrMGlCR05TcDhGWjVzN1JlQUdhbVZDZVQ3b1Y1YTZnUHA0cml6V2VkSEtGaHA3WnlrZ0t4R1ZuTzRWZnhVcWZ5V3drQ1JOX2R3Q3ZHWWtZUndhMmJmLXViZVRPd3dsbnhLbXE?oc=5)
-
----
-
-### [Narrative Review Maps Copper Imbalance Mechanisms in Pulmonary Arterial Hypertension](https://news.google.com/rss/articles/CBMirgFBVV95cUxPdFI3Zjd0THhCOGM2VGNzMUpWX002TFFhbG80V2N2WHJuTWc2OVo2d0xuamZtbDBDU2Izd1B4VWxyYzZjNlNpcmF5ZXJwYlp3Nm9aMUloZEVZU0V0YzM4bU1vV3g3YUYwQWo3Vi1LSy1NeDdVOU9kemJsdDFuYVVYOFJBT09lN0JhVXd1d2dXVUFzVEZ0RzhZbWtlMnhqTEczQlV6cG03ZjVDc01fbEE?oc=5)
-
-2026-12-02 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary arterial hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirgFBVV95cUxPdFI3Zjd0THhCOGM2VGNzMUpWX002TFFhbG80V2N2WHJuTWc2OVo2d0xuamZtbDBDU2Izd1B4VWxyYzZjNlNpcmF5ZXJwYlp3Nm9aMUloZEVZU0V0YzM4bU1vV3g3YUYwQWo3Vi1LSy1NeDdVOU9kemJsdDFuYVVYOFJBT09lN0JhVXd1d2dXVUFzVEZ0RzhZbWtlMnhqTEczQlV6cG03ZjVDc01fbEE?oc=5)
 
 ---
 

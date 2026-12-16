@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Disopyramide. 10 predicted indications."
 permalink: /news/disopyramide/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Disopyramide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about Disopyramide?">
-<strong>Disopyramide</strong> currently has <strong>21 news articles</strong>, with 10 predicted indications.
+<strong>Disopyramide</strong> currently has <strong>22 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Disopyramide with the latest
 <p><a href="{{ '/drugs/disopyramide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (21)
+## Related News (22)
 
 ### [Minister presses for consultant approval to open Mayo adult ADHD service](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZURqcmlQLUd2RDBCS0NFNHhaTUlhdk50YW1wQ1o4T19sMWQzcGpKMmFhZXZNME8wZmNiRURZMXVLVDlURjZ6OEgtVUJ0NHFBN1lrNDVfVzR5XzdZdFUyc3QxT1NjTUI3ZmpUcG94MklhWC1VQlozN2lRakVQMFRBZWFEcnlNWlZHek1YZXFMTTNpWVdwTS13cnNHdUV2cWE1Y3ZfTkVqNDZ3emhncTFGS1otUk5IeVlzVmJPZmlvUktuWXc?oc=5)
 
@@ -111,6 +111,16 @@ Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1iUkszN
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [CBS News](https://news.google.com/rss/articles/CBMilwFBVV95cUxPR3k1bzBxYWdKeEVLZW5vV01tcWd2cGhIZ3VNRFNlVlFSTFp2T0FEQWgtcE9sVUxabFVKZ2Z1TWFfVC1WNUxGbEtYZkdVMU9aYno2c0dULWhUbENHUWwzOHpZQ3VyV3dLVWtkcU5XSUVsSzVlZzdvOGhfZE1VaVJTNEM5d0djZHExWnl1azI5UjdGeG96MFhR?oc=5)
+
+---
+
+### ['I feel so alone'- Bolton girl, 13, with Tourette's speaks out - The Bolton News](https://news.google.com/rss/articles/CBMinwFBVV95cUxNVkNLU1RQVUV3Q3FCVDhFSWIxSWZSZ01EdVZScU9QbjJiVUczYnlvV3prakNfTWYyd0RSVFJuR0FRT1hjOVlIVGNCbWgxNVM1d201eFpkNUlyb0dfREtoRUJEV0gxVGdJME1XUjY0NlJjNzk3SExKa3E5Vk9RaEhfcmlDMkM5WU16akhJekxJLWdQYlBkdmdZaGtNb044UEU?oc=5)
+
+2026-12-12 <span class="news-indication-tag">Tourette's</span>
+
+<span class="news-basis">Link: “Tourette's” → predicted indication “Tourette syndrome” (L5)</span>
+
+Source: [The Bolton News](https://news.google.com/rss/articles/CBMinwFBVV95cUxNVkNLU1RQVUV3Q3FCVDhFSWIxSWZSZ01EdVZScU9QbjJiVUczYnlvV3prakNfTWYyd0RSVFJuR0FRT1hjOVlIVGNCbWgxNVM1d201eFpkNUlyb0dfREtoRUJEV0gxVGdJME1XUjY0NlJjNzk3SExKa3E5Vk9RaEhfcmlDMkM5WU16akhJekxJLWdQYlBkdmdZaGtNb044UEU?oc=5)
 
 ---
 

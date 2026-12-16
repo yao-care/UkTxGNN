@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clobazam. 10 predicted indications."
 permalink: /news/clobazam/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Clobazam News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about Clobazam?">
-<strong>Clobazam</strong> currently has <strong>11 news articles</strong>, with 10 predicted indications.
+<strong>Clobazam</strong> currently has <strong>13 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,14 +35,24 @@ This page combines the AI-predicted indications for Clobazam with the latest hea
 <li>childhood onset epileptic encephalopathy</li>
 <li>benign occipital epilepsy</li>
 <li>early-onset epileptic encephalopathy and intellectual disability due to GRIN2A mutation</li>
-<li>restless legs syndrome</li>
+<li class="indication-matched">restless legs syndrome<span class="indication-tag">📰 restless legs syndrome</span></li>
 <li>polymicrogyria with optic nerve hypoplasia</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/clobazam/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (13)
+
+### [Nidra™ Therapy Gains Additional Clinical Recognition for Treatment of Restless Legs Syndrome - Financial Times](https://news.google.com/rss/articles/CBMimAFBVV95cUxPTlJnZUV1dFUtNEJTZnFocE5BS01hbzNjeFptcHlTel9meTBxSV9hcWNieG1kbUlVNGJGX3h5bG5FQUJ6Q2tQbjN5WVZrNERVXy1xUEh2V00tNkFsOTNBOFdqeGVlU3M4RldmSEZ3ajliMjZGOVluMzhVZWkwSHd0d3JWRkNVR2NqYjkydkl3bkpyMDhXbmlyRg?oc=5)
+
+2026-12-16 <span class="news-indication-tag">restless legs syndrome</span>
+
+<span class="news-basis">Link: “restless legs syndrome” → predicted indication “restless legs syndrome” (L5)</span>
+
+Source: [Financial Times](https://news.google.com/rss/articles/CBMimAFBVV95cUxPTlJnZUV1dFUtNEJTZnFocE5BS01hbzNjeFptcHlTel9meTBxSV9hcWNieG1kbUlVNGJGX3h5bG5FQUJ6Q2tQbjN5WVZrNERVXy1xUEh2V00tNkFsOTNBOFdqeGVlU3M4RldmSEZ3ajliMjZGOVluMzhVZWkwSHd0d3JWRkNVR2NqYjkydkl3bkpyMDhXbmlyRg?oc=5)
+
+---
 
 ### [German far-right state leader fires salvo in 'remigration offensive'](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcjZkYUFPeHZqLV9RWWpXLTdFTV9RQTZhdEVoOUVtXzViQXBKWVBKYk9CTWZNUTBjN0oxX3ljMGtRT0VLU3A5QlVRVlBRbWZHMVdfREhibG85T2JBZlhXUDZPNkh0QWV0SUJ6dVRWaDFFS202LTVlUFFhbmxINlV6aGF3ZXdOQW9GLWE4WnhCZzNYWmw1NEs2V0x5TzNwWUhZcEJ5YlR1Y19WV2IzcGtEb3JtZVdmT291RVRzZnBYNDdMZw?oc=5)
 
@@ -141,6 +151,16 @@ Source: [NHL.com](https://news.google.com/rss/articles/CBMijgFBVV95cUxNbHhITVQ3c
 <span class="news-basis">Link: “FIRES” → predicted indication “febrile infection-related epilepsy syndrome” (L5)</span>
 
 Source: [CSIRO](https://news.google.com/rss/articles/CBMingFBVV95cUxNTnkxeGxEdllxRFc0NUZHQ3U2Ul9aZFpiSmdHRzdMMXE1cHltY2pNY2c2ME9Kcm80NnM2MDAyNlZUanczQkRRYTdJNDRoTXB5MHFKOE9zdW9RM2pfbWI5U0d0YnRRb1ROT1hqVjN4Nk4wVUo4QjBQa19PNTV0dk1zbFVJZlp1TDVZd2FEVnFpWFgyeS1zcjI4ZTdObjZRUQ?oc=5)
+
+---
+
+### [NXT Star Thea Hail Fires Back At Claims She Faked Alopecia](https://news.google.com/rss/articles/CBMigAFBVV95cUxQNXR2dkl6OEhMZjF6cVd4UmJVazZyNzIxYjNOV3Q1VS1uRW82NUJNT3UxU3NfMUJqa000OGVZSG1QT2VBVWlTZnNPNE9jTlFQZ2ZIZmZtX25TYlEzdjJRbTREWXJySjdUSm5GLXB3NjZwWjREM1pIdk5vRHdqckl2ZQ?oc=5)
+
+2026-12-13 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Link: “FIRES” → predicted indication “febrile infection-related epilepsy syndrome” (L5)</span>
+
+Source: [SEScoops](https://news.google.com/rss/articles/CBMigAFBVV95cUxQNXR2dkl6OEhMZjF6cVd4UmJVazZyNzIxYjNOV3Q1VS1uRW82NUJNT3UxU3NfMUJqa000OGVZSG1QT2VBVWlTZnNPNE9jTlFQZ2ZIZmZtX25TYlEzdjJRbTREWXJySjdUSm5GLXB3NjZwWjREM1pIdk5vRHdqckl2ZQ?oc=5)
 
 ---
 

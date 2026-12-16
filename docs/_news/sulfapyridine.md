@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Sulfapyridine. 10 predicted indications."
 permalink: /news/sulfapyridine/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Sulfapyridine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about Sulfapyridine?">
-<strong>Sulfapyridine</strong> currently has <strong>44 news articles</strong>, with 10 predicted indications.
+<strong>Sulfapyridine</strong> currently has <strong>45 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Sulfapyridine with the lates
 <p><a href="{{ '/drugs/sulfapyridine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (44)
+## Related News (45)
 
 ### [LKFT: Lakefront shares updated gamgertamig ITP and AIHA data at ASH 2026](https://news.google.com/rss/articles/CBMilAFBVV95cUxQb0tWN1JjeUF2MHV5cE1Gc1dWZHcyYW5UTF94bUdfa0hrc01icnZEREpHbEtmS0xGQWVPeWVjeWhaYlpVMk9iR1NiTU9SdHRDcjBRazlDSTZYcThReWdYMmgtUFJxaWhSSnVPbEotbGlZZjdzN21EbnFiUFJXcGNOSGN5YWdVYzV2MHQyY1VDSzJPMlBJ?oc=5)
 
@@ -71,6 +71,16 @@ Source: [GuruFocus](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNem9hLWg
 <span class="news-basis">Link: “hereditary angioedema” → predicted indication “hereditary angioedema” (L5)</span>
 
 Source: [EIN Presswire](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPVGVINUxzTDN6Z1V3UVdkX0RyYmhQbzRPTTlNMlRnVzN4VEVpM2tYUUxpRlhXR0lYVTd0VFBjY0ZQbkwwcDVEZVRLdWE3bE8xR2tKckNfU1ZvRy1FZzhfYjFNS1cyaXp0RDBjU1pQend0RTFhOTZIOGJBUkkydktaUUtkVkRGTC1uODFQYUxxWC10NWFMb1pVeHA4dmdlc1daekNCSm11SWhBMVkxZnlfYm9OYlpidzY1RGtQdnYwYURqeVlsVUVfS3VnOUJXWW5wSVk0RW9iMGNDZnlDZGd1ZHhHbw?oc=5)
+
+---
+
+### [Child Still Itching Despite Medication... Consider ‘This Condition’ Instead of Atopic Dermatitis](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1tb2hwRjlhN1JWWld0NzloMm50TklycE0tRXBsTGFQbFc0aWNaUGhjZnRPLWVwbUhBSk5EMU9CZ1BzZmN2RFFkYzlTcw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “atopic dermatitis” → original (approved) indication; “dermatitis” → original (approved) indication</span>
+
+Source: [매일경제](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1tb2hwRjlhN1JWWld0NzloMm50TklycE0tRXBsTGFQbFc0aWNaUGhjZnRPLWVwbUhBSk5EMU9CZ1BzZmN2RFFkYzlTcw?oc=5)
 
 ---
 

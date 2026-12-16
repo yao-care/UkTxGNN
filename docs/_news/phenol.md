@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Phenol. 8 predicted indications."
 permalink: /news/phenol/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-16
 ---
 
 # Phenol News
@@ -34,13 +34,23 @@ This page combines the AI-predicted indications for Phenol with the latest healt
 <li>acne keloid</li>
 <li>hydroa vacciniforme, familial</li>
 <li>severe nonproliferative diabetic retinopathy</li>
-<li class="indication-matched">dry eye syndrome<span class="indication-tag">📰 dry eye</span></li>
+<li class="indication-matched">dry eye syndrome<span class="indication-tag">📰 dry eye syndrome</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/phenol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
 ## Related News (50)
+
+### [Dry Eye Diagnostic Insights from OSS 2026 - Review of Optometry](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVy1wMTQzWk15ODItTUI4UUFOSzlER2ZhcFNQOXZuUVk0T0dKZTRKbkRpNEVacU05aXBXS3RiU1RCZnZtZm5XbG1KQ0ZGNFNMQ1hZRm9wdnBPajJxZHcyTGJkSHU1bVBjTTVBM0J4bE1uZTBHTFRndWJSdk1TMG1GQTcxRWtMdkRCSnFR?oc=5)
+
+2026-12-15 <span class="news-indication-tag">dry eye</span>
+
+<span class="news-basis">Link: “dry eye” → predicted indication “dry eye syndrome” (L5)</span>
+
+Source: [Review of Optometry](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVy1wMTQzWk15ODItTUI4UUFOSzlER2ZhcFNQOXZuUVk0T0dKZTRKbkRpNEVacU05aXBXS3RiU1RCZnZtZm5XbG1KQ0ZGNFNMQ1hZRm9wdnBPajJxZHcyTGJkSHU1bVBjTTVBM0J4bE1uZTBHTFRndWJSdk1TMG1GQTcxRWtMdkRCSnFR?oc=5)
+
+---
 
 ### [Winter can make dry eyes worse: know the symptoms and ways to protect your eyes - Kalinga TV](https://news.google.com/rss/articles/CBMisgFBVV95cUxOQi1mYkFQRWNmODRUZVNBc3hvZTF3VWVxS0RPOUhvZ3h3TzJsdkdzTnZyNTlpOE8zbUw0TFh3d0NTWGswdXpwdnBVbDdXUjBzYkhVZ0JicDQ2dU1ZVEY5VDdCbVozRmFESjhxaG8zNGJkZGF4ZWFkN1Rib2xJenJLVTljUTBtVUQ2TElESGpzQmczUXJ2MHRBVnNiT1hLZVp2dmFFY1cxcXVMSWJSV1B1d0Fn?oc=5)
 
@@ -49,6 +59,16 @@ This page combines the AI-predicted indications for Phenol with the latest healt
 <span class="news-basis">Link: “dry eyes” → predicted indication “dry eye syndrome” (L5)</span>
 
 Source: [Kalinga TV](https://news.google.com/rss/articles/CBMisgFBVV95cUxOQi1mYkFQRWNmODRUZVNBc3hvZTF3VWVxS0RPOUhvZ3h3TzJsdkdzTnZyNTlpOE8zbUw0TFh3d0NTWGswdXpwdnBVbDdXUjBzYkhVZ0JicDQ2dU1ZVEY5VDdCbVozRmFESjhxaG8zNGJkZGF4ZWFkN1Rib2xJenJLVTljUTBtVUQ2TElESGpzQmczUXJ2MHRBVnNiT1hLZVp2dmFFY1cxcXVMSWJSV1B1d0Fn?oc=5)
+
+---
+
+### [Child Still Itching Despite Medication... Consider ‘This Condition’ Instead of Atopic Dermatitis](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1tb2hwRjlhN1JWWld0NzloMm50TklycE0tRXBsTGFQbFc0aWNaUGhjZnRPLWVwbUhBSk5EMU9CZ1BzZmN2RFFkYzlTcw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “atopic dermatitis” → original (approved) indication; “dermatitis” → original (approved) indication</span>
+
+Source: [매일경제](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1tb2hwRjlhN1JWWld0NzloMm50TklycE0tRXBsTGFQbFc0aWNaUGhjZnRPLWVwbUhBSk5EMU9CZ1BzZmN2RFFkYzlTcw?oc=5)
 
 ---
 
@@ -519,26 +539,6 @@ Source: [KY3](https://news.google.com/rss/articles/CBMisgFBVV95cUxNOVJtWUdCenhPZ
 <span class="news-basis">Link: “dry eye syndrome” → predicted indication “dry eye syndrome” (L5)</span>
 
 Source: [EIN News](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQi1LbFNjSGd1Z1kxTGJLY2ZaT1hnX0hXSVNWdVBYN3REb1hCZGE0dUxsUlI3T3FMRUM2UjA3RWNYNElmTGRFUUh3V2lWakRMQXBFYmlEZTRfMzhic1N0emVSUnk3RlkzSXlXYk5VZG5kcnNIZ0NBT3pubFNfQmNjS3BlbGthVkxUeGJNY1F4YnI3WXVHVkk1M0c1WFREeDJSNVpudUtJalBfdEt1V0RESnloR2JNNW1FdXozU0pHeXNKdnhBUjAxWlgwN3NGMkpqU3Zib3huZlhacEZhVWVmcGVpdw?oc=5)
-
----
-
-### [Dry Eye Disease Market Outlook 2036: Growth Trends, Competitive Landscape, and Future Opportunities - DelveInsight](https://news.google.com/rss/articles/CBMingFBVV95cUxQa1Zydk9HaVJENUNnNlZsY0l2eWlqM1NjMDZfaVpOUVFtMXQ1YURablk5RmhWTk1BX2VESmRpY3NhZGRvME1HczlqUDkwOGE0TTZpcFFUaEs4U3RDdmQ3Zk9FMEprZkRrMUdubkFQa3dvNEdfQ3RjTHo4Y2QzVDVJSkFtdXR5aGdDRVpIY0RzTkVydmZUdDlILWdPbU8tUQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">eye disease</span> <span class="news-indication-tag">dry eye</span>
-
-<span class="news-basis">Link: “dry eye” → predicted indication “dry eye syndrome” (L5)</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMingFBVV95cUxQa1Zydk9HaVJENUNnNlZsY0l2eWlqM1NjMDZfaVpOUVFtMXQ1YURablk5RmhWTk1BX2VESmRpY3NhZGRvME1HczlqUDkwOGE0TTZpcFFUaEs4U3RDdmQ3Zk9FMEprZkRrMUdubkFQa3dvNEdfQ3RjTHo4Y2QzVDVJSkFtdXR5aGdDRVpIY0RzTkVydmZUdDlILWdPbU8tUQ?oc=5)
-
----
-
-### [Dry Eye Disease Market Forecast to Grow at a 7% CAGR Through 2036, Fueled by Innovative Treatments and Emerging Pipeline Drugs | DelveInsight - PR Newswire](https://news.google.com/rss/articles/CBMinwJBVV95cUxPVzFSNk5Zc0xvWWJrYlFUYmFpUWxGVGNnMlFHOWg4bVU4TVg0WXdyS0o3VkxxV1o0dWRIRjI0NDNKMGFWYWNuYXhKZDBwcDdCaUl1TlFOaGZPcWk4bVgyZ3BtSnZFZlI0Ukk1dGhSRXUydHpZY0lBM1VIb2Nab2Q0elRLeW13dEtRZnJZZV9jYmhIWnBOVm8zang3REJkQXB5bGwzRU1PeWFaSWtVaDNGTTF2UjJNYWdnYWRKU3F1YzkxaTV4S3ZxaVFDSnBBMFJNTUY4Y0JSSGd6R21xWWdWWFB0NGQ0SjhqT1A2d054QllNV3FpTGp2eHhxTFdGN2V2Qi0wVnhUUkxueWFzMms4MF9ldWMyUVpoQm0yZFRRUQ?oc=5)
-
-2026-12-02 <span class="news-indication-tag">eye disease</span> <span class="news-indication-tag">dry eye</span>
-
-<span class="news-basis">Link: “dry eye” → predicted indication “dry eye syndrome” (L5)</span>
-
-Source: [PR Newswire](https://news.google.com/rss/articles/CBMinwJBVV95cUxPVzFSNk5Zc0xvWWJrYlFUYmFpUWxGVGNnMlFHOWg4bVU4TVg0WXdyS0o3VkxxV1o0dWRIRjI0NDNKMGFWYWNuYXhKZDBwcDdCaUl1TlFOaGZPcWk4bVgyZ3BtSnZFZlI0Ukk1dGhSRXUydHpZY0lBM1VIb2Nab2Q0elRLeW13dEtRZnJZZV9jYmhIWnBOVm8zang3REJkQXB5bGwzRU1PeWFaSWtVaDNGTTF2UjJNYWdnYWRKU3F1YzkxaTV4S3ZxaVFDSnBBMFJNTUY4Y0JSSGd6R21xWWdWWFB0NGQ0SjhqT1A2d054QllNV3FpTGp2eHhxTFdGN2V2Qi0wVnhUUkxueWFzMms4MF9ldWMyUVpoQm0yZFRRUQ?oc=5)
 
 ---
 

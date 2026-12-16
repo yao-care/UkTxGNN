@@ -3,9 +3,9 @@ layout: default
 title: "atopic dermatitis (eczema) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about atopic dermatitis (eczema). 35 articles, 4 related drugs."
+description: "Health news about atopic dermatitis (eczema). 36 articles, 4 related drugs."
 permalink: /news/eczema/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-16
 ---
 
 # atopic dermatitis (eczema) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about atopic dermatitis (eczema)?">
-<strong>atopic dermatitis (eczema)</strong> currently has <strong>35 news articles</strong> and 4 related drugs.
+<strong>atopic dermatitis (eczema)</strong> currently has <strong>36 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,15 @@ This page brings together the latest health news about “atopic dermatitis” a
 </ul>
 </div>
 
-## Related News (35)
+## Related News (36)
+
+### [Child Still Itching Despite Medication... Consider ‘This Condition’ Instead of Atopic Dermatitis](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1tb2hwRjlhN1JWWld0NzloMm50TklycE0tRXBsTGFQbFc0aWNaUGhjZnRPLWVwbUhBSk5EMU9CZ1BzZmN2RFFkYzlTcw?oc=5)
+
+2026-12-11
+
+Source: [매일경제](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1tb2hwRjlhN1JWWld0NzloMm50TklycE0tRXBsTGFQbFc0aWNaUGhjZnRPLWVwbUhBSk5EMU9CZ1BzZmN2RFFkYzlTcw?oc=5)
+
+---
 
 ### [Opzelura and Dupixent Together: What 101 Eczema Patients Tell Us](https://news.google.com/rss/articles/CBMif0FVX3lxTFBkaXFZQm82MDJNa1Jha1h3aEUxN0xCc2tscW0xV0VUTTJncmVjWFN2QkpBWVF3ZGZkaGpLX2J1ZUVYNlloZGVjMzdFbWc1UnZVdnhqMkZPQnA3SEhYbmhDWnJrcnZCMWlVM1FuLS1VVkxOSXlNdDNQSnU5NEhFU2s?oc=5)
 

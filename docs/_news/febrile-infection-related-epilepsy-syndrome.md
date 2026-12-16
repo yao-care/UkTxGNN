@@ -3,9 +3,9 @@ layout: default
 title: "FIRES (febrile infection-related epilepsy syndrome) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about FIRES (febrile infection-related epilepsy syndrome). 11 articles, 1 related drugs."
+description: "Health news about FIRES (febrile infection-related epilepsy syndrome). 12 articles, 1 related drugs."
 permalink: /news/febrile-infection-related-epilepsy-syndrome/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # FIRES (febrile infection-related epilepsy syndrome) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about FIRES (febrile infection-related epilepsy syndrome)?">
-<strong>FIRES (febrile infection-related epilepsy syndrome)</strong> currently has <strong>11 news articles</strong> and 1 related drugs.
+<strong>FIRES (febrile infection-related epilepsy syndrome)</strong> currently has <strong>12 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “FIRES” and lists the
 </ul>
 </div>
 
-## Related News (11)
+## Related News (12)
 
 ### [German far-right state leader fires salvo in 'remigration offensive'](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcjZkYUFPeHZqLV9RWWpXLTdFTV9RQTZhdEVoOUVtXzViQXBKWVBKYk9CTWZNUTBjN0oxX3ljMGtRT0VLU3A5QlVRVlBRbWZHMVdfREhibG85T2JBZlhXUDZPNkh0QWV0SUJ6dVRWaDFFS202LTVlUFFhbmxINlV6aGF3ZXdOQW9GLWE4WnhCZzNYWmw1NEs2V0x5TzNwWUhZcEJ5YlR1Y19WV2IzcGtEb3JtZVdmT291RVRzZnBYNDdMZw?oc=5)
 
@@ -109,6 +109,14 @@ Source: [NHL.com](https://news.google.com/rss/articles/CBMijgFBVV95cUxNbHhITVQ3c
 2026-12-14
 
 Source: [CSIRO](https://news.google.com/rss/articles/CBMingFBVV95cUxNTnkxeGxEdllxRFc0NUZHQ3U2Ul9aZFpiSmdHRzdMMXE1cHltY2pNY2c2ME9Kcm80NnM2MDAyNlZUanczQkRRYTdJNDRoTXB5MHFKOE9zdW9RM2pfbWI5U0d0YnRRb1ROT1hqVjN4Nk4wVUo4QjBQa19PNTV0dk1zbFVJZlp1TDVZd2FEVnFpWFgyeS1zcjI4ZTdObjZRUQ?oc=5)
+
+---
+
+### [NXT Star Thea Hail Fires Back At Claims She Faked Alopecia](https://news.google.com/rss/articles/CBMigAFBVV95cUxQNXR2dkl6OEhMZjF6cVd4UmJVazZyNzIxYjNOV3Q1VS1uRW82NUJNT3UxU3NfMUJqa000OGVZSG1QT2VBVWlTZnNPNE9jTlFQZ2ZIZmZtX25TYlEzdjJRbTREWXJySjdUSm5GLXB3NjZwWjREM1pIdk5vRHdqckl2ZQ?oc=5)
+
+2026-12-13
+
+Source: [SEScoops](https://news.google.com/rss/articles/CBMigAFBVV95cUxQNXR2dkl6OEhMZjF6cVd4UmJVazZyNzIxYjNOV3Q1VS1uRW82NUJNT3UxU3NfMUJqa000OGVZSG1QT2VBVWlTZnNPNE9jTlFQZ2ZIZmZtX25TYlEzdjJRbTREWXJySjdUSm5GLXB3NjZwWjREM1pIdk5vRHdqckl2ZQ?oc=5)
 
 ---
 

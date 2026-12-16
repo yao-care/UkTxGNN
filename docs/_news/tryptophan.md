@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tryptophan. 8 predicted indications."
 permalink: /news/tryptophan/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-16
 ---
 
 # Tryptophan News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Tryptophan?">
-<strong>Tryptophan</strong> currently has <strong>3 news articles</strong>, with 8 predicted indications.
+<strong>Tryptophan</strong> currently has <strong>4 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Tryptophan with the latest h
 <ul>
 <li><strong>Evidence level</strong>: L3</li>
 <li><strong>Predicted indications (8)</strong>:<ul>
-<li>restless legs syndrome</li>
+<li class="indication-matched">restless legs syndrome<span class="indication-tag">📰 restless legs syndrome</span></li>
 <li>primary hereditary glaucoma</li>
 <li class="indication-matched">open-angle glaucoma<span class="indication-tag">📰 open-angle glaucoma</span></li>
 <li>insomnia (disease)</li>
@@ -40,7 +40,17 @@ This page combines the AI-predicted indications for Tryptophan with the latest h
 <p><a href="{{ '/drugs/tryptophan/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Nidra™ Therapy Gains Additional Clinical Recognition for Treatment of Restless Legs Syndrome - Financial Times](https://news.google.com/rss/articles/CBMimAFBVV95cUxPTlJnZUV1dFUtNEJTZnFocE5BS01hbzNjeFptcHlTel9meTBxSV9hcWNieG1kbUlVNGJGX3h5bG5FQUJ6Q2tQbjN5WVZrNERVXy1xUEh2V00tNkFsOTNBOFdqeGVlU3M4RldmSEZ3ajliMjZGOVluMzhVZWkwSHd0d3JWRkNVR2NqYjkydkl3bkpyMDhXbmlyRg?oc=5)
+
+2026-12-16 <span class="news-indication-tag">restless legs syndrome</span>
+
+<span class="news-basis">Link: “restless legs syndrome” → predicted indication “restless legs syndrome” (L3)</span>
+
+Source: [Financial Times](https://news.google.com/rss/articles/CBMimAFBVV95cUxPTlJnZUV1dFUtNEJTZnFocE5BS01hbzNjeFptcHlTel9meTBxSV9hcWNieG1kbUlVNGJGX3h5bG5FQUJ6Q2tQbjN5WVZrNERVXy1xUEh2V00tNkFsOTNBOFdqeGVlU3M4RldmSEZ3ajliMjZGOVluMzhVZWkwSHd0d3JWRkNVR2NqYjkydkl3bkpyMDhXbmlyRg?oc=5)
+
+---
 
 ### [ViaLase reports 5-year data on incision-free FLIGHT procedure for open-angle glaucoma - Ophthalmology Times](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTTNDclZJMUxqUkxWSjczRndiOVBOci1kazUwb29BUGJpUmlnTFA5TVBjSFN2N1F3cTZoM0xyN3FmWWZKVTRYREdneVA4bVRxSGt1TmNVc3ZsSHgwUG9CdjB1VUl1ak4zbFM2UTAyQTlLMGN0QkRYLXBJTXYwamhULTVDUVhKTjFFcF9pLUFmbXBnWUh2TzhBeTVmeDI2ejhSUkI0eURSaEc2Z2t5QjQ4Mk9fVm9EOFlzZ211QURkbUN2WE0?oc=5)
 

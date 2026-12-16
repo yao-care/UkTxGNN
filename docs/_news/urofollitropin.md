@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Urofollitropin. 9 predicted indications."
 permalink: /news/urofollitropin/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-16
 ---
 
 # Urofollitropin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about Urofollitropin?">
-<strong>Urofollitropin</strong> currently has <strong>29 news articles</strong>, with 9 predicted indications.
+<strong>Urofollitropin</strong> currently has <strong>30 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page combines the AI-predicted indications for Urofollitropin with the late
 <li>migraine with brainstem aura</li>
 <li>cauda equina syndrome</li>
 <li>His bundle tachycardia</li>
-<li>restless legs syndrome</li>
+<li class="indication-matched">restless legs syndrome<span class="indication-tag">📰 restless legs syndrome</span></li>
 <li>obsolete neurogenic bladder (disease)</li>
 <li>multifocal atrial tachycardia (disease)</li>
 <li>postural orthostatic tachycardia syndrome</li>
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Urofollitropin with the late
 <p><a href="{{ '/drugs/urofollitropin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (29)
+## Related News (30)
+
+### [Nidra™ Therapy Gains Additional Clinical Recognition for Treatment of Restless Legs Syndrome - Financial Times](https://news.google.com/rss/articles/CBMimAFBVV95cUxPTlJnZUV1dFUtNEJTZnFocE5BS01hbzNjeFptcHlTel9meTBxSV9hcWNieG1kbUlVNGJGX3h5bG5FQUJ6Q2tQbjN5WVZrNERVXy1xUEh2V00tNkFsOTNBOFdqeGVlU3M4RldmSEZ3ajliMjZGOVluMzhVZWkwSHd0d3JWRkNVR2NqYjkydkl3bkpyMDhXbmlyRg?oc=5)
+
+2026-12-16 <span class="news-indication-tag">restless legs syndrome</span>
+
+<span class="news-basis">Link: “restless legs syndrome” → predicted indication “restless legs syndrome” (L5)</span>
+
+Source: [Financial Times](https://news.google.com/rss/articles/CBMimAFBVV95cUxPTlJnZUV1dFUtNEJTZnFocE5BS01hbzNjeFptcHlTel9meTBxSV9hcWNieG1kbUlVNGJGX3h5bG5FQUJ6Q2tQbjN5WVZrNERVXy1xUEh2V00tNkFsOTNBOFdqeGVlU3M4RldmSEZ3ajliMjZGOVluMzhVZWkwSHd0d3JWRkNVR2NqYjkydkl3bkpyMDhXbmlyRg?oc=5)
+
+---
 
 ### [Can Jalebi and Rabri Cure Migraine? Doctors Explain The Truth - Asianet Newsable](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPRGU1WDJOVjhPVDF1UDBET2pPeHVIT09IUmhIVGZXblBrXzZPZHVnaW5ycktLT1N1dTFmZEN5RVJZM1pONm0xbHRPeGVNcGMwMDhZb1FnOEVTZHozRldwOEFwZHAxM3JqVXB4Y1ZvYlhPcWQtcl9fN3NvRmhCbnZrRGtXWko3R2p0M3R2WVhHOHlDQ01NalY4OTdBME5lS0VMLXk3Ui1XSXNoYS1yX2ktLXZib3gzVVJiaDBfcnRLR2VoT2VRdWJ4amVXOExQYzBMZ09HSEgxNmdqU2NIOGtWTkd5TFhWR0JqQ3fSAe8BQVVfeXFMTWxfSFc1Q2stVjhFLTdVTFZWVVhJb0JyVkZ3UHVWN1RQOWJ1M0h0Vy1CeUgzQlVFN28yMWlINHRkRHhKTVo4X0J0bF9aVGx0NTBzMG9YaDNKV0tGME5aNVNjbTY5RU9TTnU5aDNNSEh5UGRDUXAwWkl0SGk2b1FzR0M3MlJGQkl6S1RwS19Pd2dfWVEzVzNxaHRfSkh5QV9SV1MzWkNrdEZrQTAzMkk0RC1iMElkb3lTLW1PYk5XTzNCSUZobGJsWjM1Z1BtcHNBOGpIYWRPYjZqNVF5Ym9MN2Q0UzZSSDhqRFBNWVQ1SlU?oc=5)
 

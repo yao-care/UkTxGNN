@@ -3,9 +3,9 @@ layout: default
 title: "malaria News"
 parent: Health News
 nav_exclude: true
-description: "Health news about malaria. 30 articles, 1 related drugs."
+description: "Health news about malaria. 31 articles, 1 related drugs."
 permalink: /news/malaria/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-16
 ---
 
 # malaria News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about malaria?">
-<strong>malaria</strong> currently has <strong>30 news articles</strong> and 1 related drugs.
+<strong>malaria</strong> currently has <strong>31 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “malaria” and lists t
 </ul>
 </div>
 
-## Related News (30)
+## Related News (31)
+
+### [The U.S. & The Global Fund to Fight AIDS, Tuberculosis and Malaria](https://news.google.com/rss/articles/CBMipwFBVV95cUxOQlRhRzhWd2xwS09QTzF3ZWRGbW9KbG9EdGVhM3lQbndKMmNkcmVaTjN2Vm9zc1pKa3oxdWhXZm4tM2FwaGVoLXpPUDVVYmFVaUlVUkU5MDY1VlkxVnNMLVdqc09ZOU02M1JpZGtGX25GU2xTM3hqUkJlSi1fSXctOXhSdmlsR0VFaEx5eGtHVkk1WnFZMnQzQ2czRnB1aTNMc0tlU0hXRQ?oc=5)
+
+2026-12-16
+
+Source: [KFF](https://news.google.com/rss/articles/CBMipwFBVV95cUxOQlRhRzhWd2xwS09QTzF3ZWRGbW9KbG9EdGVhM3lQbndKMmNkcmVaTjN2Vm9zc1pKa3oxdWhXZm4tM2FwaGVoLXpPUDVVYmFVaUlVUkU5MDY1VlkxVnNMLVdqc09ZOU02M1JpZGtGX25GU2xTM3hqUkJlSi1fSXctOXhSdmlsR0VFaEx5eGtHVkk1WnFZMnQzQ2czRnB1aTNMc0tlU0hXRQ?oc=5)
+
+---
 
 ### [New Vivax Malaria Research Model Paves the Way to Test Vaccines and Treatments - Genetic Engineering and Biotechnology News](https://news.google.com/rss/articles/CBMizgFBVV95cUxPczNSalhGSU0ycGlaNEd5NkJsNGlJZTBaUWNZanJUdTRvSVB5ZG1MSHlsZzU2cFM2Q1VPaENibmFDcU9QRl91TklyR3BFQjVXb3JSSXdpWTYydm4wUGdkb2o3VTUyY0pMUVduZDFJNUxWN2ZBdVFFYlZPX3V2Z1pDNDFqa0xoX0c1eWp5UlNZR2NSNHBkQUdBdDdrb2NyTnAyd0FtZmpBMm5DRGhGQjVHdWFpZ3lyUF9VY3B6Y2djWW5QWlY4ZTVJNTVheG1xZw?oc=5)
 

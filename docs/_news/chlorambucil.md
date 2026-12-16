@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Chlorambucil. 5 predicted indications."
 permalink: /news/chlorambucil/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-16
 ---
 
 # Chlorambucil News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Chlorambucil?">
-<strong>Chlorambucil</strong> currently has <strong>7 news articles</strong>, with 5 predicted indications.
+<strong>Chlorambucil</strong> currently has <strong>14 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,77 @@ This page combines the AI-predicted indications for Chlorambucil with the latest
 <p><a href="{{ '/drugs/chlorambucil/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (14)
+
+### [France Rejects Zepzelca for ES-SCLC Following Incorporation of EU JCA in National Assessment - NAVLIN DAILY](https://news.google.com/rss/articles/CBMizwFBVV95cUxQTlB0Q0FuX1RadHRkX3B2TnM4MVZ1TkxjQkxwcFpvaVpuQ19VMHZSTnEtWXVpclJUQXJHXzl3V0VSb1FMYUJFRm9KMXAwNXdNajhiRDhGZUdxVlFycXNVZTZTRXREVXEwTGYtbXQxV2dmSGNLdi1icnZaWEhHaXRHTXRHcFZXZTFVUzRCMGpEWTdfWXhDelk0WVNneHV6dmRsS0lEeFpYWjdBMjFuTHZWSjlwSmsyZHNaaTJETkdLd3JuWUczZFMzZDUwaVdTSHc?oc=5)
+
+2026-12-15 <span class="news-indication-tag">SCLC</span>
+
+<span class="news-basis">Link: “SCLC” → predicted indication “small cell lung carcinoma” (L5)</span>
+
+Source: [NAVLIN DAILY](https://news.google.com/rss/articles/CBMizwFBVV95cUxQTlB0Q0FuX1RadHRkX3B2TnM4MVZ1TkxjQkxwcFpvaVpuQ19VMHZSTnEtWXVpclJUQXJHXzl3V0VSb1FMYUJFRm9KMXAwNXdNajhiRDhGZUdxVlFycXNVZTZTRXREVXEwTGYtbXQxV2dmSGNLdi1icnZaWEhHaXRHTXRHcFZXZTFVUzRCMGpEWTdfWXhDelk0WVNneHV6dmRsS0lEeFpYWjdBMjFuTHZWSjlwSmsyZHNaaTJETkdLd3JuWUczZFMzZDUwaVdTSHc?oc=5)
+
+---
+
+### [Antibody-Drug Conjugates and the Next Wave of First-Line Strategies in SCLC](https://news.google.com/rss/articles/CBMipwFBVV95cUxOZTFlTlVJcXJjNE9lZDVSLUprZ2VCU3FhWXV0M09aV2tNeXdHVWE1emE2NWVERDQ0TFljVjhYYnlUWjFEektUbjRvdlduWTNKb3NscWlCTXg5SEg2NnVPQUdDaVYwWU1kbHljZ2tkcHdVLXpzdUZRcE9oRHMtZm1SdmNtbVVGWmhJMHJ1ZDFBd1lGQ1Q5MDBoUFcxRUs1Q2JpRXB1dU9xYw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">SCLC</span>
+
+<span class="news-basis">Link: “SCLC” → predicted indication “small cell lung carcinoma” (L5)</span>
+
+Source: [OncLive](https://news.google.com/rss/articles/CBMipwFBVV95cUxOZTFlTlVJcXJjNE9lZDVSLUprZ2VCU3FhWXV0M09aV2tNeXdHVWE1emE2NWVERDQ0TFljVjhYYnlUWjFEektUbjRvdlduWTNKb3NscWlCTXg5SEg2NnVPQUdDaVYwWU1kbHljZ2tkcHdVLXpzdUZRcE9oRHMtZm1SdmNtbVVGWmhJMHJ1ZDFBd1lGQ1Q5MDBoUFcxRUs1Q2JpRXB1dU9xYw?oc=5)
+
+---
+
+### [Tarlatamab-dlle for Extensive-Stage Small Cell Lung Cancer - Oncology Nursing News](https://news.google.com/rss/articles/CBMimgFBVV95cUxPd2R2aEQtUU8wWkNiVDY1Z28wRUZlcXByUzlNR2hQU1ZUZGpXRjI1R3lIaVdwaXdKT2R6R3ZDR2lfTzdnQ3Z4cVJ0NFRRWi05a2ZYWkVuSk1NazZjeHpaNXc3ZTJaTDF3bzFrb2JzUmt3NGZJVFhBLW5ETFdWektTalZ4T0JPUXJXRlRwVHpGZFVLcllqcUV4d3dR?oc=5)
+
+2026-12-12 <span class="news-indication-tag">small cell lung cancer</span>
+
+<span class="news-basis">Link: “small cell lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
+
+Source: [Oncology Nursing News](https://news.google.com/rss/articles/CBMimgFBVV95cUxPd2R2aEQtUU8wWkNiVDY1Z28wRUZlcXByUzlNR2hQU1ZUZGpXRjI1R3lIaVdwaXdKT2R6R3ZDR2lfTzdnQ3Z4cVJ0NFRRWi05a2ZYWkVuSk1NazZjeHpaNXc3ZTJaTDF3bzFrb2JzUmt3NGZJVFhBLW5ETFdWektTalZ4T0JPUXJXRlRwVHpGZFVLcllqcUV4d3dR?oc=5)
+
+---
+
+### [Tarlatamab Plus Durvalumab Cuts Risk of Death by 58% as First-Line Maintenance in ES-SCLC - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMitAFBVV95cUxOTHhoalU5YUVYb1ZKUHdPcnZRRnFNY0E3UE5JTmNzTUFPSUU5MGplUm9jTS04b3l2YUFOeDJ4WXh4OUtEX2FLU2hxbk1GOUlndThPOXhnZFdBM3czX1YzYzZQNUNzSkFYOXZHelBranFSMkhjREMwV3dpai1TZEduX3dKZnp1V1o5Sjc1WC0xM0R2Yi1IMmRXMGUxcHhITkVyTGt5YTlxYWM2S0diWnVibl9TNGE?oc=5)
+
+2026-12-12 <span class="news-indication-tag">SCLC</span>
+
+<span class="news-basis">Link: “SCLC” → predicted indication “small cell lung carcinoma” (L5)</span>
+
+Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMitAFBVV95cUxOTHhoalU5YUVYb1ZKUHdPcnZRRnFNY0E3UE5JTmNzTUFPSUU5MGplUm9jTS04b3l2YUFOeDJ4WXh4OUtEX2FLU2hxbk1GOUlndThPOXhnZFdBM3czX1YzYzZQNUNzSkFYOXZHelBranFSMkhjREMwV3dpai1TZEduX3dKZnp1V1o5Sjc1WC0xM0R2Yi1IMmRXMGUxcHhITkVyTGt5YTlxYWM2S0diWnVibl9TNGE?oc=5)
+
+---
+
+### [Bjørn Henning Grønberg: Celebrating Nina Levin’s Research Completion in Small Cell Lung Cancer](https://news.google.com/rss/articles/CBMifEFVX3lxTFBDRWQtNDNLQl9rNnNyaWsxWDlldk5LME11UHl3NzJHQmpGVU5uWmVYSkE1Nkp3aEJ5U20xRGM0bjgyMEx0ZTRHWGdXSFYyS3ZlVnpDTmVaMGp5aGRkTkZZODl5V2dwUXlQWDdmVHJhenhnTWFCMWJUd3hYU2I?oc=5)
+
+2026-12-11 <span class="news-indication-tag">small cell lung cancer</span>
+
+<span class="news-basis">Link: “small cell lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMifEFVX3lxTFBDRWQtNDNLQl9rNnNyaWsxWDlldk5LME11UHl3NzJHQmpGVU5uWmVYSkE1Nkp3aEJ5U20xRGM0bjgyMEx0ZTRHWGdXSFYyS3ZlVnpDTmVaMGp5aGRkTkZZODl5V2dwUXlQWDdmVHJhenhnTWFCMWJUd3hYU2I?oc=5)
+
+---
+
+### [Bevacizumab Combo Improves PFS But Not OS in Extensive-Stage SCLC](https://news.google.com/rss/articles/CBMiogFBVV95cUxPSl9xdU04NXcwYW1tM25lQWhsZzZoSmxYd0o4bF8tVVJfbnNJY1lJbUwzZTJqLUFVYmdlTG9GUjVMNUpLVUx0WFVwRU41Um51MGQ0TWM2UlFtVE1wV3dlQzU3SFpGYTFSdE80RHE2QXNWOFBQRDJjdzZKSXI2bThpNllFU1J6VXBvUGpucHdsTi01U3JaanZva3pHenFXQzhhRnc?oc=5)
+
+2026-12-09 <span class="news-indication-tag">SCLC</span>
+
+<span class="news-basis">Link: “SCLC” → predicted indication “small cell lung carcinoma” (L5)</span>
+
+Source: [CancerNetwork](https://news.google.com/rss/articles/CBMiogFBVV95cUxPSl9xdU04NXcwYW1tM25lQWhsZzZoSmxYd0o4bF8tVVJfbnNJY1lJbUwzZTJqLUFVYmdlTG9GUjVMNUpLVUx0WFVwRU41Um51MGQ0TWM2UlFtVE1wV3dlQzU3SFpGYTFSdE80RHE2QXNWOFBQRDJjdzZKSXI2bThpNllFU1J6VXBvUGpucHdsTi01U3JaanZva3pHenFXQzhhRnc?oc=5)
+
+---
+
+### [Alessio Cortellini: LAGOON and IMforte Results Renew Focus on Maintenance Therapy in SCLC](https://news.google.com/rss/articles/CBMidkFVX3lxTE5SdlIxQ1d6b1NtZU5nSzdYdFlENzhMSFRDeWhzSm1qWWM0TVk2QzFOMDVfZDB5UlFBdF9BWV95SnlDNE9kUHdXemNMYTlCNjlWOWtlRzlFbFE2SnNkTW1KRnB3SjBVM3QzczYxWEIyMzRzMWVXeUE?oc=5)
+
+2026-12-09 <span class="news-indication-tag">SCLC</span>
+
+<span class="news-basis">Link: “SCLC” → predicted indication “small cell lung carcinoma” (L5)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMidkFVX3lxTE5SdlIxQ1d6b1NtZU5nSzdYdFlENzhMSFRDeWhzSm1qWWM0TVk2QzFOMDVfZDB5UlFBdF9BWV95SnlDNE9kUHdXemNMYTlCNjlWOWtlRzlFbFE2SnNkTW1KRnB3SjBVM3QzczYxWEIyMzRzMWVXeUE?oc=5)
+
+---
 
 ### [Patient-Reported Outcomes Support Lurbinectedin/Atezolizumab in ES-SCLC](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUGFzSlQ3c1B6amdoNzBwZG50VVhUazRQbzZ5U3BJWHNfbVhWYnRyOGMwRGVqZUVSZUR6dzhqaWo2cWI4MEViMHl5VGhSelZEdWhLdk80aTdRWHlLVHBxaTRtVHNmREQwdkVZbTQ4M0YybFQwaFdQUE1OOEktTURMRExPQXBHWXRwZjZ1dzJZRjJXaDVGNFhVVGNHbi0yYS1ZdlFpenVWUXczdw?oc=5)
 
