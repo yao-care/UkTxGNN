@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Piperacillin. 8 predicted indications."
 permalink: /news/piperacillin/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Piperacillin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about Piperacillin?">
-<strong>Piperacillin</strong> currently has <strong>6 news articles</strong>, with 8 predicted indications.
+<strong>Piperacillin</strong> currently has <strong>11 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Piperacillin with the latest
 <li class="indication-matched">rheumatoid arthritis<span class="indication-tag">📰 rheumatoid arthritis</span></li>
 <li>colobomatous microphthalmia-rhizomelic dysplasia syndrome</li>
 <li>brachydactyly-syndactyly syndrome</li>
-<li>sclerosing cholangitis</li>
+<li class="indication-matched">sclerosing cholangitis<span class="indication-tag">📰 sclerosing cholangitis</span></li>
 <li>autosomal dominant familial hematuria-retinal arteriolar tortuosity-contractures syndrome</li>
 <li>brain small vessel disease 1 with or without ocular anomalies</li>
 <li class="indication-matched">diabetic nephropathy<span class="indication-tag">📰 diabetic kidney disease</span></li>
@@ -40,7 +40,57 @@ This page combines the AI-predicted indications for Piperacillin with the latest
 <p><a href="{{ '/drugs/piperacillin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (11)
+
+### [Early Detection of Rheumatoid Arthritis Years Before Symptoms Using Artificial Intelligence](https://news.google.com/rss/articles/CBMisAFBVV95cUxPZk9NaVRzR2R5STB3T1J1Ykw5M2ZtY0F6bU5FVXRYbVpsaHlmbnRpbE85bDZ6UE5nT3FIYlhsYi16aXVRb0d5azIwUjJHZGNJd3hFX0cxbnlUNTNhUm5scUtHb2s4VmNvV0w2endzM1NFaU9fYnluaHQ5eW95SldJRWxCd1AwOFlDRVU2cER4cG1YajFJWG9LS1Y3ZjQ2aFdLaUYzRS1GSWpmeGM4dHpzatIBtgFBVV95cUxOaUNfZVZsSkFJNndJZTB3ZjZTZ2d1U0JMbGFwOWtIczVRQ1NwQUgzWnNnTlFUcTgwUXhNUEkyVGs1ODhBeEkydTVaWGt2OU9ER2dLM05LRUZfU3BuaV9FLWw0dV9EUFdYdEhtRm1Sd2FXcGpMUzdZYl9tMlNWQ0V2bzZHZm44TGlDbEduOE1fODY3SFVyXzRKSDlLaUpDRS1pQm84UTV0bXMtcVVCR19GaVozNUNWQQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Inkorr](https://news.google.com/rss/articles/CBMisAFBVV95cUxPZk9NaVRzR2R5STB3T1J1Ykw5M2ZtY0F6bU5FVXRYbVpsaHlmbnRpbE85bDZ6UE5nT3FIYlhsYi16aXVRb0d5azIwUjJHZGNJd3hFX0cxbnlUNTNhUm5scUtHb2s4VmNvV0w2endzM1NFaU9fYnluaHQ5eW95SldJRWxCd1AwOFlDRVU2cER4cG1YajFJWG9LS1Y3ZjQ2aFdLaUYzRS1GSWpmeGM4dHpzatIBtgFBVV95cUxOaUNfZVZsSkFJNndJZTB3ZjZTZ2d1U0JMbGFwOWtIczVRQ1NwQUgzWnNnTlFUcTgwUXhNUEkyVGs1ODhBeEkydTVaWGt2OU9ER2dLM05LRUZfU3BuaV9FLWw0dV9EUFdYdEhtRm1Sd2FXcGpMUzdZYl9tMlNWQ0V2bzZHZm44TGlDbEduOE1fODY3SFVyXzRKSDlLaUpDRS1pQm84UTV0bXMtcVVCR19GaVozNUNWQQ?oc=5)
+
+---
+
+### [Rheumatoid Arthritis Patients Had Higher ERAP2 Levels During Anti-TNF Treatment](https://news.google.com/rss/articles/CBMipwFBVV95cUxNc29RN29CQmRKVUJScUpOYWhnOGIyRHhXaUtGME1tdUlDNW51Vnk0TnlYWUducFFOYXVNOTducWJhdHptajVBSWZzT0VPWWZ1clQ0MVUxcnNWMFN5Y1hadlA0ZUQyVkRCVTk2X1llanlBR2hMdENjUTh5NER3b0xjV21CUTI2Mk8wWGx0aEl3Wkl6LU1iZnlWNlEtUks3SmJRV2VQUnZPZw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipwFBVV95cUxNc29RN29CQmRKVUJScUpOYWhnOGIyRHhXaUtGME1tdUlDNW51Vnk0TnlYWUducFFOYXVNOTducWJhdHptajVBSWZzT0VPWWZ1clQ0MVUxcnNWMFN5Y1hadlA0ZUQyVkRCVTk2X1llanlBR2hMdENjUTh5NER3b0xjV21CUTI2Mk8wWGx0aEl3Wkl6LU1iZnlWNlEtUks3SmJRV2VQUnZPZw?oc=5)
+
+---
+
+### [Growth in Rheumatoid Arthritis Cases Drives Expansion of the Hydroxychloroquine Market](https://news.google.com/rss/articles/CBMilwFBVV95cUxOeWdhbEdSQkxUMmFQb25aNWNQZ1B3ZGE0U0hnVU12Yy1OR0wxak9yQi1TbWUtZlVkQ3JLdXRrR29aaTFDeGZpeHhJdDFVa1JlNUZDbWszb1JHMGNfR3pyeDBBLTN6Rmc2ZDRaUXZ5S1MydXd4dHoxc2otOVRUQUNGMnpqai04aXBwSEpOa09aZ0V0VzA4bmJZ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMilwFBVV95cUxOeWdhbEdSQkxUMmFQb25aNWNQZ1B3ZGE0U0hnVU12Yy1OR0wxak9yQi1TbWUtZlVkQ3JLdXRrR29aaTFDeGZpeHhJdDFVa1JlNUZDbWszb1JHMGNfR3pyeDBBLTN6Rmc2ZDRaUXZ5S1MydXd4dHoxc2otOVRUQUNGMnpqai04aXBwSEpOa09aZ0V0VzA4bmJZ?oc=5)
+
+---
+
+### [CHMP recommends approval of Dr. Falk Pharma’s norucholic acid (Yorlivi®) in primary sclerosing cholangitis - The Manila Times](https://news.google.com/rss/articles/CBMihgJBVV95cUxNcFlkR0l1NV9RUVozaXJtV0RvREFpYk1tcDZYM1laQllmXzBIalFkd093bHpEWmxUREhLZ2VNTXhVR1R2Y2pSVkV0WWhHX3Q4TFlEZGNpVlh6VUVkby1feGRNTE52cDV0S1ZYVW9rbGRycHVvQU5pSXZoSFlWeGpsdDNSUU80YXpMMFloVENlZnNIa0ktMXBnSXVTZmZ0amZpWUZqejJSMU0zbnlmV2MzcUpHR1k5YXlpeF92S0VSX295a2VBMTVaXzI2Z1FsbnlNX3VsVnZ0UzFDREtJa1RPVFlScW15Z2kyVXJBZjJRa19aWjdxSWdvUDA2T1dzcFZDalM1X3dn0gGLAkFVX3lxTFBZR1hya01ENy16dThiM29Ud3NLdk1kQmMyeGN1dGhkR1RibzdTQXFVYjlycFVWeklqUkNRYjJVS3RkY2xfLTBZaXdxcndUcExoMTJabjJ2dDBBWXFfS1RjNGNvSHBQcFQzVi15blpoZ3ZBdnR5UXA4MUxtUkduWTFuX0V4MnZlTmNVYVM4UkI3RllLam1uenpMckktYThrdDRDRENmem8teGlmYV9vdTFJTXVWeC1ZaDJEQXhzcVoxeHBqanhvTDBHdDdmREt1VldrTjZtdExMTHRkaGVNSnQxbWNhbTZGTzdHNkZlbFhMSkpqR0JsaE5UaHc5eWhXb1ZkVmNfU1QtMEZnNA?oc=5)
+
+2026-12-14 <span class="news-indication-tag">sclerosing cholangitis</span>
+
+<span class="news-basis">Link: “sclerosing cholangitis” → predicted indication “sclerosing cholangitis” (L5)</span>
+
+Source: [The Manila Times](https://news.google.com/rss/articles/CBMihgJBVV95cUxNcFlkR0l1NV9RUVozaXJtV0RvREFpYk1tcDZYM1laQllmXzBIalFkd093bHpEWmxUREhLZ2VNTXhVR1R2Y2pSVkV0WWhHX3Q4TFlEZGNpVlh6VUVkby1feGRNTE52cDV0S1ZYVW9rbGRycHVvQU5pSXZoSFlWeGpsdDNSUU80YXpMMFloVENlZnNIa0ktMXBnSXVTZmZ0amZpWUZqejJSMU0zbnlmV2MzcUpHR1k5YXlpeF92S0VSX295a2VBMTVaXzI2Z1FsbnlNX3VsVnZ0UzFDREtJa1RPVFlScW15Z2kyVXJBZjJRa19aWjdxSWdvUDA2T1dzcFZDalM1X3dn0gGLAkFVX3lxTFBZR1hya01ENy16dThiM29Ud3NLdk1kQmMyeGN1dGhkR1RibzdTQXFVYjlycFVWeklqUkNRYjJVS3RkY2xfLTBZaXdxcndUcExoMTJabjJ2dDBBWXFfS1RjNGNvSHBQcFQzVi15blpoZ3ZBdnR5UXA4MUxtUkduWTFuX0V4MnZlTmNVYVM4UkI3RllLam1uenpMckktYThrdDRDRENmem8teGlmYV9vdTFJTXVWeC1ZaDJEQXhzcVoxeHBqanhvTDBHdDdmREt1VldrTjZtdExMTHRkaGVNSnQxbWNhbTZGTzdHNkZlbFhMSkpqR0JsaE5UaHc5eWhXb1ZkVmNfU1QtMEZnNA?oc=5)
+
+---
+
+### [EMA Recommends Conditional Approval of Yorlivi for Primary Sclerosing Cholangitis](https://news.google.com/rss/articles/CBMinAFBVV95cUxNRXZoN3RFZXd2X3BrMHMtLUVBUXRzQjdlZ1k4TC1KX2hFSG82bWwtRjZJclU1SFdTc3NZTmkwdFY3cTRaMXYtc0Y2Q0QtM0VyeE5XOWlrTS1YR1hQR3dpSjl3X2FfcHlEZzBoMTFJUTBwdV85TDZxWnE2cmI5S2VPZzc3eTJoSmk4MV9SMnNsTUQ4eVpDc001TjJFZ0k?oc=5)
+
+2026-12-11 <span class="news-indication-tag">sclerosing cholangitis</span>
+
+<span class="news-basis">Link: “sclerosing cholangitis” → predicted indication “sclerosing cholangitis” (L5)</span>
+
+Source: [CASRAI](https://news.google.com/rss/articles/CBMinAFBVV95cUxNRXZoN3RFZXd2X3BrMHMtLUVBUXRzQjdlZ1k4TC1KX2hFSG82bWwtRjZJclU1SFdTc3NZTmkwdFY3cTRaMXYtc0Y2Q0QtM0VyeE5XOWlrTS1YR1hQR3dpSjl3X2FfcHlEZzBoMTFJUTBwdV85TDZxWnE2cmI5S2VPZzc3eTJoSmk4MV9SMnNsTUQ4eVpDc001TjJFZ0k?oc=5)
+
+---
 
 ### [“Revenue From Samsung Electronics Makes Up 44% of Rainbow Robotics’ Total”... HanAll Biopharma’s Treatment-Resistant Rheumatoid Arthritis Trial Succeeds [Stocktopia]](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBwVmxmT1R2ejJBMWR1ZGNMUVZ3UHk0R2VhUG80bzhmV0tyeDZFZlFmRHo3N2xpempKb1NXTEhtajBRalFlY2hhcjNBV0dBNXQzeXptTWYteEM?oc=5)
 

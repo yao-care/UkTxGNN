@@ -3,9 +3,9 @@ layout: default
 title: "anxiety (anxiety disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about anxiety (anxiety disorder). 11 articles, 6 related drugs."
+description: "Health news about anxiety (anxiety disorder). 13 articles, 6 related drugs."
 permalink: /news/anxiety-disorder/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-16
 ---
 
 # anxiety (anxiety disorder) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about anxiety (anxiety disorder)?">
-<strong>anxiety (anxiety disorder)</strong> currently has <strong>11 news articles</strong> and 6 related drugs.
+<strong>anxiety (anxiety disorder)</strong> currently has <strong>13 news articles</strong> and 6 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,23 @@ This page brings together the latest health news about “anxiety” and lists t
 </ul>
 </div>
 
-## Related News (11)
+## Related News (13)
+
+### [Mum given months to live after sore throat was dismissed as anxiety - Discover SWNS](https://news.google.com/rss/articles/CBMipAFBVV95cUxPM3NINGs4RVFMOV9jSjlKZmtTUV9aR1pmaFc3bEhkTEloRTljSDlGdFo4c3o0Z19KYVJTWkl3VTJDb2EzcUs4bWZfZTBiai1NZUlxY2thOUYzUlBiSnVadEhMWW9mc1h1YnByV04yR2gzc29JaHpmMnBmalF1NV9fODFlamJacXBlM3B1NWJKMS1KeDNqTzkyUURqS2FQcTdud2l5LQ?oc=5)
+
+2026-12-16
+
+Source: [Discover SWNS](https://news.google.com/rss/articles/CBMipAFBVV95cUxPM3NINGs4RVFMOV9jSjlKZmtTUV9aR1pmaFc3bEhkTEloRTljSDlGdFo4c3o0Z19KYVJTWkl3VTJDb2EzcUs4bWZfZTBiai1NZUlxY2thOUYzUlBiSnVadEhMWW9mc1h1YnByV04yR2gzc29JaHpmMnBmalF1NV9fODFlamJacXBlM3B1NWJKMS1KeDNqTzkyUURqS2FQcTdud2l5LQ?oc=5)
+
+---
+
+### ['My partner struggled to swallow but was told it was anxiety - now she's dying' - The Mirror](https://news.google.com/rss/articles/CBMikwFBVV95cUxQcmFiRTlxNENPbWlGU2t6aHJZc2VRM2FKNEJ0RzRBS05Kd04tQlBfQ19PQS1FWDdNWW9qbUY0UWZlTGtZV1MtTjQ3Nms4TGV3NUZ4cTVDcXpvNWVoaFFNQmtDOFBzQWZhd1hHSjVhMHRNTERZZ3h5a0NxYm9OS1NwR25WSUhOdDU5T09aRi04N0dvM00?oc=5)
+
+2026-12-15
+
+Source: [The Mirror](https://news.google.com/rss/articles/CBMikwFBVV95cUxQcmFiRTlxNENPbWlGU2t6aHJZc2VRM2FKNEJ0RzRBS05Kd04tQlBfQ19PQS1FWDdNWW9qbUY0UWZlTGtZV1MtTjQ3Nms4TGV3NUZ4cTVDcXpvNWVoaFFNQmtDOFBzQWZhd1hHSjVhMHRNTERZZ3h5a0NxYm9OS1NwR25WSUhOdDU5T09aRi04N0dvM00?oc=5)
+
+---
 
 ### [Game-Based Anxiety Intervention Linked to Fewer Flashforwards in Early Study](https://news.google.com/rss/articles/CBMiowFBVV95cUxOc0VUWmJWMkFZMUdtUFBucV9wbVdxbXdMMjk1cmF1WXJnOS1zTURmN1J0MVQ1eG9yN3h6RVoyR2IxQzZmOVZSWXZxUXNWTWtWOTJRQk8zQXYwa2thYTlUSVdzdXZaUHVTcndPSmppd1IxaU9ZdHV6dWdpRC1fb2ctUWtiZXJXb3d2SzY4d044UmNXbHFsS2hrMUJ1TkhCM21YVGk0?oc=5)
 

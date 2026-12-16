@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Phenol with the latest healt
 <li>acne keloid</li>
 <li>hydroa vacciniforme, familial</li>
 <li>severe nonproliferative diabetic retinopathy</li>
-<li class="indication-matched">dry eye syndrome<span class="indication-tag">📰 dry eye syndrome</span></li>
+<li class="indication-matched">dry eye syndrome<span class="indication-tag">📰 dry eye</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/phenol/' | relative_url }}">View full drug report →</a></p>
@@ -59,6 +59,26 @@ Source: [Review of Optometry](https://news.google.com/rss/articles/CBMiiwFBVV95c
 <span class="news-basis">Link: “dry eyes” → predicted indication “dry eye syndrome” (L5)</span>
 
 Source: [Kalinga TV](https://news.google.com/rss/articles/CBMisgFBVV95cUxOQi1mYkFQRWNmODRUZVNBc3hvZTF3VWVxS0RPOUhvZ3h3TzJsdkdzTnZyNTlpOE8zbUw0TFh3d0NTWGswdXpwdnBVbDdXUjBzYkhVZ0JicDQ2dU1ZVEY5VDdCbVozRmFESjhxaG8zNGJkZGF4ZWFkN1Rib2xJenJLVTljUTBtVUQ2TElESGpzQmczUXJ2MHRBVnNiT1hLZVp2dmFFY1cxcXVMSWJSV1B1d0Fn?oc=5)
+
+---
+
+### [Topical PDE4 Inhibition Evidence in Seborrheic Dermatitis - Dermatology Times](https://news.google.com/rss/articles/CBMimwFBVV95cUxNZmwyeUxZbUIwWGg3MTBXLVlQRl9nUmthWXpNMXNvQnloZ1c0MTFwRkpoMjhxV0NnTmIxX3JUSFFqclhyVTh4LVdSMThsbnVPaHlkV2ZuS3VqM05IOXMwWHNUdnlBMWV0YXNPa1FqdTBvTGtGSkYybW4weWRPSGxaVDFTNWtwbTJRWXdrWm9mWkJDS0NaeHJjT2FrYw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">seborrheic dermatitis</span>
+
+<span class="news-basis">Link: “dermatitis” → original (approved) indication</span>
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMimwFBVV95cUxNZmwyeUxZbUIwWGg3MTBXLVlQRl9nUmthWXpNMXNvQnloZ1c0MTFwRkpoMjhxV0NnTmIxX3JUSFFqclhyVTh4LVdSMThsbnVPaHlkV2ZuS3VqM05IOXMwWHNUdnlBMWV0YXNPa1FqdTBvTGtGSkYybW4weWRPSGxaVDFTNWtwbTJRWXdrWm9mWkJDS0NaeHJjT2FrYw?oc=5)
+
+---
+
+### [Topical Corticosteroid Stewardship in Seborrheic Dermatitis - Dermatology Times](https://news.google.com/rss/articles/CBMingFBVV95cUxQRWdVNVU4TklnVUpGRlZIVEgwcms4bTNKU2luc2swdFF6bUNSVlA1QTBfSzQtRUI2N3ZJck5SVG5KUEhaRU5rMHprSU91Ykdhc2hLNXFSUzcwN3B5R21YTkNKRHJXU2FuMEhuWFBqYTA5WWVaODBLMjZxSmljQVdMUU1FdlNSa0JlbTUyUl8ydGVnenVLM05kcnJnVlJ4UQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">seborrheic dermatitis</span>
+
+<span class="news-basis">Link: “dermatitis” → original (approved) indication</span>
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMingFBVV95cUxQRWdVNVU4TklnVUpGRlZIVEgwcms4bTNKU2luc2swdFF6bUNSVlA1QTBfSzQtRUI2N3ZJck5SVG5KUEhaRU5rMHprSU91Ykdhc2hLNXFSUzcwN3B5R21YTkNKRHJXU2FuMEhuWFBqYTA5WWVaODBLMjZxSmljQVdMUU1FdlNSa0JlbTUyUl8ydGVnenVLM05kcnJnVlJ4UQ?oc=5)
 
 ---
 
@@ -519,26 +539,6 @@ Source: [Hospital Healthcare Europe](https://news.google.com/rss/articles/CBMi0A
 <span class="news-basis">Link: “atopic dermatitis” → original (approved) indication; “dermatitis” → original (approved) indication</span>
 
 Source: [Patient Care Online](https://news.google.com/rss/articles/CBMirAFBVV95cUxOYUV4eGhPT3ROVExPbjF5OW1rM1hTWDNvVDg4VWdMTm51THQ1VTdab194c0trb2NPRzN0RGJNcy1JbWZvbzEyenROZ2ZoWVV0bnBDOXhMallKQXRkSDR3R1N5bkZfeWJCdlYzc1J3enVua0VPajFwOHc4N1h5N2h0bzZVSk5rMUNZWTEyaWViOG5hd3lfcXFHNjJJYVBlblNVVHl4WVVvZVBCVG1L?oc=5)
-
----
-
-### [SPONSORED The Place: Missouri Eye Institute shares information about dry eye syndrome](https://news.google.com/rss/articles/CBMisgFBVV95cUxNOVJtWUdCenhPZHk5QS1RSGhpeU81S1oxWW82aXkxOHUwWVJwdnplVWtZZVhhbDF1SkR4dmZfanVlODBJNHJNV2RjYUVUSVhUSDRueW9BeVR3ajJpcXliei1qMlFrbjlfbHhPQ3RkNk5seGJBY2pUTE1iblhqR3BKWEYzOEt1ZGh4WU1aZmhGankyX0hPTVR3Z0tlQTByNDhyaGF0VXQtWk0xcWtscTZIOVJn0gHGAUFVX3lxTE9zSUV4Ti00bUVCYnVmT0NlZ2hTNDd1cWxqU3dNMUU2V245TUNNQnM0UHI1MnhQZTVTQUlveUo3YUZNcWVKYklpcWt2YnhoMHNmY3MyTVVqSTJVT1JPY080ZTBPeFdHa2NJWjlhZGZ6Y0R0N1ZIcDNLbWhqaHRnNUkxWEM1VG5zbVA5MkV5T1UzUWNoaElNUjZaRVpta0xpdzhRYVQyb29hN0dHMy1NRXpmdjlFYnpvSFdrTUh4bENfMV9GWjVxUQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">dry eye syndrome</span>
-
-<span class="news-basis">Link: “dry eye syndrome” → predicted indication “dry eye syndrome” (L5)</span>
-
-Source: [KY3](https://news.google.com/rss/articles/CBMisgFBVV95cUxNOVJtWUdCenhPZHk5QS1RSGhpeU81S1oxWW82aXkxOHUwWVJwdnplVWtZZVhhbDF1SkR4dmZfanVlODBJNHJNV2RjYUVUSVhUSDRueW9BeVR3ajJpcXliei1qMlFrbjlfbHhPQ3RkNk5seGJBY2pUTE1iblhqR3BKWEYzOEt1ZGh4WU1aZmhGankyX0hPTVR3Z0tlQTByNDhyaGF0VXQtWk0xcWtscTZIOVJn0gHGAUFVX3lxTE9zSUV4Ti00bUVCYnVmT0NlZ2hTNDd1cWxqU3dNMUU2V245TUNNQnM0UHI1MnhQZTVTQUlveUo3YUZNcWVKYklpcWt2YnhoMHNmY3MyTVVqSTJVT1JPY080ZTBPeFdHa2NJWjlhZGZ6Y0R0N1ZIcDNLbWhqaHRnNUkxWEM1VG5zbVA5MkV5T1UzUWNoaElNUjZaRVpta0xpdzhRYVQyb29hN0dHMy1NRXpmdjlFYnpvSFdrTUh4bENfMV9GWjVxUQ?oc=5)
-
----
-
-### [Trends and Forecast Analysis of the Dry Eye Syndrome Market Indicate Significant Long-Term Growth Potential - EIN News](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQi1LbFNjSGd1Z1kxTGJLY2ZaT1hnX0hXSVNWdVBYN3REb1hCZGE0dUxsUlI3T3FMRUM2UjA3RWNYNElmTGRFUUh3V2lWakRMQXBFYmlEZTRfMzhic1N0emVSUnk3RlkzSXlXYk5VZG5kcnNIZ0NBT3pubFNfQmNjS3BlbGthVkxUeGJNY1F4YnI3WXVHVkk1M0c1WFREeDJSNVpudUtJalBfdEt1V0RESnloR2JNNW1FdXozU0pHeXNKdnhBUjAxWlgwN3NGMkpqU3Zib3huZlhacEZhVWVmcGVpdw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">dry eye syndrome</span>
-
-<span class="news-basis">Link: “dry eye syndrome” → predicted indication “dry eye syndrome” (L5)</span>
-
-Source: [EIN News](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQi1LbFNjSGd1Z1kxTGJLY2ZaT1hnX0hXSVNWdVBYN3REb1hCZGE0dUxsUlI3T3FMRUM2UjA3RWNYNElmTGRFUUh3V2lWakRMQXBFYmlEZTRfMzhic1N0emVSUnk3RlkzSXlXYk5VZG5kcnNIZ0NBT3pubFNfQmNjS3BlbGthVkxUeGJNY1F4YnI3WXVHVkk1M0c1WFREeDJSNVpudUtJalBfdEt1V0RESnloR2JNNW1FdXozU0pHeXNKdnhBUjAxWlgwN3NGMkpqU3Zib3huZlhacEZhVWVmcGVpdw?oc=5)
 
 ---
 

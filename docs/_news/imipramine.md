@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Imipramine. 7 predicted indications."
 permalink: /news/imipramine/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Imipramine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about Imipramine?">
-<strong>Imipramine</strong> currently has <strong>27 news articles</strong>, with 7 predicted indications.
+<strong>Imipramine</strong> currently has <strong>30 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,27 @@ This page combines the AI-predicted indications for Imipramine with the latest h
 <p><a href="{{ '/drugs/imipramine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (27)
+## Related News (30)
+
+### [Mum given months to live after sore throat was dismissed as anxiety - Discover SWNS](https://news.google.com/rss/articles/CBMipAFBVV95cUxPM3NINGs4RVFMOV9jSjlKZmtTUV9aR1pmaFc3bEhkTEloRTljSDlGdFo4c3o0Z19KYVJTWkl3VTJDb2EzcUs4bWZfZTBiai1NZUlxY2thOUYzUlBiSnVadEhMWW9mc1h1YnByV04yR2gzc29JaHpmMnBmalF1NV9fODFlamJacXBlM3B1NWJKMS1KeDNqTzkyUURqS2FQcTdud2l5LQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">sore throat</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [Discover SWNS](https://news.google.com/rss/articles/CBMipAFBVV95cUxPM3NINGs4RVFMOV9jSjlKZmtTUV9aR1pmaFc3bEhkTEloRTljSDlGdFo4c3o0Z19KYVJTWkl3VTJDb2EzcUs4bWZfZTBiai1NZUlxY2thOUYzUlBiSnVadEhMWW9mc1h1YnByV04yR2gzc29JaHpmMnBmalF1NV9fODFlamJacXBlM3B1NWJKMS1KeDNqTzkyUURqS2FQcTdud2l5LQ?oc=5)
+
+---
+
+### [Research roundup 2 – December: restless legs, ADHD, TB and tramadol - Pharmacy Magazine](https://news.google.com/rss/articles/CBMitAFBVV95cUxPZ3RxT1VfakQ4d3J1Ry1qRXl3dy0tckFQdmpfLWlvc2lZMGQtWUJ1ak5la3V4LWhzODlfNU04NXU2RDV3SHJaTEEtVVJQMy1aLVhTU1RNQ0FtZWFNUHlGb2VEY1RCaDlheDlTQ2J5V1BGcDlQcFpQN3Q0VjZOWU8wdkZKY0pDSkI2MHFvWmd1UFNVdVVRMnlEYVRTQTRkN3IzVldSRnlfQU1mcE1Bc0dWWVE1VWQ?oc=5)
+
+2026-12-16 <span class="news-drug-tag">Tramadol</span> <span class="news-indication-tag">restless legs</span> <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [Pharmacy Magazine](https://news.google.com/rss/articles/CBMitAFBVV95cUxPZ3RxT1VfakQ4d3J1Ry1qRXl3dy0tckFQdmpfLWlvc2lZMGQtWUJ1ak5la3V4LWhzODlfNU04NXU2RDV3SHJaTEEtVVJQMy1aLVhTU1RNQ0FtZWFNUHlGb2VEY1RCaDlheDlTQ2J5V1BGcDlQcFpQN3Q0VjZOWU8wdkZKY0pDSkI2MHFvWmd1UFNVdVVRMnlEYVRTQTRkN3IzVldSRnlfQU1mcE1Bc0dWWVE1VWQ?oc=5)
+
+---
 
 ### [Minister presses for consultant approval to open Mayo adult ADHD service](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZURqcmlQLUd2RDBCS0NFNHhaTUlhdk50YW1wQ1o4T19sMWQzcGpKMmFhZXZNME8wZmNiRURZMXVLVDlURjZ6OEgtVUJ0NHFBN1lrNDVfVzR5XzdZdFUyc3QxT1NjTUI3ZmpUcG94MklhWC1VQlozN2lRakVQMFRBZWFEcnlNWlZHek1YZXFMTTNpWVdwTS13cnNHdUV2cWE1Y3ZfTkVqNDZ3emhncTFGS1otUk5IeVlzVmJPZmlvUktuWXc?oc=5)
 
@@ -48,6 +68,16 @@ This page combines the AI-predicted indications for Imipramine with the latest h
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [westernpeople.ie](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZURqcmlQLUd2RDBCS0NFNHhaTUlhdk50YW1wQ1o4T19sMWQzcGpKMmFhZXZNME8wZmNiRURZMXVLVDlURjZ6OEgtVUJ0NHFBN1lrNDVfVzR5XzdZdFUyc3QxT1NjTUI3ZmpUcG94MklhWC1VQlozN2lRakVQMFRBZWFEcnlNWlZHek1YZXFMTTNpWVdwTS13cnNHdUV2cWE1Y3ZfTkVqNDZ3emhncTFGS1otUk5IeVlzVmJPZmlvUktuWXc?oc=5)
+
+---
+
+### ['My partner struggled to swallow but was told it was anxiety - now she's dying' - The Mirror](https://news.google.com/rss/articles/CBMikwFBVV95cUxQcmFiRTlxNENPbWlGU2t6aHJZc2VRM2FKNEJ0RzRBS05Kd04tQlBfQ19PQS1FWDdNWW9qbUY0UWZlTGtZV1MtTjQ3Nms4TGV3NUZ4cTVDcXpvNWVoaFFNQmtDOFBzQWZhd1hHSjVhMHRNTERZZ3h5a0NxYm9OS1NwR25WSUhOdDU5T09aRi04N0dvM00?oc=5)
+
+2026-12-15 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [The Mirror](https://news.google.com/rss/articles/CBMikwFBVV95cUxQcmFiRTlxNENPbWlGU2t6aHJZc2VRM2FKNEJ0RzRBS05Kd04tQlBfQ19PQS1FWDdNWW9qbUY0UWZlTGtZV1MtTjQ3Nms4TGV3NUZ4cTVDcXpvNWVoaFFNQmtDOFBzQWZhd1hHSjVhMHRNTERZZ3h5a0NxYm9OS1NwR25WSUhOdDU5T09aRi04N0dvM00?oc=5)
 
 ---
 

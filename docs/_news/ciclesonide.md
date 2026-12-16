@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Ciclesonide?">
-<strong>Ciclesonide</strong> currently has <strong>7 news articles</strong>, with 5 predicted indications.
+<strong>Ciclesonide</strong> currently has <strong>8 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Ciclesonide with the latest 
 <p><a href="{{ '/drugs/ciclesonide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (8)
+
+### [Asthma drug may slow disease progression in scleroderma - Scleroderma News](https://news.google.com/rss/articles/CBMijwFBVV95cUxQOFV5Nnc2N3JJSnBCZks3aHhfNEFiTzhZQlhZUFVManZMbGJOZnVCUVlrWjE4dk95OWVMUVdfeUtwaS1PNnpjODVOb0dpVkJaS0FoMHJCazkxbERUNUN2TFJoWlhDQU5Gdkp6bTFKUVBhU0RudjFLMDFyMkR6YWo2WTZxd28wVTlQRzRBbld3SQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">asthma</span>
+
+<span class="news-basis">Link: “asthma” → original (approved) indication</span>
+
+Source: [Scleroderma News](https://news.google.com/rss/articles/CBMijwFBVV95cUxQOFV5Nnc2N3JJSnBCZks3aHhfNEFiTzhZQlhZUFVManZMbGJOZnVCUVlrWjE4dk95OWVMUVdfeUtwaS1PNnpjODVOb0dpVkJaS0FoMHJCazkxbERUNUN2TFJoWlhDQU5Gdkp6bTFKUVBhU0RudjFLMDFyMkR6YWo2WTZxd28wVTlQRzRBbld3SQ?oc=5)
+
+---
 
 ### [Study: First days of life may determine child’s risk for asthma, allergies](https://news.google.com/rss/articles/CBMilgFBVV95cUxQcnJqbjBzeTVNb20yMVJmdWxfQ0dpXzdZWXVGTVJNU1dYTFlROEFYWGxib0g1NTBnNVdScnRXRlFlU3ZBWV9pWVBCZTlWdVpGV3UyVWVkSW9PM1NsREhyR2VtbUx1dVlJMmdHUm9HV3h6Sm9wYWlVSDk4ZXBOd2ZOZkhBNjJIT1NHNVhUdG14RURNcDNTb3c?oc=5)
 

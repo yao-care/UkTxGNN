@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Methadone?">
-<strong>Methadone</strong> currently has <strong>13 news articles</strong>, with 7 predicted indications.
+<strong>Methadone</strong> currently has <strong>14 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Methadone with the latest he
 <p><a href="{{ '/drugs/methadone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (13)
+## Related News (14)
+
+### [How to tell if you have Covid, the flu or a common cold according to experts - Hexham Courant](https://news.google.com/rss/articles/CBMif0FVX3lxTFBiV2xRVkFqalprWnlrNjZob1cxQm0ybzhIZGYzajFlZGRRdDVQYU45c2ppSW51SExrQUpDRTZRbHJoSHpHQTRMdEwya1Z6a1UyRUJnWmxMcjNLclVFVm1lYjQ4TmU2MzBleXA1WUhvbURYYmdXTFpoVm0wdkxnbjg?oc=5)
+
+2026-12-15 <span class="news-indication-tag">common cold</span>
+
+<span class="news-basis">Link: “common cold” → predicted indication “common cold” (L5)</span>
+
+Source: [Hexham Courant](https://news.google.com/rss/articles/CBMif0FVX3lxTFBiV2xRVkFqalprWnlrNjZob1cxQm0ybzhIZGYzajFlZGRRdDVQYU45c2ppSW51SExrQUpDRTZRbHJoSHpHQTRMdEwya1Z6a1UyRUJnWmxMcjNLclVFVm1lYjQ4TmU2MzBleXA1WUhvbURYYmdXTFpoVm0wdkxnbjg?oc=5)
+
+---
 
 ### ['I feel so alone'- Bolton girl, 13, with Tourette's speaks out - The Bolton News](https://news.google.com/rss/articles/CBMinwFBVV95cUxNVkNLU1RQVUV3Q3FCVDhFSWIxSWZSZ01EdVZScU9QbjJiVUczYnlvV3prakNfTWYyd0RSVFJuR0FRT1hjOVlIVGNCbWgxNVM1d201eFpkNUlyb0dfREtoRUJEV0gxVGdJME1XUjY0NlJjNzk3SExKa3E5Vk9RaEhfcmlDMkM5WU16akhJekxJLWdQYlBkdmdZaGtNb044UEU?oc=5)
 

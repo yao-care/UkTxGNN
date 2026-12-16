@@ -3,7 +3,7 @@ layout: default
 title: "AIDS (HIV/AIDS) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about AIDS (HIV/AIDS). 19 articles, 10 related drugs."
+description: "Health news about AIDS (HIV/AIDS). 20 articles, 10 related drugs."
 permalink: /news/hivaids/
 last_modified_at: 2026-12-16
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about AIDS (HIV/AIDS)?">
-<strong>AIDS (HIV/AIDS)</strong> currently has <strong>19 news articles</strong> and 10 related drugs.
+<strong>AIDS (HIV/AIDS)</strong> currently has <strong>20 news articles</strong> and 10 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,15 @@ This page brings together the latest health news about “AIDS” and lists the 
 </ul>
 </div>
 
-## Related News (19)
+## Related News (20)
+
+### [People's Pharmacy: Reader recommends barnyard beauty aids - The Crescent](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPQlY1ZXpDaXhfUWpFTk1CZ05WT3BrN2x3aGJHUjhObEprcmR6THdWM3pUZXQxSXVId181RFYycnlFeDRyZEttZnFNWnhybTJxN3BQWXNSQURaNUlEckM1ek5FNGYyMmNpbDZVTGZoQ2NPck1mOUY5YlAyUnFsRVlXaVhRMEl0SE9XUk1PN1diZ0lnQTNaMjFsc0tPc3ViOHFoMkg0bVd6S0JqWTRCNnBXWDZpRVhyY1c5VjhlLVByZVJQVTUzSjlHVy1KYkN3NmgxdXFONjB2YmxXeFVock1CSjlXeVNnLWNuT0dSTWREZng0WE5scjJuVjhYNA?oc=5)
+
+2026-12-16
+
+Source: [The Crescent-News](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPQlY1ZXpDaXhfUWpFTk1CZ05WT3BrN2x3aGJHUjhObEprcmR6THdWM3pUZXQxSXVId181RFYycnlFeDRyZEttZnFNWnhybTJxN3BQWXNSQURaNUlEckM1ek5FNGYyMmNpbDZVTGZoQ2NPck1mOUY5YlAyUnFsRVlXaVhRMEl0SE9XUk1PN1diZ0lnQTNaMjFsc0tPc3ViOHFoMkg0bVd6S0JqWTRCNnBXWDZpRVhyY1c5VjhlLVByZVJQVTUzSjlHVy1KYkN3NmgxdXFONjB2YmxXeFVock1CSjlXeVNnLWNuT0dSTWREZng0WE5scjJuVjhYNA?oc=5)
+
+---
 
 ### [Equity aids the vigilant: Calcutta HC on coal allocation and the Doctrine of Laches - SCC Online](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMFBFYzJkdm13RTdya1VJQmhTQzVoWjBNbzc1YkR3R3JtRVJVV0RMWUc1d3k1X2M2YjVxZWhyWEFEOGNEWlJ5XzFKcEFmckRIUEIyZzc1NGM0ZUdickJPRzVvcEtxSGNHQjBVODVYWHBpb0JPa2J2S2xaMWJhTXJTQnA3NS0xdTNIV0Qxd0Z2dkVkRWYteTc1eGpxSzUzSHpDRkpPRVA2WnY?oc=5)
 

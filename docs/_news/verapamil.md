@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Verapamil. 6 predicted indications."
 permalink: /news/verapamil/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-16
 ---
 
 # Verapamil News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about Verapamil?">
-<strong>Verapamil</strong> currently has <strong>32 news articles</strong>, with 6 predicted indications.
+<strong>Verapamil</strong> currently has <strong>33 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Verapamil with the latest he
 <p><a href="{{ '/drugs/verapamil/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (32)
+## Related News (33)
+
+### [Telemetry linked a centenarian’s fainting to pauses after atrial fibrillation](https://news.google.com/rss/articles/CBMiowFBVV95cUxQcG1GSG1OcGc3azVWT3RVZTFSNEw3SUhMUENuNmY0TXlIWk5pWjI2TWxod3daeXJad09JSXJlUzctNGY1ZWhaNkx5RGNHRXJTN1MxZkxkU05pbU9qUTZOWHcybVJYa3NneHE1ZW5BWVRTa0JUM1dubW1hNzFMblNJRzZ1YmhjSDNXWWk0WEtucjU1dl96Q2pmSWpUWEZWTG0xUWxz?oc=5)
+
+2026-12-15 <span class="news-indication-tag">atrial fibrillation</span>
+
+<span class="news-basis">Link: “atrial fibrillation” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiowFBVV95cUxQcG1GSG1OcGc3azVWT3RVZTFSNEw3SUhMUENuNmY0TXlIWk5pWjI2TWxod3daeXJad09JSXJlUzctNGY1ZWhaNkx5RGNHRXJTN1MxZkxkU05pbU9qUTZOWHcybVJYa3NneHE1ZW5BWVRTa0JUM1dubW1hNzFMblNJRzZ1YmhjSDNXWWk0WEtucjU1dl96Q2pmSWpUWEZWTG0xUWxz?oc=5)
+
+---
 
 ### [Man vomiting with low blood pressure at home, Griffin GA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiswFBVV95cUxOY1RpdERCRlpYcno2dGpOaXVCM2F0bE1nZ2VzMjUyWXZOZkx4OXFBSEozMFE5SE1nMGR0cXlQTE40TGMwRHFxRnRIMTNsSUpJbElxeGFLVGV3TUhjZk80cDNiZUJYUEVnemtFUndCOHRMQ0ppV21tS3lqUDJ5cE5vVjFaYWdjRkVveUZEcjJPVXNRM1RleU8zXzFmWF83NjNoOVo2MWl3NW9WQUttUHJLeDZnVQ?oc=5)
 

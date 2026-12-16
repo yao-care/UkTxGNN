@@ -3,9 +3,9 @@ layout: default
 title: "atrial fibrillation News"
 parent: Health News
 nav_exclude: true
-description: "Health news about atrial fibrillation. 1 articles, 2 related drugs."
+description: "Health news about atrial fibrillation. 2 articles, 2 related drugs."
 permalink: /news/atrial-fibrillation/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-16
 ---
 
 # atrial fibrillation News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about atrial fibrillation?">
-<strong>atrial fibrillation</strong> currently has <strong>1 news articles</strong> and 2 related drugs.
+<strong>atrial fibrillation</strong> currently has <strong>2 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “atrial fibrillation”
 </ul>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Telemetry linked a centenarian’s fainting to pauses after atrial fibrillation](https://news.google.com/rss/articles/CBMiowFBVV95cUxQcG1GSG1OcGc3azVWT3RVZTFSNEw3SUhMUENuNmY0TXlIWk5pWjI2TWxod3daeXJad09JSXJlUzctNGY1ZWhaNkx5RGNHRXJTN1MxZkxkU05pbU9qUTZOWHcybVJYa3NneHE1ZW5BWVRTa0JUM1dubW1hNzFMblNJRzZ1YmhjSDNXWWk0WEtucjU1dl96Q2pmSWpUWEZWTG0xUWxz?oc=5)
+
+2026-12-15
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiowFBVV95cUxQcG1GSG1OcGc3azVWT3RVZTFSNEw3SUhMUENuNmY0TXlIWk5pWjI2TWxod3daeXJad09JSXJlUzctNGY1ZWhaNkx5RGNHRXJTN1MxZkxkU05pbU9qUTZOWHcybVJYa3NneHE1ZW5BWVRTa0JUM1dubW1hNzFMblNJRzZ1YmhjSDNXWWk0WEtucjU1dl96Q2pmSWpUWEZWTG0xUWxz?oc=5)
+
+---
 
 ### [Machine Learning Model Internally Validated for Postoperative Atrial Fibrillation After Valve Surgery](https://news.google.com/rss/articles/CBMixAFBVV95cUxPTm9haVpBdlFqbzBTUVczMXBfLTZuS045UmhrY1FUazByWVB6WlZaNHpicU5JNHA1WHA4dUdvM2EyMGptbWNkZnVGaVZlYUUyWm5KdFZzYkpodWxWS1BocW5mOGhXUnFRR2lDZXBJRVRxRG5IaEFIVXFfVTd2TXpabWpIZlR6dElzcE5ydzVrcTVKVkJzTGl3UHBtUTE0UFNCdW9PbUs0MGNsWmNYSUZyM0xEdmlad2FlUHBDbFNzeGk3WXJj?oc=5)
 

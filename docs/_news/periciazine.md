@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Periciazine. 5 predicted indications."
 permalink: /news/periciazine/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-16
 ---
 
 # Periciazine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about Periciazine?">
-<strong>Periciazine</strong> currently has <strong>32 news articles</strong>, with 5 predicted indications.
+<strong>Periciazine</strong> currently has <strong>41 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,97 @@ This page combines the AI-predicted indications for Periciazine with the latest 
 <p><a href="{{ '/drugs/periciazine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (32)
+## Related News (41)
+
+### [Navigating schizophrenia with Johnny Crowder | Bloom](https://news.google.com/rss/articles/CBMikAFBVV95cUxPQlRDWTl2cnd2S2VLYy1mM0o1RVJOMklxMldLNFd0eUNDWVRDUFNnR3o2bXFEaThCaEtRLXBVZXBvTjZPck1vNWRidjMwZ3llb1FQWUs2cjg0M3MyeUFCYUtBTER6b1J2NkRtVlNhNWF6SXp3SElvTkRydFh6d25qZWo1RUNmY0dGWFZ6RXJQcEQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
+
+Source: [WFLA](https://news.google.com/rss/articles/CBMikAFBVV95cUxPQlRDWTl2cnd2S2VLYy1mM0o1RVJOMklxMldLNFd0eUNDWVRDUFNnR3o2bXFEaThCaEtRLXBVZXBvTjZPck1vNWRidjMwZ3llb1FQWUs2cjg0M3MyeUFCYUtBTER6b1J2NkRtVlNhNWF6SXp3SElvTkRydFh6d25qZWo1RUNmY0dGWFZ6RXJQcEQ?oc=5)
+
+---
+
+### [Murder accused ‘unequivocally’ suffering from schizophrenia when he stabbed his stepfather 18 times, court hears - Sunday World](https://news.google.com/rss/articles/CBMi8gFBVV95cUxPeWZrLTFyMEMtODQzVG1fSFRWS2RyZDZST1hZeE53eHpmUmtJQjVobWpDRG5MSGdxTEtQSExoSnpmSnlOOHk0ZFNiQ1A3WHo4c3E0d1dHNXRVQXZ6MkcyOF90ZUhYM3dZSnRTNDNzLVRnVXZXVEhJSldhdWpBcDd6MmZyTzZYcFBBRGJkcmNMR3dza0hlRTk3ZjdwT1NxeXJydmNxcFV4c05VZWJLU2VNcXlBZFdEaXlTSnRlclNMZTJCekZyLXJBU2NibG8tV2xMV1VoSXl0NWVSeDdaYnZSTXNuelN4Y2pPWmhxbllPcWJXQQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
+
+Source: [Sunday World](https://news.google.com/rss/articles/CBMi8gFBVV95cUxPeWZrLTFyMEMtODQzVG1fSFRWS2RyZDZST1hZeE53eHpmUmtJQjVobWpDRG5MSGdxTEtQSExoSnpmSnlOOHk0ZFNiQ1A3WHo4c3E0d1dHNXRVQXZ6MkcyOF90ZUhYM3dZSnRTNDNzLVRnVXZXVEhJSldhdWpBcDd6MmZyTzZYcFBBRGJkcmNMR3dza0hlRTk3ZjdwT1NxeXJydmNxcFV4c05VZWJLU2VNcXlBZFdEaXlTSnRlclNMZTJCekZyLXJBU2NibG8tV2xMV1VoSXl0NWVSeDdaYnZSTXNuelN4Y2pPWmhxbllPcWJXQQ?oc=5)
+
+---
+
+### [Man accused of killing 3 Utah women has ‘acute’ schizophrenia, believes ‘his actions are God’s will,’ his attorney says - The Salt Lake Tribune](https://news.google.com/rss/articles/CBMie0FVX3lxTFBSd2RiVFhtY1M4cWRSSURGVnR6OTRjZzFIQk1ncmIzZUVZeHdFUzRIQTdtdjh1WE1kSGppN3MxbTFiZjg0bkZQZnM4NDVZT194elFkVzZ6VWNQa2MwRVlZdHJkTXgtTDFqNjJ0M2JZSVZvMmo1TS1WQlFyYw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
+
+Source: [The Salt Lake Tribune](https://news.google.com/rss/articles/CBMie0FVX3lxTFBSd2RiVFhtY1M4cWRSSURGVnR6OTRjZzFIQk1ncmIzZUVZeHdFUzRIQTdtdjh1WE1kSGppN3MxbTFiZjg0bkZQZnM4NDVZT194elFkVzZ6VWNQa2MwRVlZdHJkTXgtTDFqNjJ0M2JZSVZvMmo1TS1WQlFyYw?oc=5)
+
+---
+
+### [FDA Approves ERZOFRI Six-Week Dosing for Schizophrenia - Voice of Healthcare](https://news.google.com/rss/articles/CBMijgFBVV95cUxPZ19JbFVleG00endVOWZMWjM3LTlOb2FoQk1DVWNOeVFqLVVOQzZEMFF1SW8zaE5FMk5GYk8xOHJXcEY5QUplNjdwbmtpcWI0VHM3MXpxVVF2a1RRYUpWWUg3NHYzc1pMSU9Oc0stUHp4Ujl6VXZfVS1GcEVQNGxZUERxTGFrLVBZTDFyTWVn?oc=5)
+
+2026-12-16 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
+
+Source: [Voice of Healthcare](https://news.google.com/rss/articles/CBMijgFBVV95cUxPZ19JbFVleG00endVOWZMWjM3LTlOb2FoQk1DVWNOeVFqLVVOQzZEMFF1SW8zaE5FMk5GYk8xOHJXcEY5QUplNjdwbmtpcWI0VHM3MXpxVVF2a1RRYUpWWUg3NHYzc1pMSU9Oc0stUHp4Ujl6VXZfVS1GcEVQNGxZUERxTGFrLVBZTDFyTWVn?oc=5)
+
+---
+
+### [Schizophrenia Market Size, Epidemiology, Emerging Therapies, and Forecast Through 2036 - DelveInsight](https://news.google.com/rss/articles/CBMimAFBVV95cUxNSkVKLXFMdTZ2UE5tbUlwR204YTlicGd5SzVjU1ppXzNkS25IbnVFWi1pRFNtTk1nWi11SmJVbVlhQ3laWk56YkhKNjBJUGp4ZEhOdnFrU0VRempfeVlaQ2xHRVFTSVNqSDRsWWZqb0F3RDc2VlFYeDJtNVYxUV9vQmpFbWVtZDlXZ05pc0dBaWRQUUltT3ZuVw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxNSkVKLXFMdTZ2UE5tbUlwR204YTlicGd5SzVjU1ppXzNkS25IbnVFWi1pRFNtTk1nWi11SmJVbVlhQ3laWk56YkhKNjBJUGp4ZEhOdnFrU0VRempfeVlaQ2xHRVFTSVNqSDRsWWZqb0F3RDc2VlFYeDJtNVYxUV9vQmpFbWVtZDlXZ05pc0dBaWRQUUltT3ZuVw?oc=5)
+
+---
+
+### [Woman with schizophrenia runs south on Tucson Road, Scottsdale AZ - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixAFBVV95cUxPY1czUUVrNjE2OS1TdjIta0Z3VVhVejNUX0RxVGVpVWE2Wnk4WXhJR1E2OHhIRC14T2l4SXc4SmctQmhaa2xoUTVMUEo2eFhjRlNzaDdCT1JzaUFYNnU5UXBiWjRFZ2hveHdvQVhpVEhvUU5ETmJ6VHBYeDFRMFM1dG5UMWk0VWRrbWRsUFdzV3FJNk5FVDU5S3JZdjlfdUU0VWN3eXJjdlpHY05PdFV0clFjdjN0M2xBWG9QZzV0RmhYVm5z?oc=5)
+
+2026-12-16 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixAFBVV95cUxPY1czUUVrNjE2OS1TdjIta0Z3VVhVejNUX0RxVGVpVWE2Wnk4WXhJR1E2OHhIRC14T2l4SXc4SmctQmhaa2xoUTVMUEo2eFhjRlNzaDdCT1JzaUFYNnU5UXBiWjRFZ2hveHdvQVhpVEhvUU5ETmJ6VHBYeDFRMFM1dG5UMWk0VWRrbWRsUFdzV3FJNk5FVDU5S3JZdjlfdUU0VWN3eXJjdlpHY05PdFV0clFjdjN0M2xBWG9QZzV0RmhYVm5z?oc=5)
+
+---
+
+### [Surrey killer diagnosed with schizophrenia - Chilliwack Progress](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOMWlsczhJdUdVYkQ5VVdsbUtfSzhYNGFhWnpKUHBsVGcwaEM4UWZCRkNiTGNjTlFXdHo3dnFQTzdBaURMcTlfTmJuMmNCVFpZMHp1RXVGUFQ1Wm81QmQzNXdEcDVlbjVoWG1VVkRtUTR1Q0xCR3dPOUEzLV9yZDVmSDVPangtNlZGNUFTUm9rYlByTS1vQkJGakFmMTV1MEg2eHlKV0lQNVdyeXlQR1ZzcXpBQ3Aya3dMZF9OZGdZVVkyOXBHQWxZc2FLZkVQc3Jsem13WURrSQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
+
+Source: [Chilliwack Progress](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOMWlsczhJdUdVYkQ5VVdsbUtfSzhYNGFhWnpKUHBsVGcwaEM4UWZCRkNiTGNjTlFXdHo3dnFQTzdBaURMcTlfTmJuMmNCVFpZMHp1RXVGUFQ1Wm81QmQzNXdEcDVlbjVoWG1VVkRtUTR1Q0xCR3dPOUEzLV9yZDVmSDVPangtNlZGNUFTUm9rYlByTS1vQkJGakFmMTV1MEg2eHlKV0lQNVdyeXlQR1ZzcXpBQ3Aya3dMZF9OZGdZVVkyOXBHQWxZc2FLZkVQc3Jsem13WURrSQ?oc=5)
+
+---
+
+### [Study Finds More Negative Gray Matter Deviations in Schizophrenia Spectrum Disorders](https://news.google.com/rss/articles/CBMirgFBVV95cUxQN0xLUjNlRnozTjRlMlJWNi0xQVp1LWJZQVQwWHhiRDdWaDFxdnEzS01wTWptR2k1TG1LSWlzem9Gdjg4SGlVSndySXF6eFItMzRJS1JGRE9vNnhsOXBzLUwyS05wWWxQVS1yblo2bV9SeXZrOTFVQzRSUWZxUXNVTjhnTllUUk5WYTAyOUo4bGMzUF81di1pTE1QZm1JMWFRRk1PczRha3JjdWFpRmc?oc=5)
+
+2026-12-15 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirgFBVV95cUxQN0xLUjNlRnozTjRlMlJWNi0xQVp1LWJZQVQwWHhiRDdWaDFxdnEzS01wTWptR2k1TG1LSWlzem9Gdjg4SGlVSndySXF6eFItMzRJS1JGRE9vNnhsOXBzLUwyS05wWWxQVS1yblo2bV9SeXZrOTFVQzRSUWZxUXNVTjhnTllUUk5WYTAyOUo4bGMzUF81di1pTE1QZm1JMWFRRk1PczRha3JjdWFpRmc?oc=5)
+
+---
+
+### [French Trial Will Test Genetic and Blood Monitoring in Schizophrenia Care](https://news.google.com/rss/articles/CBMinwFBVV95cUxOWnBEWEdJbDVhN3pNR0R1ZlkyUGI0MTlJUmNaeEx3elM5WDQ0blZSeDFpTEdKSHl3bjdZakhQX2p1MVNuZVFzdFAxX1pSdGphS0Z4eVE0RFl6OF9kd2pWQ3YzSjExWjNiaFM5SWl4SEtEOWsyZ1l0YVNkVnVRYk9mSm9MbnRkdXJKTW5hWmZ3UFNtS2pMaGtCZVBPNEd6LTQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxOWnBEWEdJbDVhN3pNR0R1ZlkyUGI0MTlJUmNaeEx3elM5WDQ0blZSeDFpTEdKSHl3bjdZakhQX2p1MVNuZVFzdFAxX1pSdGphS0Z4eVE0RFl6OF9kd2pWQ3YzSjExWjNiaFM5SWl4SEtEOWsyZ1l0YVNkVnVRYk9mSm9MbnRkdXJKTW5hWmZ3UFNtS2pMaGtCZVBPNEd6LTQ?oc=5)
+
+---
 
 ### [Can Jalebi and Rabri Cure Migraine? Doctors Explain The Truth - Asianet Newsable](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPRGU1WDJOVjhPVDF1UDBET2pPeHVIT09IUmhIVGZXblBrXzZPZHVnaW5ycktLT1N1dTFmZEN5RVJZM1pONm0xbHRPeGVNcGMwMDhZb1FnOEVTZHozRldwOEFwZHAxM3JqVXB4Y1ZvYlhPcWQtcl9fN3NvRmhCbnZrRGtXWko3R2p0M3R2WVhHOHlDQ01NalY4OTdBME5lS0VMLXk3Ui1XSXNoYS1yX2ktLXZib3gzVVJiaDBfcnRLR2VoT2VRdWJ4amVXOExQYzBMZ09HSEgxNmdqU2NIOGtWTkd5TFhWR0JqQ3fSAe8BQVVfeXFMTWxfSFc1Q2stVjhFLTdVTFZWVVhJb0JyVkZ3UHVWN1RQOWJ1M0h0Vy1CeUgzQlVFN28yMWlINHRkRHhKTVo4X0J0bF9aVGx0NTBzMG9YaDNKV0tGME5aNVNjbTY5RU9TTnU5aDNNSEh5UGRDUXAwWkl0SGk2b1FzR0M3MlJGQkl6S1RwS19Pd2dfWVEzVzNxaHRfSkh5QV9SV1MzWkNrdEZrQTAzMkk0RC1iMElkb3lTLW1PYk5XTzNCSUZobGJsWjM1Z1BtcHNBOGpIYWRPYjZqNVF5Ym9MN2Q0UzZSSDhqRFBNWVQ1SlU?oc=5)
 

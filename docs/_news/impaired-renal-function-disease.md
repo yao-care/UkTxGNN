@@ -3,9 +3,9 @@ layout: default
 title: "kidney disease (impaired renal function disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about kidney disease (impaired renal function disease). 11 articles, 1 related drugs."
+description: "Health news about kidney disease (impaired renal function disease). 12 articles, 1 related drugs."
 permalink: /news/impaired-renal-function-disease/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-16
 ---
 
 # kidney disease (impaired renal function disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about kidney disease (impaired renal function disease)?">
-<strong>kidney disease (impaired renal function disease)</strong> currently has <strong>11 news articles</strong> and 1 related drugs.
+<strong>kidney disease (impaired renal function disease)</strong> currently has <strong>12 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “kidney disease” and 
 </ul>
 </div>
 
-## Related News (11)
+## Related News (12)
+
+### [Promise Bio Reports Kidney Disease Study With Pfizer](https://news.google.com/rss/articles/CBMiugFBVV95cUxOanVMMWQ3UTl3SVhfSVZ1a0lSeUVpUmxYSTlQcGYtRWZ4ZDZxWEpRRzdPNFlqYUExdzAwZXFMa2ZoVHpyaU0tcF96TFNCVU1NVWlKNFJPQ1BXb1lvb0NrQmRxbW84SWZxRDU4X0ZSVVcyVlVKWDV4UWJkTGNVUWJFWGRYTFFURmRHXzV1WWZZWVRNY3QtX0s4c3dqNHZxaWViNVJQeFJlOG03anlweG1KRndqWk5ic2NOX2c?oc=5)
+
+2026-12-16
+
+Source: [StockTitan](https://news.google.com/rss/articles/CBMiugFBVV95cUxOanVMMWQ3UTl3SVhfSVZ1a0lSeUVpUmxYSTlQcGYtRWZ4ZDZxWEpRRzdPNFlqYUExdzAwZXFMa2ZoVHpyaU0tcF96TFNCVU1NVWlKNFJPQ1BXb1lvb0NrQmRxbW84SWZxRDU4X0ZSVVcyVlVKWDV4UWJkTGNVUWJFWGRYTFFURmRHXzV1WWZZWVRNY3QtX0s4c3dqNHZxaWViNVJQeFJlOG03anlweG1KRndqWk5ic2NOX2c?oc=5)
+
+---
 
 ### [AI kidney disease models show 99-100% accuracy on benchmarks, 72-95% on hospital data](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOd2liakVLYkZTeGxrWXhBTTcyWUFFRkFnZUEwVGdSa0dwaXdpYjVMVmR4c1FaZlcwOWNkbkpXdGxjOVRNRFEteE9ORWpJS1RpckFCTnZ2VHJtWU1uOUVRMnFjLWVnbWkxRDFZSzlsWjNUaTQwRG9VcHVZTS1NbUFLMEtBdVVzOGstcWowQXBMdXBOVnJRQjlXSThtS0VHZG1keEpkdWZYY2VvbXM?oc=5)
 
