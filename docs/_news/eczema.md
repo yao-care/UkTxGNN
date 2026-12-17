@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "dermatitis (eczema) News"
+title: "atopic dermatitis (eczema) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about dermatitis (eczema). 39 articles, 4 related drugs."
+description: "Health news about atopic dermatitis (eczema). 50 articles, 4 related drugs."
 permalink: /news/eczema/
 last_modified_at: 2026-12-17
 ---
 
-# dermatitis (eczema) News
+# atopic dermatitis (eczema) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about dermatitis (eczema)?">
-<strong>dermatitis (eczema)</strong> currently has <strong>39 news articles</strong> and 4 related drugs.
+<p class="key-answer" data-question="What news is there about atopic dermatitis (eczema)?">
+<strong>atopic dermatitis (eczema)</strong> currently has <strong>50 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “dermatitis” and lists the drugs in the UkTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “atopic dermatitis” and lists the drugs in the UkTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -33,13 +33,101 @@ This page brings together the latest health news about “dermatitis” and list
 </ul>
 </div>
 
-## Related News (39)
+## Related News (50)
+
+### [Atopic Dermatitis in 2026: Therapeutic Advances, Unexpected Setbacks, and the Evolving Definition of Disease Control - Dermatology Times](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNUVI2QkFKbDR1MGZSd0NmZGVSM3ZTdFlxMGJzdlhFeWFtQTRndUc5MVdDOGliVy04NWdjcElrMG5hb00xd0NfTmxSQ2dTQjhXMk1maEVXczJ5Zi1iUlZWdUdELURGYU56b2haTFRBWE5NazRGZzg0dXM2M0tqNHBSQTBHQUdzR2xkN1FOOExSOVpaSDFhQk5FTTk1UlpUMlYwZU9IazVzV2k3WWljaXFLNTd2M2JOb1Jsem9oak54YnJDTWNvdkRYa3JuX1pkd0N3LXcwSndXdXFsdTdLRzFZdUhXaXBXdw?oc=5)
+
+2026-12-17
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNUVI2QkFKbDR1MGZSd0NmZGVSM3ZTdFlxMGJzdlhFeWFtQTRndUc5MVdDOGliVy04NWdjcElrMG5hb00xd0NfTmxSQ2dTQjhXMk1maEVXczJ5Zi1iUlZWdUdELURGYU56b2haTFRBWE5NazRGZzg0dXM2M0tqNHBSQTBHQUdzR2xkN1FOOExSOVpaSDFhQk5FTTk1UlpUMlYwZU9IazVzV2k3WWljaXFLNTd2M2JOb1Jsem9oak54YnJDTWNvdkRYa3JuX1pkd0N3LXcwSndXdXFsdTdLRzFZdUhXaXBXdw?oc=5)
+
+---
+
+### [Anzupgo Expands Chronic Hand Eczema Care to Adolescents](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVzdzNmhDLU9reWw4a1JJMDhWNUlPMW9vWXFmQ1I5YWJNZEtJWHBqdDVXTXhiVFBrQmFtcVliTkhCOWVHX2E0dXBRWGE1V0dHdDlza3VnOXJNTjVDQjNhZURNc2xVZ1hDSEhYRUJpbE91X2wzWVY0TlRmUTJhRko3MFhpRE9zOHg4bEFDR3NNMGRONWUteTNINkZBRzhCRk5ZUjU1OWwwQ0pZMFk?oc=5)
+
+2026-12-17
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVzdzNmhDLU9reWw4a1JJMDhWNUlPMW9vWXFmQ1I5YWJNZEtJWHBqdDVXTXhiVFBrQmFtcVliTkhCOWVHX2E0dXBRWGE1V0dHdDlza3VnOXJNTjVDQjNhZURNc2xVZ1hDSEhYRUJpbE91X2wzWVY0TlRmUTJhRko3MFhpRE9zOHg4bEFDR3NNMGRONWUteTNINkZBRzhCRk5ZUjU1OWwwQ0pZMFk?oc=5)
+
+---
+
+### [Deep Week-16 Tralokinumab Response Predicts Treatment-Free Eczema Control - Dermatology Times](https://news.google.com/rss/articles/CBMisAFBVV95cUxOUXgyQ3A1ZEtfb2hvYWFiSjBLdk9MckxxbmVyN3IxOEN4VUlVRFI0eFdZbENrZ3RjOEE0Qkx6VE5hUFRyQWxla1pCZExYQUFnNlhoWU9SOFlpLVNvOC1JSm5TdVlYQmNWWlEtTVJyVWctTG5vNmVVd0xqeGoxbXN1dHZ4eVFvZ3dQbDlqQjhIOElBWEgtYW1UMGFweVZVS1F2WnR2THBaazNOdzBaMFotRA?oc=5)
+
+2026-12-17
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMisAFBVV95cUxOUXgyQ3A1ZEtfb2hvYWFiSjBLdk9MckxxbmVyN3IxOEN4VUlVRFI0eFdZbENrZ3RjOEE0Qkx6VE5hUFRyQWxla1pCZExYQUFnNlhoWU9SOFlpLVNvOC1JSm5TdVlYQmNWWlEtTVJyVWctTG5vNmVVd0xqeGoxbXN1dHZ4eVFvZ3dQbDlqQjhIOElBWEgtYW1UMGFweVZVS1F2WnR2THBaazNOdzBaMFotRA?oc=5)
+
+---
+
+### [Egle Therapeutics Doses First Patient in Phase 1b Study of EGL-003 in Atopic Dermatitis and Announces Approximately €20 Million Financing from Existing Investors - The Manila Times](https://news.google.com/rss/articles/CBMi1AJBVV95cUxOR05sbnppNGtFbXV3eDgyR0RUc2FyZE5IT3M5anNuRk5QaUNoSUFkdHNwNXpVbHJHYTlqcUVGTXA4bVNiRnh6RHZCWl9JZVJoUkdmVTVGNFFtQ2hQYzBRZVUyakJxb3JWTTRXX29JcXh4SVJtVTh3bVNDMHkyeURtNVV5TTJ4c1A1RTlsWjFYclVLWXp0UWVuT1hRRl9XZkE3UzZEckdOWDh1eXlJMGFsbExBRzFfU29fZWJRSks1Y2JKNk5vSmxTRk9WQjdWOFZGRzVVSXJ2dksydWZCSGJWUk12MzB1bkxHTFIyejJPczhQTmI2X3YzSU81WTBhN0hfdHhQWXcyS09RTFNOaGd1b3oyakVocEFEdzluUkUxdXJSak5rQ1pQT3RHN1R4R1lDQl9xX1dubnVOOTVabnU0MFphb3dKTHlINHpHY0EtbEpkcmdq0gHaAkFVX3lxTE1BaEppWVVieWRKdlVEREk4SDFiY0hxb2JvbG9FYVVzc2RNcmEtYkE2MkpoZGlrTTE1ZkxIamhLZWxraGRrUHdTeWM0YnRUbkVHZ0RYUDI0WmhCNU51cWRtaWg3OE9iazBaXzZENVlNRWVIeGc2VldCbGtGSzlWOHhxTk9UVlhlakFONjBSTzdfOTV6RFdrc0s4U3RYbjBGblhqenF2MGN6dlhrNkhzOWlpdVFRU1Z4NGx0OE9lZXItN1JtQnk2bDJHeGIzOGJvN0ota0gtYXU1SjV3UDQtZFJ3M0JqUnEwQ2FwMjF3ODJFaDVpVW9LbjQ4WjZnd1F5WmdaQ0JTNE0zTDdkY01XX3JQX1RvbGcxUGVwTFkyVzBQOGJDQThRWUlZSGY0VEtZUHBaOS12a0NqUjRzcjNWYm5TN2k1QVVId0dDY2E1dGM5cEdSZV9KaFFSbHc?oc=5)
+
+2026-12-17
+
+Source: [The Manila Times](https://news.google.com/rss/articles/CBMi1AJBVV95cUxOR05sbnppNGtFbXV3eDgyR0RUc2FyZE5IT3M5anNuRk5QaUNoSUFkdHNwNXpVbHJHYTlqcUVGTXA4bVNiRnh6RHZCWl9JZVJoUkdmVTVGNFFtQ2hQYzBRZVUyakJxb3JWTTRXX29JcXh4SVJtVTh3bVNDMHkyeURtNVV5TTJ4c1A1RTlsWjFYclVLWXp0UWVuT1hRRl9XZkE3UzZEckdOWDh1eXlJMGFsbExBRzFfU29fZWJRSks1Y2JKNk5vSmxTRk9WQjdWOFZGRzVVSXJ2dksydWZCSGJWUk12MzB1bkxHTFIyejJPczhQTmI2X3YzSU81WTBhN0hfdHhQWXcyS09RTFNOaGd1b3oyakVocEFEdzluUkUxdXJSak5rQ1pQT3RHN1R4R1lDQl9xX1dubnVOOTVabnU0MFphb3dKTHlINHpHY0EtbEpkcmdq0gHaAkFVX3lxTE1BaEppWVVieWRKdlVEREk4SDFiY0hxb2JvbG9FYVVzc2RNcmEtYkE2MkpoZGlrTTE1ZkxIamhLZWxraGRrUHdTeWM0YnRUbkVHZ0RYUDI0WmhCNU51cWRtaWg3OE9iazBaXzZENVlNRWVIeGc2VldCbGtGSzlWOHhxTk9UVlhlakFONjBSTzdfOTV6RFdrc0s4U3RYbjBGblhqenF2MGN6dlhrNkhzOWlpdVFRU1Z4NGx0OE9lZXItN1JtQnk2bDJHeGIzOGJvN0ota0gtYXU1SjV3UDQtZFJ3M0JqUnEwQ2FwMjF3ODJFaDVpVW9LbjQ4WjZnd1F5WmdaQ0JTNE0zTDdkY01XX3JQX1RvbGcxUGVwTFkyVzBQOGJDQThRWUlZSGY0VEtZUHBaOS12a0NqUjRzcjNWYm5TN2k1QVVId0dDY2E1dGM5cEdSZV9KaFFSbHc?oc=5)
+
+---
+
+### [The Overlooked Science of Living With Eczema - Reader's Digest](https://news.google.com/rss/articles/CBMijAFBVV95cUxQZW8zWVJyZnhXUldpcUR3SGtNemt1M3hPcENCaWo1cExwZ2JKUkxZd196LW1iaThRZjhnZk9pLVBBZG9GZFJnTk9xU1Q5OTBXekZTOVB5RUhfUUNxT3pyOVVZTmRvX1E3MXlMb1FrV21JX3hTS01FOTlCRU9oRHQzVFdaazJNSTVybnJKSQ?oc=5)
+
+2026-12-17
+
+Source: [Reader's Digest](https://news.google.com/rss/articles/CBMijAFBVV95cUxQZW8zWVJyZnhXUldpcUR3SGtNemt1M3hPcENCaWo1cExwZ2JKUkxZd196LW1iaThRZjhnZk9pLVBBZG9GZFJnTk9xU1Q5OTBXekZTOVB5RUhfUUNxT3pyOVVZTmRvX1E3MXlMb1FrV21JX3hTS01FOTlCRU9oRHQzVFdaazJNSTVybnJKSQ?oc=5)
+
+---
+
+### [Atopic Dermatitis Pipeline Insight 2026: Emerging Drugs, Key Companies, Clinical Trials, and Latest Developments](https://news.google.com/rss/articles/CBMimgFBVV95cUxPZl9hSlFnZFFIRU90aXhmWWFyUnNNY0dCdFFQRE4tcUU5MFk5RXR1djhSdTNmMHBmQWVBSUYyMUYzakl4WDBnVnFna28wbVRtN19iLS1hbWhzdVR0Qk5mbW9IcUlGUXNQd2V0UGZubWM4bWRUWUQ3TmZ3LVZFcU9fZkFQdVBQdnFBdTdHXzN4YkU5WjFsTHZ6cGd3?oc=5)
+
+2026-12-17
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimgFBVV95cUxPZl9hSlFnZFFIRU90aXhmWWFyUnNNY0dCdFFQRE4tcUU5MFk5RXR1djhSdTNmMHBmQWVBSUYyMUYzakl4WDBnVnFna28wbVRtN19iLS1hbWhzdVR0Qk5mbW9IcUlGUXNQd2V0UGZubWM4bWRUWUQ3TmZ3LVZFcU9fZkFQdVBQdnFBdTdHXzN4YkU5WjFsTHZ6cGd3?oc=5)
+
+---
+
+### [Canine Atopic Dermatitis Market to Reach USD 11.6 Billion](https://news.google.com/rss/articles/CBMimAFBVV95cUxPZ0t1TzU5dl9pUzVlWndhR1loalp4TzJEMUIwOVdIdnJtRjJRZi1uY0U4Y2hfTFhGbFRWNjBoMjRMMHZPYTI2ZHl5TExOZy01THBCc0FpRmROMGRhSWE2RThLUlJMRWdtVnNjZFRGOGI3ZjBGLTFfX2RIc2NOb3FBaklVOUtFaXNXeDA4UngtekFnSVVSbXJsRw?oc=5)
+
+2026-12-17
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxPZ0t1TzU5dl9pUzVlWndhR1loalp4TzJEMUIwOVdIdnJtRjJRZi1uY0U4Y2hfTFhGbFRWNjBoMjRMMHZPYTI2ZHl5TExOZy01THBCc0FpRmROMGRhSWE2RThLUlJMRWdtVnNjZFRGOGI3ZjBGLTFfX2RIc2NOb3FBaklVOUtFaXNXeDA4UngtekFnSVVSbXJsRw?oc=5)
+
+---
 
 ### [Study Maps 3.7 Million Skin Cells To Uncover Why Eczema And Psoriasis Return](https://news.google.com/rss/articles/CBMijAFBVV95cUxOaHJ3VWo1VVg3N0hPNU1HeEx1TW4wbW13SWVtRWlSYTdSbzZPOTFLQl9NTC1YUHdKeFE1V2tyNTJjaVNBV0N6bkM3U2V4aFZTMmN1T2ZrZGF5MXN0TlFGZnd5Ylg4cjkySFBKbENtaV9VM05yUFpVVEE1bFBfZER3QVgwaTAzSkZ1dGdaMQ?oc=5)
 
 2026-12-17
 
 Source: [Onlymyhealth](https://news.google.com/rss/articles/CBMijAFBVV95cUxOaHJ3VWo1VVg3N0hPNU1HeEx1TW4wbW13SWVtRWlSYTdSbzZPOTFLQl9NTC1YUHdKeFE1V2tyNTJjaVNBV0N6bkM3U2V4aFZTMmN1T2ZrZGF5MXN0TlFGZnd5Ylg4cjkySFBKbENtaV9VM05yUFpVVEE1bFBfZER3QVgwaTAzSkZ1dGdaMQ?oc=5)
+
+---
+
+### [Eczema Therapeutics Market Size to Reach US$44.00 Billion](https://news.google.com/rss/articles/CBMimAFBVV95cUxQcEJRX1NiWmlFazlsYkJodmVDRlJFRmtnVWpKTnVnb1Bya3BOUzA4WWo3bmdXak9ocThxeUg4WGNDTUlyOXJ5SEJKWWhpOUxyTS1fNWJwUmtYQnZScXF0VV9uSk5paEJWRkJLRnZLR1NlcHB5MjFvaW90bzBOaDRsNGtYbTZGNkZ6VnVOV0x0Wnc0NWxMNWVtNA?oc=5)
+
+2026-12-17
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxQcEJRX1NiWmlFazlsYkJodmVDRlJFRmtnVWpKTnVnb1Bya3BOUzA4WWo3bmdXak9ocThxeUg4WGNDTUlyOXJ5SEJKWWhpOUxyTS1fNWJwUmtYQnZScXF0VV9uSk5paEJWRkJLRnZLR1NlcHB5MjFvaW90bzBOaDRsNGtYbTZGNkZ6VnVOV0x0Wnc0NWxMNWVtNA?oc=5)
+
+---
+
+### [Tackling facial eczema together – four farmers share their stories - Beef + Lamb New Zealand](https://news.google.com/rss/articles/CBMirgFBVV95cUxOSXBWNnlFTUsyVXVZOVFwWmxYbEhZTmF3eWlveTB1NXpHdmRXMmJRVE03bGFrRTU5UmhheldlbklSRUxlVjNoTVhQOV9WOTVKSnpYVzYyQ056aUlWb3ZRaHdyeWx3dkJORHFTVUNXSGJXVmhyMUxhVWxVUHdNN09hdWtzLTJRYzBFZE8xR3JnZzVEckF5R2duQlZwREdIbm5KclRxbEZkdnF5ZGtoU1E?oc=5)
+
+2026-12-17
+
+Source: [Beef + Lamb New Zealand](https://news.google.com/rss/articles/CBMirgFBVV95cUxOSXBWNnlFTUsyVXVZOVFwWmxYbEhZTmF3eWlveTB1NXpHdmRXMmJRVE03bGFrRTU5UmhheldlbklSRUxlVjNoTVhQOV9WOTVKSnpYVzYyQ056aUlWb3ZRaHdyeWx3dkJORHFTVUNXSGJXVmhyMUxhVWxVUHdNN09hdWtzLTJRYzBFZE8xR3JnZzVEckF5R2duQlZwREdIbm5KclRxbEZkdnF5ZGtoU1E?oc=5)
+
+---
+
+### [Can a Humidifier Help Your Atopic Dermatitis? - Yahoo Health](https://news.google.com/rss/articles/CBMisAFBVV95cUxOc21hUUo5QVk0VWpDY1FKODVrVDMxcnBsT24xQ0c0VXN4OHRSTXFBM0tCUUQxRGE3bkdTYzk0N0Q1LXVZel9abU9UMkp4V3RONUd1UXlnX2FFY0xLOWFQb1UwOWUtSTM2NWR1TkEyUjN2dEsxR3g1Vi1sN05EZmlLY2hIYWQ0QUZZdFNray05V09OSGdmaHZIM2JNeU1Oa0tIRVk0UHBsTnhZLS0tZTlsSw?oc=5)
+
+2026-12-16
+
+Source: [Yahoo Health](https://news.google.com/rss/articles/CBMisAFBVV95cUxOc21hUUo5QVk0VWpDY1FKODVrVDMxcnBsT24xQ0c0VXN4OHRSTXFBM0tCUUQxRGE3bkdTYzk0N0Q1LXVZel9abU9UMkp4V3RONUd1UXlnX2FFY0xLOWFQb1UwOWUtSTM2NWR1TkEyUjN2dEsxR3g1Vi1sN05EZmlLY2hIYWQ0QUZZdFNray05V09OSGdmaHZIM2JNeU1Oa0tIRVk0UHBsTnhZLS0tZTlsSw?oc=5)
+
+---
+
+### [Remission Effect Seen After 16 Weeks of Tralokinumab in Atopic Dermatitis](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPelg5b3hnaVIzaUQwVFJlUG83bXlRbUEwdnU0YzdBNXg5VWFaVHo0QVlMQXNtNzF1MlpQVklraUM1VU1NZGtlOC00NmFQaE42VjcxWUdibHlUMDFyRVpZYk5XZExic3QzSjk0blVBTE9RMXB0S0Y0YzB0TjZ1TEtpeGpWUWpOVUJVTU9GeVV5NTdLNl90TDNIdldYeExFVE0wLXM3d0tIX3RMZnhicThvNFBaVUFhV3VqSjBR?oc=5)
+
+2026-12-16
+
+Source: [HealthDay](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPelg5b3hnaVIzaUQwVFJlUG83bXlRbUEwdnU0YzdBNXg5VWFaVHo0QVlMQXNtNzF1MlpQVklraUM1VU1NZGtlOC00NmFQaE42VjcxWUdibHlUMDFyRVpZYk5XZExic3QzSjk0blVBTE9RMXB0S0Y0YzB0TjZ1TEtpeGpWUWpOVUJVTU9GeVV5NTdLNl90TDNIdldYeExFVE0wLXM3d0tIX3RMZnhicThvNFBaVUFhV3VqSjBR?oc=5)
 
 ---
 

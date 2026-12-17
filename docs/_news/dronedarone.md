@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dronedarone. 9 predicted indications."
 permalink: /news/dronedarone/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Dronedarone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Dronedarone?">
-<strong>Dronedarone</strong> currently has <strong>35 news articles</strong>, with 9 predicted indications.
+<strong>Dronedarone</strong> currently has <strong>36 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Dronedarone with the latest 
 <p><a href="{{ '/drugs/dronedarone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (35)
+## Related News (36)
+
+### [Antithrombotic Therapy in Atrial Fibrillation and Chronic Coronary Disease: A Narrative Review of Contemporary Evidence](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQaVFzVTRRcXQ4b09GQkg2Z0JTSGxqeFZDQkR5SkNlLWtXNk1HN1JwYWcxQXZvTGRnSHY0MVVCNGZieXlfLUtEZzYxdkU3V0lNSXA0MVRvQ05VNlJmOWVvd3liT0pRY3RwbEZpc1VhTFJKV1pOVVZmc000UU1SWk9fWG5BWDhPbzg4VXJRV0gydC1CbF9jNFJyel9ZVVJiQk12VHZIZEhldG55czBaN0hUakRrakVPd3VqU0ZGX09YVGdXZ2pyVTdJWDZhcU1yTC0wazVEaTlYaWNlWW1neF8xRlo4MmlrRUdGcTI0RTVB?oc=5)
+
+2026-12-17 <span class="news-indication-tag">atrial fibrillation</span>
+
+<span class="news-basis">Link: “atrial fibrillation” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQaVFzVTRRcXQ4b09GQkg2Z0JTSGxqeFZDQkR5SkNlLWtXNk1HN1JwYWcxQXZvTGRnSHY0MVVCNGZieXlfLUtEZzYxdkU3V0lNSXA0MVRvQ05VNlJmOWVvd3liT0pRY3RwbEZpc1VhTFJKV1pOVVZmc000UU1SWk9fWG5BWDhPbzg4VXJRV0gydC1CbF9jNFJyel9ZVVJiQk12VHZIZEhldG55czBaN0hUakRrakVPd3VqU0ZGX09YVGdXZ2pyVTdJWDZhcU1yTC0wazVEaTlYaWNlWW1neF8xRlo4MmlrRUdGcTI0RTVB?oc=5)
+
+---
 
 ### [Telemetry linked a centenarian’s fainting to pauses after atrial fibrillation](https://news.google.com/rss/articles/CBMiowFBVV95cUxQcG1GSG1OcGc3azVWT3RVZTFSNEw3SUhMUENuNmY0TXlIWk5pWjI2TWxod3daeXJad09JSXJlUzctNGY1ZWhaNkx5RGNHRXJTN1MxZkxkU05pbU9qUTZOWHcybVJYa3NneHE1ZW5BWVRTa0JUM1dubW1hNzFMblNJRzZ1YmhjSDNXWWk0WEtucjU1dl96Q2pmSWpUWEZWTG0xUWxz?oc=5)
 

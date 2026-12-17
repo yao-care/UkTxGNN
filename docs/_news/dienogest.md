@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Dienogest?">
-<strong>Dienogest</strong> currently has <strong>12 news articles</strong>, with 10 predicted indications.
+<strong>Dienogest</strong> currently has <strong>14 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Dienogest with the latest he
 <p><a href="{{ '/drugs/dienogest/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (12)
+## Related News (14)
 
 ### [Early Menopause May Leave Its Mark on the Brain, Review Finds](https://news.google.com/rss/articles/CBMidEFVX3lxTE9RTUlaeGdoaFVyWW5feVQybU94VFhVQTV3Y3cyb0ZUZkFMVjNGSlBzMm9RS0ItMUU2MHZIX2RMdEdMaXlSeVdaMmF0OENnTFRwZS1sekFUWlZjbGRHamRBMlZYZ3ROT3dNRnhVMFNsTi0zaWlm?oc=5)
 
@@ -71,6 +71,26 @@ Source: [Medical Xpress](https://news.google.com/rss/articles/CBMihgFBVV95cUxPZn
 <span class="news-basis">Link: “BPES” → predicted indication “blepharophimosis-epicanthus inversus-ptosis” (L5)</span>
 
 Source: [The Times of India](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNUHRwZDZqWmFOdm92WWE3dGZCRlZiTHVWd19mUHdoaU1yWF9uWFJEMGdUU2xDT0cyZnhCY3h1UWhfc3JwVm0tU1JIZjdLaE5waU9MZjROZ0NRQ0FWaTBMS2hGYWppTUpCSnVqTXZnOU5jV3R3V3pOUE1ubWZYREw0VUhBcm1QQjQtbHdPRTZLeXRfdXdfUEZWUU14Y1JHUGgtallwUjhDWmJBVUZjSkV4UjZRX1hpUnJUMjdLLXFmYUJMZUd1a2V6bzg3bGI3QnIzRmZ1Rkx6aFRLVGVfNmtqdFdUQ29naUVy0gHuAUFVX3lxTFBUTjR4N251THNadTNLWWZLTGhIOTlLemNQand1WUJ2S3hWQlFMWUgwcF9JS0lfbzA3dkNBeEtORERFOGtmeWtVYXI4SDZVU0x5QWRHOFpCazFSRlh4Nng5M0Y1Q3MwbHRmNVpELWdYTXhSakRrVjhJRkFaZTE3V3pJQ3ZVYmpvT3R3QTNEaTdydm11cjVhMWpDTEJUc252RS1vRGE2T210bzA5ZDlYLVZCQ01kUHdEOVJfRkJxWnBwZG1LZFhOX0FRRjJMZ1BmbU93UjhCeVdVQlh4ZGd4STJyY2hRWjBLc2FELXFsSXc?oc=5)
+
+---
+
+### [School of Medicine to study early menopause in rural Georgia cancer survivors](https://news.google.com/rss/articles/CBMilwFBVV95cUxOcVJNSmFkY0o1cDJfclpob0tTdmhQckdNUHN6MWRGejcxOF8xLUl3T0JsOE41bkZyNjVpclY2Y0dsXzZqRzQ3a1pOa3RacXJ6QmNaYVRuR0hSajRJWFVqOGktUWxNSkswbzYyVjJzYjJpWlY4RENwZjI0cWJ6OTZKaU8zS25NaVlSQ3ZjXzR6UjVZb1Y5Mjhv?oc=5)
+
+2026-12-14 <span class="news-indication-tag">early menopause</span>
+
+<span class="news-basis">Link: “early menopause” → predicted indication “primary ovarian failure” (L5)</span>
+
+Source: [cedarnews.net](https://news.google.com/rss/articles/CBMilwFBVV95cUxOcVJNSmFkY0o1cDJfclpob0tTdmhQckdNUHN6MWRGejcxOF8xLUl3T0JsOE41bkZyNjVpclY2Y0dsXzZqRzQ3a1pOa3RacXJ6QmNaYVRuR0hSajRJWFVqOGktUWxNSkswbzYyVjJzYjJpWlY4RENwZjI0cWJ6OTZKaU8zS25NaVlSQ3ZjXzR6UjVZb1Y5Mjhv?oc=5) · [Mercer University](https://news.google.com/rss/articles/CBMiowFBVV95cUxQSnRBX3NHN0lEQ2MyRzJxa29QaVFEVVNJenVvbXg0TlMzdlB5dEhmN1FiRFpaTE9YeWgzbVdfcjVCOWZTTUpqcUh0TGt2ckd4UklEWmNXckcwb1RnRlhNNFNoS2Q1NTNuV3lYVGJLa2J5bGU2cGNFcWdwNzR6RVhyYWdieDc1TjF4ZXFtQ2d4d0JuWHJwOFJISWlkLTgxSzg0S3BJ?oc=5)
+
+---
+
+### [Erectile Dysfunction and Early Menopause May Signal Cardiovascular Disease Risk](https://news.google.com/rss/articles/CBMiigFBVV95cUxOQVF0ejNfcUxEamh0TUlxMEs3VHpma2ZRVjI0LVVLdFJTR2o3OFpiODNjMVZMMGZKMldvVGJFbGk1d3NOVkktcF9ScDYyTDhxU091d2NvOXAzNmFyNGdDOGRQbkdHcThNTnltb3BMWTFWQmw1aGttZkQ4OHdzNFdYdEo5QmF6MGFwLVE?oc=5)
+
+2026-12-13 <span class="news-indication-tag">early menopause</span>
+
+<span class="news-basis">Link: “early menopause” → predicted indication “primary ovarian failure” (L5)</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxOQVF0ejNfcUxEamh0TUlxMEs3VHpma2ZRVjI0LVVLdFJTR2o3OFpiODNjMVZMMGZKMldvVGJFbGk1d3NOVkktcF9ScDYyTDhxU091d2NvOXAzNmFyNGdDOGRQbkdHcThNTnltb3BMWTFWQmw1aGttZkQ4OHdzNFdYdEo5QmF6MGFwLVE?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clonidine. 10 predicted indications."
 permalink: /news/clonidine/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Clonidine News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Clonidine with the latest he
 </div>
 
 ## Related News (50)
+
+### [Obesity response roadmap in Japan: actionable next steps - Economist Enterprise](https://news.google.com/rss/articles/CBMiowFBVV95cUxOYk04THBMWl83OTJkVGp4VUdxbjlaQXdjZ0FRb2RlaFhTS0YzWUEwdks5UjMycmpIVG82cE9KTVJJaVVMVDlWcDJyX0g1TDNtOEpaYnJfMWR6M1NHNmxqMVIxMm1qb0VuOVpRdnlKbmx5Vm1HbmRVWWRNYklXZTF6aF9fbklyVWlJLVh0OFRoQ293RUVyZkFsMHdYandLVXNxTlNz?oc=5)
+
+2026-12-16 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
+
+Source: [Economist Enterprise](https://news.google.com/rss/articles/CBMiowFBVV95cUxOYk04THBMWl83OTJkVGp4VUdxbjlaQXdjZ0FRb2RlaFhTS0YzWUEwdks5UjMycmpIVG82cE9KTVJJaVVMVDlWcDJyX0g1TDNtOEpaYnJfMWR6M1NHNmxqMVIxMm1qb0VuOVpRdnlKbmx5Vm1HbmRVWWRNYklXZTF6aF9fbklyVWlJLVh0OFRoQ293RUVyZkFsMHdYandLVXNxTlNz?oc=5)
+
+---
 
 ### [Can Jalebi and Rabri Cure Migraine? Doctors Explain The Truth - Asianet Newsable](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPRGU1WDJOVjhPVDF1UDBET2pPeHVIT09IUmhIVGZXblBrXzZPZHVnaW5ycktLT1N1dTFmZEN5RVJZM1pONm0xbHRPeGVNcGMwMDhZb1FnOEVTZHozRldwOEFwZHAxM3JqVXB4Y1ZvYlhPcWQtcl9fN3NvRmhCbnZrRGtXWko3R2p0M3R2WVhHOHlDQ01NalY4OTdBME5lS0VMLXk3Ui1XSXNoYS1yX2ktLXZib3gzVVJiaDBfcnRLR2VoT2VRdWJ4amVXOExQYzBMZ09HSEgxNmdqU2NIOGtWTkd5TFhWR0JqQ3fSAe8BQVVfeXFMTWxfSFc1Q2stVjhFLTdVTFZWVVhJb0JyVkZ3UHVWN1RQOWJ1M0h0Vy1CeUgzQlVFN28yMWlINHRkRHhKTVo4X0J0bF9aVGx0NTBzMG9YaDNKV0tGME5aNVNjbTY5RU9TTnU5aDNNSEh5UGRDUXAwWkl0SGk2b1FzR0M3MlJGQkl6S1RwS19Pd2dfWVEzVzNxaHRfSkh5QV9SV1MzWkNrdEZrQTAzMkk0RC1iMElkb3lTLW1PYk5XTzNCSUZobGJsWjM1Z1BtcHNBOGpIYWRPYjZqNVF5Ym9MN2Q0UzZSSDhqRFBNWVQ1SlU?oc=5)
 
@@ -531,16 +541,6 @@ Source: [grafa.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxQYV9VMlR
 <span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
 
 Source: [MedPage Today](https://news.google.com/rss/articles/CBMiekFVX3lxTE9HMlY0SnRwcXk3TDBuMlc3S0l6cTVFaldfckIybDRPdTU1emdaNVVsOTBKYlloWWFCT05WT002dTJfQ3A1VzhoRkRvaVo1eGNpRTJPVDc4RWZ1QlNaUzNfQjlJRGl6U01Ec1lyRW95RnlsSGI0M2hrMTR3?oc=5)
-
----
-
-### [Calgarian with Tourette syndrome calls for change at city hall after public hearing cut off](https://news.google.com/rss/articles/CBMiigFBVV95cUxOZ2ZteWVTR0kxd1FwMnNHUWNyemtqUVAxMWtMbkV4SThJUV9fRV9VaXR1ZjVuX0dxQklfeDNiTUpEcDdfd3V0OGw5TC1hdzA5RDNRbmhYeDFvUjZ2QVJ4MndaX1dIcTBZNFFBNDMxYndUOVlGMmQtUHlHLUNITWxpSUxBelQzYVFvSVE?oc=5)
-
-2026-12-01 <span class="news-indication-tag">tourette syndrome</span>
-
-<span class="news-basis">Link: “tourette syndrome” → predicted indication “Tourette syndrome” (L5)</span>
-
-Source: [CBC](https://news.google.com/rss/articles/CBMiigFBVV95cUxOZ2ZteWVTR0kxd1FwMnNHUWNyemtqUVAxMWtMbkV4SThJUV9fRV9VaXR1ZjVuX0dxQklfeDNiTUpEcDdfd3V0OGw5TC1hdzA5RDNRbmhYeDFvUjZ2QVJ4MndaX1dIcTBZNFFBNDMxYndUOVlGMmQtUHlHLUNITWxpSUxBelQzYVFvSVE?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Meclizine. 6 predicted indications."
 permalink: /news/meclizine/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Meclizine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Meclizine?">
-<strong>Meclizine</strong> currently has <strong>22 news articles</strong>, with 6 predicted indications.
+<strong>Meclizine</strong> currently has <strong>23 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Meclizine with the latest he
 <p><a href="{{ '/drugs/meclizine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (22)
+## Related News (23)
+
+### [Hives for No Reason? Watch a Derm Explain Why](https://news.google.com/rss/articles/CBMifkFVX3lxTFBFU0tMWGQ3ZnJKZ1FEeVcyYWl2NWJFU0VueXhXYTZ1ckFITzhaY2dUUS1JQWdXaU9qSE8yTXVXMm5jWnVZbFMwNmNjS25YczF3Yjk3NWZoeTRQRld1NkJsQnRhaDRVVVhydEVTN0JiV19WX2dZRzFBdVNHQkxpdw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">hives</span>
+
+<span class="news-basis">Link: “hives” → predicted indication “allergic urticaria” (L5)</span>
+
+Source: [NewBeauty](https://news.google.com/rss/articles/CBMifkFVX3lxTFBFU0tMWGQ3ZnJKZ1FEeVcyYWl2NWJFU0VueXhXYTZ1ckFITzhaY2dUUS1JQWdXaU9qSE8yTXVXMm5jWnVZbFMwNmNjS25YczF3Yjk3NWZoeTRQRld1NkJsQnRhaDRVVVhydEVTN0JiV19WX2dZRzFBdVNHQkxpdw?oc=5)
+
+---
 
 ### [When a sore throat calls for a strep test](https://news.google.com/rss/articles/CBMiigFBVV95cUxNSU1tZVA4Njh2eGhOZGozQTlCa1JGaXhSNjZlYzZkdnFWUDI3c2JtUnZVblJpYkxDTlJsUWhFaE9TOWpLblQzM0pOdXlKTnk1YTB4Y0NsN2xxYVZlV3Q5WlhzeTdDdGVRUGFsYkhPYXpmWFJhcE9NX0lLb1JPbXFibXpKUlVUamxEc0E?oc=5)
 

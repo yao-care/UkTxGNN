@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Pioglitazone?">
-<strong>Pioglitazone</strong> currently has <strong>37 news articles</strong>, with 9 predicted indications.
+<strong>Pioglitazone</strong> currently has <strong>44 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Pioglitazone with the latest
 <p><a href="{{ '/drugs/pioglitazone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (37)
+## Related News (44)
 
 ### [He Died Less Than Four Months After June — Johnny Cash Cause of Death: The Diabetes Complications Confirmed in Nashville](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPY0FzTnRmNEFDVnNmcVNOMmdMWF9iQWlHZklYanoyUDNLSGpNbWZqMFBkM0kwa2I5SG5KR2JDbnZldDlremxldGFZSjc5aXlyeXFsME16N3RZdi1nUjNWVEJrcXk0b0JwYUpHSy1lbEExUXVUZFRWampmTW1QcERGcDgxYVVTZzgwTG5sc1ZzLWFjOVJ5T01vVjVxczIwcWhlUlZZRV9OMWpwdDM4OW1hYnhCSlgwbzFMWkVZZXd0LVA0c1hkdklqRm5nVXBOWnpTZjBzYkNRNnphQ3M?oc=5)
 
@@ -50,6 +50,76 @@ This page combines the AI-predicted indications for Pioglitazone with the latest
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [www.mcgoo.com.au](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPY0FzTnRmNEFDVnNmcVNOMmdMWF9iQWlHZklYanoyUDNLSGpNbWZqMFBkM0kwa2I5SG5KR2JDbnZldDlremxldGFZSjc5aXlyeXFsME16N3RZdi1nUjNWVEJrcXk0b0JwYUpHSy1lbEExUXVUZFRWampmTW1QcERGcDgxYVVTZzgwTG5sc1ZzLWFjOVJ5T01vVjVxczIwcWhlUlZZRV9OMWpwdDM4OW1hYnhCSlgwbzFMWkVZZXd0LVA0c1hkdklqRm5nVXBOWnpTZjBzYkNRNnphQ3M?oc=5)
+
+---
+
+### [Should Patients with Diabetes and Coronary Artery Disease Take Dual Antiplatelet Therapy? - NEJM Clinician](https://news.google.com/rss/articles/CBMigAFBVV95cUxQeUZRekdMSHZiTnZnRVAwZExSN2RGNWl4WXBlSkpxRGR5c3hzWDNaMGNVNUZONzhHdDhmMW9ZSmU1UzhzQ0JPUkhjd0lxN3pHLVdfa0xYdjh4OGRKNVNsbzNQX3BMVXA5UWJPYmU5dzAwNnBHdG9rTjdXU2tqNVA3bA?oc=5)
+
+2026-12-16 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [NEJM Clinician](https://news.google.com/rss/articles/CBMigAFBVV95cUxQeUZRekdMSHZiTnZnRVAwZExSN2RGNWl4WXBlSkpxRGR5c3hzWDNaMGNVNUZONzhHdDhmMW9ZSmU1UzhzQ0JPUkhjd0lxN3pHLVdfa0xYdjh4OGRKNVNsbzNQX3BMVXA5UWJPYmU5dzAwNnBHdG9rTjdXU2tqNVA3bA?oc=5)
+
+---
+
+### [Nearly Half of Baghdad’s Type 2 Diabetes Cohort Met Kidney Disease Criteria](https://news.google.com/rss/articles/CBMioAFBVV95cUxQWEtIWTdMVjZ0V1RGWkt1X1NOQTlrQ3ZqdFhkX1VNNXZteTJQYUZGX3ROY01mTDBfZUpQNkhpcVZ0aEQ5Zk5KbFZGdW5GbVUzUE9tZWhkOHZJQ3ExRGx1QmFBQ0I5dEpkRDdQWUx1RnN6VnZVMEszUXk3NWYya19fazRkV05CT2p0UHVwSjRxdlhkUkJoMWVMeE10YkdoNW9a?oc=5)
+
+2026-12-16 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">kidney disease</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxQWEtIWTdMVjZ0V1RGWkt1X1NOQTlrQ3ZqdFhkX1VNNXZteTJQYUZGX3ROY01mTDBfZUpQNkhpcVZ0aEQ5Zk5KbFZGdW5GbVUzUE9tZWhkOHZJQ3ExRGx1QmFBQ0I5dEpkRDdQWUx1RnN6VnZVMEszUXk3NWYya19fazRkV05CT2p0UHVwSjRxdlhkUkJoMWVMeE10YkdoNW9a?oc=5)
+
+---
+
+### [New global policy roadmap calls for earlier detection of kidney and liver disease - The Diabetes Times](https://news.google.com/rss/articles/CBMirwFBVV95cUxNVEFhdjRZMUJtbHlqMjFQSWpTVkYxVGIwTUVUVXJpTzlyQklfSFRoZ2NhM0NaNE9wQThaVmRmVlYzR2lIaDFmTU9lMnNTanI0c0wtM1gtbjdvVlBJSDhZVGE0V3NNQUR2eHJSYXZHcUtNNzJIYVl0SnkwSHZ4SnNsU3VSbG9hc3ZreDBMdjZ2N05ERmhWb083cmhmSzFvd0JKRjJXemhsRE9TVDV3ZWVj?oc=5)
+
+2026-12-15 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [The Diabetes Times](https://news.google.com/rss/articles/CBMirwFBVV95cUxNVEFhdjRZMUJtbHlqMjFQSWpTVkYxVGIwTUVUVXJpTzlyQklfSFRoZ2NhM0NaNE9wQThaVmRmVlYzR2lIaDFmTU9lMnNTanI0c0wtM1gtbjdvVlBJSDhZVGE0V3NNQUR2eHJSYXZHcUtNNzJIYVl0SnkwSHZ4SnNsU3VSbG9hc3ZreDBMdjZ2N05ERmhWb083cmhmSzFvd0JKRjJXemhsRE9TVDV3ZWVj?oc=5)
+
+---
+
+### [Joint Mobility Limits Affected 18% of Pune Children With Type 1 Diabetes](https://news.google.com/rss/articles/CBMinAFBVV95cUxQQW96ZndOd1I4M09XQnNnOU1TbGpyRG9jeUwwMTVZaURJeVlFTThIVDBKRDFVUkdrNGtoS3R2RHQyVms1TkhFWFcyUU9EY1JiMHgza1FTazhzejRxNXJ0dGNJYnJ2bjNpSnJuaEFYZlRUelAzVzM0SlJnRzJYaXV4a3FxVDc0V2J0QUpoQi1QeEZmNzF4TTUxSV9UcnM?oc=5)
+
+2026-12-14 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxQQW96ZndOd1I4M09XQnNnOU1TbGpyRG9jeUwwMTVZaURJeVlFTThIVDBKRDFVUkdrNGtoS3R2RHQyVms1TkhFWFcyUU9EY1JiMHgza1FTazhzejRxNXJ0dGNJYnJ2bjNpSnJuaEFYZlRUelAzVzM0SlJnRzJYaXV4a3FxVDc0V2J0QUpoQi1QeEZmNzF4TTUxSV9UcnM?oc=5)
+
+---
+
+### [Review Informs Integrated Cardiorenal Risk Tool for Type 2 Diabetes](https://news.google.com/rss/articles/CBMilwFBVV95cUxQVEhhS0h3X2xFY2ZGTkUwd2tqNm03S2x0NE1UeEhrTDhLZHByajlmbXIzQjhJTmMtRWZEOEVsR0hDaHBfYTJia0VlVEtDcXIyWFFtMzVrUXA5Y3hUdERYbjRJZWlnQVZEUHJjREluZ3E4MG4tV1lKMzZjb1k1OXBmN1NOamhXTVNJQ2poaE1EQnItc29YZERv?oc=5)
+
+2026-12-14 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxQVEhhS0h3X2xFY2ZGTkUwd2tqNm03S2x0NE1UeEhrTDhLZHByajlmbXIzQjhJTmMtRWZEOEVsR0hDaHBfYTJia0VlVEtDcXIyWFFtMzVrUXA5Y3hUdERYbjRJZWlnQVZEUHJjREluZ3E4MG4tV1lKMzZjb1k1OXBmN1NOamhXTVNJQ2poaE1EQnItc29YZERv?oc=5)
+
+---
+
+### [Chennai walkathon spotlights diabetes-related eye disease](https://news.google.com/rss/articles/CBMilgFBVV95cUxNYVdqU3B6VzJiaGVldjNZTWFsZ1RxLVVDZEJhSzZVMEZZdjc2V0xqcklvYVF1RnJYcXJxdUR4MU9yWmNiX2dHUkQzVU81TnN0X0QyZE54c2N4U1RSR0R5VTlhZ1RmWFZ1T3lYSDhKS2RXd1VjQ0RqakJYbk1Td011bEI0YWQxbmV1WHFWWkd2OHQybXoyTHc?oc=5)
+
+2026-12-14 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">eye disease</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [NYOOOZ](https://news.google.com/rss/articles/CBMilgFBVV95cUxNYVdqU3B6VzJiaGVldjNZTWFsZ1RxLVVDZEJhSzZVMEZZdjc2V0xqcklvYVF1RnJYcXJxdUR4MU9yWmNiX2dHUkQzVU81TnN0X0QyZE54c2N4U1RSR0R5VTlhZ1RmWFZ1T3lYSDhKS2RXd1VjQ0RqakJYbk1Td011bEI0YWQxbmV1WHFWWkd2OHQybXoyTHc?oc=5)
+
+---
+
+### [Mental Disorders Linked to Higher Mortality and Hospitalization Risk in People With Diabetes: Study - Medical Dialogues](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPbThtSFZUX0hfMl9hTER5Tmx3R29Kb1o4UFFpclZaVEhCSTZwWlJZTTJzZ2M5Xy1sMnN0QjBmWXFzaHdBUTZWc1RrOENiUDVlTEtCemt3QTdWVVZGM1BTUG5QVHR1NGJBc1B1cTlYVEoyc0xSUFBKVUxWM2wyZnl3Ul9xb2FhbmlhUVk5cGtaYlFxaXMwdmxzbTdmUGRGV2M5Q1k1UVBVTlR1NkhTMzVHWWhUeThPakFtRXAwT1p4YTlSb2ZHeHpxcS1qR1VCSUtMeFk2dkhqbFMxb3IwZGJjOURHZjZxNWp2RjJ5cmYzNDJaeG_SAfgBQVVfeXFMTVF4MXRHcDRRdDIzakRzV1VaUlRtTjdkSVAxQk4ydDNDRmpZOGlKcjc5eTI4bjNFSnJTcWdTLUM0SFlUT0NNWjVrSldnbkpncDRtQ0xhY0tNck1HdjEyQnRGOW5NNHZKQ2dvVW5kX3VZcmFoZ3owWlg0d0hHTzhORkVyU0JxSjZoUkpWOHI5NzRvVFNOYXdYSFNFclFIbEZMUHY5dDRqMHNWN3R4OERxVXN4TUk0ME9WVHJqS0szWVc1MjNqdG1yRFNodHdKUU9qcV94c3A0TXkya0JJUVBxSzlYTTRnMHJEX3VLVVdUSG8xT2JaNnJjS3E?oc=5)
+
+2026-12-14 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPbThtSFZUX0hfMl9hTER5Tmx3R29Kb1o4UFFpclZaVEhCSTZwWlJZTTJzZ2M5Xy1sMnN0QjBmWXFzaHdBUTZWc1RrOENiUDVlTEtCemt3QTdWVVZGM1BTUG5QVHR1NGJBc1B1cTlYVEoyc0xSUFBKVUxWM2wyZnl3Ul9xb2FhbmlhUVk5cGtaYlFxaXMwdmxzbTdmUGRGV2M5Q1k1UVBVTlR1NkhTMzVHWWhUeThPakFtRXAwT1p4YTlSb2ZHeHpxcS1qR1VCSUtMeFk2dkhqbFMxb3IwZGJjOURHZjZxNWp2RjJ5cmYzNDJaeG_SAfgBQVVfeXFMTVF4MXRHcDRRdDIzakRzV1VaUlRtTjdkSVAxQk4ydDNDRmpZOGlKcjc5eTI4bjNFSnJTcWdTLUM0SFlUT0NNWjVrSldnbkpncDRtQ0xhY0tNck1HdjEyQnRGOW5NNHZKQ2dvVW5kX3VZcmFoZ3owWlg0d0hHTzhORkVyU0JxSjZoUkpWOHI5NzRvVFNOYXdYSFNFclFIbEZMUHY5dDRqMHNWN3R4OERxVXN4TUk0ME9WVHJqS0szWVc1MjNqdG1yRFNodHdKUU9qcV94c3A0TXkya0JJUVBxSzlYTTRnMHJEX3VLVVdUSG8xT2JaNnJjS3E?oc=5)
 
 ---
 

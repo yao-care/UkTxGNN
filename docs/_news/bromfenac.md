@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Bromfenac?">
-<strong>Bromfenac</strong> currently has <strong>14 news articles</strong>, with 10 predicted indications.
+<strong>Bromfenac</strong> currently has <strong>16 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Bromfenac with the latest he
 <p><a href="{{ '/drugs/bromfenac/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (14)
+## Related News (16)
 
 ### [Celltrion Launches Eye Disease Biosimilar in Brazil, Expanding Its Latin American Presence - Korea IT Times](https://news.google.com/rss/articles/CBMicEFVX3lxTE5kRnZQeEVXNld5Sk9yUkd3Q2hOZjFMNkwyLUZNNGpLNjZqZXFwT0dfbUxzb2dkb0o5dmZnZWFMXzVueWg4UWx4U2J3cG40RXdqRlIwUU5DUVFPRDZXWHczZGlQVG9QdDEtSHdSTFpENTA?oc=5)
 
@@ -81,6 +81,26 @@ Source: [Minute Mirror](https://news.google.com/rss/articles/CBMiekFVX3lxTE9aeUN
 <span class="news-basis">Link: “eye disease” → predicted indication “eye disease” (L1)</span>
 
 Source: [TradingView](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQX1lQbUdRSVFfS3hLdF9MM19jMTR4Y2Z2VjVvVGJVbE5YV0thSEV3QWRfSlRRaF9ONjZOTjZSWU52Z2xXVHNaeDhtNVhMN1JKTnZiaW5lcVphRnhBbjNpazBIczNaT0UwY1g5MjhpQW52TTBOaURnUzB2amkweVFlQkpTRjQzUm9wcmh2T19KVWRFaE9Zby02TDVQYlM0TXV3Nk8zNjlMVVYxNnpoWldlUTdzcDVoZVZj?oc=5)
+
+---
+
+### [Chennai walkathon spotlights diabetes-related eye disease](https://news.google.com/rss/articles/CBMilgFBVV95cUxNYVdqU3B6VzJiaGVldjNZTWFsZ1RxLVVDZEJhSzZVMEZZdjc2V0xqcklvYVF1RnJYcXJxdUR4MU9yWmNiX2dHUkQzVU81TnN0X0QyZE54c2N4U1RSR0R5VTlhZ1RmWFZ1T3lYSDhKS2RXd1VjQ0RqakJYbk1Td011bEI0YWQxbmV1WHFWWkd2OHQybXoyTHc?oc=5)
+
+2026-12-14 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">eye disease</span>
+
+<span class="news-basis">Link: “eye disease” → predicted indication “eye disease” (L1)</span>
+
+Source: [NYOOOZ](https://news.google.com/rss/articles/CBMilgFBVV95cUxNYVdqU3B6VzJiaGVldjNZTWFsZ1RxLVVDZEJhSzZVMEZZdjc2V0xqcklvYVF1RnJYcXJxdUR4MU9yWmNiX2dHUkQzVU81TnN0X0QyZE54c2N4U1RSR0R5VTlhZ1RmWFZ1T3lYSDhKS2RXd1VjQ0RqakJYbk1Td011bEI0YWQxbmV1WHFWWkd2OHQybXoyTHc?oc=5)
+
+---
+
+### [Does Smoking Make Diabetic Eye Disease Worse? - Health and Me](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMHNCWW14aW0wR0pxY3lDNlY5SmxZTXE3Z0Z0UDVvd2V1aXdxeWRDaU5jdmdwc2NUdXhfZ0ZjUG9EZHdLc05MYmJQd3VIN1NtQURVUEoyZGlsSTBaME5RY3p6cm5nbnd6Vi1HdERzRVRvQnlvYnNWTFpTOWNWOTY0d0lMa2JSNHBDMGQ0YW5yYW9pZ2JsZ3ZrYWlLUmJBOUxTdlJSZy05TkxtZw?oc=5)
+
+2026-12-13 <span class="news-indication-tag">eye disease</span> <span class="news-indication-tag">diabetic eye disease</span>
+
+<span class="news-basis">Link: “eye disease” → predicted indication “eye disease” (L1)</span>
+
+Source: [Health and Me](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMHNCWW14aW0wR0pxY3lDNlY5SmxZTXE3Z0Z0UDVvd2V1aXdxeWRDaU5jdmdwc2NUdXhfZ0ZjUG9EZHdLc05MYmJQd3VIN1NtQURVUEoyZGlsSTBaME5RY3p6cm5nbnd6Vi1HdERzRVRvQnlvYnNWTFpTOWNWOTY0d0lMa2JSNHBDMGQ0YW5yYW9pZ2JsZ3ZrYWlLUmJBOUxTdlJSZy05TkxtZw?oc=5)
 
 ---
 

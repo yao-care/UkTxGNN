@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Flumethasone?">
-<strong>Flumethasone</strong> currently has <strong>47 news articles</strong>, with 10 predicted indications.
+<strong>Flumethasone</strong> currently has <strong>50 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,77 @@ This page combines the AI-predicted indications for Flumethasone with the latest
 <p><a href="{{ '/drugs/flumethasone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (47)
+## Related News (50)
+
+### [Atopic Dermatitis in 2026: Therapeutic Advances, Unexpected Setbacks, and the Evolving Definition of Disease Control - Dermatology Times](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNUVI2QkFKbDR1MGZSd0NmZGVSM3ZTdFlxMGJzdlhFeWFtQTRndUc5MVdDOGliVy04NWdjcElrMG5hb00xd0NfTmxSQ2dTQjhXMk1maEVXczJ5Zi1iUlZWdUdELURGYU56b2haTFRBWE5NazRGZzg0dXM2M0tqNHBSQTBHQUdzR2xkN1FOOExSOVpaSDFhQk5FTTk1UlpUMlYwZU9IazVzV2k3WWljaXFLNTd2M2JOb1Jsem9oak54YnJDTWNvdkRYa3JuX1pkd0N3LXcwSndXdXFsdTdLRzFZdUhXaXBXdw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “atopic dermatitis” → original (approved) indication</span>
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNUVI2QkFKbDR1MGZSd0NmZGVSM3ZTdFlxMGJzdlhFeWFtQTRndUc5MVdDOGliVy04NWdjcElrMG5hb00xd0NfTmxSQ2dTQjhXMk1maEVXczJ5Zi1iUlZWdUdELURGYU56b2haTFRBWE5NazRGZzg0dXM2M0tqNHBSQTBHQUdzR2xkN1FOOExSOVpaSDFhQk5FTTk1UlpUMlYwZU9IazVzV2k3WWljaXFLNTd2M2JOb1Jsem9oak54YnJDTWNvdkRYa3JuX1pkd0N3LXcwSndXdXFsdTdLRzFZdUhXaXBXdw?oc=5)
+
+---
+
+### [Anzupgo Expands Chronic Hand Eczema Care to Adolescents](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVzdzNmhDLU9reWw4a1JJMDhWNUlPMW9vWXFmQ1I5YWJNZEtJWHBqdDVXTXhiVFBrQmFtcVliTkhCOWVHX2E0dXBRWGE1V0dHdDlza3VnOXJNTjVDQjNhZURNc2xVZ1hDSEhYRUJpbE91X2wzWVY0TlRmUTJhRko3MFhpRE9zOHg4bEFDR3NNMGRONWUteTNINkZBRzhCRk5ZUjU1OWwwQ0pZMFk?oc=5)
+
+2026-12-17 <span class="news-indication-tag">eczema</span>
+
+<span class="news-basis">Link: “eczema” → original (approved) indication</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVzdzNmhDLU9reWw4a1JJMDhWNUlPMW9vWXFmQ1I5YWJNZEtJWHBqdDVXTXhiVFBrQmFtcVliTkhCOWVHX2E0dXBRWGE1V0dHdDlza3VnOXJNTjVDQjNhZURNc2xVZ1hDSEhYRUJpbE91X2wzWVY0TlRmUTJhRko3MFhpRE9zOHg4bEFDR3NNMGRONWUteTNINkZBRzhCRk5ZUjU1OWwwQ0pZMFk?oc=5)
+
+---
+
+### [Deep Week-16 Tralokinumab Response Predicts Treatment-Free Eczema Control - Dermatology Times](https://news.google.com/rss/articles/CBMisAFBVV95cUxOUXgyQ3A1ZEtfb2hvYWFiSjBLdk9MckxxbmVyN3IxOEN4VUlVRFI0eFdZbENrZ3RjOEE0Qkx6VE5hUFRyQWxla1pCZExYQUFnNlhoWU9SOFlpLVNvOC1JSm5TdVlYQmNWWlEtTVJyVWctTG5vNmVVd0xqeGoxbXN1dHZ4eVFvZ3dQbDlqQjhIOElBWEgtYW1UMGFweVZVS1F2WnR2THBaazNOdzBaMFotRA?oc=5)
+
+2026-12-17 <span class="news-indication-tag">eczema</span>
+
+<span class="news-basis">Link: “eczema” → original (approved) indication</span>
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMisAFBVV95cUxOUXgyQ3A1ZEtfb2hvYWFiSjBLdk9MckxxbmVyN3IxOEN4VUlVRFI0eFdZbENrZ3RjOEE0Qkx6VE5hUFRyQWxla1pCZExYQUFnNlhoWU9SOFlpLVNvOC1JSm5TdVlYQmNWWlEtTVJyVWctTG5vNmVVd0xqeGoxbXN1dHZ4eVFvZ3dQbDlqQjhIOElBWEgtYW1UMGFweVZVS1F2WnR2THBaazNOdzBaMFotRA?oc=5)
+
+---
+
+### [Egle Therapeutics Doses First Patient in Phase 1b Study of EGL-003 in Atopic Dermatitis and Announces Approximately €20 Million Financing from Existing Investors - The Manila Times](https://news.google.com/rss/articles/CBMi1AJBVV95cUxOR05sbnppNGtFbXV3eDgyR0RUc2FyZE5IT3M5anNuRk5QaUNoSUFkdHNwNXpVbHJHYTlqcUVGTXA4bVNiRnh6RHZCWl9JZVJoUkdmVTVGNFFtQ2hQYzBRZVUyakJxb3JWTTRXX29JcXh4SVJtVTh3bVNDMHkyeURtNVV5TTJ4c1A1RTlsWjFYclVLWXp0UWVuT1hRRl9XZkE3UzZEckdOWDh1eXlJMGFsbExBRzFfU29fZWJRSks1Y2JKNk5vSmxTRk9WQjdWOFZGRzVVSXJ2dksydWZCSGJWUk12MzB1bkxHTFIyejJPczhQTmI2X3YzSU81WTBhN0hfdHhQWXcyS09RTFNOaGd1b3oyakVocEFEdzluUkUxdXJSak5rQ1pQT3RHN1R4R1lDQl9xX1dubnVOOTVabnU0MFphb3dKTHlINHpHY0EtbEpkcmdq0gHaAkFVX3lxTE1BaEppWVVieWRKdlVEREk4SDFiY0hxb2JvbG9FYVVzc2RNcmEtYkE2MkpoZGlrTTE1ZkxIamhLZWxraGRrUHdTeWM0YnRUbkVHZ0RYUDI0WmhCNU51cWRtaWg3OE9iazBaXzZENVlNRWVIeGc2VldCbGtGSzlWOHhxTk9UVlhlakFONjBSTzdfOTV6RFdrc0s4U3RYbjBGblhqenF2MGN6dlhrNkhzOWlpdVFRU1Z4NGx0OE9lZXItN1JtQnk2bDJHeGIzOGJvN0ota0gtYXU1SjV3UDQtZFJ3M0JqUnEwQ2FwMjF3ODJFaDVpVW9LbjQ4WjZnd1F5WmdaQ0JTNE0zTDdkY01XX3JQX1RvbGcxUGVwTFkyVzBQOGJDQThRWUlZSGY0VEtZUHBaOS12a0NqUjRzcjNWYm5TN2k1QVVId0dDY2E1dGM5cEdSZV9KaFFSbHc?oc=5)
+
+2026-12-17 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “atopic dermatitis” → original (approved) indication</span>
+
+Source: [The Manila Times](https://news.google.com/rss/articles/CBMi1AJBVV95cUxOR05sbnppNGtFbXV3eDgyR0RUc2FyZE5IT3M5anNuRk5QaUNoSUFkdHNwNXpVbHJHYTlqcUVGTXA4bVNiRnh6RHZCWl9JZVJoUkdmVTVGNFFtQ2hQYzBRZVUyakJxb3JWTTRXX29JcXh4SVJtVTh3bVNDMHkyeURtNVV5TTJ4c1A1RTlsWjFYclVLWXp0UWVuT1hRRl9XZkE3UzZEckdOWDh1eXlJMGFsbExBRzFfU29fZWJRSks1Y2JKNk5vSmxTRk9WQjdWOFZGRzVVSXJ2dksydWZCSGJWUk12MzB1bkxHTFIyejJPczhQTmI2X3YzSU81WTBhN0hfdHhQWXcyS09RTFNOaGd1b3oyakVocEFEdzluUkUxdXJSak5rQ1pQT3RHN1R4R1lDQl9xX1dubnVOOTVabnU0MFphb3dKTHlINHpHY0EtbEpkcmdq0gHaAkFVX3lxTE1BaEppWVVieWRKdlVEREk4SDFiY0hxb2JvbG9FYVVzc2RNcmEtYkE2MkpoZGlrTTE1ZkxIamhLZWxraGRrUHdTeWM0YnRUbkVHZ0RYUDI0WmhCNU51cWRtaWg3OE9iazBaXzZENVlNRWVIeGc2VldCbGtGSzlWOHhxTk9UVlhlakFONjBSTzdfOTV6RFdrc0s4U3RYbjBGblhqenF2MGN6dlhrNkhzOWlpdVFRU1Z4NGx0OE9lZXItN1JtQnk2bDJHeGIzOGJvN0ota0gtYXU1SjV3UDQtZFJ3M0JqUnEwQ2FwMjF3ODJFaDVpVW9LbjQ4WjZnd1F5WmdaQ0JTNE0zTDdkY01XX3JQX1RvbGcxUGVwTFkyVzBQOGJDQThRWUlZSGY0VEtZUHBaOS12a0NqUjRzcjNWYm5TN2k1QVVId0dDY2E1dGM5cEdSZV9KaFFSbHc?oc=5)
+
+---
+
+### [The Overlooked Science of Living With Eczema - Reader's Digest](https://news.google.com/rss/articles/CBMijAFBVV95cUxQZW8zWVJyZnhXUldpcUR3SGtNemt1M3hPcENCaWo1cExwZ2JKUkxZd196LW1iaThRZjhnZk9pLVBBZG9GZFJnTk9xU1Q5OTBXekZTOVB5RUhfUUNxT3pyOVVZTmRvX1E3MXlMb1FrV21JX3hTS01FOTlCRU9oRHQzVFdaazJNSTVybnJKSQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">eczema</span>
+
+<span class="news-basis">Link: “eczema” → original (approved) indication</span>
+
+Source: [Reader's Digest](https://news.google.com/rss/articles/CBMijAFBVV95cUxQZW8zWVJyZnhXUldpcUR3SGtNemt1M3hPcENCaWo1cExwZ2JKUkxZd196LW1iaThRZjhnZk9pLVBBZG9GZFJnTk9xU1Q5OTBXekZTOVB5RUhfUUNxT3pyOVVZTmRvX1E3MXlMb1FrV21JX3hTS01FOTlCRU9oRHQzVFdaazJNSTVybnJKSQ?oc=5)
+
+---
+
+### [Atopic Dermatitis Pipeline Insight 2026: Emerging Drugs, Key Companies, Clinical Trials, and Latest Developments](https://news.google.com/rss/articles/CBMimgFBVV95cUxPZl9hSlFnZFFIRU90aXhmWWFyUnNNY0dCdFFQRE4tcUU5MFk5RXR1djhSdTNmMHBmQWVBSUYyMUYzakl4WDBnVnFna28wbVRtN19iLS1hbWhzdVR0Qk5mbW9IcUlGUXNQd2V0UGZubWM4bWRUWUQ3TmZ3LVZFcU9fZkFQdVBQdnFBdTdHXzN4YkU5WjFsTHZ6cGd3?oc=5)
+
+2026-12-17 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “atopic dermatitis” → original (approved) indication</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimgFBVV95cUxPZl9hSlFnZFFIRU90aXhmWWFyUnNNY0dCdFFQRE4tcUU5MFk5RXR1djhSdTNmMHBmQWVBSUYyMUYzakl4WDBnVnFna28wbVRtN19iLS1hbWhzdVR0Qk5mbW9IcUlGUXNQd2V0UGZubWM4bWRUWUQ3TmZ3LVZFcU9fZkFQdVBQdnFBdTdHXzN4YkU5WjFsTHZ6cGd3?oc=5)
+
+---
+
+### [Canine Atopic Dermatitis Market to Reach USD 11.6 Billion](https://news.google.com/rss/articles/CBMimAFBVV95cUxPZ0t1TzU5dl9pUzVlWndhR1loalp4TzJEMUIwOVdIdnJtRjJRZi1uY0U4Y2hfTFhGbFRWNjBoMjRMMHZPYTI2ZHl5TExOZy01THBCc0FpRmROMGRhSWE2RThLUlJMRWdtVnNjZFRGOGI3ZjBGLTFfX2RIc2NOb3FBaklVOUtFaXNXeDA4UngtekFnSVVSbXJsRw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “atopic dermatitis” → original (approved) indication</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxPZ0t1TzU5dl9pUzVlWndhR1loalp4TzJEMUIwOVdIdnJtRjJRZi1uY0U4Y2hfTFhGbFRWNjBoMjRMMHZPYTI2ZHl5TExOZy01THBCc0FpRmROMGRhSWE2RThLUlJMRWdtVnNjZFRGOGI3ZjBGLTFfX2RIc2NOb3FBaklVOUtFaXNXeDA4UngtekFnSVVSbXJsRw?oc=5)
+
+---
 
 ### [Study Maps 3.7 Million Skin Cells To Uncover Why Eczema And Psoriasis Return](https://news.google.com/rss/articles/CBMijAFBVV95cUxOaHJ3VWo1VVg3N0hPNU1HeEx1TW4wbW13SWVtRWlSYTdSbzZPOTFLQl9NTC1YUHdKeFE1V2tyNTJjaVNBV0N6bkM3U2V4aFZTMmN1T2ZrZGF5MXN0TlFGZnd5Ylg4cjkySFBKbENtaV9VM05yUFpVVEE1bFBfZER3QVgwaTAzSkZ1dGdaMQ?oc=5)
 
@@ -51,6 +121,46 @@ This page combines the AI-predicted indications for Flumethasone with the latest
 <span class="news-basis">Link: “eczema” → original (approved) indication</span>
 
 Source: [Onlymyhealth](https://news.google.com/rss/articles/CBMijAFBVV95cUxOaHJ3VWo1VVg3N0hPNU1HeEx1TW4wbW13SWVtRWlSYTdSbzZPOTFLQl9NTC1YUHdKeFE1V2tyNTJjaVNBV0N6bkM3U2V4aFZTMmN1T2ZrZGF5MXN0TlFGZnd5Ylg4cjkySFBKbENtaV9VM05yUFpVVEE1bFBfZER3QVgwaTAzSkZ1dGdaMQ?oc=5)
+
+---
+
+### [Eczema Therapeutics Market Size to Reach US$44.00 Billion](https://news.google.com/rss/articles/CBMimAFBVV95cUxQcEJRX1NiWmlFazlsYkJodmVDRlJFRmtnVWpKTnVnb1Bya3BOUzA4WWo3bmdXak9ocThxeUg4WGNDTUlyOXJ5SEJKWWhpOUxyTS1fNWJwUmtYQnZScXF0VV9uSk5paEJWRkJLRnZLR1NlcHB5MjFvaW90bzBOaDRsNGtYbTZGNkZ6VnVOV0x0Wnc0NWxMNWVtNA?oc=5)
+
+2026-12-17 <span class="news-indication-tag">eczema</span>
+
+<span class="news-basis">Link: “eczema” → original (approved) indication</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxQcEJRX1NiWmlFazlsYkJodmVDRlJFRmtnVWpKTnVnb1Bya3BOUzA4WWo3bmdXak9ocThxeUg4WGNDTUlyOXJ5SEJKWWhpOUxyTS1fNWJwUmtYQnZScXF0VV9uSk5paEJWRkJLRnZLR1NlcHB5MjFvaW90bzBOaDRsNGtYbTZGNkZ6VnVOV0x0Wnc0NWxMNWVtNA?oc=5)
+
+---
+
+### [Tackling facial eczema together – four farmers share their stories - Beef + Lamb New Zealand](https://news.google.com/rss/articles/CBMirgFBVV95cUxOSXBWNnlFTUsyVXVZOVFwWmxYbEhZTmF3eWlveTB1NXpHdmRXMmJRVE03bGFrRTU5UmhheldlbklSRUxlVjNoTVhQOV9WOTVKSnpYVzYyQ056aUlWb3ZRaHdyeWx3dkJORHFTVUNXSGJXVmhyMUxhVWxVUHdNN09hdWtzLTJRYzBFZE8xR3JnZzVEckF5R2duQlZwREdIbm5KclRxbEZkdnF5ZGtoU1E?oc=5)
+
+2026-12-17 <span class="news-indication-tag">eczema</span>
+
+<span class="news-basis">Link: “eczema” → original (approved) indication</span>
+
+Source: [Beef + Lamb New Zealand](https://news.google.com/rss/articles/CBMirgFBVV95cUxOSXBWNnlFTUsyVXVZOVFwWmxYbEhZTmF3eWlveTB1NXpHdmRXMmJRVE03bGFrRTU5UmhheldlbklSRUxlVjNoTVhQOV9WOTVKSnpYVzYyQ056aUlWb3ZRaHdyeWx3dkJORHFTVUNXSGJXVmhyMUxhVWxVUHdNN09hdWtzLTJRYzBFZE8xR3JnZzVEckF5R2duQlZwREdIbm5KclRxbEZkdnF5ZGtoU1E?oc=5)
+
+---
+
+### [Can a Humidifier Help Your Atopic Dermatitis? - Yahoo Health](https://news.google.com/rss/articles/CBMisAFBVV95cUxOc21hUUo5QVk0VWpDY1FKODVrVDMxcnBsT24xQ0c0VXN4OHRSTXFBM0tCUUQxRGE3bkdTYzk0N0Q1LXVZel9abU9UMkp4V3RONUd1UXlnX2FFY0xLOWFQb1UwOWUtSTM2NWR1TkEyUjN2dEsxR3g1Vi1sN05EZmlLY2hIYWQ0QUZZdFNray05V09OSGdmaHZIM2JNeU1Oa0tIRVk0UHBsTnhZLS0tZTlsSw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “atopic dermatitis” → original (approved) indication</span>
+
+Source: [Yahoo Health](https://news.google.com/rss/articles/CBMisAFBVV95cUxOc21hUUo5QVk0VWpDY1FKODVrVDMxcnBsT24xQ0c0VXN4OHRSTXFBM0tCUUQxRGE3bkdTYzk0N0Q1LXVZel9abU9UMkp4V3RONUd1UXlnX2FFY0xLOWFQb1UwOWUtSTM2NWR1TkEyUjN2dEsxR3g1Vi1sN05EZmlLY2hIYWQ0QUZZdFNray05V09OSGdmaHZIM2JNeU1Oa0tIRVk0UHBsTnhZLS0tZTlsSw?oc=5)
+
+---
+
+### [Remission Effect Seen After 16 Weeks of Tralokinumab in Atopic Dermatitis](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPelg5b3hnaVIzaUQwVFJlUG83bXlRbUEwdnU0YzdBNXg5VWFaVHo0QVlMQXNtNzF1MlpQVklraUM1VU1NZGtlOC00NmFQaE42VjcxWUdibHlUMDFyRVpZYk5XZExic3QzSjk0blVBTE9RMXB0S0Y0YzB0TjZ1TEtpeGpWUWpOVUJVTU9GeVV5NTdLNl90TDNIdldYeExFVE0wLXM3d0tIX3RMZnhicThvNFBaVUFhV3VqSjBR?oc=5)
+
+2026-12-16 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “atopic dermatitis” → original (approved) indication</span>
+
+Source: [HealthDay](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPelg5b3hnaVIzaUQwVFJlUG83bXlRbUEwdnU0YzdBNXg5VWFaVHo0QVlMQXNtNzF1MlpQVklraUM1VU1NZGtlOC00NmFQaE42VjcxWUdibHlUMDFyRVpZYk5XZExic3QzSjk0blVBTE9RMXB0S0Y0YzB0TjZ1TEtpeGpWUWpOVUJVTU9GeVV5NTdLNl90TDNIdldYeExFVE0wLXM3d0tIX3RMZnhicThvNFBaVUFhV3VqSjBR?oc=5)
 
 ---
 
@@ -431,86 +541,6 @@ Source: [Goody Feed](https://news.google.com/rss/articles/CBMirwFBVV95cUxNVTZxZj
 <span class="news-basis">Link: “atopic dermatitis” → original (approved) indication</span>
 
 Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMixwFBVV95cUxOenhGNmhhNjRUZG4tOHRENUI1dlZ2NzRCeTRnRTk5VkFKeDI0eVltM3BPdE5WUU9RNHlUVEF2VTJrX0RVMUdMaGVWWWYwaTU5Q1dZM2ZNV3lyZ0F2SDVKVXFxYXhXWV8wWjFGWTAxajEwN3lfa0cyR0prcmRCUjZwSkRxTENyM2FJQUdJSlN3R0ExQnVUZkJla0lJV2pVanNLZExqY2ZFSkFQQW9pNGhjckM5Tmx4Y0VzaWc0Yl9PdXVJb3BkN2ZV0gHMAUFVX3lxTFBCUDV3QzVLRzhiR3NDYXhZSkRScGJWNXptZ01USkxZZ0ZoWEFCdzdRSzdwRENJb1k4MVE2Y1lOSTJTVFFVTzFQNTNkRTNfNUdPRzVxRlE3STVvbHhBRkhHd1pSTkdyc0x5SlI3cFRTZGNibFVzZm85SzZTRVJUak1MaVRkRkZOeXhCSkVTWGVaODJMNGwxbnVZMkk5QU9wdGZMRFRyTm45YUJuc1E3Y2d0cXBtUzdORmZmMGEtZDhhMzZpRmFZSy1aZV85Sw?oc=5)
-
----
-
-### [What Dermatologists Want Black Women With Eczema to Know About Red-Light Therapy](https://news.google.com/rss/articles/CBMid0FVX3lxTE9fX3UzTjdESWJ4VjlNQzF3V0ZCWmZxR2pzR0ZYdUFmdE1scTRaTXFBTloxbjZXZFpxX0NFdnlEOC1sV0gtbF9IQXpaU2ZZM3AxMHU2RnZ2UXZXM2t4RW1WNmFkYjVsdUZ2dkNhQmtLc01SNVJIeWs0?oc=5)
-
-2026-12-04 <span class="news-indication-tag">eczema</span>
-
-<span class="news-basis">Link: “eczema” → original (approved) indication</span>
-
-Source: [Allure](https://news.google.com/rss/articles/CBMid0FVX3lxTE9fX3UzTjdESWJ4VjlNQzF3V0ZCWmZxR2pzR0ZYdUFmdE1scTRaTXFBTloxbjZXZFpxX0NFdnlEOC1sV0gtbF9IQXpaU2ZZM3AxMHU2RnZ2UXZXM2t4RW1WNmFkYjVsdUZ2dkNhQmtLc01SNVJIeWs0?oc=5)
-
----
-
-### [Tralokinumab may offer efficacy advantages over dupilumab in atopic hand eczema - Hospital Healthcare Europe](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUHlZUWNqYk0zSDFCVGtOREFtek5BdlFtalNtV1R0dm9wUExDWC16VEVqcnhBdm04ZW9fdjZrRDJuaEx6QmVQOC1lZUlFN09ZWFlzSmZOUk40eXNkWm80VXVBbjBHZWh4aFVLMi14ZnE4S3dmU0ZQNW9YRG41cHpTY1ZQM21rd1UtbkxfTF9QeEF5WEZrTDhMTDRYRUNueURYclFuVVlaQmV4RF9vcTZWX0ptOF9xRVFGc1p4aW9pc2RhOElYbGdYa05sWGxKTlEw?oc=5)
-
-2026-12-04 <span class="news-indication-tag">eczema</span>
-
-<span class="news-basis">Link: “eczema” → original (approved) indication</span>
-
-Source: [Hospital Healthcare Europe](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUHlZUWNqYk0zSDFCVGtOREFtek5BdlFtalNtV1R0dm9wUExDWC16VEVqcnhBdm04ZW9fdjZrRDJuaEx6QmVQOC1lZUlFN09ZWFlzSmZOUk40eXNkWm80VXVBbjBHZWh4aFVLMi14ZnE4S3dmU0ZQNW9YRG41cHpTY1ZQM21rd1UtbkxfTF9QeEF5WEZrTDhMTDRYRUNueURYclFuVVlaQmV4RF9vcTZWX0ptOF9xRVFGc1p4aW9pc2RhOElYbGdYa05sWGxKTlEw?oc=5)
-
----
-
-### [Expert Consensus: Managing Pediatric Atopic Dermatitis in Primary Care - Patient Care Online](https://news.google.com/rss/articles/CBMirAFBVV95cUxOYUV4eGhPT3ROVExPbjF5OW1rM1hTWDNvVDg4VWdMTm51THQ1VTdab194c0trb2NPRzN0RGJNcy1JbWZvbzEyenROZ2ZoWVV0bnBDOXhMallKQXRkSDR3R1N5bkZfeWJCdlYzc1J3enVua0VPajFwOHc4N1h5N2h0bzZVSk5rMUNZWTEyaWViOG5hd3lfcXFHNjJJYVBlblNVVHl4WVVvZVBCVG1L?oc=5)
-
-2026-12-03 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
-
-<span class="news-basis">Link: “atopic dermatitis” → original (approved) indication</span>
-
-Source: [Patient Care Online](https://news.google.com/rss/articles/CBMirAFBVV95cUxOYUV4eGhPT3ROVExPbjF5OW1rM1hTWDNvVDg4VWdMTm51THQ1VTdab194c0trb2NPRzN0RGJNcy1JbWZvbzEyenROZ2ZoWVV0bnBDOXhMallKQXRkSDR3R1N5bkZfeWJCdlYzc1J3enVua0VPajFwOHc4N1h5N2h0bzZVSk5rMUNZWTEyaWViOG5hd3lfcXFHNjJJYVBlblNVVHl4WVVvZVBCVG1L?oc=5)
-
----
-
-### [Assessing Alopecia Areata Severity in Practice Beyond the SALT Score](https://news.google.com/rss/articles/CBMimgFBVV95cUxQUVFDSUFaMk04M3YzRmViWXdxWHI4UUNWTU9VcWRKdW42MlpGeElQbHdmWWVWYmZYd21hUXNrVnNya2h4cVZUVWRSSWp2cVdpNFF6aDc3VXRMME5lZU8xdUttWWxqaDRNTVV4TTZzQi1YS3VLdUZjNmFDeXJSUmdqOEFYVGI4ODVkcWpvclQ0b2JsZUJpRHhveHRR?oc=5)
-
-2026-12-03 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
-
-<span class="news-basis">Link: “alopecia areata” → predicted indication “alopecia areata” (L5)</span>
-
-Source: [AJMC](https://news.google.com/rss/articles/CBMimgFBVV95cUxQUVFDSUFaMk04M3YzRmViWXdxWHI4UUNWTU9VcWRKdW42MlpGeElQbHdmWWVWYmZYd21hUXNrVnNya2h4cVZUVWRSSWp2cVdpNFF6aDc3VXRMME5lZU8xdUttWWxqaDRNTVV4TTZzQi1YS3VLdUZjNmFDeXJSUmdqOEFYVGI4ODVkcWpvclQ0b2JsZUJpRHhveHRR?oc=5)
-
----
-
-### [Why Alopecia Areata Is an Autoimmune Disease, Not a Cosmetic Condition](https://news.google.com/rss/articles/CBMimwFBVV95cUxPR1lUN0xoR2UzdGFlMVFRaVdPWEYxaGNPNG01Vmh6aEw3YVdEVzM5MWlOeDVDdkMxSm42N0prcHgzVTdfN0lsVTVrZDBXZ0ZMel9BRWUyRW8xNXJqellhZjJvRXppUk9yUF85UHN2RFlsSTRadzVnQ3Bod2t5ZWxKTTZGMFZKSGRJRWNTZGc1R0Z3M1N3REtnZC1vdw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
-
-<span class="news-basis">Link: “alopecia areata” → predicted indication “alopecia areata” (L5)</span>
-
-Source: [AJMC](https://news.google.com/rss/articles/CBMimwFBVV95cUxPR1lUN0xoR2UzdGFlMVFRaVdPWEYxaGNPNG01Vmh6aEw3YVdEVzM5MWlOeDVDdkMxSm42N0prcHgzVTdfN0lsVTVrZDBXZ0ZMel9BRWUyRW8xNXJqellhZjJvRXppUk9yUF85UHN2RFlsSTRadzVnQ3Bod2t5ZWxKTTZGMFZKSGRJRWNTZGc1R0Z3M1N3REtnZC1vdw?oc=5)
-
----
-
-### [Ritlecitinib for severe alopecia areata: real-world prescribing and treatment outcomes - Hospital Pharmacy Europe](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNejh5RUIyUzU0VHBQaDFHMU9GcEVuMlVWRTM5ek9yYlhWSDM1OHlZUjRnRW5UWHh3bmUyZmpXeXBUeVFmNWRFTjI2N2pWelNoOFotT011RVJnamEtOEhrNzgwNlJJdHphZ2F2M04zT09KQW5JT3VFNTFzYWx0YXEwXzZKTlV1NGJnUFQ3dzNjZjE4NjFrd1h4bEJPNVVwM19kell5amxuaF82QlBWZ3NDTG85TG56VV9rVHZ0alhQd0FpNDJZUmhUS2FpQnBnY2podTlRZm44cVFmdw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
-
-<span class="news-basis">Link: “alopecia areata” → predicted indication “alopecia areata” (L5)</span>
-
-Source: [Hospital Pharmacy Europe](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNejh5RUIyUzU0VHBQaDFHMU9GcEVuMlVWRTM5ek9yYlhWSDM1OHlZUjRnRW5UWHh3bmUyZmpXeXBUeVFmNWRFTjI2N2pWelNoOFotT011RVJnamEtOEhrNzgwNlJJdHphZ2F2M04zT09KQW5JT3VFNTFzYWx0YXEwXzZKTlV1NGJnUFQ3dzNjZjE4NjFrd1h4bEJPNVVwM19kell5amxuaF82QlBWZ3NDTG85TG56VV9rVHZ0alhQd0FpNDJZUmhUS2FpQnBnY2podTlRZm44cVFmdw?oc=5)
-
----
-
-### [Considerations for Systemic Therapy in Adolescent Atopic Dermatitis](https://news.google.com/rss/articles/CBMinwFBVV95cUxQT1N5bS1Bb2EtbGl1UlhIc19jMEdiLU14VzVvMGtoU3BMNDVQX1VIQ3hUV2Z2V1N6YjJxN3p0dk9TQ3BuNF90bW9WVjllN1AxdDY5YnpneWR6Ny1EZUlja21IamFoTlBCRlpzY2VXazlPLWlTeC1uME1tS3dBQXV5dDJDXzhRSm1NWkRrb1JoN2EydWJGWWFyeEpKa0didmc?oc=5)
-
-2026-12-01 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
-
-<span class="news-basis">Link: “atopic dermatitis” → original (approved) indication</span>
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMinwFBVV95cUxQT1N5bS1Bb2EtbGl1UlhIc19jMEdiLU14VzVvMGtoU3BMNDVQX1VIQ3hUV2Z2V1N6YjJxN3p0dk9TQ3BuNF90bW9WVjllN1AxdDY5YnpneWR6Ny1EZUlja21IamFoTlBCRlpzY2VXazlPLWlTeC1uME1tS3dBQXV5dDJDXzhRSm1NWkRrb1JoN2EydWJGWWFyeEpKa0didmc?oc=5)
-
----
-
-### [Be wary of contact dermatitis caused by blister beetles during seasonal changes.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOUVLWXdiZm91LWIzTHVjWXlULTYydXJUVDgyaVdLLUJmaTVLM3lfNmVGNW55VjJSRUhmUnd3Wmw2X1dadjc0RWRxOThlWWIwaWlYSTJQWDVQaXNmNzJqdVB2YUFrNDRfTmtRTW9tcXZwNmVKbnpzcUpNak1oTGpQNnJLRlVIVm0zOHkw?oc=5)
-
-2026-11-27 <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">contact dermatitis</span>
-
-<span class="news-basis">Link: “dermatitis” → original (approved) indication</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOUVLWXdiZm91LWIzTHVjWXlULTYydXJUVDgyaVdLLUJmaTVLM3lfNmVGNW55VjJSRUhmUnd3Wmw2X1dadjc0RWRxOThlWWIwaWlYSTJQWDVQaXNmNzJqdVB2YUFrNDRfTmtRTW9tcXZwNmVKbnpzcUpNak1oTGpQNnJLRlVIVm0zOHkw?oc=5)
 
 ---
 

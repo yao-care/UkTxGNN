@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Oxybutynin. 3 predicted indications."
 permalink: /news/oxybutynin/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Oxybutynin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Oxybutynin?">
-<strong>Oxybutynin</strong> currently has <strong>15 news articles</strong>, with 3 predicted indications.
+<strong>Oxybutynin</strong> currently has <strong>16 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ This page combines the AI-predicted indications for Oxybutynin with the latest h
 <p><a href="{{ '/drugs/oxybutynin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (15)
+## Related News (16)
+
+### [Duodenal Ulcer Treatment Market Set to Reach US$ 7.2 Billion by 2035 - Market.us Media](https://news.google.com/rss/articles/CBMibkFVX3lxTE84YWVoUF9uMkwyQTN4QnE0SC1lOU5XLTBJaUhUZ2luU2E0LTRzb0VQYVpYQ0puNWNLQml5SG41QVczTVpNc0gzNUN3dmZZLWRnYU9mN05xaFVIVUR1WHVPWWxLWWxKLWl6dGdnNWVB?oc=5)
+
+2026-12-16 <span class="news-indication-tag">ulcer</span>
+
+<span class="news-basis">Link: “ulcer” → predicted indication “peptic ulcer disease” (L5)</span>
+
+Source: [Market.us Media](https://news.google.com/rss/articles/CBMibkFVX3lxTE84YWVoUF9uMkwyQTN4QnE0SC1lOU5XLTBJaUhUZ2luU2E0LTRzb0VQYVpYQ0puNWNLQml5SG41QVczTVpNc0gzNUN3dmZZLWRnYU9mN05xaFVIVUR1WHVPWWxLWWxKLWl6dGdnNWVB?oc=5)
+
+---
 
 ### [Nidra™ Therapy Gains Additional Clinical Recognition for Treatment of Restless Legs Syndrome - PR Newswire](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNaTdPSkZDaTF6eTVZazkyQjAzUzVycktJTHdoUV9VNXhJbUxsekM0QTVrdlAxUGNPeWp4QkRWYzFydEV0VHczNDlDYzdlVjVrczV2QTFrMUdmN290R1JnNG5La3NHY1BlWkF6eDNQQkNCelUzQzVvaVM2NmdHZVQyOGtBN1NEOXdJeXpTcmpCYUx5WUhpX0pjTFBmMS10RVdDYlBYeG1wV3daSDdTUHlnZHFSMy13RDRVcmh1U0pHaE1VMW9udzkwRzhkREZ1OVhZZE5OSmwwdnlPQVBhQzJsNg?oc=5)
 

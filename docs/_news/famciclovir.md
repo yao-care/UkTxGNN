@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Famciclovir. 9 predicted indications."
 permalink: /news/famciclovir/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-17
 ---
 
 # Famciclovir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about Famciclovir?">
-<strong>Famciclovir</strong> currently has <strong>22 news articles</strong>, with 9 predicted indications.
+<strong>Famciclovir</strong> currently has <strong>24 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Famciclovir with the latest 
 <p><a href="{{ '/drugs/famciclovir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (22)
+## Related News (24)
+
+### [Severe COVID may awaken dormant viruses, leading to autoimmune disease, long COVID](https://news.google.com/rss/articles/CBMiswFBVV95cUxPc3Bya3lfNEtQMC1BVUtYZW5NVGVLWHN0N0JWME9MVy00S0p2aERzdm9pS21RUGxNaHJvZlhLRDNiVVdFLWhKRW9PVE9BRWFKR1VVYUk2enRza1FHcUJObG1Sak1SaEotOGN5RDNBaUFsRHVlMWI3UThLN1A0Z2VCbnZLem1kQUhlbDFmS0l3dU4wejk2YVdmNmVFR0JaOFc1R3p6NXFkdk40MmFvemp1aU5Ydw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">long covid</span>
+
+<span class="news-basis">Link: “long covid” → predicted indication “sequela of COVID-19” (L5)</span>
+
+Source: [CIDRAP](https://news.google.com/rss/articles/CBMiswFBVV95cUxPc3Bya3lfNEtQMC1BVUtYZW5NVGVLWHN0N0JWME9MVy00S0p2aERzdm9pS21RUGxNaHJvZlhLRDNiVVdFLWhKRW9PVE9BRWFKR1VVYUk2enRza1FHcUJObG1Sak1SaEotOGN5RDNBaUFsRHVlMWI3UThLN1A0Z2VCbnZLem1kQUhlbDFmS0l3dU4wejk2YVdmNmVFR0JaOFc1R3p6NXFkdk40MmFvemp1aU5Ydw?oc=5)
+
+---
 
 ### [Could Ozempic treat long COVID? Why scientists are testing the popular weight-loss drug](https://news.google.com/rss/articles/CBMiygFBVV95cUxNLThkNnBORDVGMzk0Y3c4Qk5xTWI3V1hoOGh0MkVYVDlDVlRSczV3R0ZHaEhROWVMMDRrUzV6Y010Vm5iV25jZjFlZmpsWG1pM29hOWFDYzNwWktUTEwycUJlT0xBQWFGeFhYeGM0MDBkRmc1SDV3V3NNblhpcGFleF9pSUZhZWduUU04eHBhd21vUERMcXBmX1otU0lFRWpNQVFsT2prV094Zmt2VDNyN1dPalJJT0t1M3pjejU5enpCa19RUC1DSmxB0gHeAUFVX3lxTE5xZnEtdGVvYlAyWGNGQUFTS3p3WWpJTzhZUjEyd3VpU0xvVE00d0V4N3FZWFVYSVNFSVVQbXdISktqcUN2LWFmOTI3T1N4VnFHdl9yQ29ub0ZPc2NXQXJhd1hhZU9scW91Vmt5ZXlwZENXUE51SldwWXJrYV9tYXZELUdzamFsaU8wWHJ5WE5MRWxXblNwNllBdHJqa0ZHSW5TOGdZcGkwUzZHZ1RmUWNMTVQ3UG1vb1duVUpmOEdTTUIwbEJ1SWtMWnkxRG9ubWVoQ2VGem1Oa0lqRGsyQQ?oc=5)
 
@@ -160,6 +170,16 @@ Source: [Modern Ghana](https://news.google.com/rss/articles/CBMiX0FVX3lxTE45VEh1
 <span class="news-basis">Link: “long covid” → predicted indication “sequela of COVID-19” (L5)</span>
 
 Source: [ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBwRVFoTnp0NXNHQll0THRGZlozTXd4SGpjVkpPRzIxb3QwUmltamlYa2Zud3FlN1dNU2lNYzljVlFXQ2JoUjVfVEpKOGM?oc=5)
+
+---
+
+### [The National Institutes of Health (NIH) to Study Novo’s Semaglutide as Potential Treatment for Long COVID](https://news.google.com/rss/articles/CBMikwFBVV95cUxPMnlWdmo3WTMyNTBVckEtUG5SZDFxd2pNRmFUN2FfcGhhdVM2U2oydmF6bV84ZU13WTNFTXVqMFphQnUxQ1pQcU0tOUxZOWo2UGI1emFFekY0SW9ENFUwdU1HemluY3NNdU1mNTFIMW9od182eFZZbUV4QXQtenM3anN4YmZOWG9kVnk1Y1MxLTdtdzA?oc=5)
+
+2026-12-10 <span class="news-indication-tag">long covid</span>
+
+<span class="news-basis">Link: “long covid” → predicted indication “sequela of COVID-19” (L5)</span>
+
+Source: [www.novonordisk-us.com](https://news.google.com/rss/articles/CBMikwFBVV95cUxPMnlWdmo3WTMyNTBVckEtUG5SZDFxd2pNRmFUN2FfcGhhdVM2U2oydmF6bV84ZU13WTNFTXVqMFphQnUxQ1pQcU0tOUxZOWo2UGI1emFFekY0SW9ENFUwdU1HemluY3NNdU1mNTFIMW9od182eFZZbUV4QXQtenM3anN4YmZOWG9kVnk1Y1MxLTdtdzA?oc=5)
 
 ---
 

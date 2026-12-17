@@ -42,6 +42,86 @@ This page combines the AI-predicted indications for Phenol with the latest healt
 
 ## Related News (50)
 
+### [Atopic Dermatitis in 2026: Therapeutic Advances, Unexpected Setbacks, and the Evolving Definition of Disease Control - Dermatology Times](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNUVI2QkFKbDR1MGZSd0NmZGVSM3ZTdFlxMGJzdlhFeWFtQTRndUc5MVdDOGliVy04NWdjcElrMG5hb00xd0NfTmxSQ2dTQjhXMk1maEVXczJ5Zi1iUlZWdUdELURGYU56b2haTFRBWE5NazRGZzg0dXM2M0tqNHBSQTBHQUdzR2xkN1FOOExSOVpaSDFhQk5FTTk1UlpUMlYwZU9IazVzV2k3WWljaXFLNTd2M2JOb1Jsem9oak54YnJDTWNvdkRYa3JuX1pkd0N3LXcwSndXdXFsdTdLRzFZdUhXaXBXdw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “atopic dermatitis” → original (approved) indication; “dermatitis” → original (approved) indication</span>
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNUVI2QkFKbDR1MGZSd0NmZGVSM3ZTdFlxMGJzdlhFeWFtQTRndUc5MVdDOGliVy04NWdjcElrMG5hb00xd0NfTmxSQ2dTQjhXMk1maEVXczJ5Zi1iUlZWdUdELURGYU56b2haTFRBWE5NazRGZzg0dXM2M0tqNHBSQTBHQUdzR2xkN1FOOExSOVpaSDFhQk5FTTk1UlpUMlYwZU9IazVzV2k3WWljaXFLNTd2M2JOb1Jsem9oak54YnJDTWNvdkRYa3JuX1pkd0N3LXcwSndXdXFsdTdLRzFZdUhXaXBXdw?oc=5)
+
+---
+
+### [Anzupgo Expands Chronic Hand Eczema Care to Adolescents](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVzdzNmhDLU9reWw4a1JJMDhWNUlPMW9vWXFmQ1I5YWJNZEtJWHBqdDVXTXhiVFBrQmFtcVliTkhCOWVHX2E0dXBRWGE1V0dHdDlza3VnOXJNTjVDQjNhZURNc2xVZ1hDSEhYRUJpbE91X2wzWVY0TlRmUTJhRko3MFhpRE9zOHg4bEFDR3NNMGRONWUteTNINkZBRzhCRk5ZUjU1OWwwQ0pZMFk?oc=5)
+
+2026-12-17 <span class="news-indication-tag">eczema</span>
+
+<span class="news-basis">Link: “eczema” → original (approved) indication</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVzdzNmhDLU9reWw4a1JJMDhWNUlPMW9vWXFmQ1I5YWJNZEtJWHBqdDVXTXhiVFBrQmFtcVliTkhCOWVHX2E0dXBRWGE1V0dHdDlza3VnOXJNTjVDQjNhZURNc2xVZ1hDSEhYRUJpbE91X2wzWVY0TlRmUTJhRko3MFhpRE9zOHg4bEFDR3NNMGRONWUteTNINkZBRzhCRk5ZUjU1OWwwQ0pZMFk?oc=5)
+
+---
+
+### [Deep Week-16 Tralokinumab Response Predicts Treatment-Free Eczema Control - Dermatology Times](https://news.google.com/rss/articles/CBMisAFBVV95cUxOUXgyQ3A1ZEtfb2hvYWFiSjBLdk9MckxxbmVyN3IxOEN4VUlVRFI0eFdZbENrZ3RjOEE0Qkx6VE5hUFRyQWxla1pCZExYQUFnNlhoWU9SOFlpLVNvOC1JSm5TdVlYQmNWWlEtTVJyVWctTG5vNmVVd0xqeGoxbXN1dHZ4eVFvZ3dQbDlqQjhIOElBWEgtYW1UMGFweVZVS1F2WnR2THBaazNOdzBaMFotRA?oc=5)
+
+2026-12-17 <span class="news-indication-tag">eczema</span>
+
+<span class="news-basis">Link: “eczema” → original (approved) indication</span>
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMisAFBVV95cUxOUXgyQ3A1ZEtfb2hvYWFiSjBLdk9MckxxbmVyN3IxOEN4VUlVRFI0eFdZbENrZ3RjOEE0Qkx6VE5hUFRyQWxla1pCZExYQUFnNlhoWU9SOFlpLVNvOC1JSm5TdVlYQmNWWlEtTVJyVWctTG5vNmVVd0xqeGoxbXN1dHZ4eVFvZ3dQbDlqQjhIOElBWEgtYW1UMGFweVZVS1F2WnR2THBaazNOdzBaMFotRA?oc=5)
+
+---
+
+### [Egle Therapeutics Doses First Patient in Phase 1b Study of EGL-003 in Atopic Dermatitis and Announces Approximately €20 Million Financing from Existing Investors - The Manila Times](https://news.google.com/rss/articles/CBMi1AJBVV95cUxOR05sbnppNGtFbXV3eDgyR0RUc2FyZE5IT3M5anNuRk5QaUNoSUFkdHNwNXpVbHJHYTlqcUVGTXA4bVNiRnh6RHZCWl9JZVJoUkdmVTVGNFFtQ2hQYzBRZVUyakJxb3JWTTRXX29JcXh4SVJtVTh3bVNDMHkyeURtNVV5TTJ4c1A1RTlsWjFYclVLWXp0UWVuT1hRRl9XZkE3UzZEckdOWDh1eXlJMGFsbExBRzFfU29fZWJRSks1Y2JKNk5vSmxTRk9WQjdWOFZGRzVVSXJ2dksydWZCSGJWUk12MzB1bkxHTFIyejJPczhQTmI2X3YzSU81WTBhN0hfdHhQWXcyS09RTFNOaGd1b3oyakVocEFEdzluUkUxdXJSak5rQ1pQT3RHN1R4R1lDQl9xX1dubnVOOTVabnU0MFphb3dKTHlINHpHY0EtbEpkcmdq0gHaAkFVX3lxTE1BaEppWVVieWRKdlVEREk4SDFiY0hxb2JvbG9FYVVzc2RNcmEtYkE2MkpoZGlrTTE1ZkxIamhLZWxraGRrUHdTeWM0YnRUbkVHZ0RYUDI0WmhCNU51cWRtaWg3OE9iazBaXzZENVlNRWVIeGc2VldCbGtGSzlWOHhxTk9UVlhlakFONjBSTzdfOTV6RFdrc0s4U3RYbjBGblhqenF2MGN6dlhrNkhzOWlpdVFRU1Z4NGx0OE9lZXItN1JtQnk2bDJHeGIzOGJvN0ota0gtYXU1SjV3UDQtZFJ3M0JqUnEwQ2FwMjF3ODJFaDVpVW9LbjQ4WjZnd1F5WmdaQ0JTNE0zTDdkY01XX3JQX1RvbGcxUGVwTFkyVzBQOGJDQThRWUlZSGY0VEtZUHBaOS12a0NqUjRzcjNWYm5TN2k1QVVId0dDY2E1dGM5cEdSZV9KaFFSbHc?oc=5)
+
+2026-12-17 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “atopic dermatitis” → original (approved) indication; “dermatitis” → original (approved) indication</span>
+
+Source: [The Manila Times](https://news.google.com/rss/articles/CBMi1AJBVV95cUxOR05sbnppNGtFbXV3eDgyR0RUc2FyZE5IT3M5anNuRk5QaUNoSUFkdHNwNXpVbHJHYTlqcUVGTXA4bVNiRnh6RHZCWl9JZVJoUkdmVTVGNFFtQ2hQYzBRZVUyakJxb3JWTTRXX29JcXh4SVJtVTh3bVNDMHkyeURtNVV5TTJ4c1A1RTlsWjFYclVLWXp0UWVuT1hRRl9XZkE3UzZEckdOWDh1eXlJMGFsbExBRzFfU29fZWJRSks1Y2JKNk5vSmxTRk9WQjdWOFZGRzVVSXJ2dksydWZCSGJWUk12MzB1bkxHTFIyejJPczhQTmI2X3YzSU81WTBhN0hfdHhQWXcyS09RTFNOaGd1b3oyakVocEFEdzluUkUxdXJSak5rQ1pQT3RHN1R4R1lDQl9xX1dubnVOOTVabnU0MFphb3dKTHlINHpHY0EtbEpkcmdq0gHaAkFVX3lxTE1BaEppWVVieWRKdlVEREk4SDFiY0hxb2JvbG9FYVVzc2RNcmEtYkE2MkpoZGlrTTE1ZkxIamhLZWxraGRrUHdTeWM0YnRUbkVHZ0RYUDI0WmhCNU51cWRtaWg3OE9iazBaXzZENVlNRWVIeGc2VldCbGtGSzlWOHhxTk9UVlhlakFONjBSTzdfOTV6RFdrc0s4U3RYbjBGblhqenF2MGN6dlhrNkhzOWlpdVFRU1Z4NGx0OE9lZXItN1JtQnk2bDJHeGIzOGJvN0ota0gtYXU1SjV3UDQtZFJ3M0JqUnEwQ2FwMjF3ODJFaDVpVW9LbjQ4WjZnd1F5WmdaQ0JTNE0zTDdkY01XX3JQX1RvbGcxUGVwTFkyVzBQOGJDQThRWUlZSGY0VEtZUHBaOS12a0NqUjRzcjNWYm5TN2k1QVVId0dDY2E1dGM5cEdSZV9KaFFSbHc?oc=5)
+
+---
+
+### [The Overlooked Science of Living With Eczema - Reader's Digest](https://news.google.com/rss/articles/CBMijAFBVV95cUxQZW8zWVJyZnhXUldpcUR3SGtNemt1M3hPcENCaWo1cExwZ2JKUkxZd196LW1iaThRZjhnZk9pLVBBZG9GZFJnTk9xU1Q5OTBXekZTOVB5RUhfUUNxT3pyOVVZTmRvX1E3MXlMb1FrV21JX3hTS01FOTlCRU9oRHQzVFdaazJNSTVybnJKSQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">eczema</span>
+
+<span class="news-basis">Link: “eczema” → original (approved) indication</span>
+
+Source: [Reader's Digest](https://news.google.com/rss/articles/CBMijAFBVV95cUxQZW8zWVJyZnhXUldpcUR3SGtNemt1M3hPcENCaWo1cExwZ2JKUkxZd196LW1iaThRZjhnZk9pLVBBZG9GZFJnTk9xU1Q5OTBXekZTOVB5RUhfUUNxT3pyOVVZTmRvX1E3MXlMb1FrV21JX3hTS01FOTlCRU9oRHQzVFdaazJNSTVybnJKSQ?oc=5)
+
+---
+
+### [Heather Lyons on Why We Should Stop Accepting Dry Eye as a Normal Part of Life](https://news.google.com/rss/articles/CBMiowFBVV95cUxOVGRSLWpDT24wYndQTUZ2ZnRKaFpRbmZyLWh3OTI0S0RPbjFmSHBLb3gtVjlxdFJCRDVETGVfM0RXVU8xOVR0QTFGSW1icVlVU3lvYnNrT3FobmMzdzJ1YzFvX3E1TklyVGFyeDZUcHg0Y2JhNGpCNFE3bmIzOHVWb2FCOXhvdko4Z1hPUzNqZ1Y2bEx5aU1FYjV3MlRINk1zbDFn?oc=5)
+
+2026-12-17 <span class="news-indication-tag">dry eye</span>
+
+<span class="news-basis">Link: “dry eye” → predicted indication “dry eye syndrome” (L5)</span>
+
+Source: [SDVoyager](https://news.google.com/rss/articles/CBMiowFBVV95cUxOVGRSLWpDT24wYndQTUZ2ZnRKaFpRbmZyLWh3OTI0S0RPbjFmSHBLb3gtVjlxdFJCRDVETGVfM0RXVU8xOVR0QTFGSW1icVlVU3lvYnNrT3FobmMzdzJ1YzFvX3E1TklyVGFyeDZUcHg0Y2JhNGpCNFE3bmIzOHVWb2FCOXhvdko4Z1hPUzNqZ1Y2bEx5aU1FYjV3MlRINk1zbDFn?oc=5)
+
+---
+
+### [Atopic Dermatitis Pipeline Insight 2026: Emerging Drugs, Key Companies, Clinical Trials, and Latest Developments](https://news.google.com/rss/articles/CBMimgFBVV95cUxPZl9hSlFnZFFIRU90aXhmWWFyUnNNY0dCdFFQRE4tcUU5MFk5RXR1djhSdTNmMHBmQWVBSUYyMUYzakl4WDBnVnFna28wbVRtN19iLS1hbWhzdVR0Qk5mbW9IcUlGUXNQd2V0UGZubWM4bWRUWUQ3TmZ3LVZFcU9fZkFQdVBQdnFBdTdHXzN4YkU5WjFsTHZ6cGd3?oc=5)
+
+2026-12-17 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “atopic dermatitis” → original (approved) indication; “dermatitis” → original (approved) indication</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimgFBVV95cUxPZl9hSlFnZFFIRU90aXhmWWFyUnNNY0dCdFFQRE4tcUU5MFk5RXR1djhSdTNmMHBmQWVBSUYyMUYzakl4WDBnVnFna28wbVRtN19iLS1hbWhzdVR0Qk5mbW9IcUlGUXNQd2V0UGZubWM4bWRUWUQ3TmZ3LVZFcU9fZkFQdVBQdnFBdTdHXzN4YkU5WjFsTHZ6cGd3?oc=5)
+
+---
+
+### [Canine Atopic Dermatitis Market to Reach USD 11.6 Billion](https://news.google.com/rss/articles/CBMimAFBVV95cUxPZ0t1TzU5dl9pUzVlWndhR1loalp4TzJEMUIwOVdIdnJtRjJRZi1uY0U4Y2hfTFhGbFRWNjBoMjRMMHZPYTI2ZHl5TExOZy01THBCc0FpRmROMGRhSWE2RThLUlJMRWdtVnNjZFRGOGI3ZjBGLTFfX2RIc2NOb3FBaklVOUtFaXNXeDA4UngtekFnSVVSbXJsRw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “atopic dermatitis” → original (approved) indication; “dermatitis” → original (approved) indication</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxPZ0t1TzU5dl9pUzVlWndhR1loalp4TzJEMUIwOVdIdnJtRjJRZi1uY0U4Y2hfTFhGbFRWNjBoMjRMMHZPYTI2ZHl5TExOZy01THBCc0FpRmROMGRhSWE2RThLUlJMRWdtVnNjZFRGOGI3ZjBGLTFfX2RIc2NOb3FBaklVOUtFaXNXeDA4UngtekFnSVVSbXJsRw?oc=5)
+
+---
+
 ### [Study Maps 3.7 Million Skin Cells To Uncover Why Eczema And Psoriasis Return](https://news.google.com/rss/articles/CBMijAFBVV95cUxOaHJ3VWo1VVg3N0hPNU1HeEx1TW4wbW13SWVtRWlSYTdSbzZPOTFLQl9NTC1YUHdKeFE1V2tyNTJjaVNBV0N6bkM3U2V4aFZTMmN1T2ZrZGF5MXN0TlFGZnd5Ylg4cjkySFBKbENtaV9VM05yUFpVVEE1bFBfZER3QVgwaTAzSkZ1dGdaMQ?oc=5)
 
 2026-12-17 <span class="news-indication-tag">eczema</span>
@@ -52,13 +132,93 @@ Source: [Onlymyhealth](https://news.google.com/rss/articles/CBMijAFBVV95cUxOaHJ3
 
 ---
 
-### [Dry Eyes Linked to 33% Higher Chronic Kidney Disease Risk, Blood and Urine Tests Recommended](https://news.google.com/rss/articles/CBMiigFBVV95cUxObkk1cGxtNS1iT3FieUpTaHQ0N0E1cFJWd0RKRUNYZnNYSU9USUc1Tk1zZTdkMDdBbi1iRVFSbzRCRkphcVdrNU02Qml0d1FCdmV5dVJoYWMxbkRfWG9PTThmZmpnY0RWNnluSDJlVXVxbXd4QXRCUmlmTGxsUkRKek96RnVfSnlTLUE?oc=5)
+### [Eczema Therapeutics Market Size to Reach US$44.00 Billion](https://news.google.com/rss/articles/CBMimAFBVV95cUxQcEJRX1NiWmlFazlsYkJodmVDRlJFRmtnVWpKTnVnb1Bya3BOUzA4WWo3bmdXak9ocThxeUg4WGNDTUlyOXJ5SEJKWWhpOUxyTS1fNWJwUmtYQnZScXF0VV9uSk5paEJWRkJLRnZLR1NlcHB5MjFvaW90bzBOaDRsNGtYbTZGNkZ6VnVOV0x0Wnc0NWxMNWVtNA?oc=5)
+
+2026-12-17 <span class="news-indication-tag">eczema</span>
+
+<span class="news-basis">Link: “eczema” → original (approved) indication</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxQcEJRX1NiWmlFazlsYkJodmVDRlJFRmtnVWpKTnVnb1Bya3BOUzA4WWo3bmdXak9ocThxeUg4WGNDTUlyOXJ5SEJKWWhpOUxyTS1fNWJwUmtYQnZScXF0VV9uSk5paEJWRkJLRnZLR1NlcHB5MjFvaW90bzBOaDRsNGtYbTZGNkZ6VnVOV0x0Wnc0NWxMNWVtNA?oc=5)
+
+---
+
+### [Tackling facial eczema together – four farmers share their stories - Beef + Lamb New Zealand](https://news.google.com/rss/articles/CBMirgFBVV95cUxOSXBWNnlFTUsyVXVZOVFwWmxYbEhZTmF3eWlveTB1NXpHdmRXMmJRVE03bGFrRTU5UmhheldlbklSRUxlVjNoTVhQOV9WOTVKSnpYVzYyQ056aUlWb3ZRaHdyeWx3dkJORHFTVUNXSGJXVmhyMUxhVWxVUHdNN09hdWtzLTJRYzBFZE8xR3JnZzVEckF5R2duQlZwREdIbm5KclRxbEZkdnF5ZGtoU1E?oc=5)
+
+2026-12-17 <span class="news-indication-tag">eczema</span>
+
+<span class="news-basis">Link: “eczema” → original (approved) indication</span>
+
+Source: [Beef + Lamb New Zealand](https://news.google.com/rss/articles/CBMirgFBVV95cUxOSXBWNnlFTUsyVXVZOVFwWmxYbEhZTmF3eWlveTB1NXpHdmRXMmJRVE03bGFrRTU5UmhheldlbklSRUxlVjNoTVhQOV9WOTVKSnpYVzYyQ056aUlWb3ZRaHdyeWx3dkJORHFTVUNXSGJXVmhyMUxhVWxVUHdNN09hdWtzLTJRYzBFZE8xR3JnZzVEckF5R2duQlZwREdIbm5KclRxbEZkdnF5ZGtoU1E?oc=5)
+
+---
+
+### ['Elsinore' leaves few dry eyes in the house](https://news.google.com/rss/articles/CBMizAFBVV95cUxQZXlPVVpMZUN1eklYbGpnZEMyQmZkQWZFZ09sbk54alBjRm1Wa2xyX2FKdjBpYzJSSnNPRnl4cXlsY1AxUERfUTNvVnVtS1dxTE5sdmNlZHpOVkpfU3pTWktGelU5R3ZfUE5zWVhpR09paHh3ZVNwQlgzM1hHd3JQbEpYZ3F0c1BMOXF1aER5SHMwLXlnRFpoLXZ4a0tCQlMyZ21OQXF3Ui1Jc1JJUUdtQ3B6X0FhZGxUN0JfSU43WmRwODVvZjkxYVRtdFY?oc=5)
+
+2026-12-17 <span class="news-indication-tag">dry eyes</span>
+
+<span class="news-basis">Link: “dry eyes” → predicted indication “dry eye syndrome” (L5)</span>
+
+Source: [keysnews.com](https://news.google.com/rss/articles/CBMizAFBVV95cUxQZXlPVVpMZUN1eklYbGpnZEMyQmZkQWZFZ09sbk54alBjRm1Wa2xyX2FKdjBpYzJSSnNPRnl4cXlsY1AxUERfUTNvVnVtS1dxTE5sdmNlZHpOVkpfU3pTWktGelU5R3ZfUE5zWVhpR09paHh3ZVNwQlgzM1hHd3JQbEpYZ3F0c1BMOXF1aER5SHMwLXlnRFpoLXZ4a0tCQlMyZ21OQXF3Ui1Jc1JJUUdtQ3B6X0FhZGxUN0JfSU43WmRwODVvZjkxYVRtdFY?oc=5)
+
+---
+
+### [Dry Eyes Are Linked to Higher Chronic Kidney Disease Risk, Blood and Urine Tests May Help](https://news.google.com/rss/articles/CBMiigFBVV95cUxObkk1cGxtNS1iT3FieUpTaHQ0N0E1cFJWd0RKRUNYZnNYSU9USUc1Tk1zZTdkMDdBbi1iRVFSbzRCRkphcVdrNU02Qml0d1FCdmV5dVJoYWMxbkRfWG9PTThmZmpnY0RWNnluSDJlVXVxbXd4QXRCUmlmTGxsUkRKek96RnVfSnlTLUE?oc=5)
 
 2026-12-17 <span class="news-indication-tag">dry eyes</span> <span class="news-indication-tag">kidney disease</span>
 
 <span class="news-basis">Link: “dry eyes” → predicted indication “dry eye syndrome” (L5)</span>
 
 Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxObkk1cGxtNS1iT3FieUpTaHQ0N0E1cFJWd0RKRUNYZnNYSU9USUc1Tk1zZTdkMDdBbi1iRVFSbzRCRkphcVdrNU02Qml0d1FCdmV5dVJoYWMxbkRfWG9PTThmZmpnY0RWNnluSDJlVXVxbXd4QXRCUmlmTGxsUkRKek96RnVfSnlTLUE?oc=5)
+
+---
+
+### [OTC Dry Eye Drops Market Analysis Report Examining Demand Patterns and Competitive Landscape - EIN News](https://news.google.com/rss/articles/CBMizwFBVV95cUxQamZhdXNvWkZ1NDc1WkRyc1AwX3ZiSklKR3pjM3RDaGFKWmxDLVcyR2tOcmxQc0NGTElxQUtqS190Y1ZXU3hFQVphcUEtaXJtZG5XUVFNRVV6OEp5cHROQS1lT1N5cWdZSDBXNTdQTTJWcmpVWFRnS1lBbUhheDdhZ3JZLTlpTTc1ZS1CaG9UV05KNktrUkN6cVN0WUYwQ0J2dm5WMDhWWEFOWEVoU1hkYXRSRllfOUo0RXJyZGNIRVp6MUFmbXM4cFhhbkg3VlU?oc=5)
+
+2026-12-17 <span class="news-indication-tag">dry eye</span>
+
+<span class="news-basis">Link: “dry eye” → predicted indication “dry eye syndrome” (L5)</span>
+
+Source: [EIN News](https://news.google.com/rss/articles/CBMizwFBVV95cUxQamZhdXNvWkZ1NDc1WkRyc1AwX3ZiSklKR3pjM3RDaGFKWmxDLVcyR2tOcmxQc0NGTElxQUtqS190Y1ZXU3hFQVphcUEtaXJtZG5XUVFNRVV6OEp5cHROQS1lT1N5cWdZSDBXNTdQTTJWcmpVWFRnS1lBbUhheDdhZ3JZLTlpTTc1ZS1CaG9UV05KNktrUkN6cVN0WUYwQ0J2dm5WMDhWWEFOWEVoU1hkYXRSRllfOUo0RXJyZGNIRVp6MUFmbXM4cFhhbkg3VlU?oc=5)
+
+---
+
+### [Can a Humidifier Help Your Atopic Dermatitis? - Yahoo Health](https://news.google.com/rss/articles/CBMisAFBVV95cUxOc21hUUo5QVk0VWpDY1FKODVrVDMxcnBsT24xQ0c0VXN4OHRSTXFBM0tCUUQxRGE3bkdTYzk0N0Q1LXVZel9abU9UMkp4V3RONUd1UXlnX2FFY0xLOWFQb1UwOWUtSTM2NWR1TkEyUjN2dEsxR3g1Vi1sN05EZmlLY2hIYWQ0QUZZdFNray05V09OSGdmaHZIM2JNeU1Oa0tIRVk0UHBsTnhZLS0tZTlsSw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “atopic dermatitis” → original (approved) indication; “dermatitis” → original (approved) indication</span>
+
+Source: [Yahoo Health](https://news.google.com/rss/articles/CBMisAFBVV95cUxOc21hUUo5QVk0VWpDY1FKODVrVDMxcnBsT24xQ0c0VXN4OHRSTXFBM0tCUUQxRGE3bkdTYzk0N0Q1LXVZel9abU9UMkp4V3RONUd1UXlnX2FFY0xLOWFQb1UwOWUtSTM2NWR1TkEyUjN2dEsxR3g1Vi1sN05EZmlLY2hIYWQ0QUZZdFNray05V09OSGdmaHZIM2JNeU1Oa0tIRVk0UHBsTnhZLS0tZTlsSw?oc=5)
+
+---
+
+### [Remission Effect Seen After 16 Weeks of Tralokinumab in Atopic Dermatitis](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPelg5b3hnaVIzaUQwVFJlUG83bXlRbUEwdnU0YzdBNXg5VWFaVHo0QVlMQXNtNzF1MlpQVklraUM1VU1NZGtlOC00NmFQaE42VjcxWUdibHlUMDFyRVpZYk5XZExic3QzSjk0blVBTE9RMXB0S0Y0YzB0TjZ1TEtpeGpWUWpOVUJVTU9GeVV5NTdLNl90TDNIdldYeExFVE0wLXM3d0tIX3RMZnhicThvNFBaVUFhV3VqSjBR?oc=5)
+
+2026-12-16 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “atopic dermatitis” → original (approved) indication; “dermatitis” → original (approved) indication</span>
+
+Source: [HealthDay](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPelg5b3hnaVIzaUQwVFJlUG83bXlRbUEwdnU0YzdBNXg5VWFaVHo0QVlMQXNtNzF1MlpQVklraUM1VU1NZGtlOC00NmFQaE42VjcxWUdibHlUMDFyRVpZYk5XZExic3QzSjk0blVBTE9RMXB0S0Y0YzB0TjZ1TEtpeGpWUWpOVUJVTU9GeVV5NTdLNl90TDNIdldYeExFVE0wLXM3d0tIX3RMZnhicThvNFBaVUFhV3VqSjBR?oc=5)
+
+---
+
+### [Forecasts Predict Dry Eye Syndrome Market Will Reach $5.96 Billion by 2030](https://news.google.com/rss/articles/CBMimAFBVV95cUxPVzVBenBqYzFEX0doby1HUzFscDVpMXFmZ2JxZ2p5dzktd2NrbTczcHpMcDlKSGRuUHEydDMzeWR1YWFGc2F2ZFBFNnhTdTY1d0lQRGxfd2Fab3F3Wi1lM2cwNUhfVlVvZ0J1V2hEczhuYnhOMHZxeF9hU3pxekdIOTZtdGdYRUwxc1FNckZMeW9yWXMyNVdvZg?oc=5)
+
+2026-12-16 <span class="news-indication-tag">dry eye syndrome</span>
+
+<span class="news-basis">Link: “dry eye syndrome” → predicted indication “dry eye syndrome” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxPVzVBenBqYzFEX0doby1HUzFscDVpMXFmZ2JxZ2p5dzktd2NrbTczcHpMcDlKSGRuUHEydDMzeWR1YWFGc2F2ZFBFNnhTdTY1d0lQRGxfd2Fab3F3Wi1lM2cwNUhfVlVvZ0J1V2hEczhuYnhOMHZxeF9hU3pxekdIOTZtdGdYRUwxc1FNckZMeW9yWXMyNVdvZg?oc=5)
+
+---
+
+### [Reinventing dry eye relief: U of A students win big in Paris - University of Alberta](https://news.google.com/rss/articles/CBMirwFBVV95cUxOQmJmaFVQNEd5Tnh6dV9UN3RlbXhVbnUyTHpGOGNHbVNEdGFYVi1SMGlJZjRfTm9CQ0Z5Y0c1UmVldzJNYU52Vlcyd2h2RGdjdTBqT3pTWlJENWlzQUxXX1k2Zm1zZkxQbGR0SVVxazhxSC0xdXA0YTVKaWszLTZWWS1nNEhSLUlpbkczajktbHg1d1hBWGdybk9GbEtqMVlKMXJIeWVUUWJvQ2pBbWpj?oc=5)
+
+2026-12-16 <span class="news-indication-tag">dry eye</span>
+
+<span class="news-basis">Link: “dry eye” → predicted indication “dry eye syndrome” (L5)</span>
+
+Source: [University of Alberta](https://news.google.com/rss/articles/CBMirwFBVV95cUxOQmJmaFVQNEd5Tnh6dV9UN3RlbXhVbnUyTHpGOGNHbVNEdGFYVi1SMGlJZjRfTm9CQ0Z5Y0c1UmVldzJNYU52Vlcyd2h2RGdjdTBqT3pTWlJENWlzQUxXX1k2Zm1zZkxQbGR0SVVxazhxSC0xdXA0YTVKaWszLTZWWS1nNEhSLUlpbkczajktbHg1d1hBWGdybk9GbEtqMVlKMXJIeWVUUWJvQ2pBbWpj?oc=5)
 
 ---
 
@@ -379,166 +539,6 @@ Source: [Farmers Weekly](https://news.google.com/rss/articles/CBMirgFBVV95cUxNYU
 <span class="news-basis">Link: “eczema” → original (approved) indication</span>
 
 Source: [capefearinvestigative.com](https://news.google.com/rss/articles/CBMifkFVX3lxTE9jcDRuNzBlZXdKQm5jU0hjOHpMWEozM2VWQ1JTdDlyUUF2NnJjd0xwWERidUJGaE9xckZ2aGNaNEFWMlBuNGZDLXA5T0FtMm13ZUpkNTg5b29DUF9JNVJjM3RtcVdFdGlfOHlsUWFoQkRuYnNET1pvVl9BVHg5QQ?oc=5)
-
----
-
-### [Sequencing dry eye treatment around cataract and refractive surgery - Ophthalmology Times](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQS1kxdnJjcUY3TldXS1FIb05zaHRiSnpvNEZjRzRlTDlxazdOU2Jra1hUYV94cUROa1NXQVJueGVvWmZzei1vYndqbWpVd213ZXVDc3lJekpfdG55TXZsa0ctVHU2RGJxR1FNa2pqZjNZOU90NklzWlVOOVZHX0VhUDhZUVJ1OVV5OGMyb205eGROdzQ5dnY5MGZHRC1naF9vXzR5UzcxT19MSkU?oc=5)
-
-2026-12-07 <span class="news-indication-tag">dry eye</span>
-
-<span class="news-basis">Link: “dry eye” → predicted indication “dry eye syndrome” (L5)</span>
-
-Source: [Ophthalmology Times](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQS1kxdnJjcUY3TldXS1FIb05zaHRiSnpvNEZjRzRlTDlxazdOU2Jra1hUYV94cUROa1NXQVJueGVvWmZzei1vYndqbWpVd213ZXVDc3lJekpfdG55TXZsa0ctVHU2RGJxR1FNa2pqZjNZOU90NklzWlVOOVZHX0VhUDhZUVJ1OVV5OGMyb205eGROdzQ5dnY5MGZHRC1naF9vXzR5UzcxT19MSkU?oc=5)
-
----
-
-### [JNJ-7528: Two-Target Eczema Shot Meets Key Trial Goal](https://news.google.com/rss/articles/CBMiggFBVV95cUxON2VHeXlnbm9CbklrQnlpc0tUMF9GUW1kQ1ZmYXVNX0hOcnpzRktUT2hpS0cyWHRfQzQ1cUEwN3VqMWZyaHE5UklfVzFYSDA3UlpWNFUyc2lfYXNlVGdhNTdWSkVYVmhGY3FuZjJ5VFJqVXlMcEpRWGYxRUYwYTNrX2VB?oc=5)
-
-2026-12-07 <span class="news-indication-tag">eczema</span>
-
-<span class="news-basis">Link: “eczema” → original (approved) indication</span>
-
-Source: [NewBeauty](https://news.google.com/rss/articles/CBMiggFBVV95cUxON2VHeXlnbm9CbklrQnlpc0tUMF9GUW1kQ1ZmYXVNX0hOcnpzRktUT2hpS0cyWHRfQzQ1cUEwN3VqMWZyaHE5UklfVzFYSDA3UlpWNFUyc2lfYXNlVGdhNTdWSkVYVmhGY3FuZjJ5VFJqVXlMcEpRWGYxRUYwYTNrX2VB?oc=5)
-
----
-
-### [Kelly Rowland Says Her Eczema Has a Mind of Its Own](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5hVzdEVThERFFlWHhHMlJMb0Q5aXdRSW9XLTZfdlZ3ZlpLN3A4YVgyYjcxQVlDQlRibXhXcWJpbC1kelRISlZuTV9iTklnYTBWYlZfaXBKQUxhNmZnZmhKeg?oc=5)
-
-2026-12-07 <span class="news-indication-tag">eczema</span>
-
-<span class="news-basis">Link: “eczema” → original (approved) indication</span>
-
-Source: [NewBeauty](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5hVzdEVThERFFlWHhHMlJMb0Q5aXdRSW9XLTZfdlZ3ZlpLN3A4YVgyYjcxQVlDQlRibXhXcWJpbC1kelRISlZuTV9iTklnYTBWYlZfaXBKQUxhNmZnZmhKeg?oc=5)
-
----
-
-### [Kids' Eczema May Come With a Second Skin Problem](https://news.google.com/rss/articles/CBMilAFBVV95cUxQM0c5MTN5VG1TQmxPQjdvaGRZVmlPWEZoRHotSmFUV1FvV1o0bVY1eW41SDY0WFVySVNKaFU4OF90UkFrS0JYZXJ6d1FjVHZNTEtaMHRIdmg4MndORkRjT0tKdVFoUTJYdXlaS0FMZ2VOalJaSmI5R3A2S1Bpc1B4Q0RTcXNJcHBpWktIRjBYcWhzR0FO?oc=5)
-
-2026-12-07 <span class="news-indication-tag">eczema</span>
-
-<span class="news-basis">Link: “eczema” → original (approved) indication</span>
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMilAFBVV95cUxQM0c5MTN5VG1TQmxPQjdvaGRZVmlPWEZoRHotSmFUV1FvV1o0bVY1eW41SDY0WFVySVNKaFU4OF90UkFrS0JYZXJ6d1FjVHZNTEtaMHRIdmg4MndORkRjT0tKdVFoUTJYdXlaS0FMZ2VOalJaSmI5R3A2S1Bpc1B4Q0RTcXNJcHBpWktIRjBYcWhzR0FO?oc=5)
-
----
-
-### [Tramadol Eye Drops May Ease Pain in Refractory Dry Eye Disease and Chronic Ocular Pain](https://news.google.com/rss/articles/CBMirgFBVV95cUxPcmJubVdsdUFzYkJGZzBWLWJha2ptd1FIMzlzamZacU1BaG1NWDVhd1hDc2NRNHJwNGpPTzRZNVRWNlhNdzVLR2d6cTN6TWJrUkZZZ0pPcXJoSFRqOFBJWmoxMDFveTN5Ym0yMVMzWjBfbjhzSnJZWkhrUWEtQWtJTElOMktnZVh1UjJCQkRNdzVWaTJ0VFpnMTNKZkpqTElsX0lqdUl5TF9DS3VWcnc?oc=5)
-
-2026-12-07 <span class="news-drug-tag">Tramadol</span> <span class="news-indication-tag">eye disease</span> <span class="news-indication-tag">dry eye</span>
-
-<span class="news-basis">Link: “dry eye” → predicted indication “dry eye syndrome” (L5)</span>
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMirgFBVV95cUxPcmJubVdsdUFzYkJGZzBWLWJha2ptd1FIMzlzamZacU1BaG1NWDVhd1hDc2NRNHJwNGpPTzRZNVRWNlhNdzVLR2d6cTN6TWJrUkZZZ0pPcXJoSFRqOFBJWmoxMDFveTN5Ym0yMVMzWjBfbjhzSnJZWkhrUWEtQWtJTElOMktnZVh1UjJCQkRNdzVWaTJ0VFpnMTNKZkpqTElsX0lqdUl5TF9DS3VWcnc?oc=5)
-
----
-
-### [Childhood Eczema Linked to Higher Odds of Sleep Problems](https://news.google.com/rss/articles/CBMioAFBVV95cUxNQ1RUZFk4TWhrOW1FNzNFYmZSQ0VWb0xWX01jWXFhMFlPS1JZaVdPOTMzWW92ZjI4YU1WV2FEb0ZOeHlWSUVDOWNua29KSmJwbkh6b1dMQklEZ1ZUUHVHWmhwWk5sc0VZWEU1bjZuNzVYMnJXUHJ6QlZpd0psdkdiek5SNWdILUpQMHRLYW9pVlV1MGNXUVMtajcxVXhyMEdP0gGgAUFVX3lxTE1DVFRkWThNaGs5bUU3M0ViZlJDRVZvTFZfTWNZcWEwWU9LUllpV085MzNZb3ZmMjhhTVZXYURvRk54eVZJRUM5Y25rb0pKYnBuSHpvV0xCSURnVlRQdUdaaHBaTmxzRVlYRTVuNm43NVgycldQcnpCVml3Smx2R2J6TlI1Z0gtSlAwdEthb2lWVXUwY1dRUy1qNzFVeHIwR08?oc=5)
-
-2026-12-06 <span class="news-indication-tag">eczema</span>
-
-<span class="news-basis">Link: “eczema” → original (approved) indication</span>
-
-Source: [Labroots](https://news.google.com/rss/articles/CBMioAFBVV95cUxNQ1RUZFk4TWhrOW1FNzNFYmZSQ0VWb0xWX01jWXFhMFlPS1JZaVdPOTMzWW92ZjI4YU1WV2FEb0ZOeHlWSUVDOWNua29KSmJwbkh6b1dMQklEZ1ZUUHVHWmhwWk5sc0VZWEU1bjZuNzVYMnJXUHJ6QlZpd0psdkdiek5SNWdILUpQMHRLYW9pVlV1MGNXUVMtajcxVXhyMEdP0gGgAUFVX3lxTE1DVFRkWThNaGs5bUU3M0ViZlJDRVZvTFZfTWNZcWEwWU9LUllpV085MzNZb3ZmMjhhTVZXYURvRk54eVZJRUM5Y25rb0pKYnBuSHpvV0xCSURnVlRQdUdaaHBaTmxzRVlYRTVuNm43NVgycldQcnpCVml3Smx2R2J6TlI1Z0gtSlAwdEthb2lWVXUwY1dRUy1qNzFVeHIwR08?oc=5)
-
----
-
-### [US Adults Continuing Tralokinumab Reported 52-Week Atopic Dermatitis Improvements in Uncontrolled Cohort](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcjNYU0M4RC1YUjgxZjhKT2ZKVjYtY1ZLeHpjY3ZydnRVRlNNU1RfM1JZd2FrSmhscUxoSWFlQlY5Y1NqcC1zbGdFcURSRWxIOG01NEpzaEhaQWtNMnFpQlJ3NUl2bFVfRmF6bHFmRm1McjhFMW9rbkRzc2JZS1U5bllpdzhDN1hRRUZBd2s2OW1KaFJ2aGtnWkQwS0ZJOTFsU1ZncmFoRkpKakxrNHlnWVpGdkhUQUVEYVhHUmNyU0ZlME5McEhaYw?oc=5)
-
-2026-12-06 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
-
-<span class="news-basis">Link: “atopic dermatitis” → original (approved) indication; “dermatitis” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcjNYU0M4RC1YUjgxZjhKT2ZKVjYtY1ZLeHpjY3ZydnRVRlNNU1RfM1JZd2FrSmhscUxoSWFlQlY5Y1NqcC1zbGdFcURSRWxIOG01NEpzaEhaQWtNMnFpQlJ3NUl2bFVfRmF6bHFmRm1McjhFMW9rbkRzc2JZS1U5bllpdzhDN1hRRUZBd2s2OW1KaFJ2aGtnWkQwS0ZJOTFsU1ZncmFoRkpKakxrNHlnWVpGdkhUQUVEYVhHUmNyU0ZlME5McEhaYw?oc=5)
-
----
-
-### [Over Half of Indonesian Community Survey Participants Report Symptomatic Dry Eye](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUzgyWXJ6NGRRZUpqMW9NbFpzbDR3WDNWVUw2b3c0LW9IaXlZMmNKZk83cHlpbVV2cXE1YkpuOWUwcjBzVnF6S2htWmtQTjloaWRvUk1Lejc2ZDNPV1ZOWmZqR2ZMdnMwVjZZTHhGQzk4VnlaLWZ6OE1NX1NSeXJQUV83V2g0dWxRR2dJeFNCLWtReXpyeWs4X0NlWnJaYlN3dzJSM3RlX0o?oc=5)
-
-2026-12-06 <span class="news-indication-tag">dry eye</span>
-
-<span class="news-basis">Link: “dry eye” → predicted indication “dry eye syndrome” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUzgyWXJ6NGRRZUpqMW9NbFpzbDR3WDNWVUw2b3c0LW9IaXlZMmNKZk83cHlpbVV2cXE1YkpuOWUwcjBzVnF6S2htWmtQTjloaWRvUk1Lejc2ZDNPV1ZOWmZqR2ZMdnMwVjZZTHhGQzk4VnlaLWZ6OE1NX1NSeXJQUV83V2g0dWxRR2dJeFNCLWtReXpyeWs4X0NlWnJaYlN3dzJSM3RlX0o?oc=5)
-
----
-
-### [Potent steroid, undeclared ingredients found in eczema relief cream: HSA, Singapore News](https://news.google.com/rss/articles/CBMinAFBVV95cUxObnA5ZXIwb1RqUFFGb21HYmxZeGxnSkZwMFpFbEdueUZhVWFOOUx6NUhYWWcxeHVTZDhuYnJjSndLX0Q2QUxRWmY1UVBKM0cwOGg1Q2Vtb3pnaVRnYkUxY3lzZGVmamFuc2VrU1ZDbjllQktNaEJpVTZvWnFtajRYNzdqXzFMR3ZSdVN1cDJJWW1HUU5PU3p6cVR0LTQ?oc=5)
-
-2026-12-05 <span class="news-indication-tag">eczema</span>
-
-<span class="news-basis">Link: “eczema” → original (approved) indication</span>
-
-Source: [AsiaOne](https://news.google.com/rss/articles/CBMinAFBVV95cUxObnA5ZXIwb1RqUFFGb21HYmxZeGxnSkZwMFpFbEdueUZhVWFOOUx6NUhYWWcxeHVTZDhuYnJjSndLX0Q2QUxRWmY1UVBKM0cwOGg1Q2Vtb3pnaVRnYkUxY3lzZGVmamFuc2VrU1ZDbjllQktNaEJpVTZvWnFtajRYNzdqXzFMR3ZSdVN1cDJJWW1HUU5PU3p6cVR0LTQ?oc=5)
-
----
-
-### [Rethinking Atopic Dermatitis Through the Lens of Type 2 Inflammation - Physicians Weekly](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdTJHSUFIV3VTelRmeDJLMTFuZDRMOGlkQjlBcjJGMGVuREE4clM0dTVYYU1SUjh4Z0Y4ZmtFMEJVT1hsc211NHd4WjlIQmYwQ3d2MkFrVm1rWGZTQmYwbEdpN2QtclRhLXhFMllpdEdtNDhTTERSVFV1b0I3YVlacWFkNnRDb0g3UnoydTFrSF9KNjhaa094b1J1R3JBUXI3b2JPWFpqN3RjUQ?oc=5)
-
-2026-12-05 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
-
-<span class="news-basis">Link: “atopic dermatitis” → original (approved) indication; “dermatitis” → original (approved) indication</span>
-
-Source: [Physicians Weekly](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdTJHSUFIV3VTelRmeDJLMTFuZDRMOGlkQjlBcjJGMGVuREE4clM0dTVYYU1SUjh4Z0Y4ZmtFMEJVT1hsc211NHd4WjlIQmYwQ3d2MkFrVm1rWGZTQmYwbEdpN2QtclRhLXhFMllpdEdtNDhTTERSVFV1b0I3YVlacWFkNnRDb0g3UnoydTFrSF9KNjhaa094b1J1R3JBUXI3b2JPWFpqN3RjUQ?oc=5)
-
----
-
-### [Dairy cows: new digital dermatitis treatment protocols recommended - Vet Times](https://news.google.com/rss/articles/CBMioAFBVV95cUxQc2ZnS3J4RW0wSEZJRjdoZ1J0Q3AzTEg4NG85Szdub2Q2NGoxM2kwWG9FMzZiRF9xaTQ1UVlxTldkMkRCaVRySkN6WkUxWWhFX0RWVm0yUEc3dmc0Unp4bGlCcl92OUtwdzNyUEYyYmxWLTB0YXdMMVNVMWN0U1lObG96RmRLWXo2SlZsTU53OTFfMERDU1BpSVg4RlhvT2lK?oc=5)
-
-2026-12-05 <span class="news-indication-tag">dermatitis</span>
-
-<span class="news-basis">Link: “dermatitis” → original (approved) indication</span>
-
-Source: [Vet Times](https://news.google.com/rss/articles/CBMioAFBVV95cUxQc2ZnS3J4RW0wSEZJRjdoZ1J0Q3AzTEg4NG85Szdub2Q2NGoxM2kwWG9FMzZiRF9xaTQ1UVlxTldkMkRCaVRySkN6WkUxWWhFX0RWVm0yUEc3dmc0Unp4bGlCcl92OUtwdzNyUEYyYmxWLTB0YXdMMVNVMWN0U1lObG96RmRLWXo2SlZsTU53OTFfMERDU1BpSVg4RlhvT2lK?oc=5)
-
----
-
-### [Which Patients With Atopic Dermatitis Could Benefit From JNJ-7528? - Dermatology Times](https://news.google.com/rss/articles/CBMimgFBVV95cUxPVGxfSkdscGZ3V2tlSjI4aWV1T09jdjZhd1JXemowd1kwYnZkRXFVOHUxblVzRDJxbmw3YmNKNHpsRWRJZ1lWSmszVWQ4R1RlcFJseEw3TEExQno2aHVNUnBQQkNsMjl1dGQxWlpOdmNiWGhTUmQwMFJhZ0tQc0MwUTdpZ2dJOE15eUhWUGlGTWRvRlFVNV9YQ1pn?oc=5)
-
-2026-12-04 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
-
-<span class="news-basis">Link: “atopic dermatitis” → original (approved) indication; “dermatitis” → original (approved) indication</span>
-
-Source: [Dermatology Times](https://news.google.com/rss/articles/CBMimgFBVV95cUxPVGxfSkdscGZ3V2tlSjI4aWV1T09jdjZhd1JXemowd1kwYnZkRXFVOHUxblVzRDJxbmw3YmNKNHpsRWRJZ1lWSmszVWQ4R1RlcFJseEw3TEExQno2aHVNUnBQQkNsMjl1dGQxWlpOdmNiWGhTUmQwMFJhZ0tQc0MwUTdpZ2dJOE15eUhWUGlGTWRvRlFVNV9YQ1pn?oc=5)
-
----
-
-### [Eczema sufferer says £20 cream 'helps calm winter breakouts significantly faster' - The Mirror](https://news.google.com/rss/articles/CBMilgFBVV95cUxOMGJ6Qm1EYXhSSkt5MXd1T2NpWmhJblRvUkMxTG01bGFHazFwOTdndXRUMDFjdUVzQlZ1MkhRT1Zfb0l4UUpVSG5ncG0zWndyY1RkUWJMTHRVZnFYVTBnQi1fRllSTUc4bi1vMGN4T1BQX2xGbHpPTzJKV2NqSFowR1hmSzlyZnFnMnVnc1JEdnV0YnplYmfSAZsBQVVfeXFMTkJudDZrQndjdnI1LXc1ZDdNV1JZOHdXb3h6NktOamE0c1FzM0V6WnBveXE1QVpjVW5BX1FkMHUxRkhsa05ZZVJjNWFmRUhiSHc1SlpmNDlCX05OSlhuLTNrbGdHcTczNlFaeEt5MGV5RGk5ZlJIUzVjODFLOTNfQkpBTmhmM3hObVhsRFY1RlBILW1EVnNLeUJHWUE?oc=5)
-
-2026-12-04 <span class="news-indication-tag">eczema</span>
-
-<span class="news-basis">Link: “eczema” → original (approved) indication</span>
-
-Source: [The Mirror](https://news.google.com/rss/articles/CBMilgFBVV95cUxOMGJ6Qm1EYXhSSkt5MXd1T2NpWmhJblRvUkMxTG01bGFHazFwOTdndXRUMDFjdUVzQlZ1MkhRT1Zfb0l4UUpVSG5ncG0zWndyY1RkUWJMTHRVZnFYVTBnQi1fRllSTUc4bi1vMGN4T1BQX2xGbHpPTzJKV2NqSFowR1hmSzlyZnFnMnVnc1JEdnV0YnplYmfSAZsBQVVfeXFMTkJudDZrQndjdnI1LXc1ZDdNV1JZOHdXb3h6NktOamE0c1FzM0V6WnBveXE1QVpjVW5BX1FkMHUxRkhsa05ZZVJjNWFmRUhiSHc1SlpmNDlCX05OSlhuLTNrbGdHcTczNlFaeEt5MGV5RGk5ZlJIUzVjODFLOTNfQkpBTmhmM3hObVhsRFY1RlBILW1EVnNLeUJHWUE?oc=5)
-
----
-
-### [HSA Recalls 'Steroid-Free' Eczema Cream After Finding Potent Steroid & Four Other Medicines - Goody Feed](https://news.google.com/rss/articles/CBMirwFBVV95cUxNVTZxZjVXTzlDSzRLeTA3N0xXU2FJVHA2Sk9VWjlpLUNMc3pPMlB3RHRpNmNKZzZFX0FsdEVpbkV2QzRqTlhyY3l0dFJEcmpybV90SEhjRFVtRXdaNUlRR0RMUkxxVzdpeDRDTGZ0V3ZQeWpRZGhxSkEyNE1iajl1bnhvUHdIN016ZjBLNHRhY3ZDUDlGaEtIU3llUmxldFdIYkI1S19XbDZFY19DTlVv?oc=5)
-
-2026-12-04 <span class="news-indication-tag">eczema</span>
-
-<span class="news-basis">Link: “eczema” → original (approved) indication</span>
-
-Source: [Goody Feed](https://news.google.com/rss/articles/CBMirwFBVV95cUxNVTZxZjVXTzlDSzRLeTA3N0xXU2FJVHA2Sk9VWjlpLUNMc3pPMlB3RHRpNmNKZzZFX0FsdEVpbkV2QzRqTlhyY3l0dFJEcmpybV90SEhjRFVtRXdaNUlRR0RMUkxxVzdpeDRDTGZ0V3ZQeWpRZGhxSkEyNE1iajl1bnhvUHdIN016ZjBLNHRhY3ZDUDlGaEtIU3llUmxldFdIYkI1S19XbDZFY19DTlVv?oc=5)
-
----
-
-### [Dupilumab Effective and Safe for Pediatric Atopic Dermatitis: JAMA - Medical Dialogues](https://news.google.com/rss/articles/CBMixwFBVV95cUxOenhGNmhhNjRUZG4tOHRENUI1dlZ2NzRCeTRnRTk5VkFKeDI0eVltM3BPdE5WUU9RNHlUVEF2VTJrX0RVMUdMaGVWWWYwaTU5Q1dZM2ZNV3lyZ0F2SDVKVXFxYXhXWV8wWjFGWTAxajEwN3lfa0cyR0prcmRCUjZwSkRxTENyM2FJQUdJSlN3R0ExQnVUZkJla0lJV2pVanNLZExqY2ZFSkFQQW9pNGhjckM5Tmx4Y0VzaWc0Yl9PdXVJb3BkN2ZV0gHMAUFVX3lxTFBCUDV3QzVLRzhiR3NDYXhZSkRScGJWNXptZ01USkxZZ0ZoWEFCdzdRSzdwRENJb1k4MVE2Y1lOSTJTVFFVTzFQNTNkRTNfNUdPRzVxRlE3STVvbHhBRkhHd1pSTkdyc0x5SlI3cFRTZGNibFVzZm85SzZTRVJUak1MaVRkRkZOeXhCSkVTWGVaODJMNGwxbnVZMkk5QU9wdGZMRFRyTm45YUJuc1E3Y2d0cXBtUzdORmZmMGEtZDhhMzZpRmFZSy1aZV85Sw?oc=5)
-
-2026-12-04 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
-
-<span class="news-basis">Link: “atopic dermatitis” → original (approved) indication; “dermatitis” → original (approved) indication</span>
-
-Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMixwFBVV95cUxOenhGNmhhNjRUZG4tOHRENUI1dlZ2NzRCeTRnRTk5VkFKeDI0eVltM3BPdE5WUU9RNHlUVEF2VTJrX0RVMUdMaGVWWWYwaTU5Q1dZM2ZNV3lyZ0F2SDVKVXFxYXhXWV8wWjFGWTAxajEwN3lfa0cyR0prcmRCUjZwSkRxTENyM2FJQUdJSlN3R0ExQnVUZkJla0lJV2pVanNLZExqY2ZFSkFQQW9pNGhjckM5Tmx4Y0VzaWc0Yl9PdXVJb3BkN2ZV0gHMAUFVX3lxTFBCUDV3QzVLRzhiR3NDYXhZSkRScGJWNXptZ01USkxZZ0ZoWEFCdzdRSzdwRENJb1k4MVE2Y1lOSTJTVFFVTzFQNTNkRTNfNUdPRzVxRlE3STVvbHhBRkhHd1pSTkdyc0x5SlI3cFRTZGNibFVzZm85SzZTRVJUak1MaVRkRkZOeXhCSkVTWGVaODJMNGwxbnVZMkk5QU9wdGZMRFRyTm45YUJuc1E3Y2d0cXBtUzdORmZmMGEtZDhhMzZpRmFZSy1aZV85Sw?oc=5)
-
----
-
-### [What Dermatologists Want Black Women With Eczema to Know About Red-Light Therapy](https://news.google.com/rss/articles/CBMid0FVX3lxTE9fX3UzTjdESWJ4VjlNQzF3V0ZCWmZxR2pzR0ZYdUFmdE1scTRaTXFBTloxbjZXZFpxX0NFdnlEOC1sV0gtbF9IQXpaU2ZZM3AxMHU2RnZ2UXZXM2t4RW1WNmFkYjVsdUZ2dkNhQmtLc01SNVJIeWs0?oc=5)
-
-2026-12-04 <span class="news-indication-tag">eczema</span>
-
-<span class="news-basis">Link: “eczema” → original (approved) indication</span>
-
-Source: [Allure](https://news.google.com/rss/articles/CBMid0FVX3lxTE9fX3UzTjdESWJ4VjlNQzF3V0ZCWmZxR2pzR0ZYdUFmdE1scTRaTXFBTloxbjZXZFpxX0NFdnlEOC1sV0gtbF9IQXpaU2ZZM3AxMHU2RnZ2UXZXM2t4RW1WNmFkYjVsdUZ2dkNhQmtLc01SNVJIeWs0?oc=5)
 
 ---
 

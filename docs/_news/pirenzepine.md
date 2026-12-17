@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Pirenzepine. 2 predicted indications."
 permalink: /news/pirenzepine/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-17
 ---
 
 # Pirenzepine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Pirenzepine?">
-<strong>Pirenzepine</strong> currently has <strong>11 news articles</strong>, with 2 predicted indications.
+<strong>Pirenzepine</strong> currently has <strong>12 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ This page combines the AI-predicted indications for Pirenzepine with the latest 
 <p><a href="{{ '/drugs/pirenzepine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (12)
+
+### [Duodenal Ulcer Treatment Market Set to Reach US$ 7.2 Billion by 2035 - Market.us Media](https://news.google.com/rss/articles/CBMibkFVX3lxTE84YWVoUF9uMkwyQTN4QnE0SC1lOU5XLTBJaUhUZ2luU2E0LTRzb0VQYVpYQ0puNWNLQml5SG41QVczTVpNc0gzNUN3dmZZLWRnYU9mN05xaFVIVUR1WHVPWWxLWWxKLWl6dGdnNWVB?oc=5)
+
+2026-12-16 <span class="news-indication-tag">ulcer</span>
+
+<span class="news-basis">Link: “ulcer” → original (approved) indication</span>
+
+Source: [Market.us Media](https://news.google.com/rss/articles/CBMibkFVX3lxTE84YWVoUF9uMkwyQTN4QnE0SC1lOU5XLTBJaUhUZ2luU2E0LTRzb0VQYVpYQ0puNWNLQml5SG41QVczTVpNc0gzNUN3dmZZLWRnYU9mN05xaFVIVUR1WHVPWWxLWWxKLWl6dGdnNWVB?oc=5)
+
+---
 
 ### [Peptic Ulcer Market Expansion Fueled by Rising Industry Utilization](https://news.google.com/rss/articles/CBMilgFBVV95cUxQdEpab0d0dVlFWTVsMDh0ZnpUWi1NOWJQQ045OG1VakExYUt1djlzamJJTmZsN3RSVVpwYTljckhxZFQzTk9iV2t6cTVjLVgwZm51U2FwY3BzTHlIWjNRX2dlNHExbFZGV0tiODAzdTVZbmZ5cDJpVmtFSWgzclJhbGFNV3VfSmRjc2ZyNDhmZjZPTTE0Zmc?oc=5)
 

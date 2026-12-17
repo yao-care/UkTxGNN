@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Isocarboxazid. 7 predicted indications."
 permalink: /news/isocarboxazid/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Isocarboxazid News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Isocarboxazid?">
-<strong>Isocarboxazid</strong> currently has <strong>11 news articles</strong>, with 7 predicted indications.
+<strong>Isocarboxazid</strong> currently has <strong>12 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -32,14 +32,24 @@ This page combines the AI-predicted indications for Isocarboxazid with the lates
 <li>obsessive-compulsive disorder</li>
 <li class="indication-matched">neurotic disorder<span class="indication-tag">📰 neurosis</span></li>
 <li>phobic disorder</li>
-<li>post-traumatic stress disorder</li>
+<li class="indication-matched">post-traumatic stress disorder<span class="indication-tag">📰 PTSD</span></li>
 <li>schizotypal personality disorder</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/isocarboxazid/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (12)
+
+### [Why Did FDA Reject MDMA for PTSD? - Psychiatric Times](https://news.google.com/rss/articles/CBMifEFVX3lxTE9JMmhtYzdWUncyM0Q0OTA5bm4xUDBpcjljcUc0U1Mxb01QVWxCZWlNaWVSODY1em53STlZalktYk9XU1dDVTNVVlhwSGJ1cnNONEZiMnlTVUx2MmpldGtZNjlZandMRkxYaTR4NGo0UmdGWm50ZHRTaTRtdzc?oc=5)
+
+2026-12-14 <span class="news-indication-tag">PTSD</span>
+
+<span class="news-basis">Link: “PTSD” → predicted indication “post-traumatic stress disorder” (L5)</span>
+
+Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMifEFVX3lxTE9JMmhtYzdWUncyM0Q0OTA5bm4xUDBpcjljcUc0U1Mxb01QVWxCZWlNaWVSODY1em53STlZalktYk9XU1dDVTNVVlhwSGJ1cnNONEZiMnlTVUx2MmpldGtZNjlZandMRkxYaTR4NGo0UmdGWm50ZHRTaTRtdzc?oc=5)
+
+---
 
 ### [Agoraphobia Market Size, Share & Forecast 2036](https://news.google.com/rss/articles/CBMiXEFVX3lxTE96N244VmF6UVg5U1U2aVRTS296YnVkLXd3amxBYlNUM2ZkZnZ1ZURabzk5bDQ3cnptakxGUWZhb2ktRXFlQ3BhcWRCU3lwS3A0ZGhEQVdybTdyTVh3?oc=5)
 

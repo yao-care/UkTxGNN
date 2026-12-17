@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Bimatoprost with the latest 
 
 ## Related News (50)
 
+### [Itchiness, dandruff, and hair loss: 8 signs you aren't washing your hair enough](https://news.google.com/rss/articles/CBMingFBVV95cUxQb0J1VzJORDUtZlVLVi1VUjl2SlpFQXRCWFpsWXN3ZlJrcmpCYURuTTNMV0FQM3N3MHUxSVBGQTZsdTJsbjlQaGpLVWM3QzFfbVpxZHVPbU5oRUpXamRyZnI1emNNbU5xYlZGTTNkSlM1N3lsM0I5WFBBR1ZHdTNjeVgxc2ZROXR6ZExTdlJYVlVVQVc4OE9oU2p5TUlFdw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [www.unian.info](https://news.google.com/rss/articles/CBMingFBVV95cUxQb0J1VzJORDUtZlVLVi1VUjl2SlpFQXRCWFpsWXN3ZlJrcmpCYURuTTNMV0FQM3N3MHUxSVBGQTZsdTJsbjlQaGpLVWM3QzFfbVpxZHVPbU5oRUpXamRyZnI1emNNbU5xYlZGTTNkSlM1N3lsM0I5WFBBR1ZHdTNjeVgxc2ZROXR6ZExTdlJYVlVVQVc4OE9oU2p5TUlFdw?oc=5)
+
+---
+
 ### [Pulmonary Hypertension Review Finds Immune Effects Depend on Context](https://news.google.com/rss/articles/CBMimAFBVV95cUxQdlp6ekZZby0yZlBnR2VPMTdUTHZpZ1UwblRzUkxCb0NGOXhSVkxTV2x4WTVsbnVMczkwYkhlVVoxdTdNQnkyQi1VeXlUcjRhRU5UR1NUUzJDcjVOOUt0ZnlTRW9Yb3lRVHVveXJLbFl5YzB2M0dVOGJLX19MSm9UUzFkVDkwa3RyWlNsNldnd09QRHpYdFJFMg?oc=5)
 
 2026-12-17 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
@@ -51,6 +61,16 @@ This page combines the AI-predicted indications for Bimatoprost with the latest 
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxQdlp6ekZZby0yZlBnR2VPMTdUTHZpZ1UwblRzUkxCb0NGOXhSVkxTV2x4WTVsbnVMczkwYkhlVVoxdTdNQnkyQi1VeXlUcjRhRU5UR1NUUzJDcjVOOUt0ZnlTRW9Yb3lRVHVveXJLbFl5YzB2M0dVOGJLX19MSm9UUzFkVDkwa3RyWlNsNldnd09QRHpYdFJFMg?oc=5)
+
+---
+
+### [Food colouring additives, both natural and synthetic, associated with higher incidence of hypertension and heart disease - The South First](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQaEFsdjBwUTBNX1cwS01tSmJ6WjRoSmh0MEVjUlR2ZzFLT2JnWURHVU9PVkdGcWNRUTFJR0JHS2NvV1JVd3FXdzFTUnlJSGp5S1ZmNXdrdjRFRE5QanFLT1Zib3lQN0hYa0pQelU0LVBDT1lHTE1OdXdudDd4NXZ0UFdSdnduUmJtRV9UNjd3dC0xU3hwTTVpODRxM1c4b19yeGw1RERTVnc2M3NzRFByUURaekR6dnpOcDRsdGlJM29EYlRvdzlLUmtQYU9sRWNSa1BmclNmOGJoRDVCTjdaR3IxcHhzT0E?oc=5)
+
+2026-12-17 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [The South First](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQaEFsdjBwUTBNX1cwS01tSmJ6WjRoSmh0MEVjUlR2ZzFLT2JnWURHVU9PVkdGcWNRUTFJR0JHS2NvV1JVd3FXdzFTUnlJSGp5S1ZmNXdrdjRFRE5QanFLT1Zib3lQN0hYa0pQelU0LVBDT1lHTE1OdXdudDd4NXZ0UFdSdnduUmJtRV9UNjd3dC0xU3hwTTVpODRxM1c4b19yeGw1RERTVnc2M3NzRFByUURaekR6dnpOcDRsdGlJM29EYlRvdzlLUmtQYU9sRWNSa1BmclNmOGJoRDVCTjdaR3IxcHhzT0E?oc=5)
 
 ---
 
@@ -81,6 +101,16 @@ Source: [Pharmacy Business](https://news.google.com/rss/articles/CBMingFBVV95cUx
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxNdUtzU2VYZzd3c004TTZkM2J3amNOUWNmT0lPYUJNMjk4Mm5pYmZQMG0wNEZqeHR3NVBabVQ2WGVUa0hKTUVlRzVMbjlkdTVTS1U5NFVlQTR6V1FIWEpZdzc5YkFGVVVLelBNLWdNZHBWMnBOV3liVFNhLVNYY3BxQ1NKaHBhSV9GYzhtcG93dFllSzRfdzNjSQ?oc=5)
+
+---
+
+### [Anti-VEGF Injections for Retinal Disease Linked to Hypertension Risk - MedPage Today](https://news.google.com/rss/articles/CBMiekFVX3lxTFBrYTBHbTk3VXdHRHR6X2h1OFQ1X1dEYWNyUjd1MUwxdnUxbjM0WmNtWUNjOUhXbFlwV0lHUU15TXh1aE5hc0lTb1ZuakV4VnVLLWNzaXFlRGhtVEhoM2pOQnB1RWpkdi0tOWZRLXZOVGpLSnp0cFdKb1FR?oc=5)
+
+2026-12-16 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [MedPage Today](https://news.google.com/rss/articles/CBMiekFVX3lxTFBrYTBHbTk3VXdHRHR6X2h1OFQ1X1dEYWNyUjd1MUwxdnUxbjM0WmNtWUNjOUhXbFlwV0lHUU15TXh1aE5hc0lTb1ZuakV4VnVLLWNzaXFlRGhtVEhoM2pOQnB1RWpkdi0tOWZRLXZOVGpLSnp0cFdKb1FR?oc=5)
 
 ---
 
@@ -511,36 +541,6 @@ Source: [조선일보](https://news.google.com/rss/articles/CBMijgFBVV95cUxOaEVz
 <span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
 
 Source: [스타뉴스](https://news.google.com/rss/articles/CBMid0FVX3lxTE5fM0wzTGk1RVlFelZCUVhvRkY0YVVPS1BPM21LS0N5U1ZpRVNlaXZMc1FMM2JYNEtCUkE5dm9LUXZaeU91TERlVmVreVNtM0M4djNJcURGTVFUOEdvUGFIaENhYy1NUGZfcmItMmpSZERxS2tLZ2Rz?oc=5)
-
----
-
-### [Glaukos' iDose TR Glaucoma Implant Gains Medicare Coverage From Five of Seven Contractors](https://news.google.com/rss/articles/CBMilgFBVV95cUxOTUlNSW1FOWIzSC0tTThUMW5FQTNLNUdwQzZvdzFzYWZOWUI1ejlXaGlwMkcyM0dnV2pHeVBtamFQM0I3TVFrYzhLR1VyVjFCNUZEbzNNV3JpLTZLZzhSdVZyRFlOeHphZWd3cDNBeVFqV0lJT3Jqa1B4UEVyZjRadVFWNVA0UVBkS1JoLVc5OG05eUFodEE?oc=5)
-
-2026-12-10 <span class="news-indication-tag">glaucoma</span>
-
-<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
-
-Source: [Wisevoter](https://news.google.com/rss/articles/CBMilgFBVV95cUxOTUlNSW1FOWIzSC0tTThUMW5FQTNLNUdwQzZvdzFzYWZOWUI1ejlXaGlwMkcyM0dnV2pHeVBtamFQM0I3TVFrYzhLR1VyVjFCNUZEbzNNV3JpLTZLZzhSdVZyRFlOeHphZWd3cDNBeVFqV0lJT3Jqa1B4UEVyZjRadVFWNVA0UVBkS1JoLVc5OG05eUFodEE?oc=5)
-
----
-
-### [AI models outperform human graders for predicting glaucoma status - Medical Xpress](https://news.google.com/rss/articles/CBMihwFBVV95cUxPTTRyUkc0dHhURXdvSnBvNEpDcmpfUzg2czF6UkxvMEpnb0RORDZGZUVaeW4xbzNpbHFHRFJuNEJObzRGRklGU2VSYno1cllPR213SlBSUXd0THJpNlRyN2ZXRzdvejAxcDdGVkNUWmlYbHZlSl85U0hVTzVqem9ncDc3ZE9HN00?oc=5)
-
-2026-12-10 <span class="news-indication-tag">glaucoma</span>
-
-<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
-
-Source: [Medical Xpress](https://news.google.com/rss/articles/CBMihwFBVV95cUxPTTRyUkc0dHhURXdvSnBvNEpDcmpfUzg2czF6UkxvMEpnb0RORDZGZUVaeW4xbzNpbHFHRFJuNEJObzRGRklGU2VSYno1cllPR213SlBSUXd0THJpNlRyN2ZXRzdvejAxcDdGVkNUWmlYbHZlSl85U0hVTzVqem9ncDc3ZE9HN00?oc=5)
-
----
-
-### [GLP-1 hair loss: Causes, treatment, and how to prevent it - Greensboro News and Record](https://news.google.com/rss/articles/CBMiswFBVV95cUxNWEdZMXNqQTJYcGJlQXNxUjRQaER2MlcyRUxVMlVqUjFSYTBuV1J4enpTdlpjcW5BVWsyWWxTdUVsMkpOY3ZjRDRfbGdNeDctUnpsY2gwVXpYU3NJS2hMZ1dnSWZTbmRIV1I4R0pCb09tbkgzS3d3bWZDaURfMWRjLXN1bzlfZzJnT3doMlVPZWxNMWw5am84NHRXTEcxUVJsVENnam82YUJYVU9NdWwwVUNZQQ?oc=5)
-
-2026-12-10 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [Greensboro News and Record](https://news.google.com/rss/articles/CBMiswFBVV95cUxNWEdZMXNqQTJYcGJlQXNxUjRQaER2MlcyRUxVMlVqUjFSYTBuV1J4enpTdlpjcW5BVWsyWWxTdUVsMkpOY3ZjRDRfbGdNeDctUnpsY2gwVXpYU3NJS2hMZ1dnSWZTbmRIV1I4R0pCb09tbkgzS3d3bWZDaURfMWRjLXN1bzlfZzJnT3doMlVPZWxNMWw5am84NHRXTEcxUVJsVENnam82YUJYVU9NdWwwVUNZQQ?oc=5) · [Shelby News](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQSEpJbHdLU3EzbEpzSWVBSHk0UDV3MnJDSVdSQ1FJcnRFdS1OVWZMXzBtNFFQWmRmQlZHODQzazJnM29ZZ2d0LVZmeFliWUxpcDNtRWJFNUhfRzI4RjY0RjNUZFMxa0JYUmVwc3ZpRkFwcVFqV01CdExPWHgzUlZFbWQ2VHREc01HMEUwOTlidEp3QVNCZ0Z3MTZHb0ljazhWZ2JIY0FTX0xpNUdDSVlxQTdOd3o5OEt2UHFiRGhMVnBtYnVWZ2g4TkRiU1VZazRNWUktVnhSVTF4ZGlQTTQxS0ZnZw?oc=5) · [Omaha World-Herald](https://news.google.com/rss/articles/CBMirAFBVV95cUxNTjlXM0pqaVp1WHhTRV9tTU1mbzQ2T0ZOUUhqN3ljeWoxM1BEcFJiSHVja3h0WjZDMG53X3RpaTN4dS1ES1ZzQkplUkg0UVNyYUVKZld3dkd2TVpRdnpnX2xnbW8tTFVJSTdfY21qMFVEbGw2UDR4UDV2dWw3RU02NnFuQmpNQmpPdThBcXpDTnQ3SkpqUUlmVGQ3dVpIbjZjVllmQjQyT1ZZd3VO?oc=5)
 
 ---
 

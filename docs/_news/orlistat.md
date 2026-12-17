@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Orlistat. 1 predicted indications."
 permalink: /news/orlistat/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Orlistat News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Orlistat?">
-<strong>Orlistat</strong> currently has <strong>13 news articles</strong>, with 1 predicted indications.
+<strong>Orlistat</strong> currently has <strong>14 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Orlistat with the latest hea
 <p><a href="{{ '/drugs/orlistat/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (13)
+## Related News (14)
+
+### [Obesity response roadmap in Japan: actionable next steps - Economist Enterprise](https://news.google.com/rss/articles/CBMiowFBVV95cUxOYk04THBMWl83OTJkVGp4VUdxbjlaQXdjZ0FRb2RlaFhTS0YzWUEwdks5UjMycmpIVG82cE9KTVJJaVVMVDlWcDJyX0g1TDNtOEpaYnJfMWR6M1NHNmxqMVIxMm1qb0VuOVpRdnlKbmx5Vm1HbmRVWWRNYklXZTF6aF9fbklyVWlJLVh0OFRoQ293RUVyZkFsMHdYandLVXNxTlNz?oc=5)
+
+2026-12-16 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [Economist Enterprise](https://news.google.com/rss/articles/CBMiowFBVV95cUxOYk04THBMWl83OTJkVGp4VUdxbjlaQXdjZ0FRb2RlaFhTS0YzWUEwdks5UjMycmpIVG82cE9KTVJJaVVMVDlWcDJyX0g1TDNtOEpaYnJfMWR6M1NHNmxqMVIxMm1qb0VuOVpRdnlKbmx5Vm1HbmRVWWRNYklXZTF6aF9fbklyVWlJLVh0OFRoQ293RUVyZkFsMHdYandLVXNxTlNz?oc=5)
+
+---
 
 ### [Cost-effectiveness analysis of mazdutide for the treatment of adult patients with overweight and obesity in China](https://news.google.com/rss/articles/CBMiX0FVX3lxTE0yZmIxU3lPUXk4Q29SeEJzMURuOExYczZxMmZfblozbnlJSVJCZmJaS0lsZHdkbVdHMmcyZ3JfUG5HUTJpaVdlQXlPSEUtSWI1U3ExTWpTeDZLMENMRUg0?oc=5)
 

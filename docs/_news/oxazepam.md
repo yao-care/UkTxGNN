@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Oxazepam. 1 predicted indications."
 permalink: /news/oxazepam/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Oxazepam News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Oxazepam?">
-<strong>Oxazepam</strong> currently has <strong>13 news articles</strong>, with 1 predicted indications.
+<strong>Oxazepam</strong> currently has <strong>14 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Oxazepam with the latest hea
 <p><a href="{{ '/drugs/oxazepam/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (13)
+## Related News (14)
 
 ### [Mum given months to live after sore throat was dismissed as anxiety - Discover SWNS](https://news.google.com/rss/articles/CBMipAFBVV95cUxPM3NINGs4RVFMOV9jSjlKZmtTUV9aR1pmaFc3bEhkTEloRTljSDlGdFo4c3o0Z19KYVJTWkl3VTJDb2EzcUs4bWZfZTBiai1NZUlxY2thOUYzUlBiSnVadEhMWW9mc1h1YnByV04yR2gzc29JaHpmMnBmalF1NV9fODFlamJacXBlM3B1NWJKMS1KeDNqTzkyUURqS2FQcTdud2l5LQ?oc=5)
 
@@ -52,6 +52,16 @@ Source: [Discover SWNS](https://news.google.com/rss/articles/CBMipAFBVV95cUxPM3N
 <span class="news-basis">Link: “anxiety” → original (approved) indication</span>
 
 Source: [The Mirror](https://news.google.com/rss/articles/CBMikwFBVV95cUxQcmFiRTlxNENPbWlGU2t6aHJZc2VRM2FKNEJ0RzRBS05Kd04tQlBfQ19PQS1FWDdNWW9qbUY0UWZlTGtZV1MtTjQ3Nms4TGV3NUZ4cTVDcXpvNWVoaFFNQmtDOFBzQWZhd1hHSjVhMHRNTERZZ3h5a0NxYm9OS1NwR25WSUhOdDU5T09aRi04N0dvM00?oc=5)
+
+---
+
+### [Man in detox unit showing signs of delirium tremens, Rome GA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRXQyZWUxblJ0MHlvbDlIVE1TY0w0OGpVMmZ5ZWNOaVlReDFWTkRJbFpxU0Q3RFFNNEZ0VDJxNU9acXJXUml2SElKQjlIRFBjclFHcXoySGlJYXhjanFsM19kdTl1VkhGcUVfcnFjZDllMzNNT1dfY0tyal9CRlNURXJ6c0dGbHdLank3NnJ5NGxZZTItaGc5dF9yOU9rVWdmZ0ZqanN4MG1qbG1vZG1OZFNpOTdhRVFX?oc=5)
+
+2026-12-14 <span class="news-indication-tag">delirium tremens</span>
+
+<span class="news-basis">Link: “delirium tremens” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRXQyZWUxblJ0MHlvbDlIVE1TY0w0OGpVMmZ5ZWNOaVlReDFWTkRJbFpxU0Q3RFFNNEZ0VDJxNU9acXJXUml2SElKQjlIRFBjclFHcXoySGlJYXhjanFsM19kdTl1VkhGcUVfcnFjZDllMzNNT1dfY0tyal9CRlNURXJ6c0dGbHdLank3NnJ5NGxZZTItaGc5dF9yOU9rVWdmZ0ZqanN4MG1qbG1vZG1OZFNpOTdhRVFX?oc=5)
 
 ---
 

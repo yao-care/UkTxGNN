@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Granisetron. 10 predicted indications."
 permalink: /news/granisetron/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Granisetron News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Granisetron?">
-<strong>Granisetron</strong> currently has <strong>33 news articles</strong>, with 10 predicted indications.
+<strong>Granisetron</strong> currently has <strong>34 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Granisetron with the latest 
 <p><a href="{{ '/drugs/granisetron/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (33)
+## Related News (34)
+
+### [Hives for No Reason? Watch a Derm Explain Why](https://news.google.com/rss/articles/CBMifkFVX3lxTFBFU0tMWGQ3ZnJKZ1FEeVcyYWl2NWJFU0VueXhXYTZ1ckFITzhaY2dUUS1JQWdXaU9qSE8yTXVXMm5jWnVZbFMwNmNjS25YczF3Yjk3NWZoeTRQRld1NkJsQnRhaDRVVVhydEVTN0JiV19WX2dZRzFBdVNHQkxpdw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">hives</span>
+
+<span class="news-basis">Link: “hives” → predicted indication “allergic urticaria” (L5)</span>
+
+Source: [NewBeauty](https://news.google.com/rss/articles/CBMifkFVX3lxTFBFU0tMWGQ3ZnJKZ1FEeVcyYWl2NWJFU0VueXhXYTZ1ckFITzhaY2dUUS1JQWdXaU9qSE8yTXVXMm5jWnVZbFMwNmNjS25YczF3Yjk3NWZoeTRQRld1NkJsQnRhaDRVVVhydEVTN0JiV19WX2dZRzFBdVNHQkxpdw?oc=5)
+
+---
 
 ### ['I feel so alone'- Bolton girl, 13, with Tourette's speaks out - The Bolton News](https://news.google.com/rss/articles/CBMinwFBVV95cUxNVkNLU1RQVUV3Q3FCVDhFSWIxSWZSZ01EdVZScU9QbjJiVUczYnlvV3prakNfTWYyd0RSVFJuR0FRT1hjOVlIVGNCbWgxNVM1d201eFpkNUlyb0dfREtoRUJEV0gxVGdJME1XUjY0NlJjNzk3SExKa3E5Vk9RaEhfcmlDMkM5WU16akhJekxJLWdQYlBkdmdZaGtNb044UEU?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "lewy body dementia News"
 parent: Health News
 nav_exclude: true
-description: "Health news about lewy body dementia. 3 articles, 2 related drugs."
+description: "Health news about lewy body dementia. 4 articles, 2 related drugs."
 permalink: /news/lewy-body-dementia/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-17
 ---
 
 # lewy body dementia News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about lewy body dementia?">
-<strong>lewy body dementia</strong> currently has <strong>3 news articles</strong> and 2 related drugs.
+<strong>lewy body dementia</strong> currently has <strong>4 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page brings together the latest health news about “lewy body dementia” 
 </ul>
 </div>
 
-## Related News (3)
+## Related News (4)
 
 ### [Ondansetron Trial Recruits Volunteers for Parkinson's and Lewy Body Dementia Hallucinations](https://news.google.com/rss/articles/CBMimwFBVV95cUxNeUZhejdSUU1NenRQQmN0TlV5eFpia0ZDTjJOQU9PRmdEVzh3eWlnekpLcVNpbmY0RXptM29jWUtSZmZMS3VKbTk3NmVWSjF1WjZYNFozenNlTnpMSkZfR013OWxEUjBkZ19tWU1NMDRHQzhFUkU1azdBUlZtQjZqR1lleTVod2R1c0g4ancwSFJnbmhTcnBBeFdoNA?oc=5)
 
@@ -46,6 +46,14 @@ Source: [Wisevoter](https://news.google.com/rss/articles/CBMimwFBVV95cUxNeUZhejd
 2026-12-11
 
 Source: [Medical Xpress](https://news.google.com/rss/articles/CBMihAFBVV95cUxOUUxpMUkyM2E3Y3FCcXEzRHBXRFNYNmFpU1Z6TnBtWjFZUmtlWnJOalJTeV9ZQzNGMDJ6QWhqby1lank3akxVckJkUzZKM1pNZjdRUU9ZdHZTR0pYTjVGLWFOOUFUdm9mX2FZa0wyVmw0ZXFTT3dLSkJvdUpzMnBTMzFQRlE?oc=5)
+
+---
+
+### [Why Lewy Body Dementia Is More Difficult to Diagnose in Women - University of Colorado Anschutz](https://news.google.com/rss/articles/CBMitAFBVV95cUxQcWY3NVV6OERnOWhHcGplTXN4TDV0bHlvNWpLdnhndXVsVWkyeUt6dFoxVkIwakdVR21MbG5BSlRKd3hmQ096VXFtVDVVcFFlR05TcTRvOE1vY09sR3FQVE9zeDcteUFxS0EtTTNQNmdfbzhObzIxWWU1b0loTnZqY2VPdUNrUmFRMGdQNTEwcnJTemJZTkpMQlVxcnNlUTBJSFpBTTFrXzl5a2hsbjJ3UkdKd2_SAbQBQVVfeXFMUHFmNzVVejhEZzloR3BqZU1zeEw1dGx5bzVqS3Z4Z3V1bFVpMnlLenRaMVZCMGpHVUdtTGxuQUpUSnd4ZkNPelVxbVQ1VXBRZUdOU3E0bzhNb2NPbEdxUFRPc3g3LXlBcUtBLU0zUDZnX284Tm8yMVllNW9JaE52amNlT3VDa1JhUTBnUDUxMHJyU3piWU5KTEJVcXJzZVEwSUhaQU0xa185eWtobG4yd1JHSndv?oc=5)
+
+2026-12-11
+
+Source: [University of Colorado Anschutz](https://news.google.com/rss/articles/CBMitAFBVV95cUxQcWY3NVV6OERnOWhHcGplTXN4TDV0bHlvNWpLdnhndXVsVWkyeUt6dFoxVkIwakdVR21MbG5BSlRKd3hmQ096VXFtVDVVcFFlR05TcTRvOE1vY09sR3FQVE9zeDcteUFxS0EtTTNQNmdfbzhObzIxWWU1b0loTnZqY2VPdUNrUmFRMGdQNTEwcnJTemJZTkpMQlVxcnNlUTBJSFpBTTFrXzl5a2hsbjJ3UkdKd2_SAbQBQVVfeXFMUHFmNzVVejhEZzloR3BqZU1zeEw1dGx5bzVqS3Z4Z3V1bFVpMnlLenRaMVZCMGpHVUdtTGxuQUpUSnd4ZkNPelVxbVQ1VXBRZUdOU3E0bzhNb2NPbEdxUFRPc3g3LXlBcUtBLU0zUDZnX284Tm8yMVllNW9JaE52amNlT3VDa1JhUTBnUDUxMHJyU3piWU5KTEJVcXJzZVEwSUhaQU0xa185eWtobG4yd1JHSndv?oc=5)
 
 ---
 

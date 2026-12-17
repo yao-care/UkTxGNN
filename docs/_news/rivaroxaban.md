@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Rivaroxaban. 4 predicted indications."
 permalink: /news/rivaroxaban/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Rivaroxaban News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Rivaroxaban?">
-<strong>Rivaroxaban</strong> currently has <strong>17 news articles</strong>, with 4 predicted indications.
+<strong>Rivaroxaban</strong> currently has <strong>18 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ This page combines the AI-predicted indications for Rivaroxaban with the latest 
 <p><a href="{{ '/drugs/rivaroxaban/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (17)
+## Related News (18)
 
 ### [Early Detection of Rheumatoid Arthritis Years Before Symptoms Using Artificial Intelligence](https://news.google.com/rss/articles/CBMisAFBVV95cUxPZk9NaVRzR2R5STB3T1J1Ykw5M2ZtY0F6bU5FVXRYbVpsaHlmbnRpbE85bDZ6UE5nT3FIYlhsYi16aXVRb0d5azIwUjJHZGNJd3hFX0cxbnlUNTNhUm5scUtHb2s4VmNvV0w2endzM1NFaU9fYnluaHQ5eW95SldJRWxCd1AwOFlDRVU2cER4cG1YajFJWG9LS1Y3ZjQ2aFdLaUYzRS1GSWpmeGM4dHpzatIBtgFBVV95cUxOaUNfZVZsSkFJNndJZTB3ZjZTZ2d1U0JMbGFwOWtIczVRQ1NwQUgzWnNnTlFUcTgwUXhNUEkyVGs1ODhBeEkydTVaWGt2OU9ER2dLM05LRUZfU3BuaV9FLWw0dV9EUFdYdEhtRm1Sd2FXcGpMUzdZYl9tMlNWQ0V2bzZHZm44TGlDbEduOE1fODY3SFVyXzRKSDlLaUpDRS1pQm84UTV0bXMtcVVCR19GaVozNUNWQQ?oc=5)
 
@@ -65,6 +65,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipwFBVV95cUxNc
 <span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMilwFBVV95cUxOeWdhbEdSQkxUMmFQb25aNWNQZ1B3ZGE0U0hnVU12Yy1OR0wxak9yQi1TbWUtZlVkQ3JLdXRrR29aaTFDeGZpeHhJdDFVa1JlNUZDbWszb1JHMGNfR3pyeDBBLTN6Rmc2ZDRaUXZ5S1MydXd4dHoxc2otOVRUQUNGMnpqai04aXBwSEpOa09aZ0V0VzA4bmJZ?oc=5)
+
+---
+
+### [After PCI, Rivaroxaban Plus Clopidogrel Met Bleeding Noninferiority vs Aspirin Plus Clopidogrel](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQc0lhOEIxSXp5MURFamtnSDFVYnNkbllwdk1lZ0xucWVfMXVQSkJ0QVRTLVZYaHJDczNZV0tzZ0tHbGRNVVlHam83WGlsY3JzM2pTQ3RiRUpHR3dldm9YTjduZnVPUVpuQ0lfRzRYT3ZOdFNWb19id1Y2Z2c5ajRWWFZvV3hwajViVW1sYVlsaXp2TDhTUGw1Si1FVVVRSkdZR1VTdl9BMkZ3S3lEM1Y3aXdqQ2hhOGFJeEFz?oc=5)
+
+2026-12-12 <span class="news-drug-tag">Aspirin</span> <span class="news-drug-tag">Clopidogrel</span> <span class="news-drug-tag">Rivaroxaban</span>
+
+<span class="news-basis">Link: “rivaroxaban” → the news mentions this drug</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQc0lhOEIxSXp5MURFamtnSDFVYnNkbllwdk1lZ0xucWVfMXVQSkJ0QVRTLVZYaHJDczNZV0tzZ0tHbGRNVVlHam83WGlsY3JzM2pTQ3RiRUpHR3dldm9YTjduZnVPUVpuQ0lfRzRYT3ZOdFNWb19id1Y2Z2c5ajRWWFZvV3hwajViVW1sYVlsaXp2TDhTUGw1Si1FVVVRSkdZR1VTdl9BMkZ3S3lEM1Y3aXdqQ2hhOGFJeEFz?oc=5)
 
 ---
 

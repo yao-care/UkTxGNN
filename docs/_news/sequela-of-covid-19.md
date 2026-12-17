@@ -3,9 +3,9 @@ layout: default
 title: "long covid (sequela of covid-19) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about long covid (sequela of covid-19). 19 articles, 2 related drugs."
+description: "Health news about long covid (sequela of covid-19). 21 articles, 2 related drugs."
 permalink: /news/sequela-of-covid-19/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-17
 ---
 
 # long covid (sequela of covid-19) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about long covid (sequela of covid-19)?">
-<strong>long covid (sequela of covid-19)</strong> currently has <strong>19 news articles</strong> and 2 related drugs.
+<strong>long covid (sequela of covid-19)</strong> currently has <strong>21 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “long covid” and list
 </ul>
 </div>
 
-## Related News (19)
+## Related News (21)
+
+### [Severe COVID may awaken dormant viruses, leading to autoimmune disease, long COVID](https://news.google.com/rss/articles/CBMiswFBVV95cUxPc3Bya3lfNEtQMC1BVUtYZW5NVGVLWHN0N0JWME9MVy00S0p2aERzdm9pS21RUGxNaHJvZlhLRDNiVVdFLWhKRW9PVE9BRWFKR1VVYUk2enRza1FHcUJObG1Sak1SaEotOGN5RDNBaUFsRHVlMWI3UThLN1A0Z2VCbnZLem1kQUhlbDFmS0l3dU4wejk2YVdmNmVFR0JaOFc1R3p6NXFkdk40MmFvemp1aU5Ydw?oc=5)
+
+2026-12-15
+
+Source: [CIDRAP](https://news.google.com/rss/articles/CBMiswFBVV95cUxPc3Bya3lfNEtQMC1BVUtYZW5NVGVLWHN0N0JWME9MVy00S0p2aERzdm9pS21RUGxNaHJvZlhLRDNiVVdFLWhKRW9PVE9BRWFKR1VVYUk2enRza1FHcUJObG1Sak1SaEotOGN5RDNBaUFsRHVlMWI3UThLN1A0Z2VCbnZLem1kQUhlbDFmS0l3dU4wejk2YVdmNmVFR0JaOFc1R3p6NXFkdk40MmFvemp1aU5Ydw?oc=5)
+
+---
 
 ### [Could Ozempic treat long COVID? Why scientists are testing the popular weight-loss drug](https://news.google.com/rss/articles/CBMiygFBVV95cUxNLThkNnBORDVGMzk0Y3c4Qk5xTWI3V1hoOGh0MkVYVDlDVlRSczV3R0ZHaEhROWVMMDRrUzV6Y010Vm5iV25jZjFlZmpsWG1pM29hOWFDYzNwWktUTEwycUJlT0xBQWFGeFhYeGM0MDBkRmc1SDV3V3NNblhpcGFleF9pSUZhZWduUU04eHBhd21vUERMcXBmX1otU0lFRWpNQVFsT2prV094Zmt2VDNyN1dPalJJT0t1M3pjejU5enpCa19RUC1DSmxB0gHeAUFVX3lxTE5xZnEtdGVvYlAyWGNGQUFTS3p3WWpJTzhZUjEyd3VpU0xvVE00d0V4N3FZWFVYSVNFSVVQbXdISktqcUN2LWFmOTI3T1N4VnFHdl9yQ29ub0ZPc2NXQXJhd1hhZU9scW91Vmt5ZXlwZENXUE51SldwWXJrYV9tYXZELUdzamFsaU8wWHJ5WE5MRWxXblNwNllBdHJqa0ZHSW5TOGdZcGkwUzZHZ1RmUWNMTVQ3UG1vb1duVUpmOEdTTUIwbEJ1SWtMWnkxRG9ubWVoQ2VGem1Oa0lqRGsyQQ?oc=5)
 
@@ -126,6 +134,14 @@ Source: [Modern Ghana](https://news.google.com/rss/articles/CBMiX0FVX3lxTE45VEh1
 2026-12-11
 
 Source: [ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBwRVFoTnp0NXNHQll0THRGZlozTXd4SGpjVkpPRzIxb3QwUmltamlYa2Zud3FlN1dNU2lNYzljVlFXQ2JoUjVfVEpKOGM?oc=5)
+
+---
+
+### [The National Institutes of Health (NIH) to Study Novo’s Semaglutide as Potential Treatment for Long COVID](https://news.google.com/rss/articles/CBMikwFBVV95cUxPMnlWdmo3WTMyNTBVckEtUG5SZDFxd2pNRmFUN2FfcGhhdVM2U2oydmF6bV84ZU13WTNFTXVqMFphQnUxQ1pQcU0tOUxZOWo2UGI1emFFekY0SW9ENFUwdU1HemluY3NNdU1mNTFIMW9od182eFZZbUV4QXQtenM3anN4YmZOWG9kVnk1Y1MxLTdtdzA?oc=5)
+
+2026-12-10
+
+Source: [www.novonordisk-us.com](https://news.google.com/rss/articles/CBMikwFBVV95cUxPMnlWdmo3WTMyNTBVckEtUG5SZDFxd2pNRmFUN2FfcGhhdVM2U2oydmF6bV84ZU13WTNFTXVqMFphQnUxQ1pQcU0tOUxZOWo2UGI1emFFekY0SW9ENFUwdU1HemluY3NNdU1mNTFIMW9od182eFZZbUV4QXQtenM3anN4YmZOWG9kVnk1Y1MxLTdtdzA?oc=5)
 
 ---
 

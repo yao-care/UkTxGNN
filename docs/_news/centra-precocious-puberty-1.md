@@ -3,9 +3,9 @@ layout: default
 title: "early puberty (centra precocious puberty 1) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about early puberty (centra precocious puberty 1). 8 articles, 3 related drugs."
+description: "Health news about early puberty (centra precocious puberty 1). 11 articles, 3 related drugs."
 permalink: /news/centra-precocious-puberty-1/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-17
 ---
 
 # early puberty (centra precocious puberty 1) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about early puberty (centra precocious puberty 1)?">
-<strong>early puberty (centra precocious puberty 1)</strong> currently has <strong>8 news articles</strong> and 3 related drugs.
+<strong>early puberty (centra precocious puberty 1)</strong> currently has <strong>11 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,31 @@ This page brings together the latest health news about “early puberty” and l
 </ul>
 </div>
 
-## Related News (8)
+## Related News (11)
+
+### [The Early Puberty ‘Mystery’ Isn’t As Mysterious As We Think - The Daily Wire](https://news.google.com/rss/articles/CBMikAFBVV95cUxOWFpOdXo2VmpvYUNyVm5fNFdWMktGRmtFQ1BGVUMzWl9hcnNGNmlRSm5vSmxuc1lLTnRRUWo2YWxDVGxhc3loQ1R6aGswemdvcE1wclNaa2tmM2IyOEc2aGh4aktEcE92UVlLWU1xOUdmVGJ4QzRRNmFEWTQxX210RExFWmxlRVB5ZndtczBrbHQ?oc=5)
+
+2026-12-16
+
+Source: [The Daily Wire](https://news.google.com/rss/articles/CBMikAFBVV95cUxOWFpOdXo2VmpvYUNyVm5fNFdWMktGRmtFQ1BGVUMzWl9hcnNGNmlRSm5vSmxuc1lLTnRRUWo2YWxDVGxhc3loQ1R6aGswemdvcE1wclNaa2tmM2IyOEc2aGh4aktEcE92UVlLWU1xOUdmVGJ4QzRRNmFEWTQxX210RExFWmxlRVB5ZndtczBrbHQ?oc=5)
+
+---
+
+### [Rare Pituitary Duplication Found During Evaluation of Precocious Puberty](https://news.google.com/rss/articles/CBMingFBVV95cUxPd3Vnc3RhbmRsOVZ5cWJUOHJqTVNWOFdaLU4zdXVabklLWnozTW5EdzZHLUFKYWlFQkF0V2xfQVVHczA0cEpCZHQ1d2huMXNkcE9xQldYQVQycldYaWkwc0QxNmtCU0pHalFiZmN2VTdmSzRfZmJUUkNOeWtFYTE5NkxaWUZJaGRxMFlaaU5Pb3VwYnhmU0F1QTUwYVF5Zw?oc=5)
+
+2026-12-16
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxPd3Vnc3RhbmRsOVZ5cWJUOHJqTVNWOFdaLU4zdXVabklLWnozTW5EdzZHLUFKYWlFQkF0V2xfQVVHczA0cEpCZHQ1d2huMXNkcE9xQldYQVQycldYaWkwc0QxNmtCU0pHalFiZmN2VTdmSzRfZmJUUkNOeWtFYTE5NkxaWUZJaGRxMFlaaU5Pb3VwYnhmU0F1QTUwYVF5Zw?oc=5)
+
+---
+
+### [The Central Precocious Puberty (CPP) Treatment Market Is Expected to Grow to $2.74 Billion by 2030](https://news.google.com/rss/articles/CBMikAFBVV95cUxOUS1IMUg5SHJMTEpZd090WmNRYmtlZUJRT3g4Z1NSWmt0QnRKVHc2Q3ZYTXZCOTMzNWh4WjRrYU5WS2tVU3dudGRZaU1XYnJ2RWtySk9GUjdEOXBORFFIUXVEa19RSzhLVGdMbExubDJrYWhwQ1ZUWGRfSlNWM19ReTBVTEpFS3RNM0wwME5DeEY?oc=5)
+
+2026-12-15
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMikAFBVV95cUxOUS1IMUg5SHJMTEpZd090WmNRYmtlZUJRT3g4Z1NSWmt0QnRKVHc2Q3ZYTXZCOTMzNWh4WjRrYU5WS2tVU3dudGRZaU1XYnJ2RWtySk9GUjdEOXBORFFIUXVEa19RSzhLVGdMbExubDJrYWhwQ1ZUWGRfSlNWM19ReTBVTEpFS3RNM0wwME5DeEY?oc=5)
+
+---
 
 ### [Fragrances in hygiene products may trigger early puberty in children](https://news.google.com/rss/articles/CBMirwFBVV95cUxQdVVFTnNuZUN5UkNkbUdtYXBrSE9YaWlYaDdpd0tzTk9DTVFjOE1YQnlKbHJWUG50YXJTTHc5MzlFM1JuZU1NS2txWHd1cVZubGRIWjVlM1FYMjZFTGYtSGVvVVpWZ1liaDQ1R29OZU16SUg2MGdMRE80Rkl6Tl9KWlp6Z2dYNEZuaDE0dHl3Q25ZalgySzF1eVJTVkVtdG1UYVZtcHhMZGFadm1qeWlr?oc=5)
 

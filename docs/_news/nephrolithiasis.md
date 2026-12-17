@@ -3,9 +3,9 @@ layout: default
 title: "kidney stones (nephrolithiasis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about kidney stones (nephrolithiasis). 11 articles, 1 related drugs."
+description: "Health news about kidney stones (nephrolithiasis). 12 articles, 1 related drugs."
 permalink: /news/nephrolithiasis/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-17
 ---
 
 # kidney stones (nephrolithiasis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about kidney stones (nephrolithiasis)?">
-<strong>kidney stones (nephrolithiasis)</strong> currently has <strong>11 news articles</strong> and 1 related drugs.
+<strong>kidney stones (nephrolithiasis)</strong> currently has <strong>12 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “kidney stones” and l
 </ul>
 </div>
 
-## Related News (11)
+## Related News (12)
+
+### [Going keto works well in diabetic mice—with a risk of kidney stones, however - Medical Xpress](https://news.google.com/rss/articles/CBMiggFBVV95cUxPeDZrNVpFRW5LR1NzOXhtTy13OWFMak5jVlM3ZEQ3WHZWN1hxczFZTUVLUFVhUnQtUkROcENZRmk5U2I2X1l6c1ktZXBWaWJGQ0p0QjVjal9QVGxwdUhudkNWSXpBMEZ5ZkZTdmZjT3JNdHhMNVFWNFJTMHZXYWI1R0h3?oc=5)
+
+2026-12-11
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiggFBVV95cUxPeDZrNVpFRW5LR1NzOXhtTy13OWFMak5jVlM3ZEQ3WHZWN1hxczFZTUVLUFVhUnQtUkROcENZRmk5U2I2X1l6c1ktZXBWaWJGQ0p0QjVjal9QVGxwdUhudkNWSXpBMEZ5ZkZTdmZjT3JNdHhMNVFWNFJTMHZXYWI1R0h3?oc=5)
+
+---
 
 ### [Hyderabad doctors remove 272 kidney stones from Meghalaya man - Hub News](https://news.google.com/rss/articles/CBMijAFBVV95cUxOZTdDZGRzdF9IblZmYXpuRk9fWWxkcmdwZWI4QTN3M3FPd1dTRE5nU19sV3Z3dzFVVnhaRTRBSFlXM2JsbHBzazFPOWZJTTd3TVdqLVc2eGYzelRfUW9pNFg0TzdKeTRfX254RE5meHhtOEVDX1ZONnlhYjVBa2ZfdUgzZ25oNEo3RDYzdA?oc=5)
 
