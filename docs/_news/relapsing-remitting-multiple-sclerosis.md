@@ -3,9 +3,9 @@ layout: default
 title: "RRMS (relapsing-remitting multiple sclerosis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about RRMS (relapsing-remitting multiple sclerosis). 1 articles, 1 related drugs."
+description: "Health news about RRMS (relapsing-remitting multiple sclerosis). 2 articles, 1 related drugs."
 permalink: /news/relapsing-remitting-multiple-sclerosis/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # RRMS (relapsing-remitting multiple sclerosis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about RRMS (relapsing-remitting multiple sclerosis)?">
-<strong>RRMS (relapsing-remitting multiple sclerosis)</strong> currently has <strong>1 news articles</strong> and 1 related drugs.
+<strong>RRMS (relapsing-remitting multiple sclerosis)</strong> currently has <strong>2 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “RRMS” and lists the 
 </ul>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Disability Worsening Persists With Rituximab in RRMS](https://news.google.com/rss/articles/CBMirAFBVV95cUxQTkRhRkp6RE5fY0VfdGZvZVpJanpMazMzYVRYRnNlS2NiXzdxWm5kMWZ3SnppSzlPSVZTTDRXVWNWZzNWdTB6SG54ZVdEN2liaVZQS013ell0ekJLTS1lVXhWLXp5UUVZV0pVNFhkYkl6Q0FhZVNjS0w1QnBHYnBtemc4MThIZUxFVm8xOUtNeDREdDRPX2hfMHhNaEMzdlRpc2wxWC0yQW9Vd2kw?oc=5)
+
+2026-12-17
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMirAFBVV95cUxQTkRhRkp6RE5fY0VfdGZvZVpJanpMazMzYVRYRnNlS2NiXzdxWm5kMWZ3SnppSzlPSVZTTDRXVWNWZzNWdTB6SG54ZVdEN2liaVZQS013ell0ekJLTS1lVXhWLXp5UUVZV0pVNFhkYkl6Q0FhZVNjS0w1QnBHYnBtemc4MThIZUxFVm8xOUtNeDREdDRPX2hfMHhNaEMzdlRpc2wxWC0yQW9Vd2kw?oc=5)
+
+---
 
 ### [Small RRMS Cohort Reports No Early Relapses After Natalizumab-to-Cladribine Switch](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcHNNRTZ2QU5qN1VCSHJhRXdTUHFHQ2I3Q1BPbHN0RFA0dmxyYndaWkYwdU1YbGVjRFV2eWowSXlxRm9FTS1iNDZGdVFvSTBJbjk1eXJWNnNlZUZUQWRfSUZLa3hiekJRWG5sb0RJcURjX2Fkanlha0hjQm1mWHY5ekJZb01WYkdBZVpGTjRKcFFrVjI5UG9JX2JfcldPOWtUZG1TSWExa0xucDA?oc=5)
 

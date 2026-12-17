@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Caffeine. 8 predicted indications."
 permalink: /news/caffeine/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-17
 ---
 
 # Caffeine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Caffeine?">
-<strong>Caffeine</strong> currently has <strong>6 news articles</strong>, with 8 predicted indications.
+<strong>Caffeine</strong> currently has <strong>7 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ This page combines the AI-predicted indications for Caffeine with the latest hea
 <p><a href="{{ '/drugs/caffeine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (7)
+
+### [Eagles coach defends handling of Jalen Hurts' blood clots diagnosis - ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMilgFBVV95cUxNTTlNNlhoNDNFMUwtZDhrR1ZVWHByRDU4TXZ6cUFlbnlxVUxRbFdmWTdrdmdNVzl2bmkxV0JCY2FSUHNRd2FSdThQRktpaUxNc2NkYjNieGdIRmZFblhhbks0clZJaGFjd3hCNGtsc1N3dy1nU2YtUXNmcW1jTkhTY0RfcjhHblB2MElhekhoa255cXg2RFHSAZsBQVVfeXFMUHdZSWNmRHhfeEpNek55eDFrdzY1MnJMcC1PWjcxVmg4R3dLbDdhTTlDcWgyenl0ZnJhYkdnX2xuRzYyNkJBX3A5a3FyN2QyY1BXZFhhWGZWMkNGcG9mTU9HMWp6dnUxLXBNaXZsaW11VzNBTnppQUFkVURMRXpETnpQSzFQX09xUDZ0cEJBbHQ1OE5iUmRqQkh3N2c?oc=5)
+
+2026-12-16 <span class="news-indication-tag">blood clots</span>
+
+<span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
+
+Source: [ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMilgFBVV95cUxNTTlNNlhoNDNFMUwtZDhrR1ZVWHByRDU4TXZ6cUFlbnlxVUxRbFdmWTdrdmdNVzl2bmkxV0JCY2FSUHNRd2FSdThQRktpaUxNc2NkYjNieGdIRmZFblhhbks0clZJaGFjd3hCNGtsc1N3dy1nU2YtUXNmcW1jTkhTY0RfcjhHblB2MElhekhoa255cXg2RFHSAZsBQVVfeXFMUHdZSWNmRHhfeEpNek55eDFrdzY1MnJMcC1PWjcxVmg4R3dLbDdhTTlDcWgyenl0ZnJhYkdnX2xuRzYyNkJBX3A5a3FyN2QyY1BXZFhhWGZWMkNGcG9mTU9HMWp6dnUxLXBNaXZsaW11VzNBTnppQUFkVURMRXpETnpQSzFQX09xUDZ0cEJBbHQ1OE5iUmRqQkh3N2c?oc=5)
+
+---
 
 ### [Shock Wave Therapy Shows Early Promise Against Nerve Pain, Review Finds](https://news.google.com/rss/articles/CBMimwFBVV95cUxPOEE5bE9nUUM2TUtoakFyNC1ldEdOT1FFck1lWGtLNlpCYU01Qm5lZGJUV2lxVFhyNk5NM3hJYlRlbVVRWlNuVlFzdjRWbU42YkVyLXlzNS1QaFBKT2s1cWFNMFg1aHpxZ1RWdEVldFMwTllJR2JXa2RwYXhzYzR2M09OaFh1QnhTUEZVVmE3aV9ZUVo0SS1xN0JJNA?oc=5)
 

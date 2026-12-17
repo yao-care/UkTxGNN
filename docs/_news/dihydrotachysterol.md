@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Dihydrotachysterol?">
-<strong>Dihydrotachysterol</strong> currently has <strong>13 news articles</strong>, with 6 predicted indications.
+<strong>Dihydrotachysterol</strong> currently has <strong>14 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page combines the AI-predicted indications for Dihydrotachysterol with the 
 <p><a href="{{ '/drugs/dihydrotachysterol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (13)
+## Related News (14)
 
 ### [Dry Eyes Linked to 33% Higher Chronic Kidney Disease Risk, Blood and Urine Tests Recommended](https://news.google.com/rss/articles/CBMiigFBVV95cUxObkk1cGxtNS1iT3FieUpTaHQ0N0E1cFJWd0RKRUNYZnNYSU9USUc1Tk1zZTdkMDdBbi1iRVFSbzRCRkphcVdrNU02Qml0d1FCdmV5dVJoYWMxbkRfWG9PTThmZmpnY0RWNnluSDJlVXVxbXd4QXRCUmlmTGxsUkRKek96RnVfSnlTLUE?oc=5)
 
@@ -47,6 +47,16 @@ This page combines the AI-predicted indications for Dihydrotachysterol with the 
 <span class="news-basis">Link: “kidney disease” → predicted indication “impaired renal function disease” (L5)</span>
 
 Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxObkk1cGxtNS1iT3FieUpTaHQ0N0E1cFJWd0RKRUNYZnNYSU9USUc1Tk1zZTdkMDdBbi1iRVFSbzRCRkphcVdrNU02Qml0d1FCdmV5dVJoYWMxbkRfWG9PTThmZmpnY0RWNnluSDJlVXVxbXd4QXRCUmlmTGxsUkRKek96RnVfSnlTLUE?oc=5)
+
+---
+
+### [85-year-old man with renal failure treated at home, Rome GA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitwFBVV95cUxNZnFYdE5SWUU0a2ZsWk85SUZmSzRqSGdiVHd1WnNFT1pRTkx5amlnNUdBSi0yQ0hTOXNiMzZ1TWFjY1pJMWp1eVAzSzBDeXNUOHU3ZnRpUzRnLXVFdnBtQXpRMnV3eHhnUzhtLXFqVy1hOE93QmRfTFRlVXozdlVIRmtSRUhTT3h6SE85UFRLcDg2aU9Dd0MxOGFwMll1THI4UVhudmJDRmluR0FJR1F5VjFyYjdVak0?oc=5)
+
+2026-12-16 <span class="news-indication-tag">renal failure</span>
+
+<span class="news-basis">Link: “renal failure” → predicted indication “impaired renal function disease” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitwFBVV95cUxNZnFYdE5SWUU0a2ZsWk85SUZmSzRqSGdiVHd1WnNFT1pRTkx5amlnNUdBSi0yQ0hTOXNiMzZ1TWFjY1pJMWp1eVAzSzBDeXNUOHU3ZnRpUzRnLXVFdnBtQXpRMnV3eHhnUzhtLXFqVy1hOE93QmRfTFRlVXozdlVIRmtSRUhTT3h6SE85UFRLcDg2aU9Dd0MxOGFwMll1THI4UVhudmJDRmluR0FJR1F5VjFyYjdVak0?oc=5)
 
 ---
 

@@ -3,7 +3,7 @@ layout: default
 title: "kidney disease (impaired renal function disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about kidney disease (impaired renal function disease). 13 articles, 1 related drugs."
+description: "Health news about kidney disease (impaired renal function disease). 14 articles, 1 related drugs."
 permalink: /news/impaired-renal-function-disease/
 last_modified_at: 2026-12-17
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about kidney disease (impaired renal function disease)?">
-<strong>kidney disease (impaired renal function disease)</strong> currently has <strong>13 news articles</strong> and 1 related drugs.
+<strong>kidney disease (impaired renal function disease)</strong> currently has <strong>14 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,21 @@ This page brings together the latest health news about “kidney disease” and 
 </ul>
 </div>
 
-## Related News (13)
+## Related News (14)
 
 ### [Dry Eyes Linked to 33% Higher Chronic Kidney Disease Risk, Blood and Urine Tests Recommended](https://news.google.com/rss/articles/CBMiigFBVV95cUxObkk1cGxtNS1iT3FieUpTaHQ0N0E1cFJWd0RKRUNYZnNYSU9USUc1Tk1zZTdkMDdBbi1iRVFSbzRCRkphcVdrNU02Qml0d1FCdmV5dVJoYWMxbkRfWG9PTThmZmpnY0RWNnluSDJlVXVxbXd4QXRCUmlmTGxsUkRKek96RnVfSnlTLUE?oc=5)
 
 2026-12-17
 
 Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxObkk1cGxtNS1iT3FieUpTaHQ0N0E1cFJWd0RKRUNYZnNYSU9USUc1Tk1zZTdkMDdBbi1iRVFSbzRCRkphcVdrNU02Qml0d1FCdmV5dVJoYWMxbkRfWG9PTThmZmpnY0RWNnluSDJlVXVxbXd4QXRCUmlmTGxsUkRKek96RnVfSnlTLUE?oc=5)
+
+---
+
+### [85-year-old man with renal failure treated at home, Rome GA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitwFBVV95cUxNZnFYdE5SWUU0a2ZsWk85SUZmSzRqSGdiVHd1WnNFT1pRTkx5amlnNUdBSi0yQ0hTOXNiMzZ1TWFjY1pJMWp1eVAzSzBDeXNUOHU3ZnRpUzRnLXVFdnBtQXpRMnV3eHhnUzhtLXFqVy1hOE93QmRfTFRlVXozdlVIRmtSRUhTT3h6SE85UFRLcDg2aU9Dd0MxOGFwMll1THI4UVhudmJDRmluR0FJR1F5VjFyYjdVak0?oc=5)
+
+2026-12-16
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitwFBVV95cUxNZnFYdE5SWUU0a2ZsWk85SUZmSzRqSGdiVHd1WnNFT1pRTkx5amlnNUdBSi0yQ0hTOXNiMzZ1TWFjY1pJMWp1eVAzSzBDeXNUOHU3ZnRpUzRnLXVFdnBtQXpRMnV3eHhnUzhtLXFqVy1hOE93QmRfTFRlVXozdlVIRmtSRUhTT3h6SE85UFRLcDg2aU9Dd0MxOGFwMll1THI4UVhudmJDRmluR0FJR1F5VjFyYjdVak0?oc=5)
 
 ---
 
