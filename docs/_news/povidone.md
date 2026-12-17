@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Povidone. 1 predicted indications."
 permalink: /news/povidone/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Povidone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Povidone?">
-<strong>Povidone</strong> currently has <strong>19 news articles</strong>, with 1 predicted indications.
+<strong>Povidone</strong> currently has <strong>20 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Povidone with the latest hea
 <p><a href="{{ '/drugs/povidone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (19)
+## Related News (20)
+
+### [Dry Eyes Linked to 33% Higher Chronic Kidney Disease Risk, Blood and Urine Tests Recommended](https://news.google.com/rss/articles/CBMiigFBVV95cUxObkk1cGxtNS1iT3FieUpTaHQ0N0E1cFJWd0RKRUNYZnNYSU9USUc1Tk1zZTdkMDdBbi1iRVFSbzRCRkphcVdrNU02Qml0d1FCdmV5dVJoYWMxbkRfWG9PTThmZmpnY0RWNnluSDJlVXVxbXd4QXRCUmlmTGxsUkRKek96RnVfSnlTLUE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">dry eyes</span> <span class="news-indication-tag">kidney disease</span>
+
+<span class="news-basis">Link: “dry eyes” → original (approved) indication</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxObkk1cGxtNS1iT3FieUpTaHQ0N0E1cFJWd0RKRUNYZnNYSU9USUc1Tk1zZTdkMDdBbi1iRVFSbzRCRkphcVdrNU02Qml0d1FCdmV5dVJoYWMxbkRfWG9PTThmZmpnY0RWNnluSDJlVXVxbXd4QXRCUmlmTGxsUkRKek96RnVfSnlTLUE?oc=5)
+
+---
 
 ### [Dry Eye Diagnostic Insights from OSS 2026 - Review of Optometry](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVy1wMTQzWk15ODItTUI4UUFOSzlER2ZhcFNQOXZuUVk0T0dKZTRKbkRpNEVacU05aXBXS3RiU1RCZnZtZm5XbG1KQ0ZGNFNMQ1hZRm9wdnBPajJxZHcyTGJkSHU1bVBjTTVBM0J4bE1uZTBHTFRndWJSdk1TMG1GQTcxRWtMdkRCSnFR?oc=5)
 

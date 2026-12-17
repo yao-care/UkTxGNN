@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dihydrotachysterol. 6 predicted indications."
 permalink: /news/dihydrotachysterol/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Dihydrotachysterol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Dihydrotachysterol?">
-<strong>Dihydrotachysterol</strong> currently has <strong>12 news articles</strong>, with 6 predicted indications.
+<strong>Dihydrotachysterol</strong> currently has <strong>13 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Dihydrotachysterol with the 
 <p><a href="{{ '/drugs/dihydrotachysterol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (12)
+## Related News (13)
+
+### [Dry Eyes Linked to 33% Higher Chronic Kidney Disease Risk, Blood and Urine Tests Recommended](https://news.google.com/rss/articles/CBMiigFBVV95cUxObkk1cGxtNS1iT3FieUpTaHQ0N0E1cFJWd0RKRUNYZnNYSU9USUc1Tk1zZTdkMDdBbi1iRVFSbzRCRkphcVdrNU02Qml0d1FCdmV5dVJoYWMxbkRfWG9PTThmZmpnY0RWNnluSDJlVXVxbXd4QXRCUmlmTGxsUkRKek96RnVfSnlTLUE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">dry eyes</span> <span class="news-indication-tag">kidney disease</span>
+
+<span class="news-basis">Link: “kidney disease” → predicted indication “impaired renal function disease” (L5)</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxObkk1cGxtNS1iT3FieUpTaHQ0N0E1cFJWd0RKRUNYZnNYSU9USUc1Tk1zZTdkMDdBbi1iRVFSbzRCRkphcVdrNU02Qml0d1FCdmV5dVJoYWMxbkRfWG9PTThmZmpnY0RWNnluSDJlVXVxbXd4QXRCUmlmTGxsUkRKek96RnVfSnlTLUE?oc=5)
+
+---
 
 ### [Promise Bio Reports Kidney Disease Study With Pfizer](https://news.google.com/rss/articles/CBMiugFBVV95cUxOanVMMWQ3UTl3SVhfSVZ1a0lSeUVpUmxYSTlQcGYtRWZ4ZDZxWEpRRzdPNFlqYUExdzAwZXFMa2ZoVHpyaU0tcF96TFNCVU1NVWlKNFJPQ1BXb1lvb0NrQmRxbW84SWZxRDU4X0ZSVVcyVlVKWDV4UWJkTGNVUWJFWGRYTFFURmRHXzV1WWZZWVRNY3QtX0s4c3dqNHZxaWViNVJQeFJlOG03anlweG1KRndqWk5ic2NOX2c?oc=5)
 

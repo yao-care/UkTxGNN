@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dactinomycin. 4 predicted indications."
 permalink: /news/dactinomycin/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Dactinomycin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Dactinomycin?">
-<strong>Dactinomycin</strong> currently has <strong>2 news articles</strong>, with 4 predicted indications.
+<strong>Dactinomycin</strong> currently has <strong>5 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,27 @@ This page combines the AI-predicted indications for Dactinomycin with the latest
 <p><a href="{{ '/drugs/dactinomycin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (5)
+
+### [Armored CARs bringing new hope to Ewing sarcoma treatment - Fred Hutchinson Cancer Center](https://news.google.com/rss/articles/CBMifEFVX3lxTE5aY25xNjFFZHJiYW5Cemw1ZnluQmZwdk5xb3lPOU9QakxSbWxJMTNrcTNxWHlQZW40MnF2NDZIX0M4Vmt1NUliQ3ZYdEgySXkzLWI2T3djRS1ZWkd3dHlfQlJlbWV6WE5JbW9HaXd5cnlndEhmZTFISU1yOTA?oc=5)
+
+2026-12-17 <span class="news-indication-tag">ewing sarcoma</span>
+
+<span class="news-basis">Link: “ewing sarcoma” → original (approved) indication</span>
+
+Source: [Fred Hutchinson Cancer Center](https://news.google.com/rss/articles/CBMifEFVX3lxTE5aY25xNjFFZHJiYW5Cemw1ZnluQmZwdk5xb3lPOU9QakxSbWxJMTNrcTNxWHlQZW40MnF2NDZIX0M4Vmt1NUliQ3ZYdEgySXkzLWI2T3djRS1ZWkd3dHlfQlJlbWV6WE5JbW9HaXd5cnlndEhmZTFISU1yOTA?oc=5)
+
+---
+
+### [Amalya Sargsyan: Honored to Speak at the 9th Greek Sarcoma Masterclass on Relapsed Ewing Sarcoma](https://news.google.com/rss/articles/CBMiZEFVX3lxTE8taXVWQVVrZVRDX1FaR0MxYlVFVkllcmxKdkN3eXBvckpFSS1pTGRWdXZNRXN6bDdIMFNvMTFHR201Qy1wNndwSjN5UThTN2ZsRjJNYnE2dTViSDN5NUUxald3SkE?oc=5)
+
+2026-12-16 <span class="news-indication-tag">ewing sarcoma</span>
+
+<span class="news-basis">Link: “ewing sarcoma” → original (approved) indication</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiZEFVX3lxTE8taXVWQVVrZVRDX1FaR0MxYlVFVkllcmxKdkN3eXBvckpFSS1pTGRWdXZNRXN6bDdIMFNvMTFHR201Qy1wNndwSjN5UThTN2ZsRjJNYnE2dTViSDN5NUUxald3SkE?oc=5)
+
+---
 
 ### [Small RRMS Cohort Reports No Early Relapses After Natalizumab-to-Cladribine Switch](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcHNNRTZ2QU5qN1VCSHJhRXdTUHFHQ2I3Q1BPbHN0RFA0dmxyYndaWkYwdU1YbGVjRFV2eWowSXlxRm9FTS1iNDZGdVFvSTBJbjk1eXJWNnNlZUZUQWRfSUZLa3hiekJRWG5sb0RJcURjX2Fkanlha0hjQm1mWHY5ekJZb01WYkdBZVpGTjRKcFFrVjI5UG9JX2JfcldPOWtUZG1TSWExa0xucDA?oc=5)
 
@@ -55,6 +75,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNc
 <span class="news-basis">Link: “ewing sarcoma” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxPTng0RU1kbjhPN0N4enVZNmFfY2tMYl9LdV9wOEZMVmJaQldteHFCRGNNSkxfTHIxa0ZWX28xMC05cWc2Sk8xODZJbTkyaTc1ZUNXbXZBbEdEX1BUaU1mY3lkNGlsUjN6UXlfa0pINXZxYmdTTXBvZlFsTVpreHB2Q2pMS3Y3YVBHV0YwaVR0U04wdXlmc2NYeEJENXczUEgtQzNOcg?oc=5)
+
+---
+
+### [Promising Responses in Ewing Sarcoma Trial(2) - Targeted Oncology](https://news.google.com/rss/articles/CBMigwFBVV95cUxNYTVkU2x1OEhwbHVlMVV1Qkw2SjFkNGJISExTMWVlTkN2MHk4aWMxNk9FRmxBN01NZGw3a3NSWXNDaWoyYllTcFF1dG81RWV3SC00cVJWdWZaX2FQZ1BDMmdXcVdjblk4MFZkRXAzcUFtVmFfTlNDN3Bvdzk2VGotUjY0Yw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">ewing sarcoma</span>
+
+<span class="news-basis">Link: “ewing sarcoma” → original (approved) indication</span>
+
+Source: [Targeted Oncology](https://news.google.com/rss/articles/CBMigwFBVV95cUxNYTVkU2x1OEhwbHVlMVV1Qkw2SjFkNGJISExTMWVlTkN2MHk4aWMxNk9FRmxBN01NZGw3a3NSWXNDaWoyYllTcFF1dG81RWV3SC00cVJWdWZaX2FQZ1BDMmdXcVdjblk4MFZkRXAzcUFtVmFfTlNDN3Bvdzk2VGotUjY0Yw?oc=5)
 
 ---
 

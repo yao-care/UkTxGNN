@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dasatinib. 9 predicted indications."
 permalink: /news/dasatinib/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-17
 ---
 
 # Dasatinib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about Dasatinib?">
-<strong>Dasatinib</strong> currently has <strong>30 news articles</strong>, with 9 predicted indications.
+<strong>Dasatinib</strong> currently has <strong>33 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ This page combines the AI-predicted indications for Dasatinib with the latest he
 <p><a href="{{ '/drugs/dasatinib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (30)
+## Related News (33)
+
+### [Armored CARs bringing new hope to Ewing sarcoma treatment - Fred Hutchinson Cancer Center](https://news.google.com/rss/articles/CBMifEFVX3lxTE5aY25xNjFFZHJiYW5Cemw1ZnluQmZwdk5xb3lPOU9QakxSbWxJMTNrcTNxWHlQZW40MnF2NDZIX0M4Vmt1NUliQ3ZYdEgySXkzLWI2T3djRS1ZWkd3dHlfQlJlbWV6WE5JbW9HaXd5cnlndEhmZTFISU1yOTA?oc=5)
+
+2026-12-17 <span class="news-indication-tag">ewing sarcoma</span>
+
+<span class="news-basis">Link: “ewing sarcoma” → predicted indication “Ewing sarcoma” (L2)</span>
+
+Source: [Fred Hutchinson Cancer Center](https://news.google.com/rss/articles/CBMifEFVX3lxTE5aY25xNjFFZHJiYW5Cemw1ZnluQmZwdk5xb3lPOU9QakxSbWxJMTNrcTNxWHlQZW40MnF2NDZIX0M4Vmt1NUliQ3ZYdEgySXkzLWI2T3djRS1ZWkd3dHlfQlJlbWV6WE5JbW9HaXd5cnlndEhmZTFISU1yOTA?oc=5)
+
+---
+
+### [Amalya Sargsyan: Honored to Speak at the 9th Greek Sarcoma Masterclass on Relapsed Ewing Sarcoma](https://news.google.com/rss/articles/CBMiZEFVX3lxTE8taXVWQVVrZVRDX1FaR0MxYlVFVkllcmxKdkN3eXBvckpFSS1pTGRWdXZNRXN6bDdIMFNvMTFHR201Qy1wNndwSjN5UThTN2ZsRjJNYnE2dTViSDN5NUUxald3SkE?oc=5)
+
+2026-12-16 <span class="news-indication-tag">ewing sarcoma</span>
+
+<span class="news-basis">Link: “ewing sarcoma” → predicted indication “Ewing sarcoma” (L2)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiZEFVX3lxTE8taXVWQVVrZVRDX1FaR0MxYlVFVkllcmxKdkN3eXBvckpFSS1pTGRWdXZNRXN6bDdIMFNvMTFHR201Qy1wNndwSjN5UThTN2ZsRjJNYnE2dTViSDN5NUUxald3SkE?oc=5)
+
+---
 
 ### [South Korean Biotechs Take On Relapsed CAR-T Patients: New Blood Cancer Drug Data Unveiled at ASH 2026 - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE11cVFFeGduZFlvRHRVZjczTThleFhWYkxwZ0RkOHpHaXBaRDBRSEJUcUVrRS14VC0tb3AtZC1naEJyaWpmSzNzcTlQQ051ZFZqaUFneE1QWmRHelUzalIxWDlGSzE4Y1dhTG1CTENVd3E4RWpRNHc?oc=5)
 
@@ -120,6 +140,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxPT
 <span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
 
 Source: [Wisevoter](https://news.google.com/rss/articles/CBMimAFBVV95cUxNQVUtR2l6MnlJUUp4Y3RJRGwxVGpDa1dhai14a2lBLTNncHhlN2p1eW96bE9XN2ZtbUd3QW9reHFUS1RiSjV5T0FvZkU5RzV1cmlCY1pXdm9tSk4yTkRNTXlSRTV5Z29zUW5Kb2U0N0VhRzZFT2h3ODJ2aFl5ZEpfc3BkVVBmUHlQSUw0VzhxaVFiSWxnTmhNaA?oc=5)
+
+---
+
+### [Promising Responses in Ewing Sarcoma Trial(2) - Targeted Oncology](https://news.google.com/rss/articles/CBMigwFBVV95cUxNYTVkU2x1OEhwbHVlMVV1Qkw2SjFkNGJISExTMWVlTkN2MHk4aWMxNk9FRmxBN01NZGw3a3NSWXNDaWoyYllTcFF1dG81RWV3SC00cVJWdWZaX2FQZ1BDMmdXcVdjblk4MFZkRXAzcUFtVmFfTlNDN3Bvdzk2VGotUjY0Yw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">ewing sarcoma</span>
+
+<span class="news-basis">Link: “ewing sarcoma” → predicted indication “Ewing sarcoma” (L2)</span>
+
+Source: [Targeted Oncology](https://news.google.com/rss/articles/CBMigwFBVV95cUxNYTVkU2x1OEhwbHVlMVV1Qkw2SjFkNGJISExTMWVlTkN2MHk4aWMxNk9FRmxBN01NZGw3a3NSWXNDaWoyYllTcFF1dG81RWV3SC00cVJWdWZaX2FQZ1BDMmdXcVdjblk4MFZkRXAzcUFtVmFfTlNDN3Bvdzk2VGotUjY0Yw?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ethambutol. 5 predicted indications."
 permalink: /news/ethambutol/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-17
 ---
 
 # Ethambutol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about Ethambutol?">
-<strong>Ethambutol</strong> currently has <strong>24 news articles</strong>, with 5 predicted indications.
+<strong>Ethambutol</strong> currently has <strong>25 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Ethambutol with the latest h
 <ul>
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (5)</strong>:<ul>
-<li>epiglottitis</li>
+<li class="indication-matched">epiglottitis<span class="indication-tag">📰 epiglottitis</span></li>
 <li>laryngitis</li>
 <li class="indication-matched">meningococcal infection<span class="indication-tag">📰 meningococcal disease</span></li>
 <li>peritonitis</li>
@@ -37,7 +37,7 @@ This page combines the AI-predicted indications for Ethambutol with the latest h
 <p><a href="{{ '/drugs/ethambutol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (24)
+## Related News (25)
 
 ### [Kent Meningitis Victim Family Demands Permanent MenB Vaccine Access](https://news.google.com/rss/articles/CBMib0FVX3lxTE0wOHV2M282LUh0eHBId1NxZXRvR1I1bVdkS0hBblNvRWNlQ0gtdXRSQXVOcUVJMGVKTXJUY3ZLTkNKRzBWRGV0WUpuaVk1VUhORnU3QU5yYVZ4OGJhaEVKeUs1RFpTd0x4d3JmSU9vQQ?oc=5)
 
@@ -76,6 +76,16 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxPNTlJUX
 <span class="news-basis">Link: “MenB” → predicted indication “meningococcal infection” (L5)</span>
 
 Source: [Your Gibraltar TV](https://news.google.com/rss/articles/CBMiigFBVV95cUxNZTR0MXl6TVNzSS1rSHl5ZC1oQ3lGbklpUWhTWEVYM295MmtWTDZqQzRCbGFBVjNpYkE4UDRnUUprNFhDUUVZQXZYOHRhWWVLWGJEMVVqTFFPbDk1V2tHRk1IRC1QV1o3TVFUMGNmNnY1TVVhbWdSSWFaaUFOYlFZU04tZVJ5QnJ3ekE?oc=5)
+
+---
+
+### [Drooling, tripod position, muffled voice 🚨 Which findings need follow-up now?Most students want to look in the throat first. In suspected epiglottitis, that can trigger complete airway obstruction. Keep the child calm and upright, no tongue blade, get airway help.F - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgNBVV95cUxPd0dyMWdsS1FJTkE0NlJZQzlZZmMzaHVrS2N1WFJEQjRsaGZ3aHk4SkNTTFNtd2Jwc3ZLMXdTUHRUaExWRVFhRFJQUFhKc2hOaXZPX2NKNGZtakwtdXpYRHF0RlJHV21kbDllck1zYzd1ZEN5XzFlTGZodFYxT1d4MFZfVmRRUDB4TWE1dl91ekxIVFdCRzZkU181MG9JVjFycC1wMFJPUmlTajhiRkRSTjlvakJxSEV3M0ZTX2lJOFB6TGwyS0F4RFh5SFA4OHpxNUVSd1lKRUN4QWZRejNTRXlTUHpFVEpHVkN6eTExYVJaQ2QzMDZoMk12eV9EdnU2TGtFQmloXzl5ZTRHTEdGQk0yamZPM3JNeHBGdGI2TTdBTDU2dVFJN0t3RzhoQ3ZBS1RncmFhQlZTY0xmOFk5ZmJZVk80ZTl1dFJNZkk5c2Eyb0NVM2xrelhBc002TllzWHc3MEVQdjh2OUtFYXlxZ0RTR0d2RkdiSXZGdHRscHN2Nk1vcDctYXljYjRpYkJFamVnNWFaZHlCS19ZLVFTOWNGSVpjekdMdktrRXdIT01YQ21lLUt4SzhlZHlzSzUwQUE?oc=5)
+
+2026-12-12 <span class="news-indication-tag">epiglottitis</span>
+
+<span class="news-basis">Link: “epiglottitis” → predicted indication “epiglottitis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgNBVV95cUxPd0dyMWdsS1FJTkE0NlJZQzlZZmMzaHVrS2N1WFJEQjRsaGZ3aHk4SkNTTFNtd2Jwc3ZLMXdTUHRUaExWRVFhRFJQUFhKc2hOaXZPX2NKNGZtakwtdXpYRHF0RlJHV21kbDllck1zYzd1ZEN5XzFlTGZodFYxT1d4MFZfVmRRUDB4TWE1dl91ekxIVFdCRzZkU181MG9JVjFycC1wMFJPUmlTajhiRkRSTjlvakJxSEV3M0ZTX2lJOFB6TGwyS0F4RFh5SFA4OHpxNUVSd1lKRUN4QWZRejNTRXlTUHpFVEpHVkN6eTExYVJaQ2QzMDZoMk12eV9EdnU2TGtFQmloXzl5ZTRHTEdGQk0yamZPM3JNeHBGdGI2TTdBTDU2dVFJN0t3RzhoQ3ZBS1RncmFhQlZTY0xmOFk5ZmJZVk80ZTl1dFJNZkk5c2Eyb0NVM2xrelhBc002TllzWHc3MEVQdjh2OUtFYXlxZ0RTR0d2RkdiSXZGdHRscHN2Nk1vcDctYXljYjRpYkJFamVnNWFaZHlCS19ZLVFTOWNGSVpjekdMdktrRXdIT01YQ21lLUt4SzhlZHlzSzUwQUE?oc=5)
 
 ---
 

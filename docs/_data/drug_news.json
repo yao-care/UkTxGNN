@@ -177,7 +177,7 @@
     {
       "url": "/news/amikacin/",
       "title": "Amikacin News",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/pneumonia/",
@@ -188,6 +188,11 @@
       "url": "/news/typhoid-fever/",
       "title": "typhoid (typhoid fever) News",
       "count": 2
+    },
+    {
+      "url": "/news/epiglottitis/",
+      "title": "epiglottitis News",
+      "count": 1
     },
     {
       "url": "/news/salmonellosis/",
@@ -505,7 +510,7 @@
     {
       "url": "/news/aztreonam/",
       "title": "Aztreonam News",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/monoclonal-gammopathy/",
@@ -516,6 +521,11 @@
       "url": "/news/gonococcal-urethritis/",
       "title": "gonorrhoea (gonococcal urethritis) News",
       "count": 2
+    },
+    {
+      "url": "/news/epiglottitis/",
+      "title": "epiglottitis News",
+      "count": 1
     }
   ],
   "/drugs/bacitracin/": [
@@ -641,12 +651,12 @@
     {
       "url": "/news/bromfenac/",
       "title": "Bromfenac News",
-      "count": 10
+      "count": 14
     },
     {
       "url": "/news/eye-disease/",
       "title": "eye disease News",
-      "count": 9
+      "count": 13
     },
     {
       "url": "/news/lagophthalmos/",
@@ -1025,12 +1035,12 @@
     {
       "url": "/news/clofazimine/",
       "title": "Clofazimine News",
-      "count": 31
+      "count": 33
     },
     {
       "url": "/news/malaria/",
       "title": "malaria News",
-      "count": 31
+      "count": 33
     }
   ],
   "/drugs/clomipramine/": [
@@ -1281,12 +1291,12 @@
     {
       "url": "/news/cysteine/",
       "title": "Cysteine News",
-      "count": 24
+      "count": 25
     },
     {
       "url": "/news/dry-eye-syndrome/",
-      "title": "dry eye (dry eye syndrome) News",
-      "count": 19
+      "title": "dry eyes (dry eye syndrome) News",
+      "count": 20
     },
     {
       "url": "/news/pharyngitis/",
@@ -1298,16 +1308,16 @@
     {
       "url": "/news/dactinomycin/",
       "title": "Dactinomycin News",
-      "count": 2
-    },
-    {
-      "url": "/news/relapsing-remitting-multiple-sclerosis/",
-      "title": "RRMS (relapsing-remitting multiple sclerosis) News",
-      "count": 1
+      "count": 5
     },
     {
       "url": "/news/ewing-sarcoma/",
       "title": "ewing sarcoma News",
+      "count": 4
+    },
+    {
+      "url": "/news/relapsing-remitting-multiple-sclerosis/",
+      "title": "RRMS (relapsing-remitting multiple sclerosis) News",
       "count": 1
     }
   ],
@@ -1388,7 +1398,7 @@
     {
       "url": "/news/dasatinib/",
       "title": "Dasatinib News",
-      "count": 30
+      "count": 33
     },
     {
       "url": "/news/leukaemia/",
@@ -1401,14 +1411,14 @@
       "count": 6
     },
     {
+      "url": "/news/ewing-sarcoma/",
+      "title": "ewing sarcoma News",
+      "count": 4
+    },
+    {
       "url": "/news/liposarcoma/",
       "title": "liposarcoma News",
       "count": 2
-    },
-    {
-      "url": "/news/ewing-sarcoma/",
-      "title": "ewing sarcoma News",
-      "count": 1
     }
   ],
   "/drugs/degarelix/": [
@@ -1485,7 +1495,7 @@
     {
       "url": "/news/dexketoprofen/",
       "title": "Dexketoprofen News",
-      "count": 47
+      "count": 50
     },
     {
       "url": "/news/migraine-disorder/",
@@ -1495,7 +1505,7 @@
     {
       "url": "/news/fibromyalgia/",
       "title": "fibro (fibromyalgia) News",
-      "count": 7
+      "count": 11
     },
     {
       "url": "/news/tendinitis/",
@@ -1592,12 +1602,12 @@
     {
       "url": "/news/dihydrotachysterol/",
       "title": "Dihydrotachysterol News",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/impaired-renal-function-disease/",
       "title": "kidney disease (impaired renal function disease) News",
-      "count": 12
+      "count": 13
     }
   ],
   "/drugs/diltiazem/": [
@@ -1667,12 +1677,12 @@
     {
       "url": "/news/donepezil/",
       "title": "Donepezil News",
-      "count": 2
+      "count": 4
     },
     {
       "url": "/news/psychogenic-movement-disorders/",
       "title": "functional neurological disorder (psychogenic movement disorders) News",
-      "count": 1
+      "count": 3
     },
     {
       "url": "/news/extrapyramidal-and-movement-disease/",
@@ -1859,12 +1869,17 @@
     {
       "url": "/news/ethambutol/",
       "title": "Ethambutol News",
-      "count": 24
+      "count": 25
     },
     {
       "url": "/news/meningococcal-infection/",
       "title": "MenB (meningococcal infection) News",
       "count": 24
+    },
+    {
+      "url": "/news/epiglottitis/",
+      "title": "epiglottitis News",
+      "count": 1
     }
   ],
   "/drugs/ethanol/": [
@@ -1907,12 +1922,12 @@
     {
       "url": "/news/etoposide/",
       "title": "Etoposide News",
-      "count": 1
+      "count": 4
     },
     {
       "url": "/news/ewing-sarcoma/",
       "title": "ewing sarcoma News",
-      "count": 1
+      "count": 4
     }
   ],
   "/drugs/etoricoxib/": [
@@ -2221,6 +2236,18 @@
       "count": 1
     }
   ],
+  "/drugs/fosfomycin/": [
+    {
+      "url": "/news/fosfomycin/",
+      "title": "Fosfomycin News",
+      "count": 1
+    },
+    {
+      "url": "/news/epiglottitis/",
+      "title": "epiglottitis News",
+      "count": 1
+    }
+  ],
   "/drugs/fulvestrant/": [
     {
       "url": "/news/fulvestrant/",
@@ -2237,12 +2264,12 @@
     {
       "url": "/news/galantamine/",
       "title": "Galantamine News",
-      "count": 2
+      "count": 4
     },
     {
       "url": "/news/psychogenic-movement-disorders/",
       "title": "functional neurological disorder (psychogenic movement disorders) News",
-      "count": 1
+      "count": 3
     },
     {
       "url": "/news/extrapyramidal-and-movement-disease/",
@@ -2693,6 +2720,18 @@
       "count": 3
     }
   ],
+  "/drugs/liothyronine/": [
+    {
+      "url": "/news/liothyronine/",
+      "title": "Liothyronine News",
+      "count": 1
+    },
+    {
+      "url": "/news/myxoma/",
+      "title": "myxoma News",
+      "count": 1
+    }
+  ],
   "/drugs/lofexidine/": [
     {
       "url": "/news/lofexidine/",
@@ -2864,7 +2903,7 @@
     {
       "url": "/news/meropenem/",
       "title": "Meropenem News",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/lyme-disease/",
@@ -2880,6 +2919,11 @@
       "url": "/news/bacterial-arthritis/",
       "title": "septic arthritis (bacterial arthritis) News",
       "count": 2
+    },
+    {
+      "url": "/news/epiglottitis/",
+      "title": "epiglottitis News",
+      "count": 1
     }
   ],
   "/drugs/mesalazine/": [
@@ -3066,12 +3110,12 @@
     {
       "url": "/news/mizolastine/",
       "title": "Mizolastine News",
-      "count": 2
+      "count": 4
     },
     {
       "url": "/news/psychogenic-movement-disorders/",
       "title": "functional neurological disorder (psychogenic movement disorders) News",
-      "count": 1
+      "count": 3
     },
     {
       "url": "/news/extrapyramidal-and-movement-disease/",
@@ -3189,12 +3233,12 @@
     {
       "url": "/news/nepafenac/",
       "title": "Nepafenac News",
-      "count": 10
+      "count": 14
     },
     {
       "url": "/news/eye-disease/",
       "title": "eye disease News",
-      "count": 9
+      "count": 13
     },
     {
       "url": "/news/lagophthalmos/",
@@ -3634,13 +3678,25 @@
     },
     {
       "url": "/news/dry-eye-syndrome/",
-      "title": "dry eye (dry eye syndrome) News",
-      "count": 19
+      "title": "dry eyes (dry eye syndrome) News",
+      "count": 20
     },
     {
       "url": "/news/dermatitis/",
       "title": "dermatitis News",
       "count": 13
+    }
+  ],
+  "/drugs/phenoxymethylpenicillin/": [
+    {
+      "url": "/news/phenoxymethylpenicillin/",
+      "title": "Phenoxymethylpenicillin News",
+      "count": 1
+    },
+    {
+      "url": "/news/epiglottitis/",
+      "title": "epiglottitis News",
+      "count": 1
     }
   ],
   "/drugs/phenylalanine/": [
@@ -3824,12 +3880,12 @@
     {
       "url": "/news/povidone/",
       "title": "Povidone News",
-      "count": 19
+      "count": 20
     },
     {
       "url": "/news/dry-eye-syndrome/",
-      "title": "dry eye (dry eye syndrome) News",
-      "count": 19
+      "title": "dry eyes (dry eye syndrome) News",
+      "count": 20
     }
   ],
   "/drugs/pramipexole/": [
@@ -3919,7 +3975,7 @@
     {
       "url": "/news/fibromyalgia/",
       "title": "fibro (fibromyalgia) News",
-      "count": 7
+      "count": 11
     },
     {
       "url": "/news/tendinitis/",
@@ -4171,12 +4227,12 @@
     {
       "url": "/news/rifabutin/",
       "title": "Rifabutin News",
-      "count": 11
+      "count": 13
     },
     {
       "url": "/news/endocarditis/",
       "title": "endocarditis News",
-      "count": 4
+      "count": 6
     },
     {
       "url": "/news/leprosy/",
@@ -5170,17 +5226,17 @@
     {
       "url": "/news/zonisamide/",
       "title": "Zonisamide News",
-      "count": 24
+      "count": 28
+    },
+    {
+      "url": "/news/fibromyalgia/",
+      "title": "fibro (fibromyalgia) News",
+      "count": 11
     },
     {
       "url": "/news/tourette-syndrome/",
       "title": "Tourette's (tourette syndrome) News",
       "count": 8
-    },
-    {
-      "url": "/news/fibromyalgia/",
-      "title": "fibro (fibromyalgia) News",
-      "count": 7
     },
     {
       "url": "/news/epilepsy/",
