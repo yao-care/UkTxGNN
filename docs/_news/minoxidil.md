@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Minoxidil. 10 predicted indications."
 permalink: /news/minoxidil/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Minoxidil News
@@ -274,6 +274,16 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 
 ---
 
+### [NXT Star Thea Hail Fires Back At Claims She Faked Alopecia - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUE5JNjlkVXJfN19VSGZjdVhuUV9YeFRhRUdTbktkN01CczBpWUhwOGl0YnM1UEJLQ2NXajNON3JKMlFjLWRvbjhJeExlTEJuSWVRZVdJdmpqTUhBc0hEY2F6clRqRll6UmZpT09VNF9vX18wWnVvbmJBZ1pSTUI0TnN2YnFiTmEyLXB0WHI3WVFrRUU4TE9KdXRTQWo5TEFMV2tJWnFtVjl3aDduYkRqUUpLenJ4ekg3?oc=5)
+
+2026-12-13 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Link: “alopecia” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUE5JNjlkVXJfN19VSGZjdVhuUV9YeFRhRUdTbktkN01CczBpWUhwOGl0YnM1UEJLQ2NXajNON3JKMlFjLWRvbjhJeExlTEJuSWVRZVdJdmpqTUhBc0hEY2F6clRqRll6UmZpT09VNF9vX18wWnVvbmJBZ1pSTUI0TnN2YnFiTmEyLXB0WHI3WVFrRUU4TE9KdXRTQWo5TEFMV2tJWnFtVjl3aDduYkRqUUpLenJ4ekg3?oc=5)
+
+---
+
 ### [Thea Hail denies faking alopecia, says she has lost about 40 percent of her hair](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1vTkx3TDNmc1ZBclNJTTBUd19MeWQ4d3EtUEtVYURia1lQbEpUSktwWWtoQXhuTEVCVDdsY0E3WHVyVWI2THJhb29uYnVqNFE?oc=5)
 
 2026-12-13 <span class="news-indication-tag">alopecia</span>
@@ -444,6 +454,16 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 
 ---
 
+### [WWE’s Thea Hail Hits Back at Accusations of Faking Alopecia - Yahoo Sports](https://news.google.com/rss/articles/CBMiigFBVV95cUxPZWdJUms3S0daSG1vNWM0a09MT3N4YXZLckRFSXdmT0hTbk9taHJxQThkS19PV0xOWUxrZVZoVmpPOTVHUDFEaS01UTM5LWt5NURzS1FZcGZpbWw3c192b1NtZWdnbkZtY0NBSzd2a0ZWQ2dGWm9yM2s1YnBwd2hPLWNIOWdIY0VROUE?oc=5)
+
+2026-12-11 <span class="news-indication-tag">alopecia</span>
+
+<span class="news-basis">Link: “alopecia” → original (approved) indication</span>
+
+Source: [Yahoo Sports](https://news.google.com/rss/articles/CBMiigFBVV95cUxPZWdJUms3S0daSG1vNWM0a09MT3N4YXZLckRFSXdmT0hTbk9taHJxQThkS19PV0xOWUxrZVZoVmpPOTVHUDFEaS01UTM5LWt5NURzS1FZcGZpbWw3c192b1NtZWdnbkZtY0NBSzd2a0ZWQ2dGWm9yM2s1YnBwd2hPLWNIOWdIY0VROUE?oc=5)
+
+---
+
 ### [Lee Yoon-seok opens up about hair loss and wearing a wig at 54](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVm5ZRVFmOWNaeGlQTjhrNU5OdEpsWTZXMTZXV1RJWGxJUEJsTW02dW1rREc2Y3JPOExqWW10MjZaUWhWX3pDakI0VkY4QjYwYmx1bl9LZy0zOC1qQmZMM1Y1NXRqUGpFbUhqa0IxVkhlN3pyM1lxQjdwVHl3M0RwM0lhb1BNVU5G0gGcAUFVX3lxTE01eDA1OEcyNksxQkhDUzJHWElueldELTRfNlVKVHMydFNyUWdGNWxkNG9CYldTMWxrT0JPMWxSQ05OV0tub1BxSmZOdjVmUlJxd3UwazRFaUptM3pId3hfLXlFdEVZUUt2ZzYxVWZMeEc1eHdoUWJUYzdFTERXOHJha1kxUVVySm9PQ3hIYk5YRjFHNXZHM3N6WGhVbg?oc=5)
 
 2026-12-10 <span class="news-indication-tag">hair loss</span>
@@ -521,26 +541,6 @@ Source: [Channels Television](https://news.google.com/rss/articles/CBMixgFBVV95c
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [MedPage Today](https://news.google.com/rss/articles/CBMickFVX3lxTE56Q3NTaVFfQU1DQVZ0TjROMndMMmFPbVd3RlFjMktabkNIU3hPcnVRcTRseGM2RTZuQmdndnJGc2c2Tl9IUURaejJjRGRZUDAycnFBeUZNYkFQUW9WMVlBTHRKX2JsXzUwOVdHWTlmVDZUUQ?oc=5)
-
----
-
-### [Food Packaging Contaminants Tied to Hypertension, Diabetes and Cardiovascular Disease - News and Statistics](https://news.google.com/rss/articles/CBMixgFBVV95cUxQckp0VHhIa19PSUZjVExfY3ZvdC1Kd3FSWVZiZXNqczFYY2hXZ0xtblhUZnB4WlBGQllINS0tOGlNZGwyN2lXQ2xWZGdxVUpjd05IV2xCUEdJaFFxdDV6bFVOSlhrNkhnWTl0VTRIMEdhUzZWcHZMSmRJeXRDRVlzVjNxTVY2VnNuSkRoQUlLdHNELTNKei1ucGhueldjNWpvOWx2UGI0SFVIVWp1c2xOM3V4NHZmVmZ6N0NaOWgxdl9LcUtyelE?oc=5)
-
-2026-12-08 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [IndexBox](https://news.google.com/rss/articles/CBMixgFBVV95cUxQckp0VHhIa19PSUZjVExfY3ZvdC1Kd3FSWVZiZXNqczFYY2hXZ0xtblhUZnB4WlBGQllINS0tOGlNZGwyN2lXQ2xWZGdxVUpjd05IV2xCUEdJaFFxdDV6bFVOSlhrNkhnWTl0VTRIMEdhUzZWcHZMSmRJeXRDRVlzVjNxTVY2VnNuSkRoQUlLdHNELTNKei1ucGhueldjNWpvOWx2UGI0SFVIVWp1c2xOM3V4NHZmVmZ6N0NaOWgxdl9LcUtyelE?oc=5)
-
----
-
-### [Study Links Food Chemicals to Hypertension and Heart Disease](https://news.google.com/rss/articles/CBMiakFVX3lxTE5oTG80dEhEbWc4LVRNQ0xXQnppSUVoNVRWUXdBWm1QSDlvWVF5T293TmtycmRmUVFPTjZROGZxZW5VZ2dYQTJjQnlabEVFa0t0STVVb3N5bVA2VjRMSTgtOWlXTmUzRWdybUE?oc=5)
-
-2026-12-08 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [cwibc.co.id](https://news.google.com/rss/articles/CBMiakFVX3lxTE5oTG80dEhEbWc4LVRNQ0xXQnppSUVoNVRWUXdBWm1QSDlvWVF5T293TmtycmRmUVFPTjZROGZxZW5VZ2dYQTJjQnlabEVFa0t0STVVb3N5bVA2VjRMSTgtOWlXTmUzRWdybUE?oc=5)
 
 ---
 

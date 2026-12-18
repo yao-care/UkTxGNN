@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Terazosin. 10 predicted indications."
 permalink: /news/terazosin/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Terazosin News
@@ -224,6 +224,16 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 
 ---
 
+### [NXT Star Thea Hail Fires Back At Claims She Faked Alopecia - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUE5JNjlkVXJfN19VSGZjdVhuUV9YeFRhRUdTbktkN01CczBpWUhwOGl0YnM1UEJLQ2NXajNON3JKMlFjLWRvbjhJeExlTEJuSWVRZVdJdmpqTUhBc0hEY2F6clRqRll6UmZpT09VNF9vX18wWnVvbmJBZ1pSTUI0TnN2YnFiTmEyLXB0WHI3WVFrRUU4TE9KdXRTQWo5TEFMV2tJWnFtVjl3aDduYkRqUUpLenJ4ekg3?oc=5)
+
+2026-12-13 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUE5JNjlkVXJfN19VSGZjdVhuUV9YeFRhRUdTbktkN01CczBpWUhwOGl0YnM1UEJLQ2NXajNON3JKMlFjLWRvbjhJeExlTEJuSWVRZVdJdmpqTUhBc0hEY2F6clRqRll6UmZpT09VNF9vX18wWnVvbmJBZ1pSTUI0TnN2YnFiTmEyLXB0WHI3WVFrRUU4TE9KdXRTQWo5TEFMV2tJWnFtVjl3aDduYkRqUUpLenJ4ekg3?oc=5)
+
+---
+
 ### [The crippling migraine bills hitting women hardest - The Daily Telegraph](https://news.google.com/rss/articles/CBMingJBVV95cUxPZUZUMUM4YWc0SXdETFlueExtdDlQd2FJdHVYTGRMRTMtTGpsOEtVQkpkVUN5QTZqa2R1ZHVmZ3Q5eHpaaGQtWUFFejFDY3MzOFVvYVZqOUtYNmd4RTlwTWtyY3pKc0F2bFozYl9idnU5UDJKcFZSUUYyRTJKcU5ZUUNlTFBkVVR3SmVsbTZ0WS1EWHh0cV9WTlRKenZKeUNQOE5BckhHOWtnT2JiZ0xBUjZlMmUwbW13OGs5YUVsX0VKdHNFVDA0VVR2ZmhTSmkydk1fN2NjcEpKLXJHTWplVlFUbFFpRUpTZTc3R0h4WFh2dUNMZGFjbnhnNU1sXzJwMzh4TmxKUl9vMWlZbW1zc2pyRDE0QmxKRDdVMmhB?oc=5)
 
 2026-12-13 <span class="news-indication-tag">migraine</span>
@@ -341,6 +351,16 @@ Source: [Wisevoter](https://news.google.com/rss/articles/CBMijgFBVV95cUxOYzY0ZmN
 <span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxPRnJjNWlpQWZ0Z3k0MU9oOVBZNVFtc0NDM0JLOVF4VjZsSGFTNjgtT1A3V1owbHpUeXU0RGgwWmdWNWxlb2o4MjdoOWx1V1RNUkZtWGdRVjVBSnFTbXE2dXNUMG5MRHMyMVpYZm9zNEI0eFpWR2UwS19aVkRCLXdtTEZvR2ZkRzVSN2t4MmVMY1NyRVBlMzRrRHEzZG8?oc=5)
+
+---
+
+### [WWE’s Thea Hail Hits Back at Accusations of Faking Alopecia - Yahoo Sports](https://news.google.com/rss/articles/CBMiigFBVV95cUxPZWdJUms3S0daSG1vNWM0a09MT3N4YXZLckRFSXdmT0hTbk9taHJxQThkS19PV0xOWUxrZVZoVmpPOTVHUDFEaS01UTM5LWt5NURzS1FZcGZpbWw3c192b1NtZWdnbkZtY0NBSzd2a0ZWQ2dGWm9yM2s1YnBwd2hPLWNIOWdIY0VROUE?oc=5)
+
+2026-12-11 <span class="news-indication-tag">alopecia</span>
+
+<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
+
+Source: [Yahoo Sports](https://news.google.com/rss/articles/CBMiigFBVV95cUxPZWdJUms3S0daSG1vNWM0a09MT3N4YXZLckRFSXdmT0hTbk9taHJxQThkS19PV0xOWUxrZVZoVmpPOTVHUDFEaS01UTM5LWt5NURzS1FZcGZpbWw3c192b1NtZWdnbkZtY0NBSzd2a0ZWQ2dGWm9yM2s1YnBwd2hPLWNIOWdIY0VROUE?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ Source: [Wrestling Headlines](https://news.google.com/rss/articles/CBMiuAFBVV95c
 <span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
 
 Source: [411Mania.](https://news.google.com/rss/articles/CBMilwFBVV95cUxPWFRIWjFzSzkwOC1aYTFRRlFFemFzNzFrTWNUV0dvSldhcFpPVjFxd1B2Rmd5dEZZMG5LMWxFenZpc3VqbXpaOGFzaWRERjdDMmpYRU5kYVc1SzZfMHd1SVZNNEZpeGF1UE1tNkZQZGxnMkYtelY0WGl3d3huWnNYOW5TcG53SGpfcnA5cmtpbFV1dDNtLXFz?oc=5)
-
----
-
-### [What Is Behind AbbVie (NYSE:ABBV) Edging Up 1.09% After Positive Phase 3 UBRELVY Menstrual Migraine Data?](https://news.google.com/rss/articles/CBMizwFBVV95cUxOWFhYWjNHOFdLcmlCSXkyRUIweVNfSVYtM0sxMndGWndmS0otNXN0c0kzcW8zb3NIMWFzUDJiRnlobDNTMXVRTk1BZjU2M0o1RzVTNE1qcGx1NWEyazJVU1VZMFJqRWJlMGQ0Sjg4dWJ4Q0dEUEx4R0g1Mklzd2Voa0syOWpNXzRRTUhYUkZoUXFkZUlPcVQ1OEh0NGc1UUFMTi1xbmVtckFUTHVwbzBKR0ZMZGhQOHNSRFZRaktjeEpvTnZvejlSWmlyUU1RNE0?oc=5)
-
-2026-12-04 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [kalkine.ca](https://news.google.com/rss/articles/CBMizwFBVV95cUxOWFhYWjNHOFdLcmlCSXkyRUIweVNfSVYtM0sxMndGWndmS0otNXN0c0kzcW8zb3NIMWFzUDJiRnlobDNTMXVRTk1BZjU2M0o1RzVTNE1qcGx1NWEyazJVU1VZMFJqRWJlMGQ0Sjg4dWJ4Q0dEUEx4R0g1Mklzd2Voa0syOWpNXzRRTUhYUkZoUXFkZUlPcVQ1OEh0NGc1UUFMTi1xbmVtckFUTHVwbzBKR0ZMZGhQOHNSRFZRaktjeEpvTnZvejlSWmlyUU1RNE0?oc=5)
-
----
-
-### [Stephanie McMahon Recalls Terrifying WWE Botch, Thea Hail Details Painful Alopecia Battle - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOZEdOazJOSWtDS3NKalRYalJrRGg0ZjNjRkJrOFpJbDVNd2d3OFIzcklaNmJubjl0RHFVdTJwSW90NmQzOVdickVlZFlvWS1ubHlwcWtqOC1rMFI3SGZJTjZLRW1kXzZSTDNVT28tUFlpNWRsVTkwU1dkVXVPQWZ1UlFTNm5KLVphOVpKcndjN0xFdFVQUWRsTXZrdjNsaGtNY2FxbjJOWWp6WnJqamF5V3BJOVMxTTBOVjhQU29PcHdGV1FMWUhKZk5mdmx5dXRmYWJyaHdOeFUwdk10WVUzRjNvWXpsVXoy?oc=5)
-
-2026-12-04 <span class="news-indication-tag">alopecia</span>
-
-<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOZEdOazJOSWtDS3NKalRYalJrRGg0ZjNjRkJrOFpJbDVNd2d3OFIzcklaNmJubjl0RHFVdTJwSW90NmQzOVdickVlZFlvWS1ubHlwcWtqOC1rMFI3SGZJTjZLRW1kXzZSTDNVT28tUFlpNWRsVTkwU1dkVXVPQWZ1UlFTNm5KLVphOVpKcndjN0xFdFVQUWRsTXZrdjNsaGtNY2FxbjJOWWp6WnJqamF5V3BJOVMxTTBOVjhQU29PcHdGV1FMWUhKZk5mdmx5dXRmYWJyaHdOeFUwdk10WVUzRjNvWXpsVXoy?oc=5) · [eWrestlingNews.com](https://news.google.com/rss/articles/CBMizgFBVV95cUxNM3Q2bThMblNyeG5kd0pxVnU3RHBXZ0xYVEdqOWpDNmtWV0NWRUh2QWZzYnEtMXBIOE9BNDBZbEcydHJXcy13UFRFOXYzcHlyemE2T3REX1RoYmVxeldwNTJ2ZTFTZDFKT3BQdFZTaGV3OWF5YlNVaGlSX3hxU01MVE01LWZQTDB4bHN4MWhWY1p3ekZBTDlrdVNVMl8tU2xPMnlEbUlqQndSSzdFSGFNOF95djdTLW5fR2FGR193SDN1bWpNSkk1MHAtYnpPdw?oc=5)
 
 ---
 

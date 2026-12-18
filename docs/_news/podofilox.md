@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Podofilox. 9 predicted indications."
 permalink: /news/podofilox/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Podofilox News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Podofilox?">
-<strong>Podofilox</strong> currently has <strong>2 news articles</strong>, with 9 predicted indications.
+<strong>Podofilox</strong> currently has <strong>3 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -28,7 +28,7 @@ This page combines the AI-predicted indications for Podofilox with the latest he
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (9)</strong>:<ul>
 <li>vulvovaginal candidiasis</li>
-<li>photosensitivity disease</li>
+<li class="indication-matched">photosensitivity disease<span class="indication-tag">📰 photosensitivity</span></li>
 <li>herpes zoster</li>
 <li>benign neoplasm of tongue</li>
 <li>benign neoplasm of hypopharynx</li>
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Podofilox with the latest he
 <p><a href="{{ '/drugs/podofilox/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Shedding light on photosensitivity - Wright State Newsroom](https://news.google.com/rss/articles/CBMikAFBVV95cUxNd1pmQzhZRkRzWVRTTklTLXBqanNYN1VpV0plVVhPd2ktc3lOd0RQM0pNNFNERlRqd053VWFjbEhHMEI1UVZhZVlLc0kzZnN1OHVwdUoya1NLSnBVVGNRYmk2YjROY1lNZER5cFRRbTBmRW9VdThEdzIzcjYtbG1yblpHamRncG9STi1mdUFxUk8?oc=5)
+
+2026-12-16 <span class="news-indication-tag">photosensitivity</span>
+
+<span class="news-basis">Link: “photosensitivity” → predicted indication “photosensitivity disease” (L5)</span>
+
+Source: [Wright State Newsroom](https://news.google.com/rss/articles/CBMikAFBVV95cUxNd1pmQzhZRkRzWVRTTklTLXBqanNYN1VpV0plVVhPd2ktc3lOd0RQM0pNNFNERlRqd053VWFjbEhHMEI1UVZhZVlLc0kzZnN1OHVwdUoya1NLSnBVVGNRYmk2YjROY1lNZER5cFRRbTBmRW9VdThEdzIzcjYtbG1yblpHamRncG9STi1mdUFxUk8?oc=5)
+
+---
 
 ### [A Pancreatic Neuroendocrine Tumor Mimicked a Cystic Neoplasm](https://news.google.com/rss/articles/CBMijgFBVV95cUxPWmpxRG9iYjgxZWZNTWhCc3AwY21ibEp3eldkbGdzVGtfTl9xOHBleGRRWTRnWXhndF9tOXZ2Mmp0bld2NEllWld4MmJiQUJDN20zNlVPelQwU1lWSXE5OWhhN3V6RkFEbUhhX3FhU1JLZGtybmFEdGo0SnpMQzdSekkzZWI4Q2hsbldrZ0lB?oc=5)
 

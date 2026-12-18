@@ -3,9 +3,9 @@ layout: default
 title: "long covid (sequela of covid-19) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about long covid (sequela of covid-19). 21 articles, 2 related drugs."
+description: "Health news about long covid (sequela of covid-19). 22 articles, 2 related drugs."
 permalink: /news/sequela-of-covid-19/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # long covid (sequela of covid-19) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about long covid (sequela of covid-19)?">
-<strong>long covid (sequela of covid-19)</strong> currently has <strong>21 news articles</strong> and 2 related drugs.
+<strong>long covid (sequela of covid-19)</strong> currently has <strong>22 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,13 +31,21 @@ This page brings together the latest health news about “long covid” and list
 </ul>
 </div>
 
-## Related News (21)
+## Related News (22)
 
 ### [Severe COVID may awaken dormant viruses, leading to autoimmune disease, long COVID](https://news.google.com/rss/articles/CBMiswFBVV95cUxPc3Bya3lfNEtQMC1BVUtYZW5NVGVLWHN0N0JWME9MVy00S0p2aERzdm9pS21RUGxNaHJvZlhLRDNiVVdFLWhKRW9PVE9BRWFKR1VVYUk2enRza1FHcUJObG1Sak1SaEotOGN5RDNBaUFsRHVlMWI3UThLN1A0Z2VCbnZLem1kQUhlbDFmS0l3dU4wejk2YVdmNmVFR0JaOFc1R3p6NXFkdk40MmFvemp1aU5Ydw?oc=5)
 
 2026-12-15
 
 Source: [CIDRAP](https://news.google.com/rss/articles/CBMiswFBVV95cUxPc3Bya3lfNEtQMC1BVUtYZW5NVGVLWHN0N0JWME9MVy00S0p2aERzdm9pS21RUGxNaHJvZlhLRDNiVVdFLWhKRW9PVE9BRWFKR1VVYUk2enRza1FHcUJObG1Sak1SaEotOGN5RDNBaUFsRHVlMWI3UThLN1A0Z2VCbnZLem1kQUhlbDFmS0l3dU4wejk2YVdmNmVFR0JaOFc1R3p6NXFkdk40MmFvemp1aU5Ydw?oc=5)
+
+---
+
+### [Long COVID and Related Conditions: Network and Capacity Building Grants - Minnesota Department of Health](https://news.google.com/rss/articles/CBMihgFBVV95cUxPQ05zRE0waW4wX2VYMXpFZzhhYXpIdndFdml0ZmVnNV9KakNwTjd6ZmM3bHhCb3JSWTFyRE5QSllHOVRXdVpaYVU5bzVhTnlhMW1RcFpFQUdxOUIzZVVRVm1LZkx1SFprSk82N1dYemxqQ2ZiMUd0Smk4ajhSc21vc3JfWkJOZw?oc=5)
+
+2026-12-15
+
+Source: [Minnesota Department of Health](https://news.google.com/rss/articles/CBMihgFBVV95cUxPQ05zRE0waW4wX2VYMXpFZzhhYXpIdndFdml0ZmVnNV9KakNwTjd6ZmM3bHhCb3JSWTFyRE5QSllHOVRXdVpaYVU5bzVhTnlhMW1RcFpFQUdxOUIzZVVRVm1LZkx1SFprSk82N1dYemxqQ2ZiMUd0Smk4ajhSc21vc3JfWkJOZw?oc=5)
 
 ---
 

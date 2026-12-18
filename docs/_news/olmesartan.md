@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Olmesartan. 10 predicted indications."
 permalink: /news/olmesartan/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Olmesartan News
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Olmesartan with the latest h
 <li>Prinzmetal angina</li>
 <li>hypotrichosis simplex of the scalp</li>
 <li class="indication-matched">migraine disorder<span class="indication-tag">📰 migraine</span></li>
-<li class="indication-matched">alopecia<span class="indication-tag">📰 hair loss</span></li>
+<li class="indication-matched">alopecia<span class="indication-tag">📰 alopecia</span></li>
 <li class="indication-matched">pulmonary hypertension<span class="indication-tag">📰 pulmonary hypertension</span></li>
 <li>congenital hypotrichosis milia</li>
 <li>diffuse alopecia areata</li>
@@ -274,6 +274,16 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 
 ---
 
+### [NXT Star Thea Hail Fires Back At Claims She Faked Alopecia - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUE5JNjlkVXJfN19VSGZjdVhuUV9YeFRhRUdTbktkN01CczBpWUhwOGl0YnM1UEJLQ2NXajNON3JKMlFjLWRvbjhJeExlTEJuSWVRZVdJdmpqTUhBc0hEY2F6clRqRll6UmZpT09VNF9vX18wWnVvbmJBZ1pSTUI0TnN2YnFiTmEyLXB0WHI3WVFrRUU4TE9KdXRTQWo5TEFMV2tJWnFtVjl3aDduYkRqUUpLenJ4ekg3?oc=5)
+
+2026-12-13 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L4)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUE5JNjlkVXJfN19VSGZjdVhuUV9YeFRhRUdTbktkN01CczBpWUhwOGl0YnM1UEJLQ2NXajNON3JKMlFjLWRvbjhJeExlTEJuSWVRZVdJdmpqTUhBc0hEY2F6clRqRll6UmZpT09VNF9vX18wWnVvbmJBZ1pSTUI0TnN2YnFiTmEyLXB0WHI3WVFrRUU4TE9KdXRTQWo5TEFMV2tJWnFtVjl3aDduYkRqUUpLenJ4ekg3?oc=5)
+
+---
+
 ### [The crippling migraine bills hitting women hardest - The Daily Telegraph](https://news.google.com/rss/articles/CBMingJBVV95cUxPZUZUMUM4YWc0SXdETFlueExtdDlQd2FJdHVYTGRMRTMtTGpsOEtVQkpkVUN5QTZqa2R1ZHVmZ3Q5eHpaaGQtWUFFejFDY3MzOFVvYVZqOUtYNmd4RTlwTWtyY3pKc0F2bFozYl9idnU5UDJKcFZSUUYyRTJKcU5ZUUNlTFBkVVR3SmVsbTZ0WS1EWHh0cV9WTlRKenZKeUNQOE5BckhHOWtnT2JiZ0xBUjZlMmUwbW13OGs5YUVsX0VKdHNFVDA0VVR2ZmhTSmkydk1fN2NjcEpKLXJHTWplVlFUbFFpRUpTZTc3R0h4WFh2dUNMZGFjbnhnNU1sXzJwMzh4TmxKUl9vMWlZbW1zc2pyRDE0QmxKRDdVMmhB?oc=5)
 
 2026-12-13 <span class="news-indication-tag">migraine</span>
@@ -391,6 +401,16 @@ Source: [Wisevoter](https://news.google.com/rss/articles/CBMijgFBVV95cUxOYzY0ZmN
 <span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L4)</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxPRnJjNWlpQWZ0Z3k0MU9oOVBZNVFtc0NDM0JLOVF4VjZsSGFTNjgtT1A3V1owbHpUeXU0RGgwWmdWNWxlb2o4MjdoOWx1V1RNUkZtWGdRVjVBSnFTbXE2dXNUMG5MRHMyMVpYZm9zNEI0eFpWR2UwS19aVkRCLXdtTEZvR2ZkRzVSN2t4MmVMY1NyRVBlMzRrRHEzZG8?oc=5)
+
+---
+
+### [WWE’s Thea Hail Hits Back at Accusations of Faking Alopecia - Yahoo Sports](https://news.google.com/rss/articles/CBMiigFBVV95cUxPZWdJUms3S0daSG1vNWM0a09MT3N4YXZLckRFSXdmT0hTbk9taHJxQThkS19PV0xOWUxrZVZoVmpPOTVHUDFEaS01UTM5LWt5NURzS1FZcGZpbWw3c192b1NtZWdnbkZtY0NBSzd2a0ZWQ2dGWm9yM2s1YnBwd2hPLWNIOWdIY0VROUE?oc=5)
+
+2026-12-11 <span class="news-indication-tag">alopecia</span>
+
+<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L4)</span>
+
+Source: [Yahoo Sports](https://news.google.com/rss/articles/CBMiigFBVV95cUxPZWdJUms3S0daSG1vNWM0a09MT3N4YXZLckRFSXdmT0hTbk9taHJxQThkS19PV0xOWUxrZVZoVmpPOTVHUDFEaS01UTM5LWt5NURzS1FZcGZpbWw3c192b1NtZWdnbkZtY0NBSzd2a0ZWQ2dGWm9yM2s1YnBwd2hPLWNIOWdIY0VROUE?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ Source: [CNA](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOS2cxU2NfMU5ye
 <span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L4)</span>
 
 Source: [NDTV Sports](https://news.google.com/rss/articles/CBMizAFBVV95cUxPeWIyb0RNaDU0TGpteFkwVENIdXpuMlY5Ri1hTTRfeW9LMi1kSWNiQ0NSbWY1cTM1VW1wWVVwMW9wT0R2MjJJdGd0QjRGdUo2X3hmT3dERUx3aU1aekZ6OE1wUUZLcURKTVA5S0VTb3B1OWNzbHRXODhDTmZ5bDBIUHJFU25ZeEhiV2NxSW1LZXp1UHQ0bkZlWHFfM1ZyUjljVUZQUkRkMGx2eWlMTUFVWm5BZ3JsMTBVdkI5b2x5dHNqVzhrTWp0TDc5YUU?oc=5)
-
----
-
-### [Postpartum mum battling hair loss hails 'amazing' £14 serum for 'quick and thick growth' - Yorkshire Live](https://news.google.com/rss/articles/CBMilgFBVV95cUxONXZXX0JqdTFsclVqREZyaXI4a1otWUJ5WHZMUEFJX1pPWFUyN3RIeFhXNVNERm1YRkgxRUZtUU5SU3EtVlp2bXNaNkZZeF9EaXBrVWRZM09vR0JOTGd5Q1hFMGVCLXJ4QWxwSTBUV1RSa0lJU2ZtMHA1RmpPOVh1dDJhS3VPeDEzMFpXTVFVX1F1ckc2MFHSAZsBQVVfeXFMTmJRREtIeGotN2Rqbk45ZFZaRlRXZXNHeDEyQ1U2ZWVEUTQ5VXdFQzZvSERxVno3Z1BpZWpRbE9tNy1Da1JkNnJTQmQ2cm15Rno4TWJ6bjVNTjl3d0NCOVZZUzlDUWVGQ2hRSTVIZXc5dUNFTHd3aFRxVlkyRGFGUFo5a3VraVJ5Qi02dWxmM3F4a2pIRkxCUUZ3NFE?oc=5)
-
-2026-12-05 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L4)</span>
-
-Source: [Yorkshire Live](https://news.google.com/rss/articles/CBMilgFBVV95cUxONXZXX0JqdTFsclVqREZyaXI4a1otWUJ5WHZMUEFJX1pPWFUyN3RIeFhXNVNERm1YRkgxRUZtUU5SU3EtVlp2bXNaNkZZeF9EaXBrVWRZM09vR0JOTGd5Q1hFMGVCLXJ4QWxwSTBUV1RSa0lJU2ZtMHA1RmpPOVh1dDJhS3VPeDEzMFpXTVFVX1F1ckc2MFHSAZsBQVVfeXFMTmJRREtIeGotN2Rqbk45ZFZaRlRXZXNHeDEyQ1U2ZWVEUTQ5VXdFQzZvSERxVno3Z1BpZWpRbE9tNy1Da1JkNnJTQmQ2cm15Rno4TWJ6bjVNTjl3d0NCOVZZUzlDUWVGQ2hRSTVIZXc5dUNFTHd3aFRxVlkyRGFGUFo5a3VraVJ5Qi02dWxmM3F4a2pIRkxCUUZ3NFE?oc=5)
-
----
-
-### [App-Based Biofeedback Reduces Migraine Days, Norwegian Trial Finds - News and Statistics](https://news.google.com/rss/articles/CBMinwFBVV95cUxQcTIySWtNdTAtemhwYTJrZ1pqWnFTcjR5emxmcmRBZU9GM1NDVVo1V1paQ2NPU0xsMzRlMGNuQjd1UHNWVXJCQ1JBWDR4YU9SbTVqZXdVUGdyMWpIRVRlclI3NWY3SHZXUUM3cGJDbnkzZ0pGc2tkZUprVTdKMXNaV3hUN01uRVppRTMzZHJlaE42SW9aaE1maWhoejdDVjQ?oc=5)
-
-2026-12-05 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L4)</span>
-
-Source: [IndexBox](https://news.google.com/rss/articles/CBMinwFBVV95cUxQcTIySWtNdTAtemhwYTJrZ1pqWnFTcjR5emxmcmRBZU9GM1NDVVo1V1paQ2NPU0xsMzRlMGNuQjd1UHNWVXJCQ1JBWDR4YU9SbTVqZXdVUGdyMWpIRVRlclI3NWY3SHZXUUM3cGJDbnkzZ0pGc2tkZUprVTdKMXNaV3hUN01uRVppRTMzZHJlaE42SW9aaE1maWhoejdDVjQ?oc=5)
 
 ---
 

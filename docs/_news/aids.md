@@ -3,9 +3,9 @@ layout: default
 title: "aids News"
 parent: Health News
 nav_exclude: true
-description: "Health news about aids. 20 articles, 11 related drugs."
+description: "Health news about aids. 21 articles, 11 related drugs."
 permalink: /news/aids/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-18
 ---
 
 # aids News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about aids?">
-<strong>aids</strong> currently has <strong>20 news articles</strong> and 11 related drugs.
+<strong>aids</strong> currently has <strong>21 news articles</strong> and 11 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -47,7 +47,7 @@ This page brings together the latest health news about “aids” and lists the 
 </ul>
 </div>
 
-## Related News (20)
+## Related News (21)
 
 ### [People's Pharmacy: Reader recommends barnyard beauty aids - The Crescent](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPQlY1ZXpDaXhfUWpFTk1CZ05WT3BrN2x3aGJHUjhObEprcmR6THdWM3pUZXQxSXVId181RFYycnlFeDRyZEttZnFNWnhybTJxN3BQWXNSQURaNUlEckM1ek5FNGYyMmNpbDZVTGZoQ2NPck1mOUY5YlAyUnFsRVlXaVhRMEl0SE9XUk1PN1diZ0lnQTNaMjFsc0tPc3ViOHFoMkg0bVd6S0JqWTRCNnBXWDZpRVhyY1c5VjhlLVByZVJQVTUzSjlHVy1KYkN3NmgxdXFONjB2YmxXeFVock1CSjlXeVNnLWNuT0dSTWREZng0WE5scjJuVjhYNA?oc=5)
 
@@ -110,6 +110,14 @@ Source: [AIDS Healthcare Foundation](https://news.google.com/rss/articles/CBMipw
 2026-12-15
 
 Source: [Yahoo](https://news.google.com/rss/articles/CBMihwFBVV95cUxNZ1Zwbm5DYWFmMm9tb0N1Nk53Y3Q0OWF3c21RUkQyTzA0ZWoyVW1WN2FXdV80OHRsRHVQYWtVZm9vcnpXLXRTMy1nSVJ4aFpzbEJqc0ZPWFhvVmhhQjFWTVJqYVUtTGZLdDhidkZYQllUdjJSY2FSbGJUVUhTeVFMMVN2Nm12c00?oc=5)
+
+---
+
+### [History of the AIDS Crisis: A Timeline | Emergence, AZT, World AIDS Day, PrEP, PEPFAR, UNAIDS, HAART, Prevention, & Facts](https://news.google.com/rss/articles/CBMifEFVX3lxTE4yVG9TSGJ2VVJGbmpEd09rSUtaOUQ3eGY1NTM5Y3BKcmgzc2JQcXlET2NSV25MWmprb0hGMjJkcFRiTVlQMDNlaDlpX1p4MER3Vjl0UXJIU0J4MUJBd2VJSW1IRDlXMi1GdGtkUkhjcTk5UXdBYkxTcTJ6QS0?oc=5)
+
+2026-12-15
+
+Source: [Britannica](https://news.google.com/rss/articles/CBMifEFVX3lxTE4yVG9TSGJ2VVJGbmpEd09rSUtaOUQ3eGY1NTM5Y3BKcmgzc2JQcXlET2NSV25MWmprb0hGMjJkcFRiTVlQMDNlaDlpX1p4MER3Vjl0UXJIU0J4MUJBd2VJSW1IRDlXMi1GdGtkUkhjcTk5UXdBYkxTcTJ6QS0?oc=5)
 
 ---
 

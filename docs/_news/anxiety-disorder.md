@@ -3,9 +3,9 @@ layout: default
 title: "anxiety (anxiety disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about anxiety (anxiety disorder). 13 articles, 6 related drugs."
+description: "Health news about anxiety (anxiety disorder). 17 articles, 6 related drugs."
 permalink: /news/anxiety-disorder/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-18
 ---
 
 # anxiety (anxiety disorder) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about anxiety (anxiety disorder)?">
-<strong>anxiety (anxiety disorder)</strong> currently has <strong>13 news articles</strong> and 6 related drugs.
+<strong>anxiety (anxiety disorder)</strong> currently has <strong>17 news articles</strong> and 6 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,15 @@ This page brings together the latest health news about “anxiety” and lists t
 </ul>
 </div>
 
-## Related News (13)
+## Related News (17)
+
+### [Somatic therapy: Connecting mind and body to help focus, reduce stress and anxiety - Mayo Clinic News Network](https://news.google.com/rss/articles/CBMixgFBVV95cUxQZVdLYzdxdXR6NHFmWkJhMjlvUFdtWE9QQUI0VENXSkxwdGFtUi11WXFCZHJDTnBPNFpHQ3J5a3doMkNoUlBfa0UwTmNja25GYnV1MWhiMjc0dWFLT01zSGFwWEI5bjVnZUJzclNUVndvZTRCNGh3SUlBUzdsZnpfUmhRZnBsYzQ5TVFkVDJLV1FiY0NQNEJWNzNxODVyLU5HUGRZZVZPREVLUGl6ZlJpd09jNEI1NTNlZmY1TGZ6a3BtakJoX2c?oc=5)
+
+2026-12-17
+
+Source: [Mayo Clinic News Network](https://news.google.com/rss/articles/CBMixgFBVV95cUxQZVdLYzdxdXR6NHFmWkJhMjlvUFdtWE9QQUI0VENXSkxwdGFtUi11WXFCZHJDTnBPNFpHQ3J5a3doMkNoUlBfa0UwTmNja25GYnV1MWhiMjc0dWFLT01zSGFwWEI5bjVnZUJzclNUVndvZTRCNGh3SUlBUzdsZnpfUmhRZnBsYzQ5TVFkVDJLV1FiY0NQNEJWNzNxODVyLU5HUGRZZVZPREVLUGl6ZlJpd09jNEI1NTNlZmY1TGZ6a3BtakJoX2c?oc=5) · [Medical Xpress](https://news.google.com/rss/articles/CBMigAFBVV95cUxQa0MtOFNLQ1IzV3pHc1BFU1dweERZR2ZlRmFBZ2xBcnJpMzFiTDl3ajVLcHBuYXBndGNjVWZXSjdEbVRXUll0X0JtRndpRnItaF9YNEtuU2w5YlJrcWlBalE0RFp4dmRmUWFoel9QOUtVbTR0QUdpRHdCajZESWd2SA?oc=5)
+
+---
 
 ### [Mum given months to live after sore throat was dismissed as anxiety - Discover SWNS](https://news.google.com/rss/articles/CBMipAFBVV95cUxPM3NINGs4RVFMOV9jSjlKZmtTUV9aR1pmaFc3bEhkTEloRTljSDlGdFo4c3o0Z19KYVJTWkl3VTJDb2EzcUs4bWZfZTBiai1NZUlxY2thOUYzUlBiSnVadEhMWW9mc1h1YnByV04yR2gzc29JaHpmMnBmalF1NV9fODFlamJacXBlM3B1NWJKMS1KeDNqTzkyUURqS2FQcTdud2l5LQ?oc=5)
 
@@ -52,11 +60,35 @@ Source: [Discover SWNS](https://news.google.com/rss/articles/CBMipAFBVV95cUxPM3N
 
 ---
 
+### [Study finds brain differences in autistic children with specific phobia, a common form of anxiety | Newswise](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQblk0aFlkaVVaTFBCSkRKRjhOSG1OTDVnRzE3U2MtY3FESXJ3QnVlLW9hOXlaU1I5OEFWU2t4UGtiblFqM3ZQYzAybmRETjRGRmFQTUxxYUhERjd6cUotTEU1ekJ3SDFkTXZSellRTVFVbE1FaWRXazRnZVlTZHFpRjhkYm82RmUwYjFqV3VPVERGUk9rY3ZZSUd0ZzVrazVaemZzWEU4WHNxeHZhZUpKM3Q5QjFJREMtMVN5Mkw1TnhTaDBIOVpuQ0RWUDVsWENTdWRYTG9xV0RfT3JZZ25lZlR4TdIB4wFBVV95cUxQblk0aFlkaVVaTFBCSkRKRjhOSG1OTDVnRzE3U2MtY3FESXJ3QnVlLW9hOXlaU1I5OEFWU2t4UGtiblFqM3ZQYzAybmRETjRGRmFQTUxxYUhERjd6cUotTEU1ekJ3SDFkTXZSellRTVFVbE1FaWRXazRnZVlTZHFpRjhkYm82RmUwYjFqV3VPVERGUk9rY3ZZSUd0ZzVrazVaemZzWEU4WHNxeHZhZUpKM3Q5QjFJREMtMVN5Mkw1TnhTaDBIOVpuQ0RWUDVsWENTdWRYTG9xV0RfT3JZZ25lZlR4TQ?oc=5)
+
+2026-12-15
+
+Source: [Newswise](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQblk0aFlkaVVaTFBCSkRKRjhOSG1OTDVnRzE3U2MtY3FESXJ3QnVlLW9hOXlaU1I5OEFWU2t4UGtiblFqM3ZQYzAybmRETjRGRmFQTUxxYUhERjd6cUotTEU1ekJ3SDFkTXZSellRTVFVbE1FaWRXazRnZVlTZHFpRjhkYm82RmUwYjFqV3VPVERGUk9rY3ZZSUd0ZzVrazVaemZzWEU4WHNxeHZhZUpKM3Q5QjFJREMtMVN5Mkw1TnhTaDBIOVpuQ0RWUDVsWENTdWRYTG9xV0RfT3JZZ25lZlR4TdIB4wFBVV95cUxQblk0aFlkaVVaTFBCSkRKRjhOSG1OTDVnRzE3U2MtY3FESXJ3QnVlLW9hOXlaU1I5OEFWU2t4UGtiblFqM3ZQYzAybmRETjRGRmFQTUxxYUhERjd6cUotTEU1ekJ3SDFkTXZSellRTVFVbE1FaWRXazRnZVlTZHFpRjhkYm82RmUwYjFqV3VPVERGUk9rY3ZZSUd0ZzVrazVaemZzWEU4WHNxeHZhZUpKM3Q5QjFJREMtMVN5Mkw1TnhTaDBIOVpuQ0RWUDVsWENTdWRYTG9xV0RfT3JZZ25lZlR4TQ?oc=5)
+
+---
+
+### [Anxiety and Depression – Health Challenges in Adolescence - American Academy Of Family Physicians | AAFP](https://news.google.com/rss/articles/CBMijgFBVV95cUxNNjVPM2lRS0F6bDNRaVpDUjc2a3RFZmZPbldHZjlVdGpYLVJQdVRBTERZX0lhODZfT2FsNTVodlBLb3RjaEhLanNFdWozbmk1Y2JmWVZTMUp5aGZsUGFKMUdybVdwN21rWVlETUVDZENwY29PaTdjRDZEWEY1cUc0aGl6djU2cmo1U3VqbzNR?oc=5)
+
+2026-12-15
+
+Source: [American Academy Of Family Physicians | AAFP](https://news.google.com/rss/articles/CBMijgFBVV95cUxNNjVPM2lRS0F6bDNRaVpDUjc2a3RFZmZPbldHZjlVdGpYLVJQdVRBTERZX0lhODZfT2FsNTVodlBLb3RjaEhLanNFdWozbmk1Y2JmWVZTMUp5aGZsUGFKMUdybVdwN21rWVlETUVDZENwY29PaTdjRDZEWEY1cUc0aGl6djU2cmo1U3VqbzNR?oc=5)
+
+---
+
 ### ['My partner struggled to swallow but was told it was anxiety - now she's dying' - The Mirror](https://news.google.com/rss/articles/CBMikwFBVV95cUxQcmFiRTlxNENPbWlGU2t6aHJZc2VRM2FKNEJ0RzRBS05Kd04tQlBfQ19PQS1FWDdNWW9qbUY0UWZlTGtZV1MtTjQ3Nms4TGV3NUZ4cTVDcXpvNWVoaFFNQmtDOFBzQWZhd1hHSjVhMHRNTERZZ3h5a0NxYm9OS1NwR25WSUhOdDU5T09aRi04N0dvM00?oc=5)
 
 2026-12-15
 
 Source: [The Mirror](https://news.google.com/rss/articles/CBMikwFBVV95cUxQcmFiRTlxNENPbWlGU2t6aHJZc2VRM2FKNEJ0RzRBS05Kd04tQlBfQ19PQS1FWDdNWW9qbUY0UWZlTGtZV1MtTjQ3Nms4TGV3NUZ4cTVDcXpvNWVoaFFNQmtDOFBzQWZhd1hHSjVhMHRNTERZZ3h5a0NxYm9OS1NwR25WSUhOdDU5T09aRi04N0dvM00?oc=5)
+
+---
+
+### [Fear of needles? You’re not alone. Here’s how therapists can help with shot anxiety.](https://news.google.com/rss/articles/CBMirAFBVV95cUxPUGJ1Tms2RVJfZEpPWTFLSEV3c2pUWHNlZ1lTMGtKWGNHQ0E4Vk1LXzNnMjZKRUs3cEdneWtYX196NFJ0MHhBWElyeHpBMkMzUjhuVUpqeGVjaGtHYVFkUllUcWozMEJvMVEtbi03cmNNRzFYVHZ6bV9ON3diODJRNVZzYUdIVGhfR1lUdmdGT1Y2bkp5dWYyNFFpU0VfS3dDZzZQOWJvUVM0WUtE0gGyAUFVX3lxTFA3cFdtNHZ6ellocUNKMWVzUTBFbFBhTmQ1emRtVVVpb2pfLVJ5T3hTdy1Sc1pSbk5LSFNvRW1fdDJxTWFCN2ZYdDZaN3RpTEFVSkJoTGQ3N0cyMXd0MFA4bW5WWkttcHNyR1dPZjJDVmVKSXJTaktyVWhSR2dDaGR6eXMzZ3pCNFZFTHo5VzFHVVVhb0pDYzA4SDVMNlVsTm1BdnRYWnd1VlVsVmV3UmpLZnc?oc=5)
+
+2026-12-13
+
+Source: [NOLA.com](https://news.google.com/rss/articles/CBMirAFBVV95cUxPUGJ1Tms2RVJfZEpPWTFLSEV3c2pUWHNlZ1lTMGtKWGNHQ0E4Vk1LXzNnMjZKRUs3cEdneWtYX196NFJ0MHhBWElyeHpBMkMzUjhuVUpqeGVjaGtHYVFkUllUcWozMEJvMVEtbi03cmNNRzFYVHZ6bV9ON3diODJRNVZzYUdIVGhfR1lUdmdGT1Y2bkp5dWYyNFFpU0VfS3dDZzZQOWJvUVM0WUtE0gGyAUFVX3lxTFA3cFdtNHZ6ellocUNKMWVzUTBFbFBhTmQ1emRtVVVpb2pfLVJ5T3hTdy1Sc1pSbk5LSFNvRW1fdDJxTWFCN2ZYdDZaN3RpTEFVSkJoTGQ3N0cyMXd0MFA4bW5WWkttcHNyR1dPZjJDVmVKSXJTaktyVWhSR2dDaGR6eXMzZ3pCNFZFTHo5VzFHVVVhb0pDYzA4SDVMNlVsTm1BdnRYWnd1VlVsVmV3UmpLZnc?oc=5)
 
 ---
 

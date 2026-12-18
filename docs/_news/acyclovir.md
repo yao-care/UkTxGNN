@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Acyclovir. 10 predicted indications."
 permalink: /news/acyclovir/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Acyclovir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Acyclovir?">
-<strong>Acyclovir</strong> currently has <strong>22 news articles</strong>, with 10 predicted indications.
+<strong>Acyclovir</strong> currently has <strong>23 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Acyclovir with the latest he
 <p><a href="{{ '/drugs/acyclovir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (22)
+## Related News (23)
 
 ### [Severe COVID may awaken dormant viruses, leading to autoimmune disease, long COVID](https://news.google.com/rss/articles/CBMiswFBVV95cUxPc3Bya3lfNEtQMC1BVUtYZW5NVGVLWHN0N0JWME9MVy00S0p2aERzdm9pS21RUGxNaHJvZlhLRDNiVVdFLWhKRW9PVE9BRWFKR1VVYUk2enRza1FHcUJObG1Sak1SaEotOGN5RDNBaUFsRHVlMWI3UThLN1A0Z2VCbnZLem1kQUhlbDFmS0l3dU4wejk2YVdmNmVFR0JaOFc1R3p6NXFkdk40MmFvemp1aU5Ydw?oc=5)
 
@@ -51,6 +51,16 @@ This page combines the AI-predicted indications for Acyclovir with the latest he
 <span class="news-basis">Link: “long covid” → predicted indication “sequela of COVID-19” (L5)</span>
 
 Source: [CIDRAP](https://news.google.com/rss/articles/CBMiswFBVV95cUxPc3Bya3lfNEtQMC1BVUtYZW5NVGVLWHN0N0JWME9MVy00S0p2aERzdm9pS21RUGxNaHJvZlhLRDNiVVdFLWhKRW9PVE9BRWFKR1VVYUk2enRza1FHcUJObG1Sak1SaEotOGN5RDNBaUFsRHVlMWI3UThLN1A0Z2VCbnZLem1kQUhlbDFmS0l3dU4wejk2YVdmNmVFR0JaOFc1R3p6NXFkdk40MmFvemp1aU5Ydw?oc=5)
+
+---
+
+### [Long COVID and Related Conditions: Network and Capacity Building Grants - Minnesota Department of Health](https://news.google.com/rss/articles/CBMihgFBVV95cUxPQ05zRE0waW4wX2VYMXpFZzhhYXpIdndFdml0ZmVnNV9KakNwTjd6ZmM3bHhCb3JSWTFyRE5QSllHOVRXdVpaYVU5bzVhTnlhMW1RcFpFQUdxOUIzZVVRVm1LZkx1SFprSk82N1dYemxqQ2ZiMUd0Smk4ajhSc21vc3JfWkJOZw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">long covid</span>
+
+<span class="news-basis">Link: “long covid” → predicted indication “sequela of COVID-19” (L5)</span>
+
+Source: [Minnesota Department of Health](https://news.google.com/rss/articles/CBMihgFBVV95cUxPQ05zRE0waW4wX2VYMXpFZzhhYXpIdndFdml0ZmVnNV9KakNwTjd6ZmM3bHhCb3JSWTFyRE5QSllHOVRXdVpaYVU5bzVhTnlhMW1RcFpFQUdxOUIzZVVRVm1LZkx1SFprSk82N1dYemxqQ2ZiMUd0Smk4ajhSc21vc3JfWkJOZw?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clobazam. 10 predicted indications."
 permalink: /news/clobazam/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-18
 ---
 
 # Clobazam News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Clobazam?">
-<strong>Clobazam</strong> currently has <strong>17 news articles</strong>, with 10 predicted indications.
+<strong>Clobazam</strong> currently has <strong>19 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Clobazam with the latest hea
 <p><a href="{{ '/drugs/clobazam/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (17)
+## Related News (19)
+
+### [First responders attend mental health event following recent tragic fires - Orleans Hub](https://news.google.com/rss/articles/CBMingFBVV95cUxQLWVHQXNUb0xhTTlPQ01jcDRDblJhWVBhbmpOSVpvcl9VTkxLZDlja3N3aXRmY3ptREZFdGdKREZDdjNBajJtdGxiV01tQ1lIUGF3aDNLSjBYU1ZwMkhxTzM4bEplZFI0TExKdWxBblk2b2NMVUQ3LXlqSG5OSlJ3bGtCWWFJeXFteWF0YVNaX1EyUmR5Und1QmlieHVkQQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Link: “FIRES” → predicted indication “febrile infection-related epilepsy syndrome” (L5)</span>
+
+Source: [Orleans Hub](https://news.google.com/rss/articles/CBMingFBVV95cUxQLWVHQXNUb0xhTTlPQ01jcDRDblJhWVBhbmpOSVpvcl9VTkxLZDlja3N3aXRmY3ptREZFdGdKREZDdjNBajJtdGxiV01tQ1lIUGF3aDNLSjBYU1ZwMkhxTzM4bEplZFI0TExKdWxBblk2b2NMVUQ3LXlqSG5OSlJ3bGtCWWFJeXFteWF0YVNaX1EyUmR5Und1QmlieHVkQQ?oc=5)
+
+---
 
 ### [Nidra™ Therapy Gains Additional Clinical Recognition for Treatment of Restless Legs Syndrome - PR Newswire](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNaTdPSkZDaTF6eTVZazkyQjAzUzVycktJTHdoUV9VNXhJbUxsekM0QTVrdlAxUGNPeWp4QkRWYzFydEV0VHczNDlDYzdlVjVrczV2QTFrMUdmN290R1JnNG5La3NHY1BlWkF6eDNQQkNCelUzQzVvaVM2NmdHZVQyOGtBN1NEOXdJeXpTcmpCYUx5WUhpX0pjTFBmMS10RVdDYlBYeG1wV3daSDdTUHlnZHFSMy13RDRVcmh1U0pHaE1VMW9udzkwRzhkREZ1OVhZZE5OSmwwdnlPQVBhQzJsNg?oc=5)
 
@@ -191,6 +201,16 @@ Source: [CSIRO](https://news.google.com/rss/articles/CBMingFBVV95cUxNTnkxeGxEdll
 <span class="news-basis">Link: “restless legs syndrome” → predicted indication “restless legs syndrome” (L5)</span>
 
 Source: [practicalneurology.com](https://news.google.com/rss/articles/CBMixwFBVV95cUxOdWlCc2oxY0lxMjZ2dGtaN1l4SGJ1LUxuaW1WLW9WT1dOMkNVNzhuTGdnZGd0MUZMRlpNbVhIT3hjNXVUcTJiQURONDhGTW9vOU1wa3pGR1RfMXFGZlMwZEdDRlA0Q2dpZE9oeXZTVTBELTBMU3Q1RlJKQ216T1hvUHFoMjFfTGlUZWljbDNmejJCV21sbXQtaHkyaVJjQUliMDloSTN1MDI2c1JxNThoMjN5WDJlODNHNmZkeWZCSk0yUzhLR0dN?oc=5)
+
+---
+
+### [NXT Star Thea Hail Fires Back At Claims She Faked Alopecia - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUE5JNjlkVXJfN19VSGZjdVhuUV9YeFRhRUdTbktkN01CczBpWUhwOGl0YnM1UEJLQ2NXajNON3JKMlFjLWRvbjhJeExlTEJuSWVRZVdJdmpqTUhBc0hEY2F6clRqRll6UmZpT09VNF9vX18wWnVvbmJBZ1pSTUI0TnN2YnFiTmEyLXB0WHI3WVFrRUU4TE9KdXRTQWo5TEFMV2tJWnFtVjl3aDduYkRqUUpLenJ4ekg3?oc=5)
+
+2026-12-13 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Link: “FIRES” → predicted indication “febrile infection-related epilepsy syndrome” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUE5JNjlkVXJfN19VSGZjdVhuUV9YeFRhRUdTbktkN01CczBpWUhwOGl0YnM1UEJLQ2NXajNON3JKMlFjLWRvbjhJeExlTEJuSWVRZVdJdmpqTUhBc0hEY2F6clRqRll6UmZpT09VNF9vX18wWnVvbmJBZ1pSTUI0TnN2YnFiTmEyLXB0WHI3WVFrRUU4TE9KdXRTQWo5TEFMV2tJWnFtVjl3aDduYkRqUUpLenJ4ekg3?oc=5)
 
 ---
 

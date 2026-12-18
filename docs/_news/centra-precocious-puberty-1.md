@@ -3,9 +3,9 @@ layout: default
 title: "early puberty (centra precocious puberty 1) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about early puberty (centra precocious puberty 1). 11 articles, 3 related drugs."
+description: "Health news about early puberty (centra precocious puberty 1). 12 articles, 3 related drugs."
 permalink: /news/centra-precocious-puberty-1/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # early puberty (centra precocious puberty 1) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about early puberty (centra precocious puberty 1)?">
-<strong>early puberty (centra precocious puberty 1)</strong> currently has <strong>11 news articles</strong> and 3 related drugs.
+<strong>early puberty (centra precocious puberty 1)</strong> currently has <strong>12 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ This page brings together the latest health news about “early puberty” and l
 </ul>
 </div>
 
-## Related News (11)
+## Related News (12)
 
 ### [The Early Puberty ‘Mystery’ Isn’t As Mysterious As We Think - The Daily Wire](https://news.google.com/rss/articles/CBMikAFBVV95cUxOWFpOdXo2VmpvYUNyVm5fNFdWMktGRmtFQ1BGVUMzWl9hcnNGNmlRSm5vSmxuc1lLTnRRUWo2YWxDVGxhc3loQ1R6aGswemdvcE1wclNaa2tmM2IyOEc2aGh4aktEcE92UVlLWU1xOUdmVGJ4QzRRNmFEWTQxX210RExFWmxlRVB5ZndtczBrbHQ?oc=5)
 
@@ -55,6 +55,14 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxPd
 2026-12-15
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMikAFBVV95cUxOUS1IMUg5SHJMTEpZd090WmNRYmtlZUJRT3g4Z1NSWmt0QnRKVHc2Q3ZYTXZCOTMzNWh4WjRrYU5WS2tVU3dudGRZaU1XYnJ2RWtySk9GUjdEOXBORFFIUXVEa19RSzhLVGdMbExubDJrYWhwQ1ZUWGRfSlNWM19ReTBVTEpFS3RNM0wwME5DeEY?oc=5)
+
+---
+
+### [A debate over misinformation, youth healthcare, precocious puberty, and what happens after puberty blockers. #PubertyBlockers #Debate #Healthcare #Politics - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitgJBVV95cUxNYlM2ZnBJaUd2UWxGUE90NGxPZFVTU01aVFBjckV1S0ZVSHpGVlRUcXRDWWU4Q0VORndQSENHUXpyUXNRQk9lZk1jbG01aUg0MzFJd3ZEZkpnNXBPUnZ4ZzJ2SzQySlp4ZlVRZUNQcGZ2dlZMcWVsaW5WaVdOQmZ3Uk9GbnZvQXBzcDlYdkRYdko0ZzJqeUY3bVRUcGhrOG9wOGdrVjNIOU9BS3kzM2c1SjRmaFpmVmdyOWRKM2NYTEJ4OEZkY3pNRXhxM3hzVzJGb01QY2o5VVRMMUdORm1FYk0wejBXTGZxTW9xS0lsRlllc3ZNZ3hpNG1MblViZjBzLXRQN1pSdEVtWFNxSEY0QXJyQVQ5TjBxaGk0VUpROWw3YU40U3JJMzZ3ZGhIRVdWUmZjTFdn?oc=5)
+
+2026-12-15
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitgJBVV95cUxNYlM2ZnBJaUd2UWxGUE90NGxPZFVTU01aVFBjckV1S0ZVSHpGVlRUcXRDWWU4Q0VORndQSENHUXpyUXNRQk9lZk1jbG01aUg0MzFJd3ZEZkpnNXBPUnZ4ZzJ2SzQySlp4ZlVRZUNQcGZ2dlZMcWVsaW5WaVdOQmZ3Uk9GbnZvQXBzcDlYdkRYdko0ZzJqeUY3bVRUcGhrOG9wOGdrVjNIOU9BS3kzM2c1SjRmaFpmVmdyOWRKM2NYTEJ4OEZkY3pNRXhxM3hzVzJGb01QY2o5VVRMMUdORm1FYk0wejBXTGZxTW9xS0lsRlllc3ZNZ3hpNG1MblViZjBzLXRQN1pSdEVtWFNxSEY0QXJyQVQ5TjBxaGk0VUpROWw3YU40U3JJMzZ3ZGhIRVdWUmZjTFdn?oc=5)
 
 ---
 

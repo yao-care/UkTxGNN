@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Alitretinoin. 10 predicted indications."
 permalink: /news/alitretinoin/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-18
 ---
 
 # Alitretinoin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Alitretinoin?">
-<strong>Alitretinoin</strong> currently has <strong>1 news articles</strong>, with 10 predicted indications.
+<strong>Alitretinoin</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ This page combines the AI-predicted indications for Alitretinoin with the latest
 <li>atypical coarctation of aorta</li>
 <li>pregnancy associated osteoporosis</li>
 <li>aortic malformation</li>
-<li>postmenopausal osteoporosis</li>
+<li class="indication-matched">postmenopausal osteoporosis<span class="indication-tag">📰 postmenopausal osteoporosis</span></li>
 <li>autosomal dominant neovascular inflammatory vitreoretinopathy</li>
 <li>breast fibrocystic disease</li>
 <li class="indication-matched">benign mammary dysplasia<span class="indication-tag">📰 fibrocystic breast disease</span></li>
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Alitretinoin with the latest
 <p><a href="{{ '/drugs/alitretinoin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Single-cell study links macrophage complement signals with postmenopausal osteoporosis](https://news.google.com/rss/articles/CBMisAFBVV95cUxNczdzdFNPaXNheDVfZTBsVDZHa29Tb0l4UktDZzFJbmNyVEIycUQ5TW8wSzJkTF9zOHVMVXRPNllkTUM1dGN1R2E1cDhpYjNSeXU0Nm9VZUg0U3pORXRYMVFydXdxd3ppckx2M1h1UE03M01UYUtqMjFQTVNLS2hTa204Z3VtUnBnR09peE9NZDRickJ0N3NtTE5WSDUteEFJdGZMWkhCdVlqbUNJMHhoUQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">osteoporosis</span> <span class="news-indication-tag">postmenopausal osteoporosis</span>
+
+<span class="news-basis">Link: “postmenopausal osteoporosis” → predicted indication “postmenopausal osteoporosis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMisAFBVV95cUxNczdzdFNPaXNheDVfZTBsVDZHa29Tb0l4UktDZzFJbmNyVEIycUQ5TW8wSzJkTF9zOHVMVXRPNllkTUM1dGN1R2E1cDhpYjNSeXU0Nm9VZUg0U3pORXRYMVFydXdxd3ppckx2M1h1UE03M01UYUtqMjFQTVNLS2hTa204Z3VtUnBnR09peE9NZDRickJ0N3NtTE5WSDUteEFJdGZMWkhCdVlqbUNJMHhoUQ?oc=5)
+
+---
 
 ### [Fibrocystic Breast Disease - Contemporary OB/GYN](https://news.google.com/rss/articles/CBMic0FVX3lxTFBwc1hUMnNrVTVxWmwwMC03cVExTXVEQTg1NWdmVE9sa2tncXd3c2VsRUpMVE84NGQ5QWlhanBOVVpiQ0J0WFFfYmF3YkhnWGlYUndhTzNNbDctY013ZTJhMmw5Y2hEYWp0UzZZSXMwMFVhOVE?oc=5)
 

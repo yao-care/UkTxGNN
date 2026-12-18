@@ -3,9 +3,9 @@ layout: default
 title: "FIRES (febrile infection-related epilepsy syndrome) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about FIRES (febrile infection-related epilepsy syndrome). 12 articles, 1 related drugs."
+description: "Health news about FIRES (febrile infection-related epilepsy syndrome). 14 articles, 1 related drugs."
 permalink: /news/febrile-infection-related-epilepsy-syndrome/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-18
 ---
 
 # FIRES (febrile infection-related epilepsy syndrome) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about FIRES (febrile infection-related epilepsy syndrome)?">
-<strong>FIRES (febrile infection-related epilepsy syndrome)</strong> currently has <strong>12 news articles</strong> and 1 related drugs.
+<strong>FIRES (febrile infection-related epilepsy syndrome)</strong> currently has <strong>14 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “FIRES” and lists the
 </ul>
 </div>
 
-## Related News (12)
+## Related News (14)
+
+### [First responders attend mental health event following recent tragic fires - Orleans Hub](https://news.google.com/rss/articles/CBMingFBVV95cUxQLWVHQXNUb0xhTTlPQ01jcDRDblJhWVBhbmpOSVpvcl9VTkxLZDlja3N3aXRmY3ptREZFdGdKREZDdjNBajJtdGxiV01tQ1lIUGF3aDNLSjBYU1ZwMkhxTzM4bEplZFI0TExKdWxBblk2b2NMVUQ3LXlqSG5OSlJ3bGtCWWFJeXFteWF0YVNaX1EyUmR5Und1QmlieHVkQQ?oc=5)
+
+2026-12-17
+
+Source: [Orleans Hub](https://news.google.com/rss/articles/CBMingFBVV95cUxQLWVHQXNUb0xhTTlPQ01jcDRDblJhWVBhbmpOSVpvcl9VTkxLZDlja3N3aXRmY3ptREZFdGdKREZDdjNBajJtdGxiV01tQ1lIUGF3aDNLSjBYU1ZwMkhxTzM4bEplZFI0TExKdWxBblk2b2NMVUQ3LXlqSG5OSlJ3bGtCWWFJeXFteWF0YVNaX1EyUmR5Und1QmlieHVkQQ?oc=5)
+
+---
 
 ### [German far-right state leader fires salvo in 'remigration offensive'](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcjZkYUFPeHZqLV9RWWpXLTdFTV9RQTZhdEVoOUVtXzViQXBKWVBKYk9CTWZNUTBjN0oxX3ljMGtRT0VLU3A5QlVRVlBRbWZHMVdfREhibG85T2JBZlhXUDZPNkh0QWV0SUJ6dVRWaDFFS202LTVlUFFhbmxINlV6aGF3ZXdOQW9GLWE4WnhCZzNYWmw1NEs2V0x5TzNwWUhZcEJ5YlR1Y19WV2IzcGtEb3JtZVdmT291RVRzZnBYNDdMZw?oc=5)
 
@@ -109,6 +117,14 @@ Source: [NHL.com](https://news.google.com/rss/articles/CBMijgFBVV95cUxNbHhITVQ3c
 2026-12-14
 
 Source: [CSIRO](https://news.google.com/rss/articles/CBMingFBVV95cUxNTnkxeGxEdllxRFc0NUZHQ3U2Ul9aZFpiSmdHRzdMMXE1cHltY2pNY2c2ME9Kcm80NnM2MDAyNlZUanczQkRRYTdJNDRoTXB5MHFKOE9zdW9RM2pfbWI5U0d0YnRRb1ROT1hqVjN4Nk4wVUo4QjBQa19PNTV0dk1zbFVJZlp1TDVZd2FEVnFpWFgyeS1zcjI4ZTdObjZRUQ?oc=5)
+
+---
+
+### [NXT Star Thea Hail Fires Back At Claims She Faked Alopecia - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUE5JNjlkVXJfN19VSGZjdVhuUV9YeFRhRUdTbktkN01CczBpWUhwOGl0YnM1UEJLQ2NXajNON3JKMlFjLWRvbjhJeExlTEJuSWVRZVdJdmpqTUhBc0hEY2F6clRqRll6UmZpT09VNF9vX18wWnVvbmJBZ1pSTUI0TnN2YnFiTmEyLXB0WHI3WVFrRUU4TE9KdXRTQWo5TEFMV2tJWnFtVjl3aDduYkRqUUpLenJ4ekg3?oc=5)
+
+2026-12-13
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUE5JNjlkVXJfN19VSGZjdVhuUV9YeFRhRUdTbktkN01CczBpWUhwOGl0YnM1UEJLQ2NXajNON3JKMlFjLWRvbjhJeExlTEJuSWVRZVdJdmpqTUhBc0hEY2F6clRqRll6UmZpT09VNF9vX18wWnVvbmJBZ1pSTUI0TnN2YnFiTmEyLXB0WHI3WVFrRUU4TE9KdXRTQWo5TEFMV2tJWnFtVjl3aDduYkRqUUpLenJ4ekg3?oc=5)
 
 ---
 

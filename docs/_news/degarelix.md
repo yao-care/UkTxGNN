@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Degarelix. 10 predicted indications."
 permalink: /news/degarelix/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Degarelix News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Degarelix?">
-<strong>Degarelix</strong> currently has <strong>25 news articles</strong>, with 10 predicted indications.
+<strong>Degarelix</strong> currently has <strong>26 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Degarelix with the latest he
 <p><a href="{{ '/drugs/degarelix/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (25)
+## Related News (26)
 
 ### [Hives for No Reason? Watch a Derm Explain Why](https://news.google.com/rss/articles/CBMifkFVX3lxTFBFU0tMWGQ3ZnJKZ1FEeVcyYWl2NWJFU0VueXhXYTZ1ckFITzhaY2dUUS1JQWdXaU9qSE8yTXVXMm5jWnVZbFMwNmNjS25YczF3Yjk3NWZoeTRQRld1NkJsQnRhaDRVVVhydEVTN0JiV19WX2dZRzFBdVNHQkxpdw?oc=5)
 
@@ -81,6 +81,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxPd
 <span class="news-basis">Link: “precocious puberty” → predicted indication “centra precocious puberty 1” (L5)</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMikAFBVV95cUxOUS1IMUg5SHJMTEpZd090WmNRYmtlZUJRT3g4Z1NSWmt0QnRKVHc2Q3ZYTXZCOTMzNWh4WjRrYU5WS2tVU3dudGRZaU1XYnJ2RWtySk9GUjdEOXBORFFIUXVEa19RSzhLVGdMbExubDJrYWhwQ1ZUWGRfSlNWM19ReTBVTEpFS3RNM0wwME5DeEY?oc=5)
+
+---
+
+### [A debate over misinformation, youth healthcare, precocious puberty, and what happens after puberty blockers. #PubertyBlockers #Debate #Healthcare #Politics - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitgJBVV95cUxNYlM2ZnBJaUd2UWxGUE90NGxPZFVTU01aVFBjckV1S0ZVSHpGVlRUcXRDWWU4Q0VORndQSENHUXpyUXNRQk9lZk1jbG01aUg0MzFJd3ZEZkpnNXBPUnZ4ZzJ2SzQySlp4ZlVRZUNQcGZ2dlZMcWVsaW5WaVdOQmZ3Uk9GbnZvQXBzcDlYdkRYdko0ZzJqeUY3bVRUcGhrOG9wOGdrVjNIOU9BS3kzM2c1SjRmaFpmVmdyOWRKM2NYTEJ4OEZkY3pNRXhxM3hzVzJGb01QY2o5VVRMMUdORm1FYk0wejBXTGZxTW9xS0lsRlllc3ZNZ3hpNG1MblViZjBzLXRQN1pSdEVtWFNxSEY0QXJyQVQ5TjBxaGk0VUpROWw3YU40U3JJMzZ3ZGhIRVdWUmZjTFdn?oc=5)
+
+2026-12-15 <span class="news-indication-tag">precocious puberty</span>
+
+<span class="news-basis">Link: “precocious puberty” → predicted indication “centra precocious puberty 1” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitgJBVV95cUxNYlM2ZnBJaUd2UWxGUE90NGxPZFVTU01aVFBjckV1S0ZVSHpGVlRUcXRDWWU4Q0VORndQSENHUXpyUXNRQk9lZk1jbG01aUg0MzFJd3ZEZkpnNXBPUnZ4ZzJ2SzQySlp4ZlVRZUNQcGZ2dlZMcWVsaW5WaVdOQmZ3Uk9GbnZvQXBzcDlYdkRYdko0ZzJqeUY3bVRUcGhrOG9wOGdrVjNIOU9BS3kzM2c1SjRmaFpmVmdyOWRKM2NYTEJ4OEZkY3pNRXhxM3hzVzJGb01QY2o5VVRMMUdORm1FYk0wejBXTGZxTW9xS0lsRlllc3ZNZ3hpNG1MblViZjBzLXRQN1pSdEVtWFNxSEY0QXJyQVQ5TjBxaGk0VUpROWw3YU40U3JJMzZ3ZGhIRVdWUmZjTFdn?oc=5)
 
 ---
 

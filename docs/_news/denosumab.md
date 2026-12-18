@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Denosumab. 2 predicted indications."
 permalink: /news/denosumab/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Denosumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Denosumab?">
-<strong>Denosumab</strong> currently has <strong>12 news articles</strong>, with 2 predicted indications.
+<strong>Denosumab</strong> currently has <strong>19 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Denosumab with the latest he
 <p><a href="{{ '/drugs/denosumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (12)
+## Related News (19)
 
 ### [Nonprofit awards Dr. Renu Kowluru 27th grant for diabetic retinopathy research](https://news.google.com/rss/articles/CBMizAFBVV95cUxQNy1ReDhOYjdXdkc3UnRvZC0tMUl2QXFVQ2g5TFVPZVQwdWprWm56RzJsVGc0bmVHLWU0NVRPTDNkYzk5U2FJRDNISnRIeF9KSkZaaE5OUEhPLTBWM0l4QXRLd1o3M3VFUGZEWEttNTVKUkllQ0p2RHdKTEYza0lFc245S3ZYTGRDenB1dnBNMmxCRm5yaXR4Y3FkbWpUSzRUU0dHZkhCeF9KWE9zemRoNVVUZldKNkFEb19SMFYycU9NeG14V2lWcDdJbUc?oc=5)
 
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Denosumab with the latest he
 <span class="news-basis">Link: “diabetic retinopathy” → predicted indication “diabetic retinopathy” (L5)</span>
 
 Source: [Today@Wayne](https://news.google.com/rss/articles/CBMizAFBVV95cUxQNy1ReDhOYjdXdkc3UnRvZC0tMUl2QXFVQ2g5TFVPZVQwdWprWm56RzJsVGc0bmVHLWU0NVRPTDNkYzk5U2FJRDNISnRIeF9KSkZaaE5OUEhPLTBWM0l4QXRLd1o3M3VFUGZEWEttNTVKUkllQ0p2RHdKTEYza0lFc245S3ZYTGRDenB1dnBNMmxCRm5yaXR4Y3FkbWpUSzRUU0dHZkhCeF9KWE9zemRoNVVUZldKNkFEb19SMFYycU9NeG14V2lWcDdJbUc?oc=5)
+
+---
+
+### [Osteoporosis Drugs Market Growth Factors: Increasing](https://news.google.com/rss/articles/CBMikAFBVV95cUxPTGF0U01PWEsweWVGWm04cVlaUmdrLTRNb3ppamVHa2l4MWo4TS00Y0p3TlBJTGU1T3hOU0xTY0Zyc01JS184ZGVfbmtjd0VCS2x4YktyMHVrU05HaTFjNklsb2ZEelMtcGZDTnVXb2dJdWVhcVgxTHhZZFdHM3BWRTVGVWp5QWVMY1dRNHNOMjY?oc=5)
+
+2026-12-17 <span class="news-indication-tag">osteoporosis</span>
+
+<span class="news-basis">Link: “osteoporosis” → original (approved) indication</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMikAFBVV95cUxPTGF0U01PWEsweWVGWm04cVlaUmdrLTRNb3ppamVHa2l4MWo4TS00Y0p3TlBJTGU1T3hOU0xTY0Zyc01JS184ZGVfbmtjd0VCS2x4YktyMHVrU05HaTFjNklsb2ZEelMtcGZDTnVXb2dJdWVhcVgxTHhZZFdHM3BWRTVGVWp5QWVMY1dRNHNOMjY?oc=5)
 
 ---
 
@@ -56,6 +66,26 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilAFBVV95cUxQR
 
 ---
 
+### [Osteoporosis Pipeline Insight 2026: Emerging Drugs, Key Companies, Clinical Trials, and Pipeline Developments](https://news.google.com/rss/articles/CBMikwFBVV95cUxQeFd4VFhsT3hfTlJQdi15X0ttS3M2dHpUMTlkZU85VDdULXA3aFpHUW1waHBYVmNleFI2Y2cza2J2WVNsME1rcEI5RjM1UVoyc0FFdWlTc3AtaHJfRmV4eEtNOXMtYkRUWDBjTnNId2RCQTdFbEhhM0ptYUV2aUxRbUtGSG9nc2FhdWEyWWY4VXUzNTg?oc=5)
+
+2026-12-17 <span class="news-indication-tag">osteoporosis</span>
+
+<span class="news-basis">Link: “osteoporosis” → original (approved) indication</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMikwFBVV95cUxQeFd4VFhsT3hfTlJQdi15X0ttS3M2dHpUMTlkZU85VDdULXA3aFpHUW1waHBYVmNleFI2Y2cza2J2WVNsME1rcEI5RjM1UVoyc0FFdWlTc3AtaHJfRmV4eEtNOXMtYkRUWDBjTnNId2RCQTdFbEhhM0ptYUV2aUxRbUtGSG9nc2FhdWEyWWY4VXUzNTg?oc=5)
+
+---
+
+### [Osteoporosis Market Size, Epidemiology, Emerging Therapies, and Forecast Through 2036 - DelveInsight](https://news.google.com/rss/articles/CBMilwFBVV95cUxQTkhGMHVjTXkxMjdIbnN2TGRYX2pjTWZLTGxIQkNia0ZFQkJvbFRPU1RqdEZ2STlnZ1l2Y0hVRmlmdmxMY3ZDX1hHOEQ1b3E2SmlyamZrR2JhY1hweFZrN3RwZ1pBN2JIc2hicVlSVEpGVXFlb1NMay1WekdiZjd0R0ViaXdHWngzM3ZyX0l4RG5qanlvazc0?oc=5)
+
+2026-12-17 <span class="news-indication-tag">osteoporosis</span>
+
+<span class="news-basis">Link: “osteoporosis” → original (approved) indication</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMilwFBVV95cUxQTkhGMHVjTXkxMjdIbnN2TGRYX2pjTWZLTGxIQkNia0ZFQkJvbFRPU1RqdEZ2STlnZ1l2Y0hVRmlmdmxMY3ZDX1hHOEQ1b3E2SmlyamZrR2JhY1hweFZrN3RwZ1pBN2JIc2hicVlSVEpGVXFlb1NMay1WekdiZjd0R0ViaXdHWngzM3ZyX0l4RG5qanlvazc0?oc=5)
+
+---
+
 ### [Severe Multifactorial Hypophosphatemic Osteomalacia Misdiagnosed as Osteoporosis and Mimicking Metastatic Bone Disease: A Case Report](https://news.google.com/rss/articles/CBMigAJBVV95cUxPUlczaGF4MGpwU2YyR2I0RmY1TXU3SnYyUXF2bUJuaTFlWVUyX0g1TmFfcVdKa2tBSjVHd21DTHdnOTFzRTI3RDhySVdmWXlpZHc0RjdQNzNOTXR0Q0tUSnVQaVhHQm5TRjdudnkyUDhJSDIwQW50ejNRQ21Vem1rVlpvVFNEZnJjLXRlYmZ6OVltQkZLY0kyaGZoUTl2djNwNDZlR2tfQlFldldpUnFvd1NCeERQWEItbEo1bHh5cEx5SUhwVkttb2JGUTd6NUM5TUllZnQ0UWxpaDZvSEYtNFd3VzVGS1d0SFN4aWRGb0c1NHJLNE8ya3dwQUs1OG03?oc=5)
 
 2026-12-16 <span class="news-indication-tag">osteoporosis</span>
@@ -66,6 +96,36 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMigAJBVV95cUxPUlczaGF4MG
 
 ---
 
+### [Entera Bio's Osteoporosis Pill Could Expand The Market For Teriparatide (NASDAQ:ENTX) - Seeking Alpha](https://news.google.com/rss/articles/CBMisAFBVV95cUxQMFNaeU16b3BfT2RacXhwaDUxaVJkenoxbTdiTnhxSk12d0FjVl9SdjJqNndXYUtRcDRsOXpFNV9CR3hfbkJhcHZIeXYtal9ETkk4clV2ekxQMjZFcUk5SWU1V09wTWVncWpJTC1tbHZzd2JsNm12MHk4d2x1M0Q5dG9GN1B0RTR0S083SlBieFd5ai1hNHhtQVZMXzBfWXZBTE9XR0JpRlhzVTE0a2hqcw?oc=5)
+
+2026-12-16 <span class="news-drug-tag">Teriparatide</span> <span class="news-indication-tag">osteoporosis</span>
+
+<span class="news-basis">Link: “osteoporosis” → original (approved) indication</span>
+
+Source: [Seeking Alpha](https://news.google.com/rss/articles/CBMisAFBVV95cUxQMFNaeU16b3BfT2RacXhwaDUxaVJkenoxbTdiTnhxSk12d0FjVl9SdjJqNndXYUtRcDRsOXpFNV9CR3hfbkJhcHZIeXYtal9ETkk4clV2ekxQMjZFcUk5SWU1V09wTWVncWpJTC1tbHZzd2JsNm12MHk4d2x1M0Q5dG9GN1B0RTR0S083SlBieFd5ai1hNHhtQVZMXzBfWXZBTE9XR0JpRlhzVTE0a2hqcw?oc=5)
+
+---
+
+### [Teva Broadens U.S. Access to Denosumab with Launch of Interchangeable Biosimilars PONLIMSI™ and DEGEVMA™](https://news.google.com/rss/articles/CBMizAFBVV95cUxPQ3QxVVM5OXZDZWRCdnczdUZ0U3Z2cUNrZndpTVV1dnd3TzZUcEtVenFuZjc3OTRnNmtGZmxpWkF6ZjktSFRqWkRHWWxYNWFmMWlYZHdtZjJuZk8zSTg1TzNjTFlwbnV5RFJqMnJVYk9BVWo4alVpNjNJdGZydVFOcmd5MFlPLXhCd05Ybkd3SjFyZVp4MV9iQ1VWbjdCdXJjR3RnVlY5SkljUHhQYXFsMkxKcFdNajA2azRaaGlyaDRVbXJwNzJlVkUzeUQ?oc=5)
+
+2026-12-15 <span class="news-drug-tag">Denosumab</span>
+
+<span class="news-basis">Link: “denosumab” → the news mentions this drug</span>
+
+Source: [Koreabizwire](https://news.google.com/rss/articles/CBMizAFBVV95cUxPQ3QxVVM5OXZDZWRCdnczdUZ0U3Z2cUNrZndpTVV1dnd3TzZUcEtVenFuZjc3OTRnNmtGZmxpWkF6ZjktSFRqWkRHWWxYNWFmMWlYZHdtZjJuZk8zSTg1TzNjTFlwbnV5RFJqMnJVYk9BVWo4alVpNjNJdGZydVFOcmd5MFlPLXhCd05Ybkd3SjFyZVp4MV9iQ1VWbjdCdXJjR3RnVlY5SkljUHhQYXFsMkxKcFdNajA2azRaaGlyaDRVbXJwNzJlVkUzeUQ?oc=5)
+
+---
+
+### [New Perspectives on Osteoporosis Care](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMlR2QjNkMzFtU0ZHc1NBWXhjQmNkdnRrU2FYUFJQWkoyVzc1QlNTNU9RUXh4NHc4aTMtYnNfeGxSQ0hGMXEteTgwZUxLMlhLZmVkM2oxUTdpR0wxM3NGWkItMVNOV3pqSWgwS3BHSVFFTGJ4ZnBUN21PZ1o4UWdENWwwbHFabzkzUXZxNUFhTTRNQ3BwOFhOU1lIbGt5QVB1U2NiN2FpWGQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">osteoporosis</span>
+
+<span class="news-basis">Link: “osteoporosis” → original (approved) indication</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMlR2QjNkMzFtU0ZHc1NBWXhjQmNkdnRrU2FYUFJQWkoyVzc1QlNTNU9RUXh4NHc4aTMtYnNfeGxSQ0hGMXEteTgwZUxLMlhLZmVkM2oxUTdpR0wxM3NGWkItMVNOV3pqSWgwS3BHSVFFTGJ4ZnBUN21PZ1o4UWdENWwwbHFabzkzUXZxNUFhTTRNQ3BwOFhOU1lIbGt5QVB1U2NiN2FpWGQ?oc=5)
+
+---
+
 ### [Study looks at prevalence of diabetic retinopathy assessment - Medical Xpress](https://news.google.com/rss/articles/CBMigAFBVV95cUxQcmw5YXgtNW95aWQwUXVXVVMyeFRvZmQ5NXBGYjNfWVhhalNPRDdfdGVqczRvMW9ETXpQVzdCZ1ozdzB3REVDR0lDeWdLRUxBdm9vSGk4SlN3bnRrajhWQW9GU3pmeFFBekZiR3VtNTFRTnljZktDYkptRllqSEpBeg?oc=5)
 
 2026-12-14 <span class="news-indication-tag">diabetic retinopathy</span>
@@ -73,6 +133,16 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMigAJBVV95cUxPUlczaGF4MG
 <span class="news-basis">Link: “diabetic retinopathy” → predicted indication “diabetic retinopathy” (L5)</span>
 
 Source: [Medical Xpress](https://news.google.com/rss/articles/CBMigAFBVV95cUxQcmw5YXgtNW95aWQwUXVXVVMyeFRvZmQ5NXBGYjNfWVhhalNPRDdfdGVqczRvMW9ETXpQVzdCZ1ozdzB3REVDR0lDeWdLRUxBdm9vSGk4SlN3bnRrajhWQW9GU3pmeFFBekZiR3VtNTFRTnljZktDYkptRllqSEpBeg?oc=5) · [HealthDay](https://news.google.com/rss/articles/CBMirwFBVV95cUxNa09CbFdHS2RIcHNxX2JJeEtXNXJCR3RaQmJpNVZxZTVMN29GRjloM21WdlFyUGx0R0o4bUlYMmZKMFRXd283aDE2c3BjZkFySVZ5R1RKRVB3TG1zeUtrOEdHc0RrcTB6NGZRWW96ZUtkSTNNdmc0VjFneEdTanZVWDlmM2pjMWZzTE1wc0NZWEU4eG13dWR1SkNaYzFBVThxTUpvX2hqQ1ZtMGtfdE5r?oc=5)
+
+---
+
+### [Single-cell study links macrophage complement signals with postmenopausal osteoporosis](https://news.google.com/rss/articles/CBMisAFBVV95cUxNczdzdFNPaXNheDVfZTBsVDZHa29Tb0l4UktDZzFJbmNyVEIycUQ5TW8wSzJkTF9zOHVMVXRPNllkTUM1dGN1R2E1cDhpYjNSeXU0Nm9VZUg0U3pORXRYMVFydXdxd3ppckx2M1h1UE03M01UYUtqMjFQTVNLS2hTa204Z3VtUnBnR09peE9NZDRickJ0N3NtTE5WSDUteEFJdGZMWkhCdVlqbUNJMHhoUQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">osteoporosis</span> <span class="news-indication-tag">postmenopausal osteoporosis</span>
+
+<span class="news-basis">Link: “osteoporosis” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMisAFBVV95cUxNczdzdFNPaXNheDVfZTBsVDZHa29Tb0l4UktDZzFJbmNyVEIycUQ5TW8wSzJkTF9zOHVMVXRPNllkTUM1dGN1R2E1cDhpYjNSeXU0Nm9VZUg0U3pORXRYMVFydXdxd3ppckx2M1h1UE03M01UYUtqMjFQTVNLS2hTa204Z3VtUnBnR09peE9NZDRickJ0N3NtTE5WSDUteEFJdGZMWkhCdVlqbUNJMHhoUQ?oc=5)
 
 ---
 
