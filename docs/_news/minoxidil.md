@@ -84,6 +84,16 @@ Source: [The South First](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQa
 
 ---
 
+### [Postpartum hair loss: when it peaks, when it stops and what experts say can support regrowth - Yahoo Health](https://news.google.com/rss/articles/CBMikgFBVV95cUxOYVplVU8zVW1BMkFiU21QUFBIc05rLWJzS1NzR2lCOFBKQU1DMmpuVklBVmJtZ0pPNHg0QVBFYWhFQmdBVDloTlA5bHRUT1dOeFdrZmUwSVBvbVN2VW41dENiSVREMnloTWtFYXdrcTY1cWZRemVsZURoM2w5eWtPQW1SSUxvc2hETjRiXzVmU2xvQQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → original (approved) indication</span>
+
+Source: [Yahoo Health](https://news.google.com/rss/articles/CBMikgFBVV95cUxOYVplVU8zVW1BMkFiU21QUFBIc05rLWJzS1NzR2lCOFBKQU1DMmpuVklBVmJtZ0pPNHg0QVBFYWhFQmdBVDloTlA5bHRUT1dOeFdrZmUwSVBvbVN2VW41dENiSVREMnloTWtFYXdrcTY1cWZRemVsZURoM2w5eWtPQW1SSUxvc2hETjRiXzVmU2xvQQ?oc=5)
+
+---
+
 ### [Alaunos Therapeutics gets UBS Buy rating on big pulmonary hypertension opportunity - Yahoo Finance](https://news.google.com/rss/articles/CBMimgFBVV95cUxOY0FYSHpoY0hYMmRMdG5YYW54TjZkMVNYLXhHQmF1eFdQUzNLM3FhUVZJWlYxOHJ1M041V0c5VDg4RXI3dGNJUXlRVHZ3ZTdia0FYZ2Y0NEdPaElfMG1tUVpDOEk3bTd6clJjS09NT2NLWlBIS3doSXFQdlpvanZPM2ttQzFVcFBJUWdxYzlYdmhPV015Q0g4R093?oc=5)
 
 2026-12-16 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
@@ -161,6 +171,16 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMioAFBVV95cUxOemtlUn
 <span class="news-basis">Link: “hair loss” → original (approved) indication</span>
 
 Source: [Dermatology Times](https://news.google.com/rss/articles/CBMiswFBVV95cUxNNjVJUndxOGJxdVQyVTdPazJMRkY4bWlRZThYX3FFNVIySnc4Wks2ZWtGYUp3Sl9maUptdzF4R3RVRU94Q09Gd3JacnFlZjd2VjllMl9MNlg3MFB4SGJneFF4Nms4LVlWdk9nWDI4S1VJQXJmQUtMeEZFY1cwU1I4dGZJMnN5Tk1sZ0dPMGNEMlRQX29KZkZ1bHVaZG5wcGZyZ25peF8xcUxyTl9JQnNzMUhjVQ?oc=5)
+
+---
+
+### [Hair shedding or hair loss? Here’s how to tell the difference and the best treatments for both - NBC News](https://news.google.com/rss/articles/CBMikAFBVV95cUxQR1RQVEI2MXN4S2NoMUdFMlpFdGtrYUdqdVQtY0FfYW9RZWtGdUVWNUxNZDJkNUdtQkN5c2lkeXJhSVZWMHo3RnhNMVNuY2ZQZVp1UGU5WklFb2lodzNPYXFnZ1ZPZ0hqend3c0VsYjR4VExEYjhsQmoyR0MtNi1HUThKdlBVbWtGUE1EUWphVnI?oc=5)
+
+2026-12-15 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → original (approved) indication</span>
+
+Source: [NBC News](https://news.google.com/rss/articles/CBMikAFBVV95cUxQR1RQVEI2MXN4S2NoMUdFMlpFdGtrYUdqdVQtY0FfYW9RZWtGdUVWNUxNZDJkNUdtQkN5c2lkeXJhSVZWMHo3RnhNMVNuY2ZQZVp1UGU5WklFb2lodzNPYXFnZ1ZPZ0hqend3c0VsYjR4VExEYjhsQmoyR0MtNi1HUThKdlBVbWtGUE1EUWphVnI?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ Source: [Greensboro News and Record](https://news.google.com/rss/articles/CBMisw
 <span class="news-basis">Link: “hair loss” → original (approved) indication</span>
 
 Source: [themercury.com](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbkdiWEFQQkR6UFA2ZU4tclEtYW4xdXVvVS1yYmZOVlpxdUpGTThfemlRRVAxSjh6ZDlObGhWRzJ3V1BkdnI3M0MyRG1COEU1QVZScEJwa0N4OXZQUjdGWU9pRmQzNVh2RzZuMHZsUGR3WHM1UmhGeEFFTENUbHdZTXk1LU5UVjgtY09KT2FkQUViVHM3OEMwd05KaFBST2R0cWJIN0hpbUtvLVgyUHA0YzQ0aERIajA0STVkZGhfWXJpblNtR3JjdWJKYXZSeHMwN2lRX3N6OWV2ZFBKZUE?oc=5) · [rrdailyherald.com](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQVURrdkIySjM5aDluYWc1MzVyUlZpWkI5RnQzVlRLbHQ4UVo5NDVuREdaVG9rQ3pBMkVnQmtsdlJUV25FcEFKZTdmUEh2MVVPc3kwNnJLZVI0eG9kVlVxV3QwWGpldjlZcC14NURSSDhsckJjRHZoMXdCb1ZlUFJ4c0tKMldyZ0NISWNkeE95Zkd5SWpzMmdkb1hCSnViUlVhRHVva3VmMEtxSXV6djRmcTdoT1NtMjY2S2s3ZXlUWDJxbGhvQm9QY1ROem5SbkI5TUhsTVVIMUlCVDFJSHRad0VZYU9xOTg?oc=5) · [The Elkhart Truth](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNSzlSalYyMmMxMGtzck9BdFNucllQSkRyTHU5Q1UxM2traE9LQmhPaW02RndwU01VX1ozUm5ZaWluV0FwV2JSZTVWSWJvbnFsTEkyeUR5N0UwaFBGQ0tQLU82RjF4eE4xaHhGdlBIN3RMZEFHUFZ3VjNVbGU5dV9QdkFIcUtlSnl4TUJ4bDliM1hpTjBBalhMV0c5ZHNwZ09HYXRMdHhzbnpydk85UDVRcFNuZDRWUVlGdzAxTVRHT3dFRUZHTnhQeDFfRUk3SUtpOXhRTlY4T3RkT1Z4OXUzaTdYeUEzZw?oc=5)
-
----
-
-### [How Shaina Rainford's Hair Loss Nightmare Inspired Bask & Lather](https://news.google.com/rss/articles/CBMihwFBVV95cUxOczBDWi1XQTM4TzZ0eUI1ZlVabHFiWGVlQ01MNExVeUlvWWVLX2gwUjQxMlZHMlAtaDZ0bmJlcTAtWDBTd3Vfa01MMFVyYWdjb3l1cktmNXl5Y0o4NG0xTzc1NVIwc0JPRW9GQ0Q4QmhTbFdpc3RsenhheTRIU2lPeVA5d3lTN2M?oc=5)
-
-2026-12-10 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → original (approved) indication</span>
-
-Source: [MadameNoire](https://news.google.com/rss/articles/CBMihwFBVV95cUxOczBDWi1XQTM4TzZ0eUI1ZlVabHFiWGVlQ01MNExVeUlvWWVLX2gwUjQxMlZHMlAtaDZ0bmJlcTAtWDBTd3Vfa01MMFVyYWdjb3l1cktmNXl5Y0o4NG0xTzc1NVIwc0JPRW9GQ0Q4QmhTbFdpc3RsenhheTRIU2lPeVA5d3lTN2M?oc=5)
-
----
-
-### [Food Colouring, Additives Linked To High Risk Of Heart Disease, High Blood Pressure, Others - Channels Television](https://news.google.com/rss/articles/CBMixgFBVV95cUxOa2xVaThIcXFVVUhoZF9qM1JZNTdjcHFWT04wVTBXWEpmQnkwRmwxWWFfNGg4b185NnFrc1daOGMzUnpDTml0dXBCamZReUNaRnVhRjFoR1lmSGc4YmpmbE1wMHhhdHI2SkpsQW9jeFpUQWVvNDdIUEdFSExpS1lIQ1FobFRCbndHRVQzU3c2S3labEF1MWNVakY5NF9mUUlkTXg1dEcyQS1Hc1dKUVpTSTRBNUdMQmJ5Y2U4UzRpWUNuVVROc2c?oc=5)
-
-2026-12-08 <span class="news-indication-tag">high blood pressure</span>
-
-<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
-
-Source: [Channels Television](https://news.google.com/rss/articles/CBMixgFBVV95cUxOa2xVaThIcXFVVUhoZF9qM1JZNTdjcHFWT04wVTBXWEpmQnkwRmwxWWFfNGg4b185NnFrc1daOGMzUnpDTml0dXBCamZReUNaRnVhRjFoR1lmSGc4YmpmbE1wMHhhdHI2SkpsQW9jeFpUQWVvNDdIUEdFSExpS1lIQ1FobFRCbndHRVQzU3c2S3labEF1MWNVakY5NF9mUUlkTXg1dEcyQS1Hc1dKUVpTSTRBNUdMQmJ5Y2U4UzRpWUNuVVROc2c?oc=5)
 
 ---
 

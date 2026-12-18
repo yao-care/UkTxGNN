@@ -3,7 +3,7 @@ layout: default
 title: "phobia (phobic disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about phobia (phobic disorder). 5 articles, 3 related drugs."
+description: "Health news about phobia (phobic disorder). 7 articles, 3 related drugs."
 permalink: /news/phobic-disorder/
 last_modified_at: 2026-12-18
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about phobia (phobic disorder)?">
-<strong>phobia (phobic disorder)</strong> currently has <strong>5 news articles</strong> and 3 related drugs.
+<strong>phobia (phobic disorder)</strong> currently has <strong>7 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ This page brings together the latest health news about “phobia” and lists th
 </ul>
 </div>
 
-## Related News (5)
+## Related News (7)
+
+### [‘Psycho-political child’ suffering from ‘Modi phobia’: Giriraj Singh targets Rahul Gandhi - The Economic Times](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9Vb2R6Yk1scHRnUWI0Qm54S3BtakVKdlZ6bXVrcnM2WnRHVUg0dWZrZVFVR1QzQ1pUYWhFOHRGYmhVd2s3YjFQcTBNNEREclNzUkxwVktCbll6aEVyNEJVb2xR?oc=5)
+
+2026-12-18
+
+Source: [The Economic Times](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9Vb2R6Yk1scHRnUWI0Qm54S3BtakVKdlZ6bXVrcnM2WnRHVUg0dWZrZVFVR1QzQ1pUYWhFOHRGYmhVd2s3YjFQcTBNNEREclNzUkxwVktCbll6aEVyNEJVb2xR?oc=5)
+
+---
 
 ### [Giriraj Singh Calls Rahul Gandhi 'Psycho-Political Child', Says He Has 'Modi Phobia' - The Times of India](https://news.google.com/rss/articles/CBMi8gFBVV95cUxNUXZSRHNXaUJQY0tpMkxVMTlDcFZ6OUpkQnhOc0xQR216LURvTFE5UHhwQTJFVmJsZXZBN2dTdl9ENWRxSnI4SzNmc1hXeEtSSUZvRF9zZzJWVEQtbWs4cGtsWTVaT3FSV2F2OTI3b3RDbEQ0U3hoa2VUUmxyMFozUWk2a05iZmpNUGhVeURNaDZYa2FHbEtPb2R1R3VCZVQxNFducTNORm0xdXNuTXcwVlJTZlNQXzFvbjB0N1lha25LdGZ5RDhQRzZDYV9IcUVOMUNHcHhFd1FvTk5JbzlPX29RZ3F2eDVMVzJXM29QZDVqQQ?oc=5)
 
@@ -71,6 +79,14 @@ Source: [The Straits Times](https://news.google.com/rss/articles/CBMiiAFBVV95cUx
 2026-12-15
 
 Source: [Newswise](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQblk0aFlkaVVaTFBCSkRKRjhOSG1OTDVnRzE3U2MtY3FESXJ3QnVlLW9hOXlaU1I5OEFWU2t4UGtiblFqM3ZQYzAybmRETjRGRmFQTUxxYUhERjd6cUotTEU1ekJ3SDFkTXZSellRTVFVbE1FaWRXazRnZVlTZHFpRjhkYm82RmUwYjFqV3VPVERGUk9rY3ZZSUd0ZzVrazVaemZzWEU4WHNxeHZhZUpKM3Q5QjFJREMtMVN5Mkw1TnhTaDBIOVpuQ0RWUDVsWENTdWRYTG9xV0RfT3JZZ25lZlR4TdIB4wFBVV95cUxQblk0aFlkaVVaTFBCSkRKRjhOSG1OTDVnRzE3U2MtY3FESXJ3QnVlLW9hOXlaU1I5OEFWU2t4UGtiblFqM3ZQYzAybmRETjRGRmFQTUxxYUhERjd6cUotTEU1ekJ3SDFkTXZSellRTVFVbE1FaWRXazRnZVlTZHFpRjhkYm82RmUwYjFqV3VPVERGUk9rY3ZZSUd0ZzVrazVaemZzWEU4WHNxeHZhZUpKM3Q5QjFJREMtMVN5Mkw1TnhTaDBIOVpuQ0RWUDVsWENTdWRYTG9xV0RfT3JZZ25lZlR4TQ?oc=5)
+
+---
+
+### [Study finds brain differences in autistic children with specific phobia, a common form of anxiety - UC Davis Health](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUWFlYk1YS3dIUXZoQ2Y0Xy1qVDVqa2JITkdNbDQtSm16eHZMTldnNVprOXZ6aXJRb09NejNKWWhibVd3RnJnZTZsV01CR29VcDlicGkzLUZ4b29RaFRPZlRvQ29MOWpQQUNVOGVadU8wUWViVk1SOWUzcVdiZkdhNjI4eXphTGl0NURVd1dpZ1Q0bHR4NjRvY2JSQlBCQkxMZGxPbzB6S0UyOGR1WHNIdnFWaUxPZnRNMjdsdEd0MzRQbGktTFhMdXVRNUtoWXdIWGtRWnhtN3BQck1SMW1n?oc=5)
+
+2026-12-15
+
+Source: [UC Davis Health](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUWFlYk1YS3dIUXZoQ2Y0Xy1qVDVqa2JITkdNbDQtSm16eHZMTldnNVprOXZ6aXJRb09NejNKWWhibVd3RnJnZTZsV01CR29VcDlicGkzLUZ4b29RaFRPZlRvQ29MOWpQQUNVOGVadU8wUWViVk1SOWUzcVdiZkdhNjI4eXphTGl0NURVd1dpZ1Q0bHR4NjRvY2JSQlBCQkxMZGxPbzB6S0UyOGR1WHNIdnFWaUxPZnRNMjdsdEd0MzRQbGktTFhMdXVRNUtoWXdIWGtRWnhtN3BQck1SMW1n?oc=5)
 
 ---
 

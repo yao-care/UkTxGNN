@@ -3,7 +3,7 @@ layout: default
 title: "long covid (sequela of covid-19) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about long covid (sequela of covid-19). 22 articles, 2 related drugs."
+description: "Health news about long covid (sequela of covid-19). 23 articles, 2 related drugs."
 permalink: /news/sequela-of-covid-19/
 last_modified_at: 2026-12-18
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about long covid (sequela of covid-19)?">
-<strong>long covid (sequela of covid-19)</strong> currently has <strong>22 news articles</strong> and 2 related drugs.
+<strong>long covid (sequela of covid-19)</strong> currently has <strong>23 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “long covid” and list
 </ul>
 </div>
 
-## Related News (22)
+## Related News (23)
+
+### [Review Finds No Validated Biomarker for Gastrointestinal Long COVID](https://news.google.com/rss/articles/CBMilwFBVV95cUxNaE00aE41MUF2WW5pWDVhTmhDc0ZrSWltSlp6d2hxTWRiNkxaV21EQ1VETnJOb1E5TV9qX3dURWlqeTB2OENtNm15YVkwMHZuQTVwOTlaN3dhUmVVTHdJMEcwbkpQWC02SVZwOHg5OV9FYlhuNVBwcVBUaXFSaTRIdzlQWWlScDdfTVp4RE1ITl90NEg2NlM4?oc=5)
+
+2026-12-18
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxNaE00aE41MUF2WW5pWDVhTmhDc0ZrSWltSlp6d2hxTWRiNkxaV21EQ1VETnJOb1E5TV9qX3dURWlqeTB2OENtNm15YVkwMHZuQTVwOTlaN3dhUmVVTHdJMEcwbkpQWC02SVZwOHg5OV9FYlhuNVBwcVBUaXFSaTRIdzlQWWlScDdfTVp4RE1ITl90NEg2NlM4?oc=5)
+
+---
 
 ### [Severe COVID may awaken dormant viruses, leading to autoimmune disease, long COVID](https://news.google.com/rss/articles/CBMiswFBVV95cUxPc3Bya3lfNEtQMC1BVUtYZW5NVGVLWHN0N0JWME9MVy00S0p2aERzdm9pS21RUGxNaHJvZlhLRDNiVVdFLWhKRW9PVE9BRWFKR1VVYUk2enRza1FHcUJObG1Sak1SaEotOGN5RDNBaUFsRHVlMWI3UThLN1A0Z2VCbnZLem1kQUhlbDFmS0l3dU4wejk2YVdmNmVFR0JaOFc1R3p6NXFkdk40MmFvemp1aU5Ydw?oc=5)
 

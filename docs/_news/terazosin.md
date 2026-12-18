@@ -64,6 +64,16 @@ Source: [www.unian.info](https://news.google.com/rss/articles/CBMingFBVV95cUxQb0
 
 ---
 
+### [Postpartum hair loss: when it peaks, when it stops and what experts say can support regrowth - Yahoo Health](https://news.google.com/rss/articles/CBMikgFBVV95cUxOYVplVU8zVW1BMkFiU21QUFBIc05rLWJzS1NzR2lCOFBKQU1DMmpuVklBVmJtZ0pPNHg0QVBFYWhFQmdBVDloTlA5bHRUT1dOeFdrZmUwSVBvbVN2VW41dENiSVREMnloTWtFYXdrcTY1cWZRemVsZURoM2w5eWtPQW1SSUxvc2hETjRiXzVmU2xvQQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [Yahoo Health](https://news.google.com/rss/articles/CBMikgFBVV95cUxOYVplVU8zVW1BMkFiU21QUFBIc05rLWJzS1NzR2lCOFBKQU1DMmpuVklBVmJtZ0pPNHg0QVBFYWhFQmdBVDloTlA5bHRUT1dOeFdrZmUwSVBvbVN2VW41dENiSVREMnloTWtFYXdrcTY1cWZRemVsZURoM2w5eWtPQW1SSUxvc2hETjRiXzVmU2xvQQ?oc=5)
+
+---
+
 ### [Alopecia Medication Market to Reach US$20.49 Billion by 2033 as](https://news.google.com/rss/articles/CBMioAFBVV95cUxOemtlUnRHQUsxRzNSOVVweWNIQUtZV1lLMHdMNk1Vb0FJV0xNUV9MMzk1ekhRcmxmUjZJYVBVR1Jxdl94VWdnTklzQnZzanFHQXlBekVseURUREdUVUcyREV0NjZnX19YSzY0M1VvNks3cWw2N0NGWkVWNWxZeTVOQ1lpWEdjcmEwdGJHSW9BSFd0TGJGMHhTLWxzd3p4U0tN?oc=5)
 
 2026-12-16 <span class="news-indication-tag">alopecia</span>
@@ -81,6 +91,16 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMioAFBVV95cUxOemtlUn
 <span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
 
 Source: [Dermatology Times](https://news.google.com/rss/articles/CBMiswFBVV95cUxNNjVJUndxOGJxdVQyVTdPazJMRkY4bWlRZThYX3FFNVIySnc4Wks2ZWtGYUp3Sl9maUptdzF4R3RVRU94Q09Gd3JacnFlZjd2VjllMl9MNlg3MFB4SGJneFF4Nms4LVlWdk9nWDI4S1VJQXJmQUtMeEZFY1cwU1I4dGZJMnN5Tk1sZ0dPMGNEMlRQX29KZkZ1bHVaZG5wcGZyZ25peF8xcUxyTl9JQnNzMUhjVQ?oc=5)
+
+---
+
+### [Hair shedding or hair loss? Here’s how to tell the difference and the best treatments for both - NBC News](https://news.google.com/rss/articles/CBMikAFBVV95cUxQR1RQVEI2MXN4S2NoMUdFMlpFdGtrYUdqdVQtY0FfYW9RZWtGdUVWNUxNZDJkNUdtQkN5c2lkeXJhSVZWMHo3RnhNMVNuY2ZQZVp1UGU5WklFb2lodzNPYXFnZ1ZPZ0hqend3c0VsYjR4VExEYjhsQmoyR0MtNi1HUThKdlBVbWtGUE1EUWphVnI?oc=5)
+
+2026-12-15 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [NBC News](https://news.google.com/rss/articles/CBMikAFBVV95cUxQR1RQVEI2MXN4S2NoMUdFMlpFdGtrYUdqdVQtY0FfYW9RZWtGdUVWNUxNZDJkNUdtQkN5c2lkeXJhSVZWMHo3RnhNMVNuY2ZQZVp1UGU5WklFb2lodzNPYXFnZ1ZPZ0hqend3c0VsYjR4VExEYjhsQmoyR0MtNi1HUThKdlBVbWtGUE1EUWphVnI?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ Source: [IndexBox](https://news.google.com/rss/articles/CBMinwFBVV95cUxQcTIySWtN
 <span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
 
 Source: [Northeast Today](https://news.google.com/rss/articles/CBMixgFBVV95cUxOR1VvemRQaGxfNlBKWE9Mem8wcENwb0xUYzF6Q205OENrT3NoeXpGbUh0QmtLU1dMckZ2Y19ZeHRvNERERHJMekdmQXpCZS0wZGNobzNGRU9tZVZwV1I5bHVYcWJwUmRYVWdENHllUzlSdkpRaG5WU0pSUHg4SnlrdDNNMTJ6YzdZZjlBQWZxX0VUbkQwQmVtdGFNeFlYVzB5TG5HZXlMMXgtaUFCYjZ0VE5ISU5aY3pzaU5HS1Y1MVlKclBrenc?oc=5)
-
----
-
-### [Can your practice afford to keep Botox on hand for chronic migraine?](https://news.google.com/rss/articles/CBMivgFBVV95cUxNLTRBb3UxN1NoMFRKLWF4YnhaTmcwZFhMSTZLWDRlRjNUc09Tckh4Q0w5eWhZRks5TG4xMUw2S1dYN0hlZ3lza0lwY3cyV1VzQk11ZTlIOVN5a1ZwZHFPNmpLQzM1eTdxeEJBQzdWTDI5MFdWRWlPTUJtVGoyYVZZckxNUDJ3QmMzYWFKTjh0YjQyQXFnWjRjVTRYNVlVdTdBNUNaSmpnblVyY2xTa1ZaRmE2VmZ4aVZLMGV5REFR?oc=5)
-
-2026-12-05 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [MDLinx](https://news.google.com/rss/articles/CBMivgFBVV95cUxNLTRBb3UxN1NoMFRKLWF4YnhaTmcwZFhMSTZLWDRlRjNUc09Tckh4Q0w5eWhZRks5TG4xMUw2S1dYN0hlZ3lza0lwY3cyV1VzQk11ZTlIOVN5a1ZwZHFPNmpLQzM1eTdxeEJBQzdWTDI5MFdWRWlPTUJtVGoyYVZZckxNUDJ3QmMzYWFKTjh0YjQyQXFnWjRjVTRYNVlVdTdBNUNaSmpnblVyY2xTa1ZaRmE2VmZ4aVZLMGV5REFR?oc=5)
-
----
-
-### [WWE NXT Star Thea Hail Gets Candid About Hair Loss, Mental Health And Shaving Her Head - Wrestling Headlines](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaHJHRjFtRTNtU2l4X0tYZ2xkdlhFM0pCcFByZXBPNFpMb05tc1JjLUxFTElhMFg2MkpiWVhzc2E1OHQ0NWEzVnlZRWpMRWRISFJjcG9zTms0UjhFX09TSHBIVkxVOHpReVJSc2IweGF6dnd0cUptNjNBLU1paUkyaHhSdi1CLTdtTFltMklBWkdNcEE5VjhLbWZPbW1FQnpxZkhpWUNhcURQZHE3clI2Q0VGYTRsWnA00gG-AUFVX3lxTE1XMDRpQUNNem5QaXd3UUpORDhNbzR4LWhoTV9RZ0laNWk2N1NGQlpQRGZsYkx3aWVlLXQ0ZVRuY190RTI2bDB6eGJNZk1jSEtKX3p3MXc3dVczOWxhYkFmcGhDZEFjYklMN2JQWEtGWC0yb3dfVHN4ZkhHOUU2TDlTVHRaT0tCbkJfR0ljVFFvQjZaR3RSZnVJTjJwaVBmLUZyZ2FTVzVfRWZ6cktjTmhQWi1jMWpxVkhlSm0xZEE?oc=5)
-
-2026-12-04 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [Wrestling Headlines](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaHJHRjFtRTNtU2l4X0tYZ2xkdlhFM0pCcFByZXBPNFpMb05tc1JjLUxFTElhMFg2MkpiWVhzc2E1OHQ0NWEzVnlZRWpMRWRISFJjcG9zTms0UjhFX09TSHBIVkxVOHpReVJSc2IweGF6dnd0cUptNjNBLU1paUkyaHhSdi1CLTdtTFltMklBWkdNcEE5VjhLbWZPbW1FQnpxZkhpWUNhcURQZHE3clI2Q0VGYTRsWnA00gG-AUFVX3lxTE1XMDRpQUNNem5QaXd3UUpORDhNbzR4LWhoTV9RZ0laNWk2N1NGQlpQRGZsYkx3aWVlLXQ0ZVRuY190RTI2bDB6eGJNZk1jSEtKX3p3MXc3dVczOWxhYkFmcGhDZEFjYklMN2JQWEtGWC0yb3dfVHN4ZkhHOUU2TDlTVHRaT0tCbkJfR0ljVFFvQjZaR3RSZnVJTjJwaVBmLUZyZ2FTVzVfRWZ6cktjTmhQWi1jMWpxVkhlSm0xZEE?oc=5)
 
 ---
 

@@ -3,7 +3,7 @@ layout: default
 title: "depression News"
 parent: Health News
 nav_exclude: true
-description: "Health news about depression. 17 articles, 3 related drugs."
+description: "Health news about depression. 18 articles, 3 related drugs."
 permalink: /news/depression/
 last_modified_at: 2026-12-18
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about depression?">
-<strong>depression</strong> currently has <strong>17 news articles</strong> and 3 related drugs.
+<strong>depression</strong> currently has <strong>18 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ This page brings together the latest health news about “depression” and list
 </ul>
 </div>
 
-## Related News (17)
+## Related News (18)
 
 ### [MRI Study Finds Shared Brain Synchrony in Heart Disease With Depression](https://news.google.com/rss/articles/CBMinAFBVV95cUxOM1dsUm5uQnQ3Y2dReThscDVZSXFsU1A2RzF3TWRONzJjc3dibkFVa3U4NnUxNU9DYjdTVmdtcUZmNml4aHIyZ3VPeC1rWjRNc1c1c3dtWWp0c1cwUlgyQnIzN0VkU19xVk81UkNDNG95Q0VYRHl6NHAxTmdZSUVMQWNDRzJvVndHejNmSFNZT05DaG1yWmlOaHpnWFo?oc=5)
 
@@ -63,6 +63,14 @@ Source: [American Academy Of Family Physicians | AAFP](https://news.google.com/r
 2026-12-14
 
 Source: [ADDitude](https://news.google.com/rss/articles/CBMic0FVX3lxTE1mQmxrRElKZ0tNUy1Ed01nYWZxb0l3bFI3amNfbXRsRGRlZE1mcXNIYy1jR0pzN3NkS3U5QWphLVVjUTNBeUVieWxEMVBIM1NrYkdyTHlZQlEtbFhnTmdCLXZGd2kydFl5VHotc1VMellkdHM?oc=5)
+
+---
+
+### [Michael Roizen, M.D.: Make anti-depression therapy more effective; the measles menace - The Crescent](https://news.google.com/rss/articles/CBMinwJBVV95cUxQNi1xcU5teHVGb1g4Qm1PMGsyZnRxWG5STEgyMUNGb2wySVRyT1dOQkpzb3ZxbGVQeV9qVXhEM0NBVkZ2WFk2UDNqdkNLdnA5d3dvM1RpRFItVFhjZDRoZUpCa3hITEN6RTBNbVVWRFk5M3J1ZUllNnFjeTVzRVlNblZLaFdLNlVBWndCS21GRm16VEd5Mlh5S2VsM21yRDBzY3REN0lQTGlMYmtqYWRTTXc1aV9iTEpzOFJheGxELV91R0lzRW8wWmtDX2JyUXhLZzV1blA3dzBqRlU4LUdseksyaWtZa2tnSTFaYnJETFdkQmR3TjZqYngyNFJnZUJGa2tFNUc1SVBNNW56WmI0RnZ4cXEtN29fTUlZXzVEYw?oc=5)
+
+2026-12-14
+
+Source: [The Crescent-News](https://news.google.com/rss/articles/CBMinwJBVV95cUxQNi1xcU5teHVGb1g4Qm1PMGsyZnRxWG5STEgyMUNGb2wySVRyT1dOQkpzb3ZxbGVQeV9qVXhEM0NBVkZ2WFk2UDNqdkNLdnA5d3dvM1RpRFItVFhjZDRoZUpCa3hITEN6RTBNbVVWRFk5M3J1ZUllNnFjeTVzRVlNblZLaFdLNlVBWndCS21GRm16VEd5Mlh5S2VsM21yRDBzY3REN0lQTGlMYmtqYWRTTXc1aV9iTEpzOFJheGxELV91R0lzRW8wWmtDX2JyUXhLZzV1blA3dzBqRlU4LUdseksyaWtZa2tnSTFaYnJETFdkQmR3TjZqYngyNFJnZUJGa2tFNUc1SVBNNW56WmI0RnZ4cXEtN29fTUlZXzVEYw?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Azithromycin?">
-<strong>Azithromycin</strong> currently has <strong>7 news articles</strong>, with 10 predicted indications.
+<strong>Azithromycin</strong> currently has <strong>8 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Azithromycin with the latest
 <p><a href="{{ '/drugs/azithromycin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (8)
+
+### [Protect Your Lung Health with Vaccines for Flu, COVID‑19, RSV & Pneumonia - American Lung Association](https://news.google.com/rss/articles/CBMia0FVX3lxTFBYYm5MN095NFN1eFZNWlJmSXp2dl82aGJEeTNwZENlQzE3RVAyUmttRVhDd3B2RHhONUtKU3llRERHaC05MmhPcmpWdFNzaks4RVVIYWN0THlscFkwSGYtWmVGZ09XX19xdF9F?oc=5)
+
+2026-12-15 <span class="news-indication-tag">pneumonia</span>
+
+<span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
+
+Source: [American Lung Association](https://news.google.com/rss/articles/CBMia0FVX3lxTFBYYm5MN095NFN1eFZNWlJmSXp2dl82aGJEeTNwZENlQzE3RVAyUmttRVhDd3B2RHhONUtKU3llRERHaC05MmhPcmpWdFNzaks4RVVIYWN0THlscFkwSGYtWmVGZ09XX19xdF9F?oc=5)
+
+---
 
 ### [What Health Experts Want You to Know About Pneumococcal Pneumonia - Fulton Neighbor](https://news.google.com/rss/articles/CBMiZkFVX3lxTE44ZThIZjhISVVmbEc2OUQxV2dWREJZbW12QXNQRi1XWGN1amRIaUhXS25HS2tDMDd3aEdtUDZwSHJNaVNRUUVHRWRmZUJ5TTRseVp5dHhHLU56UG9QUS1zY3dwcVZfQQ?oc=5)
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Famciclovir?">
-<strong>Famciclovir</strong> currently has <strong>25 news articles</strong>, with 9 predicted indications.
+<strong>Famciclovir</strong> currently has <strong>26 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Famciclovir with the latest 
 <p><a href="{{ '/drugs/famciclovir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (25)
+## Related News (26)
+
+### [Review Finds No Validated Biomarker for Gastrointestinal Long COVID](https://news.google.com/rss/articles/CBMilwFBVV95cUxNaE00aE41MUF2WW5pWDVhTmhDc0ZrSWltSlp6d2hxTWRiNkxaV21EQ1VETnJOb1E5TV9qX3dURWlqeTB2OENtNm15YVkwMHZuQTVwOTlaN3dhUmVVTHdJMEcwbkpQWC02SVZwOHg5OV9FYlhuNVBwcVBUaXFSaTRIdzlQWWlScDdfTVp4RE1ITl90NEg2NlM4?oc=5)
+
+2026-12-18 <span class="news-indication-tag">long covid</span>
+
+<span class="news-basis">Link: “long covid” → predicted indication “sequela of COVID-19” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxNaE00aE41MUF2WW5pWDVhTmhDc0ZrSWltSlp6d2hxTWRiNkxaV21EQ1VETnJOb1E5TV9qX3dURWlqeTB2OENtNm15YVkwMHZuQTVwOTlaN3dhUmVVTHdJMEcwbkpQWC02SVZwOHg5OV9FYlhuNVBwcVBUaXFSaTRIdzlQWWlScDdfTVp4RE1ITl90NEg2NlM4?oc=5)
+
+---
 
 ### [Severe COVID may awaken dormant viruses, leading to autoimmune disease, long COVID](https://news.google.com/rss/articles/CBMiswFBVV95cUxPc3Bya3lfNEtQMC1BVUtYZW5NVGVLWHN0N0JWME9MVy00S0p2aERzdm9pS21RUGxNaHJvZlhLRDNiVVdFLWhKRW9PVE9BRWFKR1VVYUk2enRza1FHcUJObG1Sak1SaEotOGN5RDNBaUFsRHVlMWI3UThLN1A0Z2VCbnZLem1kQUhlbDFmS0l3dU4wejk2YVdmNmVFR0JaOFc1R3p6NXFkdk40MmFvemp1aU5Ydw?oc=5)
 

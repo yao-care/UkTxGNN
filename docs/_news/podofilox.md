@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Podofilox?">
-<strong>Podofilox</strong> currently has <strong>3 news articles</strong>, with 9 predicted indications.
+<strong>Podofilox</strong> currently has <strong>5 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Podofilox with the latest he
 <p><a href="{{ '/drugs/podofilox/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (5)
+
+### [‘Saturday Night Live’ Called Out for Playing Fast-and-Loose with Photosensitivity Precautions](https://news.google.com/rss/articles/CBMizwFBVV95cUxOa0pyR0ZSWjZPcnVVd1hXdTlpMENITWJ4aGU0WVY5YV8wSmZXSkJxTkNFbEZyVUJZYm5sVXpsdEhGZVZ5RG9ETkY5SkdjTlcwWkUwSV9aQ3hEbk55QmhxOFh5SmVZQVl6SW5vdzFhUXVVejcwOUZmU0NWNkJCb2FmcDFGbUhCcU9CQ1lObW56YTIxOHhISzBRQjNNc3lIdThTUkdBYTRFYVJiS19MTTdnZUllTk9RY0wwd083QTMySlFJcjF0NlUtTl9vdnYxdnM?oc=5)
+
+2026-12-18 <span class="news-indication-tag">photosensitivity</span>
+
+<span class="news-basis">Link: “photosensitivity” → predicted indication “photosensitivity disease” (L5)</span>
+
+Source: [Cracked.com](https://news.google.com/rss/articles/CBMizwFBVV95cUxOa0pyR0ZSWjZPcnVVd1hXdTlpMENITWJ4aGU0WVY5YV8wSmZXSkJxTkNFbEZyVUJZYm5sVXpsdEhGZVZ5RG9ETkY5SkdjTlcwWkUwSV9aQ3hEbk55QmhxOFh5SmVZQVl6SW5vdzFhUXVVejcwOUZmU0NWNkJCb2FmcDFGbUhCcU9CQ1lObW56YTIxOHhISzBRQjNNc3lIdThTUkdBYTRFYVJiS19MTTdnZUllTk9RY0wwd083QTMySlFJcjF0NlUtTl9vdnYxdnM?oc=5) · [Yahoo](https://news.google.com/rss/articles/CBMikgFBVV95cUxPdndCTG5Tdk5oc3ptOS1jbXJLYlRuWkJNV3VzMkJ5TFJQT1RNeE4yZmRZdE54MUtpWG9pa2JxR3BLYVZHODhSaWR6SFpGV0tiUVM3YWJmenRuaEdqZnlTVTVXYmRwd01MNGVqcXI1OUpVbmVpTnNXYldZM0VFM2txNWtHcDZDU0dZMkNzYUduTFpYZw?oc=5)
+
+---
 
 ### [Shedding light on photosensitivity - Wright State Newsroom](https://news.google.com/rss/articles/CBMikAFBVV95cUxNd1pmQzhZRkRzWVRTTklTLXBqanNYN1VpV0plVVhPd2ktc3lOd0RQM0pNNFNERlRqd053VWFjbEhHMEI1UVZhZVlLc0kzZnN1OHVwdUoya1NLSnBVVGNRYmk2YjROY1lNZER5cFRRbTBmRW9VdThEdzIzcjYtbG1yblpHamRncG9STi1mdUFxUk8?oc=5)
 
@@ -50,6 +60,16 @@ This page combines the AI-predicted indications for Podofilox with the latest he
 <span class="news-basis">Link: “photosensitivity” → predicted indication “photosensitivity disease” (L5)</span>
 
 Source: [Wright State Newsroom](https://news.google.com/rss/articles/CBMikAFBVV95cUxNd1pmQzhZRkRzWVRTTklTLXBqanNYN1VpV0plVVhPd2ktc3lOd0RQM0pNNFNERlRqd053VWFjbEhHMEI1UVZhZVlLc0kzZnN1OHVwdUoya1NLSnBVVGNRYmk2YjROY1lNZER5cFRRbTBmRW9VdThEdzIzcjYtbG1yblpHamRncG9STi1mdUFxUk8?oc=5)
+
+---
+
+### [Shedding light on photosensitivity - Wright State Newsroom](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOcGNCRzQyR0JQSjEyRXdUclpTdHRwbVN0Zy1ub3paNW5fYU94MXFJd0V3MDV2WDlNd3dKYkctakJTNkJ0b1ItS09BSHpKWTRmYm5nNVVFOGRzSkl3WjdGejlLWHgwS1RiXzkwVlJ4X1FISlJRdHdibDN6TnRaVDhmUG1WZ2NQdnhzVC1BNnNFLWpuOVFUdWdseUVTZWl2RzU2akYxUEhkZTBGMTZ5aTBSeWVkRXV0ZldNQVZWMDRFQ01faUtUNE1WMFFFRERqNmdzSHRTT2M0ZEIzOHMzOFRn?oc=5)
+
+2026-12-15 <span class="news-indication-tag">photosensitivity</span>
+
+<span class="news-basis">Link: “photosensitivity” → predicted indication “photosensitivity disease” (L5)</span>
+
+Source: [Wright State Newsroom](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOcGNCRzQyR0JQSjEyRXdUclpTdHRwbVN0Zy1ub3paNW5fYU94MXFJd0V3MDV2WDlNd3dKYkctakJTNkJ0b1ItS09BSHpKWTRmYm5nNVVFOGRzSkl3WjdGejlLWHgwS1RiXzkwVlJ4X1FISlJRdHdibDN6TnRaVDhmUG1WZ2NQdnhzVC1BNnNFLWpuOVFUdWdseUVTZWl2RzU2akYxUEhkZTBGMTZ5aTBSeWVkRXV0ZldNQVZWMDRFQ01faUtUNE1WMFFFRERqNmdzSHRTT2M0ZEIzOHMzOFRn?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Isocarboxazid?">
-<strong>Isocarboxazid</strong> currently has <strong>19 news articles</strong>, with 7 predicted indications.
+<strong>Isocarboxazid</strong> currently has <strong>25 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,57 @@ This page combines the AI-predicted indications for Isocarboxazid with the lates
 <p><a href="{{ '/drugs/isocarboxazid/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (19)
+## Related News (25)
+
+### [Study shows AI accurately flags patient PTSD risk by asking one question - University of Cincinnati](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1TMnBnMllXTDNvcHU1Rm0tajJBN2RYYXd2OW1wd0RrWmttcXVULUZRdU5BT2FtTlYybHEyUHB4eDR0YjRPRml5V2dnZE92ajh2NUFDVjJ5ZUpobDk1VUphUjR0NVRwdw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">PTSD</span>
+
+<span class="news-basis">Link: “PTSD” → predicted indication “post-traumatic stress disorder” (L5)</span>
+
+Source: [University of Cincinnati](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1TMnBnMllXTDNvcHU1Rm0tajJBN2RYYXd2OW1wd0RrWmttcXVULUZRdU5BT2FtTlYybHEyUHB4eDR0YjRPRml5V2dnZE92ajh2NUFDVjJ5ZUpobDk1VUphUjR0NVRwdw?oc=5)
+
+---
+
+### [Complicated by Polypharmacy: A Case of Post-traumatic Stress Disorder (PTSD) With Comorbid Alcohol Use Disorder](https://news.google.com/rss/articles/CBMi-gFBVV95cUxONkU5TXRaME9MUVVqSXc2am1nQ3NEZVFlNjZRTTlIenkyYm1vTGc1eFpLdWRDUmJBdGY2VVZDcTZoNWxJc29CcVhYaEt5eTVOdlJiNUYwYWxxbnV3Q1lXc1IyRmNRY2RrWV9xdy1IV1NadS03d0M0R29Wd3dUU1FsUzdTaEpsQldiSGpsVDdNOVBXOFZRSDRURURGRi0yXzF2R1lBd0xmTUNNc25XMk1vTUtMTC1sc2tTSjJRZjRPbjY5eTFocnJtYWFVRWxCdVhKN1BhMlpHQWZ5WWNxR0xHTTF5NHhzcVRPMUFsVVVoLXYzNC0tdmRLS1Rn?oc=5)
+
+2026-12-18 <span class="news-indication-tag">post-traumatic stress disorder</span>
+
+<span class="news-basis">Link: “post-traumatic stress disorder” → predicted indication “post-traumatic stress disorder” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi-gFBVV95cUxONkU5TXRaME9MUVVqSXc2am1nQ3NEZVFlNjZRTTlIenkyYm1vTGc1eFpLdWRDUmJBdGY2VVZDcTZoNWxJc29CcVhYaEt5eTVOdlJiNUYwYWxxbnV3Q1lXc1IyRmNRY2RrWV9xdy1IV1NadS03d0M0R29Wd3dUU1FsUzdTaEpsQldiSGpsVDdNOVBXOFZRSDRURURGRi0yXzF2R1lBd0xmTUNNc25XMk1vTUtMTC1sc2tTSjJRZjRPbjY5eTFocnJtYWFVRWxCdVhKN1BhMlpHQWZ5WWNxR0xHTTF5NHhzcVRPMUFsVVVoLXYzNC0tdmRLS1Rn?oc=5) · [Cureus](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOaW9PQjRjQThXUFJmZWVrMXhuNUdUU2xlYXdYdmJsTm9kU1d3VzB4NFVIaEZTVmxEOWpfSWt0Wm1ZYjdlckl6NTlsN2hPaTl2V2QxcjVRU0VPSlgxY0hOcVJBLVFnRElQZktSeWxSLU5iMjIydTZZQllsNFhNMktYNjU1cWxPTGZxamx4OENpSGlBRmdxelR4LUFvdEV5RWVjQzNRQjFiWDVqSGF6SGFPOTI3TzFob2psZUxReUo1WHh6RDBtZFB0czVjUEY1bmF1T1NuZVQ2U0hFOGZxOUtfdw?oc=5)
+
+---
+
+### [Factors Fueling Growth in the Post-Traumatic Stress Disorder](https://news.google.com/rss/articles/CBMinAFBVV95cUxPSnhpQ3lCVUtLSUo1U2tfelNWU09YM0VWTnN1eGhuMmxtNk1TVzdwMEE3WGNVV3JLblhmRUk1MXhqYXZOYU00ZjVFUURrQXNFZkxKS0g0WGtLQzVNd29VcGdlOXU1N1d0ZE81WC10THAwTkdnTnlHd0huSUo4a0FXUW1WMEtCNldlSWhxVlJYNnpuME9DY0JXWmM3Z2U?oc=5)
+
+2026-12-18 <span class="news-indication-tag">post-traumatic stress disorder</span>
+
+<span class="news-basis">Link: “post-traumatic stress disorder” → predicted indication “post-traumatic stress disorder” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxPSnhpQ3lCVUtLSUo1U2tfelNWU09YM0VWTnN1eGhuMmxtNk1TVzdwMEE3WGNVV3JLblhmRUk1MXhqYXZOYU00ZjVFUURrQXNFZkxKS0g0WGtLQzVNd29VcGdlOXU1N1d0ZE81WC10THAwTkdnTnlHd0huSUo4a0FXUW1WMEtCNldlSWhxVlJYNnpuME9DY0JXWmM3Z2U?oc=5)
+
+---
+
+### [‘Psycho-political child’ suffering from ‘Modi phobia’: Giriraj Singh targets Rahul Gandhi - The Economic Times](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9Vb2R6Yk1scHRnUWI0Qm54S3BtakVKdlZ6bXVrcnM2WnRHVUg0dWZrZVFVR1QzQ1pUYWhFOHRGYmhVd2s3YjFQcTBNNEREclNzUkxwVktCbll6aEVyNEJVb2xR?oc=5)
+
+2026-12-18 <span class="news-indication-tag">phobia</span>
+
+<span class="news-basis">Link: “phobia” → predicted indication “phobic disorder” (L5)</span>
+
+Source: [The Economic Times](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9Vb2R6Yk1scHRnUWI0Qm54S3BtakVKdlZ6bXVrcnM2WnRHVUg0dWZrZVFVR1QzQ1pUYWhFOHRGYmhVd2s3YjFQcTBNNEREclNzUkxwVktCbll6aEVyNEJVb2xR?oc=5)
+
+---
+
+### [Six Amsterdam firefighters sue fire service for PTSD compensation - NL Times](https://news.google.com/rss/articles/CBMilgFBVV95cUxPNjFSVDhmTmgwS1hDX19NNGFOUEt3QVdhZEZTVDBzQ3dGMDU0aGhVRTJBQmZOTzYwcWZtVlZhUkhycnRMWmNFTk9ma1N5Tkp2RnFRbUxjUy1sRkZ5TF9wWWVUWklsREgzWFRoS0lGaDY3WFZSdnhkVE85SGlZcGlWalRNRGRJZE5teTlIcFRSNGtTczBnM2c?oc=5)
+
+2026-12-18 <span class="news-indication-tag">PTSD</span>
+
+<span class="news-basis">Link: “PTSD” → predicted indication “post-traumatic stress disorder” (L5)</span>
+
+Source: [NL Times](https://news.google.com/rss/articles/CBMilgFBVV95cUxPNjFSVDhmTmgwS1hDX19NNGFOUEt3QVdhZEZTVDBzQ3dGMDU0aGhVRTJBQmZOTzYwcWZtVlZhUkhycnRMWmNFTk9ma1N5Tkp2RnFRbUxjUy1sRkZ5TF9wWWVUWklsREgzWFRoS0lGaDY3WFZSdnhkVE85SGlZcGlWalRNRGRJZE5teTlIcFRSNGtTczBnM2c?oc=5)
+
+---
 
 ### [Verbal Intelligence Linked to PTSD Symptom Reduction in Trial](https://news.google.com/rss/articles/CBMijwFBVV95cUxNcUpTOUFfelU4SDZFTHZERzVoWk5xMDVFWWRUVGtIVnJ4a2ZUMGNIcHd5Qjl1SGh2TEtkMy1CZXpCWWtCVnF5b09YS3F1dUtpR2JvbkYwWHA0bTNqRkRpT3dsR2ViNVFNbVZqb3FsT1Ayc3Rra0xLNzh1Unhld3dhWG1oZm5wZlFnZklEVFA0QQ?oc=5)
 
@@ -108,6 +158,16 @@ Source: [The Straits Times](https://news.google.com/rss/articles/CBMiiAFBVV95cUx
 <span class="news-basis">Link: “phobia” → predicted indication “phobic disorder” (L5)</span>
 
 Source: [Newswise](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQblk0aFlkaVVaTFBCSkRKRjhOSG1OTDVnRzE3U2MtY3FESXJ3QnVlLW9hOXlaU1I5OEFWU2t4UGtiblFqM3ZQYzAybmRETjRGRmFQTUxxYUhERjd6cUotTEU1ekJ3SDFkTXZSellRTVFVbE1FaWRXazRnZVlTZHFpRjhkYm82RmUwYjFqV3VPVERGUk9rY3ZZSUd0ZzVrazVaemZzWEU4WHNxeHZhZUpKM3Q5QjFJREMtMVN5Mkw1TnhTaDBIOVpuQ0RWUDVsWENTdWRYTG9xV0RfT3JZZ25lZlR4TdIB4wFBVV95cUxQblk0aFlkaVVaTFBCSkRKRjhOSG1OTDVnRzE3U2MtY3FESXJ3QnVlLW9hOXlaU1I5OEFWU2t4UGtiblFqM3ZQYzAybmRETjRGRmFQTUxxYUhERjd6cUotTEU1ekJ3SDFkTXZSellRTVFVbE1FaWRXazRnZVlTZHFpRjhkYm82RmUwYjFqV3VPVERGUk9rY3ZZSUd0ZzVrazVaemZzWEU4WHNxeHZhZUpKM3Q5QjFJREMtMVN5Mkw1TnhTaDBIOVpuQ0RWUDVsWENTdWRYTG9xV0RfT3JZZ25lZlR4TQ?oc=5)
+
+---
+
+### [Study finds brain differences in autistic children with specific phobia, a common form of anxiety - UC Davis Health](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUWFlYk1YS3dIUXZoQ2Y0Xy1qVDVqa2JITkdNbDQtSm16eHZMTldnNVprOXZ6aXJRb09NejNKWWhibVd3RnJnZTZsV01CR29VcDlicGkzLUZ4b29RaFRPZlRvQ29MOWpQQUNVOGVadU8wUWViVk1SOWUzcVdiZkdhNjI4eXphTGl0NURVd1dpZ1Q0bHR4NjRvY2JSQlBCQkxMZGxPbzB6S0UyOGR1WHNIdnFWaUxPZnRNMjdsdEd0MzRQbGktTFhMdXVRNUtoWXdIWGtRWnhtN3BQck1SMW1n?oc=5)
+
+2026-12-15 <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">phobia</span>
+
+<span class="news-basis">Link: “phobia” → predicted indication “phobic disorder” (L5)</span>
+
+Source: [UC Davis Health](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUWFlYk1YS3dIUXZoQ2Y0Xy1qVDVqa2JITkdNbDQtSm16eHZMTldnNVprOXZ6aXJRb09NejNKWWhibVd3RnJnZTZsV01CR29VcDlicGkzLUZ4b29RaFRPZlRvQ29MOWpQQUNVOGVadU8wUWViVk1SOWUzcVdiZkdhNjI4eXphTGl0NURVd1dpZ1Q0bHR4NjRvY2JSQlBCQkxMZGxPbzB6S0UyOGR1WHNIdnFWaUxPZnRNMjdsdEd0MzRQbGktTFhMdXVRNUtoWXdIWGtRWnhtN3BQck1SMW1n?oc=5)
 
 ---
 
