@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Dorzolamide?">
-<strong>Dorzolamide</strong> currently has <strong>45 news articles</strong>, with 7 predicted indications.
+<strong>Dorzolamide</strong> currently has <strong>46 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ This page combines the AI-predicted indications for Dorzolamide with the latest 
 <p><a href="{{ '/drugs/dorzolamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (45)
+## Related News (46)
 
 ### [Itchiness, dandruff, and hair loss: 8 signs you aren't washing your hair enough](https://news.google.com/rss/articles/CBMingFBVV95cUxQb0J1VzJORDUtZlVLVi1VUjl2SlpFQXRCWFpsWXN3ZlJrcmpCYURuTTNMV0FQM3N3MHUxSVBGQTZsdTJsbjlQaGpLVWM3QzFfbVpxZHVPbU5oRUpXamRyZnI1emNNbU5xYlZGTTNkSlM1N3lsM0I5WFBBR1ZHdTNjeVgxc2ZROXR6ZExTdlJYVlVVQVc4OE9oU2p5TUlFdw?oc=5)
 
@@ -208,6 +208,16 @@ Source: [Wrestling Inc.](https://news.google.com/rss/articles/CBMikAFBVV95cUxPRW
 <span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxNLWdfNXc5aUtsVzRrbFNVa1ZMTlItaGZkNjZzWG5NTDRwRktOV2M0bmFVeGJSRUcwU1Ztbnp0N1dWemtVYWg5aWhrZ2o2WTZjQmxjVGx4MjQ5ZFJMaV9kMTFtMmRTTkYxVFhTNl84Ni05bnZNWDNRWHczTHJ0VF9XUWxaeXNBREY4SDVFMnJHWmY4N1EyYVg3Vm9Odw?oc=5)
+
+---
+
+### [Evaluating Initial ECG Abnormalities, Daniel Score and Documentation in Imaging-Confirmed Pulmonary Embolism: A Retrospective Single-Centre Study](https://news.google.com/rss/articles/CBMiqAJBVV95cUxNMlg4a1lIdFZjWkxyVDJUZWFzSkhlRVNtcUs3cG9HNjRZei1lUU8wc2NxUFdVYVVDWjZzS2dWQUVhRjRzSENYWmVEQ1JBOUNWVnFYNzAwMENjZE8xYmRrQnpVN1dzYXlqNkFYbHZ1UjVkWVdBVXdMMmdaNWlvVS1nOTczYVdxZmt6S0sxQU5Qd1ItNUJoVTBaOGVIaU5WZU1FRXo0R3R5aVQxTUFERkxjbUEtQmtUZ3p6RGVXUzZSUC1NUG5wY0tDWG9GbTZwc2NhVy1VbS1IbmsxZVJ2NlVMdS1KLTFGd2VEOHR3OHJFV2dKdS12VnhwTlRuTVNGeEw3bGNKMjRKSzRkLVJ1LTdsaXhldXZFSnBkMVJ3SzBFd2JCT0Zaai1vZQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">pulmonary embolism</span>
+
+<span class="news-basis">Link: “pulmonary embolism” → predicted indication “acute pulmonary heart disease” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiqAJBVV95cUxNMlg4a1lIdFZjWkxyVDJUZWFzSkhlRVNtcUs3cG9HNjRZei1lUU8wc2NxUFdVYVVDWjZzS2dWQUVhRjRzSENYWmVEQ1JBOUNWVnFYNzAwMENjZE8xYmRrQnpVN1dzYXlqNkFYbHZ1UjVkWVdBVXdMMmdaNWlvVS1nOTczYVdxZmt6S0sxQU5Qd1ItNUJoVTBaOGVIaU5WZU1FRXo0R3R5aVQxTUFERkxjbUEtQmtUZ3p6RGVXUzZSUC1NUG5wY0tDWG9GbTZwc2NhVy1VbS1IbmsxZVJ2NlVMdS1KLTFGd2VEOHR3OHJFV2dKdS12VnhwTlRuTVNGeEw3bGNKMjRKSzRkLVJ1LTdsaXhldXZFSnBkMVJ3SzBFd2JCT0Zaai1vZQ?oc=5)
 
 ---
 

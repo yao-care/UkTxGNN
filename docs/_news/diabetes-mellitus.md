@@ -3,9 +3,9 @@ layout: default
 title: "diabetes (diabetes mellitus) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about diabetes (diabetes mellitus). 44 articles, 3 related drugs."
+description: "Health news about diabetes (diabetes mellitus). 45 articles, 3 related drugs."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # diabetes (diabetes mellitus) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about diabetes (diabetes mellitus)?">
-<strong>diabetes (diabetes mellitus)</strong> currently has <strong>44 news articles</strong> and 3 related drugs.
+<strong>diabetes (diabetes mellitus)</strong> currently has <strong>45 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ This page brings together the latest health news about “diabetes” and lists 
 </ul>
 </div>
 
-## Related News (44)
+## Related News (45)
+
+### [Sotagliflozin Lowers Heart Attack and Stroke Risk in Type 2 Diabetes by Preventing Blood Clots](https://news.google.com/rss/articles/CBMixgFBVV95cUxQZW5iNi1rVWRfb28tTkZtVjVYVFkyc0xDcWl5QVZfcERRNHhlY3ZvdUVBbUdRX2VOemxmUGpNaDNLM3I2VTBtOE1OcFNfRnpCVEtIUmRyTmRDQTlFcUd2eDhGSzdkVWozUXV0ZlNlbG9hMURJdFpMTGUzUmhwSXg3YzV1RzhjQzcwUTUtY3dFYV9uWHhRM3VwTDQ0c3FTNEFidmZibXhWZVJVNVZpLUpUd0MzUWdTZ1ZqaUNuSXlJTFlpRVAxb0HSAcsBQVVfeXFMUFpoRWRraEhQRHZmbFhZM1RITnBnUnFBS0RVaHhmOE9vbDJXVEVZUWdobC1hQThmcVRoamdCRU5meFFyTGRTcXZPVGZDbWg1b1hrb0YzSlo3ZVdYQjhkOHlMbDhGdmVNM3hfdmVNdUNNeF9oMmZHWHE1aUU2Z20xRkZKcV9DU0xrQVdEd1pCSFNiU3hGUmExQ0RSM0otTEItVnF5NmkyX2pXNUN3Y3RTWU1CdGVHTmpyXzRYRlFBWDg3SXpPeVJMMjVmdFk?oc=5)
+
+2026-12-17
+
+Source: [Inkorr](https://news.google.com/rss/articles/CBMixgFBVV95cUxQZW5iNi1rVWRfb28tTkZtVjVYVFkyc0xDcWl5QVZfcERRNHhlY3ZvdUVBbUdRX2VOemxmUGpNaDNLM3I2VTBtOE1OcFNfRnpCVEtIUmRyTmRDQTlFcUd2eDhGSzdkVWozUXV0ZlNlbG9hMURJdFpMTGUzUmhwSXg3YzV1RzhjQzcwUTUtY3dFYV9uWHhRM3VwTDQ0c3FTNEFidmZibXhWZVJVNVZpLUpUd0MzUWdTZ1ZqaUNuSXlJTFlpRVAxb0HSAcsBQVVfeXFMUFpoRWRraEhQRHZmbFhZM1RITnBnUnFBS0RVaHhmOE9vbDJXVEVZUWdobC1hQThmcVRoamdCRU5meFFyTGRTcXZPVGZDbWg1b1hrb0YzSlo3ZVdYQjhkOHlMbDhGdmVNM3hfdmVNdUNNeF9oMmZHWHE1aUU2Z20xRkZKcV9DU0xrQVdEd1pCSFNiU3hGUmExQ0RSM0otTEItVnF5NmkyX2pXNUN3Y3RTWU1CdGVHTmpyXzRYRlFBWDg3SXpPeVJMMjVmdFk?oc=5) · [SSBCrack](https://news.google.com/rss/articles/CBMipAFBVV95cUxQOVFvQlgxLTNDaUxsRWtnSzRIbHJXYXhqVUI3SGF0bGRiVDlXVE5TV1NHOU9rZDZMN1Nxajk2YTRGLThCWlBOVE5GdHFyanZ3UThkdTFldDNhZDlzMVZWWW5IaHFnUUJBVWJnaGRKdE5ZclZnNFNzZzVCeGM3R2VwSUMtY3hMdG1uaFpNZDA5LS1ZYzI4dXIxWVhNU0VZREdwMS1NMw?oc=5)
+
+---
 
 ### [He Died Less Than Four Months After June — Johnny Cash Cause of Death: The Diabetes Complications Confirmed in Nashville](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPY0FzTnRmNEFDVnNmcVNOMmdMWF9iQWlHZklYanoyUDNLSGpNbWZqMFBkM0kwa2I5SG5KR2JDbnZldDlremxldGFZSjc5aXlyeXFsME16N3RZdi1nUjNWVEJrcXk0b0JwYUpHSy1lbEExUXVUZFRWampmTW1QcERGcDgxYVVTZzgwTG5sc1ZzLWFjOVJ5T01vVjVxczIwcWhlUlZZRV9OMWpwdDM4OW1hYnhCSlgwbzFMWkVZZXd0LVA0c1hkdklqRm5nVXBOWnpTZjBzYkNRNnphQ3M?oc=5)
 

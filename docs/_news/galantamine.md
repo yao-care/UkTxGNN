@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Galantamine. 9 predicted indications."
 permalink: /news/galantamine/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Galantamine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Galantamine?">
-<strong>Galantamine</strong> currently has <strong>4 news articles</strong>, with 9 predicted indications.
+<strong>Galantamine</strong> currently has <strong>5 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Galantamine with the latest 
 <p><a href="{{ '/drugs/galantamine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [Clinical Reasoning: A 55-Year-Old Woman With a Hyperkinetic Movement Disorder, External Ophthalmoplegia, and Myopathy - Neurology® Journals](https://news.google.com/rss/articles/CBMiakFVX3lxTE5POTZjTlRzUEJmNEdibUNsX1lyenFrdUtTLW1JWjlKclBldHEyS1RjazVUUF9fRklNWUlsclFMcTdCSTZ4YXBSTTBEN254RjNramZXd1V1NjZBcTJENTNWeWRNWWJaQTg4Vnc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">movement disorder</span>
+
+<span class="news-basis">Link: “movement disorder” → predicted indication “extrapyramidal and movement disease” (L5)</span>
+
+Source: [Neurology® Journals](https://news.google.com/rss/articles/CBMiakFVX3lxTE5POTZjTlRzUEJmNEdibUNsX1lyenFrdUtTLW1JWjlKclBldHEyS1RjazVUUF9fRklNWUlsclFMcTdCSTZ4YXBSTTBEN254RjNramZXd1V1NjZBcTJENTNWeWRNWWJaQTg4Vnc?oc=5)
+
+---
 
 ### [my Functional Neurological Disorder starterpack | /r/starterpacks - Know Your Meme](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9UT1F4ZVo3ZFpQRFZybDR4a0JtczdiNTZwX3A4c2d5U0FfQ2s5ZDlGZE05MHo2R3FWQThOY0wyQVVEdlk0MkJvSlQwU3pGVVdPNHNfbHhVNVUycW9qb2VkVFVNMA?oc=5)
 

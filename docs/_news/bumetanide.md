@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Bumetanide. 1 predicted indications."
 permalink: /news/bumetanide/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Bumetanide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Bumetanide?">
-<strong>Bumetanide</strong> currently has <strong>14 news articles</strong>, with 1 predicted indications.
+<strong>Bumetanide</strong> currently has <strong>16 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Bumetanide with the latest h
 <p><a href="{{ '/drugs/bumetanide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (14)
+## Related News (16)
+
+### [Implantation of novel defibrillator wire helps heart failure patients - Vanderbilt Health News](https://news.google.com/rss/articles/CBMipgFBVV95cUxQRnh5cTYtM1dMR2ZCSFdoZ3RsZWpSRmgzUnRLQXlYelJ6NEg5ZTlmYUJ3ekc4S0V3dmFHR2ZLd3hIVHdoZ090ZGxyQ2FHQlFsOHVEeG8wWGNaZUJ5d05aYmhkWl9YRHVINFRadTZqbHJDRVJScXZaQ1U2VDVZTWktT2xaRDBUdUExdnJpbmxydnozanU3RDdnWWJrbnRtUVNCTVQtNmRR?oc=5)
+
+2026-12-17 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → original (approved) indication</span>
+
+Source: [Vanderbilt Health News](https://news.google.com/rss/articles/CBMipgFBVV95cUxQRnh5cTYtM1dMR2ZCSFdoZ3RsZWpSRmgzUnRLQXlYelJ6NEg5ZTlmYUJ3ekc4S0V3dmFHR2ZLd3hIVHdoZ090ZGxyQ2FHQlFsOHVEeG8wWGNaZUJ5d05aYmhkWl9YRHVINFRadTZqbHJDRVJScXZaQ1U2VDVZTWktT2xaRDBUdUExdnJpbmxydnozanU3RDdnWWJrbnRtUVNCTVQtNmRR?oc=5)
+
+---
 
 ### [Improving the capacity for diagnosing and treating acute pulmonary embolism.](https://news.google.com/rss/articles/CBMijgFBVV95cUxNdkZ2aUdnakJjdElKMS1uVzlFZ2J2akFCdFNad2hPemJPaDNuS2RfQkdfdFVJWVJ6RmJoY0dicFdpbmpUUlBwVEF4SW9ZbThsXy1xcWZ6RGZzT0Q5R3Q0bEh1bzlLTlhqVnpUSndBSlpqdE10bkRWUW90V3VTWm9DdVNIcWxXbUFpS2NCRE5n?oc=5)
 
@@ -62,6 +72,16 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “pulmonary embolism” → predicted indication “acute pulmonary heart disease” (L5)</span>
 
 Source: [UC Davis Health](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNSFd5cTU5NGwwZTFyc3NoSWtUX0hoeG1HMjRRai1QU00tSXVra3FiX1cyWlIyTmlrbE5pZDVKaC1pUUx2SmZGUlI5OFVOQXN1clNIVnl2elhhUFpUNTBpVkNFRUd5RmtjdkFUdDNfWWl0dEdvdm9YdHFuejZiR2lfNFE1ZDBXakVqT0VXMjY5cmVmb0tpUVZvQVZaYThNVUo4c3EtVnZYWmVYSGZzVmxtaWFybzEtbEd5Y0NWUlB6dDZmb3hjcXk3czVBYWR1eUQzQm9MT3lrT1ZmTmFET2pFMU5n?oc=5)
+
+---
+
+### [Evaluating Initial ECG Abnormalities, Daniel Score and Documentation in Imaging-Confirmed Pulmonary Embolism: A Retrospective Single-Centre Study](https://news.google.com/rss/articles/CBMiqAJBVV95cUxNMlg4a1lIdFZjWkxyVDJUZWFzSkhlRVNtcUs3cG9HNjRZei1lUU8wc2NxUFdVYVVDWjZzS2dWQUVhRjRzSENYWmVEQ1JBOUNWVnFYNzAwMENjZE8xYmRrQnpVN1dzYXlqNkFYbHZ1UjVkWVdBVXdMMmdaNWlvVS1nOTczYVdxZmt6S0sxQU5Qd1ItNUJoVTBaOGVIaU5WZU1FRXo0R3R5aVQxTUFERkxjbUEtQmtUZ3p6RGVXUzZSUC1NUG5wY0tDWG9GbTZwc2NhVy1VbS1IbmsxZVJ2NlVMdS1KLTFGd2VEOHR3OHJFV2dKdS12VnhwTlRuTVNGeEw3bGNKMjRKSzRkLVJ1LTdsaXhldXZFSnBkMVJ3SzBFd2JCT0Zaai1vZQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">pulmonary embolism</span>
+
+<span class="news-basis">Link: “pulmonary embolism” → predicted indication “acute pulmonary heart disease” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiqAJBVV95cUxNMlg4a1lIdFZjWkxyVDJUZWFzSkhlRVNtcUs3cG9HNjRZei1lUU8wc2NxUFdVYVVDWjZzS2dWQUVhRjRzSENYWmVEQ1JBOUNWVnFYNzAwMENjZE8xYmRrQnpVN1dzYXlqNkFYbHZ1UjVkWVdBVXdMMmdaNWlvVS1nOTczYVdxZmt6S0sxQU5Qd1ItNUJoVTBaOGVIaU5WZU1FRXo0R3R5aVQxTUFERkxjbUEtQmtUZ3p6RGVXUzZSUC1NUG5wY0tDWG9GbTZwc2NhVy1VbS1IbmsxZVJ2NlVMdS1KLTFGd2VEOHR3OHJFV2dKdS12VnhwTlRuTVNGeEw3bGNKMjRKSzRkLVJ1LTdsaXhldXZFSnBkMVJ3SzBFd2JCT0Zaai1vZQ?oc=5)
 
 ---
 

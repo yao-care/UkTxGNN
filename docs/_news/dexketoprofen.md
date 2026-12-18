@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dexketoprofen. 10 predicted indications."
 permalink: /news/dexketoprofen/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Dexketoprofen News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Dexketoprofen with the lates
 </div>
 
 ## Related News (50)
+
+### [Noel thought he had a migraine when he went to Ballarat hospital. He died from a brain haemorrhage while still waiting for a doctor - Herald Sun](https://news.google.com/rss/articles/CBMijwJBVV95cUxQMjluYVVydmVXOFItMXgwTWVNQnhBXzBXZGQ0U01GV2l2Y0RvbVlvSXBKbHdXR3Q0X3BSeW55M2NNTGFGYmJNdjBjYjJxZmJsNWYtZGtoODRFT2FTemxURG9iSEJNeFZaVElmY3VtRzZGaFpFQ21zc1dFam5TNTFfbHI0RlVwNmM3azNkcHM1NmN5bEl3anpucC0yLVBfMlNoZXgzSDRjS1VoSW1mdk5BVlBWN3Q5Z2hINV9UUkNzVFE4ZzZiY25hWlFpZXJoZ21BU293OUQyTkVXWkdsZno5cWlUamtvV3dZZzExVFNiY3JaVWlpbGUxbzNPNWc1bnk1R2d4VGlaV1NxWWw1d0tn?oc=5)
+
+2026-12-18 <span class="news-indication-tag">migraine</span> <span class="news-indication-tag">brain haemorrhage</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Herald Sun](https://news.google.com/rss/articles/CBMijwJBVV95cUxQMjluYVVydmVXOFItMXgwTWVNQnhBXzBXZGQ0U01GV2l2Y0RvbVlvSXBKbHdXR3Q0X3BSeW55M2NNTGFGYmJNdjBjYjJxZmJsNWYtZGtoODRFT2FTemxURG9iSEJNeFZaVElmY3VtRzZGaFpFQ21zc1dFam5TNTFfbHI0RlVwNmM3azNkcHM1NmN5bEl3anpucC0yLVBfMlNoZXgzSDRjS1VoSW1mdk5BVlBWN3Q5Z2hINV9UUkNzVFE4ZzZiY25hWlFpZXJoZ21BU293OUQyTkVXWkdsZno5cWlUamtvV3dZZzExVFNiY3JaVWlpbGUxbzNPNWc1bnk1R2d4VGlaV1NxWWw1d0tn?oc=5)
+
+---
 
 ### [Early Detection of Rheumatoid Arthritis Years Before Symptoms Using Artificial Intelligence](https://news.google.com/rss/articles/CBMisAFBVV95cUxPZk9NaVRzR2R5STB3T1J1Ykw5M2ZtY0F6bU5FVXRYbVpsaHlmbnRpbE85bDZ6UE5nT3FIYlhsYi16aXVRb0d5azIwUjJHZGNJd3hFX0cxbnlUNTNhUm5scUtHb2s4VmNvV0w2endzM1NFaU9fYnluaHQ5eW95SldJRWxCd1AwOFlDRVU2cER4cG1YajFJWG9LS1Y3ZjQ2aFdLaUYzRS1GSWpmeGM4dHpzatIBtgFBVV95cUxOaUNfZVZsSkFJNndJZTB3ZjZTZ2d1U0JMbGFwOWtIczVRQ1NwQUgzWnNnTlFUcTgwUXhNUEkyVGs1ODhBeEkydTVaWGt2OU9ER2dLM05LRUZfU3BuaV9FLWw0dV9EUFdYdEhtRm1Sd2FXcGpMUzdZYl9tMlNWQ0V2bzZHZm44TGlDbEduOE1fODY3SFVyXzRKSDlLaUpDRS1pQm84UTV0bXMtcVVCR19GaVozNUNWQQ?oc=5)
 
@@ -531,16 +541,6 @@ Source: [Herald Sun](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOVJCaj
 <span class="news-basis">Link: “tennis elbow” → predicted indication “tendinitis” (L5)</span>
 
 Source: [Gold Coast Bulletin](https://news.google.com/rss/articles/CBMivAFBVV95cUxPSjZ4bWp5U3pyVUJ2d0c0aVhrbXdEVDlwQkNKcmJ3VHFLMzEtWThKMG5UTjJzNTd6ckQ3RHNybnRZMkVGVVI2OV9mcGoxS3M3UzR4UXFTTHQtX0dpb0xsUFZ4SnZ0Rm9GTFpNNnFzTy1FV095d0s1ZmFQdmY3WlNhUTJTeERvZExtY1ZweVY1aTBWZldfb2pjMUJxOThJMkR6TS14R20xNmFLTDJaM3phWmJVNUhNelFJR1hMQg?oc=5)
-
----
-
-### [Five ways to bear tennis elbow - The Cairns Post](https://news.google.com/rss/articles/CBMiswFBVV95cUxQYWg5dWsxUjNPMlhwX0JVVFNTTDlMX0dFTi1lSWFKRlN1VUFzaEFHVWdQbEd5OE5OYW5zc2pSOWdyN0tONzlXNVFZNTBZZUF6NEZITXNtVUtnMHJocU1zUk9CXzBERUVoNUdVcE9lTmlHNTd3eW4wWkpzeFc0SnEyOEtVemVxbnZLaHE5WFloZjR6Zm9vcGxXNzNLRzFqa2JKdmhONWsxMF90eFpPWUlvMFpBZw?oc=5)
-
-2026-12-01 <span class="news-indication-tag">tennis elbow</span>
-
-<span class="news-basis">Link: “tennis elbow” → predicted indication “tendinitis” (L5)</span>
-
-Source: [The Cairns Post](https://news.google.com/rss/articles/CBMiswFBVV95cUxQYWg5dWsxUjNPMlhwX0JVVFNTTDlMX0dFTi1lSWFKRlN1VUFzaEFHVWdQbEd5OE5OYW5zc2pSOWdyN0tONzlXNVFZNTBZZUF6NEZITXNtVUtnMHJocU1zUk9CXzBERUVoNUdVcE9lTmlHNTd3eW4wWkpzeFc0SnEyOEtVemVxbnZLaHE5WFloZjR6Zm9vcGxXNzNLRzFqa2JKdmhONWsxMF90eFpPWUlvMFpBZw?oc=5)
 
 ---
 
