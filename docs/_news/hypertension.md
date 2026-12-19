@@ -3,7 +3,7 @@ layout: default
 title: "blood pressure (hypertension) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about blood pressure (hypertension). 45 articles, 14 related drugs."
+description: "Health news about blood pressure (hypertension). 46 articles, 14 related drugs."
 permalink: /news/hypertension/
 last_modified_at: 2026-12-19
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about blood pressure (hypertension)?">
-<strong>blood pressure (hypertension)</strong> currently has <strong>45 news articles</strong> and 14 related drugs.
+<strong>blood pressure (hypertension)</strong> currently has <strong>46 news articles</strong> and 14 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,7 @@ This page brings together the latest health news about “blood pressure” and 
 </ul>
 </div>
 
-## Related News (45)
+## Related News (46)
 
 ### [35-year-old male with low blood pressure near Seymour, Seymour CT - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixAFBVV95cUxPaFp6VmVLbDZ0NzhPeXdrRTZiQmhUR1NQaUNIZE9sc09ja1N2VXNRamZIS2xFRzZqM1JqX2RiOUs5Z1lSQnZMUnExcmFMdFc3bmZ0aVYyb2R2RUFuRFl0ZWE1WVZFVS11aU1DUzFhQVpfZUQ3YXE5ODFlUk9hUDhDdERwMDZBYnJvdmdocERJaHZSLWVSbWg4cTFmbEh6a0kyYm1vOExzNjk5MnI5YngyZUh4VEd3dk5hRzQ5czkyU2t3eUtq?oc=5)
 
@@ -154,6 +154,14 @@ Source: [Pluang](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPM1pVU0I2c0
 2026-12-16
 
 Source: [Open Access Government](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPR2hhTTdIVzgxV2JUSHVLYVZDNUsya2dvRVl2NXpEZjhHS3hPOThScGJIX0F6cUZVOHlMMGdycW9tNGRhdDJlU1ZjZXh6c0ZiUllkNHJXU1JHYVgtTzMtaEh0QkNUQVQtbmZfLVpWLVV2R2FUdWp2dWNYOTBSQjVuZDZTUFZGdXZsUkpoNzVURWZRLTJFOTlzUmhJYVdQSGVCLUczSmJGUFYzT0g2S2NtOVY0WmUxb0dBN1VEaVhzRWRaeDN3SVZDbw?oc=5)
+
+---
+
+### ['Tell your GP' if you notice foot side effect if taking amlodipine for blood pressure - Cambridge News](https://news.google.com/rss/articles/CBMigwFBVV95cUxNQjV2am1UVXZ3RksyWi0tNndDR2pTaXZTRzFDTEN2SVNuMzBvVXpRMjM4U2R0SlRqWGc2OTE3R21HaENEYzNKS3F2VG00SGg1SzVZdzBLejJXRkdQYmpVNXYwQlB4RHBpTC1vY1ZjZTk3TFNPMUpKejgteU9Mck41SXRIbw?oc=5)
+
+2026-12-15
+
+Source: [Cambridge News](https://news.google.com/rss/articles/CBMigwFBVV95cUxNQjV2am1UVXZ3RksyWi0tNndDR2pTaXZTRzFDTEN2SVNuMzBvVXpRMjM4U2R0SlRqWGc2OTE3R21HaENEYzNKS3F2VG00SGg1SzVZdzBLejJXRkdQYmpVNXYwQlB4RHBpTC1vY1ZjZTk3TFNPMUpKejgteU9Mck41SXRIbw?oc=5)
 
 ---
 

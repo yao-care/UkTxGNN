@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dapsone. 1 predicted indications."
 permalink: /news/dapsone/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-19
 ---
 
 # Dapsone News
@@ -34,6 +34,16 @@ This page combines the AI-predicted indications for Dapsone with the latest heal
 </div>
 
 ## Related News (50)
+
+### [Gold Allergy Common in Dermatitis Patients, but Not Linked to Autoimmune Disease: Study - Medical Dialogues](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNlVVclV5YkdsOTJEV21wVnduVUpCRllPeTgtMktoYVFHc2tuVWFyOUpHM2E1OWY2Tnd6bDRMd3BTMF9WQWJ2MlhVV0Nyd1J6M3NVS2NYZ0VrS0h5VFJtMXdHUE1RSDR4RkxMVDVaOWswUXZRUXJxQ251X045T2tVRmZyVE9JWWg3WjBTZDdnZGRRSUE0R2Nrbk9BZWxnc01DOVdSS3h0QnBRWklXSU5QMUlCOU96SDFUcE5oR1h5VjVtVG5sOEpFa19Cd2dJRk1nYnlj0gHYAUFVX3lxTE5OeENIWk1UU3ZmYWNXdFNfTlNvYjFEb1dUTUtkallwQ0hmMzRzMjExXzZxa3RNb2JTbGVPT29Scm1EQ2lKS3ZzUS04dlBHSjdpVGVmRFB1a3FhWjE0Z2tnZDhkdXNVVnJEVGJJb0ctd1JvRXBXejhEVmZPeVFwbjl4djRzRjJtV2ZqSldxcUZhYjNhcmxuallEOF9nQlJ1YmJJeW5uZ2VBbjk3bUxfTDVjU0wzMWYxZVVfSlBPck56amlWb0lpRTVDTmJQV0ZtaHpXWGZzQW9CRg?oc=5)
+
+2026-12-18 <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “dermatitis” → original (approved) indication</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNlVVclV5YkdsOTJEV21wVnduVUpCRllPeTgtMktoYVFHc2tuVWFyOUpHM2E1OWY2Tnd6bDRMd3BTMF9WQWJ2MlhVV0Nyd1J6M3NVS2NYZ0VrS0h5VFJtMXdHUE1RSDR4RkxMVDVaOWswUXZRUXJxQ251X045T2tVRmZyVE9JWWg3WjBTZDdnZGRRSUE0R2Nrbk9BZWxnc01DOVdSS3h0QnBRWklXSU5QMUlCOU96SDFUcE5oR1h5VjVtVG5sOEpFa19Cd2dJRk1nYnlj0gHYAUFVX3lxTE5OeENIWk1UU3ZmYWNXdFNfTlNvYjFEb1dUTUtkallwQ0hmMzRzMjExXzZxa3RNb2JTbGVPT29Scm1EQ2lKS3ZzUS04dlBHSjdpVGVmRFB1a3FhWjE0Z2tnZDhkdXNVVnJEVGJJb0ctd1JvRXBXejhEVmZPeVFwbjl4djRzRjJtV2ZqSldxcUZhYjNhcmxuallEOF9nQlJ1YmJJeW5uZ2VBbjk3bUxfTDVjU0wzMWYxZVVfSlBPck56amlWb0lpRTVDTmJQV0ZtaHpXWGZzQW9CRg?oc=5)
+
+---
 
 ### [Atopic Dermatitis in 2026: Therapeutic Advances, Unexpected Setbacks, and the Evolving Definition of Disease Control - Dermatology Times](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNUVI2QkFKbDR1MGZSd0NmZGVSM3ZTdFlxMGJzdlhFeWFtQTRndUc5MVdDOGliVy04NWdjcElrMG5hb00xd0NfTmxSQ2dTQjhXMk1maEVXczJ5Zi1iUlZWdUdELURGYU56b2haTFRBWE5NazRGZzg0dXM2M0tqNHBSQTBHQUdzR2xkN1FOOExSOVpaSDFhQk5FTTk1UlpUMlYwZU9IazVzV2k3WWljaXFLNTd2M2JOb1Jsem9oak54YnJDTWNvdkRYa3JuX1pkd0N3LXcwSndXdXFsdTdLRzFZdUhXaXBXdw?oc=5)
 
@@ -522,16 +532,6 @@ Source: [Patient Care Online](https://news.google.com/rss/articles/CBMirAFBVV95c
 <span class="news-basis">Link: “leprosy” → original (approved) indication</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNVJ1U1N3SEtoV1h2OGZ4RkdDQV8wQlpvWlVXcm1XblJiLTdvbG1Kb0Zxeng0VGRjWlNpZi1ROVNYYnNYbnJ0YlpyYmJRcUplTXlGTU5XQXNqWHZDVnEzeml6TVZ5Q3B4OFpiY2JfM0lyOHE1RG1qQmRZcEFXckJNMmI4MTFYVkxNekFV?oc=5)
-
----
-
-### [About 1,600 years ago, a man was buried in an oak boat in Germany. DNA from his tooth showed leprosy - Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMi2wFBVV95cUxObG5xZmtaOF9tWU5qLVJVRlc4SFFfUEZ3X09SckpZUHNMR0pTXzRjS1RqaDZCMGpoX1F5VUpoRVJsQW5vYldOcjNQVFpHQUJtLW9GdFdqeXRuY1JCdmpkb01TNUNXTDhHSlFtbnVPcHFDc29qbDRDSjNmbXlaWks5YmlKY2Q2OExNZ2VOMDNHY3dxRWd3QlpmbjFJUk9QNmZOZjJ4clhEZ0hmWVF4NWkxQnZDb1RWSzV1NjFkRHIwUkJzSVJDbjRWUVlUVVc5WkExRjF0MDVBTURGNU0?oc=5)
-
-2026-12-02 <span class="news-indication-tag">leprosy</span>
-
-<span class="news-basis">Link: “leprosy” → original (approved) indication</span>
-
-Source: [Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMi2wFBVV95cUxObG5xZmtaOF9tWU5qLVJVRlc4SFFfUEZ3X09SckpZUHNMR0pTXzRjS1RqaDZCMGpoX1F5VUpoRVJsQW5vYldOcjNQVFpHQUJtLW9GdFdqeXRuY1JCdmpkb01TNUNXTDhHSlFtbnVPcHFDc29qbDRDSjNmbXlaWks5YmlKY2Q2OExNZ2VOMDNHY3dxRWd3QlpmbjFJUk9QNmZOZjJ4clhEZ0hmWVF4NWkxQnZDb1RWSzV1NjFkRHIwUkJzSVJDbjRWUVlUVVc5WkExRjF0MDVBTURGNU0?oc=5)
 
 ---
 

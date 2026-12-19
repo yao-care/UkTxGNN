@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Theophylline?">
-<strong>Theophylline</strong> currently has <strong>26 news articles</strong>, with 6 predicted indications.
+<strong>Theophylline</strong> currently has <strong>27 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page combines the AI-predicted indications for Theophylline with the latest
 <p><a href="{{ '/drugs/theophylline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (26)
+## Related News (27)
 
 ### [COPD and Anxiety: How to Cope - Everyday Health](https://news.google.com/rss/articles/CBMicEFVX3lxTE1aa3ZwQkM0SlZWMDI0eDFZdDN1dk1Id3dXRFlYMzZ1MTBFMGduaUlFdkU5N19LWW1BRmt2QTB0RDhlQU5GMlRobmVrYTk3eUJ2MUE1ZE5KSFRfNERJYmZOMkxkUUp0RnhwN2l6UFctbGk?oc=5)
 
@@ -47,6 +47,16 @@ This page combines the AI-predicted indications for Theophylline with the latest
 <span class="news-basis">Link: “COPD” → original (approved) indication</span>
 
 Source: [Everyday Health](https://news.google.com/rss/articles/CBMicEFVX3lxTE1aa3ZwQkM0SlZWMDI0eDFZdDN1dk1Id3dXRFlYMzZ1MTBFMGduaUlFdkU5N19LWW1BRmt2QTB0RDhlQU5GMlRobmVrYTk3eUJ2MUE1ZE5KSFRfNERJYmZOMkxkUUp0RnhwN2l6UFctbGk?oc=5)
+
+---
+
+### [New study looks at managing multiple conditions for people living with severe asthma - European Lung Foundation | ELF](https://news.google.com/rss/articles/CBMixgFBVV95cUxNYzN2djd5RWV1aFdicGlvVEpMSHJONFdTY28xeHVSdTl6cXhwcy13VHdWSld6TmVyaHpVeEVKVk1IUmNxWlFWc1NTdGI1WUtaQjJ4dXVUREZPUUsxN1lEc2FPM09sVHZFbEhHVW96TnE5eUVtU0sxdm5kREhkTE1VLTFaMEEzSk1NYWhGNXVDa2UwSUsxT05IR1QxcHlEVWJ2NG5MT1hvS1djYnZjdWZHV2J4Ny04SUw2VzhyUEw0QjA3aTZENlE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">asthma</span>
+
+<span class="news-basis">Link: “asthma” → original (approved) indication</span>
+
+Source: [European Lung Foundation | ELF](https://news.google.com/rss/articles/CBMixgFBVV95cUxNYzN2djd5RWV1aFdicGlvVEpMSHJONFdTY28xeHVSdTl6cXhwcy13VHdWSld6TmVyaHpVeEVKVk1IUmNxWlFWc1NTdGI1WUtaQjJ4dXVUREZPUUsxN1lEc2FPM09sVHZFbEhHVW96TnE5eUVtU0sxdm5kREhkTE1VLTFaMEEzSk1NYWhGNXVDa2UwSUsxT05IR1QxcHlEVWJ2NG5MT1hvS1djYnZjdWZHV2J4Ny04SUw2VzhyUEw0QjA3aTZENlE?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Omalizumab?">
-<strong>Omalizumab</strong> currently has <strong>23 news articles</strong>, with 9 predicted indications.
+<strong>Omalizumab</strong> currently has <strong>25 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Omalizumab with the latest h
 <p><a href="{{ '/drugs/omalizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (23)
+## Related News (25)
+
+### [LongBio Announces the Initiation of a Phase 3 Head-to-Head Study of LP-003 Versus Omalizumab in Chronic Spontaneous Urticaria - Fierce Biotech](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZWVlcmltSDR1c2pOb2t5dU5pUDN1N0lGZlp4bjZabTVnWE1MTG5kSGozelllQnJGVjJCZG9TV2FZUE94cGlMU2M1WTEyWUY5TU0tenk1ODVyTXJEX1NKOUJYQVFQOXBSY2JiNlJuUVJQS2xVSTdJRHlZbGMyWmI0NHVTTU02ZDQ0Vlk3dnFwQV9hSkNYNVBpMF9PYXd4ZG1GY2QyWGs5VlJ2Y2wyUHpQbnpYdUN2UGloS3ljU2RVcmlzN0U?oc=5)
+
+2026-12-18 <span class="news-drug-tag">Omalizumab</span>
+
+<span class="news-basis">Link: “omalizumab” → the news mentions this drug</span>
+
+Source: [Fierce Biotech](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZWVlcmltSDR1c2pOb2t5dU5pUDN1N0lGZlp4bjZabTVnWE1MTG5kSGozelllQnJGVjJCZG9TV2FZUE94cGlMU2M1WTEyWUY5TU0tenk1ODVyTXJEX1NKOUJYQVFQOXBSY2JiNlJuUVJQS2xVSTdJRHlZbGMyWmI0NHVTTU02ZDQ0Vlk3dnFwQV9hSkNYNVBpMF9PYXd4ZG1GY2QyWGs5VlJ2Y2wyUHpQbnpYdUN2UGloS3ljU2RVcmlzN0U?oc=5)
+
+---
 
 ### [Atopic Dermatitis in 2026: Therapeutic Advances, Unexpected Setbacks, and the Evolving Definition of Disease Control - Dermatology Times](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNUVI2QkFKbDR1MGZSd0NmZGVSM3ZTdFlxMGJzdlhFeWFtQTRndUc5MVdDOGliVy04NWdjcElrMG5hb00xd0NfTmxSQ2dTQjhXMk1maEVXczJ5Zi1iUlZWdUdELURGYU56b2haTFRBWE5NazRGZzg0dXM2M0tqNHBSQTBHQUdzR2xkN1FOOExSOVpaSDFhQk5FTTk1UlpUMlYwZU9IazVzV2k3WWljaXFLNTd2M2JOb1Jsem9oak54YnJDTWNvdkRYa3JuX1pkd0N3LXcwSndXdXFsdTdLRzFZdUhXaXBXdw?oc=5)
 
@@ -100,6 +110,16 @@ Source: [Yahoo Health](https://news.google.com/rss/articles/CBMisAFBVV95cUxOc21h
 <span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L5)</span>
 
 Source: [HealthDay](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPelg5b3hnaVIzaUQwVFJlUG83bXlRbUEwdnU0YzdBNXg5VWFaVHo0QVlMQXNtNzF1MlpQVklraUM1VU1NZGtlOC00NmFQaE42VjcxWUdibHlUMDFyRVpZYk5XZExic3QzSjk0blVBTE9RMXB0S0Y0YzB0TjZ1TEtpeGpWUWpOVUJVTU9GeVV5NTdLNl90TDNIdldYeExFVE0wLXM3d0tIX3RMZnhicThvNFBaVUFhV3VqSjBR?oc=5)
+
+---
+
+### [Omalizumab | Description, Development, Mechanism of Action, Approval History, & Side Effects](https://news.google.com/rss/articles/CBMiWEFVX3lxTFA5Q2w3a3dkemJXTWNDNFdMOWhWbEVldG9heDQ5dWxYeE8tMWI2WUdkQmloWmY4SU9OenVBMW43QmRFZ1JsZ2thVWlDZWVPbDctbmRIME14MHU?oc=5)
+
+2026-12-14 <span class="news-drug-tag">Omalizumab</span>
+
+<span class="news-basis">Link: “omalizumab” → the news mentions this drug</span>
+
+Source: [Britannica](https://news.google.com/rss/articles/CBMiWEFVX3lxTFA5Q2w3a3dkemJXTWNDNFdMOWhWbEVldG9heDQ5dWxYeE8tMWI2WUdkQmloWmY4SU9OenVBMW43QmRFZ1JsZ2thVWlDZWVPbDctbmRIME14MHU?oc=5)
 
 ---
 

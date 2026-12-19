@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Mercaptopurine. 8 predicted indications."
 permalink: /news/mercaptopurine/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-19
 ---
 
 # Mercaptopurine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Mercaptopurine?">
-<strong>Mercaptopurine</strong> currently has <strong>20 news articles</strong>, with 8 predicted indications.
+<strong>Mercaptopurine</strong> currently has <strong>27 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,77 @@ This page combines the AI-predicted indications for Mercaptopurine with the late
 <p><a href="{{ '/drugs/mercaptopurine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (20)
+## Related News (27)
+
+### [Meta-analysis Links PCI to Fewer Brain Metastases in Extensive-Stage SCLC](https://news.google.com/rss/articles/CBMinwFBVV95cUxPT1FHbjgwRFRVYUlIYUZUUjYtQkFjZ0JHTEdYWjFqbmNLek9sa1d6Y0RMbWMzZ0Q1ZTRTVzRadE1lR3hqaHRqQ3NJNzU3QWt0ekFZZDVmRmpDeWY0alBOY1pkTnlzeThJQWpxZVUxZEdfXzViaUVJX3BDLUptRWtSZHZhc29fai1lUjJzb1Ayd0JNTUFOVDM3b2FROHp3YWM?oc=5)
+
+2026-12-19 <span class="news-indication-tag">SCLC</span>
+
+<span class="news-basis">Link: “SCLC” → predicted indication “small cell lung carcinoma” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxPT1FHbjgwRFRVYUlIYUZUUjYtQkFjZ0JHTEdYWjFqbmNLek9sa1d6Y0RMbWMzZ0Q1ZTRTVzRadE1lR3hqaHRqQ3NJNzU3QWt0ekFZZDVmRmpDeWY0alBOY1pkTnlzeThJQWpxZVUxZEdfXzViaUVJX3BDLUptRWtSZHZhc29fai1lUjJzb1Ayd0JNTUFOVDM3b2FROHp3YWM?oc=5)
+
+---
+
+### [Civil Rights Milestone: Georgia election win sparks SCLC discussion - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivgFBVV95cUxNYlQweWFyeU9QMFhqWUV0Mm5GclJDYTVNMVNYQzlPeWt5cmdXM3pZZlZDOEloWjFwRTlmSlRqNUdTTHRlWnNPcWM4eU1wbUdILUdkRnliTTQwaXc2a0IxRVl1T0d0YjVWRUNyR1VERXZhMjc3dlQzb1JXYVhEZVdjS1ZZZVNMalZJWUhreXNDYjVyeDQ0Z1pHbVdCTVVDbUlGLVNCQ05PbjY5czFibHpSSXYtbXVnSXdPdnNxMlBB?oc=5)
+
+2026-12-19 <span class="news-indication-tag">SCLC</span>
+
+<span class="news-basis">Link: “SCLC” → predicted indication “small cell lung carcinoma” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivgFBVV95cUxNYlQweWFyeU9QMFhqWUV0Mm5GclJDYTVNMVNYQzlPeWt5cmdXM3pZZlZDOEloWjFwRTlmSlRqNUdTTHRlWnNPcWM4eU1wbUdILUdkRnliTTQwaXc2a0IxRVl1T0d0YjVWRUNyR1VERXZhMjc3dlQzb1JXYVhEZVdjS1ZZZVNMalZJWUhreXNDYjVyeDQ0Z1pHbVdCTVVDbUlGLVNCQ05PbjY5czFibHpSSXYtbXVnSXdPdnNxMlBB?oc=5)
+
+---
+
+### [70 years after its founding, SCLC finds new footing - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTU9ONGxoX2d6cDMyTF94UjQ0ODdBZUdBbmt6UjZvTVJ0Z2JIekw4V0s2MFFMOFAtNmZDSUw2Wi0xaUtvU2Qxc2lKSTladGdZeTg0V3JuTGxLT1FKc2VPRnJ4cVZscTVEVFZIQjhyN3N2ODRxM3hmR1JyWV9XejU1ZV80T0xUWU9aUlpPdUhiNk5kYlQtS0w1aU5tc3NhMEFjZEJBaTNpSzk?oc=5)
+
+2026-12-18 <span class="news-indication-tag">SCLC</span>
+
+<span class="news-basis">Link: “SCLC” → predicted indication “small cell lung carcinoma” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTU9ONGxoX2d6cDMyTF94UjQ0ODdBZUdBbmt6UjZvTVJ0Z2JIekw4V0s2MFFMOFAtNmZDSUw2Wi0xaUtvU2Qxc2lKSTladGdZeTg0V3JuTGxLT1FKc2VPRnJ4cVZscTVEVFZIQjhyN3N2ODRxM3hmR1JyWV9XejU1ZV80T0xUWU9aUlpPdUhiNk5kYlQtS0w1aU5tc3NhMEFjZEJBaTNpSzk?oc=5)
+
+---
+
+### [70 years after its founding, SCLC finds new footing](https://news.google.com/rss/articles/CBMizwFBVV95cUxNeFUtT2FVbVVMUEw2NG5JWWNzWVJMM0RmLUQwdkFhMGFIcnpkWk1Scm5tNnpzSlZ4b291SnRGV3owbTZ3S1pXeVB2YzB1Uzhta1NaNVhSTnZZaUNic1FOQmE2S2R3YXRpMk84SnlzOUU5aDBvWmJKSE9jMEJvTDFDRUdCY1o3aEZMVVI3ZWlRdHNnMG1WclFPZEhEZDBiZ1ozLWliNExFLUZFWjlqMGw5aFdBVkpIUXZpRkZKQVhYMFVOanBVWlk1MVlJM3FHZ1k?oc=5)
+
+2026-12-18 <span class="news-indication-tag">SCLC</span>
+
+<span class="news-basis">Link: “SCLC” → predicted indication “small cell lung carcinoma” (L5)</span>
+
+Source: [11Alive.com](https://news.google.com/rss/articles/CBMizwFBVV95cUxNeFUtT2FVbVVMUEw2NG5JWWNzWVJMM0RmLUQwdkFhMGFIcnpkWk1Scm5tNnpzSlZ4b291SnRGV3owbTZ3S1pXeVB2YzB1Uzhta1NaNVhSTnZZaUNic1FOQmE2S2R3YXRpMk84SnlzOUU5aDBvWmJKSE9jMEJvTDFDRUdCY1o3aEZMVVI3ZWlRdHNnMG1WclFPZEhEZDBiZ1ozLWliNExFLUZFWjlqMGw5aFdBVkpIUXZpRkZKQVhYMFVOanBVWlk1MVlJM3FHZ1k?oc=5) · [11Alive.com](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOeXJmbDBCUDI0TFpkOVE1bFlEMGJDQjNmY3VsNkFzSlNHYzZVdFVTVWJxcTlqUUZVTzNnR2xOT0RHVnYzVXdzcWw4SDJ2TDVJTUxHVDBnZkNmTGhIU19WaEZTUWFzTVNxQmRSYnVZNXdwQkJmdUdYNEhkdS10ZURpYU5mWU16cFRja0FQOF83UWpYV0xoREllaEV0OXdvZlp2NEJpbXZ4OTFlUWtlTk9XNzBlLUxtVmFXY3BBMnpEUU1WMnNFY09pbFlLbm0taUJPMWc?oc=5)
+
+---
+
+### [SCLC announces yearlong celebration ahead of 70th anniversary — starting in Atlanta](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPSi1CUjNLekluMFpIcWI5czYyOGpiblFBQVhYQUJTZjRUYkIzNnVWUGJUblJVTGtEeHlUcXYtdzdyV2Z3cjVKUVhCYlMyVDFPb1ByWWdQTjB1OE5oX2gzaGxQd2c3c1RzSkdteXgwZTl5VEdyM3NJNG1ITHNrMF9tcFFPRFRpWEdhbnpSX0Y2eGJ6eENBLWc2QnNpWHZpQ2J3Y04zelREZ1NIS1l6Y0dQZ0RhZG9qZUduNDRZajMzemNFdl9ucVY5bVRFNTM4VGc1d0h4X0lCYm9DLTlF?oc=5)
+
+2026-12-18 <span class="news-indication-tag">SCLC</span>
+
+<span class="news-basis">Link: “SCLC” → predicted indication “small cell lung carcinoma” (L5)</span>
+
+Source: [SaportaReport](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPSi1CUjNLekluMFpIcWI5czYyOGpiblFBQVhYQUJTZjRUYkIzNnVWUGJUblJVTGtEeHlUcXYtdzdyV2Z3cjVKUVhCYlMyVDFPb1ByWWdQTjB1OE5oX2gzaGxQd2c3c1RzSkdteXgwZTl5VEdyM3NJNG1ITHNrMF9tcFFPRFRpWEdhbnpSX0Y2eGJ6eENBLWc2QnNpWHZpQ2J3Y04zelREZ1NIS1l6Y0dQZ0RhZG9qZUduNDRZajMzemNFdl9ucVY5bVRFNTM4VGc1d0h4X0lCYm9DLTlF?oc=5)
+
+---
+
+### [A clear brain MRI after ES-SCLC induction. Is surveillance enough?](https://news.google.com/rss/articles/CBMiugFBVV95cUxPZTRRLUJ0LWEzdF9XTjBYcTZyRDA0UnlyMlBhX19JSVJ5YnBxSGlRcnNnMHFYcnpRM3l5Q2R6Sm00b3BmYzRESFlqeWo4WWh2YkVDU0x5N19LeENoVlEtbmdXYXBlNk9pYXp6T09seDVFbUJCd3JsVFM4TWNlTURDZ2J6R2VuOS1XMURRZTJNWk5ZM09VaF9FTF9iN2NDaENfTG9Pc1RfUDYzY29hcVRjTE1kNXk4SmlMRUE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">SCLC</span>
+
+<span class="news-basis">Link: “SCLC” → predicted indication “small cell lung carcinoma” (L5)</span>
+
+Source: [MDLinx](https://news.google.com/rss/articles/CBMiugFBVV95cUxPZTRRLUJ0LWEzdF9XTjBYcTZyRDA0UnlyMlBhX19JSVJ5YnBxSGlRcnNnMHFYcnpRM3l5Q2R6Sm00b3BmYzRESFlqeWo4WWh2YkVDU0x5N19LeENoVlEtbmdXYXBlNk9pYXp6T09seDVFbUJCd3JsVFM4TWNlTURDZ2J6R2VuOS1XMURRZTJNWk5ZM09VaF9FTF9iN2NDaENfTG9Pc1RfUDYzY29hcVRjTE1kNXk4SmlMRUE?oc=5)
+
+---
+
+### [The distant lesions responded. Should residual ES-SCLC in the chest be irradiated?](https://news.google.com/rss/articles/CBMizwFBVV95cUxNcFUwR3BwbG41ME5YTVp5TXZFQVB2MG1ycnZmX1VWQXY1MlBOVThaRks5cEpiemZlQXktUVVkWFhKMjJrbVdKa3QtZkY1amN2N3o1c0ZTOXdqbkxhbnlOdm44VlJrZklpb1hKNE05TFA3Vi1lckF5UnZlckhJU3Q1VzBoR1FtUGhmSHZvWXdDZlg4UnVXZ01oRURRVmtPVl91TWI1NlJvcldOc1lrTlBGeFY5VEFWUkxmZVJHLUtWa3E4N0sxVWN0bVlNR3JpMkk?oc=5)
+
+2026-12-17 <span class="news-indication-tag">SCLC</span>
+
+<span class="news-basis">Link: “SCLC” → predicted indication “small cell lung carcinoma” (L5)</span>
+
+Source: [MDLinx](https://news.google.com/rss/articles/CBMizwFBVV95cUxNcFUwR3BwbG41ME5YTVp5TXZFQVB2MG1ycnZmX1VWQXY1MlBOVThaRks5cEpiemZlQXktUVVkWFhKMjJrbVdKa3QtZkY1amN2N3o1c0ZTOXdqbkxhbnlOdm44VlJrZklpb1hKNE05TFA3Vi1lckF5UnZlckhJU3Q1VzBoR1FtUGhmSHZvWXdDZlg4UnVXZ01oRURRVmtPVl91TWI1NlJvcldOc1lrTlBGeFY5VEFWUkxmZVJHLUtWa3E4N0sxVWN0bVlNR3JpMkk?oc=5)
+
+---
 
 ### [France Rejects Zepzelca for ES-SCLC Following Incorporation of EU JCA in National Assessment - NAVLIN DAILY](https://news.google.com/rss/articles/CBMizwFBVV95cUxQTlB0Q0FuX1RadHRkX3B2TnM4MVZ1TkxjQkxwcFpvaVpuQ19VMHZSTnEtWXVpclJUQXJHXzl3V0VSb1FMYUJFRm9KMXAwNXdNajhiRDhGZUdxVlFycXNVZTZTRXREVXEwTGYtbXQxV2dmSGNLdi1icnZaWEhHaXRHTXRHcFZXZTFVUzRCMGpEWTdfWXhDelk0WVNneHV6dmRsS0lEeFpYWjdBMjFuTHZWSjlwSmsyZHNaaTJETkdLd3JuWUczZFMzZDUwaVdTSHc?oc=5)
 

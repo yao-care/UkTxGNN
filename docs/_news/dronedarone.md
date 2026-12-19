@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Dronedarone with the latest 
 
 ## Related News (50)
 
+### [Stroke and angina patient near Handy Road in Kalkaska, Howell MI - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQXlJVHNkczlFbnJESFdHN0lOYUl2V21JN2Q4bWFEU01pb2FQaDdvVnBucWkyVW5sMjhXNTc5V2ZsOW5VcGVqSk5VUy1vZFF5SHo0T1N4NVAwMUIxMVVrbXpDejBwWFpVSjItSjlTclhKMFJkWUtIQWU2aFE4alpzQ2djYU1pd05nQ3ZiNWxlN0J1V3ZSLW9Da2x0WTBIVlF5bWZ3aWlNUVhncW1lWXgta2E4SGxjZjFlQ1Q2YUtGOURNdw?oc=5)
+
+2026-12-19 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQXlJVHNkczlFbnJESFdHN0lOYUl2V21JN2Q4bWFEU01pb2FQaDdvVnBucWkyVW5sMjhXNTc5V2ZsOW5VcGVqSk5VUy1vZFF5SHo0T1N4NVAwMUIxMVVrbXpDejBwWFpVSjItSjlTclhKMFJkWUtIQWU2aFE4alpzQ2djYU1pd05nQ3ZiNWxlN0J1V3ZSLW9Da2x0WTBIVlF5bWZ3aWlNUVhncW1lWXgta2E4SGxjZjFlQ1Q2YUtGOURNdw?oc=5)
+
+---
+
 ### [Five Routine Markers Discriminated Incident Stroke in a Chinese Cohort](https://news.google.com/rss/articles/CBMimwFBVV95cUxQS2tsckw4YkRFVVBSS1o0S1NFcWRVTF92ai1KM2RoTHUxczY3V2RmcllvRUxWSjd1TXkxZE9pTFBmMHRyX2p4RlVKOGljNHFvMThocE5LcU04WEtmNzhkdVdIeTQwbmRfNXdpV0FJYkYtdTdzMl9CaEttbzVHWkZ6cVVIQS1oUVkxWkQtVUcydTNnbmxMTVBHV2Jxbw?oc=5)
 
 2026-12-18 <span class="news-indication-tag">stroke</span>
@@ -530,16 +540,6 @@ Source: [LincsOnline](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPanhQY
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
 
 Source: [Irish Medical Times](https://news.google.com/rss/articles/CBMiigFBVV95cUxNMzFhekJCZ0YtZ1BTOGx2eU5WQ29jaUxmN05BRDdZZ2FfQmFRaldGUkVqWVV0S0RBRFRlaXBKVXp6U3E4SGNmeWpSOXRnWndxeTlsWmFhMWRmbzcyRFc2Q3ZXcjB5Zk5ad0J6Uk5DSVRVM2V5WmQ1WC1icG5CUzh4UERacHcyNjlDYXc?oc=5)
-
----
-
-### [Machine Learning Model Predicts Sepsis in Intensive Care Stroke Patients](https://news.google.com/rss/articles/CBMingFBVV95cUxQanhZRXM5Z2cteVM1YlUyblozRElTa2ZpNmJmeTRieWhCb0ZvRkdacktQSEpmYTBxcGZPNzgtMG1iQkZTQ214RzY2anFJaUhrbjVPR3RaQ1k4YjFUcFdidk5rQUNBRW9XVHRUMGRybnJyZy1ibHRRSE1CdF9xQ1RwNGlkQlRRZHBUV3hSbTh4b3duOVJ5dW13aDZDZF9XZw?oc=5)
-
-2026-11-28 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxQanhZRXM5Z2cteVM1YlUyblozRElTa2ZpNmJmeTRieWhCb0ZvRkdacktQSEpmYTBxcGZPNzgtMG1iQkZTQ214RzY2anFJaUhrbjVPR3RaQ1k4YjFUcFdidk5rQUNBRW9XVHRUMGRybnJyZy1ibHRRSE1CdF9xQ1RwNGlkQlRRZHBUV3hSbTh4b3duOVJ5dW13aDZDZF9XZw?oc=5)
 
 ---
 

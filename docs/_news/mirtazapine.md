@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Mirtazapine?">
-<strong>Mirtazapine</strong> currently has <strong>23 news articles</strong>, with 3 predicted indications.
+<strong>Mirtazapine</strong> currently has <strong>24 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ This page combines the AI-predicted indications for Mirtazapine with the latest 
 <p><a href="{{ '/drugs/mirtazapine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (23)
+## Related News (24)
+
+### [Depression linked to higher medication burden in heart patients](https://news.google.com/rss/articles/CBMiakFVX3lxTFBfcDRPRzV2akFMMEZJUFJ5WFBuRlhiR0NXOWcyYndCT1pxYWl5T0ZjRUVfZUplRll0aktMSmwzMTZ4SXdvTEhtVDVoQTQ2RDFqMU90V29pdUVtODMza1JzU09RMi1HRnZYNWc?oc=5)
+
+2026-12-19 <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [Daijiworld](https://news.google.com/rss/articles/CBMiakFVX3lxTFBfcDRPRzV2akFMMEZJUFJ5WFBuRlhiR0NXOWcyYndCT1pxYWl5T0ZjRUVfZUplRll0aktMSmwzMTZ4SXdvTEhtVDVoQTQ2RDFqMU90V29pdUVtODMza1JzU09RMi1HRnZYNWc?oc=5)
+
+---
 
 ### [Week in Review: Savings With Multiuse Ophthalmic Drop Protocols, Anxiety and Depression in Patients With Macular Disease, G20 Countries’ Cataract Burden - American Academy of Ophthalmology](https://news.google.com/rss/articles/CBMikwFBVV95cUxQSkFSbWhsWnVsSmNMRkxtalNEOERJTlRMOTk3UUdXSkp2UEhvSzRnQVVZbmpXTjgyZGZJUXJGQVRiMWE2U2pYbWxfdmloWjhXVnNhR0hVYXIyTDhSalo4MVhCcjdHTVVmc0dYZnVBTmdUSF9KMzh6Zlp0dW1vRzZZU3N6ZnVudnZjY3I0cVg0bjVlSWs?oc=5)
 

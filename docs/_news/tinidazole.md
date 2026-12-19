@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tinidazole. 10 predicted indications."
 permalink: /news/tinidazole/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Tinidazole News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Tinidazole?">
-<strong>Tinidazole</strong> currently has <strong>22 news articles</strong>, with 10 predicted indications.
+<strong>Tinidazole</strong> currently has <strong>28 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,67 @@ This page combines the AI-predicted indications for Tinidazole with the latest h
 <p><a href="{{ '/drugs/tinidazole/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (22)
+## Related News (28)
+
+### ['Elsinore' review: Ian Charleson, Hamlet and AIDS-era silence - Alton Telegraph](https://news.google.com/rss/articles/CBMiqwFBVV95cUxONUJYc0dnYWpMUDJ4OUF2Z3UxVlc4U2RTSlFocl9jQ2oyRElGbHhUbHN4MGVzUFdDbHdpRFJVZFMzWW42dEI4VlBHYjVHZUtoanZNWWdRaE1VRDQ1M2ZCRF92NG5GV0d2czdmZnQ2a0FWTFVvSXNNb1o5RjBLMzFIZ1hBSXRoUU9kZDFrYnl0d1FvYzJsdVY2R2JGVG9vUTBNby14YzdjM1l3TEU?oc=5)
+
+2026-12-19 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “aids” → predicted indication “AIDS” (L5)</span>
+
+Source: [Alton Telegraph](https://news.google.com/rss/articles/CBMiqwFBVV95cUxONUJYc0dnYWpMUDJ4OUF2Z3UxVlc4U2RTSlFocl9jQ2oyRElGbHhUbHN4MGVzUFdDbHdpRFJVZFMzWW42dEI4VlBHYjVHZUtoanZNWWdRaE1VRDQ1M2ZCRF92NG5GV0d2czdmZnQ2a0FWTFVvSXNNb1o5RjBLMzFIZ1hBSXRoUU9kZDFrYnl0d1FvYzJsdVY2R2JGVG9vUTBNby14YzdjM1l3TEU?oc=5)
+
+---
+
+### [Albion star Gomez aids children hit by Paraguay floods](https://news.google.com/rss/articles/CBMihgFBVV95cUxNRUFGQWRmQ1N3QUJOVUQtQ0dRd05TSmpaVDVZd1ZtN1lGTnRtMkVNT0gxMVl0MUxjR3NsRDN1aGhwVnUzSEZKOVZ1bEk4YUY5NFN0MVhBSGVfbk5LZmIwSEdlV2FCUEZnOTIzLW9rbWZ5NmVzaC1YOVdZSzdwdXFDeXZTXzBZdw?oc=5)
+
+2026-12-19 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “aids” → predicted indication “AIDS” (L5)</span>
+
+Source: [Yahoo](https://news.google.com/rss/articles/CBMihgFBVV95cUxNRUFGQWRmQ1N3QUJOVUQtQ0dRd05TSmpaVDVZd1ZtN1lGTnRtMkVNT0gxMVl0MUxjR3NsRDN1aGhwVnUzSEZKOVZ1bEk4YUY5NFN0MVhBSGVfbk5LZmIwSEdlV2FCUEZnOTIzLW9rbWZ5NmVzaC1YOVdZSzdwdXFDeXZTXzBZdw?oc=5)
+
+---
+
+### [Advances in HIV/AIDS Research - NIH (.gov)](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBsbGVxWFczalFvbFFlRXo0NDlFbURndC1sYXZqXzNzUjFLR1FCV21tTFN0cVFfS3Z6czI4ak1xQWx3eFlmUjRMdVVBaEZYZ09OOU9GcVFaSVg?oc=5)
+
+2026-12-18 <span class="news-indication-tag">hiv/aids</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “aids” → predicted indication “AIDS” (L5)</span>
+
+Source: [NIH (.gov)](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBsbGVxWFczalFvbFFlRXo0NDlFbURndC1sYXZqXzNzUjFLR1FCV21tTFN0cVFfS3Z6czI4ak1xQWx3eFlmUjRMdVVBaEZYZ09OOU9GcVFaSVg?oc=5)
+
+---
+
+### [Free stop smoking aids being delivered to people’s homes to help them make a fresh start in 2027 - Warwickshire County Council](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQb2ZiekcyYk1uTkphcGlkU3BPUHJ0OWg5WEV1aTRqRE85WlZvRC1VMDhlWlZ2WG45QlVsSFFQQUJ4Y0dxNHBraUU4U3NCYkFvczFUaU11ZTMtcWhXclpjOWRaZDc3VlVEVE54VmFQcG5HZVczLTNsM2Zmd29zMVFpZHoteTZVQzlyd2I3ek92MkFEeW9ENUZGeVlMTlJpVVJMdHlzdy1Qa25wTzY4cVQtalBtS3FEUVlKRVNROWZnWXdiR0hCb1E5RXJickE2eE1IenRucUxIWUhrX1dGR0kw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “aids” → predicted indication “AIDS” (L5)</span>
+
+Source: [Warwickshire County Council](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQb2ZiekcyYk1uTkphcGlkU3BPUHJ0OWg5WEV1aTRqRE85WlZvRC1VMDhlWlZ2WG45QlVsSFFQQUJ4Y0dxNHBraUU4U3NCYkFvczFUaU11ZTMtcWhXclpjOWRaZDc3VlVEVE54VmFQcG5HZVczLTNsM2Zmd29zMVFpZHoteTZVQzlyd2I3ek92MkFEeW9ENUZGeVlMTlJpVVJMdHlzdy1Qa25wTzY4cVQtalBtS3FEUVlKRVNROWZnWXdiR0hCb1E5RXJickE2eE1IenRucUxIWUhrX1dGR0kw?oc=5)
+
+---
+
+### [How did early aviation navigation aids change from lighted beacons to radio systems?](https://news.google.com/rss/articles/CBMivgFBVV95cUxOelJjd2Npc0VhRDdUdkJNQ25EaVRVMkpsMWFnYnMzV3E2cGdtb0ZKeEt5Z085VS1yMmphVkVnVHdxa1pZdDh2NTFuZ3RpX2w1UWJEN0prYWFSV1pKSXMxWER2Z1A2OG9YSUNZUlZpUW1YMVZHaGlYZHYtWEJHWFFsTXlUQlluWV9XOEpnMTRxVzV6dTc3R2JYX3dEYW0zMWEwd3dUU0pzMV9DUVJvRWJ2Z2VGX25aMllxWlN3NDlR?oc=5)
+
+2026-12-18 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “aids” → predicted indication “AIDS” (L5)</span>
+
+Source: [Britannica](https://news.google.com/rss/articles/CBMivgFBVV95cUxOelJjd2Npc0VhRDdUdkJNQ25EaVRVMkpsMWFnYnMzV3E2cGdtb0ZKeEt5Z085VS1yMmphVkVnVHdxa1pZdDh2NTFuZ3RpX2w1UWJEN0prYWFSV1pKSXMxWER2Z1A2OG9YSUNZUlZpUW1YMVZHaGlYZHYtWEJHWFFsTXlUQlluWV9XOEpnMTRxVzV6dTc3R2JYX3dEYW0zMWEwd3dUU0pzMV9DUVJvRWJ2Z2VGX25aMllxWlN3NDlR?oc=5)
+
+---
+
+### [‘I’d rather die of Hamlet than AIDS’: A magnetic Andrew Scott saves sappy film ‘Elsinore’ - America Magazine](https://news.google.com/rss/articles/CBMijAFBVV95cUxOb3JjWWhnSHF1cUhEa0tmWUwtQmtRWUNvUm5SNC1wcWNOOTNzaWVlbGJjQkRuQjhHSk5zcm5aZHBZd0FMRFBrdUZjWHRwTHIzajA1aVZBX3phMWtscDVTZks2WnhpUGZjWUtwNXlOYk5jTDdqUVhIREl1OVRTUlFXYWpyUWI2eVVKdl9zUg?oc=5)
+
+2026-12-18 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “aids” → predicted indication “AIDS” (L5)</span>
+
+Source: [America Magazine](https://news.google.com/rss/articles/CBMijAFBVV95cUxOb3JjWWhnSHF1cUhEa0tmWUwtQmtRWUNvUm5SNC1wcWNOOTNzaWVlbGJjQkRuQjhHSk5zcm5aZHBZd0FMRFBrdUZjWHRwTHIzajA1aVZBX3phMWtscDVTZks2WnhpUGZjWUtwNXlOYk5jTDdqUVhIREl1OVRTUlFXYWpyUWI2eVVKdl9zUg?oc=5)
+
+---
 
 ### [People's Pharmacy: Reader recommends barnyard beauty aids - The Crescent](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPQlY1ZXpDaXhfUWpFTk1CZ05WT3BrN2x3aGJHUjhObEprcmR6THdWM3pUZXQxSXVId181RFYycnlFeDRyZEttZnFNWnhybTJxN3BQWXNSQURaNUlEckM1ek5FNGYyMmNpbDZVTGZoQ2NPck1mOUY5YlAyUnFsRVlXaVhRMEl0SE9XUk1PN1diZ0lnQTNaMjFsc0tPc3ViOHFoMkg0bVd6S0JqWTRCNnBXWDZpRVhyY1c5VjhlLVByZVJQVTUzSjlHVy1KYkN3NmgxdXFONjB2YmxXeFVock1CSjlXeVNnLWNuT0dSTWREZng0WE5scjJuVjhYNA?oc=5)
 

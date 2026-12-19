@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clobazam. 10 predicted indications."
 permalink: /news/clobazam/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Clobazam News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Clobazam?">
-<strong>Clobazam</strong> currently has <strong>19 news articles</strong>, with 10 predicted indications.
+<strong>Clobazam</strong> currently has <strong>20 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Clobazam with the latest hea
 <p><a href="{{ '/drugs/clobazam/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (19)
+## Related News (20)
 
 ### [First responders attend mental health event following recent tragic fires - Orleans Hub](https://news.google.com/rss/articles/CBMingFBVV95cUxQLWVHQXNUb0xhTTlPQ01jcDRDblJhWVBhbmpOSVpvcl9VTkxLZDlja3N3aXRmY3ptREZFdGdKREZDdjNBajJtdGxiV01tQ1lIUGF3aDNLSjBYU1ZwMkhxTzM4bEplZFI0TExKdWxBblk2b2NMVUQ3LXlqSG5OSlJ3bGtCWWFJeXFteWF0YVNaX1EyUmR5Und1QmlieHVkQQ?oc=5)
 
@@ -51,6 +51,16 @@ This page combines the AI-predicted indications for Clobazam with the latest hea
 <span class="news-basis">Link: “FIRES” → predicted indication “febrile infection-related epilepsy syndrome” (L5)</span>
 
 Source: [Orleans Hub](https://news.google.com/rss/articles/CBMingFBVV95cUxQLWVHQXNUb0xhTTlPQ01jcDRDblJhWVBhbmpOSVpvcl9VTkxLZDlja3N3aXRmY3ptREZFdGdKREZDdjNBajJtdGxiV01tQ1lIUGF3aDNLSjBYU1ZwMkhxTzM4bEplZFI0TExKdWxBblk2b2NMVUQ3LXlqSG5OSlJ3bGtCWWFJeXFteWF0YVNaX1EyUmR5Und1QmlieHVkQQ?oc=5)
+
+---
+
+### [Nidra™ Therapy Gains Additional Clinical Recognition for Treatment of Restless Legs Syndrome](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBCaGZzSmZTLVZockFrM3hpR1lVa2FtQXl4NlZnUGZjV3c3ejFyd0hsQ0tDSkhmbzBkOENxN3lvaXFpWUh4TU8xY0UtZlgyWHJ3T2xCTF8xdVA?oc=5)
+
+2026-12-17 <span class="news-indication-tag">restless legs syndrome</span>
+
+<span class="news-basis">Link: “restless legs syndrome” → predicted indication “restless legs syndrome” (L5)</span>
+
+Source: [Webull](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBCaGZzSmZTLVZockFrM3hpR1lVa2FtQXl4NlZnUGZjV3c3ejFyd0hsQ0tDSkhmbzBkOENxN3lvaXFpWUh4TU8xY0UtZlgyWHJ3T2xCTF8xdVA?oc=5)
 
 ---
 

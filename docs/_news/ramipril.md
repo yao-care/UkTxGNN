@@ -283,6 +283,16 @@ Source: [The Sporting Base](https://news.google.com/rss/articles/CBMieEFVX3lxTE9
 
 ---
 
+### ['Tell your GP' if you notice foot side effect if taking amlodipine for blood pressure - Cambridge News](https://news.google.com/rss/articles/CBMigwFBVV95cUxNQjV2am1UVXZ3RksyWi0tNndDR2pTaXZTRzFDTEN2SVNuMzBvVXpRMjM4U2R0SlRqWGc2OTE3R21HaENEYzNKS3F2VG00SGg1SzVZdzBLejJXRkdQYmpVNXYwQlB4RHBpTC1vY1ZjZTk3TFNPMUpKejgteU9Mck41SXRIbw?oc=5)
+
+2026-12-15 <span class="news-drug-tag">Amlodipine</span> <span class="news-indication-tag">blood pressure</span>
+
+<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
+
+Source: [Cambridge News](https://news.google.com/rss/articles/CBMigwFBVV95cUxNQjV2am1UVXZ3RksyWi0tNndDR2pTaXZTRzFDTEN2SVNuMzBvVXpRMjM4U2R0SlRqWGc2OTE3R21HaENEYzNKS3F2VG00SGg1SzVZdzBLejJXRkdQYmpVNXYwQlB4RHBpTC1vY1ZjZTk3TFNPMUpKejgteU9Mck41SXRIbw?oc=5)
+
+---
+
 ### [Man arrested after assault leaves victim with bleed on the brain](https://news.google.com/rss/articles/CBMijwFBVV95cUxOWTlwZFU2YzdRNjVOMjBmY3hucERBc29DUnJMa210SjVSSExETkxSMzROM2NNbUVyajdHeEFtSzhEN21zZ0JkN0tSdHpHREVjX1NXR0JhVGl2MUJXWTU4Rkl1X0xGWDZUT0tSSE5CdXhpYm03UGJodkFXTENkYjNaZGRVRDdDUk5iY2R5c3VjVQ?oc=5)
 
 2026-12-15 <span class="news-indication-tag">bleed on the brain</span>
@@ -544,16 +554,6 @@ Source: [Modern Ghana](https://news.google.com/rss/articles/CBMilgFBVV95cUxPekI3
 <span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
 
 Source: [Queen Mary University of London](https://news.google.com/rss/articles/CBMimwJBVV95cUxPazZtNVA3Q3NmaEJDUVAwQkhsRnN6Vm1mRkdRUHJqb21lX2tHaEYyWmJIV2tPemZYTy01djF2VkkwbEpPekNoZlNrTi1oUHdrZzl2bFZKZmowU1NqU1pKMlhzQTgwd20zZGZQTHc2Vm9ISFdYRDl2T0pmcVd2VVlQVF9IWF80dU1JZGh0T2ZVMWowZkNCbGdxNlBlMGZ6YlNXSEp3em9KNHZGdl9MYTZaOW9KU3hkbklaSlpHdmozaHk3WEhrNHlYY285YjZXTXJaVTlOMkFzSHVaRXN6WnNXZklLelR0d0JMRkNVMnQzVmpFYkoycTdtLW5CVU9fMlhwNkRCTkp5a1pIQnhXel8tTGFEbmpBMllWYm80?oc=5)
-
----
-
-### [Vegetarian diets offer no clear advantage against diabetes, hypertension or heart disease, study finds - The South First](https://news.google.com/rss/articles/CBMizwFBVV95cUxNeEVOOUlMRnlDcExRR3ZYaGdKcXQwSHFwWEc2blVqZDFOb210VFdjVlNqNkRId3owUFdfM0s1ZGJmVHhkd0Y1R1d1VWs1Z3JFd2VrVktsYlhyLUpsOUZRbnY0ektaUEpnTFBsS0hlNzFBM3A5OFF2TUdWSF91NGtwa1J6eWpueXkxd0FLMzhSSXJKOHpadHV1UjA4N09ZZ3QybjRSNnpzdXFnbUJtcHlLMm5FQ1k0QkRSYVd3NXZoTWZUbmt1Z1loWTh0SVBwbG8?oc=5)
-
-2026-12-05 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [The South First](https://news.google.com/rss/articles/CBMizwFBVV95cUxNeEVOOUlMRnlDcExRR3ZYaGdKcXQwSHFwWEc2blVqZDFOb210VFdjVlNqNkRId3owUFdfM0s1ZGJmVHhkd0Y1R1d1VWs1Z3JFd2VrVktsYlhyLUpsOUZRbnY0ektaUEpnTFBsS0hlNzFBM3A5OFF2TUdWSF91NGtwa1J6eWpueXkxd0FLMzhSSXJKOHpadHV1UjA4N09ZZ3QybjRSNnpzdXFnbUJtcHlLMm5FQ1k0QkRSYVd3NXZoTWZUbmt1Z1loWTh0SVBwbG8?oc=5)
 
 ---
 

@@ -3,7 +3,7 @@ layout: default
 title: "depression News"
 parent: Health News
 nav_exclude: true
-description: "Health news about depression. 23 articles, 3 related drugs."
+description: "Health news about depression. 24 articles, 3 related drugs."
 permalink: /news/depression/
 last_modified_at: 2026-12-19
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about depression?">
-<strong>depression</strong> currently has <strong>23 news articles</strong> and 3 related drugs.
+<strong>depression</strong> currently has <strong>24 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ This page brings together the latest health news about “depression” and list
 </ul>
 </div>
 
-## Related News (23)
+## Related News (24)
+
+### [Depression linked to higher medication burden in heart patients](https://news.google.com/rss/articles/CBMiakFVX3lxTFBfcDRPRzV2akFMMEZJUFJ5WFBuRlhiR0NXOWcyYndCT1pxYWl5T0ZjRUVfZUplRll0aktMSmwzMTZ4SXdvTEhtVDVoQTQ2RDFqMU90V29pdUVtODMza1JzU09RMi1HRnZYNWc?oc=5)
+
+2026-12-19
+
+Source: [Daijiworld](https://news.google.com/rss/articles/CBMiakFVX3lxTFBfcDRPRzV2akFMMEZJUFJ5WFBuRlhiR0NXOWcyYndCT1pxYWl5T0ZjRUVfZUplRll0aktMSmwzMTZ4SXdvTEhtVDVoQTQ2RDFqMU90V29pdUVtODMza1JzU09RMi1HRnZYNWc?oc=5)
+
+---
 
 ### [Week in Review: Savings With Multiuse Ophthalmic Drop Protocols, Anxiety and Depression in Patients With Macular Disease, G20 Countries’ Cataract Burden - American Academy of Ophthalmology](https://news.google.com/rss/articles/CBMikwFBVV95cUxQSkFSbWhsWnVsSmNMRkxtalNEOERJTlRMOTk3UUdXSkp2UEhvSzRnQVVZbmpXTjgyZGZJUXJGQVRiMWE2U2pYbWxfdmloWjhXVnNhR0hVYXIyTDhSalo4MVhCcjdHTVVmc0dYZnVBTmdUSF9KMzh6Zlp0dW1vRzZZU3N6ZnVudnZjY3I0cVg0bjVlSWs?oc=5)
 

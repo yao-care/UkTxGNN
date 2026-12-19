@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Amlodipine?">
-<strong>Amlodipine</strong> currently has <strong>20 news articles</strong>, with 9 predicted indications.
+<strong>Amlodipine</strong> currently has <strong>22 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Amlodipine with the latest h
 <p><a href="{{ '/drugs/amlodipine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (20)
+## Related News (22)
 
 ### [New Stroke Guideline Urges Hospitals to Launch Code ICH Protocols and Scan Brain Bleed Patients Within 25 Minutes - Medical Daily](https://news.google.com/rss/articles/CBMihAFBVV95cUxONURYeEt1NVplOEQxRnBac1VaV0xwNXN3NHNjYVRXRnlQY3hHNUhGRWM4N3ozUVJ4Z2dTczZMeDBheHZWT25lYjZwTkNBVkxpckZpQlZtVzgxZ0hrOGFsNHdOeDNvZm12Tzk5cXRreDR0b1V4WkVtZ3FvdmJsbVZoNXUwSDE?oc=5)
 
@@ -143,6 +143,16 @@ Source: [The Sporting Base](https://news.google.com/rss/articles/CBMieEFVX3lxTE9
 
 ---
 
+### ['Tell your GP' if you notice foot side effect if taking amlodipine for blood pressure - Cambridge News](https://news.google.com/rss/articles/CBMigwFBVV95cUxNQjV2am1UVXZ3RksyWi0tNndDR2pTaXZTRzFDTEN2SVNuMzBvVXpRMjM4U2R0SlRqWGc2OTE3R21HaENEYzNKS3F2VG00SGg1SzVZdzBLejJXRkdQYmpVNXYwQlB4RHBpTC1vY1ZjZTk3TFNPMUpKejgteU9Mck41SXRIbw?oc=5)
+
+2026-12-15 <span class="news-drug-tag">Amlodipine</span> <span class="news-indication-tag">blood pressure</span>
+
+<span class="news-basis">Link: “amlodipine” → the news mentions this drug</span>
+
+Source: [Cambridge News](https://news.google.com/rss/articles/CBMigwFBVV95cUxNQjV2am1UVXZ3RksyWi0tNndDR2pTaXZTRzFDTEN2SVNuMzBvVXpRMjM4U2R0SlRqWGc2OTE3R21HaENEYzNKS3F2VG00SGg1SzVZdzBLejJXRkdQYmpVNXYwQlB4RHBpTC1vY1ZjZTk3TFNPMUpKejgteU9Mck41SXRIbw?oc=5)
+
+---
+
 ### [Man arrested after assault leaves victim with bleed on the brain](https://news.google.com/rss/articles/CBMijwFBVV95cUxOWTlwZFU2YzdRNjVOMjBmY3hucERBc29DUnJMa210SjVSSExETkxSMzROM2NNbUVyajdHeEFtSzhEN21zZ0JkN0tSdHpHREVjX1NXR0JhVGl2MUJXWTU4Rkl1X0xGWDZUT0tSSE5CdXhpYm03UGJodkFXTENkYjNaZGRVRDdDUk5iY2R5c3VjVQ?oc=5)
 
 2026-12-15 <span class="news-indication-tag">bleed on the brain</span>
@@ -150,6 +160,16 @@ Source: [The Sporting Base](https://news.google.com/rss/articles/CBMieEFVX3lxTE9
 <span class="news-basis">Link: “bleed on the brain” → predicted indication “intracerebral hemorrhage” (L5)</span>
 
 Source: [EDP24](https://news.google.com/rss/articles/CBMijwFBVV95cUxOWTlwZFU2YzdRNjVOMjBmY3hucERBc29DUnJMa210SjVSSExETkxSMzROM2NNbUVyajdHeEFtSzhEN21zZ0JkN0tSdHpHREVjX1NXR0JhVGl2MUJXWTU4Rkl1X0xGWDZUT0tSSE5CdXhpYm03UGJodkFXTENkYjNaZGRVRDdDUk5iY2R5c3VjVQ?oc=5)
+
+---
+
+### [People taking amlodipine urged to look out for 'sock' side effect warning sign - The Mirror](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdnlsT0FiR2QxRU0yT0d4UmZibVJlR0RmbXI2djJMQ0hPM05yWDEweWZBU3VuR0c1bnVSd3ppWl9jWXBDcllrNFdwTTVKZURMcERjS19FcE9fMm1faWYzUlEwOTB5czVlUXY1aWJRbmJCT2RENzBtcGdtUXlJQXFEb29LZjc1dDRk0gGOAUFVX3lxTFBBckNuOFFwWXhOY2k1aEVQbndpOG9mak5KclZsNTVwbjN6RDhlWHoza3RsUzBsdE1rNWQtRTFER1VOZ250LVZZMFFSSkNGMjJDSTBKbElTbHRpdWlSa3U0ZWhPcmk3bXpxOEx1N184QWtvUWZOWnFLQzltdFpRSllCQXYteDdkbWp3NVFuY2c?oc=5)
+
+2026-12-15 <span class="news-drug-tag">Amlodipine</span>
+
+<span class="news-basis">Link: “amlodipine” → the news mentions this drug</span>
+
+Source: [The Mirror](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdnlsT0FiR2QxRU0yT0d4UmZibVJlR0RmbXI2djJMQ0hPM05yWDEweWZBU3VuR0c1bnVSd3ppWl9jWXBDcllrNFdwTTVKZURMcERjS19FcE9fMm1faWYzUlEwOTB5czVlUXY1aWJRbmJCT2RENzBtcGdtUXlJQXFEb29LZjc1dDRk0gGOAUFVX3lxTFBBckNuOFFwWXhOY2k1aEVQbndpOG9mak5KclZsNTVwbjN6RDhlWHoza3RsUzBsdE1rNWQtRTFER1VOZ250LVZZMFFSSkNGMjJDSTBKbElTbHRpdWlSa3U0ZWhPcmk3bXpxOEx1N184QWtvUWZOWnFLQzltdFpRSllCQXYteDdkbWp3NVFuY2c?oc=5)
 
 ---
 
