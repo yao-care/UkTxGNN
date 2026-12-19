@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Levocarnitine. 10 predicted indications."
 permalink: /news/levocarnitine/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-19
 ---
 
 # Levocarnitine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Levocarnitine?">
-<strong>Levocarnitine</strong> currently has <strong>29 news articles</strong>, with 10 predicted indications.
+<strong>Levocarnitine</strong> currently has <strong>31 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Levocarnitine with the lates
 <p><a href="{{ '/drugs/levocarnitine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (29)
+## Related News (31)
+
+### [Natural compound could fight rheumatoid arthritis at its source: Study finds - Medical Dialogues](https://news.google.com/rss/articles/CBMixwFBVV95cUxOeFJQT1FpT1hRNEZ5MlRJcW1GZ1ROZ3VqU2FkRjRhU3BkSlNoamZ6VGZWQ0JiU3pFY2dnQVBOQVhnVjYwT1lEMEZpa2JaR3ZmMFk1aUVCVjlLUlA3ZjRXVG5iNGp3LVNRSG9GbG8wRDJCSWY0WGRUX1dESmozY3U2R0NFd2pWZTh5TFlkYk10MzNKY0owd1F4ek1TVWhqcUh5NnFIdDgwSGVEQ05xNFU2NXdRN0xra01UU0ZtbTFmaHNUS3ktTmdV0gHMAUFVX3lxTE84UWFqYzFFVFI4bGpLbkR4U2s5Vi1YZXh5cExmSjcwQ29xaERFTVgxSXViQVBtT3UwT1dPbVhSMVE4X21iUk1Fdy1RMTRuQXUyREt0SkFaTlR5aTVmMVF1cy13OG1SaWs3Nk1xd01RaWZHMXkxcUFPWXNDWENaRi1vaWF5cmFaeXl2U2hhaGdtSUNjU3pyRFU1TEk2c0FFNy1yNzhOVktMam9CUUdabVN6M200dm9mUGZGTTZyV1djSGg4THRndHVGR1dKUg?oc=5)
+
+2026-12-19 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMixwFBVV95cUxOeFJQT1FpT1hRNEZ5MlRJcW1GZ1ROZ3VqU2FkRjRhU3BkSlNoamZ6VGZWQ0JiU3pFY2dnQVBOQVhnVjYwT1lEMEZpa2JaR3ZmMFk1aUVCVjlLUlA3ZjRXVG5iNGp3LVNRSG9GbG8wRDJCSWY0WGRUX1dESmozY3U2R0NFd2pWZTh5TFlkYk10MzNKY0owd1F4ek1TVWhqcUh5NnFIdDgwSGVEQ05xNFU2NXdRN0xra01UU0ZtbTFmaHNUS3ktTmdV0gHMAUFVX3lxTE84UWFqYzFFVFI4bGpLbkR4U2s5Vi1YZXh5cExmSjcwQ29xaERFTVgxSXViQVBtT3UwT1dPbVhSMVE4X21iUk1Fdy1RMTRuQXUyREt0SkFaTlR5aTVmMVF1cy13OG1SaWs3Nk1xd01RaWZHMXkxcUFPWXNDWENaRi1vaWF5cmFaeXl2U2hhaGdtSUNjU3pyRFU1TEk2c0FFNy1yNzhOVktMam9CUUdabVN6M200dm9mUGZGTTZyV1djSGg4THRndHVGR1dKUg?oc=5)
+
+---
+
+### [Iranian Interviews Trace Four Dimensions of Life With Rheumatoid Arthritis](https://news.google.com/rss/articles/CBMioAFBVV95cUxPRlgtTFpQUi03UV9qNHFYUkVmb1RPc0hPUDlVaGFQMG5heU1OTXN2NWtCd2hNa3lod01SUUpXMVpmaEpVRHhsZGFkZnR1OXpfMHBfZS1PNWJMOUR0UE5NMVpQSVgyMWhnTFFmN0lpZXMxSnFxYlJWSUJLVkxkR05fT0p3OEVOdktPR2dxTEN0dE5TZmhDRXNNNGhTN2JWYi1O?oc=5)
+
+2026-12-18 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxPRlgtTFpQUi03UV9qNHFYUkVmb1RPc0hPUDlVaGFQMG5heU1OTXN2NWtCd2hNa3lod01SUUpXMVpmaEpVRHhsZGFkZnR1OXpfMHBfZS1PNWJMOUR0UE5NMVpQSVgyMWhnTFFmN0lpZXMxSnFxYlJWSUJLVkxkR05fT0p3OEVOdktPR2dxTEN0dE5TZmhDRXNNNGhTN2JWYi1O?oc=5)
+
+---
 
 ### [Impact of Coexisting Diabetic Kidney Disease on Non-diabetic Kidney Disease: Kidney Failure and Mortality Outcomes From Saudi Arabia](https://news.google.com/rss/articles/CBMi_wFBVV95cUxNMXQxU3ViMUlRQmpwZVlUR1ZobUFaUDZjQzdLVzZYQTlkSDhBbDBOR29fNlhUYjhVaWJVWThwaERUckM1MUFCSjBiQWF2MDFBVFNENDVVaW96XzRFMjMtd01Kd1EtZ19JTk5DY1lpcmlOMGV0QVJuMzZlUGR1cHhaUUxkdEdDN2hkWnZCZnRXclZKbkd5eFltcFNnYmk3SE1zSXpvUVFETTZlZ3Fnel9VMzgyRU5GVEMtRk1tWjlISHQwdnBaa1JKMDJYVmNTV2FhVGFVcVM3cjk3cG1OUk5ZU1hLZmQtQ3lSY2ZaalFTMVBfX0cxYWhuejFXX2laZmM?oc=5)
 

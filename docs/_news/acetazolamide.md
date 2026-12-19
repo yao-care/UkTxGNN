@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Acetazolamide. 10 predicted indications."
 permalink: /news/acetazolamide/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Acetazolamide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Acetazolamide?">
-<strong>Acetazolamide</strong> currently has <strong>13 news articles</strong>, with 10 predicted indications.
+<strong>Acetazolamide</strong> currently has <strong>15 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Acetazolamide with the lates
 <p><a href="{{ '/drugs/acetazolamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (13)
+## Related News (15)
 
 ### [Tenaya Seeks Partners for Cardiomyopathy Gene Therapy Programs as it Shifts Focus to Small-Molecule Development](https://news.google.com/rss/articles/CBMiswFBVV95cUxQb3RXc1YwREFTTVpfdHR6NlVyRi02ODdUeURGcXFFdS1RS3h6LWVmMlFLTXE0R1VONXZYWE5wNktMZThoVm82SzRKTVhUSDlxQ1Jkd0RnbWhtanl5SkJaUmZHbkt0ZFUxaWg3Y2R4bjBua1hOZ1gtOEVfeHd6VUlIbkpGcDVyWGIwbm1MTlhodVNvWk5rYXB2SHZEcEJjazlnQ0VpWWg0YzdvcGRnMUY1dmdTZw?oc=5)
 
@@ -94,6 +94,16 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMi8gFBVV95cUxNTkRkYXFiMT
 
 ---
 
+### [Cardiomyopathy explained: How this heart muscle disease can weaken, thicken or stiffen the heart, the ear - The Times of India](https://news.google.com/rss/articles/CBMilANBVV95cUxNTGJGc2RCV3B3aE5PNHNhdURhM2gwN0wxZGtadlNWXzk5SVZfNWx5UmI1Z1V6TTNzcUFHX1l6MjNfblAzMnpOeVVtQnpYMGxSOFdkSUF6UXZtdkI0bDIyR1l1bUhDaEVQZ1FVVXdKQ0FwNFBFek5pcXBMQkFSaGUwTDFnWjBobjVZNTRsdGM2VXd0TF9fQjdsZ21lV29OeldEeHQ4LU1BVzhaUkFTMjVaMV9JTHluX1FXMUItdU8yMWd0aE9ZZGpuUUdnd2Q1R1NqWDhnOGdOSWJMa3pDWjNsWU1MTVRNbE9nWFBkN1J5SWpTMzNnOUY4Y0h2R2F6ME1ocUZRdHprUDd5eTVWX2RPc1ByQkd3MUF2N2gtM1pXeDZVSzMyRm5BWGdpRG40T2tNVUxDMWdySV9Db3czSW5NN3JlZ3RqMk83UFFod2QzeGliZEtnOGlSampSYlNmUFIyRGdwa2t5eHRhS0JnOXVGSVNBa1AyTU5DX0FacWkwQ1p5V2xwenQxcGJNTWNfTW1EYjNpcdIBmgNBVV95cUxNRmQ5Sm5QNEwyeGJrT0ZyXzZRLWlWd0ZGZzJ0S01ickxPRlBobDBoeURGT2Q1aEdxRXBvSWdtdERmSHhFZ2lvSEN2ZXRnbkYyTWlpUTRKOHJCLWlqNE0zR1dkUGlOelFLbFZ2WUpPcURZaHMzNG1yNWlydzBIUHdMenFDRkhaQzczeHFiODcwWGVjU3ZaQjA2dWVGbW1nTmNwQ2pHY0lSclJlQzY2eHBQNklrQWlGQmtoWndUX0dDVUJPRlBEcGNhOVJTS3ZzVF9DcFlxS1ZfNWxua0VnaTNRN1BTdW4xZEY5bU5qRUlDNTFCRkYtQms3WWNFU0JMeExCZ2dNVmhkeTIyVjdGd2syZm84Wlh3MWkxS2pDc3VuUEVlcndCSDFmcmtsQWNYZDBWV1VodUxlbURtaWxiXzdWN19wYVgzbFp1NzJodWVoTkJRQTBvV2x0bi0wV0gxazlYOWNLbm5CZUxXcVlRakUwNjA1NzhMZVowQVJaTS1kRjNkR2wwcUpaNS1UeEtMOWN1ZFd2UGN5Vld5Zw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">cardiomyopathy</span>
+
+<span class="news-basis">Link: “cardiomyopathy” → predicted indication “cardiomyopathy” (L5)</span>
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMilANBVV95cUxNTGJGc2RCV3B3aE5PNHNhdURhM2gwN0wxZGtadlNWXzk5SVZfNWx5UmI1Z1V6TTNzcUFHX1l6MjNfblAzMnpOeVVtQnpYMGxSOFdkSUF6UXZtdkI0bDIyR1l1bUhDaEVQZ1FVVXdKQ0FwNFBFek5pcXBMQkFSaGUwTDFnWjBobjVZNTRsdGM2VXd0TF9fQjdsZ21lV29OeldEeHQ4LU1BVzhaUkFTMjVaMV9JTHluX1FXMUItdU8yMWd0aE9ZZGpuUUdnd2Q1R1NqWDhnOGdOSWJMa3pDWjNsWU1MTVRNbE9nWFBkN1J5SWpTMzNnOUY4Y0h2R2F6ME1ocUZRdHprUDd5eTVWX2RPc1ByQkd3MUF2N2gtM1pXeDZVSzMyRm5BWGdpRG40T2tNVUxDMWdySV9Db3czSW5NN3JlZ3RqMk83UFFod2QzeGliZEtnOGlSampSYlNmUFIyRGdwa2t5eHRhS0JnOXVGSVNBa1AyTU5DX0FacWkwQ1p5V2xwenQxcGJNTWNfTW1EYjNpcdIBmgNBVV95cUxNRmQ5Sm5QNEwyeGJrT0ZyXzZRLWlWd0ZGZzJ0S01ickxPRlBobDBoeURGT2Q1aEdxRXBvSWdtdERmSHhFZ2lvSEN2ZXRnbkYyTWlpUTRKOHJCLWlqNE0zR1dkUGlOelFLbFZ2WUpPcURZaHMzNG1yNWlydzBIUHdMenFDRkhaQzczeHFiODcwWGVjU3ZaQjA2dWVGbW1nTmNwQ2pHY0lSclJlQzY2eHBQNklrQWlGQmtoWndUX0dDVUJPRlBEcGNhOVJTS3ZzVF9DcFlxS1ZfNWxua0VnaTNRN1BTdW4xZEY5bU5qRUlDNTFCRkYtQms3WWNFU0JMeExCZ2dNVmhkeTIyVjdGd2syZm84Wlh3MWkxS2pDc3VuUEVlcndCSDFmcmtsQWNYZDBWV1VodUxlbURtaWxiXzdWN19wYVgzbFp1NzJodWVoTkJRQTBvV2x0bi0wV0gxazlYOWNLbm5CZUxXcVlRakUwNjA1NzhMZVowQVJaTS1kRjNkR2wwcUpaNS1UeEtMOWN1ZFd2UGN5Vld5Zw?oc=5)
+
+---
+
 ### [Could You Have a Bowel Obstruction? - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMinwFBVV95cUxNNGtnTW1OUUxxSXVFWWk2MjJ1UkE4M1pRREpmVjRFOGZMR0VoQmYweG1EWElzSEVULXJhcFlSTWF1S3FRQW1UMngxOFdqX01LZUhYWlctYmpabDlPR0Qxc1U1S1ZGdHRKYTU3cmFUN3ZjcWFva0xkQ2l1ZXFRQWpkck5CRWFZWXYxRE5FLUVFUU9yN0xadWwybmxFM1FsbUk?oc=5)
 
 2026-12-15 <span class="news-indication-tag">bowel obstruction</span>
@@ -121,6 +131,16 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPTGktc19tb1
 <span class="news-basis">Link: “bowel obstruction” → predicted indication “intestinal obstruction” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVHg2dnh0Vk8xb25BU29SU1pYRUszWTN3U3kxMzJZb2hObnpFTUNzWWotRmNaRVBDY0xvQ1BXbnZxbkxjcm1fZEctNS1NVG0tRW5ZU2FPVXVkZ1VyYmxGalREbGlEQW43YWtKbU5kdFc1aW5wMl9rWTJ6RnJCRW1KMUIxM2pxQ0ZCWDVWZlh6Zzg4UFFNei05Y3FzcDg0Nk9yMFNET0VtcFFod2M?oc=5)
+
+---
+
+### [Cardiomyopathy can weaken the heart; early diagnosis helps prevent complications](https://news.google.com/rss/articles/CBMiakFVX3lxTE5EWVg2Ukh1RmdjOUM0ckwxOVdQR3kwOTN3Z0pTWFp5ZTk1a1dEVVFwNmk4czZSUVNHcEtGSnRmMFdqV3lnLTM0akl0eklqcjVUV2REZ3dCaWd4cE4zQWZaS2ZpSlZfMnNfbHc?oc=5)
+
+2026-12-13 <span class="news-indication-tag">cardiomyopathy</span>
+
+<span class="news-basis">Link: “cardiomyopathy” → predicted indication “cardiomyopathy” (L5)</span>
+
+Source: [Daijiworld](https://news.google.com/rss/articles/CBMiakFVX3lxTE5EWVg2Ukh1RmdjOUM0ckwxOVdQR3kwOTN3Z0pTWFp5ZTk1a1dEVVFwNmk4czZSUVNHcEtGSnRmMFdqV3lnLTM0akl0eklqcjVUV2REZ3dCaWd4cE4zQWZaS2ZpSlZfMnNfbHc?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Travoprost. 10 predicted indications."
 permalink: /news/travoprost/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Travoprost News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Travoprost with the latest h
 </div>
 
 ## Related News (50)
+
+### [Why did Sean Dilley have his eyes removed? Glaucoma pain, and new prosthetic eyes due next year](https://news.google.com/rss/articles/CBMirwFBVV95cUxNYWRJdkxSQlZ4WU1WRTV1NWZUYWxheHIyN3BJX2JIYlVFTW5rNXJodDduRFowQkN1czJrcnVPclVkTEUtWHhxOExGVlpfWmZnUmNnY0NGbG4wZE53MjVmNDVCb3BLb1dxaVI2WG1mNXVwNERSTUlCU3lySWZaOUlMY0tFcEhjRGtPWUM4N3NzaTlYQklJcmNWTURhTzFxYVBqanJTYlAtT3VZZFFGdW9Z?oc=5)
+
+2026-12-18 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [Nacionale](https://news.google.com/rss/articles/CBMirwFBVV95cUxNYWRJdkxSQlZ4WU1WRTV1NWZUYWxheHIyN3BJX2JIYlVFTW5rNXJodDduRFowQkN1czJrcnVPclVkTEUtWHhxOExGVlpfWmZnUmNnY0NGbG4wZE53MjVmNDVCb3BLb1dxaVI2WG1mNXVwNERSTUlCU3lySWZaOUlMY0tFcEhjRGtPWUM4N3NzaTlYQklJcmNWTURhTzFxYVBqanJTYlAtT3VZZFFGdW9Z?oc=5)
+
+---
 
 ### [Natural Food Colorings Linked to 39% Higher Hypertension Risk, Including Paprika Extract and Beta-Carotene](https://news.google.com/rss/articles/CBMiigFBVV95cUxQemlaUE5hb0pvZzlEWHd0U2tNMVg3Yl8yb0ZKQTNDbGNHODlqdTlTSkZQWDlUWUdqa1RPRk9tRlZOdzF1WXVoTEJ4bTBNRWQ4dm9IZGJ3enZLM2JvdWZ4Mkt6U0NGUGtGUkg2STNCbmlXcE1WQWJPbEpFcnlvUW4wcEEwRC1WWXAyRGc?oc=5)
 
@@ -531,16 +541,6 @@ Source: [NZ Optics](https://news.google.com/rss/articles/CBMijAFBVV95cUxQbHNyaE1
 <span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
 
 Source: [Optometry Times](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZGo5YXBFUTVtX0FKbERIOUZOc0RzVHJUMUtYenR0eW1YSHhaRzlDRFRpLS1pLUVRRmlUX0dNRElRRVNIeVJHSmdXSjNwTWZITGw0RmNlaVFmVHBaWE1ReUdkSWtnUVJnTVhnUEVsU3JOMXRfN0d2bGFYU0VCS3JFNm03eDUwbGlrU0JGZExoRURyM1hfVDNxZG5vZnZjV2JfOGphVVB3MmthQQ?oc=5)
-
----
-
-### [Glaucoma Market Expected to Experience Steady Growth at a 5.3% CAGR Until 2030 - EIN News](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdWM3V2oySElXaVdEQ09ibUNkOXRXeTgwQ3JicTc5MnhGNlpUXzRXaFl3WC04NXFIRkpDVGl0RVBvanN1U0xGbFdLaHM4ampZbmxkd1JudHIxNWNHN3pjZHd0UlFSTFkwcWhYbDNTT0UyemxZQmFFU2tULTh1Q3kzd2diNTE5QmhBRF9ENUJiUFcyYkJzdnhGdDFUUk4wSlNsUy1WdTE0ZkNmY2RqcVR4WHlybkNMajJrX1hF?oc=5)
-
-2026-12-07 <span class="news-indication-tag">glaucoma</span>
-
-<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
-
-Source: [EIN News](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdWM3V2oySElXaVdEQ09ibUNkOXRXeTgwQ3JicTc5MnhGNlpUXzRXaFl3WC04NXFIRkpDVGl0RVBvanN1U0xGbFdLaHM4ampZbmxkd1JudHIxNWNHN3pjZHd0UlFSTFkwcWhYbDNTT0UyemxZQmFFU2tULTh1Q3kzd2diNTE5QmhBRF9ENUJiUFcyYkJzdnhGdDFUUk4wSlNsUy1WdTE0ZkNmY2RqcVR4WHlybkNMajJrX1hF?oc=5)
 
 ---
 

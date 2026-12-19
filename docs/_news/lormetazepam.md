@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lormetazepam. 8 predicted indications."
 permalink: /news/lormetazepam/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Lormetazepam News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Lormetazepam?">
-<strong>Lormetazepam</strong> currently has <strong>19 news articles</strong>, with 8 predicted indications.
+<strong>Lormetazepam</strong> currently has <strong>30 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,117 @@ This page combines the AI-predicted indications for Lormetazepam with the latest
 <p><a href="{{ '/drugs/lormetazepam/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (19)
+## Related News (30)
+
+### [COPD and Anxiety: How to Cope - Everyday Health](https://news.google.com/rss/articles/CBMicEFVX3lxTE1aa3ZwQkM0SlZWMDI0eDFZdDN1dk1Id3dXRFlYMzZ1MTBFMGduaUlFdkU5N19LWW1BRmt2QTB0RDhlQU5GMlRobmVrYTk3eUJ2MUE1ZE5KSFRfNERJYmZOMkxkUUp0RnhwN2l6UFctbGk?oc=5)
+
+2026-12-18 <span class="news-indication-tag">COPD</span> <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L5)</span>
+
+Source: [Everyday Health](https://news.google.com/rss/articles/CBMicEFVX3lxTE1aa3ZwQkM0SlZWMDI0eDFZdDN1dk1Id3dXRFlYMzZ1MTBFMGduaUlFdkU5N19LWW1BRmt2QTB0RDhlQU5GMlRobmVrYTk3eUJ2MUE1ZE5KSFRfNERJYmZOMkxkUUp0RnhwN2l6UFctbGk?oc=5)
+
+---
+
+### [Week in Review: Savings With Multiuse Ophthalmic Drop Protocols, Anxiety and Depression in Patients With Macular Disease, G20 Countries’ Cataract Burden - American Academy of Ophthalmology](https://news.google.com/rss/articles/CBMikwFBVV95cUxQSkFSbWhsWnVsSmNMRkxtalNEOERJTlRMOTk3UUdXSkp2UEhvSzRnQVVZbmpXTjgyZGZJUXJGQVRiMWE2U2pYbWxfdmloWjhXVnNhR0hVYXIyTDhSalo4MVhCcjdHTVVmc0dYZnVBTmdUSF9KMzh6Zlp0dW1vRzZZU3N6ZnVudnZjY3I0cVg0bjVlSWs?oc=5)
+
+2026-12-18 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L5)</span>
+
+Source: [American Academy of Ophthalmology](https://news.google.com/rss/articles/CBMikwFBVV95cUxQSkFSbWhsWnVsSmNMRkxtalNEOERJTlRMOTk3UUdXSkp2UEhvSzRnQVVZbmpXTjgyZGZJUXJGQVRiMWE2U2pYbWxfdmloWjhXVnNhR0hVYXIyTDhSalo4MVhCcjdHTVVmc0dYZnVBTmdUSF9KMzh6Zlp0dW1vRzZZU3N6ZnVudnZjY3I0cVg0bjVlSWs?oc=5)
+
+---
+
+### [NGO warns Belgium's asylum policy causing depression and anxiety disorders - The Brussels Times](https://news.google.com/rss/articles/CBMisAFBVV95cUxQdkNkMTdfT1RDSmUwNzFWd0RIQnZRMFlvbDhFMzJVRWZGUkI4T2I0TFAyajlUdHhzb3RQMlVvbmhMZDBqWm4yZDNrUnJ0SlNWTm1rdldYUWJvZVQ2V016WkI1bEVORS1hbEFwU01KM3JuWFlpT1hGaFB2M1lURVhHX2tUMERrNXY5T3NISnBEdV9tSGpGU05zQms1LTdFeWYtc0hXQUtHVnR2NDhYVXpxZA?oc=5)
+
+2026-12-18 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L5)</span>
+
+Source: [The Brussels Times](https://news.google.com/rss/articles/CBMisAFBVV95cUxQdkNkMTdfT1RDSmUwNzFWd0RIQnZRMFlvbDhFMzJVRWZGUkI4T2I0TFAyajlUdHhzb3RQMlVvbmhMZDBqWm4yZDNrUnJ0SlNWTm1rdldYUWJvZVQ2V016WkI1bEVORS1hbEFwU01KM3JuWFlpT1hGaFB2M1lURVhHX2tUMERrNXY5T3NISnBEdV9tSGpGU05zQms1LTdFeWYtc0hXQUtHVnR2NDhYVXpxZA?oc=5)
+
+---
+
+### [Forget Range Anxiety. EV Drivers Are Apparently Facing 'Hot Dog Anxiety’](https://news.google.com/rss/articles/CBMigAFBVV95cUxNeEN2MlM5OFBxdDdXck5fVFJDS013YktJMXJpbXpJMl9FcHJaamp0YTg1QnMwOW5idFFDbHpHRDByZEhrdUxKMjQ3U3htOWNHQ1BZMzhPdXdBamdCeGpTdHhGcG5uUDhyN0VobUNCSkphUzdPTmlLRElGVTdkYnk3Rw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L5)</span>
+
+Source: [InsideEVs](https://news.google.com/rss/articles/CBMigAFBVV95cUxNeEN2MlM5OFBxdDdXck5fVFJDS013YktJMXJpbXpJMl9FcHJaamp0YTg1QnMwOW5idFFDbHpHRDByZEhrdUxKMjQ3U3htOWNHQ1BZMzhPdXdBamdCeGpTdHhGcG5uUDhyN0VobUNCSkphUzdPTmlLRElGVTdkYnk3Rw?oc=5)
+
+---
+
+### [Clinical Protocols for Caregiver Anxiety Management](https://news.google.com/rss/articles/CBMipgFBVV95cUxOMERTNzNwV3UtaXVYTWtyTzMtNHY3S2UzVzZrajBYSkV6ZWh6MkRxcTVKM1hIcjRTdmZ1WXNORHI0NFdYSXYyWkdRWGdLLWd3SXEyQWhqc1dHSXRadVRHekYtcHlZUzhGQ1pfODE2elViZ0FzR09SNWtLalA5WUduWW5WZzhUd2tQX09ZbVhyWG96eFJKTEZTZEdUSWtnQzdVRjJRZlBn?oc=5)
+
+2026-12-18 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L5)</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMipgFBVV95cUxOMERTNzNwV3UtaXVYTWtyTzMtNHY3S2UzVzZrajBYSkV6ZWh6MkRxcTVKM1hIcjRTdmZ1WXNORHI0NFdYSXYyWkdRWGdLLWd3SXEyQWhqc1dHSXRadVRHekYtcHlZUzhGQ1pfODE2elViZ0FzR09SNWtLalA5WUduWW5WZzhUd2tQX09ZbVhyWG96eFJKTEZTZEdUSWtnQzdVRjJRZlBn?oc=5)
+
+---
+
+### [From AI euphoria to anxiety: Nvidia's turbulent 2026 in five charts](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdDd2clp3bTJiVklmbFJJOFppeHBTekEyNkFOcDVJUXdudURSLUt2akJneGVfMlZHR0hkaFVuVmlYU1ZwRHMwV3Zzc2Z4WHpOTF9lUFp5ZTMwbUxYWEtaZi13WVlid1Exbk1PaDc5Z2ZyLTRUa2o2WHdqVXRtY3lFeFF5QXk4Y0Z6SEh2Sk9aQmxNSkNPZjVTVnYzTTE3dndWM3o1blhadlp3SkE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L5)</span>
+
+Source: [Reuters](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdDd2clp3bTJiVklmbFJJOFppeHBTekEyNkFOcDVJUXdudURSLUt2akJneGVfMlZHR0hkaFVuVmlYU1ZwRHMwV3Zzc2Z4WHpOTF9lUFp5ZTMwbUxYWEtaZi13WVlid1Exbk1PaDc5Z2ZyLTRUa2o2WHdqVXRtY3lFeFF5QXk4Y0Z6SEh2Sk9aQmxNSkNPZjVTVnYzTTE3dndWM3o1blhadlp3SkE?oc=5) · [TradingView](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMWp3b1dzNnQyMHYzRDBmUzFtQ3pXRVplN0U1bE1lQ0xPdHFWcWJxSDcxSW5XZzBOcmlJTFNnaDBmMk9JU0hIOXhQS0lqS3BraFZPUEtCOGtmZG5feTVUaWlmVjhqM0s3SXpyTHQ1Yng2THJRVVh5NzZZYjg4aGtfNklhM0s0eHFSenJHR0ZOQ2s3cG5tZnVnUzVZcHNpYzJ1TVRobkoxTHZPbFhpOUI3ajhabDdyY1hKaU1sMF9CUzRRc01WME9ZNTFpV01TUHpXZXc?oc=5)
+
+---
+
+### [Brain–Cerebellum Signals Differed in Anxiety, but Adjusted Results Weakened](https://news.google.com/rss/articles/CBMioAFBVV95cUxPQVBCa1VPT1BjdXZjZmxLV21GR0s1dGtHdmNhR3BXc0dGS3RvTmVIZEZOcG5aXzNabEtLTkdBaWExQnFwWTZteVFkdk5FTE16ZkRrcE1uZUx3MVpOLUV6NW5LYW5BNHNsNXZqMXZlaVlyUXpaeXktOVJwWmE5Q0E4bWJwdy1adENaZUJOZmx2TzRzS1I3MmdvOFAwRVRqdnpP?oc=5)
+
+2026-12-18 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxPQVBCa1VPT1BjdXZjZmxLV21GR0s1dGtHdmNhR3BXc0dGS3RvTmVIZEZOcG5aXzNabEtLTkdBaWExQnFwWTZteVFkdk5FTE16ZkRrcE1uZUx3MVpOLUV6NW5LYW5BNHNsNXZqMXZlaVlyUXpaeXktOVJwWmE5Q0E4bWJwdy1adENaZUJOZmx2TzRzS1I3MmdvOFAwRVRqdnpP?oc=5)
+
+---
+
+### [Empty seats, £9 pasties and silent owners – the growing anxiety at Exeter Chiefs - The i Paper](https://news.google.com/rss/articles/CBMijgFBVV95cUxNdkhhaVZfNnhCN2FqY0w1RGF2b0hFb09lUGJrRkZOWXBRdVBLenF3NUJzM2l5MHVoVXRzZ1gyNldNc2FsXzBYWTJhMVdha0RVejEtb05wZDN1MThpSTlaSW04Rmo0LTdIVkRjMW0zaW50VnhieFFxU1JUbkhRNjR0YjVlY2U0b0Z2eWhWS0h3?oc=5)
+
+2026-12-18 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L5)</span>
+
+Source: [The i Paper](https://news.google.com/rss/articles/CBMijgFBVV95cUxNdkhhaVZfNnhCN2FqY0w1RGF2b0hFb09lUGJrRkZOWXBRdVBLenF3NUJzM2l5MHVoVXRzZ1gyNldNc2FsXzBYWTJhMVdha0RVejEtb05wZDN1MThpSTlaSW04Rmo0LTdIVkRjMW0zaW50VnhieFFxU1JUbkhRNjR0YjVlY2U0b0Z2eWhWS0h3?oc=5)
+
+---
+
+### [Study Maps Four Provisional Psychological Profiles in Social Anxiety](https://news.google.com/rss/articles/CBMimAFBVV95cUxPaDVYSV84dE53UG96Y2RDZl9FcDdxQUN4cnl3RFhQNm1SbFZTSFpVd3dkb2dwLXVaREFPMk53b2EwbTQ1ZkxDOGtaRW9EcmdoSmU0Vm9MekFiaUlJNWFCdzlnSXRFYXBTM1kwZHNxeTNnNHY0VURqb0VFSVFNaU1pUlpaSktyX1ZjS2Y3Vk1yWG91Tlh0M3BYcw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxPaDVYSV84dE53UG96Y2RDZl9FcDdxQUN4cnl3RFhQNm1SbFZTSFpVd3dkb2dwLXVaREFPMk53b2EwbTQ1ZkxDOGtaRW9EcmdoSmU0Vm9MekFiaUlJNWFCdzlnSXRFYXBTM1kwZHNxeTNnNHY0VURqb0VFSVFNaU1pUlpaSktyX1ZjS2Y3Vk1yWG91Tlh0M3BYcw?oc=5)
+
+---
+
+### [In 2006, Zack Greinke left Royals spring training with social anxiety for 6 weeks; three years later, he won the AL Cy Young with a 2.16 ERA - Yahoo Sports](https://news.google.com/rss/articles/CBMiigFBVV95cUxNOXMyN2FoTG1teGkxZkg5ZVBEVHpxMVlSaWV3NDVpUHZPTkNBdFdtekNNOE5ha2VTMF82S0RRdHNXRkpHcWJyWk5TdjZGc3Z6QnRLd1RyZ3VKVUNJdTg1ZlhGTFVLaUlKWHpvZ0RMNFJZNUw4M3FhVGRtd3BWd19QdFE2VTk3VUJqb3c?oc=5)
+
+2026-12-18 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L5)</span>
+
+Source: [Yahoo Sports](https://news.google.com/rss/articles/CBMiigFBVV95cUxNOXMyN2FoTG1teGkxZkg5ZVBEVHpxMVlSaWV3NDVpUHZPTkNBdFdtekNNOE5ha2VTMF82S0RRdHNXRkpHcWJyWk5TdjZGc3Z6QnRLd1RyZ3VKVUNJdTg1ZlhGTFVLaUlKWHpvZ0RMNFJZNUw4M3FhVGRtd3BWd19QdFE2VTk3VUJqb3c?oc=5)
+
+---
+
+### [From Anxiety to Autonomy: Can Waymo Improve How Women Commute? - Time Magazine](https://news.google.com/rss/articles/CBMiogFBVV95cUxNemlKdkw1QnZFTVlPaFFMcWdCUVJINWh4aENZaE5aNWs5cWJlMEJKYl9GNXNDSFBkZ3h6ZTVIRkQyOXBUNGpLVWJJdWhfSGdLVWJpZnIwMFBZSlpuM19QWWlKUVpyenVCOXN3VE85b2RGNnQySkt4aDV3Z1d6cDZzX05NazMxZ0NwRXE0NHU2eUlKY3plNFRMUWVIbWdPYXZRVkE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L5)</span>
+
+Source: [Time Magazine](https://news.google.com/rss/articles/CBMiogFBVV95cUxNemlKdkw1QnZFTVlPaFFMcWdCUVJINWh4aENZaE5aNWs5cWJlMEJKYl9GNXNDSFBkZ3h6ZTVIRkQyOXBUNGpLVWJJdWhfSGdLVWJpZnIwMFBZSlpuM19QWWlKUVpyenVCOXN3VE85b2RGNnQySkt4aDV3Z1d6cDZzX05NazMxZ0NwRXE0NHU2eUlKY3plNFRMUWVIbWdPYXZRVkE?oc=5)
+
+---
 
 ### [Somatic therapy: Connecting mind and body to help focus, reduce stress and anxiety - Mayo Clinic News Network](https://news.google.com/rss/articles/CBMixgFBVV95cUxQZVdLYzdxdXR6NHFmWkJhMjlvUFdtWE9QQUI0VENXSkxwdGFtUi11WXFCZHJDTnBPNFpHQ3J5a3doMkNoUlBfa0UwTmNja25GYnV1MWhiMjc0dWFLT01zSGFwWEI5bjVnZUJzclNUVndvZTRCNGh3SUlBUzdsZnpfUmhRZnBsYzQ5TVFkVDJLV1FiY0NQNEJWNzNxODVyLU5HUGRZZVZPREVLUGl6ZlJpd09jNEI1NTNlZmY1TGZ6a3BtakJoX2c?oc=5)
 

@@ -1,7 +1,3591 @@
 {
-  "generated": "2026-12-18T22:25:12.045669+00:00",
-  "count": 1060,
+  "generated": "2026-12-19T05:43:11.052531+00:00",
+  "count": 1122,
   "news": [
+    {
+      "id": "ec70754de621",
+      "title": "A Widely Used Arthritis Drug Failed Its Biggest Test for Knee Pain Relief - Yahoo News UK",
+      "published": "2026-12-19T01:34:00+00:00",
+      "sources": [
+        {
+          "name": "Yahoo News UK",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9WZ0h4VEJSN2pKMUVJVGd0ZHJEUFE1cUV3eUZ1RXpYNF9fUGNHYUk2c0tzendZR01PNDNiWEZ4SG40Zm16QVVQbkd1QUlNZ3MydktGQTN2bUYxekE3MXdHSmpNT1haNDAxcnY1Q2VvRG5sMGViamFMeGxjaDZUN0k?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoarthritis",
+          "keyword": "arthritis",
+          "related_drugs": [
+            {
+              "slug": "azathioprine",
+              "name": "Azathioprine",
+              "url": "/drugs/azathioprine/"
+            },
+            {
+              "slug": "capreomycin",
+              "name": "Capreomycin",
+              "url": "/drugs/capreomycin/"
+            },
+            {
+              "slug": "cefpodoxime",
+              "name": "Cefpodoxime",
+              "url": "/drugs/cefpodoxime/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "daptomycin",
+              "name": "Daptomycin",
+              "url": "/drugs/daptomycin/"
+            },
+            {
+              "slug": "mesalazine",
+              "name": "Mesalazine",
+              "url": "/drugs/mesalazine/"
+            },
+            {
+              "slug": "nicorandil",
+              "name": "Nicorandil",
+              "url": "/drugs/nicorandil/"
+            },
+            {
+              "slug": "sulfasalazine",
+              "name": "Sulfasalazine",
+              "url": "/drugs/sulfasalazine/"
+            },
+            {
+              "slug": "tretinoin",
+              "name": "Tretinoin",
+              "url": "/drugs/tretinoin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0c9788a462b7",
+      "title": "Natural compound could fight rheumatoid arthritis at its source: Study finds - Medical Dialogues",
+      "published": "2026-12-19T01:15:55+00:00",
+      "sources": [
+        {
+          "name": "Medical Dialogues",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOeFJQT1FpT1hRNEZ5MlRJcW1GZ1ROZ3VqU2FkRjRhU3BkSlNoamZ6VGZWQ0JiU3pFY2dnQVBOQVhnVjYwT1lEMEZpa2JaR3ZmMFk1aUVCVjlLUlA3ZjRXVG5iNGp3LVNRSG9GbG8wRDJCSWY0WGRUX1dESmozY3U2R0NFd2pWZTh5TFlkYk10MzNKY0owd1F4ek1TVWhqcUh5NnFIdDgwSGVEQ05xNFU2NXdRN0xra01UU0ZtbTFmaHNUS3ktTmdV0gHMAUFVX3lxTE84UWFqYzFFVFI4bGpLbkR4U2s5Vi1YZXh5cExmSjcwQ29xaERFTVgxSXViQVBtT3UwT1dPbVhSMVE4X21iUk1Fdy1RMTRuQXUyREt0SkFaTlR5aTVmMVF1cy13OG1SaWs3Nk1xd01RaWZHMXkxcUFPWXNDWENaRi1vaWF5cmFaeXl2U2hhaGdtSUNjU3pyRFU1TEk2c0FFNy1yNzhOVktMam9CUUdabVN6M200dm9mUGZGTTZyV1djSGg4THRndHVGR1dKUg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "rheumatoid arthritis",
+          "keyword": "rheumatoid arthritis",
+          "related_drugs": [
+            {
+              "slug": "amiodarone",
+              "name": "Amiodarone",
+              "url": "/drugs/amiodarone/"
+            },
+            {
+              "slug": "bosentan",
+              "name": "Bosentan",
+              "url": "/drugs/bosentan/"
+            },
+            {
+              "slug": "capreomycin",
+              "name": "Capreomycin",
+              "url": "/drugs/capreomycin/"
+            },
+            {
+              "slug": "cefpodoxime",
+              "name": "Cefpodoxime",
+              "url": "/drugs/cefpodoxime/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "daptomycin",
+              "name": "Daptomycin",
+              "url": "/drugs/daptomycin/"
+            },
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "fulvestrant",
+              "name": "Fulvestrant",
+              "url": "/drugs/fulvestrant/"
+            },
+            {
+              "slug": "gemfibrozil",
+              "name": "Gemfibrozil",
+              "url": "/drugs/gemfibrozil/"
+            },
+            {
+              "slug": "levocarnitine",
+              "name": "Levocarnitine",
+              "url": "/drugs/levocarnitine/"
+            },
+            {
+              "slug": "levocetirizine",
+              "name": "Levocetirizine",
+              "url": "/drugs/levocetirizine/"
+            },
+            {
+              "slug": "mesalazine",
+              "name": "Mesalazine",
+              "url": "/drugs/mesalazine/"
+            },
+            {
+              "slug": "nitrofurantoin",
+              "name": "Nitrofurantoin",
+              "url": "/drugs/nitrofurantoin/"
+            },
+            {
+              "slug": "piperacillin",
+              "name": "Piperacillin",
+              "url": "/drugs/piperacillin/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "rifampicin",
+              "name": "Rifampicin",
+              "url": "/drugs/rifampicin/"
+            },
+            {
+              "slug": "rivaroxaban",
+              "name": "Rivaroxaban",
+              "url": "/drugs/rivaroxaban/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "osteoarthritis",
+          "keyword": "arthritis",
+          "related_drugs": [
+            {
+              "slug": "azathioprine",
+              "name": "Azathioprine",
+              "url": "/drugs/azathioprine/"
+            },
+            {
+              "slug": "capreomycin",
+              "name": "Capreomycin",
+              "url": "/drugs/capreomycin/"
+            },
+            {
+              "slug": "cefpodoxime",
+              "name": "Cefpodoxime",
+              "url": "/drugs/cefpodoxime/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "daptomycin",
+              "name": "Daptomycin",
+              "url": "/drugs/daptomycin/"
+            },
+            {
+              "slug": "mesalazine",
+              "name": "Mesalazine",
+              "url": "/drugs/mesalazine/"
+            },
+            {
+              "slug": "nicorandil",
+              "name": "Nicorandil",
+              "url": "/drugs/nicorandil/"
+            },
+            {
+              "slug": "sulfasalazine",
+              "name": "Sulfasalazine",
+              "url": "/drugs/sulfasalazine/"
+            },
+            {
+              "slug": "tretinoin",
+              "name": "Tretinoin",
+              "url": "/drugs/tretinoin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4e9518167cbb",
+      "title": "Jon Jones Explains Arthritis Behind His 2025 Retirement",
+      "published": "2026-12-19T00:33:20+00:00",
+      "sources": [
+        {
+          "name": "www.suaralandak.co.id",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE00TV9fSWhmYVZCMFg3YVdKOG1IRm9Jb3AxUzlyX2JVSC1WeXNBQk9ua2ZSbHJkTXZ1V3BfX3U4NVgtb0gzaWRHaUNLMHVWbmJ0WTFhYnpybWlOQlJKWFpkVjN4UjFMSU15MEtRaHJVTXI?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoarthritis",
+          "keyword": "arthritis",
+          "related_drugs": [
+            {
+              "slug": "azathioprine",
+              "name": "Azathioprine",
+              "url": "/drugs/azathioprine/"
+            },
+            {
+              "slug": "capreomycin",
+              "name": "Capreomycin",
+              "url": "/drugs/capreomycin/"
+            },
+            {
+              "slug": "cefpodoxime",
+              "name": "Cefpodoxime",
+              "url": "/drugs/cefpodoxime/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "daptomycin",
+              "name": "Daptomycin",
+              "url": "/drugs/daptomycin/"
+            },
+            {
+              "slug": "mesalazine",
+              "name": "Mesalazine",
+              "url": "/drugs/mesalazine/"
+            },
+            {
+              "slug": "nicorandil",
+              "name": "Nicorandil",
+              "url": "/drugs/nicorandil/"
+            },
+            {
+              "slug": "sulfasalazine",
+              "name": "Sulfasalazine",
+              "url": "/drugs/sulfasalazine/"
+            },
+            {
+              "slug": "tretinoin",
+              "name": "Tretinoin",
+              "url": "/drugs/tretinoin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "654d52b232ee",
+      "title": "COPD and Anxiety: How to Cope - Everyday Health",
+      "published": "2026-12-18T22:41:24+00:00",
+      "sources": [
+        {
+          "name": "Everyday Health",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1aa3ZwQkM0SlZWMDI0eDFZdDN1dk1Id3dXRFlYMzZ1MTBFMGduaUlFdkU5N19LWW1BRmt2QTB0RDhlQU5GMlRobmVrYTk3eUJ2MUE1ZE5KSFRfNERJYmZOMkxkUUp0RnhwN2l6UFctbGk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chronic obstructive pulmonary disease",
+          "keyword": "COPD",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "anxiety",
+          "related_drugs": [
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "lormetazepam",
+              "name": "Lormetazepam",
+              "url": "/drugs/lormetazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cc11c4f86ee2",
+      "title": "Back Pain That Eases With Movement May Signal Ankylosing Spondylitis - Seoul Economic Daily",
+      "published": "2026-12-18T22:00:08+00:00",
+      "sources": [
+        {
+          "name": "Seoul Economic Daily",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbC1FVV9WSjk4RUZkVS00ZDc1YmVMRlpkOHowUEllYXpxXzFHbUtpNEI2YklWOU5sV2RiekR1WS01bWVqZzRTVXd2d1FuZUMtZGNycTVpdzNRZWFRYXlXczV4VnNjOERSSExkVDFoSHUzMmx3cjh6QUZDNFc5dXl2YzZzcnBlSkplUWZ4Q0tBRmU1ZE1Ka2V6VjRKOEhIX1g3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "ankylosing spondylitis",
+          "keyword": "ankylosing spondylitis",
+          "related_drugs": [
+            {
+              "slug": "diflunisal",
+              "name": "Diflunisal",
+              "url": "/drugs/diflunisal/"
+            },
+            {
+              "slug": "fenoprofen",
+              "name": "Fenoprofen",
+              "url": "/drugs/fenoprofen/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0c6538cb42f8",
+      "title": "Jon Jones Reveals Arthritis Pain Forced Him to Walk Away From MMA - MMA Sucka",
+      "published": "2026-12-18T21:16:42+00:00",
+      "sources": [
+        {
+          "name": "MMA Sucka",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSmRwcFRSOFcxVmE0WF9WalJwazZ4dXN3TEZhdktOb052bFpSOGRzQTlreVRJUkwtMjVZaWRTUkx6QWtXZ3hYTk5rRUcxVk9VS2tpZTlXbjJGSlNPQ28tdHJhZlMwMEJFWWZQdXByZU9aQ2dEa0pKcWdZS3N3cTIyaVhUUFpsYjZtY1RkNkZtS2VwRnpIWXBn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoarthritis",
+          "keyword": "arthritis",
+          "related_drugs": [
+            {
+              "slug": "azathioprine",
+              "name": "Azathioprine",
+              "url": "/drugs/azathioprine/"
+            },
+            {
+              "slug": "capreomycin",
+              "name": "Capreomycin",
+              "url": "/drugs/capreomycin/"
+            },
+            {
+              "slug": "cefpodoxime",
+              "name": "Cefpodoxime",
+              "url": "/drugs/cefpodoxime/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "daptomycin",
+              "name": "Daptomycin",
+              "url": "/drugs/daptomycin/"
+            },
+            {
+              "slug": "mesalazine",
+              "name": "Mesalazine",
+              "url": "/drugs/mesalazine/"
+            },
+            {
+              "slug": "nicorandil",
+              "name": "Nicorandil",
+              "url": "/drugs/nicorandil/"
+            },
+            {
+              "slug": "sulfasalazine",
+              "name": "Sulfasalazine",
+              "url": "/drugs/sulfasalazine/"
+            },
+            {
+              "slug": "tretinoin",
+              "name": "Tretinoin",
+              "url": "/drugs/tretinoin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eb2bcec8d05f",
+      "title": "2026 Arthritis Advocacy Award Winners - Arthritis Foundation",
+      "published": "2026-12-18T20:51:01+00:00",
+      "sources": [
+        {
+          "name": "Arthritis Foundation",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEJvZkN3dTJPMzlhWHJ1Qy1JZk9hdkJPV2FOVGhaUUVZRnVpU3pORVVqTU5XU1AzMjJRem9jNmRRZmM4RjIxWW80OHc4Sk1LdXY1eW9oek5xSURzVzI1MDR1N0psX2h4b0dtRFUwdUliWmRIekJuVk5qLU43eU9fV2NZWQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoarthritis",
+          "keyword": "arthritis",
+          "related_drugs": [
+            {
+              "slug": "azathioprine",
+              "name": "Azathioprine",
+              "url": "/drugs/azathioprine/"
+            },
+            {
+              "slug": "capreomycin",
+              "name": "Capreomycin",
+              "url": "/drugs/capreomycin/"
+            },
+            {
+              "slug": "cefpodoxime",
+              "name": "Cefpodoxime",
+              "url": "/drugs/cefpodoxime/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "daptomycin",
+              "name": "Daptomycin",
+              "url": "/drugs/daptomycin/"
+            },
+            {
+              "slug": "mesalazine",
+              "name": "Mesalazine",
+              "url": "/drugs/mesalazine/"
+            },
+            {
+              "slug": "nicorandil",
+              "name": "Nicorandil",
+              "url": "/drugs/nicorandil/"
+            },
+            {
+              "slug": "sulfasalazine",
+              "name": "Sulfasalazine",
+              "url": "/drugs/sulfasalazine/"
+            },
+            {
+              "slug": "tretinoin",
+              "name": "Tretinoin",
+              "url": "/drugs/tretinoin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "833159e90805",
+      "title": "Iranian Interviews Trace Four Dimensions of Life With Rheumatoid Arthritis",
+      "published": "2026-12-18T20:13:46+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRlgtTFpQUi03UV9qNHFYUkVmb1RPc0hPUDlVaGFQMG5heU1OTXN2NWtCd2hNa3lod01SUUpXMVpmaEpVRHhsZGFkZnR1OXpfMHBfZS1PNWJMOUR0UE5NMVpQSVgyMWhnTFFmN0lpZXMxSnFxYlJWSUJLVkxkR05fT0p3OEVOdktPR2dxTEN0dE5TZmhDRXNNNGhTN2JWYi1O?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "rheumatoid arthritis",
+          "keyword": "rheumatoid arthritis",
+          "related_drugs": [
+            {
+              "slug": "amiodarone",
+              "name": "Amiodarone",
+              "url": "/drugs/amiodarone/"
+            },
+            {
+              "slug": "bosentan",
+              "name": "Bosentan",
+              "url": "/drugs/bosentan/"
+            },
+            {
+              "slug": "capreomycin",
+              "name": "Capreomycin",
+              "url": "/drugs/capreomycin/"
+            },
+            {
+              "slug": "cefpodoxime",
+              "name": "Cefpodoxime",
+              "url": "/drugs/cefpodoxime/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "daptomycin",
+              "name": "Daptomycin",
+              "url": "/drugs/daptomycin/"
+            },
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "fulvestrant",
+              "name": "Fulvestrant",
+              "url": "/drugs/fulvestrant/"
+            },
+            {
+              "slug": "gemfibrozil",
+              "name": "Gemfibrozil",
+              "url": "/drugs/gemfibrozil/"
+            },
+            {
+              "slug": "levocarnitine",
+              "name": "Levocarnitine",
+              "url": "/drugs/levocarnitine/"
+            },
+            {
+              "slug": "levocetirizine",
+              "name": "Levocetirizine",
+              "url": "/drugs/levocetirizine/"
+            },
+            {
+              "slug": "mesalazine",
+              "name": "Mesalazine",
+              "url": "/drugs/mesalazine/"
+            },
+            {
+              "slug": "nitrofurantoin",
+              "name": "Nitrofurantoin",
+              "url": "/drugs/nitrofurantoin/"
+            },
+            {
+              "slug": "piperacillin",
+              "name": "Piperacillin",
+              "url": "/drugs/piperacillin/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "rifampicin",
+              "name": "Rifampicin",
+              "url": "/drugs/rifampicin/"
+            },
+            {
+              "slug": "rivaroxaban",
+              "name": "Rivaroxaban",
+              "url": "/drugs/rivaroxaban/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "osteoarthritis",
+          "keyword": "arthritis",
+          "related_drugs": [
+            {
+              "slug": "azathioprine",
+              "name": "Azathioprine",
+              "url": "/drugs/azathioprine/"
+            },
+            {
+              "slug": "capreomycin",
+              "name": "Capreomycin",
+              "url": "/drugs/capreomycin/"
+            },
+            {
+              "slug": "cefpodoxime",
+              "name": "Cefpodoxime",
+              "url": "/drugs/cefpodoxime/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "daptomycin",
+              "name": "Daptomycin",
+              "url": "/drugs/daptomycin/"
+            },
+            {
+              "slug": "mesalazine",
+              "name": "Mesalazine",
+              "url": "/drugs/mesalazine/"
+            },
+            {
+              "slug": "nicorandil",
+              "name": "Nicorandil",
+              "url": "/drugs/nicorandil/"
+            },
+            {
+              "slug": "sulfasalazine",
+              "name": "Sulfasalazine",
+              "url": "/drugs/sulfasalazine/"
+            },
+            {
+              "slug": "tretinoin",
+              "name": "Tretinoin",
+              "url": "/drugs/tretinoin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "829d8a160229",
+      "title": "TCD: Lab-grown cartilage to help advance arthritis therapies - Engineers Ireland",
+      "published": "2026-12-18T19:07:30+00:00",
+      "sources": [
+        {
+          "name": "Engineers Ireland",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNb0lrdjRYMWdaVzRNaXVNRnY1d1U0ZUxaVkdZM25vVFBCS2dDeE1PbVk0emNlcjNtc1RMbGFnOG1ac2dVNGZTXzBfVGlkWjRUbm14SUFNbllZRXNVeU15Q25PbWx4Z1FaSWtoZkhPc1B1elNHakkyMlBHbjQ3VzJqOXprSmlBUEx0WG13Z1FKNTBIOV9XOE0wdDJmamw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoarthritis",
+          "keyword": "arthritis",
+          "related_drugs": [
+            {
+              "slug": "azathioprine",
+              "name": "Azathioprine",
+              "url": "/drugs/azathioprine/"
+            },
+            {
+              "slug": "capreomycin",
+              "name": "Capreomycin",
+              "url": "/drugs/capreomycin/"
+            },
+            {
+              "slug": "cefpodoxime",
+              "name": "Cefpodoxime",
+              "url": "/drugs/cefpodoxime/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "daptomycin",
+              "name": "Daptomycin",
+              "url": "/drugs/daptomycin/"
+            },
+            {
+              "slug": "mesalazine",
+              "name": "Mesalazine",
+              "url": "/drugs/mesalazine/"
+            },
+            {
+              "slug": "nicorandil",
+              "name": "Nicorandil",
+              "url": "/drugs/nicorandil/"
+            },
+            {
+              "slug": "sulfasalazine",
+              "name": "Sulfasalazine",
+              "url": "/drugs/sulfasalazine/"
+            },
+            {
+              "slug": "tretinoin",
+              "name": "Tretinoin",
+              "url": "/drugs/tretinoin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "017d0603a406",
+      "title": "Yale identifies drivers of three bile duct cancer subtypes",
+      "published": "2026-12-18T18:24:50+00:00",
+      "sources": [
+        {
+          "name": "UA.NEWS",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNTBYUVRMWEx0NDBzSi03NV9aQzFLTkc1ZDIxREpkZ25qXzN0WEU1elNFYTdlc29ZbFV3amNkSkdHTzh3Tjh6SXJnWERDbnhpUTBVbG16MzJnZEJLWEhhU0p5ck5fZ3ZZSi04ZWRva2dQT3FSVTFERVJqVzM1TVk3T01ibnRqR21MQVljYjRKa1dRUmt1VnBWMnVVZmUtSnp2WHhfd05Idl9zSE92TVk2N1AxR1hWYlJnelNn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "bile duct neoplasm",
+          "keyword": "bile duct cancer",
+          "related_drugs": [
+            {
+              "slug": "lactulose",
+              "name": "Lactulose",
+              "url": "/drugs/lactulose/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "86b6e2d7bfdf",
+      "title": "Jon Jones Says Arthritis Took Away His \"Beautiful Gift Of Being A Really Awesome Fighter\"",
+      "published": "2026-12-18T18:02:30+00:00",
+      "sources": [
+        {
+          "name": "MMANews.com",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOM0JtLW5VdjJRdjcxSmlRMlQtWFZ0MXhIUWJnbnFJMklsbmtqV0prUVlQY3liaEt3b19TRXNVUk5uY2lvakluMlZQZEhkN1dxaWotcXhNRGdwdnlpLXl6RXJPa0hDcjJ6X0o3YlF1TjJBMlZoR3VHbHphUTd1Sk9CUHJFUVY3QVI4aWdyUGc1YnVGX2E3Snc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoarthritis",
+          "keyword": "arthritis",
+          "related_drugs": [
+            {
+              "slug": "azathioprine",
+              "name": "Azathioprine",
+              "url": "/drugs/azathioprine/"
+            },
+            {
+              "slug": "capreomycin",
+              "name": "Capreomycin",
+              "url": "/drugs/capreomycin/"
+            },
+            {
+              "slug": "cefpodoxime",
+              "name": "Cefpodoxime",
+              "url": "/drugs/cefpodoxime/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "daptomycin",
+              "name": "Daptomycin",
+              "url": "/drugs/daptomycin/"
+            },
+            {
+              "slug": "mesalazine",
+              "name": "Mesalazine",
+              "url": "/drugs/mesalazine/"
+            },
+            {
+              "slug": "nicorandil",
+              "name": "Nicorandil",
+              "url": "/drugs/nicorandil/"
+            },
+            {
+              "slug": "sulfasalazine",
+              "name": "Sulfasalazine",
+              "url": "/drugs/sulfasalazine/"
+            },
+            {
+              "slug": "tretinoin",
+              "name": "Tretinoin",
+              "url": "/drugs/tretinoin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3f93b1c5be50",
+      "title": "Jon Jones can’t compete at same level anymore due to arthritis: “I just knew I was done”",
+      "published": "2026-12-18T17:59:57+00:00",
+      "sources": [
+        {
+          "name": "BJPenn.com",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeUZpS1dPdWU5QWk5WEkzc2FQT3dGWkZJcDdWNEdXVlpqNXNtby1Bb3RxSnVyR2VrN0R1dkwxQmpIX0hibWdKZEpHMjJKNHNwRkVfb0NLUzI3RW9KUU1EbFY0c1ZDVUE5ZnY2VmtqeHVlMzdEc0FhWHVXNjRtY1Zlb1IxVk1OQ3lRSnloRG9zRWdJeDZfRkpMR0x2ZWZGbzNWQzJXbTVFeU9CcTkwUVc2SXJLZVFYR1hXSUpmMDh3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoarthritis",
+          "keyword": "arthritis",
+          "related_drugs": [
+            {
+              "slug": "azathioprine",
+              "name": "Azathioprine",
+              "url": "/drugs/azathioprine/"
+            },
+            {
+              "slug": "capreomycin",
+              "name": "Capreomycin",
+              "url": "/drugs/capreomycin/"
+            },
+            {
+              "slug": "cefpodoxime",
+              "name": "Cefpodoxime",
+              "url": "/drugs/cefpodoxime/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "daptomycin",
+              "name": "Daptomycin",
+              "url": "/drugs/daptomycin/"
+            },
+            {
+              "slug": "mesalazine",
+              "name": "Mesalazine",
+              "url": "/drugs/mesalazine/"
+            },
+            {
+              "slug": "nicorandil",
+              "name": "Nicorandil",
+              "url": "/drugs/nicorandil/"
+            },
+            {
+              "slug": "sulfasalazine",
+              "name": "Sulfasalazine",
+              "url": "/drugs/sulfasalazine/"
+            },
+            {
+              "slug": "tretinoin",
+              "name": "Tretinoin",
+              "url": "/drugs/tretinoin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8111edd27b60",
+      "title": "Week in Review: Savings With Multiuse Ophthalmic Drop Protocols, Anxiety and Depression in Patients With Macular Disease, G20 Countries’ Cataract Burden - American Academy of Ophthalmology",
+      "published": "2026-12-18T17:59:50+00:00",
+      "sources": [
+        {
+          "name": "American Academy of Ophthalmology",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSkFSbWhsWnVsSmNMRkxtalNEOERJTlRMOTk3UUdXSkp2UEhvSzRnQVVZbmpXTjgyZGZJUXJGQVRiMWE2U2pYbWxfdmloWjhXVnNhR0hVYXIyTDhSalo4MVhCcjdHTVVmc0dYZnVBTmdUSF9KMzh6Zlp0dW1vRzZZU3N6ZnVudnZjY3I0cVg0bjVlSWs?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "depression",
+          "keyword": "depression",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "anxiety",
+          "related_drugs": [
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "lormetazepam",
+              "name": "Lormetazepam",
+              "url": "/drugs/lormetazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0aeb18401dce",
+      "title": "NGO warns Belgium's asylum policy causing depression and anxiety disorders - The Brussels Times",
+      "published": "2026-12-18T17:48:45+00:00",
+      "sources": [
+        {
+          "name": "The Brussels Times",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdkNkMTdfT1RDSmUwNzFWd0RIQnZRMFlvbDhFMzJVRWZGUkI4T2I0TFAyajlUdHhzb3RQMlVvbmhMZDBqWm4yZDNrUnJ0SlNWTm1rdldYUWJvZVQ2V016WkI1bEVORS1hbEFwU01KM3JuWFlpT1hGaFB2M1lURVhHX2tUMERrNXY5T3NISnBEdV9tSGpGU05zQms1LTdFeWYtc0hXQUtHVnR2NDhYVXpxZA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "depression",
+          "keyword": "depression",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "anxiety",
+          "related_drugs": [
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "lormetazepam",
+              "name": "Lormetazepam",
+              "url": "/drugs/lormetazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8abcdc3e2097",
+      "title": "Forget Range Anxiety. EV Drivers Are Apparently Facing 'Hot Dog Anxiety’",
+      "published": "2026-12-18T17:42:43+00:00",
+      "sources": [
+        {
+          "name": "InsideEVs",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNeEN2MlM5OFBxdDdXck5fVFJDS013YktJMXJpbXpJMl9FcHJaamp0YTg1QnMwOW5idFFDbHpHRDByZEhrdUxKMjQ3U3htOWNHQ1BZMzhPdXdBamdCeGpTdHhGcG5uUDhyN0VobUNCSkphUzdPTmlLRElGVTdkYnk3Rw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "anxiety",
+          "related_drugs": [
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "lormetazepam",
+              "name": "Lormetazepam",
+              "url": "/drugs/lormetazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "019a91f86fed",
+      "title": "Yale study reveals distinct genetic drivers of bile duct cancer",
+      "published": "2026-12-18T17:29:00+00:00",
+      "sources": [
+        {
+          "name": "News-Medical",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRlZNU00ydVRwWG83LUVLVVF3T25ucjRQZmRoXzl6QzkxcFRUcEFoWlZXcTZEVXFNRmRpXzlDNzZZa3pYUnZtRGZTX1dKWWNmQ21EUTNxcGs2RE9CN3I3TGNIbmpCTHBlM2pCZ2d5b09qY05ST0pBTm02OEs5NjgxbXNFUjBuNGRQMEt6TDJVb0U4VjJwbGc3aGtaRURacjBkYWI3dzFRNFJXMFNZTXZ2bQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "bile duct neoplasm",
+          "keyword": "bile duct cancer",
+          "related_drugs": [
+            {
+              "slug": "lactulose",
+              "name": "Lactulose",
+              "url": "/drugs/lactulose/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "40ed562e8ad2",
+      "title": "Review Maps Migraine Treatment Choices Across Mood Disorders",
+      "published": "2026-12-18T17:28:40+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWTEzMXdDMHVTZjRwZW1LSzY4VUZRVklfNUZNSWtYVVo5SlNMRUdmTDFnSHVac1lfWUY5eXlmMDFiYXROUDk5MFRjT3FBUXh1eU9IUGtibXhKQXV2aWg1M3hiTnVZdlhBYTFKQTNzRi14M2plUFlBYldtZmtFemxLamVhM3Q4QVE4dFRvNnJB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "migraine disorder",
+          "keyword": "migraine",
+          "related_drugs": [
+            {
+              "slug": "aminophylline",
+              "name": "Aminophylline",
+              "url": "/drugs/aminophylline/"
+            },
+            {
+              "slug": "apixaban",
+              "name": "Apixaban",
+              "url": "/drugs/apixaban/"
+            },
+            {
+              "slug": "camphor",
+              "name": "Camphor",
+              "url": "/drugs/camphor/"
+            },
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "dapoxetine",
+              "name": "Dapoxetine",
+              "url": "/drugs/dapoxetine/"
+            },
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "ethanol",
+              "name": "Ethanol",
+              "url": "/drugs/ethanol/"
+            },
+            {
+              "slug": "etoricoxib",
+              "name": "Etoricoxib",
+              "url": "/drugs/etoricoxib/"
+            },
+            {
+              "slug": "exemestane",
+              "name": "Exemestane",
+              "url": "/drugs/exemestane/"
+            },
+            {
+              "slug": "fluticasone",
+              "name": "Fluticasone",
+              "url": "/drugs/fluticasone/"
+            },
+            {
+              "slug": "lacosamide",
+              "name": "Lacosamide",
+              "url": "/drugs/lacosamide/"
+            },
+            {
+              "slug": "lofexidine",
+              "name": "Lofexidine",
+              "url": "/drugs/lofexidine/"
+            },
+            {
+              "slug": "memantine",
+              "name": "Memantine",
+              "url": "/drugs/memantine/"
+            },
+            {
+              "slug": "mexiletine",
+              "name": "Mexiletine",
+              "url": "/drugs/mexiletine/"
+            },
+            {
+              "slug": "nabilone",
+              "name": "Nabilone",
+              "url": "/drugs/nabilone/"
+            },
+            {
+              "slug": "nefazodone",
+              "name": "Nefazodone",
+              "url": "/drugs/nefazodone/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "periciazine",
+              "name": "Periciazine",
+              "url": "/drugs/periciazine/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "pregabalin",
+              "name": "Pregabalin",
+              "url": "/drugs/pregabalin/"
+            },
+            {
+              "slug": "prilocaine",
+              "name": "Prilocaine",
+              "url": "/drugs/prilocaine/"
+            },
+            {
+              "slug": "ropivacaine",
+              "name": "Ropivacaine",
+              "url": "/drugs/ropivacaine/"
+            },
+            {
+              "slug": "tapentadol",
+              "name": "Tapentadol",
+              "url": "/drugs/tapentadol/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            },
+            {
+              "slug": "tizanidine",
+              "name": "Tizanidine",
+              "url": "/drugs/tizanidine/"
+            },
+            {
+              "slug": "urofollitropin",
+              "name": "Urofollitropin",
+              "url": "/drugs/urofollitropin/"
+            },
+            {
+              "slug": "yohimbine",
+              "name": "Yohimbine",
+              "url": "/drugs/yohimbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1d48606918c0",
+      "title": "Why did Sean Dilley have his eyes removed? Glaucoma pain, and new prosthetic eyes due next year",
+      "published": "2026-12-18T16:56:36+00:00",
+      "sources": [
+        {
+          "name": "Nacionale",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYWRJdkxSQlZ4WU1WRTV1NWZUYWxheHIyN3BJX2JIYlVFTW5rNXJodDduRFowQkN1czJrcnVPclVkTEUtWHhxOExGVlpfWmZnUmNnY0NGbG4wZE53MjVmNDVCb3BLb1dxaVI2WG1mNXVwNERSTUlCU3lySWZaOUlMY0tFcEhjRGtPWUM4N3NzaTlYQklJcmNWTURhTzFxYVBqanJTYlAtT3VZZFFGdW9Z?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "glaucoma",
+          "keyword": "glaucoma",
+          "related_drugs": [
+            {
+              "slug": "amifampridine",
+              "name": "Amifampridine",
+              "url": "/drugs/amifampridine/"
+            },
+            {
+              "slug": "cabergoline",
+              "name": "Cabergoline",
+              "url": "/drugs/cabergoline/"
+            },
+            {
+              "slug": "rivastigmine",
+              "name": "Rivastigmine",
+              "url": "/drugs/rivastigmine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2b631ee12787",
+      "title": "From AI euphoria to anxiety: Nvidia's turbulent 2026 in five charts",
+      "published": "2026-12-18T11:22:28+00:00",
+      "sources": [
+        {
+          "name": "Reuters",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdDd2clp3bTJiVklmbFJJOFppeHBTekEyNkFOcDVJUXdudURSLUt2akJneGVfMlZHR0hkaFVuVmlYU1ZwRHMwV3Zzc2Z4WHpOTF9lUFp5ZTMwbUxYWEtaZi13WVlid1Exbk1PaDc5Z2ZyLTRUa2o2WHdqVXRtY3lFeFF5QXk4Y0Z6SEh2Sk9aQmxNSkNPZjVTVnYzTTE3dndWM3o1blhadlp3SkE?oc=5"
+        },
+        {
+          "name": "TradingView",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMWp3b1dzNnQyMHYzRDBmUzFtQ3pXRVplN0U1bE1lQ0xPdHFWcWJxSDcxSW5XZzBOcmlJTFNnaDBmMk9JU0hIOXhQS0lqS3BraFZPUEtCOGtmZG5feTVUaWlmVjhqM0s3SXpyTHQ1Yng2THJRVVh5NzZZYjg4aGtfNklhM0s0eHFSenJHR0ZOQ2s3cG5tZnVnUzVZcHNpYzJ1TVRobkoxTHZPbFhpOUI3ajhabDdyY1hKaU1sMF9CUzRRc01WME9ZNTFpV01TUHpXZXc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "anxiety",
+          "related_drugs": [
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "lormetazepam",
+              "name": "Lormetazepam",
+              "url": "/drugs/lormetazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0b65f4ece53f",
+      "title": "The Bipolar Express: DSA Star Chevalier’s Humiliating Debut - Fox News",
+      "published": "2026-12-18T15:20:13+00:00",
+      "sources": [
+        {
+          "name": "Fox News",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBiT3BpaEpNMHR0Ukpnd21CNll5dDJIRDRPR0NOeUJPZU5GSnVHS0dEcXR1MzRUaWdWUlBFUzV6eDhsZ2xDaVFNUHM1OHdsamZrMEJKaEpB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "bipolar disorder",
+          "keyword": "bipolar",
+          "related_drugs": [
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "thioridazine",
+              "name": "Thioridazine",
+              "url": "/drugs/thioridazine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "93a512f17825",
+      "title": "Clinical Protocols for Caregiver Anxiety Management",
+      "published": "2026-12-18T13:02:01+00:00",
+      "sources": [
+        {
+          "name": "Medscape",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMERTNzNwV3UtaXVYTWtyTzMtNHY3S2UzVzZrajBYSkV6ZWh6MkRxcTVKM1hIcjRTdmZ1WXNORHI0NFdYSXYyWkdRWGdLLWd3SXEyQWhqc1dHSXRadVRHekYtcHlZUzhGQ1pfODE2elViZ0FzR09SNWtLalA5WUduWW5WZzhUd2tQX09ZbVhyWG96eFJKTEZTZEdUSWtnQzdVRjJRZlBn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "anxiety",
+          "related_drugs": [
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "lormetazepam",
+              "name": "Lormetazepam",
+              "url": "/drugs/lormetazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "270060162cf9",
+      "title": "HBV and Liver Fluke Coinfection Linked to Higher Liver Cancer Odds",
+      "published": "2026-12-18T11:41:30+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQLXFyQ3pKUFM0VmxScHhzUldlNVdVNTFFOVVOV1BNbjVZeVc5anl1T2NxNGV5cHBaamdnR3drSnBST0doUF9VdVpLcnA2MWZGOExNSGxzSWJVZ2llbXNvcjFTZXZBcF81NkVhQU5vd2U0eUZGUHlBTVR3QnQtYW9VQjRSRGhtZ0tCaWx0ZzRJUHJQS0VoLXc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fascioliasis",
+          "keyword": "liver fluke",
+          "related_drugs": [
+            {
+              "slug": "penciclovir",
+              "name": "Penciclovir",
+              "url": "/drugs/penciclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7a052d8c522f",
+      "title": "Gene-expression patterns align with cortical differences in adult bipolar disorder",
+      "published": "2026-12-18T11:36:29+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONDJCT19Lb2FCS1FZUDVIV0ZjNjJveHJQTHctX3ZaWlFGc1ZtVXFSNUhMeHJJMFJ2SUU2ZGdpUnRVdWZJSEY5cTNneGxYN0tLVkRoTDlEdFQ1V2I5THl0RWMyQWRSTmdhUmFkZjhFamY1WU9zcUVNWUROcHJydGlLbENnV1l4dEN6elVSbVdhZ2p4TnRjQmdhZTBYMDVGYlVsWlI3THhVN1hUdEk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "bipolar disorder",
+          "keyword": "bipolar disorder",
+          "related_drugs": [
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "thioridazine",
+              "name": "Thioridazine",
+              "url": "/drugs/thioridazine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f9757b493ac7",
+      "title": "Bellvitge participates in an international trial of a potential new oral treatment for hereditary angioedema - IDIBELL – Institut d'Investigació Biomèdica de Bellvitge",
+      "published": "2026-12-18T11:20:57+00:00",
+      "sources": [
+        {
+          "name": "IDIBELL – Institut d'Investigació Biomèdica de Bellvitge",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPYm43ZFllSXlHQzhjQjR4LTRmRGpuRXg1ZGVWbHdDM09KRjJNcEIwUFh4b2c5SGw5cGNkNHhRNmhDcFEzeDl0X1RaVWZMSThVaWdMTEJNYXdGdXIwb21kSkl2V2x2V2pnaWF5S0RVV1B0MlhSQ2pSTVcwSUdFTEIyX3VQYWxkSVZrSHlCNmZfNE96NlRIdl9kOUZZME9oT0xCbnYwaks4X3pDZ2dQTVo2S1J5TDZVVDZ4X2xtVXNUOXhIY0RfdkdISTdVeG1nOFhJSFQtY3hvOA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "angioedema",
+          "keyword": "angioedema",
+          "related_drugs": [
+            {
+              "slug": "artemether",
+              "name": "Artemether",
+              "url": "/drugs/artemether/"
+            },
+            {
+              "slug": "granisetron",
+              "name": "Granisetron",
+              "url": "/drugs/granisetron/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "hereditary angioedema",
+          "keyword": "hereditary angioedema",
+          "related_drugs": [
+            {
+              "slug": "artemether",
+              "name": "Artemether",
+              "url": "/drugs/artemether/"
+            },
+            {
+              "slug": "sulfapyridine",
+              "name": "Sulfapyridine",
+              "url": "/drugs/sulfapyridine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "df05397bbf47",
+      "title": "Recent Release, \"His Love,\" from Christian Faith Publishing Author Natalia Alvarado, Chronicles Three Decades Navigating Depression, Bipolar Disorder, and Faith",
+      "published": "2026-12-18T11:00:00+00:00",
+      "sources": [
+        {
+          "name": "PR.com",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBjbll6cmlBV1pzemxISVZBVkQxY1hnWlBreTgwUFVSRHNFdkVyYkI2MjJfVGlyQjJGZFBXRGs5R3dIQVAwOVdOMlBDV2d3ZTNv?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "depression",
+          "keyword": "depression",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "bipolar disorder",
+          "keyword": "bipolar disorder",
+          "related_drugs": [
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "thioridazine",
+              "name": "Thioridazine",
+              "url": "/drugs/thioridazine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "787874312b39",
+      "title": "Brain–Cerebellum Signals Differed in Anxiety, but Adjusted Results Weakened",
+      "published": "2026-12-18T07:03:19+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQVBCa1VPT1BjdXZjZmxLV21GR0s1dGtHdmNhR3BXc0dGS3RvTmVIZEZOcG5aXzNabEtLTkdBaWExQnFwWTZteVFkdk5FTE16ZkRrcE1uZUx3MVpOLUV6NW5LYW5BNHNsNXZqMXZlaVlyUXpaeXktOVJwWmE5Q0E4bWJwdy1adENaZUJOZmx2TzRzS1I3MmdvOFAwRVRqdnpP?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "anxiety",
+          "related_drugs": [
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "lormetazepam",
+              "name": "Lormetazepam",
+              "url": "/drugs/lormetazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cef7706a988e",
+      "title": "Empty seats, £9 pasties and silent owners – the growing anxiety at Exeter Chiefs - The i Paper",
+      "published": "2026-12-18T06:00:00+00:00",
+      "sources": [
+        {
+          "name": "The i Paper",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdkhhaVZfNnhCN2FqY0w1RGF2b0hFb09lUGJrRkZOWXBRdVBLenF3NUJzM2l5MHVoVXRzZ1gyNldNc2FsXzBYWTJhMVdha0RVejEtb05wZDN1MThpSTlaSW04Rmo0LTdIVkRjMW0zaW50VnhieFFxU1JUbkhRNjR0YjVlY2U0b0Z2eWhWS0h3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "anxiety",
+          "related_drugs": [
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "lormetazepam",
+              "name": "Lormetazepam",
+              "url": "/drugs/lormetazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beb80b2d49b3",
+      "title": "First-in-Class ADHD Therapy Simtriyo Now Available in the US - Neurology Advisor",
+      "published": "2026-12-18T05:00:00+00:00",
+      "sources": [
+        {
+          "name": "Neurology Advisor",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbWl1S21vVlFLTVRTRmZ0Y0llZy1lTGJfYmJRWEFwS3FzNGZmaG4xcm5LSDZReTI2QVBLUkdCR3ZfTGktTG9YX2o2ZDZzbWVHR3pqcDg1NVBqd1JaZjVieDhZZzhOM2gzdjlveU5WT24xUEVyVDJpYkgyWXVoakRKZWdxb2hnS3FjS21abWxCcDhoZGtwY0R3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            },
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "disopyramide",
+              "name": "Disopyramide",
+              "url": "/drugs/disopyramide/"
+            },
+            {
+              "slug": "flavoxate",
+              "name": "Flavoxate",
+              "url": "/drugs/flavoxate/"
+            },
+            {
+              "slug": "imipramine",
+              "name": "Imipramine",
+              "url": "/drugs/imipramine/"
+            },
+            {
+              "slug": "midodrine",
+              "name": "Midodrine",
+              "url": "/drugs/midodrine/"
+            },
+            {
+              "slug": "nortriptyline",
+              "name": "Nortriptyline",
+              "url": "/drugs/nortriptyline/"
+            },
+            {
+              "slug": "pimozide",
+              "name": "Pimozide",
+              "url": "/drugs/pimozide/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "procyclidine",
+              "name": "Procyclidine",
+              "url": "/drugs/procyclidine/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "thioridazine",
+              "name": "Thioridazine",
+              "url": "/drugs/thioridazine/"
+            },
+            {
+              "slug": "trihexyphenidyl",
+              "name": "Trihexyphenidyl",
+              "url": "/drugs/trihexyphenidyl/"
+            },
+            {
+              "slug": "yohimbine",
+              "name": "Yohimbine",
+              "url": "/drugs/yohimbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "552ce899e8aa",
+      "title": "Arayhu Approval Offers New Liquid Atomoxetine Option for ADHD - Neurology Advisor",
+      "published": "2026-12-18T05:00:00+00:00",
+      "sources": [
+        {
+          "name": "Neurology Advisor",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYkMwWnJZeTlfWXVRVGN2ajIwNGF3VjREenUwMzk4bElUMDFRamFMS0tFeFZGN3o1NjBsbkwwRW9QN2lKamZHS0pEd3MwVHNLbG4wZGxTUWZ2U1FJYzJWcGFfUy1PRnl3Z1J6RENJV0NFZUI1cmVxTUk2UnhlSW15ZGk5SUtnZG9QMy14UGpERVoyckU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "atomoxetine",
+          "name": "Atomoxetine",
+          "slug": "atomoxetine",
+          "url": "/drugs/atomoxetine/"
+        },
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            },
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "disopyramide",
+              "name": "Disopyramide",
+              "url": "/drugs/disopyramide/"
+            },
+            {
+              "slug": "flavoxate",
+              "name": "Flavoxate",
+              "url": "/drugs/flavoxate/"
+            },
+            {
+              "slug": "imipramine",
+              "name": "Imipramine",
+              "url": "/drugs/imipramine/"
+            },
+            {
+              "slug": "midodrine",
+              "name": "Midodrine",
+              "url": "/drugs/midodrine/"
+            },
+            {
+              "slug": "nortriptyline",
+              "name": "Nortriptyline",
+              "url": "/drugs/nortriptyline/"
+            },
+            {
+              "slug": "pimozide",
+              "name": "Pimozide",
+              "url": "/drugs/pimozide/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "procyclidine",
+              "name": "Procyclidine",
+              "url": "/drugs/procyclidine/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "thioridazine",
+              "name": "Thioridazine",
+              "url": "/drugs/thioridazine/"
+            },
+            {
+              "slug": "trihexyphenidyl",
+              "name": "Trihexyphenidyl",
+              "url": "/drugs/trihexyphenidyl/"
+            },
+            {
+              "slug": "yohimbine",
+              "name": "Yohimbine",
+              "url": "/drugs/yohimbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "644d560f3107",
+      "title": "Study Maps Four Provisional Psychological Profiles in Social Anxiety",
+      "published": "2026-12-18T04:32:58+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPaDVYSV84dE53UG96Y2RDZl9FcDdxQUN4cnl3RFhQNm1SbFZTSFpVd3dkb2dwLXVaREFPMk53b2EwbTQ1ZkxDOGtaRW9EcmdoSmU0Vm9MekFiaUlJNWFCdzlnSXRFYXBTM1kwZHNxeTNnNHY0VURqb0VFSVFNaU1pUlpaSktyX1ZjS2Y3Vk1yWG91Tlh0M3BYcw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "anxiety",
+          "related_drugs": [
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "lormetazepam",
+              "name": "Lormetazepam",
+              "url": "/drugs/lormetazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "43f4a155ba64",
+      "title": "Korean biotech HLB launches FGFR2-targeted cholangiocarcinoma drug in U.S.",
+      "published": "2026-12-18T04:22:13+00:00",
+      "sources": [
+        {
+          "name": "더파마뉴스",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVHNLVktkU1JBUE4zNnAzM3E5V0t3UGVCNmpZeWd3N2pKM0tJdmRQeHJBaHVzdExEY1h2VzRYcy1UdVVNMFVRdGVWMURfSXBIRHg4WUZJYkxpeTJxaGNEaXg3dVdTTGZvVFM2S1IwWkNwZ2hGMWVTX3Y1OC12M3p4Ql85RQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "bile duct neoplasm",
+          "keyword": "cholangiocarcinoma",
+          "related_drugs": [
+            {
+              "slug": "lactulose",
+              "name": "Lactulose",
+              "url": "/drugs/lactulose/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2419fc758cb7",
+      "title": "In 2006, Zack Greinke left Royals spring training with social anxiety for 6 weeks; three years later, he won the AL Cy Young with a 2.16 ERA - Yahoo Sports",
+      "published": "2026-12-18T02:41:00+00:00",
+      "sources": [
+        {
+          "name": "Yahoo Sports",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOXMyN2FoTG1teGkxZkg5ZVBEVHpxMVlSaWV3NDVpUHZPTkNBdFdtekNNOE5ha2VTMF82S0RRdHNXRkpHcWJyWk5TdjZGc3Z6QnRLd1RyZ3VKVUNJdTg1ZlhGTFVLaUlKWHpvZ0RMNFJZNUw4M3FhVGRtd3BWd19QdFE2VTk3VUJqb3c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "anxiety",
+          "related_drugs": [
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "lormetazepam",
+              "name": "Lormetazepam",
+              "url": "/drugs/lormetazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "df0cbd26cbc1",
+      "title": "HLB’s Elevar launches bile duct cancer drug Lyrfigtu in US - Korea Biomedical Review",
+      "published": "2026-12-18T01:27:10+00:00",
+      "sources": [
+        {
+          "name": "Korea Biomedical Review",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE14NTJtTVAxbmJza0pkdVZzNlAxMy0xMWpqcjdIcENzQzdJTm02QkJ0QU5PZkFpRnRkQ1c2MXl5M1R0MWxMTlhmMVBIWnRfRkRUN056LXJWeGJGMHRkMVZLa3pVX1NtdEhmQmhzVzZR0gFyQVVfeXFMUG1KbzlaSWVmY2EtbmNmQnFUNzhYa2VsMU81MXZvYkNUOHN4eVlRUVg1MXVEbG5TZkFSd054NU5GR1IwSFlnTUpwbUFkS01SajRXMmpESTcydHhWUmF4Y3EtT2w0WWJoaGZ3eHlyYnZleEZB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "bile duct neoplasm",
+          "keyword": "bile duct cancer",
+          "related_drugs": [
+            {
+              "slug": "lactulose",
+              "name": "Lactulose",
+              "url": "/drugs/lactulose/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3848013525db",
+      "title": "From Anxiety to Autonomy: Can Waymo Improve How Women Commute? - Time Magazine",
+      "published": "2026-12-18T01:24:25+00:00",
+      "sources": [
+        {
+          "name": "Time Magazine",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNemlKdkw1QnZFTVlPaFFMcWdCUVJINWh4aENZaE5aNWs5cWJlMEJKYl9GNXNDSFBkZ3h6ZTVIRkQyOXBUNGpLVWJJdWhfSGdLVWJpZnIwMFBZSlpuM19QWWlKUVpyenVCOXN3VE85b2RGNnQySkt4aDV3Z1d6cDZzX05NazMxZ0NwRXE0NHU2eUlKY3plNFRMUWVIbWdPYXZRVkE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "anxiety",
+          "related_drugs": [
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "lormetazepam",
+              "name": "Lormetazepam",
+              "url": "/drugs/lormetazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c0dbef6f6527",
+      "title": "Elevar Launches RLYNQ For Bile Duct Cancer",
+      "published": "2026-12-18T01:11:41+00:00",
+      "sources": [
+        {
+          "name": "Businesskorea",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9iX0MzZTlEZ1dJTnd6bkN2UEZzVXpYWEdtLVVacFVMVVpoU3VMdUVFNUdhUGlSQTNnNkVoMXFBd3pkaVRsV0NRdlpiOEZKRlpaLTE5UC1Sa01SWnFFbUp4dERsZ2wzY0pmVWpUSHFtZk5PcDZk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "bile duct neoplasm",
+          "keyword": "bile duct cancer",
+          "related_drugs": [
+            {
+              "slug": "lactulose",
+              "name": "Lactulose",
+              "url": "/drugs/lactulose/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6cadcd0ff199",
+      "title": "HLB Unit Elevar Launches Bile Duct Cancer Drug Lirafugratinib in U.S. - Seoul Economic Daily",
+      "published": "2026-12-18T00:02:16+00:00",
+      "sources": [
+        {
+          "name": "Seoul Economic Daily",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSkhqRkNPSGdNcnRpbURaQXZqOEk4SmgwTEFpZGZKTXJVMVBGMkozZ1pjVHg3VE0xQVo5TW9ZOHZPdEY4bFJyM1d3dGFvTWp2cXl1ZnVFelJZOENHdW1aSGNWMmpWLWZFSklaRWVHYV8yV3JReENxcTZNQW8yYWJVTjBMVURkeEM4X3V6d0JKT2k?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "bile duct neoplasm",
+          "keyword": "bile duct cancer",
+          "related_drugs": [
+            {
+              "slug": "lactulose",
+              "name": "Lactulose",
+              "url": "/drugs/lactulose/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "965c923514a6",
+      "title": "One-Day CBT Reduced Depression Symptoms in a Small China Trial",
+      "published": "2026-12-17T21:27:12+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeTVxdE9WRjVKcC1ycTUxSXBnSUs0ajVaTjBSM2plLXJaX19tZDRDWmxNS0lRMTVsQjNIYnpqbDhLeU01bFY1emFQTDNMMDRPc3IzRFBVU2hFN2RGTGxGYU1HQXFneDlVTWRtZmJWSjlFbWpTZFNNYUxpMDVOaFBsbG96U3J5WGppSm5PT1JYSkI?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "depression",
+          "keyword": "depression",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "75950d9c21ff",
+      "title": "Diet, supplements, and ADHD: What helps, what doesn't, and what matters most - Contemporary Pediatrics",
+      "published": "2026-12-17T20:28:00+00:00",
+      "sources": [
+        {
+          "name": "Contemporary Pediatrics",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNd1dfbk1mZm85VTJTeFhVcnBlb0VYMHNyaW9UeHZKR1FTUkRzczFUdElYNW83TVdLdXU1VGhBQ3FxOVFnVWpBWWFXZjF5aUZoTFJMaG1vbVpwdno2V0lNeGp0Y0xnV1ktZFZzY3YzalRkSFVEWTI0aF9QY0NsRHM2VGFLaWV2M0tkNWJnd1dyYzNCOTgyQklaSUcwSFJUY0NNLUZGYXF1ei1CS09pWEtnTTV0dXk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            },
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "disopyramide",
+              "name": "Disopyramide",
+              "url": "/drugs/disopyramide/"
+            },
+            {
+              "slug": "flavoxate",
+              "name": "Flavoxate",
+              "url": "/drugs/flavoxate/"
+            },
+            {
+              "slug": "imipramine",
+              "name": "Imipramine",
+              "url": "/drugs/imipramine/"
+            },
+            {
+              "slug": "midodrine",
+              "name": "Midodrine",
+              "url": "/drugs/midodrine/"
+            },
+            {
+              "slug": "nortriptyline",
+              "name": "Nortriptyline",
+              "url": "/drugs/nortriptyline/"
+            },
+            {
+              "slug": "pimozide",
+              "name": "Pimozide",
+              "url": "/drugs/pimozide/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "procyclidine",
+              "name": "Procyclidine",
+              "url": "/drugs/procyclidine/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "thioridazine",
+              "name": "Thioridazine",
+              "url": "/drugs/thioridazine/"
+            },
+            {
+              "slug": "trihexyphenidyl",
+              "name": "Trihexyphenidyl",
+              "url": "/drugs/trihexyphenidyl/"
+            },
+            {
+              "slug": "yohimbine",
+              "name": "Yohimbine",
+              "url": "/drugs/yohimbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5b08ecbdb0d0",
+      "title": "An Artificial Sweetener Could Be the Next Big Breakthrough Against Hair Loss - ZME Science",
+      "published": "2026-12-17T17:05:41+00:00",
+      "sources": [
+        {
+          "name": "ZME Science",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBCbzh4ZGFDX0FzTUY5T291aGlKRkllR2lrTWlMUFlIQm10RTFMdXhpRG15N3FndElobi1nbGhIcElJVHhSOERWNWllM0dvcmpGTjFzaHJvclNubjRBbnhrUENfQlExTG50LXhJZXZNcFVFMWM2eWI0SE53?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "hair loss",
+          "related_drugs": [
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "diazoxide",
+              "name": "Diazoxide",
+              "url": "/drugs/diazoxide/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "moxonidine",
+              "name": "Moxonidine",
+              "url": "/drugs/moxonidine/"
+            },
+            {
+              "slug": "naphazoline",
+              "name": "Naphazoline",
+              "url": "/drugs/naphazoline/"
+            },
+            {
+              "slug": "nicorandil",
+              "name": "Nicorandil",
+              "url": "/drugs/nicorandil/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            },
+            {
+              "slug": "tenoxicam",
+              "name": "Tenoxicam",
+              "url": "/drugs/tenoxicam/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4ed2bad6d2ee",
+      "title": "What to know about new ADHD medication",
+      "published": "2026-12-17T17:03:17+00:00",
+      "sources": [
+        {
+          "name": "WBUR",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9nc3ZUVFVfYWpfU3YwcVdOVzdMMmwxaFVCSmdrZ28zb2dBZmNJbC1sc20yYkpsQ09VZHVmd1lfU0ZZVVVydlkyZDY3ODFTbUFrQzhVYzFWb3VJSkRzdElPQUozMlJZWE5IWU10eTY4VQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            },
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "disopyramide",
+              "name": "Disopyramide",
+              "url": "/drugs/disopyramide/"
+            },
+            {
+              "slug": "flavoxate",
+              "name": "Flavoxate",
+              "url": "/drugs/flavoxate/"
+            },
+            {
+              "slug": "imipramine",
+              "name": "Imipramine",
+              "url": "/drugs/imipramine/"
+            },
+            {
+              "slug": "midodrine",
+              "name": "Midodrine",
+              "url": "/drugs/midodrine/"
+            },
+            {
+              "slug": "nortriptyline",
+              "name": "Nortriptyline",
+              "url": "/drugs/nortriptyline/"
+            },
+            {
+              "slug": "pimozide",
+              "name": "Pimozide",
+              "url": "/drugs/pimozide/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "procyclidine",
+              "name": "Procyclidine",
+              "url": "/drugs/procyclidine/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "thioridazine",
+              "name": "Thioridazine",
+              "url": "/drugs/thioridazine/"
+            },
+            {
+              "slug": "trihexyphenidyl",
+              "name": "Trihexyphenidyl",
+              "url": "/drugs/trihexyphenidyl/"
+            },
+            {
+              "slug": "yohimbine",
+              "name": "Yohimbine",
+              "url": "/drugs/yohimbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8d9d94d7d9f8",
+      "title": "HAE symptom tracker app helps spot early warning signs: Study - Angioedema News",
+      "published": "2026-12-17T15:59:18+00:00",
+      "sources": [
+        {
+          "name": "Angioedema News",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUENLOWFwNzh4WUU1V2xHXzhkTjM1a1dwNFRQa1cyWWdvUkpzYkVTazN4ZnE4SmdKZ3lUa0ZsdnRmblBDZnFRYUZmUHBsZ19BWFJkTTh3YzFxV2g5NHlpdXZYWG0za1FjZWIycFR3VFJQc1ZKajMyMm9Oa2tqeXhVcTlVbHNBWFJBVXlkUTUwTENhQzIyeGo4Sw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "angioedema",
+          "keyword": "angioedema",
+          "related_drugs": [
+            {
+              "slug": "artemether",
+              "name": "Artemether",
+              "url": "/drugs/artemether/"
+            },
+            {
+              "slug": "granisetron",
+              "name": "Granisetron",
+              "url": "/drugs/granisetron/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ff59a0104a7a",
+      "title": "Once Used For High BP, Experimental Pill Delivers More Than 80% Hair Growth In Men With Pattern Hair Loss - Health and Me",
+      "published": "2026-12-17T14:30:00+00:00",
+      "sources": [
+        {
+          "name": "Health and Me",
+          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNR0M5ODhCQ3NoQXc1R0xqSFlzei1OUHpjYVc2ckdENU0taE1NNmtFZ2YwQ1FVUTVORFNwc2xPMlY5MGdsU3cyVUc3RktGbUNWeVZsMGR2QTB1Y3NmS3NrcnJLaXUtaDRtTkdoVnFKWFI5SU9zZUVLeVFlUklsZEJGNkZMWk9kSmItX01NUmo0Z0dvTVZzUnlwWXhLOFd5bXdUZmw4bU4xbkhicEpoZGdSdTRKSzQ2bU83WnNvMVo1MlY3bXg0TVhPRk13RVdpZjRUUHVJZWhtM3ZDWmxyR2F0dnRtbVlCaGhlR0ZCYkxQczNSQ0U?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "hair loss",
+          "related_drugs": [
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "diazoxide",
+              "name": "Diazoxide",
+              "url": "/drugs/diazoxide/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "moxonidine",
+              "name": "Moxonidine",
+              "url": "/drugs/moxonidine/"
+            },
+            {
+              "slug": "naphazoline",
+              "name": "Naphazoline",
+              "url": "/drugs/naphazoline/"
+            },
+            {
+              "slug": "nicorandil",
+              "name": "Nicorandil",
+              "url": "/drugs/nicorandil/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            },
+            {
+              "slug": "tenoxicam",
+              "name": "Tenoxicam",
+              "url": "/drugs/tenoxicam/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9a4b685ce082",
+      "title": "‘ADHD Simulator’ Shows What Everyday Life With ADHD Can Feel Like - International Business Times",
+      "published": "2026-12-17T13:47:39+00:00",
+      "sources": [
+        {
+          "name": "International Business Times",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBrd1JwU2VSSjNWOE1fdUkwV0NERUNOeWRYV1VYYy1vVURnOXVWMHFDUDNWbGZjN0lhdm1kanRPQnlCQUJkbDVEbDN3M1NNU2ZybTdCbUJmQWNHeEpKWURDcWlTbnp2WjQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            },
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "disopyramide",
+              "name": "Disopyramide",
+              "url": "/drugs/disopyramide/"
+            },
+            {
+              "slug": "flavoxate",
+              "name": "Flavoxate",
+              "url": "/drugs/flavoxate/"
+            },
+            {
+              "slug": "imipramine",
+              "name": "Imipramine",
+              "url": "/drugs/imipramine/"
+            },
+            {
+              "slug": "midodrine",
+              "name": "Midodrine",
+              "url": "/drugs/midodrine/"
+            },
+            {
+              "slug": "nortriptyline",
+              "name": "Nortriptyline",
+              "url": "/drugs/nortriptyline/"
+            },
+            {
+              "slug": "pimozide",
+              "name": "Pimozide",
+              "url": "/drugs/pimozide/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "procyclidine",
+              "name": "Procyclidine",
+              "url": "/drugs/procyclidine/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "thioridazine",
+              "name": "Thioridazine",
+              "url": "/drugs/thioridazine/"
+            },
+            {
+              "slug": "trihexyphenidyl",
+              "name": "Trihexyphenidyl",
+              "url": "/drugs/trihexyphenidyl/"
+            },
+            {
+              "slug": "yohimbine",
+              "name": "Yohimbine",
+              "url": "/drugs/yohimbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "efcbf866971c",
+      "title": "Hair loss at age 24",
+      "published": "2026-12-17T12:36:47+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1DMWVmNko1YkVPZjhaTHV2N3lYOG9oUkJuY0ZXbFFMZ1djeFlENmdsam9mcE5WSW94MWctTVpKSzJjWE0wSXY3YXNLUUZJT085RF9nbEJ3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "hair loss",
+          "related_drugs": [
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "diazoxide",
+              "name": "Diazoxide",
+              "url": "/drugs/diazoxide/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "moxonidine",
+              "name": "Moxonidine",
+              "url": "/drugs/moxonidine/"
+            },
+            {
+              "slug": "naphazoline",
+              "name": "Naphazoline",
+              "url": "/drugs/naphazoline/"
+            },
+            {
+              "slug": "nicorandil",
+              "name": "Nicorandil",
+              "url": "/drugs/nicorandil/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            },
+            {
+              "slug": "tenoxicam",
+              "name": "Tenoxicam",
+              "url": "/drugs/tenoxicam/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d1b43ba3a661",
+      "title": "The popular idea of ‘masked’ autism and ADHD doesn’t add up",
+      "published": "2026-12-17T11:00:00+00:00",
+      "sources": [
+        {
+          "name": "Psyche",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQm12TXpHMGZ1UndSWmVIMGhCMkNEM0Q1V1ZlamMwUHpBTUdKcmNscWM0djNFRWJHb29WMUVGYWt5YU5mY1RTazhjYTF6VnJic2JFME1kSTh5RFU3WnVGMjlqeGh1TzM0bldmOVFpYzVlQ082MnBLRHJRbnBnQ1A2OVdfUzZfa0U?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            },
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "disopyramide",
+              "name": "Disopyramide",
+              "url": "/drugs/disopyramide/"
+            },
+            {
+              "slug": "flavoxate",
+              "name": "Flavoxate",
+              "url": "/drugs/flavoxate/"
+            },
+            {
+              "slug": "imipramine",
+              "name": "Imipramine",
+              "url": "/drugs/imipramine/"
+            },
+            {
+              "slug": "midodrine",
+              "name": "Midodrine",
+              "url": "/drugs/midodrine/"
+            },
+            {
+              "slug": "nortriptyline",
+              "name": "Nortriptyline",
+              "url": "/drugs/nortriptyline/"
+            },
+            {
+              "slug": "pimozide",
+              "name": "Pimozide",
+              "url": "/drugs/pimozide/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "procyclidine",
+              "name": "Procyclidine",
+              "url": "/drugs/procyclidine/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "thioridazine",
+              "name": "Thioridazine",
+              "url": "/drugs/thioridazine/"
+            },
+            {
+              "slug": "trihexyphenidyl",
+              "name": "Trihexyphenidyl",
+              "url": "/drugs/trihexyphenidyl/"
+            },
+            {
+              "slug": "yohimbine",
+              "name": "Yohimbine",
+              "url": "/drugs/yohimbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1b2492d04069",
+      "title": "Around 500 children and adolescents with ADHD to benefit from new free medication - The Malta Independent Online",
+      "published": "2026-12-17T10:38:00+00:00",
+      "sources": [
+        {
+          "name": "The Malta Independent Online",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPR3J1RWt1al9fUENMS2ItMFZqWEVjb3pfeEk0MURiUWZtMDkzUVd5U2l4eFpkUHk4Q0x3UXVvOERfVVJFZEpnbXVCdEFWVFNvRDdyLUVvbF9nMHh6MFluRXgySWZjeXF1LWU4MVpfLVF4aWVZY1NzVGtuaXYzOG14TnBBcFJpckdVbWNIclFsTGZhSHEzbmdtd2JoWlUxcnpZZ21JR2h1WWhlRVhpZTZfNk5BbnQyQS1DSlo4dWd4TzJib0ZjcEk1SDd2UTF1TWNRTDVZNWhMQnFLZWVZN3N5Q0FfNA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            },
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "disopyramide",
+              "name": "Disopyramide",
+              "url": "/drugs/disopyramide/"
+            },
+            {
+              "slug": "flavoxate",
+              "name": "Flavoxate",
+              "url": "/drugs/flavoxate/"
+            },
+            {
+              "slug": "imipramine",
+              "name": "Imipramine",
+              "url": "/drugs/imipramine/"
+            },
+            {
+              "slug": "midodrine",
+              "name": "Midodrine",
+              "url": "/drugs/midodrine/"
+            },
+            {
+              "slug": "nortriptyline",
+              "name": "Nortriptyline",
+              "url": "/drugs/nortriptyline/"
+            },
+            {
+              "slug": "pimozide",
+              "name": "Pimozide",
+              "url": "/drugs/pimozide/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "procyclidine",
+              "name": "Procyclidine",
+              "url": "/drugs/procyclidine/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "thioridazine",
+              "name": "Thioridazine",
+              "url": "/drugs/thioridazine/"
+            },
+            {
+              "slug": "trihexyphenidyl",
+              "name": "Trihexyphenidyl",
+              "url": "/drugs/trihexyphenidyl/"
+            },
+            {
+              "slug": "yohimbine",
+              "name": "Yohimbine",
+              "url": "/drugs/yohimbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b4cb1672e35e",
+      "title": "Navigating Post-Acute Infection Syndromes and Autonomic Dysfunction When Standard Labs Are Normal - Voice of Healthcare",
+      "published": "2026-12-17T10:33:44+00:00",
+      "sources": [
+        {
+          "name": "Voice of Healthcare",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZEgyRmtXQVNNZm5HekR5d1NCXzFiY1UxR0R2UDlJR2N3UEZQNUlkX1VVamR1TjYyNThSRjUzaDZhYkdESHVpbjF3eGlLSHFZVUg3Qk1mclRvdVpwMW1BazIxMDRQc292ZDdQWU83VDc5aHlBOWdUWTJHU09iOTRZNXowLUx4TzF1em5kSTM1dzFPU25TTGlr?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "autonomic nervous system disease",
+          "keyword": "autonomic dysfunction",
+          "related_drugs": [
+            {
+              "slug": "sulthiame",
+              "name": "Sulthiame",
+              "url": "/drugs/sulthiame/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "00825ef5bbfc",
+      "title": "ADHD and Cannabis: Review Maps Relief, Risk and Uncertain Pathways",
+      "published": "2026-12-17T08:51:31+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeGlEaDd4aGJSU0Q4RGNucE5wM1FkQzBxRW5yZm1PZzZtQjRtV2c2dUZZSW94TEx5VVVvVVFnT2IyVV9YdkxkSzVEUXktRExRVTQ4cV93MFZHMTU4WnNhQ0hNRmNGTjQ4Tm1CU1dQTlU5YTd4Z1JLTmM2V05BLVlGendSV3ZscTk3YndNUHJZc0ZJRWs?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            },
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "disopyramide",
+              "name": "Disopyramide",
+              "url": "/drugs/disopyramide/"
+            },
+            {
+              "slug": "flavoxate",
+              "name": "Flavoxate",
+              "url": "/drugs/flavoxate/"
+            },
+            {
+              "slug": "imipramine",
+              "name": "Imipramine",
+              "url": "/drugs/imipramine/"
+            },
+            {
+              "slug": "midodrine",
+              "name": "Midodrine",
+              "url": "/drugs/midodrine/"
+            },
+            {
+              "slug": "nortriptyline",
+              "name": "Nortriptyline",
+              "url": "/drugs/nortriptyline/"
+            },
+            {
+              "slug": "pimozide",
+              "name": "Pimozide",
+              "url": "/drugs/pimozide/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "procyclidine",
+              "name": "Procyclidine",
+              "url": "/drugs/procyclidine/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "thioridazine",
+              "name": "Thioridazine",
+              "url": "/drugs/thioridazine/"
+            },
+            {
+              "slug": "trihexyphenidyl",
+              "name": "Trihexyphenidyl",
+              "url": "/drugs/trihexyphenidyl/"
+            },
+            {
+              "slug": "yohimbine",
+              "name": "Yohimbine",
+              "url": "/drugs/yohimbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3c292db73a93",
+      "title": "Korea tightens propofol dosing limits, ADHD drug prescribing rules - Korea Biomedical Review",
+      "published": "2026-12-17T07:44:11+00:00",
+      "sources": [
+        {
+          "name": "Korea Biomedical Review",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9Sdm9YeEd3bHdRY2VlMGlpNzN4SUE4UW1FM0FaTmhCU3RvRjFhNzlqOXdHUUFQVTFtT0hib2ZhYl9mRFBaVVJwS2tZTzlEbFRFQXR5enFDeU95Zl96QTVMNTVqa29BMDRGazBJMHJR0gFyQVVfeXFMTjBmWi0tZmFPNFB4em1NelZVdDdYeHE5ZTEwY0R5Vm4zR0w0SlFFUDU4aTkwT3lQcTdsNFlHMk5kNE9keklYUjlpT2VoSUZYTXhDQXFXQVpjSndfbFp4V1JCNE1PNWJjX2pFb3JLZUxSYWRR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            },
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "disopyramide",
+              "name": "Disopyramide",
+              "url": "/drugs/disopyramide/"
+            },
+            {
+              "slug": "flavoxate",
+              "name": "Flavoxate",
+              "url": "/drugs/flavoxate/"
+            },
+            {
+              "slug": "imipramine",
+              "name": "Imipramine",
+              "url": "/drugs/imipramine/"
+            },
+            {
+              "slug": "midodrine",
+              "name": "Midodrine",
+              "url": "/drugs/midodrine/"
+            },
+            {
+              "slug": "nortriptyline",
+              "name": "Nortriptyline",
+              "url": "/drugs/nortriptyline/"
+            },
+            {
+              "slug": "pimozide",
+              "name": "Pimozide",
+              "url": "/drugs/pimozide/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "procyclidine",
+              "name": "Procyclidine",
+              "url": "/drugs/procyclidine/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "thioridazine",
+              "name": "Thioridazine",
+              "url": "/drugs/thioridazine/"
+            },
+            {
+              "slug": "trihexyphenidyl",
+              "name": "Trihexyphenidyl",
+              "url": "/drugs/trihexyphenidyl/"
+            },
+            {
+              "slug": "yohimbine",
+              "name": "Yohimbine",
+              "url": "/drugs/yohimbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "32b335fa1223",
+      "title": "Thyroid hormone augmentation for bipolar disorder: a neurobiological and clinical narrative review",
+      "published": "2026-12-17T00:42:57+00:00",
+      "sources": [
+        {
+          "name": "springermedicine.com",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORlZUcW9jY0cxTE1XNFpZanF6UWc1MmpvUVU2a3VaMGhyeWZKdS16cHg4WG5oZjFmVjhCQ2VRb1NHWTFLRmRXZDhGWVFyR0tJU2JmVnZZenNPRFVEd2tYendVQWtkdUo1YlppTmx2REw0UWc5ZXVZblp4OElUdlBiOG95SllyaVdsbVBNdi1pM1M2ZXBwOFRXS2Jua2hMaEw4U1B6RllPU2hFdFNSR1hKQzVyd3FlSTVsV0hBZQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "bipolar disorder",
+          "keyword": "bipolar disorder",
+          "related_drugs": [
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "thioridazine",
+              "name": "Thioridazine",
+              "url": "/drugs/thioridazine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4fab9f8ed4c1",
+      "title": "‘I’m Just Bad at This’: Why ADHD Goes Unnoticed in So Many Grown Men - The Good Men Project",
+      "published": "2026-12-16T21:40:48+00:00",
+      "sources": [
+        {
+          "name": "The Good Men Project",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTmJVUUIwZDhpSWlJSW5VRU9KT0JpLUo1WmI4djNVWXh6MU03VlZtY0tRLUJuYm9EMTNIQ1B2TV9BQnZpMlZxMXlLX0ZINHhZS1BXY1ZRMC1RRWJfMzdUT1pKczlnX3RYbDRtamtVVnRGbnFhdW4zSVNBMWZYQXdnU1lpeGdtR3VVXzFfaVJHRUZkMmNWdkZBQ0s0N25oTTVGOGVsWDItZGNRVkVNbEE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            },
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "disopyramide",
+              "name": "Disopyramide",
+              "url": "/drugs/disopyramide/"
+            },
+            {
+              "slug": "flavoxate",
+              "name": "Flavoxate",
+              "url": "/drugs/flavoxate/"
+            },
+            {
+              "slug": "imipramine",
+              "name": "Imipramine",
+              "url": "/drugs/imipramine/"
+            },
+            {
+              "slug": "midodrine",
+              "name": "Midodrine",
+              "url": "/drugs/midodrine/"
+            },
+            {
+              "slug": "nortriptyline",
+              "name": "Nortriptyline",
+              "url": "/drugs/nortriptyline/"
+            },
+            {
+              "slug": "pimozide",
+              "name": "Pimozide",
+              "url": "/drugs/pimozide/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "procyclidine",
+              "name": "Procyclidine",
+              "url": "/drugs/procyclidine/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "thioridazine",
+              "name": "Thioridazine",
+              "url": "/drugs/thioridazine/"
+            },
+            {
+              "slug": "trihexyphenidyl",
+              "name": "Trihexyphenidyl",
+              "url": "/drugs/trihexyphenidyl/"
+            },
+            {
+              "slug": "yohimbine",
+              "name": "Yohimbine",
+              "url": "/drugs/yohimbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06ead83a5a99",
+      "title": "Uric Acid Ratio Tracks Heart-Rate Variability in Type 2 Diabetes",
+      "published": "2026-12-16T10:51:22+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQa3FWVmRDZUVlNGd6Y19qVnJhSzRkUV9hS2w1aldSeU1xaTJKVGRmRUs5cFBMU2xMYjF2MVJwVkxHeVpheEFxaDNkREZTWVd0NkJtMzlUT1N4UHVUUlItMkgwY21wSGJFel9IWFotaGlyV1Rmby1teGJqb2dQZVlYaFU1Y1ppWEd3N3V2d3BqZk5Wckk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "63adb14db174",
+      "title": "Cardiomyopathy explained: How this heart muscle disease can weaken, thicken or stiffen the heart, the ear - The Times of India",
+      "published": "2026-12-16T06:11:00+00:00",
+      "sources": [
+        {
+          "name": "The Times of India",
+          "link": "https://news.google.com/rss/articles/CBMilANBVV95cUxNTGJGc2RCV3B3aE5PNHNhdURhM2gwN0wxZGtadlNWXzk5SVZfNWx5UmI1Z1V6TTNzcUFHX1l6MjNfblAzMnpOeVVtQnpYMGxSOFdkSUF6UXZtdkI0bDIyR1l1bUhDaEVQZ1FVVXdKQ0FwNFBFek5pcXBMQkFSaGUwTDFnWjBobjVZNTRsdGM2VXd0TF9fQjdsZ21lV29OeldEeHQ4LU1BVzhaUkFTMjVaMV9JTHluX1FXMUItdU8yMWd0aE9ZZGpuUUdnd2Q1R1NqWDhnOGdOSWJMa3pDWjNsWU1MTVRNbE9nWFBkN1J5SWpTMzNnOUY4Y0h2R2F6ME1ocUZRdHprUDd5eTVWX2RPc1ByQkd3MUF2N2gtM1pXeDZVSzMyRm5BWGdpRG40T2tNVUxDMWdySV9Db3czSW5NN3JlZ3RqMk83UFFod2QzeGliZEtnOGlSampSYlNmUFIyRGdwa2t5eHRhS0JnOXVGSVNBa1AyTU5DX0FacWkwQ1p5V2xwenQxcGJNTWNfTW1EYjNpcdIBmgNBVV95cUxNRmQ5Sm5QNEwyeGJrT0ZyXzZRLWlWd0ZGZzJ0S01ickxPRlBobDBoeURGT2Q1aEdxRXBvSWdtdERmSHhFZ2lvSEN2ZXRnbkYyTWlpUTRKOHJCLWlqNE0zR1dkUGlOelFLbFZ2WUpPcURZaHMzNG1yNWlydzBIUHdMenFDRkhaQzczeHFiODcwWGVjU3ZaQjA2dWVGbW1nTmNwQ2pHY0lSclJlQzY2eHBQNklrQWlGQmtoWndUX0dDVUJPRlBEcGNhOVJTS3ZzVF9DcFlxS1ZfNWxua0VnaTNRN1BTdW4xZEY5bU5qRUlDNTFCRkYtQms3WWNFU0JMeExCZ2dNVmhkeTIyVjdGd2syZm84Wlh3MWkxS2pDc3VuUEVlcndCSDFmcmtsQWNYZDBWV1VodUxlbURtaWxiXzdWN19wYVgzbFp1NzJodWVoTkJRQTBvV2x0bi0wV0gxazlYOWNLbm5CZUxXcVlRakUwNjA1NzhMZVowQVJaTS1kRjNkR2wwcUpaNS1UeEtMOWN1ZFd2UGN5Vld5Zw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cardiomyopathy",
+          "keyword": "cardiomyopathy",
+          "related_drugs": [
+            {
+              "slug": "acetazolamide",
+              "name": "Acetazolamide",
+              "url": "/drugs/acetazolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "353abccf978a",
+      "title": "Indolent Presentation of Cardiobacterium Endocarditis",
+      "published": "2026-12-15T19:27:18+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORXl0c25vbkpwTzRYTWtmRVpSZWJKZnRPYkZiWjRtdHlUREJBMGgtc1VvQWl3Q2N1VDFyc0pub1FwZHFPbDQxWHhzVHYyZlNSYm82dTI1bE1ZREY5UWFpQU52ZXZNS1FOZlktWjM4V0xEUWNESVhxVFJMSkMzbjk5aXBWNGtsRDZkR0w2QWhLTlZObEsxR2pCcHZZVG5Ua29JaWRTZWFncjJRVWN3UTN3ZA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "endocarditis",
+          "keyword": "endocarditis",
+          "related_drugs": [
+            {
+              "slug": "rifabutin",
+              "name": "Rifabutin",
+              "url": "/drugs/rifabutin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ca1717b15789",
+      "title": "The science of male pattern baldness: Why some men lose their hair and others don’t - The Indian Express",
+      "published": "2026-12-15T13:30:13+00:00",
+      "sources": [
+        {
+          "name": "The Indian Express",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNOE9JOWQ4eVp3M2lmNW5zUEc2QVVzZlZtcVZ3RGFoRXVfenFiNTNLcnloQ2tySmJKU0ZIX2JkMGZrZzRKd2FlbDl0LUQ3a096QVNfQ2xEd3VxYVUxSHFVSVZaR3k0emtvUXRCMlFVOWZiYlpPQ0tIZWhjY1VMdlhiQVFhZG41N21WTFNLY001c1JpaDF2RmFFY1JkbUFMNTVENVpialRIY0p5WUlRcXhGcVhJdzVCZ3Baam9YbHpScGR3enFjX3JRUFkxcEE2aWRkQ0k5WDF5QUFsd9IB4AFBVV95cUxPX3BXajNPZUZQLUMtdk43RVlPN1ZSWTM3bEw4S0ZLaTQxSVlVMWdJUG5oM3BTZ1NHMG9kdjVQQm5ybFJJNGRUWHFGWUpKVTBqc0diNmkxeFZPQjNlR0pmVExGVk5fVXlmajVXeVgwdkY5SzlyejZWSEFYQUNfdmh6ZktxeS16dFdxUTB2enM3Q0VuNUZPQmd0eEFMenhXdTJCSUtLN3dHdVpkVl9jemFUOFdzamktWkxjUC1wR0k1amsyOHNFV25rSEkzb2M0SXl4UUpHNi1xRWdVV0RCSUpNRQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "baldness",
+          "related_drugs": [
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "diazoxide",
+              "name": "Diazoxide",
+              "url": "/drugs/diazoxide/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "moxonidine",
+              "name": "Moxonidine",
+              "url": "/drugs/moxonidine/"
+            },
+            {
+              "slug": "naphazoline",
+              "name": "Naphazoline",
+              "url": "/drugs/naphazoline/"
+            },
+            {
+              "slug": "nicorandil",
+              "name": "Nicorandil",
+              "url": "/drugs/nicorandil/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            },
+            {
+              "slug": "tenoxicam",
+              "name": "Tenoxicam",
+              "url": "/drugs/tenoxicam/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e505751a6d14",
+      "title": "Drivers of the Autoimmune Hemolytic Anemia Treatment Market:",
+      "published": "2026-12-15T12:43:45+00:00",
+      "sources": [
+        {
+          "name": "openPR.com",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaVlJeHU5M0xSUVRJbzYySzlKS09BWk9LNUliNVJQMkpKd2FUMDBVTFBLVU42cDNoRlRBTDJMWVBvZVE1TEp4MDZsdHFzXzlrSDJkS0FvM2tLc3dTMWhjbkRVQWFISDFncGFBcnAzNWlZaGhXMUFUNmNpU3FfNndWcUExNC1TY0FIXzF2N0VIRElxek1QUzRlbXRLTQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "autoimmune hemolytic anemia",
+          "keyword": "autoimmune hemolytic anemia",
+          "related_drugs": [
+            {
+              "slug": "sulfapyridine",
+              "name": "Sulfapyridine",
+              "url": "/drugs/sulfapyridine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a76bbffb215f",
+      "title": "Man arrested after assault leaves victim with bleed on the brain",
+      "published": "2026-12-15T10:10:00+00:00",
+      "sources": [
+        {
+          "name": "EDP24",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWTlwZFU2YzdRNjVOMjBmY3hucERBc29DUnJMa210SjVSSExETkxSMzROM2NNbUVyajdHeEFtSzhEN21zZ0JkN0tSdHpHREVjX1NXR0JhVGl2MUJXWTU4Rkl1X0xGWDZUT0tSSE5CdXhpYm03UGJodkFXTENkYjNaZGRVRDdDUk5iY2R5c3VjVQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intracerebral hemorrhage",
+          "keyword": "bleed on the brain",
+          "related_drugs": [
+            {
+              "slug": "amlodipine",
+              "name": "Amlodipine",
+              "url": "/drugs/amlodipine/"
+            },
+            {
+              "slug": "ramipril",
+              "name": "Ramipril",
+              "url": "/drugs/ramipril/"
+            },
+            {
+              "slug": "telmisartan",
+              "name": "Telmisartan",
+              "url": "/drugs/telmisartan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b898c5ec0927",
+      "title": "‘I had to adjust to a life I never expected’: Newry woman who suffered stroke at 20 hails charity that helped her recover - Belfast Telegraph",
+      "published": "2026-12-15T05:58:00+00:00",
+      "sources": [
+        {
+          "name": "Belfast Telegraph",
+          "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxONTF4ZXRTdFJJRkl1czQ2Q1BrQ1JIZnlkQlpodkl0VkNxcTBaQ0xpcFFFUE5VS3liY3ZzMGpEVzdIVlRldThwSldTV0JIeEcwWkJFcGN5VHdTMTJvakdJUFVKZkVIandFYXFpX3BCcW9qeXZabE1OUjQxakFKNXJYZkd5LXQwTk1mN3owRkl3anc1QmJYdlpXdkl5V0NsUlRvaGsyZXVVaFJyaXpTbVlOT3N2eXVSVXBQeXJZcWVYS1FvRFp0TjZ0a0szN08wUS1vazdleG9BRm5ZdDU4VGpXWHVtTUlTX1JBck1BRFRpT2x2ZzBjeC1LREg3LXJQOXR6OFplYXZiVG1YTEFJTjJuZ1doenlidy13XzM3ag?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "stroke",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b33f86c6bcca",
+      "title": "The Year in Glaucoma: 150 Rapid-fire Tips - Review of Optometry",
+      "published": "2026-12-15T05:03:18+00:00",
+      "sources": [
+        {
+          "name": "Review of Optometry",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdTN1U2xaR0JacGtna2YtT2ZSOGtqOTBqbjl0Nl9sSVQyZE9DSkk4cFp4b2taWHlwczQ2YTB1RXBxcFVwX3Nnc2hCY183NUhuNGhKTndyUmFqUXRRbXE1anlpWU5nNV9xMHpBVXc0MHcxb3M1elRrT0c3cUQ5VlI2eGdBaHE0MFFq?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "glaucoma",
+          "keyword": "glaucoma",
+          "related_drugs": [
+            {
+              "slug": "amifampridine",
+              "name": "Amifampridine",
+              "url": "/drugs/amifampridine/"
+            },
+            {
+              "slug": "cabergoline",
+              "name": "Cabergoline",
+              "url": "/drugs/cabergoline/"
+            },
+            {
+              "slug": "rivastigmine",
+              "name": "Rivastigmine",
+              "url": "/drugs/rivastigmine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a77d8656576f",
+      "title": "How Psoriasis Raises Your Risk of Gum Disease, and What You Can Do About It - Everyday Health",
+      "published": "2026-12-14T21:35:06+00:00",
+      "sources": [
+        {
+          "name": "Everyday Health",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOEFYMDZtdS1XbndoS0d4MUFackE1OTJJeDVRaFNXelNTMmxUeTVLd2dHNHRMTEZ4SEpTM0NKZV9OZW42NURIa0c3SEx1eGZPRXNxMlFxVGM2VC1ra2dWMWhpdnhmeGdkWnFVX3lSVk95YjNkSHZMY3MwaGFNWVNndjFvV3BJd25vMkVfeE5TSDY?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "gingivitis",
+          "keyword": "gum disease",
+          "related_drugs": [
+            {
+              "slug": "ampicillin",
+              "name": "Ampicillin",
+              "url": "/drugs/ampicillin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "49b6c9917f02",
+      "title": "Throat swelling in HAE can turn critical quickly, review shows - Angioedema News",
+      "published": "2026-12-14T19:47:38+00:00",
+      "sources": [
+        {
+          "name": "Angioedema News",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPU3IwS1V0S1NacWY3T2c5OTFFamJrSENKODNfRnF6R0tTZEpXdjdPMERHMW9HTk1idG43UVhrTm8tbDN5M1cyU3RBckVwT3pGNFFaVmZnYi1jdUU4QWZFbFNMcjlySDdhX1BZZzc3dEVzWHlKbE9JUGJySWttSkxPa0V3UlEtSm5mRFBMcWV4N1o?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "angioedema",
+          "keyword": "angioedema",
+          "related_drugs": [
+            {
+              "slug": "artemether",
+              "name": "Artemether",
+              "url": "/drugs/artemether/"
+            },
+            {
+              "slug": "granisetron",
+              "name": "Granisetron",
+              "url": "/drugs/granisetron/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "90181570ea23",
+      "title": "Outlook on the Acquired Autoimmune Hemolytic Anemia Market Reveals Key Industry Trends Through 2030",
+      "published": "2026-12-14T13:13:39+00:00",
+      "sources": [
+        {
+          "name": "openPR.com",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPLXV4RU81dGh6ZHF3ZzJKemZlbkpueklHQ1h6R1B1OWJNRS1WYzR5VThNSFdVeXB6bjBJVTJOcDg1U2dPMGwtWkcyN05Sem45bFdjRTJMWFc5Z2VfaGFkRHpSc1VZNXM4RGhfOXNxc191UjhMMDYwNVBjaEtRUFNId01FT0s5cFRIdFBkOHdyZXcwS0U2VldOQldR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "autoimmune hemolytic anemia",
+          "keyword": "autoimmune hemolytic anemia",
+          "related_drugs": [
+            {
+              "slug": "sulfapyridine",
+              "name": "Sulfapyridine",
+              "url": "/drugs/sulfapyridine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5e32d268b0c4",
+      "title": "Lakefront (LKFT) Presents Phase 1/2 Data Showing Good Response For Gamgertamig In ITP And AIHA",
+      "published": "2026-12-14T10:20:00+00:00",
+      "sources": [
+        {
+          "name": "Nasdaq",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQLV81SkpQUE1JTFJnZFppRS1RaHZVVWlieS05eGl5aGc2UUFuaC1HdmZ1d2gyajJNaEtUOGJRZ3dMUWlETmNlUFpvSXN1aVM4Q1lsTDJ0Mjd6VVBLb0hHRE5YYnNnU3JMQ0pBQW1KVUlCN2REcjc3R1liMWtkQ24tTFI1bXJLVlFuU3R6TWlHcC1XR3l1d3RrUl9PMTNEcXFYdEJVajFFX19pMk1sUG9OcDFwOVR2eE1m?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "autoimmune hemolytic anemia",
+          "keyword": "AIHA",
+          "related_drugs": [
+            {
+              "slug": "sulfapyridine",
+              "name": "Sulfapyridine",
+              "url": "/drugs/sulfapyridine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "91c10f1ae7d0",
+      "title": "Coroner highlights concerns for people with suspected ADHD after Wigan man’s death - Wigan Today",
+      "published": "2026-12-13T04:55:00+00:00",
+      "sources": [
+        {
+          "name": "Wigan Today",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaDRPR2V4Rlp4a1RYLTQ0Y25Za2Z3LVNGVmtSRmYwWG0yVk9FRVhRSks2YnltblJHSVNFN2ltTzYyMTFHa1ViYVlRMHo1cHduc2Z6NVlIeXhjMU9kMzc4YUlzOUxGSkY4djQ5OHBZWkZHZHhhSkRLWkJyaXpMdTN0dXE0YmpkbWc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            },
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "disopyramide",
+              "name": "Disopyramide",
+              "url": "/drugs/disopyramide/"
+            },
+            {
+              "slug": "flavoxate",
+              "name": "Flavoxate",
+              "url": "/drugs/flavoxate/"
+            },
+            {
+              "slug": "imipramine",
+              "name": "Imipramine",
+              "url": "/drugs/imipramine/"
+            },
+            {
+              "slug": "midodrine",
+              "name": "Midodrine",
+              "url": "/drugs/midodrine/"
+            },
+            {
+              "slug": "nortriptyline",
+              "name": "Nortriptyline",
+              "url": "/drugs/nortriptyline/"
+            },
+            {
+              "slug": "pimozide",
+              "name": "Pimozide",
+              "url": "/drugs/pimozide/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "procyclidine",
+              "name": "Procyclidine",
+              "url": "/drugs/procyclidine/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "thioridazine",
+              "name": "Thioridazine",
+              "url": "/drugs/thioridazine/"
+            },
+            {
+              "slug": "trihexyphenidyl",
+              "name": "Trihexyphenidyl",
+              "url": "/drugs/trihexyphenidyl/"
+            },
+            {
+              "slug": "yohimbine",
+              "name": "Yohimbine",
+              "url": "/drugs/yohimbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5543c620cc75",
+      "title": "Cardiomyopathy can weaken the heart; early diagnosis helps prevent complications",
+      "published": "2026-12-13T03:38:05+00:00",
+      "sources": [
+        {
+          "name": "Daijiworld",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5EWVg2Ukh1RmdjOUM0ckwxOVdQR3kwOTN3Z0pTWFp5ZTk1a1dEVVFwNmk4czZSUVNHcEtGSnRmMFdqV3lnLTM0akl0eklqcjVUV2REZ3dCaWd4cE4zQWZaS2ZpSlZfMnNfbHc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cardiomyopathy",
+          "keyword": "cardiomyopathy",
+          "related_drugs": [
+            {
+              "slug": "acetazolamide",
+              "name": "Acetazolamide",
+              "url": "/drugs/acetazolamide/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "8076e785e6b0",
       "title": "‘Saturday Night Live’ Called Out for Playing Fast-and-Loose with Photosensitivity Precautions",
@@ -3148,31 +6732,6 @@
               "slug": "dronedarone",
               "name": "Dronedarone",
               "url": "/drugs/dronedarone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a77d8656576f",
-      "title": "How Psoriasis Raises Your Risk of Gum Disease, and What You Can Do About It - Everyday Health",
-      "published": "2026-12-14T21:35:06+00:00",
-      "sources": [
-        {
-          "name": "Everyday Health",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOEFYMDZtdS1XbndoS0d4MUFackE1OTJJeDVRaFNXelNTMmxUeTVLd2dHNHRMTEZ4SEpTM0NKZV9OZW42NURIa0c3SEx1eGZPRXNxMlFxVGM2VC1ra2dWMWhpdnhmeGdkWnFVX3lSVk95YjNkSHZMY3MwaGFNWVNndjFvV3BJd25vMkVfeE5TSDY?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "gingivitis",
-          "keyword": "gum disease",
-          "related_drugs": [
-            {
-              "slug": "ampicillin",
-              "name": "Ampicillin",
-              "url": "/drugs/ampicillin/"
             }
           ]
         }
@@ -7332,41 +10891,6 @@
           "name": "Meropenem",
           "slug": "meropenem",
           "url": "/drugs/meropenem/"
-        }
-      ]
-    },
-    {
-      "id": "b33f86c6bcca",
-      "title": "The Year in Glaucoma: 150 Rapid-fire Tips - Review of Optometry",
-      "published": "2026-12-15T05:03:18+00:00",
-      "sources": [
-        {
-          "name": "Review of Optometry",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdTN1U2xaR0JacGtna2YtT2ZSOGtqOTBqbjl0Nl9sSVQyZE9DSkk4cFp4b2taWHlwczQ2YTB1RXBxcFVwX3Nnc2hCY183NUhuNGhKTndyUmFqUXRRbXE1anlpWU5nNV9xMHpBVXc0MHcxb3M1elRrT0c3cUQ5VlI2eGdBaHE0MFFq?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "glaucoma",
-          "keyword": "glaucoma",
-          "related_drugs": [
-            {
-              "slug": "amifampridine",
-              "name": "Amifampridine",
-              "url": "/drugs/amifampridine/"
-            },
-            {
-              "slug": "cabergoline",
-              "name": "Cabergoline",
-              "url": "/drugs/cabergoline/"
-            },
-            {
-              "slug": "rivastigmine",
-              "name": "Rivastigmine",
-              "url": "/drugs/rivastigmine/"
-            }
-          ]
         }
       ]
     },
@@ -11540,26 +15064,6 @@
               "url": "/drugs/travoprost/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "e8ac0c65130b",
-      "title": "Celltrion Presents Post-Hoc Analysis of Omalizumab Phase 3 Data at 'GUF'… \"30% Market Share in Europe\"",
-      "published": "2026-12-15T00:23:59+00:00",
-      "sources": [
-        {
-          "name": "머니투데이",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5KWlNMMFdrQnRRSGtaY2tPaE1sSlJDa2ZvNm00NVRWclRmNTU3WTV6YWZKSlVJUS1uaEZMbGpJQk5tS0lKb2l5dmZ1SHllZXBqLWREeVQ3NUd5eW5mNkxDZU41WDdnUFdUVThIXzV3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "omalizumab",
-          "name": "Omalizumab",
-          "slug": "omalizumab",
-          "url": "/drugs/omalizumab/"
         }
       ]
     },

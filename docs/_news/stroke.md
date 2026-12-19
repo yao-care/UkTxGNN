@@ -3,9 +3,9 @@ layout: default
 title: "stroke News"
 parent: Health News
 nav_exclude: true
-description: "Health news about stroke. 40 articles, 1 related drugs."
+description: "Health news about stroke. 41 articles, 1 related drugs."
 permalink: /news/stroke/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # stroke News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about stroke?">
-<strong>stroke</strong> currently has <strong>40 news articles</strong> and 1 related drugs.
+<strong>stroke</strong> currently has <strong>41 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “stroke” and lists th
 </ul>
 </div>
 
-## Related News (40)
+## Related News (41)
 
 ### [New Stroke Guideline Urges Hospitals to Launch Code ICH Protocols and Scan Brain Bleed Patients Within 25 Minutes - Medical Daily](https://news.google.com/rss/articles/CBMihAFBVV95cUxONURYeEt1NVplOEQxRnBac1VaV0xwNXN3NHNjYVRXRnlQY3hHNUhGRWM4N3ozUVJ4Z2dTczZMeDBheHZWT25lYjZwTkNBVkxpckZpQlZtVzgxZ0hrOGFsNHdOeDNvZm12Tzk5cXRreDR0b1V4WkVtZ3FvdmJsbVZoNXUwSDE?oc=5)
 
@@ -85,6 +85,14 @@ Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxPLVZt
 2026-12-15
 
 Source: [AARP](https://news.google.com/rss/articles/CBMieEFVX3lxTE5HUXVLenVUa2Q5elBEMF9LcnNuY3BRZ0tWQjhlODRaaVZvNjNRbEFuNE1Xdk1peDluSWtBNnM3R214eWVLYWEwakcwOUxtdkZNdXkydFpmZWZ2SzF0T0FuWkdDeUgzTmh5aC1jV25rSFlOV0lXTUFoRw?oc=5)
+
+---
+
+### [‘I had to adjust to a life I never expected’: Newry woman who suffered stroke at 20 hails charity that helped her recover - Belfast Telegraph](https://news.google.com/rss/articles/CBMinAJBVV95cUxONTF4ZXRTdFJJRkl1czQ2Q1BrQ1JIZnlkQlpodkl0VkNxcTBaQ0xpcFFFUE5VS3liY3ZzMGpEVzdIVlRldThwSldTV0JIeEcwWkJFcGN5VHdTMTJvakdJUFVKZkVIandFYXFpX3BCcW9qeXZabE1OUjQxakFKNXJYZkd5LXQwTk1mN3owRkl3anc1QmJYdlpXdkl5V0NsUlRvaGsyZXVVaFJyaXpTbVlOT3N2eXVSVXBQeXJZcWVYS1FvRFp0TjZ0a0szN08wUS1vazdleG9BRm5ZdDU4VGpXWHVtTUlTX1JBck1BRFRpT2x2ZzBjeC1LREg3LXJQOXR6OFplYXZiVG1YTEFJTjJuZ1doenlidy13XzM3ag?oc=5)
+
+2026-12-15
+
+Source: [Belfast Telegraph](https://news.google.com/rss/articles/CBMinAJBVV95cUxONTF4ZXRTdFJJRkl1czQ2Q1BrQ1JIZnlkQlpodkl0VkNxcTBaQ0xpcFFFUE5VS3liY3ZzMGpEVzdIVlRldThwSldTV0JIeEcwWkJFcGN5VHdTMTJvakdJUFVKZkVIandFYXFpX3BCcW9qeXZabE1OUjQxakFKNXJYZkd5LXQwTk1mN3owRkl3anc1QmJYdlpXdkl5V0NsUlRvaGsyZXVVaFJyaXpTbVlOT3N2eXVSVXBQeXJZcWVYS1FvRFp0TjZ0a0szN08wUS1vazdleG9BRm5ZdDU4VGpXWHVtTUlTX1JBck1BRFRpT2x2ZzBjeC1LREg3LXJQOXR6OFplYXZiVG1YTEFJTjJuZ1doenlidy13XzM3ag?oc=5)
 
 ---
 

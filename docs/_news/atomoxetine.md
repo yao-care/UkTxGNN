@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Atomoxetine. 10 predicted indications."
 permalink: /news/atomoxetine/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-19
 ---
 
 # Atomoxetine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Atomoxetine?">
-<strong>Atomoxetine</strong> currently has <strong>16 news articles</strong>, with 10 predicted indications.
+<strong>Atomoxetine</strong> currently has <strong>17 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Atomoxetine with the latest 
 <p><a href="{{ '/drugs/atomoxetine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (16)
+## Related News (17)
+
+### [Arayhu Approval Offers New Liquid Atomoxetine Option for ADHD - Neurology Advisor](https://news.google.com/rss/articles/CBMikwFBVV95cUxNYkMwWnJZeTlfWXVRVGN2ajIwNGF3VjREenUwMzk4bElUMDFRamFMS0tFeFZGN3o1NjBsbkwwRW9QN2lKamZHS0pEd3MwVHNLbG4wZGxTUWZ2U1FJYzJWcGFfUy1PRnl3Z1J6RENJV0NFZUI1cmVxTUk2UnhlSW15ZGk5SUtnZG9QMy14UGpERVoyckU?oc=5)
+
+2026-12-18 <span class="news-drug-tag">Atomoxetine</span> <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “atomoxetine” → the news mentions this drug</span>
+
+Source: [Neurology Advisor](https://news.google.com/rss/articles/CBMikwFBVV95cUxNYkMwWnJZeTlfWXVRVGN2ajIwNGF3VjREenUwMzk4bElUMDFRamFMS0tFeFZGN3o1NjBsbkwwRW9QN2lKamZHS0pEd3MwVHNLbG4wZGxTUWZ2U1FJYzJWcGFfUy1PRnl3Z1J6RENJV0NFZUI1cmVxTUk2UnhlSW15ZGk5SUtnZG9QMy14UGpERVoyckU?oc=5)
+
+---
 
 ### [Nidra™ Therapy Gains Additional Clinical Recognition for Treatment of Restless Legs Syndrome - PR Newswire](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNaTdPSkZDaTF6eTVZazkyQjAzUzVycktJTHdoUV9VNXhJbUxsekM0QTVrdlAxUGNPeWp4QkRWYzFydEV0VHczNDlDYzdlVjVrczV2QTFrMUdmN290R1JnNG5La3NHY1BlWkF6eDNQQkNCelUzQzVvaVM2NmdHZVQyOGtBN1NEOXdJeXpTcmpCYUx5WUhpX0pjTFBmMS10RVdDYlBYeG1wV3daSDdTUHlnZHFSMy13RDRVcmh1U0pHaE1VMW9udzkwRzhkREZ1OVhZZE5OSmwwdnlPQVBhQzJsNg?oc=5)
 

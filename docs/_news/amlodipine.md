@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Amlodipine. 9 predicted indications."
 permalink: /news/amlodipine/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Amlodipine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Amlodipine?">
-<strong>Amlodipine</strong> currently has <strong>19 news articles</strong>, with 9 predicted indications.
+<strong>Amlodipine</strong> currently has <strong>20 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Amlodipine with the latest h
 <p><a href="{{ '/drugs/amlodipine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (19)
+## Related News (20)
 
 ### [New Stroke Guideline Urges Hospitals to Launch Code ICH Protocols and Scan Brain Bleed Patients Within 25 Minutes - Medical Daily](https://news.google.com/rss/articles/CBMihAFBVV95cUxONURYeEt1NVplOEQxRnBac1VaV0xwNXN3NHNjYVRXRnlQY3hHNUhGRWM4N3ozUVJ4Z2dTczZMeDBheHZWT25lYjZwTkNBVkxpckZpQlZtVzgxZ0hrOGFsNHdOeDNvZm12Tzk5cXRreDR0b1V4WkVtZ3FvdmJsbVZoNXUwSDE?oc=5)
 
@@ -140,6 +140,16 @@ Source: [International Business Times UK](https://news.google.com/rss/articles/C
 <span class="news-basis">Link: “brain bleed” → predicted indication “intracerebral hemorrhage” (L5)</span>
 
 Source: [The Sporting Base](https://news.google.com/rss/articles/CBMieEFVX3lxTE9uZ0VuNGoxWnY3cEdGM3lvWnV3c0hfSG4xTXpkcTBObi0yUGVoUFFLdHR0SE03Z3JmcFhVQXc2UGRyYmZEMDA3VFhMcFhQbVB6UnNoQmU5MTZnMmpWQnhLandTanlPR2h6T05IanN5SHFkV2lUNWZzeA?oc=5)
+
+---
+
+### [Man arrested after assault leaves victim with bleed on the brain](https://news.google.com/rss/articles/CBMijwFBVV95cUxOWTlwZFU2YzdRNjVOMjBmY3hucERBc29DUnJMa210SjVSSExETkxSMzROM2NNbUVyajdHeEFtSzhEN21zZ0JkN0tSdHpHREVjX1NXR0JhVGl2MUJXWTU4Rkl1X0xGWDZUT0tSSE5CdXhpYm03UGJodkFXTENkYjNaZGRVRDdDUk5iY2R5c3VjVQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">bleed on the brain</span>
+
+<span class="news-basis">Link: “bleed on the brain” → predicted indication “intracerebral hemorrhage” (L5)</span>
+
+Source: [EDP24](https://news.google.com/rss/articles/CBMijwFBVV95cUxOWTlwZFU2YzdRNjVOMjBmY3hucERBc29DUnJMa210SjVSSExETkxSMzROM2NNbUVyajdHeEFtSzhEN21zZ0JkN0tSdHpHREVjX1NXR0JhVGl2MUJXWTU4Rkl1X0xGWDZUT0tSSE5CdXhpYm03UGJodkFXTENkYjNaZGRVRDdDUk5iY2R5c3VjVQ?oc=5)
 
 ---
 

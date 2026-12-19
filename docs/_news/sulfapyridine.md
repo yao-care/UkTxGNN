@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Sulfapyridine. 10 predicted indications."
 permalink: /news/sulfapyridine/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-19
 ---
 
 # Sulfapyridine News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Sulfapyridine with the lates
 </div>
 
 ## Related News (50)
+
+### [Bellvitge participates in an international trial of a potential new oral treatment for hereditary angioedema - IDIBELL – Institut d'Investigació Biomèdica de Bellvitge](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPYm43ZFllSXlHQzhjQjR4LTRmRGpuRXg1ZGVWbHdDM09KRjJNcEIwUFh4b2c5SGw5cGNkNHhRNmhDcFEzeDl0X1RaVWZMSThVaWdMTEJNYXdGdXIwb21kSkl2V2x2V2pnaWF5S0RVV1B0MlhSQ2pSTVcwSUdFTEIyX3VQYWxkSVZrSHlCNmZfNE96NlRIdl9kOUZZME9oT0xCbnYwaks4X3pDZ2dQTVo2S1J5TDZVVDZ4X2xtVXNUOXhIY0RfdkdISTdVeG1nOFhJSFQtY3hvOA?oc=5)
+
+2026-12-18 <span class="news-indication-tag">angioedema</span> <span class="news-indication-tag">hereditary angioedema</span>
+
+<span class="news-basis">Link: “hereditary angioedema” → predicted indication “hereditary angioedema” (L5)</span>
+
+Source: [IDIBELL – Institut d'Investigació Biomèdica de Bellvitge](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPYm43ZFllSXlHQzhjQjR4LTRmRGpuRXg1ZGVWbHdDM09KRjJNcEIwUFh4b2c5SGw5cGNkNHhRNmhDcFEzeDl0X1RaVWZMSThVaWdMTEJNYXdGdXIwb21kSkl2V2x2V2pnaWF5S0RVV1B0MlhSQ2pSTVcwSUdFTEIyX3VQYWxkSVZrSHlCNmZfNE96NlRIdl9kOUZZME9oT0xCbnYwaks4X3pDZ2dQTVo2S1J5TDZVVDZ4X2xtVXNUOXhIY0RfdkdISTdVeG1nOFhJSFQtY3hvOA?oc=5)
+
+---
 
 ### [Atopic Dermatitis in 2026: Therapeutic Advances, Unexpected Setbacks, and the Evolving Definition of Disease Control - Dermatology Times](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNUVI2QkFKbDR1MGZSd0NmZGVSM3ZTdFlxMGJzdlhFeWFtQTRndUc5MVdDOGliVy04NWdjcElrMG5hb00xd0NfTmxSQ2dTQjhXMk1maEVXczJ5Zi1iUlZWdUdELURGYU56b2haTFRBWE5NazRGZzg0dXM2M0tqNHBSQTBHQUdzR2xkN1FOOExSOVpaSDFhQk5FTTk1UlpUMlYwZU9IazVzV2k3WWljaXFLNTd2M2JOb1Jsem9oak54YnJDTWNvdkRYa3JuX1pkd0N3LXcwSndXdXFsdTdLRzFZdUhXaXBXdw?oc=5)
 
@@ -164,6 +174,26 @@ Source: [HealthDay](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPelg5b3h
 
 ---
 
+### [Drivers of the Autoimmune Hemolytic Anemia Treatment Market:](https://news.google.com/rss/articles/CBMimwFBVV95cUxNaVlJeHU5M0xSUVRJbzYySzlKS09BWk9LNUliNVJQMkpKd2FUMDBVTFBLVU42cDNoRlRBTDJMWVBvZVE1TEp4MDZsdHFzXzlrSDJkS0FvM2tLc3dTMWhjbkRVQWFISDFncGFBcnAzNWlZaGhXMUFUNmNpU3FfNndWcUExNC1TY0FIXzF2N0VIRElxek1QUzRlbXRLTQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">autoimmune hemolytic anemia</span>
+
+<span class="news-basis">Link: “autoimmune hemolytic anemia” → predicted indication “autoimmune hemolytic anemia” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimwFBVV95cUxNaVlJeHU5M0xSUVRJbzYySzlKS09BWk9LNUliNVJQMkpKd2FUMDBVTFBLVU42cDNoRlRBTDJMWVBvZVE1TEp4MDZsdHFzXzlrSDJkS0FvM2tLc3dTMWhjbkRVQWFISDFncGFBcnAzNWlZaGhXMUFUNmNpU3FfNndWcUExNC1TY0FIXzF2N0VIRElxek1QUzRlbXRLTQ?oc=5)
+
+---
+
+### [Outlook on the Acquired Autoimmune Hemolytic Anemia Market Reveals Key Industry Trends Through 2030](https://news.google.com/rss/articles/CBMimgFBVV95cUxPLXV4RU81dGh6ZHF3ZzJKemZlbkpueklHQ1h6R1B1OWJNRS1WYzR5VThNSFdVeXB6bjBJVTJOcDg1U2dPMGwtWkcyN05Sem45bFdjRTJMWFc5Z2VfaGFkRHpSc1VZNXM4RGhfOXNxc191UjhMMDYwNVBjaEtRUFNId01FT0s5cFRIdFBkOHdyZXcwS0U2VldOQldR?oc=5)
+
+2026-12-14 <span class="news-indication-tag">autoimmune hemolytic anemia</span>
+
+<span class="news-basis">Link: “autoimmune hemolytic anemia” → predicted indication “autoimmune hemolytic anemia” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimgFBVV95cUxPLXV4RU81dGh6ZHF3ZzJKemZlbkpueklHQ1h6R1B1OWJNRS1WYzR5VThNSFdVeXB6bjBJVTJOcDg1U2dPMGwtWkcyN05Sem45bFdjRTJMWFc5Z2VfaGFkRHpSc1VZNXM4RGhfOXNxc191UjhMMDYwNVBjaEtRUFNId01FT0s5cFRIdFBkOHdyZXcwS0U2VldOQldR?oc=5)
+
+---
+
 ### [LKFT: Lakefront shares updated gamgertamig ITP and AIHA data at ASH 2026](https://news.google.com/rss/articles/CBMilAFBVV95cUxQb0tWN1JjeUF2MHV5cE1Gc1dWZHcyYW5UTF94bUdfa0hrc01icnZEREpHbEtmS0xGQWVPeWVjeWhaYlpVMk9iR1NiTU9SdHRDcjBRazlDSTZYcThReWdYMmgtUFJxaWhSSnVPbEotbGlZZjdzN21EbnFiUFJXcGNOSGN5YWdVYzV2MHQyY1VDSzJPMlBJ?oc=5)
 
 2026-12-14 <span class="news-indication-tag">AIHA</span>
@@ -171,6 +201,16 @@ Source: [HealthDay](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPelg5b3h
 <span class="news-basis">Link: “AIHA” → predicted indication “autoimmune hemolytic anemia” (L5)</span>
 
 Source: [Quantisnow](https://news.google.com/rss/articles/CBMilAFBVV95cUxQb0tWN1JjeUF2MHV5cE1Gc1dWZHcyYW5UTF94bUdfa0hrc01icnZEREpHbEtmS0xGQWVPeWVjeWhaYlpVMk9iR1NiTU9SdHRDcjBRazlDSTZYcThReWdYMmgtUFJxaWhSSnVPbEotbGlZZjdzN21EbnFiUFJXcGNOSGN5YWdVYzV2MHQyY1VDSzJPMlBJ?oc=5)
+
+---
+
+### [Lakefront (LKFT) Presents Phase 1/2 Data Showing Good Response For Gamgertamig In ITP And AIHA](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQLV81SkpQUE1JTFJnZFppRS1RaHZVVWlieS05eGl5aGc2UUFuaC1HdmZ1d2gyajJNaEtUOGJRZ3dMUWlETmNlUFpvSXN1aVM4Q1lsTDJ0Mjd6VVBLb0hHRE5YYnNnU3JMQ0pBQW1KVUlCN2REcjc3R1liMWtkQ24tTFI1bXJLVlFuU3R6TWlHcC1XR3l1d3RrUl9PMTNEcXFYdEJVajFFX19pMk1sUG9OcDFwOVR2eE1m?oc=5)
+
+2026-12-14 <span class="news-indication-tag">AIHA</span>
+
+<span class="news-basis">Link: “AIHA” → predicted indication “autoimmune hemolytic anemia” (L5)</span>
+
+Source: [Nasdaq](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQLV81SkpQUE1JTFJnZFppRS1RaHZVVWlieS05eGl5aGc2UUFuaC1HdmZ1d2gyajJNaEtUOGJRZ3dMUWlETmNlUFpvSXN1aVM4Q1lsTDJ0Mjd6VVBLb0hHRE5YYnNnU3JMQ0pBQW1KVUlCN2REcjc3R1liMWtkQ24tTFI1bXJLVlFuU3R6TWlHcC1XR3l1d3RrUl9PMTNEcXFYdEJVajFFX19pMk1sUG9OcDFwOVR2eE1m?oc=5)
 
 ---
 
@@ -501,46 +541,6 @@ Source: [Labroots](https://news.google.com/rss/articles/CBMioAFBVV95cUxNQ1RUZFk4
 <span class="news-basis">Link: “atopic dermatitis” → original (approved) indication; “dermatitis” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcjNYU0M4RC1YUjgxZjhKT2ZKVjYtY1ZLeHpjY3ZydnRVRlNNU1RfM1JZd2FrSmhscUxoSWFlQlY5Y1NqcC1zbGdFcURSRWxIOG01NEpzaEhaQWtNMnFpQlJ3NUl2bFVfRmF6bHFmRm1McjhFMW9rbkRzc2JZS1U5bllpdzhDN1hRRUZBd2s2OW1KaFJ2aGtnWkQwS0ZJOTFsU1ZncmFoRkpKakxrNHlnWVpGdkhUQUVEYVhHUmNyU0ZlME5McEhaYw?oc=5)
-
----
-
-### [Potent steroid, undeclared ingredients found in eczema relief cream: HSA, Singapore News](https://news.google.com/rss/articles/CBMinAFBVV95cUxObnA5ZXIwb1RqUFFGb21HYmxZeGxnSkZwMFpFbEdueUZhVWFOOUx6NUhYWWcxeHVTZDhuYnJjSndLX0Q2QUxRWmY1UVBKM0cwOGg1Q2Vtb3pnaVRnYkUxY3lzZGVmamFuc2VrU1ZDbjllQktNaEJpVTZvWnFtajRYNzdqXzFMR3ZSdVN1cDJJWW1HUU5PU3p6cVR0LTQ?oc=5)
-
-2026-12-05 <span class="news-indication-tag">eczema</span>
-
-<span class="news-basis">Link: “eczema” → original (approved) indication</span>
-
-Source: [AsiaOne](https://news.google.com/rss/articles/CBMinAFBVV95cUxObnA5ZXIwb1RqUFFGb21HYmxZeGxnSkZwMFpFbEdueUZhVWFOOUx6NUhYWWcxeHVTZDhuYnJjSndLX0Q2QUxRWmY1UVBKM0cwOGg1Q2Vtb3pnaVRnYkUxY3lzZGVmamFuc2VrU1ZDbjllQktNaEJpVTZvWnFtajRYNzdqXzFMR3ZSdVN1cDJJWW1HUU5PU3p6cVR0LTQ?oc=5)
-
----
-
-### [Rethinking Atopic Dermatitis Through the Lens of Type 2 Inflammation - Physicians Weekly](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdTJHSUFIV3VTelRmeDJLMTFuZDRMOGlkQjlBcjJGMGVuREE4clM0dTVYYU1SUjh4Z0Y4ZmtFMEJVT1hsc211NHd4WjlIQmYwQ3d2MkFrVm1rWGZTQmYwbEdpN2QtclRhLXhFMllpdEdtNDhTTERSVFV1b0I3YVlacWFkNnRDb0g3UnoydTFrSF9KNjhaa094b1J1R3JBUXI3b2JPWFpqN3RjUQ?oc=5)
-
-2026-12-05 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
-
-<span class="news-basis">Link: “atopic dermatitis” → original (approved) indication; “dermatitis” → original (approved) indication</span>
-
-Source: [Physicians Weekly](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdTJHSUFIV3VTelRmeDJLMTFuZDRMOGlkQjlBcjJGMGVuREE4clM0dTVYYU1SUjh4Z0Y4ZmtFMEJVT1hsc211NHd4WjlIQmYwQ3d2MkFrVm1rWGZTQmYwbEdpN2QtclRhLXhFMllpdEdtNDhTTERSVFV1b0I3YVlacWFkNnRDb0g3UnoydTFrSF9KNjhaa094b1J1R3JBUXI3b2JPWFpqN3RjUQ?oc=5)
-
----
-
-### [Dairy cows: new digital dermatitis treatment protocols recommended - Vet Times](https://news.google.com/rss/articles/CBMioAFBVV95cUxQc2ZnS3J4RW0wSEZJRjdoZ1J0Q3AzTEg4NG85Szdub2Q2NGoxM2kwWG9FMzZiRF9xaTQ1UVlxTldkMkRCaVRySkN6WkUxWWhFX0RWVm0yUEc3dmc0Unp4bGlCcl92OUtwdzNyUEYyYmxWLTB0YXdMMVNVMWN0U1lObG96RmRLWXo2SlZsTU53OTFfMERDU1BpSVg4RlhvT2lK?oc=5)
-
-2026-12-05 <span class="news-indication-tag">dermatitis</span>
-
-<span class="news-basis">Link: “dermatitis” → original (approved) indication</span>
-
-Source: [Vet Times](https://news.google.com/rss/articles/CBMioAFBVV95cUxQc2ZnS3J4RW0wSEZJRjdoZ1J0Q3AzTEg4NG85Szdub2Q2NGoxM2kwWG9FMzZiRF9xaTQ1UVlxTldkMkRCaVRySkN6WkUxWWhFX0RWVm0yUEc3dmc0Unp4bGlCcl92OUtwdzNyUEYyYmxWLTB0YXdMMVNVMWN0U1lObG96RmRLWXo2SlZsTU53OTFfMERDU1BpSVg4RlhvT2lK?oc=5)
-
----
-
-### [Which Patients With Atopic Dermatitis Could Benefit From JNJ-7528? - Dermatology Times](https://news.google.com/rss/articles/CBMimgFBVV95cUxPVGxfSkdscGZ3V2tlSjI4aWV1T09jdjZhd1JXemowd1kwYnZkRXFVOHUxblVzRDJxbmw3YmNKNHpsRWRJZ1lWSmszVWQ4R1RlcFJseEw3TEExQno2aHVNUnBQQkNsMjl1dGQxWlpOdmNiWGhTUmQwMFJhZ0tQc0MwUTdpZ2dJOE15eUhWUGlGTWRvRlFVNV9YQ1pn?oc=5)
-
-2026-12-04 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
-
-<span class="news-basis">Link: “atopic dermatitis” → original (approved) indication; “dermatitis” → original (approved) indication</span>
-
-Source: [Dermatology Times](https://news.google.com/rss/articles/CBMimgFBVV95cUxPVGxfSkdscGZ3V2tlSjI4aWV1T09jdjZhd1JXemowd1kwYnZkRXFVOHUxblVzRDJxbmw3YmNKNHpsRWRJZ1lWSmszVWQ4R1RlcFJseEw3TEExQno2aHVNUnBQQkNsMjl1dGQxWlpOdmNiWGhTUmQwMFJhZ0tQc0MwUTdpZ2dJOE15eUhWUGlGTWRvRlFVNV9YQ1pn?oc=5)
 
 ---
 

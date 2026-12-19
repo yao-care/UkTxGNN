@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Granisetron. 10 predicted indications."
 permalink: /news/granisetron/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-19
 ---
 
 # Granisetron News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Granisetron?">
-<strong>Granisetron</strong> currently has <strong>34 news articles</strong>, with 10 predicted indications.
+<strong>Granisetron</strong> currently has <strong>37 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Granisetron with the latest 
 <p><a href="{{ '/drugs/granisetron/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (34)
+## Related News (37)
+
+### [Bellvitge participates in an international trial of a potential new oral treatment for hereditary angioedema - IDIBELL – Institut d'Investigació Biomèdica de Bellvitge](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPYm43ZFllSXlHQzhjQjR4LTRmRGpuRXg1ZGVWbHdDM09KRjJNcEIwUFh4b2c5SGw5cGNkNHhRNmhDcFEzeDl0X1RaVWZMSThVaWdMTEJNYXdGdXIwb21kSkl2V2x2V2pnaWF5S0RVV1B0MlhSQ2pSTVcwSUdFTEIyX3VQYWxkSVZrSHlCNmZfNE96NlRIdl9kOUZZME9oT0xCbnYwaks4X3pDZ2dQTVo2S1J5TDZVVDZ4X2xtVXNUOXhIY0RfdkdISTdVeG1nOFhJSFQtY3hvOA?oc=5)
+
+2026-12-18 <span class="news-indication-tag">angioedema</span> <span class="news-indication-tag">hereditary angioedema</span>
+
+<span class="news-basis">Link: “angioedema” → predicted indication “angioedema” (L5)</span>
+
+Source: [IDIBELL – Institut d'Investigació Biomèdica de Bellvitge](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPYm43ZFllSXlHQzhjQjR4LTRmRGpuRXg1ZGVWbHdDM09KRjJNcEIwUFh4b2c5SGw5cGNkNHhRNmhDcFEzeDl0X1RaVWZMSThVaWdMTEJNYXdGdXIwb21kSkl2V2x2V2pnaWF5S0RVV1B0MlhSQ2pSTVcwSUdFTEIyX3VQYWxkSVZrSHlCNmZfNE96NlRIdl9kOUZZME9oT0xCbnYwaks4X3pDZ2dQTVo2S1J5TDZVVDZ4X2xtVXNUOXhIY0RfdkdISTdVeG1nOFhJSFQtY3hvOA?oc=5)
+
+---
 
 ### [Hives for No Reason? Watch a Derm Explain Why](https://news.google.com/rss/articles/CBMifkFVX3lxTFBFU0tMWGQ3ZnJKZ1FEeVcyYWl2NWJFU0VueXhXYTZ1ckFITzhaY2dUUS1JQWdXaU9qSE8yTXVXMm5jWnVZbFMwNmNjS25YczF3Yjk3NWZoeTRQRld1NkJsQnRhaDRVVVhydEVTN0JiV19WX2dZRzFBdVNHQkxpdw?oc=5)
 
@@ -51,6 +61,26 @@ This page combines the AI-predicted indications for Granisetron with the latest 
 <span class="news-basis">Link: “hives” → predicted indication “allergic urticaria” (L5)</span>
 
 Source: [NewBeauty](https://news.google.com/rss/articles/CBMifkFVX3lxTFBFU0tMWGQ3ZnJKZ1FEeVcyYWl2NWJFU0VueXhXYTZ1ckFITzhaY2dUUS1JQWdXaU9qSE8yTXVXMm5jWnVZbFMwNmNjS25YczF3Yjk3NWZoeTRQRld1NkJsQnRhaDRVVVhydEVTN0JiV19WX2dZRzFBdVNHQkxpdw?oc=5)
+
+---
+
+### [HAE symptom tracker app helps spot early warning signs: Study - Angioedema News](https://news.google.com/rss/articles/CBMimAFBVV95cUxQUENLOWFwNzh4WUU1V2xHXzhkTjM1a1dwNFRQa1cyWWdvUkpzYkVTazN4ZnE4SmdKZ3lUa0ZsdnRmblBDZnFRYUZmUHBsZ19BWFJkTTh3YzFxV2g5NHlpdXZYWG0za1FjZWIycFR3VFJQc1ZKajMyMm9Oa2tqeXhVcTlVbHNBWFJBVXlkUTUwTENhQzIyeGo4Sw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">angioedema</span>
+
+<span class="news-basis">Link: “angioedema” → predicted indication “angioedema” (L5)</span>
+
+Source: [Angioedema News](https://news.google.com/rss/articles/CBMimAFBVV95cUxQUENLOWFwNzh4WUU1V2xHXzhkTjM1a1dwNFRQa1cyWWdvUkpzYkVTazN4ZnE4SmdKZ3lUa0ZsdnRmblBDZnFRYUZmUHBsZ19BWFJkTTh3YzFxV2g5NHlpdXZYWG0za1FjZWIycFR3VFJQc1ZKajMyMm9Oa2tqeXhVcTlVbHNBWFJBVXlkUTUwTENhQzIyeGo4Sw?oc=5)
+
+---
+
+### [Throat swelling in HAE can turn critical quickly, review shows - Angioedema News](https://news.google.com/rss/articles/CBMikAFBVV95cUxPU3IwS1V0S1NacWY3T2c5OTFFamJrSENKODNfRnF6R0tTZEpXdjdPMERHMW9HTk1idG43UVhrTm8tbDN5M1cyU3RBckVwT3pGNFFaVmZnYi1jdUU4QWZFbFNMcjlySDdhX1BZZzc3dEVzWHlKbE9JUGJySWttSkxPa0V3UlEtSm5mRFBMcWV4N1o?oc=5)
+
+2026-12-14 <span class="news-indication-tag">angioedema</span>
+
+<span class="news-basis">Link: “angioedema” → predicted indication “angioedema” (L5)</span>
+
+Source: [Angioedema News](https://news.google.com/rss/articles/CBMikAFBVV95cUxPU3IwS1V0S1NacWY3T2c5OTFFamJrSENKODNfRnF6R0tTZEpXdjdPMERHMW9HTk1idG43UVhrTm8tbDN5M1cyU3RBckVwT3pGNFFaVmZnYi1jdUU4QWZFbFNMcjlySDdhX1BZZzc3dEVzWHlKbE9JUGJySWttSkxPa0V3UlEtSm5mRFBMcWV4N1o?oc=5)
 
 ---
 

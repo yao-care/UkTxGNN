@@ -3,9 +3,9 @@ layout: default
 title: "AIHA (autoimmune hemolytic anemia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about AIHA (autoimmune hemolytic anemia). 3 articles, 1 related drugs."
+description: "Health news about AIHA (autoimmune hemolytic anemia). 6 articles, 1 related drugs."
 permalink: /news/autoimmune-hemolytic-anemia/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-19
 ---
 
 # AIHA (autoimmune hemolytic anemia) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about AIHA (autoimmune hemolytic anemia)?">
-<strong>AIHA (autoimmune hemolytic anemia)</strong> currently has <strong>3 news articles</strong> and 1 related drugs.
+<strong>AIHA (autoimmune hemolytic anemia)</strong> currently has <strong>6 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,37 @@ This page brings together the latest health news about “AIHA” and lists the 
 </ul>
 </div>
 
-## Related News (3)
+## Related News (6)
+
+### [Drivers of the Autoimmune Hemolytic Anemia Treatment Market:](https://news.google.com/rss/articles/CBMimwFBVV95cUxNaVlJeHU5M0xSUVRJbzYySzlKS09BWk9LNUliNVJQMkpKd2FUMDBVTFBLVU42cDNoRlRBTDJMWVBvZVE1TEp4MDZsdHFzXzlrSDJkS0FvM2tLc3dTMWhjbkRVQWFISDFncGFBcnAzNWlZaGhXMUFUNmNpU3FfNndWcUExNC1TY0FIXzF2N0VIRElxek1QUzRlbXRLTQ?oc=5)
+
+2026-12-15
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimwFBVV95cUxNaVlJeHU5M0xSUVRJbzYySzlKS09BWk9LNUliNVJQMkpKd2FUMDBVTFBLVU42cDNoRlRBTDJMWVBvZVE1TEp4MDZsdHFzXzlrSDJkS0FvM2tLc3dTMWhjbkRVQWFISDFncGFBcnAzNWlZaGhXMUFUNmNpU3FfNndWcUExNC1TY0FIXzF2N0VIRElxek1QUzRlbXRLTQ?oc=5)
+
+---
+
+### [Outlook on the Acquired Autoimmune Hemolytic Anemia Market Reveals Key Industry Trends Through 2030](https://news.google.com/rss/articles/CBMimgFBVV95cUxPLXV4RU81dGh6ZHF3ZzJKemZlbkpueklHQ1h6R1B1OWJNRS1WYzR5VThNSFdVeXB6bjBJVTJOcDg1U2dPMGwtWkcyN05Sem45bFdjRTJMWFc5Z2VfaGFkRHpSc1VZNXM4RGhfOXNxc191UjhMMDYwNVBjaEtRUFNId01FT0s5cFRIdFBkOHdyZXcwS0U2VldOQldR?oc=5)
+
+2026-12-14
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimgFBVV95cUxPLXV4RU81dGh6ZHF3ZzJKemZlbkpueklHQ1h6R1B1OWJNRS1WYzR5VThNSFdVeXB6bjBJVTJOcDg1U2dPMGwtWkcyN05Sem45bFdjRTJMWFc5Z2VfaGFkRHpSc1VZNXM4RGhfOXNxc191UjhMMDYwNVBjaEtRUFNId01FT0s5cFRIdFBkOHdyZXcwS0U2VldOQldR?oc=5)
+
+---
 
 ### [LKFT: Lakefront shares updated gamgertamig ITP and AIHA data at ASH 2026](https://news.google.com/rss/articles/CBMilAFBVV95cUxQb0tWN1JjeUF2MHV5cE1Gc1dWZHcyYW5UTF94bUdfa0hrc01icnZEREpHbEtmS0xGQWVPeWVjeWhaYlpVMk9iR1NiTU9SdHRDcjBRazlDSTZYcThReWdYMmgtUFJxaWhSSnVPbEotbGlZZjdzN21EbnFiUFJXcGNOSGN5YWdVYzV2MHQyY1VDSzJPMlBJ?oc=5)
 
 2026-12-14
 
 Source: [Quantisnow](https://news.google.com/rss/articles/CBMilAFBVV95cUxQb0tWN1JjeUF2MHV5cE1Gc1dWZHcyYW5UTF94bUdfa0hrc01icnZEREpHbEtmS0xGQWVPeWVjeWhaYlpVMk9iR1NiTU9SdHRDcjBRazlDSTZYcThReWdYMmgtUFJxaWhSSnVPbEotbGlZZjdzN21EbnFiUFJXcGNOSGN5YWdVYzV2MHQyY1VDSzJPMlBJ?oc=5)
+
+---
+
+### [Lakefront (LKFT) Presents Phase 1/2 Data Showing Good Response For Gamgertamig In ITP And AIHA](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQLV81SkpQUE1JTFJnZFppRS1RaHZVVWlieS05eGl5aGc2UUFuaC1HdmZ1d2gyajJNaEtUOGJRZ3dMUWlETmNlUFpvSXN1aVM4Q1lsTDJ0Mjd6VVBLb0hHRE5YYnNnU3JMQ0pBQW1KVUlCN2REcjc3R1liMWtkQ24tTFI1bXJLVlFuU3R6TWlHcC1XR3l1d3RrUl9PMTNEcXFYdEJVajFFX19pMk1sUG9OcDFwOVR2eE1m?oc=5)
+
+2026-12-14
+
+Source: [Nasdaq](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQLV81SkpQUE1JTFJnZFppRS1RaHZVVWlieS05eGl5aGc2UUFuaC1HdmZ1d2gyajJNaEtUOGJRZ3dMUWlETmNlUFpvSXN1aVM4Q1lsTDJ0Mjd6VVBLb0hHRE5YYnNnU3JMQ0pBQW1KVUlCN2REcjc3R1liMWtkQ24tTFI1bXJLVlFuU3R6TWlHcC1XR3l1d3RrUl9PMTNEcXFYdEJVajFFX19pMk1sUG9OcDFwOVR2eE1m?oc=5)
 
 ---
 

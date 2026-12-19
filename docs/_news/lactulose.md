@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lactulose. 8 predicted indications."
 permalink: /news/lactulose/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-19
 ---
 
 # Lactulose News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Lactulose?">
-<strong>Lactulose</strong> currently has <strong>16 news articles</strong>, with 8 predicted indications.
+<strong>Lactulose</strong> currently has <strong>22 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,67 @@ This page combines the AI-predicted indications for Lactulose with the latest he
 <p><a href="{{ '/drugs/lactulose/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (16)
+## Related News (22)
+
+### [Yale identifies drivers of three bile duct cancer subtypes](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNTBYUVRMWEx0NDBzSi03NV9aQzFLTkc1ZDIxREpkZ25qXzN0WEU1elNFYTdlc29ZbFV3amNkSkdHTzh3Tjh6SXJnWERDbnhpUTBVbG16MzJnZEJLWEhhU0p5ck5fZ3ZZSi04ZWRva2dQT3FSVTFERVJqVzM1TVk3T01ibnRqR21MQVljYjRKa1dRUmt1VnBWMnVVZmUtSnp2WHhfd05Idl9zSE92TVk2N1AxR1hWYlJnelNn?oc=5)
+
+2026-12-18 <span class="news-indication-tag">bile duct cancer</span>
+
+<span class="news-basis">Link: “bile duct cancer” → predicted indication “bile duct neoplasm” (L5)</span>
+
+Source: [UA.NEWS](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNTBYUVRMWEx0NDBzSi03NV9aQzFLTkc1ZDIxREpkZ25qXzN0WEU1elNFYTdlc29ZbFV3amNkSkdHTzh3Tjh6SXJnWERDbnhpUTBVbG16MzJnZEJLWEhhU0p5ck5fZ3ZZSi04ZWRva2dQT3FSVTFERVJqVzM1TVk3T01ibnRqR21MQVljYjRKa1dRUmt1VnBWMnVVZmUtSnp2WHhfd05Idl9zSE92TVk2N1AxR1hWYlJnelNn?oc=5)
+
+---
+
+### [Yale study reveals distinct genetic drivers of bile duct cancer](https://news.google.com/rss/articles/CBMisAFBVV95cUxPRlZNU00ydVRwWG83LUVLVVF3T25ucjRQZmRoXzl6QzkxcFRUcEFoWlZXcTZEVXFNRmRpXzlDNzZZa3pYUnZtRGZTX1dKWWNmQ21EUTNxcGs2RE9CN3I3TGNIbmpCTHBlM2pCZ2d5b09qY05ST0pBTm02OEs5NjgxbXNFUjBuNGRQMEt6TDJVb0U4VjJwbGc3aGtaRURacjBkYWI3dzFRNFJXMFNZTXZ2bQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">bile duct cancer</span>
+
+<span class="news-basis">Link: “bile duct cancer” → predicted indication “bile duct neoplasm” (L5)</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMisAFBVV95cUxPRlZNU00ydVRwWG83LUVLVVF3T25ucjRQZmRoXzl6QzkxcFRUcEFoWlZXcTZEVXFNRmRpXzlDNzZZa3pYUnZtRGZTX1dKWWNmQ21EUTNxcGs2RE9CN3I3TGNIbmpCTHBlM2pCZ2d5b09qY05ST0pBTm02OEs5NjgxbXNFUjBuNGRQMEt6TDJVb0U4VjJwbGc3aGtaRURacjBkYWI3dzFRNFJXMFNZTXZ2bQ?oc=5)
+
+---
+
+### [Korean biotech HLB launches FGFR2-targeted cholangiocarcinoma drug in U.S.](https://news.google.com/rss/articles/CBMigwFBVV95cUxNVHNLVktkU1JBUE4zNnAzM3E5V0t3UGVCNmpZeWd3N2pKM0tJdmRQeHJBaHVzdExEY1h2VzRYcy1UdVVNMFVRdGVWMURfSXBIRHg4WUZJYkxpeTJxaGNEaXg3dVdTTGZvVFM2S1IwWkNwZ2hGMWVTX3Y1OC12M3p4Ql85RQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cholangiocarcinoma</span>
+
+<span class="news-basis">Link: “cholangiocarcinoma” → predicted indication “bile duct neoplasm” (L5)</span>
+
+Source: [더파마뉴스](https://news.google.com/rss/articles/CBMigwFBVV95cUxNVHNLVktkU1JBUE4zNnAzM3E5V0t3UGVCNmpZeWd3N2pKM0tJdmRQeHJBaHVzdExEY1h2VzRYcy1UdVVNMFVRdGVWMURfSXBIRHg4WUZJYkxpeTJxaGNEaXg3dVdTTGZvVFM2S1IwWkNwZ2hGMWVTX3Y1OC12M3p4Ql85RQ?oc=5)
+
+---
+
+### [HLB’s Elevar launches bile duct cancer drug Lyrfigtu in US - Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE14NTJtTVAxbmJza0pkdVZzNlAxMy0xMWpqcjdIcENzQzdJTm02QkJ0QU5PZkFpRnRkQ1c2MXl5M1R0MWxMTlhmMVBIWnRfRkRUN056LXJWeGJGMHRkMVZLa3pVX1NtdEhmQmhzVzZR0gFyQVVfeXFMUG1KbzlaSWVmY2EtbmNmQnFUNzhYa2VsMU81MXZvYkNUOHN4eVlRUVg1MXVEbG5TZkFSd054NU5GR1IwSFlnTUpwbUFkS01SajRXMmpESTcydHhWUmF4Y3EtT2w0WWJoaGZ3eHlyYnZleEZB?oc=5)
+
+2026-12-18 <span class="news-indication-tag">bile duct cancer</span>
+
+<span class="news-basis">Link: “bile duct cancer” → predicted indication “bile duct neoplasm” (L5)</span>
+
+Source: [Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE14NTJtTVAxbmJza0pkdVZzNlAxMy0xMWpqcjdIcENzQzdJTm02QkJ0QU5PZkFpRnRkQ1c2MXl5M1R0MWxMTlhmMVBIWnRfRkRUN056LXJWeGJGMHRkMVZLa3pVX1NtdEhmQmhzVzZR0gFyQVVfeXFMUG1KbzlaSWVmY2EtbmNmQnFUNzhYa2VsMU81MXZvYkNUOHN4eVlRUVg1MXVEbG5TZkFSd054NU5GR1IwSFlnTUpwbUFkS01SajRXMmpESTcydHhWUmF4Y3EtT2w0WWJoaGZ3eHlyYnZleEZB?oc=5)
+
+---
+
+### [Elevar Launches RLYNQ For Bile Duct Cancer](https://news.google.com/rss/articles/CBMidEFVX3lxTE9iX0MzZTlEZ1dJTnd6bkN2UEZzVXpYWEdtLVVacFVMVVpoU3VMdUVFNUdhUGlSQTNnNkVoMXFBd3pkaVRsV0NRdlpiOEZKRlpaLTE5UC1Sa01SWnFFbUp4dERsZ2wzY0pmVWpUSHFtZk5PcDZk?oc=5)
+
+2026-12-18 <span class="news-indication-tag">bile duct cancer</span>
+
+<span class="news-basis">Link: “bile duct cancer” → predicted indication “bile duct neoplasm” (L5)</span>
+
+Source: [Businesskorea](https://news.google.com/rss/articles/CBMidEFVX3lxTE9iX0MzZTlEZ1dJTnd6bkN2UEZzVXpYWEdtLVVacFVMVVpoU3VMdUVFNUdhUGlSQTNnNkVoMXFBd3pkaVRsV0NRdlpiOEZKRlpaLTE5UC1Sa01SWnFFbUp4dERsZ2wzY0pmVWpUSHFtZk5PcDZk?oc=5)
+
+---
+
+### [HLB Unit Elevar Launches Bile Duct Cancer Drug Lirafugratinib in U.S. - Seoul Economic Daily](https://news.google.com/rss/articles/CBMikAFBVV95cUxQSkhqRkNPSGdNcnRpbURaQXZqOEk4SmgwTEFpZGZKTXJVMVBGMkozZ1pjVHg3VE0xQVo5TW9ZOHZPdEY4bFJyM1d3dGFvTWp2cXl1ZnVFelJZOENHdW1aSGNWMmpWLWZFSklaRWVHYV8yV3JReENxcTZNQW8yYWJVTjBMVURkeEM4X3V6d0JKT2k?oc=5)
+
+2026-12-18 <span class="news-indication-tag">bile duct cancer</span>
+
+<span class="news-basis">Link: “bile duct cancer” → predicted indication “bile duct neoplasm” (L5)</span>
+
+Source: [Seoul Economic Daily](https://news.google.com/rss/articles/CBMikAFBVV95cUxQSkhqRkNPSGdNcnRpbURaQXZqOEk4SmgwTEFpZGZKTXJVMVBGMkozZ1pjVHg3VE0xQVo5TW9ZOHZPdEY4bFJyM1d3dGFvTWp2cXl1ZnVFelJZOENHdW1aSGNWMmpWLWZFSklaRWVHYV8yV3JReENxcTZNQW8yYWJVTjBMVURkeEM4X3V6d0JKT2k?oc=5)
+
+---
 
 ### [One Patient’s Bile Duct Cancer Was Confirmed After Surgery](https://news.google.com/rss/articles/CBMiigFBVV95cUxQY2d4TVN2S0hqYW5aNjJiaVNRMzFJSHYtcEtXUURZZHVoTC1Fd2t3bU9ZZDZNV1d5dFUtOUQ5d3FYMUpyUzVpb214ZmZFbFNuLWRpblNieWw3azlsQ0g0UFJkblB4cVREeUFRRkNIMFM2MnVvTkFWNDNmYllNdFlsZVllVUN2ZkZsc1E?oc=5)
 
