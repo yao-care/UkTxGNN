@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Parkinson's (Parkinson's disease) News"
+title: "parkinsonism (Parkinson's disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about Parkinson's (Parkinson's disease). 6 articles, 3 related drugs."
+description: "Health news about parkinsonism (Parkinson's disease). 7 articles, 3 related drugs."
 permalink: /news/parkinsons-disease/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-19
 ---
 
-# Parkinson's (Parkinson's disease) News
+# parkinsonism (Parkinson's disease) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about Parkinson's (Parkinson's disease)?">
-<strong>Parkinson's (Parkinson's disease)</strong> currently has <strong>6 news articles</strong> and 3 related drugs.
+<p class="key-answer" data-question="What news is there about parkinsonism (Parkinson's disease)?">
+<strong>parkinsonism (Parkinson's disease)</strong> currently has <strong>7 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “Parkinson's” and lists the drugs in the UkTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “parkinsonism” and lists the drugs in the UkTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -32,7 +32,15 @@ This page brings together the latest health news about “Parkinson's” and lis
 </ul>
 </div>
 
-## Related News (6)
+## Related News (7)
+
+### [New Brain Models Reveal Clues to Rare Juvenile Parkinsonism, Point to Potential Treatment - Mount Sinai](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVHJ0N0tWVmhlTDA1WVJaNjE0Zk44REpxUENuRXBtRkpmMnZ6bU44cmViUWpIOURMMHlNb3lXZWdUSVhZM0dZa2lPMkhFQVdIM3ZsVm8tRjh5eHNtTlhjQkw3cGhYa01vMEF1WVhTbGRBeXpBc1picTZlTDhxSm1qMkt6elhzdjc2SG53S1ZEQTBKeVk1WGNjRE9PY0RHTUlaRy1HYVliUWFCejNCMENZUE93dk9MQ3hzRjhCM1EtYTV6RnBvNDc2UmwyWHBnTXI0?oc=5)
+
+2026-12-18
+
+Source: [Mount Sinai](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVHJ0N0tWVmhlTDA1WVJaNjE0Zk44REpxUENuRXBtRkpmMnZ6bU44cmViUWpIOURMMHlNb3lXZWdUSVhZM0dZa2lPMkhFQVdIM3ZsVm8tRjh5eHNtTlhjQkw3cGhYa01vMEF1WVhTbGRBeXpBc1picTZlTDhxSm1qMkt6elhzdjc2SG53S1ZEQTBKeVk1WGNjRE9PY0RHTUlaRy1HYVliUWFCejNCMENZUE93dk9MQ3hzRjhCM1EtYTV6RnBvNDc2UmwyWHBnTXI0?oc=5)
+
+---
 
 ### [Ondansetron Trial Recruits Volunteers for Parkinson's and Lewy Body Dementia Hallucinations](https://news.google.com/rss/articles/CBMimwFBVV95cUxNeUZhejdSUU1NenRQQmN0TlV5eFpia0ZDTjJOQU9PRmdEVzh3eWlnekpLcVNpbmY0RXptM29jWUtSZmZMS3VKbTk3NmVWSjF1WjZYNFozenNlTnpMSkZfR013OWxEUjBkZ19tWU1NMDRHQzhFUkU1azdBUlZtQjZqR1lleTVod2R1c0g4ancwSFJnbmhTcnBBeFdoNA?oc=5)
 

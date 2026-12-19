@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Mirtazapine?">
-<strong>Mirtazapine</strong> currently has <strong>22 news articles</strong>, with 3 predicted indications.
+<strong>Mirtazapine</strong> currently has <strong>23 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ This page combines the AI-predicted indications for Mirtazapine with the latest 
 <p><a href="{{ '/drugs/mirtazapine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (22)
+## Related News (23)
 
 ### [Week in Review: Savings With Multiuse Ophthalmic Drop Protocols, Anxiety and Depression in Patients With Macular Disease, G20 Countries’ Cataract Burden - American Academy of Ophthalmology](https://news.google.com/rss/articles/CBMikwFBVV95cUxQSkFSbWhsWnVsSmNMRkxtalNEOERJTlRMOTk3UUdXSkp2UEhvSzRnQVVZbmpXTjgyZGZJUXJGQVRiMWE2U2pYbWxfdmloWjhXVnNhR0hVYXIyTDhSalo4MVhCcjdHTVVmc0dYZnVBTmdUSF9KMzh6Zlp0dW1vRzZZU3N6ZnVudnZjY3I0cVg0bjVlSWs?oc=5)
 
@@ -104,6 +104,16 @@ Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMinAFBVV95cUx
 <span class="news-basis">Link: “depression” → original (approved) indication</span>
 
 Source: [American Academy Of Family Physicians | AAFP](https://news.google.com/rss/articles/CBMijgFBVV95cUxNNjVPM2lRS0F6bDNRaVpDUjc2a3RFZmZPbldHZjlVdGpYLVJQdVRBTERZX0lhODZfT2FsNTVodlBLb3RjaEhLanNFdWozbmk1Y2JmWVZTMUp5aGZsUGFKMUdybVdwN21rWVlETUVDZENwY29PaTdjRDZEWEY1cUc0aGl6djU2cmo1U3VqbzNR?oc=5)
+
+---
+
+### [Depression, anxiety during holidays sometimes leads to suicide - Yahoo Health](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRy02Q3UzanREWHJmelpPMTBRWXlydmNjRnFlbmUydThxZW13b01QYW9aZmU1N0FMWTQxbjZySHZLUjhkUDhtYkxKaktvZlhVOFdSbk9hVWVuc2VydHJiOWh3VXM2YWtyVGN3Qml4eWZTekJXUC1IaUFldEdQOHRRcG80VjdoWS1JOUg0bVdaSTRiTnFmZUtFdVpKdEpFelptUS12cG9VenVfY3gtU1VuQ1NOcjRMVEUwb0EzS2ZJUGh0MEJHX3M0dw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [Yahoo Health](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRy02Q3UzanREWHJmelpPMTBRWXlydmNjRnFlbmUydThxZW13b01QYW9aZmU1N0FMWTQxbjZySHZLUjhkUDhtYkxKaktvZlhVOFdSbk9hVWVuc2VydHJiOWh3VXM2YWtyVGN3Qml4eWZTekJXUC1IaUFldEdQOHRRcG80VjdoWS1JOUg0bVdaSTRiTnFmZUtFdVpKdEpFelptUS12cG9VenVfY3gtU1VuQ1NOcjRMVEUwb0EzS2ZJUGh0MEJHX3M0dw?oc=5)
 
 ---
 

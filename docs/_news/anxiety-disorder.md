@@ -3,7 +3,7 @@ layout: default
 title: "anxiety (anxiety disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about anxiety (anxiety disorder). 29 articles, 6 related drugs."
+description: "Health news about anxiety (anxiety disorder). 30 articles, 6 related drugs."
 permalink: /news/anxiety-disorder/
 last_modified_at: 2026-12-19
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about anxiety (anxiety disorder)?">
-<strong>anxiety (anxiety disorder)</strong> currently has <strong>29 news articles</strong> and 6 related drugs.
+<strong>anxiety (anxiety disorder)</strong> currently has <strong>30 news articles</strong> and 6 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page brings together the latest health news about “anxiety” and lists t
 </ul>
 </div>
 
-## Related News (29)
+## Related News (30)
 
 ### [COPD and Anxiety: How to Cope - Everyday Health](https://news.google.com/rss/articles/CBMicEFVX3lxTE1aa3ZwQkM0SlZWMDI0eDFZdDN1dk1Id3dXRFlYMzZ1MTBFMGduaUlFdkU5N19LWW1BRmt2QTB0RDhlQU5GMlRobmVrYTk3eUJ2MUE1ZE5KSFRfNERJYmZOMkxkUUp0RnhwN2l6UFctbGk?oc=5)
 
@@ -177,6 +177,14 @@ Source: [The Mirror](https://news.google.com/rss/articles/CBMikwFBVV95cUxQcmFiRT
 2026-12-15
 
 Source: [UC Davis Health](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUWFlYk1YS3dIUXZoQ2Y0Xy1qVDVqa2JITkdNbDQtSm16eHZMTldnNVprOXZ6aXJRb09NejNKWWhibVd3RnJnZTZsV01CR29VcDlicGkzLUZ4b29RaFRPZlRvQ29MOWpQQUNVOGVadU8wUWViVk1SOWUzcVdiZkdhNjI4eXphTGl0NURVd1dpZ1Q0bHR4NjRvY2JSQlBCQkxMZGxPbzB6S0UyOGR1WHNIdnFWaUxPZnRNMjdsdEd0MzRQbGktTFhMdXVRNUtoWXdIWGtRWnhtN3BQck1SMW1n?oc=5)
+
+---
+
+### [Depression, anxiety during holidays sometimes leads to suicide - Yahoo Health](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRy02Q3UzanREWHJmelpPMTBRWXlydmNjRnFlbmUydThxZW13b01QYW9aZmU1N0FMWTQxbjZySHZLUjhkUDhtYkxKaktvZlhVOFdSbk9hVWVuc2VydHJiOWh3VXM2YWtyVGN3Qml4eWZTekJXUC1IaUFldEdQOHRRcG80VjdoWS1JOUg0bVdaSTRiTnFmZUtFdVpKdEpFelptUS12cG9VenVfY3gtU1VuQ1NOcjRMVEUwb0EzS2ZJUGh0MEJHX3M0dw?oc=5)
+
+2026-12-15
+
+Source: [Yahoo Health](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRy02Q3UzanREWHJmelpPMTBRWXlydmNjRnFlbmUydThxZW13b01QYW9aZmU1N0FMWTQxbjZySHZLUjhkUDhtYkxKaktvZlhVOFdSbk9hVWVuc2VydHJiOWh3VXM2YWtyVGN3Qml4eWZTekJXUC1IaUFldEdQOHRRcG80VjdoWS1JOUg0bVdaSTRiTnFmZUtFdVpKdEpFelptUS12cG9VenVfY3gtU1VuQ1NOcjRMVEUwb0EzS2ZJUGh0MEJHX3M0dw?oc=5)
 
 ---
 

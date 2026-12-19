@@ -3,9 +3,9 @@ layout: default
 title: "blood pressure (hypertension) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about blood pressure (hypertension). 40 articles, 14 related drugs."
+description: "Health news about blood pressure (hypertension). 45 articles, 14 related drugs."
 permalink: /news/hypertension/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # blood pressure (hypertension) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about blood pressure (hypertension)?">
-<strong>blood pressure (hypertension)</strong> currently has <strong>40 news articles</strong> and 14 related drugs.
+<strong>blood pressure (hypertension)</strong> currently has <strong>45 news articles</strong> and 14 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,31 @@ This page brings together the latest health news about “blood pressure” and 
 </ul>
 </div>
 
-## Related News (40)
+## Related News (45)
+
+### [35-year-old male with low blood pressure near Seymour, Seymour CT - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixAFBVV95cUxPaFp6VmVLbDZ0NzhPeXdrRTZiQmhUR1NQaUNIZE9sc09ja1N2VXNRamZIS2xFRzZqM1JqX2RiOUs5Z1lSQnZMUnExcmFMdFc3bmZ0aVYyb2R2RUFuRFl0ZWE1WVZFVS11aU1DUzFhQVpfZUQ3YXE5ODFlUk9hUDhDdERwMDZBYnJvdmdocERJaHZSLWVSbWg4cTFmbEh6a0kyYm1vOExzNjk5MnI5YngyZUh4VEd3dk5hRzQ5czkyU2t3eUtq?oc=5)
+
+2026-12-19
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixAFBVV95cUxPaFp6VmVLbDZ0NzhPeXdrRTZiQmhUR1NQaUNIZE9sc09ja1N2VXNRamZIS2xFRzZqM1JqX2RiOUs5Z1lSQnZMUnExcmFMdFc3bmZ0aVYyb2R2RUFuRFl0ZWE1WVZFVS11aU1DUzFhQVpfZUQ3YXE5ODFlUk9hUDhDdERwMDZBYnJvdmdocERJaHZSLWVSbWg4cTFmbEh6a0kyYm1vOExzNjk5MnI5YngyZUh4VEd3dk5hRzQ5czkyU2t3eUtq?oc=5)
+
+---
+
+### [Person transferred for low blood pressure at Country Hills, Antioch CA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxQQkRUYkxmNDJBeE5hVVZHOTBhS1NLZHA1M1lfa3FKUGhqLXhiTFYyNmc0WHM3LVZrWlU0blFmQlNIdkZmZkpzbGtQN25wNEM4MEhLbXJ3SU4wY3VrbUZUcjRnc01wVi1tWjZvQjhxYlRxaWw3T2VtWEF5T2N6TmdjaHNuQU54OUVsTnZqZHVfWTJJek5kMXB6SU1HN2tvbjI3c0wzTy1SaU41Z0xBNDYyYUhXWjJkQkRiRWNISEtEdXdEZFI0cjYwcHdycw?oc=5)
+
+2026-12-18
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxQQkRUYkxmNDJBeE5hVVZHOTBhS1NLZHA1M1lfa3FKUGhqLXhiTFYyNmc0WHM3LVZrWlU0blFmQlNIdkZmZkpzbGtQN25wNEM4MEhLbXJ3SU4wY3VrbUZUcjRnc01wVi1tWjZvQjhxYlRxaWw3T2VtWEF5T2N6TmdjaHNuQU54OUVsTnZqZHVfWTJJek5kMXB6SU1HN2tvbjI3c0wzTy1SaU41Z0xBNDYyYUhXWjJkQkRiRWNISEtEdXdEZFI0cjYwcHdycw?oc=5)
+
+---
+
+### [Person with low blood pressure at medical building, Milpitas CA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOT09XeFBVcVRaZlRCZ0J4cklhbGw2b2lNb09EdFpJeERmMmg0SzNrV0Fmc1JkV1lDY2hVTW9FbXpCbVVFR09UcmZWVGg1LTFRTDNDNW8tS0RmU3AxRVE0WXFWMVpRU0pQb3d6d0lEc001QnFuTDU2UW9MLXA1c3NOX3hsUVNmSTNlNG5xMWNIaWpjaWdLbnNhTk1FUjY5MUdGcmRaNjFsRkRUcHItNHNLcVEwcTVKS2ZJdm0yclNFY1FsRHVTMmd4Rkc0OXhEWkgxYU5Ucg?oc=5)
+
+2026-12-18
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOT09XeFBVcVRaZlRCZ0J4cklhbGw2b2lNb09EdFpJeERmMmg0SzNrV0Fmc1JkV1lDY2hVTW9FbXpCbVVFR09UcmZWVGg1LTFRTDNDNW8tS0RmU3AxRVE0WXFWMVpRU0pQb3d6d0lEc001QnFuTDU2UW9MLXA1c3NOX3hsUVNmSTNlNG5xMWNIaWpjaWdLbnNhTk1FUjY5MUdGcmRaNjFsRkRUcHItNHNLcVEwcTVKS2ZJdm0yclNFY1FsRHVTMmd4Rkc0OXhEWkgxYU5Ucg?oc=5)
+
+---
 
 ### [Natural Food Colorings Linked to 39% Higher Hypertension Risk, Including Paprika Extract and Beta-Carotene](https://news.google.com/rss/articles/CBMiigFBVV95cUxQemlaUE5hb0pvZzlEWHd0U2tNMVg3Yl8yb0ZKQTNDbGNHODlqdTlTSkZQWDlUWUdqa1RPRk9tRlZOdzF1WXVoTEJ4bTBNRWQ4dm9IZGJ3enZLM2JvdWZ4Mkt6U0NGUGtGUkg2STNCbmlXcE1WQWJPbEpFcnlvUW4wcEEwRC1WWXAyRGc?oc=5)
 
@@ -53,11 +77,27 @@ Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxQemla
 
 ---
 
+### [Man with bleeding after pulling out catheter has low blood pressure, West Columbia SC - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPUzJIOFlFS0hjVVU2V295WVQ3cV9IZmF3b2RpNDNuQktVbG5KczZXSEh4b1R5M2tybXdiRHZOY2pJR29nQUVKODV1eUVJMTljRnRHVHZXeW8yRUZSbWJWX2d5cjRDbjIydllrdUFCbFE4WlVPRGQ4ZGtFRDdGdGJ3RjZ5Mkt5eGwtUUVnVm9IMHdidmVuY1dSZ1NuVEpZMHA3cUlpd3FiaEV0ZVY0OXNxOG00eWgwZkl2NmdNTWdHYTNMYi1nLVR0TGoyV2VEZFZ3ZDFzd3g3QkR3RnJmbHViVg?oc=5)
+
+2026-12-18
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPUzJIOFlFS0hjVVU2V295WVQ3cV9IZmF3b2RpNDNuQktVbG5KczZXSEh4b1R5M2tybXdiRHZOY2pJR29nQUVKODV1eUVJMTljRnRHVHZXeW8yRUZSbWJWX2d5cjRDbjIydllrdUFCbFE4WlVPRGQ4ZGtFRDdGdGJ3RjZ5Mkt5eGwtUUVnVm9IMHdidmVuY1dSZ1NuVEpZMHA3cUlpd3FiaEV0ZVY0OXNxOG00eWgwZkl2NmdNTWdHYTNMYi1nLVR0TGoyV2VEZFZ3ZDFzd3g3QkR3RnJmbHViVg?oc=5)
+
+---
+
 ### [Pulmonary Hypertension Review Finds Immune Effects Depend on Context](https://news.google.com/rss/articles/CBMimAFBVV95cUxQdlp6ekZZby0yZlBnR2VPMTdUTHZpZ1UwblRzUkxCb0NGOXhSVkxTV2x4WTVsbnVMczkwYkhlVVoxdTdNQnkyQi1VeXlUcjRhRU5UR1NUUzJDcjVOOUt0ZnlTRW9Yb3lRVHVveXJLbFl5YzB2M0dVOGJLX19MSm9UUzFkVDkwa3RyWlNsNldnd09QRHpYdFJFMg?oc=5)
 
 2026-12-17
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxQdlp6ekZZby0yZlBnR2VPMTdUTHZpZ1UwblRzUkxCb0NGOXhSVkxTV2x4WTVsbnVMczkwYkhlVVoxdTdNQnkyQi1VeXlUcjRhRU5UR1NUUzJDcjVOOUt0ZnlTRW9Yb3lRVHVveXJLbFl5YzB2M0dVOGJLX19MSm9UUzFkVDkwa3RyWlNsNldnd09QRHpYdFJFMg?oc=5)
+
+---
+
+### [Digital Stroke Education Improved Literacy; Blood Pressure Gains Varied](https://news.google.com/rss/articles/CBMimwFBVV95cUxQU0x2ZF8tY1VJcGl3OXllN1FUSkh2cXdHekJGcDRqcWJ5YV90R0dtaTBMZEd6dmRPY3QtVWptZlYxVjRodWhBUXNVV3hxSU44OUtlYVFtSTBVaDhjX0VlbDI3ZGlxazZXZFBBQlFBNER5SHdvV2tJUm1GdjZiYnNnMlM0dVhZZGtFZ3JUZURlTzdJZERCN0tiaXVUOA?oc=5)
+
+2026-12-17
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxQU0x2ZF8tY1VJcGl3OXllN1FUSkh2cXdHekJGcDRqcWJ5YV90R0dtaTBMZEd6dmRPY3QtVWptZlYxVjRodWhBUXNVV3hxSU44OUtlYVFtSTBVaDhjX0VlbDI3ZGlxazZXZFBBQlFBNER5SHdvV2tJUm1GdjZiYnNnMlM0dVhZZGtFZ3JUZURlTzdJZERCN0tiaXVUOA?oc=5)
 
 ---
 

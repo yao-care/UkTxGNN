@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Azathioprine?">
-<strong>Azathioprine</strong> currently has <strong>29 news articles</strong>, with 7 predicted indications.
+<strong>Azathioprine</strong> currently has <strong>38 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,27 @@ This page combines the AI-predicted indications for Azathioprine with the latest
 <p><a href="{{ '/drugs/azathioprine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (29)
+## Related News (38)
+
+### [New cartilage model to aid testing of arthritis treatments - Irish Medical Times](https://news.google.com/rss/articles/CBMimgFBVV95cUxOWUhqazNCU3pfRGZjYTdsQmNyVzlabm84OGRuY2lqTVNPREtZWUxXamJnd18yTFR5RVV5NXVsT1YwMzltSUdPOFlUUDBkVE1SVy15MTF3ZVI4M2NhWWtwNVlkcXJVRjh3dVM4Z2ZrS2ZxT0plQjVUT3VJajB4YzhGLUc4TU1qSHV3Q2lrclBEMUZxNGFXalRaSWpn?oc=5)
+
+2026-12-19 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [Irish Medical Times](https://news.google.com/rss/articles/CBMimgFBVV95cUxOWUhqazNCU3pfRGZjYTdsQmNyVzlabm84OGRuY2lqTVNPREtZWUxXamJnd18yTFR5RVV5NXVsT1YwMzltSUdPOFlUUDBkVE1SVy15MTF3ZVI4M2NhWWtwNVlkcXJVRjh3dVM4Z2ZrS2ZxT0plQjVUT3VJajB4YzhGLUc4TU1qSHV3Q2lrclBEMUZxNGFXalRaSWpn?oc=5)
+
+---
+
+### [Dr Reddy's proposed arthritis drug fails to secure USFDA approval - CNBC TV18](https://news.google.com/rss/articles/CBMi3wFBVV95cUxORUQySlJyMzlZU2wya0tQeGdQdHNyYktmUGZEVGZ4TmhJbWNZWHNfU2l6X3RmaW1UdU1OOWFXbzBkektjcDlZQkc5T3NoMERJdnJfeXdUMTRNMzRyVHlpcUE2aC1XaVliNUdFOWhqdHhLVmNUX01PeWs0MlYtYmdBaU5RdVgyWlk3aWJPMmlSWktud2JwRzZoaFNfR3EwV2paNWMxWFIzZ2tNaURGaEJReGNpUXhwWmhva1NFMzg4elJCcGpVSVlJOTVwOWZPQlRISXlBWkxYSWRNQm11dHRV0gHkAUFVX3lxTE1maXNuTTZiNWdLNWlZZ3ItcjBRSTVkSUpYcC1aUU1xYlk1X3JFS2g3REZmaExQMXp0RE1vdXV1SW52TXlRSk5GdHItYzVZXzFPVDRUSDgwM0hTWWk2RGVtTUNJUlFSTXI5TG03V1lvNTVOUElPVHpDYkNMTjVFclIxWU1McjNLT3FRWDctd2V4NlZNVXFQMkMzdS1wb1R6WVlxSHFNTkRHdHpkZ25xbUNiOUZ0R1ZiM2ZCbmNRd2liZm9vZVNsSlVEVTk3VFZKX2JrNGNmRm9aQlZhLWdINmI1Q3MxQg?oc=5)
+
+2026-12-19 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [CNBC TV18](https://news.google.com/rss/articles/CBMi3wFBVV95cUxORUQySlJyMzlZU2wya0tQeGdQdHNyYktmUGZEVGZ4TmhJbWNZWHNfU2l6X3RmaW1UdU1OOWFXbzBkektjcDlZQkc5T3NoMERJdnJfeXdUMTRNMzRyVHlpcUE2aC1XaVliNUdFOWhqdHhLVmNUX01PeWs0MlYtYmdBaU5RdVgyWlk3aWJPMmlSWktud2JwRzZoaFNfR3EwV2paNWMxWFIzZ2tNaURGaEJReGNpUXhwWmhva1NFMzg4elJCcGpVSVlJOTVwOWZPQlRISXlBWkxYSWRNQm11dHRV0gHkAUFVX3lxTE1maXNuTTZiNWdLNWlZZ3ItcjBRSTVkSUpYcC1aUU1xYlk1X3JFS2g3REZmaExQMXp0RE1vdXV1SW52TXlRSk5GdHItYzVZXzFPVDRUSDgwM0hTWWk2RGVtTUNJUlFSTXI5TG03V1lvNTVOUElPVHpDYkNMTjVFclIxWU1McjNLT3FRWDctd2V4NlZNVXFQMkMzdS1wb1R6WVlxSHFNTkRHdHpkZ25xbUNiOUZ0R1ZiM2ZCbmNRd2liZm9vZVNsSlVEVTk3VFZKX2JrNGNmRm9aQlZhLWdINmI1Q3MxQg?oc=5)
+
+---
 
 ### [A Widely Used Arthritis Drug Failed Its Biggest Test for Knee Pain Relief - Yahoo News UK](https://news.google.com/rss/articles/CBMif0FVX3lxTE9WZ0h4VEJSN2pKMUVJVGd0ZHJEUFE1cUV3eUZ1RXpYNF9fUGNHYUk2c0tzendZR01PNDNiWEZ4SG40Zm16QVVQbkd1QUlNZ3MydktGQTN2bUYxekE3MXdHSmpNT1haNDAxcnY1Q2VvRG5sMGViamFMeGxjaDZUN0k?oc=5)
 
@@ -131,6 +151,26 @@ Source: [BJPenn.com](https://news.google.com/rss/articles/CBMivgFBVV95cUxOeUZpS1
 
 ---
 
+### [Osteoarthritis Review Maps Complement’s Two-Sided Role in Joint Damage](https://news.google.com/rss/articles/CBMimgFBVV95cUxOdVBzc1ZiSjJ3dVh1a2NNbno5Q0MwVGpmWWx1MnJzcGlwQmhQcG9DY1ZQRHFvUUV1a2xHbE5yTUhONV8yTksxOERsTTEweDdvUENJQlhRMzgzLUlEdVBhU2FqekhrUXdyUzZsRk9JRENaeGNQbHVqRXRYams0RmZCVnJ0QmZfX29faWFwNVBOV0g4SnM5cXRCRGlR?oc=5)
+
+2026-12-18 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxOdVBzc1ZiSjJ3dVh1a2NNbno5Q0MwVGpmWWx1MnJzcGlwQmhQcG9DY1ZQRHFvUUV1a2xHbE5yTUhONV8yTksxOERsTTEweDdvUENJQlhRMzgzLUlEdVBhU2FqekhrUXdyUzZsRk9JRENaeGNQbHVqRXRYams0RmZCVnJ0QmZfX29faWFwNVBOV0g4SnM5cXRCRGlR?oc=5)
+
+---
+
+### [AbbVie secures EU approval for RINVOQ in juvenile arthritis patients](https://news.google.com/rss/articles/CBMiugFBVV95cUxQWVJ2QmhYR2Z0bXBpYkxMTWpTdzJKTDBZNTVIRFlEMzBCQUE4ZFBTcHJnZ19BOGtpbXpWY1duLWVNTkJmZzZWYVRKYklCX1BncF95QmNiWDJYTmx0bTlPWmhJdmZ5TEJjVlU3RE1IS19XQ1ZGdlhoY2F6MW9MSHFSZmdlcTE0SVQ1bDRxemxYZ1VaLXpiMEtaMUVJRDdvX1pVZTA5SWx1elJxOUpBY1BDNzNFNXVfV1RaZnc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">juvenile arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [scanx.trade](https://news.google.com/rss/articles/CBMiugFBVV95cUxQWVJ2QmhYR2Z0bXBpYkxMTWpTdzJKTDBZNTVIRFlEMzBCQUE4ZFBTcHJnZ19BOGtpbXpWY1duLWVNTkJmZzZWYVRKYklCX1BncF95QmNiWDJYTmx0bTlPWmhJdmZ5TEJjVlU3RE1IS19XQ1ZGdlhoY2F6MW9MSHFSZmdlcTE0SVQ1bDRxemxYZ1VaLXpiMEtaMUVJRDdvX1pVZTA5SWx1elJxOUpBY1BDNzNFNXVfV1RaZnc?oc=5)
+
+---
+
 ### [Miracell’s SMART M-CELL System Demonstrates Clinical Efficacy in Treating End-Stage Knee Osteoarthritis - The Detroit News](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOaGY4WU5qMmowa29ERVVsYWtPMGxNNEF5TVRpbEJ6NU0wdWRjNURHSldteEFFaGtKcWl2U1lZdDVWdFVYT0dfUy1hRmVsTDZtY2J6RThadHhkZXJ5NjRyVzhjNXZOX1c2RjRwSUhfNGpJT2stZkhPU0pBMGJFai00TlczUWlUQlRFYjFZSm9qYlZmOUF1b3lrZ0ZrZHB0Q2JNRjQwQVFFbzQtdnZEcXJKVTVDWkFLX1RSQ3hjTWVmT1NwWWgtaGw4aW44R25TOVBBVGM0RDY0ektCU0tmWHdPNXNmdzNXZWYzdzliSlQ2dw?oc=5)
 
 2026-12-17 <span class="news-indication-tag">osteoarthritis</span>
@@ -138,6 +178,26 @@ Source: [BJPenn.com](https://news.google.com/rss/articles/CBMivgFBVV95cUxOeUZpS1
 <span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
 
 Source: [The Detroit News](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOaGY4WU5qMmowa29ERVVsYWtPMGxNNEF5TVRpbEJ6NU0wdWRjNURHSldteEFFaGtKcWl2U1lZdDVWdFVYT0dfUy1hRmVsTDZtY2J6RThadHhkZXJ5NjRyVzhjNXZOX1c2RjRwSUhfNGpJT2stZkhPU0pBMGJFai00TlczUWlUQlRFYjFZSm9qYlZmOUF1b3lrZ0ZrZHB0Q2JNRjQwQVFFbzQtdnZEcXJKVTVDWkFLX1RSQ3hjTWVmT1NwWWgtaGw4aW44R25TOVBBVGM0RDY0ektCU0tmWHdPNXNmdzNXZWYzdzliSlQ2dw?oc=5)
+
+---
+
+### [Juvenile Idiopathic Arthritis Diagnostic Market is projected to grow to $6.6 billion by 2030,expanding at a CAGR of 5.6% - EIN Presswire](https://news.google.com/rss/articles/CBMi-AFBVV95cUxQMW5mcGFHVkFrWnFKZVNBRzUwaFFmWnZSLUNjYktta2JRUnB5UXFsczEyM3I1NEtObE9wX2tFY0JXeWRPZVBXU0FjY2xicDRuTkF3QmhNcUJrdDlZOWc5Z204aWMwWjlnMUswTTBnUS03QUtFZ0lFdkc4V3FxYVVfbzRZYUd0UHhHMUlDZTJFbW9yblQ5TUtfUzhVdHJCZzBKdzFRVWRfaXAwTUJ3VnFMQWVQdlhfLW9DbGRjOGhlZEZWYTM5Wm5rRXVFeVNUZTBIVXZfMjdzSUFoVl93MDBDM0dnYTk4SzVOUFI3SGRnSjJ6a01XUTdqYw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">juvenile idiopathic arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [EIN Presswire](https://news.google.com/rss/articles/CBMi-AFBVV95cUxQMW5mcGFHVkFrWnFKZVNBRzUwaFFmWnZSLUNjYktta2JRUnB5UXFsczEyM3I1NEtObE9wX2tFY0JXeWRPZVBXU0FjY2xicDRuTkF3QmhNcUJrdDlZOWc5Z204aWMwWjlnMUswTTBnUS03QUtFZ0lFdkc4V3FxYVVfbzRZYUd0UHhHMUlDZTJFbW9yblQ5TUtfUzhVdHJCZzBKdzFRVWRfaXAwTUJ3VnFMQWVQdlhfLW9DbGRjOGhlZEZWYTM5Wm5rRXVFeVNUZTBIVXZfMjdzSUFoVl93MDBDM0dnYTk4SzVOUFI3SGRnSjJ6a01XUTdqYw?oc=5)
+
+---
+
+### [Collagen supplements for joints: Do they help arthritis or joint pain? - Harvard Health](https://news.google.com/rss/articles/CBMitgFBVV95cUxQdHdJREl3c3ZQcUNyOXI4TjVad29fSU5BUDQ4dVJINXBJV3ZETUhmRVAtVHU5TUhUWHExZmtET2lhSVZCeS1kZnhWeVRRMjVhbUxjMjBhZFpiUHhCXzdPOXJmN08tam1aMERxcms0Wjd3WlBBMWt0QmVjZ25yQlVCNEN1YUFTOWVFc3VGSVVVR2tNR0VxbXFRRkRIUUN6dFU1Y0JCYmVzYjFSSHoxaGpzbkprQ1ZUUQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [Harvard Health](https://news.google.com/rss/articles/CBMitgFBVV95cUxQdHdJREl3c3ZQcUNyOXI4TjVad29fSU5BUDQ4dVJINXBJV3ZETUhmRVAtVHU5TUhUWHExZmtET2lhSVZCeS1kZnhWeVRRMjVhbUxjMjBhZFpiUHhCXzdPOXJmN08tam1aMERxcms0Wjd3WlBBMWt0QmVjZ25yQlVCNEN1YUFTOWVFc3VGSVVVR2tNR0VxbXFRRkRIUUN6dFU1Y0JCYmVzYjFSSHoxaGpzbkprQ1ZUUQ?oc=5)
 
 ---
 
@@ -181,6 +241,16 @@ Source: [Reuters](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQMm1nYUF6a
 
 ---
 
+### [Diacerein failed to relieve symptoms in major osteoarthritis trial](https://news.google.com/rss/articles/CBMiugFBVV95cUxOR2g5ZzlwTzJ0cUlIVklDNWplSzBKaGpoanlyRlVJanRVWnc3alVlQWpLZmFfRHUxQUFtWGxMN2ZDVlpJUGZKUkN2aS1uTmZFVDdSdEdBMVFiWWZYSGFMendoY2E1S3haSWFhQkVrU3piS0tzMDBrZUF2MXlTaHlXVnJGRkVjcXRUcF9kRDRud1g4am1wN2wxZElXbEg4UTgwVzhJLXRoanl3RWg3YkRJbGNzdFh0MTBtdHc?oc=5)
+
+2026-12-14 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [UA.NEWS](https://news.google.com/rss/articles/CBMiugFBVV95cUxOR2g5ZzlwTzJ0cUlIVklDNWplSzBKaGpoanlyRlVJanRVWnc3alVlQWpLZmFfRHUxQUFtWGxMN2ZDVlpJUGZKUkN2aS1uTmZFVDdSdEdBMVFiWWZYSGFMendoY2E1S3haSWFhQkVrU3piS0tzMDBrZUF2MXlTaHlXVnJGRkVjcXRUcF9kRDRud1g4am1wN2wxZElXbEg4UTgwVzhJLXRoanl3RWg3YkRJbGNzdFh0MTBtdHc?oc=5)
+
+---
+
 ### [Senior living: Staying mobile with degenerative joint disease as you age - Orange County Register](https://news.google.com/rss/articles/CBMirwFBVV95cUxPSWRSeFBVQ0ZvWHZwcmdGbGNkRGtaZTNWeURuN0FyOUptT1pkbVJHNFlVdEJKU2I5aVpjZWRrMXcxdDZDNHU3d255Y1lzRHUzUFlMRVZSRkpfOVlTNWJucjMxbXpCRFhtelpXR1c4LWI0anNmUHRBRC1NQmE4NzVhNXR2SkNCa3Atc0pRZ3ZKLWN5ejc4Nm5FUjFvYWtzYi13V0dzZ0VId2Fkb0c5Q0Qw?oc=5)
 
 2026-12-14 <span class="news-indication-tag">degenerative joint disease</span>
@@ -198,6 +268,26 @@ Source: [Orange County Register](https://news.google.com/rss/articles/CBMirwFBVV
 <span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMikwFBVV95cUxPbWg4UVNCYUpRYjk1V1lfOHFNcXVzUWZJWTU0Q3hWX3loeG1IM0F4b3BpYzRJaTlfYk0tLTZDYnJyYkg5TXFtdi0xMzlmRmlaSWt6aDJHOS0xU0V5MXlPVV9Od0RNOXdVbE1VbmFiUTVXNFNUMVJpbGZzMU04YlhWR2s2NzVqVHU3TnB4enFWcHhBcHM?oc=5)
+
+---
+
+### [Exercise Therapy for Juvenile Arthritis Shows Promising Evidence](https://news.google.com/rss/articles/CBMirwFBVV95cUxQQTI0RkFoZDJRekVZa182c1VLMzNlUXF4dUxrWFd1QnJlY0hQZG9PXzBHelExbkpfV3ZGWlZjdGZ0bl9fbEExTUQ5QU11UEh5eGdFbm53cW1uV0RhOGUwX2lVanpTVFhWR0VOTVpSZV9KLVN5ekM2MFZJdkk0Q19ESm1XMjR2OHVGa0V2UHpTQmJQd2VUSnZxWVpBOEtCWjBaRnNGSF9SRWEzblBOT3Bn?oc=5)
+
+2026-12-14 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">juvenile arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMirwFBVV95cUxQQTI0RkFoZDJRekVZa182c1VLMzNlUXF4dUxrWFd1QnJlY0hQZG9PXzBHelExbkpfV3ZGWlZjdGZ0bl9fbEExTUQ5QU11UEh5eGdFbm53cW1uV0RhOGUwX2lVanpTVFhWR0VOTVpSZV9KLVN5ekM2MFZJdkk0Q19ESm1XMjR2OHVGa0V2UHpTQmJQd2VUSnZxWVpBOEtCWjBaRnNGSF9SRWEzblBOT3Bn?oc=5)
+
+---
+
+### [Widely used osteoarthritis drug just failed its biggest clinical test yet - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE5ZaEJ5LXR5ZDByMlpZQnVIWlc1SXctRU9KaWZLcEJna0FjTHpxVEpfcFphd21MR05wbTBWWk5ZNDVpXzNYZjJzTHR1ZHNuVTFqUWZuWTE5aDVsMDgwcVdtb21pY2hnQ0lRQ0tWam9paw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE5ZaEJ5LXR5ZDByMlpZQnVIWlc1SXctRU9KaWZLcEJna0FjTHpxVEpfcFphd21MR05wbTBWWk5ZNDVpXzNYZjJzTHR1ZHNuVTFqUWZuWTE5aDVsMDgwcVdtb21pY2hnQ0lRQ0tWam9paw?oc=5)
 
 ---
 

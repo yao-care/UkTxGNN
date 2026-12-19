@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Acarbose?">
-<strong>Acarbose</strong> currently has <strong>46 news articles</strong>, with 9 predicted indications.
+<strong>Acarbose</strong> currently has <strong>47 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Acarbose with the latest hea
 <p><a href="{{ '/drugs/acarbose/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (46)
+## Related News (47)
+
+### [Diabetes guidelines for 2027: Look at fatty liver, heart and kidney health too - The Indian Express](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWTExX3gyYkd5RWNlMG53bnI1M3VSeC14WkhXb0NuREZsUWtDTE9DUjVHang4V2VRbFUyU2JDWGNaNW1ReUxYTFlIeDduMWExVkNWZmtkWmVkZ2RTNWRfSUg5Mm5hemhRM3VhV1A3bEkwenA0S0hKN3JfM25KUmhlMlFUa0c2MUczRHRWOTNxQ0NEcUlfeWZ2TW5fUzBVb25HcmYtaGt6U1N5cHpxVUxkdWJhWU9GOFRxbVduMTJKNHhIdmZpTjVwOW5GaEZ3NkZfNHVV0gHaAUFVX3lxTFBUZ1d1QS00Q0NGdW9Uc3Nxd3FlUmoyWmRwYk1uR1hqQ3ltN0NpT2pfd3R4SW9zX0ZhcktRMG1DUmZJWWNmeENWcXgzVG9sNWt3MDV5MkRLMU9uX2FCTzJjd1E3N0trZmJkdlBZTllzc0NSZFlVUDNic1oybFRiUDBpLWM5NUgwalhicThrYXJsdXBHS3ZBQTRaOVhVenAxekRjUDB5R2pxaXR2R2ZuUHZhem9wMG01cDFHVGIyRThVRGlFYmpNOXZMYkVUd05jTnZqQW5lajIxd013?oc=5)
+
+2026-12-19 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [The Indian Express](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWTExX3gyYkd5RWNlMG53bnI1M3VSeC14WkhXb0NuREZsUWtDTE9DUjVHang4V2VRbFUyU2JDWGNaNW1ReUxYTFlIeDduMWExVkNWZmtkWmVkZ2RTNWRfSUg5Mm5hemhRM3VhV1A3bEkwenA0S0hKN3JfM25KUmhlMlFUa0c2MUczRHRWOTNxQ0NEcUlfeWZ2TW5fUzBVb25HcmYtaGt6U1N5cHpxVUxkdWJhWU9GOFRxbVduMTJKNHhIdmZpTjVwOW5GaEZ3NkZfNHVV0gHaAUFVX3lxTFBUZ1d1QS00Q0NGdW9Uc3Nxd3FlUmoyWmRwYk1uR1hqQ3ltN0NpT2pfd3R4SW9zX0ZhcktRMG1DUmZJWWNmeENWcXgzVG9sNWt3MDV5MkRLMU9uX2FCTzJjd1E3N0trZmJkdlBZTllzc0NSZFlVUDNic1oybFRiUDBpLWM5NUgwalhicThrYXJsdXBHS3ZBQTRaOVhVenAxekRjUDB5R2pxaXR2R2ZuUHZhem9wMG01cDFHVGIyRThVRGlFYmpNOXZMYkVUd05jTnZqQW5lajIxd013?oc=5)
+
+---
 
 ### [Sotagliflozin Lowers Heart Attack and Stroke Risk in Type 2 Diabetes by Preventing Blood Clots](https://news.google.com/rss/articles/CBMixgFBVV95cUxQZW5iNi1rVWRfb28tTkZtVjVYVFkyc0xDcWl5QVZfcERRNHhlY3ZvdUVBbUdRX2VOemxmUGpNaDNLM3I2VTBtOE1OcFNfRnpCVEtIUmRyTmRDQTlFcUd2eDhGSzdkVWozUXV0ZlNlbG9hMURJdFpMTGUzUmhwSXg3YzV1RzhjQzcwUTUtY3dFYV9uWHhRM3VwTDQ0c3FTNEFidmZibXhWZVJVNVZpLUpUd0MzUWdTZ1ZqaUNuSXlJTFlpRVAxb0HSAcsBQVVfeXFMUFpoRWRraEhQRHZmbFhZM1RITnBnUnFBS0RVaHhmOE9vbDJXVEVZUWdobC1hQThmcVRoamdCRU5meFFyTGRTcXZPVGZDbWg1b1hrb0YzSlo3ZVdYQjhkOHlMbDhGdmVNM3hfdmVNdUNNeF9oMmZHWHE1aUU2Z20xRkZKcV9DU0xrQVdEd1pCSFNiU3hGUmExQ0RSM0otTEItVnF5NmkyX2pXNUN3Y3RTWU1CdGVHTmpyXzRYRlFBWDg3SXpPeVJMMjVmdFk?oc=5)
 

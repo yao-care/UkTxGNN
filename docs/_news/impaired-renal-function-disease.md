@@ -3,9 +3,9 @@ layout: default
 title: "kidney disease (impaired renal function disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about kidney disease (impaired renal function disease). 23 articles, 1 related drugs."
+description: "Health news about kidney disease (impaired renal function disease). 24 articles, 1 related drugs."
 permalink: /news/impaired-renal-function-disease/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-19
 ---
 
 # kidney disease (impaired renal function disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about kidney disease (impaired renal function disease)?">
-<strong>kidney disease (impaired renal function disease)</strong> currently has <strong>23 news articles</strong> and 1 related drugs.
+<strong>kidney disease (impaired renal function disease)</strong> currently has <strong>24 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “kidney disease” and 
 </ul>
 </div>
 
-## Related News (23)
+## Related News (24)
+
+### [Transforming kidney disease across northern Queensland - James Cook University](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQY0dhQ3pfMHlPbHdHLUpuVmlwb1pFZXBiak5nbmF6blBidFM0M09Ub1lCeWc5ckZnNnlvbXg4SlppRlRCME1SVG0tNEwxS3RHNmNZcGQ4WVRLWVNQU3hoRDE5bEVrZnUyNzAyVTd1TEJ4c2VRQlNzclVOd0R3VWpQaXJxVTJHU0ZxNEhKT19UOW9nY0h1eEVvUGtnaURHTjMxeENYeWRTSFc?oc=5)
+
+2026-12-19
+
+Source: [James Cook University](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQY0dhQ3pfMHlPbHdHLUpuVmlwb1pFZXBiak5nbmF6blBidFM0M09Ub1lCeWc5ckZnNnlvbXg4SlppRlRCME1SVG0tNEwxS3RHNmNZcGQ4WVRLWVNQU3hoRDE5bEVrZnUyNzAyVTd1TEJ4c2VRQlNzclVOd0R3VWpQaXJxVTJHU0ZxNEhKT19UOW9nY0h1eEVvUGtnaURHTjMxeENYeWRTSFc?oc=5)
+
+---
 
 ### [Impact of Coexisting Diabetic Kidney Disease on Non-diabetic Kidney Disease: Kidney Failure and Mortality Outcomes From Saudi Arabia](https://news.google.com/rss/articles/CBMi_wFBVV95cUxNMXQxU3ViMUlRQmpwZVlUR1ZobUFaUDZjQzdLVzZYQTlkSDhBbDBOR29fNlhUYjhVaWJVWThwaERUckM1MUFCSjBiQWF2MDFBVFNENDVVaW96XzRFMjMtd01Kd1EtZ19JTk5DY1lpcmlOMGV0QVJuMzZlUGR1cHhaUUxkdEdDN2hkWnZCZnRXclZKbkd5eFltcFNnYmk3SE1zSXpvUVFETTZlZ3Fnel9VMzgyRU5GVEMtRk1tWjlISHQwdnBaa1JKMDJYVmNTV2FhVGFVcVM3cjk3cG1OUk5ZU1hLZmQtQ3lSY2ZaalFTMVBfX0cxYWhuejFXX2laZmM?oc=5)
 

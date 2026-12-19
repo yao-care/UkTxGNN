@@ -371,6 +371,16 @@ Source: [The Telegraph](https://news.google.com/rss/articles/CBMikwFBVV95cUxQcWp
 
 ---
 
+### [Depression, anxiety during holidays sometimes leads to suicide - Yahoo Health](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRy02Q3UzanREWHJmelpPMTBRWXlydmNjRnFlbmUydThxZW13b01QYW9aZmU1N0FMWTQxbjZySHZLUjhkUDhtYkxKaktvZlhVOFdSbk9hVWVuc2VydHJiOWh3VXM2YWtyVGN3Qml4eWZTekJXUC1IaUFldEdQOHRRcG80VjdoWS1JOUg0bVdaSTRiTnFmZUtFdVpKdEpFelptUS12cG9VenVfY3gtU1VuQ1NOcjRMVEUwb0EzS2ZJUGh0MEJHX3M0dw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [Yahoo Health](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRy02Q3UzanREWHJmelpPMTBRWXlydmNjRnFlbmUydThxZW13b01QYW9aZmU1N0FMWTQxbjZySHZLUjhkUDhtYkxKaktvZlhVOFdSbk9hVWVuc2VydHJiOWh3VXM2YWtyVGN3Qml4eWZTekJXUC1IaUFldEdQOHRRcG80VjdoWS1JOUg0bVdaSTRiTnFmZUtFdVpKdEpFelptUS12cG9VenVfY3gtU1VuQ1NOcjRMVEUwb0EzS2ZJUGh0MEJHX3M0dw?oc=5)
+
+---
+
 ### [ADHD traits associated with persistent depressive symptoms around childbirth](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVkJBOFFJQzZ0dzJGZm5hdTFvdDlIM2Qyc1RselVzY2ktdUw2TFNpRU9mRV82YUI3Q1Q3MjdMRHMxN1B2SUZRdEhDMm9lVTBpaDdQZ295anFacTNzS3NXMkE4VDJ0NVZ2ZXY1d3pCZmlPd09DeWlhMlNpOW51RGtPRlBrUk1hNk5ZVnNobUFkQy1EMU02UmY2dUZuSFIwcmIwa0pHX3ZMRkd1T091LXlKSy0wN25KeGNsWDQ0dGdTT0V1UQ?oc=5)
 
 2026-12-15 <span class="news-indication-tag">ADHD</span>
@@ -528,16 +538,6 @@ Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMifEFVX3lxTFB
 <span class="news-basis">Link: “anxiety disorder” → original (approved) indication; “anxiety” → original (approved) indication</span>
 
 Source: [NST Online](https://news.google.com/rss/articles/CBMitgFBVV95cUxNY0d0TTdRN3JITE80aDdYdUw5M2VwTll3WnZOck1hVnhjWWw0blltWWFyZHd3TkdNLWpsSzdvWWktZzg3SVowSnZRSkZibF9hSm9oNzFuWlpMUU1kTlZiejlzQWNtZjVsNGVuZHZZN1RxQnIwc3NIQkZZNF8weFJKa1lHZFBYNVYxNlU2T2RzN1NJblRaNG16RHduMVFKbVB5dGJrTTIzRlhNM2NtbzVtUUEtaFRyd9IBqAFBVV95cUxPTHVBbG5JbWhBbUF0YXd2RGtQV3MtU2pkUlRoaHh4dnh6cFdVU0VMSUNHeU5yYTNhZnBqS3ZxdVRGbnJXZE9KUFQ3eVUwMm1RcWNVVkljbFpRbkJZNnFzd25yd0puMUIxVnRXdXBKY3NtS256S0tXU1NURW9QU0VvdDE0TDB2UE05Ujc3MW1Kemx4NkNfX2c2VVV1OG83NDMwckx1d3hrazc?oc=5)
-
----
-
-### [The trouble with togetherness: When family gatherings become a source of anxiety - Deccan Herald](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdFItaHBMSF9KZGJyOXl4RmtLODBETkkwRlZqd01QMDJ4S0QwcC0wME52dDRUbUlwckcwZUhHT2VSQURzNVpqT0I3dUlpOVhORG4tNTZYMDkzN1F5QjNVMk9oNF9Pa0ViVS1WZ2NMY3U1NUVvNWYtV1JlWDdYTXZGc0o1bmdVS29XNmNJbF9qSDl4ZnNaanpVc3lnOFdSTklkaWNpRXdOd292dFlLX05CZVhrYlpwN2x6ZG0zMmFFeVhBUGc?oc=5)
-
-2026-12-06 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [Deccan Herald](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdFItaHBMSF9KZGJyOXl4RmtLODBETkkwRlZqd01QMDJ4S0QwcC0wME52dDRUbUlwckcwZUhHT2VSQURzNVpqT0I3dUlpOVhORG4tNTZYMDkzN1F5QjNVMk9oNF9Pa0ViVS1WZ2NMY3U1NUVvNWYtV1JlWDdYTXZGc0o1bmdVS29XNmNJbF9qSDl4ZnNaanpVc3lnOFdSTklkaWNpRXdOd292dFlLX05CZVhrYlpwN2x6ZG0zMmFFeVhBUGc?oc=5)
 
 ---
 

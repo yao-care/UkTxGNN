@@ -3,9 +3,9 @@ layout: default
 title: "nerve pain (neuralgia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about nerve pain (neuralgia). 5 articles, 2 related drugs."
+description: "Health news about nerve pain (neuralgia). 6 articles, 2 related drugs."
 permalink: /news/neuralgia/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-19
 ---
 
 # nerve pain (neuralgia) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about nerve pain (neuralgia)?">
-<strong>nerve pain (neuralgia)</strong> currently has <strong>5 news articles</strong> and 2 related drugs.
+<strong>nerve pain (neuralgia)</strong> currently has <strong>6 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “nerve pain” and list
 </ul>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [After Shingles, Neuralgia Linked to Higher Dementia, Stroke and Mortality Hazards](https://news.google.com/rss/articles/CBMipwFBVV95cUxNOFZYWEVPbFFMTno2TXZUVUZNZGZOZG5WVWRGMDVDTkpTSFB4RTYyaTRCM3g2T2FRVnR1eTdhTUxoQUZTdmZwbWRyUHRxUUhBMkkwbzNXTXBfWW1zcndWckNrSk1lQTRnVUVQdHk4eC1OWnpzZUZHX2l3V3o2djF5QVJCVTJfTk50czBvUWhLY0h5eUF4NWpBZGxLdUZJeEwxbFl0MERsaw?oc=5)
+
+2026-12-15
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipwFBVV95cUxNOFZYWEVPbFFMTno2TXZUVUZNZGZOZG5WVWRGMDVDTkpTSFB4RTYyaTRCM3g2T2FRVnR1eTdhTUxoQUZTdmZwbWRyUHRxUUhBMkkwbzNXTXBfWW1zcndWckNrSk1lQTRnVUVQdHk4eC1OWnpzZUZHX2l3V3o2djF5QVJCVTJfTk50czBvUWhLY0h5eUF4NWpBZGxLdUZJeEwxbFl0MERsaw?oc=5)
+
+---
 
 ### [Shock Wave Therapy Shows Early Promise Against Nerve Pain, Review Finds](https://news.google.com/rss/articles/CBMimwFBVV95cUxPOEE5bE9nUUM2TUtoakFyNC1ldEdOT1FFck1lWGtLNlpCYU01Qm5lZGJUV2lxVFhyNk5NM3hJYlRlbVVRWlNuVlFzdjRWbU42YkVyLXlzNS1QaFBKT2s1cWFNMFg1aHpxZ1RWdEVldFMwTllJR2JXa2RwYXhzYzR2M09OaFh1QnhTUEZVVmE3aV9ZUVo0SS1xN0JJNA?oc=5)
 

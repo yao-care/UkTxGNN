@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dasatinib. 9 predicted indications."
 permalink: /news/dasatinib/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-19
 ---
 
 # Dasatinib News
@@ -50,6 +50,16 @@ This page combines the AI-predicted indications for Dasatinib with the latest he
 <span class="news-basis">Link: “ewing sarcoma” → predicted indication “Ewing sarcoma” (L2)</span>
 
 Source: [Fred Hutchinson Cancer Center](https://news.google.com/rss/articles/CBMifEFVX3lxTE5aY25xNjFFZHJiYW5Cemw1ZnluQmZwdk5xb3lPOU9QakxSbWxJMTNrcTNxWHlQZW40MnF2NDZIX0M4Vmt1NUliQ3ZYdEgySXkzLWI2T3djRS1ZWkd3dHlfQlJlbWV6WE5JbW9HaXd5cnlndEhmZTFISU1yOTA?oc=5)
+
+---
+
+### [Lifileucel Shows 50% Response Rate in Refractory UPS and Liposarcoma - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimAFBVV95cUxOaEctdTNTNzJFcGdDSE9VWVgtMXlEMzQ5SnBCMXhnbVBwUjZlRWtwY1pMV2Z6SElvMTNaWEc4SERkMUpZWE41SUZ5ajNwZUFDTlpjNVVxNUM4ck9Pem1rdXNHZGFhV3hFMV9IamUxMzlfSEhGM3h2cWJsbUl4V0VJQnM2TmNQLUhQWGVJcGR1cXU2TUpyVW9vMg?oc=5)
+
+2026-12-16 <span class="news-indication-tag">liposarcoma</span>
+
+<span class="news-basis">Link: “liposarcoma” → predicted indication “liposarcoma” (L5)</span>
+
+Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimAFBVV95cUxOaEctdTNTNzJFcGdDSE9VWVgtMXlEMzQ5SnBCMXhnbVBwUjZlRWtwY1pMV2Z6SElvMTNaWEc4SERkMUpZWE41SUZ5ajNwZUFDTlpjNVVxNUM4ck9Pem1rdXNHZGFhV3hFMV9IamUxMzlfSEhGM3h2cWJsbUl4V0VJQnM2TmNQLUhQWGVJcGR1cXU2TUpyVW9vMg?oc=5)
 
 ---
 
@@ -160,16 +170,6 @@ Source: [Targeted Oncology](https://news.google.com/rss/articles/CBMigwFBVV95cUx
 <span class="news-basis">Link: “leukaemia” → original (approved) indication</span>
 
 Source: [Asianet Newsable](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNakhKVFVDNExEdE0zWUdzeTc2c2x5dWlKRHM0bk15clVFeW9kb1FtbDRCNFk3OTJlQUdjNlEzNzBZY2xyRVFQRHF4dk40MHRLb3FwTlVxYlpIOGgxSEU2aTUtazVZQk81Y3ltMW9WUnc2eURDVEhwd3ItU1hMRjEyRUxOVTVuZFpsVl9jQXV4TXFEaGVIOTU5Wm9zMElxdFN2V2xpWWplSXNkdkJjNURObDROUl9HeUpMb2pxV2FXZ0tqeFplLTJzdV9Odzd0VnFWNTY5RdIB2gFBVV95cUxPMExSUEljSnlJRFljcmFqczdsWEpsZFlMbzV6Wms3cnBadXFEUllZNEVkQjVHaV9hWUliNGdoNGJ1SGxvWjJMTXJZMU1Vcmdibi10X2JTX1M3VW0zZEdSMTJyZUJ6eTVnZ2lNR2dGWEc1aUZEQ0ItdlZPQXI0T3JFWUFDclpCakR3ekM4S3lGZHlQR1d4R2NxVjg2U3IwTGZ4cDVzNlhZa1huT0JPdkJ2OGxWV1hST1BXWnV6OWlDSlZXZlZYVFkwU1U2bkNHWnlieEY0ZUxLYVN2dw?oc=5)
-
----
-
-### [Lifileucel Shows 50% Response Rate in Refractory UPS and Liposarcoma - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimAFBVV95cUxOaEctdTNTNzJFcGdDSE9VWVgtMXlEMzQ5SnBCMXhnbVBwUjZlRWtwY1pMV2Z6SElvMTNaWEc4SERkMUpZWE41SUZ5ajNwZUFDTlpjNVVxNUM4ck9Pem1rdXNHZGFhV3hFMV9IamUxMzlfSEhGM3h2cWJsbUl4V0VJQnM2TmNQLUhQWGVJcGR1cXU2TUpyVW9vMg?oc=5)
-
-2026-12-10 <span class="news-indication-tag">liposarcoma</span>
-
-<span class="news-basis">Link: “liposarcoma” → predicted indication “liposarcoma” (L5)</span>
-
-Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimAFBVV95cUxOaEctdTNTNzJFcGdDSE9VWVgtMXlEMzQ5SnBCMXhnbVBwUjZlRWtwY1pMV2Z6SElvMTNaWEc4SERkMUpZWE41SUZ5ajNwZUFDTlpjNVVxNUM4ck9Pem1rdXNHZGFhV3hFMV9IamUxMzlfSEhGM3h2cWJsbUl4V0VJQnM2TmNQLUhQWGVJcGR1cXU2TUpyVW9vMg?oc=5)
 
 ---
 

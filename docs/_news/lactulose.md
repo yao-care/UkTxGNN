@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Lactulose?">
-<strong>Lactulose</strong> currently has <strong>22 news articles</strong>, with 8 predicted indications.
+<strong>Lactulose</strong> currently has <strong>33 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,27 @@ This page combines the AI-predicted indications for Lactulose with the latest he
 <p><a href="{{ '/drugs/lactulose/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (22)
+## Related News (33)
+
+### [Christmas tree made using 3,000 kidney stones | Top 5 interesting stories - Bhaskar English](https://news.google.com/rss/articles/CBMitAFBVV95cUxNRHc3VFdZNW5QeElnTWYtLWpOc21XYnI5TGtnZkRJYVNNVkdTNjRaMTZubG55b0g4TmhuWWRjZGFEcFRSa19vaVlkWmN0STFPaUR6Nl90dC1KcmFLWExJX0FkRnB3SHg2cGYtclBPVFJacGcwLXAwNlFzd1FqeXRQTmJFYWczTzZ3THFBM0F4YkwycUhtOVA2YjdLcnZoOTROdFBvM1JwWHNudlFyZXZ3Z3llbHM?oc=5)
+
+2026-12-19 <span class="news-indication-tag">kidney stones</span>
+
+<span class="news-basis">Link: “kidney stones” → predicted indication “nephrolithiasis” (L5)</span>
+
+Source: [Bhaskar English](https://news.google.com/rss/articles/CBMitAFBVV95cUxNRHc3VFdZNW5QeElnTWYtLWpOc21XYnI5TGtnZkRJYVNNVkdTNjRaMTZubG55b0g4TmhuWWRjZGFEcFRSa19vaVlkWmN0STFPaUR6Nl90dC1KcmFLWExJX0FkRnB3SHg2cGYtclBPVFJacGcwLXAwNlFzd1FqeXRQTmJFYWczTzZ3THFBM0F4YkwycUhtOVA2YjdLcnZoOTROdFBvM1JwWHNudlFyZXZ3Z3llbHM?oc=5) · [Bhaskar English](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWnpnNFZMLU9OVDAxR24xMHZDNGNZN3pSVjR3eWYzcXNrekY3SjVaa2psdDdlbGZSRDhJcGZIUHprQjVkX1BmaFBMSjlPcG1kT0lEbWZUTWtueWZ4ZGY1NGh6R1NjdzVYTmtvM0Q2VXlnTExoeWVYbEJ4ekFud0J5ZWxOVHptWjJMTTg3Ukk2NjNXaHRCYndYSlBKcHM4M2dTZjFaZUtldUEzc2F5MkZDQUFzdFlwQ2s0YVRkT1Q5SEJEeWM?oc=5)
+
+---
+
+### [Funeral for monkey! Rajasthan villagers bid emotional goodbye: A Christmas tree made of 3,000 kidney stones... - Bhaskar English](https://news.google.com/rss/articles/CBMiswFBVV95cUxQMno4cV9QN0x3UG1oaGkxd21uQWZKNXU0NFp2TU1Kc2JGTEdpMEFXdkxEbHZsSmNqVlBVZnI0TnNZdFUtUm1qLW9uREdsd2w0dGRVNkRKTXg4ODA2enUxUmpPTXFJYVdWSXN1dlo0QlhrQ2puLTd2aHFzbExXVkpwTVg3dS1hZ1hnVmF2RVJvRlhybVJiNjdZRzd3a05wM3RKMmc3N2ZXaWVzSHFPTzFNNDgzWdIBuAFBVV95cUxNTEZCRm5RR0l3ZHJSTHJIWWlLa2txVzBYY1FXQU5tZWs1cm1TWDdnNVhkRXZyU3FHN29EX0JoY0cxdHBOQUh4bHJBdExWUThHcF9UZG1CZ1F0X2NpUTdnaW1feWZDcDZzN3p5d0ZRcS1IX3k5S2VWRmdOME8weXNKZlpId05icjZGV2RpS2FIai1EZXFLODRrYzhsb2lrdjZidVlNbXpEMExpc2RiMjlnRHBlU1pudXBa?oc=5)
+
+2026-12-19 <span class="news-indication-tag">kidney stones</span>
+
+<span class="news-basis">Link: “kidney stones” → predicted indication “nephrolithiasis” (L5)</span>
+
+Source: [Bhaskar English](https://news.google.com/rss/articles/CBMiswFBVV95cUxQMno4cV9QN0x3UG1oaGkxd21uQWZKNXU0NFp2TU1Kc2JGTEdpMEFXdkxEbHZsSmNqVlBVZnI0TnNZdFUtUm1qLW9uREdsd2w0dGRVNkRKTXg4ODA2enUxUmpPTXFJYVdWSXN1dlo0QlhrQ2puLTd2aHFzbExXVkpwTVg3dS1hZ1hnVmF2RVJvRlhybVJiNjdZRzd3a05wM3RKMmc3N2ZXaWVzSHFPTzFNNDgzWdIBuAFBVV95cUxNTEZCRm5RR0l3ZHJSTHJIWWlLa2txVzBYY1FXQU5tZWs1cm1TWDdnNVhkRXZyU3FHN29EX0JoY0cxdHBOQUh4bHJBdExWUThHcF9UZG1CZ1F0X2NpUTdnaW1feWZDcDZzN3p5d0ZRcS1IX3k5S2VWRmdOME8weXNKZlpId05icjZGV2RpS2FIai1EZXFLODRrYzhsb2lrdjZidVlNbXpEMExpc2RiMjlnRHBlU1pudXBa?oc=5)
+
+---
 
 ### [Yale identifies drivers of three bile duct cancer subtypes](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNTBYUVRMWEx0NDBzSi03NV9aQzFLTkc1ZDIxREpkZ25qXzN0WEU1elNFYTdlc29ZbFV3amNkSkdHTzh3Tjh6SXJnWERDbnhpUTBVbG16MzJnZEJLWEhhU0p5ck5fZ3ZZSi04ZWRva2dQT3FSVTFERVJqVzM1TVk3T01ibnRqR21MQVljYjRKa1dRUmt1VnBWMnVVZmUtSnp2WHhfd05Idl9zSE92TVk2N1AxR1hWYlJnelNn?oc=5)
 
@@ -59,6 +79,36 @@ Source: [UA.NEWS](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNTBYUVRMW
 <span class="news-basis">Link: “bile duct cancer” → predicted indication “bile duct neoplasm” (L5)</span>
 
 Source: [News-Medical](https://news.google.com/rss/articles/CBMisAFBVV95cUxPRlZNU00ydVRwWG83LUVLVVF3T25ucjRQZmRoXzl6QzkxcFRUcEFoWlZXcTZEVXFNRmRpXzlDNzZZa3pYUnZtRGZTX1dKWWNmQ21EUTNxcGs2RE9CN3I3TGNIbmpCTHBlM2pCZ2d5b09qY05ST0pBTm02OEs5NjgxbXNFUjBuNGRQMEt6TDJVb0U4VjJwbGc3aGtaRURacjBkYWI3dzFRNFJXMFNZTXZ2bQ?oc=5)
+
+---
+
+### [Does Salt Cause Kidney Stones? - The Good Men Project](https://news.google.com/rss/articles/CBMif0FVX3lxTE9FNEdOMkV5c21CV3QxWkRKemhzLTJ3LXNqczlpUEgzSmlUakl4Qkh5VHRDVjdVVXk1ZEJxVjZiRllYaUJkTDNBWkdvdmQxUkFUUnRTMFFQNlNOWktRQW9PWUNPRzlFUzNVTTlfUTZsOEFwNFJaRTBUcVFLcWNyTFk?oc=5)
+
+2026-12-18 <span class="news-indication-tag">kidney stones</span>
+
+<span class="news-basis">Link: “kidney stones” → predicted indication “nephrolithiasis” (L5)</span>
+
+Source: [The Good Men Project](https://news.google.com/rss/articles/CBMif0FVX3lxTE9FNEdOMkV5c21CV3QxWkRKemhzLTJ3LXNqczlpUEgzSmlUakl4Qkh5VHRDVjdVVXk1ZEJxVjZiRllYaUJkTDNBWkdvdmQxUkFUUnRTMFFQNlNOWktRQW9PWUNPRzlFUzNVTTlfUTZsOEFwNFJaRTBUcVFLcWNyTFk?oc=5)
+
+---
+
+### [Doctors explain why the risk of kidney stones in senior citizens and diabetics rises in winter | Health - Hindustan Times](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQeE5mWTZFNG1tand1ZkwzZlNEejFvNkFSX0haejBxODVJQmlzQ1R3RHZ6NVNtWlFLcDE1QjdETGFvR080MjZCb01KbDhmRmRHTUhCUC1uRXV5bEpwUzJ0dEp6UjUtQ1lST0pEdkRDM3pRQ0lFczdYUW00bU4tSk1rVFZDT184X3VqVldNQkY1RHdjaUxXQzRQOWNXd3hua0dvLWpQemN5cXd1RElpRFduVWtJR19XT29WaXpfd3Y2ZGxsdFZjMU14T0RUWVpYT0VaNVA2Z2VWQXlzWE9fd25BX05nZ3dpdzQ4NUlaYzBiaTVObEcyWnfSAfsBQVVfeXFMTjBudDkyQ19HdG5JekRVYXZaY1BmamhFOS1JVC1ZVC1TOVBxYmtjZzVWT2ZnRk1HMThOVXhYUFZsZl9Qdjd1QV8wNzNtMEFpbjVobGhvYy13WnVhWm1HS0lpVkpsU1pCYS1paUFWSjRTQVJMVWd6UERseElsSGZtUlpVa1YzeE54M3FUWHYzNUNrSTFOUThpdGRoWWY2aGd2QVpaOFYwUWdfZzRoSGhiaGo1SjFKZ3FRWWg3RWlQVTlWSHR0eDlnTWN3TE45U3hKREJKeG95SEZwZUVPSEFIM1FTOU5KOUV0eEh2UHJVRnUzUkxXRnZ5cjBkejA?oc=5)
+
+2026-12-18 <span class="news-indication-tag">kidney stones</span>
+
+<span class="news-basis">Link: “kidney stones” → predicted indication “nephrolithiasis” (L5)</span>
+
+Source: [Hindustan Times](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQeE5mWTZFNG1tand1ZkwzZlNEejFvNkFSX0haejBxODVJQmlzQ1R3RHZ6NVNtWlFLcDE1QjdETGFvR080MjZCb01KbDhmRmRHTUhCUC1uRXV5bEpwUzJ0dEp6UjUtQ1lST0pEdkRDM3pRQ0lFczdYUW00bU4tSk1rVFZDT184X3VqVldNQkY1RHdjaUxXQzRQOWNXd3hua0dvLWpQemN5cXd1RElpRFduVWtJR19XT29WaXpfd3Y2ZGxsdFZjMU14T0RUWVpYT0VaNVA2Z2VWQXlzWE9fd25BX05nZ3dpdzQ4NUlaYzBiaTVObEcyWnfSAfsBQVVfeXFMTjBudDkyQ19HdG5JekRVYXZaY1BmamhFOS1JVC1ZVC1TOVBxYmtjZzVWT2ZnRk1HMThOVXhYUFZsZl9Qdjd1QV8wNzNtMEFpbjVobGhvYy13WnVhWm1HS0lpVkpsU1pCYS1paUFWSjRTQVJMVWd6UERseElsSGZtUlpVa1YzeE54M3FUWHYzNUNrSTFOUThpdGRoWWY2aGd2QVpaOFYwUWdfZzRoSGhiaGo1SjFKZ3FRWWg3RWlQVTlWSHR0eDlnTWN3TE45U3hKREJKeG95SEZwZUVPSEFIM1FTOU5KOUV0eEh2UHJVRnUzUkxXRnZ5cjBkejA?oc=5)
+
+---
+
+### [Kidney Stone Management Devices Market to Witness Steady Growth](https://news.google.com/rss/articles/CBMioAFBVV95cUxPdkRXVjFoNll3aExSVnFQdUh3MDNYMERGX3pablZ5dm1MMXZqb3EtOGRONWRYaER2QjhfRXFxQ0RISnZHY0k1bGJSZnUyRHdGM2VPQ3dyNlgzTVJNQXlRaFM2Zjh5dVl1V0xnS1B3TTRTT0d4RTJzMUxTMWFhQ0VGdFhYd2ZNRFd3NzJrRUhLai1ZdndKUXpvdXR5MGtONVRf?oc=5)
+
+2026-12-18 <span class="news-indication-tag">kidney stone</span>
+
+<span class="news-basis">Link: “kidney stone” → predicted indication “nephrolithiasis” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMioAFBVV95cUxPdkRXVjFoNll3aExSVnFQdUh3MDNYMERGX3pablZ5dm1MMXZqb3EtOGRONWRYaER2QjhfRXFxQ0RISnZHY0k1bGJSZnUyRHdGM2VPQ3dyNlgzTVJNQXlRaFM2Zjh5dVl1V0xnS1B3TTRTT0d4RTJzMUxTMWFhQ0VGdFhYd2ZNRFd3NzJrRUhLai1ZdndKUXpvdXR5MGtONVRf?oc=5)
 
 ---
 
@@ -99,6 +149,66 @@ Source: [Businesskorea](https://news.google.com/rss/articles/CBMidEFVX3lxTE9iX0M
 <span class="news-basis">Link: “bile duct cancer” → predicted indication “bile duct neoplasm” (L5)</span>
 
 Source: [Seoul Economic Daily](https://news.google.com/rss/articles/CBMikAFBVV95cUxQSkhqRkNPSGdNcnRpbURaQXZqOEk4SmgwTEFpZGZKTXJVMVBGMkozZ1pjVHg3VE0xQVo5TW9ZOHZPdEY4bFJyM1d3dGFvTWp2cXl1ZnVFelJZOENHdW1aSGNWMmpWLWZFSklaRWVHYV8yV3JReENxcTZNQW8yYWJVTjBMVURkeEM4X3V6d0JKT2k?oc=5)
+
+---
+
+### [Man with kidney stones and bleeding at N Ballard Rd, Appleton WI - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivgFBVV95cUxNTFBvTWJzdkFrYWJvQ2w1enhsbzE3Mi1mdW8zTWZmazZQN2p0aS1PTk5wOHBxZzQ2NUZJaHRrNTdBS0FtYTlSR3NFUjFPQ1pwWmk2TUtBakszOHJQVjVOUS0xcWFsSjRyZTBXcVY0cHV5dHktQ2xwMnBVR3V0S0VKc3k0eDZzSE1VMzUzMVZUdVlLUUhFQ0paQnJkQmN2ZTlYTVFoaFl5MmVLd3hEQm8yWl9UNkNfMmhDVjJvZURn?oc=5)
+
+2026-12-17 <span class="news-indication-tag">kidney stones</span>
+
+<span class="news-basis">Link: “kidney stones” → predicted indication “nephrolithiasis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivgFBVV95cUxNTFBvTWJzdkFrYWJvQ2w1enhsbzE3Mi1mdW8zTWZmazZQN2p0aS1PTk5wOHBxZzQ2NUZJaHRrNTdBS0FtYTlSR3NFUjFPQ1pwWmk2TUtBakszOHJQVjVOUS0xcWFsSjRyZTBXcVY0cHV5dHktQ2xwMnBVR3V0S0VKc3k0eDZzSE1VMzUzMVZUdVlLUUhFQ0paQnJkQmN2ZTlYTVFoaFl5MmVLd3hEQm8yWl9UNkNfMmhDVjJvZURn?oc=5)
+
+---
+
+### [Break Wave launches on US commercial market for noninvasive kidney stone treatment - Urology Times](https://news.google.com/rss/articles/CBMitwFBVV95cUxQVWl1R2VXQkFnUUdndW02ZDAxN2FDanR3c1Etd1JORXl1TmxHbHVHbWxpTEk4NjBOOFAtZC1WdWpCVFJRbnVLZktxT3BDdGZrSkZiV2xXaG9oV2pqeDVyakFtekJjU0RYdnFpTDV1T1JISUd6bTdxajh6MUlERGpLTE1HZTA3STVXNk1GaHZyWVV0M21RRUxDQURuUjRkMFBvcjdkMHVpQ2JiRUc1WklfSlhYMFd4RUU?oc=5)
+
+2026-12-17 <span class="news-indication-tag">kidney stone</span>
+
+<span class="news-basis">Link: “kidney stone” → predicted indication “nephrolithiasis” (L5)</span>
+
+Source: [Urology Times](https://news.google.com/rss/articles/CBMitwFBVV95cUxQVWl1R2VXQkFnUUdndW02ZDAxN2FDanR3c1Etd1JORXl1TmxHbHVHbWxpTEk4NjBOOFAtZC1WdWpCVFJRbnVLZktxT3BDdGZrSkZiV2xXaG9oV2pqeDVyakFtekJjU0RYdnFpTDV1T1JISUd6bTdxajh6MUlERGpLTE1HZTA3STVXNk1GaHZyWVV0M21RRUxDQURuUjRkMFBvcjdkMHVpQ2JiRUc1WklfSlhYMFd4RUU?oc=5)
+
+---
+
+### [To prevent kidney stones from recurring, pay attention to a sign in your urine.](https://news.google.com/rss/articles/CBMilwFBVV95cUxOenR3MWFOY1NSaFgtNWtWS1hWMXhIU1Q4M0EtX0Z2S2Ntb203UFFBZDFOd0dSZXlPN2FfdU1EN2pKTlN2LVFOTHc5X1FieEhmYU5HQ252ekdXbEEtUExRdmVQZElhV0VtNVdpSG43dU9lQ2JMOFVIdUtEX2Q2ckZzX3hjNDUxOEQ2bHlZa3A1cUtCbHI5ZGFZ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">kidney stones</span>
+
+<span class="news-basis">Link: “kidney stones” → predicted indication “nephrolithiasis” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxOenR3MWFOY1NSaFgtNWtWS1hWMXhIU1Q4M0EtX0Z2S2Ntb203UFFBZDFOd0dSZXlPN2FfdU1EN2pKTlN2LVFOTHc5X1FieEhmYU5HQ252ekdXbEEtUExRdmVQZElhV0VtNVdpSG43dU9lQ2JMOFVIdUtEX2Q2ckZzX3hjNDUxOEQ2bHlZa3A1cUtCbHI5ZGFZ?oc=5)
+
+---
+
+### [Kidney Stone Recurrence Linked to Modest Urine Volume Increases](https://news.google.com/rss/articles/CBMipwFBVV95cUxQdHhJNnRHYTFBRW5CWm5remlUSVl6UmZCTWowN2thV0x2aU0xZy1KRUpNb0NNa3I5WnV3SGxCTmNpOEhuWnBGQllhQ0JXSnhJdU5NWWZGejN5ekE3UVJqelp3MHlUT0sxWG95N2g1dHQtNEhVUnduSFoyaFZBNGptLXdXWndNU3EtanE3Y1ZNcEVUaHZfUTdOSnBpUGVvM2pTOVRyQUs4Zw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">kidney stone</span>
+
+<span class="news-basis">Link: “kidney stone” → predicted indication “nephrolithiasis” (L5)</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMipwFBVV95cUxQdHhJNnRHYTFBRW5CWm5remlUSVl6UmZCTWowN2thV0x2aU0xZy1KRUpNb0NNa3I5WnV3SGxCTmNpOEhuWnBGQllhQ0JXSnhJdU5NWWZGejN5ekE3UVJqelp3MHlUT0sxWG95N2g1dHQtNEhVUnduSFoyaFZBNGptLXdXWndNU3EtanE3Y1ZNcEVUaHZfUTdOSnBpUGVvM2pTOVRyQUs4Zw?oc=5)
+
+---
+
+### [High-Protein Diets and Kidney Stone Risk](https://news.google.com/rss/articles/CBMilAFBVV95cUxQOEVoTk03S2s4X0JyNkF0ZHFkRmk0YWN2TjJVYy1CY3pkUkxVaEV1Q195Y3l4UDNIaENESU1qVUwwQVpYcTIzajhMRHlsT3pwbWtiNUU3TVlRWXVmS2Z4MVZaRjRNVXVaRjFDZk1HekxFc20zbzlHVm5JMFlGOXA4eVU1RnVOd1FtSDd5a1hqTDJQc3FP?oc=5)
+
+2026-12-17 <span class="news-indication-tag">kidney stone</span>
+
+<span class="news-basis">Link: “kidney stone” → predicted indication “nephrolithiasis” (L5)</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMilAFBVV95cUxQOEVoTk03S2s4X0JyNkF0ZHFkRmk0YWN2TjJVYy1CY3pkUkxVaEV1Q195Y3l4UDNIaENESU1qVUwwQVpYcTIzajhMRHlsT3pwbWtiNUU3TVlRWXVmS2Z4MVZaRjRNVXVaRjFDZk1HekxFc20zbzlHVm5JMFlGOXA4eVU1RnVOd1FtSDd5a1hqTDJQc3FP?oc=5)
+
+---
+
+### [What A Major Study Reveals About Hydration & Kidney Stone Risk - Yahoo Health](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUi1JOFV6bUFHbUhlaHJ4SG1XTTB3Z2tCYUxPc3h6M1RhNU9vZVRPbVdOM1Y0RElNMWd5c29ZX09JTy02aGFZcUhqWmhncHZWc0FyRVpPQlJhTUdoVm91akFTTXpJd2R2T2hZdUR0dkxjZEh3dlA3ZTlRd0lQbEx4Sl9qdjVmeVdQYWx2TnhXS2paX3JsS2ZiV2FEOGpGVzhSWkVEcFVUWUVDd0RvYTFvWENfTmNlTWNOODJQUERhSGpqUQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">kidney stone</span>
+
+<span class="news-basis">Link: “kidney stone” → predicted indication “nephrolithiasis” (L5)</span>
+
+Source: [Yahoo Health](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUi1JOFV6bUFHbUhlaHJ4SG1XTTB3Z2tCYUxPc3h6M1RhNU9vZVRPbVdOM1Y0RElNMWd5c29ZX09JTy02aGFZcUhqWmhncHZWc0FyRVpPQlJhTUdoVm91akFTTXpJd2R2T2hZdUR0dkxjZEh3dlA3ZTlRd0lQbEx4Sl9qdjVmeVdQYWx2TnhXS2paX3JsS2ZiV2FEOGpGVzhSWkVEcFVUWUVDd0RvYTFvWENfTmNlTWNOODJQUERhSGpqUQ?oc=5)
 
 ---
 

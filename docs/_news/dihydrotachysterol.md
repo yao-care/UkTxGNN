@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dihydrotachysterol. 6 predicted indications."
 permalink: /news/dihydrotachysterol/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-19
 ---
 
 # Dihydrotachysterol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Dihydrotachysterol?">
-<strong>Dihydrotachysterol</strong> currently has <strong>23 news articles</strong>, with 6 predicted indications.
+<strong>Dihydrotachysterol</strong> currently has <strong>24 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Dihydrotachysterol with the 
 <p><a href="{{ '/drugs/dihydrotachysterol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (23)
+## Related News (24)
+
+### [Transforming kidney disease across northern Queensland - James Cook University](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQY0dhQ3pfMHlPbHdHLUpuVmlwb1pFZXBiak5nbmF6blBidFM0M09Ub1lCeWc5ckZnNnlvbXg4SlppRlRCME1SVG0tNEwxS3RHNmNZcGQ4WVRLWVNQU3hoRDE5bEVrZnUyNzAyVTd1TEJ4c2VRQlNzclVOd0R3VWpQaXJxVTJHU0ZxNEhKT19UOW9nY0h1eEVvUGtnaURHTjMxeENYeWRTSFc?oc=5)
+
+2026-12-19 <span class="news-indication-tag">kidney disease</span>
+
+<span class="news-basis">Link: “kidney disease” → predicted indication “impaired renal function disease” (L5)</span>
+
+Source: [James Cook University](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQY0dhQ3pfMHlPbHdHLUpuVmlwb1pFZXBiak5nbmF6blBidFM0M09Ub1lCeWc5ckZnNnlvbXg4SlppRlRCME1SVG0tNEwxS3RHNmNZcGQ4WVRLWVNQU3hoRDE5bEVrZnUyNzAyVTd1TEJ4c2VRQlNzclVOd0R3VWpQaXJxVTJHU0ZxNEhKT19UOW9nY0h1eEVvUGtnaURHTjMxeENYeWRTSFc?oc=5)
+
+---
 
 ### [Impact of Coexisting Diabetic Kidney Disease on Non-diabetic Kidney Disease: Kidney Failure and Mortality Outcomes From Saudi Arabia](https://news.google.com/rss/articles/CBMi_wFBVV95cUxNMXQxU3ViMUlRQmpwZVlUR1ZobUFaUDZjQzdLVzZYQTlkSDhBbDBOR29fNlhUYjhVaWJVWThwaERUckM1MUFCSjBiQWF2MDFBVFNENDVVaW96XzRFMjMtd01Kd1EtZ19JTk5DY1lpcmlOMGV0QVJuMzZlUGR1cHhaUUxkdEdDN2hkWnZCZnRXclZKbkd5eFltcFNnYmk3SE1zSXpvUVFETTZlZ3Fnel9VMzgyRU5GVEMtRk1tWjlISHQwdnBaa1JKMDJYVmNTV2FhVGFVcVM3cjk3cG1OUk5ZU1hLZmQtQ3lSY2ZaalFTMVBfX0cxYWhuejFXX2laZmM?oc=5)
 

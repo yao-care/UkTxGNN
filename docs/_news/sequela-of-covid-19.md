@@ -3,9 +3,9 @@ layout: default
 title: "long covid (sequela of covid-19) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about long covid (sequela of covid-19). 23 articles, 2 related drugs."
+description: "Health news about long covid (sequela of covid-19). 29 articles, 2 related drugs."
 permalink: /news/sequela-of-covid-19/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # long covid (sequela of covid-19) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about long covid (sequela of covid-19)?">
-<strong>long covid (sequela of covid-19)</strong> currently has <strong>23 news articles</strong> and 2 related drugs.
+<strong>long covid (sequela of covid-19)</strong> currently has <strong>29 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,13 +31,61 @@ This page brings together the latest health news about “long covid” and list
 </ul>
 </div>
 
-## Related News (23)
+## Related News (29)
+
+### [Exploring Lingering Mystery Of Long COVID - Mirage News](https://news.google.com/rss/articles/CBMigwFBVV95cUxPZGdnR1ZhM1hGR25OYkhHdFBLR0VSWE93ZVNhQlp0NVBiSm9WZHloWmxMNm14Q3ppR0lsV3A1LVdWRUtKRkVfZDFhQ01BUXFEelpqTkRSTHdUQlM1RFRBbHdhSTlGYlQxUFNpQnRnSXNGajhWZm5VUnJadHpYQ1d0T29GRQ?oc=5)
+
+2026-12-18
+
+Source: [Mirage News](https://news.google.com/rss/articles/CBMigwFBVV95cUxPZGdnR1ZhM1hGR25OYkhHdFBLR0VSWE93ZVNhQlp0NVBiSm9WZHloWmxMNm14Q3ppR0lsV3A1LVdWRUtKRkVfZDFhQ01BUXFEelpqTkRSTHdUQlM1RFRBbHdhSTlGYlQxUFNpQnRnSXNGajhWZm5VUnJadHpYQ1d0T29GRQ?oc=5)
+
+---
+
+### [Novo Nordisk Pairs Glemway's Cash-Price Undercut With a Fresh Semaglutide Bet on Long Covid - AD HOC NEWS](https://news.google.com/rss/articles/CBMi9gFBVV95cUxNZHBsLVJPY2RhMVpSWmg1SEpSZmxxNVcxOGNWWjZybWdjdlY3MWtyb0FLN0U5YkU0RmVlZWFjaFV4WnFnM3ZLWjJJQXJTenI0ZWFRVjB3M1NZTjJzNVRwcFJldWs4ZWFRVV9ISDQtUmNKT0hrQWozb0VYNVl3ZlRqQXR0U21HRDNuVmJOU3BEUGFCVV9CWHNDQ3VVTG5kdzhiajYwazRod211aEV2elNaOFdtal9YVWtISE1wMzZVdlZRWUxXWU9aclJ2NlZQUDZmdVRJWE52cTBlRzRiV0xMQnJOMnppdXAzbVVkX1BmLWRoVWlBbkE?oc=5)
+
+2026-12-18
+
+Source: [AD HOC NEWS](https://news.google.com/rss/articles/CBMi9gFBVV95cUxNZHBsLVJPY2RhMVpSWmg1SEpSZmxxNVcxOGNWWjZybWdjdlY3MWtyb0FLN0U5YkU0RmVlZWFjaFV4WnFnM3ZLWjJJQXJTenI0ZWFRVjB3M1NZTjJzNVRwcFJldWs4ZWFRVV9ISDQtUmNKT0hrQWozb0VYNVl3ZlRqQXR0U21HRDNuVmJOU3BEUGFCVV9CWHNDQ3VVTG5kdzhiajYwazRod211aEV2elNaOFdtal9YVWtISE1wMzZVdlZRWUxXWU9aclJ2NlZQUDZmdVRJWE52cTBlRzRiV0xMQnJOMnppdXAzbVVkX1BmLWRoVWlBbkE?oc=5)
+
+---
+
+### [Long COVID is everywhere. Why isn’t it on TV? - The Sick Times](https://news.google.com/rss/articles/CBMihgFBVV95cUxOcHh1cjZqM1dkVmlWUm9wRFlaRUFjcTJPSXM1MDdTaVZDeGpGOFFINUhCQXhnOUFRTVN3cW9ldFBHVmZlcU5mdDZRelE0c2tKWkpJSmpTbGVwZWVYbFFXNERqQUU4cExLX2RzcmxpOVBHMXl1dXh2YXA0a1pPZU13RDJ1TjZkQQ?oc=5)
+
+2026-12-18
+
+Source: [The Sick Times](https://news.google.com/rss/articles/CBMihgFBVV95cUxOcHh1cjZqM1dkVmlWUm9wRFlaRUFjcTJPSXM1MDdTaVZDeGpGOFFINUhCQXhnOUFRTVN3cW9ldFBHVmZlcU5mdDZRelE0c2tKWkpJSmpTbGVwZWVYbFFXNERqQUU4cExLX2RzcmxpOVBHMXl1dXh2YXA0a1pPZU13RDJ1TjZkQQ?oc=5)
+
+---
+
+### [Tiny blood vessels may hold a clue to why long COVID lingers](https://news.google.com/rss/articles/CBMilgFBVV95cUxPanJPZmExWTlFOW5TbnMyOFAyV1VXOHo5NWQ1YUlHRmZxWlNHY0ZPVGxKZVc2cHhiRVdOdzhrSzRJd3o0WldwRko1cXF0LV84NExweURPdU1tWVI1TTFTbGFtTVRET0lkRFNfODVhUndjVFZUQ2dvU0xXLUdqZFEzbVV0akx2V3p3ZmJlT2JjaDZvWE5jUmc?oc=5)
+
+2026-12-18
+
+Source: [Earth.com](https://news.google.com/rss/articles/CBMilgFBVV95cUxPanJPZmExWTlFOW5TbnMyOFAyV1VXOHo5NWQ1YUlHRmZxWlNHY0ZPVGxKZVc2cHhiRVdOdzhrSzRJd3o0WldwRko1cXF0LV84NExweURPdU1tWVI1TTFTbGFtTVRET0lkRFNfODVhUndjVFZUQ2dvU0xXLUdqZFEzbVV0akx2V3p3ZmJlT2JjaDZvWE5jUmc?oc=5)
+
+---
+
+### [Intramuscular ketamine for fatigue and cognitive symptoms in adults with Long COVID in an open-label single-arm pilot study](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1VazR5VHplVHg5SjlhOFRLR3laNVFVcjNON3ZRVU9zYW1waUZ2Z2gzY19QWDNvZ0t4azJGR1d1OVpTR0RwOG5NSWo3SXI5WllHaTlrM0g5Qnl5UFI0MUdV?oc=5)
+
+2026-12-18
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1VazR5VHplVHg5SjlhOFRLR3laNVFVcjNON3ZRVU9zYW1waUZ2Z2gzY19QWDNvZ0t4azJGR1d1OVpTR0RwOG5NSWo3SXI5WllHaTlrM0g5Qnl5UFI0MUdV?oc=5)
+
+---
 
 ### [Review Finds No Validated Biomarker for Gastrointestinal Long COVID](https://news.google.com/rss/articles/CBMilwFBVV95cUxNaE00aE41MUF2WW5pWDVhTmhDc0ZrSWltSlp6d2hxTWRiNkxaV21EQ1VETnJOb1E5TV9qX3dURWlqeTB2OENtNm15YVkwMHZuQTVwOTlaN3dhUmVVTHdJMEcwbkpQWC02SVZwOHg5OV9FYlhuNVBwcVBUaXFSaTRIdzlQWWlScDdfTVp4RE1ITl90NEg2NlM4?oc=5)
 
 2026-12-18
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxNaE00aE41MUF2WW5pWDVhTmhDc0ZrSWltSlp6d2hxTWRiNkxaV21EQ1VETnJOb1E5TV9qX3dURWlqeTB2OENtNm15YVkwMHZuQTVwOTlaN3dhUmVVTHdJMEcwbkpQWC02SVZwOHg5OV9FYlhuNVBwcVBUaXFSaTRIdzlQWWlScDdfTVp4RE1ITl90NEg2NlM4?oc=5)
+
+---
+
+### [Long COVID Six Years On, Millions Still Await Answers](https://news.google.com/rss/articles/CBMijAFBVV95cUxNVTBTNEl1WTIzQ0doSDFOWGhvRVFCbmxnbWVrRUZoUlc2My1sU25lUngtckpxT3BsblhCNVZXUkpDZ0NiVFUwVkdBeVRiZUlQSHA1Q0JNUVNTc09lTEd3SWJWUW5lYUZFTDdXLVhNZEFKTklpSm1obmk3ejBQN2dyT0stTHQ1bWNkcEFnZw?oc=5)
+
+2026-12-18
+
+Source: [tovima.com](https://news.google.com/rss/articles/CBMijAFBVV95cUxNVTBTNEl1WTIzQ0doSDFOWGhvRVFCbmxnbWVrRUZoUlc2My1sU25lUngtckpxT3BsblhCNVZXUkpDZ0NiVFUwVkdBeVRiZUlQSHA1Q0JNUVNTc09lTEd3SWJWUW5lYUZFTDdXLVhNZEFKTklpSm1obmk3ejBQN2dyT0stTHQ1bWNkcEFnZw?oc=5)
 
 ---
 
