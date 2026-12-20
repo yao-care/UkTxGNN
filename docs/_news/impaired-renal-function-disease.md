@@ -3,9 +3,9 @@ layout: default
 title: "kidney disease (impaired renal function disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about kidney disease (impaired renal function disease). 24 articles, 1 related drugs."
+description: "Health news about kidney disease (impaired renal function disease). 26 articles, 1 related drugs."
 permalink: /news/impaired-renal-function-disease/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # kidney disease (impaired renal function disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about kidney disease (impaired renal function disease)?">
-<strong>kidney disease (impaired renal function disease)</strong> currently has <strong>24 news articles</strong> and 1 related drugs.
+<strong>kidney disease (impaired renal function disease)</strong> currently has <strong>26 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “kidney disease” and 
 </ul>
 </div>
 
-## Related News (24)
+## Related News (26)
+
+### [ADC candidate accuses Jigawa gov of neglecting kidney disease in Hadejia - Daily Post Nigeria](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcWd6VzIzTVVOZ2pyUHR6Q3F4eFdqSzlibEVNU0xWRDZMQ3ZqWU82RlBvZ19tVXQySl9rbGs2VU1hMmNCWEUtbmU2M1NlYUtMbmRTTW9nUzNKRTh6QW9NdnZlaFhSRFF5RjB2dFBwYmhvSjBCcGM0ZW5ydnp5cW5xcllqUHdhZ3puV0RLaVVHOHhCYnkzYUtUajhSNXZCRXRubzBMNzV3ZTE?oc=5)
+
+2026-12-19
+
+Source: [Daily Post Nigeria](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcWd6VzIzTVVOZ2pyUHR6Q3F4eFdqSzlibEVNU0xWRDZMQ3ZqWU82RlBvZ19tVXQySl9rbGs2VU1hMmNCWEUtbmU2M1NlYUtMbmRTTW9nUzNKRTh6QW9NdnZlaFhSRFF5RjB2dFBwYmhvSjBCcGM0ZW5ydnp5cW5xcllqUHdhZ3puV0RLaVVHOHhCYnkzYUtUajhSNXZCRXRubzBMNzV3ZTE?oc=5)
+
+---
+
+### [This Popular Drink Could Lower Your Risk of Kidney Disease - Parade Magazine](https://news.google.com/rss/articles/CBMic0FVX3lxTE95TDZ2YWpIWjdFZUpHSy04WUh0eFVOS1FKOXNiMlRpT2dsaEJiT09aY2hXLVY3ZWtjVUVpZ1FwRXlzeEVlY0FxM3FOY1hYRmxLLUh4MHVmMWJVbF9GYXdNc00zdUhjSEVGSVFBVHFCb2Q2a2M?oc=5)
+
+2026-12-19
+
+Source: [Parade Magazine](https://news.google.com/rss/articles/CBMic0FVX3lxTE95TDZ2YWpIWjdFZUpHSy04WUh0eFVOS1FKOXNiMlRpT2dsaEJiT09aY2hXLVY3ZWtjVUVpZ1FwRXlzeEVlY0FxM3FOY1hYRmxLLUh4MHVmMWJVbF9GYXdNc00zdUhjSEVGSVFBVHFCb2Q2a2M?oc=5)
+
+---
 
 ### [Transforming kidney disease across northern Queensland - James Cook University](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQY0dhQ3pfMHlPbHdHLUpuVmlwb1pFZXBiak5nbmF6blBidFM0M09Ub1lCeWc5ckZnNnlvbXg4SlppRlRCME1SVG0tNEwxS3RHNmNZcGQ4WVRLWVNQU3hoRDE5bEVrZnUyNzAyVTd1TEJ4c2VRQlNzclVOd0R3VWpQaXJxVTJHU0ZxNEhKT19UOW9nY0h1eEVvUGtnaURHTjMxeENYeWRTSFc?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Acyclovir. 10 predicted indications."
 permalink: /news/acyclovir/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Acyclovir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Acyclovir?">
-<strong>Acyclovir</strong> currently has <strong>30 news articles</strong>, with 10 predicted indications.
+<strong>Acyclovir</strong> currently has <strong>33 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Acyclovir with the latest he
 <p><a href="{{ '/drugs/acyclovir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (30)
+## Related News (33)
 
 ### [Exploring Lingering Mystery Of Long COVID - Mirage News](https://news.google.com/rss/articles/CBMigwFBVV95cUxPZGdnR1ZhM1hGR25OYkhHdFBLR0VSWE93ZVNhQlp0NVBiSm9WZHloWmxMNm14Q3ppR0lsV3A1LVdWRUtKRkVfZDFhQ01BUXFEelpqTkRSTHdUQlM1RFRBbHdhSTlGYlQxUFNpQnRnSXNGajhWZm5VUnJadHpYQ1d0T29GRQ?oc=5)
 
@@ -111,6 +111,36 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxNa
 <span class="news-basis">Link: “long covid” → predicted indication “sequela of COVID-19” (L5)</span>
 
 Source: [tovima.com](https://news.google.com/rss/articles/CBMijAFBVV95cUxNVTBTNEl1WTIzQ0doSDFOWGhvRVFCbmxnbWVrRUZoUlc2My1sU25lUngtckpxT3BsblhCNVZXUkpDZ0NiVFUwVkdBeVRiZUlQSHA1Q0JNUVNTc09lTEd3SWJWUW5lYUZFTDdXLVhNZEFKTklpSm1obmk3ejBQN2dyT0stTHQ1bWNkcEFnZw?oc=5)
+
+---
+
+### [The key to understanding long COVID may be the viral spike protein](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1sLVFKR1gyQ2lEeHhZS1BwVmRJdTc1Smk3Uk41ZXFlRUhRMDVoZWpGenFKT2pEeU93eHJhaldaUzRwR1I4S0RHN1pVdUtoYmpvTVFuZ3pIeFRWcXgy?oc=5)
+
+2026-12-18 <span class="news-indication-tag">long covid</span>
+
+<span class="news-basis">Link: “long covid” → predicted indication “sequela of COVID-19” (L5)</span>
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1sLVFKR1gyQ2lEeHhZS1BwVmRJdTc1Smk3Uk41ZXFlRUhRMDVoZWpGenFKT2pEeU93eHJhaldaUzRwR1I4S0RHN1pVdUtoYmpvTVFuZ3pIeFRWcXgy?oc=5)
+
+---
+
+### [BioVie reveals distinct Long COVID endotypes in ADDRESS-LC trial](https://news.google.com/rss/articles/CBMiugFBVV95cUxNeUo2YndnQ0MxNVFzb1RWSGl3bF9HdmpzMXdQSjZJVzRBLVdoeU5PYkszUzF6MFR2MjdiVDRxZlNBRGlDb040cUNpZXlDWGQ4Ynp3czJVVWsyTGV1VWd1OGVXTFhqV2pXX1pjem5PNFhXV3BDX3RzU1IyUkhXaG9KZFhDTmEyV3pXclZxWFdMRDZ3VXJOWGdyYTlRU1JIUFdTZlNBVmlPcmQ0MGF2M293Snpna3dkZVZDMGc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">long covid</span>
+
+<span class="news-basis">Link: “long covid” → predicted indication “sequela of COVID-19” (L5)</span>
+
+Source: [scanx.trade](https://news.google.com/rss/articles/CBMiugFBVV95cUxNeUo2YndnQ0MxNVFzb1RWSGl3bF9HdmpzMXdQSjZJVzRBLVdoeU5PYkszUzF6MFR2MjdiVDRxZlNBRGlDb040cUNpZXlDWGQ4Ynp3czJVVWsyTGV1VWd1OGVXTFhqV2pXX1pjem5PNFhXV3BDX3RzU1IyUkhXaG9KZFhDTmEyV3pXclZxWFdMRDZ3VXJOWGdyYTlRU1JIUFdTZlNBVmlPcmQ0MGF2M293Snpna3dkZVZDMGc?oc=5)
+
+---
+
+### [Appeal Filed In LTD Termination Case Involving Long COVID Diagnosis](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBzNHFzMk9tTzh5UGl1Nnl2N0d1OG9PNTl3eWYta05YSk9kbHFLcWc4QlpDbmU5Z3pTaUhpSm1sLXFSRXVlcURtWEF2NjVzMWNKSFh3eHpObnpIbVdz0gFiQVVfeXFMTnZ3TnVzbDNVVWdJZjZUV1ppRlo5dVpQajRILUYxSnQzQ2xyZVJtRTlFRzJQYlUxbU9iSUtuU2FaNTctUk5aejZsOWVoVjRzNFh6YzhnNWozQWJQLTJUNVJlTlE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">long covid</span>
+
+<span class="news-basis">Link: “long covid” → predicted indication “sequela of COVID-19” (L5)</span>
+
+Source: [Mealey's](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBzNHFzMk9tTzh5UGl1Nnl2N0d1OG9PNTl3eWYta05YSk9kbHFLcWc4QlpDbmU5Z3pTaUhpSm1sLXFSRXVlcURtWEF2NjVzMWNKSFh3eHpObnpIbVdz0gFiQVVfeXFMTnZ3TnVzbDNVVWdJZjZUV1ppRlo5dVpQajRILUYxSnQzQ2xyZVJtRTlFRzJQYlUxbU9iSUtuU2FaNTctUk5aejZsOWVoVjRzNFh6YzhnNWozQWJQLTJUNVJlTlE?oc=5)
 
 ---
 

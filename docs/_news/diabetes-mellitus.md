@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "diabetes (diabetes mellitus) News"
+title: "blood sugar (diabetes mellitus) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about diabetes (diabetes mellitus). 47 articles, 3 related drugs."
+description: "Health news about blood sugar (diabetes mellitus). 48 articles, 3 related drugs."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
-# diabetes (diabetes mellitus) News
+# blood sugar (diabetes mellitus) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about diabetes (diabetes mellitus)?">
-<strong>diabetes (diabetes mellitus)</strong> currently has <strong>47 news articles</strong> and 3 related drugs.
+<p class="key-answer" data-question="What news is there about blood sugar (diabetes mellitus)?">
+<strong>blood sugar (diabetes mellitus)</strong> currently has <strong>48 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “diabetes” and lists the drugs in the UkTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “blood sugar” and lists the drugs in the UkTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -32,7 +32,15 @@ This page brings together the latest health news about “diabetes” and lists 
 </ul>
 </div>
 
-## Related News (47)
+## Related News (48)
+
+### [What Medicine To Take For High Blood Sugar , Implications for Chronic Conditions](https://news.google.com/rss/articles/CBMinwFBVV95cUxOakNxUTZkVU1TN2l1bUZHa1hvRnYxU2NkS3RBejhiclZ5b3d2dTZaUy1DbF93cHYxT2tHRGZ4Z3J3eFhqOXB4dzEyWE51S3hlRmczNzhCMVNiRFRCWVdLT0ZabDlVS3Z5NEgwU2lJT1BkcWZOYkMtVjVYNHp0cFI2Y2hWaDlXSndnZmFHTFVKbE4yNEVOamVHQzdQYXlZcUE?oc=5)
+
+2026-12-19
+
+Source: [NTNU](https://news.google.com/rss/articles/CBMinwFBVV95cUxOakNxUTZkVU1TN2l1bUZHa1hvRnYxU2NkS3RBejhiclZ5b3d2dTZaUy1DbF93cHYxT2tHRGZ4Z3J3eFhqOXB4dzEyWE51S3hlRmczNzhCMVNiRFRCWVdLT0ZabDlVS3Z5NEgwU2lJT1BkcWZOYkMtVjVYNHp0cFI2Y2hWaDlXSndnZmFHTFVKbE4yNEVOamVHQzdQYXlZcUE?oc=5)
+
+---
 
 ### [Diabetes guidelines for 2027: Look at fatty liver, heart and kidney health too - The Indian Express](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWTExX3gyYkd5RWNlMG53bnI1M3VSeC14WkhXb0NuREZsUWtDTE9DUjVHang4V2VRbFUyU2JDWGNaNW1ReUxYTFlIeDduMWExVkNWZmtkWmVkZ2RTNWRfSUg5Mm5hemhRM3VhV1A3bEkwenA0S0hKN3JfM25KUmhlMlFUa0c2MUczRHRWOTNxQ0NEcUlfeWZ2TW5fUzBVb25HcmYtaGt6U1N5cHpxVUxkdWJhWU9GOFRxbVduMTJKNHhIdmZpTjVwOW5GaEZ3NkZfNHVV0gHaAUFVX3lxTFBUZ1d1QS00Q0NGdW9Uc3Nxd3FlUmoyWmRwYk1uR1hqQ3ltN0NpT2pfd3R4SW9zX0ZhcktRMG1DUmZJWWNmeENWcXgzVG9sNWt3MDV5MkRLMU9uX2FCTzJjd1E3N0trZmJkdlBZTllzc0NSZFlVUDNic1oybFRiUDBpLWM5NUgwalhicThrYXJsdXBHS3ZBQTRaOVhVenAxekRjUDB5R2pxaXR2R2ZuUHZhem9wMG01cDFHVGIyRThVRGlFYmpNOXZMYkVUd05jTnZqQW5lajIxd013?oc=5)
 

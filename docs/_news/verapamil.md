@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Verapamil. 6 predicted indications."
 permalink: /news/verapamil/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Verapamil News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Verapamil?">
-<strong>Verapamil</strong> currently has <strong>49 news articles</strong>, with 6 predicted indications.
+<strong>Verapamil</strong> currently has <strong>50 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Verapamil with the latest he
 <p><a href="{{ '/drugs/verapamil/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (49)
+## Related News (50)
+
+### [78-year-old man with low blood pressure and dizziness, Oxford OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivgFBVV95cUxNQkVFbmtnWGZYQzVoSlV4UnFmbkdkcEwyU19WT3NkWmo0YWVQMVc3eGplSVlDWnpWNjZxMWxJMXpfRVlyQW1ra1lIaktnVXBZSDlIVW5UemphWkdKRENSZHBBY2FqeFZzeXdrWjNsNFZOX2FySDVvSGNGVmpxUEpuLWRRRWVzMFBxTUE3QklrOGNnaVJqMHc5SGp6WW9WM1NJM1lWM1hKREhhNHhzRFFPakJVTGdHaWVQenRGZ0JB?oc=5)
+
+2026-12-19 <span class="news-indication-tag">blood pressure</span> <span class="news-indication-tag">low blood pressure</span>
+
+<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivgFBVV95cUxNQkVFbmtnWGZYQzVoSlV4UnFmbkdkcEwyU19WT3NkWmo0YWVQMVc3eGplSVlDWnpWNjZxMWxJMXpfRVlyQW1ra1lIaktnVXBZSDlIVW5UemphWkdKRENSZHBBY2FqeFZzeXdrWjNsNFZOX2FySDVvSGNGVmpxUEpuLWRRRWVzMFBxTUE3QklrOGNnaVJqMHc5SGp6WW9WM1NJM1lWM1hKREhhNHhzRFFPakJVTGdHaWVQenRGZ0JB?oc=5)
+
+---
 
 ### [35-year-old male with low blood pressure near Seymour, Seymour CT - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixAFBVV95cUxPaFp6VmVLbDZ0NzhPeXdrRTZiQmhUR1NQaUNIZE9sc09ja1N2VXNRamZIS2xFRzZqM1JqX2RiOUs5Z1lSQnZMUnExcmFMdFc3bmZ0aVYyb2R2RUFuRFl0ZWE1WVZFVS11aU1DUzFhQVpfZUQ3YXE5ODFlUk9hUDhDdERwMDZBYnJvdmdocERJaHZSLWVSbWg4cTFmbEh6a0kyYm1vOExzNjk5MnI5YngyZUh4VEd3dk5hRzQ5czkyU2t3eUtq?oc=5)
 
@@ -57,6 +67,16 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxQQkRUYkxmNDJBeE5hVVZHOTBhS1NLZHA1M1lfa3FKUGhqLXhiTFYyNmc0WHM3LVZrWlU0blFmQlNIdkZmZkpzbGtQN25wNEM4MEhLbXJ3SU4wY3VrbUZUcjRnc01wVi1tWjZvQjhxYlRxaWw3T2VtWEF5T2N6TmdjaHNuQU54OUVsTnZqZHVfWTJJek5kMXB6SU1HN2tvbjI3c0wzTy1SaU41Z0xBNDYyYUhXWjJkQkRiRWNISEtEdXdEZFI0cjYwcHdycw?oc=5)
+
+---
+
+### [94-year-old treated for low blood pressure in Gainesville, Gainesville FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxQdm1VWE5MX0pFbEVUUm9sM0hSSkw2MTFsSnhrT0s1VHAxdGhiVVBkeW4yVXl6Wk9Hb2tqRlVGTk9DQlkwT1Jic3JkTldqaVpaX2FkOW0zU09hYUtpcVppXzdVTjJYd0prcUFkTXR4LUhybjFWV2FaSGxhbk56RlVXVlNoei1YMjZXNmdQMllXckg0NFJIS20xeDByeVBUOERvY0hkZGRmVTFKZVlaVmhQN3EweHRLYUxqMk9WMEJlUFBJQlFlaGhKeEtHcw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">blood pressure</span> <span class="news-indication-tag">low blood pressure</span>
+
+<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxQdm1VWE5MX0pFbEVUUm9sM0hSSkw2MTFsSnhrT0s1VHAxdGhiVVBkeW4yVXl6Wk9Hb2tqRlVGTk9DQlkwT1Jic3JkTldqaVpaX2FkOW0zU09hYUtpcVppXzdVTjJYd0prcUFkTXR4LUhybjFWV2FaSGxhbk56RlVXVlNoei1YMjZXNmdQMllXckg0NFJIS20xeDByeVBUOERvY0hkZGRmVTFKZVlaVmhQN3EweHRLYUxqMk9WMEJlUFBJQlFlaGhKeEtHcw?oc=5)
 
 ---
 
@@ -517,16 +537,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMixAFBVV95cUxPT
 <span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
 
 Source: [Medical Daily](https://news.google.com/rss/articles/CBMijgFBVV95cUxPNzBxVVFCZzI0dmhKNHBOcnhwMGllb1VYdkZvM2tZWS0zYlZkQTBwWmc4VS1COHpDc3RhRWxKZllSU1VSRGgzS2lJTGhYRWNGdE1xT2UzV0tVTVBBSHBXeHItVzhCU0c0UjlxVjQ5RV9fQ2dvTk5oYm4zbklJS0hLQlI0dnRIWGNMeWhDUllB?oc=5)
-
----
-
-### [Glaucoma, Steroid Use Increase Pediatric Ocular Hypertension Risk - Optometry Advisor](https://news.google.com/rss/articles/CBMipgFBVV95cUxPN1VSbDVTX0kxczV4cjJ3Um55Ymd4NXM3QVh3YnRvbVNKcHlBdVhUZTE2OGpOVG9hVThuSXNHRHJOQXNONkc0QlUwOEV6TzhvcVdTQ2Q1RXpuRDFiUjVSRXpWMVZGWU9EdHplSXdnUG1SX1lxQ3Y4RnlaRWZHLXJvTFdvNHFIUUZOaDlDd1NjTGVFLVk2aXNhUDBxUzk0cDlxbWw2bHFn?oc=5)
-
-2026-12-01 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">glaucoma</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Optometry Advisor](https://news.google.com/rss/articles/CBMipgFBVV95cUxPN1VSbDVTX0kxczV4cjJ3Um55Ymd4NXM3QVh3YnRvbVNKcHlBdVhUZTE2OGpOVG9hVThuSXNHRHJOQXNONkc0QlUwOEV6TzhvcVdTQ2Q1RXpuRDFiUjVSRXpWMVZGWU9EdHplSXdnUG1SX1lxQ3Y4RnlaRWZHLXJvTFdvNHFIUUZOaDlDd1NjTGVFLVk2aXNhUDBxUzk0cDlxbWw2bHFn?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dapsone. 1 predicted indications."
 permalink: /news/dapsone/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Dapsone News
@@ -34,6 +34,56 @@ This page combines the AI-predicted indications for Dapsone with the latest heal
 </div>
 
 ## Related News (50)
+
+### [Orissa HC stays 1-day jail term for Leprosy home superintendent - The New Indian Express](https://news.google.com/rss/articles/CBMivwFBVV95cUxONDlMMnJweXBGYXltMmI5UkVMc1ZjTGFKTHQ0Ym1nclI1T3R0dDMzRTlqLUQ5WnhzR0pnb290d3NxTnlrdzlqU2c3ZlFaOFNoR1dUX292WS1oY2xDUUVuMTVYNUV4V1FjODduaS1fdXM3b3JtY3JXU19BWkpIVlRzOUhxTF9kQUhZSGE0N0tBZDUyZll6T211WVVvWG1QU2N4cF9RZ0VpRDJSbEVaMXV0dFg4cnBOVVlwM3ZGMW54a9IBzAFBVV95cUxPQWlEckJwbkNkWGYwMldIZWUteWdId2E3N1BseFIwRkVrYThGdlVjbV9rbUZIbllyVXVlbHE3d19JZ2pSeW40aUtFdjFGUGFleWFGa1VnWmVUUFpDRml1dVdIUnQtZzVUVkEyU3I4ZXJ6RnVwNFdpQzF4d19Fak01MlBKTWRSSW5mSUZzcDlCallXeWF4ZmNpaEpHTWVfMDRLdjhOUFFpaVdyTGxiYmFJbmh6NEd4a0tGd2VKbVF4Qk9HSzYzYXFZLS1NQ1M?oc=5)
+
+2026-12-20 <span class="news-indication-tag">leprosy</span>
+
+<span class="news-basis">Link: “leprosy” → original (approved) indication</span>
+
+Source: [The New Indian Express](https://news.google.com/rss/articles/CBMivwFBVV95cUxONDlMMnJweXBGYXltMmI5UkVMc1ZjTGFKTHQ0Ym1nclI1T3R0dDMzRTlqLUQ5WnhzR0pnb290d3NxTnlrdzlqU2c3ZlFaOFNoR1dUX292WS1oY2xDUUVuMTVYNUV4V1FjODduaS1fdXM3b3JtY3JXU19BWkpIVlRzOUhxTF9kQUhZSGE0N0tBZDUyZll6T211WVVvWG1QU2N4cF9RZ0VpRDJSbEVaMXV0dFg4cnBOVVlwM3ZGMW54a9IBzAFBVV95cUxPQWlEckJwbkNkWGYwMldIZWUteWdId2E3N1BseFIwRkVrYThGdlVjbV9rbUZIbllyVXVlbHE3d19JZ2pSeW40aUtFdjFGUGFleWFGa1VnWmVUUFpDRml1dVdIUnQtZzVUVkEyU3I4ZXJ6RnVwNFdpQzF4d19Fak01MlBKTWRSSW5mSUZzcDlCallXeWF4ZmNpaEpHTWVfMDRLdjhOUFFpaVdyTGxiYmFJbmh6NEd4a0tGd2VKbVF4Qk9HSzYzYXFZLS1NQ1M?oc=5)
+
+---
+
+### [Tanzanian Interviews Link Leprosy Distress to Gendered Roles and Support](https://news.google.com/rss/articles/CBMingFBVV95cUxQcDVwTV9GTVpLZ0hkc213UVhQbzJBVEF3TE1LeXEtczRKUHRxTU1hWGt0d1VPQkxZMTlYWGFzbDVKM0J0akdrT2pLLVAyRWczQWoxVEIza0tfczJpV1lnTEpqZy1lOUhianZBQ19LWjJ5YV9UYi1YUmJfaXpJOG1HNjNJT01tb1dzRjR6eExSLWVuc2RXRll2WnhsUFZkUQ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">leprosy</span>
+
+<span class="news-basis">Link: “leprosy” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxQcDVwTV9GTVpLZ0hkc213UVhQbzJBVEF3TE1LeXEtczRKUHRxTU1hWGt0d1VPQkxZMTlYWGFzbDVKM0J0akdrT2pLLVAyRWczQWoxVEIza0tfczJpV1lnTEpqZy1lOUhianZBQ19LWjJ5YV9UYi1YUmJfaXpJOG1HNjNJT01tb1dzRjR6eExSLWVuc2RXRll2WnhsUFZkUQ?oc=5)
+
+---
+
+### [Nkanchina leprosy survivors face poverty, rejection - Graphic Online](https://news.google.com/rss/articles/CBMisAFBVV95cUxNUHJDOVBUV2xJWFlabVBTWHdxemktTjZ3LW5Da19vQi0tYWlkVWhEWWVYeGplcjAtcHFtRkZ1R2F6ZmFibHBZckFPZGpNeF9OYTNnOGtvR2V5QjZ3T29JU2s2QTZvM3EwdVBSeEc1TzU5X3I4d0sxYTEtcURQY3ZVbE9yemZ3UktUOUFfQXVTX2dDcDVsN0w4N0NyMXZHeHpVVnlQMzg2SGxnS2N2UHAzOQ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">leprosy</span>
+
+<span class="news-basis">Link: “leprosy” → original (approved) indication</span>
+
+Source: [Graphic Online](https://news.google.com/rss/articles/CBMisAFBVV95cUxNUHJDOVBUV2xJWFlabVBTWHdxemktTjZ3LW5Da19vQi0tYWlkVWhEWWVYeGplcjAtcHFtRkZ1R2F6ZmFibHBZckFPZGpNeF9OYTNnOGtvR2V5QjZ3T29JU2s2QTZvM3EwdVBSeEc1TzU5X3I4d0sxYTEtcURQY3ZVbE9yemZ3UktUOUFfQXVTX2dDcDVsN0w4N0NyMXZHeHpVVnlQMzg2SGxnS2N2UHAzOQ?oc=5)
+
+---
+
+### [Florida Leprosy Cases Surge: Brevard County Leads Amid Declining Vaccination Rates](https://news.google.com/rss/articles/CBMixgFBVV95cUxNbFE2X2NGUWxJN3lyNW1wemozM0dfLXEzS2NqbjF5cXZiejBSQl9PTmxLcmNjd3RGN2F4RlNQaUwzUWxZcmZqdERHT3pfajAyY3NBRGxNUURHZEdyUGE4Y3NxX2dLTWpSeUg5aDBROWZFcHlFdGZnYzhIMFE4TVQ5UkJERHFoUTNPcW5raUdjTlZWekxqczFqeXRST25qSGg0VWE1VEhJTnhHMi1jelhINDEzWC1ITzQtUWdYY3ZkeWpPaHM1dVE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">leprosy</span>
+
+<span class="news-basis">Link: “leprosy” → original (approved) indication</span>
+
+Source: [Medium](https://news.google.com/rss/articles/CBMixgFBVV95cUxNbFE2X2NGUWxJN3lyNW1wemozM0dfLXEzS2NqbjF5cXZiejBSQl9PTmxLcmNjd3RGN2F4RlNQaUwzUWxZcmZqdERHT3pfajAyY3NBRGxNUURHZEdyUGE4Y3NxX2dLTWpSeUg5aDBROWZFcHlFdGZnYzhIMFE4TVQ5UkJERHFoUTNPcW5raUdjTlZWekxqczFqeXRST25qSGg0VWE1VEhJTnhHMi1jelhINDEzWC1ITzQtUWdYY3ZkeWpPaHM1dVE?oc=5)
+
+---
+
+### [Kenya Unveils Policy Framework to Curb Rising TB, Leprosy Cases in Prisons - Health Business](https://news.google.com/rss/articles/CBMisAJBVV95cUxPYlkzbjVncGZjY2YxTkNoTWRSRG4taGtKRzJPM1dpWTFDYlhZNWJ1WmtWajFtYlB5TktkVjBZNTlIN0Y3S3BMQ0pkbG9OVEZxUnpjRjl3cWtmdnU2MVRYS2YweXloc3pnRjRJaW1Rek92cXRjZjEyOTB2N3BtdE8tZkU5eGVVOG1uWGt0QVpqa2V6ZGhIdE1KTE03ZVNLTUFBUTcwd1lTMlcyZGpIR21LTlhLeVphUENkM0NvZW9xMEF5T1Q4bnlSS3dfVlF4M0xVVlpXZm5EMHlzWWh3OUU4TzA3cjF0a0RLa290cG83aFFKdUpGc0FkVnpUQS1jTDhoTVpIdUY4b2xfN1dDS3lIV29QX2JPUGwwYjl3OHhhUEFITjVLU3lWeEMwbWtvZmRu?oc=5)
+
+2026-12-18 <span class="news-indication-tag">leprosy</span>
+
+<span class="news-basis">Link: “leprosy” → original (approved) indication</span>
+
+Source: [Health Business](https://news.google.com/rss/articles/CBMisAJBVV95cUxPYlkzbjVncGZjY2YxTkNoTWRSRG4taGtKRzJPM1dpWTFDYlhZNWJ1WmtWajFtYlB5TktkVjBZNTlIN0Y3S3BMQ0pkbG9OVEZxUnpjRjl3cWtmdnU2MVRYS2YweXloc3pnRjRJaW1Rek92cXRjZjEyOTB2N3BtdE8tZkU5eGVVOG1uWGt0QVpqa2V6ZGhIdE1KTE03ZVNLTUFBUTcwd1lTMlcyZGpIR21LTlhLeVphUENkM0NvZW9xMEF5T1Q4bnlSS3dfVlF4M0xVVlpXZm5EMHlzWWh3OUU4TzA3cjF0a0RLa290cG83aFFKdUpGc0FkVnpUQS1jTDhoTVpIdUY4b2xfN1dDS3lIV29QX2JPUGwwYjl3OHhhUEFITjVLU3lWeEMwbWtvZmRu?oc=5)
+
+---
 
 ### [Gold Allergy Common in Dermatitis Patients, but Not Linked to Autoimmune Disease: Study - Medical Dialogues](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNlVVclV5YkdsOTJEV21wVnduVUpCRllPeTgtMktoYVFHc2tuVWFyOUpHM2E1OWY2Tnd6bDRMd3BTMF9WQWJ2MlhVV0Nyd1J6M3NVS2NYZ0VrS0h5VFJtMXdHUE1RSDR4RkxMVDVaOWswUXZRUXJxQ251X045T2tVRmZyVE9JWWg3WjBTZDdnZGRRSUE0R2Nrbk9BZWxnc01DOVdSS3h0QnBRWklXSU5QMUlCOU96SDFUcE5oR1h5VjVtVG5sOEpFa19Cd2dJRk1nYnlj0gHYAUFVX3lxTE5OeENIWk1UU3ZmYWNXdFNfTlNvYjFEb1dUTUtkallwQ0hmMzRzMjExXzZxa3RNb2JTbGVPT29Scm1EQ2lKS3ZzUS04dlBHSjdpVGVmRFB1a3FhWjE0Z2tnZDhkdXNVVnJEVGJJb0ctd1JvRXBXejhEVmZPeVFwbjl4djRzRjJtV2ZqSldxcUZhYjNhcmxuallEOF9nQlJ1YmJJeW5uZ2VBbjk3bUxfTDVjU0wzMWYxZVVfSlBPck56amlWb0lpRTVDTmJQV0ZtaHpXWGZzQW9CRg?oc=5)
 
@@ -482,56 +532,6 @@ Source: [The Mirror](https://news.google.com/rss/articles/CBMilgFBVV95cUxOMGJ6Qm
 <span class="news-basis">Link: “eczema” → original (approved) indication</span>
 
 Source: [Goody Feed](https://news.google.com/rss/articles/CBMirwFBVV95cUxNVTZxZjVXTzlDSzRLeTA3N0xXU2FJVHA2Sk9VWjlpLUNMc3pPMlB3RHRpNmNKZzZFX0FsdEVpbkV2QzRqTlhyY3l0dFJEcmpybV90SEhjRFVtRXdaNUlRR0RMUkxxVzdpeDRDTGZ0V3ZQeWpRZGhxSkEyNE1iajl1bnhvUHdIN016ZjBLNHRhY3ZDUDlGaEtIU3llUmxldFdIYkI1S19XbDZFY19DTlVv?oc=5)
-
----
-
-### [Dupilumab Effective and Safe for Pediatric Atopic Dermatitis: JAMA - Medical Dialogues](https://news.google.com/rss/articles/CBMixwFBVV95cUxOenhGNmhhNjRUZG4tOHRENUI1dlZ2NzRCeTRnRTk5VkFKeDI0eVltM3BPdE5WUU9RNHlUVEF2VTJrX0RVMUdMaGVWWWYwaTU5Q1dZM2ZNV3lyZ0F2SDVKVXFxYXhXWV8wWjFGWTAxajEwN3lfa0cyR0prcmRCUjZwSkRxTENyM2FJQUdJSlN3R0ExQnVUZkJla0lJV2pVanNLZExqY2ZFSkFQQW9pNGhjckM5Tmx4Y0VzaWc0Yl9PdXVJb3BkN2ZV0gHMAUFVX3lxTFBCUDV3QzVLRzhiR3NDYXhZSkRScGJWNXptZ01USkxZZ0ZoWEFCdzdRSzdwRENJb1k4MVE2Y1lOSTJTVFFVTzFQNTNkRTNfNUdPRzVxRlE3STVvbHhBRkhHd1pSTkdyc0x5SlI3cFRTZGNibFVzZm85SzZTRVJUak1MaVRkRkZOeXhCSkVTWGVaODJMNGwxbnVZMkk5QU9wdGZMRFRyTm45YUJuc1E3Y2d0cXBtUzdORmZmMGEtZDhhMzZpRmFZSy1aZV85Sw?oc=5)
-
-2026-12-04 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
-
-<span class="news-basis">Link: “atopic dermatitis” → original (approved) indication; “dermatitis” → original (approved) indication</span>
-
-Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMixwFBVV95cUxOenhGNmhhNjRUZG4tOHRENUI1dlZ2NzRCeTRnRTk5VkFKeDI0eVltM3BPdE5WUU9RNHlUVEF2VTJrX0RVMUdMaGVWWWYwaTU5Q1dZM2ZNV3lyZ0F2SDVKVXFxYXhXWV8wWjFGWTAxajEwN3lfa0cyR0prcmRCUjZwSkRxTENyM2FJQUdJSlN3R0ExQnVUZkJla0lJV2pVanNLZExqY2ZFSkFQQW9pNGhjckM5Tmx4Y0VzaWc0Yl9PdXVJb3BkN2ZV0gHMAUFVX3lxTFBCUDV3QzVLRzhiR3NDYXhZSkRScGJWNXptZ01USkxZZ0ZoWEFCdzdRSzdwRENJb1k4MVE2Y1lOSTJTVFFVTzFQNTNkRTNfNUdPRzVxRlE3STVvbHhBRkhHd1pSTkdyc0x5SlI3cFRTZGNibFVzZm85SzZTRVJUak1MaVRkRkZOeXhCSkVTWGVaODJMNGwxbnVZMkk5QU9wdGZMRFRyTm45YUJuc1E3Y2d0cXBtUzdORmZmMGEtZDhhMzZpRmFZSy1aZV85Sw?oc=5)
-
----
-
-### [What Dermatologists Want Black Women With Eczema to Know About Red-Light Therapy](https://news.google.com/rss/articles/CBMid0FVX3lxTE9fX3UzTjdESWJ4VjlNQzF3V0ZCWmZxR2pzR0ZYdUFmdE1scTRaTXFBTloxbjZXZFpxX0NFdnlEOC1sV0gtbF9IQXpaU2ZZM3AxMHU2RnZ2UXZXM2t4RW1WNmFkYjVsdUZ2dkNhQmtLc01SNVJIeWs0?oc=5)
-
-2026-12-04 <span class="news-indication-tag">eczema</span>
-
-<span class="news-basis">Link: “eczema” → original (approved) indication</span>
-
-Source: [Allure](https://news.google.com/rss/articles/CBMid0FVX3lxTE9fX3UzTjdESWJ4VjlNQzF3V0ZCWmZxR2pzR0ZYdUFmdE1scTRaTXFBTloxbjZXZFpxX0NFdnlEOC1sV0gtbF9IQXpaU2ZZM3AxMHU2RnZ2UXZXM2t4RW1WNmFkYjVsdUZ2dkNhQmtLc01SNVJIeWs0?oc=5)
-
----
-
-### [Tralokinumab may offer efficacy advantages over dupilumab in atopic hand eczema - Hospital Healthcare Europe](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUHlZUWNqYk0zSDFCVGtOREFtek5BdlFtalNtV1R0dm9wUExDWC16VEVqcnhBdm04ZW9fdjZrRDJuaEx6QmVQOC1lZUlFN09ZWFlzSmZOUk40eXNkWm80VXVBbjBHZWh4aFVLMi14ZnE4S3dmU0ZQNW9YRG41cHpTY1ZQM21rd1UtbkxfTF9QeEF5WEZrTDhMTDRYRUNueURYclFuVVlaQmV4RF9vcTZWX0ptOF9xRVFGc1p4aW9pc2RhOElYbGdYa05sWGxKTlEw?oc=5)
-
-2026-12-04 <span class="news-indication-tag">eczema</span>
-
-<span class="news-basis">Link: “eczema” → original (approved) indication</span>
-
-Source: [Hospital Healthcare Europe](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUHlZUWNqYk0zSDFCVGtOREFtek5BdlFtalNtV1R0dm9wUExDWC16VEVqcnhBdm04ZW9fdjZrRDJuaEx6QmVQOC1lZUlFN09ZWFlzSmZOUk40eXNkWm80VXVBbjBHZWh4aFVLMi14ZnE4S3dmU0ZQNW9YRG41cHpTY1ZQM21rd1UtbkxfTF9QeEF5WEZrTDhMTDRYRUNueURYclFuVVlaQmV4RF9vcTZWX0ptOF9xRVFGc1p4aW9pc2RhOElYbGdYa05sWGxKTlEw?oc=5)
-
----
-
-### [Expert Consensus: Managing Pediatric Atopic Dermatitis in Primary Care - Patient Care Online](https://news.google.com/rss/articles/CBMirAFBVV95cUxOYUV4eGhPT3ROVExPbjF5OW1rM1hTWDNvVDg4VWdMTm51THQ1VTdab194c0trb2NPRzN0RGJNcy1JbWZvbzEyenROZ2ZoWVV0bnBDOXhMallKQXRkSDR3R1N5bkZfeWJCdlYzc1J3enVua0VPajFwOHc4N1h5N2h0bzZVSk5rMUNZWTEyaWViOG5hd3lfcXFHNjJJYVBlblNVVHl4WVVvZVBCVG1L?oc=5)
-
-2026-12-03 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
-
-<span class="news-basis">Link: “atopic dermatitis” → original (approved) indication; “dermatitis” → original (approved) indication</span>
-
-Source: [Patient Care Online](https://news.google.com/rss/articles/CBMirAFBVV95cUxOYUV4eGhPT3ROVExPbjF5OW1rM1hTWDNvVDg4VWdMTm51THQ1VTdab194c0trb2NPRzN0RGJNcy1JbWZvbzEyenROZ2ZoWVV0bnBDOXhMallKQXRkSDR3R1N5bkZfeWJCdlYzc1J3enVua0VPajFwOHc4N1h5N2h0bzZVSk5rMUNZWTEyaWViOG5hd3lfcXFHNjJJYVBlblNVVHl4WVVvZVBCVG1L?oc=5)
-
----
-
-### [The painless red patches that lasted for two years turned out to be leprosy.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNVJ1U1N3SEtoV1h2OGZ4RkdDQV8wQlpvWlVXcm1XblJiLTdvbG1Kb0Zxeng0VGRjWlNpZi1ROVNYYnNYbnJ0YlpyYmJRcUplTXlGTU5XQXNqWHZDVnEzeml6TVZ5Q3B4OFpiY2JfM0lyOHE1RG1qQmRZcEFXckJNMmI4MTFYVkxNekFV?oc=5)
-
-2026-12-03 <span class="news-indication-tag">leprosy</span>
-
-<span class="news-basis">Link: “leprosy” → original (approved) indication</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNVJ1U1N3SEtoV1h2OGZ4RkdDQV8wQlpvWlVXcm1XblJiLTdvbG1Kb0Zxeng0VGRjWlNpZi1ROVNYYnNYbnJ0YlpyYmJRcUplTXlGTU5XQXNqWHZDVnEzeml6TVZ5Q3B4OFpiY2JfM0lyOHE1RG1qQmRZcEFXckJNMmI4MTFYVkxNekFV?oc=5)
 
 ---
 

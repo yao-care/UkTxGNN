@@ -20,12 +20,12 @@
     {
       "url": "/news/acarbose/",
       "title": "Acarbose News",
-      "count": 47
+      "count": 48
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "diabetes (diabetes mellitus) News",
-      "count": 47
+      "title": "blood sugar (diabetes mellitus) News",
+      "count": 48
     }
   ],
   "/drugs/acetazolamide/": [
@@ -76,12 +76,12 @@
     {
       "url": "/news/acyclovir/",
       "title": "Acyclovir News",
-      "count": 30
+      "count": 33
     },
     {
       "url": "/news/sequela-of-covid-19/",
       "title": "long covid (sequela of covid-19) News",
-      "count": 29
+      "count": 32
     },
     {
       "url": "/news/common-wart/",
@@ -384,17 +384,17 @@
     {
       "url": "/news/aprepitant/",
       "title": "Aprepitant News",
+      "count": 13
+    },
+    {
+      "url": "/news/leprosy/",
+      "title": "leprosy News",
       "count": 8
     },
     {
       "url": "/news/pulmonary-hypertension/",
       "title": "pulmonary hypertension News",
       "count": 5
-    },
-    {
-      "url": "/news/leprosy/",
-      "title": "leprosy News",
-      "count": 3
     }
   ],
   "/drugs/aripiprazole/": [
@@ -464,12 +464,12 @@
     {
       "url": "/news/atenolol/",
       "title": "Atenolol News",
-      "count": 46
+      "count": 48
     },
     {
       "url": "/news/hypertension/",
       "title": "blood pressure (hypertension) News",
-      "count": 46
+      "count": 48
     }
   ],
   "/drugs/atomoxetine/": [
@@ -627,17 +627,17 @@
     {
       "url": "/news/bicalutamide/",
       "title": "Bicalutamide News",
+      "count": 13
+    },
+    {
+      "url": "/news/leprosy/",
+      "title": "leprosy News",
       "count": 8
     },
     {
       "url": "/news/pulmonary-hypertension/",
       "title": "pulmonary hypertension News",
       "count": 5
-    },
-    {
-      "url": "/news/leprosy/",
-      "title": "leprosy News",
-      "count": 3
     }
   ],
   "/drugs/bimatoprost/": [
@@ -654,7 +654,7 @@
     {
       "url": "/news/hypertension/",
       "title": "blood pressure (hypertension) News",
-      "count": 46
+      "count": 48
     },
     {
       "url": "/news/glaucoma/",
@@ -877,12 +877,12 @@
     {
       "url": "/news/captopril/",
       "title": "Captopril News",
-      "count": 46
+      "count": 48
     },
     {
       "url": "/news/hypertension/",
       "title": "blood pressure (hypertension) News",
-      "count": 46
+      "count": 48
     }
   ],
   "/drugs/carbamazepine/": [
@@ -1099,12 +1099,12 @@
     {
       "url": "/news/clofazimine/",
       "title": "Clofazimine News",
-      "count": 42
+      "count": 47
     },
     {
       "url": "/news/malaria/",
       "title": "malaria News",
-      "count": 42
+      "count": 47
     }
   ],
   "/drugs/clomipramine/": [
@@ -1423,7 +1423,7 @@
     {
       "url": "/news/leprosy/",
       "title": "leprosy News",
-      "count": 3
+      "count": 8
     }
   ],
   "/drugs/daptomycin/": [
@@ -1598,7 +1598,7 @@
     {
       "url": "/news/diazepam/",
       "title": "Diazepam News",
-      "count": 31
+      "count": 32
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -1608,7 +1608,7 @@
     {
       "url": "/news/sleep-disorder-initiating-and-maintaining-sleep/",
       "title": "insomnia (sleep disorder, initiating and maintaining sleep) News",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/diazoxide/": [
@@ -1695,12 +1695,12 @@
     {
       "url": "/news/dihydrotachysterol/",
       "title": "Dihydrotachysterol News",
-      "count": 24
+      "count": 26
     },
     {
       "url": "/news/impaired-renal-function-disease/",
       "title": "kidney disease (impaired renal function disease) News",
-      "count": 24
+      "count": 26
     }
   ],
   "/drugs/diltiazem/": [
@@ -1726,17 +1726,17 @@
     {
       "url": "/news/diphenhydramine/",
       "title": "Diphenhydramine News",
-      "count": 15
+      "count": 16
+    },
+    {
+      "url": "/news/sleep-disorder-initiating-and-maintaining-sleep/",
+      "title": "insomnia (sleep disorder, initiating and maintaining sleep) News",
+      "count": 7
     },
     {
       "url": "/news/allergic-rhinitis/",
       "title": "allergies (allergic rhinitis) News",
       "count": 7
-    },
-    {
-      "url": "/news/sleep-disorder-initiating-and-maintaining-sleep/",
-      "title": "insomnia (sleep disorder, initiating and maintaining sleep) News",
-      "count": 6
     },
     {
       "url": "/news/rhinitis/",
@@ -1960,12 +1960,12 @@
     {
       "url": "/news/eplerenone/",
       "title": "Eplerenone News",
-      "count": 46
+      "count": 48
     },
     {
       "url": "/news/hypertension/",
       "title": "blood pressure (hypertension) News",
-      "count": 46
+      "count": 48
     }
   ],
   "/drugs/ethambutol/": [
@@ -2117,12 +2117,12 @@
     {
       "url": "/news/famciclovir/",
       "title": "Famciclovir News",
-      "count": 32
+      "count": 35
     },
     {
       "url": "/news/sequela-of-covid-19/",
       "title": "long covid (sequela of covid-19) News",
-      "count": 29
+      "count": 32
     },
     {
       "url": "/news/malignant-pleural-mesothelioma/",
@@ -2170,12 +2170,12 @@
     {
       "url": "/news/felodipine/",
       "title": "Felodipine News",
-      "count": 46
+      "count": 48
     },
     {
       "url": "/news/hypertension/",
       "title": "blood pressure (hypertension) News",
-      "count": 46
+      "count": 48
     }
   ],
   "/drugs/felypressin/": [
@@ -2777,12 +2777,12 @@
     {
       "url": "/news/labetalol/",
       "title": "Labetalol News",
-      "count": 46
+      "count": 48
     },
     {
       "url": "/news/hypertension/",
       "title": "blood pressure (hypertension) News",
-      "count": 46
+      "count": 48
     }
   ],
   "/drugs/lacosamide/": [
@@ -3174,12 +3174,12 @@
     {
       "url": "/news/meropenem/",
       "title": "Meropenem News",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/lyme-disease/",
       "title": "lyme disease News",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/laryngitis/",
@@ -3371,7 +3371,7 @@
     {
       "url": "/news/midodrine/",
       "title": "Midodrine News",
-      "count": 36
+      "count": 38
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -3381,7 +3381,7 @@
     {
       "url": "/news/hypotensive-disorder/",
       "title": "low blood pressure (hypotensive disorder) News",
-      "count": 11
+      "count": 13
     }
   ],
   "/drugs/minoxidil/": [
@@ -3398,7 +3398,7 @@
     {
       "url": "/news/hypertension/",
       "title": "blood pressure (hypertension) News",
-      "count": 46
+      "count": 48
     },
     {
       "url": "/news/pulmonary-arterial-hypertension/",
@@ -3492,12 +3492,12 @@
     {
       "url": "/news/nadolol/",
       "title": "Nadolol News",
-      "count": 46
+      "count": 48
     },
     {
       "url": "/news/hypertension/",
       "title": "blood pressure (hypertension) News",
-      "count": 46
+      "count": 48
     }
   ],
   "/drugs/naphazoline/": [
@@ -3521,12 +3521,12 @@
     {
       "url": "/news/nebivolol/",
       "title": "Nebivolol News",
-      "count": 46
+      "count": 48
     },
     {
       "url": "/news/hypertension/",
       "title": "blood pressure (hypertension) News",
-      "count": 46
+      "count": 48
     }
   ],
   "/drugs/nefazodone/": [
@@ -3579,12 +3579,12 @@
     {
       "url": "/news/nicardipine/",
       "title": "Nicardipine News",
-      "count": 46
+      "count": 48
     },
     {
       "url": "/news/hypertension/",
       "title": "blood pressure (hypertension) News",
-      "count": 46
+      "count": 48
     }
   ],
   "/drugs/nicorandil/": [
@@ -3632,12 +3632,12 @@
     {
       "url": "/news/nisoldipine/",
       "title": "Nisoldipine News",
-      "count": 46
+      "count": 48
     },
     {
       "url": "/news/hypertension/",
       "title": "blood pressure (hypertension) News",
-      "count": 46
+      "count": 48
     }
   ],
   "/drugs/nitisinone/": [
@@ -4079,6 +4079,18 @@
       "count": 2
     }
   ],
+  "/drugs/phylloquinone/": [
+    {
+      "url": "/news/phylloquinone/",
+      "title": "Phylloquinone News",
+      "count": 1
+    },
+    {
+      "url": "/news/leukocyte-adhesion-deficiency/",
+      "title": "leukocyte adhesion deficiency News",
+      "count": 1
+    }
+  ],
   "/drugs/pimecrolimus/": [
     {
       "url": "/news/pimecrolimus/",
@@ -4122,12 +4134,12 @@
     {
       "url": "/news/pioglitazone/",
       "title": "Pioglitazone News",
-      "count": 47
+      "count": 48
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "diabetes (diabetes mellitus) News",
-      "count": 47
+      "title": "blood sugar (diabetes mellitus) News",
+      "count": 48
     }
   ],
   "/drugs/piperacillin/": [
@@ -4258,12 +4270,17 @@
     {
       "url": "/news/prasugrel/",
       "title": "Prasugrel News",
-      "count": 48
+      "count": 50
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "migraine (migraine disorder) News",
       "count": 31
+    },
+    {
+      "url": "/news/leprosy/",
+      "title": "leprosy News",
+      "count": 8
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -4274,11 +4291,6 @@
       "url": "/news/pulmonary-hypertension/",
       "title": "pulmonary hypertension News",
       "count": 5
-    },
-    {
-      "url": "/news/leprosy/",
-      "title": "leprosy News",
-      "count": 3
     },
     {
       "url": "/news/homozygous-familial-hypercholesterolemia/",
@@ -4472,12 +4484,12 @@
     {
       "url": "/news/pyrazinamide/",
       "title": "Pyrazinamide News",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/lyme-disease/",
       "title": "lyme disease News",
-      "count": 8
+      "count": 9
     }
   ],
   "/drugs/quetiapine/": [
@@ -4540,7 +4552,7 @@
     {
       "url": "/news/hypertension/",
       "title": "blood pressure (hypertension) News",
-      "count": 46
+      "count": 48
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
@@ -4603,17 +4615,17 @@
     {
       "url": "/news/rifabutin/",
       "title": "Rifabutin News",
-      "count": 14
+      "count": 19
+    },
+    {
+      "url": "/news/leprosy/",
+      "title": "leprosy News",
+      "count": 8
     },
     {
       "url": "/news/endocarditis/",
       "title": "endocarditis News",
       "count": 7
-    },
-    {
-      "url": "/news/leprosy/",
-      "title": "leprosy News",
-      "count": 3
     },
     {
       "url": "/news/sclerosing-cholangitis/",
@@ -5372,7 +5384,7 @@
     {
       "url": "/news/hypertension/",
       "title": "blood pressure (hypertension) News",
-      "count": 46
+      "count": 48
     },
     {
       "url": "/news/glaucoma/",
@@ -5569,12 +5581,12 @@
     {
       "url": "/news/verapamil/",
       "title": "Verapamil News",
-      "count": 49
+      "count": 50
     },
     {
       "url": "/news/hypertension/",
       "title": "blood pressure (hypertension) News",
-      "count": 46
+      "count": 48
     },
     {
       "url": "/news/atrial-fibrillation/",
@@ -5586,12 +5598,12 @@
     {
       "url": "/news/vildagliptin/",
       "title": "Vildagliptin News",
-      "count": 47
+      "count": 48
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "diabetes (diabetes mellitus) News",
-      "count": 47
+      "title": "blood sugar (diabetes mellitus) News",
+      "count": 48
     }
   ],
   "/drugs/xylitol/": [

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about kidney stones (nephrolithiasis). 23 articles, 1 related drugs."
 permalink: /news/nephrolithiasis/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # kidney stones (nephrolithiasis) News
@@ -32,11 +32,11 @@ This page brings together the latest health news about “kidney stones” and l
 
 ## Related News (23)
 
-### [Christmas tree made using 3,000 kidney stones | Top 5 interesting stories - Bhaskar English](https://news.google.com/rss/articles/CBMitAFBVV95cUxNRHc3VFdZNW5QeElnTWYtLWpOc21XYnI5TGtnZkRJYVNNVkdTNjRaMTZubG55b0g4TmhuWWRjZGFEcFRSa19vaVlkWmN0STFPaUR6Nl90dC1KcmFLWExJX0FkRnB3SHg2cGYtclBPVFJacGcwLXAwNlFzd1FqeXRQTmJFYWczTzZ3THFBM0F4YkwycUhtOVA2YjdLcnZoOTROdFBvM1JwWHNudlFyZXZ3Z3llbHM?oc=5)
+### [A Christmas tree made of 3,000 kidney stones | Top 5 interesting stories - Bhaskar English](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWnpnNFZMLU9OVDAxR24xMHZDNGNZN3pSVjR3eWYzcXNrekY3SjVaa2psdDdlbGZSRDhJcGZIUHprQjVkX1BmaFBMSjlPcG1kT0lEbWZUTWtueWZ4ZGY1NGh6R1NjdzVYTmtvM0Q2VXlnTExoeWVYbEJ4ekFud0J5ZWxOVHptWjJMTTg3Ukk2NjNXaHRCYndYSlBKcHM4M2dTZjFaZUtldUEzc2F5MkZDQUFzdFlwQ2s0YVRkT1Q5SEJEeWM?oc=5)
 
 2026-12-19
 
-Source: [Bhaskar English](https://news.google.com/rss/articles/CBMitAFBVV95cUxNRHc3VFdZNW5QeElnTWYtLWpOc21XYnI5TGtnZkRJYVNNVkdTNjRaMTZubG55b0g4TmhuWWRjZGFEcFRSa19vaVlkWmN0STFPaUR6Nl90dC1KcmFLWExJX0FkRnB3SHg2cGYtclBPVFJacGcwLXAwNlFzd1FqeXRQTmJFYWczTzZ3THFBM0F4YkwycUhtOVA2YjdLcnZoOTROdFBvM1JwWHNudlFyZXZ3Z3llbHM?oc=5) · [Bhaskar English](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWnpnNFZMLU9OVDAxR24xMHZDNGNZN3pSVjR3eWYzcXNrekY3SjVaa2psdDdlbGZSRDhJcGZIUHprQjVkX1BmaFBMSjlPcG1kT0lEbWZUTWtueWZ4ZGY1NGh6R1NjdzVYTmtvM0Q2VXlnTExoeWVYbEJ4ekFud0J5ZWxOVHptWjJMTTg3Ukk2NjNXaHRCYndYSlBKcHM4M2dTZjFaZUtldUEzc2F5MkZDQUFzdFlwQ2s0YVRkT1Q5SEJEeWM?oc=5)
+Source: [Bhaskar English](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWnpnNFZMLU9OVDAxR24xMHZDNGNZN3pSVjR3eWYzcXNrekY3SjVaa2psdDdlbGZSRDhJcGZIUHprQjVkX1BmaFBMSjlPcG1kT0lEbWZUTWtueWZ4ZGY1NGh6R1NjdzVYTmtvM0Q2VXlnTExoeWVYbEJ4ekFud0J5ZWxOVHptWjJMTTg3Ukk2NjNXaHRCYndYSlBKcHM4M2dTZjFaZUtldUEzc2F5MkZDQUFzdFlwQ2s0YVRkT1Q5SEJEeWM?oc=5) · [Bhaskar English](https://news.google.com/rss/articles/CBMitAFBVV95cUxNRHc3VFdZNW5QeElnTWYtLWpOc21XYnI5TGtnZkRJYVNNVkdTNjRaMTZubG55b0g4TmhuWWRjZGFEcFRSa19vaVlkWmN0STFPaUR6Nl90dC1KcmFLWExJX0FkRnB3SHg2cGYtclBPVFJacGcwLXAwNlFzd1FqeXRQTmJFYWczTzZ3THFBM0F4YkwycUhtOVA2YjdLcnZoOTROdFBvM1JwWHNudlFyZXZ3Z3llbHM?oc=5)
 
 ---
 

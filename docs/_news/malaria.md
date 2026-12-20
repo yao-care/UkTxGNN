@@ -3,9 +3,9 @@ layout: default
 title: "malaria News"
 parent: Health News
 nav_exclude: true
-description: "Health news about malaria. 42 articles, 1 related drugs."
+description: "Health news about malaria. 47 articles, 1 related drugs."
 permalink: /news/malaria/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # malaria News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about malaria?">
-<strong>malaria</strong> currently has <strong>42 news articles</strong> and 1 related drugs.
+<strong>malaria</strong> currently has <strong>47 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,47 @@ This page brings together the latest health news about “malaria” and lists t
 </ul>
 </div>
 
-## Related News (42)
+## Related News (47)
+
+### [Ogun community pharmacies conduct over 3,100 digital malaria tests, record 690 cases - Vanguard News](https://news.google.com/rss/articles/CBMirgFBVV95cUxNY2EwSk1DUmpTXzVrNk54R1pvdXNyZks4RG5DcVQ2ZkJsWjRMc2pTdWVpMGdJM3BaUXNvVXFXZFVNSlpnOGJkWDk0czlXUjk0WEN1VEpRVUVNRkpPb1NqdVliMlZaNVJxa3F5R3VDdkRXcWhNYTJ4Nm9SemMyZkVvNmVjdTYyaHNoX0xiM2N3M1g4ZmUwYVNaSnJDV00wSXZ1YXd5ODRGd2NWMEozcEHSAbMBQVVfeXFMT1B6dzVDWS1URzd5WlMtVHROWWp0alRtNWVJQVlxM1JXRzFEUzJvTFFRbE5zVE5UR19wYzVPMGU3bVNnOC1naFJreFRUX3I4ZTJscUgzN3ZkYU91Y2xKd0NDZGhXM01LYkRwNEVfekQ5VmNuVUwtcUtneE9xSFpLWHNuQlMtRGRzZWtNQ2lQOEkta1JnZWoxVzBFZ0ZweVNhWUhtTy1xcDhmQ0hyRnFES08wY0U?oc=5)
+
+2026-12-20
+
+Source: [Vanguard News](https://news.google.com/rss/articles/CBMirgFBVV95cUxNY2EwSk1DUmpTXzVrNk54R1pvdXNyZks4RG5DcVQ2ZkJsWjRMc2pTdWVpMGdJM3BaUXNvVXFXZFVNSlpnOGJkWDk0czlXUjk0WEN1VEpRVUVNRkpPb1NqdVliMlZaNVJxa3F5R3VDdkRXcWhNYTJ4Nm9SemMyZkVvNmVjdTYyaHNoX0xiM2N3M1g4ZmUwYVNaSnJDV00wSXZ1YXd5ODRGd2NWMEozcEHSAbMBQVVfeXFMT1B6dzVDWS1URzd5WlMtVHROWWp0alRtNWVJQVlxM1JXRzFEUzJvTFFRbE5zVE5UR19wYzVPMGU3bVNnOC1naFJreFRUX3I4ZTJscUgzN3ZkYU91Y2xKd0NDZGhXM01LYkRwNEVfekQ5VmNuVUwtcUtneE9xSFpLWHNuQlMtRGRzZWtNQ2lQOEkta1JnZWoxVzBFZ0ZweVNhWUhtTy1xcDhmQ0hyRnFES08wY0U?oc=5)
+
+---
+
+### [WHO certifies Bhutan as malaria-free after six decades of sustained commitment - News On AIR](https://news.google.com/rss/articles/CBMipwFBVV95cUxPNFJLSUNMSUhyRUY5VnllQmNCQlc3aE1vT184alpEU0pCbmRnQzVmVG5sR2wyWjJNM202eVc2M3JLeVRFOFYyODQzYzNubmJYMW9sNjlxT3hMSUhmbnBpMUtvdVNaSnNnY1NxSVBCTWNQWU5GdzFDRVBtejJ1cWtscUIzNExhSnQ3OU84eVVvOXRlZm5TcVlDRkh0S3djVzh1aGExaUZqbw?oc=5)
+
+2026-12-19
+
+Source: [News On AIR](https://news.google.com/rss/articles/CBMipwFBVV95cUxPNFJLSUNMSUhyRUY5VnllQmNCQlc3aE1vT184alpEU0pCbmRnQzVmVG5sR2wyWjJNM202eVc2M3JLeVRFOFYyODQzYzNubmJYMW9sNjlxT3hMSUhmbnBpMUtvdVNaSnNnY1NxSVBCTWNQWU5GdzFDRVBtejJ1cWtscUIzNExhSnQ3OU84eVVvOXRlZm5TcVlDRkh0S3djVzh1aGExaUZqbw?oc=5)
+
+---
+
+### [Ogun community pharmacies adopt digital malaria testing before dispensing drugs, conduct over 3,000 tests - The Guardian Nigeria News](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMW10VnZZNklvRFl6aHBBdGM4Q2tEdndnOXF2X3JYZWhvenZreTBzTkZPaHdQV0VfcFNrVWZ4allHQXY3dEJpSUtKaEx1SWtiQi1NUm90YVJQTlRpMHV1WnlxZl8waHBtZVVWWnJ2eXdOeGtUODQwRTFScHUzeXcyWHpkZ3AxSDExbXptRFJwV2RtbzItNjBlNDNBckFzUXNsNGZkWlJfb083UTBLYS1FMWJVdFBPQzNIMXFpUnBoQlZIcEhDVHRGZQ?oc=5)
+
+2026-12-19
+
+Source: [The Guardian Nigeria News](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMW10VnZZNklvRFl6aHBBdGM4Q2tEdndnOXF2X3JYZWhvenZreTBzTkZPaHdQV0VfcFNrVWZ4allHQXY3dEJpSUtKaEx1SWtiQi1NUm90YVJQTlRpMHV1WnlxZl8waHBtZVVWWnJ2eXdOeGtUODQwRTFScHUzeXcyWHpkZ3AxSDExbXptRFJwV2RtbzItNjBlNDNBckFzUXNsNGZkWlJfb083UTBLYS1FMWJVdFBPQzNIMXFpUnBoQlZIcEhDVHRGZQ?oc=5)
+
+---
+
+### [Malaria Drugs Drop from ₦3,000 To ₦581 As Government Expands Healthcare Access - - TVC News](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSzAtQ3lqWkwzRHd1bUYtc0hMQTFzcHVpUmg5Q0RTYmZnQWtkYTN1SDZyYy1jRWZsQ1JLN0RsU3VGZU5kOGE3d2piZjM3TUdmTzBVVmdYMVUyX1d3dGVlaEgxLUlUTk03QkJUN3ZnYmhVV2l0ZEVZM2FxVGpCQ0IzV0JvcFAzcTZBWlpZTEI1eEU2VU1sNzRBZ0FWMlVzUkQ1N1pEdGtJQmoyQjNYSWlqdkNOU0lzQUtv?oc=5)
+
+2026-12-19
+
+Source: [TVC News](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSzAtQ3lqWkwzRHd1bUYtc0hMQTFzcHVpUmg5Q0RTYmZnQWtkYTN1SDZyYy1jRWZsQ1JLN0RsU3VGZU5kOGE3d2piZjM3TUdmTzBVVmdYMVUyX1d3dGVlaEgxLUlUTk03QkJUN3ZnYmhVV2l0ZEVZM2FxVGpCQ0IzV0JvcFAzcTZBWlpZTEI1eEU2VU1sNzRBZ0FWMlVzUkQ1N1pEdGtJQmoyQjNYSWlqdkNOU0lzQUtv?oc=5)
+
+---
+
+### [Zimbabwe’s Malaria Deaths Rose More Than Sixfold: Can Faster Emergency Care Close The Rural Healthcare Gap?](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOei1GcXgyMDFMZGM3bWhOYjNCQWpKYjg2dnJqSDBCQWxLMmZDTDBGLUFCYnBocm9YOVliS3dPZzh0SWFSZG1FanRlOEltUGZtU0VMTnRESzVyVXFpX3hPckdxVnh0eDZJem1ZZXdKdlNIaWk4YkhvQ3hLbjRMLWl4dno3ekVWSmhiOEVxWmdGajhBMDlScWxXY1FFM3prNFJEd2dwY0FsUzUwRFVGRnAtb3Z6c2dvdlFic0M2cDdnaHBxOWJDQjVETEZ2RC12c2dQemtPblpmaGx2OTlIYzFlRnFnNWY0d3FqeFJ1ctIB8gFBVV95cUxQUF91WEw2cnY0bWE5RW11MnZnNzd4TmhCWVB6bzVyTmpyTlpGbTFBaWRla3ZvMVQwT1drN0xIcjhFQlhDUnFPdV95WWZtbUhEOU50OXA4OHRVNk5Pd2JpdkpZZm1Scjh3Qi1yOUxTcnlKY1MwbGVuWGwxWjNHVmwzNmNja05idU5RSGdicDF3WndmMF81MWtlVVRSQUVoaGI5amw3dXh5akhZd2N0eEJtUVdfaFJnUGo0emljVm9SejN6MlZXU2pZNWhpOFVsTlJYZTVrT2JFMGI0amlwZWhIMzMyTjFMWHl1NEdST1BZQkpTUQ?oc=5)
+
+2026-12-19
+
+Source: [Devdiscourse](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOei1GcXgyMDFMZGM3bWhOYjNCQWpKYjg2dnJqSDBCQWxLMmZDTDBGLUFCYnBocm9YOVliS3dPZzh0SWFSZG1FanRlOEltUGZtU0VMTnRESzVyVXFpX3hPckdxVnh0eDZJem1ZZXdKdlNIaWk4YkhvQ3hLbjRMLWl4dno3ekVWSmhiOEVxWmdGajhBMDlScWxXY1FFM3prNFJEd2dwY0FsUzUwRFVGRnAtb3Z6c2dvdlFic0M2cDdnaHBxOWJDQjVETEZ2RC12c2dQemtPblpmaGx2OTlIYzFlRnFnNWY0d3FqeFJ1ctIB8gFBVV95cUxQUF91WEw2cnY0bWE5RW11MnZnNzd4TmhCWVB6bzVyTmpyTlpGbTFBaWRla3ZvMVQwT1drN0xIcjhFQlhDUnFPdV95WWZtbUhEOU50OXA4OHRVNk5Pd2JpdkpZZm1Scjh3Qi1yOUxTcnlKY1MwbGVuWGwxWjNHVmwzNmNja05idU5RSGdicDF3WndmMF81MWtlVVRSQUVoaGI5amw3dXh5akhZd2N0eEJtUVdfaFJnUGo0emljVm9SejN6MlZXU2pZNWhpOFVsTlJYZTVrT2JFMGI0amlwZWhIMzMyTjFMWHl1NEdST1BZQkpTUQ?oc=5)
+
+---
 
 ### [US$500k boost in malaria response](https://news.google.com/rss/articles/CBMickFVX3lxTFB4MkdSU2JDZU1pcTdDRE53ZFZtSkI0YnFiamlOYUJyUXFjRmJzZjBNbWw5OEVCYkt4aU9mX0xWVVRaVTZOSmZ2NS1kWlBRYjhZTTlGRUVNdkJ2OWpIMUtSQms0TzVHLUU3VjUxWURsOTJFZw?oc=5)
 
