@@ -114,6 +114,16 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 
 ---
 
+### [A Dietitian Explains What Vitamin D Supplements Can Do for Your Blood Pressure - Verywell Health](https://news.google.com/rss/articles/CBMiggFBVV95cUxQTkp1a2x0S0RuZkctckZMaWZkQzZ4YVo1Y1JXQUFEeVlyZHpkSk9HTlRtRG53WWNFcTFIX1FrdG9GcG90a19rQ2FZbmIxclBYNy1xNHVRakpHTHV2OTlQZHpKa2o3WjVQWU9ZVHFtd2d5Qlk4VTBvUXdrRnZrQnRhb0pR?oc=5)
+
+2026-12-18 <span class="news-indication-tag">blood pressure</span>
+
+<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
+
+Source: [Verywell Health](https://news.google.com/rss/articles/CBMiggFBVV95cUxQTkp1a2x0S0RuZkctckZMaWZkQzZ4YVo1Y1JXQUFEeVlyZHpkSk9HTlRtRG53WWNFcTFIX1FrdG9GcG90a19rQ2FZbmIxclBYNy1xNHVRakpHTHV2OTlQZHpKa2o3WjVQWU9ZVHFtd2d5Qlk4VTBvUXdrRnZrQnRhb0pR?oc=5)
+
+---
+
 ### [An Artificial Sweetener Could Be the Next Big Breakthrough Against Hair Loss - ZME Science](https://news.google.com/rss/articles/CBMiekFVX3lxTFBCbzh4ZGFDX0FzTUY5T291aGlKRkllR2lrTWlMUFlIQm10RTFMdXhpRG15N3FndElobi1nbGhIcElJVHhSOERWNWllM0dvcmpGTjFzaHJvclNubjRBbnhrUENfQlExTG50LXhJZXZNcFVFMWM2eWI0SE53?oc=5)
 
 2026-12-18 <span class="news-indication-tag">hair loss</span>
@@ -131,6 +141,16 @@ Source: [ZME Science](https://news.google.com/rss/articles/CBMiekFVX3lxTFBCbzh4Z
 <span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOT09XeFBVcVRaZlRCZ0J4cklhbGw2b2lNb09EdFpJeERmMmg0SzNrV0Fmc1JkV1lDY2hVTW9FbXpCbVVFR09UcmZWVGg1LTFRTDNDNW8tS0RmU3AxRVE0WXFWMVpRU0pQb3d6d0lEc001QnFuTDU2UW9MLXA1c3NOX3hsUVNmSTNlNG5xMWNIaWpjaWdLbnNhTk1FUjY5MUdGcmRaNjFsRkRUcHItNHNLcVEwcTVKS2ZJdm0yclNFY1FsRHVTMmd4Rkc0OXhEWkgxYU5Ucg?oc=5)
+
+---
+
+### [Can Microbiome Treatment Help Alopecia?](https://news.google.com/rss/articles/CBMikgFBVV95cUxNYTVxWC1QSjhGLXlnckJjRFMtMzYzYmFlakMzSDFNZjNsWGhBS2pNV2E5NjM3TEVFRm9tNjFLamxMNHhBd1o3TG0wQnF0Z2lyOEZGUnZUMjlGX3VnWnpvYmlkUGFxZi16OVJMMTduMHlXaFItcWQwMjJMNFhmc1M4cVlnYkwyRlBaZEkxRjc2bzZFUQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">alopecia</span>
+
+<span class="news-basis">Link: “alopecia” → original (approved) indication</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMikgFBVV95cUxNYTVxWC1QSjhGLXlnckJjRFMtMzYzYmFlakMzSDFNZjNsWGhBS2pNV2E5NjM3TEVFRm9tNjFLamxMNHhBd1o3TG0wQnF0Z2lyOEZGUnZUMjlGX3VnWnpvYmlkUGFxZi16OVJMMTduMHlXaFItcWQwMjJMNFhmc1M4cVlnYkwyRlBaZEkxRjc2bzZFUQ?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ Source: [AOL.com](https://news.google.com/rss/articles/CBMic0FVX3lxTE9hLTh1bHhaU
 <span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWkdHTHBCTXBUM0hxdlpCY2g3NmNuREswWmxsc0pvd2V0LUx2QWRHZ192OWswUUJMYnhkeHFuRzY5bTdZdUJkRUlxYlBoV09qVW95MGdzWjNzLTJqdG5aR3cwZk82UDBtYU5mSF9ZT3VWRmJwVndqUmNXd0xtMlVFSlhSREhGME1IRl9FYnpOTkMyelVVZEpyX2RkeW5wM09Da2NUaVQzazFCME1mWWlmbTRoSFdUdlhveG5VLVhUZDBHZw?oc=5)
-
----
-
-### [69-year-old male with low blood pressure and dizziness, Antioch CA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxNdFVTMXR3bmU0cm5tdVpTWjBkX2lsQ3Q0RHJBQ0hCbkx6S2M5aXZfWWMzZG1Xc1pBcWhQTXZuMm1mTU5sUFZPX0dPLTZKT3lsQ09yc3hJMVRVNGxMcUJWWFRaN1NCYWw2bk9xYUh2dm1tQXVhRjJjX3VxU21QSWc3RGExMEhkLWc5c1FkdHRhOU5QejJHLUZLSURRS0oycDRSNlFpbzI3ZVhacW1ZTENKbG5hUno2d3l1TnpTalVjWjMtSGJkUlE?oc=5)
-
-2026-12-12 <span class="news-indication-tag">blood pressure</span> <span class="news-indication-tag">low blood pressure</span>
-
-<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxNdFVTMXR3bmU0cm5tdVpTWjBkX2lsQ3Q0RHJBQ0hCbkx6S2M5aXZfWWMzZG1Xc1pBcWhQTXZuMm1mTU5sUFZPX0dPLTZKT3lsQ09yc3hJMVRVNGxMcUJWWFRaN1NCYWw2bk9xYUh2dm1tQXVhRjJjX3VxU21QSWc3RGExMEhkLWc5c1FkdHRhOU5QejJHLUZLSURRS0oycDRSNlFpbzI3ZVhacW1ZTENKbG5hUno2d3l1TnpTalVjWjMtSGJkUlE?oc=5) · [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivwFBVV95cUxQNFQxblZIOWc1ZmdkVDBPclRoUUR1cE5iWV9qMHRlQ3JyTEhKUTE1VVUzeDBNeHk2cnRWNjZia1ZRdUF4M2F6SGdTZFFiQThYb1cxelNOdTJybDIzYTduNGJyMFVuNmpTNHRhYWVuNUFNYkFKRXFjZm10WWZOTmZvaGdyOGtjWEZLU3BKT0lnZXRxZi1WOUVHaER0MUFzVVVaUkdrOS0tWVNfcktfbVllZmFoblY5aVFxSGQ4ZFp2OA?oc=5)
-
----
-
-### [Winter and heart health: Why cold weather can raise blood pressure, increase the heart's workload and tri - The Times of India](https://news.google.com/rss/articles/CBMirANBVV95cUxQUnlFU2g1eWo5bk5Oams2UU00elZYdExjcmlCdElOWGpsdktubzZaOXlvWkRoTGFTVXNFQlJ2WVl3LUJ2RENCS2tHNnBTLXlKMElNS2UzakRDYmMwYTZuS2ttVkFUc0JDOEVNSkp0VEZ5cXpSNnJ3UG5wcVlQZTczbUdkbklQbHpCcE84T2N6bC1ZWkNuSWVSZHB6X05INmtWSWlkNWZyTFJpUkZSQWNINlNkcnkxeEljUnNkd1podWFha2dJNjZUR1RaUWcyUjZBOVVPQnJubEhFTkgtR2xYV2dMUGdjakNKcDdzalNwUEdzYmhHd20zeWV3TEFQUG5EVGVLUWV2U3ZXNW5CUDVVSEJRems4YVdZakJQREZlRHdZVWZHcW9wc1c4WWRUMmF0eUJHYWhZVk9paEJiZjJKSGpQd25yWXVNNkJCUjdiMGRjMTBKX0FmZndpaEFDVm15TkNEblAtRUVjNk9WRVljTmhxWlNtTS1VbDV5Y2ZpTGRvMFJqNDZOUWtGQXVvYzZSNVBpR1lVT1dKSm1LTU81eUhRczR5aVo5S2tIb9IBsgNBVV95cUxOZFFrY25ULXNkQ0F4N1Qtc0tWWTlOWVhaXzB5R3piN3lpVVdyTFZUUEVPMGlmS2JkMzVUSTNLR19rcVo5RDVETWxwWmlqU3lLemdqQTdKTFE3cU96MWJuZE9oNER0RVdEMDQyS1BBRXVPc09HRU5LbDNDcGs0bElWTGpiSXNkNVQtejVRVHlSQUxfV29OUk9aaWNNa3B3RHFaUFJSZm5oaVpPcmxkZ1hXaDFCbFhxQThKcTVIVTUxczhWTjFoV3pWSXFJaGFaTWc1OEd1dTYwLTVPMF9HQXhCUlo5VEFOSE9VdmljQkFCeFRqZGpET1RHcUNoZ09JTW1rSkNzeUlzc21VTUF4V2IzNjZCQXpKU0UxTW1LZ3Y5a0hqVjFJSU5WTjMyTXJ0cEE5X2piT3prRFYyWDd3S2dEX1RRb2t2YU1tY2pyTGEyd1drYzJXa3d6dUdtdG14elVreFE1amNHUm55T1pVLUd6d0RLX0JiUVFFSExLa1RkSTRqZG1yTTVpcFZ2SktUNGwxYl9hcTdjQmd1Q1JYck81dGFuNWtXQmx4Y01tMUYxQkFTdw?oc=5)
-
-2026-12-12 <span class="news-indication-tag">blood pressure</span>
-
-<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
-
-Source: [The Times of India](https://news.google.com/rss/articles/CBMirANBVV95cUxQUnlFU2g1eWo5bk5Oams2UU00elZYdExjcmlCdElOWGpsdktubzZaOXlvWkRoTGFTVXNFQlJ2WVl3LUJ2RENCS2tHNnBTLXlKMElNS2UzakRDYmMwYTZuS2ttVkFUc0JDOEVNSkp0VEZ5cXpSNnJ3UG5wcVlQZTczbUdkbklQbHpCcE84T2N6bC1ZWkNuSWVSZHB6X05INmtWSWlkNWZyTFJpUkZSQWNINlNkcnkxeEljUnNkd1podWFha2dJNjZUR1RaUWcyUjZBOVVPQnJubEhFTkgtR2xYV2dMUGdjakNKcDdzalNwUEdzYmhHd20zeWV3TEFQUG5EVGVLUWV2U3ZXNW5CUDVVSEJRems4YVdZakJQREZlRHdZVWZHcW9wc1c4WWRUMmF0eUJHYWhZVk9paEJiZjJKSGpQd25yWXVNNkJCUjdiMGRjMTBKX0FmZndpaEFDVm15TkNEblAtRUVjNk9WRVljTmhxWlNtTS1VbDV5Y2ZpTGRvMFJqNDZOUWtGQXVvYzZSNVBpR1lVT1dKSm1LTU81eUhRczR5aVo5S2tIb9IBsgNBVV95cUxOZFFrY25ULXNkQ0F4N1Qtc0tWWTlOWVhaXzB5R3piN3lpVVdyTFZUUEVPMGlmS2JkMzVUSTNLR19rcVo5RDVETWxwWmlqU3lLemdqQTdKTFE3cU96MWJuZE9oNER0RVdEMDQyS1BBRXVPc09HRU5LbDNDcGs0bElWTGpiSXNkNVQtejVRVHlSQUxfV29OUk9aaWNNa3B3RHFaUFJSZm5oaVpPcmxkZ1hXaDFCbFhxQThKcTVIVTUxczhWTjFoV3pWSXFJaGFaTWc1OEd1dTYwLTVPMF9HQXhCUlo5VEFOSE9VdmljQkFCeFRqZGpET1RHcUNoZ09JTW1rSkNzeUlzc21VTUF4V2IzNjZCQXpKU0UxTW1LZ3Y5a0hqVjFJSU5WTjMyTXJ0cEE5X2piT3prRFYyWDd3S2dEX1RRb2t2YU1tY2pyTGEyd1drYzJXa3d6dUdtdG14elVreFE1amNHUm55T1pVLUd6d0RLX0JiUVFFSExLa1RkSTRqZG1yTTVpcFZ2SktUNGwxYl9hcTdjQmd1Q1JYck81dGFuNWtXQmx4Y01tMUYxQkFTdw?oc=5)
 
 ---
 

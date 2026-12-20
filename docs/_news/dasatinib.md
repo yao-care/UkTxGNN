@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dasatinib. 9 predicted indications."
 permalink: /news/dasatinib/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Dasatinib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Dasatinib?">
-<strong>Dasatinib</strong> currently has <strong>33 news articles</strong>, with 9 predicted indications.
+<strong>Dasatinib</strong> currently has <strong>34 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Dasatinib with the latest he
 <p><a href="{{ '/drugs/dasatinib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (33)
+## Related News (34)
 
 ### [Armored CARs bringing new hope to Ewing sarcoma treatment - Fred Hutchinson Cancer Center](https://news.google.com/rss/articles/CBMifEFVX3lxTE5aY25xNjFFZHJiYW5Cemw1ZnluQmZwdk5xb3lPOU9QakxSbWxJMTNrcTNxWHlQZW40MnF2NDZIX0M4Vmt1NUliQ3ZYdEgySXkzLWI2T3djRS1ZWkd3dHlfQlJlbWV6WE5JbW9HaXd5cnlndEhmZTFISU1yOTA?oc=5)
 
@@ -90,6 +90,16 @@ Source: [BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE11cVF
 <span class="news-basis">Link: “leukemia” → original (approved) indication</span>
 
 Source: [Norwich Bulletin](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPUDQ4MVhldkVRbmwwNjhBc3NpQjFfVTZlMXJBLWh1TWNyNThtWlhNSGxMN0JyN0FsWjlaSEZnYTBlVVJqQlpwUjQ2aWVuQ082M1JST1BWTUhBb1lVTERrNnc5RzlRaXoycTZXT25QdHk2TWFUMlRHRlJLcTlPTEtRME1ubGdPYUxmYXN4SllKdXEtZnVtZklsaFpPdjhqcWlCZU9nOVBaeG9vZ0pBajdadW9DRFl6NG83SDFsQnBfVVFRU0xGT1JLWS1rYUM4Z3kxRmE3TWV3UXRtZG5EaDh4ZEFxLUFkeklyTWxkem9ZandFQmVlOWtEQTh3?oc=5)
+
+---
+
+### [LigaChem Biosciences Unveils Preclinical Results for Leukemia Treatment Using New ADC Platform](https://news.google.com/rss/articles/CBMiZEFVX3lxTE00cVZOQ3JwMTkzRGJJZnhpMVZFb3B4OHJ4aU5pSjkxczVpemlXYXpKQlk2ZmhPRWJlMTM2SjVNam9HemFnV0dRblFmbGkxa3FrMVh2UTNVMzRBNWI0enQ0THpxSUQ?oc=5)
+
+2026-12-13 <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
+
+Source: [아시아경제](https://news.google.com/rss/articles/CBMiZEFVX3lxTE00cVZOQ3JwMTkzRGJJZnhpMVZFb3B4OHJ4aU5pSjkxczVpemlXYXpKQlk2ZmhPRWJlMTM2SjVNam9HemFnV0dRblFmbGkxa3FrMVh2UTNVMzRBNWI0enQ0THpxSUQ?oc=5)
 
 ---
 

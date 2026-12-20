@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "atrial fibrillation News"
+title: "arrhythmia (atrial fibrillation) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about atrial fibrillation. 3 articles, 2 related drugs."
+description: "Health news about arrhythmia (atrial fibrillation). 5 articles, 2 related drugs."
 permalink: /news/atrial-fibrillation/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-20
 ---
 
-# atrial fibrillation News
+# arrhythmia (atrial fibrillation) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about atrial fibrillation?">
-<strong>atrial fibrillation</strong> currently has <strong>3 news articles</strong> and 2 related drugs.
+<p class="key-answer" data-question="What news is there about arrhythmia (atrial fibrillation)?">
+<strong>arrhythmia (atrial fibrillation)</strong> currently has <strong>5 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “atrial fibrillation” and lists the drugs in the UkTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “arrhythmia” and lists the drugs in the UkTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -31,13 +31,29 @@ This page brings together the latest health news about “atrial fibrillation”
 </ul>
 </div>
 
-## Related News (3)
+## Related News (5)
+
+### [One-Day Heart Monitoring Found Atrial Fibrillation in 1.4% After Stroke](https://news.google.com/rss/articles/CBMimwFBVV95cUxPNjVjMm9wN1VIeXdaLU9XekZfLW9EY3hDOHlPWFNFMGJZTHZueGgxWTViTXZfWWRwRnlIdW4yOW9TZVo0V0NBQnZXOFBOeGE0ZVRYTzY5enVkRFpCRjRIclVXbW1TSHlRTzRmVm5rMC1nWFRfRDREUjhOaHFnM2Z1SGwzNHBoc0tKdEpucVVlV0VIbDhlMHYzWS1vRQ?oc=5)
+
+2026-12-18
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxPNjVjMm9wN1VIeXdaLU9XekZfLW9EY3hDOHlPWFNFMGJZTHZueGgxWTViTXZfWWRwRnlIdW4yOW9TZVo0V0NBQnZXOFBOeGE0ZVRYTzY5enVkRFpCRjRIclVXbW1TSHlRTzRmVm5rMC1nWFRfRDREUjhOaHFnM2Z1SGwzNHBoc0tKdEpucVVlV0VIbDhlMHYzWS1vRQ?oc=5)
+
+---
 
 ### [Antithrombotic Therapy in Atrial Fibrillation and Chronic Coronary Disease: A Narrative Review of Contemporary Evidence](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQaVFzVTRRcXQ4b09GQkg2Z0JTSGxqeFZDQkR5SkNlLWtXNk1HN1JwYWcxQXZvTGRnSHY0MVVCNGZieXlfLUtEZzYxdkU3V0lNSXA0MVRvQ05VNlJmOWVvd3liT0pRY3RwbEZpc1VhTFJKV1pOVVZmc000UU1SWk9fWG5BWDhPbzg4VXJRV0gydC1CbF9jNFJyel9ZVVJiQk12VHZIZEhldG55czBaN0hUakRrakVPd3VqU0ZGX09YVGdXZ2pyVTdJWDZhcU1yTC0wazVEaTlYaWNlWW1neF8xRlo4MmlrRUdGcTI0RTVB?oc=5)
 
 2026-12-17
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQaVFzVTRRcXQ4b09GQkg2Z0JTSGxqeFZDQkR5SkNlLWtXNk1HN1JwYWcxQXZvTGRnSHY0MVVCNGZieXlfLUtEZzYxdkU3V0lNSXA0MVRvQ05VNlJmOWVvd3liT0pRY3RwbEZpc1VhTFJKV1pOVVZmc000UU1SWk9fWG5BWDhPbzg4VXJRV0gydC1CbF9jNFJyel9ZVVJiQk12VHZIZEhldG55czBaN0hUakRrakVPd3VqU0ZGX09YVGdXZ2pyVTdJWDZhcU1yTC0wazVEaTlYaWNlWW1neF8xRlo4MmlrRUdGcTI0RTVB?oc=5)
+
+---
+
+### [Retrospective NICM Comparison Links Summed CMR Fat Thickness to Recorded Arrhythmia](https://news.google.com/rss/articles/CBMirAFBVV95cUxQWHRXOWZEdVFlQXJPNEFuWVF5LWJmbUtSaUpZRnRKQUk0NkZLM0xDNG9PSjN0ZnE2bC1BaXpqUE5Hem1BV0JnbDBUUFRYVkVISTRtbWNyMERoaG1UY0ItQW5UakRNeWUxOVMtMFV0ak9mdG93Rnd1eGtvNVItanBrVnJXY2hrWmJGdS1DdHVEVlV6dzJUNlpralR4akdJOFBONG5sX0lfYUROVFpG?oc=5)
+
+2026-12-16
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirAFBVV95cUxQWHRXOWZEdVFlQXJPNEFuWVF5LWJmbUtSaUpZRnRKQUk0NkZLM0xDNG9PSjN0ZnE2bC1BaXpqUE5Hem1BV0JnbDBUUFRYVkVISTRtbWNyMERoaG1UY0ItQW5UakRNeWUxOVMtMFV0ak9mdG93Rnd1eGtvNVItanBrVnJXY2hrWmJGdS1DdHVEVlV6dzJUNlpralR4akdJOFBONG5sX0lfYUROVFpG?oc=5)
 
 ---
 

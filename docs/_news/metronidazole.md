@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Metronidazole. 10 predicted indications."
 permalink: /news/metronidazole/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-20
 ---
 
 # Metronidazole News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Metronidazole?">
-<strong>Metronidazole</strong> currently has <strong>1 news articles</strong>, with 10 predicted indications.
+<strong>Metronidazole</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page combines the AI-predicted indications for Metronidazole with the lates
 <li>punctate epithelial keratoconjunctivitis</li>
 <li>ulcerative proctosigmoiditis</li>
 <li>nocardiosis</li>
-<li>postmenopausal atrophic vaginitis</li>
+<li class="indication-matched">postmenopausal atrophic vaginitis<span class="indication-tag">📰 vaginal dryness</span></li>
 <li>Cryptococcal meningitis</li>
 <li>papillary conjunctivitis</li>
 <li>myiasis</li>
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Metronidazole with the lates
 <p><a href="{{ '/drugs/metronidazole/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Winter Vaginal Dryness: Causes, Symptoms and Simple Ways to Prevent It - Asianet Newsable](https://news.google.com/rss/articles/CBMiywFBVV95cUxNSk56QWl0UURLT21JM2xTMGlYdVJ6Z3JnZlhiNXRNTTNSRHJUVmRydkVPS3ZPRGdVZXZlMTBOV2hEZVozcDJ0UU0tUTRMV3RWak1ySk1ZSmxOS3VuTm1naUUzazBDeEJEWGdHTlJ1TGhUX2F6ZWdtazVBRFh5bDJXLUlKcnNjVTNJaUpIMUR1UzJKcWFQajlHN25uSlNfcVE1SnYzenlMWS11azNNaWRJSzdCOWpFVXJOWlNEX0FYcmVzLVVxZWNJUlFFONIB0AFBVV95cUxQckxhX0ZNN3RybG4tRElaYlR1dWxCVy1ZTThWRTU5Vm9oOWVHS2ZNdXUwS3lpTm1Va1BQTDhNbktsdF9HWjFCTjRKaUZ3Ujlzb1ozdjdaTy11VXlteU43RzdQLWlwOGFmZ0dCR05YMmdFd2d2bDhOcmllTEEwd0JJMEhuQXlaN1VuRmt5OU5SM1RBMWVVVGRtZ1R4WXNuMjA5RFJHYm9SRlB2N0djUzg5SFdwRXdmNVp0T09fQ0wtY3ExMFV5YTU4Y0ZUOFYzaS1r?oc=5)
+
+2026-12-16 <span class="news-indication-tag">vaginal dryness</span>
+
+<span class="news-basis">Link: “vaginal dryness” → predicted indication “postmenopausal atrophic vaginitis” (L5)</span>
+
+Source: [Asianet Newsable](https://news.google.com/rss/articles/CBMiywFBVV95cUxNSk56QWl0UURLT21JM2xTMGlYdVJ6Z3JnZlhiNXRNTTNSRHJUVmRydkVPS3ZPRGdVZXZlMTBOV2hEZVozcDJ0UU0tUTRMV3RWak1ySk1ZSmxOS3VuTm1naUUzazBDeEJEWGdHTlJ1TGhUX2F6ZWdtazVBRFh5bDJXLUlKcnNjVTNJaUpIMUR1UzJKcWFQajlHN25uSlNfcVE1SnYzenlMWS11azNNaWRJSzdCOWpFVXJOWlNEX0FYcmVzLVVxZWNJUlFFONIB0AFBVV95cUxQckxhX0ZNN3RybG4tRElaYlR1dWxCVy1ZTThWRTU5Vm9oOWVHS2ZNdXUwS3lpTm1Va1BQTDhNbktsdF9HWjFCTjRKaUZ3Ujlzb1ozdjdaTy11VXlteU43RzdQLWlwOGFmZ0dCR05YMmdFd2d2bDhOcmllTEEwd0JJMEhuQXlaN1VuRmt5OU5SM1RBMWVVVGRtZ1R4WXNuMjA5RFJHYm9SRlB2N0djUzg5SFdwRXdmNVp0T09fQ0wtY3ExMFV5YTU4Y0ZUOFYzaS1r?oc=5)
+
+---
 
 ### [Improving Treatment Regimens for Cryptococcal Meningitis in Africa - NEJM Clinician](https://news.google.com/rss/articles/CBMigAFBVV95cUxQRHg5SjNwaHdIOU1WU0NDakI3Vm45TnhHTnBwVlZnTU5GWENjYlVYUTdqaThhRnBWeDJaSElzWjhaZUJYMGJpM1NHU21PMk02X3BhNkxUZGd1NkZ3cWxwX0RTU2RsU3lON25kVHduZ2dXWjIzT2tDMU9YWThJV3BiOQ?oc=5)
 

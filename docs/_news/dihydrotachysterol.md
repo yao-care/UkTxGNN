@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Dihydrotachysterol?">
-<strong>Dihydrotachysterol</strong> currently has <strong>26 news articles</strong>, with 6 predicted indications.
+<strong>Dihydrotachysterol</strong> currently has <strong>27 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page combines the AI-predicted indications for Dihydrotachysterol with the 
 <p><a href="{{ '/drugs/dihydrotachysterol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (26)
+## Related News (27)
 
 ### [ADC candidate accuses Jigawa gov of neglecting kidney disease in Hadejia - Daily Post Nigeria](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcWd6VzIzTVVOZ2pyUHR6Q3F4eFdqSzlibEVNU0xWRDZMQ3ZqWU82RlBvZ19tVXQySl9rbGs2VU1hMmNCWEUtbmU2M1NlYUtMbmRTTW9nUzNKRTh6QW9NdnZlaFhSRFF5RjB2dFBwYmhvSjBCcGM0ZW5ydnp5cW5xcllqUHdhZ3puV0RLaVVHOHhCYnkzYUtUajhSNXZCRXRubzBMNzV3ZTE?oc=5)
 
@@ -57,6 +57,16 @@ Source: [Daily Post Nigeria](https://news.google.com/rss/articles/CBMiqAFBVV95cU
 <span class="news-basis">Link: “kidney disease” → predicted indication “impaired renal function disease” (L5)</span>
 
 Source: [Parade Magazine](https://news.google.com/rss/articles/CBMic0FVX3lxTE95TDZ2YWpIWjdFZUpHSy04WUh0eFVOS1FKOXNiMlRpT2dsaEJiT09aY2hXLVY3ZWtjVUVpZ1FwRXlzeEVlY0FxM3FOY1hYRmxLLUh4MHVmMWJVbF9GYXdNc00zdUhjSEVGSVFBVHFCb2Q2a2M?oc=5)
+
+---
+
+### [Are urban kids missing the ‘sunshine vitamin’? Paediatrician reveals everything about vitamin D deficiency | Health - Hindustan Times](https://news.google.com/rss/articles/CBMi0wFBVV95cUxON25RaXhxNkk1Njk0Rl9PdGV2WUZKWkIxVm9RU1cwN0tndUQwY3RESG1ZMjZfVkRjV3RkcnRHVjExQ0hhTjBmX0hIeEY5MnJsdUtQNFpXa1FQTFZ0dUxGSnhFLWZPQmkteHNJcDZiNGdLakJ3dWtEMFFfcU5OR0VjR1BKZFN3VW5wdThWcmJNS2tmWjJMYUYtdXpPMnB1RlBMTC1JV2hZbFRSY1IzUkpzV2xtYjdsU3NITWszVUhwQmZzMVQtMmpQNldia0JaYUxaX2hz0gHYAUFVX3lxTE9SV0RiMnJqV3VocVBHMXdtLUJrSlNHTm11Y3hjY2NXTUlmZ3hIUUsyckxUUVMtRkdZNDluVEZTNVdGaU42aExyS1hjVVhIaEFUVGZJY0ptczQxeFdrdkwyUU9KQ0lfSWNGSi1QYWREYThkY2VUdTN3NlVmME41WVJZMXlmRFBhLWd1TEljaGNlRGtLLW1fNGdhV3BNb1oyV3RkMlRvRDMwbTU4T256VjJsMmVXUWg1UDIxTW9TQkhCVXJSNm1DanV3ZkZvMHJreG9PZmFmOGVHcA?oc=5)
+
+2026-12-19 <span class="news-indication-tag">vitamin D deficiency</span>
+
+<span class="news-basis">Link: “vitamin D deficiency” → predicted indication “obsolete vitamin D deficiency” (L5)</span>
+
+Source: [Hindustan Times](https://news.google.com/rss/articles/CBMi0wFBVV95cUxON25RaXhxNkk1Njk0Rl9PdGV2WUZKWkIxVm9RU1cwN0tndUQwY3RESG1ZMjZfVkRjV3RkcnRHVjExQ0hhTjBmX0hIeEY5MnJsdUtQNFpXa1FQTFZ0dUxGSnhFLWZPQmkteHNJcDZiNGdLakJ3dWtEMFFfcU5OR0VjR1BKZFN3VW5wdThWcmJNS2tmWjJMYUYtdXpPMnB1RlBMTC1JV2hZbFRSY1IzUkpzV2xtYjdsU3NITWszVUhwQmZzMVQtMmpQNldia0JaYUxaX2hz0gHYAUFVX3lxTE9SV0RiMnJqV3VocVBHMXdtLUJrSlNHTm11Y3hjY2NXTUlmZ3hIUUsyckxUUVMtRkdZNDluVEZTNVdGaU42aExyS1hjVVhIaEFUVGZJY0ptczQxeFdrdkwyUU9KQ0lfSWNGSi1QYWREYThkY2VUdTN3NlVmME41WVJZMXlmRFBhLWd1TEljaGNlRGtLLW1fNGdhV3BNb1oyV3RkMlRvRDMwbTU4T256VjJsMmVXUWg1UDIxTW9TQkhCVXJSNm1DanV3ZkZvMHJreG9PZmFmOGVHcA?oc=5)
 
 ---
 

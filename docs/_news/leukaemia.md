@@ -3,9 +3,9 @@ layout: default
 title: "blood cancer (leukaemia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about blood cancer (leukaemia). 27 articles, 3 related drugs."
+description: "Health news about blood cancer (leukaemia). 28 articles, 3 related drugs."
 permalink: /news/leukaemia/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-20
 ---
 
 # blood cancer (leukaemia) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about blood cancer (leukaemia)?">
-<strong>blood cancer (leukaemia)</strong> currently has <strong>27 news articles</strong> and 3 related drugs.
+<strong>blood cancer (leukaemia)</strong> currently has <strong>28 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ This page brings together the latest health news about “blood cancer” and li
 </ul>
 </div>
 
-## Related News (27)
+## Related News (28)
 
 ### [South Korean Biotechs Take On Relapsed CAR-T Patients: New Blood Cancer Drug Data Unveiled at ASH 2026 - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE11cVFFeGduZFlvRHRVZjczTThleFhWYkxwZ0RkOHpHaXBaRDBRSEJUcUVrRS14VC0tb3AtZC1naEJyaWpmSzNzcTlQQ051ZFZqaUFneE1QWmRHelUzalIxWDlGSzE4Y1dhTG1CTENVd3E4RWpRNHc?oc=5)
 
@@ -47,6 +47,14 @@ Source: [BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE11cVF
 2026-12-14
 
 Source: [Norwich Bulletin](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPUDQ4MVhldkVRbmwwNjhBc3NpQjFfVTZlMXJBLWh1TWNyNThtWlhNSGxMN0JyN0FsWjlaSEZnYTBlVVJqQlpwUjQ2aWVuQ082M1JST1BWTUhBb1lVTERrNnc5RzlRaXoycTZXT25QdHk2TWFUMlRHRlJLcTlPTEtRME1ubGdPYUxmYXN4SllKdXEtZnVtZklsaFpPdjhqcWlCZU9nOVBaeG9vZ0pBajdadW9DRFl6NG83SDFsQnBfVVFRU0xGT1JLWS1rYUM4Z3kxRmE3TWV3UXRtZG5EaDh4ZEFxLUFkeklyTWxkem9ZandFQmVlOWtEQTh3?oc=5)
+
+---
+
+### [LigaChem Biosciences Unveils Preclinical Results for Leukemia Treatment Using New ADC Platform](https://news.google.com/rss/articles/CBMiZEFVX3lxTE00cVZOQ3JwMTkzRGJJZnhpMVZFb3B4OHJ4aU5pSjkxczVpemlXYXpKQlk2ZmhPRWJlMTM2SjVNam9HemFnV0dRblFmbGkxa3FrMVh2UTNVMzRBNWI0enQ0THpxSUQ?oc=5)
+
+2026-12-13
+
+Source: [아시아경제](https://news.google.com/rss/articles/CBMiZEFVX3lxTE00cVZOQ3JwMTkzRGJJZnhpMVZFb3B4OHJ4aU5pSjkxczVpemlXYXpKQlk2ZmhPRWJlMTM2SjVNam9HemFnV0dRblFmbGkxa3FrMVh2UTNVMzRBNWI0enQ0THpxSUQ?oc=5)
 
 ---
 

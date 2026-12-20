@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tretinoin. 9 predicted indications."
 permalink: /news/tretinoin/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Tretinoin News
@@ -313,6 +313,16 @@ Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE5ZaEJ
 
 ---
 
+### [LigaChem Biosciences Unveils Preclinical Results for Leukemia Treatment Using New ADC Platform](https://news.google.com/rss/articles/CBMiZEFVX3lxTE00cVZOQ3JwMTkzRGJJZnhpMVZFb3B4OHJ4aU5pSjkxczVpemlXYXpKQlk2ZmhPRWJlMTM2SjVNam9HemFnV0dRblFmbGkxa3FrMVh2UTNVMzRBNWI0enQ0THpxSUQ?oc=5)
+
+2026-12-13 <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
+
+Source: [아시아경제](https://news.google.com/rss/articles/CBMiZEFVX3lxTE00cVZOQ3JwMTkzRGJJZnhpMVZFb3B4OHJ4aU5pSjkxczVpemlXYXpKQlk2ZmhPRWJlMTM2SjVNam9HemFnV0dRblFmbGkxa3FrMVh2UTNVMzRBNWI0enQ0THpxSUQ?oc=5)
+
+---
+
 ### [New Tool Speeds Acute Leukemia Diagnosis, Shows Accuracy - Mirage News](https://news.google.com/rss/articles/CBMiigFBVV95cUxPbzlkd2pRbkxJWDVnQ1FqVG1SN1hFQWpkWE41UmU2a244QV93ZHNDdzRDSTZJVHFoV1IxMUZsTGNLb0ZPVGlKSTc3em91a1RsTXVJZ3ZRWWoyRUJOVm94YmxfUEZBZ0RSc2pDMjlTdWcwTk5palhNZElMaVFSSk5ib195UEdzcjRZemc?oc=5)
 
 2026-12-13 <span class="news-indication-tag">leukemia</span>
@@ -530,16 +540,6 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9xdTZ5anRYOF
 <span class="news-basis">Link: “leukemia” → original (approved) indication</span>
 
 Source: [The Manila Times](https://news.google.com/rss/articles/CBMigANBVV95cUxQQkx4VndsT29uYzByU0pTMXlxR2ROY0NzcThhaFMwU216NVFuZnFhYVhiTEJaNl9idHdVY0RKWFRJN2tzRjZfUG1jYWQ4dHA4bTJwa0pFeVJsWFZhYzUtQjJTYU9tRU1jeGtTQUFtN0R1N3lYWVBPaEtFZzdXVjNoLWJsLWZMRlp0bkFnUHZZY2o0OGtZWHpCUm10UDNQR2VWR0Nud1J5X0tKelF1WjVIbzV3dkV0ZDk0bGIxdFFRNG1EOXFCclFlNWhLX2JJMmlmbkZ0OUlTM2hzY3diVlU0UDBMM2JHLU5ESEpwemlmNTBaQzFDeHM5czZBWndQSzQ2WkdRbVg1WkJUTkZMajFnNk5Da2hvdElSQ0U4MG1yY09nYU1iOExfcGE2UlZXTFlLODlEUXZrbEMyWFAyZmo3RG55QU5iaEc4V0VENF9EQVhic09Jd3otWmwyNFZNckM0MVZrc2ZleGVsNERobHJpNEwwaHdUel9TMXg0N3RSd0LSAYYDQVVfeXFMUHNuY05PMFJYS0prTHk2SXV6dkJNUlpCd1gwUjF0bFFTQTdsLWJIVmE5a0JuZXNuS1NwVGdFY0lSUy01VS1iaTBxRERDNzJDck5Eb2VBcHc2aXVRSWpYVmpsVFBzckJOMHFLN1hEcXF3UDFGNk1mR1lDMUhtNU9fSklDS0F1R1FPSzdkM3JhUmhkZEliS1A1MTFJZTlVbFpUeHVjQzZDUFZZTGxwNUl6Z0dJaVZFMDZIRTM0T0ZWWk96eG1ic2V1eWh3OUlqMTViMXZMLU9QRlJiQ3htR09waE44WFdJcm9sam54STItcHBMZkFUV2RxbXM4QzhnMVhkMDJrellNal9qbk1NZktuVjNDbWNYYlJlb3lVQVZFdUZmTDl0WEh0endaZVprdThac0lMV0Q0R2pJNXNpQVozbE00M2JNTXlyTHN2dV8tSlM0cWxGT0R4cFlBd2pTWFB2NWh2RHY5ZEdsdGxfaVBpVFlXd3dRb2FjNllfMEM3bmRxVnlHaldn?oc=5)
-
----
-
-### [Groundbreaking PolyU research uncovers vascular mechanism behind osteoarthritis, opening up new therapeutic targets - The National Tribune](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQelZ0R0xuZjRjUktJd2FEMGJCOWNybWR4d2Y5Wk4xamxYT0l1bmNIWW9OWm9WLVVjRW9fX3hYajl1WHZJcU1VdWpSbko1Y3MxRmkwMzNjZG9PVzBacmF2TVpMOG9WdktGRlg0X29acHl5UjRrOGVNSkRrcXBOS1VSeDdjR2lpYm9RZDl4M0pYSjgyUFVyVmFBbHZHU19LRlRTME5VbzUya0F0S1hCYjBEb2h5Wkl3Z0I5TkRUMGFUQV9Td0dUN2Z0OFdjSnF0UTRUbDhJOWYwR0pXT3ZCdXFvVWx4RU0?oc=5)
-
-2026-12-03 <span class="news-indication-tag">osteoarthritis</span>
-
-<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [The National Tribune](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQelZ0R0xuZjRjUktJd2FEMGJCOWNybWR4d2Y5Wk4xamxYT0l1bmNIWW9OWm9WLVVjRW9fX3hYajl1WHZJcU1VdWpSbko1Y3MxRmkwMzNjZG9PVzBacmF2TVpMOG9WdktGRlg0X29acHl5UjRrOGVNSkRrcXBOS1VSeDdjR2lpYm9RZDl4M0pYSjgyUFVyVmFBbHZHU19LRlRTME5VbzUya0F0S1hCYjBEb2h5Wkl3Z0I5TkRUMGFUQV9Td0dUN2Z0OFdjSnF0UTRUbDhJOWYwR0pXT3ZCdXFvVWx4RU0?oc=5)
 
 ---
 

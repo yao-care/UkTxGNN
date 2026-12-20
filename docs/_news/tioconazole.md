@@ -1,16 +1,93 @@
 ---
-layout: id_redirect
-permalink: /news/tioconazole/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Tioconazole News"
+parent: Health News
 nav_exclude: true
+description: "Health news related to Tioconazole. 2 predicted indications."
+permalink: /news/tioconazole/
+last_modified_at: 2026-12-20
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/tioconazole/">
-<meta http-equiv="refresh" content="0; url=/drugs/tioconazole/">
-<script>location="/drugs/tioconazole/"</script>
-<a href="/drugs/tioconazole/">/drugs/tioconazole/</a>
-</html>
+
+# Tioconazole News
+
+[← Back to News Overview]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="What news is there about Tioconazole?">
+<strong>Tioconazole</strong> currently has <strong>1 news articles</strong>, with 2 predicted indications.
+</p>
+
+<div class="key-takeaway">
+This page combines the AI-predicted indications for Tioconazole with the latest health news. Indications highlighted in orange have recent news coverage.
+</div>
+
+<div class="drug-info-card">
+<strong>Drug Information</strong>
+<ul>
+<li><strong>Evidence level</strong>: L5</li>
+<li><strong>Predicted indications (2)</strong>:<ul>
+<li>vulvitis</li>
+<li class="indication-matched">postmenopausal atrophic vaginitis<span class="indication-tag">📰 vaginal dryness</span></li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/tioconazole/' | relative_url }}">View full drug report →</a></p>
+</div>
+
+## Related News (1)
+
+### [Winter Vaginal Dryness: Causes, Symptoms and Simple Ways to Prevent It - Asianet Newsable](https://news.google.com/rss/articles/CBMiywFBVV95cUxNSk56QWl0UURLT21JM2xTMGlYdVJ6Z3JnZlhiNXRNTTNSRHJUVmRydkVPS3ZPRGdVZXZlMTBOV2hEZVozcDJ0UU0tUTRMV3RWak1ySk1ZSmxOS3VuTm1naUUzazBDeEJEWGdHTlJ1TGhUX2F6ZWdtazVBRFh5bDJXLUlKcnNjVTNJaUpIMUR1UzJKcWFQajlHN25uSlNfcVE1SnYzenlMWS11azNNaWRJSzdCOWpFVXJOWlNEX0FYcmVzLVVxZWNJUlFFONIB0AFBVV95cUxQckxhX0ZNN3RybG4tRElaYlR1dWxCVy1ZTThWRTU5Vm9oOWVHS2ZNdXUwS3lpTm1Va1BQTDhNbktsdF9HWjFCTjRKaUZ3Ujlzb1ozdjdaTy11VXlteU43RzdQLWlwOGFmZ0dCR05YMmdFd2d2bDhOcmllTEEwd0JJMEhuQXlaN1VuRmt5OU5SM1RBMWVVVGRtZ1R4WXNuMjA5RFJHYm9SRlB2N0djUzg5SFdwRXdmNVp0T09fQ0wtY3ExMFV5YTU4Y0ZUOFYzaS1r?oc=5)
+
+2026-12-16 <span class="news-indication-tag">vaginal dryness</span>
+
+<span class="news-basis">Link: “vaginal dryness” → predicted indication “postmenopausal atrophic vaginitis” (L5)</span>
+
+Source: [Asianet Newsable](https://news.google.com/rss/articles/CBMiywFBVV95cUxNSk56QWl0UURLT21JM2xTMGlYdVJ6Z3JnZlhiNXRNTTNSRHJUVmRydkVPS3ZPRGdVZXZlMTBOV2hEZVozcDJ0UU0tUTRMV3RWak1ySk1ZSmxOS3VuTm1naUUzazBDeEJEWGdHTlJ1TGhUX2F6ZWdtazVBRFh5bDJXLUlKcnNjVTNJaUpIMUR1UzJKcWFQajlHN25uSlNfcVE1SnYzenlMWS11azNNaWRJSzdCOWpFVXJOWlNEX0FYcmVzLVVxZWNJUlFFONIB0AFBVV95cUxQckxhX0ZNN3RybG4tRElaYlR1dWxCVy1ZTThWRTU5Vm9oOWVHS2ZNdXUwS3lpTm1Va1BQTDhNbktsdF9HWjFCTjRKaUZ3Ujlzb1ozdjdaTy11VXlteU43RzdQLWlwOGFmZ0dCR05YMmdFd2d2bDhOcmllTEEwd0JJMEhuQXlaN1VuRmt5OU5SM1RBMWVVVGRtZ1R4WXNuMjA5RFJHYm9SRlB2N0djUzg5SFdwRXdmNVp0T09fQ0wtY3ExMFV5YTU4Y0ZUOFYzaS1r?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Disclaimer</strong>: The news on this page is collected automatically and is for research reference only; it does not constitute medical advice.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

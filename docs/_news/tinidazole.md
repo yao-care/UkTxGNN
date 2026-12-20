@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tinidazole. 10 predicted indications."
 permalink: /news/tinidazole/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Tinidazole News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Tinidazole?">
-<strong>Tinidazole</strong> currently has <strong>28 news articles</strong>, with 10 predicted indications.
+<strong>Tinidazole</strong> currently has <strong>29 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Tinidazole with the latest h
 <ul>
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (10)</strong>:<ul>
-<li>postmenopausal atrophic vaginitis</li>
+<li class="indication-matched">postmenopausal atrophic vaginitis<span class="indication-tag">📰 vaginal dryness</span></li>
 <li>ulceration of vulva</li>
 <li>vulvar neoplasm</li>
 <li>breast fibrocystic disease</li>
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Tinidazole with the latest h
 <p><a href="{{ '/drugs/tinidazole/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (28)
+## Related News (29)
 
 ### ['Elsinore' review: Ian Charleson, Hamlet and AIDS-era silence - Alton Telegraph](https://news.google.com/rss/articles/CBMiqwFBVV95cUxONUJYc0dnYWpMUDJ4OUF2Z3UxVlc4U2RTSlFocl9jQ2oyRElGbHhUbHN4MGVzUFdDbHdpRFJVZFMzWW42dEI4VlBHYjVHZUtoanZNWWdRaE1VRDQ1M2ZCRF92NG5GV0d2czdmZnQ2a0FWTFVvSXNNb1o5RjBLMzFIZ1hBSXRoUU9kZDFrYnl0d1FvYzJsdVY2R2JGVG9vUTBNby14YzdjM1l3TEU?oc=5)
 
@@ -111,6 +111,16 @@ Source: [America Magazine](https://news.google.com/rss/articles/CBMijAFBVV95cUxO
 <span class="news-basis">Link: “aids” → predicted indication “AIDS” (L5)</span>
 
 Source: [The Crescent-News](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPQlY1ZXpDaXhfUWpFTk1CZ05WT3BrN2x3aGJHUjhObEprcmR6THdWM3pUZXQxSXVId181RFYycnlFeDRyZEttZnFNWnhybTJxN3BQWXNSQURaNUlEckM1ek5FNGYyMmNpbDZVTGZoQ2NPck1mOUY5YlAyUnFsRVlXaVhRMEl0SE9XUk1PN1diZ0lnQTNaMjFsc0tPc3ViOHFoMkg0bVd6S0JqWTRCNnBXWDZpRVhyY1c5VjhlLVByZVJQVTUzSjlHVy1KYkN3NmgxdXFONjB2YmxXeFVock1CSjlXeVNnLWNuT0dSTWREZng0WE5scjJuVjhYNA?oc=5)
+
+---
+
+### [Winter Vaginal Dryness: Causes, Symptoms and Simple Ways to Prevent It - Asianet Newsable](https://news.google.com/rss/articles/CBMiywFBVV95cUxNSk56QWl0UURLT21JM2xTMGlYdVJ6Z3JnZlhiNXRNTTNSRHJUVmRydkVPS3ZPRGdVZXZlMTBOV2hEZVozcDJ0UU0tUTRMV3RWak1ySk1ZSmxOS3VuTm1naUUzazBDeEJEWGdHTlJ1TGhUX2F6ZWdtazVBRFh5bDJXLUlKcnNjVTNJaUpIMUR1UzJKcWFQajlHN25uSlNfcVE1SnYzenlMWS11azNNaWRJSzdCOWpFVXJOWlNEX0FYcmVzLVVxZWNJUlFFONIB0AFBVV95cUxQckxhX0ZNN3RybG4tRElaYlR1dWxCVy1ZTThWRTU5Vm9oOWVHS2ZNdXUwS3lpTm1Va1BQTDhNbktsdF9HWjFCTjRKaUZ3Ujlzb1ozdjdaTy11VXlteU43RzdQLWlwOGFmZ0dCR05YMmdFd2d2bDhOcmllTEEwd0JJMEhuQXlaN1VuRmt5OU5SM1RBMWVVVGRtZ1R4WXNuMjA5RFJHYm9SRlB2N0djUzg5SFdwRXdmNVp0T09fQ0wtY3ExMFV5YTU4Y0ZUOFYzaS1r?oc=5)
+
+2026-12-16 <span class="news-indication-tag">vaginal dryness</span>
+
+<span class="news-basis">Link: “vaginal dryness” → predicted indication “postmenopausal atrophic vaginitis” (L5)</span>
+
+Source: [Asianet Newsable](https://news.google.com/rss/articles/CBMiywFBVV95cUxNSk56QWl0UURLT21JM2xTMGlYdVJ6Z3JnZlhiNXRNTTNSRHJUVmRydkVPS3ZPRGdVZXZlMTBOV2hEZVozcDJ0UU0tUTRMV3RWak1ySk1ZSmxOS3VuTm1naUUzazBDeEJEWGdHTlJ1TGhUX2F6ZWdtazVBRFh5bDJXLUlKcnNjVTNJaUpIMUR1UzJKcWFQajlHN25uSlNfcVE1SnYzenlMWS11azNNaWRJSzdCOWpFVXJOWlNEX0FYcmVzLVVxZWNJUlFFONIB0AFBVV95cUxQckxhX0ZNN3RybG4tRElaYlR1dWxCVy1ZTThWRTU5Vm9oOWVHS2ZNdXUwS3lpTm1Va1BQTDhNbktsdF9HWjFCTjRKaUZ3Ujlzb1ozdjdaTy11VXlteU43RzdQLWlwOGFmZ0dCR05YMmdFd2d2bDhOcmllTEEwd0JJMEhuQXlaN1VuRmt5OU5SM1RBMWVVVGRtZ1R4WXNuMjA5RFJHYm9SRlB2N0djUzg5SFdwRXdmNVp0T09fQ0wtY3ExMFV5YTU4Y0ZUOFYzaS1r?oc=5)
 
 ---
 
