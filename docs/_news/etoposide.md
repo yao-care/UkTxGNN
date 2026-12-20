@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Etoposide. 10 predicted indications."
 permalink: /news/etoposide/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-17
 ---
 
 # Etoposide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Etoposide?">
-<strong>Etoposide</strong> currently has <strong>1 news articles</strong>, with 10 predicted indications.
+<strong>Etoposide</strong> currently has <strong>4 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Etoposide with the latest he
 <p><a href="{{ '/drugs/etoposide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (4)
+
+### [Armored CARs bringing new hope to Ewing sarcoma treatment - Fred Hutchinson Cancer Center](https://news.google.com/rss/articles/CBMifEFVX3lxTE5aY25xNjFFZHJiYW5Cemw1ZnluQmZwdk5xb3lPOU9QakxSbWxJMTNrcTNxWHlQZW40MnF2NDZIX0M4Vmt1NUliQ3ZYdEgySXkzLWI2T3djRS1ZWkd3dHlfQlJlbWV6WE5JbW9HaXd5cnlndEhmZTFISU1yOTA?oc=5)
+
+2026-12-17 <span class="news-indication-tag">ewing sarcoma</span>
+
+<span class="news-basis">Link: “ewing sarcoma” → predicted indication “Ewing sarcoma” (L5)</span>
+
+Source: [Fred Hutchinson Cancer Center](https://news.google.com/rss/articles/CBMifEFVX3lxTE5aY25xNjFFZHJiYW5Cemw1ZnluQmZwdk5xb3lPOU9QakxSbWxJMTNrcTNxWHlQZW40MnF2NDZIX0M4Vmt1NUliQ3ZYdEgySXkzLWI2T3djRS1ZWkd3dHlfQlJlbWV6WE5JbW9HaXd5cnlndEhmZTFISU1yOTA?oc=5)
+
+---
+
+### [Amalya Sargsyan: Honored to Speak at the 9th Greek Sarcoma Masterclass on Relapsed Ewing Sarcoma](https://news.google.com/rss/articles/CBMiZEFVX3lxTE8taXVWQVVrZVRDX1FaR0MxYlVFVkllcmxKdkN3eXBvckpFSS1pTGRWdXZNRXN6bDdIMFNvMTFHR201Qy1wNndwSjN5UThTN2ZsRjJNYnE2dTViSDN5NUUxald3SkE?oc=5)
+
+2026-12-16 <span class="news-indication-tag">ewing sarcoma</span>
+
+<span class="news-basis">Link: “ewing sarcoma” → predicted indication “Ewing sarcoma” (L5)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiZEFVX3lxTE8taXVWQVVrZVRDX1FaR0MxYlVFVkllcmxKdkN3eXBvckpFSS1pTGRWdXZNRXN6bDdIMFNvMTFHR201Qy1wNndwSjN5UThTN2ZsRjJNYnE2dTViSDN5NUUxald3SkE?oc=5)
+
+---
 
 ### [Small Study Finds Short-Term Responses After All-Site Ewing Sarcoma Radiation](https://news.google.com/rss/articles/CBMipAFBVV95cUxPTng0RU1kbjhPN0N4enVZNmFfY2tMYl9LdV9wOEZMVmJaQldteHFCRGNNSkxfTHIxa0ZWX28xMC05cWc2Sk8xODZJbTkyaTc1ZUNXbXZBbEdEX1BUaU1mY3lkNGlsUjN6UXlfa0pINXZxYmdTTXBvZlFsTVpreHB2Q2pMS3Y3YVBHV0YwaVR0U04wdXlmc2NYeEJENXczUEgtQzNOcg?oc=5)
 
@@ -51,6 +71,16 @@ This page combines the AI-predicted indications for Etoposide with the latest he
 <span class="news-basis">Link: “ewing sarcoma” → predicted indication “Ewing sarcoma” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxPTng0RU1kbjhPN0N4enVZNmFfY2tMYl9LdV9wOEZMVmJaQldteHFCRGNNSkxfTHIxa0ZWX28xMC05cWc2Sk8xODZJbTkyaTc1ZUNXbXZBbEdEX1BUaU1mY3lkNGlsUjN6UXlfa0pINXZxYmdTTXBvZlFsTVpreHB2Q2pMS3Y3YVBHV0YwaVR0U04wdXlmc2NYeEJENXczUEgtQzNOcg?oc=5)
+
+---
+
+### [Promising Responses in Ewing Sarcoma Trial(2) - Targeted Oncology](https://news.google.com/rss/articles/CBMigwFBVV95cUxNYTVkU2x1OEhwbHVlMVV1Qkw2SjFkNGJISExTMWVlTkN2MHk4aWMxNk9FRmxBN01NZGw3a3NSWXNDaWoyYllTcFF1dG81RWV3SC00cVJWdWZaX2FQZ1BDMmdXcVdjblk4MFZkRXAzcUFtVmFfTlNDN3Bvdzk2VGotUjY0Yw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">ewing sarcoma</span>
+
+<span class="news-basis">Link: “ewing sarcoma” → predicted indication “Ewing sarcoma” (L5)</span>
+
+Source: [Targeted Oncology](https://news.google.com/rss/articles/CBMigwFBVV95cUxNYTVkU2x1OEhwbHVlMVV1Qkw2SjFkNGJISExTMWVlTkN2MHk4aWMxNk9FRmxBN01NZGw3a3NSWXNDaWoyYllTcFF1dG81RWV3SC00cVJWdWZaX2FQZ1BDMmdXcVdjblk4MFZkRXAzcUFtVmFfTlNDN3Bvdzk2VGotUjY0Yw?oc=5)
 
 ---
 

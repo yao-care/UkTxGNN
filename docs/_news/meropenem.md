@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Meropenem. 7 predicted indications."
 permalink: /news/meropenem/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-20
 ---
 
 # Meropenem News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Meropenem?">
-<strong>Meropenem</strong> currently has <strong>7 news articles</strong>, with 7 predicted indications.
+<strong>Meropenem</strong> currently has <strong>18 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -28,8 +28,8 @@ This page combines the AI-predicted indications for Meropenem with the latest he
 <li><strong>Evidence level</strong>: L4</li>
 <li><strong>Predicted indications (7)</strong>:<ul>
 <li class="indication-matched">bacterial arthritis<span class="indication-tag">📰 septic arthritis</span></li>
-<li>epiglottitis</li>
-<li>laryngitis</li>
+<li class="indication-matched">epiglottitis<span class="indication-tag">📰 epiglottitis</span></li>
+<li class="indication-matched">laryngitis<span class="indication-tag">📰 laryngitis</span></li>
 <li>paratyphoid fever</li>
 <li>Lyme disease</li>
 <li class="indication-matched">gonococcal urethritis<span class="indication-tag">📰 gonorrhoea</span></li>
@@ -39,7 +39,107 @@ This page combines the AI-predicted indications for Meropenem with the latest he
 <p><a href="{{ '/drugs/meropenem/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (18)
+
+### [Woman's South Pole mission to support Lyme disease charity - Bournemouth Echo](https://news.google.com/rss/articles/CBMiowFBVV95cUxQMklYNUhTbnpNWmRXNFBka1lNdEp3M3RmNTBnaTk4dUQyaXBEVWt2SXhkaWp5OFozZGxFS1o3V0lTWHFCSTFvRkxGTHJYaEdCUk5QTDQ5NFltMjZkdFczVGtRSmEycERZb3RUZ1EyRGh3RlV6eFR5VC13Tk5DbWlxYWFKVWxZMlhGZzRRN1V1MnI0Wk5HQi1kelJYZExsdm4zY3JZ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">lyme disease</span>
+
+<span class="news-basis">Link: “lyme disease” → predicted indication “Lyme disease” (L5)</span>
+
+Source: [Bournemouth Echo](https://news.google.com/rss/articles/CBMiowFBVV95cUxQMklYNUhTbnpNWmRXNFBka1lNdEp3M3RmNTBnaTk4dUQyaXBEVWt2SXhkaWp5OFozZGxFS1o3V0lTWHFCSTFvRkxGTHJYaEdCUk5QTDQ5NFltMjZkdFczVGtRSmEycERZb3RUZ1EyRGh3RlV6eFR5VC13Tk5DbWlxYWFKVWxZMlhGZzRRN1V1MnI0Wk5HQi1kelJYZExsdm4zY3JZ?oc=5)
+
+---
+
+### [Zoetis Announces USDA Conditional Approval of First and Only Lyme Disease Vaccine for Horses](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNLTYtM1RJNHJiUXBnU2tGbTNRUFRZY21PdzhsdjNZYnFNNVNnbUw3Q3F1clFYWDIyQ2x0R2pmNjRkNl9EVDlPMFhBN3B6RE5UT2lHZ2JIdXlyb05STjkxeno0TmpXSGxFTjhDZmpOVXN3VXRtVEd0aU5VR0ZqM3c0aUNxN1NxVjFqWmtxQ2Z3SlpNRVdSb3VHcW9lT01OSmFMWUFJZzVrbkIzWFFzazNIeW9BbnFwSzJOX2E2Vkt3N2VWWEE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">lyme disease</span>
+
+<span class="news-basis">Link: “lyme disease” → predicted indication “Lyme disease” (L5)</span>
+
+Source: [EquiManagement](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNLTYtM1RJNHJiUXBnU2tGbTNRUFRZY21PdzhsdjNZYnFNNVNnbUw3Q3F1clFYWDIyQ2x0R2pmNjRkNl9EVDlPMFhBN3B6RE5UT2lHZ2JIdXlyb05STjkxeno0TmpXSGxFTjhDZmpOVXN3VXRtVEd0aU5VR0ZqM3c0aUNxN1NxVjFqWmtxQ2Z3SlpNRVdSb3VHcW9lT01OSmFMWUFJZzVrbkIzWFFzazNIeW9BbnFwSzJOX2E2Vkt3N2VWWEE?oc=5)
+
+---
+
+### [Integrated sentinel surveillance for Lyme disease in Ontario: Results from a pilot initiative](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRkxRTFJoZzl1aFgyLVB4NXc1YmpVdEZ3UzAzLVZRanBpVTVoVnFESHo2X3lUVWxKcGNxaGhkc25IX1RLUnI2em9wNnJYV041bENLYXUyWkI3Vk1FWWd6YldYWDFkVm10d1BTOHUyTkZhQklka2oySWI3N0RLNmdnbDdVdXdJN19J?oc=5)
+
+2026-12-18 <span class="news-indication-tag">lyme disease</span>
+
+<span class="news-basis">Link: “lyme disease” → predicted indication “Lyme disease” (L5)</span>
+
+Source: [PLOS](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRkxRTFJoZzl1aFgyLVB4NXc1YmpVdEZ3UzAzLVZRanBpVTVoVnFESHo2X3lUVWxKcGNxaGhkc25IX1RLUnI2em9wNnJYV041bENLYXUyWkI3Vk1FWWd6YldYWDFkVm10d1BTOHUyTkZhQklka2oySWI3N0RLNmdnbDdVdXdJN19J?oc=5)
+
+---
+
+### ['People don't feel listened to': Survey seeks experiences of people with Lyme disease and tick-borne illnesses in N.S. - Halifax Examiner](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPQnM1b21RcGtLR19ZTVNLbU9xa2Y3UWJoZTlBaWljUXlwS0U1NFEyUFpTZlFwbjBNOURSOFM4cDh3aGdjNVBKajVjWU5ScFIybzBzVEVMTVFiRE9kRWZBRGlwUHcwQmZkUU52MzR3TFlZYWEybVd2b2ZjdlJmVnBxNEJHdTZXQzhrekpLVFgwY0tHQkx2d2pKVnZISkdSM1pXTENUTmlhWEFfSURyNWYwVEw1a19ENTUtSTdNNmllMDY2a21fa3pvbnpGV1FteVdjbW15NjNmeUNrUHQzaXdBWGRFclVsV0E?oc=5)
+
+2026-12-18 <span class="news-indication-tag">lyme disease</span>
+
+<span class="news-basis">Link: “lyme disease” → predicted indication “Lyme disease” (L5)</span>
+
+Source: [Halifax Examiner](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPQnM1b21RcGtLR19ZTVNLbU9xa2Y3UWJoZTlBaWljUXlwS0U1NFEyUFpTZlFwbjBNOURSOFM4cDh3aGdjNVBKajVjWU5ScFIybzBzVEVMTVFiRE9kRWZBRGlwUHcwQmZkUU52MzR3TFlZYWEybVd2b2ZjdlJmVnBxNEJHdTZXQzhrekpLVFgwY0tHQkx2d2pKVnZISkdSM1pXTENUTmlhWEFfSURyNWYwVEw1a19ENTUtSTdNNmllMDY2a21fa3pvbnpGV1FteVdjbW15NjNmeUNrUHQzaXdBWGRFclVsV0E?oc=5)
+
+---
+
+### [Losing My Voice: How Laryngitis Mirrors Chronic Pain - Pain News Network](https://news.google.com/rss/articles/CBMipAFBVV95cUxPQjBWd1hCOUI4RlJwQUZ3aEFVXzB1cGpPUEt3SW1HdFhmYy16VVJLRXg3SzMyTGpGRWFPOGN5NjVFWUpNazJQMTVaRE03b3dBemFoVkxBcktjUW82MWlyaHBobGFFSHBabnZQd1B3aVA1ZldXUWdhUG93Y3FyYzNhUl9XMU43eEF1SUh6cnR3cXVuTXZhcHlvS2NiZ3V0NDBZRE1udg?oc=5)
+
+2026-12-16 <span class="news-indication-tag">laryngitis</span>
+
+<span class="news-basis">Link: “laryngitis” → predicted indication “laryngitis” (L5)</span>
+
+Source: [Pain News Network](https://news.google.com/rss/articles/CBMipAFBVV95cUxPQjBWd1hCOUI4RlJwQUZ3aEFVXzB1cGpPUEt3SW1HdFhmYy16VVJLRXg3SzMyTGpGRWFPOGN5NjVFWUpNazJQMTVaRE03b3dBemFoVkxBcktjUW82MWlyaHBobGFFSHBabnZQd1B3aVA1ZldXUWdhUG93Y3FyYzNhUl9XMU43eEF1SUh6cnR3cXVuTXZhcHlvS2NiZ3V0NDBZRE1udg?oc=5)
+
+---
+
+### [Patrice Roy Extends Leave Until January 11 After Laryngitis Damages Vocal Cords](https://news.google.com/rss/articles/CBMijAFBVV95cUxNRmYzQU9ZaS1HSjFiM1owVC10Umk4aUNyTlRGYkdUQUF1RnllS3JiRUtVdVA0bjFWd1RZbVhzaG5vbWhNSlVXZ0pkc3lkMlJpWGJLZ3VqOWplT19rMGM1NWpvRFBZaERmX29zaWR5cXo5YXhRSlVaV2dSV28zSUdtYkNVRlA4LTNSd3ZmQw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">laryngitis</span>
+
+<span class="news-basis">Link: “laryngitis” → predicted indication “laryngitis” (L5)</span>
+
+Source: [gadget.qoo10.co.id](https://news.google.com/rss/articles/CBMijAFBVV95cUxNRmYzQU9ZaS1HSjFiM1owVC10Umk4aUNyTlRGYkdUQUF1RnllS3JiRUtVdVA0bjFWd1RZbVhzaG5vbWhNSlVXZ0pkc3lkMlJpWGJLZ3VqOWplT19rMGM1NWpvRFBZaERmX29zaWR5cXo5YXhRSlVaV2dSV28zSUdtYkNVRlA4LTNSd3ZmQw?oc=5)
+
+---
+
+### [Patrice Roy Extends Medical Leave After Laryngitis Diagnosis](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4yMkVOOW9hQWN6bjJXSmh4VGM0YVV3WlZfajlfaGY2cEpzUUZyREJSRmdud3RqR3lHZVE0d1dGclhxR3JpNkpOWUlZMmxjQnlkdGhpZUpsblMxV3AtMm9FZkdxQWlGQzg?oc=5)
+
+2026-12-16 <span class="news-indication-tag">laryngitis</span>
+
+<span class="news-basis">Link: “laryngitis” → predicted indication “laryngitis” (L5)</span>
+
+Source: [cwibc.co.id](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4yMkVOOW9hQWN6bjJXSmh4VGM0YVV3WlZfajlfaGY2cEpzUUZyREJSRmdud3RqR3lHZVE0d1dGclhxR3JpNkpOWUlZMmxjQnlkdGhpZUpsblMxV3AtMm9FZkdxQWlGQzg?oc=5)
+
+---
+
+### [CorMedix Therapeutics Announces Regulatory Approval of Vaborem® (Meropenem and Vaborbactam) in China - The Manila Times](https://news.google.com/rss/articles/CBMigAJBVV95cUxQbUlmVURfRmJmdHJWMWFGR2NPSHlXVFg0T1h6NlpSQlpxZDY4cGtoaEh2UW5kYkl1OWhmaGpqdkJXWXltdzEtbDJkdERiN3dCcFBYUDFOSEh2Zm10SDYxQXhJOWtOTFkxVlZfUWxwbS0yV09aYi1jaXVkWUhwUVRhT19xc0hOMlByTG9qaGVGb1JrYUNWSDJqR2tqR1d4dXpFdDZLRzNKOTBmWUdjLXhUeU02bXN1RjdNeDBaMWkyQUVPbmVQM2dYZHk1RXQzaEVpUW8yMFNWdFF1YTJveC1iSmIwSzB1NWl2SGNwVlBIYTlXaU1QamlMTjZkVzJjVzht0gGGAkFVX3lxTE8xM3hTcDJSNUpzU2N4LXpvbkpWcGdacmcwT1A5LVlkb0RkSklOMUdmV1dXY29vWnl4RzMyRkVkYmkxc0VyQTZvRThUbEdtbE9objFaZmhoMlRNdjA2YkJsNjRZZ2Z5d1UwTnQ2eFZ2M24xZEV4dDRIaFczb3ZFdzdYbVBSRHRRTUhjem0yc3dQTXJheVVwaTBjUXBUeFRWWkh6SzR0RHRXUV93UUQ4VDdlWk9oRm5tcHhJWTRWakhUVHpET29ZWUhDejhtRGlzWHltVm1zdFhmY04xLURzNFZPZTFPS2dhM2JfeWxTMUhibWxKTkVySkh2U0RVZzZaSlY4dmxydUE?oc=5)
+
+2026-12-15 <span class="news-drug-tag">Meropenem</span>
+
+<span class="news-basis">Link: “meropenem” → the news mentions this drug</span>
+
+Source: [The Manila Times](https://news.google.com/rss/articles/CBMigAJBVV95cUxQbUlmVURfRmJmdHJWMWFGR2NPSHlXVFg0T1h6NlpSQlpxZDY4cGtoaEh2UW5kYkl1OWhmaGpqdkJXWXltdzEtbDJkdERiN3dCcFBYUDFOSEh2Zm10SDYxQXhJOWtOTFkxVlZfUWxwbS0yV09aYi1jaXVkWUhwUVRhT19xc0hOMlByTG9qaGVGb1JrYUNWSDJqR2tqR1d4dXpFdDZLRzNKOTBmWUdjLXhUeU02bXN1RjdNeDBaMWkyQUVPbmVQM2dYZHk1RXQzaEVpUW8yMFNWdFF1YTJveC1iSmIwSzB1NWl2SGNwVlBIYTlXaU1QamlMTjZkVzJjVzht0gGGAkFVX3lxTE8xM3hTcDJSNUpzU2N4LXpvbkpWcGdacmcwT1A5LVlkb0RkSklOMUdmV1dXY29vWnl4RzMyRkVkYmkxc0VyQTZvRThUbEdtbE9objFaZmhoMlRNdjA2YkJsNjRZZ2Z5d1UwTnQ2eFZ2M24xZEV4dDRIaFczb3ZFdzdYbVBSRHRRTUhjem0yc3dQTXJheVVwaTBjUXBUeFRWWkh6SzR0RHRXUV93UUQ4VDdlWk9oRm5tcHhJWTRWakhUVHpET29ZWUhDejhtRGlzWHltVm1zdFhmY04xLURzNFZPZTFPS2dhM2JfeWxTMUhibWxKTkVySkh2U0RVZzZaSlY4dmxydUE?oc=5)
+
+---
+
+### [Lyme Disease Diagnostics Market to Reach USD 2.6 Billion by 2036, Growing at 3.8% CAGR: TMR - EIN News](https://news.google.com/rss/articles/CBMiygFBVV95cUxPQVpSU09qeF9tTS1WUV9qd1hoUndMS0htbFg4ZlJYOHNnbGNmQTFXY0VJVTdnaW1LTEhTcmtkR1NEbnlPV2Y3RWFiU0Z1TFpmZjduVXRMUXZZUHE5cDlmckNNWEJRMkZlZ213aVFveGFCUDhSXzBQcEhXbFdlTzIzTGt0MnI4TmoyRjB2dW5xSEN3VWQwdzhDRm1lSF9RVmV3NUxqQWg4SGQ3ZDhZSHhUMzhfRmgyYU9oVEtoTHROLXNqRHpZajlvQXFn?oc=5)
+
+2026-12-15 <span class="news-indication-tag">lyme disease</span>
+
+<span class="news-basis">Link: “lyme disease” → predicted indication “Lyme disease” (L5)</span>
+
+Source: [EIN News](https://news.google.com/rss/articles/CBMiygFBVV95cUxPQVpSU09qeF9tTS1WUV9qd1hoUndMS0htbFg4ZlJYOHNnbGNmQTFXY0VJVTdnaW1LTEhTcmtkR1NEbnlPV2Y3RWFiU0Z1TFpmZjduVXRMUXZZUHE5cDlmckNNWEJRMkZlZ213aVFveGFCUDhSXzBQcEhXbFdlTzIzTGt0MnI4TmoyRjB2dW5xSEN3VWQwdzhDRm1lSF9RVmV3NUxqQWg4SGQ3ZDhZSHhUMzhfRmgyYU9oVEtoTHROLXNqRHpZajlvQXFn?oc=5)
+
+---
+
+### [Winter tick bite: Lyme disease risk from deer ticks - The Weather Channel](https://news.google.com/rss/articles/CBMiekFVX3lxTE9fRW16Qjk3UkRtVTRJXzN0a2UzU3pHbGtmR19rZjhiZXJtdEIyVnpOX1BQdkF5RGl6SlluMDhxRTAtTHA4WVAzRUo5Z2tLZzdIZHVESFEzSDZQWmtBX1JFMldMTVJHdVhvWnVZY0l6RGhONHlxTXdTcFJn?oc=5)
+
+2026-12-13 <span class="news-indication-tag">lyme disease</span>
+
+<span class="news-basis">Link: “lyme disease” → predicted indication “Lyme disease” (L5)</span>
+
+Source: [The Weather Channel](https://news.google.com/rss/articles/CBMiekFVX3lxTE9fRW16Qjk3UkRtVTRJXzN0a2UzU3pHbGtmR19rZjhiZXJtdEIyVnpOX1BQdkF5RGl6SlluMDhxRTAtTHA4WVAzRUo5Z2tLZzdIZHVESFEzSDZQWmtBX1JFMldMTVJHdVhvWnVZY0l6RGhONHlxTXdTcFJn?oc=5)
+
+---
 
 ### [Christina Applegate undergoes testing for lupus and Lyme disease after MS misdiagnosis](https://news.google.com/rss/articles/CBMiUEFVX3lxTE8wUnpfcW10Ynhmc1JlaUMzZkhZRVRwMHJKelFpWHRycUg2QUxxbGVLNXFDbUlxOU5EcFZoMEFGT012RnVVczlsRzRRVzBValZC?oc=5)
 
@@ -48,6 +148,16 @@ This page combines the AI-predicted indications for Meropenem with the latest he
 <span class="news-basis">Link: “lyme disease” → predicted indication “Lyme disease” (L5)</span>
 
 Source: [Digg](https://news.google.com/rss/articles/CBMiUEFVX3lxTE8wUnpfcW10Ynhmc1JlaUMzZkhZRVRwMHJKelFpWHRycUg2QUxxbGVLNXFDbUlxOU5EcFZoMEFGT012RnVVczlsRzRRVzBValZC?oc=5)
+
+---
+
+### [Drooling, tripod position, muffled voice 🚨 Which findings need follow-up now?Most students want to look in the throat first. In suspected epiglottitis, that can trigger complete airway obstruction. Keep the child calm and upright, no tongue blade, get airway help.F - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgNBVV95cUxPd0dyMWdsS1FJTkE0NlJZQzlZZmMzaHVrS2N1WFJEQjRsaGZ3aHk4SkNTTFNtd2Jwc3ZLMXdTUHRUaExWRVFhRFJQUFhKc2hOaXZPX2NKNGZtakwtdXpYRHF0RlJHV21kbDllck1zYzd1ZEN5XzFlTGZodFYxT1d4MFZfVmRRUDB4TWE1dl91ekxIVFdCRzZkU181MG9JVjFycC1wMFJPUmlTajhiRkRSTjlvakJxSEV3M0ZTX2lJOFB6TGwyS0F4RFh5SFA4OHpxNUVSd1lKRUN4QWZRejNTRXlTUHpFVEpHVkN6eTExYVJaQ2QzMDZoMk12eV9EdnU2TGtFQmloXzl5ZTRHTEdGQk0yamZPM3JNeHBGdGI2TTdBTDU2dVFJN0t3RzhoQ3ZBS1RncmFhQlZTY0xmOFk5ZmJZVk80ZTl1dFJNZkk5c2Eyb0NVM2xrelhBc002TllzWHc3MEVQdjh2OUtFYXlxZ0RTR0d2RkdiSXZGdHRscHN2Nk1vcDctYXljYjRpYkJFamVnNWFaZHlCS19ZLVFTOWNGSVpjekdMdktrRXdIT01YQ21lLUt4SzhlZHlzSzUwQUE?oc=5)
+
+2026-12-12 <span class="news-indication-tag">epiglottitis</span>
+
+<span class="news-basis">Link: “epiglottitis” → predicted indication “epiglottitis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgNBVV95cUxPd0dyMWdsS1FJTkE0NlJZQzlZZmMzaHVrS2N1WFJEQjRsaGZ3aHk4SkNTTFNtd2Jwc3ZLMXdTUHRUaExWRVFhRFJQUFhKc2hOaXZPX2NKNGZtakwtdXpYRHF0RlJHV21kbDllck1zYzd1ZEN5XzFlTGZodFYxT1d4MFZfVmRRUDB4TWE1dl91ekxIVFdCRzZkU181MG9JVjFycC1wMFJPUmlTajhiRkRSTjlvakJxSEV3M0ZTX2lJOFB6TGwyS0F4RFh5SFA4OHpxNUVSd1lKRUN4QWZRejNTRXlTUHpFVEpHVkN6eTExYVJaQ2QzMDZoMk12eV9EdnU2TGtFQmloXzl5ZTRHTEdGQk0yamZPM3JNeHBGdGI2TTdBTDU2dVFJN0t3RzhoQ3ZBS1RncmFhQlZTY0xmOFk5ZmJZVk80ZTl1dFJNZkk5c2Eyb0NVM2xrelhBc002TllzWHc3MEVQdjh2OUtFYXlxZ0RTR0d2RkdiSXZGdHRscHN2Nk1vcDctYXljYjRpYkJFamVnNWFaZHlCS19ZLVFTOWNGSVpjekdMdktrRXdIT01YQ21lLUt4SzhlZHlzSzUwQUE?oc=5)
 
 ---
 

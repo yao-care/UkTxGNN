@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Periciazine. 5 predicted indications."
 permalink: /news/periciazine/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-19
 ---
 
 # Periciazine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Periciazine?">
-<strong>Periciazine</strong> currently has <strong>28 news articles</strong>, with 5 predicted indications.
+<strong>Periciazine</strong> currently has <strong>49 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,227 @@ This page combines the AI-predicted indications for Periciazine with the latest 
 <p><a href="{{ '/drugs/periciazine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (28)
+## Related News (49)
+
+### [Review Maps Migraine Treatment Choices Across Mood Disorders](https://news.google.com/rss/articles/CBMijgFBVV95cUxNWTEzMXdDMHVTZjRwZW1LSzY4VUZRVklfNUZNSWtYVVo5SlNMRUdmTDFnSHVac1lfWUY5eXlmMDFiYXROUDk5MFRjT3FBUXh1eU9IUGtibXhKQXV2aWg1M3hiTnVZdlhBYTFKQTNzRi14M2plUFlBYldtZmtFemxLamVhM3Q4QVE4dFRvNnJB?oc=5)
+
+2026-12-18 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijgFBVV95cUxNWTEzMXdDMHVTZjRwZW1LSzY4VUZRVklfNUZNSWtYVVo5SlNMRUdmTDFnSHVac1lfWUY5eXlmMDFiYXROUDk5MFRjT3FBUXh1eU9IUGtibXhKQXV2aWg1M3hiTnVZdlhBYTFKQTNzRi14M2plUFlBYldtZmtFemxLamVhM3Q4QVE4dFRvNnJB?oc=5)
+
+---
+
+### [Noel thought he had a migraine when he went to Ballarat hospital. He died from a brain haemorrhage while still waiting for a doctor - Herald Sun](https://news.google.com/rss/articles/CBMijwJBVV95cUxQMjluYVVydmVXOFItMXgwTWVNQnhBXzBXZGQ0U01GV2l2Y0RvbVlvSXBKbHdXR3Q0X3BSeW55M2NNTGFGYmJNdjBjYjJxZmJsNWYtZGtoODRFT2FTemxURG9iSEJNeFZaVElmY3VtRzZGaFpFQ21zc1dFam5TNTFfbHI0RlVwNmM3azNkcHM1NmN5bEl3anpucC0yLVBfMlNoZXgzSDRjS1VoSW1mdk5BVlBWN3Q5Z2hINV9UUkNzVFE4ZzZiY25hWlFpZXJoZ21BU293OUQyTkVXWkdsZno5cWlUamtvV3dZZzExVFNiY3JaVWlpbGUxbzNPNWc1bnk1R2d4VGlaV1NxWWw1d0tn?oc=5)
+
+2026-12-18 <span class="news-indication-tag">migraine</span> <span class="news-indication-tag">brain haemorrhage</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Herald Sun](https://news.google.com/rss/articles/CBMijwJBVV95cUxQMjluYVVydmVXOFItMXgwTWVNQnhBXzBXZGQ0U01GV2l2Y0RvbVlvSXBKbHdXR3Q0X3BSeW55M2NNTGFGYmJNdjBjYjJxZmJsNWYtZGtoODRFT2FTemxURG9iSEJNeFZaVElmY3VtRzZGaFpFQ21zc1dFam5TNTFfbHI0RlVwNmM3azNkcHM1NmN5bEl3anpucC0yLVBfMlNoZXgzSDRjS1VoSW1mdk5BVlBWN3Q5Z2hINV9UUkNzVFE4ZzZiY25hWlFpZXJoZ21BU293OUQyTkVXWkdsZno5cWlUamtvV3dZZzExVFNiY3JaVWlpbGUxbzNPNWc1bnk1R2d4VGlaV1NxWWw1d0tn?oc=5)
+
+---
+
+### [Ten-Year Case Tracks Persistent Psychosis During HIV Suppression](https://news.google.com/rss/articles/CBMikwFBVV95cUxPWmp0ZktzVlFGeDlNb2t3QjA3ai1rbmpDcVBzeEdzUnZIcEVhM25jU1JhYXR6cG9mR2h1R1U0Y3B0OVl1a3V0UnVyWjZzejJRSHBSaXExeW5YVF9Rd2JGdFZlMzdUWHdTcjJCS2JJMnJtclBoMlJuLWYtQ2JkQ0hBVFM5WUJBTHVKV09qVGNZSHJSWW8?oc=5)
+
+2026-12-17 <span class="news-indication-tag">psychosis</span>
+
+<span class="news-basis">Link: “psychosis” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikwFBVV95cUxPWmp0ZktzVlFGeDlNb2t3QjA3ai1rbmpDcVBzeEdzUnZIcEVhM25jU1JhYXR6cG9mR2h1R1U0Y3B0OVl1a3V0UnVyWjZzejJRSHBSaXExeW5YVF9Rd2JGdFZlMzdUWHdTcjJCS2JJMnJtclBoMlJuLWYtQ2JkQ0hBVFM5WUJBTHVKV09qVGNZSHJSWW8?oc=5)
+
+---
+
+### [How do you stop 'GTA psychosis'? What helps after long GTA 6 sessions, and when to worry](https://news.google.com/rss/articles/CBMiowFBVV95cUxPNWF3NDZQak9mZjk3Q0dPdDhQa3g4dFJXQVBxSWN4YWwtTEVQRzc5cjdJY2tGVFFqSjc2Q1pKVnE1WDFraU1ad1RNdUFuNkkweG80dE1keUU2NHBFVEFyM3NNcERkTEZhSnhwOGpGQkoxaDRzMjh2NVo1d29kbHd3Y3ZLZ0QyY3hZRFVnWXFGSVhHVVUxT0N3UDVUVHgxd1J1d1pN?oc=5)
+
+2026-12-17 <span class="news-indication-tag">psychosis</span>
+
+<span class="news-basis">Link: “psychosis” → original (approved) indication</span>
+
+Source: [Nacionale](https://news.google.com/rss/articles/CBMiowFBVV95cUxPNWF3NDZQak9mZjk3Q0dPdDhQa3g4dFJXQVBxSWN4YWwtTEVQRzc5cjdJY2tGVFFqSjc2Q1pKVnE1WDFraU1ad1RNdUFuNkkweG80dE1keUU2NHBFVEFyM3NNcERkTEZhSnhwOGpGQkoxaDRzMjh2NVo1d29kbHd3Y3ZLZ0QyY3hZRFVnWXFGSVhHVVUxT0N3UDVUVHgxd1J1d1pN?oc=5)
+
+---
+
+### [Is 'GTA psychosis' real? What Game Transfer Phenomena is, and why Grand Theft Auto VI players report it](https://news.google.com/rss/articles/CBMipgFBVV95cUxPbGVOMElxTHFzeXUxVWlDV1RqWDRncll2UDkzYjJPQ0N5Y3gtdmlaUXYyXzg5Z2xoT29neTl2OFI4WlF2Z3FxZ1drZkNnMUlhbnByZ0ViQUhMY05yR29xUGFXWHVXeTZkdFVqUmFORVF1SFptdEZfN0c1QldvMkM1RjJwWElaR29PUWlGWkE0SWRPMGJDT241a3V4YV9zWTBTUnBTejBB?oc=5)
+
+2026-12-16 <span class="news-indication-tag">psychosis</span>
+
+<span class="news-basis">Link: “psychosis” → original (approved) indication</span>
+
+Source: [Nacionale](https://news.google.com/rss/articles/CBMipgFBVV95cUxPbGVOMElxTHFzeXUxVWlDV1RqWDRncll2UDkzYjJPQ0N5Y3gtdmlaUXYyXzg5Z2xoT29neTl2OFI4WlF2Z3FxZ1drZkNnMUlhbnByZ0ViQUhMY05yR29xUGFXWHVXeTZkdFVqUmFORVF1SFptdEZfN0c1QldvMkM1RjJwWElaR29PUWlGWkE0SWRPMGJDT241a3V4YV9zWTBTUnBTejBB?oc=5)
+
+---
+
+### [Driver ‘experiencing psychosis’ flips speeding SUV multiple times through park in dramatic rollover crash](https://news.google.com/rss/articles/CBMitwFBVV95cUxOMnliMWdKY055UmpXNXZ0YjVUSlhyY3pYTTNGRGJNSTJJYjd2aS16UmVVa0FtdVV1ZUZqd1pmRngxeXhjRmVBOEJROGYtano3NlhKNWhLRGc2bHRuMEctbnhkNjFFSHJLY2RJT3g3VU5PZzhYbmtqSS1xM09JZ0hHc0xZNkRWSnNJR2NmaG1nbUdlQ21sOUxFUkZ5d19MX0Y0TU9wNEdjYTVmcE5FOVVuWGRzSGJhODA?oc=5)
+
+2026-12-16 <span class="news-indication-tag">psychosis</span>
+
+<span class="news-basis">Link: “psychosis” → original (approved) indication</span>
+
+Source: [Newswav](https://news.google.com/rss/articles/CBMitwFBVV95cUxOMnliMWdKY055UmpXNXZ0YjVUSlhyY3pYTTNGRGJNSTJJYjd2aS16UmVVa0FtdVV1ZUZqd1pmRngxeXhjRmVBOEJROGYtano3NlhKNWhLRGc2bHRuMEctbnhkNjFFSHJLY2RJT3g3VU5PZzhYbmtqSS1xM09JZ0hHc0xZNkRWSnNJR2NmaG1nbUdlQ21sOUxFUkZ5d19MX0Y0TU9wNEdjYTVmcE5FOVVuWGRzSGJhODA?oc=5)
+
+---
+
+### [Perimenopause and Psychosis - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMihwFBVV95cUxNR0RaSWNub1lpcHh1MjJLOEt0aTN6cEs5Qk9LTkc3NjVwYXAtbmZSODF1cEpYQTZEWTNqWjNqa0wtOFlZLW1idnFnR2NkQktzWGtLclFmTHNnQVMwTkR6NE1aTy1ST3RQRW83Y21pSzJYR3BHVklseHlsQlhneDNyWXAwbGpfaDQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">psychosis</span>
+
+<span class="news-basis">Link: “psychosis” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMihwFBVV95cUxNR0RaSWNub1lpcHh1MjJLOEt0aTN6cEs5Qk9LTkc3NjVwYXAtbmZSODF1cEpYQTZEWTNqWjNqa0wtOFlZLW1idnFnR2NkQktzWGtLclFmTHNnQVMwTkR6NE1aTy1ST3RQRW83Y21pSzJYR3BHVklseHlsQlhneDNyWXAwbGpfaDQ?oc=5)
+
+---
+
+### [Perimenopause and Psychosis](https://news.google.com/rss/articles/CBMib0FVX3lxTE1xUGowLTNpTVVaeFVjcVhJRVZtT0ZXZGxDSXNtcEk3RUFFNDA1Y3ZDeTYxTkJpOGIwalFmcWt3Vkh5dFRBQWJTd3BuQmdMM0QzdmhwNlR0U09UanNoX2NqUmJSRWNOR0lhcVZ3dWJFYw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">psychosis</span>
+
+<span class="news-basis">Link: “psychosis” → original (approved) indication</span>
+
+Source: [WILX](https://news.google.com/rss/articles/CBMib0FVX3lxTE1xUGowLTNpTVVaeFVjcVhJRVZtT0ZXZGxDSXNtcEk3RUFFNDA1Y3ZDeTYxTkJpOGIwalFmcWt3Vkh5dFRBQWJTd3BuQmdMM0QzdmhwNlR0U09UanNoX2NqUmJSRWNOR0lhcVZ3dWJFYw?oc=5)
+
+---
+
+### [Navigating schizophrenia with Johnny Crowder | Bloom](https://news.google.com/rss/articles/CBMikAFBVV95cUxPQlRDWTl2cnd2S2VLYy1mM0o1RVJOMklxMldLNFd0eUNDWVRDUFNnR3o2bXFEaThCaEtRLXBVZXBvTjZPck1vNWRidjMwZ3llb1FQWUs2cjg0M3MyeUFCYUtBTER6b1J2NkRtVlNhNWF6SXp3SElvTkRydFh6d25qZWo1RUNmY0dGWFZ6RXJQcEQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
+
+Source: [WFLA](https://news.google.com/rss/articles/CBMikAFBVV95cUxPQlRDWTl2cnd2S2VLYy1mM0o1RVJOMklxMldLNFd0eUNDWVRDUFNnR3o2bXFEaThCaEtRLXBVZXBvTjZPck1vNWRidjMwZ3llb1FQWUs2cjg0M3MyeUFCYUtBTER6b1J2NkRtVlNhNWF6SXp3SElvTkRydFh6d25qZWo1RUNmY0dGWFZ6RXJQcEQ?oc=5)
+
+---
+
+### [Murder accused ‘unequivocally’ suffering from schizophrenia when he stabbed his stepfather 18 times, court hears - Sunday World](https://news.google.com/rss/articles/CBMi8gFBVV95cUxPeWZrLTFyMEMtODQzVG1fSFRWS2RyZDZST1hZeE53eHpmUmtJQjVobWpDRG5MSGdxTEtQSExoSnpmSnlOOHk0ZFNiQ1A3WHo4c3E0d1dHNXRVQXZ6MkcyOF90ZUhYM3dZSnRTNDNzLVRnVXZXVEhJSldhdWpBcDd6MmZyTzZYcFBBRGJkcmNMR3dza0hlRTk3ZjdwT1NxeXJydmNxcFV4c05VZWJLU2VNcXlBZFdEaXlTSnRlclNMZTJCekZyLXJBU2NibG8tV2xMV1VoSXl0NWVSeDdaYnZSTXNuelN4Y2pPWmhxbllPcWJXQQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
+
+Source: [Sunday World](https://news.google.com/rss/articles/CBMi8gFBVV95cUxPeWZrLTFyMEMtODQzVG1fSFRWS2RyZDZST1hZeE53eHpmUmtJQjVobWpDRG5MSGdxTEtQSExoSnpmSnlOOHk0ZFNiQ1A3WHo4c3E0d1dHNXRVQXZ6MkcyOF90ZUhYM3dZSnRTNDNzLVRnVXZXVEhJSldhdWpBcDd6MmZyTzZYcFBBRGJkcmNMR3dza0hlRTk3ZjdwT1NxeXJydmNxcFV4c05VZWJLU2VNcXlBZFdEaXlTSnRlclNMZTJCekZyLXJBU2NibG8tV2xMV1VoSXl0NWVSeDdaYnZSTXNuelN4Y2pPWmhxbllPcWJXQQ?oc=5)
+
+---
+
+### [Man accused of killing 3 Utah women has ‘acute’ schizophrenia, believes ‘his actions are God’s will,’ his attorney says - The Salt Lake Tribune](https://news.google.com/rss/articles/CBMie0FVX3lxTFBSd2RiVFhtY1M4cWRSSURGVnR6OTRjZzFIQk1ncmIzZUVZeHdFUzRIQTdtdjh1WE1kSGppN3MxbTFiZjg0bkZQZnM4NDVZT194elFkVzZ6VWNQa2MwRVlZdHJkTXgtTDFqNjJ0M2JZSVZvMmo1TS1WQlFyYw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
+
+Source: [The Salt Lake Tribune](https://news.google.com/rss/articles/CBMie0FVX3lxTFBSd2RiVFhtY1M4cWRSSURGVnR6OTRjZzFIQk1ncmIzZUVZeHdFUzRIQTdtdjh1WE1kSGppN3MxbTFiZjg0bkZQZnM4NDVZT194elFkVzZ6VWNQa2MwRVlZdHJkTXgtTDFqNjJ0M2JZSVZvMmo1TS1WQlFyYw?oc=5)
+
+---
+
+### [FDA Approves ERZOFRI Six-Week Dosing for Schizophrenia - Voice of Healthcare](https://news.google.com/rss/articles/CBMijgFBVV95cUxPZ19JbFVleG00endVOWZMWjM3LTlOb2FoQk1DVWNOeVFqLVVOQzZEMFF1SW8zaE5FMk5GYk8xOHJXcEY5QUplNjdwbmtpcWI0VHM3MXpxVVF2a1RRYUpWWUg3NHYzc1pMSU9Oc0stUHp4Ujl6VXZfVS1GcEVQNGxZUERxTGFrLVBZTDFyTWVn?oc=5)
+
+2026-12-16 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
+
+Source: [Voice of Healthcare](https://news.google.com/rss/articles/CBMijgFBVV95cUxPZ19JbFVleG00endVOWZMWjM3LTlOb2FoQk1DVWNOeVFqLVVOQzZEMFF1SW8zaE5FMk5GYk8xOHJXcEY5QUplNjdwbmtpcWI0VHM3MXpxVVF2a1RRYUpWWUg3NHYzc1pMSU9Oc0stUHp4Ujl6VXZfVS1GcEVQNGxZUERxTGFrLVBZTDFyTWVn?oc=5)
+
+---
+
+### [Schizophrenia Market Size, Epidemiology, Emerging Therapies, and Forecast Through 2036 - DelveInsight](https://news.google.com/rss/articles/CBMimAFBVV95cUxNSkVKLXFMdTZ2UE5tbUlwR204YTlicGd5SzVjU1ppXzNkS25IbnVFWi1pRFNtTk1nWi11SmJVbVlhQ3laWk56YkhKNjBJUGp4ZEhOdnFrU0VRempfeVlaQ2xHRVFTSVNqSDRsWWZqb0F3RDc2VlFYeDJtNVYxUV9vQmpFbWVtZDlXZ05pc0dBaWRQUUltT3ZuVw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxNSkVKLXFMdTZ2UE5tbUlwR204YTlicGd5SzVjU1ppXzNkS25IbnVFWi1pRFNtTk1nWi11SmJVbVlhQ3laWk56YkhKNjBJUGp4ZEhOdnFrU0VRempfeVlaQ2xHRVFTSVNqSDRsWWZqb0F3RDc2VlFYeDJtNVYxUV9vQmpFbWVtZDlXZ05pc0dBaWRQUUltT3ZuVw?oc=5)
+
+---
+
+### [Woman with schizophrenia runs south on Tucson Road, Scottsdale AZ - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixAFBVV95cUxPY1czUUVrNjE2OS1TdjIta0Z3VVhVejNUX0RxVGVpVWE2Wnk4WXhJR1E2OHhIRC14T2l4SXc4SmctQmhaa2xoUTVMUEo2eFhjRlNzaDdCT1JzaUFYNnU5UXBiWjRFZ2hveHdvQVhpVEhvUU5ETmJ6VHBYeDFRMFM1dG5UMWk0VWRrbWRsUFdzV3FJNk5FVDU5S3JZdjlfdUU0VWN3eXJjdlpHY05PdFV0clFjdjN0M2xBWG9QZzV0RmhYVm5z?oc=5)
+
+2026-12-16 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixAFBVV95cUxPY1czUUVrNjE2OS1TdjIta0Z3VVhVejNUX0RxVGVpVWE2Wnk4WXhJR1E2OHhIRC14T2l4SXc4SmctQmhaa2xoUTVMUEo2eFhjRlNzaDdCT1JzaUFYNnU5UXBiWjRFZ2hveHdvQVhpVEhvUU5ETmJ6VHBYeDFRMFM1dG5UMWk0VWRrbWRsUFdzV3FJNk5FVDU5S3JZdjlfdUU0VWN3eXJjdlpHY05PdFV0clFjdjN0M2xBWG9QZzV0RmhYVm5z?oc=5)
+
+---
+
+### [Surrey killer diagnosed with schizophrenia - Chilliwack Progress](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOMWlsczhJdUdVYkQ5VVdsbUtfSzhYNGFhWnpKUHBsVGcwaEM4UWZCRkNiTGNjTlFXdHo3dnFQTzdBaURMcTlfTmJuMmNCVFpZMHp1RXVGUFQ1Wm81QmQzNXdEcDVlbjVoWG1VVkRtUTR1Q0xCR3dPOUEzLV9yZDVmSDVPangtNlZGNUFTUm9rYlByTS1vQkJGakFmMTV1MEg2eHlKV0lQNVdyeXlQR1ZzcXpBQ3Aya3dMZF9OZGdZVVkyOXBHQWxZc2FLZkVQc3Jsem13WURrSQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
+
+Source: [Chilliwack Progress](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOMWlsczhJdUdVYkQ5VVdsbUtfSzhYNGFhWnpKUHBsVGcwaEM4UWZCRkNiTGNjTlFXdHo3dnFQTzdBaURMcTlfTmJuMmNCVFpZMHp1RXVGUFQ1Wm81QmQzNXdEcDVlbjVoWG1VVkRtUTR1Q0xCR3dPOUEzLV9yZDVmSDVPangtNlZGNUFTUm9rYlByTS1vQkJGakFmMTV1MEg2eHlKV0lQNVdyeXlQR1ZzcXpBQ3Aya3dMZF9OZGdZVVkyOXBHQWxZc2FLZkVQc3Jsem13WURrSQ?oc=5)
+
+---
+
+### [Study Finds More Negative Gray Matter Deviations in Schizophrenia Spectrum Disorders](https://news.google.com/rss/articles/CBMirgFBVV95cUxQN0xLUjNlRnozTjRlMlJWNi0xQVp1LWJZQVQwWHhiRDdWaDFxdnEzS01wTWptR2k1TG1LSWlzem9Gdjg4SGlVSndySXF6eFItMzRJS1JGRE9vNnhsOXBzLUwyS05wWWxQVS1yblo2bV9SeXZrOTFVQzRSUWZxUXNVTjhnTllUUk5WYTAyOUo4bGMzUF81di1pTE1QZm1JMWFRRk1PczRha3JjdWFpRmc?oc=5)
+
+2026-12-15 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirgFBVV95cUxQN0xLUjNlRnozTjRlMlJWNi0xQVp1LWJZQVQwWHhiRDdWaDFxdnEzS01wTWptR2k1TG1LSWlzem9Gdjg4SGlVSndySXF6eFItMzRJS1JGRE9vNnhsOXBzLUwyS05wWWxQVS1yblo2bV9SeXZrOTFVQzRSUWZxUXNVTjhnTllUUk5WYTAyOUo4bGMzUF81di1pTE1QZm1JMWFRRk1PczRha3JjdWFpRmc?oc=5)
+
+---
+
+### [French Trial Will Test Genetic and Blood Monitoring in Schizophrenia Care](https://news.google.com/rss/articles/CBMinwFBVV95cUxOWnBEWEdJbDVhN3pNR0R1ZlkyUGI0MTlJUmNaeEx3elM5WDQ0blZSeDFpTEdKSHl3bjdZakhQX2p1MVNuZVFzdFAxX1pSdGphS0Z4eVE0RFl6OF9kd2pWQ3YzSjExWjNiaFM5SWl4SEtEOWsyZ1l0YVNkVnVRYk9mSm9MbnRkdXJKTW5hWmZ3UFNtS2pMaGtCZVBPNEd6LTQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxOWnBEWEdJbDVhN3pNR0R1ZlkyUGI0MTlJUmNaeEx3elM5WDQ0blZSeDFpTEdKSHl3bjdZakhQX2p1MVNuZVFzdFAxX1pSdGphS0Z4eVE0RFl6OF9kd2pWQ3YzSjExWjNiaFM5SWl4SEtEOWsyZ1l0YVNkVnVRYk9mSm9MbnRkdXJKTW5hWmZ3UFNtS2pMaGtCZVBPNEd6LTQ?oc=5)
+
+---
+
+### [Can Jalebi and Rabri Cure Migraine? Doctors Explain The Truth - Asianet Newsable](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPRGU1WDJOVjhPVDF1UDBET2pPeHVIT09IUmhIVGZXblBrXzZPZHVnaW5ycktLT1N1dTFmZEN5RVJZM1pONm0xbHRPeGVNcGMwMDhZb1FnOEVTZHozRldwOEFwZHAxM3JqVXB4Y1ZvYlhPcWQtcl9fN3NvRmhCbnZrRGtXWko3R2p0M3R2WVhHOHlDQ01NalY4OTdBME5lS0VMLXk3Ui1XSXNoYS1yX2ktLXZib3gzVVJiaDBfcnRLR2VoT2VRdWJ4amVXOExQYzBMZ09HSEgxNmdqU2NIOGtWTkd5TFhWR0JqQ3fSAe8BQVVfeXFMTWxfSFc1Q2stVjhFLTdVTFZWVVhJb0JyVkZ3UHVWN1RQOWJ1M0h0Vy1CeUgzQlVFN28yMWlINHRkRHhKTVo4X0J0bF9aVGx0NTBzMG9YaDNKV0tGME5aNVNjbTY5RU9TTnU5aDNNSEh5UGRDUXAwWkl0SGk2b1FzR0M3MlJGQkl6S1RwS19Pd2dfWVEzVzNxaHRfSkh5QV9SV1MzWkNrdEZrQTAzMkk0RC1iMElkb3lTLW1PYk5XTzNCSUZobGJsWjM1Z1BtcHNBOGpIYWRPYjZqNVF5Ym9MN2Q0UzZSSDhqRFBNWVQ1SlU?oc=5)
+
+2026-12-14 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Asianet Newsable](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPRGU1WDJOVjhPVDF1UDBET2pPeHVIT09IUmhIVGZXblBrXzZPZHVnaW5ycktLT1N1dTFmZEN5RVJZM1pONm0xbHRPeGVNcGMwMDhZb1FnOEVTZHozRldwOEFwZHAxM3JqVXB4Y1ZvYlhPcWQtcl9fN3NvRmhCbnZrRGtXWko3R2p0M3R2WVhHOHlDQ01NalY4OTdBME5lS0VMLXk3Ui1XSXNoYS1yX2ktLXZib3gzVVJiaDBfcnRLR2VoT2VRdWJ4amVXOExQYzBMZ09HSEgxNmdqU2NIOGtWTkd5TFhWR0JqQ3fSAe8BQVVfeXFMTWxfSFc1Q2stVjhFLTdVTFZWVVhJb0JyVkZ3UHVWN1RQOWJ1M0h0Vy1CeUgzQlVFN28yMWlINHRkRHhKTVo4X0J0bF9aVGx0NTBzMG9YaDNKV0tGME5aNVNjbTY5RU9TTnU5aDNNSEh5UGRDUXAwWkl0SGk2b1FzR0M3MlJGQkl6S1RwS19Pd2dfWVEzVzNxaHRfSkh5QV9SV1MzWkNrdEZrQTAzMkk0RC1iMElkb3lTLW1PYk5XTzNCSUZobGJsWjM1Z1BtcHNBOGpIYWRPYjZqNVF5Ym9MN2Q0UzZSSDhqRFBNWVQ1SlU?oc=5)
+
+---
+
+### [Swami Ramdev Calls Jalebi A Migraine Remedy: Does It Really Relieve Headaches? - ABP Live English](https://news.google.com/rss/articles/CBMivAFBVV95cUxNdklnOFNVLUkwYjdDenI3R1MtNGdXX25aLXJ3NncyMW5YNDlDT3lzdWlzVnE5Sk1KMFA4blJpcjRpVjN0bk9KaWVvZ1ZHMnRpemNHTDc0VHY4a3kzY2VYaHROTnROMHhUbFZPV0NZX3ZMdW4tWVZPem9BODBiSktKU3R6djk1Tzd5VG1lMER4anZBRjZvUzR5Sm5jMHRCakhtMzUxNzVRLXlFdC1yeVEyQnh6bklPWkt0SlVNS9IBvAFBVV95cUxNdklnOFNVLUkwYjdDenI3R1MtNGdXX25aLXJ3NncyMW5YNDlDT3lzdWlzVnE5Sk1KMFA4blJpcjRpVjN0bk9KaWVvZ1ZHMnRpemNHTDc0VHY4a3kzY2VYaHROTnROMHhUbFZPV0NZX3ZMdW4tWVZPem9BODBiSktKU3R6djk1Tzd5VG1lMER4anZBRjZvUzR5Sm5jMHRCakhtMzUxNzVRLXlFdC1yeVEyQnh6bklPWkt0SlVNSw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [ABP Live English](https://news.google.com/rss/articles/CBMivAFBVV95cUxNdklnOFNVLUkwYjdDenI3R1MtNGdXX25aLXJ3NncyMW5YNDlDT3lzdWlzVnE5Sk1KMFA4blJpcjRpVjN0bk9KaWVvZ1ZHMnRpemNHTDc0VHY4a3kzY2VYaHROTnROMHhUbFZPV0NZX3ZMdW4tWVZPem9BODBiSktKU3R6djk1Tzd5VG1lMER4anZBRjZvUzR5Sm5jMHRCakhtMzUxNzVRLXlFdC1yeVEyQnh6bklPWkt0SlVNS9IBvAFBVV95cUxNdklnOFNVLUkwYjdDenI3R1MtNGdXX25aLXJ3NncyMW5YNDlDT3lzdWlzVnE5Sk1KMFA4blJpcjRpVjN0bk9KaWVvZ1ZHMnRpemNHTDc0VHY4a3kzY2VYaHROTnROMHhUbFZPV0NZX3ZMdW4tWVZPem9BODBiSktKU3R6djk1Tzd5VG1lMER4anZBRjZvUzR5Sm5jMHRCakhtMzUxNzVRLXlFdC1yeVEyQnh6bklPWkt0SlVNSw?oc=5)
+
+---
+
+### [Phase 3 LUNA Data Strengthen Evidence for Intermittent Atogepant in Menstrual Migraine](https://news.google.com/rss/articles/CBMitAFBVV95cUxNcU0ybGl4QlNCa2FxdjdwZlpJVXQ1OEh6YW44cDVWUXFQWThSQW5sV2h2WFU2V241VkJBQXFmQm9fUzlCZzFsQWk4NUk4OG9wY250LVMxM3RFdmdjSnVJYUJ2YnFoX21zM3dfYVpCbHBCQWMydldOR3VLY2ZfMHFmeXQ3U29wbjlncTF5ckVXUmdRempZQ1hVTWY2M2JPUEhCVXA5UHptbHlPSExhcDNXcFl3eUI?oc=5)
+
+2026-12-13 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [NeurologyLive](https://news.google.com/rss/articles/CBMitAFBVV95cUxNcU0ybGl4QlNCa2FxdjdwZlpJVXQ1OEh6YW44cDVWUXFQWThSQW5sV2h2WFU2V241VkJBQXFmQm9fUzlCZzFsQWk4NUk4OG9wY250LVMxM3RFdmdjSnVJYUJ2YnFoX21zM3dfYVpCbHBCQWMydldOR3VLY2ZfMHFmeXQ3U29wbjlncTF5ckVXUmdRempZQ1hVTWY2M2JPUEhCVXA5UHptbHlPSExhcDNXcFl3eUI?oc=5)
+
+---
+
+### [Lundbeck Advances PACAP-Targeting Bocunebart Into Late-Stage Migraine Trials](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTUg5aS1jN25aaGtzdGxtX2ZuSXFSZEJnRmNBWThIT2dEM0ZPSklyVGR5emY3cGlnZlpaS3UtMVl5WjBja0dyUFZadzJIcnU2TkQ1c3BwRGJaaEs3NEh4TWxFaWw3QXo2LXZ0YnJaQk5sZUM4R2pDVFNaYVBHUFJOTVFpbWh1MDJTYVhRemlMVjZDS2l4WWMtWkpXN1BVNWNnR25FaF9jY1VaZw?oc=5)
+
+2026-12-13 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [NeurologyLive](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTUg5aS1jN25aaGtzdGxtX2ZuSXFSZEJnRmNBWThIT2dEM0ZPSklyVGR5emY3cGlnZlpaS3UtMVl5WjBja0dyUFZadzJIcnU2TkQ1c3BwRGJaaEs3NEh4TWxFaWw3QXo2LXZ0YnJaQk5sZUM4R2pDVFNaYVBHUFJOTVFpbWh1MDJTYVhRemlMVjZDS2l4WWMtWkpXN1BVNWNnR25FaF9jY1VaZw?oc=5)
+
+---
+
+### [Woman with migraine and abdominal pain in Antioch, Antioch CA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivwFBVV95cUxOaWpHZnlTVGItUzloejZVNWdEelNqZ29BdGxOTmFlRS0xQ08xLWhHT0FDVjJrMWV1LV9JV2VoT3FoZlZJT0xjNmNfSkNSbEZxemllZVdjMzB1QUNieXpvc1NaOTJMYkFVbW5Vei1mcWgtbUt4S3R5TmFmSWxXQWVWV2Nrd3oyZnRRSXVOaldiNTVaS2hKVk1QdFJ4X3AxRXVsWHhtYWN0ZTVtRVFKX2FIbG4zX1gxUF9zYURpQzV4QQ?oc=5)
+
+2026-12-13 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivwFBVV95cUxOaWpHZnlTVGItUzloejZVNWdEelNqZ29BdGxOTmFlRS0xQ08xLWhHT0FDVjJrMWV1LV9JV2VoT3FoZlZJT0xjNmNfSkNSbEZxemllZVdjMzB1QUNieXpvc1NaOTJMYkFVbW5Vei1mcWgtbUt4S3R5TmFmSWxXQWVWV2Nrd3oyZnRRSXVOaldiNTVaS2hKVk1QdFJ4X3AxRXVsWHhtYWN0ZTVtRVFKX2FIbG4zX1gxUF9zYURpQzV4QQ?oc=5)
+
+---
 
 ### [The crippling migraine bills hitting women hardest - The Daily Telegraph](https://news.google.com/rss/articles/CBMingJBVV95cUxPZUZUMUM4YWc0SXdETFlueExtdDlQd2FJdHVYTGRMRTMtTGpsOEtVQkpkVUN5QTZqa2R1ZHVmZ3Q5eHpaaGQtWUFFejFDY3MzOFVvYVZqOUtYNmd4RTlwTWtyY3pKc0F2bFozYl9idnU5UDJKcFZSUUYyRTJKcU5ZUUNlTFBkVVR3SmVsbTZ0WS1EWHh0cV9WTlRKenZKeUNQOE5BckhHOWtnT2JiZ0xBUjZlMmUwbW13OGs5YUVsX0VKdHNFVDA0VVR2ZmhTSmkydk1fN2NjcEpKLXJHTWplVlFUbFFpRUpTZTc3R0h4WFh2dUNMZGFjbnhnNU1sXzJwMzh4TmxKUl9vMWlZbW1zc2pyRDE0QmxKRDdVMmhB?oc=5)
 
@@ -46,16 +266,6 @@ This page combines the AI-predicted indications for Periciazine with the latest 
 <span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
 
 Source: [The Daily Telegraph](https://news.google.com/rss/articles/CBMingJBVV95cUxPZUZUMUM4YWc0SXdETFlueExtdDlQd2FJdHVYTGRMRTMtTGpsOEtVQkpkVUN5QTZqa2R1ZHVmZ3Q5eHpaaGQtWUFFejFDY3MzOFVvYVZqOUtYNmd4RTlwTWtyY3pKc0F2bFozYl9idnU5UDJKcFZSUUYyRTJKcU5ZUUNlTFBkVVR3SmVsbTZ0WS1EWHh0cV9WTlRKenZKeUNQOE5BckhHOWtnT2JiZ0xBUjZlMmUwbW13OGs5YUVsX0VKdHNFVDA0VVR2ZmhTSmkydk1fN2NjcEpKLXJHTWplVlFUbFFpRUpTZTc3R0h4WFh2dUNMZGFjbnhnNU1sXzJwMzh4TmxKUl9vMWlZbW1zc2pyRDE0QmxKRDdVMmhB?oc=5)
-
----
-
-### [Lundbeck Advances PACAP-Targeting Bocunebart Into Late-Stage Migraine Trials](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTUg5aS1jN25aaGtzdGxtX2ZuSXFSZEJnRmNBWThIT2dEM0ZPSklyVGR5emY3cGlnZlpaS3UtMVl5WjBja0dyUFZadzJIcnU2TkQ1c3BwRGJaaEs3NEh4TWxFaWw3QXo2LXZ0YnJaQk5sZUM4R2pDVFNaYVBHUFJOTVFpbWh1MDJTYVhRemlMVjZDS2l4WWMtWkpXN1BVNWNnR25FaF9jY1VaZw?oc=5)
-
-2026-12-12 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [NeurologyLive](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTUg5aS1jN25aaGtzdGxtX2ZuSXFSZEJnRmNBWThIT2dEM0ZPSklyVGR5emY3cGlnZlpaS3UtMVl5WjBja0dyUFZadzJIcnU2TkQ1c3BwRGJaaEs3NEh4TWxFaWw3QXo2LXZ0YnJaQk5sZUM4R2pDVFNaYVBHUFJOTVFpbWh1MDJTYVhRemlMVjZDS2l4WWMtWkpXN1BVNWNnR25FaF9jY1VaZw?oc=5)
 
 ---
 

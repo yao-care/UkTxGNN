@@ -3,9 +3,9 @@ layout: default
 title: "glaucoma News"
 parent: Health News
 nav_exclude: true
-description: "Health news about glaucoma. 21 articles, 5 related drugs."
+description: "Health news about glaucoma. 25 articles, 5 related drugs."
 permalink: /news/glaucoma/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-19
 ---
 
 # glaucoma News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about glaucoma?">
-<strong>glaucoma</strong> currently has <strong>21 news articles</strong> and 5 related drugs.
+<strong>glaucoma</strong> currently has <strong>25 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,39 @@ This page brings together the latest health news about “glaucoma” and lists 
 </ul>
 </div>
 
-## Related News (21)
+## Related News (25)
+
+### [Why did Sean Dilley have his eyes removed? Glaucoma pain, and new prosthetic eyes due next year](https://news.google.com/rss/articles/CBMirwFBVV95cUxNYWRJdkxSQlZ4WU1WRTV1NWZUYWxheHIyN3BJX2JIYlVFTW5rNXJodDduRFowQkN1czJrcnVPclVkTEUtWHhxOExGVlpfWmZnUmNnY0NGbG4wZE53MjVmNDVCb3BLb1dxaVI2WG1mNXVwNERSTUlCU3lySWZaOUlMY0tFcEhjRGtPWUM4N3NzaTlYQklJcmNWTURhTzFxYVBqanJTYlAtT3VZZFFGdW9Z?oc=5)
+
+2026-12-18
+
+Source: [Nacionale](https://news.google.com/rss/articles/CBMirwFBVV95cUxNYWRJdkxSQlZ4WU1WRTV1NWZUYWxheHIyN3BJX2JIYlVFTW5rNXJodDduRFowQkN1czJrcnVPclVkTEUtWHhxOExGVlpfWmZnUmNnY0NGbG4wZE53MjVmNDVCb3BLb1dxaVI2WG1mNXVwNERSTUlCU3lySWZaOUlMY0tFcEhjRGtPWUM4N3NzaTlYQklJcmNWTURhTzFxYVBqanJTYlAtT3VZZFFGdW9Z?oc=5)
+
+---
+
+### [Glaucoma Pipeline Drugs Insights, Clinical Trials Assessment,](https://news.google.com/rss/articles/CBMimwFBVV95cUxNUkNFaVRhdWhSYjNDSHF5aTBQWjFBUGdZQTNhVGU1d2t2eFVWdGRZd3psN0xZaXZtT0xRQUxacy1jX2JaaEIxcUdPVG1fZHZ3TlpsRHk2UE5lUVdRNGVaYTQzdHFXLXFKN3U1QXJlYlJsMU5uWWFCd0o3WFhwS2M4ODZLTkdLdGFxWjNQTFRQN1UySFcwU1pGT3RoOA?oc=5)
+
+2026-12-16
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimwFBVV95cUxNUkNFaVRhdWhSYjNDSHF5aTBQWjFBUGdZQTNhVGU1d2t2eFVWdGRZd3psN0xZaXZtT0xRQUxacy1jX2JaaEIxcUdPVG1fZHZ3TlpsRHk2UE5lUVdRNGVaYTQzdHFXLXFKN3U1QXJlYlJsMU5uWWFCd0o3WFhwS2M4ODZLTkdLdGFxWjNQTFRQN1UySFcwU1pGT3RoOA?oc=5)
+
+---
+
+### [The Year in Glaucoma: 150 Rapid-fire Tips - Review of Optometry](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdTN1U2xaR0JacGtna2YtT2ZSOGtqOTBqbjl0Nl9sSVQyZE9DSkk4cFp4b2taWHlwczQ2YTB1RXBxcFVwX3Nnc2hCY183NUhuNGhKTndyUmFqUXRRbXE1anlpWU5nNV9xMHpBVXc0MHcxb3M1elRrT0c3cUQ5VlI2eGdBaHE0MFFq?oc=5)
+
+2026-12-15
+
+Source: [Review of Optometry](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdTN1U2xaR0JacGtna2YtT2ZSOGtqOTBqbjl0Nl9sSVQyZE9DSkk4cFp4b2taWHlwczQ2YTB1RXBxcFVwX3Nnc2hCY183NUhuNGhKTndyUmFqUXRRbXE1anlpWU5nNV9xMHpBVXc0MHcxb3M1elRrT0c3cUQ5VlI2eGdBaHE0MFFq?oc=5)
+
+---
+
+### [Continued Myopic Shift in Adulthood Linked to Higher Glaucoma Risk - Review of Optometry](https://news.google.com/rss/articles/CBMiswFBVV95cUxNUUM4TDdoSWpPajYtRVFmTlNweUFDOUxmektBX19xY2ZCZ2l5ZEpqcDRxbUNUZHNRUVlHOHlPNXk1Q3M1ZDNwNkN1YW44T2RMbEFHaGRWTmt3QW5rT0hCemVXQ0NVVzRTdThFSkVJXzhUY0dGdzBZZ2JoelpiOGNsOHdRalNpUFhvZm96aURlbERja3FlaGtoWUE1aWlFVllhQWo3X3NTS3B4TUk3Q3FJTWtLYw?oc=5)
+
+2026-12-14
+
+Source: [Review of Optometry](https://news.google.com/rss/articles/CBMiswFBVV95cUxNUUM4TDdoSWpPajYtRVFmTlNweUFDOUxmektBX19xY2ZCZ2l5ZEpqcDRxbUNUZHNRUVlHOHlPNXk1Q3M1ZDNwNkN1YW44T2RMbEFHaGRWTmt3QW5rT0hCemVXQ0NVVzRTdThFSkVJXzhUY0dGdzBZZ2JoelpiOGNsOHdRalNpUFhvZm96aURlbERja3FlaGtoWUE1aWlFVllhQWo3X3NTS3B4TUk3Q3FJTWtLYw?oc=5)
+
+---
 
 ### [New study supports Seonix Bio’s genetic test for glaucoma risk prediction - Glance by Eyes On Eyecare](https://news.google.com/rss/articles/CBMixAFBVV95cUxNWlBNRTRrWDNWbnhicjJjV1Y2bXJQdzBkX3p3b2tTS3NaSlRxWTRkd2EwQTFWQ2VvYmlZa24xdGZBT1pYYUJHZmhhU3VTaFlpV29UUlY5Z1JYaDBHZlFDN25xSFUxT0h4aWlabFJfODF4VDBQMXplVVkxZWRqNEVoYU5ablJCMTRTMzNkcUVoUFN0MUhqV0RBUDVCRG5Odnc0Z3VsaVc3cXdGVHhtR2k4cU1wUjFNdGR6VjVVdG45b3NmN1dH?oc=5)
 

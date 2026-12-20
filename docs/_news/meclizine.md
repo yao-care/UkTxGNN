@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Meclizine. 6 predicted indications."
 permalink: /news/meclizine/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-17
 ---
 
 # Meclizine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Meclizine?">
-<strong>Meclizine</strong> currently has <strong>17 news articles</strong>, with 6 predicted indications.
+<strong>Meclizine</strong> currently has <strong>23 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,67 @@ This page combines the AI-predicted indications for Meclizine with the latest he
 <p><a href="{{ '/drugs/meclizine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (17)
+## Related News (23)
+
+### [Hives for No Reason? Watch a Derm Explain Why](https://news.google.com/rss/articles/CBMifkFVX3lxTFBFU0tMWGQ3ZnJKZ1FEeVcyYWl2NWJFU0VueXhXYTZ1ckFITzhaY2dUUS1JQWdXaU9qSE8yTXVXMm5jWnVZbFMwNmNjS25YczF3Yjk3NWZoeTRQRld1NkJsQnRhaDRVVVhydEVTN0JiV19WX2dZRzFBdVNHQkxpdw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">hives</span>
+
+<span class="news-basis">Link: “hives” → predicted indication “allergic urticaria” (L5)</span>
+
+Source: [NewBeauty](https://news.google.com/rss/articles/CBMifkFVX3lxTFBFU0tMWGQ3ZnJKZ1FEeVcyYWl2NWJFU0VueXhXYTZ1ckFITzhaY2dUUS1JQWdXaU9qSE8yTXVXMm5jWnVZbFMwNmNjS25YczF3Yjk3NWZoeTRQRld1NkJsQnRhaDRVVVhydEVTN0JiV19WX2dZRzFBdVNHQkxpdw?oc=5)
+
+---
+
+### [When a sore throat calls for a strep test](https://news.google.com/rss/articles/CBMiigFBVV95cUxNSU1tZVA4Njh2eGhOZGozQTlCa1JGaXhSNjZlYzZkdnFWUDI3c2JtUnZVblJpYkxDTlJsUWhFaE9TOWpLblQzM0pOdXlKTnk1YTB4Y0NsN2xxYVZlV3Q5WlhzeTdDdGVRUGFsYkhPYXpmWFJhcE9NX0lLb1JPbXFibXpKUlVUamxEc0E?oc=5)
+
+2026-12-16 <span class="news-indication-tag">sore throat</span>
+
+<span class="news-basis">Link: “sore throat” → predicted indication “pharyngitis” (L5)</span>
+
+Source: [Fingerlakes1.com](https://news.google.com/rss/articles/CBMiigFBVV95cUxNSU1tZVA4Njh2eGhOZGozQTlCa1JGaXhSNjZlYzZkdnFWUDI3c2JtUnZVblJpYkxDTlJsUWhFaE9TOWpLblQzM0pOdXlKTnk1YTB4Y0NsN2xxYVZlV3Q5WlhzeTdDdGVRUGFsYkhPYXpmWFJhcE9NX0lLb1JPbXFibXpKUlVUamxEc0E?oc=5)
+
+---
+
+### [NHS-backed drink soothes a sore throat and costs just 25p to make - Yorkshire Live](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeEg5T1pZNWxEaHR4WHZFc3lpanBuQ29nYVBKR1hWVVQ2eF92OUZTeUhCcXpERlBoZzVFWXluX2FhM2I5QS1EeUVlNWNuZFZ0Q0J2b0NiTGpPTmVmemdfZnk3M1VKUlI5cnZTVXU3UGQwUi0xSzhzS0dUM0hsbDFzczNwWUx3Rnhr0gGOAUFVX3lxTE9hMGpWNlllYWJfWktkZHRtaXotTzNEcm40dEFMRUlCTFBOdmJGM2FYRzg5X0dSZG5pR3VRbmViZUkzZFh1b0F0OVViUEhTQy04U0JSWkFYN01TMkVsOE5WcnowWVdIZTdWLTkweEVoV3hrU3JDUUhQeWo2bFl2dHRsLVJDUVJoUUpQOUZUcXc?oc=5)
+
+2026-12-16 <span class="news-indication-tag">sore throat</span>
+
+<span class="news-basis">Link: “sore throat” → predicted indication “pharyngitis” (L5)</span>
+
+Source: [Yorkshire Live](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeEg5T1pZNWxEaHR4WHZFc3lpanBuQ29nYVBKR1hWVVQ2eF92OUZTeUhCcXpERlBoZzVFWXluX2FhM2I5QS1EeUVlNWNuZFZ0Q0J2b0NiTGpPTmVmemdfZnk3M1VKUlI5cnZTVXU3UGQwUi0xSzhzS0dUM0hsbDFzczNwWUx3Rnhr0gGOAUFVX3lxTE9hMGpWNlllYWJfWktkZHRtaXotTzNEcm40dEFMRUlCTFBOdmJGM2FYRzg5X0dSZG5pR3VRbmViZUkzZFh1b0F0OVViUEhTQy04U0JSWkFYN01TMkVsOE5WcnowWVdIZTdWLTkweEVoV3hrU3JDUUhQeWo2bFl2dHRsLVJDUVJoUUpQOUZUcXc?oc=5)
+
+---
+
+### [Mum given months to live after sore throat was dismissed as anxiety - Discover SWNS](https://news.google.com/rss/articles/CBMipAFBVV95cUxPM3NINGs4RVFMOV9jSjlKZmtTUV9aR1pmaFc3bEhkTEloRTljSDlGdFo4c3o0Z19KYVJTWkl3VTJDb2EzcUs4bWZfZTBiai1NZUlxY2thOUYzUlBiSnVadEhMWW9mc1h1YnByV04yR2gzc29JaHpmMnBmalF1NV9fODFlamJacXBlM3B1NWJKMS1KeDNqTzkyUURqS2FQcTdud2l5LQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">sore throat</span>
+
+<span class="news-basis">Link: “sore throat” → predicted indication “pharyngitis” (L5)</span>
+
+Source: [Discover SWNS](https://news.google.com/rss/articles/CBMipAFBVV95cUxPM3NINGs4RVFMOV9jSjlKZmtTUV9aR1pmaFc3bEhkTEloRTljSDlGdFo4c3o0Z19KYVJTWkl3VTJDb2EzcUs4bWZfZTBiai1NZUlxY2thOUYzUlBiSnVadEhMWW9mc1h1YnByV04yR2gzc29JaHpmMnBmalF1NV9fODFlamJacXBlM3B1NWJKMS1KeDNqTzkyUURqS2FQcTdud2l5LQ?oc=5)
+
+---
+
+### [Woman's sore throat was rare incurable cancer](https://news.google.com/rss/articles/CBMiigFBVV95cUxNUVRyemtCYnE0djFmQmJVUXJCOF9SVnpWLTFPSmdNc1NzX3NQcmlWeHJjMkMxNU9rRlQ5QVA2WGlBYmtkV0xBSW5kZHl6TDljVFZVUGZET0ZyankteFFSSmpEYWppOE9GMk52UkNYb1M5Y3drbVBPVXdPYk9rbHJfbWJBYjBfT3lKY2c?oc=5)
+
+2026-12-15 <span class="news-indication-tag">sore throat</span>
+
+<span class="news-basis">Link: “sore throat” → predicted indication “pharyngitis” (L5)</span>
+
+Source: [Yahoo](https://news.google.com/rss/articles/CBMiigFBVV95cUxNUVRyemtCYnE0djFmQmJVUXJCOF9SVnpWLTFPSmdNc1NzX3NQcmlWeHJjMkMxNU9rRlQ5QVA2WGlBYmtkV0xBSW5kZHl6TDljVFZVUGZET0ZyankteFFSSmpEYWppOE9GMk52UkNYb1M5Y3drbVBPVXdPYk9rbHJfbWJBYjBfT3lKY2c?oc=5)
+
+---
+
+### [How to tell if you have Covid, the flu or a common cold according to experts - Hexham Courant](https://news.google.com/rss/articles/CBMif0FVX3lxTFBiV2xRVkFqalprWnlrNjZob1cxQm0ybzhIZGYzajFlZGRRdDVQYU45c2ppSW51SExrQUpDRTZRbHJoSHpHQTRMdEwya1Z6a1UyRUJnWmxMcjNLclVFVm1lYjQ4TmU2MzBleXA1WUhvbURYYmdXTFpoVm0wdkxnbjg?oc=5)
+
+2026-12-15 <span class="news-indication-tag">common cold</span>
+
+<span class="news-basis">Link: “common cold” → predicted indication “common cold” (L5)</span>
+
+Source: [Hexham Courant](https://news.google.com/rss/articles/CBMif0FVX3lxTFBiV2xRVkFqalprWnlrNjZob1cxQm0ybzhIZGYzajFlZGRRdDVQYU45c2ppSW51SExrQUpDRTZRbHJoSHpHQTRMdEwya1Z6a1UyRUJnWmxMcjNLclVFVm1lYjQ4TmU2MzBleXA1WUhvbURYYmdXTFpoVm0wdkxnbjg?oc=5)
+
+---
 
 ### [Tours: The Hives announce Sweden shows](https://news.google.com/rss/articles/CBMiggFBVV95cUxPd29fN2Y0LXpPa05LWDF5cVQyNnNJcmVoMmliZk5ISU1aMWxfR0NxTEdYc21oQ2JvdnAzNGNyTWcwb3BTQ1ZhckpDdE1DQ2pGMmJPNjgxdW9GaXFpX091T3dLdnh4ZzE0NGpYcEk1SWFiMXNVeTFnQXhHb1R3Q1Fvc3pB?oc=5)
 

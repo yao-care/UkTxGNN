@@ -3,9 +3,9 @@ layout: default
 title: "diabetic kidney disease (diabetic nephropathy) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about diabetic kidney disease (diabetic nephropathy). 4 articles, 3 related drugs."
+description: "Health news about diabetic kidney disease (diabetic nephropathy). 10 articles, 3 related drugs."
 permalink: /news/diabetic-nephropathy/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-17
 ---
 
 # diabetic kidney disease (diabetic nephropathy) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about diabetic kidney disease (diabetic nephropathy)?">
-<strong>diabetic kidney disease (diabetic nephropathy)</strong> currently has <strong>4 news articles</strong> and 3 related drugs.
+<strong>diabetic kidney disease (diabetic nephropathy)</strong> currently has <strong>10 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,55 @@ This page brings together the latest health news about “diabetic kidney diseas
 </ul>
 </div>
 
-## Related News (4)
+## Related News (10)
+
+### [Impact of Coexisting Diabetic Kidney Disease on Non-diabetic Kidney Disease: Kidney Failure and Mortality Outcomes From Saudi Arabia](https://news.google.com/rss/articles/CBMi_wFBVV95cUxNMXQxU3ViMUlRQmpwZVlUR1ZobUFaUDZjQzdLVzZYQTlkSDhBbDBOR29fNlhUYjhVaWJVWThwaERUckM1MUFCSjBiQWF2MDFBVFNENDVVaW96XzRFMjMtd01Kd1EtZ19JTk5DY1lpcmlOMGV0QVJuMzZlUGR1cHhaUUxkdEdDN2hkWnZCZnRXclZKbkd5eFltcFNnYmk3SE1zSXpvUVFETTZlZ3Fnel9VMzgyRU5GVEMtRk1tWjlISHQwdnBaa1JKMDJYVmNTV2FhVGFVcVM3cjk3cG1OUk5ZU1hLZmQtQ3lSY2ZaalFTMVBfX0cxYWhuejFXX2laZmM?oc=5)
+
+2026-12-17
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi_wFBVV95cUxNMXQxU3ViMUlRQmpwZVlUR1ZobUFaUDZjQzdLVzZYQTlkSDhBbDBOR29fNlhUYjhVaWJVWThwaERUckM1MUFCSjBiQWF2MDFBVFNENDVVaW96XzRFMjMtd01Kd1EtZ19JTk5DY1lpcmlOMGV0QVJuMzZlUGR1cHhaUUxkdEdDN2hkWnZCZnRXclZKbkd5eFltcFNnYmk3SE1zSXpvUVFETTZlZ3Fnel9VMzgyRU5GVEMtRk1tWjlISHQwdnBaa1JKMDJYVmNTV2FhVGFVcVM3cjk3cG1OUk5ZU1hLZmQtQ3lSY2ZaalFTMVBfX0cxYWhuejFXX2laZmM?oc=5)
+
+---
+
+### [Inflammation Markers Track Mortality in Diabetic Kidney Disease, but Evidence Is Weak](https://news.google.com/rss/articles/CBMirgFBVV95cUxQdnNhdFU2aGpIR1ZzSzRMaFZSWGRkOExwaG9HQUd2Znc1blFIRWVVSkg5a0g2cGh0ZmNpUXRmMUEzaFR1S0hrNkJLRnpSNmRwWElVWHNmVTY0OWdWa1hESTAtQkNGa2c3eDhuaktWMkZmejA1UmpqcWZ6QUEtbjk1NE1nR2ZiamI0UG15Z3ByUjVqbzhTQ1VXMnBjM1QyekFZOHU1SmU0RHFuYi1WZlE?oc=5)
+
+2026-12-16
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirgFBVV95cUxQdnNhdFU2aGpIR1ZzSzRMaFZSWGRkOExwaG9HQUd2Znc1blFIRWVVSkg5a0g2cGh0ZmNpUXRmMUEzaFR1S0hrNkJLRnpSNmRwWElVWHNmVTY0OWdWa1hESTAtQkNGa2c3eDhuaktWMkZmejA1UmpqcWZ6QUEtbjk1NE1nR2ZiamI0UG15Z3ByUjVqbzhTQ1VXMnBjM1QyekFZOHU1SmU0RHFuYi1WZlE?oc=5)
+
+---
+
+### [Renin lineage cells show no glomerular recruitment but pancreatic enrichment in experimental diabetic kidney disease](https://news.google.com/rss/articles/CBMiX0FVX3lxTE8wX2hXWmtiVFJQc1FXWTg3LXcwYmtRRjY5S0p0Wm82RUJTWHVDWkdGeEg2a0dQQWhPeW5Cai1SR1pzUllGWlJHWTZSN204R0Z4RGVyekhVeFRJejdjLTBB?oc=5)
+
+2026-12-16
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE8wX2hXWmtiVFJQc1FXWTg3LXcwYmtRRjY5S0p0Wm82RUJTWHVDWkdGeEg2a0dQQWhPeW5Cai1SR1pzUllGWlJHWTZSN204R0Z4RGVyekhVeFRJejdjLTBB?oc=5)
+
+---
+
+### [A Hypothesis Links Repeated Nutrient Exposure to Diabetic Kidney Disease](https://news.google.com/rss/articles/CBMingFBVV95cUxOazNFYW8wZDJneFBTMFVOVUwwaTc1UzRCVXBwempjRWtzZGJJM1h5WFJLV1lVbGJtZUpDcUtPTUhLdy1IbWo2a1ZleFFsVXJSNUZEWmFpUzVsNEQtS1JjeTEwSWwwOVFCbDd0bF9kVHBCN2o5cWRlNm1YcjUxUHpiUHVYMXMydmpFaDdDN3B5V3R0aFdVRVNlY3JzV0NKQQ?oc=5)
+
+2026-12-16
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxOazNFYW8wZDJneFBTMFVOVUwwaTc1UzRCVXBwempjRWtzZGJJM1h5WFJLV1lVbGJtZUpDcUtPTUhLdy1IbWo2a1ZleFFsVXJSNUZEWmFpUzVsNEQtS1JjeTEwSWwwOVFCbDd0bF9kVHBCN2o5cWRlNm1YcjUxUHpiUHVYMXMydmpFaDdDN3B5V3R0aFdVRVNlY3JzV0NKQQ?oc=5)
+
+---
+
+### [Vivoryon announces a €7 million raise at €0.50 per share for a trial in diabetic kidney disease - Idéal Investisseur](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOS3JzeXZLRTNGaWM4UXJmWWJ0aGljQVNaSEduOEtHMjJubEFSUWdBZWUxWTVFVmJWQXlVRWJtMWlyYmlGRkY3UGV4bmtNUzVDLUh3c1I5a3RqZkprUXB4TTF2Tkx1clFkQmJkQ2hab3BNYXppWmR6aUZwOWxmaktxUUNDOTJlNkFoY2JBQllXMEllX2FNSk1qV2lrSlJUOWhONDBvTE9CVFNEUU5NRVUtLVJKWGNPMHJ1MDN1bk9yVlRUREJPeWYwSTVkcDdVRnhQTG9jWmtjeV9NMTFuN0hlNWhNclFaWXFlLXFVdXd3OA?oc=5)
+
+2026-12-14
+
+Source: [Idéal Investisseur](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOS3JzeXZLRTNGaWM4UXJmWWJ0aGljQVNaSEduOEtHMjJubEFSUWdBZWUxWTVFVmJWQXlVRWJtMWlyYmlGRkY3UGV4bmtNUzVDLUh3c1I5a3RqZkprUXB4TTF2Tkx1clFkQmJkQ2hab3BNYXppWmR6aUZwOWxmaktxUUNDOTJlNkFoY2JBQllXMEllX2FNSk1qV2lrSlJUOWhONDBvTE9CVFNEUU5NRVUtLVJKWGNPMHJ1MDN1bk9yVlRUREJPeWYwSTVkcDdVRnhQTG9jWmtjeV9NMTFuN0hlNWhNclFaWXFlLXFVdXd3OA?oc=5)
+
+---
+
+### [Vivoryon Therapeutics Raises EUR 7.0 Million Private Placement to Fund Varoglutamstat Phase 2b Study in Diabetic Kidney Disease](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPeE1ZM3hhbzlIUVU0akJRcE1PakxQSGZpa3F5SnJvN1duZkJrckkwdHNpRHVEcEM0SHpkbXdsM1lFbkJwTWdCeEVSV21RNW5LblhJaDVHblNfbXZlNzNra0kxTFdPWGxGMnhqOThnNXpQYWVoTFg1dWdWcTdyTHBISUp4QnBIWU1ieEFZV2Y1b295QmtNQ1BDc25uQjF0ZTBJMTVxcmtpUnljaWRKS2xOOWNkT28xSGpabk9LeE9BaWRoc25RQ19FRTVSMGNZMUx5cFNXckVPMllQNVBDcmVlZ3g4OEh0cGg3SVV2NF91NTRpLWhjbnM1ajk4dw?oc=5)
+
+2026-12-14
+
+Source: [kalkine.co.uk](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPeE1ZM3hhbzlIUVU0akJRcE1PakxQSGZpa3F5SnJvN1duZkJrckkwdHNpRHVEcEM0SHpkbXdsM1lFbkJwTWdCeEVSV21RNW5LblhJaDVHblNfbXZlNzNra0kxTFdPWGxGMnhqOThnNXpQYWVoTFg1dWdWcTdyTHBISUp4QnBIWU1ieEFZV2Y1b295QmtNQ1BDc25uQjF0ZTBJMTVxcmtpUnljaWRKS2xOOWNkT28xSGpabk9LeE9BaWRoc25RQ19FRTVSMGNZMUx5cFNXckVPMllQNVBDcmVlZ3g4OEh0cGg3SVV2NF91NTRpLWhjbnM1ajk4dw?oc=5)
+
+---
 
 ### [Longer Sleep Duration May Be Associated With Increased Risk of Diabetic Nephropathy in Type 2 Diabetes:... - Medical Dialogues](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQSW1lTnRldHRadmpXdm9UcXV1clNHRUhzTGtoeTY2bDJMendrSUotakZPcEFDRklVM0lDWEdQYVJhd2M2SHZqSS1QZkJpa2YtTDhsaWdzdW5Jcm5KaVBtQU9qMHBtVG1SMDIwR2cyTEpjS2RmVVNRVFF4NUtpMnRqTFp1SF9zOUF3WVZGdjVybEFyT1ZEUElWZlptTVBlVTFSS0Vpcm45LXU1bkU1QjJOWm9tTF9tNTh5NWxXRmhfWXd5cmJ0ZkhDOWVOMDZTVWhWd05MUk9BV1JRaVFHcl9taDJxLUtXTWg5bDBjZWFSaHjSAfYBQVVfeXFMTlp2dWQzZnJIUFVNbFVJdEd2Skw0cTlxYnRuZDVvQmRyd1k3ZV9aRkd4QXV3M0tVanpzeVFoaFV0aF9ldW1NWkdLMUl1QXZTZzdXQXpCb0FfUkxmVUFuZlhRSFlRSElTOERFQVNjMTdlN3RCRXhIQlozaG03VWZWeEJWTHRVUjJYa2lCYjY1a3BDandJNDJwSDU5Y1Z4M2lQQXhaaTVFN0tURmhhcmFxMnl2bVotZGgzRmJVZFVWTUVXbzBBZFlXRFBTSWtBejZlX21NWHVXVktVQUg3Q3hsNGtRSUhtNmxjaUJrSUcxcDR4UXpRX3hn?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "multiple system atrophy News"
 parent: Health News
 nav_exclude: true
-description: "Health news about multiple system atrophy. 3 articles, 1 related drugs."
+description: "Health news about multiple system atrophy. 4 articles, 1 related drugs."
 permalink: /news/multiple-system-atrophy/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-14
 ---
 
 # multiple system atrophy News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about multiple system atrophy?">
-<strong>multiple system atrophy</strong> currently has <strong>3 news articles</strong> and 1 related drugs.
+<strong>multiple system atrophy</strong> currently has <strong>4 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “multiple system atroph
 </ul>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Sarah Chihaya Dies At 44 After Medically Assisted Death; What Is Multiple System Atrophy? - Health and Me](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQN2RBQzBlUXF5MGt5eGVmUExlUzU3eG03MEtJczZKNTVKSHJqV3BPajQyODFsZzlPSm0tUW5EUXV4a09VRUdkWjdsME1fUk9wN0NVZGEwVGRnNG9yN0VZdmU0RXVwTEJEclJkd0VzM0pMckZxWnRibFZTM3JLYmpNc3JjbkRYTmRRNEtkcXN1alp3bVZyMHVNN0VJbjJyNXJiUGRCamtHQWZDZjVsV1MxNEJadlBrODdMb0FBZDZncXBVRk44ZnpSRHIyU1NuNnhpWUxvcWtxU055Z3VmTFE?oc=5)
+
+2026-12-11
+
+Source: [Health and Me](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQN2RBQzBlUXF5MGt5eGVmUExlUzU3eG03MEtJczZKNTVKSHJqV3BPajQyODFsZzlPSm0tUW5EUXV4a09VRUdkWjdsME1fUk9wN0NVZGEwVGRnNG9yN0VZdmU0RXVwTEJEclJkd0VzM0pMckZxWnRibFZTM3JLYmpNc3JjbkRYTmRRNEtkcXN1alp3bVZyMHVNN0VJbjJyNXJiUGRCamtHQWZDZjVsV1MxNEJadlBrODdMb0FBZDZncXBVRk44ZnpSRHIyU1NuNnhpWUxvcWtxU055Z3VmTFE?oc=5)
+
+---
 
 ### [Why Alterity Therapeutics (ASX:ATH) is seeking a path to fund its Phase 3 trial in multiple system atrophy](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMUgwT21CVW50cXpIUlA0MFVhRzl2RUp1OXcxZWxYSFlmQmJUV09tSHVudk8wWTdPbjM3R2RoVFJSSG1xaF9BLXV2U3VTUzhJTlBTbVVSbkVGSk8yb1JaQXNiYnFmdms4ZGR5enR5U0R1a2RJcDJCN2JSYjJNdTItOVhLcG9zXzJuV29ZQ2dPdjJlZEtLbWxCTmQxQnNIYTZFd0lVMVNNU05Jc0Vrak5wWGUxVEs4ekdFTWRYQ1h1dlRYZmstTDZ3S2FHcVZpZWlsSnhaakdBc3NpQQ?oc=5)
 

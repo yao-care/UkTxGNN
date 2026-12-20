@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Amikacin. 10 predicted indications."
 permalink: /news/amikacin/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-18
 ---
 
 # Amikacin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Amikacin?">
-<strong>Amikacin</strong> currently has <strong>4 news articles</strong>, with 10 predicted indications.
+<strong>Amikacin</strong> currently has <strong>9 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -31,8 +31,8 @@ This page combines the AI-predicted indications for Amikacin with the latest hea
 <li>diffuse scleroderma</li>
 <li>punctate epithelial keratoconjunctivitis</li>
 <li class="indication-matched">typhoid fever<span class="indication-tag">📰 typhoid</span></li>
-<li>epiglottitis</li>
-<li>salmonellosis</li>
+<li class="indication-matched">epiglottitis<span class="indication-tag">📰 epiglottitis</span></li>
+<li class="indication-matched">salmonellosis<span class="indication-tag">📰 salmonellosis</span></li>
 <li>congenital analbuminemia</li>
 <li>polyclonal hyperviscosity syndrome</li>
 <li>hyperamylasemia</li>
@@ -42,7 +42,57 @@ This page combines the AI-predicted indications for Amikacin with the latest hea
 <p><a href="{{ '/drugs/amikacin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (9)
+
+### [New Zealand Sets 2030 Campylobacter Target as 2025 Salmonellosis Cases Surge](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9GRHZ0VG5GbElYenI2NlItZ0xvN25nM2hvRFA1SGFMNGFIU2oxZU9xcndib2ljSHlfVVB5RE04WE1GUC1fTjEtei01VGpEMnFhU0VFSA?oc=5)
+
+2026-12-16 <span class="news-indication-tag">salmonellosis</span>
+
+<span class="news-basis">Link: “salmonellosis” → predicted indication “salmonellosis” (L5)</span>
+
+Source: [PoultryMed](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9GRHZ0VG5GbElYenI2NlItZ0xvN25nM2hvRFA1SGFMNGFIU2oxZU9xcndib2ljSHlfVVB5RE04WE1GUC1fTjEtei01VGpEMnFhU0VFSA?oc=5)
+
+---
+
+### [Protect Your Lung Health with Vaccines for Flu, COVID‑19, RSV & Pneumonia - American Lung Association](https://news.google.com/rss/articles/CBMia0FVX3lxTFBYYm5MN095NFN1eFZNWlJmSXp2dl82aGJEeTNwZENlQzE3RVAyUmttRVhDd3B2RHhONUtKU3llRERHaC05MmhPcmpWdFNzaks4RVVIYWN0THlscFkwSGYtWmVGZ09XX19xdF9F?oc=5)
+
+2026-12-15 <span class="news-indication-tag">pneumonia</span>
+
+<span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
+
+Source: [American Lung Association](https://news.google.com/rss/articles/CBMia0FVX3lxTFBYYm5MN095NFN1eFZNWlJmSXp2dl82aGJEeTNwZENlQzE3RVAyUmttRVhDd3B2RHhONUtKU3llRERHaC05MmhPcmpWdFNzaks4RVVIYWN0THlscFkwSGYtWmVGZ09XX19xdF9F?oc=5)
+
+---
+
+### [What Health Experts Want You to Know About Pneumococcal Pneumonia - Fulton Neighbor](https://news.google.com/rss/articles/CBMiZkFVX3lxTE44ZThIZjhISVVmbEc2OUQxV2dWREJZbW12QXNQRi1XWGN1amRIaUhXS25HS2tDMDd3aEdtUDZwSHJNaVNRUUVHRWRmZUJ5TTRseVp5dHhHLU56UG9QUS1zY3dwcVZfQQ?oc=5)
+
+2026-12-13 <span class="news-indication-tag">pneumonia</span> <span class="news-indication-tag">pneumococcal pneumonia</span>
+
+<span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
+
+Source: [Fulton Neighbor](https://news.google.com/rss/articles/CBMiZkFVX3lxTE44ZThIZjhISVVmbEc2OUQxV2dWREJZbW12QXNQRi1XWGN1amRIaUhXS25HS2tDMDd3aEdtUDZwSHJNaVNRUUVHRWRmZUJ5TTRseVp5dHhHLU56UG9QUS1zY3dwcVZfQQ?oc=5)
+
+---
+
+### [Respiratory disease - Asthma, COPD, Pneumonia](https://news.google.com/rss/articles/CBMimwFBVV95cUxQRk9jYlBneG9MOGVZRW5XZ09ERndYdjJUTkxXbEhDcGx0S2RoajlNSDNLOC15MlBNeXV2eGVlSE9JU3JBM01kdmw3OTNheGtOUWgxOGY3ZGp6bnZUS20wc3VOdjNaVzRMWW16QVpGZlpaQmltWldwLTNKd0lWZUh1bWZvZjVHN1NKd1RtN01GNjBOLVFSWkRMTHc0VQ?oc=5)
+
+2026-12-12 <span class="news-indication-tag">asthma</span> <span class="news-indication-tag">COPD</span> <span class="news-indication-tag">pneumonia</span>
+
+<span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
+
+Source: [Britannica](https://news.google.com/rss/articles/CBMimwFBVV95cUxQRk9jYlBneG9MOGVZRW5XZ09ERndYdjJUTkxXbEhDcGx0S2RoajlNSDNLOC15MlBNeXV2eGVlSE9JU3JBM01kdmw3OTNheGtOUWgxOGY3ZGp6bnZUS20wc3VOdjNaVzRMWW16QVpGZlpaQmltWldwLTNKd0lWZUh1bWZvZjVHN1NKd1RtN01GNjBOLVFSWkRMTHc0VQ?oc=5)
+
+---
+
+### [Drooling, tripod position, muffled voice 🚨 Which findings need follow-up now?Most students want to look in the throat first. In suspected epiglottitis, that can trigger complete airway obstruction. Keep the child calm and upright, no tongue blade, get airway help.F - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgNBVV95cUxPd0dyMWdsS1FJTkE0NlJZQzlZZmMzaHVrS2N1WFJEQjRsaGZ3aHk4SkNTTFNtd2Jwc3ZLMXdTUHRUaExWRVFhRFJQUFhKc2hOaXZPX2NKNGZtakwtdXpYRHF0RlJHV21kbDllck1zYzd1ZEN5XzFlTGZodFYxT1d4MFZfVmRRUDB4TWE1dl91ekxIVFdCRzZkU181MG9JVjFycC1wMFJPUmlTajhiRkRSTjlvakJxSEV3M0ZTX2lJOFB6TGwyS0F4RFh5SFA4OHpxNUVSd1lKRUN4QWZRejNTRXlTUHpFVEpHVkN6eTExYVJaQ2QzMDZoMk12eV9EdnU2TGtFQmloXzl5ZTRHTEdGQk0yamZPM3JNeHBGdGI2TTdBTDU2dVFJN0t3RzhoQ3ZBS1RncmFhQlZTY0xmOFk5ZmJZVk80ZTl1dFJNZkk5c2Eyb0NVM2xrelhBc002TllzWHc3MEVQdjh2OUtFYXlxZ0RTR0d2RkdiSXZGdHRscHN2Nk1vcDctYXljYjRpYkJFamVnNWFaZHlCS19ZLVFTOWNGSVpjekdMdktrRXdIT01YQ21lLUt4SzhlZHlzSzUwQUE?oc=5)
+
+2026-12-12 <span class="news-indication-tag">epiglottitis</span>
+
+<span class="news-basis">Link: “epiglottitis” → predicted indication “epiglottitis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgNBVV95cUxPd0dyMWdsS1FJTkE0NlJZQzlZZmMzaHVrS2N1WFJEQjRsaGZ3aHk4SkNTTFNtd2Jwc3ZLMXdTUHRUaExWRVFhRFJQUFhKc2hOaXZPX2NKNGZtakwtdXpYRHF0RlJHV21kbDllck1zYzd1ZEN5XzFlTGZodFYxT1d4MFZfVmRRUDB4TWE1dl91ekxIVFdCRzZkU181MG9JVjFycC1wMFJPUmlTajhiRkRSTjlvakJxSEV3M0ZTX2lJOFB6TGwyS0F4RFh5SFA4OHpxNUVSd1lKRUN4QWZRejNTRXlTUHpFVEpHVkN6eTExYVJaQ2QzMDZoMk12eV9EdnU2TGtFQmloXzl5ZTRHTEdGQk0yamZPM3JNeHBGdGI2TTdBTDU2dVFJN0t3RzhoQ3ZBS1RncmFhQlZTY0xmOFk5ZmJZVk80ZTl1dFJNZkk5c2Eyb0NVM2xrelhBc002TllzWHc3MEVQdjh2OUtFYXlxZ0RTR0d2RkdiSXZGdHRscHN2Nk1vcDctYXljYjRpYkJFamVnNWFaZHlCS19ZLVFTOWNGSVpjekdMdktrRXdIT01YQ21lLUt4SzhlZHlzSzUwQUE?oc=5)
+
+---
 
 ### [Simultaneous Lung and Central Nervous System Involvement in Aquaporin-4-Positive Neuromyelitis Optica Spectrum Disorder (NMOSD): A Case of Organizing Pneumonia With Optic Neuritis and Myelitis](https://news.google.com/rss/articles/CBMi5gJBVV95cUxNMEJvYzQ3Z0hBWG5tcXpYUEVyMHowTEgwVWpGNWtDc3gwVEdxMi1XZWN5aUZuRDZLNGljOXR5QnR2VVFLNEVYeEhHWXdOSG5XUjdnVU50b180UjRJbDh2V3ZCZVRhZVplV2FHSXpoMGtnemt2Tm53UnJQbTBHNjd2dTBZaEFzaWlMZ0xKSzJRenQ1SjhkUm92MXo1X1BmU2VUdllNQ0JfUjRVREYtVnIweFVtMU5Zcm5oOUhCb0pOSkt4ekJBbUp6TEZPTmpBTlo0R2FEWmlXNUdobEFVV0ZkcjN1RGZQbVkwbXFSVTZZZGNUeE9XRlJpWDE2VTR3dHlRVGZlaU5mUWZnMHZIcGMwZGdENjk5b1hEb2gwMWhoV090WnhONnd1U2RlQmw4aVl6Vk9DYUEtcXFXb0JleGk1dV9uTFlveGljUHI5bFZLXzI4UXAxRDVTX1ZacDRXMEFoM0cwNExn?oc=5)
 

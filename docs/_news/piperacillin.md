@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Piperacillin. 8 predicted indications."
 permalink: /news/piperacillin/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-19
 ---
 
 # Piperacillin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about Piperacillin?">
-<strong>Piperacillin</strong> currently has <strong>5 news articles</strong>, with 8 predicted indications.
+<strong>Piperacillin</strong> currently has <strong>19 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Piperacillin with the latest
 <li class="indication-matched">rheumatoid arthritis<span class="indication-tag">📰 rheumatoid arthritis</span></li>
 <li>colobomatous microphthalmia-rhizomelic dysplasia syndrome</li>
 <li>brachydactyly-syndactyly syndrome</li>
-<li>sclerosing cholangitis</li>
+<li class="indication-matched">sclerosing cholangitis<span class="indication-tag">📰 sclerosing cholangitis</span></li>
 <li>autosomal dominant familial hematuria-retinal arteriolar tortuosity-contractures syndrome</li>
 <li>brain small vessel disease 1 with or without ocular anomalies</li>
 <li class="indication-matched">diabetic nephropathy<span class="indication-tag">📰 diabetic kidney disease</span></li>
@@ -40,7 +40,147 @@ This page combines the AI-predicted indications for Piperacillin with the latest
 <p><a href="{{ '/drugs/piperacillin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (19)
+
+### [Natural compound could fight rheumatoid arthritis at its source: Study finds - Medical Dialogues](https://news.google.com/rss/articles/CBMixwFBVV95cUxOeFJQT1FpT1hRNEZ5MlRJcW1GZ1ROZ3VqU2FkRjRhU3BkSlNoamZ6VGZWQ0JiU3pFY2dnQVBOQVhnVjYwT1lEMEZpa2JaR3ZmMFk1aUVCVjlLUlA3ZjRXVG5iNGp3LVNRSG9GbG8wRDJCSWY0WGRUX1dESmozY3U2R0NFd2pWZTh5TFlkYk10MzNKY0owd1F4ek1TVWhqcUh5NnFIdDgwSGVEQ05xNFU2NXdRN0xra01UU0ZtbTFmaHNUS3ktTmdV0gHMAUFVX3lxTE84UWFqYzFFVFI4bGpLbkR4U2s5Vi1YZXh5cExmSjcwQ29xaERFTVgxSXViQVBtT3UwT1dPbVhSMVE4X21iUk1Fdy1RMTRuQXUyREt0SkFaTlR5aTVmMVF1cy13OG1SaWs3Nk1xd01RaWZHMXkxcUFPWXNDWENaRi1vaWF5cmFaeXl2U2hhaGdtSUNjU3pyRFU1TEk2c0FFNy1yNzhOVktMam9CUUdabVN6M200dm9mUGZGTTZyV1djSGg4THRndHVGR1dKUg?oc=5)
+
+2026-12-19 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMixwFBVV95cUxOeFJQT1FpT1hRNEZ5MlRJcW1GZ1ROZ3VqU2FkRjRhU3BkSlNoamZ6VGZWQ0JiU3pFY2dnQVBOQVhnVjYwT1lEMEZpa2JaR3ZmMFk1aUVCVjlLUlA3ZjRXVG5iNGp3LVNRSG9GbG8wRDJCSWY0WGRUX1dESmozY3U2R0NFd2pWZTh5TFlkYk10MzNKY0owd1F4ek1TVWhqcUh5NnFIdDgwSGVEQ05xNFU2NXdRN0xra01UU0ZtbTFmaHNUS3ktTmdV0gHMAUFVX3lxTE84UWFqYzFFVFI4bGpLbkR4U2s5Vi1YZXh5cExmSjcwQ29xaERFTVgxSXViQVBtT3UwT1dPbVhSMVE4X21iUk1Fdy1RMTRuQXUyREt0SkFaTlR5aTVmMVF1cy13OG1SaWs3Nk1xd01RaWZHMXkxcUFPWXNDWENaRi1vaWF5cmFaeXl2U2hhaGdtSUNjU3pyRFU1TEk2c0FFNy1yNzhOVktMam9CUUdabVN6M200dm9mUGZGTTZyV1djSGg4THRndHVGR1dKUg?oc=5)
+
+---
+
+### [Iranian Interviews Trace Four Dimensions of Life With Rheumatoid Arthritis](https://news.google.com/rss/articles/CBMioAFBVV95cUxPRlgtTFpQUi03UV9qNHFYUkVmb1RPc0hPUDlVaGFQMG5heU1OTXN2NWtCd2hNa3lod01SUUpXMVpmaEpVRHhsZGFkZnR1OXpfMHBfZS1PNWJMOUR0UE5NMVpQSVgyMWhnTFFmN0lpZXMxSnFxYlJWSUJLVkxkR05fT0p3OEVOdktPR2dxTEN0dE5TZmhDRXNNNGhTN2JWYi1O?oc=5)
+
+2026-12-18 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxPRlgtTFpQUi03UV9qNHFYUkVmb1RPc0hPUDlVaGFQMG5heU1OTXN2NWtCd2hNa3lod01SUUpXMVpmaEpVRHhsZGFkZnR1OXpfMHBfZS1PNWJMOUR0UE5NMVpQSVgyMWhnTFFmN0lpZXMxSnFxYlJWSUJLVkxkR05fT0p3OEVOdktPR2dxTEN0dE5TZmhDRXNNNGhTN2JWYi1O?oc=5)
+
+---
+
+### [Impact of Coexisting Diabetic Kidney Disease on Non-diabetic Kidney Disease: Kidney Failure and Mortality Outcomes From Saudi Arabia](https://news.google.com/rss/articles/CBMi_wFBVV95cUxNMXQxU3ViMUlRQmpwZVlUR1ZobUFaUDZjQzdLVzZYQTlkSDhBbDBOR29fNlhUYjhVaWJVWThwaERUckM1MUFCSjBiQWF2MDFBVFNENDVVaW96XzRFMjMtd01Kd1EtZ19JTk5DY1lpcmlOMGV0QVJuMzZlUGR1cHhaUUxkdEdDN2hkWnZCZnRXclZKbkd5eFltcFNnYmk3SE1zSXpvUVFETTZlZ3Fnel9VMzgyRU5GVEMtRk1tWjlISHQwdnBaa1JKMDJYVmNTV2FhVGFVcVM3cjk3cG1OUk5ZU1hLZmQtQ3lSY2ZaalFTMVBfX0cxYWhuejFXX2laZmM?oc=5)
+
+2026-12-17 <span class="news-indication-tag">kidney disease</span> <span class="news-indication-tag">diabetic kidney disease</span>
+
+<span class="news-basis">Link: “diabetic kidney disease” → predicted indication “diabetic nephropathy” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi_wFBVV95cUxNMXQxU3ViMUlRQmpwZVlUR1ZobUFaUDZjQzdLVzZYQTlkSDhBbDBOR29fNlhUYjhVaWJVWThwaERUckM1MUFCSjBiQWF2MDFBVFNENDVVaW96XzRFMjMtd01Kd1EtZ19JTk5DY1lpcmlOMGV0QVJuMzZlUGR1cHhaUUxkdEdDN2hkWnZCZnRXclZKbkd5eFltcFNnYmk3SE1zSXpvUVFETTZlZ3Fnel9VMzgyRU5GVEMtRk1tWjlISHQwdnBaa1JKMDJYVmNTV2FhVGFVcVM3cjk3cG1OUk5ZU1hLZmQtQ3lSY2ZaalFTMVBfX0cxYWhuejFXX2laZmM?oc=5)
+
+---
+
+### [Early Detection of Rheumatoid Arthritis Years Before Symptoms Using Artificial Intelligence](https://news.google.com/rss/articles/CBMisAFBVV95cUxPZk9NaVRzR2R5STB3T1J1Ykw5M2ZtY0F6bU5FVXRYbVpsaHlmbnRpbE85bDZ6UE5nT3FIYlhsYi16aXVRb0d5azIwUjJHZGNJd3hFX0cxbnlUNTNhUm5scUtHb2s4VmNvV0w2endzM1NFaU9fYnluaHQ5eW95SldJRWxCd1AwOFlDRVU2cER4cG1YajFJWG9LS1Y3ZjQ2aFdLaUYzRS1GSWpmeGM4dHpzatIBtgFBVV95cUxOaUNfZVZsSkFJNndJZTB3ZjZTZ2d1U0JMbGFwOWtIczVRQ1NwQUgzWnNnTlFUcTgwUXhNUEkyVGs1ODhBeEkydTVaWGt2OU9ER2dLM05LRUZfU3BuaV9FLWw0dV9EUFdYdEhtRm1Sd2FXcGpMUzdZYl9tMlNWQ0V2bzZHZm44TGlDbEduOE1fODY3SFVyXzRKSDlLaUpDRS1pQm84UTV0bXMtcVVCR19GaVozNUNWQQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Inkorr](https://news.google.com/rss/articles/CBMisAFBVV95cUxPZk9NaVRzR2R5STB3T1J1Ykw5M2ZtY0F6bU5FVXRYbVpsaHlmbnRpbE85bDZ6UE5nT3FIYlhsYi16aXVRb0d5azIwUjJHZGNJd3hFX0cxbnlUNTNhUm5scUtHb2s4VmNvV0w2endzM1NFaU9fYnluaHQ5eW95SldJRWxCd1AwOFlDRVU2cER4cG1YajFJWG9LS1Y3ZjQ2aFdLaUYzRS1GSWpmeGM4dHpzatIBtgFBVV95cUxOaUNfZVZsSkFJNndJZTB3ZjZTZ2d1U0JMbGFwOWtIczVRQ1NwQUgzWnNnTlFUcTgwUXhNUEkyVGs1ODhBeEkydTVaWGt2OU9ER2dLM05LRUZfU3BuaV9FLWw0dV9EUFdYdEhtRm1Sd2FXcGpMUzdZYl9tMlNWQ0V2bzZHZm44TGlDbEduOE1fODY3SFVyXzRKSDlLaUpDRS1pQm84UTV0bXMtcVVCR19GaVozNUNWQQ?oc=5)
+
+---
+
+### [Inflammation Markers Track Mortality in Diabetic Kidney Disease, but Evidence Is Weak](https://news.google.com/rss/articles/CBMirgFBVV95cUxQdnNhdFU2aGpIR1ZzSzRMaFZSWGRkOExwaG9HQUd2Znc1blFIRWVVSkg5a0g2cGh0ZmNpUXRmMUEzaFR1S0hrNkJLRnpSNmRwWElVWHNmVTY0OWdWa1hESTAtQkNGa2c3eDhuaktWMkZmejA1UmpqcWZ6QUEtbjk1NE1nR2ZiamI0UG15Z3ByUjVqbzhTQ1VXMnBjM1QyekFZOHU1SmU0RHFuYi1WZlE?oc=5)
+
+2026-12-16 <span class="news-indication-tag">kidney disease</span> <span class="news-indication-tag">diabetic kidney disease</span>
+
+<span class="news-basis">Link: “diabetic kidney disease” → predicted indication “diabetic nephropathy” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirgFBVV95cUxQdnNhdFU2aGpIR1ZzSzRMaFZSWGRkOExwaG9HQUd2Znc1blFIRWVVSkg5a0g2cGh0ZmNpUXRmMUEzaFR1S0hrNkJLRnpSNmRwWElVWHNmVTY0OWdWa1hESTAtQkNGa2c3eDhuaktWMkZmejA1UmpqcWZ6QUEtbjk1NE1nR2ZiamI0UG15Z3ByUjVqbzhTQ1VXMnBjM1QyekFZOHU1SmU0RHFuYi1WZlE?oc=5)
+
+---
+
+### [Renin lineage cells show no glomerular recruitment but pancreatic enrichment in experimental diabetic kidney disease](https://news.google.com/rss/articles/CBMiX0FVX3lxTE8wX2hXWmtiVFJQc1FXWTg3LXcwYmtRRjY5S0p0Wm82RUJTWHVDWkdGeEg2a0dQQWhPeW5Cai1SR1pzUllGWlJHWTZSN204R0Z4RGVyekhVeFRJejdjLTBB?oc=5)
+
+2026-12-16 <span class="news-indication-tag">kidney disease</span> <span class="news-indication-tag">diabetic kidney disease</span>
+
+<span class="news-basis">Link: “diabetic kidney disease” → predicted indication “diabetic nephropathy” (L5)</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE8wX2hXWmtiVFJQc1FXWTg3LXcwYmtRRjY5S0p0Wm82RUJTWHVDWkdGeEg2a0dQQWhPeW5Cai1SR1pzUllGWlJHWTZSN204R0Z4RGVyekhVeFRJejdjLTBB?oc=5)
+
+---
+
+### [A Hypothesis Links Repeated Nutrient Exposure to Diabetic Kidney Disease](https://news.google.com/rss/articles/CBMingFBVV95cUxOazNFYW8wZDJneFBTMFVOVUwwaTc1UzRCVXBwempjRWtzZGJJM1h5WFJLV1lVbGJtZUpDcUtPTUhLdy1IbWo2a1ZleFFsVXJSNUZEWmFpUzVsNEQtS1JjeTEwSWwwOVFCbDd0bF9kVHBCN2o5cWRlNm1YcjUxUHpiUHVYMXMydmpFaDdDN3B5V3R0aFdVRVNlY3JzV0NKQQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">kidney disease</span> <span class="news-indication-tag">diabetic kidney disease</span>
+
+<span class="news-basis">Link: “diabetic kidney disease” → predicted indication “diabetic nephropathy” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxOazNFYW8wZDJneFBTMFVOVUwwaTc1UzRCVXBwempjRWtzZGJJM1h5WFJLV1lVbGJtZUpDcUtPTUhLdy1IbWo2a1ZleFFsVXJSNUZEWmFpUzVsNEQtS1JjeTEwSWwwOVFCbDd0bF9kVHBCN2o5cWRlNm1YcjUxUHpiUHVYMXMydmpFaDdDN3B5V3R0aFdVRVNlY3JzV0NKQQ?oc=5)
+
+---
+
+### [Rheumatoid Arthritis Patients Had Higher ERAP2 Levels During Anti-TNF Treatment](https://news.google.com/rss/articles/CBMipwFBVV95cUxNc29RN29CQmRKVUJScUpOYWhnOGIyRHhXaUtGME1tdUlDNW51Vnk0TnlYWUducFFOYXVNOTducWJhdHptajVBSWZzT0VPWWZ1clQ0MVUxcnNWMFN5Y1hadlA0ZUQyVkRCVTk2X1llanlBR2hMdENjUTh5NER3b0xjV21CUTI2Mk8wWGx0aEl3Wkl6LU1iZnlWNlEtUks3SmJRV2VQUnZPZw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipwFBVV95cUxNc29RN29CQmRKVUJScUpOYWhnOGIyRHhXaUtGME1tdUlDNW51Vnk0TnlYWUducFFOYXVNOTducWJhdHptajVBSWZzT0VPWWZ1clQ0MVUxcnNWMFN5Y1hadlA0ZUQyVkRCVTk2X1llanlBR2hMdENjUTh5NER3b0xjV21CUTI2Mk8wWGx0aEl3Wkl6LU1iZnlWNlEtUks3SmJRV2VQUnZPZw?oc=5)
+
+---
+
+### [Growth in Rheumatoid Arthritis Cases Drives Expansion of the Hydroxychloroquine Market](https://news.google.com/rss/articles/CBMilwFBVV95cUxOeWdhbEdSQkxUMmFQb25aNWNQZ1B3ZGE0U0hnVU12Yy1OR0wxak9yQi1TbWUtZlVkQ3JLdXRrR29aaTFDeGZpeHhJdDFVa1JlNUZDbWszb1JHMGNfR3pyeDBBLTN6Rmc2ZDRaUXZ5S1MydXd4dHoxc2otOVRUQUNGMnpqai04aXBwSEpOa09aZ0V0VzA4bmJZ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMilwFBVV95cUxOeWdhbEdSQkxUMmFQb25aNWNQZ1B3ZGE0U0hnVU12Yy1OR0wxak9yQi1TbWUtZlVkQ3JLdXRrR29aaTFDeGZpeHhJdDFVa1JlNUZDbWszb1JHMGNfR3pyeDBBLTN6Rmc2ZDRaUXZ5S1MydXd4dHoxc2otOVRUQUNGMnpqai04aXBwSEpOa09aZ0V0VzA4bmJZ?oc=5)
+
+---
+
+### [CHMP recommends approval of Dr. Falk Pharma’s norucholic acid (Yorlivi®) in primary sclerosing cholangitis - The Manila Times](https://news.google.com/rss/articles/CBMihgJBVV95cUxNcFlkR0l1NV9RUVozaXJtV0RvREFpYk1tcDZYM1laQllmXzBIalFkd093bHpEWmxUREhLZ2VNTXhVR1R2Y2pSVkV0WWhHX3Q4TFlEZGNpVlh6VUVkby1feGRNTE52cDV0S1ZYVW9rbGRycHVvQU5pSXZoSFlWeGpsdDNSUU80YXpMMFloVENlZnNIa0ktMXBnSXVTZmZ0amZpWUZqejJSMU0zbnlmV2MzcUpHR1k5YXlpeF92S0VSX295a2VBMTVaXzI2Z1FsbnlNX3VsVnZ0UzFDREtJa1RPVFlScW15Z2kyVXJBZjJRa19aWjdxSWdvUDA2T1dzcFZDalM1X3dn0gGLAkFVX3lxTFBZR1hya01ENy16dThiM29Ud3NLdk1kQmMyeGN1dGhkR1RibzdTQXFVYjlycFVWeklqUkNRYjJVS3RkY2xfLTBZaXdxcndUcExoMTJabjJ2dDBBWXFfS1RjNGNvSHBQcFQzVi15blpoZ3ZBdnR5UXA4MUxtUkduWTFuX0V4MnZlTmNVYVM4UkI3RllLam1uenpMckktYThrdDRDRENmem8teGlmYV9vdTFJTXVWeC1ZaDJEQXhzcVoxeHBqanhvTDBHdDdmREt1VldrTjZtdExMTHRkaGVNSnQxbWNhbTZGTzdHNkZlbFhMSkpqR0JsaE5UaHc5eWhXb1ZkVmNfU1QtMEZnNA?oc=5)
+
+2026-12-14 <span class="news-indication-tag">sclerosing cholangitis</span>
+
+<span class="news-basis">Link: “sclerosing cholangitis” → predicted indication “sclerosing cholangitis” (L5)</span>
+
+Source: [The Manila Times](https://news.google.com/rss/articles/CBMihgJBVV95cUxNcFlkR0l1NV9RUVozaXJtV0RvREFpYk1tcDZYM1laQllmXzBIalFkd093bHpEWmxUREhLZ2VNTXhVR1R2Y2pSVkV0WWhHX3Q4TFlEZGNpVlh6VUVkby1feGRNTE52cDV0S1ZYVW9rbGRycHVvQU5pSXZoSFlWeGpsdDNSUU80YXpMMFloVENlZnNIa0ktMXBnSXVTZmZ0amZpWUZqejJSMU0zbnlmV2MzcUpHR1k5YXlpeF92S0VSX295a2VBMTVaXzI2Z1FsbnlNX3VsVnZ0UzFDREtJa1RPVFlScW15Z2kyVXJBZjJRa19aWjdxSWdvUDA2T1dzcFZDalM1X3dn0gGLAkFVX3lxTFBZR1hya01ENy16dThiM29Ud3NLdk1kQmMyeGN1dGhkR1RibzdTQXFVYjlycFVWeklqUkNRYjJVS3RkY2xfLTBZaXdxcndUcExoMTJabjJ2dDBBWXFfS1RjNGNvSHBQcFQzVi15blpoZ3ZBdnR5UXA4MUxtUkduWTFuX0V4MnZlTmNVYVM4UkI3RllLam1uenpMckktYThrdDRDRENmem8teGlmYV9vdTFJTXVWeC1ZaDJEQXhzcVoxeHBqanhvTDBHdDdmREt1VldrTjZtdExMTHRkaGVNSnQxbWNhbTZGTzdHNkZlbFhMSkpqR0JsaE5UaHc5eWhXb1ZkVmNfU1QtMEZnNA?oc=5)
+
+---
+
+### [Vivoryon announces a €7 million raise at €0.50 per share for a trial in diabetic kidney disease - Idéal Investisseur](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOS3JzeXZLRTNGaWM4UXJmWWJ0aGljQVNaSEduOEtHMjJubEFSUWdBZWUxWTVFVmJWQXlVRWJtMWlyYmlGRkY3UGV4bmtNUzVDLUh3c1I5a3RqZkprUXB4TTF2Tkx1clFkQmJkQ2hab3BNYXppWmR6aUZwOWxmaktxUUNDOTJlNkFoY2JBQllXMEllX2FNSk1qV2lrSlJUOWhONDBvTE9CVFNEUU5NRVUtLVJKWGNPMHJ1MDN1bk9yVlRUREJPeWYwSTVkcDdVRnhQTG9jWmtjeV9NMTFuN0hlNWhNclFaWXFlLXFVdXd3OA?oc=5)
+
+2026-12-14 <span class="news-indication-tag">kidney disease</span> <span class="news-indication-tag">diabetic kidney disease</span>
+
+<span class="news-basis">Link: “diabetic kidney disease” → predicted indication “diabetic nephropathy” (L5)</span>
+
+Source: [Idéal Investisseur](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOS3JzeXZLRTNGaWM4UXJmWWJ0aGljQVNaSEduOEtHMjJubEFSUWdBZWUxWTVFVmJWQXlVRWJtMWlyYmlGRkY3UGV4bmtNUzVDLUh3c1I5a3RqZkprUXB4TTF2Tkx1clFkQmJkQ2hab3BNYXppWmR6aUZwOWxmaktxUUNDOTJlNkFoY2JBQllXMEllX2FNSk1qV2lrSlJUOWhONDBvTE9CVFNEUU5NRVUtLVJKWGNPMHJ1MDN1bk9yVlRUREJPeWYwSTVkcDdVRnhQTG9jWmtjeV9NMTFuN0hlNWhNclFaWXFlLXFVdXd3OA?oc=5)
+
+---
+
+### [Vivoryon Therapeutics Raises EUR 7.0 Million Private Placement to Fund Varoglutamstat Phase 2b Study in Diabetic Kidney Disease](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPeE1ZM3hhbzlIUVU0akJRcE1PakxQSGZpa3F5SnJvN1duZkJrckkwdHNpRHVEcEM0SHpkbXdsM1lFbkJwTWdCeEVSV21RNW5LblhJaDVHblNfbXZlNzNra0kxTFdPWGxGMnhqOThnNXpQYWVoTFg1dWdWcTdyTHBISUp4QnBIWU1ieEFZV2Y1b295QmtNQ1BDc25uQjF0ZTBJMTVxcmtpUnljaWRKS2xOOWNkT28xSGpabk9LeE9BaWRoc25RQ19FRTVSMGNZMUx5cFNXckVPMllQNVBDcmVlZ3g4OEh0cGg3SVV2NF91NTRpLWhjbnM1ajk4dw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">kidney disease</span> <span class="news-indication-tag">diabetic kidney disease</span>
+
+<span class="news-basis">Link: “diabetic kidney disease” → predicted indication “diabetic nephropathy” (L5)</span>
+
+Source: [kalkine.co.uk](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPeE1ZM3hhbzlIUVU0akJRcE1PakxQSGZpa3F5SnJvN1duZkJrckkwdHNpRHVEcEM0SHpkbXdsM1lFbkJwTWdCeEVSV21RNW5LblhJaDVHblNfbXZlNzNra0kxTFdPWGxGMnhqOThnNXpQYWVoTFg1dWdWcTdyTHBISUp4QnBIWU1ieEFZV2Y1b295QmtNQ1BDc25uQjF0ZTBJMTVxcmtpUnljaWRKS2xOOWNkT28xSGpabk9LeE9BaWRoc25RQ19FRTVSMGNZMUx5cFNXckVPMllQNVBDcmVlZ3g4OEh0cGg3SVV2NF91NTRpLWhjbnM1ajk4dw?oc=5)
+
+---
+
+### [EMA Recommends Conditional Approval of Yorlivi for Primary Sclerosing Cholangitis](https://news.google.com/rss/articles/CBMinAFBVV95cUxNRXZoN3RFZXd2X3BrMHMtLUVBUXRzQjdlZ1k4TC1KX2hFSG82bWwtRjZJclU1SFdTc3NZTmkwdFY3cTRaMXYtc0Y2Q0QtM0VyeE5XOWlrTS1YR1hQR3dpSjl3X2FfcHlEZzBoMTFJUTBwdV85TDZxWnE2cmI5S2VPZzc3eTJoSmk4MV9SMnNsTUQ4eVpDc001TjJFZ0k?oc=5)
+
+2026-12-11 <span class="news-indication-tag">sclerosing cholangitis</span>
+
+<span class="news-basis">Link: “sclerosing cholangitis” → predicted indication “sclerosing cholangitis” (L5)</span>
+
+Source: [CASRAI](https://news.google.com/rss/articles/CBMinAFBVV95cUxNRXZoN3RFZXd2X3BrMHMtLUVBUXRzQjdlZ1k4TC1KX2hFSG82bWwtRjZJclU1SFdTc3NZTmkwdFY3cTRaMXYtc0Y2Q0QtM0VyeE5XOWlrTS1YR1hQR3dpSjl3X2FfcHlEZzBoMTFJUTBwdV85TDZxWnE2cmI5S2VPZzc3eTJoSmk4MV9SMnNsTUQ4eVpDc001TjJFZ0k?oc=5)
+
+---
+
+### [“Revenue From Samsung Electronics Makes Up 44% of Rainbow Robotics’ Total”... HanAll Biopharma’s Treatment-Resistant Rheumatoid Arthritis Trial Succeeds [Stocktopia]](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBwVmxmT1R2ejJBMWR1ZGNMUVZ3UHk0R2VhUG80bzhmV0tyeDZFZlFmRHo3N2xpempKb1NXTEhtajBRalFlY2hhcjNBV0dBNXQzeXptTWYteEM?oc=5)
+
+2026-12-10 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBwVmxmT1R2ejJBMWR1ZGNMUVZ3UHk0R2VhUG80bzhmV0tyeDZFZlFmRHo3N2xpempKb1NXTEhtajBRalFlY2hhcjNBV0dBNXQzeXptTWYteEM?oc=5)
+
+---
 
 ### [Longer Sleep Duration May Be Associated With Increased Risk of Diabetic Nephropathy in Type 2 Diabetes:... - Medical Dialogues](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQSW1lTnRldHRadmpXdm9UcXV1clNHRUhzTGtoeTY2bDJMendrSUotakZPcEFDRklVM0lDWEdQYVJhd2M2SHZqSS1QZkJpa2YtTDhsaWdzdW5Jcm5KaVBtQU9qMHBtVG1SMDIwR2cyTEpjS2RmVVNRVFF4NUtpMnRqTFp1SF9zOUF3WVZGdjVybEFyT1ZEUElWZlptTVBlVTFSS0Vpcm45LXU1bkU1QjJOWm9tTF9tNTh5NWxXRmhfWXd5cmJ0ZkhDOWVOMDZTVWhWd05MUk9BV1JRaVFHcl9taDJxLUtXTWg5bDBjZWFSaHjSAfYBQVVfeXFMTlp2dWQzZnJIUFVNbFVJdEd2Skw0cTlxYnRuZDVvQmRyd1k3ZV9aRkd4QXV3M0tVanpzeVFoaFV0aF9ldW1NWkdLMUl1QXZTZzdXQXpCb0FfUkxmVUFuZlhRSFlRSElTOERFQVNjMTdlN3RCRXhIQlozaG03VWZWeEJWTHRVUjJYa2lCYjY1a3BDandJNDJwSDU5Y1Z4M2lQQXhaaTVFN0tURmhhcmFxMnl2bVotZGgzRmJVZFVWTUVXbzBBZFlXRFBTSWtBejZlX21NWHVXVktVQUg3Q3hsNGtRSUhtNmxjaUJrSUcxcDR4UXpRX3hn?oc=5)
 

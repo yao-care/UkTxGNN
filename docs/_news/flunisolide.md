@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Flunisolide. 9 predicted indications."
 permalink: /news/flunisolide/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-19
 ---
 
 # Flunisolide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Flunisolide?">
-<strong>Flunisolide</strong> currently has <strong>3 news articles</strong>, with 9 predicted indications.
+<strong>Flunisolide</strong> currently has <strong>12 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,97 @@ This page combines the AI-predicted indications for Flunisolide with the latest 
 <p><a href="{{ '/drugs/flunisolide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (12)
+
+### [New study looks at managing multiple conditions for people living with severe asthma - European Lung Foundation | ELF](https://news.google.com/rss/articles/CBMixgFBVV95cUxNYzN2djd5RWV1aFdicGlvVEpMSHJONFdTY28xeHVSdTl6cXhwcy13VHdWSld6TmVyaHpVeEVKVk1IUmNxWlFWc1NTdGI1WUtaQjJ4dXVUREZPUUsxN1lEc2FPM09sVHZFbEhHVW96TnE5eUVtU0sxdm5kREhkTE1VLTFaMEEzSk1NYWhGNXVDa2UwSUsxT05IR1QxcHlEVWJ2NG5MT1hvS1djYnZjdWZHV2J4Ny04SUw2VzhyUEw0QjA3aTZENlE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">asthma</span>
+
+<span class="news-basis">Link: “asthma” → original (approved) indication</span>
+
+Source: [European Lung Foundation | ELF](https://news.google.com/rss/articles/CBMixgFBVV95cUxNYzN2djd5RWV1aFdicGlvVEpMSHJONFdTY28xeHVSdTl6cXhwcy13VHdWSld6TmVyaHpVeEVKVk1IUmNxWlFWc1NTdGI1WUtaQjJ4dXVUREZPUUsxN1lEc2FPM09sVHZFbEhHVW96TnE5eUVtU0sxdm5kREhkTE1VLTFaMEEzSk1NYWhGNXVDa2UwSUsxT05IR1QxcHlEVWJ2NG5MT1hvS1djYnZjdWZHV2J4Ny04SUw2VzhyUEw0QjA3aTZENlE?oc=5)
+
+---
+
+### [MHRA recalls asthma and COPD tablets over seizure 'increased risk' - The Mirror](https://news.google.com/rss/articles/CBMihAFBVV95cUxPcGFyTk5VVWpqTjdpV2l5SEZTQklkZG5PbVF0ek5uQlhXM0pYanVaYUpuYWEyUU5lUGprWmxaRHVCOU5SRFk3d2FfbzRFMXdpdkRvZUR5S2dvejdILWhpd2dfaW55Y2VWeFZQTEJRblVPTXVNbzRaNEo5cnJobzg3VVZvaTk?oc=5)
+
+2026-12-17 <span class="news-indication-tag">asthma</span> <span class="news-indication-tag">COPD</span>
+
+<span class="news-basis">Link: “asthma” → original (approved) indication</span>
+
+Source: [The Mirror](https://news.google.com/rss/articles/CBMihAFBVV95cUxPcGFyTk5VVWpqTjdpV2l5SEZTQklkZG5PbVF0ek5uQlhXM0pYanVaYUpuYWEyUU5lUGprWmxaRHVCOU5SRFk3d2FfbzRFMXdpdkRvZUR5S2dvejdILWhpd2dfaW55Y2VWeFZQTEJRblVPTXVNbzRaNEo5cnJobzg3VVZvaTk?oc=5)
+
+---
+
+### [Asthma drug may slow disease progression in scleroderma - Scleroderma News](https://news.google.com/rss/articles/CBMijwFBVV95cUxQOFV5Nnc2N3JJSnBCZks3aHhfNEFiTzhZQlhZUFVManZMbGJOZnVCUVlrWjE4dk95OWVMUVdfeUtwaS1PNnpjODVOb0dpVkJaS0FoMHJCazkxbERUNUN2TFJoWlhDQU5Gdkp6bTFKUVBhU0RudjFLMDFyMkR6YWo2WTZxd28wVTlQRzRBbld3SQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">asthma</span>
+
+<span class="news-basis">Link: “asthma” → original (approved) indication</span>
+
+Source: [Scleroderma News](https://news.google.com/rss/articles/CBMijwFBVV95cUxQOFV5Nnc2N3JJSnBCZks3aHhfNEFiTzhZQlhZUFVManZMbGJOZnVCUVlrWjE4dk95OWVMUVdfeUtwaS1PNnpjODVOb0dpVkJaS0FoMHJCazkxbERUNUN2TFJoWlhDQU5Gdkp6bTFKUVBhU0RudjFLMDFyMkR6YWo2WTZxd28wVTlQRzRBbld3SQ?oc=5)
+
+---
+
+### [Asthma-COPD Overlap Driven by Race and Residence](https://news.google.com/rss/articles/CBMimwFBVV95cUxOTUxLODg2clBrSlk0WmVJNWVjSW1tZS1pT3I3dnA4YXYtaXl0dDlDQks0ZW45eURoWk43UnoxTmw4YUE5VlVOSTdXbXh1UjlGQUkxdmZLRnFSOTdySnI0N1h5RXNBcGJZSFdqdjlSQmNPeEUwN2hNeng5ZXBKVzNjRnBLU1JqSzgzaE9tU3JJbjUxNC04MllhY1l5aw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">asthma</span> <span class="news-indication-tag">COPD</span>
+
+<span class="news-basis">Link: “asthma” → original (approved) indication</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMimwFBVV95cUxOTUxLODg2clBrSlk0WmVJNWVjSW1tZS1pT3I3dnA4YXYtaXl0dDlDQks0ZW45eURoWk43UnoxTmw4YUE5VlVOSTdXbXh1UjlGQUkxdmZLRnFSOTdySnI0N1h5RXNBcGJZSFdqdjlSQmNPeEUwN2hNeng5ZXBKVzNjRnBLU1JqSzgzaE9tU3JJbjUxNC04MllhY1l5aw?oc=5)
+
+---
+
+### [Study: First days of life may determine child’s risk for asthma, allergies](https://news.google.com/rss/articles/CBMilgFBVV95cUxQcnJqbjBzeTVNb20yMVJmdWxfQ0dpXzdZWXVGTVJNU1dYTFlROEFYWGxib0g1NTBnNVdScnRXRlFlU3ZBWV9pWVBCZTlWdVpGV3UyVWVkSW9PM1NsREhyR2VtbUx1dVlJMmdHUm9HV3h6Sm9wYWlVSDk4ZXBOd2ZOZkhBNjJIT1NHNVhUdG14RURNcDNTb3c?oc=5)
+
+2026-12-15 <span class="news-indication-tag">asthma</span> <span class="news-indication-tag">allergies</span>
+
+<span class="news-basis">Link: “asthma” → original (approved) indication</span>
+
+Source: [WPR](https://news.google.com/rss/articles/CBMilgFBVV95cUxQcnJqbjBzeTVNb20yMVJmdWxfQ0dpXzdZWXVGTVJNU1dYTFlROEFYWGxib0g1NTBnNVdScnRXRlFlU3ZBWV9pWVBCZTlWdVpGV3UyVWVkSW9PM1NsREhyR2VtbUx1dVlJMmdHUm9HV3h6Sm9wYWlVSDk4ZXBOd2ZOZkhBNjJIT1NHNVhUdG14RURNcDNTb3c?oc=5)
+
+---
+
+### [Asthma and COPD medication pulled from use over seizure risk - The Mirror](https://news.google.com/rss/articles/CBMihgFBVV95cUxOTWZ0TnluQjdSREJLdlNjZG1EV2VqWE5IWF9CWW5UOFp3SEd4aDhzaDdjblBuOEtHQXZ0UTh4dFU5ZU4zZkc4SHY0Q2RXbmpqU3VROURZOWRWNzF3QjE0aTlwTzF0enVjSkZyODZOSmN6ZHBjX1MzSDZVdS1jMThlQW9GR2pTd9IBiwFBVV95cUxQVzU1VHhsUVJJZ3daMUdDU1BBaExLSWQ1bkJMQWxuTlZUclRwWU5WbkswUllMZW9YYWJFNjhWMldjd09oMGROaGRYbkFmS19rVk9IQm5xR211VjRFQ0szSEt3YW80UmhESFR6bE05WGlvQmhIWTVaYXFWdTBYVXg4SllrSlRlb0NpUlBZ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">asthma</span> <span class="news-indication-tag">COPD</span>
+
+<span class="news-basis">Link: “asthma” → original (approved) indication</span>
+
+Source: [The Mirror](https://news.google.com/rss/articles/CBMihgFBVV95cUxOTWZ0TnluQjdSREJLdlNjZG1EV2VqWE5IWF9CWW5UOFp3SEd4aDhzaDdjblBuOEtHQXZ0UTh4dFU5ZU4zZkc4SHY0Q2RXbmpqU3VROURZOWRWNzF3QjE0aTlwTzF0enVjSkZyODZOSmN6ZHBjX1MzSDZVdS1jMThlQW9GR2pTd9IBiwFBVV95cUxQVzU1VHhsUVJJZ3daMUdDU1BBaExLSWQ1bkJMQWxuTlZUclRwWU5WbkswUllMZW9YYWJFNjhWMldjd09oMGROaGRYbkFmS19rVk9IQm5xR211VjRFQ0szSEt3YW80UmhESFR6bE05WGlvQmhIWTVaYXFWdTBYVXg4SllrSlRlb0NpUlBZ?oc=5)
+
+---
+
+### [Asthma Drugs Market: Introduction of Indacaterol Plus Mometasone Drives Product Innovation as a Major Industry Trend](https://news.google.com/rss/articles/CBMikgFBVV95cUxOQW5Mb2o4T0dacFBjVVBzWFFYRFI3MHNxOUJKc1J2T295cjdGSDJNX1ZiQmZuQjlldzJTWllfRXJoR0lFYlhJMXNWSWZHSFZTekV4RjVKT0tjU0xUUWQzMV9MQUpIaUhoQjBGTkVkSVQzbGRVVnNuRHkzdGRIaWJsX0dHT3hXR215djVraVVKblZvUQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">asthma</span>
+
+<span class="news-basis">Link: “asthma” → original (approved) indication</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMikgFBVV95cUxOQW5Mb2o4T0dacFBjVVBzWFFYRFI3MHNxOUJKc1J2T295cjdGSDJNX1ZiQmZuQjlldzJTWllfRXJoR0lFYlhJMXNWSWZHSFZTekV4RjVKT0tjU0xUUWQzMV9MQUpIaUhoQjBGTkVkSVQzbGRVVnNuRHkzdGRIaWJsX0dHT3hXR215djVraVVKblZvUQ?oc=5)
+
+---
+
+### [Respiratory disease - Asthma, COPD, Pneumonia](https://news.google.com/rss/articles/CBMimwFBVV95cUxQRk9jYlBneG9MOGVZRW5XZ09ERndYdjJUTkxXbEhDcGx0S2RoajlNSDNLOC15MlBNeXV2eGVlSE9JU3JBM01kdmw3OTNheGtOUWgxOGY3ZGp6bnZUS20wc3VOdjNaVzRMWW16QVpGZlpaQmltWldwLTNKd0lWZUh1bWZvZjVHN1NKd1RtN01GNjBOLVFSWkRMTHc0VQ?oc=5)
+
+2026-12-12 <span class="news-indication-tag">asthma</span> <span class="news-indication-tag">COPD</span> <span class="news-indication-tag">pneumonia</span>
+
+<span class="news-basis">Link: “asthma” → original (approved) indication</span>
+
+Source: [Britannica](https://news.google.com/rss/articles/CBMimwFBVV95cUxQRk9jYlBneG9MOGVZRW5XZ09ERndYdjJUTkxXbEhDcGx0S2RoajlNSDNLOC15MlBNeXV2eGVlSE9JU3JBM01kdmw3OTNheGtOUWgxOGY3ZGp6bnZUS20wc3VOdjNaVzRMWW16QVpGZlpaQmltWldwLTNKd0lWZUh1bWZvZjVHN1NKd1RtN01GNjBOLVFSWkRMTHc0VQ?oc=5)
+
+---
+
+### [GLP-1s Ease Asthma Burdens in Individuals With Obesity](https://news.google.com/rss/articles/CBMinAFBVV95cUxOQlh2UEExT3RqT0FnNEo3YmFva1BpSEdMdktOQkRLTTZhR0FSNUJnVE14ZWVqdDlKenBLYzJrMUJMQ3c4cDEyUGhIcWtTdzc1dEJ5NHlTTFNlVFdWV2ZXVXRwTnlHdmd6NGtxb3J3ME9LcG93U3p5MkFTR0ZraGd4dGZLZDVMNFd5RDE4S2tPQW94dU1BWTByTG4yS3E?oc=5)
+
+2026-12-10 <span class="news-indication-tag">asthma</span> <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “asthma” → original (approved) indication</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMinAFBVV95cUxOQlh2UEExT3RqT0FnNEo3YmFva1BpSEdMdktOQkRLTTZhR0FSNUJnVE14ZWVqdDlKenBLYzJrMUJMQ3c4cDEyUGhIcWtTdzc1dEJ5NHlTTFNlVFdWV2ZXVXRwTnlHdmd6NGtxb3J3ME9LcG93U3p5MkFTR0ZraGd4dGZLZDVMNFd5RDE4S2tPQW94dU1BWTByTG4yS3E?oc=5)
+
+---
 
 ### [Five questions answered about asthma by a TXST respiratory therapist : Newsroom - Texas State University](https://news.google.com/rss/articles/CBMijAFBVV95cUxPcHpPck1qNmx1Q1ZYT1EtS0ZuY1dhR3Fydm8tS0hqWFZ5ZUJqbmJTYURjQmJBVGRZcklSRWUwZk1YaEFCY0tuMzVCaTdDcXdMSm9uc0RtZ0k0TVREZ1RodGw3QUVZU2Nybk01bnA5amRvSEt4T05rNm9SRi12QVZIWFFaNm1DVEFHMHJJbA?oc=5)
 

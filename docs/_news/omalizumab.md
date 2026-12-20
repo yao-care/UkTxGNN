@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Omalizumab. 9 predicted indications."
 permalink: /news/omalizumab/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-19
 ---
 
 # Omalizumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Omalizumab?">
-<strong>Omalizumab</strong> currently has <strong>15 news articles</strong>, with 9 predicted indications.
+<strong>Omalizumab</strong> currently has <strong>25 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,97 @@ This page combines the AI-predicted indications for Omalizumab with the latest h
 <p><a href="{{ '/drugs/omalizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (15)
+## Related News (25)
+
+### [LongBio Announces the Initiation of a Phase 3 Head-to-Head Study of LP-003 Versus Omalizumab in Chronic Spontaneous Urticaria - Fierce Biotech](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZWVlcmltSDR1c2pOb2t5dU5pUDN1N0lGZlp4bjZabTVnWE1MTG5kSGozelllQnJGVjJCZG9TV2FZUE94cGlMU2M1WTEyWUY5TU0tenk1ODVyTXJEX1NKOUJYQVFQOXBSY2JiNlJuUVJQS2xVSTdJRHlZbGMyWmI0NHVTTU02ZDQ0Vlk3dnFwQV9hSkNYNVBpMF9PYXd4ZG1GY2QyWGs5VlJ2Y2wyUHpQbnpYdUN2UGloS3ljU2RVcmlzN0U?oc=5)
+
+2026-12-18 <span class="news-drug-tag">Omalizumab</span>
+
+<span class="news-basis">Link: “omalizumab” → the news mentions this drug</span>
+
+Source: [Fierce Biotech](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZWVlcmltSDR1c2pOb2t5dU5pUDN1N0lGZlp4bjZabTVnWE1MTG5kSGozelllQnJGVjJCZG9TV2FZUE94cGlMU2M1WTEyWUY5TU0tenk1ODVyTXJEX1NKOUJYQVFQOXBSY2JiNlJuUVJQS2xVSTdJRHlZbGMyWmI0NHVTTU02ZDQ0Vlk3dnFwQV9hSkNYNVBpMF9PYXd4ZG1GY2QyWGs5VlJ2Y2wyUHpQbnpYdUN2UGloS3ljU2RVcmlzN0U?oc=5)
+
+---
+
+### [Atopic Dermatitis in 2026: Therapeutic Advances, Unexpected Setbacks, and the Evolving Definition of Disease Control - Dermatology Times](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNUVI2QkFKbDR1MGZSd0NmZGVSM3ZTdFlxMGJzdlhFeWFtQTRndUc5MVdDOGliVy04NWdjcElrMG5hb00xd0NfTmxSQ2dTQjhXMk1maEVXczJ5Zi1iUlZWdUdELURGYU56b2haTFRBWE5NazRGZzg0dXM2M0tqNHBSQTBHQUdzR2xkN1FOOExSOVpaSDFhQk5FTTk1UlpUMlYwZU9IazVzV2k3WWljaXFLNTd2M2JOb1Jsem9oak54YnJDTWNvdkRYa3JuX1pkd0N3LXcwSndXdXFsdTdLRzFZdUhXaXBXdw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L5)</span>
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNUVI2QkFKbDR1MGZSd0NmZGVSM3ZTdFlxMGJzdlhFeWFtQTRndUc5MVdDOGliVy04NWdjcElrMG5hb00xd0NfTmxSQ2dTQjhXMk1maEVXczJ5Zi1iUlZWdUdELURGYU56b2haTFRBWE5NazRGZzg0dXM2M0tqNHBSQTBHQUdzR2xkN1FOOExSOVpaSDFhQk5FTTk1UlpUMlYwZU9IazVzV2k3WWljaXFLNTd2M2JOb1Jsem9oak54YnJDTWNvdkRYa3JuX1pkd0N3LXcwSndXdXFsdTdLRzFZdUhXaXBXdw?oc=5)
+
+---
+
+### [Egle Therapeutics Doses First Patient in Phase 1b Study of EGL-003 in Atopic Dermatitis and Announces Approximately €20 Million Financing from Existing Investors - The Manila Times](https://news.google.com/rss/articles/CBMi1AJBVV95cUxOR05sbnppNGtFbXV3eDgyR0RUc2FyZE5IT3M5anNuRk5QaUNoSUFkdHNwNXpVbHJHYTlqcUVGTXA4bVNiRnh6RHZCWl9JZVJoUkdmVTVGNFFtQ2hQYzBRZVUyakJxb3JWTTRXX29JcXh4SVJtVTh3bVNDMHkyeURtNVV5TTJ4c1A1RTlsWjFYclVLWXp0UWVuT1hRRl9XZkE3UzZEckdOWDh1eXlJMGFsbExBRzFfU29fZWJRSks1Y2JKNk5vSmxTRk9WQjdWOFZGRzVVSXJ2dksydWZCSGJWUk12MzB1bkxHTFIyejJPczhQTmI2X3YzSU81WTBhN0hfdHhQWXcyS09RTFNOaGd1b3oyakVocEFEdzluUkUxdXJSak5rQ1pQT3RHN1R4R1lDQl9xX1dubnVOOTVabnU0MFphb3dKTHlINHpHY0EtbEpkcmdq0gHaAkFVX3lxTE1BaEppWVVieWRKdlVEREk4SDFiY0hxb2JvbG9FYVVzc2RNcmEtYkE2MkpoZGlrTTE1ZkxIamhLZWxraGRrUHdTeWM0YnRUbkVHZ0RYUDI0WmhCNU51cWRtaWg3OE9iazBaXzZENVlNRWVIeGc2VldCbGtGSzlWOHhxTk9UVlhlakFONjBSTzdfOTV6RFdrc0s4U3RYbjBGblhqenF2MGN6dlhrNkhzOWlpdVFRU1Z4NGx0OE9lZXItN1JtQnk2bDJHeGIzOGJvN0ota0gtYXU1SjV3UDQtZFJ3M0JqUnEwQ2FwMjF3ODJFaDVpVW9LbjQ4WjZnd1F5WmdaQ0JTNE0zTDdkY01XX3JQX1RvbGcxUGVwTFkyVzBQOGJDQThRWUlZSGY0VEtZUHBaOS12a0NqUjRzcjNWYm5TN2k1QVVId0dDY2E1dGM5cEdSZV9KaFFSbHc?oc=5)
+
+2026-12-17 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L5)</span>
+
+Source: [The Manila Times](https://news.google.com/rss/articles/CBMi1AJBVV95cUxOR05sbnppNGtFbXV3eDgyR0RUc2FyZE5IT3M5anNuRk5QaUNoSUFkdHNwNXpVbHJHYTlqcUVGTXA4bVNiRnh6RHZCWl9JZVJoUkdmVTVGNFFtQ2hQYzBRZVUyakJxb3JWTTRXX29JcXh4SVJtVTh3bVNDMHkyeURtNVV5TTJ4c1A1RTlsWjFYclVLWXp0UWVuT1hRRl9XZkE3UzZEckdOWDh1eXlJMGFsbExBRzFfU29fZWJRSks1Y2JKNk5vSmxTRk9WQjdWOFZGRzVVSXJ2dksydWZCSGJWUk12MzB1bkxHTFIyejJPczhQTmI2X3YzSU81WTBhN0hfdHhQWXcyS09RTFNOaGd1b3oyakVocEFEdzluUkUxdXJSak5rQ1pQT3RHN1R4R1lDQl9xX1dubnVOOTVabnU0MFphb3dKTHlINHpHY0EtbEpkcmdq0gHaAkFVX3lxTE1BaEppWVVieWRKdlVEREk4SDFiY0hxb2JvbG9FYVVzc2RNcmEtYkE2MkpoZGlrTTE1ZkxIamhLZWxraGRrUHdTeWM0YnRUbkVHZ0RYUDI0WmhCNU51cWRtaWg3OE9iazBaXzZENVlNRWVIeGc2VldCbGtGSzlWOHhxTk9UVlhlakFONjBSTzdfOTV6RFdrc0s4U3RYbjBGblhqenF2MGN6dlhrNkhzOWlpdVFRU1Z4NGx0OE9lZXItN1JtQnk2bDJHeGIzOGJvN0ota0gtYXU1SjV3UDQtZFJ3M0JqUnEwQ2FwMjF3ODJFaDVpVW9LbjQ4WjZnd1F5WmdaQ0JTNE0zTDdkY01XX3JQX1RvbGcxUGVwTFkyVzBQOGJDQThRWUlZSGY0VEtZUHBaOS12a0NqUjRzcjNWYm5TN2k1QVVId0dDY2E1dGM5cEdSZV9KaFFSbHc?oc=5)
+
+---
+
+### [Atopic Dermatitis Pipeline Insight 2026: Emerging Drugs, Key Companies, Clinical Trials, and Latest Developments](https://news.google.com/rss/articles/CBMimgFBVV95cUxPZl9hSlFnZFFIRU90aXhmWWFyUnNNY0dCdFFQRE4tcUU5MFk5RXR1djhSdTNmMHBmQWVBSUYyMUYzakl4WDBnVnFna28wbVRtN19iLS1hbWhzdVR0Qk5mbW9IcUlGUXNQd2V0UGZubWM4bWRUWUQ3TmZ3LVZFcU9fZkFQdVBQdnFBdTdHXzN4YkU5WjFsTHZ6cGd3?oc=5)
+
+2026-12-17 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimgFBVV95cUxPZl9hSlFnZFFIRU90aXhmWWFyUnNNY0dCdFFQRE4tcUU5MFk5RXR1djhSdTNmMHBmQWVBSUYyMUYzakl4WDBnVnFna28wbVRtN19iLS1hbWhzdVR0Qk5mbW9IcUlGUXNQd2V0UGZubWM4bWRUWUQ3TmZ3LVZFcU9fZkFQdVBQdnFBdTdHXzN4YkU5WjFsTHZ6cGd3?oc=5)
+
+---
+
+### [Canine Atopic Dermatitis Market to Reach USD 11.6 Billion](https://news.google.com/rss/articles/CBMimAFBVV95cUxPZ0t1TzU5dl9pUzVlWndhR1loalp4TzJEMUIwOVdIdnJtRjJRZi1uY0U4Y2hfTFhGbFRWNjBoMjRMMHZPYTI2ZHl5TExOZy01THBCc0FpRmROMGRhSWE2RThLUlJMRWdtVnNjZFRGOGI3ZjBGLTFfX2RIc2NOb3FBaklVOUtFaXNXeDA4UngtekFnSVVSbXJsRw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxPZ0t1TzU5dl9pUzVlWndhR1loalp4TzJEMUIwOVdIdnJtRjJRZi1uY0U4Y2hfTFhGbFRWNjBoMjRMMHZPYTI2ZHl5TExOZy01THBCc0FpRmROMGRhSWE2RThLUlJMRWdtVnNjZFRGOGI3ZjBGLTFfX2RIc2NOb3FBaklVOUtFaXNXeDA4UngtekFnSVVSbXJsRw?oc=5)
+
+---
+
+### [Can a Humidifier Help Your Atopic Dermatitis? - Yahoo Health](https://news.google.com/rss/articles/CBMisAFBVV95cUxOc21hUUo5QVk0VWpDY1FKODVrVDMxcnBsT24xQ0c0VXN4OHRSTXFBM0tCUUQxRGE3bkdTYzk0N0Q1LXVZel9abU9UMkp4V3RONUd1UXlnX2FFY0xLOWFQb1UwOWUtSTM2NWR1TkEyUjN2dEsxR3g1Vi1sN05EZmlLY2hIYWQ0QUZZdFNray05V09OSGdmaHZIM2JNeU1Oa0tIRVk0UHBsTnhZLS0tZTlsSw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L5)</span>
+
+Source: [Yahoo Health](https://news.google.com/rss/articles/CBMisAFBVV95cUxOc21hUUo5QVk0VWpDY1FKODVrVDMxcnBsT24xQ0c0VXN4OHRSTXFBM0tCUUQxRGE3bkdTYzk0N0Q1LXVZel9abU9UMkp4V3RONUd1UXlnX2FFY0xLOWFQb1UwOWUtSTM2NWR1TkEyUjN2dEsxR3g1Vi1sN05EZmlLY2hIYWQ0QUZZdFNray05V09OSGdmaHZIM2JNeU1Oa0tIRVk0UHBsTnhZLS0tZTlsSw?oc=5)
+
+---
+
+### [Remission Effect Seen After 16 Weeks of Tralokinumab in Atopic Dermatitis](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPelg5b3hnaVIzaUQwVFJlUG83bXlRbUEwdnU0YzdBNXg5VWFaVHo0QVlMQXNtNzF1MlpQVklraUM1VU1NZGtlOC00NmFQaE42VjcxWUdibHlUMDFyRVpZYk5XZExic3QzSjk0blVBTE9RMXB0S0Y0YzB0TjZ1TEtpeGpWUWpOVUJVTU9GeVV5NTdLNl90TDNIdldYeExFVE0wLXM3d0tIX3RMZnhicThvNFBaVUFhV3VqSjBR?oc=5)
+
+2026-12-16 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L5)</span>
+
+Source: [HealthDay](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPelg5b3hnaVIzaUQwVFJlUG83bXlRbUEwdnU0YzdBNXg5VWFaVHo0QVlMQXNtNzF1MlpQVklraUM1VU1NZGtlOC00NmFQaE42VjcxWUdibHlUMDFyRVpZYk5XZExic3QzSjk0blVBTE9RMXB0S0Y0YzB0TjZ1TEtpeGpWUWpOVUJVTU9GeVV5NTdLNl90TDNIdldYeExFVE0wLXM3d0tIX3RMZnhicThvNFBaVUFhV3VqSjBR?oc=5)
+
+---
+
+### [Omalizumab | Description, Development, Mechanism of Action, Approval History, & Side Effects](https://news.google.com/rss/articles/CBMiWEFVX3lxTFA5Q2w3a3dkemJXTWNDNFdMOWhWbEVldG9heDQ5dWxYeE8tMWI2WUdkQmloWmY4SU9OenVBMW43QmRFZ1JsZ2thVWlDZWVPbDctbmRIME14MHU?oc=5)
+
+2026-12-14 <span class="news-drug-tag">Omalizumab</span>
+
+<span class="news-basis">Link: “omalizumab” → the news mentions this drug</span>
+
+Source: [Britannica](https://news.google.com/rss/articles/CBMiWEFVX3lxTFA5Q2w3a3dkemJXTWNDNFdMOWhWbEVldG9heDQ5dWxYeE8tMWI2WUdkQmloWmY4SU9OenVBMW43QmRFZ1JsZ2thVWlDZWVPbDctbmRIME14MHU?oc=5)
+
+---
+
+### [Omalizumab add-on therapy reduces exacerbations among responders: A pooled NNT analysis from 5 phase 3 studies - ERS - European Respiratory Society](https://news.google.com/rss/articles/CBMigwFBVV95cUxNY0xqZHUyMWZUU3BNSUUxMlMxemQ0NzNIV1psMHlpUDRFQnUtc2dPTjRzMlE3SDhfYXAwTzhCZGNib0dpZF9NQlBoektPOXBhaHprMU4wWjBIZDA4cjRCbmlBR01sQWxyN3piVWNLMFVBVVVFUzlaZ3dvUVpPbjlzOUw5UQ?oc=5)
+
+2026-12-12 <span class="news-drug-tag">Omalizumab</span>
+
+<span class="news-basis">Link: “omalizumab” → the news mentions this drug</span>
+
+Source: [ERS - European Respiratory Society](https://news.google.com/rss/articles/CBMigwFBVV95cUxNY0xqZHUyMWZUU3BNSUUxMlMxemQ0NzNIV1psMHlpUDRFQnUtc2dPTjRzMlE3SDhfYXAwTzhCZGNib0dpZF9NQlBoektPOXBhaHprMU4wWjBIZDA4cjRCbmlBR01sQWxyN3piVWNLMFVBVVVFUzlaZ3dvUVpPbjlzOUw5UQ?oc=5)
+
+---
 
 ### [Some Patients With Chronic Hives Respond Early to Omalizumab](https://news.google.com/rss/articles/CBMipAFBVV95cUxNcUxyTS1ram0tbE9jN0J5aU9aY3FkNjJpS1FxT1BuejAzb01BekktZVgySmV4NFBGUV9INkQ2eU90djVLRXp1WHg3NWo2RFdHVE5PVnN1RnNmZllzUnpRNXhqTXN2aGRudkFtamZBdHFLbkktRXN6X3RVQXV3ZWdBTFhZUnJrbVhDTmdMWUJXWFA0ZDQyWGdYM0VUWFQ3WXJfRzBqQw?oc=5)
 
@@ -50,6 +140,16 @@ This page combines the AI-predicted indications for Omalizumab with the latest h
 <span class="news-basis">Link: “omalizumab” → the news mentions this drug</span>
 
 Source: [Medscape](https://news.google.com/rss/articles/CBMipAFBVV95cUxNcUxyTS1ram0tbE9jN0J5aU9aY3FkNjJpS1FxT1BuejAzb01BekktZVgySmV4NFBGUV9INkQ2eU90djVLRXp1WHg3NWo2RFdHVE5PVnN1RnNmZllzUnpRNXhqTXN2aGRudkFtamZBdHFLbkktRXN6X3RVQXV3ZWdBTFhZUnJrbVhDTmdMWUJXWFA0ZDQyWGdYM0VUWFQ3WXJfRzBqQw?oc=5)
+
+---
+
+### [Child Still Itching Despite Medication... Consider ‘This Condition’ Instead of Atopic Dermatitis](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1tb2hwRjlhN1JWWld0NzloMm50TklycE0tRXBsTGFQbFc0aWNaUGhjZnRPLWVwbUhBSk5EMU9CZ1BzZmN2RFFkYzlTcw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L5)</span>
+
+Source: [매일경제](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1tb2hwRjlhN1JWWld0NzloMm50TklycE0tRXBsTGFQbFc0aWNaUGhjZnRPLWVwbUhBSk5EMU9CZ1BzZmN2RFFkYzlTcw?oc=5)
 
 ---
 

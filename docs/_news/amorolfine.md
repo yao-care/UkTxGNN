@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Amorolfine. 10 predicted indications."
 permalink: /news/amorolfine/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-16
 ---
 
 # Amorolfine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Amorolfine?">
-<strong>Amorolfine</strong> currently has <strong>1 news articles</strong>, with 10 predicted indications.
+<strong>Amorolfine</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Amorolfine with the latest h
 <li>lumbar spinal stenosis</li>
 <li>abdominal cystic lymphangioma</li>
 <li class="indication-matched">celiac trunk compression syndrome<span class="indication-tag">📰 median arcuate ligament syndrome</span></li>
-<li>abdominal ectopic pregnancy</li>
+<li class="indication-matched">abdominal ectopic pregnancy<span class="indication-tag">📰 abdominal ectopic pregnancy</span></li>
 <li>lymph node palisaded myofibroblastoma</li>
 <li>sacrum chordoma</li>
 <li>urethral disease</li>
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Amorolfine with the latest h
 <p><a href="{{ '/drugs/amorolfine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Primary Abdominal Ectopic Pregnancy Presenting with Acute Abdomen, Uri | IMCRJ - Dove Medical Press](https://news.google.com/rss/articles/CBMizgFBVV95cUxNdWpzWnJnQXh2bzgyVlFPZEw3WGJISXZDU1N5bWdMUzdxYzRJRDczY3c4TTRPMDNSZHBDWEx6LXpHNU1QbUJHb1h3TTZKMXJVWDk1MHNSMGxORDl2dXA1cU9fcXJYMGExZ2JMNF92a1hDcTc2UUFRWnhKcEg3MkY5UDdPYjE0X3lTeTJZalVqSUJDcTFOVm5SajdHTEhRNXpjVGk5SHJTc1NuTnJZS09uV2I1Q0dZSjNOeThWY0F5WlZRUVloS0c4VmJDRG1wQQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">abdominal ectopic pregnancy</span>
+
+<span class="news-basis">Link: “abdominal ectopic pregnancy” → predicted indication “abdominal ectopic pregnancy” (L5)</span>
+
+Source: [Dove Medical Press](https://news.google.com/rss/articles/CBMizgFBVV95cUxNdWpzWnJnQXh2bzgyVlFPZEw3WGJISXZDU1N5bWdMUzdxYzRJRDczY3c4TTRPMDNSZHBDWEx6LXpHNU1QbUJHb1h3TTZKMXJVWDk1MHNSMGxORDl2dXA1cU9fcXJYMGExZ2JMNF92a1hDcTc2UUFRWnhKcEg3MkY5UDdPYjE0X3lTeTJZalVqSUJDcTFOVm5SajdHTEhRNXpjVGk5SHJTc1NuTnJZS09uV2I1Q0dZSjNOeThWY0F5WlZRUVloS0c4VmJDRG1wQQ?oc=5)
+
+---
 
 ### [Median Arcuate Ligament Syndrome: Diagnostic Challenges, Vascular Complications and Management](https://news.google.com/rss/articles/CBMiywFBVV95cUxPbHJKWGFGbFBfSEZqdEJKb1lzc1otVHMtWVdkQ1JMNXdEcklNZzFOSXFmakhteUU0LWV2NmdoeVB0c2J3RExFYjczQ3BLbHJGQ3BGa1lyOVhzcFNMR1ZNc1pxT3Q1MUsyX18wV3RleGRFT0JfbGJuRWdSamQyakhuVnR3bi1NYWVnZTVWZzNLVmFEWUFuOUE4el8xV1VZT2VNZ2xCSkJ2N3VDSFBlVWxJZjFoR0dnR0UySDFxdjJuRWNqN2cxd2s1Vkl2bw?oc=5)
 

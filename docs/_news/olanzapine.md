@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Olanzapine. 2 predicted indications."
 permalink: /news/olanzapine/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-19
 ---
 
 # Olanzapine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Olanzapine?">
-<strong>Olanzapine</strong> currently has <strong>6 news articles</strong>, with 2 predicted indications.
+<strong>Olanzapine</strong> currently has <strong>31 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,217 @@ This page combines the AI-predicted indications for Olanzapine with the latest h
 <p><a href="{{ '/drugs/olanzapine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (31)
+
+### ['Severe agoraphobia left me unable to open my front door - now I run my own business’ - Glasgow Live](https://news.google.com/rss/articles/CBMilwFBVV95cUxNV21EVndVbHJmSU5xMEh6b0N4SjZGVmtLYTZuTUlrV2FFQk5GUmJFSVU0dm5jX1Y3SnluRkNYNHc0bTFFM1lJMzRjaWJjd3gtMDhYMXFLMVppcnpobG5LeHJiM3JiOEI2bmQ0TkNPZHdzbkM5Vk96dmpTa0k1S2pfTlg4TnVuaEV2cHFZcDhUZDQwNmtPcXZR0gGcAUFVX3lxTFBBRVQxVlBQQzhGdkRVMFhiYUlrZ3hHaVE3QWh1eVlMWHZ6LWg0dFc0QnpGUDgwa3dXTTdZLTRlRGE0UGRiVkxBSThQN0FSSF9JTExkc2UxMkpUMjR4TlFrMERBZzJ4dGpDalc1WjU1cjJxZjFQelR5RWhrdHVQY3VoUVFZeDdMWDhic25QTFBkLXo4TzBSUXd3enZYZQ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">agoraphobia</span>
+
+<span class="news-basis">Link: “agoraphobia” → predicted indication “agoraphobia” (L5)</span>
+
+Source: [Glasgow Live](https://news.google.com/rss/articles/CBMilwFBVV95cUxNV21EVndVbHJmSU5xMEh6b0N4SjZGVmtLYTZuTUlrV2FFQk5GUmJFSVU0dm5jX1Y3SnluRkNYNHc0bTFFM1lJMzRjaWJjd3gtMDhYMXFLMVppcnpobG5LeHJiM3JiOEI2bmQ0TkNPZHdzbkM5Vk96dmpTa0k1S2pfTlg4TnVuaEV2cHFZcDhUZDQwNmtPcXZR0gGcAUFVX3lxTFBBRVQxVlBQQzhGdkRVMFhiYUlrZ3hHaVE3QWh1eVlMWHZ6LWg0dFc0QnpGUDgwa3dXTTdZLTRlRGE0UGRiVkxBSThQN0FSSF9JTExkc2UxMkpUMjR4TlFrMERBZzJ4dGpDalc1WjU1cjJxZjFQelR5RWhrdHVQY3VoUVFZeDdMWDhic25QTFBkLXo4TzBSUXd3enZYZQ?oc=5)
+
+---
+
+### [The Bipolar Express: DSA Star Chevalier’s Humiliating Debut - Fox News](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBiT3BpaEpNMHR0Ukpnd21CNll5dDJIRDRPR0NOeUJPZU5GSnVHS0dEcXR1MzRUaWdWUlBFUzV6eDhsZ2xDaVFNUHM1OHdsamZrMEJKaEpB?oc=5)
+
+2026-12-18 <span class="news-indication-tag">bipolar</span>
+
+<span class="news-basis">Link: “bipolar” → original (approved) indication</span>
+
+Source: [Fox News](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBiT3BpaEpNMHR0Ukpnd21CNll5dDJIRDRPR0NOeUJPZU5GSnVHS0dEcXR1MzRUaWdWUlBFUzV6eDhsZ2xDaVFNUHM1OHdsamZrMEJKaEpB?oc=5)
+
+---
+
+### [Gene-expression patterns align with cortical differences in adult bipolar disorder](https://news.google.com/rss/articles/CBMiqwFBVV95cUxONDJCT19Lb2FCS1FZUDVIV0ZjNjJveHJQTHctX3ZaWlFGc1ZtVXFSNUhMeHJJMFJ2SUU2ZGdpUnRVdWZJSEY5cTNneGxYN0tLVkRoTDlEdFQ1V2I5THl0RWMyQWRSTmdhUmFkZjhFamY1WU9zcUVNWUROcHJydGlLbENnV1l4dEN6elVSbVdhZ2p4TnRjQmdhZTBYMDVGYlVsWlI3THhVN1hUdEk?oc=5)
+
+2026-12-18 <span class="news-indication-tag">bipolar disorder</span>
+
+<span class="news-basis">Link: “bipolar disorder” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxONDJCT19Lb2FCS1FZUDVIV0ZjNjJveHJQTHctX3ZaWlFGc1ZtVXFSNUhMeHJJMFJ2SUU2ZGdpUnRVdWZJSEY5cTNneGxYN0tLVkRoTDlEdFQ1V2I5THl0RWMyQWRSTmdhUmFkZjhFamY1WU9zcUVNWUROcHJydGlLbENnV1l4dEN6elVSbVdhZ2p4TnRjQmdhZTBYMDVGYlVsWlI3THhVN1hUdEk?oc=5)
+
+---
+
+### [Recent Release, "His Love," from Christian Faith Publishing Author Natalia Alvarado, Chronicles Three Decades Navigating Depression, Bipolar Disorder, and Faith](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBjbll6cmlBV1pzemxISVZBVkQxY1hnWlBreTgwUFVSRHNFdkVyYkI2MjJfVGlyQjJGZFBXRGs5R3dIQVAwOVdOMlBDV2d3ZTNv?oc=5)
+
+2026-12-18 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">bipolar disorder</span>
+
+<span class="news-basis">Link: “bipolar disorder” → original (approved) indication</span>
+
+Source: [PR.com](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBjbll6cmlBV1pzemxISVZBVkQxY1hnWlBreTgwUFVSRHNFdkVyYkI2MjJfVGlyQjJGZFBXRGs5R3dIQVAwOVdOMlBDV2d3ZTNv?oc=5)
+
+---
+
+### [Ten-Year Case Tracks Persistent Psychosis During HIV Suppression](https://news.google.com/rss/articles/CBMikwFBVV95cUxPWmp0ZktzVlFGeDlNb2t3QjA3ai1rbmpDcVBzeEdzUnZIcEVhM25jU1JhYXR6cG9mR2h1R1U0Y3B0OVl1a3V0UnVyWjZzejJRSHBSaXExeW5YVF9Rd2JGdFZlMzdUWHdTcjJCS2JJMnJtclBoMlJuLWYtQ2JkQ0hBVFM5WUJBTHVKV09qVGNZSHJSWW8?oc=5)
+
+2026-12-17 <span class="news-indication-tag">psychosis</span>
+
+<span class="news-basis">Link: “psychosis” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikwFBVV95cUxPWmp0ZktzVlFGeDlNb2t3QjA3ai1rbmpDcVBzeEdzUnZIcEVhM25jU1JhYXR6cG9mR2h1R1U0Y3B0OVl1a3V0UnVyWjZzejJRSHBSaXExeW5YVF9Rd2JGdFZlMzdUWHdTcjJCS2JJMnJtclBoMlJuLWYtQ2JkQ0hBVFM5WUJBTHVKV09qVGNZSHJSWW8?oc=5)
+
+---
+
+### [How do you stop 'GTA psychosis'? What helps after long GTA 6 sessions, and when to worry](https://news.google.com/rss/articles/CBMiowFBVV95cUxPNWF3NDZQak9mZjk3Q0dPdDhQa3g4dFJXQVBxSWN4YWwtTEVQRzc5cjdJY2tGVFFqSjc2Q1pKVnE1WDFraU1ad1RNdUFuNkkweG80dE1keUU2NHBFVEFyM3NNcERkTEZhSnhwOGpGQkoxaDRzMjh2NVo1d29kbHd3Y3ZLZ0QyY3hZRFVnWXFGSVhHVVUxT0N3UDVUVHgxd1J1d1pN?oc=5)
+
+2026-12-17 <span class="news-indication-tag">psychosis</span>
+
+<span class="news-basis">Link: “psychosis” → original (approved) indication</span>
+
+Source: [Nacionale](https://news.google.com/rss/articles/CBMiowFBVV95cUxPNWF3NDZQak9mZjk3Q0dPdDhQa3g4dFJXQVBxSWN4YWwtTEVQRzc5cjdJY2tGVFFqSjc2Q1pKVnE1WDFraU1ad1RNdUFuNkkweG80dE1keUU2NHBFVEFyM3NNcERkTEZhSnhwOGpGQkoxaDRzMjh2NVo1d29kbHd3Y3ZLZ0QyY3hZRFVnWXFGSVhHVVUxT0N3UDVUVHgxd1J1d1pN?oc=5)
+
+---
+
+### [Thyroid hormone augmentation for bipolar disorder: a neurobiological and clinical narrative review](https://news.google.com/rss/articles/CBMivAFBVV95cUxORlZUcW9jY0cxTE1XNFpZanF6UWc1MmpvUVU2a3VaMGhyeWZKdS16cHg4WG5oZjFmVjhCQ2VRb1NHWTFLRmRXZDhGWVFyR0tJU2JmVnZZenNPRFVEd2tYendVQWtkdUo1YlppTmx2REw0UWc5ZXVZblp4OElUdlBiOG95SllyaVdsbVBNdi1pM1M2ZXBwOFRXS2Jua2hMaEw4U1B6RllPU2hFdFNSR1hKQzVyd3FlSTVsV0hBZQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">bipolar disorder</span>
+
+<span class="news-basis">Link: “bipolar disorder” → original (approved) indication</span>
+
+Source: [springermedicine.com](https://news.google.com/rss/articles/CBMivAFBVV95cUxORlZUcW9jY0cxTE1XNFpZanF6UWc1MmpvUVU2a3VaMGhyeWZKdS16cHg4WG5oZjFmVjhCQ2VRb1NHWTFLRmRXZDhGWVFyR0tJU2JmVnZZenNPRFVEd2tYendVQWtkdUo1YlppTmx2REw0UWc5ZXVZblp4OElUdlBiOG95SllyaVdsbVBNdi1pM1M2ZXBwOFRXS2Jua2hMaEw4U1B6RllPU2hFdFNSR1hKQzVyd3FlSTVsV0hBZQ?oc=5)
+
+---
+
+### [Is 'GTA psychosis' real? What Game Transfer Phenomena is, and why Grand Theft Auto VI players report it](https://news.google.com/rss/articles/CBMipgFBVV95cUxPbGVOMElxTHFzeXUxVWlDV1RqWDRncll2UDkzYjJPQ0N5Y3gtdmlaUXYyXzg5Z2xoT29neTl2OFI4WlF2Z3FxZ1drZkNnMUlhbnByZ0ViQUhMY05yR29xUGFXWHVXeTZkdFVqUmFORVF1SFptdEZfN0c1QldvMkM1RjJwWElaR29PUWlGWkE0SWRPMGJDT241a3V4YV9zWTBTUnBTejBB?oc=5)
+
+2026-12-16 <span class="news-indication-tag">psychosis</span>
+
+<span class="news-basis">Link: “psychosis” → original (approved) indication</span>
+
+Source: [Nacionale](https://news.google.com/rss/articles/CBMipgFBVV95cUxPbGVOMElxTHFzeXUxVWlDV1RqWDRncll2UDkzYjJPQ0N5Y3gtdmlaUXYyXzg5Z2xoT29neTl2OFI4WlF2Z3FxZ1drZkNnMUlhbnByZ0ViQUhMY05yR29xUGFXWHVXeTZkdFVqUmFORVF1SFptdEZfN0c1QldvMkM1RjJwWElaR29PUWlGWkE0SWRPMGJDT241a3V4YV9zWTBTUnBTejBB?oc=5)
+
+---
+
+### [Driver ‘experiencing psychosis’ flips speeding SUV multiple times through park in dramatic rollover crash](https://news.google.com/rss/articles/CBMitwFBVV95cUxOMnliMWdKY055UmpXNXZ0YjVUSlhyY3pYTTNGRGJNSTJJYjd2aS16UmVVa0FtdVV1ZUZqd1pmRngxeXhjRmVBOEJROGYtano3NlhKNWhLRGc2bHRuMEctbnhkNjFFSHJLY2RJT3g3VU5PZzhYbmtqSS1xM09JZ0hHc0xZNkRWSnNJR2NmaG1nbUdlQ21sOUxFUkZ5d19MX0Y0TU9wNEdjYTVmcE5FOVVuWGRzSGJhODA?oc=5)
+
+2026-12-16 <span class="news-indication-tag">psychosis</span>
+
+<span class="news-basis">Link: “psychosis” → original (approved) indication</span>
+
+Source: [Newswav](https://news.google.com/rss/articles/CBMitwFBVV95cUxOMnliMWdKY055UmpXNXZ0YjVUSlhyY3pYTTNGRGJNSTJJYjd2aS16UmVVa0FtdVV1ZUZqd1pmRngxeXhjRmVBOEJROGYtano3NlhKNWhLRGc2bHRuMEctbnhkNjFFSHJLY2RJT3g3VU5PZzhYbmtqSS1xM09JZ0hHc0xZNkRWSnNJR2NmaG1nbUdlQ21sOUxFUkZ5d19MX0Y0TU9wNEdjYTVmcE5FOVVuWGRzSGJhODA?oc=5)
+
+---
+
+### [Perimenopause and Psychosis - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMihwFBVV95cUxNR0RaSWNub1lpcHh1MjJLOEt0aTN6cEs5Qk9LTkc3NjVwYXAtbmZSODF1cEpYQTZEWTNqWjNqa0wtOFlZLW1idnFnR2NkQktzWGtLclFmTHNnQVMwTkR6NE1aTy1ST3RQRW83Y21pSzJYR3BHVklseHlsQlhneDNyWXAwbGpfaDQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">psychosis</span>
+
+<span class="news-basis">Link: “psychosis” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMihwFBVV95cUxNR0RaSWNub1lpcHh1MjJLOEt0aTN6cEs5Qk9LTkc3NjVwYXAtbmZSODF1cEpYQTZEWTNqWjNqa0wtOFlZLW1idnFnR2NkQktzWGtLclFmTHNnQVMwTkR6NE1aTy1ST3RQRW83Y21pSzJYR3BHVklseHlsQlhneDNyWXAwbGpfaDQ?oc=5)
+
+---
+
+### [Perimenopause and Psychosis](https://news.google.com/rss/articles/CBMib0FVX3lxTE1xUGowLTNpTVVaeFVjcVhJRVZtT0ZXZGxDSXNtcEk3RUFFNDA1Y3ZDeTYxTkJpOGIwalFmcWt3Vkh5dFRBQWJTd3BuQmdMM0QzdmhwNlR0U09UanNoX2NqUmJSRWNOR0lhcVZ3dWJFYw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">psychosis</span>
+
+<span class="news-basis">Link: “psychosis” → original (approved) indication</span>
+
+Source: [WILX](https://news.google.com/rss/articles/CBMib0FVX3lxTE1xUGowLTNpTVVaeFVjcVhJRVZtT0ZXZGxDSXNtcEk3RUFFNDA1Y3ZDeTYxTkJpOGIwalFmcWt3Vkh5dFRBQWJTd3BuQmdMM0QzdmhwNlR0U09UanNoX2NqUmJSRWNOR0lhcVZ3dWJFYw?oc=5)
+
+---
+
+### [Navigating schizophrenia with Johnny Crowder | Bloom](https://news.google.com/rss/articles/CBMikAFBVV95cUxPQlRDWTl2cnd2S2VLYy1mM0o1RVJOMklxMldLNFd0eUNDWVRDUFNnR3o2bXFEaThCaEtRLXBVZXBvTjZPck1vNWRidjMwZ3llb1FQWUs2cjg0M3MyeUFCYUtBTER6b1J2NkRtVlNhNWF6SXp3SElvTkRydFh6d25qZWo1RUNmY0dGWFZ6RXJQcEQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
+
+Source: [WFLA](https://news.google.com/rss/articles/CBMikAFBVV95cUxPQlRDWTl2cnd2S2VLYy1mM0o1RVJOMklxMldLNFd0eUNDWVRDUFNnR3o2bXFEaThCaEtRLXBVZXBvTjZPck1vNWRidjMwZ3llb1FQWUs2cjg0M3MyeUFCYUtBTER6b1J2NkRtVlNhNWF6SXp3SElvTkRydFh6d25qZWo1RUNmY0dGWFZ6RXJQcEQ?oc=5)
+
+---
+
+### [Murder accused ‘unequivocally’ suffering from schizophrenia when he stabbed his stepfather 18 times, court hears - Sunday World](https://news.google.com/rss/articles/CBMi8gFBVV95cUxPeWZrLTFyMEMtODQzVG1fSFRWS2RyZDZST1hZeE53eHpmUmtJQjVobWpDRG5MSGdxTEtQSExoSnpmSnlOOHk0ZFNiQ1A3WHo4c3E0d1dHNXRVQXZ6MkcyOF90ZUhYM3dZSnRTNDNzLVRnVXZXVEhJSldhdWpBcDd6MmZyTzZYcFBBRGJkcmNMR3dza0hlRTk3ZjdwT1NxeXJydmNxcFV4c05VZWJLU2VNcXlBZFdEaXlTSnRlclNMZTJCekZyLXJBU2NibG8tV2xMV1VoSXl0NWVSeDdaYnZSTXNuelN4Y2pPWmhxbllPcWJXQQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
+
+Source: [Sunday World](https://news.google.com/rss/articles/CBMi8gFBVV95cUxPeWZrLTFyMEMtODQzVG1fSFRWS2RyZDZST1hZeE53eHpmUmtJQjVobWpDRG5MSGdxTEtQSExoSnpmSnlOOHk0ZFNiQ1A3WHo4c3E0d1dHNXRVQXZ6MkcyOF90ZUhYM3dZSnRTNDNzLVRnVXZXVEhJSldhdWpBcDd6MmZyTzZYcFBBRGJkcmNMR3dza0hlRTk3ZjdwT1NxeXJydmNxcFV4c05VZWJLU2VNcXlBZFdEaXlTSnRlclNMZTJCekZyLXJBU2NibG8tV2xMV1VoSXl0NWVSeDdaYnZSTXNuelN4Y2pPWmhxbllPcWJXQQ?oc=5)
+
+---
+
+### [Man accused of killing 3 Utah women has ‘acute’ schizophrenia, believes ‘his actions are God’s will,’ his attorney says - The Salt Lake Tribune](https://news.google.com/rss/articles/CBMie0FVX3lxTFBSd2RiVFhtY1M4cWRSSURGVnR6OTRjZzFIQk1ncmIzZUVZeHdFUzRIQTdtdjh1WE1kSGppN3MxbTFiZjg0bkZQZnM4NDVZT194elFkVzZ6VWNQa2MwRVlZdHJkTXgtTDFqNjJ0M2JZSVZvMmo1TS1WQlFyYw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
+
+Source: [The Salt Lake Tribune](https://news.google.com/rss/articles/CBMie0FVX3lxTFBSd2RiVFhtY1M4cWRSSURGVnR6OTRjZzFIQk1ncmIzZUVZeHdFUzRIQTdtdjh1WE1kSGppN3MxbTFiZjg0bkZQZnM4NDVZT194elFkVzZ6VWNQa2MwRVlZdHJkTXgtTDFqNjJ0M2JZSVZvMmo1TS1WQlFyYw?oc=5)
+
+---
+
+### [FDA Approves ERZOFRI Six-Week Dosing for Schizophrenia - Voice of Healthcare](https://news.google.com/rss/articles/CBMijgFBVV95cUxPZ19JbFVleG00endVOWZMWjM3LTlOb2FoQk1DVWNOeVFqLVVOQzZEMFF1SW8zaE5FMk5GYk8xOHJXcEY5QUplNjdwbmtpcWI0VHM3MXpxVVF2a1RRYUpWWUg3NHYzc1pMSU9Oc0stUHp4Ujl6VXZfVS1GcEVQNGxZUERxTGFrLVBZTDFyTWVn?oc=5)
+
+2026-12-16 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
+
+Source: [Voice of Healthcare](https://news.google.com/rss/articles/CBMijgFBVV95cUxPZ19JbFVleG00endVOWZMWjM3LTlOb2FoQk1DVWNOeVFqLVVOQzZEMFF1SW8zaE5FMk5GYk8xOHJXcEY5QUplNjdwbmtpcWI0VHM3MXpxVVF2a1RRYUpWWUg3NHYzc1pMSU9Oc0stUHp4Ujl6VXZfVS1GcEVQNGxZUERxTGFrLVBZTDFyTWVn?oc=5)
+
+---
+
+### [Schizophrenia Market Size, Epidemiology, Emerging Therapies, and Forecast Through 2036 - DelveInsight](https://news.google.com/rss/articles/CBMimAFBVV95cUxNSkVKLXFMdTZ2UE5tbUlwR204YTlicGd5SzVjU1ppXzNkS25IbnVFWi1pRFNtTk1nWi11SmJVbVlhQ3laWk56YkhKNjBJUGp4ZEhOdnFrU0VRempfeVlaQ2xHRVFTSVNqSDRsWWZqb0F3RDc2VlFYeDJtNVYxUV9vQmpFbWVtZDlXZ05pc0dBaWRQUUltT3ZuVw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxNSkVKLXFMdTZ2UE5tbUlwR204YTlicGd5SzVjU1ppXzNkS25IbnVFWi1pRFNtTk1nWi11SmJVbVlhQ3laWk56YkhKNjBJUGp4ZEhOdnFrU0VRempfeVlaQ2xHRVFTSVNqSDRsWWZqb0F3RDc2VlFYeDJtNVYxUV9vQmpFbWVtZDlXZ05pc0dBaWRQUUltT3ZuVw?oc=5)
+
+---
+
+### [Woman with schizophrenia runs south on Tucson Road, Scottsdale AZ - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixAFBVV95cUxPY1czUUVrNjE2OS1TdjIta0Z3VVhVejNUX0RxVGVpVWE2Wnk4WXhJR1E2OHhIRC14T2l4SXc4SmctQmhaa2xoUTVMUEo2eFhjRlNzaDdCT1JzaUFYNnU5UXBiWjRFZ2hveHdvQVhpVEhvUU5ETmJ6VHBYeDFRMFM1dG5UMWk0VWRrbWRsUFdzV3FJNk5FVDU5S3JZdjlfdUU0VWN3eXJjdlpHY05PdFV0clFjdjN0M2xBWG9QZzV0RmhYVm5z?oc=5)
+
+2026-12-16 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixAFBVV95cUxPY1czUUVrNjE2OS1TdjIta0Z3VVhVejNUX0RxVGVpVWE2Wnk4WXhJR1E2OHhIRC14T2l4SXc4SmctQmhaa2xoUTVMUEo2eFhjRlNzaDdCT1JzaUFYNnU5UXBiWjRFZ2hveHdvQVhpVEhvUU5ETmJ6VHBYeDFRMFM1dG5UMWk0VWRrbWRsUFdzV3FJNk5FVDU5S3JZdjlfdUU0VWN3eXJjdlpHY05PdFV0clFjdjN0M2xBWG9QZzV0RmhYVm5z?oc=5)
+
+---
+
+### [Surrey killer diagnosed with schizophrenia - Chilliwack Progress](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOMWlsczhJdUdVYkQ5VVdsbUtfSzhYNGFhWnpKUHBsVGcwaEM4UWZCRkNiTGNjTlFXdHo3dnFQTzdBaURMcTlfTmJuMmNCVFpZMHp1RXVGUFQ1Wm81QmQzNXdEcDVlbjVoWG1VVkRtUTR1Q0xCR3dPOUEzLV9yZDVmSDVPangtNlZGNUFTUm9rYlByTS1vQkJGakFmMTV1MEg2eHlKV0lQNVdyeXlQR1ZzcXpBQ3Aya3dMZF9OZGdZVVkyOXBHQWxZc2FLZkVQc3Jsem13WURrSQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
+
+Source: [Chilliwack Progress](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOMWlsczhJdUdVYkQ5VVdsbUtfSzhYNGFhWnpKUHBsVGcwaEM4UWZCRkNiTGNjTlFXdHo3dnFQTzdBaURMcTlfTmJuMmNCVFpZMHp1RXVGUFQ1Wm81QmQzNXdEcDVlbjVoWG1VVkRtUTR1Q0xCR3dPOUEzLV9yZDVmSDVPangtNlZGNUFTUm9rYlByTS1vQkJGakFmMTV1MEg2eHlKV0lQNVdyeXlQR1ZzcXpBQ3Aya3dMZF9OZGdZVVkyOXBHQWxZc2FLZkVQc3Jsem13WURrSQ?oc=5)
+
+---
+
+### [Study Finds More Negative Gray Matter Deviations in Schizophrenia Spectrum Disorders](https://news.google.com/rss/articles/CBMirgFBVV95cUxQN0xLUjNlRnozTjRlMlJWNi0xQVp1LWJZQVQwWHhiRDdWaDFxdnEzS01wTWptR2k1TG1LSWlzem9Gdjg4SGlVSndySXF6eFItMzRJS1JGRE9vNnhsOXBzLUwyS05wWWxQVS1yblo2bV9SeXZrOTFVQzRSUWZxUXNVTjhnTllUUk5WYTAyOUo4bGMzUF81di1pTE1QZm1JMWFRRk1PczRha3JjdWFpRmc?oc=5)
+
+2026-12-15 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirgFBVV95cUxQN0xLUjNlRnozTjRlMlJWNi0xQVp1LWJZQVQwWHhiRDdWaDFxdnEzS01wTWptR2k1TG1LSWlzem9Gdjg4SGlVSndySXF6eFItMzRJS1JGRE9vNnhsOXBzLUwyS05wWWxQVS1yblo2bV9SeXZrOTFVQzRSUWZxUXNVTjhnTllUUk5WYTAyOUo4bGMzUF81di1pTE1QZm1JMWFRRk1PczRha3JjdWFpRmc?oc=5)
+
+---
+
+### [French Trial Will Test Genetic and Blood Monitoring in Schizophrenia Care](https://news.google.com/rss/articles/CBMinwFBVV95cUxOWnBEWEdJbDVhN3pNR0R1ZlkyUGI0MTlJUmNaeEx3elM5WDQ0blZSeDFpTEdKSHl3bjdZakhQX2p1MVNuZVFzdFAxX1pSdGphS0Z4eVE0RFl6OF9kd2pWQ3YzSjExWjNiaFM5SWl4SEtEOWsyZ1l0YVNkVnVRYk9mSm9MbnRkdXJKTW5hWmZ3UFNtS2pMaGtCZVBPNEd6LTQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxOWnBEWEdJbDVhN3pNR0R1ZlkyUGI0MTlJUmNaeEx3elM5WDQ0blZSeDFpTEdKSHl3bjdZakhQX2p1MVNuZVFzdFAxX1pSdGphS0Z4eVE0RFl6OF9kd2pWQ3YzSjExWjNiaFM5SWl4SEtEOWsyZ1l0YVNkVnVRYk9mSm9MbnRkdXJKTW5hWmZ3UFNtS2pMaGtCZVBPNEd6LTQ?oc=5)
+
+---
+
+### [Agoraphobia Market Size, Share & Forecast 2036](https://news.google.com/rss/articles/CBMiXEFVX3lxTE96N244VmF6UVg5U1U2aVRTS296YnVkLXd3amxBYlNUM2ZkZnZ1ZURabzk5bDQ3cnptakxGUWZhb2ktRXFlQ3BhcWRCU3lwS3A0ZGhEQVdybTdyTVh3?oc=5)
+
+2026-12-13 <span class="news-indication-tag">agoraphobia</span>
+
+<span class="news-basis">Link: “agoraphobia” → predicted indication “agoraphobia” (L5)</span>
+
+Source: [Fact.MR](https://news.google.com/rss/articles/CBMiXEFVX3lxTE96N244VmF6UVg5U1U2aVRTS296YnVkLXd3amxBYlNUM2ZkZnZ1ZURabzk5bDQ3cnptakxGUWZhb2ktRXFlQ3BhcWRCU3lwS3A0ZGhEQVdybTdyTVh3?oc=5)
+
+---
 
 ### [Run of late-stage study failures for Otsuka's ulotaront in schizophrenia continues - FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBqM01LVm1PR3NTNGtJdE1CdHYyOFE5Ujc3OUN1MnlDUTd3Vm9qeTRSMjA1VEt5bW8zNFRhOXQ5blZpd292UnVxUGpTY3FqVngtanN3?oc=5)
 
@@ -46,6 +256,26 @@ Source: [FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBq
 
 ---
 
+### [IN THE MOUTH Review: Quirky, Surreal Portrait Of Agoraphobia](https://news.google.com/rss/articles/CBMingFBVV95cUxNeHJzbVdCT1p0eDZtbU9HWDlwdVQxWUFpeTluMzZUc0NKcnJoT2Y2T2dtcl9fUmFpaVplNmRjenFobWc3X1psNkZEWXRNSkNvazBid2tHLVBzNXdvYXNGeDF3THVFQmJDM0QtR09aQjVMTjBhcGN3dmNTZ3gtVWMtNUhsTENybjJRWHFaN0Q4ZHo5aVJiUF9hT29MV1ZTd9IBowFBVV95cUxPVVFpNURvejdPU3FpSmVwYm10aXZZclZkRlRLS2tKbFhiOFgwNkpOMEF0MWdOam5CU3RqUlFTRVpyMFdKY0p5eHlVM2k4VFJveFVYLTN4MHJkX1ZPbnpQNnVFbDlJRzRZVFdQcnBHMXVYc0xzVkdoOG9Ga0RfQzA2XzRKaFUwRXFIZ2xnaEFxakNySVN4NnowZW5Xb200RHBQLWNR?oc=5)
+
+2026-12-11 <span class="news-indication-tag">agoraphobia</span>
+
+<span class="news-basis">Link: “agoraphobia” → predicted indication “agoraphobia” (L5)</span>
+
+Source: [ScreenAnarchy](https://news.google.com/rss/articles/CBMingFBVV95cUxNeHJzbVdCT1p0eDZtbU9HWDlwdVQxWUFpeTluMzZUc0NKcnJoT2Y2T2dtcl9fUmFpaVplNmRjenFobWc3X1psNkZEWXRNSkNvazBid2tHLVBzNXdvYXNGeDF3THVFQmJDM0QtR09aQjVMTjBhcGN3dmNTZ3gtVWMtNUhsTENybjJRWHFaN0Q4ZHo5aVJiUF9hT29MV1ZTd9IBowFBVV95cUxPVVFpNURvejdPU3FpSmVwYm10aXZZclZkRlRLS2tKbFhiOFgwNkpOMEF0MWdOam5CU3RqUlFTRVpyMFdKY0p5eHlVM2k4VFJveFVYLTN4MHJkX1ZPbnpQNnVFbDlJRzRZVFdQcnBHMXVYc0xzVkdoOG9Ga0RfQzA2XzRKaFUwRXFIZ2xnaEFxakNySVN4NnowZW5Xb200RHBQLWNR?oc=5)
+
+---
+
+### [Eerie Agoraphobia Oddity "In the Mouth" Hits Digital - RUE MORGUE](https://news.google.com/rss/articles/CBMif0FVX3lxTE1GNFFsclloSnpfQUhuY080S19MTjc0b2N1RExheURHVTJyNkRhT241QjRCTXNOcXlNRW1nTzR1QWdBSDRUdjdUaHZGZk04Z2U2VGgtYVdFVTZJZGZ2NzNjNWRic0dLMW9QdXpnLUxaZENYNUZpMnhQeEpmQW8wMVk?oc=5)
+
+2026-12-10 <span class="news-indication-tag">agoraphobia</span>
+
+<span class="news-basis">Link: “agoraphobia” → predicted indication “agoraphobia” (L5)</span>
+
+Source: [RUE MORGUE](https://news.google.com/rss/articles/CBMif0FVX3lxTE1GNFFsclloSnpfQUhuY080S19MTjc0b2N1RExheURHVTJyNkRhT241QjRCTXNOcXlNRW1nTzR1QWdBSDRUdjdUaHZGZk04Z2U2VGgtYVdFVTZJZGZ2NzNjNWRic0dLMW9QdXpnLUxaZENYNUZpMnhQeEpmQW8wMVk?oc=5)
+
+---
+
 ### [Agitation, Hallucinations, and Psychosis: What Dementia Caregivers Need to Know - Being Patient](https://news.google.com/rss/articles/CBMihgFBVV95cUxQTHJGOU43NWNURUNOVTJMN2w1WnVndlNNQTlENnhteThRMkZtZk9mcHd0NmVlSkR4MzVjSVdkVHFoYjg2V3R3SUJqcVA4MzlpejNyLTdqczFHRlRaakNTSkFLRExVME9Ca1pFZk1QVFZQeXhEcTdXWDBWaTFQMDBybXRKVG1ZZw?oc=5)
 
 2026-12-10 <span class="news-indication-tag">psychosis</span>
@@ -53,6 +283,26 @@ Source: [FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBq
 <span class="news-basis">Link: “psychosis” → original (approved) indication</span>
 
 Source: [Being Patient](https://news.google.com/rss/articles/CBMihgFBVV95cUxQTHJGOU43NWNURUNOVTJMN2w1WnVndlNNQTlENnhteThRMkZtZk9mcHd0NmVlSkR4MzVjSVdkVHFoYjg2V3R3SUJqcVA4MzlpejNyLTdqczFHRlRaakNTSkFLRExVME9Ca1pFZk1QVFZQeXhEcTdXWDBWaTFQMDBybXRKVG1ZZw?oc=5)
+
+---
+
+### [‘In the Mouth’ Review: A Charming Black-and-White Oddity Makes a Respectable Case for Agoraphobia](https://news.google.com/rss/articles/CBMihwFBVV95cUxQVmVibFVCc2VYZ2l0SFFndEROa3J0R3RETVZWWUl4OXF1Z0NIZjlMSXdKV2xZZUFHRVJiSHZGd0JhcmlmZHJrU2Jtd245dmJJRXNsTEFXZjVjTUM2aFdScGJaSGozT2p4UzdZOHg5QmhYdlAzcTlmUGJ5eGY5NUU2enBiYWVSSDQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">agoraphobia</span>
+
+<span class="news-basis">Link: “agoraphobia” → predicted indication “agoraphobia” (L5)</span>
+
+Source: [IndieWire](https://news.google.com/rss/articles/CBMihwFBVV95cUxQVmVibFVCc2VYZ2l0SFFndEROa3J0R3RETVZWWUl4OXF1Z0NIZjlMSXdKV2xZZUFHRVJiSHZGd0JhcmlmZHJrU2Jtd245dmJJRXNsTEFXZjVjTUM2aFdScGJaSGozT2p4UzdZOHg5QmhYdlAzcTlmUGJ5eGY5NUU2enBiYWVSSDQ?oc=5)
+
+---
+
+### [Colin Burgess Stars in IN THE MOUTH, Cory Santilli's Black-and-White Agoraphobia Horror Film Now Available Digitally](https://news.google.com/rss/articles/CBMi-wFBVV95cUxOUTFvVUExUDY4VEozS0MxNDJ6bXFUNG5XZ1dNUUdYUkFsMXM5VTRaZjdad3RrYi1ObE01M3dzODlBSE1SaDRwOG5VbjJ5ZkViV29SQlNIRG1uSnRRZkQtckphTXZ1Y0VwRmk4a3AtU1k3MUN3QnRyNGRIVTQyYXNPTWhvRmJrOVNNbHZrWFlZeWxkQzJrRHdjQjZ3X01IVHlwYnJKY3NGdktzTHBoTV9qdS14X1pLZUJLYzJHNXg1bUxpMmRYTGdNblZxMVN3TGoxa1lWeVZ2dmFIdVBkdTdoak50RWZSeDdVR0ZlR05tc1JSV2tBN2J5WVByNA?oc=5)
+
+2026-12-09 <span class="news-indication-tag">agoraphobia</span>
+
+<span class="news-basis">Link: “agoraphobia” → predicted indication “agoraphobia” (L5)</span>
+
+Source: [BroadwayWorld](https://news.google.com/rss/articles/CBMi-wFBVV95cUxOUTFvVUExUDY4VEozS0MxNDJ6bXFUNG5XZ1dNUUdYUkFsMXM5VTRaZjdad3RrYi1ObE01M3dzODlBSE1SaDRwOG5VbjJ5ZkViV29SQlNIRG1uSnRRZkQtckphTXZ1Y0VwRmk4a3AtU1k3MUN3QnRyNGRIVTQyYXNPTWhvRmJrOVNNbHZrWFlZeWxkQzJrRHdjQjZ3X01IVHlwYnJKY3NGdktzTHBoTV9qdS14X1pLZUJLYzJHNXg1bUxpMmRYTGdNblZxMVN3TGoxa1lWeVZ2dmFIdVBkdTdoak50RWZSeDdVR0ZlR05tc1JSV2tBN2J5WVByNA?oc=5)
 
 ---
 

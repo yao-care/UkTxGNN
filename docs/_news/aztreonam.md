@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Aztreonam. 10 predicted indications."
 permalink: /news/aztreonam/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-19
 ---
 
 # Aztreonam News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Aztreonam?">
-<strong>Aztreonam</strong> currently has <strong>5 news articles</strong>, with 10 predicted indications.
+<strong>Aztreonam</strong> currently has <strong>8 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Aztreonam with the latest he
 <li>Ureaplasma urethritis</li>
 <li>blood group incompatibility</li>
 <li>premalignant hematological system disease</li>
-<li>epiglottitis</li>
+<li class="indication-matched">epiglottitis<span class="indication-tag">📰 epiglottitis</span></li>
 <li class="indication-matched">monoclonal gammopathy<span class="indication-tag">📰 monoclonal gammopathy</span></li>
 <li>xanthogranulomatous pyelonephritis</li>
 </ul></li>
@@ -42,7 +42,37 @@ This page combines the AI-predicted indications for Aztreonam with the latest he
 <p><a href="{{ '/drugs/aztreonam/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (8)
+
+### [Urinary Tract Infection Therapeutics Market Size & Share, 2027-2036 - SNS Insider](https://news.google.com/rss/articles/CBMigwFBVV95cUxPanN4R3RfQWtJXzc2SUhQVnJUbGY5YlVvNUtUaHpmc2tLX002X1VNUEpXZ3lfcGNBejJqdlA3ZkxRQXEyRHBoakNnLXYyVGhmcXcwT29RMU5rTGdxbHhWOEZiTDA5ZU5YR2duLTNhTE1nNlozVGZ3ZElIZkVWcnhNVHIxMA?oc=5)
+
+2026-12-18 <span class="news-indication-tag">urinary tract infection</span>
+
+<span class="news-basis">Link: “urinary tract infection” → original (approved) indication</span>
+
+Source: [SNS Insider](https://news.google.com/rss/articles/CBMigwFBVV95cUxPanN4R3RfQWtJXzc2SUhQVnJUbGY5YlVvNUtUaHpmc2tLX002X1VNUEpXZ3lfcGNBejJqdlA3ZkxRQXEyRHBoakNnLXYyVGhmcXcwT29RMU5rTGdxbHhWOEZiTDA5ZU5YR2duLTNhTE1nNlozVGZ3ZElIZkVWcnhNVHIxMA?oc=5)
+
+---
+
+### [Case Report Details Renal Infarction During Care for Obstructed Kidney Infection](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWDRndTBCNk1oX01SYnBJc2VKTWFJV1BORnhYSFJ6TWNEUVBJY1VpU1hVaHlHVmlESXpuZ2loRF9aRHZ5OTktSDRVRVRiem1GZGdZcTNVMGE0akVVeVMyN3BEbTFFdW03U2VfbUtBQVFPejBNOE1ZZThucG5ja2wwR055d3hqTGFDdk1weERFeXpteE9lcGRIM3dYTFVwdmpCYUE0ZnV4c0w?oc=5)
+
+2026-12-17 <span class="news-indication-tag">kidney infection</span>
+
+<span class="news-basis">Link: “kidney infection” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWDRndTBCNk1oX01SYnBJc2VKTWFJV1BORnhYSFJ6TWNEUVBJY1VpU1hVaHlHVmlESXpuZ2loRF9aRHZ5OTktSDRVRVRiem1GZGdZcTNVMGE0akVVeVMyN3BEbTFFdW03U2VfbUtBQVFPejBNOE1ZZThucG5ja2wwR055d3hqTGFDdk1weERFeXpteE9lcGRIM3dYTFVwdmpCYUE0ZnV4c0w?oc=5)
+
+---
+
+### [Drooling, tripod position, muffled voice 🚨 Which findings need follow-up now?Most students want to look in the throat first. In suspected epiglottitis, that can trigger complete airway obstruction. Keep the child calm and upright, no tongue blade, get airway help.F - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgNBVV95cUxPd0dyMWdsS1FJTkE0NlJZQzlZZmMzaHVrS2N1WFJEQjRsaGZ3aHk4SkNTTFNtd2Jwc3ZLMXdTUHRUaExWRVFhRFJQUFhKc2hOaXZPX2NKNGZtakwtdXpYRHF0RlJHV21kbDllck1zYzd1ZEN5XzFlTGZodFYxT1d4MFZfVmRRUDB4TWE1dl91ekxIVFdCRzZkU181MG9JVjFycC1wMFJPUmlTajhiRkRSTjlvakJxSEV3M0ZTX2lJOFB6TGwyS0F4RFh5SFA4OHpxNUVSd1lKRUN4QWZRejNTRXlTUHpFVEpHVkN6eTExYVJaQ2QzMDZoMk12eV9EdnU2TGtFQmloXzl5ZTRHTEdGQk0yamZPM3JNeHBGdGI2TTdBTDU2dVFJN0t3RzhoQ3ZBS1RncmFhQlZTY0xmOFk5ZmJZVk80ZTl1dFJNZkk5c2Eyb0NVM2xrelhBc002TllzWHc3MEVQdjh2OUtFYXlxZ0RTR0d2RkdiSXZGdHRscHN2Nk1vcDctYXljYjRpYkJFamVnNWFaZHlCS19ZLVFTOWNGSVpjekdMdktrRXdIT01YQ21lLUt4SzhlZHlzSzUwQUE?oc=5)
+
+2026-12-12 <span class="news-indication-tag">epiglottitis</span>
+
+<span class="news-basis">Link: “epiglottitis” → predicted indication “epiglottitis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgNBVV95cUxPd0dyMWdsS1FJTkE0NlJZQzlZZmMzaHVrS2N1WFJEQjRsaGZ3aHk4SkNTTFNtd2Jwc3ZLMXdTUHRUaExWRVFhRFJQUFhKc2hOaXZPX2NKNGZtakwtdXpYRHF0RlJHV21kbDllck1zYzd1ZEN5XzFlTGZodFYxT1d4MFZfVmRRUDB4TWE1dl91ekxIVFdCRzZkU181MG9JVjFycC1wMFJPUmlTajhiRkRSTjlvakJxSEV3M0ZTX2lJOFB6TGwyS0F4RFh5SFA4OHpxNUVSd1lKRUN4QWZRejNTRXlTUHpFVEpHVkN6eTExYVJaQ2QzMDZoMk12eV9EdnU2TGtFQmloXzl5ZTRHTEdGQk0yamZPM3JNeHBGdGI2TTdBTDU2dVFJN0t3RzhoQ3ZBS1RncmFhQlZTY0xmOFk5ZmJZVk80ZTl1dFJNZkk5c2Eyb0NVM2xrelhBc002TllzWHc3MEVQdjh2OUtFYXlxZ0RTR0d2RkdiSXZGdHRscHN2Nk1vcDctYXljYjRpYkJFamVnNWFaZHlCS19ZLVFTOWNGSVpjekdMdktrRXdIT01YQ21lLUt4SzhlZHlzSzUwQUE?oc=5)
+
+---
 
 ### [Is It Time to Screen for Monoclonal Gammopathy of Undetermined Significance? - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVE9WS3hiOTJiWHpWbzhHRUFuX19aY3gxR011RTJQTmc5cnkxNjk3VXBsYkVqRGluWXpldHVhS0w5Q2x3YkRFM0pkalZlcUxNdHRjallPczBpcUdXU0VvWEIzYVhlZ2l2Z1g3VlpLRlpyT1V1ZE5SRFp5X0tLMGJGWGhUWDNGRlpNLXBzcnZUZ1g3RlFuOURjM2laZENxNVp1WFMtOEhtRHE5aUVCVFVSWnhJdUluMWNqa2l0OThQeE5jTzQ1X0gtVndwT01RM2xwa25Zb2x3?oc=5)
 

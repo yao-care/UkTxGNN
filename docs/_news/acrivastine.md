@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Acrivastine. 1 predicted indications."
 permalink: /news/acrivastine/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-19
 ---
 
 # Acrivastine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Acrivastine?">
-<strong>Acrivastine</strong> currently has <strong>7 news articles</strong>, with 1 predicted indications.
+<strong>Acrivastine</strong> currently has <strong>9 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,27 @@ This page combines the AI-predicted indications for Acrivastine with the latest 
 <p><a href="{{ '/drugs/acrivastine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (9)
+
+### [Why the Allergic Rhinitis Market Is Expected to Grow Significantly by 2036: Key Drivers, Trends, and Opportunities](https://news.google.com/rss/articles/CBMikgFBVV95cUxNdk41ZjFVNVoxTXVSX0lNOGVaTG0yeGlDeTlQSnRJUlg5b1BDTklXVExadGZoRjZaeXo4RU1MSXZGWnM4cU5aTVdPY2NQSV9DN3VhRi1ZdXgzWkdCbTdGTGJpLXpvaVhOQ0VMa1IzbDA3b2Z4anEwXzlPRzA2QlRNZ29ma2lxRmliNjFKNWdxUmNydw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">allergic rhinitis</span> <span class="news-indication-tag">rhinitis</span>
+
+<span class="news-basis">Link: “allergic rhinitis” → original (approved) indication; “rhinitis” → original (approved) indication</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMikgFBVV95cUxNdk41ZjFVNVoxTXVSX0lNOGVaTG0yeGlDeTlQSnRJUlg5b1BDTklXVExadGZoRjZaeXo4RU1MSXZGWnM4cU5aTVdPY2NQSV9DN3VhRi1ZdXgzWkdCbTdGTGJpLXpvaVhOQ0VMa1IzbDA3b2Z4anEwXzlPRzA2QlRNZ29ma2lxRmliNjFKNWdxUmNydw?oc=5)
+
+---
+
+### [Study: First days of life may determine child’s risk for asthma, allergies](https://news.google.com/rss/articles/CBMilgFBVV95cUxQcnJqbjBzeTVNb20yMVJmdWxfQ0dpXzdZWXVGTVJNU1dYTFlROEFYWGxib0g1NTBnNVdScnRXRlFlU3ZBWV9pWVBCZTlWdVpGV3UyVWVkSW9PM1NsREhyR2VtbUx1dVlJMmdHUm9HV3h6Sm9wYWlVSDk4ZXBOd2ZOZkhBNjJIT1NHNVhUdG14RURNcDNTb3c?oc=5)
+
+2026-12-15 <span class="news-indication-tag">asthma</span> <span class="news-indication-tag">allergies</span>
+
+<span class="news-basis">Link: “allergies” → original (approved) indication</span>
+
+Source: [WPR](https://news.google.com/rss/articles/CBMilgFBVV95cUxQcnJqbjBzeTVNb20yMVJmdWxfQ0dpXzdZWXVGTVJNU1dYTFlROEFYWGxib0g1NTBnNVdScnRXRlFlU3ZBWV9pWVBCZTlWdVpGV3UyVWVkSW9PM1NsREhyR2VtbUx1dVlJMmdHUm9HV3h6Sm9wYWlVSDk4ZXBOd2ZOZkhBNjJIT1NHNVhUdG14RURNcDNTb3c?oc=5)
+
+---
 
 ### [Vasomotor rhinitis](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1la1lyWHFUNGlERTB1RTlpQmplZFJtN3ZmbVQ1N0V3Zks5WVBTNkVQcDJuV2UwdXZBWEhxclpZUzFGbU44TWtwektJOUFMOGRnTmc?oc=5)
 

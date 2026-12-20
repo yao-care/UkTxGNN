@@ -3,9 +3,9 @@ layout: default
 title: "movement disorder (extrapyramidal and movement disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about movement disorder (extrapyramidal and movement disease). 1 articles, 4 related drugs."
+description: "Health news about movement disorder (extrapyramidal and movement disease). 2 articles, 4 related drugs."
 permalink: /news/extrapyramidal-and-movement-disease/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-18
 ---
 
 # movement disorder (extrapyramidal and movement disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about movement disorder (extrapyramidal and movement disease)?">
-<strong>movement disorder (extrapyramidal and movement disease)</strong> currently has <strong>1 news articles</strong> and 4 related drugs.
+<strong>movement disorder (extrapyramidal and movement disease)</strong> currently has <strong>2 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,15 @@ This page brings together the latest health news about “movement disorder” a
 </ul>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Clinical Reasoning: A 55-Year-Old Woman With a Hyperkinetic Movement Disorder, External Ophthalmoplegia, and Myopathy - Neurology® Journals](https://news.google.com/rss/articles/CBMiakFVX3lxTE5POTZjTlRzUEJmNEdibUNsX1lyenFrdUtTLW1JWjlKclBldHEyS1RjazVUUF9fRklNWUlsclFMcTdCSTZ4YXBSTTBEN254RjNramZXd1V1NjZBcTJENTNWeWRNWWJaQTg4Vnc?oc=5)
+
+2026-12-18
+
+Source: [Neurology® Journals](https://news.google.com/rss/articles/CBMiakFVX3lxTE5POTZjTlRzUEJmNEdibUNsX1lyenFrdUtTLW1JWjlKclBldHEyS1RjazVUUF9fRklNWUlsclFMcTdCSTZ4YXBSTTBEN254RjNramZXd1V1NjZBcTJENTNWeWRNWWJaQTg4Vnc?oc=5)
+
+---
 
 ### [When Movement Goes Off Script: Understanding Movement Disorders : Dr. Shreyashi Jha, Attending Consultant – Neurology, Parkinson’s Disease & Movement Disorder Specialist, Electronic City, Bengaluru. - TRIPURA STAR NEWS](https://news.google.com/rss/articles/CBMiogJBVV95cUxNT3l4MDFBdm5lSElpcXhMa2huWnB4Q3dfaTY3QlUtQUpBZ3ZWNEl4Z0VmYk1fTm9vOUxyalhRYkVFTmQ2YlJDNWdSSWFsaFhPTC1BMGxtSTZ2MzVhVVBjdHFmR08taFViMzJEejQ2RjkxQ1BUSXkyTncwS2VFOHl6R21pU08tb201MU4zTjd2My1FWEE3elg4VmR4RG1FcEhSTnE5NlZoZl9Sd29SQjVEVDNFSHhDdTRIZXlTNmtTanlEdy1EbHNqT2ZfcFozYzNfb1dPY2E5VXBIWDF6NWtOOTFSM0NadmNfNXRXQUZ0X1RycmtaOWVQbHBJa0tDMHRTbTMzeV9KbEhWaUdyOE1ibkVQOFBWaW42ZU9wSjdPNkxVZw?oc=5)
 

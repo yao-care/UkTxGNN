@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Pregabalin. 6 predicted indications."
 permalink: /news/pregabalin/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-19
 ---
 
 # Pregabalin News
@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Pregabalin with the latest h
 <ul>
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (6)</strong>:<ul>
-<li class="indication-matched">tendinitis<span class="indication-tag">📰 tennis elbow</span></li>
+<li>tendinitis</li>
 <li>idiopathic granulomatous myositis</li>
 <li>myositis fibrosa</li>
 <li>inclusion body myositis</li>
@@ -40,6 +40,306 @@ This page combines the AI-predicted indications for Pregabalin with the latest h
 
 ## Related News (50)
 
+### [COPD and Anxiety: How to Cope - Everyday Health](https://news.google.com/rss/articles/CBMicEFVX3lxTE1aa3ZwQkM0SlZWMDI0eDFZdDN1dk1Id3dXRFlYMzZ1MTBFMGduaUlFdkU5N19LWW1BRmt2QTB0RDhlQU5GMlRobmVrYTk3eUJ2MUE1ZE5KSFRfNERJYmZOMkxkUUp0RnhwN2l6UFctbGk?oc=5)
+
+2026-12-18 <span class="news-indication-tag">COPD</span> <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [Everyday Health](https://news.google.com/rss/articles/CBMicEFVX3lxTE1aa3ZwQkM0SlZWMDI0eDFZdDN1dk1Id3dXRFlYMzZ1MTBFMGduaUlFdkU5N19LWW1BRmt2QTB0RDhlQU5GMlRobmVrYTk3eUJ2MUE1ZE5KSFRfNERJYmZOMkxkUUp0RnhwN2l6UFctbGk?oc=5)
+
+---
+
+### [Week in Review: Savings With Multiuse Ophthalmic Drop Protocols, Anxiety and Depression in Patients With Macular Disease, G20 Countries’ Cataract Burden - American Academy of Ophthalmology](https://news.google.com/rss/articles/CBMikwFBVV95cUxQSkFSbWhsWnVsSmNMRkxtalNEOERJTlRMOTk3UUdXSkp2UEhvSzRnQVVZbmpXTjgyZGZJUXJGQVRiMWE2U2pYbWxfdmloWjhXVnNhR0hVYXIyTDhSalo4MVhCcjdHTVVmc0dYZnVBTmdUSF9KMzh6Zlp0dW1vRzZZU3N6ZnVudnZjY3I0cVg0bjVlSWs?oc=5)
+
+2026-12-18 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [American Academy of Ophthalmology](https://news.google.com/rss/articles/CBMikwFBVV95cUxQSkFSbWhsWnVsSmNMRkxtalNEOERJTlRMOTk3UUdXSkp2UEhvSzRnQVVZbmpXTjgyZGZJUXJGQVRiMWE2U2pYbWxfdmloWjhXVnNhR0hVYXIyTDhSalo4MVhCcjdHTVVmc0dYZnVBTmdUSF9KMzh6Zlp0dW1vRzZZU3N6ZnVudnZjY3I0cVg0bjVlSWs?oc=5)
+
+---
+
+### [NGO warns Belgium's asylum policy causing depression and anxiety disorders - The Brussels Times](https://news.google.com/rss/articles/CBMisAFBVV95cUxQdkNkMTdfT1RDSmUwNzFWd0RIQnZRMFlvbDhFMzJVRWZGUkI4T2I0TFAyajlUdHhzb3RQMlVvbmhMZDBqWm4yZDNrUnJ0SlNWTm1rdldYUWJvZVQ2V016WkI1bEVORS1hbEFwU01KM3JuWFlpT1hGaFB2M1lURVhHX2tUMERrNXY5T3NISnBEdV9tSGpGU05zQms1LTdFeWYtc0hXQUtHVnR2NDhYVXpxZA?oc=5)
+
+2026-12-18 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [The Brussels Times](https://news.google.com/rss/articles/CBMisAFBVV95cUxQdkNkMTdfT1RDSmUwNzFWd0RIQnZRMFlvbDhFMzJVRWZGUkI4T2I0TFAyajlUdHhzb3RQMlVvbmhMZDBqWm4yZDNrUnJ0SlNWTm1rdldYUWJvZVQ2V016WkI1bEVORS1hbEFwU01KM3JuWFlpT1hGaFB2M1lURVhHX2tUMERrNXY5T3NISnBEdV9tSGpGU05zQms1LTdFeWYtc0hXQUtHVnR2NDhYVXpxZA?oc=5)
+
+---
+
+### [Forget Range Anxiety. EV Drivers Are Apparently Facing 'Hot Dog Anxiety’](https://news.google.com/rss/articles/CBMigAFBVV95cUxNeEN2MlM5OFBxdDdXck5fVFJDS013YktJMXJpbXpJMl9FcHJaamp0YTg1QnMwOW5idFFDbHpHRDByZEhrdUxKMjQ3U3htOWNHQ1BZMzhPdXdBamdCeGpTdHhGcG5uUDhyN0VobUNCSkphUzdPTmlLRElGVTdkYnk3Rw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [InsideEVs](https://news.google.com/rss/articles/CBMigAFBVV95cUxNeEN2MlM5OFBxdDdXck5fVFJDS013YktJMXJpbXpJMl9FcHJaamp0YTg1QnMwOW5idFFDbHpHRDByZEhrdUxKMjQ3U3htOWNHQ1BZMzhPdXdBamdCeGpTdHhGcG5uUDhyN0VobUNCSkphUzdPTmlLRElGVTdkYnk3Rw?oc=5)
+
+---
+
+### [Review Maps Migraine Treatment Choices Across Mood Disorders](https://news.google.com/rss/articles/CBMijgFBVV95cUxNWTEzMXdDMHVTZjRwZW1LSzY4VUZRVklfNUZNSWtYVVo5SlNMRUdmTDFnSHVac1lfWUY5eXlmMDFiYXROUDk5MFRjT3FBUXh1eU9IUGtibXhKQXV2aWg1M3hiTnVZdlhBYTFKQTNzRi14M2plUFlBYldtZmtFemxLamVhM3Q4QVE4dFRvNnJB?oc=5)
+
+2026-12-18 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijgFBVV95cUxNWTEzMXdDMHVTZjRwZW1LSzY4VUZRVklfNUZNSWtYVVo5SlNMRUdmTDFnSHVac1lfWUY5eXlmMDFiYXROUDk5MFRjT3FBUXh1eU9IUGtibXhKQXV2aWg1M3hiTnVZdlhBYTFKQTNzRi14M2plUFlBYldtZmtFemxLamVhM3Q4QVE4dFRvNnJB?oc=5)
+
+---
+
+### [Clinical Protocols for Caregiver Anxiety Management](https://news.google.com/rss/articles/CBMipgFBVV95cUxOMERTNzNwV3UtaXVYTWtyTzMtNHY3S2UzVzZrajBYSkV6ZWh6MkRxcTVKM1hIcjRTdmZ1WXNORHI0NFdYSXYyWkdRWGdLLWd3SXEyQWhqc1dHSXRadVRHekYtcHlZUzhGQ1pfODE2elViZ0FzR09SNWtLalA5WUduWW5WZzhUd2tQX09ZbVhyWG96eFJKTEZTZEdUSWtnQzdVRjJRZlBn?oc=5)
+
+2026-12-18 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMipgFBVV95cUxOMERTNzNwV3UtaXVYTWtyTzMtNHY3S2UzVzZrajBYSkV6ZWh6MkRxcTVKM1hIcjRTdmZ1WXNORHI0NFdYSXYyWkdRWGdLLWd3SXEyQWhqc1dHSXRadVRHekYtcHlZUzhGQ1pfODE2elViZ0FzR09SNWtLalA5WUduWW5WZzhUd2tQX09ZbVhyWG96eFJKTEZTZEdUSWtnQzdVRjJRZlBn?oc=5)
+
+---
+
+### [From AI euphoria to anxiety: Nvidia's turbulent 2026 in five charts](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdDd2clp3bTJiVklmbFJJOFppeHBTekEyNkFOcDVJUXdudURSLUt2akJneGVfMlZHR0hkaFVuVmlYU1ZwRHMwV3Zzc2Z4WHpOTF9lUFp5ZTMwbUxYWEtaZi13WVlid1Exbk1PaDc5Z2ZyLTRUa2o2WHdqVXRtY3lFeFF5QXk4Y0Z6SEh2Sk9aQmxNSkNPZjVTVnYzTTE3dndWM3o1blhadlp3SkE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [Reuters](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdDd2clp3bTJiVklmbFJJOFppeHBTekEyNkFOcDVJUXdudURSLUt2akJneGVfMlZHR0hkaFVuVmlYU1ZwRHMwV3Zzc2Z4WHpOTF9lUFp5ZTMwbUxYWEtaZi13WVlid1Exbk1PaDc5Z2ZyLTRUa2o2WHdqVXRtY3lFeFF5QXk4Y0Z6SEh2Sk9aQmxNSkNPZjVTVnYzTTE3dndWM3o1blhadlp3SkE?oc=5) · [TradingView](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMWp3b1dzNnQyMHYzRDBmUzFtQ3pXRVplN0U1bE1lQ0xPdHFWcWJxSDcxSW5XZzBOcmlJTFNnaDBmMk9JU0hIOXhQS0lqS3BraFZPUEtCOGtmZG5feTVUaWlmVjhqM0s3SXpyTHQ1Yng2THJRVVh5NzZZYjg4aGtfNklhM0s0eHFSenJHR0ZOQ2s3cG5tZnVnUzVZcHNpYzJ1TVRobkoxTHZPbFhpOUI3ajhabDdyY1hKaU1sMF9CUzRRc01WME9ZNTFpV01TUHpXZXc?oc=5)
+
+---
+
+### [Brain–Cerebellum Signals Differed in Anxiety, but Adjusted Results Weakened](https://news.google.com/rss/articles/CBMioAFBVV95cUxPQVBCa1VPT1BjdXZjZmxLV21GR0s1dGtHdmNhR3BXc0dGS3RvTmVIZEZOcG5aXzNabEtLTkdBaWExQnFwWTZteVFkdk5FTE16ZkRrcE1uZUx3MVpOLUV6NW5LYW5BNHNsNXZqMXZlaVlyUXpaeXktOVJwWmE5Q0E4bWJwdy1adENaZUJOZmx2TzRzS1I3MmdvOFAwRVRqdnpP?oc=5)
+
+2026-12-18 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxPQVBCa1VPT1BjdXZjZmxLV21GR0s1dGtHdmNhR3BXc0dGS3RvTmVIZEZOcG5aXzNabEtLTkdBaWExQnFwWTZteVFkdk5FTE16ZkRrcE1uZUx3MVpOLUV6NW5LYW5BNHNsNXZqMXZlaVlyUXpaeXktOVJwWmE5Q0E4bWJwdy1adENaZUJOZmx2TzRzS1I3MmdvOFAwRVRqdnpP?oc=5)
+
+---
+
+### [Empty seats, £9 pasties and silent owners – the growing anxiety at Exeter Chiefs - The i Paper](https://news.google.com/rss/articles/CBMijgFBVV95cUxNdkhhaVZfNnhCN2FqY0w1RGF2b0hFb09lUGJrRkZOWXBRdVBLenF3NUJzM2l5MHVoVXRzZ1gyNldNc2FsXzBYWTJhMVdha0RVejEtb05wZDN1MThpSTlaSW04Rmo0LTdIVkRjMW0zaW50VnhieFFxU1JUbkhRNjR0YjVlY2U0b0Z2eWhWS0h3?oc=5)
+
+2026-12-18 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [The i Paper](https://news.google.com/rss/articles/CBMijgFBVV95cUxNdkhhaVZfNnhCN2FqY0w1RGF2b0hFb09lUGJrRkZOWXBRdVBLenF3NUJzM2l5MHVoVXRzZ1gyNldNc2FsXzBYWTJhMVdha0RVejEtb05wZDN1MThpSTlaSW04Rmo0LTdIVkRjMW0zaW50VnhieFFxU1JUbkhRNjR0YjVlY2U0b0Z2eWhWS0h3?oc=5)
+
+---
+
+### [Study Maps Four Provisional Psychological Profiles in Social Anxiety](https://news.google.com/rss/articles/CBMimAFBVV95cUxPaDVYSV84dE53UG96Y2RDZl9FcDdxQUN4cnl3RFhQNm1SbFZTSFpVd3dkb2dwLXVaREFPMk53b2EwbTQ1ZkxDOGtaRW9EcmdoSmU0Vm9MekFiaUlJNWFCdzlnSXRFYXBTM1kwZHNxeTNnNHY0VURqb0VFSVFNaU1pUlpaSktyX1ZjS2Y3Vk1yWG91Tlh0M3BYcw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxPaDVYSV84dE53UG96Y2RDZl9FcDdxQUN4cnl3RFhQNm1SbFZTSFpVd3dkb2dwLXVaREFPMk53b2EwbTQ1ZkxDOGtaRW9EcmdoSmU0Vm9MekFiaUlJNWFCdzlnSXRFYXBTM1kwZHNxeTNnNHY0VURqb0VFSVFNaU1pUlpaSktyX1ZjS2Y3Vk1yWG91Tlh0M3BYcw?oc=5)
+
+---
+
+### [Noel thought he had a migraine when he went to Ballarat hospital. He died from a brain haemorrhage while still waiting for a doctor - Herald Sun](https://news.google.com/rss/articles/CBMijwJBVV95cUxQMjluYVVydmVXOFItMXgwTWVNQnhBXzBXZGQ0U01GV2l2Y0RvbVlvSXBKbHdXR3Q0X3BSeW55M2NNTGFGYmJNdjBjYjJxZmJsNWYtZGtoODRFT2FTemxURG9iSEJNeFZaVElmY3VtRzZGaFpFQ21zc1dFam5TNTFfbHI0RlVwNmM3azNkcHM1NmN5bEl3anpucC0yLVBfMlNoZXgzSDRjS1VoSW1mdk5BVlBWN3Q5Z2hINV9UUkNzVFE4ZzZiY25hWlFpZXJoZ21BU293OUQyTkVXWkdsZno5cWlUamtvV3dZZzExVFNiY3JaVWlpbGUxbzNPNWc1bnk1R2d4VGlaV1NxWWw1d0tn?oc=5)
+
+2026-12-18 <span class="news-indication-tag">migraine</span> <span class="news-indication-tag">brain haemorrhage</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Herald Sun](https://news.google.com/rss/articles/CBMijwJBVV95cUxQMjluYVVydmVXOFItMXgwTWVNQnhBXzBXZGQ0U01GV2l2Y0RvbVlvSXBKbHdXR3Q0X3BSeW55M2NNTGFGYmJNdjBjYjJxZmJsNWYtZGtoODRFT2FTemxURG9iSEJNeFZaVElmY3VtRzZGaFpFQ21zc1dFam5TNTFfbHI0RlVwNmM3azNkcHM1NmN5bEl3anpucC0yLVBfMlNoZXgzSDRjS1VoSW1mdk5BVlBWN3Q5Z2hINV9UUkNzVFE4ZzZiY25hWlFpZXJoZ21BU293OUQyTkVXWkdsZno5cWlUamtvV3dZZzExVFNiY3JaVWlpbGUxbzNPNWc1bnk1R2d4VGlaV1NxWWw1d0tn?oc=5)
+
+---
+
+### [In 2006, Zack Greinke left Royals spring training with social anxiety for 6 weeks; three years later, he won the AL Cy Young with a 2.16 ERA - Yahoo Sports](https://news.google.com/rss/articles/CBMiigFBVV95cUxNOXMyN2FoTG1teGkxZkg5ZVBEVHpxMVlSaWV3NDVpUHZPTkNBdFdtekNNOE5ha2VTMF82S0RRdHNXRkpHcWJyWk5TdjZGc3Z6QnRLd1RyZ3VKVUNJdTg1ZlhGTFVLaUlKWHpvZ0RMNFJZNUw4M3FhVGRtd3BWd19QdFE2VTk3VUJqb3c?oc=5)
+
+2026-12-18 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [Yahoo Sports](https://news.google.com/rss/articles/CBMiigFBVV95cUxNOXMyN2FoTG1teGkxZkg5ZVBEVHpxMVlSaWV3NDVpUHZPTkNBdFdtekNNOE5ha2VTMF82S0RRdHNXRkpHcWJyWk5TdjZGc3Z6QnRLd1RyZ3VKVUNJdTg1ZlhGTFVLaUlKWHpvZ0RMNFJZNUw4M3FhVGRtd3BWd19QdFE2VTk3VUJqb3c?oc=5)
+
+---
+
+### [From Anxiety to Autonomy: Can Waymo Improve How Women Commute? - Time Magazine](https://news.google.com/rss/articles/CBMiogFBVV95cUxNemlKdkw1QnZFTVlPaFFMcWdCUVJINWh4aENZaE5aNWs5cWJlMEJKYl9GNXNDSFBkZ3h6ZTVIRkQyOXBUNGpLVWJJdWhfSGdLVWJpZnIwMFBZSlpuM19QWWlKUVpyenVCOXN3VE85b2RGNnQySkt4aDV3Z1d6cDZzX05NazMxZ0NwRXE0NHU2eUlKY3plNFRMUWVIbWdPYXZRVkE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [Time Magazine](https://news.google.com/rss/articles/CBMiogFBVV95cUxNemlKdkw1QnZFTVlPaFFMcWdCUVJINWh4aENZaE5aNWs5cWJlMEJKYl9GNXNDSFBkZ3h6ZTVIRkQyOXBUNGpLVWJJdWhfSGdLVWJpZnIwMFBZSlpuM19QWWlKUVpyenVCOXN3VE85b2RGNnQySkt4aDV3Z1d6cDZzX05NazMxZ0NwRXE0NHU2eUlKY3plNFRMUWVIbWdPYXZRVkE?oc=5)
+
+---
+
+### [Somatic therapy: Connecting mind and body to help focus, reduce stress and anxiety - Mayo Clinic News Network](https://news.google.com/rss/articles/CBMixgFBVV95cUxQZVdLYzdxdXR6NHFmWkJhMjlvUFdtWE9QQUI0VENXSkxwdGFtUi11WXFCZHJDTnBPNFpHQ3J5a3doMkNoUlBfa0UwTmNja25GYnV1MWhiMjc0dWFLT01zSGFwWEI5bjVnZUJzclNUVndvZTRCNGh3SUlBUzdsZnpfUmhRZnBsYzQ5TVFkVDJLV1FiY0NQNEJWNzNxODVyLU5HUGRZZVZPREVLUGl6ZlJpd09jNEI1NTNlZmY1TGZ6a3BtakJoX2c?oc=5)
+
+2026-12-17 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [Mayo Clinic News Network](https://news.google.com/rss/articles/CBMixgFBVV95cUxQZVdLYzdxdXR6NHFmWkJhMjlvUFdtWE9QQUI0VENXSkxwdGFtUi11WXFCZHJDTnBPNFpHQ3J5a3doMkNoUlBfa0UwTmNja25GYnV1MWhiMjc0dWFLT01zSGFwWEI5bjVnZUJzclNUVndvZTRCNGh3SUlBUzdsZnpfUmhRZnBsYzQ5TVFkVDJLV1FiY0NQNEJWNzNxODVyLU5HUGRZZVZPREVLUGl6ZlJpd09jNEI1NTNlZmY1TGZ6a3BtakJoX2c?oc=5) · [Medical Xpress](https://news.google.com/rss/articles/CBMigAFBVV95cUxQa0MtOFNLQ1IzV3pHc1BFU1dweERZR2ZlRmFBZ2xBcnJpMzFiTDl3ajVLcHBuYXBndGNjVWZXSjdEbVRXUll0X0JtRndpRnItaF9YNEtuU2w5YlJrcWlBalE0RFp4dmRmUWFoel9QOUtVbTR0QUdpRHdCajZESWd2SA?oc=5)
+
+---
+
+### [Mum given months to live after sore throat was dismissed as anxiety - Discover SWNS](https://news.google.com/rss/articles/CBMipAFBVV95cUxPM3NINGs4RVFMOV9jSjlKZmtTUV9aR1pmaFc3bEhkTEloRTljSDlGdFo4c3o0Z19KYVJTWkl3VTJDb2EzcUs4bWZfZTBiai1NZUlxY2thOUYzUlBiSnVadEhMWW9mc1h1YnByV04yR2gzc29JaHpmMnBmalF1NV9fODFlamJacXBlM3B1NWJKMS1KeDNqTzkyUURqS2FQcTdud2l5LQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">sore throat</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [Discover SWNS](https://news.google.com/rss/articles/CBMipAFBVV95cUxPM3NINGs4RVFMOV9jSjlKZmtTUV9aR1pmaFc3bEhkTEloRTljSDlGdFo4c3o0Z19KYVJTWkl3VTJDb2EzcUs4bWZfZTBiai1NZUlxY2thOUYzUlBiSnVadEhMWW9mc1h1YnByV04yR2gzc29JaHpmMnBmalF1NV9fODFlamJacXBlM3B1NWJKMS1KeDNqTzkyUURqS2FQcTdud2l5LQ?oc=5)
+
+---
+
+### [Women With Fibromyalgia Show Higher Brain Morphometric Similarity](https://news.google.com/rss/articles/CBMilAFBVV95cUxOeGZGZkl6UDhUTDB5dERDWXMxX1EwSk1nUnotTWZMUmJ0dGpVUm9NU2NiTUtGZzlTMjR3WmpmU2dtUDBrVEtmZGt1WWQxaHUxTHRENnd0UE45NlVPNGgyYlNhUG82TTd2c1lzaVJJX3lKNEtXNjZLQmVhLXFsZXZMRU5mYnNDa0piSEt1MEJuQlROMkp3?oc=5)
+
+2026-12-16 <span class="news-indication-tag">fibromyalgia</span>
+
+<span class="news-basis">Link: “fibromyalgia” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilAFBVV95cUxOeGZGZkl6UDhUTDB5dERDWXMxX1EwSk1nUnotTWZMUmJ0dGpVUm9NU2NiTUtGZzlTMjR3WmpmU2dtUDBrVEtmZGt1WWQxaHUxTHRENnd0UE45NlVPNGgyYlNhUG82TTd2c1lzaVJJX3lKNEtXNjZLQmVhLXFsZXZMRU5mYnNDa0piSEt1MEJuQlROMkp3?oc=5)
+
+---
+
+### [Digital Therapeutics for Fibromyalgia Market Forecast Emphasizes Industry Expansion Through 2030](https://news.google.com/rss/articles/CBMikwFBVV95cUxNMFp1WF92RExOUUtIQm9Tcnp1OUhSMGxiZjg3c3ZVZzR5djJBQnRVTnNjcnhobXh4NzRReHdkOUt5V2NSRXZES1JyejY5RU1HRFdKX0ZkbWNvaU9VZUtocnFCQk9GLTZWRW9NeHNoMlk2UEkzdDFPS1U5dWFjdjJ2WkVRM1c0dkkzZG9CWUd5dFRfMDQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">fibromyalgia</span>
+
+<span class="news-basis">Link: “fibromyalgia” → original (approved) indication</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMikwFBVV95cUxNMFp1WF92RExOUUtIQm9Tcnp1OUhSMGxiZjg3c3ZVZzR5djJBQnRVTnNjcnhobXh4NzRReHdkOUt5V2NSRXZES1JyejY5RU1HRFdKX0ZkbWNvaU9VZUtocnFCQk9GLTZWRW9NeHNoMlk2UEkzdDFPS1U5dWFjdjJ2WkVRM1c0dkkzZG9CWUd5dFRfMDQ?oc=5)
+
+---
+
+### [Fibromyalgia Pain Improved More With Cyclobenzaprine 5.6 mg - Pain Medicine News](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVzJVWGQ0czc3UWJCM3pQajVHSmV6LTNCVFlhYmRTQ3BGTmQ5WlN4akVjMVpfTUpXNTFWalpuREluNGZBY1cxNGt2QUQyd0FFRWJBOENLZ1FqWkJDYklwZkJJTWpra3NaM3cxNno4TzV0bUhsVmxzRWNEZTZZWG9ReG4tTG1CUGkzVV8xOENOUzcta3VlcVJlbUllc1prUFIxR21vdkRWc25HLTlGNVZaUUVkYjNHZUdQZHlpN3hnTEttaDk3ZzItdTlDdThnNjZK?oc=5)
+
+2026-12-16 <span class="news-indication-tag">fibromyalgia</span>
+
+<span class="news-basis">Link: “fibromyalgia” → original (approved) indication</span>
+
+Source: [Pain Medicine News](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVzJVWGQ0czc3UWJCM3pQajVHSmV6LTNCVFlhYmRTQ3BGTmQ5WlN4akVjMVpfTUpXNTFWalpuREluNGZBY1cxNGt2QUQyd0FFRWJBOENLZ1FqWkJDYklwZkJJTWpra3NaM3cxNno4TzV0bUhsVmxzRWNEZTZZWG9ReG4tTG1CUGkzVV8xOENOUzcta3VlcVJlbUllc1prUFIxR21vdkRWc25HLTlGNVZaUUVkYjNHZUdQZHlpN3hnTEttaDk3ZzItdTlDdThnNjZK?oc=5)
+
+---
+
+### [Study finds brain differences in autistic children with specific phobia, a common form of anxiety | Newswise](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQblk0aFlkaVVaTFBCSkRKRjhOSG1OTDVnRzE3U2MtY3FESXJ3QnVlLW9hOXlaU1I5OEFWU2t4UGtiblFqM3ZQYzAybmRETjRGRmFQTUxxYUhERjd6cUotTEU1ekJ3SDFkTXZSellRTVFVbE1FaWRXazRnZVlTZHFpRjhkYm82RmUwYjFqV3VPVERGUk9rY3ZZSUd0ZzVrazVaemZzWEU4WHNxeHZhZUpKM3Q5QjFJREMtMVN5Mkw1TnhTaDBIOVpuQ0RWUDVsWENTdWRYTG9xV0RfT3JZZ25lZlR4TdIB4wFBVV95cUxQblk0aFlkaVVaTFBCSkRKRjhOSG1OTDVnRzE3U2MtY3FESXJ3QnVlLW9hOXlaU1I5OEFWU2t4UGtiblFqM3ZQYzAybmRETjRGRmFQTUxxYUhERjd6cUotTEU1ekJ3SDFkTXZSellRTVFVbE1FaWRXazRnZVlTZHFpRjhkYm82RmUwYjFqV3VPVERGUk9rY3ZZSUd0ZzVrazVaemZzWEU4WHNxeHZhZUpKM3Q5QjFJREMtMVN5Mkw1TnhTaDBIOVpuQ0RWUDVsWENTdWRYTG9xV0RfT3JZZ25lZlR4TQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">phobia</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [Newswise](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQblk0aFlkaVVaTFBCSkRKRjhOSG1OTDVnRzE3U2MtY3FESXJ3QnVlLW9hOXlaU1I5OEFWU2t4UGtiblFqM3ZQYzAybmRETjRGRmFQTUxxYUhERjd6cUotTEU1ekJ3SDFkTXZSellRTVFVbE1FaWRXazRnZVlTZHFpRjhkYm82RmUwYjFqV3VPVERGUk9rY3ZZSUd0ZzVrazVaemZzWEU4WHNxeHZhZUpKM3Q5QjFJREMtMVN5Mkw1TnhTaDBIOVpuQ0RWUDVsWENTdWRYTG9xV0RfT3JZZ25lZlR4TdIB4wFBVV95cUxQblk0aFlkaVVaTFBCSkRKRjhOSG1OTDVnRzE3U2MtY3FESXJ3QnVlLW9hOXlaU1I5OEFWU2t4UGtiblFqM3ZQYzAybmRETjRGRmFQTUxxYUhERjd6cUotTEU1ekJ3SDFkTXZSellRTVFVbE1FaWRXazRnZVlTZHFpRjhkYm82RmUwYjFqV3VPVERGUk9rY3ZZSUd0ZzVrazVaemZzWEU4WHNxeHZhZUpKM3Q5QjFJREMtMVN5Mkw1TnhTaDBIOVpuQ0RWUDVsWENTdWRYTG9xV0RfT3JZZ25lZlR4TQ?oc=5)
+
+---
+
+### [Anxiety and Depression – Health Challenges in Adolescence - American Academy Of Family Physicians | AAFP](https://news.google.com/rss/articles/CBMijgFBVV95cUxNNjVPM2lRS0F6bDNRaVpDUjc2a3RFZmZPbldHZjlVdGpYLVJQdVRBTERZX0lhODZfT2FsNTVodlBLb3RjaEhLanNFdWozbmk1Y2JmWVZTMUp5aGZsUGFKMUdybVdwN21rWVlETUVDZENwY29PaTdjRDZEWEY1cUc0aGl6djU2cmo1U3VqbzNR?oc=5)
+
+2026-12-15 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [American Academy Of Family Physicians | AAFP](https://news.google.com/rss/articles/CBMijgFBVV95cUxNNjVPM2lRS0F6bDNRaVpDUjc2a3RFZmZPbldHZjlVdGpYLVJQdVRBTERZX0lhODZfT2FsNTVodlBLb3RjaEhLanNFdWozbmk1Y2JmWVZTMUp5aGZsUGFKMUdybVdwN21rWVlETUVDZENwY29PaTdjRDZEWEY1cUc0aGl6djU2cmo1U3VqbzNR?oc=5)
+
+---
+
+### ['My partner struggled to swallow but was told it was anxiety - now she's dying' - The Mirror](https://news.google.com/rss/articles/CBMikwFBVV95cUxQcmFiRTlxNENPbWlGU2t6aHJZc2VRM2FKNEJ0RzRBS05Kd04tQlBfQ19PQS1FWDdNWW9qbUY0UWZlTGtZV1MtTjQ3Nms4TGV3NUZ4cTVDcXpvNWVoaFFNQmtDOFBzQWZhd1hHSjVhMHRNTERZZ3h5a0NxYm9OS1NwR25WSUhOdDU5T09aRi04N0dvM00?oc=5)
+
+2026-12-15 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [The Mirror](https://news.google.com/rss/articles/CBMikwFBVV95cUxQcmFiRTlxNENPbWlGU2t6aHJZc2VRM2FKNEJ0RzRBS05Kd04tQlBfQ19PQS1FWDdNWW9qbUY0UWZlTGtZV1MtTjQ3Nms4TGV3NUZ4cTVDcXpvNWVoaFFNQmtDOFBzQWZhd1hHSjVhMHRNTERZZ3h5a0NxYm9OS1NwR25WSUhOdDU5T09aRi04N0dvM00?oc=5)
+
+---
+
+### [AgomAb Therapeutics (AGMB): Can Its Two Fibro-Inflammatory Disease Programs Drive A Comeback?](https://news.google.com/rss/articles/CBMixAFBVV95cUxOZFl5V0pSdXJDZkpKNzVVdWtuT2dVRHZkbjYwSGtGVXNQd2w0YW1sTEFMQ1ZDVWktRmQ4NUdqZjJrYzQ3bkpSYld1M19hOHJTa0Q5Z18zV19lOEQ1ek5TSXN1Y2dVd2htaWppVklVOFZVUzgwVElvUmI2WUQtZUpBVVZmeDYzQVFCUmdYS0JZRzlxQmt5dUZ1ZXZ6QlB3akFUalNBYkhSOEwwc192NWVWSGxZNTVEWjQ5ZEN2dVkzRjg1aEpi?oc=5)
+
+2026-12-15 <span class="news-indication-tag">fibro</span>
+
+<span class="news-basis">Link: “fibro” → original (approved) indication</span>
+
+Source: [RTTNews](https://news.google.com/rss/articles/CBMixAFBVV95cUxOZFl5V0pSdXJDZkpKNzVVdWtuT2dVRHZkbjYwSGtGVXNQd2w0YW1sTEFMQ1ZDVWktRmQ4NUdqZjJrYzQ3bkpSYld1M19hOHJTa0Q5Z18zV19lOEQ1ek5TSXN1Y2dVd2htaWppVklVOFZVUzgwVElvUmI2WUQtZUpBVVZmeDYzQVFCUmdYS0JZRzlxQmt5dUZ1ZXZ6QlB3akFUalNBYkhSOEwwc192NWVWSGxZNTVEWjQ5ZEN2dVkzRjg1aEpi?oc=5)
+
+---
+
+### [Study finds brain differences in autistic children with specific phobia, a common form of anxiety - UC Davis Health](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUWFlYk1YS3dIUXZoQ2Y0Xy1qVDVqa2JITkdNbDQtSm16eHZMTldnNVprOXZ6aXJRb09NejNKWWhibVd3RnJnZTZsV01CR29VcDlicGkzLUZ4b29RaFRPZlRvQ29MOWpQQUNVOGVadU8wUWViVk1SOWUzcVdiZkdhNjI4eXphTGl0NURVd1dpZ1Q0bHR4NjRvY2JSQlBCQkxMZGxPbzB6S0UyOGR1WHNIdnFWaUxPZnRNMjdsdEd0MzRQbGktTFhMdXVRNUtoWXdIWGtRWnhtN3BQck1SMW1n?oc=5)
+
+2026-12-15 <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">phobia</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [UC Davis Health](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUWFlYk1YS3dIUXZoQ2Y0Xy1qVDVqa2JITkdNbDQtSm16eHZMTldnNVprOXZ6aXJRb09NejNKWWhibVd3RnJnZTZsV01CR29VcDlicGkzLUZ4b29RaFRPZlRvQ29MOWpQQUNVOGVadU8wUWViVk1SOWUzcVdiZkdhNjI4eXphTGl0NURVd1dpZ1Q0bHR4NjRvY2JSQlBCQkxMZGxPbzB6S0UyOGR1WHNIdnFWaUxPZnRNMjdsdEd0MzRQbGktTFhMdXVRNUtoWXdIWGtRWnhtN3BQck1SMW1n?oc=5)
+
+---
+
+### [Depression, anxiety during holidays sometimes leads to suicide - Yahoo Health](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRy02Q3UzanREWHJmelpPMTBRWXlydmNjRnFlbmUydThxZW13b01QYW9aZmU1N0FMWTQxbjZySHZLUjhkUDhtYkxKaktvZlhVOFdSbk9hVWVuc2VydHJiOWh3VXM2YWtyVGN3Qml4eWZTekJXUC1IaUFldEdQOHRRcG80VjdoWS1JOUg0bVdaSTRiTnFmZUtFdVpKdEpFelptUS12cG9VenVfY3gtU1VuQ1NOcjRMVEUwb0EzS2ZJUGh0MEJHX3M0dw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [Yahoo Health](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRy02Q3UzanREWHJmelpPMTBRWXlydmNjRnFlbmUydThxZW13b01QYW9aZmU1N0FMWTQxbjZySHZLUjhkUDhtYkxKaktvZlhVOFdSbk9hVWVuc2VydHJiOWh3VXM2YWtyVGN3Qml4eWZTekJXUC1IaUFldEdQOHRRcG80VjdoWS1JOUg0bVdaSTRiTnFmZUtFdVpKdEpFelptUS12cG9VenVfY3gtU1VuQ1NOcjRMVEUwb0EzS2ZJUGh0MEJHX3M0dw?oc=5)
+
+---
+
+### [Can Jalebi and Rabri Cure Migraine? Doctors Explain The Truth - Asianet Newsable](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPRGU1WDJOVjhPVDF1UDBET2pPeHVIT09IUmhIVGZXblBrXzZPZHVnaW5ycktLT1N1dTFmZEN5RVJZM1pONm0xbHRPeGVNcGMwMDhZb1FnOEVTZHozRldwOEFwZHAxM3JqVXB4Y1ZvYlhPcWQtcl9fN3NvRmhCbnZrRGtXWko3R2p0M3R2WVhHOHlDQ01NalY4OTdBME5lS0VMLXk3Ui1XSXNoYS1yX2ktLXZib3gzVVJiaDBfcnRLR2VoT2VRdWJ4amVXOExQYzBMZ09HSEgxNmdqU2NIOGtWTkd5TFhWR0JqQ3fSAe8BQVVfeXFMTWxfSFc1Q2stVjhFLTdVTFZWVVhJb0JyVkZ3UHVWN1RQOWJ1M0h0Vy1CeUgzQlVFN28yMWlINHRkRHhKTVo4X0J0bF9aVGx0NTBzMG9YaDNKV0tGME5aNVNjbTY5RU9TTnU5aDNNSEh5UGRDUXAwWkl0SGk2b1FzR0M3MlJGQkl6S1RwS19Pd2dfWVEzVzNxaHRfSkh5QV9SV1MzWkNrdEZrQTAzMkk0RC1iMElkb3lTLW1PYk5XTzNCSUZobGJsWjM1Z1BtcHNBOGpIYWRPYjZqNVF5Ym9MN2Q0UzZSSDhqRFBNWVQ1SlU?oc=5)
+
+2026-12-14 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Asianet Newsable](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPRGU1WDJOVjhPVDF1UDBET2pPeHVIT09IUmhIVGZXblBrXzZPZHVnaW5ycktLT1N1dTFmZEN5RVJZM1pONm0xbHRPeGVNcGMwMDhZb1FnOEVTZHozRldwOEFwZHAxM3JqVXB4Y1ZvYlhPcWQtcl9fN3NvRmhCbnZrRGtXWko3R2p0M3R2WVhHOHlDQ01NalY4OTdBME5lS0VMLXk3Ui1XSXNoYS1yX2ktLXZib3gzVVJiaDBfcnRLR2VoT2VRdWJ4amVXOExQYzBMZ09HSEgxNmdqU2NIOGtWTkd5TFhWR0JqQ3fSAe8BQVVfeXFMTWxfSFc1Q2stVjhFLTdVTFZWVVhJb0JyVkZ3UHVWN1RQOWJ1M0h0Vy1CeUgzQlVFN28yMWlINHRkRHhKTVo4X0J0bF9aVGx0NTBzMG9YaDNKV0tGME5aNVNjbTY5RU9TTnU5aDNNSEh5UGRDUXAwWkl0SGk2b1FzR0M3MlJGQkl6S1RwS19Pd2dfWVEzVzNxaHRfSkh5QV9SV1MzWkNrdEZrQTAzMkk0RC1iMElkb3lTLW1PYk5XTzNCSUZobGJsWjM1Z1BtcHNBOGpIYWRPYjZqNVF5Ym9MN2Q0UzZSSDhqRFBNWVQ1SlU?oc=5)
+
+---
+
+### [Swami Ramdev Calls Jalebi A Migraine Remedy: Does It Really Relieve Headaches? - ABP Live English](https://news.google.com/rss/articles/CBMivAFBVV95cUxNdklnOFNVLUkwYjdDenI3R1MtNGdXX25aLXJ3NncyMW5YNDlDT3lzdWlzVnE5Sk1KMFA4blJpcjRpVjN0bk9KaWVvZ1ZHMnRpemNHTDc0VHY4a3kzY2VYaHROTnROMHhUbFZPV0NZX3ZMdW4tWVZPem9BODBiSktKU3R6djk1Tzd5VG1lMER4anZBRjZvUzR5Sm5jMHRCakhtMzUxNzVRLXlFdC1yeVEyQnh6bklPWkt0SlVNS9IBvAFBVV95cUxNdklnOFNVLUkwYjdDenI3R1MtNGdXX25aLXJ3NncyMW5YNDlDT3lzdWlzVnE5Sk1KMFA4blJpcjRpVjN0bk9KaWVvZ1ZHMnRpemNHTDc0VHY4a3kzY2VYaHROTnROMHhUbFZPV0NZX3ZMdW4tWVZPem9BODBiSktKU3R6djk1Tzd5VG1lMER4anZBRjZvUzR5Sm5jMHRCakhtMzUxNzVRLXlFdC1yeVEyQnh6bklPWkt0SlVNSw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [ABP Live English](https://news.google.com/rss/articles/CBMivAFBVV95cUxNdklnOFNVLUkwYjdDenI3R1MtNGdXX25aLXJ3NncyMW5YNDlDT3lzdWlzVnE5Sk1KMFA4blJpcjRpVjN0bk9KaWVvZ1ZHMnRpemNHTDc0VHY4a3kzY2VYaHROTnROMHhUbFZPV0NZX3ZMdW4tWVZPem9BODBiSktKU3R6djk1Tzd5VG1lMER4anZBRjZvUzR5Sm5jMHRCakhtMzUxNzVRLXlFdC1yeVEyQnh6bklPWkt0SlVNS9IBvAFBVV95cUxNdklnOFNVLUkwYjdDenI3R1MtNGdXX25aLXJ3NncyMW5YNDlDT3lzdWlzVnE5Sk1KMFA4blJpcjRpVjN0bk9KaWVvZ1ZHMnRpemNHTDc0VHY4a3kzY2VYaHROTnROMHhUbFZPV0NZX3ZMdW4tWVZPem9BODBiSktKU3R6djk1Tzd5VG1lMER4anZBRjZvUzR5Sm5jMHRCakhtMzUxNzVRLXlFdC1yeVEyQnh6bklPWkt0SlVNSw?oc=5)
+
+---
+
+### [Phase 3 LUNA Data Strengthen Evidence for Intermittent Atogepant in Menstrual Migraine](https://news.google.com/rss/articles/CBMitAFBVV95cUxNcU0ybGl4QlNCa2FxdjdwZlpJVXQ1OEh6YW44cDVWUXFQWThSQW5sV2h2WFU2V241VkJBQXFmQm9fUzlCZzFsQWk4NUk4OG9wY250LVMxM3RFdmdjSnVJYUJ2YnFoX21zM3dfYVpCbHBCQWMydldOR3VLY2ZfMHFmeXQ3U29wbjlncTF5ckVXUmdRempZQ1hVTWY2M2JPUEhCVXA5UHptbHlPSExhcDNXcFl3eUI?oc=5)
+
+2026-12-13 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [NeurologyLive](https://news.google.com/rss/articles/CBMitAFBVV95cUxNcU0ybGl4QlNCa2FxdjdwZlpJVXQ1OEh6YW44cDVWUXFQWThSQW5sV2h2WFU2V241VkJBQXFmQm9fUzlCZzFsQWk4NUk4OG9wY250LVMxM3RFdmdjSnVJYUJ2YnFoX21zM3dfYVpCbHBCQWMydldOR3VLY2ZfMHFmeXQ3U29wbjlncTF5ckVXUmdRempZQ1hVTWY2M2JPUEhCVXA5UHptbHlPSExhcDNXcFl3eUI?oc=5)
+
+---
+
+### [Fear of needles? You’re not alone. Here’s how therapists can help with shot anxiety.](https://news.google.com/rss/articles/CBMirAFBVV95cUxPUGJ1Tms2RVJfZEpPWTFLSEV3c2pUWHNlZ1lTMGtKWGNHQ0E4Vk1LXzNnMjZKRUs3cEdneWtYX196NFJ0MHhBWElyeHpBMkMzUjhuVUpqeGVjaGtHYVFkUllUcWozMEJvMVEtbi03cmNNRzFYVHZ6bV9ON3diODJRNVZzYUdIVGhfR1lUdmdGT1Y2bkp5dWYyNFFpU0VfS3dDZzZQOWJvUVM0WUtE0gGyAUFVX3lxTFA3cFdtNHZ6ellocUNKMWVzUTBFbFBhTmQ1emRtVVVpb2pfLVJ5T3hTdy1Sc1pSbk5LSFNvRW1fdDJxTWFCN2ZYdDZaN3RpTEFVSkJoTGQ3N0cyMXd0MFA4bW5WWkttcHNyR1dPZjJDVmVKSXJTaktyVWhSR2dDaGR6eXMzZ3pCNFZFTHo5VzFHVVVhb0pDYzA4SDVMNlVsTm1BdnRYWnd1VlVsVmV3UmpLZnc?oc=5)
+
+2026-12-13 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [NOLA.com](https://news.google.com/rss/articles/CBMirAFBVV95cUxPUGJ1Tms2RVJfZEpPWTFLSEV3c2pUWHNlZ1lTMGtKWGNHQ0E4Vk1LXzNnMjZKRUs3cEdneWtYX196NFJ0MHhBWElyeHpBMkMzUjhuVUpqeGVjaGtHYVFkUllUcWozMEJvMVEtbi03cmNNRzFYVHZ6bV9ON3diODJRNVZzYUdIVGhfR1lUdmdGT1Y2bkp5dWYyNFFpU0VfS3dDZzZQOWJvUVM0WUtE0gGyAUFVX3lxTFA3cFdtNHZ6ellocUNKMWVzUTBFbFBhTmQ1emRtVVVpb2pfLVJ5T3hTdy1Sc1pSbk5LSFNvRW1fdDJxTWFCN2ZYdDZaN3RpTEFVSkJoTGQ3N0cyMXd0MFA4bW5WWkttcHNyR1dPZjJDVmVKSXJTaktyVWhSR2dDaGR6eXMzZ3pCNFZFTHo5VzFHVVVhb0pDYzA4SDVMNlVsTm1BdnRYWnd1VlVsVmV3UmpLZnc?oc=5)
+
+---
+
+### [Lundbeck Advances PACAP-Targeting Bocunebart Into Late-Stage Migraine Trials](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTUg5aS1jN25aaGtzdGxtX2ZuSXFSZEJnRmNBWThIT2dEM0ZPSklyVGR5emY3cGlnZlpaS3UtMVl5WjBja0dyUFZadzJIcnU2TkQ1c3BwRGJaaEs3NEh4TWxFaWw3QXo2LXZ0YnJaQk5sZUM4R2pDVFNaYVBHUFJOTVFpbWh1MDJTYVhRemlMVjZDS2l4WWMtWkpXN1BVNWNnR25FaF9jY1VaZw?oc=5)
+
+2026-12-13 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [NeurologyLive](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTUg5aS1jN25aaGtzdGxtX2ZuSXFSZEJnRmNBWThIT2dEM0ZPSklyVGR5emY3cGlnZlpaS3UtMVl5WjBja0dyUFZadzJIcnU2TkQ1c3BwRGJaaEs3NEh4TWxFaWw3QXo2LXZ0YnJaQk5sZUM4R2pDVFNaYVBHUFJOTVFpbWh1MDJTYVhRemlMVjZDS2l4WWMtWkpXN1BVNWNnR25FaF9jY1VaZw?oc=5)
+
+---
+
+### [Woman with migraine and abdominal pain in Antioch, Antioch CA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivwFBVV95cUxOaWpHZnlTVGItUzloejZVNWdEelNqZ29BdGxOTmFlRS0xQ08xLWhHT0FDVjJrMWV1LV9JV2VoT3FoZlZJT0xjNmNfSkNSbEZxemllZVdjMzB1QUNieXpvc1NaOTJMYkFVbW5Vei1mcWgtbUt4S3R5TmFmSWxXQWVWV2Nrd3oyZnRRSXVOaldiNTVaS2hKVk1QdFJ4X3AxRXVsWHhtYWN0ZTVtRVFKX2FIbG4zX1gxUF9zYURpQzV4QQ?oc=5)
+
+2026-12-13 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivwFBVV95cUxOaWpHZnlTVGItUzloejZVNWdEelNqZ29BdGxOTmFlRS0xQ08xLWhHT0FDVjJrMWV1LV9JV2VoT3FoZlZJT0xjNmNfSkNSbEZxemllZVdjMzB1QUNieXpvc1NaOTJMYkFVbW5Vei1mcWgtbUt4S3R5TmFmSWxXQWVWV2Nrd3oyZnRRSXVOaldiNTVaS2hKVk1QdFJ4X3AxRXVsWHhtYWN0ZTVtRVFKX2FIbG4zX1gxUF9zYURpQzV4QQ?oc=5)
+
+---
+
 ### [The crippling migraine bills hitting women hardest - The Daily Telegraph](https://news.google.com/rss/articles/CBMingJBVV95cUxPZUZUMUM4YWc0SXdETFlueExtdDlQd2FJdHVYTGRMRTMtTGpsOEtVQkpkVUN5QTZqa2R1ZHVmZ3Q5eHpaaGQtWUFFejFDY3MzOFVvYVZqOUtYNmd4RTlwTWtyY3pKc0F2bFozYl9idnU5UDJKcFZSUUYyRTJKcU5ZUUNlTFBkVVR3SmVsbTZ0WS1EWHh0cV9WTlRKenZKeUNQOE5BckhHOWtnT2JiZ0xBUjZlMmUwbW13OGs5YUVsX0VKdHNFVDA0VVR2ZmhTSmkydk1fN2NjcEpKLXJHTWplVlFUbFFpRUpTZTc3R0h4WFh2dUNMZGFjbnhnNU1sXzJwMzh4TmxKUl9vMWlZbW1zc2pyRDE0QmxKRDdVMmhB?oc=5)
 
 2026-12-13 <span class="news-indication-tag">migraine</span>
@@ -47,16 +347,6 @@ This page combines the AI-predicted indications for Pregabalin with the latest h
 <span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
 
 Source: [The Daily Telegraph](https://news.google.com/rss/articles/CBMingJBVV95cUxPZUZUMUM4YWc0SXdETFlueExtdDlQd2FJdHVYTGRMRTMtTGpsOEtVQkpkVUN5QTZqa2R1ZHVmZ3Q5eHpaaGQtWUFFejFDY3MzOFVvYVZqOUtYNmd4RTlwTWtyY3pKc0F2bFozYl9idnU5UDJKcFZSUUYyRTJKcU5ZUUNlTFBkVVR3SmVsbTZ0WS1EWHh0cV9WTlRKenZKeUNQOE5BckhHOWtnT2JiZ0xBUjZlMmUwbW13OGs5YUVsX0VKdHNFVDA0VVR2ZmhTSmkydk1fN2NjcEpKLXJHTWplVlFUbFFpRUpTZTc3R0h4WFh2dUNMZGFjbnhnNU1sXzJwMzh4TmxKUl9vMWlZbW1zc2pyRDE0QmxKRDdVMmhB?oc=5)
-
----
-
-### [Lundbeck Advances PACAP-Targeting Bocunebart Into Late-Stage Migraine Trials](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTUg5aS1jN25aaGtzdGxtX2ZuSXFSZEJnRmNBWThIT2dEM0ZPSklyVGR5emY3cGlnZlpaS3UtMVl5WjBja0dyUFZadzJIcnU2TkQ1c3BwRGJaaEs3NEh4TWxFaWw3QXo2LXZ0YnJaQk5sZUM4R2pDVFNaYVBHUFJOTVFpbWh1MDJTYVhRemlMVjZDS2l4WWMtWkpXN1BVNWNnR25FaF9jY1VaZw?oc=5)
-
-2026-12-12 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [NeurologyLive](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTUg5aS1jN25aaGtzdGxtX2ZuSXFSZEJnRmNBWThIT2dEM0ZPSklyVGR5emY3cGlnZlpaS3UtMVl5WjBja0dyUFZadzJIcnU2TkQ1c3BwRGJaaEs3NEh4TWxFaWw3QXo2LXZ0YnJaQk5sZUM4R2pDVFNaYVBHUFJOTVFpbWh1MDJTYVhRemlMVjZDS2l4WWMtWkpXN1BVNWNnR25FaF9jY1VaZw?oc=5)
 
 ---
 
@@ -247,296 +537,6 @@ Source: [Deccan Herald](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdFI
 <span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMisAFBVV95cUxQdlJzdnFDbmdLdGhsS0YzWjgwR05UWWhQMkR6cFZhU0xBaDFrTV83a1AzOHk3TGJpTXhCVzlSeUp5dWpReS0waDdHdVNudkhpZ1lJMmRqaHFtQ014R2hwSnpMRS0zOTdfODM1UDl4OVZwc3hjbnpmMVE5dWFhU1FlRThYbGJqSEFNUVZpV1o1eFBsLTNtck5rNnN1bEo3R0JIc0U4SGo5U2gtanZEQzB1TA?oc=5)
-
----
-
-### [Anti-anxiety drug prescribed to millions is ‘far from safe’ warns pharmacist - Cambridge News](https://news.google.com/rss/articles/CBMilgFBVV95cUxNTnA0Y0lCcENneXRobFh5VWFTS3FkYmpTeXItY05XRkFXV1N3YlNKcXFMaHVQQ2lUNlV3R2Y1T3ZEWGtMZl9hT3RqY2dMVnJURDRZeVNiNmExdlhpN2hfZ21rNGlVMi1ZbVVHMThBS0FwOG4xWGRIZGdSbjhqTzJCN1dmWHJEalhlSHVUZDZCZ0RLNW5WOUE?oc=5)
-
-2026-12-05 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [Cambridge News](https://news.google.com/rss/articles/CBMilgFBVV95cUxNTnA0Y0lCcENneXRobFh5VWFTS3FkYmpTeXItY05XRkFXV1N3YlNKcXFMaHVQQ2lUNlV3R2Y1T3ZEWGtMZl9hT3RqY2dMVnJURDRZeVNiNmExdlhpN2hfZ21rNGlVMi1ZbVVHMThBS0FwOG4xWGRIZGdSbjhqTzJCN1dmWHJEalhlSHVUZDZCZ0RLNW5WOUE?oc=5)
-
----
-
-### [Pharmacist issues ‘far from safe’ warning for anyone on pregabalin - The Mirror](https://news.google.com/rss/articles/CBMihwFBVV95cUxQM2RsMkVIZERxaDNVNzd6cHRwd2UtZUYwX0lmOFdZX2lMS1BKczNLM0hKN0hwY0JuUjBFYzQ2c19veWRISm1BaWE1ZXVST0RYTi1rUVpmLTY0VTFSV0l0TnhscmtEVG13SVRoQm9WMzdFbkttaExJTHRhd2pWelBta2ZNX1NUNDDSAYwBQVVfeXFMT0NJYzA4R1EzcHdxeURfVXU4bWhZQ1UyVmZ3ZkJzSjZxYnpHLXRuN0puMTNwVDhVTmY2LW1xQ2JDajdIM1ZmTEIzV01PUWtyVmtXQVprR3hYREV6bG9MRy0xNzZ4N1RGdGRsY1NFcll1WmtfQ21nUHdmeFVBLVlYZUs1QmZlTzVLSVRhREg?oc=5)
-
-2026-12-05 <span class="news-drug-tag">Pregabalin</span>
-
-<span class="news-basis">Link: “pregabalin” → the news mentions this drug</span>
-
-Source: [The Mirror](https://news.google.com/rss/articles/CBMihwFBVV95cUxQM2RsMkVIZERxaDNVNzd6cHRwd2UtZUYwX0lmOFdZX2lMS1BKczNLM0hKN0hwY0JuUjBFYzQ2c19veWRISm1BaWE1ZXVST0RYTi1rUVpmLTY0VTFSV0l0TnhscmtEVG13SVRoQm9WMzdFbkttaExJTHRhd2pWelBta2ZNX1NUNDDSAYwBQVVfeXFMT0NJYzA4R1EzcHdxeURfVXU4bWhZQ1UyVmZ3ZkJzSjZxYnpHLXRuN0puMTNwVDhVTmY2LW1xQ2JDajdIM1ZmTEIzV01PUWtyVmtXQVprR3hYREV6bG9MRy0xNzZ4N1RGdGRsY1NFcll1WmtfQ21nUHdmeFVBLVlYZUs1QmZlTzVLSVRhREg?oc=5)
-
----
-
-### [This Coach Rested Tendinitis for Months and It Came Right Back. What Finally Fixed It Was the Opposite of Rest (5 Slow Movements) - BoxLife Magazine](https://news.google.com/rss/articles/CBMidkFVX3lxTE1jX3VoT0pOMDByc002aTZaVEpCWnZtNHVMQ05CUE1pb25vVmJoZ2F3TjNzOGhnbGhSanVDQlNXLUpBNHNfaDJ4Vmw0clRZRjEyXzhZb2VULU41czZ0ZHNCaXg0TlEwbE8wb3U1YmVwYlN4SGNOa2c?oc=5)
-
-2026-12-05 <span class="news-indication-tag">tendinitis</span>
-
-<span class="news-basis">Link: “tendinitis” → predicted indication “tendinitis” (L5)</span>
-
-Source: [BoxLife Magazine](https://news.google.com/rss/articles/CBMidkFVX3lxTE1jX3VoT0pOMDByc002aTZaVEpCWnZtNHVMQ05CUE1pb25vVmJoZ2F3TjNzOGhnbGhSanVDQlNXLUpBNHNfaDJ4Vmw0clRZRjEyXzhZb2VULU41czZ0ZHNCaXg0TlEwbE8wb3U1YmVwYlN4SGNOa2c?oc=5)
-
----
-
-### [Charity Christmas concert at La Mercè in Palma for fibromyalgia](https://news.google.com/rss/articles/CBMisgFBVV95cUxOemtzUUQtZjN1U2JfaHZMRFZGY3VzNmNQX1FYVjJuWFd3QTZLaGxRUVNGdkFzNmE2ODJsNFVhOTY5b3lGdThaYUxkSVRaT0pieHYzVHE0R2tOaUU2bjVIbVFqN2s5THQ0WDBCTWRZd2p4R1IzQmVoYXFfVVItQ2U5bmJGTTBpUjBRYjFyMUI1ZUJLUFFPUEh0cS1uWENPYnBuMHNqTEUwV0kwYUdadllFUUR3?oc=5)
-
-2026-12-05 <span class="news-indication-tag">fibromyalgia</span>
-
-<span class="news-basis">Link: “fibromyalgia” → original (approved) indication</span>
-
-Source: [Foro3D](https://news.google.com/rss/articles/CBMisgFBVV95cUxOemtzUUQtZjN1U2JfaHZMRFZGY3VzNmNQX1FYVjJuWFd3QTZLaGxRUVNGdkFzNmE2ODJsNFVhOTY5b3lGdThaYUxkSVRaT0pieHYzVHE0R2tOaUU2bjVIbVFqN2s5THQ0WDBCTWRZd2p4R1IzQmVoYXFfVVItQ2U5bmJGTTBpUjBRYjFyMUI1ZUJLUFFPUEh0cS1uWENPYnBuMHNqTEUwV0kwYUdadllFUUR3?oc=5)
-
----
-
-### [App-Based Biofeedback Reduces Migraine Days, Norwegian Trial Finds - News and Statistics](https://news.google.com/rss/articles/CBMinwFBVV95cUxQcTIySWtNdTAtemhwYTJrZ1pqWnFTcjR5emxmcmRBZU9GM1NDVVo1V1paQ2NPU0xsMzRlMGNuQjd1UHNWVXJCQ1JBWDR4YU9SbTVqZXdVUGdyMWpIRVRlclI3NWY3SHZXUUM3cGJDbnkzZ0pGc2tkZUprVTdKMXNaV3hUN01uRVppRTMzZHJlaE42SW9aaE1maWhoejdDVjQ?oc=5)
-
-2026-12-05 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [IndexBox](https://news.google.com/rss/articles/CBMinwFBVV95cUxQcTIySWtNdTAtemhwYTJrZ1pqWnFTcjR5emxmcmRBZU9GM1NDVVo1V1paQ2NPU0xsMzRlMGNuQjd1UHNWVXJCQ1JBWDR4YU9SbTVqZXdVUGdyMWpIRVRlclI3NWY3SHZXUUM3cGJDbnkzZ0pGc2tkZUprVTdKMXNaV3hUN01uRVppRTMzZHJlaE42SW9aaE1maWhoejdDVjQ?oc=5)
-
----
-
-### [Dr Abir Lal Nath Announces Free Botox Treatment for Migraine, Facial Spasm Patients at AGMC - Northeast Today](https://news.google.com/rss/articles/CBMixgFBVV95cUxOR1VvemRQaGxfNlBKWE9Mem8wcENwb0xUYzF6Q205OENrT3NoeXpGbUh0QmtLU1dMckZ2Y19ZeHRvNERERHJMekdmQXpCZS0wZGNobzNGRU9tZVZwV1I5bHVYcWJwUmRYVWdENHllUzlSdkpRaG5WU0pSUHg4SnlrdDNNMTJ6YzdZZjlBQWZxX0VUbkQwQmVtdGFNeFlYVzB5TG5HZXlMMXgtaUFCYjZ0VE5ISU5aY3pzaU5HS1Y1MVlKclBrenc?oc=5)
-
-2026-12-05 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [Northeast Today](https://news.google.com/rss/articles/CBMixgFBVV95cUxOR1VvemRQaGxfNlBKWE9Mem8wcENwb0xUYzF6Q205OENrT3NoeXpGbUh0QmtLU1dMckZ2Y19ZeHRvNERERHJMekdmQXpCZS0wZGNobzNGRU9tZVZwV1I5bHVYcWJwUmRYVWdENHllUzlSdkpRaG5WU0pSUHg4SnlrdDNNMTJ6YzdZZjlBQWZxX0VUbkQwQmVtdGFNeFlYVzB5TG5HZXlMMXgtaUFCYjZ0VE5ISU5aY3pzaU5HS1Y1MVlKclBrenc?oc=5)
-
----
-
-### [Warriors' Gui Santos nearing return after left knee soreness, tendinitis - Yahoo Sports](https://news.google.com/rss/articles/CBMikwFBVV95cUxOVDdyeDh4Z1hZR3hYWEdLYTNZU05yZ2ZwLTJDXzdWZnRMcmNvVEVtRUNRZWRqUWQ2aTJNTG9PM3Zvc2huU2c0dFdPdmVlMlJZbk1DTngxZXZZMk82cFBEaDVSdWNZZnZxQ21QZEdIMWdwbUZzemMzV2N1THZvOWV3RzZ1bTRuOXBnRGk1R0tQNmNrSW8?oc=5)
-
-2026-12-05 <span class="news-indication-tag">tendinitis</span>
-
-<span class="news-basis">Link: “tendinitis” → predicted indication “tendinitis” (L5)</span>
-
-Source: [Yahoo Sports](https://news.google.com/rss/articles/CBMikwFBVV95cUxOVDdyeDh4Z1hZR3hYWEdLYTNZU05yZ2ZwLTJDXzdWZnRMcmNvVEVtRUNRZWRqUWQ2aTJNTG9PM3Zvc2huU2c0dFdPdmVlMlJZbk1DTngxZXZZMk82cFBEaDVSdWNZZnZxQ21QZEdIMWdwbUZzemMzV2N1THZvOWV3RzZ1bTRuOXBnRGk1R0tQNmNrSW8?oc=5)
-
----
-
-### [Can your practice afford to keep Botox on hand for chronic migraine?](https://news.google.com/rss/articles/CBMivgFBVV95cUxNLTRBb3UxN1NoMFRKLWF4YnhaTmcwZFhMSTZLWDRlRjNUc09Tckh4Q0w5eWhZRks5TG4xMUw2S1dYN0hlZ3lza0lwY3cyV1VzQk11ZTlIOVN5a1ZwZHFPNmpLQzM1eTdxeEJBQzdWTDI5MFdWRWlPTUJtVGoyYVZZckxNUDJ3QmMzYWFKTjh0YjQyQXFnWjRjVTRYNVlVdTdBNUNaSmpnblVyY2xTa1ZaRmE2VmZ4aVZLMGV5REFR?oc=5)
-
-2026-12-05 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [MDLinx](https://news.google.com/rss/articles/CBMivgFBVV95cUxNLTRBb3UxN1NoMFRKLWF4YnhaTmcwZFhMSTZLWDRlRjNUc09Tckh4Q0w5eWhZRks5TG4xMUw2S1dYN0hlZ3lza0lwY3cyV1VzQk11ZTlIOVN5a1ZwZHFPNmpLQzM1eTdxeEJBQzdWTDI5MFdWRWlPTUJtVGoyYVZZckxNUDJ3QmMzYWFKTjh0YjQyQXFnWjRjVTRYNVlVdTdBNUNaSmpnblVyY2xTa1ZaRmE2VmZ4aVZLMGV5REFR?oc=5)
-
----
-
-### [Warriors' Gui Santos nearing return after left knee soreness, tendinitis - NBC Sports Bay Area & California](https://news.google.com/rss/articles/CBMitgFBVV95cUxQOF9BRGRBM3kzUWtFUWlCcURjWnpPOV9RQTJxYmVnek5SbVN6OTRxSmpVeEo5TEstaFZ6c2k1RF9sYTBqMHVDSkZIZkgySTVfeklzNkNzeEw2Ulkyemdjeng4RDFGVHFWVUFHV2tDVW5NVVZUeDJsRkpHcTB4cFp1Ulg0bjVjalFKdDR3aWZsUW5fS2Ntam9iMHduUFdEaFZBZGc3ckNGQWhEUlozSzFxWmh1R3pkUdIBvgFBVV95cUxNSTVrc3F3b0t5RWtDd3doS0NfODZyUER4dmZfVmZrcEdWcEcyTTBxZ1dIeE82QkREZzdkaGVkSUwzejQxUlc5WTJJdWFMckxsc1FmS2FGajRpNC0zeDBzOTJWOTBPNHlVUEZxcWgyeEVUOEtlSENtVlFrbGtYRVc4YWJYc19qalJjUDhjLU1GZTJ5a3VuQ1ROQzhtWG9VWUxsampxRTAyUDRkTjlpRi1rVTdNYmJ6MW1RM0lNYnZn?oc=5)
-
-2026-12-04 <span class="news-indication-tag">tendinitis</span>
-
-<span class="news-basis">Link: “tendinitis” → predicted indication “tendinitis” (L5)</span>
-
-Source: [NBC Sports Bay Area & California](https://news.google.com/rss/articles/CBMitgFBVV95cUxQOF9BRGRBM3kzUWtFUWlCcURjWnpPOV9RQTJxYmVnek5SbVN6OTRxSmpVeEo5TEstaFZ6c2k1RF9sYTBqMHVDSkZIZkgySTVfeklzNkNzeEw2Ulkyemdjeng4RDFGVHFWVUFHV2tDVW5NVVZUeDJsRkpHcTB4cFp1Ulg0bjVjalFKdDR3aWZsUW5fS2Ntam9iMHduUFdEaFZBZGc3ckNGQWhEUlozSzFxWmh1R3pkUdIBvgFBVV95cUxNSTVrc3F3b0t5RWtDd3doS0NfODZyUER4dmZfVmZrcEdWcEcyTTBxZ1dIeE82QkREZzdkaGVkSUwzejQxUlc5WTJJdWFMckxsc1FmS2FGajRpNC0zeDBzOTJWOTBPNHlVUEZxcWgyeEVUOEtlSENtVlFrbGtYRVc4YWJYc19qalJjUDhjLU1GZTJ5a3VuQ1ROQzhtWG9VWUxsampxRTAyUDRkTjlpRi1rVTdNYmJ6MW1RM0lNYnZn?oc=5)
-
----
-
-### [What Is Behind AbbVie (NYSE:ABBV) Edging Up 1.09% After Positive Phase 3 UBRELVY Menstrual Migraine Data?](https://news.google.com/rss/articles/CBMizwFBVV95cUxOWFhYWjNHOFdLcmlCSXkyRUIweVNfSVYtM0sxMndGWndmS0otNXN0c0kzcW8zb3NIMWFzUDJiRnlobDNTMXVRTk1BZjU2M0o1RzVTNE1qcGx1NWEyazJVU1VZMFJqRWJlMGQ0Sjg4dWJ4Q0dEUEx4R0g1Mklzd2Voa0syOWpNXzRRTUhYUkZoUXFkZUlPcVQ1OEh0NGc1UUFMTi1xbmVtckFUTHVwbzBKR0ZMZGhQOHNSRFZRaktjeEpvTnZvejlSWmlyUU1RNE0?oc=5)
-
-2026-12-04 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [kalkine.ca](https://news.google.com/rss/articles/CBMizwFBVV95cUxOWFhYWjNHOFdLcmlCSXkyRUIweVNfSVYtM0sxMndGWndmS0otNXN0c0kzcW8zb3NIMWFzUDJiRnlobDNTMXVRTk1BZjU2M0o1RzVTNE1qcGx1NWEyazJVU1VZMFJqRWJlMGQ0Sjg4dWJ4Q0dEUEx4R0g1Mklzd2Voa0syOWpNXzRRTUhYUkZoUXFkZUlPcVQ1OEh0NGc1UUFMTi1xbmVtckFUTHVwbzBKR0ZMZGhQOHNSRFZRaktjeEpvTnZvejlSWmlyUU1RNE0?oc=5)
-
----
-
-### [American Headache Society Launches “Just Ask” Campaign to Empower Clinicians to Start the Conversation About Migraine - Business Wire](https://news.google.com/rss/articles/CBMiggJBVV95cUxPQTFBaFROSVhEZmlva1VFVHRLRThtaG9PS2hoTTFfYTVOMnI2Mk9kTjBKWElQdkxQcUsyM0gtckdFLVR6cXROb01uRXFyT2RTMEthdk1HY2NYYnNJc1FLaTM2Smt0cHMyNDd0c3ZCNmdnN0VfNkZEZHNMWnVVUlkwT3hBQzFiX2c0UHRyXzNlNm1LT2llWGFNV3h6eDZoSEtZejgxdjhVVDFjOGpGS0FiM2FDM1A5WTc5MnZMZ3RHU1RQdlU4U2hFR1Fhd3lScVhkdUc1YVpPYmRnQ1RGVkItT0FhYzVETE9ENTBwUWZWSlVkcnNRNEVwWjRLS0N4d01OT0E?oc=5)
-
-2026-12-04 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [Business Wire](https://news.google.com/rss/articles/CBMiggJBVV95cUxPQTFBaFROSVhEZmlva1VFVHRLRThtaG9PS2hoTTFfYTVOMnI2Mk9kTjBKWElQdkxQcUsyM0gtckdFLVR6cXROb01uRXFyT2RTMEthdk1HY2NYYnNJc1FLaTM2Smt0cHMyNDd0c3ZCNmdnN0VfNkZEZHNMWnVVUlkwT3hBQzFiX2c0UHRyXzNlNm1LT2llWGFNV3h6eDZoSEtZejgxdjhVVDFjOGpGS0FiM2FDM1A5WTc5MnZMZ3RHU1RQdlU4U2hFR1Fhd3lScVhkdUc1YVpPYmRnQ1RGVkItT0FhYzVETE9ENTBwUWZWSlVkcnNRNEVwWjRLS0N4d01OT0E?oc=5)
-
----
-
-### [Anxiety attack? No. She was having a heart attack at age 31](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9SYkc3dmR4MXBDc2dhZk9LdkVhcGFuWEotVkt3ZEdRaXp4QmFKM1puQU1SNkpBeDRnNmVWQmFDN0Q4enF4SXhGbm1FRWpXYWx0ZUVBY3NKNXF4M0RKZW1yNnRoV2pwUQ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [www.heart.org](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9SYkc3dmR4MXBDc2dhZk9LdkVhcGFuWEotVkt3ZEdRaXp4QmFKM1puQU1SNkpBeDRnNmVWQmFDN0Q4enF4SXhGbm1FRWpXYWx0ZUVBY3NKNXF4M0RKZW1yNnRoV2pwUQ?oc=5)
-
----
-
-### [Beyond triptans: Rethinking migraine rescue therapy in patients with vascular disease](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMGNKWkxBbVRicnpJaFBXUmlCMms4elBfVUxkYnh1RnpOWkhYODg0ZlhtVkJlSTB2VHVHRzBscXd6TGNGaTRwRzgzRDNSbWZnSEsyZVlqa2dYbkpDRVhxMTJkMF85b1prTjkwYllJTFpSWk9Mb1VOemhGQklvbWdyYzFCTmRQbXlsSjdFb2RiUURFRnJqNWxXUWRVYXdwS2hXMG1nVzRoLTVYa2lLMnZjR3JNWHZZTUZrR3hTZ0R3TlJFa0tjZkZhLTNCdkVmNnE1VmQ4cQ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">migraine</span> <span class="news-indication-tag">vascular disease</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [MDLinx](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMGNKWkxBbVRicnpJaFBXUmlCMms4elBfVUxkYnh1RnpOWkhYODg0ZlhtVkJlSTB2VHVHRzBscXd6TGNGaTRwRzgzRDNSbWZnSEsyZVlqa2dYbkpDRVhxMTJkMF85b1prTjkwYllJTFpSWk9Mb1VOemhGQklvbWdyYzFCTmRQbXlsSjdFb2RiUURFRnJqNWxXUWRVYXdwS2hXMG1nVzRoLTVYa2lLMnZjR3JNWHZZTUZrR3hTZ0R3TlJFa0tjZkZhLTNCdkVmNnE1VmQ4cQ?oc=5)
-
----
-
-### [Addressing Fear of Movement Paramount in Juvenile Fibromyalgia Care - Pain Medicine News](https://news.google.com/rss/articles/CBMizAFBVV95cUxQUjdmWHZiY0hiUGNfYnNtQ3NiS3FVd1RJUUVwaUtHSWlFWWFTc2dvUU9vZXh4STZoMVppeEFHVDBtSDJaRGxUSlVfWG5RSEY2a2o1TTdwdEx1eXl4VUhLdjMweGczRzZVeHFIQktqUUNpQW1XYThPZUt3Y1ljdDVwRUlhY2FOVkowTERWYXlkeHFPTWNZT3pWMERhNmFWcHVvR3JvYWt5TXlxVFhjVEhaME51TEYxUFNfWGtfd3RKc2Q0ZWVwV2JIcmJzMGw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">fibromyalgia</span>
-
-<span class="news-basis">Link: “fibromyalgia” → original (approved) indication</span>
-
-Source: [Pain Medicine News](https://news.google.com/rss/articles/CBMizAFBVV95cUxQUjdmWHZiY0hiUGNfYnNtQ3NiS3FVd1RJUUVwaUtHSWlFWWFTc2dvUU9vZXh4STZoMVppeEFHVDBtSDJaRGxUSlVfWG5RSEY2a2o1TTdwdEx1eXl4VUhLdjMweGczRzZVeHFIQktqUUNpQW1XYThPZUt3Y1ljdDVwRUlhY2FOVkowTERWYXlkeHFPTWNZT3pWMERhNmFWcHVvR3JvYWt5TXlxVFhjVEhaME51TEYxUFNfWGtfd3RKc2Q0ZWVwV2JIcmJzMGw?oc=5)
-
----
-
-### [AbbVie (NYSE:ABBV) Advances UBRELVY With Positive Migraine Trial Results - Kalkine Media](https://news.google.com/rss/articles/CBMitgFBVV95cUxOY0FLUzluZXJKaEZTZmw3VnJwMzgxMnJpRXBFQWNISHl5T0VtazJicTJJXzVxUkNyX01XWnRfWThrdUdnRjM0cDFFSUItWjBhTGxrQ3hjaFZLRWxqMHVWdzB4YU43MGM3TUJFWHZTNjNZZ2JEMzg5X3pyUW5LaGx0NTZ4aExKZERrbUJ5RmtPN3VPWjM0RE5wRThFTkNSdXZWdjVrZzQ1MDQ5WkRzRjJHX1p3NWpvQQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [Kalkine Media](https://news.google.com/rss/articles/CBMitgFBVV95cUxOY0FLUzluZXJKaEZTZmw3VnJwMzgxMnJpRXBFQWNISHl5T0VtazJicTJJXzVxUkNyX01XWnRfWThrdUdnRjM0cDFFSUItWjBhTGxrQ3hjaFZLRWxqMHVWdzB4YU43MGM3TUJFWHZTNjNZZ2JEMzg5X3pyUW5LaGx0NTZ4aExKZERrbUJ5RmtPN3VPWjM0RE5wRThFTkNSdXZWdjVrZzQ1MDQ5WkRzRjJHX1p3NWpvQQ?oc=5)
-
----
-
-### [Lundbeck advances migraine drug bocunebart into Phase III - European Pharmaceutical Review](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPWW9tYU1rTWtPSV81Q2hTdm1SaFBMLUZtSklFZzkzOUpDUUhTRXpKWWdPczhlT3RSaWM4Nm5FTmpsa252TWRxeWh0NEVLRVViMk1HM2FlNDBkbFNiWm1XWThVaFlabDcyaWxWY0JZZGtJVHdMQ1FkeGs1NDVKcHlXRFYzaFIxSm9zV2ZUQXBJRXJZSXUzZmY2NzY4NFE0Q3p0Q1ZkbTVTTGVLeU52QmpSVzJnOUNmeGJGVm5VYzQxeHpJM1dZS0N2YjYwREl6bzBXVEtqdmdtOThlS3hP?oc=5)
-
-2026-12-03 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [European Pharmaceutical Review](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPWW9tYU1rTWtPSV81Q2hTdm1SaFBMLUZtSklFZzkzOUpDUUhTRXpKWWdPczhlT3RSaWM4Nm5FTmpsa252TWRxeWh0NEVLRVViMk1HM2FlNDBkbFNiWm1XWThVaFlabDcyaWxWY0JZZGtJVHdMQ1FkeGs1NDVKcHlXRFYzaFIxSm9zV2ZUQXBJRXJZSXUzZmY2NzY4NFE0Q3p0Q1ZkbTVTTGVLeU52QmpSVzJnOUNmeGJGVm5VYzQxeHpJM1dZS0N2YjYwREl6bzBXVEtqdmdtOThlS3hP?oc=5)
-
----
-
-### [Can Qulipta and Ubrelvy Expand AbbVie's Reach in the Migraine Market? - Zacks Investment Research](https://news.google.com/rss/articles/CBMirAFBVV95cUxPb3o5T2FfVE5oZ1hfSUJGSkZXamZ5bWx4ZlZUZ2Z0Vm5qNWtEUElpdGRoTHpHS2lqLWIyYUY2MUU3OW1CMV9qN1daeE1HMjFGdTNHT3VacEp4dnhMMFBXeHpvMllCRG1Ca0c4RWQ5TVRSdnVOZVQycWJ2dndjRWotbGFhQVZMMkdLQWZ2N3ViWHpnUC04VS1nbktmNU1uM2VydWNqM25BQTFta0tx?oc=5)
-
-2026-12-03 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [Zacks Investment Research](https://news.google.com/rss/articles/CBMirAFBVV95cUxPb3o5T2FfVE5oZ1hfSUJGSkZXamZ5bWx4ZlZUZ2Z0Vm5qNWtEUElpdGRoTHpHS2lqLWIyYUY2MUU3OW1CMV9qN1daeE1HMjFGdTNHT3VacEp4dnhMMFBXeHpvMllCRG1Ca0c4RWQ5TVRSdnVOZVQycWJ2dndjRWotbGFhQVZMMkdLQWZ2N3ViWHpnUC04VS1nbktmNU1uM2VydWNqM25BQTFta0tx?oc=5) · [TradingView](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOR3NzTzdZcTh5SUYtd2RHZnB6cG9GVm1sMEEzRTVicmt1ODdfblo5RlFuT20xSWxEOVhQcVBMcTV6eUNxN05hTnhYaEwwNXg1OUEzT3VsZnVHOEVITThqRDM4WDFLb21pM1JheG9zaHhPc0xGcFE5UDBrMWVFLUpHV3NWdFNEMXJCbmxVR0pfRGFhVTAtT3A1MGVKdlBJY2tXZEk3ZWNTOVp1ZXhaYVNHdkRUX3RORmtpTXdlX2Zod0dGQQ?oc=5)
-
----
-
-### [Lundbeck initiates Phase III development of bocunebart for chronic migraine with ESTABLISH program](https://news.google.com/rss/articles/CBMijAFBVV95cUxQV3hsWTFoY0NIUkdiRlVRNkgtZWtPN2s1cjN0WVdhb1hoSFNQek95YmlKN1hVa0NGN3hWNlBNTFM2VWxSbkdBNmFIb0JOb1BaRlhnNHRxNFNhc2ZneGVXZHJpcUZSVU4tblN3U3hCWlVrV2hxQnRKZTdkZk16RjJrQ1BGWTdFb3J6VXlPdQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [AllSci](https://news.google.com/rss/articles/CBMijAFBVV95cUxQV3hsWTFoY0NIUkdiRlVRNkgtZWtPN2s1cjN0WVdhb1hoSFNQek95YmlKN1hVa0NGN3hWNlBNTFM2VWxSbkdBNmFIb0JOb1BaRlhnNHRxNFNhc2ZneGVXZHJpcUZSVU4tblN3U3hCWlVrV2hxQnRKZTdkZk16RjJrQ1BGWTdFb3J6VXlPdQ?oc=5)
-
----
-
-### [Hinge Health CEO on expanding into migraine and GI care](https://news.google.com/rss/articles/CBMidEFVX3lxTE5LNmhPV0trQzY0anlyZElMaDd2cElGWFVraUt4cGJSOGlkY0NUNW9XVVF1Wk5PVE5pSnk5NFRqVE5ZUnh6VmtVZGUxc3JsNzY3THpGTFdxbGNpZjJqblBILVR1RnMzclJGRVNYTWh6bWIwcHBR?oc=5)
-
-2026-12-03 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [qz.com](https://news.google.com/rss/articles/CBMidEFVX3lxTE5LNmhPV0trQzY0anlyZElMaDd2cElGWFVraUt4cGJSOGlkY0NUNW9XVVF1Wk5PVE5pSnk5NFRqVE5ZUnh6VmtVZGUxc3JsNzY3THpGTFdxbGNpZjJqblBILVR1RnMzclJGRVNYTWh6bWIwcHBR?oc=5)
-
----
-
-### [Fewer migraine days and less pain with a new app - Medical Xpress](https://news.google.com/rss/articles/CBMidEFVX3lxTE1hazE3d3B6RXVYQmxXSGc3UVNsUlN0ZFk3V3JwVWRwZzVLQzFTZ01kQWtXTXNkUHVMRmJnbEZaRGJnVzNWLUNVaWVEQzBOOF9Gem96bFNUWTBZcWh0YzZhd0J4dkREYUNqVTZRSDlBZnE5UnU4?oc=5)
-
-2026-12-03 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [Medical Xpress](https://news.google.com/rss/articles/CBMidEFVX3lxTE1hazE3d3B6RXVYQmxXSGc3UVNsUlN0ZFk3V3JwVWRwZzVLQzFTZ01kQWtXTXNkUHVMRmJnbEZaRGJnVzNWLUNVaWVEQzBOOF9Gem96bFNUWTBZcWh0YzZhd0J4dkREYUNqVTZRSDlBZnE5UnU4?oc=5)
-
----
-
-### [Lundbeck moves migraine drug bocunebart into Phase 3](https://news.google.com/rss/articles/CBMib0FVX3lxTE5JZ1VPejQxRWJRRzNHT3NHSDZzNXhWc01rWEI2c2V5X09LT0tvd2MxMTdVUG1yZl9GaTRXbTFZWXRMd1RqdTJtSWNubkJaTU9feXJIdDQtSkg4dnludThpelRteW9WVGlBNWF3cklYOA?oc=5)
-
-2026-12-03 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [MedWatch](https://news.google.com/rss/articles/CBMib0FVX3lxTE5JZ1VPejQxRWJRRzNHT3NHSDZzNXhWc01rWEI2c2V5X09LT0tvd2MxMTdVUG1yZl9GaTRXbTFZWXRMd1RqdTJtSWNubkJaTU9feXJIdDQtSkg4dnludThpelRteW9WVGlBNWF3cklYOA?oc=5)
-
----
-
-### [Ubrogepant reduced menstrual migraine days versus placebo in topline phase 3 results - 2 Minute Medicine](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQW9GUUJQUUxfRTR6Ry14cjV6YXg1cEE3dW1oeWdpOW91UnllUGNHalJRT095d05RaUVhb2ZjQVVUZUpkd0lLZ09uYzlIMExfZUFUcm96SUQ4Z3FMRDNqTjY3bnZFWVJWbHczZENLa0NRUkFUT3BVcllMWHp5THBBeFROV0RCWGhORXV4R1p5RzZYWHRPTFBTTXktUXJNckhzSmc0eXl4NU43cHc1TzJRaGFSQVFKTXp4?oc=5)
-
-2026-12-03 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [2 Minute Medicine](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQW9GUUJQUUxfRTR6Ry14cjV6YXg1cEE3dW1oeWdpOW91UnllUGNHalJRT095d05RaUVhb2ZjQVVUZUpkd0lLZ09uYzlIMExfZUFUcm96SUQ4Z3FMRDNqTjY3bnZFWVJWbHczZENLa0NRUkFUT3BVcllMWHp5THBBeFROV0RCWGhORXV4R1p5RzZYWHRPTFBTTXktUXJNckhzSmc0eXl4NU43cHc1TzJRaGFSQVFKTXp4?oc=5)
-
----
-
-### [Long COVID: Depression, Anxiety Linked To Higher Brain White Matter Volume, Study Finds - Health and Me](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWUNMUGM4aVNjMUkxYXFzM00zaEhPZnY3el9MTWhCaVpuZnhrWU8zYUZ1eVk0TkJHWjhpVlRFdXptUGZMYktZMUtBNUNPcG1KMEtTVGJQT3BrV0cwd2QtMzJZRnl1a3FyUjl4YnpFN2d3TkdhTVBDdWxKZDM5T3VLWHdIaURoLTZ3ZGZPMUFsRTZQdWNSUWdZbU53SzBmUDdaVTVtR3BMQlprdEVncnNvZ1hHRkktcDhzbks2TmQzSFdLM0JHVnpoZEF4N1F0c0wtN0NtZjkyS1Axdw?oc=5)
-
-2026-12-02 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">long covid</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [Health and Me](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWUNMUGM4aVNjMUkxYXFzM00zaEhPZnY3el9MTWhCaVpuZnhrWU8zYUZ1eVk0TkJHWjhpVlRFdXptUGZMYktZMUtBNUNPcG1KMEtTVGJQT3BrV0cwd2QtMzJZRnl1a3FyUjl4YnpFN2d3TkdhTVBDdWxKZDM5T3VLWHdIaURoLTZ3ZGZPMUFsRTZQdWNSUWdZbU53SzBmUDdaVTVtR3BMQlprdEVncnNvZ1hHRkktcDhzbks2TmQzSFdLM0JHVnpoZEF4N1F0c0wtN0NtZjkyS1Axdw?oc=5)
-
----
-
-### [Anxiety, Depression Understudied in Trigeminal Neuralgia - Pain Medicine News](https://news.google.com/rss/articles/CBMiywFBVV95cUxQN2FWNGwzN1JvOGU0VlpuUTlmWXJmaU91UGd5VnJrUWp4bHlSN25sR3dxbTByV1RPZ0kweUtXanoxYzZjeENrbjFtUm1ubkNnM3F4dFp0ZHRhalJVaWd4N3Q1dnpkTG1ObXhFSmJrbkFQQ3Rid1hrbTVLbVBQY25aZjhqZ29HY09BZ2htOE1adjlRT2o4OHIzYjN3T3hTdFRfamljaTZzNmZwRmJqM3ZrRDY3blV6YnZLdGtaQTZLRlVBWGdJS3VLX1p6Yw?oc=5)
-
-2026-12-02 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">neuralgia</span> <span class="news-indication-tag">trigeminal neuralgia</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [Pain Medicine News](https://news.google.com/rss/articles/CBMiywFBVV95cUxQN2FWNGwzN1JvOGU0VlpuUTlmWXJmaU91UGd5VnJrUWp4bHlSN25sR3dxbTByV1RPZ0kweUtXanoxYzZjeENrbjFtUm1ubkNnM3F4dFp0ZHRhalJVaWd4N3Q1dnpkTG1ObXhFSmJrbkFQQ3Rid1hrbTVLbVBQY25aZjhqZ29HY09BZ2htOE1adjlRT2o4OHIzYjN3T3hTdFRfamljaTZzNmZwRmJqM3ZrRDY3blV6YnZLdGtaQTZLRlVBWGdJS3VLX1p6Yw?oc=5)
-
----
-
-### [Long COVID and depression or anxiety tied to brain changes](https://news.google.com/rss/articles/CBMilgFBVV95cUxNMnFUNnF0OXNuSDZVSndCT0xWajM0V25ZSWRtTEZUX3U3YW1uekxrTUp1WV95cm5SR2hMM1IxbGN2c09SM3hrOEVKQ0R4Z1lzTmswTnZPb0p3VGRreEVzWlpnb3dHZVYxOXdkUHI2eHRGa0Q4b2I5NkJmV3Z0TzZqelV6Sm53YTc3aEdFZHFUcVpURG5EcGc?oc=5)
-
-2026-12-01 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">long covid</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [CIDRAP](https://news.google.com/rss/articles/CBMilgFBVV95cUxNMnFUNnF0OXNuSDZVSndCT0xWajM0V25ZSWRtTEZUX3U3YW1uekxrTUp1WV95cm5SR2hMM1IxbGN2c09SM3hrOEVKQ0R4Z1lzTmswTnZPb0p3VGRreEVzWlpnb3dHZVYxOXdkUHI2eHRGa0Q4b2I5NkJmV3Z0TzZqelV6Sm53YTc3aEdFZHFUcVpURG5EcGc?oc=5)
-
----
-
-### [AbbVie's Ubrelvy meets all endpoints in Phase 3 menstrual migraine trial](https://news.google.com/rss/articles/CBMinAFBVV95cUxQYV9VMlRsYWFUQzFQX2ZPUjZ0RVY2dkdVclRNVldZX0FWR1BzSmpxOW5lLUdhR3R2dlNiUEprVk9YWDdGVUdTVURvYkNKS0tnZjZzT1d1ai1hTnNrVmhUT2VyUF8tM205LUV1U0JhbXh5TWE2S2NZSEk3ay1KQzYyWmN5ZHlnTUx2cTBKaHFPWTlla1M1QlRaWFJqSFE?oc=5)
-
-2026-12-01 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [grafa.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxQYV9VMlRsYWFUQzFQX2ZPUjZ0RVY2dkdVclRNVldZX0FWR1BzSmpxOW5lLUdhR3R2dlNiUEprVk9YWDdGVUdTVURvYkNKS0tnZjZzT1d1ai1hTnNrVmhUT2VyUF8tM205LUV1U0JhbXh5TWE2S2NZSEk3ay1KQzYyWmN5ZHlnTUx2cTBKaHFPWTlla1M1QlRaWFJqSFE?oc=5)
-
----
-
-### [Five ways to beat tennis elbow - Herald Sun](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOVJCajRlM2FZWThMWTA2bzU4LXRwc0NKTHo2ejZ3akc4LWdoOTJzTG5VM0tZd05maUh6UlhlcUhJTC02dWh0X2JRbXhjYkdfTVc5T3dERW9oTzA4WjM2cTZRdjRKOWs5ZXFXTmxydmdiWVNMb2JlR29tZ2tqMnNJZTBrU296VjlEZmtDOVRBSmtDbVNwWHl0RTBVb3JSbHpLcExadjZDTFE?oc=5)
-
-2026-12-01 <span class="news-indication-tag">tennis elbow</span>
-
-<span class="news-basis">Link: “tennis elbow” → predicted indication “tendinitis” (L5)</span>
-
-Source: [Herald Sun](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOVJCajRlM2FZWThMWTA2bzU4LXRwc0NKTHo2ejZ3akc4LWdoOTJzTG5VM0tZd05maUh6UlhlcUhJTC02dWh0X2JRbXhjYkdfTVc5T3dERW9oTzA4WjM2cTZRdjRKOWs5ZXFXTmxydmdiWVNMb2JlR29tZ2tqMnNJZTBrU296VjlEZmtDOVRBSmtDbVNwWHl0RTBVb3JSbHpLcExadjZDTFE?oc=5) · [Gold Coast Bulletin](https://news.google.com/rss/articles/CBMiswFBVV95cUxOTlp3TjRBN2RrM2ozWWl0N3JuOTBzbENSREpwREt1NWhtZXU5U21UQ1R0OXFsMU5UT1FWUUt5aHkyNkJoS2lUckQyWFdlb1JSM0h0VkF2eExneTg5dzI0WUxRNHhCV3NmOGlGaE9uRjl2Ml81eEJlV2huNzl2Y2JsRXI3b1lwQnlJSk9FbndSUkhRaEpkTWU1VjBQdDY0UUdua2c1aUFBS1RPdnFoSGVVR3ZHTQ?oc=5)
-
----
-
-### [Five ways to bear tennis elbow - Gold Coast Bulletin](https://news.google.com/rss/articles/CBMivAFBVV95cUxPSjZ4bWp5U3pyVUJ2d0c0aVhrbXdEVDlwQkNKcmJ3VHFLMzEtWThKMG5UTjJzNTd6ckQ3RHNybnRZMkVGVVI2OV9mcGoxS3M3UzR4UXFTTHQtX0dpb0xsUFZ4SnZ0Rm9GTFpNNnFzTy1FV095d0s1ZmFQdmY3WlNhUTJTeERvZExtY1ZweVY1aTBWZldfb2pjMUJxOThJMkR6TS14R20xNmFLTDJaM3phWmJVNUhNelFJR1hMQg?oc=5)
-
-2026-12-01 <span class="news-indication-tag">tennis elbow</span>
-
-<span class="news-basis">Link: “tennis elbow” → predicted indication “tendinitis” (L5)</span>
-
-Source: [Gold Coast Bulletin](https://news.google.com/rss/articles/CBMivAFBVV95cUxPSjZ4bWp5U3pyVUJ2d0c0aVhrbXdEVDlwQkNKcmJ3VHFLMzEtWThKMG5UTjJzNTd6ckQ3RHNybnRZMkVGVVI2OV9mcGoxS3M3UzR4UXFTTHQtX0dpb0xsUFZ4SnZ0Rm9GTFpNNnFzTy1FV095d0s1ZmFQdmY3WlNhUTJTeERvZExtY1ZweVY1aTBWZldfb2pjMUJxOThJMkR6TS14R20xNmFLTDJaM3phWmJVNUhNelFJR1hMQg?oc=5)
-
----
-
-### [Five ways to bear tennis elbow - The Cairns Post](https://news.google.com/rss/articles/CBMiswFBVV95cUxQYWg5dWsxUjNPMlhwX0JVVFNTTDlMX0dFTi1lSWFKRlN1VUFzaEFHVWdQbEd5OE5OYW5zc2pSOWdyN0tONzlXNVFZNTBZZUF6NEZITXNtVUtnMHJocU1zUk9CXzBERUVoNUdVcE9lTmlHNTd3eW4wWkpzeFc0SnEyOEtVemVxbnZLaHE5WFloZjR6Zm9vcGxXNzNLRzFqa2JKdmhONWsxMF90eFpPWUlvMFpBZw?oc=5)
-
-2026-12-01 <span class="news-indication-tag">tennis elbow</span>
-
-<span class="news-basis">Link: “tennis elbow” → predicted indication “tendinitis” (L5)</span>
-
-Source: [The Cairns Post](https://news.google.com/rss/articles/CBMiswFBVV95cUxQYWg5dWsxUjNPMlhwX0JVVFNTTDlMX0dFTi1lSWFKRlN1VUFzaEFHVWdQbEd5OE5OYW5zc2pSOWdyN0tONzlXNVFZNTBZZUF6NEZITXNtVUtnMHJocU1zUk9CXzBERUVoNUdVcE9lTmlHNTd3eW4wWkpzeFc0SnEyOEtVemVxbnZLaHE5WFloZjR6Zm9vcGxXNzNLRzFqa2JKdmhONWsxMF90eFpPWUlvMFpBZw?oc=5)
 
 ---
 

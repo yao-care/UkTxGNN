@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Formaldehyde. 10 predicted indications."
 permalink: /news/formaldehyde/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-18
 ---
 
 # Formaldehyde News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Formaldehyde?">
-<strong>Formaldehyde</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
+<strong>Formaldehyde</strong> currently has <strong>3 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page combines the AI-predicted indications for Formaldehyde with the latest
 <li>cardioencephalomyopathy, fatal infantile, due to cytochrome c oxidase deficiency</li>
 <li>mucocutaneous leishmaniasis</li>
 <li>pyelonephritis</li>
-<li>streptococcal pneumonia</li>
+<li class="indication-matched">streptococcal pneumonia<span class="indication-tag">📰 pneumococcal pneumonia</span></li>
 <li>X-linked lymphoproliferative syndrome</li>
 <li>trigonitis</li>
 <li>hemophagocytic syndrome associated with an infection</li>
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Formaldehyde with the latest
 <p><a href="{{ '/drugs/formaldehyde/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [What Health Experts Want You to Know About Pneumococcal Pneumonia - Fulton Neighbor](https://news.google.com/rss/articles/CBMiZkFVX3lxTE44ZThIZjhISVVmbEc2OUQxV2dWREJZbW12QXNQRi1XWGN1amRIaUhXS25HS2tDMDd3aEdtUDZwSHJNaVNRUUVHRWRmZUJ5TTRseVp5dHhHLU56UG9QUS1zY3dwcVZfQQ?oc=5)
+
+2026-12-13 <span class="news-indication-tag">pneumonia</span> <span class="news-indication-tag">pneumococcal pneumonia</span>
+
+<span class="news-basis">Link: “pneumococcal pneumonia” → predicted indication “streptococcal pneumonia” (L5)</span>
+
+Source: [Fulton Neighbor](https://news.google.com/rss/articles/CBMiZkFVX3lxTE44ZThIZjhISVVmbEc2OUQxV2dWREJZbW12QXNQRi1XWGN1amRIaUhXS25HS2tDMDd3aEdtUDZwSHJNaVNRUUVHRWRmZUJ5TTRseVp5dHhHLU56UG9QUS1zY3dwcVZfQQ?oc=5)
+
+---
 
 ### [One Patient Had Confirmed SFTSV and Falciparum Malaria Co-infection](https://news.google.com/rss/articles/CBMilwFBVV95cUxOLUdQZmpsVUJlYi1iTFNxbHdqYlluMHpjVVJSZFd2ZFhEQ0Fkc1paQ0pVYjhrMHhGSmZ0S18xQzY4OVNGd1VCSVliaEJIeFhTM0tMeHVRazJ2dFJreFdpMmExX1dZcnRtVnQ5TnUzQ2sxVW5CZHdVbkJGaFZvZ0gtWUZqaDBlY3RYZlFqWmhqYXJpeWN3cG1R?oc=5)
 

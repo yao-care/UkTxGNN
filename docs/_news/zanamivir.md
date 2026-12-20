@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Zanamivir. 2 predicted indications."
 permalink: /news/zanamivir/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-16
 ---
 
 # Zanamivir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Zanamivir?">
-<strong>Zanamivir</strong> currently has <strong>1 news articles</strong>, with 2 predicted indications.
+<strong>Zanamivir</strong> currently has <strong>3 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,27 @@ This page combines the AI-predicted indications for Zanamivir with the latest he
 <p><a href="{{ '/drugs/zanamivir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (3)
+
+### [A 6-year-old child is in critical condition with severe lung damage due to influenza A.](https://news.google.com/rss/articles/CBMigAFBVV95cUxOREwwXzRsbDNOcnROclpwRC1rLWN5OHBSZ0dhS2RpeVBDZmthRVFNT052UzBidWU3emR4UEtaaEtMcWNlZVVibnMxNFJPWWMxOHBsZ2h5eVVoblBaY3I0SDU4b1hDWXkyeVAxZ1lyejViNDBCcWwzb0xicTZLNV9oSA?oc=5)
+
+2026-12-16 <span class="news-indication-tag">influenza</span>
+
+<span class="news-basis">Link: “influenza” → original (approved) indication</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxOREwwXzRsbDNOcnROclpwRC1rLWN5OHBSZ0dhS2RpeVBDZmthRVFNT052UzBidWU3emR4UEtaaEtMcWNlZVVibnMxNFJPWWMxOHBsZ2h5eVVoblBaY3I0SDU4b1hDWXkyeVAxZ1lyejViNDBCcWwzb0xicTZLNV9oSA?oc=5)
+
+---
+
+### [Persisting effects of influenza A virus infection on overall lung macrophage numbers and on transcriptional programs during subsequent allergic airway inflammation](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ZdWZXUlBXN0cwVnRLaVEtT0RCTGxCREhvWkV3RThfbTdfMFQxNnp4cVJUSEJMdGtUZEUydGt3bXlmcWxsbUdBZDYzeHlEYW1uNFo1cGdkZHUzbEhWWnNJ?oc=5)
+
+2026-12-12 <span class="news-indication-tag">influenza</span>
+
+<span class="news-basis">Link: “influenza” → original (approved) indication</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ZdWZXUlBXN0cwVnRLaVEtT0RCTGxCREhvWkV3RThfbTdfMFQxNnp4cVJUSEJMdGtUZEUydGt3bXlmcWxsbUdBZDYzeHlEYW1uNFo1cGdkZHUzbEhWWnNJ?oc=5)
+
+---
 
 ### [Manila logs 52 new dengue cases, 41 influenza-like illnesses - Manila Bulletin](https://news.google.com/rss/articles/CBMikgFBVV95cUxPQ0V4LXgwREw5YWxtel91bTV6QjdqMXd1MlVlalFRYmx5VVcxVUNMUnlNcWttdm9LRVJ4N2xyaUJHSEFpdWNfTmQyZE03VE5DWGlhRXRRbjE5YU1UMkFTdlNVMGhtTTJocUxLeHJhQ1BwNnU2bHlfUjhUWHpES3gxVnZ1bmxEeGlqR2ZNSHkwTG5uQQ?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Bumetanide. 1 predicted indications."
 permalink: /news/bumetanide/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-18
 ---
 
 # Bumetanide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Bumetanide?">
-<strong>Bumetanide</strong> currently has <strong>11 news articles</strong>, with 1 predicted indications.
+<strong>Bumetanide</strong> currently has <strong>16 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -27,13 +27,63 @@ This page combines the AI-predicted indications for Bumetanide with the latest h
 <ul>
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (1)</strong>:<ul>
-<li>acute pulmonary heart disease</li>
+<li class="indication-matched">acute pulmonary heart disease<span class="indication-tag">📰 pulmonary embolism</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/bumetanide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (16)
+
+### [Implantation of novel defibrillator wire helps heart failure patients - Vanderbilt Health News](https://news.google.com/rss/articles/CBMipgFBVV95cUxQRnh5cTYtM1dMR2ZCSFdoZ3RsZWpSRmgzUnRLQXlYelJ6NEg5ZTlmYUJ3ekc4S0V3dmFHR2ZLd3hIVHdoZ090ZGxyQ2FHQlFsOHVEeG8wWGNaZUJ5d05aYmhkWl9YRHVINFRadTZqbHJDRVJScXZaQ1U2VDVZTWktT2xaRDBUdUExdnJpbmxydnozanU3RDdnWWJrbnRtUVNCTVQtNmRR?oc=5)
+
+2026-12-17 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → original (approved) indication</span>
+
+Source: [Vanderbilt Health News](https://news.google.com/rss/articles/CBMipgFBVV95cUxQRnh5cTYtM1dMR2ZCSFdoZ3RsZWpSRmgzUnRLQXlYelJ6NEg5ZTlmYUJ3ekc4S0V3dmFHR2ZLd3hIVHdoZ090ZGxyQ2FHQlFsOHVEeG8wWGNaZUJ5d05aYmhkWl9YRHVINFRadTZqbHJDRVJScXZaQ1U2VDVZTWktT2xaRDBUdUExdnJpbmxydnozanU3RDdnWWJrbnRtUVNCTVQtNmRR?oc=5)
+
+---
+
+### [Improving the capacity for diagnosing and treating acute pulmonary embolism.](https://news.google.com/rss/articles/CBMijgFBVV95cUxNdkZ2aUdnakJjdElKMS1uVzlFZ2J2akFCdFNad2hPemJPaDNuS2RfQkdfdFVJWVJ6RmJoY0dicFdpbmpUUlBwVEF4SW9ZbThsXy1xcWZ6RGZzT0Q5R3Q0bEh1bzlLTlhqVnpUSndBSlpqdE10bkRWUW90V3VTWm9DdVNIcWxXbUFpS2NCRE5n?oc=5)
+
+2026-12-17 <span class="news-indication-tag">pulmonary embolism</span>
+
+<span class="news-basis">Link: “pulmonary embolism” → predicted indication “acute pulmonary heart disease” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxNdkZ2aUdnakJjdElKMS1uVzlFZ2J2akFCdFNad2hPemJPaDNuS2RfQkdfdFVJWVJ6RmJoY0dicFdpbmpUUlBwVEF4SW9ZbThsXy1xcWZ6RGZzT0Q5R3Q0bEh1bzlLTlhqVnpUSndBSlpqdE10bkRWUW90V3VTWm9DdVNIcWxXbUFpS2NCRE5n?oc=5)
+
+---
+
+### [Woman with chest pain and possible pulmonary embolism, Troy NY - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcnMtc1lrcFcwNVdyU0NSc21MLUxGTEIxWTI4MTN4YWZ5MWNJUENqejdNUm1sTl9oRm9KN0JUSTNrQ0x6Sl9JNGs2SE9QSm96V2NfTlFQSklMdFJyMThNNmFwUTBFZUpQN0FVRTRuSFZmTzRKRGQ1a0xzNDV4d0x0ek9DRmliNnpBQk1lR2o0MU53dFFleDVhRVpPVW1vRXJvUGFReGp5Q29iYU9mUXJ5UnYzcjhldHBta2E4b1dsRGc?oc=5)
+
+2026-12-17 <span class="news-indication-tag">pulmonary embolism</span>
+
+<span class="news-basis">Link: “pulmonary embolism” → predicted indication “acute pulmonary heart disease” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcnMtc1lrcFcwNVdyU0NSc21MLUxGTEIxWTI4MTN4YWZ5MWNJUENqejdNUm1sTl9oRm9KN0JUSTNrQ0x6Sl9JNGs2SE9QSm96V2NfTlFQSklMdFJyMThNNmFwUTBFZUpQN0FVRTRuSFZmTzRKRGQ1a0xzNDV4d0x0ek9DRmliNnpBQk1lR2o0MU53dFFleDVhRVpPVW1vRXJvUGFReGp5Q29iYU9mUXJ5UnYzcjhldHBta2E4b1dsRGc?oc=5)
+
+---
+
+### [UC Davis Health named Comprehensive Care Pulmonary Embolism Center of Excellence - UC Davis Health](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNSFd5cTU5NGwwZTFyc3NoSWtUX0hoeG1HMjRRai1QU00tSXVra3FiX1cyWlIyTmlrbE5pZDVKaC1pUUx2SmZGUlI5OFVOQXN1clNIVnl2elhhUFpUNTBpVkNFRUd5RmtjdkFUdDNfWWl0dEdvdm9YdHFuejZiR2lfNFE1ZDBXakVqT0VXMjY5cmVmb0tpUVZvQVZaYThNVUo4c3EtVnZYWmVYSGZzVmxtaWFybzEtbEd5Y0NWUlB6dDZmb3hjcXk3czVBYWR1eUQzQm9MT3lrT1ZmTmFET2pFMU5n?oc=5)
+
+2026-12-16 <span class="news-indication-tag">pulmonary embolism</span>
+
+<span class="news-basis">Link: “pulmonary embolism” → predicted indication “acute pulmonary heart disease” (L5)</span>
+
+Source: [UC Davis Health](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNSFd5cTU5NGwwZTFyc3NoSWtUX0hoeG1HMjRRai1QU00tSXVra3FiX1cyWlIyTmlrbE5pZDVKaC1pUUx2SmZGUlI5OFVOQXN1clNIVnl2elhhUFpUNTBpVkNFRUd5RmtjdkFUdDNfWWl0dEdvdm9YdHFuejZiR2lfNFE1ZDBXakVqT0VXMjY5cmVmb0tpUVZvQVZaYThNVUo4c3EtVnZYWmVYSGZzVmxtaWFybzEtbEd5Y0NWUlB6dDZmb3hjcXk3czVBYWR1eUQzQm9MT3lrT1ZmTmFET2pFMU5n?oc=5)
+
+---
+
+### [Evaluating Initial ECG Abnormalities, Daniel Score and Documentation in Imaging-Confirmed Pulmonary Embolism: A Retrospective Single-Centre Study](https://news.google.com/rss/articles/CBMiqAJBVV95cUxNMlg4a1lIdFZjWkxyVDJUZWFzSkhlRVNtcUs3cG9HNjRZei1lUU8wc2NxUFdVYVVDWjZzS2dWQUVhRjRzSENYWmVEQ1JBOUNWVnFYNzAwMENjZE8xYmRrQnpVN1dzYXlqNkFYbHZ1UjVkWVdBVXdMMmdaNWlvVS1nOTczYVdxZmt6S0sxQU5Qd1ItNUJoVTBaOGVIaU5WZU1FRXo0R3R5aVQxTUFERkxjbUEtQmtUZ3p6RGVXUzZSUC1NUG5wY0tDWG9GbTZwc2NhVy1VbS1IbmsxZVJ2NlVMdS1KLTFGd2VEOHR3OHJFV2dKdS12VnhwTlRuTVNGeEw3bGNKMjRKSzRkLVJ1LTdsaXhldXZFSnBkMVJ3SzBFd2JCT0Zaai1vZQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">pulmonary embolism</span>
+
+<span class="news-basis">Link: “pulmonary embolism” → predicted indication “acute pulmonary heart disease” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiqAJBVV95cUxNMlg4a1lIdFZjWkxyVDJUZWFzSkhlRVNtcUs3cG9HNjRZei1lUU8wc2NxUFdVYVVDWjZzS2dWQUVhRjRzSENYWmVEQ1JBOUNWVnFYNzAwMENjZE8xYmRrQnpVN1dzYXlqNkFYbHZ1UjVkWVdBVXdMMmdaNWlvVS1nOTczYVdxZmt6S0sxQU5Qd1ItNUJoVTBaOGVIaU5WZU1FRXo0R3R5aVQxTUFERkxjbUEtQmtUZ3p6RGVXUzZSUC1NUG5wY0tDWG9GbTZwc2NhVy1VbS1IbmsxZVJ2NlVMdS1KLTFGd2VEOHR3OHJFV2dKdS12VnhwTlRuTVNGeEw3bGNKMjRKSzRkLVJ1LTdsaXhldXZFSnBkMVJ3SzBFd2JCT0Zaai1vZQ?oc=5)
+
+---
 
 ### [AnaCardio doses first patient in Phase 2b GOAL-HF2 study of AC01 in heart failure with reduced ejection fraction - The Manila Times](https://news.google.com/rss/articles/CBMilAJBVV95cUxNRk12TVpwSTBadzU0QjE1YmRmeW9mLXNYY00yaTdXYTdqR05LT1lnbFhxS0JXZ1RUYUphTGdKdDJOSlNINWVzSHoxemtRNUc3Z1pQV3hFLWZaVDlyU2UxalpYMmJkTjlGNFY1YmRZcHY1QlNzOFNSX0h2VzdTbzY5aHp0S3IyVnNLclV3bFBpRDJRNmV6TGR6cXZxU2xFeE4tQ0tWVW1VYUJSVHIzcU5lXzROc3FJbGl1TEFuRzYxWnFMT1VYZDdReEZLZXdwSS01d28yVFRveDdOaXpGQzBTelFjNFJRWGtUa3RHREw0bTVqR1hsWXJfM3ByeTFNNzA4Z3lZMFpfMGVNLWdPRWVJRWRqNGzSAZoCQVVfeXFMTlVtbEs4d01abmw3LXFCUVhKY2FwWWVPRGo3bDl0NVRJUXQ1QjZVakxtVnZubEU3dHVGcFRyZ0V3cTVlVWl1dm1ja3l5R055bWg3NGhjNUdUX2lJbFNpWEdzSzFYNXpuTmpxLUozNUQtd2FkMFhoRmFlaGI2dlpBV3ZUN1V4Q3A0R0dtQjY5UVY4ZDRRZDBSOHFQRW92TXJVYWNqZ2tLbl9fazd1YnhKamktTjNkbGJVQWgzV1hRWmxUUmY1cDAyaTVEeVNSbkt4MUZSUng4Z21HNXBqRVFNQV9lU2JhWW5RVkFQVUFnTEtsUnZDcnJRQzZCTmZZMXhaWGZlOEIzUnRsWlc5VHJabllFXzVmMkhIa0NR?oc=5)
 

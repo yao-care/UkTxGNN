@@ -3,9 +3,9 @@ layout: default
 title: "uveitis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about uveitis. 4 articles, 2 related drugs."
+description: "Health news about uveitis. 5 articles, 2 related drugs."
 permalink: /news/uveitis/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-16
 ---
 
 # uveitis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about uveitis?">
-<strong>uveitis</strong> currently has <strong>4 news articles</strong> and 2 related drugs.
+<strong>uveitis</strong> currently has <strong>5 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “uveitis” and lists t
 </ul>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [Uveitis Disease: Market Set for a Shift as Oral and Steroid-Free Therapies Near Approval | Thelansis](https://news.google.com/rss/articles/CBMioAFBVV95cUxNY2xPN25Zc2Zaano5QWo3MmdGZkNoNUhxNXhjUlpZbUY0bXJWaHdtc1hLOWFWT2k3ZC11UzdjY29BRjlRM0tPdWhpR0NId2thTVEwdUYwcnpjLTJld0ctY0ktMlp0U2NJR29SSjdJenRHdHRSU0NCZWdOSGJtX1ZLeXZnS19jc3MzaFdhZEZ4R3U1c2dlT1lNd0pvbXlCY2Zo?oc=5)
+
+2026-12-16
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMioAFBVV95cUxNY2xPN25Zc2Zaano5QWo3MmdGZkNoNUhxNXhjUlpZbUY0bXJWaHdtc1hLOWFWT2k3ZC11UzdjY29BRjlRM0tPdWhpR0NId2thTVEwdUYwcnpjLTJld0ctY0ktMlp0U2NJR29SSjdJenRHdHRSU0NCZWdOSGJtX1ZLeXZnS19jc3MzaFdhZEZ4R3U1c2dlT1lNd0pvbXlCY2Zo?oc=5)
+
+---
 
 ### [FLORetina-ICOOR 2026: When inherited retinal dystrophies mimic uveitis - Ophthalmology Times](https://news.google.com/rss/articles/CBMirgFBVV95cUxObFJZdHFmUXMyV2tGaFhJVHp6dHVRMWkzenJUNE5jNnMwNFZDZUxhcnh4ZUFraWtDeG96UlVhcEV2WjVGblJ4TnBvQVBDQnhPMS11cGlOd3ptYVVBUXlJdUUwSzNoSTVZejk1QThtQjhHT2dSN21RWHZmM0llamw3ZW5HSVUybFduS1J2REF4TnFzd3E5elpHOENyLUIxeXNOc180dzN1WXkySjU2U0E?oc=5)
 

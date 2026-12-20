@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Acyclovir. 10 predicted indications."
 permalink: /news/acyclovir/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-20
 ---
 
 # Acyclovir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Acyclovir?">
-<strong>Acyclovir</strong> currently has <strong>14 news articles</strong>, with 10 predicted indications.
+<strong>Acyclovir</strong> currently has <strong>33 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,187 @@ This page combines the AI-predicted indications for Acyclovir with the latest he
 <p><a href="{{ '/drugs/acyclovir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (14)
+## Related News (33)
+
+### [Exploring Lingering Mystery Of Long COVID - Mirage News](https://news.google.com/rss/articles/CBMigwFBVV95cUxPZGdnR1ZhM1hGR25OYkhHdFBLR0VSWE93ZVNhQlp0NVBiSm9WZHloWmxMNm14Q3ppR0lsV3A1LVdWRUtKRkVfZDFhQ01BUXFEelpqTkRSTHdUQlM1RFRBbHdhSTlGYlQxUFNpQnRnSXNGajhWZm5VUnJadHpYQ1d0T29GRQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">long covid</span>
+
+<span class="news-basis">Link: “long covid” → predicted indication “sequela of COVID-19” (L5)</span>
+
+Source: [Mirage News](https://news.google.com/rss/articles/CBMigwFBVV95cUxPZGdnR1ZhM1hGR25OYkhHdFBLR0VSWE93ZVNhQlp0NVBiSm9WZHloWmxMNm14Q3ppR0lsV3A1LVdWRUtKRkVfZDFhQ01BUXFEelpqTkRSTHdUQlM1RFRBbHdhSTlGYlQxUFNpQnRnSXNGajhWZm5VUnJadHpYQ1d0T29GRQ?oc=5)
+
+---
+
+### [Novo Nordisk Pairs Glemway's Cash-Price Undercut With a Fresh Semaglutide Bet on Long Covid - AD HOC NEWS](https://news.google.com/rss/articles/CBMi9gFBVV95cUxNZHBsLVJPY2RhMVpSWmg1SEpSZmxxNVcxOGNWWjZybWdjdlY3MWtyb0FLN0U5YkU0RmVlZWFjaFV4WnFnM3ZLWjJJQXJTenI0ZWFRVjB3M1NZTjJzNVRwcFJldWs4ZWFRVV9ISDQtUmNKT0hrQWozb0VYNVl3ZlRqQXR0U21HRDNuVmJOU3BEUGFCVV9CWHNDQ3VVTG5kdzhiajYwazRod211aEV2elNaOFdtal9YVWtISE1wMzZVdlZRWUxXWU9aclJ2NlZQUDZmdVRJWE52cTBlRzRiV0xMQnJOMnppdXAzbVVkX1BmLWRoVWlBbkE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">long covid</span>
+
+<span class="news-basis">Link: “long covid” → predicted indication “sequela of COVID-19” (L5)</span>
+
+Source: [AD HOC NEWS](https://news.google.com/rss/articles/CBMi9gFBVV95cUxNZHBsLVJPY2RhMVpSWmg1SEpSZmxxNVcxOGNWWjZybWdjdlY3MWtyb0FLN0U5YkU0RmVlZWFjaFV4WnFnM3ZLWjJJQXJTenI0ZWFRVjB3M1NZTjJzNVRwcFJldWs4ZWFRVV9ISDQtUmNKT0hrQWozb0VYNVl3ZlRqQXR0U21HRDNuVmJOU3BEUGFCVV9CWHNDQ3VVTG5kdzhiajYwazRod211aEV2elNaOFdtal9YVWtISE1wMzZVdlZRWUxXWU9aclJ2NlZQUDZmdVRJWE52cTBlRzRiV0xMQnJOMnppdXAzbVVkX1BmLWRoVWlBbkE?oc=5)
+
+---
+
+### [Long COVID is everywhere. Why isn’t it on TV? - The Sick Times](https://news.google.com/rss/articles/CBMihgFBVV95cUxOcHh1cjZqM1dkVmlWUm9wRFlaRUFjcTJPSXM1MDdTaVZDeGpGOFFINUhCQXhnOUFRTVN3cW9ldFBHVmZlcU5mdDZRelE0c2tKWkpJSmpTbGVwZWVYbFFXNERqQUU4cExLX2RzcmxpOVBHMXl1dXh2YXA0a1pPZU13RDJ1TjZkQQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">long covid</span>
+
+<span class="news-basis">Link: “long covid” → predicted indication “sequela of COVID-19” (L5)</span>
+
+Source: [The Sick Times](https://news.google.com/rss/articles/CBMihgFBVV95cUxOcHh1cjZqM1dkVmlWUm9wRFlaRUFjcTJPSXM1MDdTaVZDeGpGOFFINUhCQXhnOUFRTVN3cW9ldFBHVmZlcU5mdDZRelE0c2tKWkpJSmpTbGVwZWVYbFFXNERqQUU4cExLX2RzcmxpOVBHMXl1dXh2YXA0a1pPZU13RDJ1TjZkQQ?oc=5)
+
+---
+
+### [Tiny blood vessels may hold a clue to why long COVID lingers](https://news.google.com/rss/articles/CBMilgFBVV95cUxPanJPZmExWTlFOW5TbnMyOFAyV1VXOHo5NWQ1YUlHRmZxWlNHY0ZPVGxKZVc2cHhiRVdOdzhrSzRJd3o0WldwRko1cXF0LV84NExweURPdU1tWVI1TTFTbGFtTVRET0lkRFNfODVhUndjVFZUQ2dvU0xXLUdqZFEzbVV0akx2V3p3ZmJlT2JjaDZvWE5jUmc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">long covid</span>
+
+<span class="news-basis">Link: “long covid” → predicted indication “sequela of COVID-19” (L5)</span>
+
+Source: [Earth.com](https://news.google.com/rss/articles/CBMilgFBVV95cUxPanJPZmExWTlFOW5TbnMyOFAyV1VXOHo5NWQ1YUlHRmZxWlNHY0ZPVGxKZVc2cHhiRVdOdzhrSzRJd3o0WldwRko1cXF0LV84NExweURPdU1tWVI1TTFTbGFtTVRET0lkRFNfODVhUndjVFZUQ2dvU0xXLUdqZFEzbVV0akx2V3p3ZmJlT2JjaDZvWE5jUmc?oc=5)
+
+---
+
+### [Intramuscular ketamine for fatigue and cognitive symptoms in adults with Long COVID in an open-label single-arm pilot study](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1VazR5VHplVHg5SjlhOFRLR3laNVFVcjNON3ZRVU9zYW1waUZ2Z2gzY19QWDNvZ0t4azJGR1d1OVpTR0RwOG5NSWo3SXI5WllHaTlrM0g5Qnl5UFI0MUdV?oc=5)
+
+2026-12-18 <span class="news-drug-tag">Ketamine</span> <span class="news-indication-tag">long covid</span>
+
+<span class="news-basis">Link: “long covid” → predicted indication “sequela of COVID-19” (L5)</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1VazR5VHplVHg5SjlhOFRLR3laNVFVcjNON3ZRVU9zYW1waUZ2Z2gzY19QWDNvZ0t4azJGR1d1OVpTR0RwOG5NSWo3SXI5WllHaTlrM0g5Qnl5UFI0MUdV?oc=5)
+
+---
+
+### [Review Finds No Validated Biomarker for Gastrointestinal Long COVID](https://news.google.com/rss/articles/CBMilwFBVV95cUxNaE00aE41MUF2WW5pWDVhTmhDc0ZrSWltSlp6d2hxTWRiNkxaV21EQ1VETnJOb1E5TV9qX3dURWlqeTB2OENtNm15YVkwMHZuQTVwOTlaN3dhUmVVTHdJMEcwbkpQWC02SVZwOHg5OV9FYlhuNVBwcVBUaXFSaTRIdzlQWWlScDdfTVp4RE1ITl90NEg2NlM4?oc=5)
+
+2026-12-18 <span class="news-indication-tag">long covid</span>
+
+<span class="news-basis">Link: “long covid” → predicted indication “sequela of COVID-19” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxNaE00aE41MUF2WW5pWDVhTmhDc0ZrSWltSlp6d2hxTWRiNkxaV21EQ1VETnJOb1E5TV9qX3dURWlqeTB2OENtNm15YVkwMHZuQTVwOTlaN3dhUmVVTHdJMEcwbkpQWC02SVZwOHg5OV9FYlhuNVBwcVBUaXFSaTRIdzlQWWlScDdfTVp4RE1ITl90NEg2NlM4?oc=5)
+
+---
+
+### [Long COVID Six Years On, Millions Still Await Answers](https://news.google.com/rss/articles/CBMijAFBVV95cUxNVTBTNEl1WTIzQ0doSDFOWGhvRVFCbmxnbWVrRUZoUlc2My1sU25lUngtckpxT3BsblhCNVZXUkpDZ0NiVFUwVkdBeVRiZUlQSHA1Q0JNUVNTc09lTEd3SWJWUW5lYUZFTDdXLVhNZEFKTklpSm1obmk3ejBQN2dyT0stTHQ1bWNkcEFnZw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">long covid</span>
+
+<span class="news-basis">Link: “long covid” → predicted indication “sequela of COVID-19” (L5)</span>
+
+Source: [tovima.com](https://news.google.com/rss/articles/CBMijAFBVV95cUxNVTBTNEl1WTIzQ0doSDFOWGhvRVFCbmxnbWVrRUZoUlc2My1sU25lUngtckpxT3BsblhCNVZXUkpDZ0NiVFUwVkdBeVRiZUlQSHA1Q0JNUVNTc09lTEd3SWJWUW5lYUZFTDdXLVhNZEFKTklpSm1obmk3ejBQN2dyT0stTHQ1bWNkcEFnZw?oc=5)
+
+---
+
+### [The key to understanding long COVID may be the viral spike protein](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1sLVFKR1gyQ2lEeHhZS1BwVmRJdTc1Smk3Uk41ZXFlRUhRMDVoZWpGenFKT2pEeU93eHJhaldaUzRwR1I4S0RHN1pVdUtoYmpvTVFuZ3pIeFRWcXgy?oc=5)
+
+2026-12-18 <span class="news-indication-tag">long covid</span>
+
+<span class="news-basis">Link: “long covid” → predicted indication “sequela of COVID-19” (L5)</span>
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1sLVFKR1gyQ2lEeHhZS1BwVmRJdTc1Smk3Uk41ZXFlRUhRMDVoZWpGenFKT2pEeU93eHJhaldaUzRwR1I4S0RHN1pVdUtoYmpvTVFuZ3pIeFRWcXgy?oc=5)
+
+---
+
+### [BioVie reveals distinct Long COVID endotypes in ADDRESS-LC trial](https://news.google.com/rss/articles/CBMiugFBVV95cUxNeUo2YndnQ0MxNVFzb1RWSGl3bF9HdmpzMXdQSjZJVzRBLVdoeU5PYkszUzF6MFR2MjdiVDRxZlNBRGlDb040cUNpZXlDWGQ4Ynp3czJVVWsyTGV1VWd1OGVXTFhqV2pXX1pjem5PNFhXV3BDX3RzU1IyUkhXaG9KZFhDTmEyV3pXclZxWFdMRDZ3VXJOWGdyYTlRU1JIUFdTZlNBVmlPcmQ0MGF2M293Snpna3dkZVZDMGc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">long covid</span>
+
+<span class="news-basis">Link: “long covid” → predicted indication “sequela of COVID-19” (L5)</span>
+
+Source: [scanx.trade](https://news.google.com/rss/articles/CBMiugFBVV95cUxNeUo2YndnQ0MxNVFzb1RWSGl3bF9HdmpzMXdQSjZJVzRBLVdoeU5PYkszUzF6MFR2MjdiVDRxZlNBRGlDb040cUNpZXlDWGQ4Ynp3czJVVWsyTGV1VWd1OGVXTFhqV2pXX1pjem5PNFhXV3BDX3RzU1IyUkhXaG9KZFhDTmEyV3pXclZxWFdMRDZ3VXJOWGdyYTlRU1JIUFdTZlNBVmlPcmQ0MGF2M293Snpna3dkZVZDMGc?oc=5)
+
+---
+
+### [Appeal Filed In LTD Termination Case Involving Long COVID Diagnosis](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBzNHFzMk9tTzh5UGl1Nnl2N0d1OG9PNTl3eWYta05YSk9kbHFLcWc4QlpDbmU5Z3pTaUhpSm1sLXFSRXVlcURtWEF2NjVzMWNKSFh3eHpObnpIbVdz0gFiQVVfeXFMTnZ3TnVzbDNVVWdJZjZUV1ppRlo5dVpQajRILUYxSnQzQ2xyZVJtRTlFRzJQYlUxbU9iSUtuU2FaNTctUk5aejZsOWVoVjRzNFh6YzhnNWozQWJQLTJUNVJlTlE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">long covid</span>
+
+<span class="news-basis">Link: “long covid” → predicted indication “sequela of COVID-19” (L5)</span>
+
+Source: [Mealey's](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBzNHFzMk9tTzh5UGl1Nnl2N0d1OG9PNTl3eWYta05YSk9kbHFLcWc4QlpDbmU5Z3pTaUhpSm1sLXFSRXVlcURtWEF2NjVzMWNKSFh3eHpObnpIbVdz0gFiQVVfeXFMTnZ3TnVzbDNVVWdJZjZUV1ppRlo5dVpQajRILUYxSnQzQ2xyZVJtRTlFRzJQYlUxbU9iSUtuU2FaNTctUk5aejZsOWVoVjRzNFh6YzhnNWozQWJQLTJUNVJlTlE?oc=5)
+
+---
+
+### [Severe COVID may awaken dormant viruses, leading to autoimmune disease, long COVID](https://news.google.com/rss/articles/CBMiswFBVV95cUxPc3Bya3lfNEtQMC1BVUtYZW5NVGVLWHN0N0JWME9MVy00S0p2aERzdm9pS21RUGxNaHJvZlhLRDNiVVdFLWhKRW9PVE9BRWFKR1VVYUk2enRza1FHcUJObG1Sak1SaEotOGN5RDNBaUFsRHVlMWI3UThLN1A0Z2VCbnZLem1kQUhlbDFmS0l3dU4wejk2YVdmNmVFR0JaOFc1R3p6NXFkdk40MmFvemp1aU5Ydw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">long covid</span>
+
+<span class="news-basis">Link: “long covid” → predicted indication “sequela of COVID-19” (L5)</span>
+
+Source: [CIDRAP](https://news.google.com/rss/articles/CBMiswFBVV95cUxPc3Bya3lfNEtQMC1BVUtYZW5NVGVLWHN0N0JWME9MVy00S0p2aERzdm9pS21RUGxNaHJvZlhLRDNiVVdFLWhKRW9PVE9BRWFKR1VVYUk2enRza1FHcUJObG1Sak1SaEotOGN5RDNBaUFsRHVlMWI3UThLN1A0Z2VCbnZLem1kQUhlbDFmS0l3dU4wejk2YVdmNmVFR0JaOFc1R3p6NXFkdk40MmFvemp1aU5Ydw?oc=5)
+
+---
+
+### [Long COVID and Related Conditions: Network and Capacity Building Grants - Minnesota Department of Health](https://news.google.com/rss/articles/CBMihgFBVV95cUxPQ05zRE0waW4wX2VYMXpFZzhhYXpIdndFdml0ZmVnNV9KakNwTjd6ZmM3bHhCb3JSWTFyRE5QSllHOVRXdVpaYVU5bzVhTnlhMW1RcFpFQUdxOUIzZVVRVm1LZkx1SFprSk82N1dYemxqQ2ZiMUd0Smk4ajhSc21vc3JfWkJOZw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">long covid</span>
+
+<span class="news-basis">Link: “long covid” → predicted indication “sequela of COVID-19” (L5)</span>
+
+Source: [Minnesota Department of Health](https://news.google.com/rss/articles/CBMihgFBVV95cUxPQ05zRE0waW4wX2VYMXpFZzhhYXpIdndFdml0ZmVnNV9KakNwTjd6ZmM3bHhCb3JSWTFyRE5QSllHOVRXdVpaYVU5bzVhTnlhMW1RcFpFQUdxOUIzZVVRVm1LZkx1SFprSk82N1dYemxqQ2ZiMUd0Smk4ajhSc21vc3JfWkJOZw?oc=5)
+
+---
+
+### [Could Ozempic treat long COVID? Why scientists are testing the popular weight-loss drug](https://news.google.com/rss/articles/CBMiygFBVV95cUxNLThkNnBORDVGMzk0Y3c4Qk5xTWI3V1hoOGh0MkVYVDlDVlRSczV3R0ZHaEhROWVMMDRrUzV6Y010Vm5iV25jZjFlZmpsWG1pM29hOWFDYzNwWktUTEwycUJlT0xBQWFGeFhYeGM0MDBkRmc1SDV3V3NNblhpcGFleF9pSUZhZWduUU04eHBhd21vUERMcXBmX1otU0lFRWpNQVFsT2prV094Zmt2VDNyN1dPalJJT0t1M3pjejU5enpCa19RUC1DSmxB0gHeAUFVX3lxTE5xZnEtdGVvYlAyWGNGQUFTS3p3WWpJTzhZUjEyd3VpU0xvVE00d0V4N3FZWFVYSVNFSVVQbXdISktqcUN2LWFmOTI3T1N4VnFHdl9yQ29ub0ZPc2NXQXJhd1hhZU9scW91Vmt5ZXlwZENXUE51SldwWXJrYV9tYXZELUdzamFsaU8wWHJ5WE5MRWxXblNwNllBdHJqa0ZHSW5TOGdZcGkwUzZHZ1RmUWNMTVQ3UG1vb1duVUpmOEdTTUIwbEJ1SWtMWnkxRG9ubWVoQ2VGem1Oa0lqRGsyQQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">long covid</span>
+
+<span class="news-basis">Link: “long covid” → predicted indication “sequela of COVID-19” (L5)</span>
+
+Source: [Cleveland.com](https://news.google.com/rss/articles/CBMiygFBVV95cUxNLThkNnBORDVGMzk0Y3c4Qk5xTWI3V1hoOGh0MkVYVDlDVlRSczV3R0ZHaEhROWVMMDRrUzV6Y010Vm5iV25jZjFlZmpsWG1pM29hOWFDYzNwWktUTEwycUJlT0xBQWFGeFhYeGM0MDBkRmc1SDV3V3NNblhpcGFleF9pSUZhZWduUU04eHBhd21vUERMcXBmX1otU0lFRWpNQVFsT2prV094Zmt2VDNyN1dPalJJT0t1M3pjejU5enpCa19RUC1DSmxB0gHeAUFVX3lxTE5xZnEtdGVvYlAyWGNGQUFTS3p3WWpJTzhZUjEyd3VpU0xvVE00d0V4N3FZWFVYSVNFSVVQbXdISktqcUN2LWFmOTI3T1N4VnFHdl9yQ29ub0ZPc2NXQXJhd1hhZU9scW91Vmt5ZXlwZENXUE51SldwWXJrYV9tYXZELUdzamFsaU8wWHJ5WE5MRWxXblNwNllBdHJqa0ZHSW5TOGdZcGkwUzZHZ1RmUWNMTVQ3UG1vb1duVUpmOEdTTUIwbEJ1SWtMWnkxRG9ubWVoQ2VGem1Oa0lqRGsyQQ?oc=5)
+
+---
+
+### [Scientists are testing Ozempic for long COVID. Here’s what they hope to discover](https://news.google.com/rss/articles/CBMixAFBVV95cUxQZWhQQzBBRXZ2clo5eXpfR1E5YzhWOVkxdjFsaW9BakpucVRTa09qLUxHY3NkUGNBenFqWmhHNmZJRmtncktzSEJ5ZExxUjA4cmg1dndlbGRvVHdqYVo5bTVpTGJ6aDhIZW45Sm9Tb1d5UEZwenhhYUcxb044aDBYdTZQTWNOTjdOa001eUpleXFROUtnZmMxNE5mRlR0OGo1VmRIVFJKYnBOeF9lU2ZFVnN5RmFWaFpTT1hlTlc4b3pwNVdX?oc=5)
+
+2026-12-14 <span class="news-indication-tag">long covid</span>
+
+<span class="news-basis">Link: “long covid” → predicted indication “sequela of COVID-19” (L5)</span>
+
+Source: [MLive.com](https://news.google.com/rss/articles/CBMixAFBVV95cUxQZWhQQzBBRXZ2clo5eXpfR1E5YzhWOVkxdjFsaW9BakpucVRTa09qLUxHY3NkUGNBenFqWmhHNmZJRmtncktzSEJ5ZExxUjA4cmg1dndlbGRvVHdqYVo5bTVpTGJ6aDhIZW45Sm9Tb1d5UEZwenhhYUcxb044aDBYdTZQTWNOTjdOa001eUpleXFROUtnZmMxNE5mRlR0OGo1VmRIVFJKYnBOeF9lU2ZFVnN5RmFWaFpTT1hlTlc4b3pwNVdX?oc=5)
+
+---
+
+### [Startup raises US$3.7m to investigate long COVID and ME/CFS - Health Tech World](https://news.google.com/rss/articles/CBMimwFBVV95cUxQTzZscndhUEpTaGdGUmg4MHlpYVlLZ2ZQcUlLMXVnSlJoV2J1NkJ5QnB4VHFGVEtvelA0TFd2SG1GYWd5T29rX013QWstWlhON2c0MzZtT0Z5MWd2eDBIdHVoQTFPNlNSMEJoU1hrTkxVMkVyQjM3SjJZOWdfWFRNaGxSV0M5REZUU3ZjNkU2VFNRQ3BFMU1vUGpuRQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">long covid</span>
+
+<span class="news-basis">Link: “long covid” → predicted indication “sequela of COVID-19” (L5)</span>
+
+Source: [Health Tech World](https://news.google.com/rss/articles/CBMimwFBVV95cUxQTzZscndhUEpTaGdGUmg4MHlpYVlLZ2ZQcUlLMXVnSlJoV2J1NkJ5QnB4VHFGVEtvelA0TFd2SG1GYWd5T29rX013QWstWlhON2c0MzZtT0Z5MWd2eDBIdHVoQTFPNlNSMEJoU1hrTkxVMkVyQjM3SjJZOWdfWFRNaGxSV0M5REZUU3ZjNkU2VFNRQ3BFMU1vUGpuRQ?oc=5)
+
+---
+
+### [Semaglutide to Be Evaluated for Long COVID in NIH-Backed Trial - Infectious Disease Advisor](https://news.google.com/rss/articles/CBMirgFBVV95cUxOYXVNN0RFYnNRd0dfRHU4LWVFcy1JYld5SGJyTWEyQ1BJRjNwLTZUVXlFSGJrWmZMQ2tCem5Tem5PaVAySHNHM281X1JrTlRqZE40a1R4NzN3Q0RSLWlQcHA2bGJrUU80WkZtU19tS2d4WmxidU04NE9UZVNtOWM1UjFESGpYQUg0aUNvQTY2TjRzRWVKNFN5NHFSZFFTQzdiaFpXTnE1VzhJTHI1Qnc?oc=5)
+
+2026-12-14 <span class="news-indication-tag">long covid</span>
+
+<span class="news-basis">Link: “long covid” → predicted indication “sequela of COVID-19” (L5)</span>
+
+Source: [Infectious Disease Advisor](https://news.google.com/rss/articles/CBMirgFBVV95cUxOYXVNN0RFYnNRd0dfRHU4LWVFcy1JYld5SGJyTWEyQ1BJRjNwLTZUVXlFSGJrWmZMQ2tCem5Tem5PaVAySHNHM281X1JrTlRqZE40a1R4NzN3Q0RSLWlQcHA2bGJrUU80WkZtU19tS2d4WmxidU04NE9UZVNtOWM1UjFESGpYQUg0aUNvQTY2TjRzRWVKNFN5NHFSZFFTQzdiaFpXTnE1VzhJTHI1Qnc?oc=5)
+
+---
+
+### [Weekly Recap: Wegovy patent and price risks and NIH long COVID trial](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWWlKamtJaHZra1dGcHo4XzdhZWo1c2F3Q1VUbDdxdjllUUFLbFdMSUhmSHk2dHJtdWZBVHlkdGloS1hRSjZJbFZLajJGUHZRLU1Ebmhjd2pMZ1NEN3JZT1RDLTE1cTE5RWsxTGd2U3pfeEVNZVpNbE92MUpSTUVjYTBMSE5IYlZrTGJXaFYyQlhpcElfN0ZWZ3B4aXNLcFFJeUVnTmM5VWxubmk2cXc1Nnd2YkZZQ0ZKWnBwZUZXZXNpeEl5dVM4cw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">long covid</span>
+
+<span class="news-basis">Link: “long covid” → predicted indication “sequela of COVID-19” (L5)</span>
+
+Source: [TradingView](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWWlKamtJaHZra1dGcHo4XzdhZWo1c2F3Q1VUbDdxdjllUUFLbFdMSUhmSHk2dHJtdWZBVHlkdGloS1hRSjZJbFZLajJGUHZRLU1Ebmhjd2pMZ1NEN3JZT1RDLTE1cTE5RWsxTGd2U3pfeEVNZVpNbE92MUpSTUVjYTBMSE5IYlZrTGJXaFYyQlhpcElfN0ZWZ3B4aXNLcFFJeUVnTmM5VWxubmk2cXc1Nnd2YkZZQ0ZKWnBwZUZXZXNpeEl5dVM4cw?oc=5)
+
+---
+
+### [Novo Nordisk & NIH join forces to test semaglutide as potential Long COVID treatment - Indian Pharma Post](https://news.google.com/rss/articles/CBMixAFBVV95cUxPZE5Lbkt4QzEyVkZIRHIyYTAtdGFBN3B5TGl6aVM3bjhGSFg1bU4xUXhYTHZEOVRyRUktRTNwX19qRVlDeUFnZjlXWUF2Q1dxS0xWMFdHek9kSjN4S3pmZHU1ZjJjTGxrZDcwcHFvUVJwX2d4eDcwZGp2ZHN5em1lSVVMVE1qbWM2bVQwbDBVdHVkdkJHc1JnRWs5ZDRSNWJMeWtITVhMSWJveUZodW9YZUNBNjRaeUo5cTd4X09vcUN0Rm5I0gHaAUFVX3lxTFA0cnFzd3FBQkFGT2pOUWpTVGVDZ2cwQlVkNUlSaTdXMTFxdTFFMUx1dTJ2SDRjcE9Vck1HVE5CYi1uU0hfLUpLUkNCUnBvVDFBNmR4Zy1kUHVqYTd0QUs3b29zbGZTdlJVVkxSV3g1SmxBV0lYdWlFcGV1cWI1d294aERGa0hpeTRLckdXUGJjNzNXcEZITzFVcG9XZng1aWloTTFKSHlxMVNFb0psX0hXMGgwRkZVRHhjUlZmSzlwNnUtcTlfbDcyUE4yZWo4dkJpTWVKbnYzQkdn?oc=5)
+
+2026-12-14 <span class="news-indication-tag">long covid</span>
+
+<span class="news-basis">Link: “long covid” → predicted indication “sequela of COVID-19” (L5)</span>
+
+Source: [Indian Pharma Post](https://news.google.com/rss/articles/CBMixAFBVV95cUxPZE5Lbkt4QzEyVkZIRHIyYTAtdGFBN3B5TGl6aVM3bjhGSFg1bU4xUXhYTHZEOVRyRUktRTNwX19qRVlDeUFnZjlXWUF2Q1dxS0xWMFdHek9kSjN4S3pmZHU1ZjJjTGxrZDcwcHFvUVJwX2d4eDcwZGp2ZHN5em1lSVVMVE1qbWM2bVQwbDBVdHVkdkJHc1JnRWs5ZDRSNWJMeWtITVhMSWJveUZodW9YZUNBNjRaeUo5cTd4X09vcUN0Rm5I0gHaAUFVX3lxTFA0cnFzd3FBQkFGT2pOUWpTVGVDZ2cwQlVkNUlSaTdXMTFxdTFFMUx1dTJ2SDRjcE9Vck1HVE5CYi1uU0hfLUpLUkNCUnBvVDFBNmR4Zy1kUHVqYTd0QUs3b29zbGZTdlJVVkxSV3g1SmxBV0lYdWlFcGV1cWI1d294aERGa0hpeTRLckdXUGJjNzNXcEZITzFVcG9XZng1aWloTTFKSHlxMVNFb0psX0hXMGgwRkZVRHhjUlZmSzlwNnUtcTlfbDcyUE4yZWo4dkJpTWVKbnYzQkdn?oc=5)
+
+---
 
 ### [BioVie targets 2027 launches of Phase 3 trials for Bezisterim in Parkinson’s disease and long COVID.](https://news.google.com/rss/articles/CBMihwFBVV95cUxQdmppT3VtYlpYLVlHRi1QeGpDUFFJbThnTWo1bFNYNDZmOEpmUXFWYnh5dm1seGxBU0NnQnJiQzNPVC1VaDk1V3VrdUVKTGdCQWFWNHZYbkFvY1dGc0pUOEhCNnRpajBTRkVOenNKZkxvczljV0lBbUg0NURhMWJxTUxvU2ZLekU?oc=5)
 
@@ -101,6 +281,16 @@ Source: [Modern Ghana](https://news.google.com/rss/articles/CBMiX0FVX3lxTE45VEh1
 <span class="news-basis">Link: “long covid” → predicted indication “sequela of COVID-19” (L5)</span>
 
 Source: [ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBwRVFoTnp0NXNHQll0THRGZlozTXd4SGpjVkpPRzIxb3QwUmltamlYa2Zud3FlN1dNU2lNYzljVlFXQ2JoUjVfVEpKOGM?oc=5)
+
+---
+
+### [The National Institutes of Health (NIH) to Study Novo’s Semaglutide as Potential Treatment for Long COVID](https://news.google.com/rss/articles/CBMikwFBVV95cUxPMnlWdmo3WTMyNTBVckEtUG5SZDFxd2pNRmFUN2FfcGhhdVM2U2oydmF6bV84ZU13WTNFTXVqMFphQnUxQ1pQcU0tOUxZOWo2UGI1emFFekY0SW9ENFUwdU1HemluY3NNdU1mNTFIMW9od182eFZZbUV4QXQtenM3anN4YmZOWG9kVnk1Y1MxLTdtdzA?oc=5)
+
+2026-12-10 <span class="news-indication-tag">long covid</span>
+
+<span class="news-basis">Link: “long covid” → predicted indication “sequela of COVID-19” (L5)</span>
+
+Source: [www.novonordisk-us.com](https://news.google.com/rss/articles/CBMikwFBVV95cUxPMnlWdmo3WTMyNTBVckEtUG5SZDFxd2pNRmFUN2FfcGhhdVM2U2oydmF6bV84ZU13WTNFTXVqMFphQnUxQ1pQcU0tOUxZOWo2UGI1emFFekY0SW9ENFUwdU1HemluY3NNdU1mNTFIMW9od182eFZZbUV4QXQtenM3anN4YmZOWG9kVnk1Y1MxLTdtdzA?oc=5)
 
 ---
 

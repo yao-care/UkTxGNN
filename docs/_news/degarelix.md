@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Degarelix. 10 predicted indications."
 permalink: /news/degarelix/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-18
 ---
 
 # Degarelix News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Degarelix?">
-<strong>Degarelix</strong> currently has <strong>21 news articles</strong>, with 10 predicted indications.
+<strong>Degarelix</strong> currently has <strong>26 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,57 @@ This page combines the AI-predicted indications for Degarelix with the latest he
 <p><a href="{{ '/drugs/degarelix/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (21)
+## Related News (26)
+
+### [Hives for No Reason? Watch a Derm Explain Why](https://news.google.com/rss/articles/CBMifkFVX3lxTFBFU0tMWGQ3ZnJKZ1FEeVcyYWl2NWJFU0VueXhXYTZ1ckFITzhaY2dUUS1JQWdXaU9qSE8yTXVXMm5jWnVZbFMwNmNjS25YczF3Yjk3NWZoeTRQRld1NkJsQnRhaDRVVVhydEVTN0JiV19WX2dZRzFBdVNHQkxpdw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">hives</span>
+
+<span class="news-basis">Link: “hives” → predicted indication “allergic urticaria” (L5)</span>
+
+Source: [NewBeauty](https://news.google.com/rss/articles/CBMifkFVX3lxTFBFU0tMWGQ3ZnJKZ1FEeVcyYWl2NWJFU0VueXhXYTZ1ckFITzhaY2dUUS1JQWdXaU9qSE8yTXVXMm5jWnVZbFMwNmNjS25YczF3Yjk3NWZoeTRQRld1NkJsQnRhaDRVVVhydEVTN0JiV19WX2dZRzFBdVNHQkxpdw?oc=5)
+
+---
+
+### [The Early Puberty ‘Mystery’ Isn’t As Mysterious As We Think - The Daily Wire](https://news.google.com/rss/articles/CBMikAFBVV95cUxOWFpOdXo2VmpvYUNyVm5fNFdWMktGRmtFQ1BGVUMzWl9hcnNGNmlRSm5vSmxuc1lLTnRRUWo2YWxDVGxhc3loQ1R6aGswemdvcE1wclNaa2tmM2IyOEc2aGh4aktEcE92UVlLWU1xOUdmVGJ4QzRRNmFEWTQxX210RExFWmxlRVB5ZndtczBrbHQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">early puberty</span>
+
+<span class="news-basis">Link: “early puberty” → predicted indication “centra precocious puberty 1” (L5)</span>
+
+Source: [The Daily Wire](https://news.google.com/rss/articles/CBMikAFBVV95cUxOWFpOdXo2VmpvYUNyVm5fNFdWMktGRmtFQ1BGVUMzWl9hcnNGNmlRSm5vSmxuc1lLTnRRUWo2YWxDVGxhc3loQ1R6aGswemdvcE1wclNaa2tmM2IyOEc2aGh4aktEcE92UVlLWU1xOUdmVGJ4QzRRNmFEWTQxX210RExFWmxlRVB5ZndtczBrbHQ?oc=5)
+
+---
+
+### [Rare Pituitary Duplication Found During Evaluation of Precocious Puberty](https://news.google.com/rss/articles/CBMingFBVV95cUxPd3Vnc3RhbmRsOVZ5cWJUOHJqTVNWOFdaLU4zdXVabklLWnozTW5EdzZHLUFKYWlFQkF0V2xfQVVHczA0cEpCZHQ1d2huMXNkcE9xQldYQVQycldYaWkwc0QxNmtCU0pHalFiZmN2VTdmSzRfZmJUUkNOeWtFYTE5NkxaWUZJaGRxMFlaaU5Pb3VwYnhmU0F1QTUwYVF5Zw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">precocious puberty</span>
+
+<span class="news-basis">Link: “precocious puberty” → predicted indication “centra precocious puberty 1” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxPd3Vnc3RhbmRsOVZ5cWJUOHJqTVNWOFdaLU4zdXVabklLWnozTW5EdzZHLUFKYWlFQkF0V2xfQVVHczA0cEpCZHQ1d2huMXNkcE9xQldYQVQycldYaWkwc0QxNmtCU0pHalFiZmN2VTdmSzRfZmJUUkNOeWtFYTE5NkxaWUZJaGRxMFlaaU5Pb3VwYnhmU0F1QTUwYVF5Zw?oc=5)
+
+---
+
+### [The Central Precocious Puberty (CPP) Treatment Market Is Expected to Grow to $2.74 Billion by 2030](https://news.google.com/rss/articles/CBMikAFBVV95cUxOUS1IMUg5SHJMTEpZd090WmNRYmtlZUJRT3g4Z1NSWmt0QnRKVHc2Q3ZYTXZCOTMzNWh4WjRrYU5WS2tVU3dudGRZaU1XYnJ2RWtySk9GUjdEOXBORFFIUXVEa19RSzhLVGdMbExubDJrYWhwQ1ZUWGRfSlNWM19ReTBVTEpFS3RNM0wwME5DeEY?oc=5)
+
+2026-12-15 <span class="news-indication-tag">precocious puberty</span>
+
+<span class="news-basis">Link: “precocious puberty” → predicted indication “centra precocious puberty 1” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMikAFBVV95cUxOUS1IMUg5SHJMTEpZd090WmNRYmtlZUJRT3g4Z1NSWmt0QnRKVHc2Q3ZYTXZCOTMzNWh4WjRrYU5WS2tVU3dudGRZaU1XYnJ2RWtySk9GUjdEOXBORFFIUXVEa19RSzhLVGdMbExubDJrYWhwQ1ZUWGRfSlNWM19ReTBVTEpFS3RNM0wwME5DeEY?oc=5)
+
+---
+
+### [A debate over misinformation, youth healthcare, precocious puberty, and what happens after puberty blockers. #PubertyBlockers #Debate #Healthcare #Politics - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitgJBVV95cUxNYlM2ZnBJaUd2UWxGUE90NGxPZFVTU01aVFBjckV1S0ZVSHpGVlRUcXRDWWU4Q0VORndQSENHUXpyUXNRQk9lZk1jbG01aUg0MzFJd3ZEZkpnNXBPUnZ4ZzJ2SzQySlp4ZlVRZUNQcGZ2dlZMcWVsaW5WaVdOQmZ3Uk9GbnZvQXBzcDlYdkRYdko0ZzJqeUY3bVRUcGhrOG9wOGdrVjNIOU9BS3kzM2c1SjRmaFpmVmdyOWRKM2NYTEJ4OEZkY3pNRXhxM3hzVzJGb01QY2o5VVRMMUdORm1FYk0wejBXTGZxTW9xS0lsRlllc3ZNZ3hpNG1MblViZjBzLXRQN1pSdEVtWFNxSEY0QXJyQVQ5TjBxaGk0VUpROWw3YU40U3JJMzZ3ZGhIRVdWUmZjTFdn?oc=5)
+
+2026-12-15 <span class="news-indication-tag">precocious puberty</span>
+
+<span class="news-basis">Link: “precocious puberty” → predicted indication “centra precocious puberty 1” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitgJBVV95cUxNYlM2ZnBJaUd2UWxGUE90NGxPZFVTU01aVFBjckV1S0ZVSHpGVlRUcXRDWWU4Q0VORndQSENHUXpyUXNRQk9lZk1jbG01aUg0MzFJd3ZEZkpnNXBPUnZ4ZzJ2SzQySlp4ZlVRZUNQcGZ2dlZMcWVsaW5WaVdOQmZ3Uk9GbnZvQXBzcDlYdkRYdko0ZzJqeUY3bVRUcGhrOG9wOGdrVjNIOU9BS3kzM2c1SjRmaFpmVmdyOWRKM2NYTEJ4OEZkY3pNRXhxM3hzVzJGb01QY2o5VVRMMUdORm1FYk0wejBXTGZxTW9xS0lsRlllc3ZNZ3hpNG1MblViZjBzLXRQN1pSdEVtWFNxSEY0QXJyQVQ5TjBxaGk0VUpROWw3YU40U3JJMzZ3ZGhIRVdWUmZjTFdn?oc=5)
+
+---
 
 ### [Tours: The Hives announce Sweden shows](https://news.google.com/rss/articles/CBMiggFBVV95cUxPd29fN2Y0LXpPa05LWDF5cVQyNnNJcmVoMmliZk5ISU1aMWxfR0NxTEdYc21oQ2JvdnAzNGNyTWcwb3BTQ1ZhckpDdE1DQ2pGMmJPNjgxdW9GaXFpX091T3dLdnh4ZzE0NGpYcEk1SWFiMXNVeTFnQXhHb1R3Q1Fvc3pB?oc=5)
 

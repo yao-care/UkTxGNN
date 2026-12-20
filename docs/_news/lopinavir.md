@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lopinavir. 3 predicted indications."
 permalink: /news/lopinavir/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-19
 ---
 
 # Lopinavir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Lopinavir?">
-<strong>Lopinavir</strong> currently has <strong>12 news articles</strong>, with 3 predicted indications.
+<strong>Lopinavir</strong> currently has <strong>27 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,157 @@ This page combines the AI-predicted indications for Lopinavir with the latest he
 <p><a href="{{ '/drugs/lopinavir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (12)
+## Related News (27)
+
+### ['Elsinore' review: Ian Charleson, Hamlet and AIDS-era silence - Alton Telegraph](https://news.google.com/rss/articles/CBMiqwFBVV95cUxONUJYc0dnYWpMUDJ4OUF2Z3UxVlc4U2RTSlFocl9jQ2oyRElGbHhUbHN4MGVzUFdDbHdpRFJVZFMzWW42dEI4VlBHYjVHZUtoanZNWWdRaE1VRDQ1M2ZCRF92NG5GV0d2czdmZnQ2a0FWTFVvSXNNb1o5RjBLMzFIZ1hBSXRoUU9kZDFrYnl0d1FvYzJsdVY2R2JGVG9vUTBNby14YzdjM1l3TEU?oc=5)
+
+2026-12-19 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [Alton Telegraph](https://news.google.com/rss/articles/CBMiqwFBVV95cUxONUJYc0dnYWpMUDJ4OUF2Z3UxVlc4U2RTSlFocl9jQ2oyRElGbHhUbHN4MGVzUFdDbHdpRFJVZFMzWW42dEI4VlBHYjVHZUtoanZNWWdRaE1VRDQ1M2ZCRF92NG5GV0d2czdmZnQ2a0FWTFVvSXNNb1o5RjBLMzFIZ1hBSXRoUU9kZDFrYnl0d1FvYzJsdVY2R2JGVG9vUTBNby14YzdjM1l3TEU?oc=5)
+
+---
+
+### [Albion star Gomez aids children hit by Paraguay floods](https://news.google.com/rss/articles/CBMihgFBVV95cUxNRUFGQWRmQ1N3QUJOVUQtQ0dRd05TSmpaVDVZd1ZtN1lGTnRtMkVNT0gxMVl0MUxjR3NsRDN1aGhwVnUzSEZKOVZ1bEk4YUY5NFN0MVhBSGVfbk5LZmIwSEdlV2FCUEZnOTIzLW9rbWZ5NmVzaC1YOVdZSzdwdXFDeXZTXzBZdw?oc=5)
+
+2026-12-19 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [Yahoo](https://news.google.com/rss/articles/CBMihgFBVV95cUxNRUFGQWRmQ1N3QUJOVUQtQ0dRd05TSmpaVDVZd1ZtN1lGTnRtMkVNT0gxMVl0MUxjR3NsRDN1aGhwVnUzSEZKOVZ1bEk4YUY5NFN0MVhBSGVfbk5LZmIwSEdlV2FCUEZnOTIzLW9rbWZ5NmVzaC1YOVdZSzdwdXFDeXZTXzBZdw?oc=5)
+
+---
+
+### [Advances in HIV/AIDS Research - NIH (.gov)](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBsbGVxWFczalFvbFFlRXo0NDlFbURndC1sYXZqXzNzUjFLR1FCV21tTFN0cVFfS3Z6czI4ak1xQWx3eFlmUjRMdVVBaEZYZ09OOU9GcVFaSVg?oc=5)
+
+2026-12-18 <span class="news-indication-tag">hiv/aids</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “hiv/aids” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [NIH (.gov)](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBsbGVxWFczalFvbFFlRXo0NDlFbURndC1sYXZqXzNzUjFLR1FCV21tTFN0cVFfS3Z6czI4ak1xQWx3eFlmUjRMdVVBaEZYZ09OOU9GcVFaSVg?oc=5)
+
+---
+
+### [Free stop smoking aids being delivered to people’s homes to help them make a fresh start in 2027 - Warwickshire County Council](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQb2ZiekcyYk1uTkphcGlkU3BPUHJ0OWg5WEV1aTRqRE85WlZvRC1VMDhlWlZ2WG45QlVsSFFQQUJ4Y0dxNHBraUU4U3NCYkFvczFUaU11ZTMtcWhXclpjOWRaZDc3VlVEVE54VmFQcG5HZVczLTNsM2Zmd29zMVFpZHoteTZVQzlyd2I3ek92MkFEeW9ENUZGeVlMTlJpVVJMdHlzdy1Qa25wTzY4cVQtalBtS3FEUVlKRVNROWZnWXdiR0hCb1E5RXJickE2eE1IenRucUxIWUhrX1dGR0kw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [Warwickshire County Council](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQb2ZiekcyYk1uTkphcGlkU3BPUHJ0OWg5WEV1aTRqRE85WlZvRC1VMDhlWlZ2WG45QlVsSFFQQUJ4Y0dxNHBraUU4U3NCYkFvczFUaU11ZTMtcWhXclpjOWRaZDc3VlVEVE54VmFQcG5HZVczLTNsM2Zmd29zMVFpZHoteTZVQzlyd2I3ek92MkFEeW9ENUZGeVlMTlJpVVJMdHlzdy1Qa25wTzY4cVQtalBtS3FEUVlKRVNROWZnWXdiR0hCb1E5RXJickE2eE1IenRucUxIWUhrX1dGR0kw?oc=5)
+
+---
+
+### [How did early aviation navigation aids change from lighted beacons to radio systems?](https://news.google.com/rss/articles/CBMivgFBVV95cUxOelJjd2Npc0VhRDdUdkJNQ25EaVRVMkpsMWFnYnMzV3E2cGdtb0ZKeEt5Z085VS1yMmphVkVnVHdxa1pZdDh2NTFuZ3RpX2w1UWJEN0prYWFSV1pKSXMxWER2Z1A2OG9YSUNZUlZpUW1YMVZHaGlYZHYtWEJHWFFsTXlUQlluWV9XOEpnMTRxVzV6dTc3R2JYX3dEYW0zMWEwd3dUU0pzMV9DUVJvRWJ2Z2VGX25aMllxWlN3NDlR?oc=5)
+
+2026-12-18 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [Britannica](https://news.google.com/rss/articles/CBMivgFBVV95cUxOelJjd2Npc0VhRDdUdkJNQ25EaVRVMkpsMWFnYnMzV3E2cGdtb0ZKeEt5Z085VS1yMmphVkVnVHdxa1pZdDh2NTFuZ3RpX2w1UWJEN0prYWFSV1pKSXMxWER2Z1A2OG9YSUNZUlZpUW1YMVZHaGlYZHYtWEJHWFFsTXlUQlluWV9XOEpnMTRxVzV6dTc3R2JYX3dEYW0zMWEwd3dUU0pzMV9DUVJvRWJ2Z2VGX25aMllxWlN3NDlR?oc=5)
+
+---
+
+### [‘I’d rather die of Hamlet than AIDS’: A magnetic Andrew Scott saves sappy film ‘Elsinore’ - America Magazine](https://news.google.com/rss/articles/CBMijAFBVV95cUxOb3JjWWhnSHF1cUhEa0tmWUwtQmtRWUNvUm5SNC1wcWNOOTNzaWVlbGJjQkRuQjhHSk5zcm5aZHBZd0FMRFBrdUZjWHRwTHIzajA1aVZBX3phMWtscDVTZks2WnhpUGZjWUtwNXlOYk5jTDdqUVhIREl1OVRTUlFXYWpyUWI2eVVKdl9zUg?oc=5)
+
+2026-12-18 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [America Magazine](https://news.google.com/rss/articles/CBMijAFBVV95cUxOb3JjWWhnSHF1cUhEa0tmWUwtQmtRWUNvUm5SNC1wcWNOOTNzaWVlbGJjQkRuQjhHSk5zcm5aZHBZd0FMRFBrdUZjWHRwTHIzajA1aVZBX3phMWtscDVTZks2WnhpUGZjWUtwNXlOYk5jTDdqUVhIREl1OVRTUlFXYWpyUWI2eVVKdl9zUg?oc=5)
+
+---
+
+### [People's Pharmacy: Reader recommends barnyard beauty aids - The Crescent](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPQlY1ZXpDaXhfUWpFTk1CZ05WT3BrN2x3aGJHUjhObEprcmR6THdWM3pUZXQxSXVId181RFYycnlFeDRyZEttZnFNWnhybTJxN3BQWXNSQURaNUlEckM1ek5FNGYyMmNpbDZVTGZoQ2NPck1mOUY5YlAyUnFsRVlXaVhRMEl0SE9XUk1PN1diZ0lnQTNaMjFsc0tPc3ViOHFoMkg0bVd6S0JqWTRCNnBXWDZpRVhyY1c5VjhlLVByZVJQVTUzSjlHVy1KYkN3NmgxdXFONjB2YmxXeFVock1CSjlXeVNnLWNuT0dSTWREZng0WE5scjJuVjhYNA?oc=5)
+
+2026-12-16 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [The Crescent-News](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPQlY1ZXpDaXhfUWpFTk1CZ05WT3BrN2x3aGJHUjhObEprcmR6THdWM3pUZXQxSXVId181RFYycnlFeDRyZEttZnFNWnhybTJxN3BQWXNSQURaNUlEckM1ek5FNGYyMmNpbDZVTGZoQ2NPck1mOUY5YlAyUnFsRVlXaVhRMEl0SE9XUk1PN1diZ0lnQTNaMjFsc0tPc3ViOHFoMkg0bVd6S0JqWTRCNnBXWDZpRVhyY1c5VjhlLVByZVJQVTUzSjlHVy1KYkN3NmgxdXFONjB2YmxXeFVock1CSjlXeVNnLWNuT0dSTWREZng0WE5scjJuVjhYNA?oc=5)
+
+---
+
+### [Equity aids the vigilant: Calcutta HC on coal allocation and the Doctrine of Laches - SCC Online](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMFBFYzJkdm13RTdya1VJQmhTQzVoWjBNbzc1YkR3R3JtRVJVV0RMWUc1d3k1X2M2YjVxZWhyWEFEOGNEWlJ5XzFKcEFmckRIUEIyZzc1NGM0ZUdickJPRzVvcEtxSGNHQjBVODVYWHBpb0JPa2J2S2xaMWJhTXJTQnA3NS0xdTNIV0Qxd0Z2dkVkRWYteTc1eGpxSzUzSHpDRkpPRVA2WnY?oc=5)
+
+2026-12-16 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [SCC Online](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMFBFYzJkdm13RTdya1VJQmhTQzVoWjBNbzc1YkR3R3JtRVJVV0RMWUc1d3k1X2M2YjVxZWhyWEFEOGNEWlJ5XzFKcEFmckRIUEIyZzc1NGM0ZUdickJPRzVvcEtxSGNHQjBVODVYWHBpb0JPa2J2S2xaMWJhTXJTQnA3NS0xdTNIV0Qxd0Z2dkVkRWYteTc1eGpxSzUzSHpDRkpPRVA2WnY?oc=5)
+
+---
+
+### [Tiffany Trump’s father-in-law aids proposed us military sale - Modern Ghana](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5rSkNucDFOQ2hHRFFNWndjRzNKclcwQVRFTEpYNGlkR3ZTMk1fMGswWkNzQXpRdV9vRWtWTm41NnJ4S2k3MENCVjNRYklJS3VEaTBCZEY1X1NWbmR2b29B0gFcQVVfeXFMTkZfMVRZVEd6MWdHTXRIVEhObDFUUkJZYmswOHdMbjdnQVVNcUJCVXFUZElxQlVWanNRV2NnbE1GU3FUWW41T3dfN3VrbHJMM3QxLTRrOTNRQWZ4NWY?oc=5)
+
+2026-12-16 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [Modern Ghana](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5rSkNucDFOQ2hHRFFNWndjRzNKclcwQVRFTEpYNGlkR3ZTMk1fMGswWkNzQXpRdV9vRWtWTm41NnJ4S2k3MENCVjNRYklJS3VEaTBCZEY1X1NWbmR2b29B0gFcQVVfeXFMTkZfMVRZVEd6MWdHTXRIVEhObDFUUkJZYmswOHdMbjdnQVVNcUJCVXFUZElxQlVWanNRV2NnbE1GU3FUWW41T3dfN3VrbHJMM3QxLTRrOTNRQWZ4NWY?oc=5) · [CNN](https://news.google.com/rss/articles/CBMipAFBVV95cUxOakJMcWRpLTJNVHhudEpnbVBJN1BpWE1qS1BiZWt6RkR2Wmg4Q3dVYk9oUDZYNktZZno0TTBKRUtCd3p3bC1DbVZvRWZhbkpJWnhpOWxzYTNPR296cFg4cGN2NW1XUUJhV1pBT0hldGx6UUFWTlZnbkRxNlJKRnhLSG41STB2eXNfcGI5UFIxUlhUVUJONE5oY1QwTFVGVjdUV1JfMA?oc=5)
+
+---
+
+### [World AIDS Day screening in Rochester explores search for HIV vaccine](https://news.google.com/rss/articles/CBMitgFBVV95cUxPMHFnMF9iS3JmUWNwb3RudVpqX1BhYmdWRE95VXpfS1RQcFZNOGJUZExwdXE5elYwYWNGd2lCemtVdDhGdExRX1BiQzBadzFHeUwtY3Y4Z3RpQ0p1ckJOUlQ0ZW9PTUNPRnNZLThfSXNEUHRMRWxTMkFJdXNJQzZrdmJmV2tkWjU5NnJYRTAtc2MxR1h0VG9uQ1dWcHRWVDU2anJ6R1NfZjVIWG1lT0kwMlJYb1JUdw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [13wham.com](https://news.google.com/rss/articles/CBMitgFBVV95cUxPMHFnMF9iS3JmUWNwb3RudVpqX1BhYmdWRE95VXpfS1RQcFZNOGJUZExwdXE5elYwYWNGd2lCemtVdDhGdExRX1BiQzBadzFHeUwtY3Y4Z3RpQ0p1ckJOUlQ0ZW9PTUNPRnNZLThfSXNEUHRMRWxTMkFJdXNJQzZrdmJmV2tkWjU5NnJYRTAtc2MxR1h0VG9uQ1dWcHRWVDU2anJ6R1NfZjVIWG1lT0kwMlJYb1JUdw?oc=5)
+
+---
+
+### [The U.S. & The Global Fund to Fight AIDS, Tuberculosis and Malaria](https://news.google.com/rss/articles/CBMipwFBVV95cUxOQlRhRzhWd2xwS09QTzF3ZWRGbW9KbG9EdGVhM3lQbndKMmNkcmVaTjN2Vm9zc1pKa3oxdWhXZm4tM2FwaGVoLXpPUDVVYmFVaUlVUkU5MDY1VlkxVnNMLVdqc09ZOU02M1JpZGtGX25GU2xTM3hqUkJlSi1fSXctOXhSdmlsR0VFaEx5eGtHVkk1WnFZMnQzQ2czRnB1aTNMc0tlU0hXRQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">malaria</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [KFF](https://news.google.com/rss/articles/CBMipwFBVV95cUxOQlRhRzhWd2xwS09QTzF3ZWRGbW9KbG9EdGVhM3lQbndKMmNkcmVaTjN2Vm9zc1pKa3oxdWhXZm4tM2FwaGVoLXpPUDVVYmFVaUlVUkU5MDY1VlkxVnNMLVdqc09ZOU02M1JpZGtGX25GU2xTM3hqUkJlSi1fSXctOXhSdmlsR0VFaEx5eGtHVkk1WnFZMnQzQ2czRnB1aTNMc0tlU0hXRQ?oc=5)
+
+---
+
+### [For HIV Prevention Around the World, Condoms Can’t Be Left Behind - AIDS Healthcare Foundation](https://news.google.com/rss/articles/CBMioAFBVV95cUxQc0FzbWFOVXlBMUtKX0FNdGFiRjBHM1lXR3pCa0hiaFEweTlmTUFnMU1UcnhoQ0xhQ3JUaVVTV2NuZ0Nia2Jwal9rYXpwNjMtUjFDUGc3ajRXTkh3Um92VXhqZm1nU0YycDNJemx6Y0hLNG45WkJCY2ZvcllrLVc0eTBPWTZ3akhoWGU5MmxLdXdqWXdOQ1lram44WWo4MVZ5?oc=5)
+
+2026-12-16 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [AIDS Healthcare Foundation](https://news.google.com/rss/articles/CBMioAFBVV95cUxQc0FzbWFOVXlBMUtKX0FNdGFiRjBHM1lXR3pCa0hiaFEweTlmTUFnMU1UcnhoQ0xhQ3JUaVVTV2NuZ0Nia2Jwal9rYXpwNjMtUjFDUGc3ajRXTkh3Um92VXhqZm1nU0YycDNJemx6Y0hLNG45WkJCY2ZvcllrLVc0eTBPWTZ3akhoWGU5MmxLdXdqWXdOQ1lram44WWo4MVZ5?oc=5)
+
+---
+
+### [AIDS Healthcare Foundation Provides Lifesaving HIV Care to the World - AIDS Healthcare Foundation](https://news.google.com/rss/articles/CBMipwFBVV95cUxNemljbWRjSVJmejlPWmItOThzUzFlaTZnUlVLSGR2emdmU19uR2w5MVJaT3pvcVFReHRHYm9xcFBtTjNtaGNpSW9TQkNYUmRVSVQteGREeVZfbVZfVGkwTWl4VVpmWkl2QnNYaFJLS0FYalhjVV9ucmQ0NnNBY3NIR3VqNUdNQW9fQUVPVGtVYTYtR0Z3ajRfaWtGLTRvRTljRjd4UWl0SQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [AIDS Healthcare Foundation](https://news.google.com/rss/articles/CBMipwFBVV95cUxNemljbWRjSVJmejlPWmItOThzUzFlaTZnUlVLSGR2emdmU19uR2w5MVJaT3pvcVFReHRHYm9xcFBtTjNtaGNpSW9TQkNYUmRVSVQteGREeVZfbVZfVGkwTWl4VVpmWkl2QnNYaFJLS0FYalhjVV9ucmQ0NnNBY3NIR3VqNUdNQW9fQUVPVGtVYTYtR0Z3ajRfaWtGLTRvRTljRjd4UWl0SQ?oc=5)
+
+---
+
+### [Midday Interview: World AIDS Day 5K and 1 Mile Fun Run](https://news.google.com/rss/articles/CBMihwFBVV95cUxNZ1Zwbm5DYWFmMm9tb0N1Nk53Y3Q0OWF3c21RUkQyTzA0ZWoyVW1WN2FXdV80OHRsRHVQYWtVZm9vcnpXLXRTMy1nSVJ4aFpzbEJqc0ZPWFhvVmhhQjFWTVJqYVUtTGZLdDhidkZYQllUdjJSY2FSbGJUVUhTeVFMMVN2Nm12c00?oc=5)
+
+2026-12-15 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [Yahoo](https://news.google.com/rss/articles/CBMihwFBVV95cUxNZ1Zwbm5DYWFmMm9tb0N1Nk53Y3Q0OWF3c21RUkQyTzA0ZWoyVW1WN2FXdV80OHRsRHVQYWtVZm9vcnpXLXRTMy1nSVJ4aFpzbEJqc0ZPWFhvVmhhQjFWTVJqYVUtTGZLdDhidkZYQllUdjJSY2FSbGJUVUhTeVFMMVN2Nm12c00?oc=5)
+
+---
+
+### [History of the AIDS Crisis: A Timeline | Emergence, AZT, World AIDS Day, PrEP, PEPFAR, UNAIDS, HAART, Prevention, & Facts](https://news.google.com/rss/articles/CBMifEFVX3lxTE4yVG9TSGJ2VVJGbmpEd09rSUtaOUQ3eGY1NTM5Y3BKcmgzc2JQcXlET2NSV25MWmprb0hGMjJkcFRiTVlQMDNlaDlpX1p4MER3Vjl0UXJIU0J4MUJBd2VJSW1IRDlXMi1GdGtkUkhjcTk5UXdBYkxTcTJ6QS0?oc=5)
+
+2026-12-15 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [Britannica](https://news.google.com/rss/articles/CBMifEFVX3lxTE4yVG9TSGJ2VVJGbmpEd09rSUtaOUQ3eGY1NTM5Y3BKcmgzc2JQcXlET2NSV25MWmprb0hGMjJkcFRiTVlQMDNlaDlpX1p4MER3Vjl0UXJIU0J4MUJBd2VJSW1IRDlXMi1GdGtkUkhjcTk5UXdBYkxTcTJ6QS0?oc=5)
+
+---
 
 ### [Narrative Review Finds AI Aids Coronary Microvascular Assessment Yet Needs Validation](https://news.google.com/rss/articles/CBMirwFBVV95cUxQY0E3MVRMbGNlMVNjLThyOERMSUdrVHJuQ0t6OGxfYW14Y05DaXptcnE1dlZFUXZqOUV6aVJXSms1UDZYU1lLV0lCWlplek9CZ1BMZTVRckdHbDhNWDlJLVU4MTl3RFFDQUtXZ2J0Wk1DR1F4Z0pKTXNiTzhFd2x2dGZ1Q0RleWsxRFgyQWRES25kbUJnN3VwMWZMTlhtXzVJdFFqZkd1Z1FhWGlwVF9V?oc=5)
 

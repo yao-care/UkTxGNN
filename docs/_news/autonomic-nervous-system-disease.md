@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "dysautonomia (autonomic nervous system disease) News"
+title: "autonomic dysfunction (autonomic nervous system disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about dysautonomia (autonomic nervous system disease). 1 articles, 1 related drugs."
+description: "Health news about autonomic dysfunction (autonomic nervous system disease). 2 articles, 1 related drugs."
 permalink: /news/autonomic-nervous-system-disease/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-19
 ---
 
-# dysautonomia (autonomic nervous system disease) News
+# autonomic dysfunction (autonomic nervous system disease) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about dysautonomia (autonomic nervous system disease)?">
-<strong>dysautonomia (autonomic nervous system disease)</strong> currently has <strong>1 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about autonomic dysfunction (autonomic nervous system disease)?">
+<strong>autonomic dysfunction (autonomic nervous system disease)</strong> currently has <strong>2 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “dysautonomia” and lists the drugs in the UkTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “autonomic dysfunction” and lists the drugs in the UkTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “dysautonomia” and li
 </ul>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Navigating Post-Acute Infection Syndromes and Autonomic Dysfunction When Standard Labs Are Normal - Voice of Healthcare](https://news.google.com/rss/articles/CBMilwFBVV95cUxNZEgyRmtXQVNNZm5HekR5d1NCXzFiY1UxR0R2UDlJR2N3UEZQNUlkX1VVamR1TjYyNThSRjUzaDZhYkdESHVpbjF3eGlLSHFZVUg3Qk1mclRvdVpwMW1BazIxMDRQc292ZDdQWU83VDc5aHlBOWdUWTJHU09iOTRZNXowLUx4TzF1em5kSTM1dzFPU25TTGlr?oc=5)
+
+2026-12-17
+
+Source: [Voice of Healthcare](https://news.google.com/rss/articles/CBMilwFBVV95cUxNZEgyRmtXQVNNZm5HekR5d1NCXzFiY1UxR0R2UDlJR2N3UEZQNUlkX1VVamR1TjYyNThSRjUzaDZhYkdESHVpbjF3eGlLSHFZVUg3Qk1mclRvdVpwMW1BazIxMDRQc292ZDdQWU83VDc5aHlBOWdUWTJHU09iOTRZNXowLUx4TzF1em5kSTM1dzFPU25TTGlr?oc=5)
+
+---
 
 ### [Norris Lab and Sequencing.com Launch the Largest Genetic Study of hEDS and Dysautonomia to Date, Powered by DNA From Over 10,000 People Living With These Conditions. - Bluefield Daily Telegraph](https://news.google.com/rss/articles/CBMigwJBVV95cUxNTWdTWW5kRUV5cXNsYnVXMnlXOEN1OVUzYS1XMUJLYUNPNmhUN2g1cVpCdldMTHVlSjZLRDRGdHVyZm5qZVJua2tnN1lnbmZsYXhKbEROLXFFVXdRN0lRbHA3NFctcEZFZF9RYkd4ZjlJaWRkdWZ6Uk83SkFLbEtsM0VRQV9ybmxLMllfV0RweWctZ0VJQ2htMW81bHo5ZGR2aE1iakxseWVpUHZSMEJpeUpWYTVIM3VfZlZpNGR5YjdPaTFndWlnVkFrc2IyaWtNd01tUVhUb2thZG5mbHRTZGNhaVJWVm5jbDlTYWhuY0JIcGJuZmQyWVhVSG9kaWxaVm0w?oc=5)
 

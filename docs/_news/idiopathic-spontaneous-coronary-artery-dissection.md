@@ -3,9 +3,9 @@ layout: default
 title: "SCAD (idiopathic spontaneous coronary artery dissection) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about SCAD (idiopathic spontaneous coronary artery dissection). 1 articles, 1 related drugs."
+description: "Health news about SCAD (idiopathic spontaneous coronary artery dissection). 4 articles, 1 related drugs."
 permalink: /news/idiopathic-spontaneous-coronary-artery-dissection/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-19
 ---
 
 # SCAD (idiopathic spontaneous coronary artery dissection) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about SCAD (idiopathic spontaneous coronary artery dissection)?">
-<strong>SCAD (idiopathic spontaneous coronary artery dissection)</strong> currently has <strong>1 news articles</strong> and 1 related drugs.
+<strong>SCAD (idiopathic spontaneous coronary artery dissection)</strong> currently has <strong>4 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,31 @@ This page brings together the latest health news about “SCAD” and lists the 
 </ul>
 </div>
 
-## Related News (1)
+## Related News (4)
+
+### [SCAD Celebrates 32 Years of Spreading Holiday Joy at Union Mission - The Savannah Tribune](https://news.google.com/rss/articles/CBMirAFBVV95cUxNRVlid0pkRmY1ci1vb1YtZ2thWm1YaFlyd1dhOEptVl83R0RTLTBMTjZzaklvclk4OXpYaC0zMDh0c2RqR1VyYWpsWEFCeVl1Z3NISHFCVlhUaFpUQk1DSVQ2bjA3N2VOdEpab1I5VzJQbjM4aW14dTNmTmREd3daYWhPY2pCbWhxWE5icjZvaHI3TGVTZFF1RmFZNjVxWllaajdmbU5xbHRjNmp2?oc=5)
+
+2026-12-16
+
+Source: [The Savannah Tribune](https://news.google.com/rss/articles/CBMirAFBVV95cUxNRVlid0pkRmY1ci1vb1YtZ2thWm1YaFlyd1dhOEptVl83R0RTLTBMTjZzaklvclk4OXpYaC0zMDh0c2RqR1VyYWpsWEFCeVl1Z3NISHFCVlhUaFpUQk1DSVQ2bjA3N2VOdEpab1I5VzJQbjM4aW14dTNmTmREd3daYWhPY2pCbWhxWE5icjZvaHI3TGVTZFF1RmFZNjVxWllaajdmbU5xbHRjNmp2?oc=5)
+
+---
+
+### [SCAD SERVE celebrates 32 Years of holiday giving](https://news.google.com/rss/articles/CBMif0FVX3lxTFBhMnI4b0lYaEk1Tk1ERVotWHFQZkN2WWtYR0dhT2ZuRVB4MEJlZ1lPNUV4aXRZSU92S2FQNVBMbjMzbWtiTDAwRG5ydGltVnlFb3BRZWZHQ25ZQ3VFSmtUWFdEcS1iSGFxMC1iSnNEaklQQllYdDVJUlNhQ0lVWVk?oc=5)
+
+2026-12-15
+
+Source: [AOL.com](https://news.google.com/rss/articles/CBMif0FVX3lxTFBhMnI4b0lYaEk1Tk1ERVotWHFQZkN2WWtYR0dhT2ZuRVB4MEJlZ1lPNUV4aXRZSU92S2FQNVBMbjMzbWtiTDAwRG5ydGltVnlFb3BRZWZHQ25ZQ3VFSmtUWFdEcS1iSGFxMC1iSnNEaklQQllYdDVJUlNhQ0lVWVk?oc=5) · [WSAV-TV](https://news.google.com/rss/articles/CBMijgFBVV95cUxPU24xYUVuNm5SdGJURFJKQk0zSE04RVBZS2dzNmk0emF4djRpTEhLX3pSbWdPaXhnV1FYRHFQZGJGZWU1NnZqX3FIX1czaUh6bEpjUmdIVXU0RldSY2pwVlI3aW91M1cyUVBXenRsclZLWFNQSHRaNVlRQ1UtLU5TZTd3d1BZQVNkRmFERkhB?oc=5) · [Yahoo](https://news.google.com/rss/articles/CBMihgFBVV95cUxOUzZYMzVtOTVTaWczT1NBQUUxTE1pTmFlVXo0c2VFR0NFUHJ6aGk0UzcxRmswU05CM1VmYXBqTTRzRHRyblI2elhlUVVDZGdRMy16YThlb0d3bV9pWjk5Q1FXVW01QlU3TVdVUGlzLW04NklTUFBuWEx5bkFDeVF5Y0xHSmlHdw?oc=5)
+
+---
+
+### ['This is so heartwarming': SCAD donates gifts to Union Mission](https://news.google.com/rss/articles/CBMisgFBVV95cUxNS0ltRnhxdlNCajkwSEZxS1U2N2lmR09ZYTVJOU1KM3c5TFlPb05oSDNmXzRrM3VSNlZ0cHM0azQ2SnNFa21td0ZkemVGc2cxSE5TNF9sOUdXckRSdmZ4QUU2d0ZDYlUxWlhEYnppUTBCdWpDYU40ekFISDlvTV9KMWNlU0J4RHljcjdiYTlIUlZWMlFFUVo3b29sUUFzbmpBTjJtQ1I5VGY0MWR3c3BDTjBn?oc=5)
+
+2026-12-14
+
+Source: [WJCL](https://news.google.com/rss/articles/CBMisgFBVV95cUxNS0ltRnhxdlNCajkwSEZxS1U2N2lmR09ZYTVJOU1KM3c5TFlPb05oSDNmXzRrM3VSNlZ0cHM0azQ2SnNFa21td0ZkemVGc2cxSE5TNF9sOUdXckRSdmZ4QUU2d0ZDYlUxWlhEYnppUTBCdWpDYU40ekFISDlvTV9KMWNlU0J4RHljcjdiYTlIUlZWMlFFUVo3b29sUUFzbmpBTjJtQ1I5VGY0MWR3c3BDTjBn?oc=5)
+
+---
 
 ### [SCAD Returns to Design Miami 2026](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBubmxQclR4UG1wejFQRmcxUjhHRzVKeEh3ZFdOTFB6YnE1a3k1RUhHSU4zYndxaUpYN3Zod3FPemM4WHdEaE83TDNpR2ZvQWR2d0swa19UTm9xdVdJWnhRYXFn?oc=5)
 
