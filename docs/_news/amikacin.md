@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Amikacin. 10 predicted indications."
 permalink: /news/amikacin/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-20
 ---
 
 # Amikacin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Amikacin?">
-<strong>Amikacin</strong> currently has <strong>9 news articles</strong>, with 10 predicted indications.
+<strong>Amikacin</strong> currently has <strong>10 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Amikacin with the latest hea
 <p><a href="{{ '/drugs/amikacin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (10)
 
 ### [New Zealand Sets 2030 Campylobacter Target as 2025 Salmonellosis Cases Surge](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9GRHZ0VG5GbElYenI2NlItZ0xvN25nM2hvRFA1SGFMNGFIU2oxZU9xcndib2ljSHlfVVB5RE04WE1GUC1fTjEtei01VGpEMnFhU0VFSA?oc=5)
 
@@ -61,6 +61,16 @@ Source: [PoultryMed](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9GRHZ0VG
 <span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
 
 Source: [American Lung Association](https://news.google.com/rss/articles/CBMia0FVX3lxTFBYYm5MN095NFN1eFZNWlJmSXp2dl82aGJEeTNwZENlQzE3RVAyUmttRVhDd3B2RHhONUtKU3llRERHaC05MmhPcmpWdFNzaks4RVVIYWN0THlscFkwSGYtWmVGZ09XX19xdF9F?oc=5)
+
+---
+
+### [Brittany Murphy Cause of Death Explained: Pneumonia, Anaemia and the Accidental Ruling — Why Did Her Husband Die Months Later Too?](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9oMXlHX2oyWnl6Ry1pMXpSbXhJdVplTFF6TTlOUWk0NVItdHgtSlh4eDZySmY0bF9xZ09xOGJyanZVMWY4cnVPLXVhX1ZoSk5xTW9EeXpaN3RPYzNMdllOREN1bW5ncmM?oc=5)
+
+2026-12-14 <span class="news-indication-tag">pneumonia</span>
+
+<span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
+
+Source: [www.mcgoo.com.au](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9oMXlHX2oyWnl6Ry1pMXpSbXhJdVplTFF6TTlOUWk0NVItdHgtSlh4eDZySmY0bF9xZ09xOGJyanZVMWY4cnVPLXVhX1ZoSk5xTW9EeXpaN3RPYzNMdllOREN1bW5ncmM?oc=5)
 
 ---
 

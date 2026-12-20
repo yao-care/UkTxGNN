@@ -1,7 +1,1598 @@
 {
-  "generated": "2026-12-20T12:50:02.370845+00:00",
-  "count": 1271,
+  "generated": "2026-12-20T21:55:42.943579+00:00",
+  "count": 1306,
   "news": [
+    {
+      "id": "8ebd6b660a6e",
+      "title": "Pharmacist fresh warning to Atorvastatin, Simvastatin, and Lovastatin users over 'strangest' side effect - Wales Online",
+      "published": "2026-12-20T17:45:00+00:00",
+      "sources": [
+        {
+          "name": "Wales Online",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQXFnSVNaNlk1YkgwTTdEa1d2R0RjR1BGYVlUWTRrblpobk5mc0h4MVNPYnI2VmxpYmNNZG9NQ0M3MHZuVFEwZHhzeHBGSTVJUmtRZEpOcXpxTl9RaEtEWXRjS01kMzRLcDJYWTltaFlDRFI4UklyUnFkdFd4cWJWMGhiSk4xekd5MzhtNjF5TEVCVzBxYnNOckI2UXphRUVybVHSAacBQVVfeXFMUHZaWU9HZ0did1BmMEF0WkNvbVJCZmRSQXNyZGNpYUNwdUJwem11NjNMc1hPSmtkTm5mcWFQMzVaRzIwOHZYTlk4Q2NiMFVoZjhmNmpSLVRxTTNKSGd5SmlTbzlBVWxqOFRFV29SOFlEbEtIS2JDYnZDei11Y2ktWUZNZ0Q4dnR3ODduSHNHWEduUmdGTEdydThrMGtINkNMNm1IWnVHa1E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "atorvastatin",
+          "name": "Atorvastatin",
+          "slug": "atorvastatin",
+          "url": "/drugs/atorvastatin/"
+        },
+        {
+          "type": "drug",
+          "keyword": "simvastatin",
+          "name": "Simvastatin",
+          "slug": "simvastatin",
+          "url": "/drugs/simvastatin/"
+        }
+      ]
+    },
+    {
+      "id": "4943cd955292",
+      "title": "Pharmacist 'simply shouldn't ignore' advice for anyone on Atorvastatin - Wales Online",
+      "published": "2026-12-20T09:46:00+00:00",
+      "sources": [
+        {
+          "name": "Wales Online",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObi1JZFhOU25LemQwc05TbGVlbU1ZMFFnbEdTRVdTRW83MEwtS2ZFN1JrdDZFaU5TUHBUQ2FmdUtaOEtNMXVzRDJJWmhZRUhJRkU2cVdib2RZcWVtb3pxSWw3cGkxaWlHd2Z6X0lFQnFyZUcwUjUzc21sRjVJV05vQjV0dG9CZXh6TUNjZjlRdTRtYVEtWEHSAZsBQVVfeXFMTU1vSmgtMjI0ZzgyY0FMVGxwQ1ZqWF9fQXJTUXV0UGNQbmR2eS1ObmFCa2JyTUpBTjdhWFRfQ0JzMF9RcWp1U0haX19OMDNESVNNbVdsZ1pWSU1welZxMllKbnl6cHFRRW9ncklwUFdCMzh1elBYcFFaa1k1VXc4cEw4SUtkQzdiWm1hWmZ3d256WXF2dUYxN3J2b2s?oc=5"
+        },
+        {
+          "name": "The Mirror",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPS2k4bGxwSEJmR0ZZQWFzUUJxVVlQaURzczg5dDVfeklNYzNpcFlKQXB3Zy1RSGpEV1dWOWxVYS1qSXFCNjN6Y0hTaFVaTmZRZXVWcUlyRnh0am55SXNoZ2ZHcDRfMWc3WXNsSEI3d1BSTnV0Q1MweDJvTzd3SExqNFZtM1QzU2RJV3BmdjBQdHjSAZYBQVVfeXFMUFZyTndKd0ZMd19ZSnVqUEpidHVIc1p5bjhBUldXUldrc285X0R5VnZDT1JFZldVbkw3bTVuczF0YjN5SlRZVkVnRDJ4bVJIWVBVcVpDOFFPU2JnVzJPczItc3NTRFhhbXZQem80OVBZR3phd0VyVUNNYzZ2NG5HWjM2eFVrcGE1Z1hHaUFiWXpDX3NzSXhR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "atorvastatin",
+          "name": "Atorvastatin",
+          "slug": "atorvastatin",
+          "url": "/drugs/atorvastatin/"
+        }
+      ]
+    },
+    {
+      "id": "0510c3bb9a91",
+      "title": "Pharmacist urges Atorvastatin users to never 'ignore' three key symptoms - Irish Mirror",
+      "published": "2026-12-20T09:55:09+00:00",
+      "sources": [
+        {
+          "name": "Irish Mirror",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOazhNbXZHT0w1YUVxVXlEQXFkZUNwcWJNREl4ODYyOGxIUzZHMExWSDRYMktESlU5ZEFhOUloREhLWmUwYUI3Q0xlVWR4WlZLN3QzRG5BcWpXR0ZDTjREZzNEc3ZsdTMwaHJEcm5Pd1VrRGtiSW5GdkxrWE5IZklwcmc2VGpPMlJndG5BQU9vX1k1b3VwTVlFSEsxMXV3NVVXX2dPYXhMWkLSAa4BQVVfeXFMUDdndHVsM25EUk0xWUx4dVlkOEN4NTEyS1VLdk40ZkhUbkdnYTFqaXd4STZvSFdDOHg2S3FQMkEydlZNYmY3d3BOb3p4ckZuVWd0anBPUmxWZ2F6MExtaGRfcHo0VVZsZzFkQ1I5OVBLclRpZjBSRHowTlZQR3loR1hhR2hDRmZoZFNUa0l5T2RsQmd2a250ZV9pRWFkQThfdy1XQk1UWWhKQ05nMC1R?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "atorvastatin",
+          "name": "Atorvastatin",
+          "slug": "atorvastatin",
+          "url": "/drugs/atorvastatin/"
+        }
+      ]
+    },
+    {
+      "id": "ff9794bb20d2",
+      "title": "So You Think You Have Insomnia. Sleep Experts Explain Where To Go For Help. - NewsBreak: Local News & Alerts",
+      "published": "2026-12-20T08:49:23+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZVpSMFlJcUxpeVN2ODU5WGNleS1lVS1GSzRnUTQ5REtJemlrcy12c0tFLTFQdWRSUklqeEQ4SjBfb3VURnQ2YUNrUGxEMlhWRjhZSW1FTFJYeW1ZbHlkbWdIemk0Y1p0TXpXQzRoZ1BWLWNxSjVhb3IycHpDOHlmRWhEaEs5ZFZ1bkdxQXZMWURxb09pNVJ4djNxRmNzREZncjRUc2V5NlVvVzh1S19hakU4VjR2bEFpOFFsS2ZlMXVpX0U3bkV2V29wZVA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sleep disorder, initiating and maintaining sleep",
+          "keyword": "insomnia",
+          "related_drugs": [
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0ed2e9fc9ec4",
+      "title": "Eugia Vancomycin Injection Recall: Glass Particle in Vial",
+      "published": "2026-12-20T06:10:52+00:00",
+      "sources": [
+        {
+          "name": "openclassactions.com",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9UenJpS2Y1TXJVMDlCMDBUa1FGZVRLNTV3cThYRk9aVjJHQjlmV1ppbm92VnVnTkxSajVlNEtsTGtZeWhiWDNaYzI3RER0UFpjSUtDdnltNHFWYURkRkZUc3p3SXRhRkRURHhqaVctTHo1NExMNHBqMGNlOEloTzg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "vancomycin",
+          "name": "Vancomycin",
+          "slug": "vancomycin",
+          "url": "/drugs/vancomycin/"
+        }
+      ]
+    },
+    {
+      "id": "b31b80c8aa73",
+      "title": "From Screening to Treatment: Unmet Needs in Iron Deficiency Management in Heart Failure",
+      "published": "2026-12-19T21:15:57+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbGpWdGQ4V0RYM0xfSDA3NXY0OFRDdEJSQTJkbDJVaHlNNEJNOGRRN1lSMzk3cW1tRC1vWENLOHpCcTdodmk0SXdYQnhIUmJna0tVMnEtbFh4MzJUU2FTd2lWbzhRc0hySHdHZU4xYkp5NDE2V3NIQWM0WWtXQVRZd0tVU1ZPdUh4cFpqZHNHU29WX2pkVDdyVTBIT2FMeV9HSmlxRmhZWHpZelhXZnRheU9SQmlqcUZPblROS1Z5a0VaZlk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart failure",
+          "keyword": "heart failure",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "0ee3e5cab212",
+      "title": "Top 5 Most Read Cardiomyopathy Content of 2026 - The American Journal of Managed Care",
+      "published": "2026-12-19T20:23:30+00:00",
+      "sources": [
+        {
+          "name": "The American Journal of Managed Care",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1VRUlOS1BJNVRpbHZDQW9hWlItTjM1dlByTjlWcTByQThtR0ZsUHAzeEFSOWlOQzlsU1hGaTRLSk82M1Z2VzVrOFM0VUdjeHhqcm9DeEZVTVhWSnBzM1RTWmxIQTdxQmtUdkFKTlJHZVU1ckRyNUplTUFGOGI?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cardiomyopathy",
+          "keyword": "cardiomyopathy",
+          "related_drugs": [
+            {
+              "slug": "acetazolamide",
+              "name": "Acetazolamide",
+              "url": "/drugs/acetazolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5f9e0487f97c",
+      "title": "Gastroduodenal and Jejunal Trichobezoars Presenting With Intestinal Obstruction in a 13-Year-Old Girl",
+      "published": "2026-12-19T15:25:57+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOZ1h2SFpaYmFwS2RLSGc4a0kxWTF5bGJJSUhnZXVNT1gybC0zU2VjLWN0WkRaNHM5VnExbkNjYW41YWpjcnFkMmdiNjZaNGZYVHp3dHpmRk4ySldrLVpHdkRWZUVsRFA4QVBtRTV1YjJCM2Fua1Z5VkRneEt1ZmU1NVdKSGp4clFxM25MMnNrM2F5dWM5Q2VQaFJDbENMeWlqRFhSdGZaeTN2UjlwSEJyRVJORTVqa2RwS05QdVkzTmlVVFJQNHZtNE5qWVZrZ1NoQ01SX3hCUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intestinal obstruction",
+          "keyword": "intestinal obstruction",
+          "related_drugs": [
+            {
+              "slug": "acetazolamide",
+              "name": "Acetazolamide",
+              "url": "/drugs/acetazolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "de7812a1ba76",
+      "title": "Gareth.T and “Hyperthyroidism Guy” Sing Together; Netizens Wildly Comment: Was He Late?",
+      "published": "2026-12-19T08:08:34+00:00",
+      "sources": [
+        {
+          "name": "联合日报",
+          "link": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxOd2wwMmV3S1JLcU84WlQwY1NtMy1QVEZ1RmJYWk0tMmxfUzNQVldGbHhSYjJpZ3Z3OVhRY0FGRF9kR0ItU0VpVGNQeVNaYVdNZTFISnhsaW9jWjQ4Y0szcWdaTUltalFYSGhTNkRpd09SZngtaG0ycm1DaU0zbFFHMThRYUhFMlFfMDdEUkJfSEpzV2VZS25GazBPVUF6S3dQQS1MdlEyUkV0NkZhRUU5VGY5bXQwV01xbllnYUhLM0NtMXowVlJxUldXVU5JTnp3UWszX2ptYmdsZzUtZ01WSlR3dTY1dWVvdjgteFNLQkpMUzI1V3pNU05rd1paMF95OG9NNnBRVThlTnhRRlU5RFQ5WkdEZHNGcWhXUWNVYUxveHZ6TDlMODN0c01Qd1BBS05ZRFJBZnhoSzNtcjYwMFYzdS1MVms4ZW4tWXZ6M2duWGZ6?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hyperthyroidism",
+          "keyword": "hyperthyroidism",
+          "related_drugs": [
+            {
+              "slug": "aminophylline",
+              "name": "Aminophylline",
+              "url": "/drugs/aminophylline/"
+            },
+            {
+              "slug": "tyrosine",
+              "name": "Tyrosine",
+              "url": "/drugs/tyrosine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "836c28b1322d",
+      "title": "New cartilage model to aid testing of arthritis treatments - Irish Medical Times",
+      "published": "2026-12-19T07:53:09+00:00",
+      "sources": [
+        {
+          "name": "Irish Medical Times",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWUhqazNCU3pfRGZjYTdsQmNyVzlabm84OGRuY2lqTVNPREtZWUxXamJnd18yTFR5RVV5NXVsT1YwMzltSUdPOFlUUDBkVE1SVy15MTF3ZVI4M2NhWWtwNVlkcXJVRjh3dVM4Z2ZrS2ZxT0plQjVUT3VJajB4YzhGLUc4TU1qSHV3Q2lrclBEMUZxNGFXalRaSWpn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoarthritis",
+          "keyword": "arthritis",
+          "related_drugs": [
+            {
+              "slug": "azathioprine",
+              "name": "Azathioprine",
+              "url": "/drugs/azathioprine/"
+            },
+            {
+              "slug": "capreomycin",
+              "name": "Capreomycin",
+              "url": "/drugs/capreomycin/"
+            },
+            {
+              "slug": "cefpodoxime",
+              "name": "Cefpodoxime",
+              "url": "/drugs/cefpodoxime/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "daptomycin",
+              "name": "Daptomycin",
+              "url": "/drugs/daptomycin/"
+            },
+            {
+              "slug": "mesalazine",
+              "name": "Mesalazine",
+              "url": "/drugs/mesalazine/"
+            },
+            {
+              "slug": "nicorandil",
+              "name": "Nicorandil",
+              "url": "/drugs/nicorandil/"
+            },
+            {
+              "slug": "sulfasalazine",
+              "name": "Sulfasalazine",
+              "url": "/drugs/sulfasalazine/"
+            },
+            {
+              "slug": "tretinoin",
+              "name": "Tretinoin",
+              "url": "/drugs/tretinoin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4ceab74bbf4a",
+      "title": "6 Sleep & Hormone Links Explaining Insomnia In PCOS",
+      "published": "2026-12-19T04:30:00+00:00",
+      "sources": [
+        {
+          "name": "Femina",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQjF2RnF2UjB2bGFNeUs0azl4OUJaT3lUY2d4Y3laR3J3QTJCZDhNX0JIY2R6cEplbUFvM2tmQmR6VkMtTnp1c1JlQ1FPSkZrR0RuRHB1VHpUMWtGbmQzdTNXNXZ0WUo5OXhmT05HNFM0ME9TRDRPVmQ4QnBtVDh4TzBnNXJpWEVZenY3bjFaVy1mMTB6WnYtSm5WUU1tVTNEdEdHSGpTR1lsajNfUDNLbUtNb1A2WmQt0gG4AUFVX3lxTE9CMXZGcXZSMHZsYU15SzRrOXg5QlpPeVRjZ3hjeVpHcndBMkJkOE1fQkhjZHpwSmVtQW8za2ZCZHpWQy1OenVzUmVDUU9KRmtHRG5EcHVUelQxa0ZuZDN1M1c1dnRZSjk5eGZPTkc0UzQwT1NENE9WZDhCcG1UOHhPMGc1cmlYRVl6djduMVpXLWYxMHpadi1KblZRTW1VM0R0R0dIalNHWWxqM19QM0ttS01vUDZaZC0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sleep disorder, initiating and maintaining sleep",
+          "keyword": "insomnia",
+          "related_drugs": [
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8d8704c52a83",
+      "title": "Medical transport for hyperthyroidism patient in New London, New London CT - NewsBreak: Local News & Alerts",
+      "published": "2026-12-19T04:02:15+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNaXVtVnFwai0yU3d4RDhvOHU4aXQwZ28xSDcyMjA1ZWRoWlRHbXBIRjNSRnkwMHFvLXNFUDNxRC1vb2RvREJYZTJfeUJxVXY3bnl0NXpHTnV3X2d0MjFRQ3N5d2h4dGhPeGZmTHZkbEpIUnowcTFoQUZWY2lacHNMbXZKRVNCREVBU1BndXdmQ18zMzNidXktbUpETEw4Wk9VdXVxM3Z6cFFiSHQ5MGtkVEdSXzJCQVlRVmVsUWJBcklzM2hBUml5YVpsdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hyperthyroidism",
+          "keyword": "hyperthyroidism",
+          "related_drugs": [
+            {
+              "slug": "aminophylline",
+              "name": "Aminophylline",
+              "url": "/drugs/aminophylline/"
+            },
+            {
+              "slug": "tyrosine",
+              "name": "Tyrosine",
+              "url": "/drugs/tyrosine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "384c598395c8",
+      "title": "What Medicine To Take For High Blood Sugar , Implications for Chronic Conditions",
+      "published": "2026-12-19T03:57:41+00:00",
+      "sources": [
+        {
+          "name": "NTNU",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOakNxUTZkVU1TN2l1bUZHa1hvRnYxU2NkS3RBejhiclZ5b3d2dTZaUy1DbF93cHYxT2tHRGZ4Z3J3eFhqOXB4dzEyWE51S3hlRmczNzhCMVNiRFRCWVdLT0ZabDlVS3Z5NEgwU2lJT1BkcWZOYkMtVjVYNHp0cFI2Y2hWaDlXSndnZmFHTFVKbE4yNEVOamVHQzdQYXlZcUE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "blood sugar",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "ae195869132e",
+      "title": "Experts link asthma drug to insomnia, nightmares and sleepwalking in children - NewsBreak: Local News & Alerts",
+      "published": "2026-12-19T02:45:01+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUmVvVDFDaGdEb3pPQzZMdGtEcm8xOHBSM0lPNzFHYktUNER3QVRiRTk5Um5aa0hrNml5WVNmOU8yMGFaaDRoMWZIdUY0QVVvc0xFVlAwd2E1d0dXaDRMeUpzdlNULTdrVk1rNVU3eDR3WnFqT1h1a1dmMHFYd1l3WUVVczRxaDlmUVJKR3oxYnlBVVZYZzN1N09PbFZiMlZ5dFpjdnlCbVVadGNvMHJ0c3ZLWE9FR0dub25fLXpEcVc1bWRLLUFCLVY3MGxKOS03V1d5MGpR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "asthma",
+          "keyword": "asthma",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "sleep disorder, initiating and maintaining sleep",
+          "keyword": "insomnia",
+          "related_drugs": [
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ec22c98be61a",
+      "title": "Popular asthma drug increases risk of insomnia, nightmares among preschool kids - Medical Xpress",
+      "published": "2026-12-19T02:00:04+00:00",
+      "sources": [
+        {
+          "name": "Medical Xpress",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQV2Z1Mnk0WUtnYjZjOXA5YnpUNmdzbjlsQWFDOEh6WVVjWXRUMXdlbGRReVdSVmp3THZlSm1oQVlKZjB4U3puV0h6Xzk4blNOeFVzbjRuU2lxcmliVUgwYXNEMENuNWp6QkhOSDRNOVhFaDFQX24xcXVUdGVXakNtWmg0Y09jakM2YWdB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "asthma",
+          "keyword": "asthma",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "sleep disorder, initiating and maintaining sleep",
+          "keyword": "insomnia",
+          "related_drugs": [
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3cba7efc0b97",
+      "title": "Thai woman shares ordeal of severe insomnia after 96 hours without sleep - Pattaya Mail",
+      "published": "2026-12-18T20:29:53+00:00",
+      "sources": [
+        {
+          "name": "Pattaya Mail",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdWdSYzhmQ253OGctLWx1bWVTVWFmR0RTSDdwQXR0cVFCdmx5NUJyLVBRQkVXOXotS3RSaXV0Qk90NjlEUUJ3TkpoUmc3bXROaFE4T2VyMmRjLWF6N285cnRwZkZyZkpLY1RVOEtfT1ZGblgxZnBlYzFfRTMwMjRpQk16cEV1c1dJbnJ0QkctTjhnU1NtaDYwdlVQTDM5LW9RQ18tQkJXSGhfZFhiSHZua3phb2RKTjRFTVEzWmV2OWc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sleep disorder, initiating and maintaining sleep",
+          "keyword": "insomnia",
+          "related_drugs": [
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d99f781d70f9",
+      "title": "Heart Failure Iron Deficiency Care Lags After First Dose, Faculty Say - The American Journal of Managed Care",
+      "published": "2026-12-18T20:00:00+00:00",
+      "sources": [
+        {
+          "name": "The American Journal of Managed Care",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdkNWdDEyUUxnazA0X1dBd0NxdTViS1A0OGxKVm5oZ1g5Rm04dGd5bVpQSXNuZ3JrdHVtMXg0TGJVem9GUjF0TXFwdkZYbGhRQi1KazZVNXVsM0JaRDhJRDJoelB0bDhoc2ZYbDd3R3VHVm1lbnNnWUc2WVA2NFBGM3BBcWppQXhuU2pWWEwzZzB2TGdmdHdiZFRR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart failure",
+          "keyword": "heart failure",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "364ac52aca13",
+      "title": "Restarting the Clock: Valve Cultures and Antibiotic Duration After Endocarditis Surgery",
+      "published": "2026-12-18T19:01:29+00:00",
+      "sources": [
+        {
+          "name": "IDSA",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxONEZ2c2hQTDhtZlV5Q3RucWw3T1h3NTRtZGJ3U21lU1dPdC1LQ0l1REd5bThsQXdXaWxuVlVOenZYQnJpclpXZXJaWUxGYkd2bFF0LWxlYUNmVG9uazlJX2hpLVl1ZDhpQS1fWmZUeUp2Ui1wQkNBQ2REWTJNTHJLLWRLczU0M0g1MGhpd2lGdkZpM1hBVjFfX0MwaW9Tc2tnWC1adjM2N2s3N0FKMkdDZ2gxOFNZM0VRa185YlNRNU44cHppTXFQMXU4d2s5UQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "endocarditis",
+          "keyword": "endocarditis",
+          "related_drugs": [
+            {
+              "slug": "rifabutin",
+              "name": "Rifabutin",
+              "url": "/drugs/rifabutin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f3de9fa82fb7",
+      "title": "Asthma drug linked to higher risk of nightmares and insomnia in young children",
+      "published": "2026-12-18T17:30:40+00:00",
+      "sources": [
+        {
+          "name": "Doctors.net.uk",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQOW5zbG5BRm1VVm81OXFGUUZTMlBET3NpNWVNUUhmeDFRM1RsMWdBckhNOXRVQVVTTERFUHgwUEcxRHY4MFY5eGFFY0JYMWdrVFctY3dtZFRpaFRONG9QZVhfN3kxRWRLWm1kQ29QY0Z0VFdNcXFZZUdTMUJ3d1c3TjNFa05Ld0k5bThRR1NhaUhQNEhudEROSUxGOFU0elUzZHhYX3IzZ0JaZ0NOVldj?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "asthma",
+          "keyword": "asthma",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "sleep disorder, initiating and maintaining sleep",
+          "keyword": "insomnia",
+          "related_drugs": [
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cb22ea75843e",
+      "title": "Asthma Drug Linked to Sleepwalking, Insomnia - MedPage Today",
+      "published": "2026-12-18T17:05:51+00:00",
+      "sources": [
+        {
+          "name": "MedPage Today",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9wejZSdE02d01JWnJCbWJrVUtUR2VRa2FOa2R5YW5tOFpKeU8xeFR5enNxbDFWVFVhbHpHMGNWTVFGSy10cGxyX3Y1dHJZZzZfZnhjNE8tRkdBNUlzR04tNXpWbw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "asthma",
+          "keyword": "asthma",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "sleep disorder, initiating and maintaining sleep",
+          "keyword": "insomnia",
+          "related_drugs": [
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3e9b07f0b48a",
+      "title": "Doxycycline use for acne tied to 30-fold increase in antibiotic resistance genes in throat",
+      "published": "2026-12-18T14:27:00+00:00",
+      "sources": [
+        {
+          "name": "CIDRAP",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaDZSOTczajA3bENoYW1TYzZwSDFRaEJnZEFqVEwxcUFqQWxVYl9XZ0xseUtHZHVMYUJscnZ6S3lKcHAyRWI0ZWpTMGNTWGdqOF9wM0x5OUVmc3VZQWN4bzRHUUp0SnpjMGtqeTFoS25ORnRFS1gyX0FwVWtFbUtRTFltMnVlamVDQ29tdUFBNGtYeENpeXo4aEdRTzQxQU5IYUt3cmQxN25TXzE3N1p3ZWw2RGVzV3M4ZXZLSjlQSHU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "doxycycline",
+          "name": "Doxycycline",
+          "slug": "doxycycline",
+          "url": "/drugs/doxycycline/"
+        }
+      ]
+    },
+    {
+      "id": "67a40a0d6cce",
+      "title": "Osteoarthritis Review Maps Complement’s Two-Sided Role in Joint Damage",
+      "published": "2026-12-18T10:36:19+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdVBzc1ZiSjJ3dVh1a2NNbno5Q0MwVGpmWWx1MnJzcGlwQmhQcG9DY1ZQRHFvUUV1a2xHbE5yTUhONV8yTksxOERsTTEweDdvUENJQlhRMzgzLUlEdVBhU2FqekhrUXdyUzZsRk9JRENaeGNQbHVqRXRYams0RmZCVnJ0QmZfX29faWFwNVBOV0g4SnM5cXRCRGlR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoarthritis",
+          "keyword": "osteoarthritis",
+          "related_drugs": [
+            {
+              "slug": "azathioprine",
+              "name": "Azathioprine",
+              "url": "/drugs/azathioprine/"
+            },
+            {
+              "slug": "capreomycin",
+              "name": "Capreomycin",
+              "url": "/drugs/capreomycin/"
+            },
+            {
+              "slug": "cefpodoxime",
+              "name": "Cefpodoxime",
+              "url": "/drugs/cefpodoxime/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "daptomycin",
+              "name": "Daptomycin",
+              "url": "/drugs/daptomycin/"
+            },
+            {
+              "slug": "mesalazine",
+              "name": "Mesalazine",
+              "url": "/drugs/mesalazine/"
+            },
+            {
+              "slug": "nicorandil",
+              "name": "Nicorandil",
+              "url": "/drugs/nicorandil/"
+            },
+            {
+              "slug": "sulfasalazine",
+              "name": "Sulfasalazine",
+              "url": "/drugs/sulfasalazine/"
+            },
+            {
+              "slug": "tretinoin",
+              "name": "Tretinoin",
+              "url": "/drugs/tretinoin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d9d74644f6a7",
+      "title": "Shanghai doctor rewrites US and European stroke treatment guidelines",
+      "published": "2026-12-18T09:10:48+00:00",
+      "sources": [
+        {
+          "name": "chinadailyhk",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE54emtjcXA2WWVnTzJCbTFQZUFzUmRMT1dETk1NMVdvalp4aWRncUE2bTRjcGd5ZnpxbFF5QVhPUE9MMENGM3didUgwWTlYZEVrZ3plMnNpbGQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "stroke",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d4e827c87220",
+      "title": "Five Routine Markers Discriminated Incident Stroke in a Chinese Cohort",
+      "published": "2026-12-18T07:28:20+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQS2tsckw4YkRFVVBSS1o0S1NFcWRVTF92ai1KM2RoTHUxczY3V2RmcllvRUxWSjd1TXkxZE9pTFBmMHRyX2p4RlVKOGljNHFvMThocE5LcU04WEtmNzhkdVdIeTQwbmRfNXdpV0FJYkYtdTdzMl9CaEttbzVHWkZ6cVVIQS1oUVkxWkQtVUcydTNnbmxMTVBHV2Jxbw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "stroke",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "564608c826bc",
+      "title": "New stroke guidelines highlight MRI’s role in assessing Alzheimer’s treatment-related bleeds - Radiology Business",
+      "published": "2026-12-18T00:27:40+00:00",
+      "sources": [
+        {
+          "name": "Radiology Business",
+          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQUGpTc2lPaEVCVGJBYV9vRXFYTmtmU1JlYVVWLW8xTWNUeV9mYmoydXk2ZmJFWlVTYnAyanZUYmdkcDdfR1diVmQ3azYwdlhWT29YUUE2dVV0ZmFWNEZocGVtZkFBQmJyOFNDNFdVWC1VU28xRDNUNEZpTU5zQ0NlS0JTZzdybE9Qc2Z1cTJrcnQzaFlnM21qZjB4OEZ2eXpyMHF5dDFXdHJad3pfRGxFSWt6cV9tazMzSk4xV0xYd1NrRktpdEVjU3hPNXJXdC1LSTVLNnFjS0tfdjR6dFl0Mm1mTDJ0bHJfeWxNREJ3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "stroke",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "495513d5e867",
+      "title": "Updated AHA guideline offers recommendations for treating adults with intracerebral hemorrhage - McKnight's Long-Term Care News",
+      "published": "2026-12-17T23:09:46+00:00",
+      "sources": [
+        {
+          "name": "McKnight's Long-Term Care News",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQi1URXdTR2NVaU5wQjVTbmpmM1drQ0doTS1DUnRkRGozc29yYzhMb3QwWVgzWS14US1lZ2pGSWhxV0EzcmRaOHplSm9RMW5uNEh1Vkd5ZkFtNFdFbnNTLThHZGV3M3kyeVRfV2w4RnhwQWV1LTAwemhUYk9lVGF5SWdHaXd3OS1URlc3YnNEenFFWlRyNUY4ekkxSW5VNF9YNmEtLXBqOGFVWVlHLWMxbk13aGowUUpzbFdoTFFNZzVPVWF4?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intracerebral hemorrhage",
+          "keyword": "intracerebral hemorrhage",
+          "related_drugs": [
+            {
+              "slug": "amlodipine",
+              "name": "Amlodipine",
+              "url": "/drugs/amlodipine/"
+            },
+            {
+              "slug": "ramipril",
+              "name": "Ramipril",
+              "url": "/drugs/ramipril/"
+            },
+            {
+              "slug": "telmisartan",
+              "name": "Telmisartan",
+              "url": "/drugs/telmisartan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d4b2d86a0b4e",
+      "title": "US Guidelines Tighten Intracerebral Hemorrhage Standards",
+      "published": "2026-12-17T19:52:45+00:00",
+      "sources": [
+        {
+          "name": "TCTMD.com",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSFBHenFtWWhPX0FhSEhwYURaeVpSRGJicXRRdXBKTVZ4OTY4N201REpDZmIyRm1hcFRScW9KSzNTbXh0ZHZWVklJMzRhN2djdXRQaUNPMUhYMEZCbmRQQXZXZ0prR2JfS2hTQ2x6Z2V4cWxmcUxNWktRYXQ0NjgwSGJOLXdOeWp0YWxj?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intracerebral hemorrhage",
+          "keyword": "intracerebral hemorrhage",
+          "related_drugs": [
+            {
+              "slug": "amlodipine",
+              "name": "Amlodipine",
+              "url": "/drugs/amlodipine/"
+            },
+            {
+              "slug": "ramipril",
+              "name": "Ramipril",
+              "url": "/drugs/ramipril/"
+            },
+            {
+              "slug": "telmisartan",
+              "name": "Telmisartan",
+              "url": "/drugs/telmisartan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3c8fe05d263e",
+      "title": "New stroke guidelines urge faster hospital response for intracerebral hemorrhage",
+      "published": "2026-12-17T18:29:00+00:00",
+      "sources": [
+        {
+          "name": "News-Medical",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQmt4VFM4TEV5Z193TU5hWjJuR2tBd3lzM2xFblh6SjcxZmZHMWQ5T2JXWUYtSlRwX0ZUdjFVR191VTN3M0RfQ05GV0hRMldMZlI5WmVOdDZHaEpuUFBqVmp6ZXNJQXNVcXVEQk5lc1lGcFZvbFlCeVZLdmxKS0xMRktmUFAzeU4zak5lWXBvTnNpWmw0bkRnU1hSMmpfbTREUlVZS0pPdEtROWRwbk1XZGZIVG54cVZINjZhOVJMZUhsSmpjVE0w?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "stroke",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "intracerebral hemorrhage",
+          "keyword": "intracerebral hemorrhage",
+          "related_drugs": [
+            {
+              "slug": "amlodipine",
+              "name": "Amlodipine",
+              "url": "/drugs/amlodipine/"
+            },
+            {
+              "slug": "ramipril",
+              "name": "Ramipril",
+              "url": "/drugs/ramipril/"
+            },
+            {
+              "slug": "telmisartan",
+              "name": "Telmisartan",
+              "url": "/drugs/telmisartan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "37b2f880811a",
+      "title": "Tenaya Seeks Partners for Cardiomyopathy Gene Therapy Programs as it Shifts Focus to Small-Molecule Development",
+      "published": "2026-12-17T15:19:00+00:00",
+      "sources": [
+        {
+          "name": "GenomeWeb",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQb3RXc1YwREFTTVpfdHR6NlVyRi02ODdUeURGcXFFdS1RS3h6LWVmMlFLTXE0R1VONXZYWE5wNktMZThoVm82SzRKTVhUSDlxQ1Jkd0RnbWhtanl5SkJaUmZHbkt0ZFUxaWg3Y2R4bjBua1hOZ1gtOEVfeHd6VUlIbkpGcDVyWGIwbm1MTlhodVNvWk5rYXB2SHZEcEJjazlnQ0VpWWg0YzdvcGRnMUY1dmdTZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cardiomyopathy",
+          "keyword": "cardiomyopathy",
+          "related_drugs": [
+            {
+              "slug": "acetazolamide",
+              "name": "Acetazolamide",
+              "url": "/drugs/acetazolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ee3b01de200d",
+      "title": "The 'Apathetic' Hyperthyroidism You Might Be Missing(1) - Psychiatric Times",
+      "published": "2026-12-17T15:00:00+00:00",
+      "sources": [
+        {
+          "name": "Psychiatric Times",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNDNZMG1tdmUzQW1JSVRueUZDZ1pYa1ZjWlAyQzRrd1V4M0FVMzVpeWpNcEV1cHYyeDVpZlpDeHBJQWtYZmdUUUVoTmx0T3VpR3FoVHNvOVpZaDZMeEQ2NGNkam8wT1V4M2JGekZENGVraHdUaF9zYmRlT1d3UXlXc2tCZ2RnY1ZpbG5OUDc5emdpQ1Bf?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hyperthyroidism",
+          "keyword": "hyperthyroidism",
+          "related_drugs": [
+            {
+              "slug": "aminophylline",
+              "name": "Aminophylline",
+              "url": "/drugs/aminophylline/"
+            },
+            {
+              "slug": "tyrosine",
+              "name": "Tyrosine",
+              "url": "/drugs/tyrosine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e4bf9b3478c2",
+      "title": "2026 Guideline for the Management of Spontaneous Intracerebral Hemorrhage",
+      "published": "2026-12-17T10:05:32+00:00",
+      "sources": [
+        {
+          "name": "professional.heart.org",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSEd4MTJnX0lCa0RNMVRmRExSd3lNY3lqYTZMS0FXd2c1d1RCTXZhYmwtMjl0Mmp2aEhCY1FLdDhBcFhISmZOYzlrRDRSb1JYdVZwcUxaT3RRam9veGVhbFFJRG1KWmlXUFY4ZVMzZ25weEIyQ0xpZU83anlSTmpfbF9NYWRJNkd4VUF3ZU94YTJVZ0htdGlWWmRFR0syNXdDcWtTdWtVNTNJTkxteTE5bllONUpfaFUzRzNFNg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intracerebral hemorrhage",
+          "keyword": "intracerebral hemorrhage",
+          "related_drugs": [
+            {
+              "slug": "amlodipine",
+              "name": "Amlodipine",
+              "url": "/drugs/amlodipine/"
+            },
+            {
+              "slug": "ramipril",
+              "name": "Ramipril",
+              "url": "/drugs/ramipril/"
+            },
+            {
+              "slug": "telmisartan",
+              "name": "Telmisartan",
+              "url": "/drugs/telmisartan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "faa5a2f2c546",
+      "title": "Digital Stroke Education Improved Literacy; Blood Pressure Gains Varied",
+      "published": "2026-12-17T09:56:40+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQU0x2ZF8tY1VJcGl3OXllN1FUSkh2cXdHekJGcDRqcWJ5YV90R0dtaTBMZEd6dmRPY3QtVWptZlYxVjRodWhBUXNVV3hxSU44OUtlYVFtSTBVaDhjX0VlbDI3ZGlxazZXZFBBQlFBNER5SHdvV2tJUm1GdjZiYnNnMlM0dVhZZGtFZ3JUZURlTzdJZERCN0tiaXVUOA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "blood pressure",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "stroke",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "654594cdd956",
+      "title": "Papillary Fibroelastoma in Hypertrophic Cardiomyopathy: Beyond Hemodynamic Shear Stress - JACC Journals",
+      "published": "2026-12-17T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "JACC Journals",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE90WkpZaFpPVGJ0YUNzUktKel9Uai1tNFNZMjRlZGNkbWswV0otZVdPMURXekl2ek9XQWpTYmdWWkl6UkZqMm05RFFZajNwcW1jbzF5TzROdWFvSDljR0ZmaTdFYTdacDJnRHc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertrophic cardiomyopathy",
+          "keyword": "hypertrophic cardiomyopathy",
+          "related_drugs": [
+            {
+              "slug": "acetazolamide",
+              "name": "Acetazolamide",
+              "url": "/drugs/acetazolamide/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "cardiomyopathy",
+          "keyword": "cardiomyopathy",
+          "related_drugs": [
+            {
+              "slug": "acetazolamide",
+              "name": "Acetazolamide",
+              "url": "/drugs/acetazolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "abae25d5f161",
+      "title": "Collagen supplements for joints: Do they help arthritis or joint pain? - Harvard Health",
+      "published": "2026-12-17T05:00:00+00:00",
+      "sources": [
+        {
+          "name": "Harvard Health",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdHdJREl3c3ZQcUNyOXI4TjVad29fSU5BUDQ4dVJINXBJV3ZETUhmRVAtVHU5TUhUWHExZmtET2lhSVZCeS1kZnhWeVRRMjVhbUxjMjBhZFpiUHhCXzdPOXJmN08tam1aMERxcms0Wjd3WlBBMWt0QmVjZ25yQlVCNEN1YUFTOWVFc3VGSVVVR2tNR0VxbXFRRkRIUUN6dFU1Y0JCYmVzYjFSSHoxaGpzbkprQ1ZUUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoarthritis",
+          "keyword": "arthritis",
+          "related_drugs": [
+            {
+              "slug": "azathioprine",
+              "name": "Azathioprine",
+              "url": "/drugs/azathioprine/"
+            },
+            {
+              "slug": "capreomycin",
+              "name": "Capreomycin",
+              "url": "/drugs/capreomycin/"
+            },
+            {
+              "slug": "cefpodoxime",
+              "name": "Cefpodoxime",
+              "url": "/drugs/cefpodoxime/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "daptomycin",
+              "name": "Daptomycin",
+              "url": "/drugs/daptomycin/"
+            },
+            {
+              "slug": "mesalazine",
+              "name": "Mesalazine",
+              "url": "/drugs/mesalazine/"
+            },
+            {
+              "slug": "nicorandil",
+              "name": "Nicorandil",
+              "url": "/drugs/nicorandil/"
+            },
+            {
+              "slug": "sulfasalazine",
+              "name": "Sulfasalazine",
+              "url": "/drugs/sulfasalazine/"
+            },
+            {
+              "slug": "tretinoin",
+              "name": "Tretinoin",
+              "url": "/drugs/tretinoin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cb7732b8dab6",
+      "title": "Bayer Splits Its Cardiovascular Bet: A Marketed Stroke Drug and an Early-Stage RNA Option - AD HOC NEWS",
+      "published": "2026-12-16T19:33:15+00:00",
+      "sources": [
+        {
+          "name": "AD HOC NEWS",
+          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQNjRUTVlmdko4ZGhTVUxxUnRXSGVlUFJSdDBmdVJadFljTkkybTNyLW1kbl9RU1oyc1ZFZ2Y2TEhuRUc4Vmpkc3FHX2F4YVVMU1BJemI3ZjN3Rm1VOGdGOFhmdWRTRXY4SjRTeUVHMlpQbHhHdGphbXBnYTlBNWM0a3BUSVpaUFdCaVE4d05vQ0ZaakJQNkNQUkt6dVNuZ0pPMVEwcy1Bd1NYOVJHcVBjUl9BUUhWajBuOHNoNWcwY3Z4emNnTFhYUDh1eTJXSWd2d0VEcGZtdnhCTzJVLVUtZDkxM2JqYUFIOEZ1UW1OMTlnUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "stroke",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d3cfb601031b",
+      "title": "Genetic Study Maps Opposing and Shared Cardiomyopathy Risks",
+      "published": "2026-12-16T17:52:34+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMFZ4NkZhclJNZjl0azlZbDdsX09SV1ZUVjVBalpzZUxoNVlkTGtyN0V4cGJmNWh4WjY4X0tWUk9LNEFlQ2dVcVRfYThsZ3d2X202RXNxSXBDWGRuaVZBMnQydmZDNlFrNWlKRVFkX3ZRNEtBdHo1aGdhMGJnZlFPNWU0V19DNDBuZkFMZg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cardiomyopathy",
+          "keyword": "cardiomyopathy",
+          "related_drugs": [
+            {
+              "slug": "acetazolamide",
+              "name": "Acetazolamide",
+              "url": "/drugs/acetazolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "efdd364d5549",
+      "title": "Hypertrophic Cardiomyopathy Program at TGH and USF Health - Tampa Bay 28",
+      "published": "2026-12-16T13:49:49+00:00",
+      "sources": [
+        {
+          "name": "Tampa Bay 28",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOM2hxNGdKSUtqcVVwTFJYMGc2cHQ5RGZGclZOUjRxQ1BKUTJZNjlRNWVsZlZMalB2QXhTUVpOT3Nvel9DYW9qN09OSmNCQkR1TUdBd3BFUWtsLXVWOWlfRGhZemd3WlYwQllidDlzSDhUakltQTFNT2lZcVdIYzE2OTQxR1ZfTUFlMVFVU2Fkdk5xNW1uNkY1Q2FqUnpzc3M?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertrophic cardiomyopathy",
+          "keyword": "hypertrophic cardiomyopathy",
+          "related_drugs": [
+            {
+              "slug": "acetazolamide",
+              "name": "Acetazolamide",
+              "url": "/drugs/acetazolamide/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "cardiomyopathy",
+          "keyword": "cardiomyopathy",
+          "related_drugs": [
+            {
+              "slug": "acetazolamide",
+              "name": "Acetazolamide",
+              "url": "/drugs/acetazolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "adbbe4ef1cf0",
+      "title": "Non-Obstructive Hypertrophic Cardiomyopathy Market 2026:",
+      "published": "2026-12-16T13:19:28+00:00",
+      "sources": [
+        {
+          "name": "openPR.com",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdGFUOTdBODliVXNjY3dJZGJCazZfWkU5bm96MjRhODNiR1E2V0lnSjBHMi0wV25ZRHFyMVd1LXhzRnFueVl6N1BaUHpQX1dieUxWdUhfamh2OGt5WkVtOXoxM19LYW5qOTFVMURacVo0Q0RiZUp0UkZRYmhiQVo2eW9kTTRULWNrelVkTk8weGdpeFdzbGc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertrophic cardiomyopathy",
+          "keyword": "hypertrophic cardiomyopathy",
+          "related_drugs": [
+            {
+              "slug": "acetazolamide",
+              "name": "Acetazolamide",
+              "url": "/drugs/acetazolamide/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "cardiomyopathy",
+          "keyword": "cardiomyopathy",
+          "related_drugs": [
+            {
+              "slug": "acetazolamide",
+              "name": "Acetazolamide",
+              "url": "/drugs/acetazolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "edfc4b795002",
+      "title": "Beyond Distal Intestinal Obstruction Syndrome: A Case of Intussusception Revealing Colon Adenocarcinoma in Cystic Fibrosis",
+      "published": "2026-12-16T10:49:52+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNTkRkYXFiMTQxamxNR05JSWF3am9DRzZ2NHR2WUc2S2tkblZWc3h3Wk16dks0SHpwRXJxakx6TE05ZGV2TEp0N0hwTzZXdzBKRWVvTWMyekxJQlUxMDZ4TlpnUGdLa3JkcUJWQ0phSTlHdnRIM0VhMkEwTzFJaXJRcmY4Q3JRMjJfc0hFTk9BX0N2eU5ncmptSTJWUERJNDRhc05LZ2pyY1VhVVVQMTBSTWNiSU5vbldXRWowRDZ1aVFkNXlyVW5xblNlWTF1emY2OTlCVFZOZGpCSzhEVzU2Q29qOUFJeXpIUDB0aTNhNWR1Zw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intestinal obstruction",
+          "keyword": "intestinal obstruction",
+          "related_drugs": [
+            {
+              "slug": "acetazolamide",
+              "name": "Acetazolamide",
+              "url": "/drugs/acetazolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c3a5d9bd6134",
+      "title": "Cardiomyopathy Genetic Differences Offer Precision Medicine Hope - Inside Precision Medicine",
+      "published": "2026-12-16T10:00:04+00:00",
+      "sources": [
+        {
+          "name": "Inside Precision Medicine",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZkJudTJzNm90XzBOWXNPZU91dkpJazdyZTQyS2RObm96amhPUTRveFZ0U1NXT3JhbU44OHVySmdVaDV4Tm1odnhBSExvanFmdVZmQnhVdG9scFdLa24yekV3M183d1VRUVJQaHdKT2FTckxybS1RVVdKeDVheXBCeGhNcXZMUmd4ZXh1NHY0UkdOamNpZjg2dzVyLTlWV3pJaFlhY0VuWHhwWU9wc0hNdlk4dmZESmRSV2d0RlB1eC1sX3BZVy1yZGRabw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cardiomyopathy",
+          "keyword": "cardiomyopathy",
+          "related_drugs": [
+            {
+              "slug": "acetazolamide",
+              "name": "Acetazolamide",
+              "url": "/drugs/acetazolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5324b683249c",
+      "title": "Case Report Details Rare Mitral Chordal Myxoma in a 14-Year-Old",
+      "published": "2026-12-16T07:51:22+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQckNybkttMjJFczZKdjhqeV9ldVBuQXoxRTBsMEotRVZZT3FyTXU3eEV4NEtlUXduN2NRcC1uUk5qUUN2c3AzWUYxVmhWV3BPalBERDUyM2c1RlVFQTRpREp6OFZPQjFJMjVURzIwRUQ1QXRvSHlWZlc1QlRlZExZNEM1VGFid1lMTTZONzYydGdEUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myxoma",
+          "keyword": "myxoma",
+          "related_drugs": [
+            {
+              "slug": "liothyronine",
+              "name": "Liothyronine",
+              "url": "/drugs/liothyronine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9ed37bbcf682",
+      "title": "India records over 12 lakh new stroke cases annually; doctors warn of heightened risk during winter",
+      "published": "2026-12-16T06:49:00+00:00",
+      "sources": [
+        {
+          "name": "https://www.indiagazette.com/",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOUEzVlU3QjhlLUZSNHNXX2gwdkNCRlBrTXNMRlNoSHVmSGw4SjMyVWwtTG5ST3FZdXJkWW1Hbm9qdHVXeWNHU190N1dhN00waTlPcTBYNlN5ejRueHpaTjFIc3JsZjJLcEtzVW5kVm1kS1kweHJ3aEQwbUMzRzgzTWF1Yy1BMWIyb2dFWklTTVA2QnFpbjEyNG5Xc3pjNUctbHdRQURlam5fckFJaUFFV2FRM1VuOENZWWxGeGdwRzVEcy1aSFo0VnpUTEY0bkxEQTVhVjVPODh0dw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "stroke",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b62bbc16e8a2",
+      "title": "Could You Have a Bowel Obstruction? - NewsBreak: Local News & Alerts",
+      "published": "2026-12-15T23:33:55+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNGtnTW1OUUxxSXVFWWk2MjJ1UkE4M1pRREpmVjRFOGZMR0VoQmYweG1EWElzSEVULXJhcFlSTWF1S3FRQW1UMngxOFdqX01LZUhYWlctYmpabDlPR0Qxc1U1S1ZGdHRKYTU3cmFUN3ZjcWFva0xkQ2l1ZXFRQWpkck5CRWFZWXYxRE5FLUVFUU9yN0xadWwybmxFM1FsbUk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intestinal obstruction",
+          "keyword": "bowel obstruction",
+          "related_drugs": [
+            {
+              "slug": "acetazolamide",
+              "name": "Acetazolamide",
+              "url": "/drugs/acetazolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fe0a3706e519",
+      "title": "Acute Small Bowel Obstruction Associated With a Benign Mesothelial-Lined Ileal Cyst in a Two-Year-Old Boy: A Case Report",
+      "published": "2026-12-15T19:17:29+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOa2VYenBxX2pVTlAwSnlkaVJfbHZSREJSMHVqQmUzb29rNzdCdXNPVEVTMFZNekFvaHNhMXRuU29SeWRQa09XTlF5d0MtbEc3ckY4Um1yazNRZ0hTeFRuM0tOazBRbTJhOUpDYVFWUGoxcmMwV21ZckE5bEwtMUt4a2g1T19Lay1ITUJ6NkhNNlkwZjJsZUtUQ0hyb284dmNsTXB1aHcyYjNmbkZVNVl5VjBNYm5rbFNkXzhoZXpiZUd1OFZUdHNvU1YyeHhpbVNxczFUak1MbHprSmZXOWZZTHA3cGt3dkxwdmRzcnZDcjR3R2JlZ0I4cllPSzktUXppRGZITk5ZN0g?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intestinal obstruction",
+          "keyword": "bowel obstruction",
+          "related_drugs": [
+            {
+              "slug": "acetazolamide",
+              "name": "Acetazolamide",
+              "url": "/drugs/acetazolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b9e9f4e442d1",
+      "title": "Shingles: increased risk of heart attack and stroke; new studies on vaccines - Il Sole 24 ORE",
+      "published": "2026-12-15T14:31:44+00:00",
+      "sources": [
+        {
+          "name": "Il Sole 24 ORE",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcWNyU0taQkRqM0x5R1dJdXhoR0pQLTl3cVF3NnJ6ODVibU80Z21vQUpSMUtVaWtpUC1qZG8tTjFXaUx6SnQwc3ZlbWR0OGhRNkRJeFN4Nm9RZnlqUzdMYVRMa2VvcjZNOTJ4MVJYTTF3ZVU4WTYxT3RrVUlhWHZmQ0J6RjVidG1BT0tEUElQVktic1QwZGNsMXdNcFpJeEtrNUdLV295RlcxcWwyS1RKc3dNTlk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "stroke",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a794beae69a9",
+      "title": "After Shingles, Neuralgia Linked to Higher Dementia, Stroke and Mortality Hazards",
+      "published": "2026-12-15T05:26:57+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOFZYWEVPbFFMTno2TXZUVUZNZGZOZG5WVWRGMDVDTkpTSFB4RTYyaTRCM3g2T2FRVnR1eTdhTUxoQUZTdmZwbWRyUHRxUUhBMkkwbzNXTXBfWW1zcndWckNrSk1lQTRnVUVQdHk4eC1OWnpzZUZHX2l3V3o2djF5QVJCVTJfTk50czBvUWhLY0h5eUF4NWpBZGxLdUZJeEwxbFl0MERsaw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "stroke",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "neuralgia",
+          "keyword": "neuralgia",
+          "related_drugs": [
+            {
+              "slug": "caffeine",
+              "name": "Caffeine",
+              "url": "/drugs/caffeine/"
+            },
+            {
+              "slug": "prilocaine",
+              "name": "Prilocaine",
+              "url": "/drugs/prilocaine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dfd2b1789b92",
+      "title": "Brittany Murphy Cause of Death Explained: Pneumonia, Anaemia and the Accidental Ruling — Why Did Her Husband Die Months Later Too?",
+      "published": "2026-12-14T18:31:27+00:00",
+      "sources": [
+        {
+          "name": "www.mcgoo.com.au",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9oMXlHX2oyWnl6Ry1pMXpSbXhJdVplTFF6TTlOUWk0NVItdHgtSlh4eDZySmY0bF9xZ09xOGJyanZVMWY4cnVPLXVhX1ZoSk5xTW9EeXpaN3RPYzNMdllOREN1bW5ncmM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pneumonia",
+          "keyword": "pneumonia",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "e895141a72e9",
+      "title": "BMS, J&J's FXIa inhibitor milvexian comes up short again, this time in stroke - FirstWord Pharma",
+      "published": "2026-12-14T16:15:27+00:00",
+      "sources": [
+        {
+          "name": "FirstWord Pharma",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9qVE1LRGJsRnZ2V0tETUc5VV9udlpLclk2dy1QN2o4TUUxa1Z4eFNXdEtocVAyd2xQUzlBdE10dDg5VUJBaUFBY3p3bDFnMEo2dEtN?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "stroke",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8a13ec4419de",
+      "title": "Common diabetes drug fights heart-damaging inflammation in just two weeks - Science Daily",
+      "published": "2026-12-14T13:20:28+00:00",
+      "sources": [
+        {
+          "name": "Science Daily",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9sV3p4U29DU2YxVmZ4Qy1HWHBrVW85SnJEV0JkclI5RXFwNkp2TU9kRjczZWFhb2Z4eGVWMHZGVWxkNXM0elppVWF3T3NUY2JTZVRRcE1EYVFJRWdRdUlRWG1nbG5Lb1R0OTdwVUJ1OA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "6f73bb2e16f7",
+      "title": "Pill could significantly improve stroke recovery – study - NR Times",
+      "published": "2026-12-14T12:07:58+00:00",
+      "sources": [
+        {
+          "name": "NR Times",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdV9qaHI4czAycFJQLXVKTHMyZGJjS2JRMGZ2aWtHek55Sm9tdmNCTktCb1FKOE9Mc2lZS1NuMXI0QnBNYVZEQ0Q3N1E4SW1PMmhsN2NSQTdRcG4yOGQzcWh1bTlCam1kZWh1ckl0OGVMQ2YzdEIxN0FLSmJmOVV1UVB6ZXllRlBMa3N1X1ZiNA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "stroke",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "904442d03c71",
+      "title": "Impetigo Market Report Covers Key Segments, Regional Developments, and Leading Competitors - EIN News",
+      "published": "2026-12-14T09:00:00+00:00",
+      "sources": [
+        {
+          "name": "EIN News",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOeXI2YW9wWDVQcmZHaEw4bDYtRHNiakpiekxaSGFFOUxxV19LdEZERW9HTGk1RmxxN3lnRFdfbl9fSkh1RTY5XzFjNzh0VmhZRjZhWTdtOEpQeWJ2U0hUc2d6TnB5TWljNlZUYzlkUTMyMFpZQUNmWHhSS3ZEaVFjcGpYNWJVMzJRVk91dmJhQkZ0ZXFPY3JPMDVBSGM0ZjlJRWdfZTF1eUVJYVdTYmhyVTRLU19lTXRWUlNtN1h2YmNlVExXWXFvT0lR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "impetigo",
+          "keyword": "impetigo",
+          "related_drugs": [
+            {
+              "slug": "fidaxomicin",
+              "name": "Fidaxomicin",
+              "url": "/drugs/fidaxomicin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d7a672d80760",
+      "title": "Christmas Means More After Bobbys Sudden Stroke - Mirage News",
+      "published": "2026-12-14T04:18:00+00:00",
+      "sources": [
+        {
+          "name": "Mirage News",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdXVZRWxmdThMNENtRHpPSGRrN0pHenFxRlU4RVNlZzY1d3BqZTBqRlFob0xCenN6QmxFWUNaZ2hLTXA4M1FGR2YtZ3NaVVZ1eS1ydHVERVpZcWZjb1p5WmxGcnVFNnoyVlVHRUZPMTF0RF9rWXJjQXM0SU1DcV8ySHpaeW1HOUhmSFln?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "stroke",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5dd3ff1a6c56",
+      "title": "Widely used osteoarthritis drug just failed its biggest clinical test yet - Science Daily",
+      "published": "2026-12-14T01:09:08+00:00",
+      "sources": [
+        {
+          "name": "Science Daily",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ZaEJ5LXR5ZDByMlpZQnVIWlc1SXctRU9KaWZLcEJna0FjTHpxVEpfcFphd21MR05wbTBWWk5ZNDVpXzNYZjJzTHR1ZHNuVTFqUWZuWTE5aDVsMDgwcVdtb21pY2hnQ0lRQ0tWam9paw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoarthritis",
+          "keyword": "osteoarthritis",
+          "related_drugs": [
+            {
+              "slug": "azathioprine",
+              "name": "Azathioprine",
+              "url": "/drugs/azathioprine/"
+            },
+            {
+              "slug": "capreomycin",
+              "name": "Capreomycin",
+              "url": "/drugs/capreomycin/"
+            },
+            {
+              "slug": "cefpodoxime",
+              "name": "Cefpodoxime",
+              "url": "/drugs/cefpodoxime/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "daptomycin",
+              "name": "Daptomycin",
+              "url": "/drugs/daptomycin/"
+            },
+            {
+              "slug": "mesalazine",
+              "name": "Mesalazine",
+              "url": "/drugs/mesalazine/"
+            },
+            {
+              "slug": "nicorandil",
+              "name": "Nicorandil",
+              "url": "/drugs/nicorandil/"
+            },
+            {
+              "slug": "sulfasalazine",
+              "name": "Sulfasalazine",
+              "url": "/drugs/sulfasalazine/"
+            },
+            {
+              "slug": "tretinoin",
+              "name": "Tretinoin",
+              "url": "/drugs/tretinoin/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "3ded42ea4911",
       "title": "ADHD Sleep Hypothesis Proposes Testing Wakefulness and Alzheimer’s Biomarkers",
@@ -1586,31 +3177,6 @@
       ]
     },
     {
-      "id": "b9e9f4e442d1",
-      "title": "Shingles: increased risk of heart attack and stroke; new studies on vaccines - Il Sole 24 ORE",
-      "published": "2026-12-15T14:31:44+00:00",
-      "sources": [
-        {
-          "name": "Il Sole 24 ORE",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcWNyU0taQkRqM0x5R1dJdXhoR0pQLTl3cVF3NnJ6ODVibU80Z21vQUpSMUtVaWtpUC1qZG8tTjFXaUx6SnQwc3ZlbWR0OGhRNkRJeFN4Nm9RZnlqUzdMYVRMa2VvcjZNOTJ4MVJYTTF3ZVU4WTYxT3RrVUlhWHZmQ0J6RjVidG1BT0tEUElQVktic1QwZGNsMXdNcFpJeEtrNUdLV295RlcxcWwyS1RKc3dNTlk?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "stroke",
-          "keyword": "stroke",
-          "related_drugs": [
-            {
-              "slug": "dronedarone",
-              "name": "Dronedarone",
-              "url": "/drugs/dronedarone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "9e7c5e710af6",
       "title": "Vernal Keratoconjunctivitis Market Forecast to Reach US$ 671.7 Million, Supported by 5.2% Annual Growth - Market.us Media",
       "published": "2026-12-15T07:35:00+00:00",
@@ -2035,71 +3601,6 @@
       ]
     },
     {
-      "id": "836c28b1322d",
-      "title": "New cartilage model to aid testing of arthritis treatments - Irish Medical Times",
-      "published": "2026-12-19T07:53:09+00:00",
-      "sources": [
-        {
-          "name": "Irish Medical Times",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWUhqazNCU3pfRGZjYTdsQmNyVzlabm84OGRuY2lqTVNPREtZWUxXamJnd18yTFR5RVV5NXVsT1YwMzltSUdPOFlUUDBkVE1SVy15MTF3ZVI4M2NhWWtwNVlkcXJVRjh3dVM4Z2ZrS2ZxT0plQjVUT3VJajB4YzhGLUc4TU1qSHV3Q2lrclBEMUZxNGFXalRaSWpn?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "osteoarthritis",
-          "keyword": "arthritis",
-          "related_drugs": [
-            {
-              "slug": "azathioprine",
-              "name": "Azathioprine",
-              "url": "/drugs/azathioprine/"
-            },
-            {
-              "slug": "capreomycin",
-              "name": "Capreomycin",
-              "url": "/drugs/capreomycin/"
-            },
-            {
-              "slug": "cefpodoxime",
-              "name": "Cefpodoxime",
-              "url": "/drugs/cefpodoxime/"
-            },
-            {
-              "slug": "clopidogrel",
-              "name": "Clopidogrel",
-              "url": "/drugs/clopidogrel/"
-            },
-            {
-              "slug": "daptomycin",
-              "name": "Daptomycin",
-              "url": "/drugs/daptomycin/"
-            },
-            {
-              "slug": "mesalazine",
-              "name": "Mesalazine",
-              "url": "/drugs/mesalazine/"
-            },
-            {
-              "slug": "nicorandil",
-              "name": "Nicorandil",
-              "url": "/drugs/nicorandil/"
-            },
-            {
-              "slug": "sulfasalazine",
-              "name": "Sulfasalazine",
-              "url": "/drugs/sulfasalazine/"
-            },
-            {
-              "slug": "tretinoin",
-              "name": "Tretinoin",
-              "url": "/drugs/tretinoin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "6184eb6e90b5",
       "title": "Dr Reddy's proposed arthritis drug fails to secure USFDA approval - CNBC TV18",
       "published": "2026-12-19T05:59:47+00:00",
@@ -2186,25 +3687,6 @@
               "url": "/drugs/dihydrotachysterol/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "384c598395c8",
-      "title": "What Medicine To Take For High Blood Sugar , Implications for Chronic Conditions",
-      "published": "2026-12-19T03:57:41+00:00",
-      "sources": [
-        {
-          "name": "NTNU",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOakNxUTZkVU1TN2l1bUZHa1hvRnYxU2NkS3RBejhiclZ5b3d2dTZaUy1DbF93cHYxT2tHRGZ4Z3J3eFhqOXB4dzEyWE51S3hlRmczNzhCMVNiRFRCWVdLT0ZabDlVS3Z5NEgwU2lJT1BkcWZOYkMtVjVYNHp0cFI2Y2hWaDlXSndnZmFHTFVKbE4yNEVOamVHQzdQYXlZcUE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "blood sugar",
-          "related_drugs": []
         }
       ]
     },
@@ -2931,71 +4413,6 @@
               "slug": "penciclovir",
               "name": "Penciclovir",
               "url": "/drugs/penciclovir/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "67a40a0d6cce",
-      "title": "Osteoarthritis Review Maps Complement’s Two-Sided Role in Joint Damage",
-      "published": "2026-12-18T10:36:19+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdVBzc1ZiSjJ3dVh1a2NNbno5Q0MwVGpmWWx1MnJzcGlwQmhQcG9DY1ZQRHFvUUV1a2xHbE5yTUhONV8yTksxOERsTTEweDdvUENJQlhRMzgzLUlEdVBhU2FqekhrUXdyUzZsRk9JRENaeGNQbHVqRXRYams0RmZCVnJ0QmZfX29faWFwNVBOV0g4SnM5cXRCRGlR?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "osteoarthritis",
-          "keyword": "osteoarthritis",
-          "related_drugs": [
-            {
-              "slug": "azathioprine",
-              "name": "Azathioprine",
-              "url": "/drugs/azathioprine/"
-            },
-            {
-              "slug": "capreomycin",
-              "name": "Capreomycin",
-              "url": "/drugs/capreomycin/"
-            },
-            {
-              "slug": "cefpodoxime",
-              "name": "Cefpodoxime",
-              "url": "/drugs/cefpodoxime/"
-            },
-            {
-              "slug": "clopidogrel",
-              "name": "Clopidogrel",
-              "url": "/drugs/clopidogrel/"
-            },
-            {
-              "slug": "daptomycin",
-              "name": "Daptomycin",
-              "url": "/drugs/daptomycin/"
-            },
-            {
-              "slug": "mesalazine",
-              "name": "Mesalazine",
-              "url": "/drugs/mesalazine/"
-            },
-            {
-              "slug": "nicorandil",
-              "name": "Nicorandil",
-              "url": "/drugs/nicorandil/"
-            },
-            {
-              "slug": "sulfasalazine",
-              "name": "Sulfasalazine",
-              "url": "/drugs/sulfasalazine/"
-            },
-            {
-              "slug": "tretinoin",
-              "name": "Tretinoin",
-              "url": "/drugs/tretinoin/"
             }
           ]
         }
@@ -3901,71 +5318,6 @@
           "name": "Adalimumab",
           "slug": "adalimumab",
           "url": "/drugs/adalimumab/"
-        }
-      ]
-    },
-    {
-      "id": "5dd3ff1a6c56",
-      "title": "Widely used osteoarthritis drug just failed its biggest clinical test yet - Science Daily",
-      "published": "2026-12-14T01:09:08+00:00",
-      "sources": [
-        {
-          "name": "Science Daily",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ZaEJ5LXR5ZDByMlpZQnVIWlc1SXctRU9KaWZLcEJna0FjTHpxVEpfcFphd21MR05wbTBWWk5ZNDVpXzNYZjJzTHR1ZHNuVTFqUWZuWTE5aDVsMDgwcVdtb21pY2hnQ0lRQ0tWam9paw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "osteoarthritis",
-          "keyword": "osteoarthritis",
-          "related_drugs": [
-            {
-              "slug": "azathioprine",
-              "name": "Azathioprine",
-              "url": "/drugs/azathioprine/"
-            },
-            {
-              "slug": "capreomycin",
-              "name": "Capreomycin",
-              "url": "/drugs/capreomycin/"
-            },
-            {
-              "slug": "cefpodoxime",
-              "name": "Cefpodoxime",
-              "url": "/drugs/cefpodoxime/"
-            },
-            {
-              "slug": "clopidogrel",
-              "name": "Clopidogrel",
-              "url": "/drugs/clopidogrel/"
-            },
-            {
-              "slug": "daptomycin",
-              "name": "Daptomycin",
-              "url": "/drugs/daptomycin/"
-            },
-            {
-              "slug": "mesalazine",
-              "name": "Mesalazine",
-              "url": "/drugs/mesalazine/"
-            },
-            {
-              "slug": "nicorandil",
-              "name": "Nicorandil",
-              "url": "/drugs/nicorandil/"
-            },
-            {
-              "slug": "sulfasalazine",
-              "name": "Sulfasalazine",
-              "url": "/drugs/sulfasalazine/"
-            },
-            {
-              "slug": "tretinoin",
-              "name": "Tretinoin",
-              "url": "/drugs/tretinoin/"
-            }
-          ]
         }
       ]
     },
@@ -6390,31 +7742,6 @@
       ]
     },
     {
-      "id": "d4e827c87220",
-      "title": "Five Routine Markers Discriminated Incident Stroke in a Chinese Cohort",
-      "published": "2026-12-18T07:28:20+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQS2tsckw4YkRFVVBSS1o0S1NFcWRVTF92ai1KM2RoTHUxczY3V2RmcllvRUxWSjd1TXkxZE9pTFBmMHRyX2p4RlVKOGljNHFvMThocE5LcU04WEtmNzhkdVdIeTQwbmRfNXdpV0FJYkYtdTdzMl9CaEttbzVHWkZ6cVVIQS1oUVkxWkQtVUcydTNnbmxMTVBHV2Jxbw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "stroke",
-          "keyword": "stroke",
-          "related_drugs": [
-            {
-              "slug": "dronedarone",
-              "name": "Dronedarone",
-              "url": "/drugs/dronedarone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "b9a23eb9d73b",
       "title": "Man with bleeding after pulling out catheter has low blood pressure, West Columbia SC - NewsBreak: Local News & Alerts",
       "published": "2026-12-18T03:46:29+00:00",
@@ -6471,127 +7798,6 @@
       ]
     },
     {
-      "id": "faa5a2f2c546",
-      "title": "Digital Stroke Education Improved Literacy; Blood Pressure Gains Varied",
-      "published": "2026-12-17T09:56:40+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQU0x2ZF8tY1VJcGl3OXllN1FUSkh2cXdHekJGcDRqcWJ5YV90R0dtaTBMZEd6dmRPY3QtVWptZlYxVjRodWhBUXNVV3hxSU44OUtlYVFtSTBVaDhjX0VlbDI3ZGlxazZXZFBBQlFBNER5SHdvV2tJUm1GdjZiYnNnMlM0dVhZZGtFZ3JUZURlTzdJZERCN0tiaXVUOA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hypertension",
-          "keyword": "blood pressure",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "stroke",
-          "keyword": "stroke",
-          "related_drugs": [
-            {
-              "slug": "dronedarone",
-              "name": "Dronedarone",
-              "url": "/drugs/dronedarone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "abae25d5f161",
-      "title": "Collagen supplements for joints: Do they help arthritis or joint pain? - Harvard Health",
-      "published": "2026-12-17T05:00:00+00:00",
-      "sources": [
-        {
-          "name": "Harvard Health",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdHdJREl3c3ZQcUNyOXI4TjVad29fSU5BUDQ4dVJINXBJV3ZETUhmRVAtVHU5TUhUWHExZmtET2lhSVZCeS1kZnhWeVRRMjVhbUxjMjBhZFpiUHhCXzdPOXJmN08tam1aMERxcms0Wjd3WlBBMWt0QmVjZ25yQlVCNEN1YUFTOWVFc3VGSVVVR2tNR0VxbXFRRkRIUUN6dFU1Y0JCYmVzYjFSSHoxaGpzbkprQ1ZUUQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "osteoarthritis",
-          "keyword": "arthritis",
-          "related_drugs": [
-            {
-              "slug": "azathioprine",
-              "name": "Azathioprine",
-              "url": "/drugs/azathioprine/"
-            },
-            {
-              "slug": "capreomycin",
-              "name": "Capreomycin",
-              "url": "/drugs/capreomycin/"
-            },
-            {
-              "slug": "cefpodoxime",
-              "name": "Cefpodoxime",
-              "url": "/drugs/cefpodoxime/"
-            },
-            {
-              "slug": "clopidogrel",
-              "name": "Clopidogrel",
-              "url": "/drugs/clopidogrel/"
-            },
-            {
-              "slug": "daptomycin",
-              "name": "Daptomycin",
-              "url": "/drugs/daptomycin/"
-            },
-            {
-              "slug": "mesalazine",
-              "name": "Mesalazine",
-              "url": "/drugs/mesalazine/"
-            },
-            {
-              "slug": "nicorandil",
-              "name": "Nicorandil",
-              "url": "/drugs/nicorandil/"
-            },
-            {
-              "slug": "sulfasalazine",
-              "name": "Sulfasalazine",
-              "url": "/drugs/sulfasalazine/"
-            },
-            {
-              "slug": "tretinoin",
-              "name": "Tretinoin",
-              "url": "/drugs/tretinoin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "cb7732b8dab6",
-      "title": "Bayer Splits Its Cardiovascular Bet: A Marketed Stroke Drug and an Early-Stage RNA Option - AD HOC NEWS",
-      "published": "2026-12-16T19:33:15+00:00",
-      "sources": [
-        {
-          "name": "AD HOC NEWS",
-          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQNjRUTVlmdko4ZGhTVUxxUnRXSGVlUFJSdDBmdVJadFljTkkybTNyLW1kbl9RU1oyc1ZFZ2Y2TEhuRUc4Vmpkc3FHX2F4YVVMU1BJemI3ZjN3Rm1VOGdGOFhmdWRTRXY4SjRTeUVHMlpQbHhHdGphbXBnYTlBNWM0a3BUSVpaUFdCaVE4d05vQ0ZaakJQNkNQUkt6dVNuZ0pPMVEwcy1Bd1NYOVJHcVBjUl9BUUhWajBuOHNoNWcwY3Z4emNnTFhYUDh1eTJXSWd2d0VEcGZtdnhCTzJVLVUtZDkxM2JqYUFIOEZ1UW1OMTlnUQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "stroke",
-          "keyword": "stroke",
-          "related_drugs": [
-            {
-              "slug": "dronedarone",
-              "name": "Dronedarone",
-              "url": "/drugs/dronedarone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "bdb0597cc1da",
       "title": "Patrice Roy Extends Leave Until January 11 After Laryngitis Damages Vocal Cords",
       "published": "2026-12-16T17:10:35+00:00",
@@ -6631,98 +7837,6 @@
               "slug": "phenoxymethylpenicillin",
               "name": "Phenoxymethylpenicillin",
               "url": "/drugs/phenoxymethylpenicillin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "9ed37bbcf682",
-      "title": "India records over 12 lakh new stroke cases annually; doctors warn of heightened risk during winter",
-      "published": "2026-12-16T06:49:00+00:00",
-      "sources": [
-        {
-          "name": "https://www.indiagazette.com/",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOUEzVlU3QjhlLUZSNHNXX2gwdkNCRlBrTXNMRlNoSHVmSGw4SjMyVWwtTG5ST3FZdXJkWW1Hbm9qdHVXeWNHU190N1dhN00waTlPcTBYNlN5ejRueHpaTjFIc3JsZjJLcEtzVW5kVm1kS1kweHJ3aEQwbUMzRzgzTWF1Yy1BMWIyb2dFWklTTVA2QnFpbjEyNG5Xc3pjNUctbHdRQURlam5fckFJaUFFV2FRM1VuOENZWWxGeGdwRzVEcy1aSFo0VnpUTEY0bkxEQTVhVjVPODh0dw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "stroke",
-          "keyword": "stroke",
-          "related_drugs": [
-            {
-              "slug": "dronedarone",
-              "name": "Dronedarone",
-              "url": "/drugs/dronedarone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a794beae69a9",
-      "title": "After Shingles, Neuralgia Linked to Higher Dementia, Stroke and Mortality Hazards",
-      "published": "2026-12-15T05:26:57+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOFZYWEVPbFFMTno2TXZUVUZNZGZOZG5WVWRGMDVDTkpTSFB4RTYyaTRCM3g2T2FRVnR1eTdhTUxoQUZTdmZwbWRyUHRxUUhBMkkwbzNXTXBfWW1zcndWckNrSk1lQTRnVUVQdHk4eC1OWnpzZUZHX2l3V3o2djF5QVJCVTJfTk50czBvUWhLY0h5eUF4NWpBZGxLdUZJeEwxbFl0MERsaw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "stroke",
-          "keyword": "stroke",
-          "related_drugs": [
-            {
-              "slug": "dronedarone",
-              "name": "Dronedarone",
-              "url": "/drugs/dronedarone/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "neuralgia",
-          "keyword": "neuralgia",
-          "related_drugs": [
-            {
-              "slug": "caffeine",
-              "name": "Caffeine",
-              "url": "/drugs/caffeine/"
-            },
-            {
-              "slug": "prilocaine",
-              "name": "Prilocaine",
-              "url": "/drugs/prilocaine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "e895141a72e9",
-      "title": "BMS, J&J's FXIa inhibitor milvexian comes up short again, this time in stroke - FirstWord Pharma",
-      "published": "2026-12-14T16:15:27+00:00",
-      "sources": [
-        {
-          "name": "FirstWord Pharma",
-          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9qVE1LRGJsRnZ2V0tETUc5VV9udlpLclk2dy1QN2o4TUUxa1Z4eFNXdEtocVAyd2xQUzlBdE10dDg5VUJBaUFBY3p3bDFnMEo2dEtN?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "stroke",
-          "keyword": "stroke",
-          "related_drugs": [
-            {
-              "slug": "dronedarone",
-              "name": "Dronedarone",
-              "url": "/drugs/dronedarone/"
             }
           ]
         }
@@ -6794,31 +7908,6 @@
       ]
     },
     {
-      "id": "6f73bb2e16f7",
-      "title": "Pill could significantly improve stroke recovery – study - NR Times",
-      "published": "2026-12-14T12:07:58+00:00",
-      "sources": [
-        {
-          "name": "NR Times",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdV9qaHI4czAycFJQLXVKTHMyZGJjS2JRMGZ2aWtHek55Sm9tdmNCTktCb1FKOE9Mc2lZS1NuMXI0QnBNYVZEQ0Q3N1E4SW1PMmhsN2NSQTdRcG4yOGQzcWh1bTlCam1kZWh1ckl0OGVMQ2YzdEIxN0FLSmJmOVV1UVB6ZXllRlBMa3N1X1ZiNA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "stroke",
-          "keyword": "stroke",
-          "related_drugs": [
-            {
-              "slug": "dronedarone",
-              "name": "Dronedarone",
-              "url": "/drugs/dronedarone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "f95bf20675c7",
       "title": "Malignant Hyperthermia After Spine Surgery: Court Orders Hospital to Pay More Than 120 Million Won",
       "published": "2026-12-14T10:30:00+00:00",
@@ -6838,31 +7927,6 @@
               "slug": "metyrapone",
               "name": "Metyrapone",
               "url": "/drugs/metyrapone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "d7a672d80760",
-      "title": "Christmas Means More After Bobbys Sudden Stroke - Mirage News",
-      "published": "2026-12-14T04:18:00+00:00",
-      "sources": [
-        {
-          "name": "Mirage News",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdXVZRWxmdThMNENtRHpPSGRrN0pHenFxRlU4RVNlZzY1d3BqZTBqRlFob0xCenN6QmxFWUNaZ2hLTXA4M1FGR2YtZ3NaVVZ1eS1ydHVERVpZcWZjb1p5WmxGcnVFNnoyVlVHRUZPMTF0RF9rWXJjQXM0SU1DcV8ySHpaeW1HOUhmSFln?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "stroke",
-          "keyword": "stroke",
-          "related_drugs": [
-            {
-              "slug": "dronedarone",
-              "name": "Dronedarone",
-              "url": "/drugs/dronedarone/"
             }
           ]
         }
@@ -12290,31 +13354,6 @@
       ]
     },
     {
-      "id": "37b2f880811a",
-      "title": "Tenaya Seeks Partners for Cardiomyopathy Gene Therapy Programs as it Shifts Focus to Small-Molecule Development",
-      "published": "2026-12-17T15:19:00+00:00",
-      "sources": [
-        {
-          "name": "GenomeWeb",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQb3RXc1YwREFTTVpfdHR6NlVyRi02ODdUeURGcXFFdS1RS3h6LWVmMlFLTXE0R1VONXZYWE5wNktMZThoVm82SzRKTVhUSDlxQ1Jkd0RnbWhtanl5SkJaUmZHbkt0ZFUxaWg3Y2R4bjBua1hOZ1gtOEVfeHd6VUlIbkpGcDVyWGIwbm1MTlhodVNvWk5rYXB2SHZEcEJjazlnQ0VpWWg0YzdvcGRnMUY1dmdTZw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cardiomyopathy",
-          "keyword": "cardiomyopathy",
-          "related_drugs": [
-            {
-              "slug": "acetazolamide",
-              "name": "Acetazolamide",
-              "url": "/drugs/acetazolamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "794081199a04",
       "title": "Hospitals record surge in cardiac, brain haemorrhage cases in city - The Times of India",
       "published": "2026-12-17T14:56:00+00:00",
@@ -12909,31 +13948,6 @@
       ]
     },
     {
-      "id": "edfc4b795002",
-      "title": "Beyond Distal Intestinal Obstruction Syndrome: A Case of Intussusception Revealing Colon Adenocarcinoma in Cystic Fibrosis",
-      "published": "2026-12-16T10:49:52+00:00",
-      "sources": [
-        {
-          "name": "Cureus",
-          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNTkRkYXFiMTQxamxNR05JSWF3am9DRzZ2NHR2WUc2S2tkblZWc3h3Wk16dks0SHpwRXJxakx6TE05ZGV2TEp0N0hwTzZXdzBKRWVvTWMyekxJQlUxMDZ4TlpnUGdLa3JkcUJWQ0phSTlHdnRIM0VhMkEwTzFJaXJRcmY4Q3JRMjJfc0hFTk9BX0N2eU5ncmptSTJWUERJNDRhc05LZ2pyY1VhVVVQMTBSTWNiSU5vbldXRWowRDZ1aVFkNXlyVW5xblNlWTF1emY2OTlCVFZOZGpCSzhEVzU2Q29qOUFJeXpIUDB0aTNhNWR1Zw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "intestinal obstruction",
-          "keyword": "intestinal obstruction",
-          "related_drugs": [
-            {
-              "slug": "acetazolamide",
-              "name": "Acetazolamide",
-              "url": "/drugs/acetazolamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "f53c7c3b8f32",
       "title": "‘A part of her is still living on’: Woman, 60, dies from brain aneurysm, saves 2 lives through organ donation - Stomp Singapore",
       "published": "2026-12-16T10:27:43+00:00",
@@ -13046,31 +14060,6 @@
               "slug": "dronedarone",
               "name": "Dronedarone",
               "url": "/drugs/dronedarone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "b62bbc16e8a2",
-      "title": "Could You Have a Bowel Obstruction? - NewsBreak: Local News & Alerts",
-      "published": "2026-12-15T23:33:55+00:00",
-      "sources": [
-        {
-          "name": "NewsBreak: Local News & Alerts",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNGtnTW1OUUxxSXVFWWk2MjJ1UkE4M1pRREpmVjRFOGZMR0VoQmYweG1EWElzSEVULXJhcFlSTWF1S3FRQW1UMngxOFdqX01LZUhYWlctYmpabDlPR0Qxc1U1S1ZGdHRKYTU3cmFUN3ZjcWFva0xkQ2l1ZXFRQWpkck5CRWFZWXYxRE5FLUVFUU9yN0xadWwybmxFM1FsbUk?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "intestinal obstruction",
-          "keyword": "bowel obstruction",
-          "related_drugs": [
-            {
-              "slug": "acetazolamide",
-              "name": "Acetazolamide",
-              "url": "/drugs/acetazolamide/"
             }
           ]
         }
@@ -17658,31 +18647,6 @@
               "slug": "etoposide",
               "name": "Etoposide",
               "url": "/drugs/etoposide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "5324b683249c",
-      "title": "Case Report Details Rare Mitral Chordal Myxoma in a 14-Year-Old",
-      "published": "2026-12-16T07:51:22+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQckNybkttMjJFczZKdjhqeV9ldVBuQXoxRTBsMEotRVZZT3FyTXU3eEV4NEtlUXduN2NRcC1uUk5qUUN2c3AzWUYxVmhWV3BPalBERDUyM2c1RlVFQTRpREp6OFZPQjFJMjVURzIwRUQ1QXRvSHlWZlc1QlRlZExZNEM1VGFid1lMTTZONzYydGdEUQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "myxoma",
-          "keyword": "myxoma",
-          "related_drugs": [
-            {
-              "slug": "liothyronine",
-              "name": "Liothyronine",
-              "url": "/drugs/liothyronine/"
             }
           ]
         }

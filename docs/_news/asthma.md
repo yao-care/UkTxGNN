@@ -3,9 +3,9 @@ layout: default
 title: "asthma News"
 parent: Health News
 nav_exclude: true
-description: "Health news about asthma. 12 articles, 3 related drugs."
+description: "Health news about asthma. 16 articles, 3 related drugs."
 permalink: /news/asthma/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # asthma News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about asthma?">
-<strong>asthma</strong> currently has <strong>12 news articles</strong> and 3 related drugs.
+<strong>asthma</strong> currently has <strong>16 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,39 @@ This page brings together the latest health news about “asthma” and lists th
 </ul>
 </div>
 
-## Related News (12)
+## Related News (16)
+
+### [Experts link asthma drug to insomnia, nightmares and sleepwalking in children - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUmVvVDFDaGdEb3pPQzZMdGtEcm8xOHBSM0lPNzFHYktUNER3QVRiRTk5Um5aa0hrNml5WVNmOU8yMGFaaDRoMWZIdUY0QVVvc0xFVlAwd2E1d0dXaDRMeUpzdlNULTdrVk1rNVU3eDR3WnFqT1h1a1dmMHFYd1l3WUVVczRxaDlmUVJKR3oxYnlBVVZYZzN1N09PbFZiMlZ5dFpjdnlCbVVadGNvMHJ0c3ZLWE9FR0dub25fLXpEcVc1bWRLLUFCLVY3MGxKOS03V1d5MGpR?oc=5)
+
+2026-12-19
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUmVvVDFDaGdEb3pPQzZMdGtEcm8xOHBSM0lPNzFHYktUNER3QVRiRTk5Um5aa0hrNml5WVNmOU8yMGFaaDRoMWZIdUY0QVVvc0xFVlAwd2E1d0dXaDRMeUpzdlNULTdrVk1rNVU3eDR3WnFqT1h1a1dmMHFYd1l3WUVVczRxaDlmUVJKR3oxYnlBVVZYZzN1N09PbFZiMlZ5dFpjdnlCbVVadGNvMHJ0c3ZLWE9FR0dub25fLXpEcVc1bWRLLUFCLVY3MGxKOS03V1d5MGpR?oc=5)
+
+---
+
+### [Popular asthma drug increases risk of insomnia, nightmares among preschool kids - Medical Xpress](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQV2Z1Mnk0WUtnYjZjOXA5YnpUNmdzbjlsQWFDOEh6WVVjWXRUMXdlbGRReVdSVmp3THZlSm1oQVlKZjB4U3puV0h6Xzk4blNOeFVzbjRuU2lxcmliVUgwYXNEMENuNWp6QkhOSDRNOVhFaDFQX24xcXVUdGVXakNtWmg0Y09jakM2YWdB?oc=5)
+
+2026-12-19
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQV2Z1Mnk0WUtnYjZjOXA5YnpUNmdzbjlsQWFDOEh6WVVjWXRUMXdlbGRReVdSVmp3THZlSm1oQVlKZjB4U3puV0h6Xzk4blNOeFVzbjRuU2lxcmliVUgwYXNEMENuNWp6QkhOSDRNOVhFaDFQX24xcXVUdGVXakNtWmg0Y09jakM2YWdB?oc=5)
+
+---
+
+### [Asthma drug linked to higher risk of nightmares and insomnia in young children](https://news.google.com/rss/articles/CBMirwFBVV95cUxQOW5zbG5BRm1VVm81OXFGUUZTMlBET3NpNWVNUUhmeDFRM1RsMWdBckhNOXRVQVVTTERFUHgwUEcxRHY4MFY5eGFFY0JYMWdrVFctY3dtZFRpaFRONG9QZVhfN3kxRWRLWm1kQ29QY0Z0VFdNcXFZZUdTMUJ3d1c3TjNFa05Ld0k5bThRR1NhaUhQNEhudEROSUxGOFU0elUzZHhYX3IzZ0JaZ0NOVldj?oc=5)
+
+2026-12-18
+
+Source: [Doctors.net.uk](https://news.google.com/rss/articles/CBMirwFBVV95cUxQOW5zbG5BRm1VVm81OXFGUUZTMlBET3NpNWVNUUhmeDFRM1RsMWdBckhNOXRVQVVTTERFUHgwUEcxRHY4MFY5eGFFY0JYMWdrVFctY3dtZFRpaFRONG9QZVhfN3kxRWRLWm1kQ29QY0Z0VFdNcXFZZUdTMUJ3d1c3TjNFa05Ld0k5bThRR1NhaUhQNEhudEROSUxGOFU0elUzZHhYX3IzZ0JaZ0NOVldj?oc=5)
+
+---
+
+### [Asthma Drug Linked to Sleepwalking, Insomnia - MedPage Today](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9wejZSdE02d01JWnJCbWJrVUtUR2VRa2FOa2R5YW5tOFpKeU8xeFR5enNxbDFWVFVhbHpHMGNWTVFGSy10cGxyX3Y1dHJZZzZfZnhjNE8tRkdBNUlzR04tNXpWbw?oc=5)
+
+2026-12-18
+
+Source: [MedPage Today](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9wejZSdE02d01JWnJCbWJrVUtUR2VRa2FOa2R5YW5tOFpKeU8xeFR5enNxbDFWVFVhbHpHMGNWTVFGSy10cGxyX3Y1dHJZZzZfZnhjNE8tRkdBNUlzR04tNXpWbw?oc=5)
+
+---
 
 ### [New study looks at managing multiple conditions for people living with severe asthma - European Lung Foundation | ELF](https://news.google.com/rss/articles/CBMixgFBVV95cUxNYzN2djd5RWV1aFdicGlvVEpMSHJONFdTY28xeHVSdTl6cXhwcy13VHdWSld6TmVyaHpVeEVKVk1IUmNxWlFWc1NTdGI1WUtaQjJ4dXVUREZPUUsxN1lEc2FPM09sVHZFbEhHVW96TnE5eUVtU0sxdm5kREhkTE1VLTFaMEEzSk1NYWhGNXVDa2UwSUsxT05IR1QxcHlEVWJ2NG5MT1hvS1djYnZjdWZHV2J4Ny04SUw2VzhyUEw0QjA3aTZENlE?oc=5)
 

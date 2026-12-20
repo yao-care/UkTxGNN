@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fidaxomicin. 9 predicted indications."
 permalink: /news/fidaxomicin/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-20
 ---
 
 # Fidaxomicin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Fidaxomicin?">
-<strong>Fidaxomicin</strong> currently has <strong>10 news articles</strong>, with 9 predicted indications.
+<strong>Fidaxomicin</strong> currently has <strong>11 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Fidaxomicin with the latest 
 <p><a href="{{ '/drugs/fidaxomicin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (11)
 
 ### [Ukraine disease report reveals three botulism deaths - Food Safety News](https://news.google.com/rss/articles/CBMilwFBVV95cUxOQnlTd3pVZF85Y3U5RkdFZVNMaC1zV1Z1cnRFNTBJWEJMcWlMU2dWQW0wNnBOQlVvcjl0czh6S1pjN205U1pEOXBaSTF5aUdBRFA0Umk1ZUtYOTRjWUM5WFdwRGRVS1ZuZThPOFlFRmFhaGNLMlFqZENXUzZ1dWxpUjdCcWdJdHhnQkVrN09ZNFlGQ0lUcGRv?oc=5)
 
@@ -130,6 +130,16 @@ Source: [Yonkers Times](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPV05
 <span class="news-basis">Link: “botulism” → predicted indication “toxin-mediated infectious botulism” (L5)</span>
 
 Source: [Lexington Herald Leader](https://news.google.com/rss/articles/CBMibEFVX3lxTE8xZ3c4djhpZ1o4RU1ackFEdEJjTXlzLUpnblNoYTJGQnpNUzhUUnFSeVpxamViREtsZGJLTkRZeF91TkFXTnMzYVZUTzhrQURPb0NYWGlPUVRGaksxT2l5Smo5Yk9KMi1jRUREStIBbEFVX3lxTFBlV2JldmNZTVFzZzhwSDZIbWV3dVQ4QU1ZX1BpcmNzOXA4em1aRC1TZ05YVTJDQ0ZickJyWW8tX1F5UzUwSm82R1NXQUE4N3c1c3E0ZHVRaEVhNmRkclhDa3k5blVTQllxalpzQQ?oc=5)
+
+---
+
+### [Impetigo Market Report Covers Key Segments, Regional Developments, and Leading Competitors - EIN News](https://news.google.com/rss/articles/CBMiygFBVV95cUxOeXI2YW9wWDVQcmZHaEw4bDYtRHNiakpiekxaSGFFOUxxV19LdEZERW9HTGk1RmxxN3lnRFdfbl9fSkh1RTY5XzFjNzh0VmhZRjZhWTdtOEpQeWJ2U0hUc2d6TnB5TWljNlZUYzlkUTMyMFpZQUNmWHhSS3ZEaVFjcGpYNWJVMzJRVk91dmJhQkZ0ZXFPY3JPMDVBSGM0ZjlJRWdfZTF1eUVJYVdTYmhyVTRLU19lTXRWUlNtN1h2YmNlVExXWXFvT0lR?oc=5)
+
+2026-12-14 <span class="news-indication-tag">impetigo</span>
+
+<span class="news-basis">Link: “impetigo” → predicted indication “impetigo” (L5)</span>
+
+Source: [EIN News](https://news.google.com/rss/articles/CBMiygFBVV95cUxOeXI2YW9wWDVQcmZHaEw4bDYtRHNiakpiekxaSGFFOUxxV19LdEZERW9HTGk1RmxxN3lnRFdfbl9fSkh1RTY5XzFjNzh0VmhZRjZhWTdtOEpQeWJ2U0hUc2d6TnB5TWljNlZUYzlkUTMyMFpZQUNmWHhSS3ZEaVFjcGpYNWJVMzJRVk91dmJhQkZ0ZXFPY3JPMDVBSGM0ZjlJRWdfZTF1eUVJYVdTYmhyVTRLU19lTXRWUlNtN1h2YmNlVExXWXFvT0lR?oc=5)
 
 ---
 
