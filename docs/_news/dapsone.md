@@ -35,6 +35,16 @@ This page combines the AI-predicted indications for Dapsone with the latest heal
 
 ## Related News (50)
 
+### [Skill Checkup: Severe Eczema and Lichenified Plaques in a 15-Year-Old Girl - Medscape Reference](https://news.google.com/rss/articles/CBMipAFBVV95cUxQdG9fbHFRVEQ5NEpIOHNhcnRwSkJLR1JJa1RjZVFJdXA2czJ4UmNLSFZobHBpbHFhQTBGS1dIMzlIaGc4N0FHcHB6dEl6a0lSU0N0TTh3eG00UHhTcVdTa0FHbFBERU50Q0ltWHdMTng2TUFPeDhzSVhoV3c5MWtLNjREU3JTdDhsZUtrRTc5UWtyUmc4WkNjN2xraXRkZ3QyR25KcA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">eczema</span>
+
+<span class="news-basis">Link: “eczema” → original (approved) indication</span>
+
+Source: [Medscape Reference](https://news.google.com/rss/articles/CBMipAFBVV95cUxQdG9fbHFRVEQ5NEpIOHNhcnRwSkJLR1JJa1RjZVFJdXA2czJ4UmNLSFZobHBpbHFhQTBGS1dIMzlIaGc4N0FHcHB6dEl6a0lSU0N0TTh3eG00UHhTcVdTa0FHbFBERU50Q0ltWHdMTng2TUFPeDhzSVhoV3c5MWtLNjREU3JTdDhsZUtrRTc5UWtyUmc4WkNjN2xraXRkZ3QyR25KcA?oc=5)
+
+---
+
 ### [Orissa HC stays 1-day jail term for Leprosy home superintendent - The New Indian Express](https://news.google.com/rss/articles/CBMivwFBVV95cUxONDlMMnJweXBGYXltMmI5UkVMc1ZjTGFKTHQ0Ym1nclI1T3R0dDMzRTlqLUQ5WnhzR0pnb290d3NxTnlrdzlqU2c3ZlFaOFNoR1dUX292WS1oY2xDUUVuMTVYNUV4V1FjODduaS1fdXM3b3JtY3JXU19BWkpIVlRzOUhxTF9kQUhZSGE0N0tBZDUyZll6T211WVVvWG1QU2N4cF9RZ0VpRDJSbEVaMXV0dFg4cnBOVVlwM3ZGMW54a9IBzAFBVV95cUxPQWlEckJwbkNkWGYwMldIZWUteWdId2E3N1BseFIwRkVrYThGdlVjbV9rbUZIbllyVXVlbHE3d19JZ2pSeW40aUtFdjFGUGFleWFGa1VnWmVUUFpDRml1dVdIUnQtZzVUVkEyU3I4ZXJ6RnVwNFdpQzF4d19Fak01MlBKTWRSSW5mSUZzcDlCallXeWF4ZmNpaEpHTWVfMDRLdjhOUFFpaVdyTGxiYmFJbmh6NEd4a0tGd2VKbVF4Qk9HSzYzYXFZLS1NQ1M?oc=5)
 
 2026-12-20 <span class="news-indication-tag">leprosy</span>
@@ -522,16 +532,6 @@ Source: [Vet Times](https://news.google.com/rss/articles/CBMioAFBVV95cUxQc2ZnS3J
 <span class="news-basis">Link: “atopic dermatitis” → original (approved) indication; “dermatitis” → original (approved) indication</span>
 
 Source: [Dermatology Times](https://news.google.com/rss/articles/CBMimgFBVV95cUxPVGxfSkdscGZ3V2tlSjI4aWV1T09jdjZhd1JXemowd1kwYnZkRXFVOHUxblVzRDJxbmw3YmNKNHpsRWRJZ1lWSmszVWQ4R1RlcFJseEw3TEExQno2aHVNUnBQQkNsMjl1dGQxWlpOdmNiWGhTUmQwMFJhZ0tQc0MwUTdpZ2dJOE15eUhWUGlGTWRvRlFVNV9YQ1pn?oc=5)
-
----
-
-### [Eczema sufferer says £20 cream 'helps calm winter breakouts significantly faster' - The Mirror](https://news.google.com/rss/articles/CBMilgFBVV95cUxOMGJ6Qm1EYXhSSkt5MXd1T2NpWmhJblRvUkMxTG01bGFHazFwOTdndXRUMDFjdUVzQlZ1MkhRT1Zfb0l4UUpVSG5ncG0zWndyY1RkUWJMTHRVZnFYVTBnQi1fRllSTUc4bi1vMGN4T1BQX2xGbHpPTzJKV2NqSFowR1hmSzlyZnFnMnVnc1JEdnV0YnplYmfSAZsBQVVfeXFMTkJudDZrQndjdnI1LXc1ZDdNV1JZOHdXb3h6NktOamE0c1FzM0V6WnBveXE1QVpjVW5BX1FkMHUxRkhsa05ZZVJjNWFmRUhiSHc1SlpmNDlCX05OSlhuLTNrbGdHcTczNlFaeEt5MGV5RGk5ZlJIUzVjODFLOTNfQkpBTmhmM3hObVhsRFY1RlBILW1EVnNLeUJHWUE?oc=5)
-
-2026-12-04 <span class="news-indication-tag">eczema</span>
-
-<span class="news-basis">Link: “eczema” → original (approved) indication</span>
-
-Source: [The Mirror](https://news.google.com/rss/articles/CBMilgFBVV95cUxOMGJ6Qm1EYXhSSkt5MXd1T2NpWmhJblRvUkMxTG01bGFHazFwOTdndXRUMDFjdUVzQlZ1MkhRT1Zfb0l4UUpVSG5ncG0zWndyY1RkUWJMTHRVZnFYVTBnQi1fRllSTUc4bi1vMGN4T1BQX2xGbHpPTzJKV2NqSFowR1hmSzlyZnFnMnVnc1JEdnV0YnplYmfSAZsBQVVfeXFMTkJudDZrQndjdnI1LXc1ZDdNV1JZOHdXb3h6NktOamE0c1FzM0V6WnBveXE1QVpjVW5BX1FkMHUxRkhsa05ZZVJjNWFmRUhiSHc1SlpmNDlCX05OSlhuLTNrbGdHcTczNlFaeEt5MGV5RGk5ZlJIUzVjODFLOTNfQkpBTmhmM3hObVhsRFY1RlBILW1EVnNLeUJHWUE?oc=5)
 
 ---
 

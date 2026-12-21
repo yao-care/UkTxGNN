@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "parkinsonism (Parkinson's disease) News"
+title: "Parkinson's (Parkinson's disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about parkinsonism (Parkinson's disease). 7 articles, 3 related drugs."
+description: "Health news about Parkinson's (Parkinson's disease). 9 articles, 3 related drugs."
 permalink: /news/parkinsons-disease/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
-# parkinsonism (Parkinson's disease) News
+# Parkinson's (Parkinson's disease) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about parkinsonism (Parkinson's disease)?">
-<strong>parkinsonism (Parkinson's disease)</strong> currently has <strong>7 news articles</strong> and 3 related drugs.
+<p class="key-answer" data-question="What news is there about Parkinson's (Parkinson's disease)?">
+<strong>Parkinson's (Parkinson's disease)</strong> currently has <strong>9 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “parkinsonism” and lists the drugs in the UkTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “Parkinson's” and lists the drugs in the UkTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -32,13 +32,29 @@ This page brings together the latest health news about “parkinsonism” and li
 </ul>
 </div>
 
-## Related News (7)
+## Related News (9)
+
+### [Advancing the Future of Parkinson's Research and Care Through The Michael J. Fox Foundation's Edmond J. Safra Fellowship in Movement Disorders - PR Newswire](https://news.google.com/rss/articles/CBMinwJBVV95cUxQQ252aWV6R3RHeU9KbllTQmxXaFJ2d3VGeVVUaTRUSURpRnFyYks4WFZ6TzdQSWwzekNXRHlRRjYyYWZFZDhQeDgxa1RPTW9jTjVfV2dWT1llV2tYUVFUZGlnLTBmdk5rNDRUX2tZb0ZzYXRHdHZ4M2FMZDI5UC1ITWFLVzNJWXZLWmMyYzU1cmwzZkt2bU9BcUtuMXVib09VWjdLdDJ2U0NUeXpSc1ZndFFoSjZ1eF9kenBRRE1vc1pjTHI0TEo0TXdVQ1JJTXpvY0lmdDFnZzRvMmU0Qm9VV2JVR0ktcjZNbzNEdHJpZklfNzh6Mk4xTHlQLXZ3TFBRdGlITUpQanVZZENsTnJoMU5JWFl5WHU1dVBvTnZUQQ?oc=5)
+
+2026-12-21
+
+Source: [PR Newswire](https://news.google.com/rss/articles/CBMinwJBVV95cUxQQ252aWV6R3RHeU9KbllTQmxXaFJ2d3VGeVVUaTRUSURpRnFyYks4WFZ6TzdQSWwzekNXRHlRRjYyYWZFZDhQeDgxa1RPTW9jTjVfV2dWT1llV2tYUVFUZGlnLTBmdk5rNDRUX2tZb0ZzYXRHdHZ4M2FMZDI5UC1ITWFLVzNJWXZLWmMyYzU1cmwzZkt2bU9BcUtuMXVib09VWjdLdDJ2U0NUeXpSc1ZndFFoSjZ1eF9kenBRRE1vc1pjTHI0TEo0TXdVQ1JJTXpvY0lmdDFnZzRvMmU0Qm9VV2JVR0ktcjZNbzNEdHJpZklfNzh6Mk4xTHlQLXZ3TFBRdGlITUpQanVZZENsTnJoMU5JWFl5WHU1dVBvTnZUQQ?oc=5)
+
+---
 
 ### [New Brain Models Reveal Clues to Rare Juvenile Parkinsonism, Point to Potential Treatment - Mount Sinai](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVHJ0N0tWVmhlTDA1WVJaNjE0Zk44REpxUENuRXBtRkpmMnZ6bU44cmViUWpIOURMMHlNb3lXZWdUSVhZM0dZa2lPMkhFQVdIM3ZsVm8tRjh5eHNtTlhjQkw3cGhYa01vMEF1WVhTbGRBeXpBc1picTZlTDhxSm1qMkt6elhzdjc2SG53S1ZEQTBKeVk1WGNjRE9PY0RHTUlaRy1HYVliUWFCejNCMENZUE93dk9MQ3hzRjhCM1EtYTV6RnBvNDc2UmwyWHBnTXI0?oc=5)
 
 2026-12-18
 
 Source: [Mount Sinai](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVHJ0N0tWVmhlTDA1WVJaNjE0Zk44REpxUENuRXBtRkpmMnZ6bU44cmViUWpIOURMMHlNb3lXZWdUSVhZM0dZa2lPMkhFQVdIM3ZsVm8tRjh5eHNtTlhjQkw3cGhYa01vMEF1WVhTbGRBeXpBc1picTZlTDhxSm1qMkt6elhzdjc2SG53S1ZEQTBKeVk1WGNjRE9PY0RHTUlaRy1HYVliUWFCejNCMENZUE93dk9MQ3hzRjhCM1EtYTV6RnBvNDc2UmwyWHBnTXI0?oc=5)
+
+---
+
+### [Parkinson's Disease - UF Health](https://news.google.com/rss/articles/CBMickFVX3lxTE5qY3otSnptbWtwX3dZbUtMVE5DQnVhUVNMaXVxdUd3SW50ZVdnTzNxMkpaTzFCLW1vLWVHTHZ4LUJCU0s2bElHOTJ2X2syOTNta25RdFNPWXJHTVJDQWdPYzlfaHZxd2dkQnByMjZnTGdMdw?oc=5)
+
+2026-12-15
+
+Source: [UF Health](https://news.google.com/rss/articles/CBMickFVX3lxTE5qY3otSnptbWtwX3dZbUtMVE5DQnVhUVNMaXVxdUd3SW50ZVdnTzNxMkpaTzFCLW1vLWVHTHZ4LUJCU0s2bElHOTJ2X2syOTNta25RdFNPWXJHTVJDQWdPYzlfaHZxd2dkQnByMjZnTGdMdw?oc=5)
 
 ---
 

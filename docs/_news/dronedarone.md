@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dronedarone. 9 predicted indications."
 permalink: /news/dronedarone/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Dronedarone News
@@ -50,6 +50,16 @@ This page combines the AI-predicted indications for Dronedarone with the latest 
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxOdTRwd2pYdjZVbFpqd21fem8tak9FZnIyenB5UE9vRWxPMXNZWGhDTHVLaGUwOG8xSzFZWmRUMFh1VUUyeWNZbHZwd0R3cl91WG1CRDBvQl90dFhmTkFKVnQzWWtZcnNWT2ZUZE5NczhuVDB0SUVkT0puYzdsZ2duUk9YUjN4RjZzcFNiMERBenp6Rmt1eV84eVBPejh5MjIzeW9iSw?oc=5)
+
+---
+
+### [Ninety-Day Acute Ischemic Stroke Readmission in People Hospitalized With Migraine With Aura - Neurology® Journals](https://news.google.com/rss/articles/CBMiakFVX3lxTE41ZUhnMjFlSWszTDBTMkJIZTNaUnA4VkVlU1RDNS1IUGt5LTlFdlhIWXgtSmhKTDNXbFpuTXZmYm4zTnNBcmRnSlF1ckhITG9Cb2VFdFVZdXZYeWF1blpuQkFBc1pCS3A3bFE?oc=5)
+
+2026-12-20 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
+
+Source: [Neurology® Journals](https://news.google.com/rss/articles/CBMiakFVX3lxTE41ZUhnMjFlSWszTDBTMkJIZTNaUnA4VkVlU1RDNS1IUGt5LTlFdlhIWXgtSmhKTDNXbFpuTXZmYm4zTnNBcmRnSlF1ckhITG9Cb2VFdFVZdXZYeWF1blpuQkFBc1pCS3A3bFE?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ Source: [Healthline](https://news.google.com/rss/articles/CBMilwFBVV95cUxOZUlQT2
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
 
 Source: [Medscape](https://news.google.com/rss/articles/CBMisgFBVV95cUxPaUV0aXd5dWQxb0lUbXpkZG84YTQyOTBLSkl3dTJlTjk5M3JhQnVJcWFGaFo3NWlEVmU1ejY1dkhYRFpxQUhueU8zeC03dHgwVGc3U1EteDFja3N2U3JjR3pVSlBwMEZiclZQT3hUZzRtOFM1SjQ2YnhFbjMxNmlwejVjWDBFZTlqVDhyaE1PSDRGYUluTEVPV3p1azljdnhjOFlYRVVLNzl4WDVrYVlIT3Vn?oc=5)
-
----
-
-### [FDA grants fast track status to Basking’s stroke therapy BB-031 - Pharmaceutical Technology](https://news.google.com/rss/articles/CBMihAFBVV95cUxONTdiUEZUUTBSZXJPcTNsa2FwZ3h2d244OXE1eUNzQ2NmNGRxODkyLUc2dzlzNS1YazFrektCTnhqcFRRTl9xZGN5YVJQeGxIYXF6aklvSG1nVGd6eTEtMWhfZG03bW1rdUlBR0pFOXliRkEwOVdidlh1eW5GQk9PWEFjeEE?oc=5)
-
-2026-12-02 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
-
-Source: [Pharmaceutical Technology](https://news.google.com/rss/articles/CBMihAFBVV95cUxONTdiUEZUUTBSZXJPcTNsa2FwZ3h2d244OXE1eUNzQ2NmNGRxODkyLUc2dzlzNS1YazFrektCTnhqcFRRTl9xZGN5YVJQeGxIYXF6aklvSG1nVGd6eTEtMWhfZG03bW1rdUlBR0pFOXliRkEwOVdidlh1eW5GQk9PWEFjeEE?oc=5)
 
 ---
 

@@ -43,6 +43,76 @@ This page combines the AI-predicted indications for Prasugrel with the latest he
 
 ## Related News (50)
 
+### [Migraine Impact, Not Vestibular Diagnosis, Linked to Illness Perception](https://news.google.com/rss/articles/CBMimgFBVV95cUxNNDUtVkV5R2hMaUZraVNtR1VRbmRSanRId3NfUDJBQ3FXV051bFdMSU9GRVpqNjd1cUIyd0lGNVhGUW95TzdkS3lZVllkb2NqVW5XMmJ1WFV5NDVhUVdyY3owd3I3WXhuY20wLV8ySkhuaW5jR1ZocDhrQ0JoRy1fazRyUlF6YkFrVnNNbkJWR0FJWjdrREhRN1dR?oc=5)
+
+2026-12-21 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxNNDUtVkV5R2hMaUZraVNtR1VRbmRSanRId3NfUDJBQ3FXV051bFdMSU9GRVpqNjd1cUIyd0lGNVhGUW95TzdkS3lZVllkb2NqVW5XMmJ1WFV5NDVhUVdyY3owd3I3WXhuY20wLV8ySkhuaW5jR1ZocDhrQ0JoRy1fazRyUlF6YkFrVnNNbkJWR0FJWjdrREhRN1dR?oc=5)
+
+---
+
+### [Woman with migraine and vision loss in Mt Pleasant, Mt Pleasant PA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZ3QtMlVIN0JLaEVGcHVhRERyc2JyNVhKbmk1RnFRc3llVkJwb0JGNmVvbDdwWXdWc1ludkx6NXFjUEdCbWh6WmNpRlNQeG84WXJIek1QbDE1WFNIOXoxMERGVUlHbHNmdFRPdHBLMkZHTVRVRGZUOEtjUTdMbHI2WUxnT0wtalgxVlRhb3lMTlMtZW5oMG52Y09GV19kcjROcTJVZHR3YUNnUG5yQmNmVWVMdTBybm51OFpyWmFQMVI?oc=5)
+
+2026-12-20 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZ3QtMlVIN0JLaEVGcHVhRERyc2JyNVhKbmk1RnFRc3llVkJwb0JGNmVvbDdwWXdWc1ludkx6NXFjUEdCbWh6WmNpRlNQeG84WXJIek1QbDE1WFNIOXoxMERGVUlHbHNmdFRPdHBLMkZHTVRVRGZUOEtjUTdMbHI2WUxnT0wtalgxVlRhb3lMTlMtZW5oMG52Y09GV19kcjROcTJVZHR3YUNnUG5yQmNmVWVMdTBybm51OFpyWmFQMVI?oc=5)
+
+---
+
+### [Woman with cluster migraine treated near Beech Street, Vincennes IN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdks5MVo2X1ctVURnczJtWFlLeWY4MFhtSU5ycjZQNDBXQWlXNnM0R0JqbjhOcVNiODVsQnFxVFNIRllnZEhYdmU0YUVSVHdEVDVXanlYaFRxQ2JvbXoyajJSbWFmb0MwakhadDVfMm4yM3d1enFEMXVPSERoX1l6ZHNVREJrblZ5V0RCcVVYdWw0ZVRFVl96S1NfSmlDU2lyQldzNGpqNE96eHFlRGtlRzQ0bEpmdkxjQ2hjUmxNaW9aUDdmNkk1NQ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdks5MVo2X1ctVURnczJtWFlLeWY4MFhtSU5ycjZQNDBXQWlXNnM0R0JqbjhOcVNiODVsQnFxVFNIRllnZEhYdmU0YUVSVHdEVDVXanlYaFRxQ2JvbXoyajJSbWFmb0MwakhadDVfMm4yM3d1enFEMXVPSERoX1l6ZHNVREJrblZ5V0RCcVVYdWw0ZVRFVl96S1NfSmlDU2lyQldzNGpqNE96eHFlRGtlRzQ0bEpmdkxjQ2hjUmxNaW9aUDdmNkk1NQ?oc=5)
+
+---
+
+### [Christiane Endler misses OL Lyonnes' 5-0 win with migraine - Tu Futbolero](https://news.google.com/rss/articles/CBMiogFBVV95cUxOYVlWSGxMMmtmZk5ySWRlbTBkYTNTRVRUTEZHcWhfaFFmSnh3cGU3d04zTzBOUE9NLUstQmd2eF9ZSl95ZWU3Tk93ZDk2NWlTVW1MeFRFLTExUmZ5TGhlWkJOMENQRHE3NE5WQ1JvRnBfQkozZ1lrcnNram9GVWtnTEQtbU1DdE83aUlMYTdUTGVSaldCMjE3dHdSNHREalIwQlE?oc=5)
+
+2026-12-20 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Tu Futbolero](https://news.google.com/rss/articles/CBMiogFBVV95cUxOYVlWSGxMMmtmZk5ySWRlbTBkYTNTRVRUTEZHcWhfaFFmSnh3cGU3d04zTzBOUE9NLUstQmd2eF9ZSl95ZWU3Tk93ZDk2NWlTVW1MeFRFLTExUmZ5TGhlWkJOMENQRHE3NE5WQ1JvRnBfQkozZ1lrcnNram9GVWtnTEQtbU1DdE83aUlMYTdUTGVSaldCMjE3dHdSNHREalIwQlE?oc=5)
+
+---
+
+### [Breakthrough in medicine: device created that relieves migraine pain without medication](https://news.google.com/rss/articles/CBMisAFBVV95cUxQUW4xVE5tTF80czFfRzhVQTBnWkFFVHFXRmh1UktSQVk5VVFwRjNxS3NOZm1lOVdLY2ZjQXlWYnpkdUpGakxiVjllXy04OG1YQ1A3WU91NEw4Q2VfUjllZnBHYWxIZUg4NXh5czhDM0FyUmtHZGhrcEhVVVBZRUVLb29FaXBpN2JqWjZZUDgxR18wSmtlVlVVclJUbldGXzQ0NHZ3SnNleXY4bGJwQ25vUg?oc=5)
+
+2026-12-20 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Baku.ws](https://news.google.com/rss/articles/CBMisAFBVV95cUxQUW4xVE5tTF80czFfRzhVQTBnWkFFVHFXRmh1UktSQVk5VVFwRjNxS3NOZm1lOVdLY2ZjQXlWYnpkdUpGakxiVjllXy04OG1YQ1A3WU91NEw4Q2VfUjllZnBHYWxIZUg4NXh5czhDM0FyUmtHZGhrcEhVVVBZRUVLb29FaXBpN2JqWjZZUDgxR18wSmtlVlVVclJUbldGXzQ0NHZ3SnNleXY4bGJwQ25vUg?oc=5)
+
+---
+
+### [Atogepant Trial Points to New Preventive Option for Menstrual Migraine](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVnFjci1URk9nczFSZ0o2MjYyRWxTQ1JZWkVkVFo3bElfam9GSnJoaU00SVJKS2wyOENpUjFjRC1HSGhNU2FTODg4ZVJyb3BlWEtrNHVpcENfbHVtRDROR3RmYmVBbHd2cHFtaUQybko0WEJIZW9aQm5hb0k4YUQzNDVyYzFET1ZidEdR?oc=5)
+
+2026-12-20 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [gadget.qoo10.co.id](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVnFjci1URk9nczFSZ0o2MjYyRWxTQ1JZWkVkVFo3bElfam9GSnJoaU00SVJKS2wyOENpUjFjRC1HSGhNU2FTODg4ZVJyb3BlWEtrNHVpcENfbHVtRDROR3RmYmVBbHd2cHFtaUQybko0WEJIZW9aQm5hb0k4YUQzNDVyYzFET1ZidEdR?oc=5)
+
+---
+
+### [Ninety-Day Acute Ischemic Stroke Readmission in People Hospitalized With Migraine With Aura - Neurology® Journals](https://news.google.com/rss/articles/CBMiakFVX3lxTE41ZUhnMjFlSWszTDBTMkJIZTNaUnA4VkVlU1RDNS1IUGt5LTlFdlhIWXgtSmhKTDNXbFpuTXZmYm4zTnNBcmRnSlF1ckhITG9Cb2VFdFVZdXZYeWF1blpuQkFBc1pCS3A3bFE?oc=5)
+
+2026-12-20 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Neurology® Journals](https://news.google.com/rss/articles/CBMiakFVX3lxTE41ZUhnMjFlSWszTDBTMkJIZTNaUnA4VkVlU1RDNS1IUGt5LTlFdlhIWXgtSmhKTDNXbFpuTXZmYm4zTnNBcmRnSlF1ckhITG9Cb2VFdFVZdXZYeWF1blpuQkFBc1pCS3A3bFE?oc=5)
+
+---
+
 ### [Orissa HC stays 1-day jail term for Leprosy home superintendent - The New Indian Express](https://news.google.com/rss/articles/CBMivwFBVV95cUxONDlMMnJweXBGYXltMmI5UkVMc1ZjTGFKTHQ0Ym1nclI1T3R0dDMzRTlqLUQ5WnhzR0pnb290d3NxTnlrdzlqU2c3ZlFaOFNoR1dUX292WS1oY2xDUUVuMTVYNUV4V1FjODduaS1fdXM3b3JtY3JXU19BWkpIVlRzOUhxTF9kQUhZSGE0N0tBZDUyZll6T211WVVvWG1QU2N4cF9RZ0VpRDJSbEVaMXV0dFg4cnBOVVlwM3ZGMW54a9IBzAFBVV95cUxPQWlEckJwbkNkWGYwMldIZWUteWdId2E3N1BseFIwRkVrYThGdlVjbV9rbUZIbllyVXVlbHE3d19JZ2pSeW40aUtFdjFGUGFleWFGa1VnWmVUUFpDRml1dVdIUnQtZzVUVkEyU3I4ZXJ6RnVwNFdpQzF4d19Fak01MlBKTWRSSW5mSUZzcDlCallXeWF4ZmNpaEpHTWVfMDRLdjhOUFFpaVdyTGxiYmFJbmh6NEd4a0tGd2VKbVF4Qk9HSzYzYXFZLS1NQ1M?oc=5)
 
 2026-12-20 <span class="news-indication-tag">leprosy</span>
@@ -470,76 +540,6 @@ Source: [European Pharmaceutical Review](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
 
 Source: [Zacks Investment Research](https://news.google.com/rss/articles/CBMirAFBVV95cUxPb3o5T2FfVE5oZ1hfSUJGSkZXamZ5bWx4ZlZUZ2Z0Vm5qNWtEUElpdGRoTHpHS2lqLWIyYUY2MUU3OW1CMV9qN1daeE1HMjFGdTNHT3VacEp4dnhMMFBXeHpvMllCRG1Ca0c4RWQ5TVRSdnVOZVQycWJ2dndjRWotbGFhQVZMMkdLQWZ2N3ViWHpnUC04VS1nbktmNU1uM2VydWNqM25BQTFta0tx?oc=5) · [TradingView](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOR3NzTzdZcTh5SUYtd2RHZnB6cG9GVm1sMEEzRTVicmt1ODdfblo5RlFuT20xSWxEOVhQcVBMcTV6eUNxN05hTnhYaEwwNXg1OUEzT3VsZnVHOEVITThqRDM4WDFLb21pM1JheG9zaHhPc0xGcFE5UDBrMWVFLUpHV3NWdFNEMXJCbmxVR0pfRGFhVTAtT3A1MGVKdlBJY2tXZEk3ZWNTOVp1ZXhaYVNHdkRUX3RORmtpTXdlX2Zod0dGQQ?oc=5)
-
----
-
-### [Lundbeck initiates Phase III development of bocunebart for chronic migraine with ESTABLISH program](https://news.google.com/rss/articles/CBMijAFBVV95cUxQV3hsWTFoY0NIUkdiRlVRNkgtZWtPN2s1cjN0WVdhb1hoSFNQek95YmlKN1hVa0NGN3hWNlBNTFM2VWxSbkdBNmFIb0JOb1BaRlhnNHRxNFNhc2ZneGVXZHJpcUZSVU4tblN3U3hCWlVrV2hxQnRKZTdkZk16RjJrQ1BGWTdFb3J6VXlPdQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [AllSci](https://news.google.com/rss/articles/CBMijAFBVV95cUxQV3hsWTFoY0NIUkdiRlVRNkgtZWtPN2s1cjN0WVdhb1hoSFNQek95YmlKN1hVa0NGN3hWNlBNTFM2VWxSbkdBNmFIb0JOb1BaRlhnNHRxNFNhc2ZneGVXZHJpcUZSVU4tblN3U3hCWlVrV2hxQnRKZTdkZk16RjJrQ1BGWTdFb3J6VXlPdQ?oc=5)
-
----
-
-### [Hinge Health CEO on expanding into migraine and GI care](https://news.google.com/rss/articles/CBMidEFVX3lxTE5LNmhPV0trQzY0anlyZElMaDd2cElGWFVraUt4cGJSOGlkY0NUNW9XVVF1Wk5PVE5pSnk5NFRqVE5ZUnh6VmtVZGUxc3JsNzY3THpGTFdxbGNpZjJqblBILVR1RnMzclJGRVNYTWh6bWIwcHBR?oc=5)
-
-2026-12-03 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [qz.com](https://news.google.com/rss/articles/CBMidEFVX3lxTE5LNmhPV0trQzY0anlyZElMaDd2cElGWFVraUt4cGJSOGlkY0NUNW9XVVF1Wk5PVE5pSnk5NFRqVE5ZUnh6VmtVZGUxc3JsNzY3THpGTFdxbGNpZjJqblBILVR1RnMzclJGRVNYTWh6bWIwcHBR?oc=5)
-
----
-
-### [Fewer migraine days and less pain with a new app - Medical Xpress](https://news.google.com/rss/articles/CBMidEFVX3lxTE1hazE3d3B6RXVYQmxXSGc3UVNsUlN0ZFk3V3JwVWRwZzVLQzFTZ01kQWtXTXNkUHVMRmJnbEZaRGJnVzNWLUNVaWVEQzBOOF9Gem96bFNUWTBZcWh0YzZhd0J4dkREYUNqVTZRSDlBZnE5UnU4?oc=5)
-
-2026-12-03 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [Medical Xpress](https://news.google.com/rss/articles/CBMidEFVX3lxTE1hazE3d3B6RXVYQmxXSGc3UVNsUlN0ZFk3V3JwVWRwZzVLQzFTZ01kQWtXTXNkUHVMRmJnbEZaRGJnVzNWLUNVaWVEQzBOOF9Gem96bFNUWTBZcWh0YzZhd0J4dkREYUNqVTZRSDlBZnE5UnU4?oc=5)
-
----
-
-### [Lundbeck moves migraine drug bocunebart into Phase 3](https://news.google.com/rss/articles/CBMib0FVX3lxTE5JZ1VPejQxRWJRRzNHT3NHSDZzNXhWc01rWEI2c2V5X09LT0tvd2MxMTdVUG1yZl9GaTRXbTFZWXRMd1RqdTJtSWNubkJaTU9feXJIdDQtSkg4dnludThpelRteW9WVGlBNWF3cklYOA?oc=5)
-
-2026-12-03 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [MedWatch](https://news.google.com/rss/articles/CBMib0FVX3lxTE5JZ1VPejQxRWJRRzNHT3NHSDZzNXhWc01rWEI2c2V5X09LT0tvd2MxMTdVUG1yZl9GaTRXbTFZWXRMd1RqdTJtSWNubkJaTU9feXJIdDQtSkg4dnludThpelRteW9WVGlBNWF3cklYOA?oc=5)
-
----
-
-### [Ubrogepant reduced menstrual migraine days versus placebo in topline phase 3 results - 2 Minute Medicine](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQW9GUUJQUUxfRTR6Ry14cjV6YXg1cEE3dW1oeWdpOW91UnllUGNHalJRT095d05RaUVhb2ZjQVVUZUpkd0lLZ09uYzlIMExfZUFUcm96SUQ4Z3FMRDNqTjY3bnZFWVJWbHczZENLa0NRUkFUT3BVcllMWHp5THBBeFROV0RCWGhORXV4R1p5RzZYWHRPTFBTTXktUXJNckhzSmc0eXl4NU43cHc1TzJRaGFSQVFKTXp4?oc=5)
-
-2026-12-03 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [2 Minute Medicine](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQW9GUUJQUUxfRTR6Ry14cjV6YXg1cEE3dW1oeWdpOW91UnllUGNHalJRT095d05RaUVhb2ZjQVVUZUpkd0lLZ09uYzlIMExfZUFUcm96SUQ4Z3FMRDNqTjY3bnZFWVJWbHczZENLa0NRUkFUT3BVcllMWHp5THBBeFROV0RCWGhORXV4R1p5RzZYWHRPTFBTTXktUXJNckhzSmc0eXl4NU43cHc1TzJRaGFSQVFKTXp4?oc=5)
-
----
-
-### [The efficacy and safety of ticagrelor and prasugrel versus clopidogrel in post-PCI dual antiplatelet therapy in chronic coronary syndrome: a systematic review and meta-analysis](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOcnNOeGpjX3BUU19nNGxzUW9CX2dGM2UtZC1sTzMxVHRfRF8xS295cE5aZFJpVnZlcU44T3Q0dE9UcmEtNHFLLTUtWHVqSmlEd2tEaXozLVlMRzhwbFM4UDV4SlMxMFVscUNTaUVmcTNmRFkxa05XenFrMVJXa1hwMFJkTHBFdDF2QjI5YVF3SE9ESFM0VHBNWjNxQ0VnVjR0blladVduSEcwVWJWZ0NSd3U1anVUTElqcXpiRkZack8tczljTEJxWUdZUFpfNk42YjFna2o0dw?oc=5)
-
-2026-12-03 <span class="news-drug-tag">Clopidogrel</span> <span class="news-drug-tag">Prasugrel</span> <span class="news-drug-tag">Ticagrelor</span>
-
-<span class="news-basis">Link: “prasugrel” → the news mentions this drug</span>
-
-Source: [springermedicine.com](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOcnNOeGpjX3BUU19nNGxzUW9CX2dGM2UtZC1sTzMxVHRfRF8xS295cE5aZFJpVnZlcU44T3Q0dE9UcmEtNHFLLTUtWHVqSmlEd2tEaXozLVlMRzhwbFM4UDV4SlMxMFVscUNTaUVmcTNmRFkxa05XenFrMVJXa1hwMFJkTHBFdDF2QjI5YVF3SE9ESFM0VHBNWjNxQ0VnVjR0blladVduSEcwVWJWZ0NSd3U1anVUTElqcXpiRkZack8tczljTEJxWUdZUFpfNk42YjFna2o0dw?oc=5)
-
----
-
-### [The painless red patches that lasted for two years turned out to be leprosy.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNVJ1U1N3SEtoV1h2OGZ4RkdDQV8wQlpvWlVXcm1XblJiLTdvbG1Kb0Zxeng0VGRjWlNpZi1ROVNYYnNYbnJ0YlpyYmJRcUplTXlGTU5XQXNqWHZDVnEzeml6TVZ5Q3B4OFpiY2JfM0lyOHE1RG1qQmRZcEFXckJNMmI4MTFYVkxNekFV?oc=5)
-
-2026-12-03 <span class="news-indication-tag">leprosy</span>
-
-<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNVJ1U1N3SEtoV1h2OGZ4RkdDQV8wQlpvWlVXcm1XblJiLTdvbG1Kb0Zxeng0VGRjWlNpZi1ROVNYYnNYbnJ0YlpyYmJRcUplTXlGTU5XQXNqWHZDVnEzeml6TVZ5Q3B4OFpiY2JfM0lyOHE1RG1qQmRZcEFXckJNMmI4MTFYVkxNekFV?oc=5)
 
 ---
 

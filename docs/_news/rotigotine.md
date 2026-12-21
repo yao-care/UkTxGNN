@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Rotigotine. 10 predicted indications."
 permalink: /news/rotigotine/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Rotigotine News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Rotigotine with the latest h
 </div>
 
 ## Related News (50)
+
+### [Advancing the Future of Parkinson's Research and Care Through The Michael J. Fox Foundation's Edmond J. Safra Fellowship in Movement Disorders - PR Newswire](https://news.google.com/rss/articles/CBMinwJBVV95cUxQQ252aWV6R3RHeU9KbllTQmxXaFJ2d3VGeVVUaTRUSURpRnFyYks4WFZ6TzdQSWwzekNXRHlRRjYyYWZFZDhQeDgxa1RPTW9jTjVfV2dWT1llV2tYUVFUZGlnLTBmdk5rNDRUX2tZb0ZzYXRHdHZ4M2FMZDI5UC1ITWFLVzNJWXZLWmMyYzU1cmwzZkt2bU9BcUtuMXVib09VWjdLdDJ2U0NUeXpSc1ZndFFoSjZ1eF9kenBRRE1vc1pjTHI0TEo0TXdVQ1JJTXpvY0lmdDFnZzRvMmU0Qm9VV2JVR0ktcjZNbzNEdHJpZklfNzh6Mk4xTHlQLXZ3TFBRdGlITUpQanVZZENsTnJoMU5JWFl5WHU1dVBvTnZUQQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">Parkinson's</span>
+
+<span class="news-basis">Link: “Parkinson's” → original (approved) indication</span>
+
+Source: [PR Newswire](https://news.google.com/rss/articles/CBMinwJBVV95cUxQQ252aWV6R3RHeU9KbllTQmxXaFJ2d3VGeVVUaTRUSURpRnFyYks4WFZ6TzdQSWwzekNXRHlRRjYyYWZFZDhQeDgxa1RPTW9jTjVfV2dWT1llV2tYUVFUZGlnLTBmdk5rNDRUX2tZb0ZzYXRHdHZ4M2FMZDI5UC1ITWFLVzNJWXZLWmMyYzU1cmwzZkt2bU9BcUtuMXVib09VWjdLdDJ2U0NUeXpSc1ZndFFoSjZ1eF9kenBRRE1vc1pjTHI0TEo0TXdVQ1JJTXpvY0lmdDFnZzRvMmU0Qm9VV2JVR0ktcjZNbzNEdHJpZklfNzh6Mk4xTHlQLXZ3TFBRdGlITUpQanVZZENsTnJoMU5JWFl5WHU1dVBvTnZUQQ?oc=5)
+
+---
 
 ### [ADHD Sleep Hypothesis Proposes Testing Wakefulness and Alzheimer’s Biomarkers](https://news.google.com/rss/articles/CBMiowFBVV95cUxPUjh0VDNFbFotYzhvMDA1YlN0ajRuNmtQUWlxcFRncFZNNmdNMk1vRGZyRnU0aEtKV2FScERiRXQ4NkRscGVUXzFSUzBndFRMV0ZMb3RwbmxaZVpjNDlaSTZnN1dELWNrbzZRaFhCV241VEVvY1EtSTVTMEpyX1VCN3M2elZuazlNMGFWcTVQcjZwRjRCa3NoSlFRRzRnU05DUHZ3?oc=5)
 
@@ -464,6 +474,16 @@ Source: [News-Medical](https://news.google.com/rss/articles/CBMizgFBVV95cUxOR0Zj
 
 ---
 
+### [Parkinson's Disease - UF Health](https://news.google.com/rss/articles/CBMickFVX3lxTE5qY3otSnptbWtwX3dZbUtMVE5DQnVhUVNMaXVxdUd3SW50ZVdnTzNxMkpaTzFCLW1vLWVHTHZ4LUJCU0s2bElHOTJ2X2syOTNta25RdFNPWXJHTVJDQWdPYzlfaHZxd2dkQnByMjZnTGdMdw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">parkinson's disease</span>
+
+<span class="news-basis">Link: “parkinson's disease” → original (approved) indication</span>
+
+Source: [UF Health](https://news.google.com/rss/articles/CBMickFVX3lxTE5qY3otSnptbWtwX3dZbUtMVE5DQnVhUVNMaXVxdUd3SW50ZVdnTzNxMkpaTzFCLW1vLWVHTHZ4LUJCU0s2bElHOTJ2X2syOTNta25RdFNPWXJHTVJDQWdPYzlfaHZxd2dkQnByMjZnTGdMdw?oc=5)
+
+---
+
 ### [GPs are too scared to deny anyone an ADHD diagnosis - The Telegraph](https://news.google.com/rss/articles/CBMikwFBVV95cUxQcWpReldTLUFBOHpGMmNLSXk2cVgxckFsU0pmTTJQZXlETGdiZTJNNno3RUVaaHRWZy05UW9lMUhIX3VjVENGZFVKLTJSMS1pNWVpeDE1OGJGZE5aZEhuYmpZTVJ0UDlRbFJ0anBwNXp0MTgzRXNxbmlkS1pheU9ZVmRnc0s5bUxlTnpBaHZ4cHpDc1k?oc=5)
 
 2026-12-15 <span class="news-indication-tag">ADHD</span>
@@ -521,26 +541,6 @@ Source: [practicalneurology.com](https://news.google.com/rss/articles/CBMixwFBVV
 <span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxOWnBEWEdJbDVhN3pNR0R1ZlkyUGI0MTlJUmNaeEx3elM5WDQ0blZSeDFpTEdKSHl3bjdZakhQX2p1MVNuZVFzdFAxX1pSdGphS0Z4eVE0RFl6OF9kd2pWQ3YzSjExWjNiaFM5SWl4SEtEOWsyZ1l0YVNkVnVRYk9mSm9MbnRkdXJKTW5hWmZ3UFNtS2pMaGtCZVBPNEd6LTQ?oc=5)
-
----
-
-### [Coroner highlights concerns for people with suspected ADHD after Wigan man’s death - Wigan Today](https://news.google.com/rss/articles/CBMihwFBVV95cUxPaDRPR2V4Rlp4a1RYLTQ0Y25Za2Z3LVNGVmtSRmYwWG0yVk9FRVhRSks2YnltblJHSVNFN2ltTzYyMTFHa1ViYVlRMHo1cHduc2Z6NVlIeXhjMU9kMzc4YUlzOUxGSkY4djQ5OHBZWkZHZHhhSkRLWkJyaXpMdTN0dXE0YmpkbWc?oc=5)
-
-2026-12-13 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [Wigan Today](https://news.google.com/rss/articles/CBMihwFBVV95cUxPaDRPR2V4Rlp4a1RYLTQ0Y25Za2Z3LVNGVmtSRmYwWG0yVk9FRVhRSks2YnltblJHSVNFN2ltTzYyMTFHa1ViYVlRMHo1cHduc2Z6NVlIeXhjMU9kMzc4YUlzOUxGSkY4djQ5OHBZWkZHZHhhSkRLWkJyaXpMdTN0dXE0YmpkbWc?oc=5)
-
----
-
-### [Ondansetron Trial Recruits Volunteers for Parkinson's and Lewy Body Dementia Hallucinations](https://news.google.com/rss/articles/CBMimwFBVV95cUxNeUZhejdSUU1NenRQQmN0TlV5eFpia0ZDTjJOQU9PRmdEVzh3eWlnekpLcVNpbmY0RXptM29jWUtSZmZMS3VKbTk3NmVWSjF1WjZYNFozenNlTnpMSkZfR013OWxEUjBkZ19tWU1NMDRHQzhFUkU1azdBUlZtQjZqR1lleTVod2R1c0g4ancwSFJnbmhTcnBBeFdoNA?oc=5)
-
-2026-12-12 <span class="news-indication-tag">Parkinson's</span> <span class="news-indication-tag">lewy body dementia</span>
-
-<span class="news-basis">Link: “Parkinson's” → original (approved) indication</span>
-
-Source: [Wisevoter](https://news.google.com/rss/articles/CBMimwFBVV95cUxNeUZhejdSUU1NenRQQmN0TlV5eFpia0ZDTjJOQU9PRmdEVzh3eWlnekpLcVNpbmY0RXptM29jWUtSZmZMS3VKbTk3NmVWSjF1WjZYNFozenNlTnpMSkZfR013OWxEUjBkZ19tWU1NMDRHQzhFUkU1azdBUlZtQjZqR1lleTVod2R1c0g4ancwSFJnbmhTcnBBeFdoNA?oc=5)
 
 ---
 

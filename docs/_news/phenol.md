@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Phenol. 8 predicted indications."
 permalink: /news/phenol/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
 # Phenol News
@@ -41,6 +41,16 @@ This page combines the AI-predicted indications for Phenol with the latest healt
 </div>
 
 ## Related News (50)
+
+### [Skill Checkup: Severe Eczema and Lichenified Plaques in a 15-Year-Old Girl - Medscape Reference](https://news.google.com/rss/articles/CBMipAFBVV95cUxQdG9fbHFRVEQ5NEpIOHNhcnRwSkJLR1JJa1RjZVFJdXA2czJ4UmNLSFZobHBpbHFhQTBGS1dIMzlIaGc4N0FHcHB6dEl6a0lSU0N0TTh3eG00UHhTcVdTa0FHbFBERU50Q0ltWHdMTng2TUFPeDhzSVhoV3c5MWtLNjREU3JTdDhsZUtrRTc5UWtyUmc4WkNjN2xraXRkZ3QyR25KcA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">eczema</span>
+
+<span class="news-basis">Link: “eczema” → original (approved) indication</span>
+
+Source: [Medscape Reference](https://news.google.com/rss/articles/CBMipAFBVV95cUxQdG9fbHFRVEQ5NEpIOHNhcnRwSkJLR1JJa1RjZVFJdXA2czJ4UmNLSFZobHBpbHFhQTBGS1dIMzlIaGc4N0FHcHB6dEl6a0lSU0N0TTh3eG00UHhTcVdTa0FHbFBERU50Q0ltWHdMTng2TUFPeDhzSVhoV3c5MWtLNjREU3JTdDhsZUtrRTc5UWtyUmc4WkNjN2xraXRkZ3QyR25KcA?oc=5)
+
+---
 
 ### [Gold Allergy Common in Dermatitis Patients, but Not Linked to Autoimmune Disease: Study - Medical Dialogues](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNlVVclV5YkdsOTJEV21wVnduVUpCRllPeTgtMktoYVFHc2tuVWFyOUpHM2E1OWY2Tnd6bDRMd3BTMF9WQWJ2MlhVV0Nyd1J6M3NVS2NYZ0VrS0h5VFJtMXdHUE1RSDR4RkxMVDVaOWswUXZRUXJxQ251X045T2tVRmZyVE9JWWg3WjBTZDdnZGRRSUE0R2Nrbk9BZWxnc01DOVdSS3h0QnBRWklXSU5QMUlCOU96SDFUcE5oR1h5VjVtVG5sOEpFa19Cd2dJRk1nYnlj0gHYAUFVX3lxTE5OeENIWk1UU3ZmYWNXdFNfTlNvYjFEb1dUTUtkallwQ0hmMzRzMjExXzZxa3RNb2JTbGVPT29Scm1EQ2lKS3ZzUS04dlBHSjdpVGVmRFB1a3FhWjE0Z2tnZDhkdXNVVnJEVGJJb0ctd1JvRXBXejhEVmZPeVFwbjl4djRzRjJtV2ZqSldxcUZhYjNhcmxuallEOF9nQlJ1YmJJeW5uZ2VBbjk3bUxfTDVjU0wzMWYxZVVfSlBPck56amlWb0lpRTVDTmJQV0ZtaHpXWGZzQW9CRg?oc=5)
 
@@ -529,16 +539,6 @@ Source: [The Times of India](https://news.google.com/rss/articles/CBMihwNBVV95cU
 <span class="news-basis">Link: “dry eye” → predicted indication “dry eye syndrome” (L5)</span>
 
 Source: [Optometry Advisor](https://news.google.com/rss/articles/CBMilwFBVV95cUxQenNGbkg2OTJxZWZUNkF5STBGYmRpTHN3bG9VZmZtSnluZldiQndoOGJvZEVfaExqZHZxZkZ2NTV4S3huVUY4Y0JXMS13Vzd6Qk9GTDhoanFHQ1p6RTNqZXFVOVZVdVlIbEZGb3ZmZXpiQUtSX0RBeG1KOE9EeUFYaWVPdTlta0NBZzVjRzJSZGt6bkN4SG9F?oc=5)
-
----
-
-### [Study debunks myth of South Island and facial eczema - Farmers Weekly](https://news.google.com/rss/articles/CBMirgFBVV95cUxNYU44ZDBrQ1NyQUVtbUNjOHN4TUlRbnlhSGpqWU9mRjhDcW1reEkyZDFEd0J2c2FIQ2x2YjEtQS1GcXVBcGZGN2x1enZjVEtEYzc5cVN2MFl6cWRVS0g3UjlyUWVJdXAwNE9lSkpUS3ZhQ0ZheHJGaVN0SEZBZ19mTXpmSWdScUY2ZnJSRF9ObVVwaC12aFY4d2hzT0gtWms3NHVuRGZGYkQ3RlJ3bGc?oc=5)
-
-2026-12-08 <span class="news-indication-tag">eczema</span>
-
-<span class="news-basis">Link: “eczema” → original (approved) indication</span>
-
-Source: [Farmers Weekly](https://news.google.com/rss/articles/CBMirgFBVV95cUxNYU44ZDBrQ1NyQUVtbUNjOHN4TUlRbnlhSGpqWU9mRjhDcW1reEkyZDFEd0J2c2FIQ2x2YjEtQS1GcXVBcGZGN2x1enZjVEtEYzc5cVN2MFl6cWRVS0g3UjlyUWVJdXAwNE9lSkpUS3ZhQ0ZheHJGaVN0SEZBZ19mTXpmSWdScUY2ZnJSRF9ObVVwaC12aFY4d2hzT0gtWms3NHVuRGZGYkQ3RlJ3bGc?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Amantadine. 4 predicted indications."
 permalink: /news/amantadine/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-21
 ---
 
 # Amantadine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Amantadine?">
-<strong>Amantadine</strong> currently has <strong>2 news articles</strong>, with 4 predicted indications.
+<strong>Amantadine</strong> currently has <strong>3 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ This page combines the AI-predicted indications for Amantadine with the latest h
 <p><a href="{{ '/drugs/amantadine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [How did transverse myelitis affect Yinka Shonibare’s life and career?](https://news.google.com/rss/articles/CBMipwFBVV95cUxNRnBSSHFMbTFTeXB6OWtxYnY3UEoxOUIxbzBzNjZmS3o0cS1GUTlZOU91TzcwUUpwS2R0SEJ4V0p1NllJdWVfZ1RSNDhVV3puMmI4VnRmNFk5R3dmMUF2Rnp4aU1QcG8wcWt1cjhOZ0w5dXFVUzhBQmtZYUJNdVlHZzZBS0RGQUF0eUJPaXFyQmpwdWRYc3FWSDVlZ0hBRXg5NVZOaVlJQQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">myelitis</span>
+
+<span class="news-basis">Link: “myelitis” → predicted indication “myelitis” (L5)</span>
+
+Source: [Britannica](https://news.google.com/rss/articles/CBMipwFBVV95cUxNRnBSSHFMbTFTeXB6OWtxYnY3UEoxOUIxbzBzNjZmS3o0cS1GUTlZOU91TzcwUUpwS2R0SEJ4V0p1NllJdWVfZ1RSNDhVV3puMmI4VnRmNFk5R3dmMUF2Rnp4aU1QcG8wcWt1cjhOZ0w5dXFVUzhBQmtZYUJNdVlHZzZBS0RGQUF0eUJPaXFyQmpwdWRYc3FWSDVlZ0hBRXg5NVZOaVlJQQ?oc=5)
+
+---
 
 ### [Sepsis Mimic: Aquaporin-4-Positive Neuromyelitis Optica With Longitudinally Extensive Transverse Myelitis (LETM)](https://news.google.com/rss/articles/CBMi-wFBVV95cUxNUS1DcXJHdlNoWFJIR054NWpUM3RSUXBMZXQ3ZTNRQ3V3SmtteUdGWjgzRHdaN1ByWkwtazBlNThkd3BsQnljTWlZdnRNQkFjdTktd2RJVGNTRTBaMFBQV0pVYXBmaVdnSDdIU3EzclNjbk1FektOMjdNazFaOW9uanRhbFowdlhPblZacUpmdDdoenV1dDFkZzJzaUxOMXJOQjB2Q1Ryd2VRR2hfYjVGUkFZZkt1VXd0TWZJRWZIajFGdkd2bVAweUVSOEVsSVUtSks0ZGotaHJQVmo0bzB4UENkQmdpUGJUUTVDZHJ6WGlBT3VJcVR1VWpzTQ?oc=5)
 

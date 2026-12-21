@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Diazepam. 10 predicted indications."
 permalink: /news/diazepam/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Diazepam News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Diazepam?">
-<strong>Diazepam</strong> currently has <strong>47 news articles</strong>, with 10 predicted indications.
+<strong>Diazepam</strong> currently has <strong>48 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Diazepam with the latest hea
 <p><a href="{{ '/drugs/diazepam/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (47)
+## Related News (48)
 
 ### [ADHD Sleep Hypothesis Proposes Testing Wakefulness and Alzheimer’s Biomarkers](https://news.google.com/rss/articles/CBMiowFBVV95cUxPUjh0VDNFbFotYzhvMDA1YlN0ajRuNmtQUWlxcFRncFZNNmdNMk1vRGZyRnU0aEtKV2FScERiRXQ4NkRscGVUXzFSUzBndFRMV0ZMb3RwbmxaZVpjNDlaSTZnN1dELWNrbzZRaFhCV241VEVvY1EtSTVTMEpyX1VCN3M2elZuazlNMGFWcTVQcjZwRjRCa3NoSlFRRzRnU05DUHZ3?oc=5)
 
@@ -321,6 +321,16 @@ Source: [Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [The Good Men Project](https://news.google.com/rss/articles/CBMirgFBVV95cUxPTmJVUUIwZDhpSWlJSW5VRU9KT0JpLUo1WmI4djNVWXh6MU03VlZtY0tRLUJuYm9EMTNIQ1B2TV9BQnZpMlZxMXlLX0ZINHhZS1BXY1ZRMC1RRWJfMzdUT1pKczlnX3RYbDRtamtVVnRGbnFhdW4zSVNBMWZYQXdnU1lpeGdtR3VVXzFfaVJHRUZkMmNWdkZBQ0s0N25oTTVGOGVsWDItZGNRVkVNbEE?oc=5)
+
+---
+
+### [Persistent post-herpetic neuralgia: Beware of complications that can cause insomnia.](https://news.google.com/rss/articles/CBMipAFBVV95cUxNMXlnT3UtYUtyVExTaHVWbk9nSlNqQzlVVUdWT05sbVo2WmlsMzltWFdoa2N0azA4LVdfenRDUE5EX3VFdHAxbHFkM1g1RkFJR20tRi1qVG05NDVCSG1tRFlaLW9ZamZtaGtLaHFPXzVmX3o2Y29hV0tJWmNFcVkyNnV4YXNaWWpOY0NvMWUwYUxSN1lpYVlCMm1GTXlVTkRBVmdPeQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">neuralgia</span> <span class="news-indication-tag">insomnia</span>
+
+<span class="news-basis">Link: “insomnia” → predicted indication “sleep disorder, initiating and maintaining sleep” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxNMXlnT3UtYUtyVExTaHVWbk9nSlNqQzlVVUdWT05sbVo2WmlsMzltWFdoa2N0azA4LVdfenRDUE5EX3VFdHAxbHFkM1g1RkFJR20tRi1qVG05NDVCSG1tRFlaLW9ZamZtaGtLaHFPXzVmX3o2Y29hV0tJWmNFcVkyNnV4YXNaWWpOY0NvMWUwYUxSN1lpYVlCMm1GTXlVTkRBVmdPeQ?oc=5)
 
 ---
 

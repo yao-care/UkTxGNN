@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Flumethasone. 10 predicted indications."
 permalink: /news/flumethasone/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
 # Flumethasone News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Flumethasone with the latest
 </div>
 
 ## Related News (50)
+
+### [Skill Checkup: Severe Eczema and Lichenified Plaques in a 15-Year-Old Girl - Medscape Reference](https://news.google.com/rss/articles/CBMipAFBVV95cUxQdG9fbHFRVEQ5NEpIOHNhcnRwSkJLR1JJa1RjZVFJdXA2czJ4UmNLSFZobHBpbHFhQTBGS1dIMzlIaGc4N0FHcHB6dEl6a0lSU0N0TTh3eG00UHhTcVdTa0FHbFBERU50Q0ltWHdMTng2TUFPeDhzSVhoV3c5MWtLNjREU3JTdDhsZUtrRTc5UWtyUmc4WkNjN2xraXRkZ3QyR25KcA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">eczema</span>
+
+<span class="news-basis">Link: “eczema” → original (approved) indication</span>
+
+Source: [Medscape Reference](https://news.google.com/rss/articles/CBMipAFBVV95cUxQdG9fbHFRVEQ5NEpIOHNhcnRwSkJLR1JJa1RjZVFJdXA2czJ4UmNLSFZobHBpbHFhQTBGS1dIMzlIaGc4N0FHcHB6dEl6a0lSU0N0TTh3eG00UHhTcVdTa0FHbFBERU50Q0ltWHdMTng2TUFPeDhzSVhoV3c5MWtLNjREU3JTdDhsZUtrRTc5UWtyUmc4WkNjN2xraXRkZ3QyR25KcA?oc=5)
+
+---
 
 ### [Baseline SALT Score Predicts Response in Pediatric Alopecia Areata - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMilwFBVV95cUxNTDFLY1Z6ZUlVSXNyRjhIOFB5N0FiRVRCRk5pNVI1WU4wZWNwdE1EZ0FOdGZSakRHQ1o2RTdjMmxZQkdFWXFDb2NBb0ZQM19Xci1sTHZWVEN3ckFjRGFwUTIyZDllUGtUSTd3ZW5yZldINS1hLVR2bk5ZU2lsUFA1cUY1S0VTUEVrZ3c2czJWVmw5Tm15cTJJ?oc=5)
 
@@ -531,16 +541,6 @@ Source: [Vet Times](https://news.google.com/rss/articles/CBMioAFBVV95cUxQc2ZnS3J
 <span class="news-basis">Link: “atopic dermatitis” → original (approved) indication</span>
 
 Source: [Dermatology Times](https://news.google.com/rss/articles/CBMimgFBVV95cUxPVGxfSkdscGZ3V2tlSjI4aWV1T09jdjZhd1JXemowd1kwYnZkRXFVOHUxblVzRDJxbmw3YmNKNHpsRWRJZ1lWSmszVWQ4R1RlcFJseEw3TEExQno2aHVNUnBQQkNsMjl1dGQxWlpOdmNiWGhTUmQwMFJhZ0tQc0MwUTdpZ2dJOE15eUhWUGlGTWRvRlFVNV9YQ1pn?oc=5)
-
----
-
-### [Eczema sufferer says £20 cream 'helps calm winter breakouts significantly faster' - The Mirror](https://news.google.com/rss/articles/CBMilgFBVV95cUxOMGJ6Qm1EYXhSSkt5MXd1T2NpWmhJblRvUkMxTG01bGFHazFwOTdndXRUMDFjdUVzQlZ1MkhRT1Zfb0l4UUpVSG5ncG0zWndyY1RkUWJMTHRVZnFYVTBnQi1fRllSTUc4bi1vMGN4T1BQX2xGbHpPTzJKV2NqSFowR1hmSzlyZnFnMnVnc1JEdnV0YnplYmfSAZsBQVVfeXFMTkJudDZrQndjdnI1LXc1ZDdNV1JZOHdXb3h6NktOamE0c1FzM0V6WnBveXE1QVpjVW5BX1FkMHUxRkhsa05ZZVJjNWFmRUhiSHc1SlpmNDlCX05OSlhuLTNrbGdHcTczNlFaeEt5MGV5RGk5ZlJIUzVjODFLOTNfQkpBTmhmM3hObVhsRFY1RlBILW1EVnNLeUJHWUE?oc=5)
-
-2026-12-04 <span class="news-indication-tag">eczema</span>
-
-<span class="news-basis">Link: “eczema” → original (approved) indication</span>
-
-Source: [The Mirror](https://news.google.com/rss/articles/CBMilgFBVV95cUxOMGJ6Qm1EYXhSSkt5MXd1T2NpWmhJblRvUkMxTG01bGFHazFwOTdndXRUMDFjdUVzQlZ1MkhRT1Zfb0l4UUpVSG5ncG0zWndyY1RkUWJMTHRVZnFYVTBnQi1fRllSTUc4bi1vMGN4T1BQX2xGbHpPTzJKV2NqSFowR1hmSzlyZnFnMnVnc1JEdnV0YnplYmfSAZsBQVVfeXFMTkJudDZrQndjdnI1LXc1ZDdNV1JZOHdXb3h6NktOamE0c1FzM0V6WnBveXE1QVpjVW5BX1FkMHUxRkhsa05ZZVJjNWFmRUhiSHc1SlpmNDlCX05OSlhuLTNrbGdHcTczNlFaeEt5MGV5RGk5ZlJIUzVjODFLOTNfQkpBTmhmM3hObVhsRFY1RlBILW1EVnNLeUJHWUE?oc=5)
 
 ---
 

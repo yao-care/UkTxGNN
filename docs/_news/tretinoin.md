@@ -32,7 +32,7 @@ This page combines the AI-predicted indications for Tretinoin with the latest he
 <li class="indication-matched">juvenile idiopathic arthritis<span class="indication-tag">📰 juvenile arthritis</span></li>
 <li>juvenile chronic polyarthritis</li>
 <li>juvenile arthritis due to defect in LACC1</li>
-<li class="indication-matched">osteoarthritis<span class="indication-tag">📰 osteoarthritis</span></li>
+<li class="indication-matched">osteoarthritis<span class="indication-tag">📰 arthritis</span></li>
 <li>pseudoachondroplasia</li>
 <li>acromesomelic dysplasia, Hunter-Thompson type</li>
 <li>Quinquaud's folliculitis decalvans</li>
@@ -42,6 +42,66 @@ This page combines the AI-predicted indications for Tretinoin with the latest he
 </div>
 
 ## Related News (50)
+
+### [Remergify Announces 2027 Platform-Hub Strategy to Accelerate Phase 2 Acute Myeloid Leukemia (AML) Clinical Development](https://news.google.com/rss/articles/CBMimAJBVV95cUxQWmg0R0IxSmZ1XzZEb0hpTUVicm1tWVlSdUM0QUZ4TTA5UVdlSlNTSkF6T2YwS0g4SnVBdDN4T0tpdC1yaTZLVzRxV1dhbmZIUGVYdHo1Q0ZlZHNzSEM1T1RXMmVhdnB6bTJMb05ncnY2REQ4ZHFSQlgzRXpxSGNXNUtJUzctWmFqV2dSdG9YV1ZjLWY0SHlPNUNvbkw4dVhlNU5qRWpDeTNidW5JSWFPWWhzTzZPNk5WZUxGNXI4QTV1Q2tLRHNMbnVFb01yUy01Q3Y2bEdDNDJqMHo0X0VpR0NZOS0zQjdlRTBCaEgzNGhEVExydUFlb1RoTl9GSlRuSUpuSUV4OGpoWkswMUNVSnYzTm01b3R0?oc=5)
+
+2026-12-21 <span class="news-indication-tag">leukemia</span> <span class="news-indication-tag">myeloid leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
+
+Source: [FinancialContent](https://news.google.com/rss/articles/CBMimAJBVV95cUxQWmg0R0IxSmZ1XzZEb0hpTUVicm1tWVlSdUM0QUZ4TTA5UVdlSlNTSkF6T2YwS0g4SnVBdDN4T0tpdC1yaTZLVzRxV1dhbmZIUGVYdHo1Q0ZlZHNzSEM1T1RXMmVhdnB6bTJMb05ncnY2REQ4ZHFSQlgzRXpxSGNXNUtJUzctWmFqV2dSdG9YV1ZjLWY0SHlPNUNvbkw4dVhlNU5qRWpDeTNidW5JSWFPWWhzTzZPNk5WZUxGNXI4QTV1Q2tLRHNMbnVFb01yUy01Q3Y2bEdDNDJqMHo0X0VpR0NZOS0zQjdlRTBCaEgzNGhEVExydUFlb1RoTl9GSlRuSUpuSUV4OGpoWkswMUNVSnYzTm01b3R0?oc=5)
+
+---
+
+### [Thalia Therapeutics hails transformational year as leukaemia drug reaches the clinic - Proactive financial news](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPc2hnVzdoYlN0dTBfdDFYUmRzZzdaR3hqRjIyRzZzNk8wVW05QThrbmZGNFVfNFladnpsNW5YY3NYUjhpUmJmS2tXaDZuSG9QSktyWTlLbFFHMTZCYTlBR1o3M0VlSHdhZDN6SnFjOV8xcF9PblI4di1abWVTUDVWU2owcWlUY3JNUVh0Sk1LaEltRnc5d0lLV1JHenNPd3VxcE0zTjdhVmFCdW9JM2FVNmU2RUY1cTVJalFWeVhCWUR6RXpXazhNemNjUEJUY3ltNURzX2MxcmpaemtNWVNuakkwT0VoajZuSmtF?oc=5)
+
+2026-12-21 <span class="news-indication-tag">leukaemia</span>
+
+<span class="news-basis">Link: “leukaemia” → original (approved) indication</span>
+
+Source: [Proactive financial news](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPc2hnVzdoYlN0dTBfdDFYUmRzZzdaR3hqRjIyRzZzNk8wVW05QThrbmZGNFVfNFladnpsNW5YY3NYUjhpUmJmS2tXaDZuSG9QSktyWTlLbFFHMTZCYTlBR1o3M0VlSHdhZDN6SnFjOV8xcF9PblI4di1abWVTUDVWU2owcWlUY3JNUVh0Sk1LaEltRnc5d0lLV1JHenNPd3VxcE0zTjdhVmFCdW9JM2FVNmU2RUY1cTVJalFWeVhCWUR6RXpXazhNemNjUEJUY3ltNURzX2MxcmpaemtNWVNuakkwT0VoajZuSmtF?oc=5)
+
+---
+
+### [Syndax reports 94% composite remission with Revuforj in leukemia trial](https://news.google.com/rss/articles/CBMingFBVV95cUxQQ0xnNjVLMndVVS1nSlV5blgwOHpSdmg0QVg3RHZmcEhmaXpjNHFleDNSMzJvbmlqNGxkMGVkb0Y3RldqYVg0SDN3SVJxT2tfWGw2alIxdENjNTJYRWRUUHcyOUhYWFVUV3JkU0ExTmlKQzRUYXlhR0JaTkk4U1d1eE1tYldiSmY4UDRUR0E4S1NkUzQ0TVVodnVwTXZXZw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
+
+Source: [더파마뉴스](https://news.google.com/rss/articles/CBMingFBVV95cUxQQ0xnNjVLMndVVS1nSlV5blgwOHpSdmg0QVg3RHZmcEhmaXpjNHFleDNSMzJvbmlqNGxkMGVkb0Y3RldqYVg0SDN3SVJxT2tfWGw2alIxdENjNTJYRWRUUHcyOUhYWFVUV3JkU0ExTmlKQzRUYXlhR0JaTkk4U1d1eE1tYldiSmY4UDRUR0E4S1NkUzQ0TVVodnVwTXZXZw?oc=5)
+
+---
+
+### [Blood drive honors Pleasant Grove father battling leukemia while giving back to others](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNLWQ1VmxCQUk4Nm5UOUhmWFVMRHBia2hpcGhXNm05bnNWOW1SaGFZQ0E1YWVOdGNiR0ZHVXpfVC1WazltRDlnay1zU0xHYVFsdWNHMHd5dWppRGI2SDBlLW9jMU5nV1VaZFdlTGZETGNfXzRkS0dHY240UU5IS0w5MmowNFN4SEpnZlA5a1drUzJzeWU2MGlncGlRcER1N05tSlA5UjNUTEVNTG9HdE40Q0d0Uno1VUNOb3pkR0llTkc?oc=5)
+
+2026-12-21 <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
+
+Source: [KSL](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNLWQ1VmxCQUk4Nm5UOUhmWFVMRHBia2hpcGhXNm05bnNWOW1SaGFZQ0E1YWVOdGNiR0ZHVXpfVC1WazltRDlnay1zU0xHYVFsdWNHMHd5dWppRGI2SDBlLW9jMU5nV1VaZFdlTGZETGNfXzRkS0dHY240UU5IS0w5MmowNFN4SEpnZlA5a1drUzJzeWU2MGlncGlRcER1N05tSlA5UjNUTEVNTG9HdE40Q0d0Uno1VUNOb3pkR0llTkc?oc=5)
+
+---
+
+### [Ester in 't Groen - Damen։ Reflecting on Challenges and Advances in Acute Myeloid Leukemia Beyond ASH 2026](https://news.google.com/rss/articles/CBMiigFBVV95cUxPMXgtaGxUOWZvSjUxU3FxZFdLaGZnUEpHNTZQVVgtY21RcVA5d01sdW5EeHktaTdvUGxpVTVEc1ExcjhpRVJIcDZZN2h5akpVTzlDY1dmdU43OWFZQ1FmLWxsaGtvSnptUHVkME9NVmk0UWg1eHF2MVEwWWVSX1c0emNSUEdzVjZxb3c?oc=5)
+
+2026-12-19 <span class="news-indication-tag">leukemia</span> <span class="news-indication-tag">myeloid leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiigFBVV95cUxPMXgtaGxUOWZvSjUxU3FxZFdLaGZnUEpHNTZQVVgtY21RcVA5d01sdW5EeHktaTdvUGxpVTVEc1ExcjhpRVJIcDZZN2h5akpVTzlDY1dmdU43OWFZQ1FmLWxsaGtvSnptUHVkME9NVmk0UWg1eHF2MVEwWWVSX1c0emNSUEdzVjZxb3c?oc=5)
+
+---
+
+### [AI-ECG Model Predicts Early Mortality Risk in Acute Myeloid Leukemia - Targeted Onc](https://news.google.com/rss/articles/CBMikAFBVV95cUxNYWg5YURCVkJ1emZoMTVnOEkzRXhsTlFfMmdPS19hTzN3OV9NMFhUMXZ6QUxPMTlndjhrRTdmbFVmd1JNRFktVnUxdE83QzdxWHMxQzU0LVlRaDBhcGVFQi00RFZsY1k1UXBHMjRVUVJ0c1J4djY2M2dObTQtQWJDcXRXcjl5SE9ZOHhQUTVfblk?oc=5)
+
+2026-12-19 <span class="news-indication-tag">leukemia</span> <span class="news-indication-tag">myeloid leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
+
+Source: [Targeted Onc](https://news.google.com/rss/articles/CBMikAFBVV95cUxNYWg5YURCVkJ1emZoMTVnOEkzRXhsTlFfMmdPS19hTzN3OV9NMFhUMXZ6QUxPMTlndjhrRTdmbFVmd1JNRFktVnUxdE83QzdxWHMxQzU0LVlRaDBhcGVFQi00RFZsY1k1UXBHMjRVUVJ0c1J4djY2M2dObTQtQWJDcXRXcjl5SE9ZOHhQUTVfblk?oc=5)
+
+---
 
 ### [New cartilage model to aid testing of arthritis treatments - Irish Medical Times](https://news.google.com/rss/articles/CBMimgFBVV95cUxOWUhqazNCU3pfRGZjYTdsQmNyVzlabm84OGRuY2lqTVNPREtZWUxXamJnd18yTFR5RVV5NXVsT1YwMzltSUdPOFlUUDBkVE1SVy15MTF3ZVI4M2NhWWtwNVlkcXJVRjh3dVM4Z2ZrS2ZxT0plQjVUT3VJajB4YzhGLUc4TU1qSHV3Q2lrclBEMUZxNGFXalRaSWpn?oc=5)
 
@@ -153,6 +213,16 @@ Source: [BJPenn.com](https://news.google.com/rss/articles/CBMivgFBVV95cUxOeUZpS1
 
 ---
 
+### [Analysis of outcomes in acute myeloid leukemia or myelodysplastic syndrome (IMAGE)](https://news.google.com/rss/articles/CBMiWEFVX3lxTE0wX0VOSnVEMUQ5VjY5a3VBSFNCU2F4Um5NN1pMZlNWWVUtX3lvN2d2ZF9FbTN6cHlWaEtFVFFtbnYwbWRnRExyRDlkZk1nV1BNMWN5cHZIVWk?oc=5)
+
+2026-12-18 <span class="news-indication-tag">leukemia</span> <span class="news-indication-tag">myelodysplastic syndrome</span> <span class="news-indication-tag">myeloid leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiWEFVX3lxTE0wX0VOSnVEMUQ5VjY5a3VBSFNCU2F4Um5NN1pMZlNWWVUtX3lvN2d2ZF9FbTN6cHlWaEtFVFFtbnYwbWRnRExyRDlkZk1nV1BNMWN5cHZIVWk?oc=5)
+
+---
+
 ### [Osteoarthritis Review Maps Complement’s Two-Sided Role in Joint Damage](https://news.google.com/rss/articles/CBMimgFBVV95cUxOdVBzc1ZiSjJ3dVh1a2NNbno5Q0MwVGpmWWx1MnJzcGlwQmhQcG9DY1ZQRHFvUUV1a2xHbE5yTUhONV8yTksxOERsTTEweDdvUENJQlhRMzgzLUlEdVBhU2FqekhrUXdyUzZsRk9JRENaeGNQbHVqRXRYams0RmZCVnJ0QmZfX29faWFwNVBOV0g4SnM5cXRCRGlR?oc=5)
 
 2026-12-18 <span class="news-indication-tag">osteoarthritis</span>
@@ -163,6 +233,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxOd
 
 ---
 
+### [Mum with leukaemia raising £100,000 for stem cell transplant](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9LQWMyRE5ubDh0eld2WHRUb2EzNWdEOTYxTHdGSUh6RTN0czIwSHVSYklHeC0xOURxaUlSbDlRZTNMZ1ExQlJpTnJJQWY5TF90M0p6RFctZlFsQU0?oc=5)
+
+2026-12-18 <span class="news-indication-tag">leukaemia</span>
+
+<span class="news-basis">Link: “leukaemia” → original (approved) indication</span>
+
+Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9LQWMyRE5ubDh0eld2WHRUb2EzNWdEOTYxTHdGSUh6RTN0czIwSHVSYklHeC0xOURxaUlSbDlRZTNMZ1ExQlJpTnJJQWY5TF90M0p6RFctZlFsQU0?oc=5)
+
+---
+
 ### [AbbVie secures EU approval for RINVOQ in juvenile arthritis patients](https://news.google.com/rss/articles/CBMiugFBVV95cUxQWVJ2QmhYR2Z0bXBpYkxMTWpTdzJKTDBZNTVIRFlEMzBCQUE4ZFBTcHJnZ19BOGtpbXpWY1duLWVNTkJmZzZWYVRKYklCX1BncF95QmNiWDJYTmx0bTlPWmhJdmZ5TEJjVlU3RE1IS19XQ1ZGdlhoY2F6MW9MSHFSZmdlcTE0SVQ1bDRxemxYZ1VaLXpiMEtaMUVJRDdvX1pVZTA5SWx1elJxOUpBY1BDNzNFNXVfV1RaZnc?oc=5)
 
 2026-12-18 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">juvenile arthritis</span>
@@ -170,6 +250,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxOd
 <span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5); “juvenile arthritis” → predicted indication “juvenile idiopathic arthritis” (L5)</span>
 
 Source: [scanx.trade](https://news.google.com/rss/articles/CBMiugFBVV95cUxQWVJ2QmhYR2Z0bXBpYkxMTWpTdzJKTDBZNTVIRFlEMzBCQUE4ZFBTcHJnZ19BOGtpbXpWY1duLWVNTkJmZzZWYVRKYklCX1BncF95QmNiWDJYTmx0bTlPWmhJdmZ5TEJjVlU3RE1IS19XQ1ZGdlhoY2F6MW9MSHFSZmdlcTE0SVQ1bDRxemxYZ1VaLXpiMEtaMUVJRDdvX1pVZTA5SWx1elJxOUpBY1BDNzNFNXVfV1RaZnc?oc=5)
+
+---
+
+### [Experts point out warning signs of leukemia that many people easily overlook.](https://news.google.com/rss/articles/CBMiowFBVV95cUxNUzllbWx0Z2tiNDNXR1VUeUdQTmVGakR1M1VzRVhTb3lpQ0NxQUVid3hJaDNTZ1NpaHpOcE80R2pQUGpWa0hDNHhqU0padzBLa3I0NnB6d0U0eU9nanlhbmZzR0x1dUFHR1ZZMC0yb1lTekJWS3A5OVRBbFF4TlNzWU05YW45czVvZGVBOWRNV3ZmWmhIOHpOT3dDSVZmdXJvQ0ww?oc=5)
+
+2026-12-18 <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxNUzllbWx0Z2tiNDNXR1VUeUdQTmVGakR1M1VzRVhTb3lpQ0NxQUVid3hJaDNTZ1NpaHpOcE80R2pQUGpWa0hDNHhqU0padzBLa3I0NnB6d0U0eU9nanlhbmZzR0x1dUFHR1ZZMC0yb1lTekJWS3A5OVRBbFF4TlNzWU05YW45czVvZGVBOWRNV3ZmWmhIOHpOT3dDSVZmdXJvQ0ww?oc=5)
 
 ---
 
@@ -450,96 +540,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMiggJBVV95cUxQVC14NGpVWE
 <span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMimwJBVV95cUxNSkhRXzVndzY0cW1Fem5QTlVNTHVLanQxTXRVUDF6YlUtX1M3S2JqeW9NUkpxVTM2b3lTYjJ5ZFdfOEJKMkZlLVJ4R2JMZHNib2tEZU5OVnJ1Q3NpSk9uTFRfVk93ZFFJR3A5UkcxRG5GOXpWSmZ6RWsza2hlVFpIMS1vd2Vwb0FyekJMbjg3eHdRY0ZlYUFsbTh2NGFRaWhtX3BUMnZ6akxSWWctTUdHREtsZFhsdzdldVNVQVZfMW1DSF9WRGJwWS13X1Rkd2hZcjI3MWpYQUFUMWZCb3RJNFpHTF9QV3dUREV3UEs3MXUxZTBTUHhlYVFCTy0xeURnM1dHM2hXTF9HQ2I0XzFPMEJoVC1WVFpIX1hr?oc=5)
-
----
-
-### [Conditional TERT Expression Reduces Cartilage Degradation in a Mouse Osteoarthritis Model](https://news.google.com/rss/articles/CBMitAFBVV95cUxPSVJySllIejZzQTRlR2MzYVlCZy1pb2owNjZPQ093NTI4eHR6ZnIwX3lrM0VUemR3a3g3RXJQRklHU2swYTVxN2xHRVZxa3BJdDFtVW94bDVkMGVGb0VSeXJ3SG5SMkJrbW9mTkdEMHo5VTVOLXJkUUhyQkFaR2h2akw0Ukw2S3dqck12WW95OW50QlZCUWh4NDdURGk1T3ZXbEJneXgwTUllMHRxVkcwM0c5Z3I?oc=5)
-
-2026-12-05 <span class="news-indication-tag">osteoarthritis</span>
-
-<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMitAFBVV95cUxPSVJySllIejZzQTRlR2MzYVlCZy1pb2owNjZPQ093NTI4eHR6ZnIwX3lrM0VUemR3a3g3RXJQRklHU2swYTVxN2xHRVZxa3BJdDFtVW94bDVkMGVGb0VSeXJ3SG5SMkJrbW9mTkdEMHo5VTVOLXJkUUhyQkFaR2h2akw0Ukw2S3dqck12WW95OW50QlZCUWh4NDdURGk1T3ZXbEJneXgwTUllMHRxVkcwM0c5Z3I?oc=5)
-
----
-
-### [Stem cells from Texas umbilical cord to help 12-year-old fight leukaemia - St Helens Star](https://news.google.com/rss/articles/CBMimwFBVV95cUxNejZmY0NYbEk2bDU0REJBbEVyeFZDQ3V6NUhTZXV5UzlianlNSzlEV05hQWNYZjVHbFlqcUFnbFVzbEJncmFETW9PUnpTazdtSGxnSlhPNVJvNHZuWTV0dHd4dGpuaGpaS1ZCckFtVHBpbVFJTC1id25jcF9oWGZQcGQwVWNjYnFRclFJbjJlZzlQUl9fckwzNWI5OA?oc=5)
-
-2026-12-05 <span class="news-indication-tag">leukaemia</span>
-
-<span class="news-basis">Link: “leukaemia” → original (approved) indication</span>
-
-Source: [St Helens Star](https://news.google.com/rss/articles/CBMimwFBVV95cUxNejZmY0NYbEk2bDU0REJBbEVyeFZDQ3V6NUhTZXV5UzlianlNSzlEV05hQWNYZjVHbFlqcUFnbFVzbEJncmFETW9PUnpTazdtSGxnSlhPNVJvNHZuWTV0dHd4dGpuaGpaS1ZCckFtVHBpbVFJTC1id25jcF9oWGZQcGQwVWNjYnFRclFJbjJlZzlQUl9fckwzNWI5OA?oc=5)
-
----
-
-### [Leukaemia testing breakthrough: One scan of the genome could replace multiple tests - Mathrubhumi English](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQS10MmxRYUFOT3RfNnZmSmZrRmNiTDhhUHBiSmdfeUI1Q3RyVGtoWk91UlQ3QlpzSUZJSmxnQTEtcEtjSjZnV2lpbkkwNDJQTElKSUlBYTZ0MkIzbWVrdjZkYVJ0UlRudlF1MzkxcVlFVTByank1SWJ0STB2M3Jmb1cxSV9uQ2RWT3dlaHhtWG8xOG5JRllET3AyMTZabXc4aGtQMUtFa3bSAagBQVVfeXFMTkEtdDJsUWFBTk90XzZ2Zkpma0ZjYkw4YVBwYkpnX3lCNUN0clRraFpPdVJUN0Jac0lGSUpsZ0ExLXBLY0o2Z1dpaW5JMDQyUExJSklJQWE2dDJCM21la3Y2ZGFSdFJUbnZRdTM5MXFZRVUwcmp5NUlidEkwdjNyZm9XMUlfbkNkVk93ZWh4bVhvMThuSUZZRE9wMjE2Wm13OGhrUDFLRWt2?oc=5)
-
-2026-12-05 <span class="news-indication-tag">leukaemia</span>
-
-<span class="news-basis">Link: “leukaemia” → original (approved) indication</span>
-
-Source: [Mathrubhumi English](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQS10MmxRYUFOT3RfNnZmSmZrRmNiTDhhUHBiSmdfeUI1Q3RyVGtoWk91UlQ3QlpzSUZJSmxnQTEtcEtjSjZnV2lpbkkwNDJQTElKSUlBYTZ0MkIzbWVrdjZkYVJ0UlRudlF1MzkxcVlFVTByank1SWJ0STB2M3Jmb1cxSV9uQ2RWT3dlaHhtWG8xOG5JRllET3AyMTZabXc4aGtQMUtFa3bSAagBQVVfeXFMTkEtdDJsUWFBTk90XzZ2Zkpma0ZjYkw4YVBwYkpnX3lCNUN0clRraFpPdVJUN0Jac0lGSUpsZ0ExLXBLY0o2Z1dpaW5JMDQyUExJSklJQWE2dDJCM21la3Y2ZGFSdFJUbnZRdTM5MXFZRVUwcmp5NUlidEkwdjNyZm9XMUlfbkNkVk93ZWh4bVhvMThuSUZZRE9wMjE2Wm13OGhrUDFLRWt2?oc=5)
-
----
-
-### [Genome Sequencing Finds Missed Leukemia Mutations](https://news.google.com/rss/articles/CBMimgFBVV95cUxONFR2djFpeDRLWlBIWjlQUE1zVmJmb3I4MF8wMFRVZnpWbE1QRGx1Q00zaF9wLTNmVUJqdEFqUGpkbmYxbElLaTBhMGJiQ3ZYSVRCX2VRc25EUDB4b2NZNGY1V05nYVFRX3Bqc0VIN2lweF9wcjNDcENmOGstTUY2VXY1amRFSGpmZXBTQmQ3UHVKcUxXTVpnbFR3?oc=5)
-
-2026-12-04 <span class="news-indication-tag">leukemia</span>
-
-<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
-
-Source: [Wisevoter](https://news.google.com/rss/articles/CBMimgFBVV95cUxONFR2djFpeDRLWlBIWjlQUE1zVmJmb3I4MF8wMFRVZnpWbE1QRGx1Q00zaF9wLTNmVUJqdEFqUGpkbmYxbElLaTBhMGJiQ3ZYSVRCX2VRc25EUDB4b2NZNGY1V05nYVFRX3Bqc0VIN2lweF9wcjNDcENmOGstTUY2VXY1amRFSGpmZXBTQmQ3UHVKcUxXTVpnbFR3?oc=5)
-
----
-
-### [NICE Recommends New At-Home Treatment Option for Acute Myeloid Leukaemia Patients - National Health Executive](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbURMYzkyLXRITXVXNUdqR3hUZ19PRzRkOFJ0NDFMTWNKTTN6MWUwdk1JdlJGUzhpa0pIQ3VfcDFTUG1TME0tMjU1djBNVGMyUy1aMjQyY0ZYejBONTgyb1gtcDZXV0JDaXdnWmk4b2VRRTkzWEtCVVQzUUpXWmF0U0M5WGRTVjlWbWZiaHFaNEo3LWNJUlRhZ25URDlyQW1OZ2VlM0RaV1JYeWMyb1hKYTRqUGZwdHhBUGQtVmhZaDU?oc=5)
-
-2026-12-04 <span class="news-indication-tag">leukaemia</span> <span class="news-indication-tag">myeloid leukaemia</span>
-
-<span class="news-basis">Link: “leukaemia” → original (approved) indication</span>
-
-Source: [National Health Executive](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbURMYzkyLXRITXVXNUdqR3hUZ19PRzRkOFJ0NDFMTWNKTTN6MWUwdk1JdlJGUzhpa0pIQ3VfcDFTUG1TME0tMjU1djBNVGMyUy1aMjQyY0ZYejBONTgyb1gtcDZXV0JDaXdnWmk4b2VRRTkzWEtCVVQzUUpXWmF0U0M5WGRTVjlWbWZiaHFaNEo3LWNJUlRhZ25URDlyQW1OZ2VlM0RaV1JYeWMyb1hKYTRqUGZwdHhBUGQtVmhZaDU?oc=5)
-
----
-
-### [This is little Josh from Urmston. His family were told three times by doctors that his aching legs and tiredness were just a virus or an iron deficiency before blood tests revealed an aggressive form of leukaemia 💔 When Josh began feeling unwell in 2021 aged ei](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOQjB0Y045czNxOW9yNWd2djRfNTVOdzJWVDRYUG1TdU9nTmtCUkNKYklZTTFIdklVaGNjOWFrWHFkbkxkVjNhVVJKcWt0dGI5THJPUENBX2N6eXctb2hSekRPaC1TMlZQQjNycWJWUGhrLXAyZmtUTktmaDdKZUlVejhxT3EyRzJoLUZmc2FFdVlqYmRVN3VIaTk2bDVDN3BMYWllMVhlOEJmcTdrOTllWURDNVVlUGdmY0dIbklVSnB5SzhrZ1QxeFVCanczaDl4bU0xNVNmb3BpVkcxWEJwdEdQeDVGcEE?oc=5)
-
-2026-12-04 <span class="news-indication-tag">leukaemia</span>
-
-<span class="news-basis">Link: “leukaemia” → original (approved) indication</span>
-
-Source: [Facebook](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOQjB0Y045czNxOW9yNWd2djRfNTVOdzJWVDRYUG1TdU9nTmtCUkNKYklZTTFIdklVaGNjOWFrWHFkbkxkVjNhVVJKcWt0dGI5THJPUENBX2N6eXctb2hSekRPaC1TMlZQQjNycWJWUGhrLXAyZmtUTktmaDdKZUlVejhxT3EyRzJoLUZmc2FFdVlqYmRVN3VIaTk2bDVDN3BMYWllMVhlOEJmcTdrOTllWURDNVVlUGdmY0dIbklVSnB5SzhrZ1QxeFVCanczaDl4bU0xNVNmb3BpVkcxWEJwdEdQeDVGcEE?oc=5)
-
----
-
-### [Antioxidants shift KRAS-mutant mouse myeloid disease toward T-cell leukemia](https://news.google.com/rss/articles/CBMiogFBVV95cUxPRDdIOEJSamFnUnU2UFpOMGt3SDNBUmJhSUtPVWJrMktTRWVpQWtjaG03WHRZSVkwZ1loZnh6TGRCTkRWM2tMdGoyZUp6bzNQa0tnNDdXc1BOcWpZdW9QS18zMUFmNTRQcWhlX3BiNVhCa25TOVczQW1sM3ppdlk3QnRqVERQZ0pyRlpyWmhiQjZHRnRiVDdVMUF2SmVaelVSdGc?oc=5)
-
-2026-12-03 <span class="news-indication-tag">leukemia</span>
-
-<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxPRDdIOEJSamFnUnU2UFpOMGt3SDNBUmJhSUtPVWJrMktTRWVpQWtjaG03WHRZSVkwZ1loZnh6TGRCTkRWM2tMdGoyZUp6bzNQa0tnNDdXc1BOcWpZdW9QS18zMUFmNTRQcWhlX3BiNVhCa25TOVczQW1sM3ppdlk3QnRqVERQZ0pyRlpyWmhiQjZHRnRiVDdVMUF2SmVaelVSdGc?oc=5)
-
----
-
-### [Revumenib Shows Higher Response Rates in Patients With Hard-to-Treat Acute Myeloid Leukemia](https://news.google.com/rss/articles/CBMiXkFVX3lxTFB6RnRGaEdwR3NlQWhUb0NIX0RmYWF5NkNsaks5aFphVGNDQ3JOZW9fRWJxVXBERXNhUk5HQmVBR3FsT0JINHBZMlRPZDA3WEt0SUpRWWJubkoxRnVkZmc?oc=5)
-
-2026-12-03 <span class="news-indication-tag">leukemia</span> <span class="news-indication-tag">myeloid leukemia</span>
-
-<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMiXkFVX3lxTFB6RnRGaEdwR3NlQWhUb0NIX0RmYWF5NkNsaks5aFphVGNDQ3JOZW9fRWJxVXBERXNhUk5HQmVBR3FsT0JINHBZMlRPZDA3WEt0SUpRWWJubkoxRnVkZmc?oc=5)
-
----
-
-### [RAS -mutant clones and leukemic tissue infiltration in extramedullary acute myeloid leukemia](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9xdTZ5anRYOFBOR09oZ3AwTVJCU2hKNGpIUWR4dHBVQjNMMGxpZGFwa2ZuY1RGTHF6cjMtYWNjWWoxczZMZnN0aGJ0dnRLLVhkRnBXQmlXTE1PZFN6Wm1j?oc=5)
-
-2026-12-03 <span class="news-indication-tag">leukemia</span> <span class="news-indication-tag">myeloid leukemia</span>
-
-<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9xdTZ5anRYOFBOR09oZ3AwTVJCU2hKNGpIUWR4dHBVQjNMMGxpZGFwa2ZuY1RGTHF6cjMtYWNjWWoxczZMZnN0aGJ0dnRLLVhkRnBXQmlXTE1PZFN6Wm1j?oc=5)
 
 ---
 

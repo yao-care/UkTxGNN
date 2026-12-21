@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about Nilotinib?">
-<strong>Nilotinib</strong> currently has <strong>29 news articles</strong>, with 1 predicted indications.
+<strong>Nilotinib</strong> currently has <strong>38 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,97 @@ This page combines the AI-predicted indications for Nilotinib with the latest he
 <p><a href="{{ '/drugs/nilotinib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (29)
+## Related News (38)
+
+### [Remergify Announces 2027 Platform-Hub Strategy to Accelerate Phase 2 Acute Myeloid Leukemia (AML) Clinical Development](https://news.google.com/rss/articles/CBMimAJBVV95cUxQWmg0R0IxSmZ1XzZEb0hpTUVicm1tWVlSdUM0QUZ4TTA5UVdlSlNTSkF6T2YwS0g4SnVBdDN4T0tpdC1yaTZLVzRxV1dhbmZIUGVYdHo1Q0ZlZHNzSEM1T1RXMmVhdnB6bTJMb05ncnY2REQ4ZHFSQlgzRXpxSGNXNUtJUzctWmFqV2dSdG9YV1ZjLWY0SHlPNUNvbkw4dVhlNU5qRWpDeTNidW5JSWFPWWhzTzZPNk5WZUxGNXI4QTV1Q2tLRHNMbnVFb01yUy01Q3Y2bEdDNDJqMHo0X0VpR0NZOS0zQjdlRTBCaEgzNGhEVExydUFlb1RoTl9GSlRuSUpuSUV4OGpoWkswMUNVSnYzTm01b3R0?oc=5)
+
+2026-12-21 <span class="news-indication-tag">leukemia</span> <span class="news-indication-tag">myeloid leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
+
+Source: [FinancialContent](https://news.google.com/rss/articles/CBMimAJBVV95cUxQWmg0R0IxSmZ1XzZEb0hpTUVicm1tWVlSdUM0QUZ4TTA5UVdlSlNTSkF6T2YwS0g4SnVBdDN4T0tpdC1yaTZLVzRxV1dhbmZIUGVYdHo1Q0ZlZHNzSEM1T1RXMmVhdnB6bTJMb05ncnY2REQ4ZHFSQlgzRXpxSGNXNUtJUzctWmFqV2dSdG9YV1ZjLWY0SHlPNUNvbkw4dVhlNU5qRWpDeTNidW5JSWFPWWhzTzZPNk5WZUxGNXI4QTV1Q2tLRHNMbnVFb01yUy01Q3Y2bEdDNDJqMHo0X0VpR0NZOS0zQjdlRTBCaEgzNGhEVExydUFlb1RoTl9GSlRuSUpuSUV4OGpoWkswMUNVSnYzTm01b3R0?oc=5)
+
+---
+
+### [Thalia Therapeutics hails transformational year as leukaemia drug reaches the clinic - Proactive financial news](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPc2hnVzdoYlN0dTBfdDFYUmRzZzdaR3hqRjIyRzZzNk8wVW05QThrbmZGNFVfNFladnpsNW5YY3NYUjhpUmJmS2tXaDZuSG9QSktyWTlLbFFHMTZCYTlBR1o3M0VlSHdhZDN6SnFjOV8xcF9PblI4di1abWVTUDVWU2owcWlUY3JNUVh0Sk1LaEltRnc5d0lLV1JHenNPd3VxcE0zTjdhVmFCdW9JM2FVNmU2RUY1cTVJalFWeVhCWUR6RXpXazhNemNjUEJUY3ltNURzX2MxcmpaemtNWVNuakkwT0VoajZuSmtF?oc=5)
+
+2026-12-21 <span class="news-indication-tag">leukaemia</span>
+
+<span class="news-basis">Link: “leukaemia” → original (approved) indication</span>
+
+Source: [Proactive financial news](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPc2hnVzdoYlN0dTBfdDFYUmRzZzdaR3hqRjIyRzZzNk8wVW05QThrbmZGNFVfNFladnpsNW5YY3NYUjhpUmJmS2tXaDZuSG9QSktyWTlLbFFHMTZCYTlBR1o3M0VlSHdhZDN6SnFjOV8xcF9PblI4di1abWVTUDVWU2owcWlUY3JNUVh0Sk1LaEltRnc5d0lLV1JHenNPd3VxcE0zTjdhVmFCdW9JM2FVNmU2RUY1cTVJalFWeVhCWUR6RXpXazhNemNjUEJUY3ltNURzX2MxcmpaemtNWVNuakkwT0VoajZuSmtF?oc=5)
+
+---
+
+### [Syndax reports 94% composite remission with Revuforj in leukemia trial](https://news.google.com/rss/articles/CBMingFBVV95cUxQQ0xnNjVLMndVVS1nSlV5blgwOHpSdmg0QVg3RHZmcEhmaXpjNHFleDNSMzJvbmlqNGxkMGVkb0Y3RldqYVg0SDN3SVJxT2tfWGw2alIxdENjNTJYRWRUUHcyOUhYWFVUV3JkU0ExTmlKQzRUYXlhR0JaTkk4U1d1eE1tYldiSmY4UDRUR0E4S1NkUzQ0TVVodnVwTXZXZw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
+
+Source: [더파마뉴스](https://news.google.com/rss/articles/CBMingFBVV95cUxQQ0xnNjVLMndVVS1nSlV5blgwOHpSdmg0QVg3RHZmcEhmaXpjNHFleDNSMzJvbmlqNGxkMGVkb0Y3RldqYVg0SDN3SVJxT2tfWGw2alIxdENjNTJYRWRUUHcyOUhYWFVUV3JkU0ExTmlKQzRUYXlhR0JaTkk4U1d1eE1tYldiSmY4UDRUR0E4S1NkUzQ0TVVodnVwTXZXZw?oc=5)
+
+---
+
+### [Blood drive honors Pleasant Grove father battling leukemia while giving back to others](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNLWQ1VmxCQUk4Nm5UOUhmWFVMRHBia2hpcGhXNm05bnNWOW1SaGFZQ0E1YWVOdGNiR0ZHVXpfVC1WazltRDlnay1zU0xHYVFsdWNHMHd5dWppRGI2SDBlLW9jMU5nV1VaZFdlTGZETGNfXzRkS0dHY240UU5IS0w5MmowNFN4SEpnZlA5a1drUzJzeWU2MGlncGlRcER1N05tSlA5UjNUTEVNTG9HdE40Q0d0Uno1VUNOb3pkR0llTkc?oc=5)
+
+2026-12-21 <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
+
+Source: [KSL](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNLWQ1VmxCQUk4Nm5UOUhmWFVMRHBia2hpcGhXNm05bnNWOW1SaGFZQ0E1YWVOdGNiR0ZHVXpfVC1WazltRDlnay1zU0xHYVFsdWNHMHd5dWppRGI2SDBlLW9jMU5nV1VaZFdlTGZETGNfXzRkS0dHY240UU5IS0w5MmowNFN4SEpnZlA5a1drUzJzeWU2MGlncGlRcER1N05tSlA5UjNUTEVNTG9HdE40Q0d0Uno1VUNOb3pkR0llTkc?oc=5)
+
+---
+
+### [Ester in 't Groen - Damen։ Reflecting on Challenges and Advances in Acute Myeloid Leukemia Beyond ASH 2026](https://news.google.com/rss/articles/CBMiigFBVV95cUxPMXgtaGxUOWZvSjUxU3FxZFdLaGZnUEpHNTZQVVgtY21RcVA5d01sdW5EeHktaTdvUGxpVTVEc1ExcjhpRVJIcDZZN2h5akpVTzlDY1dmdU43OWFZQ1FmLWxsaGtvSnptUHVkME9NVmk0UWg1eHF2MVEwWWVSX1c0emNSUEdzVjZxb3c?oc=5)
+
+2026-12-19 <span class="news-indication-tag">leukemia</span> <span class="news-indication-tag">myeloid leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiigFBVV95cUxPMXgtaGxUOWZvSjUxU3FxZFdLaGZnUEpHNTZQVVgtY21RcVA5d01sdW5EeHktaTdvUGxpVTVEc1ExcjhpRVJIcDZZN2h5akpVTzlDY1dmdU43OWFZQ1FmLWxsaGtvSnptUHVkME9NVmk0UWg1eHF2MVEwWWVSX1c0emNSUEdzVjZxb3c?oc=5)
+
+---
+
+### [AI-ECG Model Predicts Early Mortality Risk in Acute Myeloid Leukemia - Targeted Onc](https://news.google.com/rss/articles/CBMikAFBVV95cUxNYWg5YURCVkJ1emZoMTVnOEkzRXhsTlFfMmdPS19hTzN3OV9NMFhUMXZ6QUxPMTlndjhrRTdmbFVmd1JNRFktVnUxdE83QzdxWHMxQzU0LVlRaDBhcGVFQi00RFZsY1k1UXBHMjRVUVJ0c1J4djY2M2dObTQtQWJDcXRXcjl5SE9ZOHhQUTVfblk?oc=5)
+
+2026-12-19 <span class="news-indication-tag">leukemia</span> <span class="news-indication-tag">myeloid leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
+
+Source: [Targeted Onc](https://news.google.com/rss/articles/CBMikAFBVV95cUxNYWg5YURCVkJ1emZoMTVnOEkzRXhsTlFfMmdPS19hTzN3OV9NMFhUMXZ6QUxPMTlndjhrRTdmbFVmd1JNRFktVnUxdE83QzdxWHMxQzU0LVlRaDBhcGVFQi00RFZsY1k1UXBHMjRVUVJ0c1J4djY2M2dObTQtQWJDcXRXcjl5SE9ZOHhQUTVfblk?oc=5)
+
+---
+
+### [Analysis of outcomes in acute myeloid leukemia or myelodysplastic syndrome (IMAGE)](https://news.google.com/rss/articles/CBMiWEFVX3lxTE0wX0VOSnVEMUQ5VjY5a3VBSFNCU2F4Um5NN1pMZlNWWVUtX3lvN2d2ZF9FbTN6cHlWaEtFVFFtbnYwbWRnRExyRDlkZk1nV1BNMWN5cHZIVWk?oc=5)
+
+2026-12-18 <span class="news-indication-tag">leukemia</span> <span class="news-indication-tag">myelodysplastic syndrome</span> <span class="news-indication-tag">myeloid leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiWEFVX3lxTE0wX0VOSnVEMUQ5VjY5a3VBSFNCU2F4Um5NN1pMZlNWWVUtX3lvN2d2ZF9FbTN6cHlWaEtFVFFtbnYwbWRnRExyRDlkZk1nV1BNMWN5cHZIVWk?oc=5)
+
+---
+
+### [Mum with leukaemia raising £100,000 for stem cell transplant](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9LQWMyRE5ubDh0eld2WHRUb2EzNWdEOTYxTHdGSUh6RTN0czIwSHVSYklHeC0xOURxaUlSbDlRZTNMZ1ExQlJpTnJJQWY5TF90M0p6RFctZlFsQU0?oc=5)
+
+2026-12-18 <span class="news-indication-tag">leukaemia</span>
+
+<span class="news-basis">Link: “leukaemia” → original (approved) indication</span>
+
+Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9LQWMyRE5ubDh0eld2WHRUb2EzNWdEOTYxTHdGSUh6RTN0czIwSHVSYklHeC0xOURxaUlSbDlRZTNMZ1ExQlJpTnJJQWY5TF90M0p6RFctZlFsQU0?oc=5)
+
+---
+
+### [Experts point out warning signs of leukemia that many people easily overlook.](https://news.google.com/rss/articles/CBMiowFBVV95cUxNUzllbWx0Z2tiNDNXR1VUeUdQTmVGakR1M1VzRVhTb3lpQ0NxQUVid3hJaDNTZ1NpaHpOcE80R2pQUGpWa0hDNHhqU0padzBLa3I0NnB6d0U0eU9nanlhbmZzR0x1dUFHR1ZZMC0yb1lTekJWS3A5OVRBbFF4TlNzWU05YW45czVvZGVBOWRNV3ZmWmhIOHpOT3dDSVZmdXJvQ0ww?oc=5)
+
+2026-12-18 <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxNUzllbWx0Z2tiNDNXR1VUeUdQTmVGakR1M1VzRVhTb3lpQ0NxQUVid3hJaDNTZ1NpaHpOcE80R2pQUGpWa0hDNHhqU0padzBLa3I0NnB6d0U0eU9nanlhbmZzR0x1dUFHR1ZZMC0yb1lTekJWS3A5OVRBbFF4TlNzWU05YW45czVvZGVBOWRNV3ZmWmhIOHpOT3dDSVZmdXJvQ0ww?oc=5)
+
+---
 
 ### [Blood cancer can progress rapidly, so why is it often detected late?](https://news.google.com/rss/articles/CBMikgFBVV95cUxQaEdXS0R4dEpaMHNNNDEzY0xab1VEbWkxM1Q4ajFXVmZ6cmlYZlRpazA1SEJXWVdFREQwMFlZXzg3NDhmbEdNY1ZpcUZDTkRTQS1tSGtncm4wcGRfVHdRSkU3QTZxOWFJT2ZydzdNR1E3VjlTVEJsWHRMTHJrU2RqZHBiaUk2WlZ2SXFqaFZNMGVwUQ?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "myelodysplastic syndrome News"
 parent: Health News
 nav_exclude: true
-description: "Health news about myelodysplastic syndrome. 5 articles, 1 related drugs."
+description: "Health news about myelodysplastic syndrome. 7 articles, 1 related drugs."
 permalink: /news/myelodysplastic-syndrome/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-21
 ---
 
 # myelodysplastic syndrome News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about myelodysplastic syndrome?">
-<strong>myelodysplastic syndrome</strong> currently has <strong>5 news articles</strong> and 1 related drugs.
+<strong>myelodysplastic syndrome</strong> currently has <strong>7 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “myelodysplastic syndro
 </ul>
 </div>
 
-## Related News (5)
+## Related News (7)
+
+### [Analysis of outcomes in acute myeloid leukemia or myelodysplastic syndrome (IMAGE)](https://news.google.com/rss/articles/CBMiWEFVX3lxTE0wX0VOSnVEMUQ5VjY5a3VBSFNCU2F4Um5NN1pMZlNWWVUtX3lvN2d2ZF9FbTN6cHlWaEtFVFFtbnYwbWRnRExyRDlkZk1nV1BNMWN5cHZIVWk?oc=5)
+
+2026-12-18
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiWEFVX3lxTE0wX0VOSnVEMUQ5VjY5a3VBSFNCU2F4Um5NN1pMZlNWWVUtX3lvN2d2ZF9FbTN6cHlWaEtFVFFtbnYwbWRnRExyRDlkZk1nV1BNMWN5cHZIVWk?oc=5)
+
+---
+
+### [ASH: Odds of Myelodysplastic Syndrome Elevated With Agent Orange Exposure](https://news.google.com/rss/articles/CBMivAFBVV95cUxOMVZnTXRJUzFMUUFRT2dpNHFidUZyTDA1MmtNVjRWOU5vcGR1SzRDRUhUcDlFWmlFU1daVTJudTdxbHd1bENXVEt6UVVPOU5ZYXRNcHRDdjZqWWVWdWlIeHRJRmZvRUVWYk9YYllCVVFGZjZXNG9FQ1pOZGxJZ0ZQancxRjluOUYyVkZIQlJ0RVpueGJfLWM5bXIxcVdOdThFa29KTEJPekhuanp5VVZPb2hrX2pYTE1OVUtCRg?oc=5)
+
+2026-12-16
+
+Source: [HealthDay](https://news.google.com/rss/articles/CBMivAFBVV95cUxOMVZnTXRJUzFMUUFRT2dpNHFidUZyTDA1MmtNVjRWOU5vcGR1SzRDRUhUcDlFWmlFU1daVTJudTdxbHd1bENXVEt6UVVPOU5ZYXRNcHRDdjZqWWVWdWlIeHRJRmZvRUVWYk9YYllCVVFGZjZXNG9FQ1pOZGxJZ0ZQancxRjluOUYyVkZIQlJ0RVpueGJfLWM5bXIxcVdOdThFa29KTEJPekhuanp5VVZPb2hrX2pYTE1OVUtCRg?oc=5)
+
+---
 
 ### [Rigel Pharmaceuticals Reports Updated R289 Data in Lower-Risk Myelodysplastic Syndrome at ASH Meeting](https://news.google.com/rss/articles/CBMimwFBVV95cUxOVUZ3NkpOTThjZ285TVBoZmNUeVlBWnFCVkNaWDFJczZuSVUzTDN4NTVIcHhWOXRfdG9ISDZNSGU5TXAweEVHRnJWTU1VaThTQmZPNG14a2lCQ3RkVEoySnM2dGlQamtsbHIzdEJYRmw2b0JFX3FTbm54Y3c2STA2LXZvQjZqMWRkU3kxdXBZOWt2dldZQTlPeWtxMA?oc=5)
 
