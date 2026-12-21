@@ -3,9 +3,9 @@ layout: default
 title: "depression News"
 parent: Health News
 nav_exclude: true
-description: "Health news about depression. 24 articles, 3 related drugs."
+description: "Health news about depression. 25 articles, 3 related drugs."
 permalink: /news/depression/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
 # depression News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about depression?">
-<strong>depression</strong> currently has <strong>24 news articles</strong> and 3 related drugs.
+<strong>depression</strong> currently has <strong>25 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ This page brings together the latest health news about “depression” and list
 </ul>
 </div>
 
-## Related News (24)
+## Related News (25)
+
+### [Veterans report lasting drops in PTSD, depression, and anxiety after ibogaine and 5-MeO-DMT treatment](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZ054cFp0RkYzcjJHQm5FaGY0bkR3NldDYkxxNXRyTkNTWTRCVzZBTDY3Q2haemZDN0dqbFpBUDR0d1NMbU1ocHpwdFlta1VTRGt0SjBUWGRMS2s1UVFHbUZsdFM3TnZUQmhaSV9HMWNGTUdmZ2c4cEYtNFdLS2xvdEFFdGlMdm1KNm1GU2FJTWNGbVFTY3d1S2RpOTQ4WTAxUXVHeGpBRXUwUmdSQjBvUkRDTURCY2UzUTNqVlIwU2RPUQ?oc=5)
+
+2026-12-20
+
+Source: [PsyPost](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZ054cFp0RkYzcjJHQm5FaGY0bkR3NldDYkxxNXRyTkNTWTRCVzZBTDY3Q2haemZDN0dqbFpBUDR0d1NMbU1ocHpwdFlta1VTRGt0SjBUWGRMS2s1UVFHbUZsdFM3TnZUQmhaSV9HMWNGTUdmZ2c4cEYtNFdLS2xvdEFFdGlMdm1KNm1GU2FJTWNGbVFTY3d1S2RpOTQ4WTAxUXVHeGpBRXUwUmdSQjBvUkRDTURCY2UzUTNqVlIwU2RPUQ?oc=5)
+
+---
 
 ### [Depression linked to higher medication burden in heart patients](https://news.google.com/rss/articles/CBMiakFVX3lxTFBfcDRPRzV2akFMMEZJUFJ5WFBuRlhiR0NXOWcyYndCT1pxYWl5T0ZjRUVfZUplRll0aktMSmwzMTZ4SXdvTEhtVDVoQTQ2RDFqMU90V29pdUVtODMza1JzU09RMi1HRnZYNWc?oc=5)
 

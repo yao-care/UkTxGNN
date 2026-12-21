@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Mianserin. 4 predicted indications."
 permalink: /news/mianserin/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
 # Mianserin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Mianserin?">
-<strong>Mianserin</strong> currently has <strong>36 news articles</strong>, with 4 predicted indications.
+<strong>Mianserin</strong> currently has <strong>37 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ This page combines the AI-predicted indications for Mianserin with the latest he
 <p><a href="{{ '/drugs/mianserin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (36)
+## Related News (37)
+
+### [Veterans report lasting drops in PTSD, depression, and anxiety after ibogaine and 5-MeO-DMT treatment](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZ054cFp0RkYzcjJHQm5FaGY0bkR3NldDYkxxNXRyTkNTWTRCVzZBTDY3Q2haemZDN0dqbFpBUDR0d1NMbU1ocHpwdFlta1VTRGt0SjBUWGRMS2s1UVFHbUZsdFM3TnZUQmhaSV9HMWNGTUdmZ2c4cEYtNFdLS2xvdEFFdGlMdm1KNm1GU2FJTWNGbVFTY3d1S2RpOTQ4WTAxUXVHeGpBRXUwUmdSQjBvUkRDTURCY2UzUTNqVlIwU2RPUQ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">PTSD</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [PsyPost](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZ054cFp0RkYzcjJHQm5FaGY0bkR3NldDYkxxNXRyTkNTWTRCVzZBTDY3Q2haemZDN0dqbFpBUDR0d1NMbU1ocHpwdFlta1VTRGt0SjBUWGRMS2s1UVFHbUZsdFM3TnZUQmhaSV9HMWNGTUdmZ2c4cEYtNFdLS2xvdEFFdGlMdm1KNm1GU2FJTWNGbVFTY3d1S2RpOTQ4WTAxUXVHeGpBRXUwUmdSQjBvUkRDTURCY2UzUTNqVlIwU2RPUQ?oc=5)
+
+---
 
 ### ['Severe agoraphobia left me unable to open my front door - now I run my own business’ - Glasgow Live](https://news.google.com/rss/articles/CBMilwFBVV95cUxNV21EVndVbHJmSU5xMEh6b0N4SjZGVmtLYTZuTUlrV2FFQk5GUmJFSVU0dm5jX1Y3SnluRkNYNHc0bTFFM1lJMzRjaWJjd3gtMDhYMXFLMVppcnpobG5LeHJiM3JiOEI2bmQ0TkNPZHdzbkM5Vk96dmpTa0k1S2pfTlg4TnVuaEV2cHFZcDhUZDQwNmtPcXZR0gGcAUFVX3lxTFBBRVQxVlBQQzhGdkRVMFhiYUlrZ3hHaVE3QWh1eVlMWHZ6LWg0dFc0QnpGUDgwa3dXTTdZLTRlRGE0UGRiVkxBSThQN0FSSF9JTExkc2UxMkpUMjR4TlFrMERBZzJ4dGpDalc1WjU1cjJxZjFQelR5RWhrdHVQY3VoUVFZeDdMWDhic25QTFBkLXo4TzBSUXd3enZYZQ?oc=5)
 

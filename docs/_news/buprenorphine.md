@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Buprenorphine. 6 predicted indications."
 permalink: /news/buprenorphine/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-21
 ---
 
 # Buprenorphine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Buprenorphine?">
-<strong>Buprenorphine</strong> currently has <strong>2 news articles</strong>, with 6 predicted indications.
+<strong>Buprenorphine</strong> currently has <strong>3 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Buprenorphine with the lates
 <li>acute intermittent porphyria</li>
 <li>lingual-facial-buccal dyskinesia</li>
 <li>chronic tic disorder</li>
-<li>continuous spikes and waves during sleep</li>
+<li class="indication-matched">continuous spikes and waves during sleep<span class="indication-tag">📰 CSWS</span></li>
 <li>benign shuddering attacks</li>
 <li class="indication-matched">extrapyramidal and movement disease<span class="indication-tag">📰 movement disorder</span></li>
 </ul></li>
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Buprenorphine with the lates
 <p><a href="{{ '/drugs/buprenorphine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Hoti says he will take half of the responsibilities from CSWs: Funds are being reallocated to other areas](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSl9WTXNfVnB0NDJoTHBaRFpqRlU1WExjYW5Qa2hUWi00OWRwNmRVNHEzUUV1MldkbklndlZ1a2N1S2k5T2szWDV3VXJqY2wtelRPUmNUYkNwRlFfMjk3dl9PYlpFQ01fMFhHeG4yMUJaQ1lnU0MweXFPOXV1SnNXNEZFM2dCc2NiaWYwRkdzbUp4WjBsOUtXMVhKbUVaZ0xpcDJYRjJDaUZkaVdvSFJ5b3VzN21QdG1URmNHMHBncGVXNVBybnNLN0JrNzRSaFd1Nm84?oc=5)
+
+2026-12-19 <span class="news-indication-tag">CSWS</span>
+
+<span class="news-basis">Link: “CSWS” → predicted indication “continuous spikes and waves during sleep” (L5)</span>
+
+Source: [KOHA.net](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSl9WTXNfVnB0NDJoTHBaRFpqRlU1WExjYW5Qa2hUWi00OWRwNmRVNHEzUUV1MldkbklndlZ1a2N1S2k5T2szWDV3VXJqY2wtelRPUmNUYkNwRlFfMjk3dl9PYlpFQ01fMFhHeG4yMUJaQ1lnU0MweXFPOXV1SnNXNEZFM2dCc2NiaWYwRkdzbUp4WjBsOUtXMVhKbUVaZ0xpcDJYRjJDaUZkaVdvSFJ5b3VzN21QdG1URmNHMHBncGVXNVBybnNLN0JrNzRSaFd1Nm84?oc=5)
+
+---
 
 ### [Clinical Reasoning: A 55-Year-Old Woman With a Hyperkinetic Movement Disorder, External Ophthalmoplegia, and Myopathy - Neurology® Journals](https://news.google.com/rss/articles/CBMiakFVX3lxTE5POTZjTlRzUEJmNEdibUNsX1lyenFrdUtTLW1JWjlKclBldHEyS1RjazVUUF9fRklNWUlsclFMcTdCSTZ4YXBSTTBEN254RjNramZXd1V1NjZBcTJENTNWeWRNWWJaQTg4Vnc?oc=5)
 

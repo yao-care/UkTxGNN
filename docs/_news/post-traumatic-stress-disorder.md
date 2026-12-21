@@ -3,9 +3,9 @@ layout: default
 title: "PTSD (post-traumatic stress disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about PTSD (post-traumatic stress disorder). 7 articles, 1 related drugs."
+description: "Health news about PTSD (post-traumatic stress disorder). 14 articles, 1 related drugs."
 permalink: /news/post-traumatic-stress-disorder/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-21
 ---
 
 # PTSD (post-traumatic stress disorder) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about PTSD (post-traumatic stress disorder)?">
-<strong>PTSD (post-traumatic stress disorder)</strong> currently has <strong>7 news articles</strong> and 1 related drugs.
+<strong>PTSD (post-traumatic stress disorder)</strong> currently has <strong>14 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,63 @@ This page brings together the latest health news about “PTSD” and lists the 
 </ul>
 </div>
 
-## Related News (7)
+## Related News (14)
+
+### [Australia Leads With Legal MDMA Therapy Offering Hope For PTSD Patients](https://news.google.com/rss/articles/CBMivwFBVV95cUxQZlZVRVJVZ2VxUHlUTzlEdlYzYVhLZDF1b3ZkdVBDbjUwNWphZnh0bWxmQlRPMHZ3UEQxbHlDWU1hZTYwM1l5b1lWSmFORTNsRWs2NjBNaHJzamgyZl94OFlBZ3pkbFRzbE9vUTdyZmZJbVk5RHBvY21GZ2lWNGdfeVdOdlA1c0JLaXpFMVB4WkJNaTBuOHhYLVA5TWRVY0Z4OU1IYURkWTcyZUxYSmdPQWlwYXVMQmZ1UkNXMHlFSQ?oc=5)
+
+2026-12-21
+
+Source: [NDTV](https://news.google.com/rss/articles/CBMivwFBVV95cUxQZlZVRVJVZ2VxUHlUTzlEdlYzYVhLZDF1b3ZkdVBDbjUwNWphZnh0bWxmQlRPMHZ3UEQxbHlDWU1hZTYwM1l5b1lWSmFORTNsRWs2NjBNaHJzamgyZl94OFlBZ3pkbFRzbE9vUTdyZmZJbVk5RHBvY21GZ2lWNGdfeVdOdlA1c0JLaXpFMVB4WkJNaTBuOHhYLVA5TWRVY0Z4OU1IYURkWTcyZUxYSmdPQWlwYXVMQmZ1UkNXMHlFSQ?oc=5)
+
+---
+
+### [Kwon Mina Opens Up About PTSD After Exposing Bullying in AOA: “Branded a Liar, I Made My Own Image Worse”](https://news.google.com/rss/articles/CBMigwFBVV95cUxPcGIzNy0zaDdrdktYVThvclhDZ09Wb1Jaa1B2UEVrQjVFV203N3dhdU1aQjVhckhpYm01VTI0TTJHYlBvVFRaYmdsZDZ2cmFBbEIwUC12eERPa0RtS2pMT2hXQ3VxVU1VRWE3UFlsNWNiOE4xVVNUbVpwYmpoYXVneDcyNA?oc=5)
+
+2026-12-21
+
+Source: [스포츠조선](https://news.google.com/rss/articles/CBMigwFBVV95cUxPcGIzNy0zaDdrdktYVThvclhDZ09Wb1Jaa1B2UEVrQjVFV203N3dhdU1aQjVhckhpYm01VTI0TTJHYlBvVFRaYmdsZDZ2cmFBbEIwUC12eERPa0RtS2pMT2hXQ3VxVU1VRWE3UFlsNWNiOE4xVVNUbVpwYmpoYXVneDcyNA?oc=5)
+
+---
+
+### [Veterans report lasting drops in PTSD, depression, and anxiety after ibogaine and 5-MeO-DMT treatment](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZ054cFp0RkYzcjJHQm5FaGY0bkR3NldDYkxxNXRyTkNTWTRCVzZBTDY3Q2haemZDN0dqbFpBUDR0d1NMbU1ocHpwdFlta1VTRGt0SjBUWGRMS2s1UVFHbUZsdFM3TnZUQmhaSV9HMWNGTUdmZ2c4cEYtNFdLS2xvdEFFdGlMdm1KNm1GU2FJTWNGbVFTY3d1S2RpOTQ4WTAxUXVHeGpBRXUwUmdSQjBvUkRDTURCY2UzUTNqVlIwU2RPUQ?oc=5)
+
+2026-12-20
+
+Source: [PsyPost](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZ054cFp0RkYzcjJHQm5FaGY0bkR3NldDYkxxNXRyTkNTWTRCVzZBTDY3Q2haemZDN0dqbFpBUDR0d1NMbU1ocHpwdFlta1VTRGt0SjBUWGRMS2s1UVFHbUZsdFM3TnZUQmhaSV9HMWNGTUdmZ2c4cEYtNFdLS2xvdEFFdGlMdm1KNm1GU2FJTWNGbVFTY3d1S2RpOTQ4WTAxUXVHeGpBRXUwUmdSQjBvUkRDTURCY2UzUTNqVlIwU2RPUQ?oc=5)
+
+---
+
+### [Mayor discusses voter engagement, veterans services and PTSD treatment research](https://news.google.com/rss/articles/CBMiywFBVV95cUxORjFBZU5rZ0ZSWFoxeDA4bVJxNUtyOTZ4aUdLNU9ReDhsSUVYUFczNVVYSVRESkFvZWNpNXR4MG5od1h3SmxyMDhocENEYmVyNTJQaGlzRk96YXozOU9Pa1RsSV9oM282NlBkRkxPVnRvU1cxeEp4OHlndHVDX2FqOE93dHNXT0pSN3BfSnJBWjJwZU52TXpXclRZR0R2akZDUUJ1MUk0bDBHaTdCX2hPRzg0MXdYcUNnTjl4T0FnaHJEVjh5THBxd2wyYw?oc=5)
+
+2026-12-20
+
+Source: [KABB](https://news.google.com/rss/articles/CBMiywFBVV95cUxORjFBZU5rZ0ZSWFoxeDA4bVJxNUtyOTZ4aUdLNU9ReDhsSUVYUFczNVVYSVRESkFvZWNpNXR4MG5od1h3SmxyMDhocENEYmVyNTJQaGlzRk96YXozOU9Pa1RsSV9oM282NlBkRkxPVnRvU1cxeEp4OHlndHVDX2FqOE93dHNXT0pSN3BfSnJBWjJwZU52TXpXclRZR0R2akZDUUJ1MUk0bDBHaTdCX2hPRzg0MXdYcUNnTjl4T0FnaHJEVjh5THBxd2wyYw?oc=5)
+
+---
+
+### [Cheonan Survivor Overcame PTSD and Never Left the Sea](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMEUxZzY0ZGpPdDV5YTFkY0RvbUFNYjQ5X2REbUNoX2QtMU10bnV1SWVON3EyRk5JenY0LWRNT2hOeTlpdnJOVE5oaTVUVnEtWmRCUzRXVmRKc092OGt4YlZUMDN5a0NmNF81UUlvNzBQQzFndkZGMkRzT2VGNGZvZ1ZZS0J6d2pT?oc=5)
+
+2026-12-19
+
+Source: [조선일보](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMEUxZzY0ZGpPdDV5YTFkY0RvbUFNYjQ5X2REbUNoX2QtMU10bnV1SWVON3EyRk5JenY0LWRNT2hOeTlpdnJOVE5oaTVUVnEtWmRCUzRXVmRKc092OGt4YlZUMDN5a0NmNF81UUlvNzBQQzFndkZGMkRzT2VGNGZvZ1ZZS0J6d2pT?oc=5)
+
+---
+
+### [A London bus ticket inspector developed post-traumatic stress disorder linked to his work and was dismiss - The Times of India](https://news.google.com/rss/articles/CBMihANBVV95cUxNempwRkRoOGd4WXE0aVdSX0FNdUlybjRfSUN0MFh3X0Z2bmtKMHNpR0RQUU55blF6d21EU1EyR3BTUWxyQUlXbXNyWUdrVHgtZFl6UDk5bTlyMDFlU2VIOERfME4wTmZiNjcwdnFOYlh3bFk0RDFaVFNFQ3lQVHk1Skg4T0VEUHJwZ0EyQnhKZE8wN3RQaFRISktuY0FDRkV0aUp4am40d0lOclFVVmMzUGRjUjBEOHBXcGtrZ1hzLW8wQV9kdGpseXdEaVNxNGNrWUpPQTJWMUw5QTVyeTRqUS1iWDhUNkt5dU1qZmNGc2VvY2pYNTJrOXRaTU8yczZ3cXVpQUZKWndmUnFBb1o5dWdhSjdDSmlUSzVaeTg3eW84Zm9lS1I3SzVVVXU5dzNQVU00ZGJxT09UeHFxX2wtaF8zQWtfOU9mVEFlRk1YNFlxUFRqTnlSZVZ1WjBKRW01MFhHaTdvSjQ1d1pKT2h4eWdCckZwU2I4Yl95N0plZFVXNG050gGKA0FVX3lxTE5mUEplYXVjRkVCc2k0c09zNWJaT0NZempzR3BWNE9QWUh5VnpmakJreWpWYm5JN1dkdnBmdzdJSlNmcTBXQWRkZE1DSko4UVYwODFUcXlHWldxQjZBaEdrOGF3Z1V4WTduZUVoQ2ZrTlhyajNuTzN3b1RybWx5Tm5YUFZSWUt6czdXbVRMaFpOQV8zTUFNMXk3b0QzX2gtc0tKdFRUVHdFMm83YWxpQXQwTkZGRkk5TGpaM1pRbHJORTU1LWt4b01pSmhXaHZyTEtOQXJJdDZfbG5Xbk1saU01d0QyM29kRktkQ3YzcmFaLTIxWHVsNGVodDVOeldYRDBGRzZBd21wbTFyRDBlMkZLYjM5RGVMSUlzQUN2M2xVYWR5TFR5NUZ2Yy0zSm5CMTFBU3VteGFZUUdSQlI4QzZ5a0dSNGhRT203b1NoSzJRMXRfcHJPRnB3bHBzU2tYTTBBSTF6LUt3QUNjVmR2SElnLXJiaU9pY19BSm9OSEczV3h0N1l6M2ZuTmc?oc=5)
+
+2026-12-19
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMihANBVV95cUxNempwRkRoOGd4WXE0aVdSX0FNdUlybjRfSUN0MFh3X0Z2bmtKMHNpR0RQUU55blF6d21EU1EyR3BTUWxyQUlXbXNyWUdrVHgtZFl6UDk5bTlyMDFlU2VIOERfME4wTmZiNjcwdnFOYlh3bFk0RDFaVFNFQ3lQVHk1Skg4T0VEUHJwZ0EyQnhKZE8wN3RQaFRISktuY0FDRkV0aUp4am40d0lOclFVVmMzUGRjUjBEOHBXcGtrZ1hzLW8wQV9kdGpseXdEaVNxNGNrWUpPQTJWMUw5QTVyeTRqUS1iWDhUNkt5dU1qZmNGc2VvY2pYNTJrOXRaTU8yczZ3cXVpQUZKWndmUnFBb1o5dWdhSjdDSmlUSzVaeTg3eW84Zm9lS1I3SzVVVXU5dzNQVU00ZGJxT09UeHFxX2wtaF8zQWtfOU9mVEFlRk1YNFlxUFRqTnlSZVZ1WjBKRW01MFhHaTdvSjQ1d1pKT2h4eWdCckZwU2I4Yl95N0plZFVXNG050gGKA0FVX3lxTE5mUEplYXVjRkVCc2k0c09zNWJaT0NZempzR3BWNE9QWUh5VnpmakJreWpWYm5JN1dkdnBmdzdJSlNmcTBXQWRkZE1DSko4UVYwODFUcXlHWldxQjZBaEdrOGF3Z1V4WTduZUVoQ2ZrTlhyajNuTzN3b1RybWx5Tm5YUFZSWUt6czdXbVRMaFpOQV8zTUFNMXk3b0QzX2gtc0tKdFRUVHdFMm83YWxpQXQwTkZGRkk5TGpaM1pRbHJORTU1LWt4b01pSmhXaHZyTEtOQXJJdDZfbG5Xbk1saU01d0QyM29kRktkQ3YzcmFaLTIxWHVsNGVodDVOeldYRDBGRzZBd21wbTFyRDBlMkZLYjM5RGVMSUlzQUN2M2xVYWR5TFR5NUZ2Yy0zSm5CMTFBU3VteGFZUUdSQlI4QzZ5a0dSNGhRT203b1NoSzJRMXRfcHJPRnB3bHBzU2tYTTBBSTF6LUt3QUNjVmR2SElnLXJiaU9pY19BSm9OSEczV3h0N1l6M2ZuTmc?oc=5)
+
+---
+
+### [The P/PTSD Perspective: Out of TE Talent, the Jalen Redmond Issue, and Mr. McCarthy’s Feet - Yahoo Sports](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUWR1cERDc3pfREx6c09lUGE4YVRTNHc1WWM4T0RURFQwVWdzNE1pOEFZVG5lbGZPZHZ3WHpOdGs5Rjk0VG9PU2JxZGY0WEpmT1lIMTlkQ0ZWZ1V3ZVVOQXJ1SnpwYkRVdVdsVkFQY3Y5bFA5c0Jsb2xHY3VzeldEc1lXUVhGZzJJ?oc=5)
+
+2026-12-19
+
+Source: [Yahoo Sports](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUWR1cERDc3pfREx6c09lUGE4YVRTNHc1WWM4T0RURFQwVWdzNE1pOEFZVG5lbGZPZHZ3WHpOdGs5Rjk0VG9PU2JxZGY0WEpmT1lIMTlkQ0ZWZ1V3ZVVOQXJ1SnpwYkRVdVdsVkFQY3Y5bFA5c0Jsb2xHY3VzeldEc1lXUVhGZzJJ?oc=5)
+
+---
 
 ### [Study shows AI accurately flags patient PTSD risk by asking one question - University of Cincinnati](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1TMnBnMllXTDNvcHU1Rm0tajJBN2RYYXd2OW1wd0RrWmttcXVULUZRdU5BT2FtTlYybHEyUHB4eDR0YjRPRml5V2dnZE92ajh2NUFDVjJ5ZUpobDk1VUphUjR0NVRwdw?oc=5)
 

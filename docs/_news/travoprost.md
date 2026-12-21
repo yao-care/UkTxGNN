@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Travoprost. 10 predicted indications."
 permalink: /news/travoprost/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Travoprost News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Travoprost with the latest h
 </div>
 
 ## Related News (50)
+
+### [MKA Welcomes Tony Award Winner Leslie Odom Jr. and SCAD President Paula Wallace - Montclair Local News](https://news.google.com/rss/articles/CBMitgFBVV95cUxOZUt2R1oxaWdQc01GcngzblNiajZ5aThkMUxvcmtPdWVnalI4bE9TdVF6TDVFYjZHUXZ2UFdPcTQ4elVLaDJQQmpCRVdja0JYOEZUMGcxdldBQ09vT2N4Z1J0eGpYY011dGtNUXNLMlFfN1dLUXVLRXoxLVI5eEh6OHQxNlpxcXVXbV9zTG1MLTRFM085RFRoUzRadWpiZm03dy14ZXZRUzYzb0ZrUGNQblBVRVQ5Zw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">SCAD</span>
+
+<span class="news-basis">Link: “SCAD” → predicted indication “idiopathic spontaneous coronary artery dissection” (L5)</span>
+
+Source: [Montclair Local News](https://news.google.com/rss/articles/CBMitgFBVV95cUxOZUt2R1oxaWdQc01GcngzblNiajZ5aThkMUxvcmtPdWVnalI4bE9TdVF6TDVFYjZHUXZ2UFdPcTQ4elVLaDJQQmpCRVdja0JYOEZUMGcxdldBQ09vT2N4Z1J0eGpYY011dGtNUXNLMlFfN1dLUXVLRXoxLVI5eEh6OHQxNlpxcXVXbV9zTG1MLTRFM085RFRoUzRadWpiZm03dy14ZXZRUzYzb0ZrUGNQblBVRVQ5Zw?oc=5)
+
+---
 
 ### [78-year-old man with low blood pressure and dizziness, Oxford OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivgFBVV95cUxNQkVFbmtnWGZYQzVoSlV4UnFmbkdkcEwyU19WT3NkWmo0YWVQMVc3eGplSVlDWnpWNjZxMWxJMXpfRVlyQW1ra1lIaktnVXBZSDlIVW5UemphWkdKRENSZHBBY2FqeFZzeXdrWjNsNFZOX2FySDVvSGNGVmpxUEpuLWRRRWVzMFBxTUE3QklrOGNnaVJqMHc5SGp6WW9WM1NJM1lWM1hKREhhNHhzRFFPakJVTGdHaWVQenRGZ0JB?oc=5)
 
@@ -531,16 +541,6 @@ Source: [StreetInsider](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPNFd
 <span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
 
 Source: [TipRanks](https://news.google.com/rss/articles/CBMipAFBVV95cUxPUG5lZlFxaUl5eEtQeHRPN0lJU1hhRFFWZXdCZEUtcXJTZDdyNkY0WE5Id1MyaVlUbHlZZklFdHo4bEFoREgtcGdFbzdoT2F4OWdCRFA5S3JobmNvMzRJa0lELVBvODkxd3p0N0JvSmVTMzNyQ3R5dXF1TGpSbUx6TWU3ekFER3dreDVXeXBTTHFEek9zdk96NFVXUGhOMDlHSjhCSg?oc=5)
-
----
-
-### [ViaLase reports 5-year data on incision-free FLIGHT procedure for open-angle glaucoma - Ophthalmology Times](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTTNDclZJMUxqUkxWSjczRndiOVBOci1kazUwb29BUGJpUmlnTFA5TVBjSFN2N1F3cTZoM0xyN3FmWWZKVTRYREdneVA4bVRxSGt1TmNVc3ZsSHgwUG9CdjB1VUl1ak4zbFM2UTAyQTlLMGN0QkRYLXBJTXYwamhULTVDUVhKTjFFcF9pLUFmbXBnWUh2TzhBeTVmeDI2ejhSUkI0eURSaEc2Z2t5QjQ4Mk9fVm9EOFlzZ211QURkbUN2WE0?oc=5)
-
-2026-12-09 <span class="news-indication-tag">glaucoma</span> <span class="news-indication-tag">open-angle glaucoma</span>
-
-<span class="news-basis">Link: “glaucoma” → original (approved) indication; “open-angle glaucoma” → original (approved) indication</span>
-
-Source: [Ophthalmology Times](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTTNDclZJMUxqUkxWSjczRndiOVBOci1kazUwb29BUGJpUmlnTFA5TVBjSFN2N1F3cTZoM0xyN3FmWWZKVTRYREdneVA4bVRxSGt1TmNVc3ZsSHgwUG9CdjB1VUl1ak4zbFM2UTAyQTlLMGN0QkRYLXBJTXYwamhULTVDUVhKTjFFcF9pLUFmbXBnWUh2TzhBeTVmeDI2ejhSUkI0eURSaEc2Z2t5QjQ4Mk9fVm9EOFlzZ211QURkbUN2WE0?oc=5)
 
 ---
 

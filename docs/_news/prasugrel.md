@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Prasugrel. 9 predicted indications."
 permalink: /news/prasugrel/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Prasugrel News
@@ -150,6 +150,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxQd
 <span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
 
 Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMimgFBVV95cUxOY0FYSHpoY0hYMmRMdG5YYW54TjZkMVNYLXhHQmF1eFdQUzNLM3FhUVZJWlYxOHJ1M041V0c5VDg4RXI3dGNJUXlRVHZ3ZTdia0FYZ2Y0NEdPaElfMG1tUVpDOEk3bTd6clJjS09NT2NLWlBIS3doSXFQdlpvanZPM2ttQzFVcFBJUWdxYzlYdmhPV015Q0g4R093?oc=5) · [Proactive financial news](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNbEs4bFktNGpxMGFac3E3aHpLVE1seHdteGVzWGVIZGlwd0JOTkF6eDBya0F6aTlqYll1RGtBNWtXSENRVzdteEdXMmtfX25fVjFuWGllRmFvLTRfSFdpQkdVZ295Wk4yVXBoS3ZQSjBqbm8xelRQNHdDYjhXQlV5RlJ2VHhNY09FaVZoSTZjbjRLNm16a0RrTlhvLU9uaGJEdEs4VUxWZE9NUlZNS1ZsbVgyajlHQzRQd1JKWEF1N0l1Z0k0UkFvN05fNzkzZDdlbHhhdmJVTm1pSms3Yms1VkViWl9kTlND?oc=5)
+
+---
+
+### [Dignity without Borders: Interculturality and Human Rights in the Elimination of Leprosy in the Americas - Pan American Health Organization (PAHO)](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQXBZTGlVWVRaV2VDNDZXay1YRVhfSlB0UTNNRlR0NDlXVk83RFdKN2d4QU5aWnZpR3BmRmRpSVRwQWZOTmhTXzlHMElNV2dmS2RieXNvMlBHYmdEOVlsTVk5MmxsaEg4YVgxS3o2SGV3REt6dllMcXpnQzhROFQzVGNPNmpvYzNUT1dzaTdYbHlweDl5ZWt1YXhzb1N0MEo2NHI2RkZJQUhWMkRTdVp3UXd0RFR1LUNn?oc=5)
+
+2026-12-16 <span class="news-indication-tag">leprosy</span>
+
+<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
+
+Source: [Pan American Health Organization (PAHO)](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQXBZTGlVWVRaV2VDNDZXay1YRVhfSlB0UTNNRlR0NDlXVk83RFdKN2d4QU5aWnZpR3BmRmRpSVRwQWZOTmhTXzlHMElNV2dmS2RieXNvMlBHYmdEOVlsTVk5MmxsaEg4YVgxS3o2SGV3REt6dllMcXpnQzhROFQzVGNPNmpvYzNUT1dzaTdYbHlweDl5ZWt1YXhzb1N0MEo2NHI2RkZJQUhWMkRTdVp3UXd0RFR1LUNn?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ Source: [springermedicine.com](https://news.google.com/rss/articles/CBMi1wFBVV95
 <span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNVJ1U1N3SEtoV1h2OGZ4RkdDQV8wQlpvWlVXcm1XblJiLTdvbG1Kb0Zxeng0VGRjWlNpZi1ROVNYYnNYbnJ0YlpyYmJRcUplTXlGTU5XQXNqWHZDVnEzeml6TVZ5Q3B4OFpiY2JfM0lyOHE1RG1qQmRZcEFXckJNMmI4MTFYVkxNekFV?oc=5)
-
----
-
-### [About 1,600 years ago, a man was buried in an oak boat in Germany. DNA from his tooth showed leprosy - Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMi2wFBVV95cUxObG5xZmtaOF9tWU5qLVJVRlc4SFFfUEZ3X09SckpZUHNMR0pTXzRjS1RqaDZCMGpoX1F5VUpoRVJsQW5vYldOcjNQVFpHQUJtLW9GdFdqeXRuY1JCdmpkb01TNUNXTDhHSlFtbnVPcHFDc29qbDRDSjNmbXlaWks5YmlKY2Q2OExNZ2VOMDNHY3dxRWd3QlpmbjFJUk9QNmZOZjJ4clhEZ0hmWVF4NWkxQnZDb1RWSzV1NjFkRHIwUkJzSVJDbjRWUVlUVVc5WkExRjF0MDVBTURGNU0?oc=5)
-
-2026-12-02 <span class="news-indication-tag">leprosy</span>
-
-<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
-
-Source: [Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMi2wFBVV95cUxObG5xZmtaOF9tWU5qLVJVRlc4SFFfUEZ3X09SckpZUHNMR0pTXzRjS1RqaDZCMGpoX1F5VUpoRVJsQW5vYldOcjNQVFpHQUJtLW9GdFdqeXRuY1JCdmpkb01TNUNXTDhHSlFtbnVPcHFDc29qbDRDSjNmbXlaWks5YmlKY2Q2OExNZ2VOMDNHY3dxRWd3QlpmbjFJUk9QNmZOZjJ4clhEZ0hmWVF4NWkxQnZDb1RWSzV1NjFkRHIwUkJzSVJDbjRWUVlUVVc5WkExRjF0MDVBTURGNU0?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tretinoin. 9 predicted indications."
 permalink: /news/tretinoin/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Tretinoin News
@@ -170,6 +170,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxOd
 <span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5); “juvenile arthritis” → predicted indication “juvenile idiopathic arthritis” (L5)</span>
 
 Source: [scanx.trade](https://news.google.com/rss/articles/CBMiugFBVV95cUxQWVJ2QmhYR2Z0bXBpYkxMTWpTdzJKTDBZNTVIRFlEMzBCQUE4ZFBTcHJnZ19BOGtpbXpWY1duLWVNTkJmZzZWYVRKYklCX1BncF95QmNiWDJYTmx0bTlPWmhJdmZ5TEJjVlU3RE1IS19XQ1ZGdlhoY2F6MW9MSHFSZmdlcTE0SVQ1bDRxemxYZ1VaLXpiMEtaMUVJRDdvX1pVZTA5SWx1elJxOUpBY1BDNzNFNXVfV1RaZnc?oc=5)
+
+---
+
+### [Blood cancer can progress rapidly, so why is it often detected late?](https://news.google.com/rss/articles/CBMikgFBVV95cUxQaEdXS0R4dEpaMHNNNDEzY0xab1VEbWkxM1Q4ajFXVmZ6cmlYZlRpazA1SEJXWVdFREQwMFlZXzg3NDhmbEdNY1ZpcUZDTkRTQS1tSGtncm4wcGRfVHdRSkU3QTZxOWFJT2ZydzdNR1E3VjlTVEJsWHRMTHJrU2RqZHBiaUk2WlZ2SXFqaFZNMGVwUQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxQaEdXS0R4dEpaMHNNNDEzY0xab1VEbWkxM1Q4ajFXVmZ6cmlYZlRpazA1SEJXWVdFREQwMFlZXzg3NDhmbEdNY1ZpcUZDTkRTQS1tSGtncm4wcGRfVHdRSkU3QTZxOWFJT2ZydzdNR1E3VjlTVEJsWHRMTHJrU2RqZHBiaUk2WlZ2SXFqaFZNMGVwUQ?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMiXkFVX3lxTFB6RnRGaEd
 <span class="news-basis">Link: “leukemia” → original (approved) indication</span>
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9xdTZ5anRYOFBOR09oZ3AwTVJCU2hKNGpIUWR4dHBVQjNMMGxpZGFwa2ZuY1RGTHF6cjMtYWNjWWoxczZMZnN0aGJ0dnRLLVhkRnBXQmlXTE1PZFN6Wm1j?oc=5)
-
----
-
-### [Solu Therapeutics to Host Virtual KOL Event on December 18, 2026 Featuring Initial Phase 1 Data for STX-0712 and Expert Perspectives On Chronic Myelomonocytic Leukemia and Acute Myeloid Leukemia - The Manila Times](https://news.google.com/rss/articles/CBMigANBVV95cUxQQkx4VndsT29uYzByU0pTMXlxR2ROY0NzcThhaFMwU216NVFuZnFhYVhiTEJaNl9idHdVY0RKWFRJN2tzRjZfUG1jYWQ4dHA4bTJwa0pFeVJsWFZhYzUtQjJTYU9tRU1jeGtTQUFtN0R1N3lYWVBPaEtFZzdXVjNoLWJsLWZMRlp0bkFnUHZZY2o0OGtZWHpCUm10UDNQR2VWR0Nud1J5X0tKelF1WjVIbzV3dkV0ZDk0bGIxdFFRNG1EOXFCclFlNWhLX2JJMmlmbkZ0OUlTM2hzY3diVlU0UDBMM2JHLU5ESEpwemlmNTBaQzFDeHM5czZBWndQSzQ2WkdRbVg1WkJUTkZMajFnNk5Da2hvdElSQ0U4MG1yY09nYU1iOExfcGE2UlZXTFlLODlEUXZrbEMyWFAyZmo3RG55QU5iaEc4V0VENF9EQVhic09Jd3otWmwyNFZNckM0MVZrc2ZleGVsNERobHJpNEwwaHdUel9TMXg0N3RSd0LSAYYDQVVfeXFMUHNuY05PMFJYS0prTHk2SXV6dkJNUlpCd1gwUjF0bFFTQTdsLWJIVmE5a0JuZXNuS1NwVGdFY0lSUy01VS1iaTBxRERDNzJDck5Eb2VBcHc2aXVRSWpYVmpsVFBzckJOMHFLN1hEcXF3UDFGNk1mR1lDMUhtNU9fSklDS0F1R1FPSzdkM3JhUmhkZEliS1A1MTFJZTlVbFpUeHVjQzZDUFZZTGxwNUl6Z0dJaVZFMDZIRTM0T0ZWWk96eG1ic2V1eWh3OUlqMTViMXZMLU9QRlJiQ3htR09waE44WFdJcm9sam54STItcHBMZkFUV2RxbXM4QzhnMVhkMDJrellNal9qbk1NZktuVjNDbWNYYlJlb3lVQVZFdUZmTDl0WEh0endaZVprdThac0lMV0Q0R2pJNXNpQVozbE00M2JNTXlyTHN2dV8tSlM0cWxGT0R4cFlBd2pTWFB2NWh2RHY5ZEdsdGxfaVBpVFlXd3dRb2FjNllfMEM3bmRxVnlHaldn?oc=5)
-
-2026-12-03 <span class="news-indication-tag">leukemia</span> <span class="news-indication-tag">myeloid leukemia</span>
-
-<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
-
-Source: [The Manila Times](https://news.google.com/rss/articles/CBMigANBVV95cUxQQkx4VndsT29uYzByU0pTMXlxR2ROY0NzcThhaFMwU216NVFuZnFhYVhiTEJaNl9idHdVY0RKWFRJN2tzRjZfUG1jYWQ4dHA4bTJwa0pFeVJsWFZhYzUtQjJTYU9tRU1jeGtTQUFtN0R1N3lYWVBPaEtFZzdXVjNoLWJsLWZMRlp0bkFnUHZZY2o0OGtZWHpCUm10UDNQR2VWR0Nud1J5X0tKelF1WjVIbzV3dkV0ZDk0bGIxdFFRNG1EOXFCclFlNWhLX2JJMmlmbkZ0OUlTM2hzY3diVlU0UDBMM2JHLU5ESEpwemlmNTBaQzFDeHM5czZBWndQSzQ2WkdRbVg1WkJUTkZMajFnNk5Da2hvdElSQ0U4MG1yY09nYU1iOExfcGE2UlZXTFlLODlEUXZrbEMyWFAyZmo3RG55QU5iaEc4V0VENF9EQVhic09Jd3otWmwyNFZNckM0MVZrc2ZleGVsNERobHJpNEwwaHdUel9TMXg0N3RSd0LSAYYDQVVfeXFMUHNuY05PMFJYS0prTHk2SXV6dkJNUlpCd1gwUjF0bFFTQTdsLWJIVmE5a0JuZXNuS1NwVGdFY0lSUy01VS1iaTBxRERDNzJDck5Eb2VBcHc2aXVRSWpYVmpsVFBzckJOMHFLN1hEcXF3UDFGNk1mR1lDMUhtNU9fSklDS0F1R1FPSzdkM3JhUmhkZEliS1A1MTFJZTlVbFpUeHVjQzZDUFZZTGxwNUl6Z0dJaVZFMDZIRTM0T0ZWWk96eG1ic2V1eWh3OUlqMTViMXZMLU9QRlJiQ3htR09waE44WFdJcm9sam54STItcHBMZkFUV2RxbXM4QzhnMVhkMDJrellNal9qbk1NZktuVjNDbWNYYlJlb3lVQVZFdUZmTDl0WEh0endaZVprdThac0lMV0Q0R2pJNXNpQVozbE00M2JNTXlyTHN2dV8tSlM0cWxGT0R4cFlBd2pTWFB2NWh2RHY5ZEdsdGxfaVBpVFlXd3dRb2FjNllfMEM3bmRxVnlHaldn?oc=5)
 
 ---
 

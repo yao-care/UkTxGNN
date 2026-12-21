@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dapsone. 1 predicted indications."
 permalink: /news/dapsone/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Dapsone News
@@ -192,6 +192,16 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxQcEJRX1
 <span class="news-basis">Link: “eczema” → original (approved) indication</span>
 
 Source: [Beef + Lamb New Zealand](https://news.google.com/rss/articles/CBMirgFBVV95cUxOSXBWNnlFTUsyVXVZOVFwWmxYbEhZTmF3eWlveTB1NXpHdmRXMmJRVE03bGFrRTU5UmhheldlbklSRUxlVjNoTVhQOV9WOTVKSnpYVzYyQ056aUlWb3ZRaHdyeWx3dkJORHFTVUNXSGJXVmhyMUxhVWxVUHdNN09hdWtzLTJRYzBFZE8xR3JnZzVEckF5R2duQlZwREdIbm5KclRxbEZkdnF5ZGtoU1E?oc=5)
+
+---
+
+### [Dignity without Borders: Interculturality and Human Rights in the Elimination of Leprosy in the Americas - Pan American Health Organization (PAHO)](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQXBZTGlVWVRaV2VDNDZXay1YRVhfSlB0UTNNRlR0NDlXVk83RFdKN2d4QU5aWnZpR3BmRmRpSVRwQWZOTmhTXzlHMElNV2dmS2RieXNvMlBHYmdEOVlsTVk5MmxsaEg4YVgxS3o2SGV3REt6dllMcXpnQzhROFQzVGNPNmpvYzNUT1dzaTdYbHlweDl5ZWt1YXhzb1N0MEo2NHI2RkZJQUhWMkRTdVp3UXd0RFR1LUNn?oc=5)
+
+2026-12-16 <span class="news-indication-tag">leprosy</span>
+
+<span class="news-basis">Link: “leprosy” → original (approved) indication</span>
+
+Source: [Pan American Health Organization (PAHO)](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQXBZTGlVWVRaV2VDNDZXay1YRVhfSlB0UTNNRlR0NDlXVk83RFdKN2d4QU5aWnZpR3BmRmRpSVRwQWZOTmhTXzlHMElNV2dmS2RieXNvMlBHYmdEOVlsTVk5MmxsaEg4YVgxS3o2SGV3REt6dllMcXpnQzhROFQzVGNPNmpvYzNUT1dzaTdYbHlweDl5ZWt1YXhzb1N0MEo2NHI2RkZJQUhWMkRTdVp3UXd0RFR1LUNn?oc=5)
 
 ---
 
@@ -522,16 +532,6 @@ Source: [Dermatology Times](https://news.google.com/rss/articles/CBMimgFBVV95cUx
 <span class="news-basis">Link: “eczema” → original (approved) indication</span>
 
 Source: [The Mirror](https://news.google.com/rss/articles/CBMilgFBVV95cUxOMGJ6Qm1EYXhSSkt5MXd1T2NpWmhJblRvUkMxTG01bGFHazFwOTdndXRUMDFjdUVzQlZ1MkhRT1Zfb0l4UUpVSG5ncG0zWndyY1RkUWJMTHRVZnFYVTBnQi1fRllSTUc4bi1vMGN4T1BQX2xGbHpPTzJKV2NqSFowR1hmSzlyZnFnMnVnc1JEdnV0YnplYmfSAZsBQVVfeXFMTkJudDZrQndjdnI1LXc1ZDdNV1JZOHdXb3h6NktOamE0c1FzM0V6WnBveXE1QVpjVW5BX1FkMHUxRkhsa05ZZVJjNWFmRUhiSHc1SlpmNDlCX05OSlhuLTNrbGdHcTczNlFaeEt5MGV5RGk5ZlJIUzVjODFLOTNfQkpBTmhmM3hObVhsRFY1RlBILW1EVnNLeUJHWUE?oc=5)
-
----
-
-### [HSA Recalls 'Steroid-Free' Eczema Cream After Finding Potent Steroid & Four Other Medicines - Goody Feed](https://news.google.com/rss/articles/CBMirwFBVV95cUxNVTZxZjVXTzlDSzRLeTA3N0xXU2FJVHA2Sk9VWjlpLUNMc3pPMlB3RHRpNmNKZzZFX0FsdEVpbkV2QzRqTlhyY3l0dFJEcmpybV90SEhjRFVtRXdaNUlRR0RMUkxxVzdpeDRDTGZ0V3ZQeWpRZGhxSkEyNE1iajl1bnhvUHdIN016ZjBLNHRhY3ZDUDlGaEtIU3llUmxldFdIYkI1S19XbDZFY19DTlVv?oc=5)
-
-2026-12-04 <span class="news-indication-tag">eczema</span>
-
-<span class="news-basis">Link: “eczema” → original (approved) indication</span>
-
-Source: [Goody Feed](https://news.google.com/rss/articles/CBMirwFBVV95cUxNVTZxZjVXTzlDSzRLeTA3N0xXU2FJVHA2Sk9VWjlpLUNMc3pPMlB3RHRpNmNKZzZFX0FsdEVpbkV2QzRqTlhyY3l0dFJEcmpybV90SEhjRFVtRXdaNUlRR0RMUkxxVzdpeDRDTGZ0V3ZQeWpRZGhxSkEyNE1iajl1bnhvUHdIN016ZjBLNHRhY3ZDUDlGaEtIU3llUmxldFdIYkI1S19XbDZFY19DTlVv?oc=5)
 
 ---
 

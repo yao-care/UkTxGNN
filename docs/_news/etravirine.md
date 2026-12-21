@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Etravirine. 8 predicted indications."
 permalink: /news/etravirine/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
 # Etravirine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Etravirine?">
-<strong>Etravirine</strong> currently has <strong>27 news articles</strong>, with 8 predicted indications.
+<strong>Etravirine</strong> currently has <strong>30 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,27 @@ This page combines the AI-predicted indications for Etravirine with the latest h
 <p><a href="{{ '/drugs/etravirine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (27)
+## Related News (30)
+
+### [Proactive prevention and control of infectious diseases and HIV/AIDS.](https://news.google.com/rss/articles/CBMiggFBVV95cUxQd05yNU9lV0VKLU04WWMxTkRYUGFVQ2gwSjJMdHMtMHBlWUI2WmRidEp2Z3RNMF8xVlhlakEzOWRGZlBlYUxzQV9Pb0NtVy13eFBnREx4WlBFSlpOVzhLUnlYZlg2TmN5U1MxSmVQYm9DNW5YNG9ETmNQcE5ha08tcXdn?oc=5)
+
+2026-12-20 <span class="news-indication-tag">hiv/aids</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “hiv/aids” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiggFBVV95cUxQd05yNU9lV0VKLU04WWMxTkRYUGFVQ2gwSjJMdHMtMHBlWUI2WmRidEp2Z3RNMF8xVlhlakEzOWRGZlBlYUxzQV9Pb0NtVy13eFBnREx4WlBFSlpOVzhLUnlYZlg2TmN5U1MxSmVQYm9DNW5YNG9ETmNQcE5ha08tcXdn?oc=5)
+
+---
+
+### [Flossie Wong-Staal: Pioneering HIV/AIDS researcher forgotten in public life - The Hindu](https://news.google.com/rss/articles/CBMizwFBVV95cUxQWVdzZHpvY0Rsa0xJbDRXbWtJYVk1YXBfSDUtRjJ6T3lRTmNoQjNuVXFVVV9CVnJVUEU2b2tUTlpLTUU4dHlWQlg1MlQ0QVJnX2pxZ29jMzBOWTdwQV9YWHVDVWVxaklpRlNlalQ1S3h1ZGdJZkYwV0tDaEVOT0ZLUy10dDY0NG82dUpWQW80N3pFQnlYMjNrMVN4dHJnT1d1S0pzWkVZYjRpMmdObktwbE1LVzF4QzZSRnR0UDhnc0E4ZDl4a3JyTnFkeFpCaUHSAdYBQVVfeXFMT1ZCMkZIMkJaUU1CalFFY3ZkTHpSREt0dGRWX1hIeU5MQXVHdlFoR3VLdmhkSE9raXpaZTVhdDNSN3JyeXM2NU5TdURybER0QnkybkgzdmFHdDQ4c2ZpM1hLaUQ4T3ZUYzBqWDJ2MS1iTFYxY29kQlRxdEhHX2d3UU9aREZuRGJCRWlzOU9FS3VEOU80Q0pxXzRIRVI4Qy12TVdRT1luR1dUVUhkdjNPZmJlbEtnUnJCR2dfbWV0RE45MFpycjVsRENMNDViTGg4cER3MWNiUQ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">hiv/aids</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “hiv/aids” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [The Hindu](https://news.google.com/rss/articles/CBMizwFBVV95cUxQWVdzZHpvY0Rsa0xJbDRXbWtJYVk1YXBfSDUtRjJ6T3lRTmNoQjNuVXFVVV9CVnJVUEU2b2tUTlpLTUU4dHlWQlg1MlQ0QVJnX2pxZ29jMzBOWTdwQV9YWHVDVWVxaklpRlNlalQ1S3h1ZGdJZkYwV0tDaEVOT0ZLUy10dDY0NG82dUpWQW80N3pFQnlYMjNrMVN4dHJnT1d1S0pzWkVZYjRpMmdObktwbE1LVzF4QzZSRnR0UDhnc0E4ZDl4a3JyTnFkeFpCaUHSAdYBQVVfeXFMT1ZCMkZIMkJaUU1CalFFY3ZkTHpSREt0dGRWX1hIeU5MQXVHdlFoR3VLdmhkSE9raXpaZTVhdDNSN3JyeXM2NU5TdURybER0QnkybkgzdmFHdDQ4c2ZpM1hLaUQ4T3ZUYzBqWDJ2MS1iTFYxY29kQlRxdEhHX2d3UU9aREZuRGJCRWlzOU9FS3VEOU80Q0pxXzRIRVI4Qy12TVdRT1luR1dUVUhkdjNPZmJlbEtnUnJCR2dfbWV0RE45MFpycjVsRENMNDViTGg4cER3MWNiUQ?oc=5)
+
+---
 
 ### ['Elsinore' review: Ian Charleson, Hamlet and AIDS-era silence - Alton Telegraph](https://news.google.com/rss/articles/CBMiqwFBVV95cUxONUJYc0dnYWpMUDJ4OUF2Z3UxVlc4U2RTSlFocl9jQ2oyRElGbHhUbHN4MGVzUFdDbHdpRFJVZFMzWW42dEI4VlBHYjVHZUtoanZNWWdRaE1VRDQ1M2ZCRF92NG5GV0d2czdmZnQ2a0FWTFVvSXNNb1o5RjBLMzFIZ1hBSXRoUU9kZDFrYnl0d1FvYzJsdVY2R2JGVG9vUTBNby14YzdjM1l3TEU?oc=5)
 
@@ -99,6 +119,16 @@ Source: [Britannica](https://news.google.com/rss/articles/CBMivgFBVV95cUxOelJjd2
 <span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
 
 Source: [America Magazine](https://news.google.com/rss/articles/CBMijAFBVV95cUxOb3JjWWhnSHF1cUhEa0tmWUwtQmtRWUNvUm5SNC1wcWNOOTNzaWVlbGJjQkRuQjhHSk5zcm5aZHBZd0FMRFBrdUZjWHRwTHIzajA1aVZBX3phMWtscDVTZks2WnhpUGZjWUtwNXlOYk5jTDdqUVhIREl1OVRTUlFXYWpyUWI2eVVKdl9zUg?oc=5)
+
+---
+
+### [People's Pharmacy: Reader recommends barnyard beauty aids - The Crescent](https://news.google.com/rss/articles/CBMi_AFBVV95cUxNQ0pza01UbUhMSFY0a2gwMHBWOVVYVE5JTlRhMVZ4QVZnSGxZOHJ4bGNxVGVsVFFOM2txeVVFRGxaVEFOa0h0R09qQXlnQ0xLZzZad0YwWDQycVhOdlBGaVdfTmFCdlV2YWxXQXRzS090emYxU2NXNUtzWEhINlhLTm5TUHU4T19VQ3dvbmJxMUFubFNHMDRkSEdfU2Y2b0JjeENFVGZRUGVHSWZNUWZDRkFKUTZvcFB5UVlSZE9VS2R5SVFzUm5zekE1VGxldHdVbGF2YU9sUmtSYVhnc0o0VjU3NXJxdnJBNHlXR3VRS2c3c1d0Qi1lU1BzM0Y?oc=5)
+
+2026-12-16 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [The Crescent-News](https://news.google.com/rss/articles/CBMi_AFBVV95cUxNQ0pza01UbUhMSFY0a2gwMHBWOVVYVE5JTlRhMVZ4QVZnSGxZOHJ4bGNxVGVsVFFOM2txeVVFRGxaVEFOa0h0R09qQXlnQ0xLZzZad0YwWDQycVhOdlBGaVdfTmFCdlV2YWxXQXRzS090emYxU2NXNUtzWEhINlhLTm5TUHU4T19VQ3dvbmJxMUFubFNHMDRkSEdfU2Y2b0JjeENFVGZRUGVHSWZNUWZDRkFKUTZvcFB5UVlSZE9VS2R5SVFzUm5zekE1VGxldHdVbGF2YU9sUmtSYVhnc0o0VjU3NXJxdnJBNHlXR3VRS2c3c1d0Qi1lU1BzM0Y?oc=5)
 
 ---
 

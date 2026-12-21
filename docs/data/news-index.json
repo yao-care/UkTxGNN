@@ -1,7 +1,1755 @@
 {
-  "generated": "2026-12-20T21:55:42.943579+00:00",
-  "count": 1306,
+  "generated": "2026-12-21T06:12:35.232996+00:00",
+  "count": 1347,
   "news": [
+    {
+      "id": "31c4514a06b0",
+      "title": "Two Vessels Hit by Unidentified Projectiles in Strait of Hormuz, Fires Reported - WANA News Agency",
+      "published": "2026-12-21T05:52:42+00:00",
+      "sources": [
+        {
+          "name": "WANA News Agency",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNFU0NTJ3U0RPTjUtVlZ0QS1JQnhBbEp3bHFTQzI1c0IxWUJneEg1M2R0M0wyb1hTd0ROUnU4TXQ2RTJpQmVrWGE0VFBELVQ5VF9TOTlNSWZJem41WWZ3eVpidXVfaXdfOV9GeEhXWERMOUpZUWFleWRISEc5MFJQQUNFaGtYVG9jLVZBcFdLdzZmOVZiZXFRRWpCclJlZFU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "febrile infection-related epilepsy syndrome",
+          "keyword": "FIRES",
+          "related_drugs": [
+            {
+              "slug": "clobazam",
+              "name": "Clobazam",
+              "url": "/drugs/clobazam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e67960bcf520",
+      "title": "Australia Leads With Legal MDMA Therapy Offering Hope For PTSD Patients",
+      "published": "2026-12-21T05:44:41+00:00",
+      "sources": [
+        {
+          "name": "NDTV",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZlZVRVJVZ2VxUHlUTzlEdlYzYVhLZDF1b3ZkdVBDbjUwNWphZnh0bWxmQlRPMHZ3UEQxbHlDWU1hZTYwM1l5b1lWSmFORTNsRWs2NjBNaHJzamgyZl94OFlBZ3pkbFRzbE9vUTdyZmZJbVk5RHBvY21GZ2lWNGdfeVdOdlA1c0JLaXpFMVB4WkJNaTBuOHhYLVA5TWRVY0Z4OU1IYURkWTcyZUxYSmdPQWlwYXVMQmZ1UkNXMHlFSQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "post-traumatic stress disorder",
+          "keyword": "PTSD",
+          "related_drugs": [
+            {
+              "slug": "isocarboxazid",
+              "name": "Isocarboxazid",
+              "url": "/drugs/isocarboxazid/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9164dfb041c2",
+      "title": "Two Vessels Struck by Unknown Projectiles in Strait of Hormuz, Fires Reported",
+      "published": "2026-12-21T05:24:00+00:00",
+      "sources": [
+        {
+          "name": "Kurdistan24",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObEktTURVOEFSaFduQS0ycjU2Y3M1d21VSmF0bkMwZnNLbU9xUVI5TDVWSFNhTmpoazV0VERJYlFtWUlmeWJZenJpNWpQLTlTM3k1MlRhWHltLVhjaHZhTHhrSnlJZzlvS2JpY0UxanU2aUh4bWZkWmJvTXI3R0dPbkh6RnBpa0pzbEhDVi10d205Z2ZOOHpoQjc0YzJwakhxOUdsMWprZ0FRWjlVUU56OGlBeXhBQjJEdVdyYg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "febrile infection-related epilepsy syndrome",
+          "keyword": "FIRES",
+          "related_drugs": [
+            {
+              "slug": "clobazam",
+              "name": "Clobazam",
+              "url": "/drugs/clobazam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02de795b388d",
+      "title": "Kwon Mina Opens Up About PTSD After Exposing Bullying in AOA: “Branded a Liar, I Made My Own Image Worse”",
+      "published": "2026-12-21T05:06:05+00:00",
+      "sources": [
+        {
+          "name": "스포츠조선",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcGIzNy0zaDdrdktYVThvclhDZ09Wb1Jaa1B2UEVrQjVFV203N3dhdU1aQjVhckhpYm01VTI0TTJHYlBvVFRaYmdsZDZ2cmFBbEIwUC12eERPa0RtS2pMT2hXQ3VxVU1VRWE3UFlsNWNiOE4xVVNUbVpwYmpoYXVneDcyNA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "post-traumatic stress disorder",
+          "keyword": "PTSD",
+          "related_drugs": [
+            {
+              "slug": "isocarboxazid",
+              "name": "Isocarboxazid",
+              "url": "/drugs/isocarboxazid/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "806b2908cb52",
+      "title": "Ipswich Town fires head coach Gary O’Neil after loss against Brighton",
+      "published": "2026-12-21T05:04:34+00:00",
+      "sources": [
+        {
+          "name": "Sportstar",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNOUxycm1HWWNYYndzbWUwMnAwb2dUbkNyOFB5QkRVME9yZG80aUo4cUdCS2NlV3JPaVM5WF80N21JdEVOd19SMHZTZ0J6YkU2SlFuRzF2akVmV05lbk11anlYamJ2UnVlRGN3bzNKR2pEY0dvWEE3M3drT3NHRDREUE9vN1RJd3BLdlpQVUJVOXJyeGZDTVhYYUtZb2ZiWXV0Q3QtUUs5YUZxcE9uSG5IN3lFWWd6MzBPRjFYMzVFZ2hUSDY2c2hteS1OMDdOVUJzczF6T0x3QUNibzFOWUFwTUItYknSAesBQVVfeXFMUEdlRjE0OTlYTkNLdGhleFV0c3p5NjNlVFhRNVV0Z2cwTzNHaGREamhyRnBnWmtvQ2VVSXhpcnRKd3pOR3pSd1JUZTMxeW1SVjAtVktxR2Uxa2V4UENoaHlDVmJOLVJkcG1GQUV0NzFaYW5uRkwyZnhfNVEybWdTbWhoZDk2dDdMODQtQjhmZ01hTGxnN0FmRndwSkswU01vRjBzbjdkMjhmazJzb2ZYTEpDRHNSQXRoeWZTVlpBNDZqLXh6SzF0aUxYLUJ3MnFzOWFINVFDdGJyOVVReGFTeVRVMGlTRXo0dHhVaw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "febrile infection-related epilepsy syndrome",
+          "keyword": "FIRES",
+          "related_drugs": [
+            {
+              "slug": "clobazam",
+              "name": "Clobazam",
+              "url": "/drugs/clobazam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5e8d72c4e86f",
+      "title": "Fires Break Out On Two Ships After Separate Strikes In Strait Of Hormuz | LIVE BLOG",
+      "published": "2026-12-21T04:16:00+00:00",
+      "sources": [
+        {
+          "name": "i24NEWS",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbHpxSEczTWtoUlRfS3ByNGZfNlpBbGpsZTk3Z0p3dVIxUXJ0M1l3YW03cFlsVl9HZmRoT2NuRHdQQUJ6a3JKeEtXQzZMY1djcC1SY2M0TGxCSGFPcmRvOXhsdERQRkVlS0tUcFdNRVRiSVctWjFDSmNMMmxLWUFUUGdUQ3I1TnE5cW9CeVNFWFRBYURxV2xOdDlTNVZaUWRiV2dzTHA0bFJYWnZSdklUWEhBOHRBOHBjUWxqN2NBazl1WGNadlVfUA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "febrile infection-related epilepsy syndrome",
+          "keyword": "FIRES",
+          "related_drugs": [
+            {
+              "slug": "clobazam",
+              "name": "Clobazam",
+              "url": "/drugs/clobazam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "583607aaa2ba",
+      "title": "Indonesia Supreme Court issues landmark decision on haze-causing fires",
+      "published": "2026-12-21T01:42:00+00:00",
+      "sources": [
+        {
+          "name": "Eco-Business",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPR01fWTNUV3NfWENXNTlzTXF6d05tUlJmejBYZzJjbU9uOWUzcWs2MF9Nal9lS0xOWVZwSURhMkR6RDRlT0VHUUtpdm1BcUJqTWlzbmxXN0xpai1DVGxYVnZheVRHTU1FTXhaQXJPem5IOUJkbjlDZUtzcTk4dkZqQmtNYVBKNGlEX3pSdWJyalExZEhyaVF4T3J3UmhLemprRS05aHc3a2M?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "febrile infection-related epilepsy syndrome",
+          "keyword": "FIRES",
+          "related_drugs": [
+            {
+              "slug": "clobazam",
+              "name": "Clobazam",
+              "url": "/drugs/clobazam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e2dfac3aee12",
+      "title": "Burrows hat-trick fires Magpies to six-goal victory over nine-man Worcester - Dorset Echo",
+      "published": "2026-12-21T00:06:00+00:00",
+      "sources": [
+        {
+          "name": "Dorset Echo",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYWZiSW5VVEVYRmlZb2ZtWlhXY0JGNHpmY0txOUIxcTBpRG8xZk92N0EwdUFGcGpPUGJMVF9xSUFZRXlzdnh3MjUyT2RGbng0Mi1nMTNUOVNqM1ViR19iU1lVbE53V0Rhc2tJRjBvMjFFcWRuUXVqM0lkTHNaYllsUjhlc2hBV092NWVQejNvMVNRVS1DMkRHQzBUZXdldw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "febrile infection-related epilepsy syndrome",
+          "keyword": "FIRES",
+          "related_drugs": [
+            {
+              "slug": "clobazam",
+              "name": "Clobazam",
+              "url": "/drugs/clobazam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dcc5f4abff1a",
+      "title": "European wrap: Birthday boy Mbappe fires brace for Real",
+      "published": "2026-12-20T22:58:32+00:00",
+      "sources": [
+        {
+          "name": "RTE.ie",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPa3p6MDd1UlU4NXFfQkxORkRubEtjRTN6TzI0YTZHZWVFaTV2U1pUZk5ZNlZGdzMyZ1pLaW42Q0xjaEtleUpSbjNIWktfMEdSN2xxRUNoQkRGUktLOTd1eFV2SzZ1YnRGUmk1SG1tMy1QZTVpZTM1dFdieW93eWEwSUtuU1VkOHlVdm5aNmZpV2NiVUZ2S05pSjBXbS04YnpFczI0LUtmVmU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "febrile infection-related epilepsy syndrome",
+          "keyword": "FIRES",
+          "related_drugs": [
+            {
+              "slug": "clobazam",
+              "name": "Clobazam",
+              "url": "/drugs/clobazam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d79dcbc95ae6",
+      "title": "MKA Welcomes Tony Award Winner Leslie Odom Jr. and SCAD President Paula Wallace - Montclair Local News",
+      "published": "2026-12-20T22:29:17+00:00",
+      "sources": [
+        {
+          "name": "Montclair Local News",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZUt2R1oxaWdQc01GcngzblNiajZ5aThkMUxvcmtPdWVnalI4bE9TdVF6TDVFYjZHUXZ2UFdPcTQ4elVLaDJQQmpCRVdja0JYOEZUMGcxdldBQ09vT2N4Z1J0eGpYY011dGtNUXNLMlFfN1dLUXVLRXoxLVI5eEh6OHQxNlpxcXVXbV9zTG1MLTRFM085RFRoUzRadWpiZm03dy14ZXZRUzYzb0ZrUGNQblBVRVQ5Zw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "idiopathic spontaneous coronary artery dissection",
+          "keyword": "SCAD",
+          "related_drugs": [
+            {
+              "slug": "travoprost",
+              "name": "Travoprost",
+              "url": "/drugs/travoprost/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e9309b524f9f",
+      "title": "Ipswich fires manager O’Neil after six months - Peoples Gazette Nigeria",
+      "published": "2026-12-20T22:14:39+00:00",
+      "sources": [
+        {
+          "name": "Peoples Gazette Nigeria",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBDREN0N1JJZHBPWGZmVXd1Q1JoNXFHTFI5RnJkQTB2dk82dzg2SG9zNV90R21ONE4zZXEzUkM5ZTV6VTBqdG1HUmRjZ1k0czJOWTJjNk8wX0cxeGNkbU5pSnlOazhmWDVZUW1BM2JFZ243bmYwNl9V?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "febrile infection-related epilepsy syndrome",
+          "keyword": "FIRES",
+          "related_drugs": [
+            {
+              "slug": "clobazam",
+              "name": "Clobazam",
+              "url": "/drugs/clobazam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "90f19b255dfc",
+      "title": "Wu Yize fires in century to seal Scottish Open triumph with victory over Zhou Yuelong in Edinburgh - TNT Sports",
+      "published": "2026-12-20T21:31:00+00:00",
+      "sources": [
+        {
+          "name": "TNT Sports",
+          "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNcDc0MFVydDR0elZyeFp4SmpYaU5fbUxuZ1o3bXFrNkhtSnVxX3F2VTRMc2VYaGpPaGpOLWMzd3Z4ZUhoQ3Fqa3QtemJKN1hPM0MwWTA3aklMLXVNck02by1fZ1ZEOWZnNEE5V0JTbllad2RMTjdodWRXbmFaNTVNOUVNalRjMTIyVUJuSDJTLXQzck1PM3NHbmJVNlEwdzR2Ykc5OHJHM2hYY2x4TnB3QlYzVVFTVHJIVUhHcERwSWE0Z2hmT0dHSVdIaldfT2d4TllmVjhuLU01blVqQXpsUjZxUlBGYjlROXIwNGJZLURPZUlwT2dGYkpsVXdoNDQ5RUhF?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "febrile infection-related epilepsy syndrome",
+          "keyword": "FIRES",
+          "related_drugs": [
+            {
+              "slug": "clobazam",
+              "name": "Clobazam",
+              "url": "/drugs/clobazam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b896aed29bc8",
+      "title": "Warning about chimney soot causing fires in North Yorkshire",
+      "published": "2026-12-20T20:46:41+00:00",
+      "sources": [
+        {
+          "name": "YorkMix",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaTJjMEZwUnJjWEhSa21uaTZpUGNfbzVueW9sMU5XZzJxemw1d2hqTjVFT1RCalpjeXpja0NDU3U0OG92Q0FqNm9IRmRWTE50MUZERFZpZzFEZlJ3cmlKNDd4QXRpTUdCNHpkR1NPTi0yLWNfU2JVdWZMaXUza3BiSGs0aHRnOF92aS1z?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "febrile infection-related epilepsy syndrome",
+          "keyword": "FIRES",
+          "related_drugs": [
+            {
+              "slug": "clobazam",
+              "name": "Clobazam",
+              "url": "/drugs/clobazam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "932618928df4",
+      "title": "Proactive prevention and control of infectious diseases and HIV/AIDS.",
+      "published": "2026-12-20T18:51:14+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQd05yNU9lV0VKLU04WWMxTkRYUGFVQ2gwSjJMdHMtMHBlWUI2WmRidEp2Z3RNMF8xVlhlakEzOWRGZlBlYUxzQV9Pb0NtVy13eFBnREx4WlBFSlpOVzhLUnlYZlg2TmN5U1MxSmVQYm9DNW5YNG9ETmNQcE5ha08tcXdn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "HIV/AIDS",
+          "keyword": "hiv/aids",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "aids",
+          "keyword": "aids",
+          "related_drugs": [
+            {
+              "slug": "tinidazole",
+              "name": "Tinidazole",
+              "url": "/drugs/tinidazole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3178cc329963",
+      "title": "Northern Ireland extends first MenB vaccine deadline to 12 February - Love Ballymena",
+      "published": "2026-12-20T16:59:18+00:00",
+      "sources": [
+        {
+          "name": "Love Ballymena",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQ0ZFVkk1dVc1U0VGVk1YdHBxeDhYdFlobExXZGpkcUp2Vy1TdDF3VnY1cWFOSVg5RkY1RlN0OHVod3ZKYm1abEo4eGgzS2V6cFYzOWFpc1JxTnhzSlFNdklRZ3I3d1M5S3NRbWp6VUV0V1ZwbDVsdUJkZlJHZjl6Rlg5R1NydnNYTnI5YzBKT0FzTjZCOEdoTmRsZ3lkOGw4bXhpaDd0bXU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "meningococcal infection",
+          "keyword": "MenB",
+          "related_drugs": [
+            {
+              "slug": "capreomycin",
+              "name": "Capreomycin",
+              "url": "/drugs/capreomycin/"
+            },
+            {
+              "slug": "ethambutol",
+              "name": "Ethambutol",
+              "url": "/drugs/ethambutol/"
+            },
+            {
+              "slug": "xylitol",
+              "name": "Xylitol",
+              "url": "/drugs/xylitol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d6c177bb2512",
+      "title": "Flossie Wong-Staal: Pioneering HIV/AIDS researcher forgotten in public life - The Hindu",
+      "published": "2026-12-20T16:38:35+00:00",
+      "sources": [
+        {
+          "name": "The Hindu",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWVdzZHpvY0Rsa0xJbDRXbWtJYVk1YXBfSDUtRjJ6T3lRTmNoQjNuVXFVVV9CVnJVUEU2b2tUTlpLTUU4dHlWQlg1MlQ0QVJnX2pxZ29jMzBOWTdwQV9YWHVDVWVxaklpRlNlalQ1S3h1ZGdJZkYwV0tDaEVOT0ZLUy10dDY0NG82dUpWQW80N3pFQnlYMjNrMVN4dHJnT1d1S0pzWkVZYjRpMmdObktwbE1LVzF4QzZSRnR0UDhnc0E4ZDl4a3JyTnFkeFpCaUHSAdYBQVVfeXFMT1ZCMkZIMkJaUU1CalFFY3ZkTHpSREt0dGRWX1hIeU5MQXVHdlFoR3VLdmhkSE9raXpaZTVhdDNSN3JyeXM2NU5TdURybER0QnkybkgzdmFHdDQ4c2ZpM1hLaUQ4T3ZUYzBqWDJ2MS1iTFYxY29kQlRxdEhHX2d3UU9aREZuRGJCRWlzOU9FS3VEOU80Q0pxXzRIRVI4Qy12TVdRT1luR1dUVUhkdjNPZmJlbEtnUnJCR2dfbWV0RE45MFpycjVsRENMNDViTGg4cER3MWNiUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "HIV/AIDS",
+          "keyword": "hiv/aids",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "aids",
+          "keyword": "aids",
+          "related_drugs": [
+            {
+              "slug": "tinidazole",
+              "name": "Tinidazole",
+              "url": "/drugs/tinidazole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2b955f5615d5",
+      "title": "Veterans report lasting drops in PTSD, depression, and anxiety after ibogaine and 5-MeO-DMT treatment",
+      "published": "2026-12-20T15:20:47+00:00",
+      "sources": [
+        {
+          "name": "PsyPost",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZ054cFp0RkYzcjJHQm5FaGY0bkR3NldDYkxxNXRyTkNTWTRCVzZBTDY3Q2haemZDN0dqbFpBUDR0d1NMbU1ocHpwdFlta1VTRGt0SjBUWGRMS2s1UVFHbUZsdFM3TnZUQmhaSV9HMWNGTUdmZ2c4cEYtNFdLS2xvdEFFdGlMdm1KNm1GU2FJTWNGbVFTY3d1S2RpOTQ4WTAxUXVHeGpBRXUwUmdSQjBvUkRDTURCY2UzUTNqVlIwU2RPUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "depression",
+          "keyword": "depression",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "anxiety",
+          "related_drugs": [
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "lormetazepam",
+              "name": "Lormetazepam",
+              "url": "/drugs/lormetazepam/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "post-traumatic stress disorder",
+          "keyword": "PTSD",
+          "related_drugs": [
+            {
+              "slug": "isocarboxazid",
+              "name": "Isocarboxazid",
+              "url": "/drugs/isocarboxazid/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4f7e451ff9f4",
+      "title": "Get protected: MenB vaccine deadline extended for Welsh young people - Tenby Observer",
+      "published": "2026-12-20T11:02:30+00:00",
+      "sources": [
+        {
+          "name": "Tenby Observer",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQamtvTzFsSm9VQUpKNUYzazc1MGlWYkVEOFlTa3ZsX1U4bGFOQ1pVNVlmcC12V3JEckEyaVc4R1F0WWNDM3BrVzE4ci1QdktDSXlZVTFBX3drQnZ0UkVVbWZDOF90Qk5YOS15NVdhT290ZjBoUFMwV2JlZ01nN2ZPVjZ3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "meningococcal infection",
+          "keyword": "MenB",
+          "related_drugs": [
+            {
+              "slug": "capreomycin",
+              "name": "Capreomycin",
+              "url": "/drugs/capreomycin/"
+            },
+            {
+              "slug": "ethambutol",
+              "name": "Ethambutol",
+              "url": "/drugs/ethambutol/"
+            },
+            {
+              "slug": "xylitol",
+              "name": "Xylitol",
+              "url": "/drugs/xylitol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07f198fd3826",
+      "title": "Mayor discusses voter engagement, veterans services and PTSD treatment research",
+      "published": "2026-12-20T03:46:53+00:00",
+      "sources": [
+        {
+          "name": "KABB",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORjFBZU5rZ0ZSWFoxeDA4bVJxNUtyOTZ4aUdLNU9ReDhsSUVYUFczNVVYSVRESkFvZWNpNXR4MG5od1h3SmxyMDhocENEYmVyNTJQaGlzRk96YXozOU9Pa1RsSV9oM282NlBkRkxPVnRvU1cxeEp4OHlndHVDX2FqOE93dHNXT0pSN3BfSnJBWjJwZU52TXpXclRZR0R2akZDUUJ1MUk0bDBHaTdCX2hPRzg0MXdYcUNnTjl4T0FnaHJEVjh5THBxd2wyYw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "post-traumatic stress disorder",
+          "keyword": "PTSD",
+          "related_drugs": [
+            {
+              "slug": "isocarboxazid",
+              "name": "Isocarboxazid",
+              "url": "/drugs/isocarboxazid/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "defaa830a767",
+      "title": "Cheonan Survivor Overcame PTSD and Never Left the Sea",
+      "published": "2026-12-19T23:04:43+00:00",
+      "sources": [
+        {
+          "name": "조선일보",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMEUxZzY0ZGpPdDV5YTFkY0RvbUFNYjQ5X2REbUNoX2QtMU10bnV1SWVON3EyRk5JenY0LWRNT2hOeTlpdnJOVE5oaTVUVnEtWmRCUzRXVmRKc092OGt4YlZUMDN5a0NmNF81UUlvNzBQQzFndkZGMkRzT2VGNGZvZ1ZZS0J6d2pT?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "post-traumatic stress disorder",
+          "keyword": "PTSD",
+          "related_drugs": [
+            {
+              "slug": "isocarboxazid",
+              "name": "Isocarboxazid",
+              "url": "/drugs/isocarboxazid/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2a1d5cf846e0",
+      "title": "Malini Garg: New 3 Important Frontline Treatment Updates in Classical Hodgkin Lymphoma",
+      "published": "2026-12-19T21:37:38+00:00",
+      "sources": [
+        {
+          "name": "Oncodaily",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBmcDVLS2VjRUdGeklSZ01palpJR1pBQ3A1RVFIbHBiNVcyTzVsT1NMZjJsc2t1eFJrSERrNVJtQWYtNzlGRjdzcGwwekxuMFRwYjgwazhIS3lndUswNGljUi03cklnaDJmTXh3QzR3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hodgkins lymphoma",
+          "keyword": "Hodgkin lymphoma",
+          "related_drugs": [
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "methotrexate",
+              "name": "Methotrexate",
+              "url": "/drugs/methotrexate/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "89d1ad584659",
+      "title": "A London bus ticket inspector developed post-traumatic stress disorder linked to his work and was dismiss - The Times of India",
+      "published": "2026-12-19T14:40:00+00:00",
+      "sources": [
+        {
+          "name": "The Times of India",
+          "link": "https://news.google.com/rss/articles/CBMihANBVV95cUxNempwRkRoOGd4WXE0aVdSX0FNdUlybjRfSUN0MFh3X0Z2bmtKMHNpR0RQUU55blF6d21EU1EyR3BTUWxyQUlXbXNyWUdrVHgtZFl6UDk5bTlyMDFlU2VIOERfME4wTmZiNjcwdnFOYlh3bFk0RDFaVFNFQ3lQVHk1Skg4T0VEUHJwZ0EyQnhKZE8wN3RQaFRISktuY0FDRkV0aUp4am40d0lOclFVVmMzUGRjUjBEOHBXcGtrZ1hzLW8wQV9kdGpseXdEaVNxNGNrWUpPQTJWMUw5QTVyeTRqUS1iWDhUNkt5dU1qZmNGc2VvY2pYNTJrOXRaTU8yczZ3cXVpQUZKWndmUnFBb1o5dWdhSjdDSmlUSzVaeTg3eW84Zm9lS1I3SzVVVXU5dzNQVU00ZGJxT09UeHFxX2wtaF8zQWtfOU9mVEFlRk1YNFlxUFRqTnlSZVZ1WjBKRW01MFhHaTdvSjQ1d1pKT2h4eWdCckZwU2I4Yl95N0plZFVXNG050gGKA0FVX3lxTE5mUEplYXVjRkVCc2k0c09zNWJaT0NZempzR3BWNE9QWUh5VnpmakJreWpWYm5JN1dkdnBmdzdJSlNmcTBXQWRkZE1DSko4UVYwODFUcXlHWldxQjZBaEdrOGF3Z1V4WTduZUVoQ2ZrTlhyajNuTzN3b1RybWx5Tm5YUFZSWUt6czdXbVRMaFpOQV8zTUFNMXk3b0QzX2gtc0tKdFRUVHdFMm83YWxpQXQwTkZGRkk5TGpaM1pRbHJORTU1LWt4b01pSmhXaHZyTEtOQXJJdDZfbG5Xbk1saU01d0QyM29kRktkQ3YzcmFaLTIxWHVsNGVodDVOeldYRDBGRzZBd21wbTFyRDBlMkZLYjM5RGVMSUlzQUN2M2xVYWR5TFR5NUZ2Yy0zSm5CMTFBU3VteGFZUUdSQlI4QzZ5a0dSNGhRT203b1NoSzJRMXRfcHJPRnB3bHBzU2tYTTBBSTF6LUt3QUNjVmR2SElnLXJiaU9pY19BSm9OSEczV3h0N1l6M2ZuTmc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "post-traumatic stress disorder",
+          "keyword": "post-traumatic stress disorder",
+          "related_drugs": [
+            {
+              "slug": "isocarboxazid",
+              "name": "Isocarboxazid",
+              "url": "/drugs/isocarboxazid/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7eeeb41655fd",
+      "title": "Meta-analysis Links PCI to Fewer Brain Metastases in Extensive-Stage SCLC",
+      "published": "2026-12-19T14:19:07+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPT1FHbjgwRFRVYUlIYUZUUjYtQkFjZ0JHTEdYWjFqbmNLek9sa1d6Y0RMbWMzZ0Q1ZTRTVzRadE1lR3hqaHRqQ3NJNzU3QWt0ekFZZDVmRmpDeWY0alBOY1pkTnlzeThJQWpxZVUxZEdfXzViaUVJX3BDLUptRWtSZHZhc29fai1lUjJzb1Ayd0JNTUFOVDM3b2FROHp3YWM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "small cell lung carcinoma",
+          "keyword": "SCLC",
+          "related_drugs": [
+            {
+              "slug": "chlorambucil",
+              "name": "Chlorambucil",
+              "url": "/drugs/chlorambucil/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3dac20d889af",
+      "title": "NHS extends free MenB meningitis jab deadline for young people in England - Birmingham Live",
+      "published": "2026-12-19T13:05:00+00:00",
+      "sources": [
+        {
+          "name": "Birmingham Live",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcE0ya2ZocXNIcnhwb2JsT2lkNlBlUzNILUk4TGs0X2xfQUI3ckJndTlMVlJaaGdGYVBzVWRzcnNaVmtjWm55ZkNUcUhrOUZPVTM4aU9yc1pibVZKdUR2eU9weXR5X1JxMlpfd0h6eXNmSGZocUh3S3d2WkMzV0FWNVNhZFloREU0dXJsZFFBTEtJc3oxT0hIag?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "meningococcal infection",
+          "keyword": "MenB",
+          "related_drugs": [
+            {
+              "slug": "capreomycin",
+              "name": "Capreomycin",
+              "url": "/drugs/capreomycin/"
+            },
+            {
+              "slug": "ethambutol",
+              "name": "Ethambutol",
+              "url": "/drugs/ethambutol/"
+            },
+            {
+              "slug": "xylitol",
+              "name": "Xylitol",
+              "url": "/drugs/xylitol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "70061b1f7118",
+      "title": "The P/PTSD Perspective: Out of TE Talent, the Jalen Redmond Issue, and Mr. McCarthy’s Feet - Yahoo Sports",
+      "published": "2026-12-19T13:00:00+00:00",
+      "sources": [
+        {
+          "name": "Yahoo Sports",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUWR1cERDc3pfREx6c09lUGE4YVRTNHc1WWM4T0RURFQwVWdzNE1pOEFZVG5lbGZPZHZ3WHpOdGs5Rjk0VG9PU2JxZGY0WEpmT1lIMTlkQ0ZWZ1V3ZVVOQXJ1SnpwYkRVdVdsVkFQY3Y5bFA5c0Jsb2xHY3VzeldEc1lXUVhGZzJJ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "post-traumatic stress disorder",
+          "keyword": "PTSD",
+          "related_drugs": [
+            {
+              "slug": "isocarboxazid",
+              "name": "Isocarboxazid",
+              "url": "/drugs/isocarboxazid/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "62547f204dbb",
+      "title": "From Regression to Revelation: SHANK3-related Phelan-McDermid Syndrome Presenting as Lennox-Gastaut Syndrome (P3-8.008) - Neurology® Journals",
+      "published": "2026-12-19T10:22:10+00:00",
+      "sources": [
+        {
+          "name": "Neurology® Journals",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBFTW5BVkFHWE9jVEZPdHdOSkJlb2VVb05UMXRpOEl1YUlfd094ZkVRaDU4QVlLWjRjR1d5WUV1NmZnVk5na2x4eUlHdnNjN3gtUnlycy1rR0RSWjdWTlhRNG5yLVpLWFJ3Tmd2Vkxvbw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "phelan-mcdermid syndrome",
+          "keyword": "phelan-mcdermid syndrome",
+          "related_drugs": [
+            {
+              "slug": "aripiprazole",
+              "name": "Aripiprazole",
+              "url": "/drugs/aripiprazole/"
+            },
+            {
+              "slug": "risperidone",
+              "name": "Risperidone",
+              "url": "/drugs/risperidone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "19f03668928a",
+      "title": "Hoti says he will take half of the responsibilities from CSWs: Funds are being reallocated to other areas",
+      "published": "2026-12-19T09:15:00+00:00",
+      "sources": [
+        {
+          "name": "KOHA.net",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSl9WTXNfVnB0NDJoTHBaRFpqRlU1WExjYW5Qa2hUWi00OWRwNmRVNHEzUUV1MldkbklndlZ1a2N1S2k5T2szWDV3VXJqY2wtelRPUmNUYkNwRlFfMjk3dl9PYlpFQ01fMFhHeG4yMUJaQ1lnU0MweXFPOXV1SnNXNEZFM2dCc2NiaWYwRkdzbUp4WjBsOUtXMVhKbUVaZ0xpcDJYRjJDaUZkaVdvSFJ5b3VzN21QdG1URmNHMHBncGVXNVBybnNLN0JrNzRSaFd1Nm84?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "continuous spikes and waves during sleep",
+          "keyword": "CSWS",
+          "related_drugs": [
+            {
+              "slug": "buprenorphine",
+              "name": "Buprenorphine",
+              "url": "/drugs/buprenorphine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "26d89af0dcb9",
+      "title": "MenB jab deadline extended as government urges young people to get vaccinated - The Pharmaceutical Journal",
+      "published": "2026-12-19T04:32:39+00:00",
+      "sources": [
+        {
+          "name": "The Pharmaceutical Journal",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdXNpdTRYRnJhMTQ3VmN5bEx6NjJIdU5Jckx4Q2ZFaXBMWVB6TV9UVVM3VTFYSGFfSTRMck9RM3NYNWFqNThvSVBvVnpjeVR4M0ozTzBVaFQ1b2E3SlRLMjdRNkM5R2NLeVI3dW9FRGIzRnFEUGpzTEpZdE1BeDRKN3RaNHZkUE5Ua2k5a19GQXRxUEZaZzlUVFFSNVJtY0RKZC1lUWJtOEZadHREeC05ZmtYekNHa2dKVEZ1TC14UE5wMXc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "meningococcal infection",
+          "keyword": "MenB",
+          "related_drugs": [
+            {
+              "slug": "capreomycin",
+              "name": "Capreomycin",
+              "url": "/drugs/capreomycin/"
+            },
+            {
+              "slug": "ethambutol",
+              "name": "Ethambutol",
+              "url": "/drugs/ethambutol/"
+            },
+            {
+              "slug": "xylitol",
+              "name": "Xylitol",
+              "url": "/drugs/xylitol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cd2eab6d5790",
+      "title": "Civil Rights Milestone: Georgia election win sparks SCLC discussion",
+      "published": "2026-12-19T01:06:00+00:00",
+      "sources": [
+        {
+          "name": "11Alive.com",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPeVBRaF95ZkVWMFo2TlIwNFlQaWRxX3M1Z0hfaVZMM181elB3bmRYRlB0S0JBX2tZTDBDQ3ZoTXQ0Q3BjREFUWkJORXRPN0VVaWNINGl0MTlFbDRzSkxvcXpXbmhvaTNNd0c0N1hyendXU2Z2RVNTS0JUejZKMnpYTTZyclJWWWp1ZGVjSzNPLXoyLU1KZlFpSjFtVjdpUVRxVWd2QTVuYU95WWs2ejFoR0ZqdEJzOHVPUmkyUkwzbjFTWEE1M0VlaGs3RDFTb256QVBYVjV5YUVfMHlDVWNINUhZT3g?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "small cell lung carcinoma",
+          "keyword": "SCLC",
+          "related_drugs": [
+            {
+              "slug": "chlorambucil",
+              "name": "Chlorambucil",
+              "url": "/drugs/chlorambucil/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a7d27edd537f",
+      "title": "70 years after its founding, SCLC finds new footing - NewsBreak: Local News & Alerts",
+      "published": "2026-12-18T23:23:30+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTU9ONGxoX2d6cDMyTF94UjQ0ODdBZUdBbmt6UjZvTVJ0Z2JIekw4V0s2MFFMOFAtNmZDSUw2Wi0xaUtvU2Qxc2lKSTladGdZeTg0V3JuTGxLT1FKc2VPRnJ4cVZscTVEVFZIQjhyN3N2ODRxM3hmR1JyWV9XejU1ZV80T0xUWU9aUlpPdUhiNk5kYlQtS0w1aU5tc3NhMEFjZEJBaTNpSzk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "small cell lung carcinoma",
+          "keyword": "SCLC",
+          "related_drugs": [
+            {
+              "slug": "chlorambucil",
+              "name": "Chlorambucil",
+              "url": "/drugs/chlorambucil/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "56c643aec47f",
+      "title": "70 years after its founding, SCLC finds new footing",
+      "published": "2026-12-18T21:09:00+00:00",
+      "sources": [
+        {
+          "name": "11Alive.com",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNeFUtT2FVbVVMUEw2NG5JWWNzWVJMM0RmLUQwdkFhMGFIcnpkWk1Scm5tNnpzSlZ4b291SnRGV3owbTZ3S1pXeVB2YzB1Uzhta1NaNVhSTnZZaUNic1FOQmE2S2R3YXRpMk84SnlzOUU5aDBvWmJKSE9jMEJvTDFDRUdCY1o3aEZMVVI3ZWlRdHNnMG1WclFPZEhEZDBiZ1ozLWliNExFLUZFWjlqMGw5aFdBVkpIUXZpRkZKQVhYMFVOanBVWlk1MVlJM3FHZ1k?oc=5"
+        },
+        {
+          "name": "11Alive.com",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOeXJmbDBCUDI0TFpkOVE1bFlEMGJDQjNmY3VsNkFzSlNHYzZVdFVTVWJxcTlqUUZVTzNnR2xOT0RHVnYzVXdzcWw4SDJ2TDVJTUxHVDBnZkNmTGhIU19WaEZTUWFzTVNxQmRSYnVZNXdwQkJmdUdYNEhkdS10ZURpYU5mWU16cFRja0FQOF83UWpYV0xoREllaEV0OXdvZlp2NEJpbXZ4OTFlUWtlTk9XNzBlLUxtVmFXY3BBMnpEUU1WMnNFY09pbFlLbm0taUJPMWc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "small cell lung carcinoma",
+          "keyword": "SCLC",
+          "related_drugs": [
+            {
+              "slug": "chlorambucil",
+              "name": "Chlorambucil",
+              "url": "/drugs/chlorambucil/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bb909b6d0767",
+      "title": "SCLC announces yearlong celebration ahead of 70th anniversary — starting in Atlanta",
+      "published": "2026-12-18T21:04:40+00:00",
+      "sources": [
+        {
+          "name": "SaportaReport",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPSi1CUjNLekluMFpIcWI5czYyOGpiblFBQVhYQUJTZjRUYkIzNnVWUGJUblJVTGtEeHlUcXYtdzdyV2Z3cjVKUVhCYlMyVDFPb1ByWWdQTjB1OE5oX2gzaGxQd2c3c1RzSkdteXgwZTl5VEdyM3NJNG1ITHNrMF9tcFFPRFRpWEdhbnpSX0Y2eGJ6eENBLWc2QnNpWHZpQ2J3Y04zelREZ1NIS1l6Y0dQZ0RhZG9qZUduNDRZajMzemNFdl9ucVY5bVRFNTM4VGc1d0h4X0lCYm9DLTlF?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "small cell lung carcinoma",
+          "keyword": "SCLC",
+          "related_drugs": [
+            {
+              "slug": "chlorambucil",
+              "name": "Chlorambucil",
+              "url": "/drugs/chlorambucil/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b3498be36325",
+      "title": "Florida Leprosy Cases Surge: Brevard County Leads Amid Declining Vaccination Rates",
+      "published": "2026-12-18T20:10:46+00:00",
+      "sources": [
+        {
+          "name": "Medium",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbFE2X2NGUWxJN3lyNW1wemozM0dfLXEzS2NqbjF5cXZiejBSQl9PTmxLcmNjd3RGN2F4RlNQaUwzUWxZcmZqdERHT3pfajAyY3NBRGxNUURHZEdyUGE4Y3NxX2dLTWpSeUg5aDBROWZFcHlFdGZnYzhIMFE4TVQ5UkJERHFoUTNPcW5raUdjTlZWekxqczFqeXRST25qSGg0VWE1VEhJTnhHMi1jelhINDEzWC1ITzQtUWdYY3ZkeWpPaHM1dVE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leprosy",
+          "keyword": "leprosy",
+          "related_drugs": [
+            {
+              "slug": "aprepitant",
+              "name": "Aprepitant",
+              "url": "/drugs/aprepitant/"
+            },
+            {
+              "slug": "bicalutamide",
+              "name": "Bicalutamide",
+              "url": "/drugs/bicalutamide/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "rifabutin",
+              "name": "Rifabutin",
+              "url": "/drugs/rifabutin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d75445fccd1f",
+      "title": "Football: Locals secure GAPPS all-state recognition - Forsyth County News",
+      "published": "2026-12-18T14:41:15+00:00",
+      "sources": [
+        {
+          "name": "Forsyth County News",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZk9wYkNhd3otM2IxSXNlaFc1endLZXhvV3RaVUNPYmpCN0YzQkJMN0ZBZjd2THZHQ2dBRzNoSkZZRWl2QUJNb0sydXNDaFJXZTM3THNobVZJNDdDX05QdDN4ZG5NMUxqeDJ6V2FtTW5GVWRlNWt0RVJIdzlqTHM5OXJ6WkJvYUpJeENJZC1lTEo3T1NfYk9TR010OA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "gastric adenocarcinoma and proximal polyposis of the stomach",
+          "keyword": "GAPPS",
+          "related_drugs": [
+            {
+              "slug": "capecitabine",
+              "name": "Capecitabine",
+              "url": "/drugs/capecitabine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4c0884a99651",
+      "title": "Scottish Tourette's Syndrome campaigner John Davidson to 'share untold stories' at 2027 event - Daily Record",
+      "published": "2026-12-18T13:30:00+00:00",
+      "sources": [
+        {
+          "name": "Daily Record",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSjNqWGk5U1VYb18zMUtCQS02bFJpOTVVN3pJengxVnJwTzQzb3VnMkxhWXRUcDBwNkJnclBUZVBOeXdaemlpQnNDTDgxcDJ1cVpMOTFkY1g2ci1PSm1KTWhEckZoaFhOYzVWa3FLajBaSi1fWEFEVmxNS1lxLTFfQUVMcWJMdkh2emJWR2J2N0RmbGZacjFlX0RxcDdNTEllalpr0gGoAUFVX3lxTFBYeUhvMVA5dmlVLUdWWWRmY1ZIMFVrc1ZTUW9jNkNlYUcycVQxVTdGcWNKTFRVSEN5M21yNG5DMGFjbFlhRDh4eDhVaFc2MW9wb1BjTThKZFpfT25PNm1lV1E4TXp4ODg2Mno0XzFweHlyNnQtRi1kZEVYVy1RcTMxOU1hMnFSdDNRblF3R3RYTU85elkzVVhhSUhzd0FoOFozRHVfQUlUXw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "tourette syndrome",
+          "keyword": "Tourette's",
+          "related_drugs": [
+            {
+              "slug": "atomoxetine",
+              "name": "Atomoxetine",
+              "url": "/drugs/atomoxetine/"
+            },
+            {
+              "slug": "camphor",
+              "name": "Camphor",
+              "url": "/drugs/camphor/"
+            },
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "disopyramide",
+              "name": "Disopyramide",
+              "url": "/drugs/disopyramide/"
+            },
+            {
+              "slug": "fentanyl",
+              "name": "Fentanyl",
+              "url": "/drugs/fentanyl/"
+            },
+            {
+              "slug": "granisetron",
+              "name": "Granisetron",
+              "url": "/drugs/granisetron/"
+            },
+            {
+              "slug": "lacosamide",
+              "name": "Lacosamide",
+              "url": "/drugs/lacosamide/"
+            },
+            {
+              "slug": "methadone",
+              "name": "Methadone",
+              "url": "/drugs/methadone/"
+            },
+            {
+              "slug": "nabilone",
+              "name": "Nabilone",
+              "url": "/drugs/nabilone/"
+            },
+            {
+              "slug": "thioridazine",
+              "name": "Thioridazine",
+              "url": "/drugs/thioridazine/"
+            },
+            {
+              "slug": "tizanidine",
+              "name": "Tizanidine",
+              "url": "/drugs/tizanidine/"
+            },
+            {
+              "slug": "ziprasidone",
+              "name": "Ziprasidone",
+              "url": "/drugs/ziprasidone/"
+            },
+            {
+              "slug": "zonisamide",
+              "name": "Zonisamide",
+              "url": "/drugs/zonisamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d9fc3c95347b",
+      "title": "England Extends MenB Vaccine First Dose Deadline to February",
+      "published": "2026-12-18T10:21:52+00:00",
+      "sources": [
+        {
+          "name": "BeritaJejaring.co.id",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9NTWhIQU9ySE5Ib09rTXVCZlliZ1VfVFk5NTNvcGc4STlfcFZUaDNldUpDQkFVSXhETHVYWm1zUnV2YVhaV0R0RHQ4VC1xRG5ZWjktNjlQd2NYc3V4UnRFSVlKRjZIamtOZUJvektjMFpkeHR0OW82Rg?oc=5"
+        },
+        {
+          "name": "Demokratis.co.id",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9UNDV4OHlfUlJQeHFPdS1oUGtWaUdDTVVBcHdGWFlFbUJLUGIzYkt6ckN2czlHc3pXRHYyazlRcXVwcjUyWndfWXVCMXREQV9yV1BBRG9xZXg0VWNGOV9MMk1UNnItMmlvMi1tTGdaSkVsNjF3NHlrc3E5dw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "meningococcal infection",
+          "keyword": "MenB",
+          "related_drugs": [
+            {
+              "slug": "capreomycin",
+              "name": "Capreomycin",
+              "url": "/drugs/capreomycin/"
+            },
+            {
+              "slug": "ethambutol",
+              "name": "Ethambutol",
+              "url": "/drugs/ethambutol/"
+            },
+            {
+              "slug": "xylitol",
+              "name": "Xylitol",
+              "url": "/drugs/xylitol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3fe16dc3ccb5",
+      "title": "Free MenB jab: Cornwall teens now have until 12 February",
+      "published": "2026-12-18T09:29:54+00:00",
+      "sources": [
+        {
+          "name": "CornishStuff",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdjR2NmVCSVVuWWNzNF9WY0JJcEViUlZjakk3emRKQ2FmLWNOaktSc2xrZy1BY1V2cmFxLUktYTdVa284UGljYUMzY2JwQWlCS1lQMW42WlVQV0tGOVpib1lmaGlOLXl2TndUNXprZ2ljR2ZneUUxajdReXFNUDluZzRxTmg0VnpkRFhvQ25R?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "meningococcal infection",
+          "keyword": "MenB",
+          "related_drugs": [
+            {
+              "slug": "capreomycin",
+              "name": "Capreomycin",
+              "url": "/drugs/capreomycin/"
+            },
+            {
+              "slug": "ethambutol",
+              "name": "Ethambutol",
+              "url": "/drugs/ethambutol/"
+            },
+            {
+              "slug": "xylitol",
+              "name": "Xylitol",
+              "url": "/drugs/xylitol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8035f6d36af7",
+      "title": "Diana Johnson extends MenB first-dose deadline to 12 February",
+      "published": "2026-12-18T09:11:39+00:00",
+      "sources": [
+        {
+          "name": "www.labourhome.co.uk",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaEphLTRobnM2bmRWV2xwRlIyemdVS3dNd2xYcVB4RFg5T0d2OFQ1QzNJeXFxakF0UmtLZ3FuTzVJT1BPMnR1LWxIM1VzV0JVSVM3TjJ2RmZjakhpOFp1c1NDOGtNR1hmcWg1UzRXTThlUXN1V21HblAtVnpnMUkxcjRsLVV4cWRuVExaZVpJV282ZFd0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "meningococcal infection",
+          "keyword": "MenB",
+          "related_drugs": [
+            {
+              "slug": "capreomycin",
+              "name": "Capreomycin",
+              "url": "/drugs/capreomycin/"
+            },
+            {
+              "slug": "ethambutol",
+              "name": "Ethambutol",
+              "url": "/drugs/ethambutol/"
+            },
+            {
+              "slug": "xylitol",
+              "name": "Xylitol",
+              "url": "/drugs/xylitol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "89ed2fde68d9",
+      "title": "MenB vaccine deadline extended as almost 60% of eligible young people in Wales yet to receive first dose",
+      "published": "2026-12-18T08:35:21+00:00",
+      "sources": [
+        {
+          "name": "Nation.Cymru",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONVZwcUo1VEhsVjdCNkpvci1UQkhrRE9aNU1CbmJXNUhzdWpRNUxJcmdQZHJaZXhROGItV3g4MHVZMncyemFoWWItemRsVGVWaWFOQUEySWRiR2xOV3NhTmtwc2FuM3hqdjNmcjZoMnlqbzNDN0hXRlR4ZHF2Sm9wTEx4dEtfbDh1TkhsSEYzVF9HQkxDMDJRcmdEd1E3RzJEZ1B1RkZOYkhxNHBTSmhRNV9YZVhlQ3p1NE9BQ3VzVzlXZEpSaFd4VA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "meningococcal infection",
+          "keyword": "MenB",
+          "related_drugs": [
+            {
+              "slug": "capreomycin",
+              "name": "Capreomycin",
+              "url": "/drugs/capreomycin/"
+            },
+            {
+              "slug": "ethambutol",
+              "name": "Ethambutol",
+              "url": "/drugs/ethambutol/"
+            },
+            {
+              "slug": "xylitol",
+              "name": "Xylitol",
+              "url": "/drugs/xylitol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4c9c75b9d0a7",
+      "title": "Blood cancer can progress rapidly, so why is it often detected late?",
+      "published": "2026-12-18T02:36:52+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQaEdXS0R4dEpaMHNNNDEzY0xab1VEbWkxM1Q4ajFXVmZ6cmlYZlRpazA1SEJXWVdFREQwMFlZXzg3NDhmbEdNY1ZpcUZDTkRTQS1tSGtncm4wcGRfVHdRSkU3QTZxOWFJT2ZydzdNR1E3VjlTVEJsWHRMTHJrU2RqZHBiaUk2WlZ2SXFqaFZNMGVwUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leukaemia",
+          "keyword": "blood cancer",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "4ad1cc02f6af",
+      "title": "A clear brain MRI after ES-SCLC induction. Is surveillance enough?",
+      "published": "2026-12-18T00:49:39+00:00",
+      "sources": [
+        {
+          "name": "MDLinx",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZTRRLUJ0LWEzdF9XTjBYcTZyRDA0UnlyMlBhX19JSVJ5YnBxSGlRcnNnMHFYcnpRM3l5Q2R6Sm00b3BmYzRESFlqeWo4WWh2YkVDU0x5N19LeENoVlEtbmdXYXBlNk9pYXp6T09seDVFbUJCd3JsVFM4TWNlTURDZ2J6R2VuOS1XMURRZTJNWk5ZM09VaF9FTF9iN2NDaENfTG9Pc1RfUDYzY29hcVRjTE1kNXk4SmlMRUE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "small cell lung carcinoma",
+          "keyword": "SCLC",
+          "related_drugs": [
+            {
+              "slug": "chlorambucil",
+              "name": "Chlorambucil",
+              "url": "/drugs/chlorambucil/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7061e20aa615",
+      "title": "The lung mass shrank, but there’s a new liver spot. Is this ES-SCLC progression?",
+      "published": "2026-12-18T00:34:29+00:00",
+      "sources": [
+        {
+          "name": "MDLinx",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQakc3QUh6TWpkRk56UnpuSHhVV3VNbGkzREtsWXhZWTloaDhGWWRvRFdBQVV0dElKOEFlRVlHeUlRdXhDQS1LN2R2NnVaQnIwZUxYa0tJMzA3dXVmNVFuTkpxcWZKY014Z09JWFRYamUxbTRUWGpqcGxvcWN3TFJham9QdkhtYmR3RmVEN3lNWDRUekEwZFBMM3phRXNTdEQwWDVNaTR5NjNITEdMZTk5SG84ZWxPcGJmWmtxdFF0M1RNdV9wZERjNGxMQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "small cell lung carcinoma",
+          "keyword": "SCLC",
+          "related_drugs": [
+            {
+              "slug": "chlorambucil",
+              "name": "Chlorambucil",
+              "url": "/drugs/chlorambucil/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "34fbe2088f4d",
+      "title": "New dyspnea before ES-SCLC maintenance. Could it be checkpoint pneumonitis?",
+      "published": "2026-12-18T00:34:26+00:00",
+      "sources": [
+        {
+          "name": "MDLinx",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOeDZhcmVnclZmbEVqUXRwRzBmdjBhRFUzbXotNmRsZy1BWDdLdXgyeXRaWFlLcVNFblBCZXY1QVE3SkJGS3UwajdxaFhFSlA0OEp0UmdDbDhWWmZBV1AwVmV3Z1c5TmYxMVFuT1dOR2FhZEQ4U20zM2F0OTItdER6Wm14bVBXWTlIM3JXY0pocEM2UkR5WGV4LU92NzBQMllXZVJjeWdoQ29uOW40TzQxcjVVRjVzcktTQlhnNmRXQnI5LW8wU3c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "small cell lung carcinoma",
+          "keyword": "SCLC",
+          "related_drugs": [
+            {
+              "slug": "chlorambucil",
+              "name": "Chlorambucil",
+              "url": "/drugs/chlorambucil/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6c1e70876390",
+      "title": "The Aless Lequio Foundation awards a project from the CBM to search for a drug against Ewing's sarcoma",
+      "published": "2026-12-17T15:50:49+00:00",
+      "sources": [
+        {
+          "name": "Demócrata",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOa2NyZUllWlNFTDBGUUFCbWcyS2I1aUZXQnVCdVBaZzRoM2lDM204bml1N0F0YUdCd1NNbDdQOEhZT3hGM3RZZWc0ZDR1dUZJOUtZZHU3eWpJY0Ftd2xHdTVWZUt0b25RaUI4bzJDejBCZDVpVFUzMzdZRmVMMUxoVHBSSzc4Y1NSdWI4VEREdGpwMG1ReHpqTm5lTkZRX0lQZHpxcWxfLVdXMnFnWEhOM3FRUTlON0k1RmYyMlBGM2hQRndkWVRCTUUzYWFKN0xZWGY2YtIB2gFBVV95cUxQTkE2WHhULTVtNUJ2TkZQX0hEV3VMa0I3UmhkZnR6SWxiSGtuQlB6d2FWQWdqTGVKcm1Mcmd2QzhXUmRKSld3X1JTRnN5LXlWMEFnS1o0SHdtUE56OVZSTThCZXRyMzhlNy1FS0FjbnktSFp2YjFjN3dhd1pMLWlVWFdNamNwaTV6R2lQTl9MbGh1UmN5V19fdUNMb2IzWXBQQm5zOTdnM3lPRWxjdUNONTUtWVZBTjV0VGI5MWNqdmJqYmMwWUozWVFsSXRzdWFlR3lKUG9ud0owUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "ewing sarcoma",
+          "keyword": "Ewing's sarcoma",
+          "related_drugs": [
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "etoposide",
+              "name": "Etoposide",
+              "url": "/drugs/etoposide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d3c1b3ee29cb",
+      "title": "Serum Biomarkers Were Associated With Disability Severity in Cross-Sectional RRMS Study",
+      "published": "2026-12-17T15:17:15+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUzZaQTU0WXVreV9PdFNkdnAyMWZfeGJURk9sdXVtN1JPOHN6clhLWV9zLWpGQkoxZTlYNWJuczJ4OXlCeWM0NTA1M29hMDdVdFhDaksxd1ZfY1R2UEdqNzRROWJHWjNFMm03MmhXODFkM01ROFY0RFEwdTlTalhwbHROb3ktam56UjFMRHNra3JfZ2g5RjA2TC1pWFhEbUhyR0RvMkxiNjhyWWV1anQxTWxB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "relapsing-remitting multiple sclerosis",
+          "keyword": "RRMS",
+          "related_drugs": [
+            {
+              "slug": "dactinomycin",
+              "name": "Dactinomycin",
+              "url": "/drugs/dactinomycin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d1b43ba3a661",
+      "title": "The popular idea of ‘masked’ autism and ADHD doesn’t add up",
+      "published": "2026-12-17T11:00:00+00:00",
+      "sources": [
+        {
+          "name": "Psyche",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQm12TXpHMGZ1UndSWmVIMGhCMkNEM0Q1V1ZlamMwUHpBTUdKcmNscWM0djNFRWJHb29WMUVGYWt5YU5mY1RTazhjYTF6VnJic2JFME1kSTh5RFU3WnVGMjlqeGh1TzM0bldmOVFpYzVlQ082MnBLRHJRbnBnQ1A2OVdfUzZfa0U?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            },
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "disopyramide",
+              "name": "Disopyramide",
+              "url": "/drugs/disopyramide/"
+            },
+            {
+              "slug": "flavoxate",
+              "name": "Flavoxate",
+              "url": "/drugs/flavoxate/"
+            },
+            {
+              "slug": "imipramine",
+              "name": "Imipramine",
+              "url": "/drugs/imipramine/"
+            },
+            {
+              "slug": "midodrine",
+              "name": "Midodrine",
+              "url": "/drugs/midodrine/"
+            },
+            {
+              "slug": "nortriptyline",
+              "name": "Nortriptyline",
+              "url": "/drugs/nortriptyline/"
+            },
+            {
+              "slug": "pimozide",
+              "name": "Pimozide",
+              "url": "/drugs/pimozide/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "procyclidine",
+              "name": "Procyclidine",
+              "url": "/drugs/procyclidine/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "thioridazine",
+              "name": "Thioridazine",
+              "url": "/drugs/thioridazine/"
+            },
+            {
+              "slug": "trihexyphenidyl",
+              "name": "Trihexyphenidyl",
+              "url": "/drugs/trihexyphenidyl/"
+            },
+            {
+              "slug": "yohimbine",
+              "name": "Yohimbine",
+              "url": "/drugs/yohimbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "44797fbf0771",
+      "title": "I Swear Review: BAFTA-winning biopic is a moving look at Tourette Syndrome advocate John Davidson",
+      "published": "2026-12-17T08:23:25+00:00",
+      "sources": [
+        {
+          "name": "JoBlo",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9iTGhXS1N0VEpFUmFrU3dQNlVlblFvN3dwTURjS1hqUFgxXzRfU2Vib05HVzU2TngzZFM1d21GSWUtOVNXbjE3RG41VU5JZ9IBU0FVX3lxTE9fUXkzU1FoSXJfUTRrejczRWVFUlA3czVVRDFrQlMtZkwyZHQ1WTVPcmpTcVJuRlQ3QmtUMnBGd2E2M3VDMHJkMTZHekE1bF95c25J?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "tourette syndrome",
+          "keyword": "tourette syndrome",
+          "related_drugs": [
+            {
+              "slug": "atomoxetine",
+              "name": "Atomoxetine",
+              "url": "/drugs/atomoxetine/"
+            },
+            {
+              "slug": "camphor",
+              "name": "Camphor",
+              "url": "/drugs/camphor/"
+            },
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "disopyramide",
+              "name": "Disopyramide",
+              "url": "/drugs/disopyramide/"
+            },
+            {
+              "slug": "fentanyl",
+              "name": "Fentanyl",
+              "url": "/drugs/fentanyl/"
+            },
+            {
+              "slug": "granisetron",
+              "name": "Granisetron",
+              "url": "/drugs/granisetron/"
+            },
+            {
+              "slug": "lacosamide",
+              "name": "Lacosamide",
+              "url": "/drugs/lacosamide/"
+            },
+            {
+              "slug": "methadone",
+              "name": "Methadone",
+              "url": "/drugs/methadone/"
+            },
+            {
+              "slug": "nabilone",
+              "name": "Nabilone",
+              "url": "/drugs/nabilone/"
+            },
+            {
+              "slug": "thioridazine",
+              "name": "Thioridazine",
+              "url": "/drugs/thioridazine/"
+            },
+            {
+              "slug": "tizanidine",
+              "name": "Tizanidine",
+              "url": "/drugs/tizanidine/"
+            },
+            {
+              "slug": "ziprasidone",
+              "name": "Ziprasidone",
+              "url": "/drugs/ziprasidone/"
+            },
+            {
+              "slug": "zonisamide",
+              "name": "Zonisamide",
+              "url": "/drugs/zonisamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4facc8b60911",
+      "title": "Dignity without Borders: Interculturality and Human Rights in the Elimination of Leprosy in the Americas - Pan American Health Organization (PAHO)",
+      "published": "2026-12-16T20:28:53+00:00",
+      "sources": [
+        {
+          "name": "Pan American Health Organization (PAHO)",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQXBZTGlVWVRaV2VDNDZXay1YRVhfSlB0UTNNRlR0NDlXVk83RFdKN2d4QU5aWnZpR3BmRmRpSVRwQWZOTmhTXzlHMElNV2dmS2RieXNvMlBHYmdEOVlsTVk5MmxsaEg4YVgxS3o2SGV3REt6dllMcXpnQzhROFQzVGNPNmpvYzNUT1dzaTdYbHlweDl5ZWt1YXhzb1N0MEo2NHI2RkZJQUhWMkRTdVp3UXd0RFR1LUNn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leprosy",
+          "keyword": "leprosy",
+          "related_drugs": [
+            {
+              "slug": "aprepitant",
+              "name": "Aprepitant",
+              "url": "/drugs/aprepitant/"
+            },
+            {
+              "slug": "bicalutamide",
+              "name": "Bicalutamide",
+              "url": "/drugs/bicalutamide/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "rifabutin",
+              "name": "Rifabutin",
+              "url": "/drugs/rifabutin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ce6f3a7a3685",
+      "title": "People's Pharmacy: Reader recommends barnyard beauty aids - The Crescent",
+      "published": "2026-12-16T14:00:00+00:00",
+      "sources": [
+        {
+          "name": "The Crescent-News",
+          "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNQ0pza01UbUhMSFY0a2gwMHBWOVVYVE5JTlRhMVZ4QVZnSGxZOHJ4bGNxVGVsVFFOM2txeVVFRGxaVEFOa0h0R09qQXlnQ0xLZzZad0YwWDQycVhOdlBGaVdfTmFCdlV2YWxXQXRzS090emYxU2NXNUtzWEhINlhLTm5TUHU4T19VQ3dvbmJxMUFubFNHMDRkSEdfU2Y2b0JjeENFVGZRUGVHSWZNUWZDRkFKUTZvcFB5UVlSZE9VS2R5SVFzUm5zekE1VGxldHdVbGF2YU9sUmtSYVhnc0o0VjU3NXJxdnJBNHlXR3VRS2c3c1d0Qi1lU1BzM0Y?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "HIV/AIDS",
+          "keyword": "AIDS",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "aids",
+          "keyword": "aids",
+          "related_drugs": [
+            {
+              "slug": "tinidazole",
+              "name": "Tinidazole",
+              "url": "/drugs/tinidazole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c64e2ef7acb8",
+      "title": "Turner Syndrome Case Reveals Unusual Cervical Tumor Immune Pattern",
+      "published": "2026-12-16T06:16:22+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOLUhxRFNGRVVFV0ZQQlozaHU4YmpiTXFmamU5UmVZN0p3MzZjaVUwcDdqRGdoVm4tVHBIWDROV3J6WmFOMlNiUnRYYThwQ2RlYWFycGpSRVVoZEVEUzlpWElBMWtjQm1VNV8wazBldjR2aWNkY1d0UU5rT2xkT2J0NlkySUpvWXgzM1c4NHZ2RUJ3WHVYTWc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "monosomy x",
+          "keyword": "Turner syndrome",
+          "related_drugs": [
+            {
+              "slug": "mecasermin",
+              "name": "Mecasermin",
+              "url": "/drugs/mecasermin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5ebb15f7ba64",
+      "title": "Chronic pain is present in more than 8 out of 10 patients with late-onset Pompe disease - Institut Myologie",
+      "published": "2026-12-15T15:23:24+00:00",
+      "sources": [
+        {
+          "name": "Institut Myologie",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbFIwZDJNQkNhejJKWjBNcURoaV9QWjlSVVpwcndONnNXajVJSmdLZzFPeXJRY3pVZHBnenliT2xSVjRVWXJ4YnpJTncwRVRoY0t2MjVxcU82emFUVUxDMDBfWVpTZTNxUmhCVmtlTEZOaURzRDZDQnRSam5tdjY5ZEFLQWFBc1J2OVgxbzFsRkl1VUVoZnEwT1RONTA4VWVNd0VLTThXWHJSNS1taHVDblFrU2ZEN2lTOVhZZG00dU9IRVowaXFHbnVYSzdHZlBvOC0yRGp4b01FYkE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "glycogen storage disease due to acid maltase deficiency, late-onset",
+          "keyword": "late-onset Pompe disease",
+          "related_drugs": [
+            {
+              "slug": "acetazolamide",
+              "name": "Acetazolamide",
+              "url": "/drugs/acetazolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a0ce6d8163d1",
+      "title": "Punjab rejects BPEd, BPES as equivalent qualifications for primary PTI posts - The Times of India",
+      "published": "2026-12-15T00:24:00+00:00",
+      "sources": [
+        {
+          "name": "The Times of India",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNUHRwZDZqWmFOdm92WWE3dGZCRlZiTHVWd19mUHdoaU1yWF9uWFJEMGdUU2xDT0cyZnhCY3h1UWhfc3JwVm0tU1JIZjdLaE5waU9MZjROZ0NRQ0FWaTBMS2hGYWppTUpCSnVqTXZnOU5jV3R3V3pOUE1ubWZYREw0VUhBcm1QQjQtbHdPRTZLeXRfdXdfUEZWUU14Y1JHUGgtallwUjhDWmJBVUZjSkV4UjZRX1hpUnJUMjdLLXFmYUJMZUd1a2V6bzg3bGI3QnIzRmZ1Rkx6aFRLVGVfNmtqdFdUQ29naUVy0gHuAUFVX3lxTFBUTjR4N251THNadTNLWWZLTGhIOTlLemNQand1WUJ2S3hWQlFMWUgwcF9JS0lfbzA3dkNBeEtORERFOGtmeWtVYXI4SDZVU0x5QWRHOFpCazFSRlh4Nng5M0Y1Q3MwbHRmNVpELWdYTXhSakRrVjhJRkFaZTE3V3pJQ3ZVYmpvT3R3QTNEaTdydm11cjVhMWpDTEJUc252RS1vRGE2T210bzA5ZDlYLVZCQ01kUHdEOVJfRkJxWnBwZG1LZFhOX0FRRjJMZ1BmbU93UjhCeVdVQlh4ZGd4STJyY2hRWjBLc2FELXFsSXc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "blepharophimosis-epicanthus inversus-ptosis",
+          "keyword": "BPES",
+          "related_drugs": [
+            {
+              "slug": "dienogest",
+              "name": "Dienogest",
+              "url": "/drugs/dienogest/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c1ebcaf646aa",
+      "title": "Division GAPPS Class A District 1 Girls Basketball (Winter 2026-27) Rankings",
+      "published": "2026-12-14T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "MaxPreps",
+          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPcDJtdENsdDlEbXhSYVNFSWtTUFE5ZkppS09DdDB6T1p1dGl0ZnhGaENNdFJzWk52V2YzQUFQTEhBRkk4ellkU0prRmU3clJ0STdINUJHQjNPV3BEcS16OXM3dDhvV3FBU1JhaWZ6M3k3cWVWZnc3WEpIdVZkYWVwYjZ1ZTA1ckI1d2R0WC1mdm9rOEJQSmFDN0hxeVZZVVRfMk91VDd2b0JscG15ZE0ycGVybkhUSThSVjBOY1NfZDhoY0k0VkhXZ090Q2RuVG02VGtKcUlNZFgyNm5FSTJBbHRlWDlac00?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "gastric adenocarcinoma and proximal polyposis of the stomach",
+          "keyword": "GAPPS",
+          "related_drugs": [
+            {
+              "slug": "capecitabine",
+              "name": "Capecitabine",
+              "url": "/drugs/capecitabine/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "8ebd6b660a6e",
       "title": "Pharmacist fresh warning to Atorvastatin, Simvastatin, and Lovastatin users over 'strangest' side effect - Wales Online",
@@ -3911,46 +5659,6 @@
       ]
     },
     {
-      "id": "b3498be36325",
-      "title": "Florida Leprosy Cases Surge: Brevard County Leads Amid Declining Vaccination Rates",
-      "published": "2026-12-18T20:10:46+00:00",
-      "sources": [
-        {
-          "name": "Medium",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbFE2X2NGUWxJN3lyNW1wemozM0dfLXEzS2NqbjF5cXZiejBSQl9PTmxLcmNjd3RGN2F4RlNQaUwzUWxZcmZqdERHT3pfajAyY3NBRGxNUURHZEdyUGE4Y3NxX2dLTWpSeUg5aDBROWZFcHlFdGZnYzhIMFE4TVQ5UkJERHFoUTNPcW5raUdjTlZWekxqczFqeXRST25qSGg0VWE1VEhJTnhHMi1jelhINDEzWC1ITzQtUWdYY3ZkeWpPaHM1dVE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "leprosy",
-          "keyword": "leprosy",
-          "related_drugs": [
-            {
-              "slug": "aprepitant",
-              "name": "Aprepitant",
-              "url": "/drugs/aprepitant/"
-            },
-            {
-              "slug": "bicalutamide",
-              "name": "Bicalutamide",
-              "url": "/drugs/bicalutamide/"
-            },
-            {
-              "slug": "prasugrel",
-              "name": "Prasugrel",
-              "url": "/drugs/prasugrel/"
-            },
-            {
-              "slug": "rifabutin",
-              "name": "Rifabutin",
-              "url": "/drugs/rifabutin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "27609b0f1763",
       "title": "94-year-old treated for low blood pressure in Gainesville, Gainesville FL - NewsBreak: Local News & Alerts",
       "published": "2026-12-18T19:29:18+00:00",
@@ -5114,31 +6822,6 @@
       ]
     },
     {
-      "id": "5ebb15f7ba64",
-      "title": "Chronic pain is present in more than 8 out of 10 patients with late-onset Pompe disease - Institut Myologie",
-      "published": "2026-12-15T15:23:24+00:00",
-      "sources": [
-        {
-          "name": "Institut Myologie",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbFIwZDJNQkNhejJKWjBNcURoaV9QWjlSVVpwcndONnNXajVJSmdLZzFPeXJRY3pVZHBnenliT2xSVjRVWXJ4YnpJTncwRVRoY0t2MjVxcU82emFUVUxDMDBfWVpTZTNxUmhCVmtlTEZOaURzRDZDQnRSam5tdjY5ZEFLQWFBc1J2OVgxbzFsRkl1VUVoZnEwT1RONTA4VWVNd0VLTThXWHJSNS1taHVDblFrU2ZEN2lTOVhZZG00dU9IRVowaXFHbnVYSzdHZlBvOC0yRGp4b01FYkE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "glycogen storage disease due to acid maltase deficiency, late-onset",
-          "keyword": "late-onset Pompe disease",
-          "related_drugs": [
-            {
-              "slug": "acetazolamide",
-              "name": "Acetazolamide",
-              "url": "/drugs/acetazolamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "4ec3e882d690",
       "title": "Leukocyte Adhesion Deficiency Management Market Outlook Report wi - The National Law Review",
       "published": "2026-12-15T08:00:00+00:00",
@@ -5506,36 +7189,6 @@
       ]
     },
     {
-      "id": "7eeeb41655fd",
-      "title": "Meta-analysis Links PCI to Fewer Brain Metastases in Extensive-Stage SCLC",
-      "published": "2026-12-19T14:19:07+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPT1FHbjgwRFRVYUlIYUZUUjYtQkFjZ0JHTEdYWjFqbmNLek9sa1d6Y0RMbWMzZ0Q1ZTRTVzRadE1lR3hqaHRqQ3NJNzU3QWt0ekFZZDVmRmpDeWY0alBOY1pkTnlzeThJQWpxZVUxZEdfXzViaUVJX3BDLUptRWtSZHZhc29fai1lUjJzb1Ayd0JNTUFOVDM3b2FROHp3YWM?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "small cell lung carcinoma",
-          "keyword": "SCLC",
-          "related_drugs": [
-            {
-              "slug": "chlorambucil",
-              "name": "Chlorambucil",
-              "url": "/drugs/chlorambucil/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "d395bccc2d9e",
       "title": "How Anthony Carrigan turned alopecia into his greatest strength",
       "published": "2026-12-19T11:47:00+00:00",
@@ -5750,70 +7403,6 @@
       ]
     },
     {
-      "id": "a7d27edd537f",
-      "title": "70 years after its founding, SCLC finds new footing - NewsBreak: Local News & Alerts",
-      "published": "2026-12-18T23:23:30+00:00",
-      "sources": [
-        {
-          "name": "NewsBreak: Local News & Alerts",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTU9ONGxoX2d6cDMyTF94UjQ0ODdBZUdBbmt6UjZvTVJ0Z2JIekw4V0s2MFFMOFAtNmZDSUw2Wi0xaUtvU2Qxc2lKSTladGdZeTg0V3JuTGxLT1FKc2VPRnJ4cVZscTVEVFZIQjhyN3N2ODRxM3hmR1JyWV9XejU1ZV80T0xUWU9aUlpPdUhiNk5kYlQtS0w1aU5tc3NhMEFjZEJBaTNpSzk?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "small cell lung carcinoma",
-          "keyword": "SCLC",
-          "related_drugs": [
-            {
-              "slug": "chlorambucil",
-              "name": "Chlorambucil",
-              "url": "/drugs/chlorambucil/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "56c643aec47f",
-      "title": "70 years after its founding, SCLC finds new footing",
-      "published": "2026-12-18T21:09:00+00:00",
-      "sources": [
-        {
-          "name": "11Alive.com",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNeFUtT2FVbVVMUEw2NG5JWWNzWVJMM0RmLUQwdkFhMGFIcnpkWk1Scm5tNnpzSlZ4b291SnRGV3owbTZ3S1pXeVB2YzB1Uzhta1NaNVhSTnZZaUNic1FOQmE2S2R3YXRpMk84SnlzOUU5aDBvWmJKSE9jMEJvTDFDRUdCY1o3aEZMVVI3ZWlRdHNnMG1WclFPZEhEZDBiZ1ozLWliNExFLUZFWjlqMGw5aFdBVkpIUXZpRkZKQVhYMFVOanBVWlk1MVlJM3FHZ1k?oc=5"
-        },
-        {
-          "name": "11Alive.com",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOeXJmbDBCUDI0TFpkOVE1bFlEMGJDQjNmY3VsNkFzSlNHYzZVdFVTVWJxcTlqUUZVTzNnR2xOT0RHVnYzVXdzcWw4SDJ2TDVJTUxHVDBnZkNmTGhIU19WaEZTUWFzTVNxQmRSYnVZNXdwQkJmdUdYNEhkdS10ZURpYU5mWU16cFRja0FQOF83UWpYV0xoREllaEV0OXdvZlp2NEJpbXZ4OTFlUWtlTk9XNzBlLUxtVmFXY3BBMnpEUU1WMnNFY09pbFlLbm0taUJPMWc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "small cell lung carcinoma",
-          "keyword": "SCLC",
-          "related_drugs": [
-            {
-              "slug": "chlorambucil",
-              "name": "Chlorambucil",
-              "url": "/drugs/chlorambucil/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "f5080720b766",
       "title": "7 Best Minoxidil for Men and Women",
       "published": "2026-12-18T22:48:47+00:00",
@@ -5859,36 +7448,6 @@
               "slug": "tinidazole",
               "name": "Tinidazole",
               "url": "/drugs/tinidazole/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "bb909b6d0767",
-      "title": "SCLC announces yearlong celebration ahead of 70th anniversary — starting in Atlanta",
-      "published": "2026-12-18T21:04:40+00:00",
-      "sources": [
-        {
-          "name": "SaportaReport",
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPSi1CUjNLekluMFpIcWI5czYyOGpiblFBQVhYQUJTZjRUYkIzNnVWUGJUblJVTGtEeHlUcXYtdzdyV2Z3cjVKUVhCYlMyVDFPb1ByWWdQTjB1OE5oX2gzaGxQd2c3c1RzSkdteXgwZTl5VEdyM3NJNG1ITHNrMF9tcFFPRFRpWEdhbnpSX0Y2eGJ6eENBLWc2QnNpWHZpQ2J3Y04zelREZ1NIS1l6Y0dQZ0RhZG9qZUduNDRZajMzemNFdl9ucVY5bVRFNTM4VGc1d0h4X0lCYm9DLTlF?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "small cell lung carcinoma",
-          "keyword": "SCLC",
-          "related_drugs": [
-            {
-              "slug": "chlorambucil",
-              "name": "Chlorambucil",
-              "url": "/drugs/chlorambucil/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
             }
           ]
         }
@@ -6002,96 +7561,6 @@
               "slug": "tinidazole",
               "name": "Tinidazole",
               "url": "/drugs/tinidazole/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "4c0884a99651",
-      "title": "Scottish Tourette's Syndrome campaigner John Davidson to 'share untold stories' at 2027 event - Daily Record",
-      "published": "2026-12-18T13:30:00+00:00",
-      "sources": [
-        {
-          "name": "Daily Record",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSjNqWGk5U1VYb18zMUtCQS02bFJpOTVVN3pJengxVnJwTzQzb3VnMkxhWXRUcDBwNkJnclBUZVBOeXdaemlpQnNDTDgxcDJ1cVpMOTFkY1g2ci1PSm1KTWhEckZoaFhOYzVWa3FLajBaSi1fWEFEVmxNS1lxLTFfQUVMcWJMdkh2emJWR2J2N0RmbGZacjFlX0RxcDdNTEllalpr0gGoAUFVX3lxTFBYeUhvMVA5dmlVLUdWWWRmY1ZIMFVrc1ZTUW9jNkNlYUcycVQxVTdGcWNKTFRVSEN5M21yNG5DMGFjbFlhRDh4eDhVaFc2MW9wb1BjTThKZFpfT25PNm1lV1E4TXp4ODg2Mno0XzFweHlyNnQtRi1kZEVYVy1RcTMxOU1hMnFSdDNRblF3R3RYTU85elkzVVhhSUhzd0FoOFozRHVfQUlUXw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "tourette syndrome",
-          "keyword": "Tourette's",
-          "related_drugs": [
-            {
-              "slug": "atomoxetine",
-              "name": "Atomoxetine",
-              "url": "/drugs/atomoxetine/"
-            },
-            {
-              "slug": "camphor",
-              "name": "Camphor",
-              "url": "/drugs/camphor/"
-            },
-            {
-              "slug": "clonidine",
-              "name": "Clonidine",
-              "url": "/drugs/clonidine/"
-            },
-            {
-              "slug": "clozapine",
-              "name": "Clozapine",
-              "url": "/drugs/clozapine/"
-            },
-            {
-              "slug": "disopyramide",
-              "name": "Disopyramide",
-              "url": "/drugs/disopyramide/"
-            },
-            {
-              "slug": "fentanyl",
-              "name": "Fentanyl",
-              "url": "/drugs/fentanyl/"
-            },
-            {
-              "slug": "granisetron",
-              "name": "Granisetron",
-              "url": "/drugs/granisetron/"
-            },
-            {
-              "slug": "lacosamide",
-              "name": "Lacosamide",
-              "url": "/drugs/lacosamide/"
-            },
-            {
-              "slug": "methadone",
-              "name": "Methadone",
-              "url": "/drugs/methadone/"
-            },
-            {
-              "slug": "nabilone",
-              "name": "Nabilone",
-              "url": "/drugs/nabilone/"
-            },
-            {
-              "slug": "thioridazine",
-              "name": "Thioridazine",
-              "url": "/drugs/thioridazine/"
-            },
-            {
-              "slug": "tizanidine",
-              "name": "Tizanidine",
-              "url": "/drugs/tizanidine/"
-            },
-            {
-              "slug": "ziprasidone",
-              "name": "Ziprasidone",
-              "url": "/drugs/ziprasidone/"
-            },
-            {
-              "slug": "zonisamide",
-              "name": "Zonisamide",
-              "url": "/drugs/zonisamide/"
             }
           ]
         }
@@ -6228,36 +7697,6 @@
               "slug": "sulfapyridine",
               "name": "Sulfapyridine",
               "url": "/drugs/sulfapyridine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "4ad1cc02f6af",
-      "title": "A clear brain MRI after ES-SCLC induction. Is surveillance enough?",
-      "published": "2026-12-18T00:49:39+00:00",
-      "sources": [
-        {
-          "name": "MDLinx",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZTRRLUJ0LWEzdF9XTjBYcTZyRDA0UnlyMlBhX19JSVJ5YnBxSGlRcnNnMHFYcnpRM3l5Q2R6Sm00b3BmYzRESFlqeWo4WWh2YkVDU0x5N19LeENoVlEtbmdXYXBlNk9pYXp6T09seDVFbUJCd3JsVFM4TWNlTURDZ2J6R2VuOS1XMURRZTJNWk5ZM09VaF9FTF9iN2NDaENfTG9Pc1RfUDYzY29hcVRjTE1kNXk4SmlMRUE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "small cell lung carcinoma",
-          "keyword": "SCLC",
-          "related_drugs": [
-            {
-              "slug": "chlorambucil",
-              "name": "Chlorambucil",
-              "url": "/drugs/chlorambucil/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
             }
           ]
         }
@@ -6569,206 +8008,6 @@
       ]
     },
     {
-      "id": "d1b43ba3a661",
-      "title": "The popular idea of ‘masked’ autism and ADHD doesn’t add up",
-      "published": "2026-12-17T11:00:00+00:00",
-      "sources": [
-        {
-          "name": "Psyche",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQm12TXpHMGZ1UndSWmVIMGhCMkNEM0Q1V1ZlamMwUHpBTUdKcmNscWM0djNFRWJHb29WMUVGYWt5YU5mY1RTazhjYTF6VnJic2JFME1kSTh5RFU3WnVGMjlqeGh1TzM0bldmOVFpYzVlQ082MnBLRHJRbnBnQ1A2OVdfUzZfa0U?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHD",
-          "related_drugs": [
-            {
-              "slug": "baclofen",
-              "name": "Baclofen",
-              "url": "/drugs/baclofen/"
-            },
-            {
-              "slug": "bupropion",
-              "name": "Bupropion",
-              "url": "/drugs/bupropion/"
-            },
-            {
-              "slug": "clomipramine",
-              "name": "Clomipramine",
-              "url": "/drugs/clomipramine/"
-            },
-            {
-              "slug": "clozapine",
-              "name": "Clozapine",
-              "url": "/drugs/clozapine/"
-            },
-            {
-              "slug": "diazepam",
-              "name": "Diazepam",
-              "url": "/drugs/diazepam/"
-            },
-            {
-              "slug": "disopyramide",
-              "name": "Disopyramide",
-              "url": "/drugs/disopyramide/"
-            },
-            {
-              "slug": "flavoxate",
-              "name": "Flavoxate",
-              "url": "/drugs/flavoxate/"
-            },
-            {
-              "slug": "imipramine",
-              "name": "Imipramine",
-              "url": "/drugs/imipramine/"
-            },
-            {
-              "slug": "midodrine",
-              "name": "Midodrine",
-              "url": "/drugs/midodrine/"
-            },
-            {
-              "slug": "nortriptyline",
-              "name": "Nortriptyline",
-              "url": "/drugs/nortriptyline/"
-            },
-            {
-              "slug": "pimozide",
-              "name": "Pimozide",
-              "url": "/drugs/pimozide/"
-            },
-            {
-              "slug": "pramipexole",
-              "name": "Pramipexole",
-              "url": "/drugs/pramipexole/"
-            },
-            {
-              "slug": "procyclidine",
-              "name": "Procyclidine",
-              "url": "/drugs/procyclidine/"
-            },
-            {
-              "slug": "ropinirole",
-              "name": "Ropinirole",
-              "url": "/drugs/ropinirole/"
-            },
-            {
-              "slug": "rotigotine",
-              "name": "Rotigotine",
-              "url": "/drugs/rotigotine/"
-            },
-            {
-              "slug": "thioridazine",
-              "name": "Thioridazine",
-              "url": "/drugs/thioridazine/"
-            },
-            {
-              "slug": "trihexyphenidyl",
-              "name": "Trihexyphenidyl",
-              "url": "/drugs/trihexyphenidyl/"
-            },
-            {
-              "slug": "yohimbine",
-              "name": "Yohimbine",
-              "url": "/drugs/yohimbine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "44797fbf0771",
-      "title": "I Swear Review: BAFTA-winning biopic is a moving look at Tourette Syndrome advocate John Davidson",
-      "published": "2026-12-17T08:23:25+00:00",
-      "sources": [
-        {
-          "name": "JoBlo",
-          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9iTGhXS1N0VEpFUmFrU3dQNlVlblFvN3dwTURjS1hqUFgxXzRfU2Vib05HVzU2TngzZFM1d21GSWUtOVNXbjE3RG41VU5JZ9IBU0FVX3lxTE9fUXkzU1FoSXJfUTRrejczRWVFUlA3czVVRDFrQlMtZkwyZHQ1WTVPcmpTcVJuRlQ3QmtUMnBGd2E2M3VDMHJkMTZHekE1bF95c25J?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "tourette syndrome",
-          "keyword": "tourette syndrome",
-          "related_drugs": [
-            {
-              "slug": "atomoxetine",
-              "name": "Atomoxetine",
-              "url": "/drugs/atomoxetine/"
-            },
-            {
-              "slug": "camphor",
-              "name": "Camphor",
-              "url": "/drugs/camphor/"
-            },
-            {
-              "slug": "clonidine",
-              "name": "Clonidine",
-              "url": "/drugs/clonidine/"
-            },
-            {
-              "slug": "clozapine",
-              "name": "Clozapine",
-              "url": "/drugs/clozapine/"
-            },
-            {
-              "slug": "disopyramide",
-              "name": "Disopyramide",
-              "url": "/drugs/disopyramide/"
-            },
-            {
-              "slug": "fentanyl",
-              "name": "Fentanyl",
-              "url": "/drugs/fentanyl/"
-            },
-            {
-              "slug": "granisetron",
-              "name": "Granisetron",
-              "url": "/drugs/granisetron/"
-            },
-            {
-              "slug": "lacosamide",
-              "name": "Lacosamide",
-              "url": "/drugs/lacosamide/"
-            },
-            {
-              "slug": "methadone",
-              "name": "Methadone",
-              "url": "/drugs/methadone/"
-            },
-            {
-              "slug": "nabilone",
-              "name": "Nabilone",
-              "url": "/drugs/nabilone/"
-            },
-            {
-              "slug": "thioridazine",
-              "name": "Thioridazine",
-              "url": "/drugs/thioridazine/"
-            },
-            {
-              "slug": "tizanidine",
-              "name": "Tizanidine",
-              "url": "/drugs/tizanidine/"
-            },
-            {
-              "slug": "ziprasidone",
-              "name": "Ziprasidone",
-              "url": "/drugs/ziprasidone/"
-            },
-            {
-              "slug": "zonisamide",
-              "name": "Zonisamide",
-              "url": "/drugs/zonisamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "c26b7787be4d",
       "title": "Female, 26, with anaphylaxis at Excelsior Blvd, Minneapolis MN - NewsBreak: Local News & Alerts",
       "published": "2026-12-16T18:59:26+00:00",
@@ -6878,31 +8117,6 @@
               "slug": "sulthiame",
               "name": "Sulthiame",
               "url": "/drugs/sulthiame/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "c64e2ef7acb8",
-      "title": "Turner Syndrome Case Reveals Unusual Cervical Tumor Immune Pattern",
-      "published": "2026-12-16T06:16:22+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOLUhxRFNGRVVFV0ZQQlozaHU4YmpiTXFmamU5UmVZN0p3MzZjaVUwcDdqRGdoVm4tVHBIWDROV3J6WmFOMlNiUnRYYThwQ2RlYWFycGpSRVVoZEVEUzlpWElBMWtjQm1VNV8wazBldjR2aWNkY1d0UU5rT2xkT2J0NlkySUpvWXgzM1c4NHZ2RUJ3WHVYTWc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "monosomy x",
-          "keyword": "Turner syndrome",
-          "related_drugs": [
-            {
-              "slug": "mecasermin",
-              "name": "Mecasermin",
-              "url": "/drugs/mecasermin/"
             }
           ]
         }
@@ -24283,31 +25497,6 @@
               "slug": "yohimbine",
               "name": "Yohimbine",
               "url": "/drugs/yohimbine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a0ce6d8163d1",
-      "title": "Punjab rejects BPEd, BPES as equivalent qualifications for primary PTI posts - The Times of India",
-      "published": "2026-12-15T00:24:00+00:00",
-      "sources": [
-        {
-          "name": "The Times of India",
-          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNUHRwZDZqWmFOdm92WWE3dGZCRlZiTHVWd19mUHdoaU1yWF9uWFJEMGdUU2xDT0cyZnhCY3h1UWhfc3JwVm0tU1JIZjdLaE5waU9MZjROZ0NRQ0FWaTBMS2hGYWppTUpCSnVqTXZnOU5jV3R3V3pOUE1ubWZYREw0VUhBcm1QQjQtbHdPRTZLeXRfdXdfUEZWUU14Y1JHUGgtallwUjhDWmJBVUZjSkV4UjZRX1hpUnJUMjdLLXFmYUJMZUd1a2V6bzg3bGI3QnIzRmZ1Rkx6aFRLVGVfNmtqdFdUQ29naUVy0gHuAUFVX3lxTFBUTjR4N251THNadTNLWWZLTGhIOTlLemNQand1WUJ2S3hWQlFMWUgwcF9JS0lfbzA3dkNBeEtORERFOGtmeWtVYXI4SDZVU0x5QWRHOFpCazFSRlh4Nng5M0Y1Q3MwbHRmNVpELWdYTXhSakRrVjhJRkFaZTE3V3pJQ3ZVYmpvT3R3QTNEaTdydm11cjVhMWpDTEJUc252RS1vRGE2T210bzA5ZDlYLVZCQ01kUHdEOVJfRkJxWnBwZG1LZFhOX0FRRjJMZ1BmbU93UjhCeVdVQlh4ZGd4STJyY2hRWjBLc2FELXFsSXc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "blepharophimosis-epicanthus inversus-ptosis",
-          "keyword": "BPES",
-          "related_drugs": [
-            {
-              "slug": "dienogest",
-              "name": "Dienogest",
-              "url": "/drugs/dienogest/"
             }
           ]
         }
