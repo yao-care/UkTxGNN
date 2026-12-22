@@ -1,15 +1,15 @@
 {
  "_about": "本檔由 scripts/local_facts.py 產生（母目錄 .claude/local_facts_lib.py），勿手改；cross 欄位由母目錄 .claude/gen_local_pages_20261119.py 更新",
  "high": {
-  "count": 31,
+  "count": 33,
   "by_level": {
    "L1": 9,
-   "L2": 22
+   "L2": 24
   },
-  "with_current": 31,
+  "with_current": 33,
   "none_current": 0,
   "without_data": 0,
-  "with_reviews": 31,
+  "with_reviews": 33,
   "rows": [
    {
     "t": "Bromfenac",
@@ -177,6 +177,17 @@
     "x": 0
    },
    {
+    "t": "Dronedarone Hcl",
+    "u": "/drugs/dronedarone-hcl/",
+    "l": "L2",
+    "i": "stroke disorder",
+    "lt": 2,
+    "lv": 2,
+    "r": 1,
+    "rs": "\"Detailed mechanism of action data are not available in the data compiled for this report\" replaced with a…",
+    "x": null
+   },
+   {
     "t": "Everolimus",
     "u": "/drugs/everolimus/",
     "l": "L2",
@@ -342,6 +353,17 @@
     "x": 0
    },
    {
+    "t": "Tizanidine Hcl",
+    "u": "/drugs/tizanidine-hcl/",
+    "l": "L2",
+    "i": "migraine disorder",
+    "lt": 12,
+    "lv": 12,
+    "r": 1,
+    "rs": "\"Detailed mechanism of action data are not available in the data compiled for this report\" replaced with a…",
+    "x": null
+   },
+   {
     "t": "Trazodone",
     "u": "/drugs/trazodone/",
     "l": "L2",
@@ -364,15 +386,15 @@
   }
  },
  "medium": {
-  "count": 53,
+  "count": 61,
   "by_level": {
-   "L3": 16,
-   "L4": 37
+   "L3": 20,
+   "L4": 41
   },
-  "with_current": 53,
+  "with_current": 61,
   "none_current": 0,
   "without_data": 0,
-  "with_reviews": 52,
+  "with_reviews": 59,
   "rows": [
    {
     "t": "Acitretin",
@@ -406,6 +428,17 @@
     "r": 3,
     "rs": "Corrected: \"The licensed indication, dosage form and SmPC warnings and contraindications for the UK product\"",
     "x": 0
+   },
+   {
+    "t": "Citalopram Hcl",
+    "u": "/drugs/citalopram-hcl/",
+    "l": "L3",
+    "i": "obsessive-compulsive disorder",
+    "lt": 11,
+    "lv": 11,
+    "r": 1,
+    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "x": null
    },
    {
     "t": "Clobetasol",
@@ -485,6 +518,28 @@
     "x": 0
    },
    {
+    "t": "Midazolam Hcl",
+    "u": "/drugs/midazolam-hcl/",
+    "l": "L3",
+    "i": "insomnia (disease)",
+    "lt": 46,
+    "lv": 46,
+    "r": 1,
+    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "x": null
+   },
+   {
+    "t": "Nefazodone Hcl",
+    "u": "/drugs/nefazodone-hcl/",
+    "l": "L3",
+    "i": "migraine disorder",
+    "lt": 6,
+    "lv": 6,
+    "r": 1,
+    "rs": "\"Detailed mechanism of action data is not currently available for nefazodone\" replaced with a sourced…",
+    "x": null
+   },
+   {
     "t": "Oxazepam",
     "u": "/drugs/oxazepam/",
     "l": "L3",
@@ -538,6 +593,17 @@
     "r": 4,
     "rs": "Corrected: \"Ropivacaine is a long-acting amide local anaesthetic, marketed in the UK as an injectable…",
     "x": 0
+   },
+   {
+    "t": "Trazodone Hcl",
+    "u": "/drugs/trazodone-hcl/",
+    "l": "L3",
+    "i": "obsessive-compulsive disorder",
+    "lt": 20,
+    "lv": 20,
+    "r": 1,
+    "rs": "\"Detailed mechanism of action data are not currently available in the data compiled for this report\" replaced…",
+    "x": null
    },
    {
     "t": "Tryptophan",
@@ -694,6 +760,17 @@
     "x": 0
    },
    {
+    "t": "Imipramine Hcl",
+    "u": "/drugs/imipramine-hcl/",
+    "l": "L4",
+    "i": "attention deficit-hyperactivity disorder",
+    "lt": 12,
+    "lv": 12,
+    "r": 1,
+    "rs": "\"Detailed mechanism-of-action data are not available in the data compiled for this report\" replaced with a…",
+    "x": null
+   },
+   {
     "t": "Ketoconazole",
     "u": "/drugs/ketoconazole/",
     "l": "L4",
@@ -736,6 +813,17 @@
     "r": 4,
     "rs": "Corrected: \"The original indication is not recorded in the UK licence data, so the link between the original…",
     "x": 0
+   },
+   {
+    "t": "Methadone Hcl",
+    "u": "/drugs/methadone-hcl/",
+    "l": "L4",
+    "i": "Tourette syndrome",
+    "lt": 71,
+    "lv": 71,
+    "r": 1,
+    "rs": "\"Detailed mechanism-of-action data were not available in the data compiled for this report\" replaced with a…",
+    "x": null
    },
    {
     "t": "Miconazole",
@@ -881,6 +969,17 @@
     "x": 0
    },
    {
+    "t": "Ranitidine Hcl",
+    "u": "/drugs/ranitidine-hcl/",
+    "l": "L4",
+    "i": "peptic ulcer perforation",
+    "lt": 62,
+    "lv": 62,
+    "r": 1,
+    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "x": null
+   },
+   {
     "t": "Rifampicin",
     "u": "/drugs/rifampicin/",
     "l": "L4",
@@ -947,6 +1046,17 @@
     "x": 0
    },
    {
+    "t": "Yohimbine Hcl",
+    "u": "/drugs/yohimbine-hcl/",
+    "l": "L4",
+    "i": "migraine disorder",
+    "lt": 2,
+    "lv": 2,
+    "r": 0,
+    "rs": "",
+    "x": null
+   },
+   {
     "t": "Zidovudine",
     "u": "/drugs/zidovudine/",
     "l": "L4",
@@ -969,14 +1079,14 @@
   }
  },
  "low": {
-  "count": 455,
+  "count": 537,
   "by_level": {
-   "L5": 455
+   "L5": 537
   },
-  "with_current": 453,
+  "with_current": 535,
   "none_current": 0,
   "without_data": 2,
-  "with_reviews": 453,
+  "with_reviews": 520,
   "rows": [
    {
     "t": "Ibuprofen",
@@ -1034,6 +1144,17 @@
     "x": 0
    },
    {
+    "t": "Methylphenidate Hcl",
+    "u": "/drugs/methylphenidate-hcl/",
+    "l": "L5",
+    "i": "faciodigitogenital syndrome",
+    "lt": 115,
+    "lv": 115,
+    "r": 1,
+    "rs": "\"Detailed mechanism of action data are not available in the data compiled for this report\" replaced with a…",
+    "x": null
+   },
+   {
     "t": "Tramadol",
     "u": "/drugs/tramadol/",
     "l": "L5",
@@ -1043,6 +1164,17 @@
     "r": 2,
     "rs": "Corrected: \"The SmPC warnings and contraindications for the UK product, plus verified MHRA authorisation…",
     "x": 0
+   },
+   {
+    "t": "Tramadol Hcl",
+    "u": "/drugs/tramadol-hcl/",
+    "l": "L5",
+    "i": "acromesomelic dysplasia, Hunter-Thompson type",
+    "lt": 115,
+    "lv": 115,
+    "r": 1,
+    "rs": "\"Detailed mechanism of action data are not available in the data compiled for this report\" replaced with a…",
+    "x": null
    },
    {
     "t": "Ascorbic Acid",
@@ -1065,6 +1197,17 @@
     "r": 3,
     "rs": "Corrected: \"Approved indication text and dosage form for the UK licence, plus confirmation of the MHRA…",
     "x": 0
+   },
+   {
+    "t": "Metformin Hcl",
+    "u": "/drugs/metformin-hcl/",
+    "l": "L5",
+    "i": "classic stiff person syndrome",
+    "lt": 101,
+    "lv": 101,
+    "r": 1,
+    "rs": "\"Detailed mechanism of action data are not available in the data compiled for this report\" replaced with a…",
+    "x": null
    },
    {
     "t": "Salbutamol",
@@ -1188,6 +1331,17 @@
     "x": 0
    },
    {
+    "t": "Propranolol Hcl",
+    "u": "/drugs/propranolol-hcl/",
+    "l": "L5",
+    "i": "distal myopathy, Tateyama type",
+    "lt": 67,
+    "lv": 67,
+    "r": 1,
+    "rs": "\"Detailed mechanism-of-action data are not available in the data compiled for this report\" replaced with a…",
+    "x": null
+   },
+   {
     "t": "Formoterol",
     "u": "/drugs/formoterol/",
     "l": "L5",
@@ -1309,6 +1463,28 @@
     "x": 0
    },
    {
+    "t": "Diphenhydramine Hcl",
+    "u": "/drugs/diphenhydramine-hcl/",
+    "l": "L5",
+    "i": "rosacea conjunctivitis",
+    "lt": 56,
+    "lv": 56,
+    "r": 1,
+    "rs": "\"Currently, detailed mechanism of action data is not available for this drug in the data compiled for this…",
+    "x": null
+   },
+   {
+    "t": "Ropinirole Hcl",
+    "u": "/drugs/ropinirole-hcl/",
+    "l": "L5",
+    "i": "attention deficit-hyperactivity disorder",
+    "lt": 54,
+    "lv": 54,
+    "r": 0,
+    "rs": "",
+    "x": null
+   },
+   {
     "t": "Clotrimazole",
     "u": "/drugs/clotrimazole/",
     "l": "L5",
@@ -1364,6 +1540,17 @@
     "x": 0
    },
    {
+    "t": "Ciprofloxacin Hcl",
+    "u": "/drugs/ciprofloxacin-hcl/",
+    "l": "L5",
+    "i": "diffuse scleroderma",
+    "lt": 50,
+    "lv": 50,
+    "r": 1,
+    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "x": null
+   },
+   {
     "t": "Metronidazole",
     "u": "/drugs/metronidazole/",
     "l": "L5",
@@ -1386,6 +1573,17 @@
     "x": 0
    },
    {
+    "t": "Tapentadol Hcl",
+    "u": "/drugs/tapentadol-hcl/",
+    "l": "L5",
+    "i": "migraine disorder",
+    "lt": 50,
+    "lv": 50,
+    "r": 1,
+    "rs": "\"Detailed mechanism of action data are not available in the data compiled for this report\" replaced with a…",
+    "x": null
+   },
+   {
     "t": "Amiloride",
     "u": "/drugs/amiloride/",
     "l": "L5",
@@ -1395,6 +1593,17 @@
     "r": 2,
     "rs": "Removed: \"One valid single-ingredient authorisation is recorded\"",
     "x": 0
+   },
+   {
+    "t": "Amiloride Hcl",
+    "u": "/drugs/amiloride-hcl/",
+    "l": "L5",
+    "i": "malignant hypertensive renal disease",
+    "lt": 48,
+    "lv": 48,
+    "r": 6,
+    "rs": "Removed: \"Re-ingest UK licensing data — Re-run the MHRA licence lookup with a corrected DrugBank ID or direct…",
+    "x": null
    },
    {
     "t": "Cyclosporine",
@@ -1485,6 +1694,17 @@
     "x": 0
    },
    {
+    "t": "Verapamil Hcl",
+    "u": "/drugs/verapamil-hcl/",
+    "l": "L5",
+    "i": "obsolete bundle branch block",
+    "lt": 47,
+    "lv": 47,
+    "r": 1,
+    "rs": "\"Detailed mechanism of action data is not available for this report\" replaced with a sourced…",
+    "x": null
+   },
+   {
     "t": "Caffeine",
     "u": "/drugs/caffeine/",
     "l": "L5",
@@ -1505,6 +1725,17 @@
     "r": 1,
     "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report, so this description…",
     "x": 0
+   },
+   {
+    "t": "Loperamide Hcl",
+    "u": "/drugs/loperamide-hcl/",
+    "l": "L5",
+    "i": "acute contagious conjunctivitis",
+    "lt": 46,
+    "lv": 46,
+    "r": 1,
+    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "x": null
    },
    {
     "t": "Acyclovir",
@@ -1551,6 +1782,17 @@
     "x": 0
    },
    {
+    "t": "Thiamine Hcl",
+    "u": "/drugs/thiamine-hcl/",
+    "l": "L5",
+    "i": "resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta",
+    "lt": 44,
+    "lv": 44,
+    "r": 0,
+    "rs": "",
+    "x": null
+   },
+   {
     "t": "Adalimumab",
     "u": "/drugs/adalimumab/",
     "l": "L5",
@@ -1582,6 +1824,17 @@
     "r": 1,
     "rs": "\"Detailed mechanism of action data is not available for this report\" replaced with a sourced…",
     "x": 0
+   },
+   {
+    "t": "Tamsulosin Hcl",
+    "u": "/drugs/tamsulosin-hcl/",
+    "l": "L5",
+    "i": "Ambras type hypertrichosis universalis congenita",
+    "lt": 42,
+    "lv": 42,
+    "r": 1,
+    "rs": "\"Detailed mechanism of action data is not currently available for this drug\" replaced with a sourced…",
+    "x": null
    },
    {
     "t": "Benzocaine",
@@ -1683,6 +1936,17 @@
     "x": 0
    },
    {
+    "t": "Amiodarone Hcl",
+    "u": "/drugs/amiodarone-hcl/",
+    "l": "L5",
+    "i": "catecholaminergic polymorphic ventricular tachycardia",
+    "lt": 38,
+    "lv": 38,
+    "r": 4,
+    "rs": "Removed: \"no MHRA licence data was retrieved, and\"",
+    "x": null
+   },
+   {
     "t": "Atenolol",
     "u": "/drugs/atenolol/",
     "l": "L5",
@@ -1738,6 +2002,17 @@
     "x": 0
    },
    {
+    "t": "Clindamycin Hcl",
+    "u": "/drugs/clindamycin-hcl/",
+    "l": "L5",
+    "i": "punctate epithelial keratoconjunctivitis",
+    "lt": 37,
+    "lv": 37,
+    "r": 0,
+    "rs": "",
+    "x": null
+   },
+   {
     "t": "Clonidine",
     "u": "/drugs/clonidine/",
     "l": "L5",
@@ -1747,6 +2022,17 @@
     "r": 3,
     "rs": "Corrected: \"Clonidine is a centrally acting alpha-2 adrenergic agonist that is marketed in the UK.\"",
     "x": 0
+   },
+   {
+    "t": "Clonidine Hcl",
+    "u": "/drugs/clonidine-hcl/",
+    "l": "L5",
+    "i": "faciodigitogenital syndrome",
+    "lt": 37,
+    "lv": 37,
+    "r": 1,
+    "rs": "\"Detailed mechanism of action data are not available in the data compiled for this report\" replaced with a…",
+    "x": null
    },
    {
     "t": "Cyanocobalamin",
@@ -1881,6 +2167,17 @@
     "x": 0
    },
    {
+    "t": "Cetirizine Hcl",
+    "u": "/drugs/cetirizine-hcl/",
+    "l": "L5",
+    "i": "nasal cavity disease",
+    "lt": 34,
+    "lv": 34,
+    "r": 5,
+    "rs": "Removed: \"No marketing authorisation records are available in this Evidence Pack\"",
+    "x": null
+   },
+   {
     "t": "Simvastatin",
     "u": "/drugs/simvastatin/",
     "l": "L5",
@@ -1912,6 +2209,17 @@
     "r": 2,
     "rs": "Removed: \"Overall status: Marketed. One valid single-ingredient authorisation is recorded\"",
     "x": 0
+   },
+   {
+    "t": "Atomoxetine Hcl",
+    "u": "/drugs/atomoxetine-hcl/",
+    "l": "L5",
+    "i": "specific developmental disorder",
+    "lt": 32,
+    "lv": 32,
+    "r": 1,
+    "rs": "Removed: \"This is inconsistent with known regulatory information: atomoxetine (Strattera®, Eli Lilly) holds…",
+    "x": null
    },
    {
     "t": "Dipyridamole",
@@ -1980,6 +2288,17 @@
     "x": 0
    },
    {
+    "t": "Fluphenazine Hcl",
+    "u": "/drugs/fluphenazine-hcl/",
+    "l": "L5",
+    "i": "retinal dystrophy with or without extraocular anomalies",
+    "lt": 30,
+    "lv": 30,
+    "r": 1,
+    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "x": null
+   },
+   {
     "t": "Oxybutynin",
     "u": "/drugs/oxybutynin/",
     "l": "L5",
@@ -1989,6 +2308,17 @@
     "r": 3,
     "rs": "Corrected: \"Approved indication text and SmPC safety information for the UK authorisations\"",
     "x": 0
+   },
+   {
+    "t": "Oxybutynin Hcl",
+    "u": "/drugs/oxybutynin-hcl/",
+    "l": "L5",
+    "i": "restless legs syndrome",
+    "lt": 30,
+    "lv": 30,
+    "r": 1,
+    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "x": null
    },
    {
     "t": "Diazoxide",
@@ -2024,6 +2354,17 @@
     "x": 0
    },
    {
+    "t": "Olmesartan Medoxomil",
+    "u": "/drugs/olmesartan-medoxomil/",
+    "l": "L5",
+    "i": "Prinzmetal angina",
+    "lt": 29,
+    "lv": 29,
+    "r": 1,
+    "rs": "\"Detailed mechanism of action data are not available in the data compiled for this report\" replaced with a…",
+    "x": null
+   },
+   {
     "t": "Fluorouracil",
     "u": "/drugs/fluorouracil/",
     "l": "L5",
@@ -2044,6 +2385,17 @@
     "r": 3,
     "rs": "Corrected: \"Memantine is an NMDA receptor antagonist marketed in the UK in oral solution and tablet forms.\"",
     "x": 0
+   },
+   {
+    "t": "Memantine Hcl",
+    "u": "/drugs/memantine-hcl/",
+    "l": "L5",
+    "i": "pulmonary hypertension",
+    "lt": 28,
+    "lv": 28,
+    "r": 1,
+    "rs": "\"Detailed mechanism of action data for memantine is not available in the data compiled for this report\"…",
+    "x": null
    },
    {
     "t": "Paliperidone",
@@ -2167,6 +2519,17 @@
     "x": 0
    },
    {
+    "t": "Chlorpromazine Hcl",
+    "u": "/drugs/chlorpromazine-hcl/",
+    "l": "L5",
+    "i": "retinal dystrophy with or without extraocular anomalies",
+    "lt": 25,
+    "lv": 25,
+    "r": 2,
+    "rs": "Removed: \"Chlorpromazine (marketed as Largactil® by Sanofi) holds a current MHRA marketing authorisation in…",
+    "x": null
+   },
+   {
     "t": "Desogestrel",
     "u": "/drugs/desogestrel/",
     "l": "L5",
@@ -2255,6 +2618,17 @@
     "x": 0
    },
    {
+    "t": "Metoclopramide Hcl",
+    "u": "/drugs/metoclopramide-hcl/",
+    "l": "L5",
+    "i": "gastroduodenitis",
+    "lt": 24,
+    "lv": 24,
+    "r": 0,
+    "rs": "",
+    "x": null
+   },
+   {
     "t": "Sertraline",
     "u": "/drugs/sertraline/",
     "l": "L5",
@@ -2264,6 +2638,17 @@
     "r": 3,
     "rs": "Corrected: \"Licensed indication and dosage form details for the UK authorisation\"",
     "x": 0
+   },
+   {
+    "t": "Sertraline Hcl",
+    "u": "/drugs/sertraline-hcl/",
+    "l": "L5",
+    "i": "histrionic personality disorder (disease)",
+    "lt": 24,
+    "lv": 24,
+    "r": 0,
+    "rs": "",
+    "x": null
    },
    {
     "t": "Cyclizine",
@@ -2277,6 +2662,17 @@
     "x": 0
    },
    {
+    "t": "Cyclizine Hcl",
+    "u": "/drugs/cyclizine-hcl/",
+    "l": "L5",
+    "i": "allergic urticaria",
+    "lt": 23,
+    "lv": 23,
+    "r": 1,
+    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "x": null
+   },
+   {
     "t": "Flupentixol",
     "u": "/drugs/flupentixol/",
     "l": "L5",
@@ -2286,6 +2682,17 @@
     "r": 0,
     "rs": "",
     "x": 0
+   },
+   {
+    "t": "Flupentixol Hcl",
+    "u": "/drugs/flupentixol-hcl/",
+    "l": "L5",
+    "i": "retinal dystrophy with or without extraocular anomalies",
+    "lt": 23,
+    "lv": 23,
+    "r": 0,
+    "rs": "",
+    "x": null
    },
    {
     "t": "Gamolenic Acid",
@@ -2310,6 +2717,17 @@
     "x": 0
    },
    {
+    "t": "Hydromorphone Hcl",
+    "u": "/drugs/hydromorphone-hcl/",
+    "l": "L5",
+    "i": "pharyngitis",
+    "lt": 23,
+    "lv": 23,
+    "r": 1,
+    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "x": null
+   },
+   {
     "t": "Perindopril",
     "u": "/drugs/perindopril/",
     "l": "L5",
@@ -2332,6 +2750,17 @@
     "x": 0
    },
    {
+    "t": "Pioglitazone Hcl",
+    "u": "/drugs/pioglitazone-hcl/",
+    "l": "L5",
+    "i": "opsismodysplasia",
+    "lt": 23,
+    "lv": 23,
+    "r": 1,
+    "rs": "\"Detailed mechanism of action data are not available in the data compiled for this report\" replaced with a…",
+    "x": null
+   },
+   {
     "t": "Sotalol",
     "u": "/drugs/sotalol/",
     "l": "L5",
@@ -2343,6 +2772,17 @@
     "x": 0
    },
    {
+    "t": "Sotalol Hcl",
+    "u": "/drugs/sotalol-hcl/",
+    "l": "L5",
+    "i": "sick sinus syndrome 2, autosomal dominant",
+    "lt": 23,
+    "lv": 23,
+    "r": 1,
+    "rs": "\"Detailed mechanism of action data are not available in the data compiled for this report\" replaced with a…",
+    "x": null
+   },
+   {
     "t": "Fluoxetine",
     "u": "/drugs/fluoxetine/",
     "l": "L5",
@@ -2352,6 +2792,28 @@
     "r": 1,
     "rs": "\"Detailed mechanism of action data are not available in the data compiled for this report\" replaced with a…",
     "x": 0
+   },
+   {
+    "t": "Fluoxetine Hcl",
+    "u": "/drugs/fluoxetine-hcl/",
+    "l": "L5",
+    "i": "paranoid personality disorder",
+    "lt": 22,
+    "lv": 22,
+    "r": 1,
+    "rs": "\"Detailed mechanism of action data was not available in the data compiled for this report\" replaced with a…",
+    "x": null
+   },
+   {
+    "t": "L-Arginine",
+    "u": "/drugs/l-arginine/",
+    "l": "L5",
+    "i": "gastroparesis (disease)",
+    "lt": 22,
+    "lv": 22,
+    "r": 1,
+    "rs": "\"Detailed mechanism of action data are not available in the data compiled for this report\" replaced with a…",
+    "x": null
    },
    {
     "t": "Lorazepam",
@@ -2453,6 +2915,17 @@
     "x": 0
    },
    {
+    "t": "Prilocaine Hcl",
+    "u": "/drugs/prilocaine-hcl/",
+    "l": "L5",
+    "i": "papillary conjunctivitis",
+    "lt": 21,
+    "lv": 21,
+    "r": 1,
+    "rs": "\"Detailed mechanism of action data are not available in the data compiled for this report\" replaced with a…",
+    "x": null
+   },
+   {
     "t": "Tretinoin",
     "u": "/drugs/tretinoin/",
     "l": "L5",
@@ -2484,6 +2957,17 @@
     "r": 2,
     "rs": "Removed: \"The single record is a valid single-ingredient product\"",
     "x": 0
+   },
+   {
+    "t": "Duloxetine Hcl",
+    "u": "/drugs/duloxetine-hcl/",
+    "l": "L5",
+    "i": "benign paroxysmal torticollis of infancy",
+    "lt": 20,
+    "lv": 20,
+    "r": 1,
+    "rs": "\"Detailed mechanism of action data are not available in the data compiled for this report\" replaced with a…",
+    "x": null
    },
    {
     "t": "Omalizumab",
@@ -2585,6 +3069,17 @@
     "x": 0
    },
    {
+    "t": "Ethambutol Hcl",
+    "u": "/drugs/ethambutol-hcl/",
+    "l": "L5",
+    "i": "epiglottitis",
+    "lt": 19,
+    "lv": 19,
+    "r": 1,
+    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "x": null
+   },
+   {
     "t": "Labetalol",
     "u": "/drugs/labetalol/",
     "l": "L5",
@@ -2594,6 +3089,17 @@
     "r": 4,
     "rs": "Corrected: \" Original Indication  Hypertensive disorder / hypertension (the approved indication text is not…",
     "x": 0
+   },
+   {
+    "t": "Labetalol Hcl",
+    "u": "/drugs/labetalol-hcl/",
+    "l": "L5",
+    "i": "malignant hypertensive renal disease",
+    "lt": 19,
+    "lv": 19,
+    "r": 1,
+    "rs": "\"Detailed mechanism of action data are not available in the data compiled for this report\" replaced with a…",
+    "x": null
    },
    {
     "t": "Lacosamide",
@@ -2629,6 +3135,17 @@
     "x": 0
    },
    {
+    "t": "Minocycline Hcl",
+    "u": "/drugs/minocycline-hcl/",
+    "l": "L5",
+    "i": "punctate epithelial keratoconjunctivitis",
+    "lt": 19,
+    "lv": 19,
+    "r": 1,
+    "rs": "\"Detailed mechanism of action data are not available in the data compiled for this report\" replaced with a…",
+    "x": null
+   },
+   {
     "t": "Mirtazapine",
     "u": "/drugs/mirtazapine/",
     "l": "L5",
@@ -2638,6 +3155,17 @@
     "r": 3,
     "rs": "Corrected: \" Original Indication  Unipolar depression, endogenous depression, major depressive disorder…",
     "x": 0
+   },
+   {
+    "t": "Clomipramine Hcl",
+    "u": "/drugs/clomipramine-hcl/",
+    "l": "L5",
+    "i": "anxiety disorder",
+    "lt": 18,
+    "lv": 18,
+    "r": 0,
+    "rs": "",
+    "x": null
    },
    {
     "t": "Clopidogrel",
@@ -2695,6 +3223,17 @@
     "x": 0
    },
    {
+    "t": "Fexofenadine Hcl",
+    "u": "/drugs/fexofenadine-hcl/",
+    "l": "L5",
+    "i": "rosacea conjunctivitis",
+    "lt": 18,
+    "lv": 18,
+    "r": 1,
+    "rs": "\"Detailed mechanism of action data are not available in the data compiled for this report\" replaced with a…",
+    "x": null
+   },
+   {
     "t": "Mexiletine",
     "u": "/drugs/mexiletine/",
     "l": "L5",
@@ -2704,6 +3243,17 @@
     "r": 1,
     "rs": "\"Detailed mechanism of action data are not available in the data compiled for this report\" replaced with a…",
     "x": 0
+   },
+   {
+    "t": "Mexiletine Hcl",
+    "u": "/drugs/mexiletine-hcl/",
+    "l": "L5",
+    "i": "hypertrichosis (disease)",
+    "lt": 18,
+    "lv": 18,
+    "r": 1,
+    "rs": "\"Detailed mechanism of action data are not available for this report\" replaced with a sourced…",
+    "x": null
    },
    {
     "t": "Misoprostol",
@@ -2937,6 +3487,17 @@
     "x": 0
    },
    {
+    "t": "Alfuzosin Hcl",
+    "u": "/drugs/alfuzosin-hcl/",
+    "l": "L5",
+    "i": "Ambras type hypertrichosis universalis congenita",
+    "lt": 15,
+    "lv": 15,
+    "r": 1,
+    "rs": "\"Although detailed mechanism of action data is not available in the current Evidence Pack, Alfuzosin HCL is a…",
+    "x": null
+   },
+   {
     "t": "Benzydamine",
     "u": "/drugs/benzydamine/",
     "l": "L5",
@@ -2948,6 +3509,17 @@
     "x": 0
    },
    {
+    "t": "Benzydamine Hcl",
+    "u": "/drugs/benzydamine-hcl/",
+    "l": "L5",
+    "i": "benign prostatic hyperplasia (disease)",
+    "lt": 15,
+    "lv": 15,
+    "r": 2,
+    "rs": "Removed: \"> Note on UK market status: The Evidence Pack records zero active MHRA marketing authorisations.…",
+    "x": null
+   },
+   {
     "t": "Fenofibrate",
     "u": "/drugs/fenofibrate/",
     "l": "L5",
@@ -2957,6 +3529,17 @@
     "r": 2,
     "rs": "Removed: \"The list contains one single-ingredient authorisation\"",
     "x": 0
+   },
+   {
+    "t": "Peppermint",
+    "u": "/drugs/peppermint/",
+    "l": "L5",
+    "i": "leprosy",
+    "lt": 15,
+    "lv": 15,
+    "r": 0,
+    "rs": "",
+    "x": null
    },
    {
     "t": "Peppermint Oil",
@@ -2990,6 +3573,17 @@
     "r": 3,
     "rs": "Corrected: \"Donepezil is a cholinesterase inhibitor that is marketed in the UK.\"",
     "x": 0
+   },
+   {
+    "t": "Donepezil Hcl",
+    "u": "/drugs/donepezil-hcl/",
+    "l": "L5",
+    "i": "psychogenic movement disorders",
+    "lt": 14,
+    "lv": 14,
+    "r": 1,
+    "rs": "\"Detailed mechanism of action data are not available in the data compiled for this report\" replaced with a…",
+    "x": null
    },
    {
     "t": "Ezetimibe",
@@ -3047,6 +3641,17 @@
     "x": 0
    },
    {
+    "t": "Quinapril Hcl",
+    "u": "/drugs/quinapril-hcl/",
+    "l": "L5",
+    "i": "malignant hypertensive renal disease",
+    "lt": 14,
+    "lv": 14,
+    "r": 1,
+    "rs": "\"Detailed mechanism-of-action data are not available in the data compiled for this report\" replaced with a…",
+    "x": null
+   },
+   {
     "t": "Rotigotine",
     "u": "/drugs/rotigotine/",
     "l": "L5",
@@ -3091,6 +3696,17 @@
     "x": 0
    },
    {
+    "t": "Trihexyphenidyl Hcl",
+    "u": "/drugs/trihexyphenidyl-hcl/",
+    "l": "L5",
+    "i": "attention deficit-hyperactivity disorder",
+    "lt": 14,
+    "lv": 14,
+    "r": 1,
+    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "x": null
+   },
+   {
     "t": "Vancomycin",
     "u": "/drugs/vancomycin/",
     "l": "L5",
@@ -3100,6 +3716,17 @@
     "r": 2,
     "rs": "Corrected: \"Note: the data compiled for this report contain no approved indication text for the UK product.\"",
     "x": 0
+   },
+   {
+    "t": "Vancomycin Hcl",
+    "u": "/drugs/vancomycin-hcl/",
+    "l": "L5",
+    "i": "diffuse scleroderma",
+    "lt": 14,
+    "lv": 14,
+    "r": 1,
+    "rs": "\"Detailed mechanism of action data are not available in the data compiled for this report, so n\" replaced…",
+    "x": null
    },
    {
     "t": "Calcitriol",
@@ -3124,6 +3751,17 @@
     "x": 0
    },
    {
+    "t": "Cocaine Hcl",
+    "u": "/drugs/cocaine-hcl/",
+    "l": "L5",
+    "i": "cauda equina syndrome",
+    "lt": 13,
+    "lv": 13,
+    "r": 1,
+    "rs": "\"Detailed mechanism of action data are not available in the data compiled for this report\" replaced with a…",
+    "x": null
+   },
+   {
     "t": "Hydroxyzine",
     "u": "/drugs/hydroxyzine/",
     "l": "L5",
@@ -3133,6 +3771,17 @@
     "r": 2,
     "rs": "Removed: \"UK authorisation details and\"",
     "x": 0
+   },
+   {
+    "t": "Hydroxyzine Hcl",
+    "u": "/drugs/hydroxyzine-hcl/",
+    "l": "L5",
+    "i": "rosacea conjunctivitis",
+    "lt": 13,
+    "lv": 13,
+    "r": 1,
+    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "x": null
    },
    {
     "t": "Lanreotide",
@@ -3177,6 +3826,17 @@
     "r": 3,
     "rs": "Corrected: \"Confirmation of the licensed indication and product details for the UK authorisation\"",
     "x": 0
+   },
+   {
+    "t": "Procyclidine Hcl",
+    "u": "/drugs/procyclidine-hcl/",
+    "l": "L5",
+    "i": "Rasmussen subacute encephalitis",
+    "lt": 13,
+    "lv": 13,
+    "r": 1,
+    "rs": "\"Detailed mechanism of action data are not available in the data compiled for this report\" replaced with a…",
+    "x": null
    },
    {
     "t": "Tadalafil",
@@ -3256,6 +3916,17 @@
     "x": 0
    },
    {
+    "t": "Cinchocaine Hcl",
+    "u": "/drugs/cinchocaine-hcl/",
+    "l": "L5",
+    "i": "bronchitis",
+    "lt": 12,
+    "lv": 12,
+    "r": 3,
+    "rs": "Removed: \"the drug currently holds no UK marketing authorisations, and\"",
+    "x": null
+   },
+   {
     "t": "Deferasirox",
     "u": "/drugs/deferasirox/",
     "l": "L5",
@@ -3300,6 +3971,17 @@
     "x": 0
    },
    {
+    "t": "Granisetron Hcl",
+    "u": "/drugs/granisetron-hcl/",
+    "l": "L5",
+    "i": "manic bipolar affective disorder",
+    "lt": 12,
+    "lv": 12,
+    "r": 1,
+    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "x": null
+   },
+   {
     "t": "Hydroxyurea",
     "u": "/drugs/hydroxyurea/",
     "l": "L5",
@@ -3333,6 +4015,17 @@
     "x": 0
    },
    {
+    "t": "Paroxetine Hcl",
+    "u": "/drugs/paroxetine-hcl/",
+    "l": "L5",
+    "i": "Ohdo syndrome and variants",
+    "lt": 12,
+    "lv": 12,
+    "r": 1,
+    "rs": "\"Detailed mechanism of action data are not available in the data compiled for this report\" replaced with a…",
+    "x": null
+   },
+   {
     "t": "Prasterone",
     "u": "/drugs/prasterone/",
     "l": "L5",
@@ -3364,6 +4057,17 @@
     "r": 3,
     "rs": "Corrected: \"Approved indication text and dosage form for the UK authorisation\"",
     "x": 0
+   },
+   {
+    "t": "Terazosin Hcl",
+    "u": "/drugs/terazosin-hcl/",
+    "l": "L5",
+    "i": "hypotrichosis simplex of the scalp",
+    "lt": 12,
+    "lv": 12,
+    "r": 1,
+    "rs": "\"Detailed mechanism of action data are not available in the data compiled for this report\" replaced with a…",
+    "x": null
    },
    {
     "t": "Teriparatide",
@@ -3586,6 +4290,17 @@
     "x": 0
    },
    {
+    "t": "Ropivacaine Hcl",
+    "u": "/drugs/ropivacaine-hcl/",
+    "l": "L5",
+    "i": "migraine disorder",
+    "lt": 10,
+    "lv": 10,
+    "r": 0,
+    "rs": "",
+    "x": null
+   },
+   {
     "t": "Selegiline",
     "u": "/drugs/selegiline/",
     "l": "L5",
@@ -3595,6 +4310,17 @@
     "r": 2,
     "rs": "Removed: \"One valid single-ingredient authorisation is recorded, and none are cancelled\"",
     "x": 0
+   },
+   {
+    "t": "Selegiline Hcl",
+    "u": "/drugs/selegiline-hcl/",
+    "l": "L5",
+    "i": "polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis",
+    "lt": 10,
+    "lv": 10,
+    "r": 7,
+    "rs": "Removed: \"This Evidence Pack does not contain the minimum data required for a drug repurposing evaluation —…",
+    "x": null
    },
    {
     "t": "Sirolimus",
@@ -3628,6 +4354,17 @@
     "r": 5,
     "rs": "Corrected: \"Not stated in the licence data compiled for this report\"",
     "x": 0
+   },
+   {
+    "t": "Alfentanil Hcl",
+    "u": "/drugs/alfentanil-hcl/",
+    "l": "L5",
+    "i": "nephrogenic syndrome of inappropriate antidiuresis",
+    "lt": 9,
+    "lv": 9,
+    "r": 2,
+    "rs": "Removed: \"This is inconsistent with known UK practice, where alfentanil (e.g., Rapifen®) holds MHRA…",
+    "x": null
    },
    {
     "t": "Celecoxib",
@@ -3685,6 +4422,17 @@
     "x": 0
    },
    {
+    "t": "Midodrine Hcl",
+    "u": "/drugs/midodrine-hcl/",
+    "l": "L5",
+    "i": "variably protease-sensitive prionopathy",
+    "lt": 9,
+    "lv": 9,
+    "r": 1,
+    "rs": "\"Detailed mechanism of action data for midodrine are not available in the data compiled for this report\"…",
+    "x": null
+   },
+   {
     "t": "Moxifloxacin",
     "u": "/drugs/moxifloxacin/",
     "l": "L5",
@@ -3716,6 +4464,17 @@
     "r": 2,
     "rs": "Corrected: \"Confirmation of the UK licence details (dosage form, approved indication, authorisation number)\"",
     "x": 0
+   },
+   {
+    "t": "Nicardipine Hcl",
+    "u": "/drugs/nicardipine-hcl/",
+    "l": "L5",
+    "i": "pulmonary hypertension owing to lung disease and/or hypoxia",
+    "lt": 9,
+    "lv": 9,
+    "r": 1,
+    "rs": "\"Detailed mechanism of action data are not available in the data compiled for this report\" replaced with a…",
+    "x": null
    },
    {
     "t": "Nizatidine",
@@ -3795,6 +4554,17 @@
     "x": 0
    },
    {
+    "t": "Amorolfine Hcl",
+    "u": "/drugs/amorolfine-hcl/",
+    "l": "L5",
+    "i": "drug-induced osteoporosis",
+    "lt": 8,
+    "lv": 8,
+    "r": 4,
+    "rs": "Removed: \"The Evidence Pack records zero active UK marketing authorisations. This is inconsistent with known…",
+    "x": null
+   },
+   {
     "t": "Aztreonam",
     "u": "/drugs/aztreonam/",
     "l": "L5",
@@ -3850,6 +4620,17 @@
     "x": 0
    },
    {
+    "t": "Cyclopentolate Hcl",
+    "u": "/drugs/cyclopentolate-hcl/",
+    "l": "L5",
+    "i": "cauda equina syndrome",
+    "lt": 8,
+    "lv": 8,
+    "r": 1,
+    "rs": "\"Detailed mechanism of action data are not available in the data compiled for this report\" replaced with a…",
+    "x": null
+   },
+   {
     "t": "Demeclocycline",
     "u": "/drugs/demeclocycline/",
     "l": "L5",
@@ -3859,6 +4640,17 @@
     "r": 3,
     "rs": "Corrected: \"Confirmation of the approved indication text and dosage form for the UK product\"",
     "x": 0
+   },
+   {
+    "t": "Demeclocycline Hcl",
+    "u": "/drugs/demeclocycline-hcl/",
+    "l": "L5",
+    "i": "chronic ethmoidal sinusitis",
+    "lt": 8,
+    "lv": 8,
+    "r": 1,
+    "rs": "\"Detailed mechanism of action data for demeclocycline are not available in the data compiled for this report\"…",
+    "x": null
    },
    {
     "t": "Desloratadine",
@@ -4059,6 +4851,17 @@
     "x": 0
    },
    {
+    "t": "Amantadine Hcl",
+    "u": "/drugs/amantadine-hcl/",
+    "l": "L5",
+    "i": "Rasmussen subacute encephalitis",
+    "lt": 7,
+    "lv": 7,
+    "r": 1,
+    "rs": "Removed: \"From established pharmaceutical knowledge, amantadine is licensed in the UK (Symmetrel, Alliance…",
+    "x": null
+   },
+   {
     "t": "Asenapine",
     "u": "/drugs/asenapine/",
     "l": "L5",
@@ -4213,6 +5016,17 @@
     "x": 0
    },
    {
+    "t": "Nefopam Hcl",
+    "u": "/drugs/nefopam-hcl/",
+    "l": "L5",
+    "i": "immature cataract",
+    "lt": 7,
+    "lv": 7,
+    "r": 0,
+    "rs": "",
+    "x": null
+   },
+   {
     "t": "Orphenadrine",
     "u": "/drugs/orphenadrine/",
     "l": "L5",
@@ -4222,6 +5036,17 @@
     "r": 2,
     "rs": "Removed: \"This is one valid single-ingredient authorisation\"",
     "x": 0
+   },
+   {
+    "t": "Orphenadrine Hcl",
+    "u": "/drugs/orphenadrine-hcl/",
+    "l": "L5",
+    "i": "retinal dystrophy with or without extraocular anomalies",
+    "lt": 7,
+    "lv": 7,
+    "r": 1,
+    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "x": null
    },
    {
     "t": "Periciazine",
@@ -4266,6 +5091,17 @@
     "r": 2,
     "rs": "Corrected: \"Ziprasidone is an atypical antipsychotic with a marketed UK product.\"",
     "x": 0
+   },
+   {
+    "t": "Ziprasidone Hcl",
+    "u": "/drugs/ziprasidone-hcl/",
+    "l": "L5",
+    "i": "trichotillomania",
+    "lt": 7,
+    "lv": 7,
+    "r": 1,
+    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "x": null
    },
    {
     "t": "Acrivastine",
@@ -4332,6 +5168,17 @@
     "r": 1,
     "rs": "Corrected: \"Dapoxetine is a short-acting selective serotonin reuptake inhibitor (SSRI) marketed in the UK.\"",
     "x": 0
+   },
+   {
+    "t": "Dapoxetine Hcl",
+    "u": "/drugs/dapoxetine-hcl/",
+    "l": "L5",
+    "i": "migraine disorder",
+    "lt": 6,
+    "lv": 6,
+    "r": 0,
+    "rs": "",
+    "x": null
    },
    {
     "t": "Dienogest",
@@ -4422,6 +5269,17 @@
     "x": 0
    },
    {
+    "t": "Imidapril Hcl",
+    "u": "/drugs/imidapril-hcl/",
+    "l": "L5",
+    "i": "pulmonary hypertension with unclear multifactorial mechanism",
+    "lt": 6,
+    "lv": 6,
+    "r": 1,
+    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report. The reasoning below…",
+    "x": null
+   },
+   {
     "t": "L-Glutamine",
     "u": "/drugs/l-glutamine/",
     "l": "L5",
@@ -4464,6 +5322,17 @@
     "r": 2,
     "rs": "Corrected: \"Current UK warnings and contraindications from the SmPC and BNF, plus approved indication text…",
     "x": 0
+   },
+   {
+    "t": "Mianserin Hcl",
+    "u": "/drugs/mianserin-hcl/",
+    "l": "L5",
+    "i": "benign paroxysmal torticollis of infancy",
+    "lt": 6,
+    "lv": 6,
+    "r": 0,
+    "rs": "",
+    "x": null
    },
    {
     "t": "Mupirocin",
@@ -4554,6 +5423,17 @@
     "x": 0
    },
    {
+    "t": "Podophyllotoxin",
+    "u": "/drugs/podophyllotoxin/",
+    "l": "L5",
+    "i": "vulvovaginal candidiasis",
+    "lt": 6,
+    "lv": 6,
+    "r": 1,
+    "rs": "\"Detailed mechanism of action data are not otherwise available in the data compiled for this report\" replaced…",
+    "x": null
+   },
+   {
     "t": "Prasugrel",
     "u": "/drugs/prasugrel/",
     "l": "L5",
@@ -4574,6 +5454,17 @@
     "r": 3,
     "rs": "Corrected: \"Verification of the UK licence indication text and MHRA authorisation details\"",
     "x": 0
+   },
+   {
+    "t": "Propafenone Hcl",
+    "u": "/drugs/propafenone-hcl/",
+    "l": "L5",
+    "i": "manic bipolar affective disorder",
+    "lt": 6,
+    "lv": 6,
+    "r": 1,
+    "rs": "\"Detailed mechanism of action data are not available for this drug\" replaced with a sourced…",
+    "x": null
    },
    {
     "t": "Tetracycline",
@@ -4719,6 +5610,17 @@
     "x": 0
    },
    {
+    "t": "Flavoxate Hcl",
+    "u": "/drugs/flavoxate-hcl/",
+    "l": "L5",
+    "i": "attention deficit hyperactivity disorder, inattentive type",
+    "lt": 5,
+    "lv": 5,
+    "r": 1,
+    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "x": null
+   },
+   {
     "t": "Imiquimod",
     "u": "/drugs/imiquimod/",
     "l": "L5",
@@ -4739,6 +5641,17 @@
     "r": 3,
     "rs": "Corrected: \"Ivabradine is a heart-rate-lowering medicine that has a UK marketing authorisation as a 5 mg…",
     "x": 0
+   },
+   {
+    "t": "L-Tyrosine",
+    "u": "/drugs/l-tyrosine/",
+    "l": "L5",
+    "i": "cauda equina syndrome",
+    "lt": 5,
+    "lv": 5,
+    "r": 0,
+    "rs": "",
+    "x": null
    },
    {
     "t": "Levocetirizine",
@@ -4827,6 +5740,17 @@
     "r": 2,
     "rs": "Removed: \"The authorisation record is incomplete: the dosage form and approved indication text are missing…",
     "x": 0
+   },
+   {
+    "t": "Raloxifene Hcl",
+    "u": "/drugs/raloxifene-hcl/",
+    "l": "L5",
+    "i": "duodenal ulcer (disease)",
+    "lt": 5,
+    "lv": 5,
+    "r": 1,
+    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "x": null
    },
    {
     "t": "Terlipressin",
@@ -4939,6 +5863,17 @@
     "x": 0
    },
    {
+    "t": "Bupropion Hcl",
+    "u": "/drugs/bupropion-hcl/",
+    "l": "L5",
+    "i": "attention deficit-hyperactivity disorder",
+    "lt": 4,
+    "lv": 4,
+    "r": 1,
+    "rs": "\"Currently, detailed mechanism of action data is not available in the Evidence Pack (Data Gap DG002, rated…",
+    "x": null
+   },
+   {
     "t": "Cefpodoxime",
     "u": "/drugs/cefpodoxime/",
     "l": "L5",
@@ -5014,6 +5949,17 @@
     "r": 4,
     "rs": "Corrected: \"Cyproheptadine is an antihistamine with serotonin-antagonist activity that is marketed in the…",
     "x": 0
+   },
+   {
+    "t": "Cyproheptadine Hcl",
+    "u": "/drugs/cyproheptadine-hcl/",
+    "l": "L5",
+    "i": "nasal cavity disease",
+    "lt": 4,
+    "lv": 4,
+    "r": 0,
+    "rs": "",
+    "x": null
    },
    {
     "t": "Daptomycin",
@@ -5137,6 +6083,17 @@
     "x": 1
    },
    {
+    "t": "Levamisole Hcl",
+    "u": "/drugs/levamisole-hcl/",
+    "l": "L5",
+    "i": "drug-induced osteoporosis",
+    "lt": 4,
+    "lv": 4,
+    "r": 1,
+    "rs": "\"Detailed mechanism of action data is not available for this drug\" replaced with a sourced…",
+    "x": null
+   },
+   {
     "t": "Mazindol",
     "u": "/drugs/mazindol/",
     "l": "L5",
@@ -5168,6 +6125,17 @@
     "r": 4,
     "rs": "Corrected: \"It is used as an analgesic, although its approved indication is not recorded in the authorisation…",
     "x": 1
+   },
+   {
+    "t": "Meptazinol Hcl",
+    "u": "/drugs/meptazinol-hcl/",
+    "l": "L5",
+    "i": "insomnia (disease)",
+    "lt": 4,
+    "lv": 4,
+    "r": 1,
+    "rs": "\"Detailed mechanism of action data are not available for this drug\" replaced with a sourced…",
+    "x": null
    },
    {
     "t": "Norgestimate",
@@ -5456,6 +6424,17 @@
     "x": 0
    },
    {
+    "t": "Anagrelide Hcl",
+    "u": "/drugs/anagrelide-hcl/",
+    "l": "L5",
+    "i": "reactive thrombocytosis",
+    "lt": 2,
+    "lv": 2,
+    "r": 0,
+    "rs": "",
+    "x": null
+   },
+   {
     "t": "Anakinra",
     "u": "/drugs/anakinra/",
     "l": "L5",
@@ -5555,6 +6534,17 @@
     "x": 0
    },
    {
+    "t": "Epinastine Hcl",
+    "u": "/drugs/epinastine-hcl/",
+    "l": "L5",
+    "i": "rosacea conjunctivitis",
+    "lt": 2,
+    "lv": 2,
+    "r": 1,
+    "rs": "\"Detailed mechanism of action data is not currently available in the data compiled for this report\" replaced…",
+    "x": null
+   },
+   {
     "t": "Exemestane",
     "u": "/drugs/exemestane/",
     "l": "L5",
@@ -5632,6 +6622,17 @@
     "x": 0
    },
    {
+    "t": "Lofexidine Hcl",
+    "u": "/drugs/lofexidine-hcl/",
+    "l": "L5",
+    "i": "migraine disorder",
+    "lt": 2,
+    "lv": 2,
+    "r": 1,
+    "rs": "\"Detailed mechanism of action data are not available in the data compiled for this report\" replaced with a…",
+    "x": null
+   },
+   {
     "t": "Loteprednol Etabonate",
     "u": "/drugs/loteprednol-etabonate/",
     "l": "L5",
@@ -5696,6 +6697,17 @@
     "r": 2,
     "rs": "Removed: \"Marketing authorisation details recorded for this product are incomplete (no UK licence number…",
     "x": 0
+   },
+   {
+    "t": "Naratriptan Hcl",
+    "u": "/drugs/naratriptan-hcl/",
+    "l": "L5",
+    "i": "atrophoderma vermiculata",
+    "lt": 2,
+    "lv": 2,
+    "r": 1,
+    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "x": null
    },
    {
     "t": "Norfloxacin",

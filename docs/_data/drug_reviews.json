@@ -1435,7 +1435,10 @@
      "retired": "2026-11-24",
      "reason": "程式許可證表／正文張數改由程式維護，2026-11-24 用戶決定：說明裡寫死的 BNF presentation code 筆數改成不寫數字（更正的事實內容不變）"
     }
-   ]
+   ],
+   "status": "resolved_by_regeneration",
+   "resolved_on": "2026-12-22",
+   "resolved_note": "本頁依新證據包重產，原句已不在頁面"
   },
   {
    "id": "uk-lic-20261106-amiloride_hcl-2",
@@ -1479,7 +1482,10 @@
      "retired": "2026-11-24",
      "reason": "程式許可證表／正文張數改由程式維護，2026-11-24 用戶決定：說明裡寫死的 BNF presentation code 筆數改成不寫數字（更正的事實內容不變）"
     }
-   ]
+   ],
+   "status": "resolved_by_regeneration",
+   "resolved_on": "2026-12-22",
+   "resolved_note": "本頁依新證據包重產，原句已不在頁面"
   },
   {
    "id": "uk-lic-20261106-amiloride_hcl-3",
@@ -1589,7 +1595,10 @@
    ],
    "checked": "2026-11-06",
    "summary": "Removed: \"the UK marketing authorisation data appears erroneous\"",
-   "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：3461c7400（2026-11-06）"
+   "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：3461c7400（2026-11-06）",
+   "status": "resolved_by_regeneration",
+   "resolved_on": "2026-12-22",
+   "resolved_note": "本頁依新證據包重產，原句已不在頁面"
   },
   {
    "id": "uk-lic-20261106-amiodarone-1",
@@ -1723,7 +1732,10 @@
      "retired": "2026-11-24",
      "reason": "程式許可證表／正文張數改由程式維護，2026-11-24 用戶決定：說明裡寫死的 BNF presentation code 筆數改成不寫數字（更正的事實內容不變）"
     }
-   ]
+   ],
+   "status": "resolved_by_regeneration",
+   "resolved_on": "2026-12-22",
+   "resolved_note": "本頁依新證據包重產，原句已不在頁面"
   },
   {
    "id": "uk-lic-20261106-amiodarone_hcl-3",
@@ -1939,7 +1951,10 @@
      "retired": "2026-11-24",
      "reason": "程式許可證表／正文張數改由程式維護，2026-11-24 用戶決定：說明裡寫死的 BNF presentation code 筆數改成不寫數字（更正的事實內容不變）"
     }
-   ]
+   ],
+   "status": "resolved_by_regeneration",
+   "resolved_on": "2026-12-22",
+   "resolved_note": "本頁依新證據包重產，原句已不在頁面"
   },
   {
    "id": "uk-lic-20261106-amorolfine_hcl-2",
@@ -1959,7 +1974,10 @@
    ],
    "checked": "2026-11-06",
    "summary": "Removed: \"**⚠️ Data Integrity Note:** Amorolfine 5% nail lacquer (brand name **Loceryl**, Galderma) holds an established MHRA marketing authorisation \"",
-   "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：7cf28e811（2026-11-06）"
+   "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：7cf28e811（2026-11-06）",
+   "status": "resolved_by_regeneration",
+   "resolved_on": "2026-12-22",
+   "resolved_note": "本頁依新證據包重產，原句已不在頁面"
   },
   {
    "id": "uk-lic-20261106-amorolfine_hcl-3",
@@ -4774,7 +4792,10 @@
    ],
    "checked": "2026-11-06",
    "summary": "Removed: \"and UK MHRA regulatory records have not been loaded into this Evidence Pack\"",
-   "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：3461c7400（2026-11-06）"
+   "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：3461c7400（2026-11-06）",
+   "status": "resolved_by_regeneration",
+   "resolved_on": "2026-12-22",
+   "resolved_note": "本頁依新證據包重產，原句已不在頁面"
   },
   {
    "id": "uk-lic-20261106-cetirizine_hcl-5",
@@ -4794,7 +4815,10 @@
    ],
    "checked": "2026-11-06",
    "summary": "Removed: \"two and UK MHRA regulatory records\"",
-   "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：3461c7400（2026-11-06）"
+   "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：3461c7400（2026-11-06）",
+   "status": "resolved_by_regeneration",
+   "resolved_on": "2026-12-22",
+   "resolved_note": "本頁依新證據包重產，原句已不在頁面"
   },
   {
    "id": "uk-lic-20261106-cetrorelix-1",
@@ -5612,7 +5636,10 @@
      "retired": "2026-11-24",
      "reason": "程式許可證表／正文張數改由程式維護，2026-11-24 用戶決定：說明裡寫死的 BNF presentation code 筆數改成不寫數字（更正的事實內容不變）"
     }
-   ]
+   ],
+   "status": "resolved_by_regeneration",
+   "resolved_on": "2026-12-22",
+   "resolved_note": "本頁依新證據包重產，原句已不在頁面"
   },
   {
    "id": "uk-lic-20261106-cinchocaine_hcl-2",
@@ -5656,7 +5683,10 @@
      "retired": "2026-11-24",
      "reason": "程式許可證表／正文張數改由程式維護，2026-11-24 用戶決定：說明裡寫死的 BNF presentation code 筆數改成不寫數字（更正的事實內容不變）"
     }
-   ]
+   ],
+   "status": "resolved_by_regeneration",
+   "resolved_on": "2026-12-22",
+   "resolved_note": "本頁依新證據包重產，原句已不在頁面"
   },
   {
    "id": "uk-lic-20261106-cinchocaine_hcl-3",
@@ -5700,7 +5730,10 @@
      "retired": "2026-11-24",
      "reason": "程式許可證表／正文張數改由程式維護，2026-11-24 用戶決定：說明裡寫死的 BNF presentation code 筆數改成不寫數字（更正的事實內容不變）"
     }
-   ]
+   ],
+   "status": "resolved_by_regeneration",
+   "resolved_on": "2026-12-22",
+   "resolved_note": "本頁依新證據包重產，原句已不在頁面"
   },
   {
    "id": "uk-lic-20261106-ciprofibrate-1",
@@ -17600,7 +17633,10 @@
      "retired": "2026-11-24",
      "reason": "程式許可證表／正文張數改由程式維護，2026-11-24 用戶決定：說明裡寫死的 BNF presentation code 筆數改成不寫數字（更正的事實內容不變）"
     }
-   ]
+   ],
+   "status": "resolved_by_regeneration",
+   "resolved_on": "2026-12-22",
+   "resolved_note": "本頁依新證據包重產，原句已不在頁面"
   },
   {
    "id": "uk-lic-20261106-selegiline_hcl-2",
@@ -17752,7 +17788,10 @@
    ],
    "checked": "2026-11-06",
    "summary": "Removed: \"and the MHRA licence data is correctly ingested\"",
-   "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：3461c7400（2026-11-06）"
+   "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：3461c7400（2026-11-06）",
+   "status": "resolved_by_regeneration",
+   "resolved_on": "2026-12-22",
+   "resolved_note": "本頁依新證據包重產，原句已不在頁面"
   },
   {
    "id": "uk-lic-20261106-selegiline_hcl-6",
@@ -44219,6 +44258,1649 @@
     }
    ],
    "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "uk-moa-20261221-alfentanil_hcl-1",
+   "drug": "alfentanil_hcl",
+   "file": "alfentanil_hcl.md",
+   "action": "mechanism",
+   "claim": "Currently, detailed mechanism of action data is not available in the evidence pack.",
+   "replacement": "ChEMBL (EMBL-EBI) records the mechanism of action of alfentanil hcl as: Mu opioid receptor agonist ([ChEMBL CHEMBL1200531 (alfentanil hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200531), CC BY-SA 3.0; accessed 2026-12-21.)",
+   "summary": "\"Currently, detailed mechanism of action data is not available in the evidence pack\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL1200531 (alfentanil hydrochloride): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200531",
+     "accessed": "2026-12-21",
+     "excerpt": "Mu opioid receptor agonist",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1200531",
+     "note": "ChEMBL records this mechanism under the salt form (alfentanil hydrochloride) of the same active substance"
+    }
+   ],
+   "checked": "2026-12-21",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "uk-moa-20261221-alfuzosin_hcl-1",
+   "drug": "alfuzosin_hcl",
+   "file": "alfuzosin_hcl.md",
+   "action": "mechanism",
+   "claim": "Although detailed mechanism of action data is not available in the current Evidence Pack, Alfuzosin HCL is a selective alpha-1 adrenergic receptor antagonist.",
+   "replacement": "According to the Mechanism of Action section of the US FDA-approved prescribing information for alfuzosin hcl: \"Alfuzosin is a selective antagonist of post-synaptic alpha 1 -adrenoreceptors, which are located in the prostate, bladder base, bladder neck, prostatic capsule, and prostatic urethra.\" ([DailyMed: Uroxatral (alfuzosin hcl) prescribing information, Advanz Pharma (US) Corp.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9fc7f119-f36b-44cf-945d-940160f3afe3), label version 2024-12-05; accessed 2026-12-21.)",
+   "summary": "\"Although detailed mechanism of action data is not available in the current Evidence Pack, Alfuzosin HCL is a selective alpha-1 adrenergic receptor antagonist\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Uroxatral (alfuzosin hcl) prescribing information, Advanz Pharma (US) Corp.",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9fc7f119-f36b-44cf-945d-940160f3afe3",
+     "accessed": "2026-12-21",
+     "excerpt": "Alfuzosin is a selective antagonist of post-synaptic alpha 1 -adrenoreceptors, which are located in the prostate, bladder base, bladder neck, prostatic capsule, and prostatic urethra.",
+     "label_version": "2024-12-05",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "9fc7f119-f36b-44cf-945d-940160f3afe3"
+    }
+   ],
+   "checked": "2026-12-21",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "uk-moa-20261221-amiloride_hcl-1",
+   "drug": "amiloride_hcl",
+   "file": "amiloride_hcl.md",
+   "action": "mechanism",
+   "claim": "Currently, detailed mechanism of action data is not available within the evidence pack.",
+   "replacement": "According to the Clinical Pharmacology section of the US FDA-approved prescribing information for amiloride hcl: \"Amiloride HCl is a potassium-conserving (antikaliuretic) drug that possesses weak (compared with thiazide diuretics) natriuretic, diuretic, and antihypertensive activity. These effects have been partially additive to the effects of thiazide diuretics in some clinical studies.\" ([DailyMed: amiloride hydrochloride prescribing information, Kesin Pharma Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5eedadbd-9be9-b920-e063-6394a90afa68), label version 2026-11-11; accessed 2026-12-21.)",
+   "summary": "\"Currently, detailed mechanism of action data is not available within the evidence pack\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 Clinical Pharmacology 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: amiloride hydrochloride prescribing information, Kesin Pharma Corporation",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5eedadbd-9be9-b920-e063-6394a90afa68",
+     "accessed": "2026-12-21",
+     "excerpt": "Amiloride HCl is a potassium-conserving (antikaliuretic) drug that possesses weak (compared with thiazide diuretics) natriuretic, diuretic, and antihypertensive activity. These effects have been partially additive to the effects of thiazide diuretics in some clinical studies.",
+     "label_version": "2026-11-11",
+     "section": "Clinical Pharmacology",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "5eedadbd-9be9-b920-e063-6394a90afa68"
+    }
+   ],
+   "checked": "2026-12-21",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "uk-moa-20261221-benzydamine_hcl-1",
+   "drug": "benzydamine_hcl",
+   "file": "benzydamine_hcl.md",
+   "action": "mechanism",
+   "claim": "However, the Evidence Pack flags the mechanism of action as a data gap, and without a confirmed DrugBank ID the pharmacological detail required to assess target-indication plausibility is unavailable.",
+   "replacement": "ChEMBL (EMBL-EBI) records the mechanism of action of benzydamine hcl as: Cyclooxygenase inhibitor ([ChEMBL CHEMBL12610 (benzydamine): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL12610), CC BY-SA 3.0; accessed 2026-12-21.)",
+   "summary": "\"However, the Evidence Pack flags the mechanism of action as a data gap, and without a confirmed DrugBank ID the pharmacological detail required to assess target-indication plausibility is unavailable\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL12610 (benzydamine): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL12610",
+     "accessed": "2026-12-21",
+     "excerpt": "Cyclooxygenase inhibitor",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL12610"
+    }
+   ],
+   "checked": "2026-12-21",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "uk-moa-20261221-bupropion_hcl-1",
+   "drug": "bupropion_hcl",
+   "file": "bupropion_hcl.md",
+   "action": "mechanism",
+   "claim": "Currently, detailed mechanism of action data is not available in the Evidence Pack (Data Gap DG002, rated **High** severity).",
+   "replacement": "According to the Mechanism of Action section of the US FDA-approved prescribing information for bupropion hcl: \"The exact mechanism of the antidepressant action of bupropion is not known, but is presumed to be related to noradrenergic and/or dopaminergic mechanisms. Bupropion is a relatively weak inhibitor of the neuronal reuptake of norepinephrine and dopamine, and does not inhibit the reuptake of serotonin.\" ([DailyMed: Bupropion Hydrochloride Sr (bupropion hydrochloride) prescribing information, Radha Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=161637d2-bc9d-4a2b-ad1f-6cc39ffd69ce), label version 2026-12-10; accessed 2026-12-21.)",
+   "summary": "\"Currently, detailed mechanism of action data is not available in the Evidence Pack (Data Gap DG002, rated **High** severity)\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Bupropion Hydrochloride Sr (bupropion hydrochloride) prescribing information, Radha Pharmaceuticals, Inc.",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=161637d2-bc9d-4a2b-ad1f-6cc39ffd69ce",
+     "accessed": "2026-12-21",
+     "excerpt": "The exact mechanism of the antidepressant action of bupropion is not known, but is presumed to be related to noradrenergic and/or dopaminergic mechanisms. Bupropion is a relatively weak inhibitor of the neuronal reuptake of norepinephrine and dopamine, and does not inhibit the reuptake of serotonin.",
+     "label_version": "2026-12-10",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "161637d2-bc9d-4a2b-ad1f-6cc39ffd69ce"
+    }
+   ],
+   "checked": "2026-12-21",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "uk-moa-20261221-chlorpromazine_hcl-1",
+   "drug": "chlorpromazine_hcl",
+   "file": "chlorpromazine_hcl.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism of action data is currently absent from the Evidence Pack.",
+   "replacement": "According to the Clinical Pharmacology section of the US FDA-approved prescribing information for chlorpromazine hcl: \"The precise mechanism whereby the therapeutic effects of chlorpromazine are produced is not known. The principal pharmacological actions are psychotropic. It also exerts sedative and antiemetic activity. Chlorpromazine has actions at all levels of the central nervous system – primarily at subcortical levels – as well as on multiple organ systems.\" ([DailyMed: chlorpromazine hydrochloride prescribing information, Chartwell RX, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e9d6a9e9-ba25-4c25-9b03-25897a3ac5f3), label version 2026-12-09; accessed 2026-12-21.)",
+   "summary": "\"Detailed mechanism of action data is currently absent from the Evidence Pack\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 Clinical Pharmacology 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: chlorpromazine hydrochloride prescribing information, Chartwell RX, LLC",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e9d6a9e9-ba25-4c25-9b03-25897a3ac5f3",
+     "accessed": "2026-12-21",
+     "excerpt": "The precise mechanism whereby the therapeutic effects of chlorpromazine are produced is not known. The principal pharmacological actions are psychotropic. It also exerts sedative and antiemetic activity. Chlorpromazine has actions at all levels of the central nervous system – primarily at subcortical levels – as well as on multiple organ systems.",
+     "label_version": "2026-12-09",
+     "section": "Clinical Pharmacology",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "e9d6a9e9-ba25-4c25-9b03-25897a3ac5f3"
+    }
+   ],
+   "checked": "2026-12-21",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "uk-moa-20261221-ciprofloxacin_hcl-1",
+   "drug": "ciprofloxacin_hcl",
+   "file": "ciprofloxacin_hcl.md",
+   "action": "mechanism",
+   "claim": "Currently, detailed mechanism of action data is not available.",
+   "replacement": "According to the Mechanism of Action and Microbiology sections of the US FDA-approved prescribing information for ciprofloxacin hcl: \"Ciprofloxacin is a member of the fluoroquinolone class of antibacterial agents. […] The bactericidal action of ciprofloxacin results from inhibition of the enzymes topoisomerase II (DNA gyrase) and topoisomerase IV (both Type II topoisomerases), which are required for bacterial DNA replication, transcription, repair, and recombination.\" ([DailyMed: Ciprofloxacin In Dextrose (ciprofloxacin) prescribing information, ProPharma Distribution](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=42c758be-4d44-018a-e063-6294a90ae041), label version 2025-11-04; accessed 2026-12-21.)",
+   "summary": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action; 12.4 Microbiology 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Ciprofloxacin In Dextrose (ciprofloxacin) prescribing information, ProPharma Distribution",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=42c758be-4d44-018a-e063-6294a90ae041",
+     "accessed": "2026-12-21",
+     "excerpt": "Ciprofloxacin is a member of the fluoroquinolone class of antibacterial agents. […] The bactericidal action of ciprofloxacin results from inhibition of the enzymes topoisomerase II (DNA gyrase) and topoisomerase IV (both Type II topoisomerases), which are required for bacterial DNA replication, transcription, repair, and recombination.",
+     "label_version": "2025-11-04",
+     "section": "12.1 Mechanism of Action; 12.4 Microbiology",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "42c758be-4d44-018a-e063-6294a90ae041"
+    }
+   ],
+   "checked": "2026-12-21",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "uk-moa-20261221-citalopram_hcl-1",
+   "drug": "citalopram_hcl",
+   "file": "citalopram_hcl.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism of action data is not available in the data compiled for this report.",
+   "replacement": "According to the Mechanism of Action section of the US FDA-approved prescribing information for citalopram hcl: \"The mechanism of action of citalopram is unclear, but is presumed to be related to potentiation of serotonergic activity in the central nervous system (CNS) resulting from its inhibition of CNS neuronal reuptake of serotonin (5-HT).\" ([DailyMed: Celexa (citalopram) prescribing information, Allergan, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4259d9b1-de34-43a4-85a8-41dd214e9177), label version 2023-10-09; accessed 2026-12-21.)",
+   "summary": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Celexa (citalopram) prescribing information, Allergan, Inc.",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4259d9b1-de34-43a4-85a8-41dd214e9177",
+     "accessed": "2026-12-21",
+     "excerpt": "The mechanism of action of citalopram is unclear, but is presumed to be related to potentiation of serotonergic activity in the central nervous system (CNS) resulting from its inhibition of CNS neuronal reuptake of serotonin (5-HT).",
+     "label_version": "2023-10-09",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "4259d9b1-de34-43a4-85a8-41dd214e9177"
+    }
+   ],
+   "checked": "2026-12-21",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "uk-moa-20261221-clonidine_hcl-1",
+   "drug": "clonidine_hcl",
+   "file": "clonidine_hcl.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism of action data are not available in the data compiled for this report.",
+   "replacement": "According to the Mechanism of Action section of the US FDA-approved prescribing information for clonidine hcl: \"Clonidine stimulates alpha-adrenoreceptors in the brain stem. This action results in reduced sympathetic outflow from the central nervous system and in decreases in peripheral resistance, renal vascular resistance, heart rate, and blood pressure.\" ([DailyMed: Qlonilik (clonidine hydrochloride) prescribing information, CMP Pharma, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=826de1dc-378e-4c90-86d1-e33f7a4248cd), label version 2026-11-20; accessed 2026-12-21.)",
+   "summary": "\"Detailed mechanism of action data are not available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Qlonilik (clonidine hydrochloride) prescribing information, CMP Pharma, Inc.",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=826de1dc-378e-4c90-86d1-e33f7a4248cd",
+     "accessed": "2026-12-21",
+     "excerpt": "Clonidine stimulates alpha-adrenoreceptors in the brain stem. This action results in reduced sympathetic outflow from the central nervous system and in decreases in peripheral resistance, renal vascular resistance, heart rate, and blood pressure.",
+     "label_version": "2026-11-20",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "826de1dc-378e-4c90-86d1-e33f7a4248cd"
+    }
+   ],
+   "checked": "2026-12-21",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "uk-moa-20261221-cocaine_hcl-1",
+   "drug": "cocaine_hcl",
+   "file": "cocaine_hcl.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism of action data are not available in the data compiled for this report.",
+   "replacement": "According to the Clinical Pharmacology section of the US FDA-approved prescribing information for cocaine hcl: \"Cocaine hydrochloride is a local anesthetic of the ester type. Cocaine hydrochloride prevents conduction in nerve fibers by reversibly blocking sodium channels and preventing the transient rise in sodium conductance necessary for generation of an action potential.\" ([DailyMed: Goprelto (cocaine hydrochloride) prescribing information, LXO US Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0f897764-fe30-090a-e063-6294a90af106), label version 2024-11-06; accessed 2026-12-21.)",
+   "summary": "\"Detailed mechanism of action data are not available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 Clinical Pharmacology 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Goprelto (cocaine hydrochloride) prescribing information, LXO US Inc.",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0f897764-fe30-090a-e063-6294a90af106",
+     "accessed": "2026-12-21",
+     "excerpt": "Cocaine hydrochloride is a local anesthetic of the ester type. Cocaine hydrochloride prevents conduction in nerve fibers by reversibly blocking sodium channels and preventing the transient rise in sodium conductance necessary for generation of an action potential.",
+     "label_version": "2024-11-06",
+     "section": "Clinical Pharmacology",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "0f897764-fe30-090a-e063-6294a90af106"
+    }
+   ],
+   "checked": "2026-12-21",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "uk-moa-20261221-cyclizine_hcl-1",
+   "drug": "cyclizine_hcl",
+   "file": "cyclizine_hcl.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism of action data is not available in the data compiled for this report.",
+   "replacement": "ChEMBL (EMBL-EBI) records the mechanism of action of cyclizine hcl as: Histamine H1 receptor antagonist ([ChEMBL CHEMBL1200497 (cyclizine lactate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200497), CC BY-SA 3.0; accessed 2026-12-21.)",
+   "summary": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL1200497 (cyclizine lactate): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200497",
+     "accessed": "2026-12-21",
+     "excerpt": "Histamine H1 receptor antagonist",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1200497",
+     "note": "ChEMBL records this mechanism under the salt form (cyclizine lactate) of the same active substance"
+    }
+   ],
+   "checked": "2026-12-21",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "uk-moa-20261221-cyclopentolate_hcl-1",
+   "drug": "cyclopentolate_hcl",
+   "file": "cyclopentolate_hcl.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism of action data are not available in the data compiled for this report.",
+   "replacement": "According to the Clinical Pharmacology section of the US FDA-approved prescribing information for cyclopentolate hcl: \"This anticholinergic preparation blocks the responses of the sphincter muscle of the iris and the accommodative muscle of the ciliary body to cholinergic stimulation, producing pupillary dilation (mydriasis) and paralysis of accommodation (cycloplegia). It acts rapidly, but has a shorter duration than atropine.\" ([DailyMed: Cyclogyl (cyclopentolate hydrochloride) prescribing information, Alcon Laboratories, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1d008c76-7210-4ace-90fa-7cd22762e12e), label version 2024-06-25; accessed 2026-12-21.)",
+   "summary": "\"Detailed mechanism of action data are not available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 Clinical Pharmacology 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Cyclogyl (cyclopentolate hydrochloride) prescribing information, Alcon Laboratories, Inc.",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1d008c76-7210-4ace-90fa-7cd22762e12e",
+     "accessed": "2026-12-21",
+     "excerpt": "This anticholinergic preparation blocks the responses of the sphincter muscle of the iris and the accommodative muscle of the ciliary body to cholinergic stimulation, producing pupillary dilation (mydriasis) and paralysis of accommodation (cycloplegia). It acts rapidly, but has a shorter duration than atropine.",
+     "label_version": "2024-06-25",
+     "section": "Clinical Pharmacology",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "1d008c76-7210-4ace-90fa-7cd22762e12e"
+    }
+   ],
+   "checked": "2026-12-21",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "uk-moa-20261221-demeclocycline_hcl-1",
+   "drug": "demeclocycline_hcl",
+   "file": "demeclocycline_hcl.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism of action data for demeclocycline are not available in the data compiled for this report.",
+   "replacement": "According to the Clinical Pharmacology and Microbiology sections of the US FDA-approved prescribing information for demeclocycline hcl: \"The tetracyclines are primarily bacteriostatic and are thought to exert their antimicrobial effect by the inhibition of protein synthesis. The tetracyclines, including demeclocycline have a similar antimicrobial spectrum of activity against a wide range of gram-negative and gram-positive organisms.\" ([DailyMed: Demeclocycline Hydrochloride (demeclocycline) prescribing information, Amneal Pharmaceuticals of New York LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=539add06-e0a0-401a-b4f6-20776084aa9c), label version 2026-04-02; accessed 2026-12-21.)",
+   "summary": "\"Detailed mechanism of action data for demeclocycline are not available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 Clinical Pharmacology; Microbiology 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Demeclocycline Hydrochloride (demeclocycline) prescribing information, Amneal Pharmaceuticals of New York LLC",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=539add06-e0a0-401a-b4f6-20776084aa9c",
+     "accessed": "2026-12-21",
+     "excerpt": "The tetracyclines are primarily bacteriostatic and are thought to exert their antimicrobial effect by the inhibition of protein synthesis. The tetracyclines, including demeclocycline have a similar antimicrobial spectrum of activity against a wide range of gram-negative and gram-positive organisms.",
+     "label_version": "2026-04-02",
+     "section": "Clinical Pharmacology; Microbiology",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "539add06-e0a0-401a-b4f6-20776084aa9c"
+    }
+   ],
+   "checked": "2026-12-21",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "uk-moa-20261221-diphenhydramine_hcl-1",
+   "drug": "diphenhydramine_hcl",
+   "file": "diphenhydramine_hcl.md",
+   "action": "mechanism",
+   "claim": "Currently, detailed mechanism of action data is not available for this drug in the data compiled for this report.",
+   "replacement": "According to the Clinical Pharmacology section of the US FDA-approved prescribing information for diphenhydramine hcl: \"Diphenhydramine hydrochloride is an antihistamine with anticholinergic (drying) and sedative side effects. Antihistamines appear to compete with histamine for cell receptor sites on effector cells. Diphenhydramine hydrochloride in the injectable form has a rapid onset of action.\" ([DailyMed: Diphenhydramine (diphenhydramine hydrochloride) prescribing information, Avenacy, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=00f862aa-6917-45c7-b6aa-1bebb0a45e14), label version 2025-05-16; accessed 2026-12-21.)",
+   "summary": "\"Currently, detailed mechanism of action data is not available for this drug in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 Clinical Pharmacology 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Diphenhydramine (diphenhydramine hydrochloride) prescribing information, Avenacy, LLC",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=00f862aa-6917-45c7-b6aa-1bebb0a45e14",
+     "accessed": "2026-12-21",
+     "excerpt": "Diphenhydramine hydrochloride is an antihistamine with anticholinergic (drying) and sedative side effects. Antihistamines appear to compete with histamine for cell receptor sites on effector cells. Diphenhydramine hydrochloride in the injectable form has a rapid onset of action.",
+     "label_version": "2025-05-16",
+     "section": "Clinical Pharmacology",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "00f862aa-6917-45c7-b6aa-1bebb0a45e14"
+    }
+   ],
+   "checked": "2026-12-21",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "uk-moa-20261221-donepezil_hcl-1",
+   "drug": "donepezil_hcl",
+   "file": "donepezil_hcl.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism of action data are not available in the data compiled for this report.",
+   "replacement": "According to the Mechanism of Action section of the US FDA-approved prescribing information for donepezil hcl: \"Current theories on the pathogenesis of the cognitive signs and symptoms of Alzheimer's disease attribute some of them to a deficiency of cholinergic neurotransmission. Donepezil hydrochloride is postulated to exert its therapeutic effect by enhancing cholinergic function.\" ([DailyMed: donepezil hydrochloride prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=41c095b6-acd9-4627-a813-bbca7ecafee5), label version 2026-11-19; accessed 2026-12-21.)",
+   "summary": "\"Detailed mechanism of action data are not available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: donepezil hydrochloride prescribing information, REMEDYREPACK INC.",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=41c095b6-acd9-4627-a813-bbca7ecafee5",
+     "accessed": "2026-12-21",
+     "excerpt": "Current theories on the pathogenesis of the cognitive signs and symptoms of Alzheimer's disease attribute some of them to a deficiency of cholinergic neurotransmission. Donepezil hydrochloride is postulated to exert its therapeutic effect by enhancing cholinergic function.",
+     "label_version": "2026-11-19",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "41c095b6-acd9-4627-a813-bbca7ecafee5"
+    }
+   ],
+   "checked": "2026-12-21",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "uk-moa-20261221-dronedarone_hcl-1",
+   "drug": "dronedarone_hcl",
+   "file": "dronedarone_hcl.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism of action data are not available in the data compiled for this report.",
+   "replacement": "According to the Mechanism of Action section of the US FDA-approved prescribing information for dronedarone hcl: \"The mechanism of action of dronedarone is unknown. Dronedarone has antiarrhythmic properties belonging to all four Vaughan-Williams classes, but the contribution of each of these activities to the clinical effect is unknown.\" ([DailyMed: Multaq (dronedarone) prescribing information, Cardinal Health 107, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3bd4006a-8bad-4909-ac6d-b6d84390155c), label version 2026-12-01; accessed 2026-12-21.)",
+   "summary": "\"Detailed mechanism of action data are not available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Multaq (dronedarone) prescribing information, Cardinal Health 107, LLC",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3bd4006a-8bad-4909-ac6d-b6d84390155c",
+     "accessed": "2026-12-21",
+     "excerpt": "The mechanism of action of dronedarone is unknown. Dronedarone has antiarrhythmic properties belonging to all four Vaughan-Williams classes, but the contribution of each of these activities to the clinical effect is unknown.",
+     "label_version": "2026-12-01",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "3bd4006a-8bad-4909-ac6d-b6d84390155c"
+    }
+   ],
+   "checked": "2026-12-21",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "uk-moa-20261221-duloxetine_hcl-1",
+   "drug": "duloxetine_hcl",
+   "file": "duloxetine_hcl.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism of action data are not available in the data compiled for this report.",
+   "replacement": "According to the Mechanism of Action section of the US FDA-approved prescribing information for duloxetine hcl: \"Although the exact mechanisms of the antidepressant, central pain inhibitory and anxiolytic actions of duloxetine in humans are unknown, these actions are believed to be related to its potentiation of serotonergic and noradrenergic activity in the CNS.\" ([DailyMed: Duloxetine Delayed-Release (duloxetine hydrochloride) prescribing information, Golden State Medical Supply, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=00628e5e-4c5b-2573-e063-6294a90a0e3b), label version 2026-08-20; accessed 2026-12-21.)",
+   "summary": "\"Detailed mechanism of action data are not available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Duloxetine Delayed-Release (duloxetine hydrochloride) prescribing information, Golden State Medical Supply, Inc.",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=00628e5e-4c5b-2573-e063-6294a90a0e3b",
+     "accessed": "2026-12-21",
+     "excerpt": "Although the exact mechanisms of the antidepressant, central pain inhibitory and anxiolytic actions of duloxetine in humans are unknown, these actions are believed to be related to its potentiation of serotonergic and noradrenergic activity in the CNS.",
+     "label_version": "2026-08-20",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "00628e5e-4c5b-2573-e063-6294a90a0e3b"
+    }
+   ],
+   "checked": "2026-12-21",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "uk-moa-20261221-epinastine_hcl-1",
+   "drug": "epinastine_hcl",
+   "file": "epinastine_hcl.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism of action data is not currently available in the data compiled for this report.",
+   "replacement": "According to the Mechanism of Action section of the US FDA-approved prescribing information for epinastine hcl: \"Epinastine is a topically active, direct H 1 -receptor antagonist and an inhibitor of the release of histamine from the mast cell. Epinastine is selective for the histamine H 1 -receptor and has affinity for the histamine H 2 -receptor.\" ([DailyMed: epinastine hydrochloride prescribing information, Somerset Therapeutics, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0d4ee45c-e58f-4b7c-b389-898f5c27f54d), label version 2025-03-22; accessed 2026-12-21.)",
+   "summary": "\"Detailed mechanism of action data is not currently available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: epinastine hydrochloride prescribing information, Somerset Therapeutics, LLC",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0d4ee45c-e58f-4b7c-b389-898f5c27f54d",
+     "accessed": "2026-12-21",
+     "excerpt": "Epinastine is a topically active, direct H 1 -receptor antagonist and an inhibitor of the release of histamine from the mast cell. Epinastine is selective for the histamine H 1 -receptor and has affinity for the histamine H 2 -receptor.",
+     "label_version": "2025-03-22",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "0d4ee45c-e58f-4b7c-b389-898f5c27f54d"
+    }
+   ],
+   "checked": "2026-12-21",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "uk-moa-20261221-ethambutol_hcl-1",
+   "drug": "ethambutol_hcl",
+   "file": "ethambutol_hcl.md",
+   "action": "mechanism",
+   "claim": "Currently, detailed mechanism of action data is not available in the data compiled for this report.",
+   "replacement": "ChEMBL (EMBL-EBI) records the mechanism of action of ethambutol hcl as: Arabinosyltransferase A inhibitor ([ChEMBL CHEMBL3140361 (ethambutol hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3140361), CC BY-SA 3.0; accessed 2026-12-21.)",
+   "summary": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL3140361 (ethambutol hydrochloride): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3140361",
+     "accessed": "2026-12-21",
+     "excerpt": "Arabinosyltransferase A inhibitor",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL3140361",
+     "note": "ChEMBL records this mechanism under the salt form (ethambutol hydrochloride) of the same active substance"
+    }
+   ],
+   "checked": "2026-12-21",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "uk-moa-20261221-fexofenadine_hcl-1",
+   "drug": "fexofenadine_hcl",
+   "file": "fexofenadine_hcl.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism of action data are not available in the data compiled for this report.",
+   "replacement": "ChEMBL (EMBL-EBI) records the mechanism of action of fexofenadine hcl as: Histamine H1 receptor antagonist ([ChEMBL CHEMBL1200618 (fexofenadine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200618), CC BY-SA 3.0; accessed 2026-12-21.)",
+   "summary": "\"Detailed mechanism of action data are not available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL1200618 (fexofenadine hydrochloride): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200618",
+     "accessed": "2026-12-21",
+     "excerpt": "Histamine H1 receptor antagonist",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1200618",
+     "note": "ChEMBL records this mechanism under the salt form (fexofenadine hydrochloride) of the same active substance"
+    }
+   ],
+   "checked": "2026-12-21",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "uk-moa-20261221-flavoxate_hcl-1",
+   "drug": "flavoxate_hcl",
+   "file": "flavoxate_hcl.md",
+   "action": "mechanism",
+   "claim": "Currently, detailed mechanism of action data is not available in the data compiled for this report.",
+   "replacement": "According to the Clinical Pharmacology section of the US FDA-approved prescribing information for flavoxate hcl: \"Flavoxate hydrochloride counteracts smooth muscle spasm of the urinary tract and exerts its effect directly on the muscle. In a single study of 11 normal male subjects, the time to onset of action was 55 minutes.\" ([DailyMed: flavoxate hydrochloride prescribing information, PuraCap Laboratories LLC dba Blu Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f6a06eda-2480-4c0d-8d1e-9e3e89d3ee88), label version 2025-12-11; accessed 2026-12-21.)",
+   "summary": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 Clinical Pharmacology 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: flavoxate hydrochloride prescribing information, PuraCap Laboratories LLC dba Blu Pharmaceuticals",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f6a06eda-2480-4c0d-8d1e-9e3e89d3ee88",
+     "accessed": "2026-12-21",
+     "excerpt": "Flavoxate hydrochloride counteracts smooth muscle spasm of the urinary tract and exerts its effect directly on the muscle. In a single study of 11 normal male subjects, the time to onset of action was 55 minutes.",
+     "label_version": "2025-12-11",
+     "section": "Clinical Pharmacology",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "f6a06eda-2480-4c0d-8d1e-9e3e89d3ee88"
+    }
+   ],
+   "checked": "2026-12-21",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "uk-moa-20261221-fluoxetine_hcl-1",
+   "drug": "fluoxetine_hcl",
+   "file": "fluoxetine_hcl.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism of action data was not available in the data compiled for this report.",
+   "replacement": "According to the Mechanism of Action section of the US FDA-approved prescribing information for fluoxetine hcl: \"Although the exact mechanism of fluoxetine is unknown, it is presumed to be linked to its inhibition of CNS neuronal uptake of serotonin.\" ([DailyMed: fluoxetine prescribing information, Unit Dose Solutions, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6239d247-c1f6-0a6f-e063-6394a90a4b91), label version 2026-12-09; accessed 2026-12-21.)",
+   "summary": "\"Detailed mechanism of action data was not available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: fluoxetine prescribing information, Unit Dose Solutions, Inc.",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6239d247-c1f6-0a6f-e063-6394a90a4b91",
+     "accessed": "2026-12-21",
+     "excerpt": "Although the exact mechanism of fluoxetine is unknown, it is presumed to be linked to its inhibition of CNS neuronal uptake of serotonin.",
+     "label_version": "2026-12-09",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "6239d247-c1f6-0a6f-e063-6394a90a4b91"
+    }
+   ],
+   "checked": "2026-12-21",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "uk-moa-20261221-fluphenazine_hcl-1",
+   "drug": "fluphenazine_hcl",
+   "file": "fluphenazine_hcl.md",
+   "action": "mechanism",
+   "claim": "Currently, detailed mechanism of action data is not available in the data compiled for this report.",
+   "replacement": "According to the Clinical Pharmacology section of the US FDA-approved prescribing information for fluphenazine hcl: \"Fluphenazine hydrochloride has activity at all levels of the central nervous system as well as on multiple organ systems. The mechanism whereby its therapeutic action is exerted is unknown.\" ([DailyMed: Fluphenazine Hydrochoride (fluphenazine hydrochloride) prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=91b85b8d-4c10-4395-915e-272b81ef3b12), label version 2026-07-03; accessed 2026-12-21.)",
+   "summary": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 Clinical Pharmacology 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Fluphenazine Hydrochoride (fluphenazine hydrochloride) prescribing information, REMEDYREPACK INC.",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=91b85b8d-4c10-4395-915e-272b81ef3b12",
+     "accessed": "2026-12-21",
+     "excerpt": "Fluphenazine hydrochloride has activity at all levels of the central nervous system as well as on multiple organ systems. The mechanism whereby its therapeutic action is exerted is unknown.",
+     "label_version": "2026-07-03",
+     "section": "Clinical Pharmacology",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "91b85b8d-4c10-4395-915e-272b81ef3b12"
+    }
+   ],
+   "checked": "2026-12-21",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "uk-moa-20261221-granisetron_hcl-1",
+   "drug": "granisetron_hcl",
+   "file": "granisetron_hcl.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism of action data is not available in the data compiled for this report.",
+   "replacement": "According to the Mechanism of Action section of the US FDA-approved prescribing information for granisetron hcl: \"Granisetron is a selective 5-hydroxytryptamine 3 (5-HT 3 ) receptor antagonist with little or no affinity for other serotonin receptors, including 5-HT 1, 5-HT 1A, 5-HT 1B/C, 5-HT 2; for alpha 1-, alpha 2-, or beta-adrenoreceptors; for dopamine-D 2; or for histamine-H 1; benzodiazepine; picrotoxin or opioid receptors. Serotonin receptors of the 5-HT 3 type are located peripherally on vagal nerve terminals and centrally in the chemoreceptor trigger zone of the area postrema.\" ([DailyMed: Sustol (granisetron) prescribing information, Heron Therapeutics, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f7c7ffdd-8270-4030-bc1e-a1cb28a6de56), label version 2026-04-30; accessed 2026-12-21.)",
+   "summary": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Sustol (granisetron) prescribing information, Heron Therapeutics, Inc.",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f7c7ffdd-8270-4030-bc1e-a1cb28a6de56",
+     "accessed": "2026-12-21",
+     "excerpt": "Granisetron is a selective 5-hydroxytryptamine 3 (5-HT 3 ) receptor antagonist with little or no affinity for other serotonin receptors, including 5-HT 1, 5-HT 1A, 5-HT 1B/C, 5-HT 2; for alpha 1-, alpha 2-, or beta-adrenoreceptors; for dopamine-D 2; or for histamine-H 1; benzodiazepine; picrotoxin or opioid receptors. Serotonin receptors of the 5-HT 3 type are located peripherally on vagal nerve terminals and centrally in the chemoreceptor trigger zone of the area postrema.",
+     "label_version": "2026-04-30",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "f7c7ffdd-8270-4030-bc1e-a1cb28a6de56"
+    }
+   ],
+   "checked": "2026-12-21",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "uk-moa-20261221-hydromorphone_hcl-1",
+   "drug": "hydromorphone_hcl",
+   "file": "hydromorphone_hcl.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism of action data is not available in the data compiled for this report.",
+   "replacement": "According to the Mechanism of Action section of the US FDA-approved prescribing information for hydromorphone hcl: \"Hydromorphone is a full opioid agonist and is relatively selective for the mu-opioid receptor, although it can bind to other opioid receptors at higher doses. The principal therapeutic action of hydromorphone is analgesia.\" ([DailyMed: Dilaudid (hydromorphone hydrochloride) prescribing information, Fresenius Kabi USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9eebd88a-5632-460f-b7b6-26c8a180540d), label version 2026-07-15; accessed 2026-12-21.)",
+   "summary": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Dilaudid (hydromorphone hydrochloride) prescribing information, Fresenius Kabi USA, LLC",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9eebd88a-5632-460f-b7b6-26c8a180540d",
+     "accessed": "2026-12-21",
+     "excerpt": "Hydromorphone is a full opioid agonist and is relatively selective for the mu-opioid receptor, although it can bind to other opioid receptors at higher doses. The principal therapeutic action of hydromorphone is analgesia.",
+     "label_version": "2026-07-15",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "9eebd88a-5632-460f-b7b6-26c8a180540d"
+    }
+   ],
+   "checked": "2026-12-21",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "uk-moa-20261221-hydroxyzine_hcl-1",
+   "drug": "hydroxyzine_hcl",
+   "file": "hydroxyzine_hcl.md",
+   "action": "mechanism",
+   "claim": "Currently, detailed mechanism of action data is not available.",
+   "replacement": "According to the Clinical Pharmacology section of the US FDA-approved prescribing information for hydroxyzine hcl: \"Hydroxyzine is not a cortical depressant, but its action may be due to a suppression of activity in certain key regions of the subcortical area of the central nervous system. Primary skeletal muscle relaxation has been demonstrated experimentally.\" ([DailyMed: hydroxyzine hydrochloride prescribing information, Major Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5a87f476-1a2a-4199-8c0f-8d536b4932ce), label version 2026-12-01; accessed 2026-12-21.)",
+   "summary": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 Clinical Pharmacology 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: hydroxyzine hydrochloride prescribing information, Major Pharmaceuticals",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5a87f476-1a2a-4199-8c0f-8d536b4932ce",
+     "accessed": "2026-12-21",
+     "excerpt": "Hydroxyzine is not a cortical depressant, but its action may be due to a suppression of activity in certain key regions of the subcortical area of the central nervous system. Primary skeletal muscle relaxation has been demonstrated experimentally.",
+     "label_version": "2026-12-01",
+     "section": "Clinical Pharmacology",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "5a87f476-1a2a-4199-8c0f-8d536b4932ce"
+    }
+   ],
+   "checked": "2026-12-21",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "uk-moa-20261221-imidapril_hcl-1",
+   "drug": "imidapril_hcl",
+   "file": "imidapril_hcl.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism of action data is not available in the data compiled for this report. The reasoning below therefore rests on class-level knowledge.",
+   "replacement": "The reasoning below therefore rests on class-level knowledge. ChEMBL (EMBL-EBI) records the mechanism of action of imidapril hcl as: Angiotensin-converting enzyme inhibitor ([ChEMBL CHEMBL317094 (imidapril): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL317094), CC BY-SA 3.0; accessed 2026-12-21.)",
+   "summary": "\"Detailed mechanism of action data is not available in the data compiled for this report. The reasoning below therefore rests on class-level knowledge\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL317094 (imidapril): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL317094",
+     "accessed": "2026-12-21",
+     "excerpt": "Angiotensin-converting enzyme inhibitor",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL317094"
+    }
+   ],
+   "checked": "2026-12-21",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "uk-moa-20261221-imipramine_hcl-1",
+   "drug": "imipramine_hcl",
+   "file": "imipramine_hcl.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism-of-action data are not available in the data compiled for this report.",
+   "replacement": "According to the Clinical Pharmacology section of the US FDA-approved prescribing information for imipramine hcl: \"The mechanism of action of imipramine hydrochloride, is not definitely known. However, it does not act primarily by stimulation of the central nervous system. The clinical effect is hypothesized as being due to potentiation of adrenergic synapses by blocking uptake of norepinephrine at nerve endings.\" ([DailyMed: imipramine hydrochloride prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=20af582f-08ba-4281-a2df-0bcf68c58594), label version 2026-11-04; accessed 2026-12-21.)",
+   "summary": "\"Detailed mechanism-of-action data are not available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 Clinical Pharmacology 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: imipramine hydrochloride prescribing information, Bryant Ranch Prepack",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=20af582f-08ba-4281-a2df-0bcf68c58594",
+     "accessed": "2026-12-21",
+     "excerpt": "The mechanism of action of imipramine hydrochloride, is not definitely known. However, it does not act primarily by stimulation of the central nervous system. The clinical effect is hypothesized as being due to potentiation of adrenergic synapses by blocking uptake of norepinephrine at nerve endings.",
+     "label_version": "2026-11-04",
+     "section": "Clinical Pharmacology",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "20af582f-08ba-4281-a2df-0bcf68c58594"
+    }
+   ],
+   "checked": "2026-12-21",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "uk-moa-20261221-l-arginine-1",
+   "drug": "l-arginine",
+   "file": "l-arginine.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism of action data are not available in the data compiled for this report.",
+   "replacement": "According to the Clinical Pharmacology section of the US FDA-approved prescribing information for l-arginine: \"Intravenous infusion of R-Gene ® 10 often induces a pronounced rise in the plasma level of human growth hormone (HGH) in subjects with intact pituitary function. This rise is usually diminished or absent in patients with impairment of this function.\" ([DailyMed: R-Gene (arginine hydrochloride) prescribing information, Pharmacia & Upjohn Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6accf33f-9841-4327-8923-93c42020ef12), label version 2024-04-02; accessed 2026-12-21.)",
+   "summary": "\"Detailed mechanism of action data are not available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 Clinical Pharmacology 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: R-Gene (arginine hydrochloride) prescribing information, Pharmacia & Upjohn Company LLC",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6accf33f-9841-4327-8923-93c42020ef12",
+     "accessed": "2026-12-21",
+     "excerpt": "Intravenous infusion of R-Gene ® 10 often induces a pronounced rise in the plasma level of human growth hormone (HGH) in subjects with intact pituitary function. This rise is usually diminished or absent in patients with impairment of this function.",
+     "label_version": "2024-04-02",
+     "section": "Clinical Pharmacology",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "6accf33f-9841-4327-8923-93c42020ef12"
+    }
+   ],
+   "checked": "2026-12-21",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "uk-moa-20261221-labetalol_hcl-1",
+   "drug": "labetalol_hcl",
+   "file": "labetalol_hcl.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism of action data are not available in the data compiled for this report.",
+   "replacement": "According to the Mechanism of Action section of the US FDA-approved prescribing information for labetalol hcl: \"Labetalol hydrochloride combines both selective, competitive, alpha1‑adrenergic blocking and nonselective, competitive, beta‑adrenergic blocking activity. The ratios of alpha- to beta‑blockade have been estimated to be approximately 1:3 and 1:7 following oral and intravenous (IV) administration, respectively.\" ([DailyMed: labetalol hydrochloride prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e2e50571-d8c1-43e7-b90f-877ba1c35c9b), label version 2026-08-31; accessed 2026-12-21.)",
+   "summary": "\"Detailed mechanism of action data are not available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: labetalol hydrochloride prescribing information, REMEDYREPACK INC.",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e2e50571-d8c1-43e7-b90f-877ba1c35c9b",
+     "accessed": "2026-12-21",
+     "excerpt": "Labetalol hydrochloride combines both selective, competitive, alpha1‑adrenergic blocking and nonselective, competitive, beta‑adrenergic blocking activity. The ratios of alpha- to beta‑blockade have been estimated to be approximately 1:3 and 1:7 following oral and intravenous (IV) administration, respectively.",
+     "label_version": "2026-08-31",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "e2e50571-d8c1-43e7-b90f-877ba1c35c9b"
+    }
+   ],
+   "checked": "2026-12-21",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "uk-moa-20261221-levamisole_hcl-1",
+   "drug": "levamisole_hcl",
+   "file": "levamisole_hcl.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism of action data is not available for this drug.",
+   "replacement": "ChEMBL (EMBL-EBI) records the mechanism of action of levamisole hcl as: Nicotinic acetylcholine receptor alpha subunit agonist ([ChEMBL CHEMBL1770 (levamisole hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1770), CC BY-SA 3.0; accessed 2026-12-21.)",
+   "summary": "\"Detailed mechanism of action data is not available for this drug\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL1770 (levamisole hydrochloride): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1770",
+     "accessed": "2026-12-21",
+     "excerpt": "Nicotinic acetylcholine receptor alpha subunit agonist",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1770",
+     "note": "ChEMBL records this mechanism under the salt form (levamisole hydrochloride) of the same active substance"
+    }
+   ],
+   "checked": "2026-12-21",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "uk-moa-20261221-lofexidine_hcl-1",
+   "drug": "lofexidine_hcl",
+   "file": "lofexidine_hcl.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism of action data are not available in the data compiled for this report.",
+   "replacement": "According to the Mechanism of Action section of the US FDA-approved prescribing information for lofexidine hcl: \"Lofexidine is a central alpha-2 adrenergic agonist that binds to receptors on adrenergic neurons. This reduces the release of norepinephrine and decreases sympathetic tone.\" ([DailyMed: Lucemyra (lofexidine hydrochloride) prescribing information, BioCorRx Pharmaceuticals Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0a848cc2-4dda-40d9-8b01-d789fe8981ed), label version 2026-07-22; accessed 2026-12-21.)",
+   "summary": "\"Detailed mechanism of action data are not available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Lucemyra (lofexidine hydrochloride) prescribing information, BioCorRx Pharmaceuticals Inc",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0a848cc2-4dda-40d9-8b01-d789fe8981ed",
+     "accessed": "2026-12-21",
+     "excerpt": "Lofexidine is a central alpha-2 adrenergic agonist that binds to receptors on adrenergic neurons. This reduces the release of norepinephrine and decreases sympathetic tone.",
+     "label_version": "2026-07-22",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "0a848cc2-4dda-40d9-8b01-d789fe8981ed"
+    }
+   ],
+   "checked": "2026-12-21",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "uk-moa-20261221-loperamide_hcl-1",
+   "drug": "loperamide_hcl",
+   "file": "loperamide_hcl.md",
+   "action": "mechanism",
+   "claim": "Currently, detailed mechanism of action data is not available in the data compiled for this report.",
+   "replacement": "According to the Clinical Pharmacology section of the US FDA-approved prescribing information for loperamide hcl: \"In vitro and animal studies show that loperamide hydrochloride acts by slowing intestinal motility and by affecting water and electrolyte movement through the bowel. Loperamide binds to the opiate receptor in the gut wall.\" ([DailyMed: loperamide hydrochloride prescribing information, Major Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1be585e2-ef49-4210-8a2d-22a326e4cc1b), label version 2026-11-13; accessed 2026-12-21.)",
+   "summary": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 Clinical Pharmacology 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: loperamide hydrochloride prescribing information, Major Pharmaceuticals",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1be585e2-ef49-4210-8a2d-22a326e4cc1b",
+     "accessed": "2026-12-21",
+     "excerpt": "In vitro and animal studies show that loperamide hydrochloride acts by slowing intestinal motility and by affecting water and electrolyte movement through the bowel. Loperamide binds to the opiate receptor in the gut wall.",
+     "label_version": "2026-11-13",
+     "section": "Clinical Pharmacology",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "1be585e2-ef49-4210-8a2d-22a326e4cc1b"
+    }
+   ],
+   "checked": "2026-12-21",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "uk-moa-20261221-memantine_hcl-1",
+   "drug": "memantine_hcl",
+   "file": "memantine_hcl.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism of action data for memantine is not available in the data compiled for this report.",
+   "replacement": "According to the Mechanism of Action section of the US FDA-approved prescribing information for memantine hcl: \"Persistent activation of central nervous system N-methyl-D-aspartate (NMDA) receptors by the excitatory amino acid glutamate has been hypothesized to contribute to the symptomatology of Alzheimer’s disease. Memantine is postulated to exert its therapeutic effect through its action as a low to moderate affinity uncompetitive (open-channel) NMDA receptor antagonist which binds preferentially to the NMDA receptor-operated cation channels.\" ([DailyMed: memantine hydrochloride prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0e6977ef-6a0a-4bd9-b500-6ceb15abbd5e), label version 2026-11-20; accessed 2026-12-21.)",
+   "summary": "\"Detailed mechanism of action data for memantine is not available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: memantine hydrochloride prescribing information, REMEDYREPACK INC.",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0e6977ef-6a0a-4bd9-b500-6ceb15abbd5e",
+     "accessed": "2026-12-21",
+     "excerpt": "Persistent activation of central nervous system N-methyl-D-aspartate (NMDA) receptors by the excitatory amino acid glutamate has been hypothesized to contribute to the symptomatology of Alzheimer’s disease. Memantine is postulated to exert its therapeutic effect through its action as a low to moderate affinity uncompetitive (open-channel) NMDA receptor antagonist which binds preferentially to the NMDA receptor-operated cation channels.",
+     "label_version": "2026-11-20",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "0e6977ef-6a0a-4bd9-b500-6ceb15abbd5e"
+    }
+   ],
+   "checked": "2026-12-21",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "uk-moa-20261221-meptazinol_hcl-1",
+   "drug": "meptazinol_hcl",
+   "file": "meptazinol_hcl.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism of action data are not available for this drug.",
+   "replacement": "ChEMBL (EMBL-EBI) records the mechanism of action of meptazinol hcl as: Mu opioid receptor partial agonist ([ChEMBL CHEMBL314437 (meptazinol): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL314437), CC BY-SA 3.0; accessed 2026-12-21.)",
+   "summary": "\"Detailed mechanism of action data are not available for this drug\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL314437 (meptazinol): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL314437",
+     "accessed": "2026-12-21",
+     "excerpt": "Mu opioid receptor partial agonist",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL314437"
+    }
+   ],
+   "checked": "2026-12-21",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "uk-moa-20261221-metformin_hcl-1",
+   "drug": "metformin_hcl",
+   "file": "metformin_hcl.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism of action data are not available in the data compiled for this report.",
+   "replacement": "According to the Mechanism of Action section of the US FDA-approved prescribing information for metformin hcl: \"Metformin is an antihyperglycemic agent which improves glucose tolerance in patients with type 2 diabetes mellitus, lowering both basal and postprandial plasma glucose. Metformin decreases hepatic glucose production, decreases intestinal absorption of glucose, and improves insulin sensitivity by increasing peripheral glucose uptake and utilization.\" ([DailyMed: Metformin Hydrochloride Extended Release (metformin hydrochloride) prescribing information, PD-Rx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=14f3091c-f243-4364-b433-727c7d4ef8d5), label version 2026-07-07; accessed 2026-12-21.)",
+   "summary": "\"Detailed mechanism of action data are not available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Metformin Hydrochloride Extended Release (metformin hydrochloride) prescribing information, PD-Rx Pharmaceuticals, Inc.",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=14f3091c-f243-4364-b433-727c7d4ef8d5",
+     "accessed": "2026-12-21",
+     "excerpt": "Metformin is an antihyperglycemic agent which improves glucose tolerance in patients with type 2 diabetes mellitus, lowering both basal and postprandial plasma glucose. Metformin decreases hepatic glucose production, decreases intestinal absorption of glucose, and improves insulin sensitivity by increasing peripheral glucose uptake and utilization.",
+     "label_version": "2026-07-07",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "14f3091c-f243-4364-b433-727c7d4ef8d5"
+    }
+   ],
+   "checked": "2026-12-21",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "uk-moa-20261221-methadone_hcl-1",
+   "drug": "methadone_hcl",
+   "file": "methadone_hcl.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism-of-action data were not available in the data compiled for this report.",
+   "replacement": "According to the Mechanism of Action section of the US FDA-approved prescribing information for methadone hcl: \"Methadone hydrochloride is a mu-agonist; a synthetic opioid with multiple actions qualitatively similar to those of morphine, the most prominent of which involves the central nervous system and organs composed of smooth muscle. The methadone withdrawal syndrome, although qualitatively similar to that of morphine, differs in that the onset is slower, the course is more prolonged, and the symptoms are less severe.\" ([DailyMed: Methadose Dispersible (methadone hydrochloride) prescribing information, SpecGx LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=544483e6-6f9d-4371-9e93-313e54e0ea05), label version 2026-08-04; accessed 2026-12-21.)",
+   "summary": "\"Detailed mechanism-of-action data were not available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Methadose Dispersible (methadone hydrochloride) prescribing information, SpecGx LLC",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=544483e6-6f9d-4371-9e93-313e54e0ea05",
+     "accessed": "2026-12-21",
+     "excerpt": "Methadone hydrochloride is a mu-agonist; a synthetic opioid with multiple actions qualitatively similar to those of morphine, the most prominent of which involves the central nervous system and organs composed of smooth muscle. The methadone withdrawal syndrome, although qualitatively similar to that of morphine, differs in that the onset is slower, the course is more prolonged, and the symptoms are less severe.",
+     "label_version": "2026-08-04",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "544483e6-6f9d-4371-9e93-313e54e0ea05"
+    }
+   ],
+   "checked": "2026-12-21",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "uk-moa-20261221-methylphenidate_hcl-1",
+   "drug": "methylphenidate_hcl",
+   "file": "methylphenidate_hcl.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism of action data are not available in the data compiled for this report.",
+   "replacement": "According to the Mechanism of Action section of the US FDA-approved prescribing information for methylphenidate hcl: \"Methylphenidate hydrochloride is a central nervous system (CNS) stimulant. The mode of therapeutic action of Methylphenidate HCl Extended-Release Capsules CD in the treatment of ADHD in pediatric patients 6 years of age and older is not known.\" ([DailyMed: Methylphenidate Hydrochloride Cd (methylphenidate hydrochloride) prescribing information, Lannett Company](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e45c75dc-d381-475b-b649-a871c8a36e60), label version 2026-11-09; accessed 2026-12-21.)",
+   "summary": "\"Detailed mechanism of action data are not available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Methylphenidate Hydrochloride Cd (methylphenidate hydrochloride) prescribing information, Lannett Company",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e45c75dc-d381-475b-b649-a871c8a36e60",
+     "accessed": "2026-12-21",
+     "excerpt": "Methylphenidate hydrochloride is a central nervous system (CNS) stimulant. The mode of therapeutic action of Methylphenidate HCl Extended-Release Capsules CD in the treatment of ADHD in pediatric patients 6 years of age and older is not known.",
+     "label_version": "2026-11-09",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "e45c75dc-d381-475b-b649-a871c8a36e60"
+    }
+   ],
+   "checked": "2026-12-21",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "uk-moa-20261221-mexiletine_hcl-1",
+   "drug": "mexiletine_hcl",
+   "file": "mexiletine_hcl.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism of action data are not available for this report.",
+   "replacement": "According to the Mechanism of Action section of the US FDA-approved prescribing information for mexiletine hcl: \"Mexiletine hydrochloride is a local anesthetic, antiarrhythmic agent, structurally similar to lidocaine, but orally active. In animal studies, mexiletine has been shown to be effective in the suppression of induced ventricular arrhythmias, including those induced by glycoside toxicity and coronary artery ligation.\" ([DailyMed: mexiletine hydrochloride prescribing information, Ingenus Pharmaceuticals, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6dbf86f7-2b2d-40fb-868b-ee7d7a95556e), label version 2026-12-08; accessed 2026-12-21.)",
+   "summary": "\"Detailed mechanism of action data are not available for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: mexiletine hydrochloride prescribing information, Ingenus Pharmaceuticals, LLC",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6dbf86f7-2b2d-40fb-868b-ee7d7a95556e",
+     "accessed": "2026-12-21",
+     "excerpt": "Mexiletine hydrochloride is a local anesthetic, antiarrhythmic agent, structurally similar to lidocaine, but orally active. In animal studies, mexiletine has been shown to be effective in the suppression of induced ventricular arrhythmias, including those induced by glycoside toxicity and coronary artery ligation.",
+     "label_version": "2026-12-08",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "6dbf86f7-2b2d-40fb-868b-ee7d7a95556e"
+    }
+   ],
+   "checked": "2026-12-21",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "uk-moa-20261221-midazolam_hcl-1",
+   "drug": "midazolam_hcl",
+   "file": "midazolam_hcl.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism of action data is not available in the data compiled for this report.",
+   "replacement": "According to the Mechanism of Action section of the US FDA-approved prescribing information for midazolam hcl: \"Midazolam is a short-acting benzodiazepine central nervous system (CNS) depressant.\" ([DailyMed: Midazolam In Sodium Chloride (midazolam) prescribing information, WG Critical Care, LLC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f051776f-94c5-4e34-80ed-f45b9c36881e), label version 2025-07-31; accessed 2026-12-21.)",
+   "summary": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Midazolam In Sodium Chloride (midazolam) prescribing information, WG Critical Care, LLC.",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f051776f-94c5-4e34-80ed-f45b9c36881e",
+     "accessed": "2026-12-21",
+     "excerpt": "Midazolam is a short-acting benzodiazepine central nervous system (CNS) depressant.",
+     "label_version": "2025-07-31",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "f051776f-94c5-4e34-80ed-f45b9c36881e"
+    }
+   ],
+   "checked": "2026-12-21",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "uk-moa-20261221-midodrine_hcl-1",
+   "drug": "midodrine_hcl",
+   "file": "midodrine_hcl.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism of action data for midodrine are not available in the data compiled for this report.",
+   "replacement": "According to the Mechanism of Action section of the US FDA-approved prescribing information for midodrine hcl: \"Midodrine hydrochloride forms an active metabolite, desglymidodrine, that is an alpha 1 -agonist, and exerts its actions via activation of the alpha-adrenergic receptors of the arteriolar and venous vasculature, producing an increase in vascular tone and elevation of blood pressure. Desglymidodrine does not stimulate cardiac beta-adrenergic receptors.\" ([DailyMed: midodrine hydrochloride prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=17b24a0b-03e4-4b58-87ab-3d66fec30226), label version 2026-12-04; accessed 2026-12-21.)",
+   "summary": "\"Detailed mechanism of action data for midodrine are not available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: midodrine hydrochloride prescribing information, Bryant Ranch Prepack",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=17b24a0b-03e4-4b58-87ab-3d66fec30226",
+     "accessed": "2026-12-21",
+     "excerpt": "Midodrine hydrochloride forms an active metabolite, desglymidodrine, that is an alpha 1 -agonist, and exerts its actions via activation of the alpha-adrenergic receptors of the arteriolar and venous vasculature, producing an increase in vascular tone and elevation of blood pressure. Desglymidodrine does not stimulate cardiac beta-adrenergic receptors.",
+     "label_version": "2026-12-04",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "17b24a0b-03e4-4b58-87ab-3d66fec30226"
+    }
+   ],
+   "checked": "2026-12-21",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "uk-moa-20261221-minocycline_hcl-1",
+   "drug": "minocycline_hcl",
+   "file": "minocycline_hcl.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism of action data are not available in the data compiled for this report.",
+   "replacement": "ChEMBL (EMBL-EBI) records the mechanism of action of minocycline hcl as: Bacterial 70S ribosome inhibitor ([ChEMBL CHEMBL1200881 (minocycline hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200881), CC BY-SA 3.0; accessed 2026-12-21.)",
+   "summary": "\"Detailed mechanism of action data are not available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL1200881 (minocycline hydrochloride): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200881",
+     "accessed": "2026-12-21",
+     "excerpt": "Bacterial 70S ribosome inhibitor",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1200881",
+     "note": "ChEMBL records this mechanism under the salt form (minocycline hydrochloride) of the same active substance"
+    }
+   ],
+   "checked": "2026-12-21",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "uk-moa-20261221-naratriptan_hcl-1",
+   "drug": "naratriptan_hcl",
+   "file": "naratriptan_hcl.md",
+   "action": "mechanism",
+   "claim": "Currently, detailed mechanism of action data is not available.",
+   "replacement": "According to the Mechanism of Action section of the US FDA-approved prescribing information for naratriptan hcl: \"Naratriptan binds with high affinity to human cloned 5-HT 1B/1D receptors. Migraines are likely due to local cranial vasodilatation and/or to the release of sensory neuropeptides (including substance P and calcitonin gene-related peptide) through nerve endings in the trigeminal system.\" ([DailyMed: naratriptan prescribing information, ASCLEMED USA INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=63ea356f-0895-4540-b242-8e611eacd938), label version 2026-08-07; accessed 2026-12-21.)",
+   "summary": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: naratriptan prescribing information, ASCLEMED USA INC.",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=63ea356f-0895-4540-b242-8e611eacd938",
+     "accessed": "2026-12-21",
+     "excerpt": "Naratriptan binds with high affinity to human cloned 5-HT 1B/1D receptors. Migraines are likely due to local cranial vasodilatation and/or to the release of sensory neuropeptides (including substance P and calcitonin gene-related peptide) through nerve endings in the trigeminal system.",
+     "label_version": "2026-08-07",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "63ea356f-0895-4540-b242-8e611eacd938"
+    }
+   ],
+   "checked": "2026-12-21",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "uk-moa-20261221-nefazodone_hcl-1",
+   "drug": "nefazodone_hcl",
+   "file": "nefazodone_hcl.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism of action data is not currently available for nefazodone.",
+   "replacement": "According to the Clinical Pharmacology section of the US FDA-approved prescribing information for nefazodone hcl: \"The mechanism of action of nefazodone, as with other antidepressants, is unknown. Preclinical studies have shown that nefazodone inhibits neuronal uptake of serotonin and norepinephrine. Nefazodone occupies central 5-HT 2 receptors at nanomolar concentrations, and acts as an antagonist at this receptor.\" ([DailyMed: nefazodone hydrochloride prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0bd4c34a-4f43-4c84-8b98-1d074cba97d5), label version 2025-09-04; accessed 2026-12-21.)",
+   "summary": "\"Detailed mechanism of action data is not currently available for nefazodone\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 Clinical Pharmacology 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: nefazodone hydrochloride prescribing information, Bryant Ranch Prepack",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0bd4c34a-4f43-4c84-8b98-1d074cba97d5",
+     "accessed": "2026-12-21",
+     "excerpt": "The mechanism of action of nefazodone, as with other antidepressants, is unknown. Preclinical studies have shown that nefazodone inhibits neuronal uptake of serotonin and norepinephrine. Nefazodone occupies central 5-HT 2 receptors at nanomolar concentrations, and acts as an antagonist at this receptor.",
+     "label_version": "2025-09-04",
+     "section": "Clinical Pharmacology",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "0bd4c34a-4f43-4c84-8b98-1d074cba97d5"
+    }
+   ],
+   "checked": "2026-12-21",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "uk-moa-20261221-nicardipine_hcl-1",
+   "drug": "nicardipine_hcl",
+   "file": "nicardipine_hcl.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism of action data are not available in the data compiled for this report.",
+   "replacement": "According to the Mechanism of Action section of the US FDA-approved prescribing information for nicardipine hcl: \"Nicardipine inhibits the transmembrane influx of calcium ions into cardiac muscle and smooth muscle without changing serum calcium concentrations. The contractile processes of cardiac muscle and vascular smooth muscle are dependent upon the movement of extracellular calcium ions into these cells through specific ion channels.\" ([DailyMed: Nicardipine Hydrochloride In Sodium Chloride (nicardipine hydrochloride) prescribing information, WG Critical Care, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9ffe6b6f-b8bc-413f-9bec-7639e9d71d3d), label version 2026-07-31; accessed 2026-12-21.)",
+   "summary": "\"Detailed mechanism of action data are not available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Nicardipine Hydrochloride In Sodium Chloride (nicardipine hydrochloride) prescribing information, WG Critical Care, LLC",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9ffe6b6f-b8bc-413f-9bec-7639e9d71d3d",
+     "accessed": "2026-12-21",
+     "excerpt": "Nicardipine inhibits the transmembrane influx of calcium ions into cardiac muscle and smooth muscle without changing serum calcium concentrations. The contractile processes of cardiac muscle and vascular smooth muscle are dependent upon the movement of extracellular calcium ions into these cells through specific ion channels.",
+     "label_version": "2026-07-31",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "9ffe6b6f-b8bc-413f-9bec-7639e9d71d3d"
+    }
+   ],
+   "checked": "2026-12-21",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "uk-moa-20261221-olmesartan_medoxomil-1",
+   "drug": "olmesartan_medoxomil",
+   "file": "olmesartan_medoxomil.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism of action data are not available in the data compiled for this report.",
+   "replacement": "According to the Mechanism of Action section of the US FDA-approved prescribing information for olmesartan medoxomil: \"Angiotensin II is formed from angiotensin I in a reaction catalyzed by angiotensin converting enzyme (ACE, kininase II). Angiotensin II is the principal pressor agent of the renin-angiotensin system, with effects that include vasoconstriction, stimulation of synthesis and release of aldosterone, cardiac stimulation and renal reabsorption of sodium. […] Olmesartan blocks the vasoconstrictor effects of angiotensin II by selectively blocking the binding of angiotensin II to the AT 1 receptor in vascular smooth muscle.\" ([DailyMed: Benicar (olmesartan medoxomil) prescribing information, Cosette Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5b6f8a18-8f8a-4521-81c3-3a39c73c6646), label version 2023-07-12; accessed 2026-12-21.)",
+   "summary": "\"Detailed mechanism of action data are not available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Benicar (olmesartan medoxomil) prescribing information, Cosette Pharmaceuticals, Inc.",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5b6f8a18-8f8a-4521-81c3-3a39c73c6646",
+     "accessed": "2026-12-21",
+     "excerpt": "Angiotensin II is formed from angiotensin I in a reaction catalyzed by angiotensin converting enzyme (ACE, kininase II). Angiotensin II is the principal pressor agent of the renin-angiotensin system, with effects that include vasoconstriction, stimulation of synthesis and release of aldosterone, cardiac stimulation and renal reabsorption of sodium. […] Olmesartan blocks the vasoconstrictor effects of angiotensin II by selectively blocking the binding of angiotensin II to the AT 1 receptor in vascular smooth muscle.",
+     "label_version": "2023-07-12",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "5b6f8a18-8f8a-4521-81c3-3a39c73c6646"
+    }
+   ],
+   "checked": "2026-12-21",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "uk-moa-20261221-orphenadrine_hcl-1",
+   "drug": "orphenadrine_hcl",
+   "file": "orphenadrine_hcl.md",
+   "action": "mechanism",
+   "claim": "Currently, detailed mechanism of action data is not available in the data compiled for this report.",
+   "replacement": "According to the Clinical Pharmacology section of the US FDA-approved prescribing information for orphenadrine hcl: \"The mode of action has not been clearly identified but may be related to analgesic properties. Orphenadrine citrate possesses anticholinergic actions.\" ([DailyMed: orphenadrine citrate prescribing information, Actavis Pharma, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=aec8ad3a-f717-4e74-b7b9-19debdaad79a), label version 2016-07-20; accessed 2026-12-21.)",
+   "summary": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 Clinical Pharmacology 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: orphenadrine citrate prescribing information, Actavis Pharma, Inc.",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=aec8ad3a-f717-4e74-b7b9-19debdaad79a",
+     "accessed": "2026-12-21",
+     "excerpt": "The mode of action has not been clearly identified but may be related to analgesic properties. Orphenadrine citrate possesses anticholinergic actions.",
+     "label_version": "2016-07-20",
+     "section": "Clinical Pharmacology",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "aec8ad3a-f717-4e74-b7b9-19debdaad79a"
+    }
+   ],
+   "checked": "2026-12-21",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "uk-moa-20261221-oxybutynin_hcl-1",
+   "drug": "oxybutynin_hcl",
+   "file": "oxybutynin_hcl.md",
+   "action": "mechanism",
+   "claim": "Currently, detailed mechanism of action data is not available.",
+   "replacement": "According to the Mechanism of Action section of the US FDA-approved prescribing information for oxybutynin hcl: \"Oxybutynin relaxes bladder smooth muscle. Oxybutynin chloride exerts a direct antispasmodic effect on smooth muscle and inhibits the muscarinic action of acetylcholine on smooth muscle. No blocking effects occur at skeletal neuromuscular junctions or autonomic ganglia (antinicotinic effects).\" ([DailyMed: Oxybutynin Chloride Extended Release (oxybutynin chloride) prescribing information, PD-Rx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b5653b7e-1e3b-4da3-b3a2-33318f448c67), label version 2026-11-11; accessed 2026-12-21.)",
+   "summary": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Oxybutynin Chloride Extended Release (oxybutynin chloride) prescribing information, PD-Rx Pharmaceuticals, Inc.",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b5653b7e-1e3b-4da3-b3a2-33318f448c67",
+     "accessed": "2026-12-21",
+     "excerpt": "Oxybutynin relaxes bladder smooth muscle. Oxybutynin chloride exerts a direct antispasmodic effect on smooth muscle and inhibits the muscarinic action of acetylcholine on smooth muscle. No blocking effects occur at skeletal neuromuscular junctions or autonomic ganglia (antinicotinic effects).",
+     "label_version": "2026-11-11",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "b5653b7e-1e3b-4da3-b3a2-33318f448c67"
+    }
+   ],
+   "checked": "2026-12-21",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "uk-moa-20261221-paroxetine_hcl-1",
+   "drug": "paroxetine_hcl",
+   "file": "paroxetine_hcl.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism of action data are not available in the data compiled for this report.",
+   "replacement": "According to the Mechanism of Action section of the US FDA-approved prescribing information for paroxetine hcl: \"The mechanism of action of PAXIL CR in the treatment of major depressive disorder (MDD), panic disorder (PD), social anxiety disorder (SAD), and premenstrual dysphoric disorder (PMDD) is unknown, but is presumed to be linked to potentiation of serotonergic activity in the central nervous system resulting from inhibition of neuronal reuptake of serotonin (5-HT).\" ([DailyMed: Paxil Cr (paroxetine hydrochloride) prescribing information, Apotex Corp](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=483bd97f-c4d0-4e23-aaa8-6334f4471e0c), label version 2026-09-30; accessed 2026-12-21.)",
+   "summary": "\"Detailed mechanism of action data are not available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Paxil Cr (paroxetine hydrochloride) prescribing information, Apotex Corp",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=483bd97f-c4d0-4e23-aaa8-6334f4471e0c",
+     "accessed": "2026-12-21",
+     "excerpt": "The mechanism of action of PAXIL CR in the treatment of major depressive disorder (MDD), panic disorder (PD), social anxiety disorder (SAD), and premenstrual dysphoric disorder (PMDD) is unknown, but is presumed to be linked to potentiation of serotonergic activity in the central nervous system resulting from inhibition of neuronal reuptake of serotonin (5-HT).",
+     "label_version": "2026-09-30",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "483bd97f-c4d0-4e23-aaa8-6334f4471e0c"
+    }
+   ],
+   "checked": "2026-12-21",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "uk-moa-20261221-pioglitazone_hcl-1",
+   "drug": "pioglitazone_hcl",
+   "file": "pioglitazone_hcl.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism of action data are not available in the data compiled for this report.",
+   "replacement": "According to the Mechanism of Action section of the US FDA-approved prescribing information for pioglitazone hcl: \"ACTOS is a thiazolidinedione that depends on the presence of insulin for its mechanism of action. ACTOS decreases insulin resistance in the periphery and in the liver resulting in increased insulin-dependent glucose disposal and decreased hepatic glucose output. […] Pioglitazone is not an insulin secretagogue.\" ([DailyMed: Actos (pioglitazone) prescribing information, Takeda Pharmaceuticals America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d2ddc491-88a9-4063-9150-443b4fa4330c), label version 2025-03-28; accessed 2026-12-21.)",
+   "summary": "\"Detailed mechanism of action data are not available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Actos (pioglitazone) prescribing information, Takeda Pharmaceuticals America, Inc.",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d2ddc491-88a9-4063-9150-443b4fa4330c",
+     "accessed": "2026-12-21",
+     "excerpt": "ACTOS is a thiazolidinedione that depends on the presence of insulin for its mechanism of action. ACTOS decreases insulin resistance in the periphery and in the liver resulting in increased insulin-dependent glucose disposal and decreased hepatic glucose output. […] Pioglitazone is not an insulin secretagogue.",
+     "label_version": "2025-03-28",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "d2ddc491-88a9-4063-9150-443b4fa4330c"
+    }
+   ],
+   "checked": "2026-12-21",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "uk-moa-20261221-prilocaine_hcl-1",
+   "drug": "prilocaine_hcl",
+   "file": "prilocaine_hcl.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism of action data are not available in the data compiled for this report.",
+   "replacement": "According to the Mechanism of Action section of the US FDA-approved prescribing information for prilocaine hcl: \"Prilocaine stabilizes the neuronal membrane by inhibiting the ionic fluxes required for the initiation and conduction of impulses, thereby effecting local anesthetic action.\" ([DailyMed: Citanest Plain (prilocaine hydrochloride) prescribing information, Dentsply Pharmaceutical Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=db23a56f-1e41-4843-9220-1b2e3059db41), label version 2021-11-10; accessed 2026-12-21.)",
+   "summary": "\"Detailed mechanism of action data are not available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Citanest Plain (prilocaine hydrochloride) prescribing information, Dentsply Pharmaceutical Inc.",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=db23a56f-1e41-4843-9220-1b2e3059db41",
+     "accessed": "2026-12-21",
+     "excerpt": "Prilocaine stabilizes the neuronal membrane by inhibiting the ionic fluxes required for the initiation and conduction of impulses, thereby effecting local anesthetic action.",
+     "label_version": "2021-11-10",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "db23a56f-1e41-4843-9220-1b2e3059db41"
+    }
+   ],
+   "checked": "2026-12-21",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "uk-moa-20261221-procyclidine_hcl-1",
+   "drug": "procyclidine_hcl",
+   "file": "procyclidine_hcl.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism of action data are not available in the data compiled for this report.",
+   "replacement": "ChEMBL (EMBL-EBI) records the mechanism of action of procyclidine hcl as: Muscarinic acetylcholine receptor M1 antagonist ([ChEMBL CHEMBL1761 (procyclidine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1761), CC BY-SA 3.0; accessed 2026-12-21.)",
+   "summary": "\"Detailed mechanism of action data are not available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL1761 (procyclidine hydrochloride): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1761",
+     "accessed": "2026-12-21",
+     "excerpt": "Muscarinic acetylcholine receptor M1 antagonist",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1761",
+     "note": "ChEMBL records this mechanism under the salt form (procyclidine hydrochloride) of the same active substance"
+    }
+   ],
+   "checked": "2026-12-21",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "uk-moa-20261221-propafenone_hcl-1",
+   "drug": "propafenone_hcl",
+   "file": "propafenone_hcl.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism of action data are not available for this drug.",
+   "replacement": "According to the Mechanism of Action section of the US FDA-approved prescribing information for propafenone hcl: \"Propafenone is a Class 1C antiarrhythmic drug with local anesthetic effects, and a direct stabilizing action on myocardial membranes. The electrophysiological effect of propafenone manifests itself in a reduction of upstroke velocity (Phase 0) of the monophasic action potential.\" ([DailyMed: propafenone hydrochloride prescribing information, Northstar Rx LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2ecd6452-ccc3-493f-9a4a-69f0fbf67a42), label version 2026-06-04; accessed 2026-12-21.)",
+   "summary": "\"Detailed mechanism of action data are not available for this drug\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: propafenone hydrochloride prescribing information, Northstar Rx LLC",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2ecd6452-ccc3-493f-9a4a-69f0fbf67a42",
+     "accessed": "2026-12-21",
+     "excerpt": "Propafenone is a Class 1C antiarrhythmic drug with local anesthetic effects, and a direct stabilizing action on myocardial membranes. The electrophysiological effect of propafenone manifests itself in a reduction of upstroke velocity (Phase 0) of the monophasic action potential.",
+     "label_version": "2026-06-04",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "2ecd6452-ccc3-493f-9a4a-69f0fbf67a42"
+    }
+   ],
+   "checked": "2026-12-21",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "uk-moa-20261221-propranolol_hcl-1",
+   "drug": "propranolol_hcl",
+   "file": "propranolol_hcl.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism-of-action data are not available in the data compiled for this report.",
+   "replacement": "According to the Mechanism of Action section of the US FDA-approved prescribing information for propranolol hcl: \"The mechanism of the antihypertensive effect of propranolol has not been established. Among the factors that may be involved in contributing to the antihypertensive action include: decreased cardiac output, inhibition of renin release by the kidneys, and diminution of tonic sympathetic nerve outflow from vasomotor centers in the brain.\" ([DailyMed: Propranolol Hydrochloride Er (propranolol hydrochloride) prescribing information, ANI Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5415904b-90da-48e8-9f9e-f86749aa129c), label version 2026-08-27; accessed 2026-12-21.)",
+   "summary": "\"Detailed mechanism-of-action data are not available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Propranolol Hydrochloride Er (propranolol hydrochloride) prescribing information, ANI Pharmaceuticals, Inc.",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5415904b-90da-48e8-9f9e-f86749aa129c",
+     "accessed": "2026-12-21",
+     "excerpt": "The mechanism of the antihypertensive effect of propranolol has not been established. Among the factors that may be involved in contributing to the antihypertensive action include: decreased cardiac output, inhibition of renin release by the kidneys, and diminution of tonic sympathetic nerve outflow from vasomotor centers in the brain.",
+     "label_version": "2026-08-27",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "5415904b-90da-48e8-9f9e-f86749aa129c"
+    }
+   ],
+   "checked": "2026-12-21",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "uk-moa-20261221-quinapril_hcl-1",
+   "drug": "quinapril_hcl",
+   "file": "quinapril_hcl.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism-of-action data are not available in the data compiled for this report.",
+   "replacement": "According to the Mechanism of Action section of the US FDA-approved prescribing information for quinapril hcl: \"Quinapril is deesterified to the principal metabolite, quinaprilat, which is an inhibitor of ACE activity in human subjects and animals. ACE is apeptidyl dipeptidase that catalyzes the conversion of angiotensin I to the vasoconstrictor, angiotensin II.\" ([DailyMed: quinapril prescribing information, Proficient Rx LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f33dbbb1-1a4a-42b0-a5c5-3ac905823206), label version 2021-01-01; accessed 2026-12-21.)",
+   "summary": "\"Detailed mechanism-of-action data are not available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: quinapril prescribing information, Proficient Rx LP",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f33dbbb1-1a4a-42b0-a5c5-3ac905823206",
+     "accessed": "2026-12-21",
+     "excerpt": "Quinapril is deesterified to the principal metabolite, quinaprilat, which is an inhibitor of ACE activity in human subjects and animals. ACE is apeptidyl dipeptidase that catalyzes the conversion of angiotensin I to the vasoconstrictor, angiotensin II.",
+     "label_version": "2021-01-01",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "f33dbbb1-1a4a-42b0-a5c5-3ac905823206"
+    }
+   ],
+   "checked": "2026-12-21",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "uk-moa-20261221-raloxifene_hcl-1",
+   "drug": "raloxifene_hcl",
+   "file": "raloxifene_hcl.md",
+   "action": "mechanism",
+   "claim": "Currently, detailed mechanism of action data is not available.",
+   "replacement": "According to the Mechanism of Action section of the US FDA-approved prescribing information for raloxifene hcl: \"Raloxifene is an estrogen agonist/antagonist, commonly referred to as a selective estrogen receptor modulator (SERM). The biological actions of raloxifene are largely mediated through binding to estrogen receptors. This binding results in activation of estrogenic pathways in some tissues (agonism) and blockade of estrogenic pathways in others (antagonism).\" ([DailyMed: Evista (raloxifene hydrochloride) prescribing information, Eli Lilly and Company](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=fcaaa6dc-74e8-4fb8-800c-5574bf0f8de9), label version 2026-02-11; accessed 2026-12-21.)",
+   "summary": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Evista (raloxifene hydrochloride) prescribing information, Eli Lilly and Company",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=fcaaa6dc-74e8-4fb8-800c-5574bf0f8de9",
+     "accessed": "2026-12-21",
+     "excerpt": "Raloxifene is an estrogen agonist/antagonist, commonly referred to as a selective estrogen receptor modulator (SERM). The biological actions of raloxifene are largely mediated through binding to estrogen receptors. This binding results in activation of estrogenic pathways in some tissues (agonism) and blockade of estrogenic pathways in others (antagonism).",
+     "label_version": "2026-02-11",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "fcaaa6dc-74e8-4fb8-800c-5574bf0f8de9"
+    }
+   ],
+   "checked": "2026-12-21",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "uk-moa-20261221-ranitidine_hcl-1",
+   "drug": "ranitidine_hcl",
+   "file": "ranitidine_hcl.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism of action data is not available in the data compiled for this report.",
+   "replacement": "According to the Clinical Pharmacology section of the US FDA-approved prescribing information for ranitidine hcl: \"Ranitidine Tablets are a competitive, reversible inhibitor of the action of histamine at the histamine H 2 -receptors, including receptors on the gastric cells. Ranitidine Tablets do not lower serum Ca ++ in hypercalcemic states.\" ([DailyMed: ranitidine prescribing information, Atland Pharmaceuticals, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=fcf27c99-8bd4-41fb-bff8-38fed9de76d9), label version 2026-09-24; accessed 2026-12-21.)",
+   "summary": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 Clinical Pharmacology 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: ranitidine prescribing information, Atland Pharmaceuticals, LLC",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=fcf27c99-8bd4-41fb-bff8-38fed9de76d9",
+     "accessed": "2026-12-21",
+     "excerpt": "Ranitidine Tablets are a competitive, reversible inhibitor of the action of histamine at the histamine H 2 -receptors, including receptors on the gastric cells. Ranitidine Tablets do not lower serum Ca ++ in hypercalcemic states.",
+     "label_version": "2026-09-24",
+     "section": "Clinical Pharmacology",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "fcf27c99-8bd4-41fb-bff8-38fed9de76d9"
+    }
+   ],
+   "checked": "2026-12-21",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "uk-moa-20261221-sotalol_hcl-1",
+   "drug": "sotalol_hcl",
+   "file": "sotalol_hcl.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism of action data are not available in the data compiled for this report.",
+   "replacement": "According to the Mechanism of Action section of the US FDA-approved prescribing information for sotalol hcl: \"Sotalol has both beta-adrenoreceptor blocking (Vaughan Williams Class II) and cardiac action potential duration prolongation (Vaughan Williams Class III) antiarrhythmic properties. The two isomers of sotalol have similar Class III antiarrhythmic effects, while the l-isomer is responsible for virtually all of the beta-blocking activity.\" ([DailyMed: Betapace (sotalol hydrochloride) prescribing information, Legacy Pharma USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a6a7702f-36c9-45db-b640-453dc324baee), label version 2024-12-16; accessed 2026-12-21.)",
+   "summary": "\"Detailed mechanism of action data are not available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Betapace (sotalol hydrochloride) prescribing information, Legacy Pharma USA, Inc.",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a6a7702f-36c9-45db-b640-453dc324baee",
+     "accessed": "2026-12-21",
+     "excerpt": "Sotalol has both beta-adrenoreceptor blocking (Vaughan Williams Class II) and cardiac action potential duration prolongation (Vaughan Williams Class III) antiarrhythmic properties. The two isomers of sotalol have similar Class III antiarrhythmic effects, while the l-isomer is responsible for virtually all of the beta-blocking activity.",
+     "label_version": "2024-12-16",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "a6a7702f-36c9-45db-b640-453dc324baee"
+    }
+   ],
+   "checked": "2026-12-21",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "uk-moa-20261221-tamsulosin_hcl-1",
+   "drug": "tamsulosin_hcl",
+   "file": "tamsulosin_hcl.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism of action data is not currently available for this drug.",
+   "replacement": "According to the Mechanism of Action section of the US FDA-approved prescribing information for tamsulosin hcl: \"The symptoms associated with benign prostatic hyperplasia (BPH) are related to bladder outlet obstruction, which is comprised of two underlying components: static and dynamic. The static component is related to an increase in prostate size caused, in part, by a proliferation of smooth muscle cells in the prostatic stroma. […] Tamsulosin, an alpha 1 adrenoceptor blocking agent, exhibits selectivity for alpha 1 receptors in the human prostate.\" ([DailyMed: tamsulosin hydrochloride prescribing information, Chartwell RX, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=14db58df-7584-410b-8cf4-4b928dada859), label version 2026-12-03; accessed 2026-12-21.)",
+   "summary": "\"Detailed mechanism of action data is not currently available for this drug\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: tamsulosin hydrochloride prescribing information, Chartwell RX, LLC",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=14db58df-7584-410b-8cf4-4b928dada859",
+     "accessed": "2026-12-21",
+     "excerpt": "The symptoms associated with benign prostatic hyperplasia (BPH) are related to bladder outlet obstruction, which is comprised of two underlying components: static and dynamic. The static component is related to an increase in prostate size caused, in part, by a proliferation of smooth muscle cells in the prostatic stroma. […] Tamsulosin, an alpha 1 adrenoceptor blocking agent, exhibits selectivity for alpha 1 receptors in the human prostate.",
+     "label_version": "2026-12-03",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "14db58df-7584-410b-8cf4-4b928dada859"
+    }
+   ],
+   "checked": "2026-12-21",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "uk-moa-20261221-tapentadol_hcl-1",
+   "drug": "tapentadol_hcl",
+   "file": "tapentadol_hcl.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism of action data are not available in the data compiled for this report.",
+   "replacement": "According to the Mechanism of Action section of the US FDA-approved prescribing information for tapentadol hcl: \"Tapentadol is a centrally-acting synthetic analgesic. The exact mechanism of action is unknown. Although the clinical relevance is unclear, preclinical studies have shown that tapentadol is a mu-opioid receptor (MOR) agonist and a norepinephrine reuptake inhibitor (NRI).\" ([DailyMed: Nucynta (tapentadol hydrochloride) prescribing information, Collegium Pharmaceutical, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=80938c30-9fe3-4c7d-9d9c-5476638cfb2d), label version 2025-12-30; accessed 2026-12-21.)",
+   "summary": "\"Detailed mechanism of action data are not available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Nucynta (tapentadol hydrochloride) prescribing information, Collegium Pharmaceutical, Inc.",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=80938c30-9fe3-4c7d-9d9c-5476638cfb2d",
+     "accessed": "2026-12-21",
+     "excerpt": "Tapentadol is a centrally-acting synthetic analgesic. The exact mechanism of action is unknown. Although the clinical relevance is unclear, preclinical studies have shown that tapentadol is a mu-opioid receptor (MOR) agonist and a norepinephrine reuptake inhibitor (NRI).",
+     "label_version": "2025-12-30",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "80938c30-9fe3-4c7d-9d9c-5476638cfb2d"
+    }
+   ],
+   "checked": "2026-12-21",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "uk-moa-20261221-terazosin_hcl-1",
+   "drug": "terazosin_hcl",
+   "file": "terazosin_hcl.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism of action data are not available in the data compiled for this report.",
+   "replacement": "According to the Mechanism of Action section of the US FDA-approved prescribing information for terazosin hcl: \"Benign Prostatic Hyperplasia The symptoms associated with benign prostatic hyperplasia (BPH) are related to bladder outlet obstruction, which is comprised of two underlying components: static and dynamic. The static component is related to an increase in prostate size caused, in part by a proliferation of smooth muscle cells in the prostatic stroma. […] Blockade of the alpha-1 receptor decreases urethral resistance and may relieve the obstruction of BPH symptoms and improve urine flow Hypertension The mechanism of action of terazosin is selective blockade of the alpha-1 subtype of adrenergic receptors.\" ([DailyMed: Tezruly (terazosin) prescribing information, ANI Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=69582e0c-6569-490c-8c14-999f3750336f), label version 2025-04-18; accessed 2026-12-21.)",
+   "summary": "\"Detailed mechanism of action data are not available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Tezruly (terazosin) prescribing information, ANI Pharmaceuticals, Inc.",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=69582e0c-6569-490c-8c14-999f3750336f",
+     "accessed": "2026-12-21",
+     "excerpt": "Benign Prostatic Hyperplasia The symptoms associated with benign prostatic hyperplasia (BPH) are related to bladder outlet obstruction, which is comprised of two underlying components: static and dynamic. The static component is related to an increase in prostate size caused, in part by a proliferation of smooth muscle cells in the prostatic stroma. […] Blockade of the alpha-1 receptor decreases urethral resistance and may relieve the obstruction of BPH symptoms and improve urine flow Hypertension The mechanism of action of terazosin is selective blockade of the alpha-1 subtype of adrenergic receptors.",
+     "label_version": "2025-04-18",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "69582e0c-6569-490c-8c14-999f3750336f"
+    }
+   ],
+   "checked": "2026-12-21",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "uk-moa-20261221-tizanidine_hcl-1",
+   "drug": "tizanidine_hcl",
+   "file": "tizanidine_hcl.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism of action data are not available in the data compiled for this report.",
+   "replacement": "According to the Mechanism of Action section of the US FDA-approved prescribing information for tizanidine hcl: \"Tizanidine is a central alpha-2-adrenergic receptor agonist and presumably reduces spasticity by increasing presynaptic inhibition of motor neurons. The effects of tizanidine are greatest on polysynaptic pathways. The overall effect of these actions is thought to reduce facilitation of spinal motor neurons.\" ([DailyMed: Zanaflex (tizanidine hydrochloride) prescribing information, Legacy Pharma USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=60c27d35-7349-4fc6-86ad-70fffdbe3e08), label version 2026-01-02; accessed 2026-12-21.)",
+   "summary": "\"Detailed mechanism of action data are not available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Zanaflex (tizanidine hydrochloride) prescribing information, Legacy Pharma USA, Inc.",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=60c27d35-7349-4fc6-86ad-70fffdbe3e08",
+     "accessed": "2026-12-21",
+     "excerpt": "Tizanidine is a central alpha-2-adrenergic receptor agonist and presumably reduces spasticity by increasing presynaptic inhibition of motor neurons. The effects of tizanidine are greatest on polysynaptic pathways. The overall effect of these actions is thought to reduce facilitation of spinal motor neurons.",
+     "label_version": "2026-01-02",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "60c27d35-7349-4fc6-86ad-70fffdbe3e08"
+    }
+   ],
+   "checked": "2026-12-21",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "uk-moa-20261221-tramadol_hcl-1",
+   "drug": "tramadol_hcl",
+   "file": "tramadol_hcl.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism of action data are not available in the data compiled for this report.",
+   "replacement": "According to the Mechanism of Action section of the US FDA-approved prescribing information for tramadol hcl: \"Tramadol Hydrochloride Extended-Release Capsules contain tramadol, an opioid agonist, and an inhibitor of reuptake of norepinephrine and serotonin. Although its mode of action is not completely understood, from animal tests, at least two complementary mechanisms appear applicable: binding of parent and M1 metabolite to mu-opioid receptors and weak inhibition of reuptake of norepinephrine and serotonin.\" ([DailyMed: Tramadol Hydrochloride Extended-Release (tramadol hydrochloride) prescribing information, Trigen Laboratories, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c0bc7218-3fd0-4646-96f4-25355fc84aa9), label version 2026-01-23; accessed 2026-12-21.)",
+   "summary": "\"Detailed mechanism of action data are not available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Tramadol Hydrochloride Extended-Release (tramadol hydrochloride) prescribing information, Trigen Laboratories, LLC",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c0bc7218-3fd0-4646-96f4-25355fc84aa9",
+     "accessed": "2026-12-21",
+     "excerpt": "Tramadol Hydrochloride Extended-Release Capsules contain tramadol, an opioid agonist, and an inhibitor of reuptake of norepinephrine and serotonin. Although its mode of action is not completely understood, from animal tests, at least two complementary mechanisms appear applicable: binding of parent and M1 metabolite to mu-opioid receptors and weak inhibition of reuptake of norepinephrine and serotonin.",
+     "label_version": "2026-01-23",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "c0bc7218-3fd0-4646-96f4-25355fc84aa9"
+    }
+   ],
+   "checked": "2026-12-21",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "uk-moa-20261221-trazodone_hcl-1",
+   "drug": "trazodone_hcl",
+   "file": "trazodone_hcl.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism of action data are not currently available in the data compiled for this report.",
+   "replacement": "According to the Mechanism of Action section of the US FDA-approved prescribing information for trazodone hcl: \"The mechanism of trazodone’s antidepressant action is not fully understood, but is thought to be related to its enhancement of serotonergic activity in the CNS. Trazodone is both a selective serotonin reuptake inhibitor (SSRI) and a 5HT2 receptor antagonist and the net result of this action on serotonergic transmission and its role in trazodone’s antidepressant effect is unknown.\" ([DailyMed: trazodone hydrochloride prescribing information, Granules Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5bc5f266-6c0e-4b9a-b6e0-ea694928b948), label version 2026-12-09; accessed 2026-12-21.)",
+   "summary": "\"Detailed mechanism of action data are not currently available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: trazodone hydrochloride prescribing information, Granules Pharmaceuticals Inc.",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5bc5f266-6c0e-4b9a-b6e0-ea694928b948",
+     "accessed": "2026-12-21",
+     "excerpt": "The mechanism of trazodone’s antidepressant action is not fully understood, but is thought to be related to its enhancement of serotonergic activity in the CNS. Trazodone is both a selective serotonin reuptake inhibitor (SSRI) and a 5HT2 receptor antagonist and the net result of this action on serotonergic transmission and its role in trazodone’s antidepressant effect is unknown.",
+     "label_version": "2026-12-09",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "5bc5f266-6c0e-4b9a-b6e0-ea694928b948"
+    }
+   ],
+   "checked": "2026-12-21",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "uk-moa-20261221-trihexyphenidyl_hcl-1",
+   "drug": "trihexyphenidyl_hcl",
+   "file": "trihexyphenidyl_hcl.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism of action data is not available in the data compiled for this report.",
+   "replacement": "According to the Clinical Pharmacology section of the US FDA-approved prescribing information for trihexyphenidyl hcl: \"Trihexyphenidyl HCl is the substituted piperidine salt, 3-(1-piperidyl)-1-phenylcyclohexyl-1-propanol hydrochloride, which exerts a direct inhibitory effect upon the parasympathetic nervous system. It also has a relaxing effect on smooth musculature; exerted both directly upon the muscle tissue itself and indirectly through an inhibitory effect upon the parasympathetic nervous system.\" ([DailyMed: trihexyphenidyl hydrochloride prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3e71b957-9495-4583-8f00-99eac715ff85), label version 2026-11-18; accessed 2026-12-21.)",
+   "summary": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 Clinical Pharmacology 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: trihexyphenidyl hydrochloride prescribing information, REMEDYREPACK INC.",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3e71b957-9495-4583-8f00-99eac715ff85",
+     "accessed": "2026-12-21",
+     "excerpt": "Trihexyphenidyl HCl is the substituted piperidine salt, 3-(1-piperidyl)-1-phenylcyclohexyl-1-propanol hydrochloride, which exerts a direct inhibitory effect upon the parasympathetic nervous system. It also has a relaxing effect on smooth musculature; exerted both directly upon the muscle tissue itself and indirectly through an inhibitory effect upon the parasympathetic nervous system.",
+     "label_version": "2026-11-18",
+     "section": "Clinical Pharmacology",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "3e71b957-9495-4583-8f00-99eac715ff85"
+    }
+   ],
+   "checked": "2026-12-21",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "uk-moa-20261221-vancomycin_hcl-1",
+   "drug": "vancomycin_hcl",
+   "file": "vancomycin_hcl.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism of action data are not available in the data compiled for this report, so n",
+   "replacement": "According to the Mechanism of Action and Microbiology sections of the US FDA-approved prescribing information for vancomycin hcl: \"Vancomycin is an antibacterial drug. […] The bactericidal action of vancomycin results primarily from inhibition of cell-wall biosynthesis. In addition, vancomycin alters bacterial-cell-membrane permeability and RNA synthesis.\" ([DailyMed: Tyzavan (vancomycin) prescribing information, Hikma Pharmaceuticals USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=72e9c5e2-07cc-4a8b-ba64-b2e7619ea560), label version 2026-08-19; accessed 2026-12-21.) N",
+   "summary": "\"Detailed mechanism of action data are not available in the data compiled for this report, so n\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action; 12.4 Microbiology 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Tyzavan (vancomycin) prescribing information, Hikma Pharmaceuticals USA Inc.",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=72e9c5e2-07cc-4a8b-ba64-b2e7619ea560",
+     "accessed": "2026-12-21",
+     "excerpt": "Vancomycin is an antibacterial drug. […] The bactericidal action of vancomycin results primarily from inhibition of cell-wall biosynthesis. In addition, vancomycin alters bacterial-cell-membrane permeability and RNA synthesis.",
+     "label_version": "2026-08-19",
+     "section": "12.1 Mechanism of Action; 12.4 Microbiology",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "72e9c5e2-07cc-4a8b-ba64-b2e7619ea560"
+    }
+   ],
+   "checked": "2026-12-21",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "uk-moa-20261221-verapamil_hcl-1",
+   "drug": "verapamil_hcl",
+   "file": "verapamil_hcl.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism of action data is not available for this report.",
+   "replacement": "According to the Mechanism of Action section of the US FDA-approved prescribing information for verapamil hcl: \"Essential hypertension: Verapamil exerts antihypertensive effects by decreasing systemic vascular resistance, usually without orthostatic decreases in blood pressure or reflex tachycardia; bradycardia (rate less than 50 beats/min) is uncommon (1.4%). During isometric or dynamic exercise, verapamil hydrochloride does not alter systolic cardiac function in patients with normal ventricular function.\" ([DailyMed: verapamil hydrochloride prescribing information, Preferred Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=af1249b0-e889-4f02-bdc2-54862de0545e), label version 2026-10-30; accessed 2026-12-21.)",
+   "summary": "\"Detailed mechanism of action data is not available for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: verapamil hydrochloride prescribing information, Preferred Pharmaceuticals, Inc.",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=af1249b0-e889-4f02-bdc2-54862de0545e",
+     "accessed": "2026-12-21",
+     "excerpt": "Essential hypertension: Verapamil exerts antihypertensive effects by decreasing systemic vascular resistance, usually without orthostatic decreases in blood pressure or reflex tachycardia; bradycardia (rate less than 50 beats/min) is uncommon (1.4%). During isometric or dynamic exercise, verapamil hydrochloride does not alter systolic cardiac function in patients with normal ventricular function.",
+     "label_version": "2026-10-30",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "af1249b0-e889-4f02-bdc2-54862de0545e"
+    }
+   ],
+   "checked": "2026-12-21",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "uk-moa-20261221-ziprasidone_hcl-1",
+   "drug": "ziprasidone_hcl",
+   "file": "ziprasidone_hcl.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism of action data is not available in the data compiled for this report.",
+   "replacement": "According to the Mechanism of Action section of the US FDA-approved prescribing information for ziprasidone hcl: \"The mechanism of action of ziprasidone in the treatment of the listed indications could be mediated through a combination of dopamine type 2 (D 2 ) and serotonin type 2 (5HT 2 ) antagonism.\" ([DailyMed: Ziprasidone Mesylate 20 Mg/Ml (ziprasidone mesylate) prescribing information, Armas Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c5c27f0f-4e45-4bca-bb9a-2d3f1c243348), label version 2026-09-18; accessed 2026-12-21.)",
+   "summary": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Ziprasidone Mesylate 20 Mg/Ml (ziprasidone mesylate) prescribing information, Armas Pharmaceuticals Inc.",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c5c27f0f-4e45-4bca-bb9a-2d3f1c243348",
+     "accessed": "2026-12-21",
+     "excerpt": "The mechanism of action of ziprasidone in the treatment of the listed indications could be mediated through a combination of dopamine type 2 (D 2 ) and serotonin type 2 (5HT 2 ) antagonism.",
+     "label_version": "2026-09-18",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "c5c27f0f-4e45-4bca-bb9a-2d3f1c243348"
+    }
+   ],
+   "checked": "2026-12-21",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "uk-moa-20261222-podophyllotoxin-1",
+   "drug": "podophyllotoxin",
+   "file": "podophyllotoxin.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism of action data are not otherwise available in the data compiled for this report.",
+   "replacement": "According to the Mechanism of Action section of the US FDA-approved prescribing information for podophyllotoxin: \"Treatment of genital warts with podofilox results in necrosis of visible wart tissue. The exact mechanism of action is unknown.\" ([DailyMed: podofilox prescribing information, Padagis US LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6af07697-5203-43e0-ba35-83683af851c3), label version 2023-02-28; accessed 2026-12-22.)",
+   "summary": "\"Detailed mechanism of action data are not otherwise available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: podofilox prescribing information, Padagis US LLC",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6af07697-5203-43e0-ba35-83683af851c3",
+     "accessed": "2026-12-22",
+     "excerpt": "Treatment of genital warts with podofilox results in necrosis of visible wart tissue. The exact mechanism of action is unknown.",
+     "label_version": "2023-02-28",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "6af07697-5203-43e0-ba35-83683af851c3"
+    }
+   ],
+   "checked": "2026-12-22",
    "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
   }
  ]

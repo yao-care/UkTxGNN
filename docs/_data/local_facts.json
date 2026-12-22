@@ -1,37 +1,37 @@
 {
  "_about": "本檔由 scripts/local_facts.py 產生（母目錄 .claude/local_facts_lib.py），勿手改；cross 欄位由母目錄 .claude/gen_local_pages_20261119.py 更新",
- "drugs_total": 583,
+ "drugs_total": 678,
  "level_counts": {
   "L1": 9,
-  "L2": 22,
-  "L3": 16,
-  "L4": 37,
-  "L5": 455
+  "L2": 24,
+  "L3": 20,
+  "L4": 41,
+  "L5": 537
  },
- "level_na": 44,
- "public_pages": 583,
+ "level_na": 47,
+ "public_pages": 678,
  "licence_snapshot": "uk_licenses.json.gz",
  "licence": {
-  "drugs_with_data": 581,
-  "drugs_with_current": 581,
+  "drugs_with_data": 676,
+  "drugs_with_current": 676,
   "drugs_none_current": 0,
   "drugs_without_data": 2,
   "drugs_partial": 0,
-  "items_total": 11014,
-  "items_current": 11014
+  "items_total": 13247,
+  "items_current": 13247
  },
  "reviews": {
-  "records": 1532,
-  "pages": 575,
-  "public_pages_with_records": 537,
+  "records": 1601,
+  "pages": 640,
+  "public_pages_with_records": 613,
   "by_action": {
    "correct": 1055,
-   "mechanism": 477
+   "mechanism": 546
   }
  },
  "fhir": {
-  "medication_knowledge": 583,
-  "clinical_use_definition": 3115
+  "medication_knowledge": 678,
+  "clinical_use_definition": 3680
  },
  "top_licensed": [
   {
@@ -98,13 +98,13 @@
    "i": "faciodigitogenital syndrome"
   },
   {
-   "t": "Tramadol",
-   "u": "/drugs/tramadol/",
+   "t": "Methylphenidate Hcl",
+   "u": "/drugs/methylphenidate-hcl/",
    "l": "L5",
    "lt": 115,
    "lv": 115,
-   "r": 2,
-   "i": "acromesomelic dysplasia, Hunter-Thompson type"
+   "r": 1,
+   "i": "faciodigitogenital syndrome"
   }
  ],
  "no_current": [],
@@ -120,6 +120,15 @@
    "i": "atrophoderma vermiculata"
   },
   {
+   "t": "Selegiline Hcl",
+   "u": "/drugs/selegiline-hcl/",
+   "l": "L5",
+   "lt": 10,
+   "lv": 10,
+   "r": 7,
+   "i": "polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis"
+  },
+  {
    "t": "Sulthiame",
    "u": "/drugs/sulthiame/",
    "l": "L5",
@@ -127,6 +136,15 @@
    "lv": 7,
    "r": 7,
    "i": "cauda equina syndrome"
+  },
+  {
+   "t": "Amiloride Hcl",
+   "u": "/drugs/amiloride-hcl/",
+   "l": "L5",
+   "lt": 48,
+   "lv": 48,
+   "r": 6,
+   "i": "malignant hypertensive renal disease"
   },
   {
    "t": "Dabigatran Etexilate",
@@ -145,24 +163,6 @@
    "lv": 10,
    "r": 6,
    "i": "multiple system atrophy"
-  },
-  {
-   "t": "Hyaluronidase",
-   "u": "/drugs/hyaluronidase/",
-   "l": "L5",
-   "lt": 2,
-   "lv": 2,
-   "r": 6,
-   "i": "esotropia"
-  },
-  {
-   "t": "Ketamine",
-   "u": "/drugs/ketamine/",
-   "l": "L1",
-   "lt": 27,
-   "lv": 27,
-   "r": 6,
-   "i": "headache disorder"
   }
  ],
  "example": {
@@ -371,8 +371,8 @@
   }
  ],
  "files": {
-  "search_index": 583,
-  "drugs_json": 583
+  "search_index": 678,
+  "drugs_json": 678
  },
  "by_level": {
   "L1": {
@@ -380,20 +380,20 @@
    "current": 9
   },
   "L2": {
-   "n": 22,
-   "current": 22
+   "n": 24,
+   "current": 24
   },
   "L3": {
-   "n": 16,
-   "current": 16
+   "n": 20,
+   "current": 20
   },
   "L4": {
-   "n": 37,
-   "current": 37
+   "n": 41,
+   "current": 41
   },
   "L5": {
-   "n": 455,
-   "current": 453
+   "n": 537,
+   "current": 535
   }
  },
  "cross": {

@@ -1,0 +1,6 @@
+{
+  "_note": "證據包的 DL 預測對到別的藥，check_dl_coverage 不檢查（每筆附理由）",
+  "exclusions": {
+    "heparinoid": "DL 對到 Danaparoid，但 BNF 的 heparinoid 是外用多醣多硫酸酯製劑，對應關係無法確認；2026-12-21"
+  }
+}

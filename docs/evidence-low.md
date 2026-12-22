@@ -3,7 +3,7 @@ layout: default
 title: Model Prediction Only (L5)
 nav_order: 23
 permalink: /evidence-low/
-description: "455 medicines at evidence level L5 on this site (United Kingdom), e.g. Ibuprofen, Fentanyl, Methotrexate, with the main predicted new indication, local BNF codes (NHSBSA) and review-log entries for each."
+description: "537 medicines at evidence level L5 on this site (United Kingdom), e.g. Ibuprofen, Fentanyl, Methotrexate, with the main predicted new indication, local BNF codes (NHSBSA) and review-log entries for each."
 ---
 
 # Model Prediction Only (L5)
