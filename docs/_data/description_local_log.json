@@ -476,6 +476,11 @@
       "original": "Approved use: Not recorded in the local data",
       "date": "2026-11-19"
     },
+    "cyproheptadine_hcl": {
+      "tail": "In the UK: 4 NHSBSA BNF presentation codes",
+      "original": "Approved use: Not recorded in the local data",
+      "date": "2026-12-22"
+    },
     "cysteine": {
       "tail": "In the UK: no NHSBSA BNF presentation code in this data",
       "original": "Approved use: Not recorded in the local data",
@@ -8920,6 +8925,13 @@
       "date": "2026-12-22",
       "from": "\"Sertraline Hcl: predicted new indication Histrionic personality disorder (disease) (evidence level L5). Approved use: Not recorded in the local data\"",
       "to": "\"Sertraline Hcl: predicted new indication Histrionic personality disorder (disease) (evidence level L5). In the UK: 24 NHSBSA BNF presentation codes\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/cyproheptadine_hcl.md",
+      "date": "2026-12-22",
+      "from": "\"Cyproheptadine Hcl: predicted new indication Nasal cavity disease (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Cyproheptadine Hcl: predicted new indication Nasal cavity disease (evidence level L5). In the UK: 4 NHSBSA BNF presentation codes\"",
       "tool": ".claude/drug_meta_description.py --apply"
     }
   ]

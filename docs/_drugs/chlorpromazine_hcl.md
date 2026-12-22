@@ -147,7 +147,6 @@ Below is the review log for this page: statements checked against the official d
 |------|------|------|------|
 | 2026-11-24 | Removed: "Chlorpromazine (marketed as **Largactil®** by Sanofi) holds a current MHRA marketing authorisation in the United Kingdom for schizophrenia a" | Corrected (revised 2026-11-24; earlier version kept in the record) | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
 | 2026-12-21 | "Detailed mechanism of action data is currently absent from the Evidence Pack" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: chlorpromazine hydrochloride prescribing information, Chartwell RX, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e9d6a9e9-ba25-4c25-9b03-25897a3ac5f3) |
-| 2026-12-22 | "Detailed mechanism of action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: chlorpromazine hydrochloride prescribing information, Chartwell RX, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e9d6a9e9-ba25-4c25-9b03-25897a3ac5f3) |
 
 <!-- review:end log -->
 
