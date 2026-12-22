@@ -8,7 +8,7 @@ indication_count: 3
 drugbank_id: DB00341
 monitor_inn: "Cetirizine"
 predicted_indications: ["nasal cavity disease", "rosacea conjunctivitis", "recalcitrant atopic dermatitis"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 description: "Cetirizine Hcl: predicted new indication Nasal cavity disease (evidence level L5). In the UK: 34 NHSBSA BNF presentation codes"
 ---
 
@@ -39,42 +39,46 @@ Evidence Level: **L5** | Predicted Indications: **3**
 
 ## One-Sentence Summary
 
-Cetirizine HCl is a second-generation H1-receptor antihistamine widely used in the UK for allergic rhinitis and chronic urticaria. This report documents the current data status and defines the remediation steps required before a full repurposing evaluation can proceed.
-
----
+Cetirizine hydrochloride is a selective peripheral H1-receptor antihistamine that is marketed in the UK.
+The TxGNN model predicts it may be useful for **nasal cavity disease**.
+The data compiled for this report contain **no registered clinical trials** and **5 publications**. None of these directly studies cetirizine in nasal cavity disease, so the evidence is limited.
 
 ## Quick Overview
 
 | Item | Content |
-|------|---------|
+|------|------|
 | Original Indication | Not recorded in the local data |
 | Predicted New Indication | Nasal cavity disease |
 | TxGNN Prediction Score | 0.9977 |
-| Evidence Level | L5 — no predictions generated |
+| Evidence Level | L5 |
 | UK Market Status | Listed in the NHSBSA BNF prescribing code list (34 presentation codes) – MHRA licence status is not included in this data |
 | Number of BNF Presentation Codes | 34 |
 | Number of Marketing Authorisations | 34 |
-| Recommended Decision | **Hold** |
-
-> **Note on UK Market Status:** The Evidence Pack records zero UK licences, but Cetirizine HCl is well established in the UK marketplace as both a prescription medicine and a Pharmacy (P) / General Sale List (GSL) product. This is a data pipeline gap, not an accurate reflection of the MHRA register.
-
----
+| Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?
 
-This section cannot be completed at this time.
+According to the Mechanism of Action section of the US FDA-approved prescribing information for cetirizine hcl: "Cetirizine, a human metabolite of hydroxyzine, is an antihistamine; its principal effects are mediated via selective inhibition of peripheral H 1 receptors. The antihistaminic activity of cetirizine has been clearly documented in a variety of animal and human models." ([DailyMed: cetirizine hydrochloride prescribing information, BAJAJ MEDICAL, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=05324e41-ee3f-0e4b-e063-6294a90a102c), label version 2025-10-16; accessed 2026-12-22.) Based on what is known about the drug class, cetirizine blocks H1 receptors on nasal mucosa. This should reduce histamine-mediated sneezing, runny nose, itching, vascular permeability and congestion. It also shows modest anti-inflammatory effects, such as reduced eosinophil chemotaxis and adhesion molecule expression.
 
-No TxGNN repurposing predictions have been generated for Cetirizine HCl. Until the prediction pipeline has been run and at least one candidate indication has been returned, there is no mechanistic or model-based rationale to evaluate.
+This mechanism is plausible for allergic and inflammatory nasal conditions. However, "nasal cavity disease" is a very broad term. Benefit would be expected mainly in histamine-driven disease such as allergic rhinitis. Non-allergic or structural nasal conditions are unlikely to respond.
 
-Additionally, mechanism of action (MOA) data was not retrieved from DrugBank despite a reported successful query — this should be investigated as a data-processing issue in the pipeline.
+The very high score (0.9977) most likely reflects the strong association between antihistamines as a class and allergic nasal disease. It is a model ranking and does not show that cetirizine works in the broad predicted category. The score should not be read as a clinical probability.
 
-<!-- review:begin uk-lic-20261106-cetirizine_hcl-1 -->
+## Clinical Trial Evidence
 
-> **Review correction (2026-11-24)**: Originally stated: "No marketing authorisation records are available in this Evidence Pack." Removed: it treated BNF prescribing codes as MHRA licences or stated a licence status or count; this site's market data is the NHSBSA BNF prescribing code list, rebuilt by ingredient on 2026-11-06, which lists NHS prescribing codes and does not include MHRA licence status. The Quick Overview and the BNF code table under UK Market Information show the current number of BNF presentation codes. Source: [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification).
+Currently no related clinical trials registered.
 
-<!-- review:end uk-lic-20261106-cetirizine_hcl-1 -->
+## Literature Evidence
 
----
+| PMID | Year | Type | Journal | Key Findings |
+|------|-----|------|------|---------|
+| [11291777](https://pubmed.ncbi.nlm.nih.gov/11291777/) | 2000 | Review | Allergy | Describes H1-receptor antagonism as the primary antihistamine mechanism in allergic disease, with possible additional antiallergic effects in allergic rhinitis |
+| [37970776](https://pubmed.ncbi.nlm.nih.gov/37970776/) | 2023 | Review | Vestnik otorinolaringologii | Pathogenesis-based treatment of inflammatory diseases of the nose and paranasal sinuses, aiming to reduce mucosal swelling and mucus |
+| [35818943](https://pubmed.ncbi.nlm.nih.gov/35818943/) | 2022 | Review | Vestnik otorinolaringologii | Modern H1 antihistamines in patients with allergic rhinitis and acute respiratory infections |
+| [36116201](https://pubmed.ncbi.nlm.nih.gov/36116201/) | 2022 | Preclinical (mouse) | Phytomedicine | Herbal capsule improved olfactory dysfunction in a mouse model of allergic rhinitis; cetirizine was not the intervention |
+| [9301130](https://pubmed.ncbi.nlm.nih.gov/9301130/) | 1997 | Preclinical (animal) | Arerugi | Betotastine, a different H1 antagonist, was tested in experimental allergic rhinitis, with cetirizine used as a comparator |
+
+All five publications concern allergic rhinitis (a subtype of nasal disease) or other agents. No cited study directly tests cetirizine in nasal cavity disease as a whole, so the evidence level is capped at L5.
 
 ## UK Market Information
 
@@ -107,51 +111,30 @@ Showing 20 of 34 BNF presentation codes. Source: NHSBSA BNF code information (NH
 
 <!-- licenses:end -->
 
-Cetirizine HCl is available in the UK under several brand names (e.g., Zirtek, Piriteze, Benadryl Allergy Solution) and as multiple generic products, classified under **BNF section 3.4.1 (Antihistamines)**.
-
-<!-- review:begin uk-lic-20261106-cetirizine_hcl-2 -->
-
-> **Review correction (2026-11-06)**: Originally stated: "This represents a data ingestion failure rather than the absence of UK licences. Cetirizine HCl is available in the UK under several brand names (e.g., Zirtek, Piriteze, Benadryl Allergy Solution) and as multiple generic products, classified under **BNF section 3.4.1 (Antihistamines)**. MHRA licence data should be retrieved and loaded before any regulatory assessment is undertaken." Removed: it said licence data still had to be fetched from the MHRA or that licence records were incomplete; this site's market data is the NHSBSA BNF prescribing code list, rebuilt by ingredient on 2026-11-06, which does not contain MHRA licences. Source: [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification).
-
-<!-- review:end uk-lic-20261106-cetirizine_hcl-2 -->
-
----
+Cetirizine is marketed in the United Kingdom. Single-ingredient oral products are available, including tablets, capsules and oral solution. Please refer to the current SmPC and BNF for authorised uses, doses and age groups.
 
 ## Safety Considerations
 
 Please refer to the SmPC and BNF for safety information. Report suspected adverse reactions via the Yellow Card Scheme.
-
----
 
 ## Conclusion and Next Steps
 
 **Decision: Hold**
 
 **Rationale:**
-No meaningful evaluation of a new indication can be performed without these foundations in place.
+The mechanism is plausible for histamine-driven nasal disease. However, the predicted indication is very broad. No trials are registered, and none of the five publications directly studies cetirizine in this condition.
 
 **To proceed, the following is needed:**
-
-- **Run TxGNN prediction pipeline** for Cetirizine HCl to generate ranked repurposing candidates
-- **Resolve DrugBank data gap** — the query returned a success status but no DrugBank ID or MOA was captured; inspect the mapping/parsing step in the pipeline
-- **Retrieve SmPC** for key warnings, contraindications, and drug interactions
-- **Re-generate the Evidence Pack** once the above gaps are resolved, then repeat this evaluation
-
-<!-- review:begin uk-lic-20261106-cetirizine_hcl-3 -->
-
-> **Review correction (2026-11-06)**: Originally stated: "**Load UK MHRA marketing authorisation records** via the regulatory data pipeline / **Retrieve SmPC** for key warnings, contraindications, and drug interactions" Removed: it said licence data still had to be fetched from the MHRA or that licence records were incomplete; this site's market data is the NHSBSA BNF prescribing code list, rebuilt by ingredient on 2026-11-06, which does not contain MHRA licences. Source: [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification).
-
-<!-- review:end uk-lic-20261106-cetirizine_hcl-3 -->
-
----
-
-*This report is generated for research purposes only and does not constitute medical advice. Any repurposing candidates identified will require clinical validation before application.*
+- A more precise definition of the target condition (for example, allergic versus non-allergic rhinitis), since benefit is expected mainly in the histamine-driven subtype
+- Trials or controlled studies of cetirizine in the defined nasal condition
+- Mechanism-of-action data to support the mechanistic link analysis
+- Safety information from the SmPC and BNF, which is not included in the data compiled for this report
 
 <!-- review:begin log -->
 
 ## Review Log
 
-Below is the review log for this page: statements checked against the official data this site uses (the NHSBSA BNF prescribing code list; MHRA licence status is not included in it). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against the official data this site uses (the NHSBSA BNF prescribing code list; MHRA licence status is not included in it). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
@@ -160,6 +143,7 @@ Below is the review log for this page: statements checked against the official d
 | 2026-11-06 | Removed: "**Load UK MHRA marketing authorisation records** via the regulatory data pipeline" | Corrected | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
 | 2026-11-06 | Removed: "and UK MHRA regulatory records have not been loaded into this Evidence Pack" | No longer present after the report was regenerated (2026-12-22: 本頁依新證據包重產，原句已不在頁面; was: Corrected) | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
 | 2026-11-06 | Removed: "two and UK MHRA regulatory records" | No longer present after the report was regenerated (2026-12-22: 本頁依新證據包重產，原句已不在頁面; was: Corrected) | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
+| 2026-12-22 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: cetirizine hydrochloride prescribing information, BAJAJ MEDICAL, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=05324e41-ee3f-0e4b-e063-6294a90a102c) |
 
 <!-- review:end log -->
 

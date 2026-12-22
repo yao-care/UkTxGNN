@@ -8,7 +8,7 @@ indication_count: 10
 drugbank_id: DB09056
 monitor_inn: "Amorolfine"
 predicted_indications: ["drug-induced osteoporosis", "disease of retroperitoneum", "disease of uterine broad ligament", "lumbar spinal stenosis", "abdominal cystic lymphangioma", "celiac trunk compression syndrome", "abdominal ectopic pregnancy", "lymph node palisaded myofibroblastoma", "sacrum chordoma", "urethral disease"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 description: "Amorolfine Hcl: predicted new indication Drug-induced osteoporosis (evidence level L5). In the UK: 8 NHSBSA BNF presentation codes"
 ---
 
@@ -39,49 +39,36 @@ Evidence Level: **L5** | Predicted Indications: **10**
 
 ## One-Sentence Summary
 
-Amorolfine HCL is a morpholine-class antifungal agent indicated for the topical treatment of onychomycosis (fungal nail infections).
-A complete repurposing evaluation **cannot be performed** until these gaps are remediated.
-
----
+Amorolfine is a topical morpholine antifungal that acts on fungal sterol (ergosterol) biosynthesis.
+The TxGNN model predicts it may be relevant to **drug-induced osteoporosis**, but this is a computational prediction only.
+There are currently **no registered clinical trials** and **no publications** supporting it, so the evidence level is L5.
 
 ## Quick Overview
 
 | Item | Content |
-|------|---------|
+|------|------|
 | Original Indication | Not recorded in the local data |
 | Predicted New Indication | Drug-induced osteoporosis |
 | TxGNN Prediction Score | 1.0000 |
-| Evidence Level | L5 — model returned no predictions |
+| Evidence Level | L5 |
 | UK Market Status | Listed in the NHSBSA BNF prescribing code list (8 presentation codes) – MHRA licence status is not included in this data |
 | Number of BNF Presentation Codes | 8 |
 | Number of Marketing Authorisations | 8 |
-| Recommended Decision | **Hold** |
+| Recommended Decision | Hold |
 
-> **⚠️ Data Integrity Note:** Amorolfine 5% nail lacquer (brand name **Loceryl**, Galderma) holds an established MHRA marketing authorisation in the United Kingdom for the treatment of mild-to-moderate onychomycosis. This must be corrected before any formal evaluation proceeds. Please verify at [MHRA Product Licence Register](https://products.mhra.gov.uk/).
+## Why is This Prediction Reasonable?
 
----
+Detailed mechanism of action data for amorolfine is not available in the data compiled for this report. From general pharmacology, amorolfine inhibits two fungal enzymes, sterol delta-14 reductase and delta-7/delta-8 isomerase. Both are involved in ergosterol biosynthesis.
 
-## Why No Prediction Is Available
-
-No TxGNN repurposing prediction has been returned for amorolfine HCL, and therefore a mechanistic justification for a new indication cannot be presented at this stage.
-
-For background context, amorolfine is a morpholine antifungal whose mechanism centres on the disruption of fungal ergosterol biosynthesis: it inhibits two key enzymes in the pathway — **Δ¹⁴ reductase** and **Δ⁸→Δ⁷ isomerase** — leading to depletion of ergosterol and accumulation of toxic sterol intermediates (ignosterol, obtusifolione) in the fungal cell membrane. This mechanism is highly selective for fungi and has no established relevance to human disease pathways, which may partially explain the absence of repurposing signal.
-
-The most likely technical cause of the missing prediction is the **absence of a DrugBank ID** in the Evidence Pack. The TxGNN graph traversal requires a valid DrugBank node to anchor the drug in the knowledge graph. Querying under the salt name "AMOROLFINE HCL" rather than the INN "amorolfine" (free base) may have caused the DrugBank lookup to fail. The correct DrugBank identifier should be retrieved and the prediction re-run before concluding that no repurposing opportunity exists.
-
----
+**No mechanistic link to bone metabolism or glucocorticoid-induced bone loss has been identified.** Amorolfine is applied topically, as a nail lacquer or cream, with minimal systemic absorption. It is therefore unlikely to reach bone tissue at relevant concentrations. The very high TxGNN score reflects a model output only, and no clinical or literature evidence supports it. It should not be read as evidence of efficacy.
 
 ## Clinical Trial Evidence
 
-Currently no related clinical trials registered for any repurposing indication, as no TxGNN predictions were returned.
-
----
+Currently no related clinical trials registered.
 
 ## Literature Evidence
 
-Currently no related literature available for any repurposing indication, as no TxGNN predictions were returned.
-
----
+Currently no related literature available.
 
 ## UK Market Information
 
@@ -102,42 +89,24 @@ Source: NHSBSA BNF code information (NHS prescribing codes). These are not MHRA 
 
 <!-- licenses:end -->
 
-**Recommended action:** Cross-check against the [MHRA Public Assessment Reports](https://www.gov.uk/government/collections/public-assessment-reports) and the **BNF Section 13.10.2** (Antifungal preparations for skin) to confirm current licence status, approved indications, and whether any licences have lapsed or been voluntarily surrendered.
-
-<!-- review:begin uk-lic-20261106-amorolfine_hcl-3 -->
-
-> **Review correction (2026-11-24)**: Originally stated: "The Evidence Pack records zero active UK marketing authorisations. This is inconsistent with known MHRA regulatory history and should be treated as a data error pending verification." Removed: it treated BNF prescribing codes as MHRA licences or stated a licence status or count; this site's market data is the NHSBSA BNF prescribing code list, rebuilt by ingredient on 2026-11-06, which lists NHS prescribing codes and does not include MHRA licence status. The Quick Overview and the BNF code table under UK Market Information show the current number of BNF presentation codes. Source: [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification).
-
-<!-- review:end uk-lic-20261106-amorolfine_hcl-3 -->
-
----
-
 ## Safety Considerations
 
-No safety data (warnings, contraindications, or drug interactions) is available within this Evidence Pack. Please refer to the SmPC and BNF for full safety information. Report suspected adverse reactions via the **Yellow Card Scheme** ([yellowcard.mhra.gov.uk](https://yellowcard.mhra.gov.uk)).
+Please refer to the SmPC and BNF for safety information. Report suspected adverse reactions via the Yellow Card Scheme.
 
----
+Amorolfine is used topically with minimal systemic exposure. Its safety profile at the systemic exposure or dosing that a bone-related indication might require has not been characterised.
 
 ## Conclusion and Next Steps
 
 **Decision: Hold**
 
 **Rationale:**
-This Evidence Pack is insufficient to support a drug repurposing evaluation for amorolfine HCL. No TxGNN predictions have been generated, and the absence of a DrugBank ID, mechanism of action data, and valid UK regulatory records means none of the core evaluation criteria can be assessed at this time.
+The prediction rests on a model score alone. No trials, no publications and no plausible mechanistic link to bone metabolism were found, and topical delivery makes relevant systemic exposure unlikely.
 
 **To proceed, the following is needed:**
-
-- **Correct the DrugBank query**: Re-query using the INN "amorolfine" (free base, not the HCl salt name); the expected DrugBank ID is DB04816 — confirm and populate `drugbank_id` in the Evidence Pack
-- **Re-run TxGNN prediction pipeline** with a verified DrugBank node ID to generate candidate indications
-- **Retrieve MOA data**: Pull full mechanism of action, pharmacodynamics, and toxicity data from DrugBank API once the correct ID is confirmed
-- **Retrieve UK SmPC safety data**: Download and parse the current MHRA-approved SmPC for Loceryl to populate warnings, contraindications, and drug interaction fields
-- **Review INN normalisation logic**: Investigate why the pipeline fails to resolve "AMOROLFINE HCL" to its base INN — this is likely a systemic issue that may affect other salt-form entries in the dataset
-
-<!-- review:begin uk-lic-20261106-amorolfine_hcl-4 -->
-
-> **Review correction (2026-11-06)**: Originally stated: "**Rectify UK regulatory data**: Query the MHRA register directly (not the Taiwan TFDA) and populate `taiwan_regulatory.licenses` with accurate MHRA marketing authorisation records, including the Loceryl PL number and approved indication text / **Retrieve MOA data**: Pull full mechanism of action, pharmacodynamics, and toxicity data from DrugBank API once the correct ID is confirmed" Removed: leftover template text about Taiwan's TFDA, which does not apply to this UK page. Source: [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification).
-
-<!-- review:end uk-lic-20261106-amorolfine_hcl-4 -->
+- Mechanism of action data for amorolfine, and any preclinical evidence linking it to bone metabolism or glucocorticoid-induced bone loss
+- Evidence that adequate systemic or bone exposure can be achieved, or a justification for a different route or formulation
+- Any clinical or observational data on bone outcomes in people using amorolfine
+- Full safety information from the SmPC and BNF, to support a systemic-use risk assessment
 
 <!-- review:begin log -->
 

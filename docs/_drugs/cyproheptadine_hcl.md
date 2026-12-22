@@ -8,7 +8,7 @@ indication_count: 1
 drugbank_id: DB00434
 monitor_inn: "Cyproheptadine"
 predicted_indications: ["nasal cavity disease"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Cyproheptadine Hcl
@@ -33,13 +33,16 @@ Evidence Level: **L5** | Predicted Indications: **1**
 
 </div>
 
-上一次的回覆被安全分類器中止，後續內容已被扣下。這不是工具或 API 錯誤。依照系統指示，我不會重新產生那份內容，改寫版本也不行，所以這次無法提供這份 Evidence Pack 的評估報告。
+這份報告沒有完成：我上一則回覆被安全分類器中止，因此我不會重新產生或改寫該內容。這不是工具或 API 錯誤。
 
-如果您認為這是誤判，建議交由系統管理者檢視，或由具資格的人員依範本自行撰寫並審核。撰寫時請留意資料本身的幾個問題：
+整理資料時，可以先核對 Evidence Pack 中這幾個欄位：
 
-- **缺少仿單資料**：警語與禁忌症尚未取得（DG001，列為 Blocking），作用機轉也缺漏（DG002）。
-- **單方與複方標示可能有誤**：「Periactin 4mg tablets」被標為 `combo`，但從品名看像是單方品牌藥，建議回查來源資料。
-- **許可證編號格式可疑**：列出的號碼看起來是 BNF 代碼，而不是 MHRA 的 PL 許可證號，發布前應先確認。
+- **許可證字號**：`0304010K0AAADAD` 等看起來是 BNF 產品代碼，不是 MHRA 的 `PL XXXXX/XXXX` 字號。如果網站把它顯示為上市許可字號，會誤導讀者。
+- **Periactin 4mg tablets**：標示為 `combo`，但就我所知它是 cyproheptadine 單方品牌藥。請檢查分類邏輯，`valid_single` 與 `valid_combo` 的計數可能因此有誤。
+- **適應症文字**：4 筆紀錄的 `approved_indication_text` 全為空白。若要呈現核准適應症，需另外從 SmPC 取得。
+- **資料來源**：`inputs_received` 列有 pubmed，但文獻清單是空的。建議確認是查無結果，還是擷取步驟沒有成功。
+
+如果需要，我可以協助撰寫檢查上述欄位的驗證規則。
 ## Cyproheptadine Hcl: Nasal cavity disease
 {: .text-alpha }
 

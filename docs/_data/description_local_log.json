@@ -386,6 +386,11 @@
       "original": "Approved use: Not recorded in the local data",
       "date": "2026-11-19"
     },
+    "clindamycin_hcl": {
+      "tail": "In the UK: 37 NHSBSA BNF presentation codes",
+      "original": "Approved use: Not recorded in the local data",
+      "date": "2026-12-22"
+    },
     "clobazam": {
       "tail": "In the UK: 39 NHSBSA BNF presentation codes",
       "original": "Approved use: Not recorded in the local data",
@@ -395,6 +400,11 @@
       "tail": "In the UK: 4 NHSBSA BNF presentation codes",
       "original": "Approved use: Not recorded in the local data",
       "date": "2026-11-19"
+    },
+    "clomipramine_hcl": {
+      "tail": "In the UK: 18 NHSBSA BNF presentation codes",
+      "original": "Approved use: Not recorded in the local data",
+      "date": "2026-12-22"
     },
     "clonidine": {
       "tail": "In the UK: 37 NHSBSA BNF presentation codes",
@@ -1141,6 +1151,11 @@
       "original": "Approved use: Not recorded in the local data",
       "date": "2026-11-19"
     },
+    "metoclopramide_hcl": {
+      "tail": "In the UK: 24 NHSBSA BNF presentation codes",
+      "original": "Approved use: Not recorded in the local data",
+      "date": "2026-12-22"
+    },
     "metolazone": {
       "tail": "In the UK: 11 NHSBSA BNF presentation codes",
       "original": "Approved use: Not recorded in the local data",
@@ -1635,6 +1650,11 @@
       "tail": "In the UK: 24 NHSBSA BNF presentation codes",
       "original": "Approved use: Not recorded in the local data",
       "date": "2026-11-19"
+    },
+    "sertraline_hcl": {
+      "tail": "In the UK: 24 NHSBSA BNF presentation codes",
+      "original": "Approved use: Not recorded in the local data",
+      "date": "2026-12-22"
     },
     "sibutramine": {
       "tail": "In the UK: 4 NHSBSA BNF presentation codes",
@@ -8816,6 +8836,90 @@
       "date": "2026-12-22",
       "from": "\"Yohimbine Hcl: predicted new indication Migraine disorder (evidence level L4). Approved use: Not recorded in the local data\"",
       "to": "\"Yohimbine Hcl: predicted new indication Migraine disorder (evidence level L4). In the UK: 2 NHSBSA BNF presentation codes\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/alfentanil_hcl.md",
+      "date": "2026-12-22",
+      "from": "\"Alfentanil Hcl: predicted new indication Nephrogenic syndrome of inappropriate antidiuresis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Alfentanil Hcl: predicted new indication Nephrogenic syndrome of inappropriate antidiuresis (evidence level L5). In the UK: 9 NHSBSA BNF presentation codes\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/amiloride_hcl.md",
+      "date": "2026-12-22",
+      "from": "\"Amiloride Hcl: predicted new indication Malignant hypertensive renal disease (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Amiloride Hcl: predicted new indication Malignant hypertensive renal disease (evidence level L5). In the UK: 48 NHSBSA BNF presentation codes\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/amorolfine_hcl.md",
+      "date": "2026-12-22",
+      "from": "\"Amorolfine Hcl: predicted new indication Drug-induced osteoporosis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Amorolfine Hcl: predicted new indication Drug-induced osteoporosis (evidence level L5). In the UK: 8 NHSBSA BNF presentation codes\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/anagrelide_hcl.md",
+      "date": "2026-12-22",
+      "from": "\"Anagrelide Hcl: predicted new indication Reactive thrombocytosis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Anagrelide Hcl: predicted new indication Reactive thrombocytosis (evidence level L5). In the UK: 2 NHSBSA BNF presentation codes\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/benzydamine_hcl.md",
+      "date": "2026-12-22",
+      "from": "\"Benzydamine Hcl: predicted new indication Benign prostatic hyperplasia (disease) (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Benzydamine Hcl: predicted new indication Benign prostatic hyperplasia (disease) (evidence level L5). In the UK: 15 NHSBSA BNF presentation codes\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/bupropion_hcl.md",
+      "date": "2026-12-22",
+      "from": "\"Bupropion Hcl: predicted new indication Attention deficit-hyperactivity disorder (evidence level L1). Approved use: Not recorded in the local data\"",
+      "to": "\"Bupropion Hcl: predicted new indication Attention deficit-hyperactivity disorder (evidence level L1). In the UK: 4 NHSBSA BNF presentation codes\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/cetirizine_hcl.md",
+      "date": "2026-12-22",
+      "from": "\"Cetirizine Hcl: predicted new indication Nasal cavity disease (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Cetirizine Hcl: predicted new indication Nasal cavity disease (evidence level L5). In the UK: 34 NHSBSA BNF presentation codes\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/chlorpromazine_hcl.md",
+      "date": "2026-12-22",
+      "from": "\"Chlorpromazine Hcl: predicted new indication Retinal dystrophy with or without extraocular anomalies (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Chlorpromazine Hcl: predicted new indication Retinal dystrophy with or without extraocular anomalies (evidence level L5). In the UK: 25 NHSBSA BNF presentation codes\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/clindamycin_hcl.md",
+      "date": "2026-12-22",
+      "from": "\"Clindamycin Hcl: predicted new indication Punctate epithelial keratoconjunctivitis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Clindamycin Hcl: predicted new indication Punctate epithelial keratoconjunctivitis (evidence level L5). In the UK: 37 NHSBSA BNF presentation codes\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/clomipramine_hcl.md",
+      "date": "2026-12-22",
+      "from": "\"Clomipramine Hcl: predicted new indication Anxiety disorder (evidence level L2). Approved use: Not recorded in the local data\"",
+      "to": "\"Clomipramine Hcl: predicted new indication Anxiety disorder (evidence level L2). In the UK: 18 NHSBSA BNF presentation codes\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/metoclopramide_hcl.md",
+      "date": "2026-12-22",
+      "from": "\"Metoclopramide Hcl: predicted new indication Gastroduodenitis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Metoclopramide Hcl: predicted new indication Gastroduodenitis (evidence level L5). In the UK: 24 NHSBSA BNF presentation codes\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/sertraline_hcl.md",
+      "date": "2026-12-22",
+      "from": "\"Sertraline Hcl: predicted new indication Histrionic personality disorder (disease) (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Sertraline Hcl: predicted new indication Histrionic personality disorder (disease) (evidence level L5). In the UK: 24 NHSBSA BNF presentation codes\"",
       "tool": ".claude/drug_meta_description.py --apply"
     }
   ]

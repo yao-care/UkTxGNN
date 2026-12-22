@@ -8,7 +8,7 @@ indication_count: 2
 drugbank_id: DB00261
 monitor_inn: "Anagrelide"
 predicted_indications: ["reactive thrombocytosis", "inverse Klippel-Trenaunay syndrome"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 description: "Anagrelide Hcl: predicted new indication Reactive thrombocytosis (evidence level L5). In the UK: 2 NHSBSA BNF presentation codes"
 ---
 
@@ -39,35 +39,48 @@ Evidence Level: **L5** | Predicted Indications: **2**
 
 ## One-Sentence Summary
 
-Anagrelide HCL (INN: anagrelide) is a phosphodiesterase 3 inhibitor used in the management of essential thrombocythaemia, a chronic myeloproliferative disorder characterised by excess platelet production.
-A full repurposing evaluation cannot proceed until the data gaps identified below are resolved.
-
----
+Anagrelide is a platelet-lowering medicine that acts on megakaryocyte maturation.
+The TxGNN model predicts it may be effective for **reactive thrombocytosis**, but there are **no registered clinical trials** for this condition and the **10 publications** retrieved mostly concern essential thrombocythaemia (a clonal disorder), not reactive thrombocytosis.
 
 ## Quick Overview
 
 | Item | Content |
-|------|---------|
+|------|------|
 | Original Indication | Not recorded in the local data |
 | Predicted New Indication | Reactive thrombocytosis |
 | TxGNN Prediction Score | 0.9983 |
-| Evidence Level | Not assessable |
+| Evidence Level | L5 |
 | UK Market Status | Listed in the NHSBSA BNF prescribing code list (2 presentation codes) – MHRA licence status is not included in this data |
 | Number of BNF Presentation Codes | 2 |
 | Number of Marketing Authorisations | 2 |
 | Recommended Decision | Hold |
 
----
+## Why is This Prediction Reasonable?
 
-## Why Is No Prediction Available?
+According to the Mechanism of Action section of the US FDA-approved prescribing information for anagrelide hcl: "The precise mechanism by which anagrelide reduces blood platelet count is unknown. In cell culture studies, anagrelide suppressed expression of transcription factors including GATA-1 and FOG-1 required for megakaryocytopoiesis, ultimately leading to reduced platelet production." ([DailyMed: Agrylin (anagrelide hydrochloride) prescribing information, Takeda Pharmaceuticals America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cb960074-99c1-4a73-941f-f0644a7ec219), label version 2026-04-08; accessed 2026-12-22.) From the published literature, anagrelide lowers platelet counts by inhibiting megakaryocyte maturation and differentiation, and phosphodiesterase 3 (PDE3) inhibition has been reported as part of its activity. This is an established mechanism in clonal thrombocytosis such as essential thrombocythaemia.
 
-Anagrelide is a well-characterised medicine with a clear mechanism of action: it inhibits phosphodiesterase 3 (PDE3), which in turn reduces megakaryocyte maturation and lowers platelet counts. Its established pharmacology makes it a plausible candidate for investigation in other myeloproliferative conditions. However, the TxGNN knowledge graph requires drug entries to be matched via a standardised INN or DrugBank identifier — and in this pipeline run, no DrugBank ID was linked to this compound.
+Reactive (secondary) thrombocytosis is different. It is driven by an underlying cause such as inflammation, infection, iron deficiency or splenectomy, and is generally managed by treating that cause. Thrombotic risk is usually low, so platelet-lowering therapy is not normally indicated. The high TxGNN score most likely reflects the close disease-ontology proximity to essential thrombocythaemia rather than a distinct therapeutic rationale. The retrieved publications support anagrelide for essential thrombocythaemia and related myeloproliferative disorders, not for reactive thrombocytosis itself.
 
-The most likely cause of the missing prediction is a **drug name mismatch**.
+## Clinical Trial Evidence
 
-The DrugBank query did return one successful result (`result_count: 1`), confirming the compound is identifiable — but the DrugBank ID was not propagated to the rest of the pipeline. Resolving this linkage issue is the critical first step before any repurposing evaluation can begin.
+Currently no related clinical trials registered.
 
----
+## Literature Evidence
+
+None of the publications below studies anagrelide in reactive thrombocytosis. They are reviews, case reports and one retrospective series, mostly on essential thrombocythaemia.
+
+| PMID | Year | Type | Journal | Key Findings |
+|------|------|------|------|---------|
+| [16019501](https://pubmed.ncbi.nlm.nih.gov/16019501/) | 2005 | Review | Leukemia & Lymphoma | Critical review of anagrelide in essential thrombocythaemia and related disorders; clonal thrombocytosis may need cytoreduction, while reactive forms are often inconsequential |
+| [15270658](https://pubmed.ncbi.nlm.nih.gov/15270658/) | 2004 | Review | Expert Review of Anticancer Therapy | Drug profile of anagrelide's mechanisms and therapeutic potential; reactive thrombocytosis does not require therapy |
+| [10494240](https://pubmed.ncbi.nlm.nih.gov/10494240/) | 1999 | Review | Medical Journal of Australia | Essential thrombocythaemia: diagnosis requires exclusion of reactive thrombocytosis; platelet-lowering therapy advised when counts exceed 1000 x 10⁹/L |
+| [28380402](https://pubmed.ncbi.nlm.nih.gov/28380402/) | 2017 | Review | Leukemia Research | Case-based review of thrombocytapheresis for extreme thrombocytosis in myeloproliferative neoplasms |
+| [7783354](https://pubmed.ncbi.nlm.nih.gov/7783354/) | 1995 | Review | Rinsho Ketsueki | Diagnosis and treatment of essential thrombocythaemia, including anagrelide; differential diagnosis from reactive thrombocytosis |
+| [1994734](https://pubmed.ncbi.nlm.nih.gov/1994734/) | 1991 | Review | American Journal of the Medical Sciences | Clinical spectrum of thrombocytosis and thrombocythaemia |
+| [17171694](https://pubmed.ncbi.nlm.nih.gov/17171694/) | 2007 | Retrospective cohort | Pediatric Blood & Cancer | Twelve children with essential versus reactive thrombocythaemia; clinical and molecular comparison |
+| [38455691](https://pubmed.ncbi.nlm.nih.gov/38455691/) | 2024 | Case report | European Journal of Case Reports in Internal Medicine | Myocardial infarction in a patient with essential thrombocythaemia treated with anagrelide |
+| [27276864](https://pubmed.ncbi.nlm.nih.gov/27276864/) | 2016 | Case report | Srpski Arhiv za Celokupno Lekarstvo | Essential thrombocythaemia with ankylosing spondylitis treated with anagrelide, DMARDs and etanercept |
+| [29851840](https://pubmed.ncbi.nlm.nih.gov/29851840/) | 2018 | Case report | Medicine | Digit replantation in a patient with thrombocytosis after splenectomy |
 
 ## UK Market Information
 
@@ -82,33 +95,41 @@ Source: NHSBSA BNF code information (NHS prescribing codes). These are not MHRA 
 
 <!-- licenses:end -->
 
-> **Note for clinicians**: Anagrelide is marketed in the United Kingdom as **Xagrid** with a valid MHRA marketing authorisation for essential thrombocythaemia. The absence of data in this evidence pack reflects a **retrieval issue**, not actual non-availability in the UK market. Please verify current authorisation status and prescribing information directly via the [MHRA Product Licence database](https://products.mhra.gov.uk/) or the [British National Formulary (BNF)](https://bnf.nice.org.uk/drugs/anagrelide/).
+The identifiers above are BNF-style product codes, not PL numbers. Indication text is not recorded in the local data.
 
----
+## Cytotoxicity
+
+Anagrelide is not a conventional cytotoxic chemotherapy agent, but it is used in myeloproliferative neoplasms. Please refer to the SmPC warnings and precautions for haematological monitoring and handling advice.
 
 ## Safety Considerations
 
-No safety data was retrieved in this evidence pack. Please refer to the **Xagrid SmPC** and the **BNF** for full prescribing information, including warnings regarding cardiovascular monitoring requirements. Report suspected adverse reactions via the **[Yellow Card Scheme](https://yellowcard.mhra.gov.uk/)**.
-
----
+Please refer to the SmPC and BNF for safety information. Report suspected adverse reactions via the Yellow Card Scheme.
 
 ## Conclusion and Next Steps
 
 **Decision: Hold**
 
 **Rationale:**
-The TxGNN model generated no repurposing predictions for this compound, and MHRA regulatory data was not retrieved — both failures stem from an unresolved drug name and identifier mismatch in the data pipeline. There is no evidence pack to evaluate at this stage.
+The prediction score is high, but no trial or publication directly studies anagrelide in reactive thrombocytosis, so the evidence level is L5. Reactive thrombocytosis is normally managed by treating the underlying cause, and the high score likely reflects similarity to essential thrombocythaemia.
 
 **To proceed, the following is needed:**
+- Evidence that platelet-lowering therapy is clinically needed in a defined reactive thrombocytosis population
+- Mechanism of action data
+- Safety information (warnings, contraindications, interactions) from the SmPC and BNF
+- Licensed indication text for the UK products
 
-- **Re-run the pipeline using the correct INN**: `anagrelide` (not `ANAGRELIDE HCL`)
-- **Resolve the DrugBank linkage**: The query returned one result but did not populate a DrugBank ID; retrieve and propagate this identifier to unlock MOA data, DDI data, and TxGNN node matching
-- **Re-retrieve MHRA data**: Search under `anagrelide` or brand name `Xagrid` to obtain valid UK marketing authorisation records
-- **Retrieve SmPC safety data**: Including boxed warnings, contraindications, and drug interactions — this is currently rated as a blocking data gap (DG001)
+<!-- review:begin log -->
 
----
+## Review Log
 
-> ⚠️ **Disclaimer**: This report is generated for research purposes only and does not constitute medical advice. Any drug repurposing candidate requires clinical validation before therapeutic application.
+Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-22 | "Detailed mechanism of action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Agrylin (anagrelide hydrochloride) prescribing information, Takeda Pharmaceuticals America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cb960074-99c1-4a73-941f-f0644a7ec219) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

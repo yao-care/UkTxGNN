@@ -1,15 +1,15 @@
 {
  "_about": "本檔由 scripts/local_facts.py 產生（母目錄 .claude/local_facts_lib.py），勿手改；cross 欄位由母目錄 .claude/gen_local_pages_20261119.py 更新",
  "high": {
-  "count": 33,
+  "count": 35,
   "by_level": {
-   "L1": 9,
-   "L2": 24
+   "L1": 10,
+   "L2": 25
   },
-  "with_current": 33,
+  "with_current": 35,
   "none_current": 0,
   "without_data": 0,
-  "with_reviews": 33,
+  "with_reviews": 34,
   "rows": [
    {
     "t": "Bromfenac",
@@ -21,6 +21,17 @@
     "r": 4,
     "rs": "Corrected: \"Not stated in the licence data compiled for this report\"",
     "x": 0
+   },
+   {
+    "t": "Bupropion Hcl",
+    "u": "/drugs/bupropion-hcl/",
+    "l": "L1",
+    "i": "attention deficit-hyperactivity disorder",
+    "lt": 4,
+    "lv": 4,
+    "r": 1,
+    "rs": "\"Currently, detailed mechanism of action data is not available in the Evidence Pack (Data Gap DG002, rated…",
+    "x": null
    },
    {
     "t": "Busulfan",
@@ -142,6 +153,17 @@
     "r": 3,
     "rs": "Corrected: \"Citalopram is a selective serotonin reuptake inhibitor (SSRI) marketed in the UK.\"",
     "x": 0
+   },
+   {
+    "t": "Clomipramine Hcl",
+    "u": "/drugs/clomipramine-hcl/",
+    "l": "L2",
+    "i": "anxiety disorder",
+    "lt": 18,
+    "lv": 18,
+    "r": 0,
+    "rs": "",
+    "x": null
    },
    {
     "t": "Clozapine",
@@ -1079,14 +1101,14 @@
   }
  },
  "low": {
-  "count": 537,
+  "count": 535,
   "by_level": {
-   "L5": 537
+   "L5": 535
   },
-  "with_current": 535,
+  "with_current": 533,
   "none_current": 0,
   "without_data": 2,
-  "with_reviews": 520,
+  "with_reviews": 519,
   "rows": [
    {
     "t": "Ibuprofen",
@@ -3155,17 +3177,6 @@
     "r": 3,
     "rs": "Corrected: \" Original Indication  Unipolar depression, endogenous depression, major depressive disorder…",
     "x": 0
-   },
-   {
-    "t": "Clomipramine Hcl",
-    "u": "/drugs/clomipramine-hcl/",
-    "l": "L5",
-    "i": "anxiety disorder",
-    "lt": 18,
-    "lv": 18,
-    "r": 0,
-    "rs": "",
-    "x": null
    },
    {
     "t": "Clopidogrel",
@@ -5861,17 +5872,6 @@
     "r": 3,
     "rs": "Corrected: \"Bacitracin is a topical polypeptide antibacterial that is marketed in the UK in ointment…",
     "x": 0
-   },
-   {
-    "t": "Bupropion Hcl",
-    "u": "/drugs/bupropion-hcl/",
-    "l": "L5",
-    "i": "attention deficit-hyperactivity disorder",
-    "lt": 4,
-    "lv": 4,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the Evidence Pack (Data Gap DG002, rated…",
-    "x": null
    },
    {
     "t": "Cefpodoxime",

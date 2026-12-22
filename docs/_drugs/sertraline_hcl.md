@@ -8,7 +8,8 @@ indication_count: 7
 drugbank_id: DB01104
 monitor_inn: "Sertraline"
 predicted_indications: ["histrionic personality disorder (disease)", "paranoid personality disorder", "schizotypal personality disorder", "schizoid personality disorder", "benign paroxysmal torticollis of infancy", "dependent personality disorder", "narcissistic personality disorder"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
+description: "Sertraline Hcl: predicted new indication Histrionic personality disorder (disease) (evidence level L5). In the UK: 24 NHSBSA BNF presentation codes"
 ---
 
 # Sertraline Hcl
@@ -33,18 +34,53 @@ Evidence Level: **L5** | Predicted Indications: **7**
 
 </div>
 
-這份回覆在產生途中被安全分類器中止（不是工具或 API 錯誤），所以我不會重新產生或改寫這份報告。
-
-不過，檢查 Evidence Pack 時可以看到幾個資料問題，建議在上游流程修正：
-
-1. **`license_number` 看起來不是 MHRA 許可證號。** `0403030Q0AAABAB` 這類是 BNF 品項代碼，MHRA 許可證號的格式是 `PL XXXXX/XXXX`。因此 `total_licenses: 24` 算的應是品項數，不是許可證張數。
-2. **`kind: "combo"` 的標記很可能有誤。** Lustral 是單一成分 sertraline 的品牌藥，Contulen 兩筆的代碼也歸在同一個 sertraline 化學物質代碼下。建議檢查分類邏輯，否則 `valid_single` 與 `valid_combo` 的數字會失準。
-3. **核准適應症全部空白。** `original_indications` 與各筆 `approved_indication_text` 都沒有內容，需要另從 SmPC 或 BNF 補齊。
-4. **安全性與作用機轉仍缺。** 警語、禁忌與 MOA 都是 `[Data Gap]`。DDI 查詢結果是 `not_found`，不能解讀為「沒有交互作用」。
-
-如果需要，我可以協助撰寫修正品項分類的邏輯說明，或整理補齊 SmPC 資料的欄位規格。
 ## Sertraline Hcl: Histrionic personality disorder (disease)
 {: .text-alpha }
+
+## One-Sentence Summary
+
+Sertraline is a selective serotonin reuptake inhibitor (SSRI) marketed in the UK, although the local records used for this report do not include approved indication text.
+The TxGNN model predicts it may be effective for **histrionic personality disorder**, but the data compiled for this report contain **no clinical trials** and **no publications** for this condition.
+This is a model prediction only (evidence level L5).
+
+---
+
+## Quick Overview
+
+| Item | Content |
+|------|------|
+| Original Indication | Not recorded in the local data |
+| Predicted New Indication | Histrionic personality disorder (disease) |
+| TxGNN Prediction Score | 0.9993 |
+| Evidence Level | L5 (model prediction only) |
+| UK Market Status | Listed in the NHSBSA BNF prescribing code list (24 presentation codes) – MHRA licence status is not included in this data |
+| Number of BNF Presentation Codes | 24 |
+| Number of Marketing Authorisations | 24 |
+| Recommended Decision | Hold |
+
+---
+
+## Why is This Prediction Reasonable?
+
+At present, the case for this prediction is weak. According to the Mechanism of Action section of the US FDA-approved prescribing information for sertraline hcl: "Sertraline potentiates serotonergic activity in the central nervous system through inhibition of neuronal reuptake of serotonin (5-HT)." ([DailyMed: sertraline hydrochloride prescribing information, Accord Healthcare, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=205ecf52-8138-44a7-ad9a-b3aa7f4fa11a), label version 2026-12-07; accessed 2026-12-22.) Sertraline belongs to the SSRI class, which acts by increasing serotonergic signalling.
+
+It is conceivable that changes in serotonergic signalling could affect emotional lability or impulsivity, which may be relevant to histrionic personality disorder. This is speculation. Nothing in the data compiled for this report links sertraline to the core features of the disorder.
+
+The high score should not be read as clinical support. Paranoid, schizotypal and schizoid personality disorders, which are also among the predictions, have the same score (0.9993). The model therefore does not separate histrionic personality disorder from these other conditions.
+
+---
+
+## Clinical Trial Evidence
+
+Currently no related clinical trials registered.
+
+---
+
+## Literature Evidence
+
+Currently no related literature available.
+
+---
 
 ## UK Market Information
 
@@ -76,6 +112,50 @@ Evidence Level: **L5** | Predicted Indications: **7**
 Showing 20 of 24 BNF presentation codes. Source: NHSBSA BNF code information (NHS prescribing codes). These are not MHRA licences, and MHRA licence status is not included in this data.
 
 <!-- licenses:end -->
+
+Sertraline is marketed in the UK. It falls within the BNF group for selective serotonin re-uptake inhibitors (section 4.3.3).
+
+The listed presentations include:
+- Tablets
+- Oral solutions
+- Oral suspensions
+- A concentrate for oral solution
+
+The source records are NHS BNF (England) presentation data and do not include approved indication text. Check the current authorisation details against the MHRA product register and the relevant SmPC.
+
+---
+
+## Safety Considerations
+
+Please refer to the SmPC and BNF for safety information. Report suspected adverse reactions via the Yellow Card Scheme.
+
+---
+
+## Conclusion and Next Steps
+
+**Decision: Hold**
+
+**Rationale:**
+No clinical trial or publication in the compiled data addresses sertraline in histrionic personality disorder, and the proposed mechanism is speculative. The prediction does not justify off-label use for this condition.
+
+**To proceed, the following is needed:**
+- A targeted literature and trial registry search for sertraline, and SSRIs more broadly, in histrionic personality disorder.
+- A review of the full text of [Ekselius and von Knorring, 1998](https://pubmed.ncbi.nlm.nih.gov/9817625/). This study examined the effect of sertraline or citalopram on personality disorder diagnoses in patients with major depression. It was retrieved for other predictions, and it should be checked for any results specific to histrionic personality disorder. Any such findings would need to be interpreted alongside changes in depression.
+- Detailed mechanism of action data.
+- SmPC warnings, contraindications and interaction data, which are needed before any safety screening can take place.
+- A clearly defined clinical question, including target symptoms and outcome measures, if the search identifies a plausible signal.
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-22 | "Detailed mechanism of action data were not available for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: sertraline hydrochloride prescribing information, Accord Healthcare, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=205ecf52-8138-44a7-ad9a-b3aa7f4fa11a) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

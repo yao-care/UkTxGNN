@@ -8,7 +8,7 @@ indication_count: 5
 drugbank_id: DB00594
 monitor_inn: "Amiloride"
 predicted_indications: ["malignant hypertensive renal disease", "pulmonary hypertension with unclear multifactorial mechanism", "pulmonary hypertension owing to lung disease and/or hypoxia", "Braddock syndrome", "chronic pulmonary heart disease"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 description: "Amiloride Hcl: predicted new indication Malignant hypertensive renal disease (evidence level L5). In the UK: 48 NHSBSA BNF presentation codes"
 ---
 
@@ -37,64 +37,52 @@ Evidence Level: **L5** | Predicted Indications: **5**
 ## Amiloride Hcl: Malignant hypertensive renal disease
 {: .text-alpha }
 
----
-
 ## One-Sentence Summary
 
-Amiloride HCL is a well-established potassium-sparing diuretic with a long clinical history, typically used in the management of oedema and hypertension. A substantive repurposing recommendation **cannot be made** on the basis of this evidence pack alone; remediation of data gaps is required before evaluation can proceed.
+Amiloride is a potassium-sparing diuretic that blocks the epithelial sodium channel (ENaC) in the distal nephron.
+The TxGNN model predicts it may be relevant to **malignant hypertensive renal disease**,
+but **no clinical trials and no publications** were found for this disease, so the prediction rests on the model alone.
 
 ---
 
 ## Quick Overview
 
 | Item | Content |
-|------|---------|
+|------|------|
 | Original Indication | Not recorded in the local data |
 | Predicted New Indication | Malignant hypertensive renal disease |
 | TxGNN Prediction Score | 0.9982 |
-| Evidence Level | Not assessable — no predicted indication available |
+| Evidence Level | L5 |
 | UK Market Status | Listed in the NHSBSA BNF prescribing code list (48 presentation codes) – MHRA licence status is not included in this data |
 | Number of BNF Presentation Codes | 48 |
 | Number of Marketing Authorisations | 48 |
-| Recommended Decision | **Hold** |
-
-> ⚠️ **Data Quality Note:** Amiloride is a long-established compound that is expected to hold UK marketing authorisations. This must be investigated before any regulatory conclusions are drawn.
+| Recommended Decision | Hold |
 
 ---
 
 ## Why is This Prediction Reasonable?
 
-No TxGNN repurposing prediction has been generated for Amiloride HCL in this evidence pack. Therefore, a formal mechanistic rationale for a new indication cannot be presented at this time.
+According to the Clinical Pharmacology section of the US FDA-approved prescribing information for amiloride hcl: "Amiloride HCl is a potassium-conserving (antikaliuretic) drug that possesses weak (compared with thiazide diuretics) natriuretic, diuretic, and antihypertensive activity. These effects have been partially additive to the effects of thiazide diuretics in some clinical studies." ([DailyMed: amiloride hydrochloride prescribing information, Kesin Pharma Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5eedadbd-9be9-b920-e063-6394a90afa68), label version 2026-11-11; accessed 2026-12-22.) Amiloride is known to block ENaC in the distal nephron, promoting sodium excretion and potassium retention, which could theoretically lower blood pressure.
 
-According to the Clinical Pharmacology section of the US FDA-approved prescribing information for amiloride hcl: "Amiloride HCl is a potassium-conserving (antikaliuretic) drug that possesses weak (compared with thiazide diuretics) natriuretic, diuretic, and antihypertensive activity. These effects have been partially additive to the effects of thiazide diuretics in some clinical studies." ([DailyMed: amiloride hydrochloride prescribing information, Kesin Pharma Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5eedadbd-9be9-b920-e063-6394a90afa68), label version 2026-11-11; accessed 2026-12-21.) Based on known pharmacological information, Amiloride HCL is a potassium-sparing diuretic that acts by blocking epithelial sodium channels (ENaC) in the distal nephron, reducing sodium reabsorption whilst preserving potassium. Its established use in oedema management associated with heart failure and hypertension has been well documented since its introduction in the 1960s.
-
-Mechanistically, ENaC blockade has attracted research interest in conditions beyond the kidney — most notably in cystic fibrosis (where airway ENaC overactivity contributes to mucociliary dysfunction) and in certain oncological contexts. However, without a formal TxGNN prediction or curated evidence, these observations remain speculative for the purposes of this report and should not be used to guide clinical decision-making.
+Malignant hypertensive renal disease is kidney injury driven by severely raised blood pressure. A drug that reduces sodium and fluid load could plausibly help in principle. However, this is a theoretical link only. The very high TxGNN score is a computational prediction and is not backed by any trial or publication in the data compiled for this report. Management of malignant hypertension typically depends on rapid, controlled blood pressure reduction, and a potassium-sparing diuretic would be a supportive rather than a primary option. This needs independent clinical review.
 
 ---
 
 ## Clinical Trial Evidence
 
-No predicted indication is available in this evidence pack. Clinical trial evidence cannot be retrieved or presented without a defined target indication.
-
-Currently no related clinical trials are linked to a repurposing indication for this drug in the evidence pack.
+Currently no related clinical trials registered.
 
 ---
 
 ## Literature Evidence
 
-No predicted indication is available in this evidence pack. Literature evidence cannot be retrieved or presented without a defined target indication.
-
-Currently no related literature is available within this evidence pack.
-
-<!-- review:begin uk-lic-20261106-amiloride_hcl-3 -->
-
-> **Review correction (2026-11-24)**: Originally stated: "The evidence pack records **zero UK marketing authorisations** for Amiloride HCL. This is inconsistent with the drug's known regulatory history and is likely the result of a data pipeline error (e.g., failed DrugBank ID linkage — `drugbank_id` is null in the evidence pack)." Removed: it treated BNF prescribing codes as MHRA licences or stated a licence status or count; this site's market data is the NHSBSA BNF prescribing code list, rebuilt by ingredient on 2026-11-06, which lists NHS prescribing codes and does not include MHRA licence status. The Quick Overview and the BNF code table under UK Market Information show the current number of BNF presentation codes. Source: [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification).
-
-<!-- review:end uk-lic-20261106-amiloride_hcl-3 -->
+Currently no related literature available.
 
 ---
 
 ## UK Market Information
+
+The drug is marketed in the UK. The records compiled for this report list 48 entries, of which 17 are single-ingredient products and 31 are combination products. No approved indication text is recorded in them. The main single-ingredient presentations are listed below.
 
 <!-- licenses:begin -->
 
@@ -129,9 +117,7 @@ Showing 20 of 48 BNF presentation codes. Source: NHSBSA BNF code information (NH
 
 ## Safety Considerations
 
-All safety fields in this evidence pack are flagged as data gaps. No warnings, contraindications, or drug interaction data are available from this source.
-
-Please refer to the SmPC and BNF (Section 2.2.3) for full safety information on Amiloride HCL. Report suspected adverse reactions via the **Yellow Card Scheme** (https://yellowcard.mhra.gov.uk/).
+Please refer to the SmPC and BNF for safety information. Report suspected adverse reactions via the Yellow Card Scheme.
 
 ---
 
@@ -140,25 +126,13 @@ Please refer to the SmPC and BNF (Section 2.2.3) for full safety information on 
 **Decision: Hold**
 
 **Rationale:**
-Proceeding with any repurposing evaluation in the current state would be premature and potentially misleading.
+The prediction has a high model score but no supporting trials or publications, so the evidence level is L5. The mechanism is plausible only in general terms.
 
 **To proceed, the following is needed:**
-
-- **Resolve DrugBank ID mapping** — `drugbank_id` is null; this is likely the root cause of missing MOA, safety, and regulatory data. Query DrugBank using the INN "amiloride" to retrieve the correct identifier (expected: DB00594).
-- **Retrieve mechanism of action (MOA)** — Query DrugBank API for Amiloride HCL's pharmacology record (ENaC blocker / potassium-sparing diuretic) to enable mechanistic plausibility analysis.
-- **Retrieve SmPC safety data** — Download and parse the current MHRA SmPC to populate key warnings, contraindications, and drug interactions.
-- **Re-run TxGNN prediction pipeline** — Once the DrugBank ID and regulatory data are resolved, re-run the TxGNN model to generate repurposing candidates with confidence scores.
-- **Re-submit evidence pack** — Once all blocking data gaps (DG001, DG002) are remediated, resubmit for a full evaluation report.
-
-<!-- review:begin uk-lic-20261106-amiloride_hcl-4 -->
-
-> **Review correction (2026-11-24)**: Originally stated: "**Re-ingest UK licensing data** — Re-run the MHRA licence lookup with a corrected DrugBank ID or direct INN search to populate UK marketing authorisation records. / **Retrieve mechanism of action (MOA)** — Query DrugBank API for Amiloride HCL's pharmacology record (ENaC blocker / potassium-sparing diuretic) to enable mechanistic plausibility analysis." Removed: it treated BNF prescribing codes as MHRA licences or stated a licence status or count; this site's market data is the NHSBSA BNF prescribing code list, rebuilt by ingredient on 2026-11-06, which lists NHS prescribing codes and does not include MHRA licence status. The Quick Overview and the BNF code table under UK Market Information show the current number of BNF presentation codes. Source: [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification).
-
-<!-- review:end uk-lic-20261106-amiloride_hcl-4 -->
-
----
-
-*This report is generated for research purposes only and does not constitute medical advice. All drug repurposing candidates require clinical validation prior to any therapeutic application.*
+- Mechanism of action data (for example from DrugBank)
+- Warnings and contraindications from the SmPC and BNF, as the safety screen cannot be completed without them (hyperkalaemia risk with a potassium-sparing diuretic is a key concern, particularly in renal impairment)
+- Any clinical or mechanistic studies that directly address malignant hypertensive renal disease
+- Expert nephrology and hypertension review of whether a clinical rationale exists
 
 <!-- review:begin log -->
 
@@ -174,6 +148,7 @@ Below is the review log for this page: statements checked against the official d
 | 2026-11-24 | Removed: "**Re-ingest UK licensing data** — Re-run the MHRA licence lookup with a corrected DrugBank ID or direct INN search to populate UK marketing " | Corrected (revised 2026-11-24; earlier version kept in the record) | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
 | 2026-11-06 | Removed: "the UK marketing authorisation data appears erroneous" | No longer present after the report was regenerated (2026-12-22: 本頁依新證據包重產，原句已不在頁面; was: Corrected) | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
 | 2026-12-21 | "Currently, detailed mechanism of action data is not available within the evidence pack" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: amiloride hydrochloride prescribing information, Kesin Pharma Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5eedadbd-9be9-b920-e063-6394a90afa68) |
+| 2026-12-22 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: amiloride hydrochloride prescribing information, Kesin Pharma Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5eedadbd-9be9-b920-e063-6394a90afa68) |
 
 <!-- review:end log -->
 

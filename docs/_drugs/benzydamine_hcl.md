@@ -8,7 +8,7 @@ indication_count: 1
 drugbank_id: DB09084
 monitor_inn: "Benzydamine"
 predicted_indications: ["benign prostatic hyperplasia (disease)"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 description: "Benzydamine Hcl: predicted new indication Benign prostatic hyperplasia (disease) (evidence level L5). In the UK: 15 NHSBSA BNF presentation codes"
 ---
 
@@ -43,56 +43,42 @@ Evidence Level: **L5** | Predicted Indications: **1**
 ## Benzydamine Hcl: Benign prostatic hyperplasia (disease)
 {: .text-alpha }
 
----
-
 ## One-Sentence Summary
 
-Benzydamine HCL is a locally-acting non-steroidal anti-inflammatory compound with anaesthetic and analgesic properties, widely recognised under the brand name Difflam in the United Kingdom for oropharyngeal conditions.
-The current Evidence Pack contains **no TxGNN-predicted new indications**, and critical data fields — including mechanism of action, original indication, and safety profile — are all absent.
-**A full repurposing evaluation cannot be completed at this stage; immediate data remediation is required before any progression decision can be made.**
-
----
+Benzydamine hydrochloride is a locally acting agent marketed in the UK as mouthwashes, sprays, lozenges and a cream.
+The TxGNN model predicts it may be effective for **benign prostatic hyperplasia (disease)**,
+but **no clinical trials or publications** are currently available in the data compiled for this report to support this direction.
 
 ## Quick Overview
 
 | Item | Content |
-|------|---------|
+|------|------|
 | Original Indication | Not recorded in the local data |
 | Predicted New Indication | Benign prostatic hyperplasia (disease) |
 | TxGNN Prediction Score | 0.9926 |
-| Evidence Level | L5 — model pipeline incomplete; no predictions generated |
+| Evidence Level | L5 |
 | UK Market Status | Listed in the NHSBSA BNF prescribing code list (15 presentation codes) – MHRA licence status is not included in this data |
 | Number of BNF Presentation Codes | 15 |
 | Number of Marketing Authorisations | 15 |
 | Recommended Decision | Hold |
 
-> **Note on UK market status:** The Evidence Pack records zero active MHRA marketing authorisations. A data retrieval gap or pipeline scope limitation may account for this discrepancy.
+## Why is This Prediction Reasonable?
 
----
+ChEMBL (EMBL-EBI) records the mechanism of action of benzydamine hcl as: Cyclooxygenase inhibitor ([ChEMBL CHEMBL12610 (benzydamine): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL12610), CC BY-SA 3.0; accessed 2026-12-22.) Benzydamine is a locally acting anti-inflammatory and analgesic agent used topically in the mouth, throat and on the skin. The data compiled for this report contain no mechanistic link between benzydamine and benign prostatic hyperplasia.
 
-## Why a Full Assessment Cannot Yet Be Completed
-
-No TxGNN prediction is present in this Evidence Pack, so no mechanistic bridge to a new indication can be evaluated.
-
-Benzydamine HCL is understood to act locally at sites of inflammation via inhibition of prostaglandin biosynthesis and stabilisation of cell membranes, with additional local anaesthetic properties. ChEMBL (EMBL-EBI) records the mechanism of action of benzydamine hcl as: Cyclooxygenase inhibitor ([ChEMBL CHEMBL12610 (benzydamine): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL12610), CC BY-SA 3.0; accessed 2026-12-21.)
-
-Once a TxGNN prediction is generated and MOA data are retrieved from DrugBank, the "Why is This Prediction Reasonable?" section can be completed in full.
-
----
+The TxGNN score reflects a computational prediction only. It has not been supported by any study of this drug in this condition, and the pending fields for mechanistic link and similarity to the original use remain unassessed. Any plausibility argument would therefore be speculative. In addition, the available UK products are all topical or oromucosal, so route compatibility with a prostate condition has not been established.
 
 ## Clinical Trial Evidence
 
-No predicted indication is available in the current Evidence Pack. Clinical trial evidence cannot be presented until a target indication is defined and the evidence collection pipeline is re-run.
-
----
+Currently no related clinical trials registered.
 
 ## Literature Evidence
 
-No predicted indication is available in the current Evidence Pack. Literature evidence cannot be presented until a target indication is defined.
-
----
+Currently no related literature available.
 
 ## UK Market Information
+
+All 15 listed authorisation records are currently valid (5 single-ingredient, 10 labelled as combination products). The data compiled for this report do not contain indication text or dosage forms for these records. Main records are shown below; combination-product records are not used to describe the single-ingredient drug.
 
 <!-- licenses:begin -->
 
@@ -120,24 +106,20 @@ Source: NHSBSA BNF code information (NHS prescribing codes). These are not MHRA 
 
 ## Safety Considerations
 
-Please refer to the SmPC and BNF for safety information. Report suspected adverse reactions via the [Yellow Card Scheme](https://yellowcard.mhra.gov.uk/).
-
----
+Please refer to the SmPC and BNF for safety information. Report suspected adverse reactions via the Yellow Card Scheme.
 
 ## Conclusion and Next Steps
 
 **Decision: Hold**
 
 **Rationale:**
-All three prerequisite inputs for a repurposing evaluation — a TxGNN-predicted indication, a confirmed mechanism of action, and a complete safety profile — are absent. Proceeding without these would produce an assessment of no clinical or scientific value.
+The prediction is supported only by a model score. No trials or publications address benign prostatic hyperplasia, and safety and mechanism data are missing. Existing UK products are topical or oromucosal, with no established route to the prostate.
 
-**To proceed, the following actions are required:**
-
-- **Resolve DrugBank ID** — Search DrugBank for "benzydamine" or "benzydamine hydrochloride" to obtain the correct DrugBank ID and populate MOA, pharmacology, categories, and toxicity fields
-- **Retrieve MHRA SmPC** — Download and parse the SmPC for a Benzydamine HCL product (e.g., Difflam) from the [MHRA website](https://products.mhra.gov.uk/) to populate original indications, approved dosage forms, key warnings, and contraindications
-- **Verify UK market status** — Cross-check the MHRA Product Licence Register to correct the current "not marketed" classification if MHRA authorisations exist
-- **Collect supporting evidence** — Once a predicted indication is available, run the ClinicalTrials.gov, EU Clinical Trials Register (EU CTR), ISRCTN, and PubMed collectors to populate the clinical trial and literature evidence sections
-- **Complete safety profile** — Re-query DDI databases (e.g., DrugBank DDI, Liverpool DDI Checker) after the DrugBank ID is confirmed
+**To proceed, the following is needed:**
+- Mechanism of action data (for example from DrugBank) and a plausible mechanistic link to benign prostatic hyperplasia
+- Preclinical or clinical studies directly addressing this condition
+- SmPC warnings and contraindications for a full safety screen
+- Assessment of a suitable route and formulation for the intended use
 
 <!-- review:begin log -->
 
@@ -149,6 +131,7 @@ Below is the review log for this page: statements checked against the official d
 |------|------|------|------|
 | 2026-11-24 | Removed: "> **Note on UK market status:** The Evidence Pack records zero active MHRA marketing authorisations. This should be verified directly agains" | Corrected (revised 2026-11-24; earlier version kept in the record) | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
 | 2026-12-21 | "However, the Evidence Pack flags the mechanism of action as a data gap, and without a confirmed DrugBank ID the pharmacological detail required to assess target-indication plausibility is unavailable" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL12610 (benzydamine): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL12610) |
+| 2026-12-22 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL12610 (benzydamine): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL12610) |
 
 <!-- review:end log -->
 

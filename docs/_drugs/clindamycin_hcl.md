@@ -8,7 +8,8 @@ indication_count: 6
 drugbank_id: DB01190
 monitor_inn: "Clindamycin"
 predicted_indications: ["punctate epithelial keratoconjunctivitis", "exposure keratitis", "non-human animal disease", "neurotrophic keratopathy", "epidemic keratoconjunctivitis", "postmenopausal atrophic vaginitis"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
+description: "Clindamycin Hcl: predicted new indication Punctate epithelial keratoconjunctivitis (evidence level L5). In the UK: 37 NHSBSA BNF presentation codes"
 ---
 
 # Clindamycin Hcl
@@ -33,28 +34,43 @@ Evidence Level: **L5** | Predicted Indications: **6**
 
 </div>
 
-這份報告的上一個回覆被安全分類器中止了，因此我不會重新產生或改寫該內容。這不是工具或 API 錯誤，我也不知道是哪一部分觸發的。
-
-不過，我在 Evidence Pack 中看到幾個資料問題，建議在產生報告的流程中修正：
-
-1. **單方與複方分類有誤**：以下 8 筆 clindamycin 品牌產品被標為 `combo`，但應屬單方（Zindaclin 中的鋅請對照 SmPC 確認是否僅為賦形成分）：
-   - Dalacin 2% cream
-   - Dalacin C 75mg 及 150mg capsules
-   - Dalacin C Phosphate 300mg/2ml 及 600mg/4ml
-   - Dalacin T lotion 及 solution
-   - Zindaclin 1% gel
-
-   修正後應為單方 30 筆、複方 7 筆，目前是 22 與 15。
-
-2. **許可證號並非 MHRA PL 號碼**：`1306010F0AAAAAA` 這類代碼看起來是 BNF presentation code。若直接當作上市許可號碼，許可證張數與上市狀態的呈現都可能誤導讀者。
-
-3. **核准適應症全部空白**：37 筆的 `approved_indication_text` 都是空值，需另從 SmPC 補齊。
-
-4. **候選編號前綴**：`candidate_id` 以 `TW-` 開頭，但資料是英國的，請確認是否沿用了其他地區的設定。
-
-如果需要，我可以協助擬定這些欄位的修正規則或資料檢核清單。
 ## Clindamycin Hcl: Punctate epithelial keratoconjunctivitis
 {: .text-alpha }
+
+## One-Sentence Summary
+
+Clindamycin hydrochloride is a lincosamide antibiotic that is currently marketed in the UK.
+The TxGNN model predicts it may be relevant to **punctate epithelial keratoconjunctivitis** (score 0.9997).
+However, the data compiled for this report contain **no clinical trials and no publications** that directly study this condition, so the prediction rests on the model alone.
+
+## Quick Overview
+
+| Item | Content |
+|------|------|
+| Original Indication | Not recorded in the local data |
+| Predicted New Indication | Punctate epithelial keratoconjunctivitis |
+| TxGNN Prediction Score | 0.9997 |
+| Evidence Level | L5 |
+| UK Market Status | Listed in the NHSBSA BNF prescribing code list (37 presentation codes) – MHRA licence status is not included in this data |
+| Number of BNF Presentation Codes | 37 |
+| Number of Marketing Authorisations | 37 |
+| Recommended Decision | Hold |
+
+## Why is This Prediction Reasonable?
+
+According to the Mechanism of Action section of the US FDA-approved prescribing information for clindamycin hcl: "Clindamycin inhibits bacterial protein synthesis by binding to the 23S RNA of the 50S subunit of the ribosome. Clindamycin is bacteriostatic." ([DailyMed: Cleocin Phosphate (clindamycin phosphate) prescribing information, Pharmacia & Upjohn Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=05a75685-0af5-407c-ac57-e380c882b49d), label version 2026-07-29; accessed 2026-12-22.) Clindamycin belongs to the lincosamide class. Drugs in this class act against susceptible bacteria by inhibiting protein synthesis, and clindamycin is used across several body systems.
+
+Punctate epithelial keratoconjunctivitis is a superficial inflammatory condition of the cornea and conjunctiva. It can have infectious or non-infectious causes. An antibacterial agent could plausibly help only if a susceptible bacterial component is involved. The data compiled for this report do not establish such a link, and no mechanistic rationale has been confirmed for this condition.
+
+Any use in this condition would therefore raise questions about route, formulation and ocular tolerability.
+
+## Clinical Trial Evidence
+
+Currently no related clinical trials registered.
+
+## Literature Evidence
+
+Currently no related literature available.
 
 ## UK Market Information
 
@@ -86,6 +102,36 @@ Evidence Level: **L5** | Predicted Indications: **6**
 Showing 20 of 37 BNF presentation codes. Source: NHSBSA BNF code information (NHS prescribing codes). These are not MHRA licences, and MHRA licence status is not included in this data.
 
 <!-- licenses:end -->
+
+## Safety Considerations
+
+Please refer to the SmPC and BNF for safety information. Report suspected adverse reactions via the Yellow Card Scheme.
+
+## Conclusion and Next Steps
+
+**Decision: Hold**
+
+**Rationale:**
+The prediction score is high (0.9997), but there is no clinical or published evidence on this condition (Evidence Level L5). There is also no mechanism of action data and no suitable ocular formulation among the listed products.
+
+**To proceed, the following is needed:**
+- Published or registered studies that directly assess clindamycin in punctate epithelial keratoconjunctivitis, including in vitro or preclinical data on corneal and conjunctival pathogens
+- Mechanism of action data and a clear mechanistic rationale for this condition
+- Evaluation of a suitable ocular route and formulation, including ocular tolerability
+- Full SmPC and BNF safety review (warnings, contraindications and interactions), as no safety details were available for this report
+- Input from ophthalmology specialists on the clinical need and the place of an antibiotic in this condition
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-22 | "Detailed mechanism of action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Cleocin Phosphate (clindamycin phosphate) prescribing information, Pharmacia & Upjohn Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=05a75685-0af5-407c-ac57-e380c882b49d) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 
