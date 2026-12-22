@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Levocarnitine?">
-<strong>Levocarnitine</strong> currently has <strong>32 news articles</strong>, with 10 predicted indications.
+<strong>Levocarnitine</strong> currently has <strong>35 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Levocarnitine with the lates
 <p><a href="{{ '/drugs/levocarnitine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (32)
+## Related News (35)
+
+### [Chronic Refractory Gout Market Outlook 2036: Growth Trends,](https://news.google.com/rss/articles/CBMimAFBVV95cUxOdEx1WDZ5bjZndTE5ZDE4VlJaTEVjSFZzVkc4eThyQzBVQm5XVjI2LVVtUHNFYUkzalpvM3lVQ2M4bzBhWHZ2OGlKbFRzUWpXb1dNQm1fUVROd1d1NkxXQ2pfNEt5OUpRX01fNDA5QXlZQmZFSmVsd29Ualp3dlkzZDV5b0RWaDdzbHJ6ZU5VYmZManQ3QTdpRw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxOdEx1WDZ5bjZndTE5ZDE4VlJaTEVjSFZzVkc4eThyQzBVQm5XVjI2LVVtUHNFYUkzalpvM3lVQ2M4bzBhWHZ2OGlKbFRzUWpXb1dNQm1fUVROd1d1NkxXQ2pfNEt5OUpRX01fNDA5QXlZQmZFSmVsd29Ualp3dlkzZDV5b0RWaDdzbHJ6ZU5VYmZManQ3QTdpRw?oc=5)
+
+---
+
+### [Gout Spreads to Koreans in Their 20s and 30s - Seoul Economic Daily](https://news.google.com/rss/articles/CBMijwFBVV95cUxNS0NFOUZ5aU9lRnJldThDMG1IQ0NJMDVsMmhCcDgtYkxuLVRjU2xWVjBNLXlaTDFLLW02ektjOGM5OXJVeUh1bVVLZTdfSHdJUXBpd2t6ano0Y25mZ093OUFBelcwbDQtZ1llZDg2TGczWHN2OG1nOXJFcWRha2dEZzk0dzJnUlhNY1FVYjUwOA?oc=5)
+
+2026-12-22 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
+
+Source: [Seoul Economic Daily](https://news.google.com/rss/articles/CBMijwFBVV95cUxNS0NFOUZ5aU9lRnJldThDMG1IQ0NJMDVsMmhCcDgtYkxuLVRjU2xWVjBNLXlaTDFLLW02ektjOGM5OXJVeUh1bVVLZTdfSHdJUXBpd2t6ano0Y25mZ093OUFBelcwbDQtZ1llZDg2TGczWHN2OG1nOXJFcWRha2dEZzk0dzJnUlhNY1FVYjUwOA?oc=5)
+
+---
 
 ### [Fungal Ulcer in Patient With Rheumatoid Arthritis Preceded Cancer Diagnosis](https://news.google.com/rss/articles/CBMiogFBVV95cUxQS3Ixdm00UW4zWjN6X3lwMlB1dkZ6dHdpT3dVMzU2SVJrV2hDdjJ0SGM4d1hBa2JQc01IMFFGNWZmLTVnVklKZzJhZHFpdG8tdEpxMC13OVc3akhGX3JneEhSQUFLa2FBUmY4UGZwUktYVmJ4QnNTU0VZcGxkRTRvRk5NR0RUV21RQWR0dm1NRDRUQ2hoUDM4ZV9vSlhGbnNBNVE?oc=5)
 
@@ -51,6 +71,16 @@ This page combines the AI-predicted indications for Levocarnitine with the lates
 <span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxQS3Ixdm00UW4zWjN6X3lwMlB1dkZ6dHdpT3dVMzU2SVJrV2hDdjJ0SGM4d1hBa2JQc01IMFFGNWZmLTVnVklKZzJhZHFpdG8tdEpxMC13OVc3akhGX3JneEhSQUFLa2FBUmY4UGZwUktYVmJ4QnNTU0VZcGxkRTRvRk5NR0RUV21RQWR0dm1NRDRUQ2hoUDM4ZV9vSlhGbnNBNVE?oc=5)
+
+---
+
+### [Frequent Alcohol and Sweet Drinks: Gout Surges Among People in Their 30s - SBS 뉴스](https://news.google.com/rss/articles/CBMibkFVX3lxTE01MXoxU2JKM012Qk9KQVU4VFVMYTlCVDEwbkpKa0EzenRoUzYtUHRuYnRnZFJvNjF5UnRHT2k5bmJNbHV3X0VOcEZuOEZzNmtGTDlndmtLdnNWVFBocS1iNFhFRFVMVFVMR2F6cm130gFmQVVfeXFMUDdjNmJINGlfRFVDRnEtZVBuTlNPd1RZNTg4ZUZrMmU5RG5WeXFBZ0VNWHVFODFFVFJHd0drdHFmWE5Kc1hhejRpWWtLVHVaRjVOQWJ5QmFhdklZYnlFblNFVzRxTUlR?oc=5)
+
+2026-12-20 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
+
+Source: [SBS 뉴스](https://news.google.com/rss/articles/CBMibkFVX3lxTE01MXoxU2JKM012Qk9KQVU4VFVMYTlCVDEwbkpKa0EzenRoUzYtUHRuYnRnZFJvNjF5UnRHT2k5bmJNbHV3X0VOcEZuOEZzNmtGTDlndmtLdnNWVFBocS1iNFhFRFVMVFVMR2F6cm130gFmQVVfeXFMUDdjNmJINGlfRFVDRnEtZVBuTlNPd1RZNTg4ZUZrMmU5RG5WeXFBZ0VNWHVFODFFVFJHd0drdHFmWE5Kc1hhejRpWWtLVHVaRjVOQWJ5QmFhdklZYnlFblNFVzRxTUlR?oc=5)
 
 ---
 

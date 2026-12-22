@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Ezetimibe?">
-<strong>Ezetimibe</strong> currently has <strong>4 news articles</strong>, with 1 predicted indications.
+<strong>Ezetimibe</strong> currently has <strong>5 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Ezetimibe with the latest he
 <p><a href="{{ '/drugs/ezetimibe/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (5)
 
 ### [Routine Lipids Fail Tests as Diabetic Retinopathy Risk Predictors](https://news.google.com/rss/articles/CBMilAFBVV95cUxQR2Y5ZUhkQTBnODdhdVFhaU42X3hPNURFMzY1akhPbkxDSExwNHZsVkFWUlhDaU9FZ25mWFZYa0tPR29iNHJoUzRjdGlFeFBVU3ZmczBSMWU1bjBSZU0yOG0yckNsa1diQ2hsUTdlZnM5UURYc3BEVTJfWFd5dlVsbm52R0h6U3BsUWVHLUlWZFBBTVpY?oc=5)
 
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Ezetimibe with the latest he
 <span class="news-basis">Link: “lipids” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilAFBVV95cUxQR2Y5ZUhkQTBnODdhdVFhaU42X3hPNURFMzY1akhPbkxDSExwNHZsVkFWUlhDaU9FZ25mWFZYa0tPR29iNHJoUzRjdGlFeFBVU3ZmczBSMWU1bjBSZU0yOG0yckNsa1diQ2hsUTdlZnM5UURYc3BEVTJfWFd5dlVsbm52R0h6U3BsUWVHLUlWZFBBTVpY?oc=5)
+
+---
+
+### [Infant’s cholesterol normalized after transplant in single HoFH case](https://news.google.com/rss/articles/CBMilwFBVV95cUxNSVZDZ2tySk9WdjYyZHNRZ1Y3b2lhXzNTb0g0aER4WkVnVWhaVkFTaWJseGtFc0JsUnczR0FDRnM4TWxZY3RxUmlieGpkaW1wWm11eS0wdWUyVE5vbm16bWVzZGVRYXNvaUt4QlhsSms5TGF5MFlXNU0yVjFNSERFcENfN1ZVQl8yRUZtNmU5b0t2NHdNVmE4?oc=5)
+
+2026-12-16 <span class="news-drug-tag">Cholesterol</span> <span class="news-indication-tag">cholesterol</span>
+
+<span class="news-basis">Link: “cholesterol” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxNSVZDZ2tySk9WdjYyZHNRZ1Y3b2lhXzNTb0g0aER4WkVnVWhaVkFTaWJseGtFc0JsUnczR0FDRnM4TWxZY3RxUmlieGpkaW1wWm11eS0wdWUyVE5vbm16bWVzZGVRYXNvaUt4QlhsSms5TGF5MFlXNU0yVjFNSERFcENfN1ZVQl8yRUZtNmU5b0t2NHdNVmE4?oc=5)
 
 ---
 

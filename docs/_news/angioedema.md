@@ -3,7 +3,7 @@ layout: default
 title: "angioedema News"
 parent: Health News
 nav_exclude: true
-description: "Health news about angioedema. 12 articles, 3 related drugs."
+description: "Health news about angioedema. 13 articles, 2 related drugs."
 permalink: /news/angioedema/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about angioedema?">
-<strong>angioedema</strong> currently has <strong>12 news articles</strong> and 3 related drugs.
+<strong>angioedema</strong> currently has <strong>13 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “angioedema” and list
 </ul>
 </div>
 
-## Related News (12)
+## Related News (13)
+
+### [New US patient survey finds lasting benefits with use of approved HAE drug - Angioedema News](https://news.google.com/rss/articles/CBMipgFBVV95cUxPLVpTc2JwamM4clEtZzNIYTg1eFl1ZU5sTGhPYVFfWmQwTlFKaGljZUhNMEJvdS16QWFuZndXQVo5MmJGR3ZLWGw1eko3UWszMGNaM3UyTkxFTEEtd0NKNloxNktFdzhVQVgwQWwyQXVxU0ZlbTF0TEVxN3pmNjgteUFmZ3Q0OVJaS1ludnlhZGdfVEFHNzkyVEU0N01pSXRpNGVTR2V3?oc=5)
+
+2026-12-22
+
+Source: [Angioedema News](https://news.google.com/rss/articles/CBMipgFBVV95cUxPLVpTc2JwamM4clEtZzNIYTg1eFl1ZU5sTGhPYVFfWmQwTlFKaGljZUhNMEJvdS16QWFuZndXQVo5MmJGR3ZLWGw1eko3UWszMGNaM3UyTkxFTEEtd0NKNloxNktFdzhVQVgwQWwyQXVxU0ZlbTF0TEVxN3pmNjgteUFmZ3Q0OVJaS1ludnlhZGdfVEFHNzkyVEU0N01pSXRpNGVTR2V3?oc=5)
+
+---
 
 ### [ADARx Completes Enrollment in Phase 3 Clinical Trial for Onvuzosiran in Hereditary Angioedema - The Manila Times](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPbWNfMmNfMkF0NWRCVFJRcmM2ZkFLdW5fZXVldTRJamR5Y0FQb0RiblE0NjJMV1lrT1ZraTlUc0Q1cXlDTmtFejZfTWc2VjdzMGxnbnJSZm9wNmNCcVFqSEZIc1hpSFo4X2l5amZmWGNEdU1ZeU1kb1NFRTR4U2tJMkZCZjE1ZUROdkw2dDhPZFo3RDlTbGNVZmttZ0FPYzEtSTJxU0pBeTg4a050T29NS0N6VU8wVTRaM3B2Ry16b3JPT1kyR3VrVERnbkJGbjhEVFRCSXBrWTBhQ0lveC0zeEFzZnM2MloxVXQ3aGdzOTRrWU9SdjlXSkxVb9IBgAJBVV95cUxOd1AwRlpHWnE0T1VlcXEtdXl0ZXlFaW4yMWpfTzR6Nkx4VllxSEtzck51N0dmR0dYa2gxcEpDQ0lILXFCR0tCRU8xUDZkcFpUV3htdEJYOGJlQWRtLXVjMEVJZENJTXJTemVUaXlaZk1pV19xR3NkMF9Ea2ZmaEFzSjlCcm9jaHZaY3UxSG9vVVd1elNEclVnUzlCazU2WTZ6V3dIallObG54SEtkYU9kSG5sazBYR09DalRFczBOdTlzNWxvejFUcVduSVM2MXdFOE1vT1VnWkNUdlR4ZkNkNjRkdWlzUTVpdEo0NzRLcXpxZUdDNE9Sa0NIM2ZjRmtw?oc=5)
 

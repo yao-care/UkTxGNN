@@ -32,13 +32,53 @@ This page combines the AI-predicted indications for Nicorandil with the latest h
 <li>hypotrichosis simplex of the scalp</li>
 <li>congenital hypotrichosis milia</li>
 <li>diffuse alopecia areata</li>
-<li class="indication-matched">osteoarthritis<span class="indication-tag">📰 arthritis</span></li>
+<li class="indication-matched">osteoarthritis<span class="indication-tag">📰 osteoarthritis</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/nicorandil/' | relative_url }}">View full drug report →</a></p>
 </div>
 
 ## Related News (50)
+
+### [Scientists invent electric comb that reverses hair loss ‘nearly 100%’ - The Independent](https://news.google.com/rss/articles/CBMihwFBVV95cUxPLTV0Q2xwN0tpWDFiZTA2U01SQTc5WFl3dmwxVG11d0MtV0ZpbzRmTmdKNHhobVNVa0RRbHdDSjdOVXZjdWdoU1VUcHY4N0tFM0plNE5zWUlVRHhxcDRtRWxHSktfSXZPYjVxcEpHYUlwTGZjVHBzMnRyS2gxN0JjQ2FyRWEwVTg?oc=5)
+
+2026-12-22 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [The Independent](https://news.google.com/rss/articles/CBMihwFBVV95cUxPLTV0Q2xwN0tpWDFiZTA2U01SQTc5WFl3dmwxVG11d0MtV0ZpbzRmTmdKNHhobVNVa0RRbHdDSjdOVXZjdWdoU1VUcHY4N0tFM0plNE5zWUlVRHhxcDRtRWxHSktfSXZPYjVxcEpHYUlwTGZjVHBzMnRyS2gxN0JjQ2FyRWEwVTg?oc=5)
+
+---
+
+### [Your own blood, a hidden danger: what to check before PRP hair loss injections](https://news.google.com/rss/articles/CBMiakFVX3lxTE5Sb3pqMDVNbWRIRDdremMyRWFQbnlobnE0eG1hX1MyczREWTZJZXN6Yi1YV180bFVvaU1vZXhjdTV6VWJpYTVfNnJvQmEyUTJjdTF6Z0RmRk5YeVNFN2RDanphbFFFdXliX3c?oc=5)
+
+2026-12-22 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [Ynetnews](https://news.google.com/rss/articles/CBMiakFVX3lxTE5Sb3pqMDVNbWRIRDdremMyRWFQbnlobnE0eG1hX1MyczREWTZJZXN6Yi1YV180bFVvaU1vZXhjdTV6VWJpYTVfNnJvQmEyUTJjdTF6Z0RmRk5YeVNFN2RDanphbFFFdXliX3c?oc=5)
+
+---
+
+### [Absci Corporation reports phase 2a data for pattern hair loss](https://news.google.com/rss/articles/CBMimAFBVV95cUxPXzJQOHVSMDRmWVgxQmt3RUJsdXQ3YzQ4V1hlTi1iazcxODdxRmVYMnJPNlhqQ08yWVk0dnNENk1BZjh4NEVjZW03clJsdWc0d3lkNEdTbER0S0xPcW5MUXE2aUplZ3VfUC1ETlNEdWZqQUppYjFJeWQ2RGlBeUxqQmtESFVVSU0xSjI5SDBwcVFqb3VIdWpZbA?oc=5)
+
+2026-12-22 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [PMLiVE](https://news.google.com/rss/articles/CBMimAFBVV95cUxPXzJQOHVSMDRmWVgxQmt3RUJsdXQ3YzQ4V1hlTi1iazcxODdxRmVYMnJPNlhqQ08yWVk0dnNENk1BZjh4NEVjZW03clJsdWc0d3lkNEdTbER0S0xPcW5MUXE2aUplZ3VfUC1ETlNEdWZqQUppYjFJeWQ2RGlBeUxqQmtESFVVSU0xSjI5SDBwcVFqb3VIdWpZbA?oc=5)
+
+---
+
+### [Undeterred by hair loss since childhood, medical student hopes to develop new treatments for alopecia](https://news.google.com/rss/articles/CBMixwFBVV95cUxPRHAyUjF6c0xxejBxUWhxZ0xJOGNqcU41bmp4LVVERVNmWEpCQWp5RzRxOUNWLUF3NmppR0MwbmRJNWdIYXhOSkdSaEtucGs2SGhhWWdnLS1OaFk2aEVBWi1QR1lvWHRUeUU5VEhmWGV6ajlDd3paSVRQQWFYU1NXdDRqRU1YTUdVYjd3R2QydGdwWUtBbUxzNHBhUnNlQk5YeWYxTW9ya0lfOV9McFlVeVNyMFlucHEzU3k1cEFMWkZfX0NMenFJ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">alopecia</span>
+
+<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
+
+Source: [联合早报](https://news.google.com/rss/articles/CBMixwFBVV95cUxPRHAyUjF6c0xxejBxUWhxZ0xJOGNqcU41bmp4LVVERVNmWEpCQWp5RzRxOUNWLUF3NmppR0MwbmRJNWdIYXhOSkdSaEtucGs2SGhhWWdnLS1OaFk2aEVBWi1QR1lvWHRUeUU5VEhmWGV6ajlDd3paSVRQQWFYU1NXdDRqRU1YTUdVYjd3R2QydGdwWUtBbUxzNHBhUnNlQk5YeWYxTW9ya0lfOV9McFlVeVNyMFlucHEzU3k1cEFMWkZfX0NMenFJ?oc=5)
+
+---
 
 ### [Fungal Ulcer in Patient With Rheumatoid Arthritis Preceded Cancer Diagnosis](https://news.google.com/rss/articles/CBMiogFBVV95cUxQS3Ixdm00UW4zWjN6X3lwMlB1dkZ6dHdpT3dVMzU2SVJrV2hDdjJ0SGM4d1hBa2JQc01IMFFGNWZmLTVnVklKZzJhZHFpdG8tdEpxMC13OVc3akhGX3JneEhSQUFLa2FBUmY4UGZwUktYVmJ4QnNTU0VZcGxkRTRvRk5NR0RUV21RQWR0dm1NRDRUQ2hoUDM4ZV9vSlhGbnNBNVE?oc=5)
 
@@ -47,16 +87,6 @@ This page combines the AI-predicted indications for Nicorandil with the latest h
 <span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxQS3Ixdm00UW4zWjN6X3lwMlB1dkZ6dHdpT3dVMzU2SVJrV2hDdjJ0SGM4d1hBa2JQc01IMFFGNWZmLTVnVklKZzJhZHFpdG8tdEpxMC13OVc3akhGX3JneEhSQUFLa2FBUmY4UGZwUktYVmJ4QnNTU0VZcGxkRTRvRk5NR0RUV21RQWR0dm1NRDRUQ2hoUDM4ZV9vSlhGbnNBNVE?oc=5)
-
----
-
-### [Scientists invent electric comb that reverses hair loss ‘nearly 100%’ - The Independent](https://news.google.com/rss/articles/CBMihwFBVV95cUxPLTV0Q2xwN0tpWDFiZTA2U01SQTc5WFl3dmwxVG11d0MtV0ZpbzRmTmdKNHhobVNVa0RRbHdDSjdOVXZjdWdoU1VUcHY4N0tFM0plNE5zWUlVRHhxcDRtRWxHSktfSXZPYjVxcEpHYUlwTGZjVHBzMnRyS2gxN0JjQ2FyRWEwVTg?oc=5)
-
-2026-12-21 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [The Independent](https://news.google.com/rss/articles/CBMihwFBVV95cUxPLTV0Q2xwN0tpWDFiZTA2U01SQTc5WFl3dmwxVG11d0MtV0ZpbzRmTmdKNHhobVNVa0RRbHdDSjdOVXZjdWdoU1VUcHY4N0tFM0plNE5zWUlVRHhxcDRtRWxHSktfSXZPYjVxcEpHYUlwTGZjVHBzMnRyS2gxN0JjQ2FyRWEwVTg?oc=5)
 
 ---
 
@@ -507,36 +537,6 @@ Source: [Wrestling Inc.](https://news.google.com/rss/articles/CBMikAFBVV95cUxPRW
 <span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
 
 Source: [UA.NEWS](https://news.google.com/rss/articles/CBMiugFBVV95cUxOR2g5ZzlwTzJ0cUlIVklDNWplSzBKaGpoanlyRlVJanRVWnc3alVlQWpLZmFfRHUxQUFtWGxMN2ZDVlpJUGZKUkN2aS1uTmZFVDdSdEdBMVFiWWZYSGFMendoY2E1S3haSWFhQkVrU3piS0tzMDBrZUF2MXlTaHlXVnJGRkVjcXRUcF9kRDRud1g4am1wN2wxZElXbEg4UTgwVzhJLXRoanl3RWg3YkRJbGNzdFh0MTBtdHc?oc=5)
-
----
-
-### [Senior living: Staying mobile with degenerative joint disease as you age - Orange County Register](https://news.google.com/rss/articles/CBMirwFBVV95cUxPSWRSeFBVQ0ZvWHZwcmdGbGNkRGtaZTNWeURuN0FyOUptT1pkbVJHNFlVdEJKU2I5aVpjZWRrMXcxdDZDNHU3d255Y1lzRHUzUFlMRVZSRkpfOVlTNWJucjMxbXpCRFhtelpXR1c4LWI0anNmUHRBRC1NQmE4NzVhNXR2SkNCa3Atc0pRZ3ZKLWN5ejc4Nm5FUjFvYWtzYi13V0dzZ0VId2Fkb0c5Q0Qw?oc=5)
-
-2026-12-14 <span class="news-indication-tag">degenerative joint disease</span>
-
-<span class="news-basis">Link: “degenerative joint disease” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [Orange County Register](https://news.google.com/rss/articles/CBMirwFBVV95cUxPSWRSeFBVQ0ZvWHZwcmdGbGNkRGtaZTNWeURuN0FyOUptT1pkbVJHNFlVdEJKU2I5aVpjZWRrMXcxdDZDNHU3d255Y1lzRHUzUFlMRVZSRkpfOVlTNWJucjMxbXpCRFhtelpXR1c4LWI0anNmUHRBRC1NQmE4NzVhNXR2SkNCa3Atc0pRZ3ZKLWN5ejc4Nm5FUjFvYWtzYi13V0dzZ0VId2Fkb0c5Q0Qw?oc=5)
-
----
-
-### [Drivers of the Arthritis Monoclonal Antibodies Market:](https://news.google.com/rss/articles/CBMikwFBVV95cUxPbWg4UVNCYUpRYjk1V1lfOHFNcXVzUWZJWTU0Q3hWX3loeG1IM0F4b3BpYzRJaTlfYk0tLTZDYnJyYkg5TXFtdi0xMzlmRmlaSWt6aDJHOS0xU0V5MXlPVV9Od0RNOXdVbE1VbmFiUTVXNFNUMVJpbGZzMU04YlhWR2s2NzVqVHU3TnB4enFWcHhBcHM?oc=5)
-
-2026-12-14 <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMikwFBVV95cUxPbWg4UVNCYUpRYjk1V1lfOHFNcXVzUWZJWTU0Q3hWX3loeG1IM0F4b3BpYzRJaTlfYk0tLTZDYnJyYkg5TXFtdi0xMzlmRmlaSWt6aDJHOS0xU0V5MXlPVV9Od0RNOXdVbE1VbmFiUTVXNFNUMVJpbGZzMU04YlhWR2s2NzVqVHU3TnB4enFWcHhBcHM?oc=5)
-
----
-
-### [Exercise Therapy for Juvenile Arthritis Shows Promising Evidence](https://news.google.com/rss/articles/CBMirwFBVV95cUxQQTI0RkFoZDJRekVZa182c1VLMzNlUXF4dUxrWFd1QnJlY0hQZG9PXzBHelExbkpfV3ZGWlZjdGZ0bl9fbEExTUQ5QU11UEh5eGdFbm53cW1uV0RhOGUwX2lVanpTVFhWR0VOTVpSZV9KLVN5ekM2MFZJdkk0Q19ESm1XMjR2OHVGa0V2UHpTQmJQd2VUSnZxWVpBOEtCWjBaRnNGSF9SRWEzblBOT3Bn?oc=5)
-
-2026-12-14 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">juvenile arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [EMJ](https://news.google.com/rss/articles/CBMirwFBVV95cUxQQTI0RkFoZDJRekVZa182c1VLMzNlUXF4dUxrWFd1QnJlY0hQZG9PXzBHelExbkpfV3ZGWlZjdGZ0bl9fbEExTUQ5QU11UEh5eGdFbm53cW1uV0RhOGUwX2lVanpTVFhWR0VOTVpSZV9KLVN5ekM2MFZJdkk0Q19ESm1XMjR2OHVGa0V2UHpTQmJQd2VUSnZxWVpBOEtCWjBaRnNGSF9SRWEzblBOT3Bn?oc=5)
 
 ---
 

@@ -213,6 +213,16 @@ Source: [Herald Sun](https://news.google.com/rss/articles/CBMijwJBVV95cUxQMjluYV
 
 ---
 
+### [Raw roadkill for migraine relief? Inside the risks of ‘dark nutrition’](https://news.google.com/rss/articles/CBMivgFBVV95cUxPNHBTbWN5Zzg2VHpJdWU5N3AwQmlZVG1wRlUtV0tUQkJyeURlOGlzVFM2aVhoT0Q1RWI5SVNjZk10cEZRZktfUEpXSDFPeWhCMm9pcUdZTS1SX1FUREwydmdZYUxsMUtkOW8yc1dpOERURlNVdm1wbDgzbFVNVVBkbmlnZnFyM043X01nbTZYbEtJci1LOUZNMWk4T1dDVTdiMHFWQUthNXR2M3BPRDF3ZTVZMkU4d25Pakw5NjN3?oc=5)
+
+2026-12-18 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [MDLinx](https://news.google.com/rss/articles/CBMivgFBVV95cUxPNHBTbWN5Zzg2VHpJdWU5N3AwQmlZVG1wRlUtV0tUQkJyeURlOGlzVFM2aVhoT0Q1RWI5SVNjZk10cEZRZktfUEpXSDFPeWhCMm9pcUdZTS1SX1FUREwydmdZYUxsMUtkOW8yc1dpOERURlNVdm1wbDgzbFVNVVBkbmlnZnFyM043X01nbTZYbEtJci1LOUZNMWk4T1dDVTdiMHFWQUthNXR2M3BPRDF3ZTVZMkU4d25Pakw5NjN3?oc=5)
+
+---
+
 ### [Pulmonary Hypertension Review Finds Immune Effects Depend on Context](https://news.google.com/rss/articles/CBMimAFBVV95cUxQdlp6ekZZby0yZlBnR2VPMTdUTHZpZ1UwblRzUkxCb0NGOXhSVkxTV2x4WTVsbnVMczkwYkhlVVoxdTdNQnkyQi1VeXlUcjRhRU5UR1NUUzJDcjVOOUt0ZnlTRW9Yb3lRVHVveXJLbFl5YzB2M0dVOGJLX19MSm9UUzFkVDkwa3RyWlNsNldnd09QRHpYdFJFMg?oc=5)
 
 2026-12-17 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
@@ -530,16 +540,6 @@ Source: [MDLinx](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMGNKWkxBbV
 <span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
 
 Source: [Kalkine Media](https://news.google.com/rss/articles/CBMitgFBVV95cUxOY0FLUzluZXJKaEZTZmw3VnJwMzgxMnJpRXBFQWNISHl5T0VtazJicTJJXzVxUkNyX01XWnRfWThrdUdnRjM0cDFFSUItWjBhTGxrQ3hjaFZLRWxqMHVWdzB4YU43MGM3TUJFWHZTNjNZZ2JEMzg5X3pyUW5LaGx0NTZ4aExKZERrbUJ5RmtPN3VPWjM0RE5wRThFTkNSdXZWdjVrZzQ1MDQ5WkRzRjJHX1p3NWpvQQ?oc=5)
-
----
-
-### [Lundbeck advances migraine drug bocunebart into Phase III - European Pharmaceutical Review](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPWW9tYU1rTWtPSV81Q2hTdm1SaFBMLUZtSklFZzkzOUpDUUhTRXpKWWdPczhlT3RSaWM4Nm5FTmpsa252TWRxeWh0NEVLRVViMk1HM2FlNDBkbFNiWm1XWThVaFlabDcyaWxWY0JZZGtJVHdMQ1FkeGs1NDVKcHlXRFYzaFIxSm9zV2ZUQXBJRXJZSXUzZmY2NzY4NFE0Q3p0Q1ZkbTVTTGVLeU52QmpSVzJnOUNmeGJGVm5VYzQxeHpJM1dZS0N2YjYwREl6bzBXVEtqdmdtOThlS3hP?oc=5)
-
-2026-12-03 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [European Pharmaceutical Review](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPWW9tYU1rTWtPSV81Q2hTdm1SaFBMLUZtSklFZzkzOUpDUUhTRXpKWWdPczhlT3RSaWM4Nm5FTmpsa252TWRxeWh0NEVLRVViMk1HM2FlNDBkbFNiWm1XWThVaFlabDcyaWxWY0JZZGtJVHdMQ1FkeGs1NDVKcHlXRFYzaFIxSm9zV2ZUQXBJRXJZSXUzZmY2NzY4NFE0Q3p0Q1ZkbTVTTGVLeU52QmpSVzJnOUNmeGJGVm5VYzQxeHpJM1dZS0N2YjYwREl6bzBXVEtqdmdtOThlS3hP?oc=5)
 
 ---
 

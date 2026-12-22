@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Methocarbamol?">
-<strong>Methocarbamol</strong> currently has <strong>28 news articles</strong>, with 10 predicted indications.
+<strong>Methocarbamol</strong> currently has <strong>29 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Methocarbamol with the lates
 <p><a href="{{ '/drugs/methocarbamol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (28)
+## Related News (29)
+
+### [Woman suffers severe allergic reaction near Lakeside Drive, Macon MO - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSWhYODFFSTNoUHIwMGFVeTY1ZUx6RFRYRlJ0NkZ3dk9kWU91dDdIWXpGZkJlWmRrTFRFamNpa1FYYnZITTU2cjlwaFJ1cTFhOEh3WWV3bF9oaW1BaFQ2Z01pM3Q0djZnX214Q1YxblF6bzFpR3JpMUVYaHduRUJQR1NKQkhJdkk3eVJvd0Z1dVVETk1KUmhJQVBfQmwzaU5sWVZKcnUybUVVNDNUS2tCZ2lMeHA5Sy1CcGgwT3dES0lhUDQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">severe allergic reaction</span>
+
+<span class="news-basis">Link: “severe allergic reaction” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSWhYODFFSTNoUHIwMGFVeTY1ZUx6RFRYRlJ0NkZ3dk9kWU91dDdIWXpGZkJlWmRrTFRFamNpa1FYYnZITTU2cjlwaFJ1cTFhOEh3WWV3bF9oaW1BaFQ2Z01pM3Q0djZnX214Q1YxblF6bzFpR3JpMUVYaHduRUJQR1NKQkhJdkk3eVJvd0Z1dVVETk1KUmhJQVBfQmwzaU5sWVZKcnUybUVVNDNUS2tCZ2lMeHA5Sy1CcGgwT3dES0lhUDQ?oc=5)
+
+---
 
 ### [Retrospective Study Finds No Significant Adalimumab Benefit in Sarcoid Uveitis](https://news.google.com/rss/articles/CBMipgFBVV95cUxQSjVwLUh5X0JfWEItQmtwN1FjXzhEdi12eTBYUzlacW9TNlRVX2xUN00xbC1Ha2hyOVJwd1M5Rkk5dTFwVHdOQzdzVG5VQk1yRDdRaUFqeFFCSnJOaFNWX3J1bVB2Y2Nfb2xSaFJWbjFrWVE0N012OVVsaEczLXpzV0cyWlRtSURieWV0bGZGVEgyeXRJdEpOM1hMTjFFX3lsTnNqVjBB?oc=5)
 

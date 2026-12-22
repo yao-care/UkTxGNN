@@ -3,7 +3,7 @@ layout: default
 title: "obesity (obesity disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about obesity (obesity disorder). 18 articles, 4 related drugs."
+description: "Health news about obesity (obesity disorder). 18 articles, 3 related drugs."
 permalink: /news/obesity-disorder/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about obesity (obesity disorder)?">
-<strong>obesity (obesity disorder)</strong> currently has <strong>18 news articles</strong> and 4 related drugs.
+<strong>obesity (obesity disorder)</strong> currently has <strong>18 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">

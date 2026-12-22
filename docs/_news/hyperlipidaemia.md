@@ -3,9 +3,9 @@ layout: default
 title: "lipids (hyperlipidaemia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about lipids (hyperlipidaemia). 3 articles, 2 related drugs."
+description: "Health news about lipids (hyperlipidaemia). 4 articles, 2 related drugs."
 permalink: /news/hyperlipidaemia/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-22
 ---
 
 # lipids (hyperlipidaemia) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about lipids (hyperlipidaemia)?">
-<strong>lipids (hyperlipidaemia)</strong> currently has <strong>3 news articles</strong> and 2 related drugs.
+<strong>lipids (hyperlipidaemia)</strong> currently has <strong>4 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,13 +31,21 @@ This page brings together the latest health news about “lipids” and lists th
 </ul>
 </div>
 
-## Related News (3)
+## Related News (4)
 
 ### [Routine Lipids Fail Tests as Diabetic Retinopathy Risk Predictors](https://news.google.com/rss/articles/CBMilAFBVV95cUxQR2Y5ZUhkQTBnODdhdVFhaU42X3hPNURFMzY1akhPbkxDSExwNHZsVkFWUlhDaU9FZ25mWFZYa0tPR29iNHJoUzRjdGlFeFBVU3ZmczBSMWU1bjBSZU0yOG0yckNsa1diQ2hsUTdlZnM5UURYc3BEVTJfWFd5dlVsbm52R0h6U3BsUWVHLUlWZFBBTVpY?oc=5)
 
 2026-12-17
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilAFBVV95cUxQR2Y5ZUhkQTBnODdhdVFhaU42X3hPNURFMzY1akhPbkxDSExwNHZsVkFWUlhDaU9FZ25mWFZYa0tPR29iNHJoUzRjdGlFeFBVU3ZmczBSMWU1bjBSZU0yOG0yckNsa1diQ2hsUTdlZnM5UURYc3BEVTJfWFd5dlVsbm52R0h6U3BsUWVHLUlWZFBBTVpY?oc=5)
+
+---
+
+### [Infant’s cholesterol normalized after transplant in single HoFH case](https://news.google.com/rss/articles/CBMilwFBVV95cUxNSVZDZ2tySk9WdjYyZHNRZ1Y3b2lhXzNTb0g0aER4WkVnVWhaVkFTaWJseGtFc0JsUnczR0FDRnM4TWxZY3RxUmlieGpkaW1wWm11eS0wdWUyVE5vbm16bWVzZGVRYXNvaUt4QlhsSms5TGF5MFlXNU0yVjFNSERFcENfN1ZVQl8yRUZtNmU5b0t2NHdNVmE4?oc=5)
+
+2026-12-16
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxNSVZDZ2tySk9WdjYyZHNRZ1Y3b2lhXzNTb0g0aER4WkVnVWhaVkFTaWJseGtFc0JsUnczR0FDRnM4TWxZY3RxUmlieGpkaW1wWm11eS0wdWUyVE5vbm16bWVzZGVRYXNvaUt4QlhsSms5TGF5MFlXNU0yVjFNSERFcENfN1ZVQl8yRUZtNmU5b0t2NHdNVmE4?oc=5)
 
 ---
 

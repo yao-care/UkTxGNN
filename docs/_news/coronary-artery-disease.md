@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "angina (coronary artery disease) News"
+title: "heart disease (coronary artery disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about angina (coronary artery disease). 14 articles, 2 related drugs."
+description: "Health news about heart disease (coronary artery disease). 18 articles, 2 related drugs."
 permalink: /news/coronary-artery-disease/
 last_modified_at: 2026-12-22
 ---
 
-# angina (coronary artery disease) News
+# heart disease (coronary artery disease) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about angina (coronary artery disease)?">
-<strong>angina (coronary artery disease)</strong> currently has <strong>14 news articles</strong> and 2 related drugs.
+<p class="key-answer" data-question="What news is there about heart disease (coronary artery disease)?">
+<strong>heart disease (coronary artery disease)</strong> currently has <strong>18 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “angina” and lists the drugs in the UkTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “heart disease” and lists the drugs in the UkTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,31 @@ This page brings together the latest health news about “angina” and lists th
 </ul>
 </div>
 
-## Related News (14)
+## Related News (18)
+
+### [Q&A: How social factors influence genetic risk predictions for heart disease - Medical Xpress](https://news.google.com/rss/articles/CBMigAFBVV95cUxNMnMtZm5obFd0ZllxQ0RreVc0VjFld3ZZaHpzTTVieWRxQVdlU2hKMXd5SThzeHlydE9EblY2SWtsaGxCUm02bFlzZDBTVXdtZ1R6WXd4Nk15VzZicFBNMmNXRkl0WUR4RWVCZVhBSkFGQVhtbGR4N0ZTTW9PTXZaTA?oc=5)
+
+2026-12-22
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMigAFBVV95cUxNMnMtZm5obFd0ZllxQ0RreVc0VjFld3ZZaHpzTTVieWRxQVdlU2hKMXd5SThzeHlydE9EblY2SWtsaGxCUm02bFlzZDBTVXdtZ1R6WXd4Nk15VzZicFBNMmNXRkl0WUR4RWVCZVhBSkFGQVhtbGR4N0ZTTW9PTXZaTA?oc=5)
+
+---
+
+### [Oxidative Markers Differed Across Chagas Heart Disease Groups in Spain](https://news.google.com/rss/articles/CBMimwFBVV95cUxNeE5iSDFiMF9UcjI4ak5zMm5QQ2w4dTlfYWhrWEJKalBNSEVyUDkzckRfaVNaRDVwTWtGQkM0ckJPbjVqUkttczlBMVlBMXBJN0dUVFB5djBzMXYtZ0RZdGo1OVFRM2pHLXBMUldrRWFQZllPcW9qeW5FbDhmOVc4QjFyZnZBNTJWd3RNT2M1ZVV6ZE5FelZyUkFaQQ?oc=5)
+
+2026-12-22
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxNeE5iSDFiMF9UcjI4ak5zMm5QQ2w4dTlfYWhrWEJKalBNSEVyUDkzckRfaVNaRDVwTWtGQkM0ckJPbjVqUkttczlBMVlBMXBJN0dUVFB5djBzMXYtZ0RZdGo1OVFRM2pHLXBMUldrRWFQZllPcW9qeW5FbDhmOVc4QjFyZnZBNTJWd3RNT2M1ZVV6ZE5FelZyUkFaQQ?oc=5)
+
+---
+
+### [Genetic risk shapes heart failure progression in coronary artery disease patients](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQajluU0VHamhLQk9xUXRnN0dzRFQ2STd1d2QtQXkwOGFaMEs0dUNjV29fTDJubWNJTVMtMjdZVkRsN0NGT1pqczVjLS1MQkhyLW05ZGR5RlpjUkVHejRNYUlWRVZ4akVvQ3l1UDFzTU1wMXItWjBxRWpEZHFvT0tjV3Z4WkpnblAxYlFDUEZ2NjBUaENCengwV2NlLUsycF9DR09zaFIzaHJTdUUzc2J1OGRWMXplVlI0OF9NdW9fY2YwbUE1VG43Mw?oc=5)
+
+2026-12-22
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQajluU0VHamhLQk9xUXRnN0dzRFQ2STd1d2QtQXkwOGFaMEs0dUNjV29fTDJubWNJTVMtMjdZVkRsN0NGT1pqczVjLS1MQkhyLW05ZGR5RlpjUkVHejRNYUlWRVZ4akVvQ3l1UDFzTU1wMXItWjBxRWpEZHFvT0tjV3Z4WkpnblAxYlFDUEZ2NjBUaENCengwV2NlLUsycF9DR09zaFIzaHJTdUUzc2J1OGRWMXplVlI0OF9NdW9fY2YwbUE1VG43Mw?oc=5)
+
+---
 
 ### [Heart Strain Improved After Vasospastic Angina Treatment in Pilot Study](https://news.google.com/rss/articles/CBMinAFBVV95cUxObzQySGh0RjIyMVpFd1FXOTBnVFVwQk1LSWJnbl9TMlhwVUFieXh1X2tOUDdoRWYya3B5T05MRlNhWHR3aWZRSlVubUlLSWJrZDBtLW1rTW9LWldobVQxY1hNQWMtc2VqMjBFQ1RIa3A2dDVHek9FcjduNGlCc2hWT2VpV2IzMklRN3VhTEhVa0FKUHA2RmhOb1FVdDA?oc=5)
 
@@ -45,6 +69,14 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxOb
 2026-12-19
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQXlJVHNkczlFbnJESFdHN0lOYUl2V21JN2Q4bWFEU01pb2FQaDdvVnBucWkyVW5sMjhXNTc5V2ZsOW5VcGVqSk5VUy1vZFF5SHo0T1N4NVAwMUIxMVVrbXpDejBwWFpVSjItSjlTclhKMFJkWUtIQWU2aFE4alpzQ2djYU1pd05nQ3ZiNWxlN0J1V3ZSLW9Da2x0WTBIVlF5bWZ3aWlNUVhncW1lWXgta2E4SGxjZjFlQ1Q2YUtGOURNdw?oc=5)
+
+---
+
+### [CSL licenses UWA peptides to tackle deadly 'big heart disease](https://news.google.com/rss/articles/CBMimgFBVV95cUxQaUJ1OXZUY2d3MW1nSmZlTUsxUk13RnkwZjRVeWlqQkkycmJkVXZmTVl5S210ZVBwSXowNGMzOTU2RExnRUpIV1o0SldBYlBWZ0JOU3FYYWxDbXQyR3hodTRJYWZGZEp0ZzJWRGNmS1NLYzFfWlRnZUxxb19VN3Jqb3poODh3ejZpaTAzbjhJTDh3ZktFRE51SEhn?oc=5)
+
+2026-12-18
+
+Source: [Dealroom](https://news.google.com/rss/articles/CBMimgFBVV95cUxQaUJ1OXZUY2d3MW1nSmZlTUsxUk13RnkwZjRVeWlqQkkycmJkVXZmTVl5S210ZVBwSXowNGMzOTU2RExnRUpIV1o0SldBYlBWZ0JOU3FYYWxDbXQyR3hodTRJYWZGZEp0ZzJWRGNmS1NLYzFfWlRnZUxxb19VN3Jqb3poODh3ejZpaTAzbjhJTDh3ZktFRE51SEhn?oc=5)
 
 ---
 

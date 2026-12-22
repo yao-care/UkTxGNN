@@ -3,7 +3,7 @@ layout: default
 title: "pneumococcal pneumonia (streptococcal pneumonia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about pneumococcal pneumonia (streptococcal pneumonia). 1 articles, 4 related drugs."
+description: "Health news about pneumococcal pneumonia (streptococcal pneumonia). 1 articles, 3 related drugs."
 permalink: /news/streptococcal-pneumonia/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about pneumococcal pneumonia (streptococcal pneumonia)?">
-<strong>pneumococcal pneumonia (streptococcal pneumonia)</strong> currently has <strong>1 news articles</strong> and 4 related drugs.
+<strong>pneumococcal pneumonia (streptococcal pneumonia)</strong> currently has <strong>1 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">

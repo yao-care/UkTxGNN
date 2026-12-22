@@ -3,9 +3,9 @@ layout: default
 title: "hepatitis C (hepatitis c virus infection) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about hepatitis C (hepatitis c virus infection). 9 articles, 4 related drugs."
+description: "Health news about hepatitis C (hepatitis c virus infection). 10 articles, 4 related drugs."
 permalink: /news/hepatitis-c-virus-infection/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-22
 ---
 
 # hepatitis C (hepatitis c virus infection) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about hepatitis C (hepatitis c virus infection)?">
-<strong>hepatitis C (hepatitis c virus infection)</strong> currently has <strong>9 news articles</strong> and 4 related drugs.
+<strong>hepatitis C (hepatitis c virus infection)</strong> currently has <strong>10 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,15 @@ This page brings together the latest health news about “hepatitis C” and lis
 </ul>
 </div>
 
-## Related News (9)
+## Related News (10)
+
+### [How hepatitis C evades the immune system with a decoy, shield and now a 'viral dial' - Medical Xpress](https://news.google.com/rss/articles/CBMihwFBVV95cUxQM3NmMVZZTWdtY3dKX0hmeVRwTUFJUGZwa0pNdGMwcWVTMFNPdnZhTWtqLUNGelBkcng2SlVQXzRJdnlkY2Y1R2E1NXN5ZVV3ek44NWNFLWpyM2d1TERZMWhFVDdQaVNRMDF4bElyRmhsSFU5TEZqM1hqY2hBckFmMEF2NEZyenc?oc=5)
+
+2026-12-22
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMihwFBVV95cUxQM3NmMVZZTWdtY3dKX0hmeVRwTUFJUGZwa0pNdGMwcWVTMFNPdnZhTWtqLUNGelBkcng2SlVQXzRJdnlkY2Y1R2E1NXN5ZVV3ek44NWNFLWpyM2d1TERZMWhFVDdQaVNRMDF4bElyRmhsSFU5TEZqM1hqY2hBckFmMEF2NEZyenc?oc=5)
+
+---
 
 ### [British scientist aims to develop first vaccine for hepatitis C in Hong Kong - South China Morning Post](https://news.google.com/rss/articles/CBMizwFBVV95cUxQSkhORUl2QU9xRzJSaC16c1dGTHAwYnNkeW5obVhvYzZJRjdYTlRVTm9rTW1WQ1RsZzNlOTNiZE1zb29LTV9RTE1ZLWFzYllReGlwcUVNTHh3cUhWeHdDd3I3SXMxcS1rSHNUV2F3S0tFOWVQYncxNEVuekJ2MHcyek9lUDJ5alU0VkdwaTN3MW1Kd25FYk9Ob1JFZ2p5TXhveF9tNFM3UnN0TlJxTXh0Q3E5WTN6Yk1MamFvRnZKaWphZkVTajJOQ1U1ZEsxakE?oc=5)
 

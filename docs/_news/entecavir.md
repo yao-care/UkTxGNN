@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Entecavir. 9 predicted indications."
 permalink: /news/entecavir/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-22
 ---
 
 # Entecavir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Entecavir?">
-<strong>Entecavir</strong> currently has <strong>12 news articles</strong>, with 9 predicted indications.
+<strong>Entecavir</strong> currently has <strong>14 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ This page combines the AI-predicted indications for Entecavir with the latest he
 <p><a href="{{ '/drugs/entecavir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (12)
+## Related News (14)
+
+### [How hepatitis C evades the immune system with a decoy, shield and now a 'viral dial' - Medical Xpress](https://news.google.com/rss/articles/CBMihwFBVV95cUxQM3NmMVZZTWdtY3dKX0hmeVRwTUFJUGZwa0pNdGMwcWVTMFNPdnZhTWtqLUNGelBkcng2SlVQXzRJdnlkY2Y1R2E1NXN5ZVV3ek44NWNFLWpyM2d1TERZMWhFVDdQaVNRMDF4bElyRmhsSFU5TEZqM1hqY2hBckFmMEF2NEZyenc?oc=5)
+
+2026-12-22 <span class="news-indication-tag">hepatitis c</span> <span class="news-indication-tag">hepatitis C</span>
+
+<span class="news-basis">Link: “hepatitis C” → predicted indication “hepatitis C virus infection” (L5)</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMihwFBVV95cUxQM3NmMVZZTWdtY3dKX0hmeVRwTUFJUGZwa0pNdGMwcWVTMFNPdnZhTWtqLUNGelBkcng2SlVQXzRJdnlkY2Y1R2E1NXN5ZVV3ek44NWNFLWpyM2d1TERZMWhFVDdQaVNRMDF4bElyRmhsSFU5TEZqM1hqY2hBckFmMEF2NEZyenc?oc=5)
+
+---
+
+### [Possible hepatitis A exposure reported at downtown Winnipeg facility - Kenora Miner & News](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNZi1iNi1LTnRoaWo1dHI1dURGMnV6NnpnS1pPYXFRX3k2NUJGaFRSOFJadUgyUnhXbkthN0t2ckxQQlQxR2NHR0ltelB4UzlCTmZFN3p1UE1kUUJfNW9mX2lPY3V0U29qb09JUDd4VndiWnlTaktSZGMtckplakRFc3AzTEhVWXFqTEpuMzZpYlFwazhURmNmWTJzWTlBTFdsbFZlSHhaNFE1TEM2Z3pGRW4yeXJ4SUpnNUQ4X2Z1ZDdqYUMwNXdkSC11Z2VnZFBFako4MG1xa1dHQXp5UmRLQVRfYmN1ckZsUk8tOTQwMA?oc=5)
+
+2026-12-20 <span class="news-indication-tag">hepatitis A</span>
+
+<span class="news-basis">Link: “hepatitis A” → predicted indication “hepatitis A virus infection” (L5)</span>
+
+Source: [Kenora Miner & News](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNZi1iNi1LTnRoaWo1dHI1dURGMnV6NnpnS1pPYXFRX3k2NUJGaFRSOFJadUgyUnhXbkthN0t2ckxQQlQxR2NHR0ltelB4UzlCTmZFN3p1UE1kUUJfNW9mX2lPY3V0U29qb09JUDd4VndiWnlTaktSZGMtckplakRFc3AzTEhVWXFqTEpuMzZpYlFwazhURmNmWTJzWTlBTFdsbFZlSHhaNFE1TEM2Z3pGRW4yeXJ4SUpnNUQ4X2Z1ZDdqYUMwNXdkSC11Z2VnZFBFako4MG1xa1dHQXp5UmRLQVRfYmN1ckZsUk8tOTQwMA?oc=5)
+
+---
 
 ### [Chai Wan woman contracts rat hepatitis E as rodent traces found in four eateries - Dimsum Daily](https://news.google.com/rss/articles/CBMirAFBVV95cUxQbmxuRjJtNDMyX3dYZXBqa3NCZjZvcDdFejNzMEpPaUxhVDJMSkhObl9Cc3pKN3Nab2dJMk9jOEo0eUhYSkViNmprNjdsZ2Q4Y1prWjVQamFxemI3LUJLSWFGcEtTT3g2d2lOUUlVT1J1VVFWQXhnYTFfMkk4WHpCc3piWjRCNzYyRWpJSmpzRERNSnRFcHRiQWFiVGt1QzVSZk9Hc1ZYVlRyUHJQ?oc=5)
 

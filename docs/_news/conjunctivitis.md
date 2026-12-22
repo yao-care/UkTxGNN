@@ -3,7 +3,7 @@ layout: default
 title: "conjunctivitis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about conjunctivitis. 2 articles, 14 related drugs."
+description: "Health news about conjunctivitis. 2 articles, 12 related drugs."
 permalink: /news/conjunctivitis/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about conjunctivitis?">
-<strong>conjunctivitis</strong> currently has <strong>2 news articles</strong> and 14 related drugs.
+<strong>conjunctivitis</strong> currently has <strong>2 news articles</strong> and 12 related drugs.
 </p>
 
 <div class="key-takeaway">

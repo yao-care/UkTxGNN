@@ -3,7 +3,7 @@ layout: default
 title: "cystic neoplasm News"
 parent: Health News
 nav_exclude: true
-description: "Health news about cystic neoplasm. 1 articles, 6 related drugs."
+description: "Health news about cystic neoplasm. 1 articles, 5 related drugs."
 permalink: /news/cystic-neoplasm/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about cystic neoplasm?">
-<strong>cystic neoplasm</strong> currently has <strong>1 news articles</strong> and 6 related drugs.
+<strong>cystic neoplasm</strong> currently has <strong>1 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">

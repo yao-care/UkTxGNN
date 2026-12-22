@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Sulfapyridine with the lates
 
 ## Related News (50)
 
+### [Regeneron says its cemdisiran and pozelimab combination meets the main goals of a late-stage trial in paroxysmal nocturnal hemoglobinuria](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPR3lpTzBiRVRzMnVMVEhWR3BnN2R4LUFyRngyUHNYdTVCZGhEc3N1S3VfNklManQwLWNrUmtDYm5vNDlZdXJzVVdHb245MHp2N3ZGT2hNOGFPMTJzdnlzRV8xeERNMkkxaE5jQXl3M0VBeVJDdE9pcVlXZWl4dUZRUzlIUEYyOTJaX1Y1QURuT3QtRlpJaHdxenJEM1JyRzJ0NGF1RzFRWlZYeFNxaWxFWTI3Z25rTUdIcVY4a0JnQXBUdHNlU1JVN2QzTXUtTVB4V2ZjcFU0R2FMR0pEWXIwY0pTX0FKeTNM?oc=5)
+
+2026-12-22 <span class="news-indication-tag">hemoglobinuria</span>
+
+<span class="news-basis">Link: “hemoglobinuria” → predicted indication “hemoglobinuria” (L5)</span>
+
+Source: [marketscreener.com](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPR3lpTzBiRVRzMnVMVEhWR3BnN2R4LUFyRngyUHNYdTVCZGhEc3N1S3VfNklManQwLWNrUmtDYm5vNDlZdXJzVVdHb245MHp2N3ZGT2hNOGFPMTJzdnlzRV8xeERNMkkxaE5jQXl3M0VBeVJDdE9pcVlXZWl4dUZRUzlIUEYyOTJaX1Y1QURuT3QtRlpJaHdxenJEM1JyRzJ0NGF1RzFRWlZYeFNxaWxFWTI3Z25rTUdIcVY4a0JnQXBUdHNlU1JVN2QzTXUtTVB4V2ZjcFU0R2FMR0pEWXIwY0pTX0FKeTNM?oc=5)
+
+---
+
 ### [Skill Checkup: Severe Eczema and Lichenified Plaques in a 15-Year-Old Girl - Medscape Reference](https://news.google.com/rss/articles/CBMipAFBVV95cUxQdG9fbHFRVEQ5NEpIOHNhcnRwSkJLR1JJa1RjZVFJdXA2czJ4UmNLSFZobHBpbHFhQTBGS1dIMzlIaGc4N0FHcHB6dEl6a0lSU0N0TTh3eG00UHhTcVdTa0FHbFBERU50Q0ltWHdMTng2TUFPeDhzSVhoV3c5MWtLNjREU3JTdDhsZUtrRTc5UWtyUmc4WkNjN2xraXRkZ3QyR25KcA?oc=5)
 
 2026-12-21 <span class="news-indication-tag">eczema</span>
@@ -531,16 +541,6 @@ Source: [Farmers Weekly](https://news.google.com/rss/articles/CBMirgFBVV95cUxNYU
 <span class="news-basis">Link: “eczema” → original (approved) indication</span>
 
 Source: [capefearinvestigative.com](https://news.google.com/rss/articles/CBMifkFVX3lxTE9jcDRuNzBlZXdKQm5jU0hjOHpMWEozM2VWQ1JTdDlyUUF2NnJjd0xwWERidUJGaE9xckZ2aGNaNEFWMlBuNGZDLXA5T0FtMm13ZUpkNTg5b29DUF9JNVJjM3RtcVdFdGlfOHlsUWFoQkRuYnNET1pvVl9BVHg5QQ?oc=5)
-
----
-
-### [JNJ-7528: Two-Target Eczema Shot Meets Key Trial Goal](https://news.google.com/rss/articles/CBMiggFBVV95cUxON2VHeXlnbm9CbklrQnlpc0tUMF9GUW1kQ1ZmYXVNX0hOcnpzRktUT2hpS0cyWHRfQzQ1cUEwN3VqMWZyaHE5UklfVzFYSDA3UlpWNFUyc2lfYXNlVGdhNTdWSkVYVmhGY3FuZjJ5VFJqVXlMcEpRWGYxRUYwYTNrX2VB?oc=5)
-
-2026-12-07 <span class="news-indication-tag">eczema</span>
-
-<span class="news-basis">Link: “eczema” → original (approved) indication</span>
-
-Source: [NewBeauty](https://news.google.com/rss/articles/CBMiggFBVV95cUxON2VHeXlnbm9CbklrQnlpc0tUMF9GUW1kQ1ZmYXVNX0hOcnpzRktUT2hpS0cyWHRfQzQ1cUEwN3VqMWZyaHE5UklfVzFYSDA3UlpWNFUyc2lfYXNlVGdhNTdWSkVYVmhGY3FuZjJ5VFJqVXlMcEpRWGYxRUYwYTNrX2VB?oc=5)
 
 ---
 
