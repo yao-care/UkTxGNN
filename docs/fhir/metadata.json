@@ -7,7 +7,7 @@
   "title": "UkTxGNN FHIR Server",
   "status": "active",
   "experimental": true,
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "publisher": "UkTxGNN",
   "contact": [
     {
@@ -19,7 +19,7 @@
       ]
     }
   ],
-  "description": "UkTxGNN drug repurposing prediction data exposed as FHIR resources. Contains 678 drugs and 3680 predicted indications.",
+  "description": "UkTxGNN drug repurposing prediction data exposed as FHIR resources. Contains 677 drugs and 3680 predicted indications.",
   "jurisdiction": [
     {
       "coding": [
@@ -76,7 +76,7 @@
       "extension": [
         {
           "url": "MedicationKnowledge",
-          "valueInteger": 678
+          "valueInteger": 677
         },
         {
           "url": "ClinicalUseDefinition",
@@ -84,7 +84,7 @@
         },
         {
           "url": "countedAt",
-          "valueDate": "2026-12-22"
+          "valueDate": "2026-12-23"
         }
       ]
     }
