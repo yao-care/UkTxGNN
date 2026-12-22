@@ -24,18 +24,18 @@ Drug repurposing predictions for medicines in the NHSBSA BNF code list (United K
 | **Unique Drugs** | 759 |
 | **Unique Indications** | 17,081 |
 | **DDI Data** | 160,235 |
-| **FHIR Resources** | 583 MK / 3,115 CUD |
+| **FHIR Resources** | 678 MK / 3,680 CUD |
 
 ### Evidence Level Distribution
 
 | Evidence Level | Report Count | Description |
 |---------|-------|------|
 | **L1** | 9 | Multiple Phase 3 RCTs |
-| **L2** | 22 | Single RCT or multiple Phase 2 |
-| **L3** | 16 | Observational studies |
-| **L4** | 37 | Preclinical / mechanistic studies |
-| **L5** | 455 | Computational prediction only |
-| **N/A** | 44 | Known uses only (no new prediction) |
+| **L2** | 24 | Single RCT or multiple Phase 2 |
+| **L3** | 20 | Observational studies |
+| **L4** | 41 | Preclinical / mechanistic studies |
+| **L5** | 537 | Computational prediction only |
+| **N/A** | 47 | Known uses only (no new prediction) |
 
 ### By Source
 
