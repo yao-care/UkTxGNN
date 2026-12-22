@@ -3,6 +3,7 @@ layout: default
 title: Meptazinol
 parent: Model Prediction Only (L5)
 nav_order: 393
+drugbank_id: DB13478
 evidence_level: L5
 indication_count: 1
 last_modified_at: 2026-11-24

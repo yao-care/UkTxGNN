@@ -3,6 +3,7 @@ layout: default
 title: Yohimbine
 parent: Moderate Evidence (L3-L4)
 nav_order: 657
+drugbank_id: DB01392
 evidence_level: L4
 indication_count: 9
 last_modified_at: 2026-11-25

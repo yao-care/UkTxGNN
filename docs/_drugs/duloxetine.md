@@ -3,6 +3,7 @@ layout: default
 title: Duloxetine
 parent: Model Prediction Only (L5)
 nav_order: 243
+drugbank_id: DB00476
 evidence_level: L5
 indication_count: 10
 monitor_inn: "Duloxetine"

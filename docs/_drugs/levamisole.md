@@ -3,6 +3,7 @@ layout: default
 title: Levamisole
 parent: Model Prediction Only (L5)
 nav_order: 368
+drugbank_id: DB00848
 evidence_level: L5
 indication_count: 10
 monitor_inn: "Levamisole"

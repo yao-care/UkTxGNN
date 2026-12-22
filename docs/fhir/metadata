@@ -19,7 +19,7 @@
       ]
     }
   ],
-  "description": "UkTxGNN drug repurposing prediction data exposed as FHIR resources. Contains 677 drugs and 3680 predicted indications.",
+  "description": "UkTxGNN drug repurposing prediction data exposed as FHIR resources. Contains 583 drugs and 3115 predicted indications.",
   "jurisdiction": [
     {
       "coding": [
@@ -76,11 +76,11 @@
       "extension": [
         {
           "url": "MedicationKnowledge",
-          "valueInteger": 677
+          "valueInteger": 583
         },
         {
           "url": "ClinicalUseDefinition",
-          "valueInteger": 3680
+          "valueInteger": 3115
         },
         {
           "url": "countedAt",

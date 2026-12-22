@@ -3,6 +3,7 @@ layout: default
 title: Lofexidine
 parent: Model Prediction Only (L5)
 nav_order: 377
+drugbank_id: DB04948
 evidence_level: L5
 indication_count: 2
 last_modified_at: 2026-11-20

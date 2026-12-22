@@ -3,6 +3,7 @@ layout: default
 title: Nicardipine
 parent: Model Prediction Only (L5)
 nav_order: 442
+drugbank_id: DB00622
 evidence_level: L5
 indication_count: 4
 monitor_inn: "Nicardipine"

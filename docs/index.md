@@ -1,7 +1,7 @@
 ---
 layout: default
 title: UkTxGNN - UK Drug Repurposing Predictions
-description: "TxGNN drug repurposing reports for 677 medicines in the NHSBSA BNF code information (UK), with evidence levels L1–L5 from clinical trials and literature."
+description: "TxGNN drug repurposing reports for 588 medicines in the NHSBSA BNF code information (UK), with evidence levels L1–L5 from clinical trials and literature."
 last_modified_at: 2026-12-22
 ---
 

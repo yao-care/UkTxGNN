@@ -3,6 +3,7 @@ layout: default
 title: Flunarizine
 parent: Known Uses Only (No New Predictions)
 nav_order: 293
+drugbank_id: DB04841
 evidence_level: N/A
 indication_count: 0
 last_modified_at: 2026-11-12

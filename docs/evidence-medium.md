@@ -3,7 +3,7 @@ layout: default
 title: Moderate Evidence (L3-L4)
 nav_order: 22
 permalink: /evidence-medium/
-description: "61 medicines at evidence level L3–L4 on this site (United Kingdom), e.g. Acitretin, Alprazolam, Calcipotriol, with the main predicted new indication, local BNF codes (NHSBSA) and review-log entries for each."
+description: "53 medicines at evidence level L3–L4 on this site (United Kingdom), e.g. Acitretin, Alprazolam, Calcipotriol, with the main predicted new indication, local BNF codes (NHSBSA) and review-log entries for each."
 ---
 
 # Moderate Evidence (L3-L4)

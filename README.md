@@ -19,7 +19,7 @@ Drug repurposing predictions for medicines in the NHSBSA BNF code list (United K
 
 | Item | Count |
 |------|------|
-| **Drug Reports** | 677 |
+| **Drug Reports** | 588 |
 | **Total Predictions** | 12,218,290 |
 | **Unique Drugs** | 759 |
 | **Unique Indications** | 17,081 |
