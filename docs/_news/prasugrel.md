@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Prasugrel. 9 predicted indications."
 permalink: /news/prasugrel/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Prasugrel News
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Prasugrel with the latest he
 </div>
 
 ## Related News (50)
+
+### [Fungal Ulcer in Patient With Rheumatoid Arthritis Preceded Cancer Diagnosis](https://news.google.com/rss/articles/CBMiogFBVV95cUxQS3Ixdm00UW4zWjN6X3lwMlB1dkZ6dHdpT3dVMzU2SVJrV2hDdjJ0SGM4d1hBa2JQc01IMFFGNWZmLTVnVklKZzJhZHFpdG8tdEpxMC13OVc3akhGX3JneEhSQUFLa2FBUmY4UGZwUktYVmJ4QnNTU0VZcGxkRTRvRk5NR0RUV21RQWR0dm1NRDRUQ2hoUDM4ZV9vSlhGbnNBNVE?oc=5)
+
+2026-12-22 <span class="news-indication-tag">ulcer</span> <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxQS3Ixdm00UW4zWjN6X3lwMlB1dkZ6dHdpT3dVMzU2SVJrV2hDdjJ0SGM4d1hBa2JQc01IMFFGNWZmLTVnVklKZzJhZHFpdG8tdEpxMC13OVc3akhGX3JneEhSQUFLa2FBUmY4UGZwUktYVmJ4QnNTU0VZcGxkRTRvRk5NR0RUV21RQWR0dm1NRDRUQ2hoUDM4ZV9vSlhGbnNBNVE?oc=5)
+
+---
 
 ### [Migraine Impact, Not Vestibular Diagnosis, Linked to Illness Perception](https://news.google.com/rss/articles/CBMimgFBVV95cUxNNDUtVkV5R2hMaUZraVNtR1VRbmRSanRId3NfUDJBQ3FXV051bFdMSU9GRVpqNjd1cUIyd0lGNVhGUW95TzdkS3lZVllkb2NqVW5XMmJ1WFV5NDVhUVdyY3owd3I3WXhuY20wLV8ySkhuaW5jR1ZocDhrQ0JoRy1fazRyUlF6YkFrVnNNbkJWR0FJWjdrREhRN1dR?oc=5)
 
@@ -530,16 +540,6 @@ Source: [Kalkine Media](https://news.google.com/rss/articles/CBMitgFBVV95cUxOY0F
 <span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
 
 Source: [European Pharmaceutical Review](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPWW9tYU1rTWtPSV81Q2hTdm1SaFBMLUZtSklFZzkzOUpDUUhTRXpKWWdPczhlT3RSaWM4Nm5FTmpsa252TWRxeWh0NEVLRVViMk1HM2FlNDBkbFNiWm1XWThVaFlabDcyaWxWY0JZZGtJVHdMQ1FkeGs1NDVKcHlXRFYzaFIxSm9zV2ZUQXBJRXJZSXUzZmY2NzY4NFE0Q3p0Q1ZkbTVTTGVLeU52QmpSVzJnOUNmeGJGVm5VYzQxeHpJM1dZS0N2YjYwREl6bzBXVEtqdmdtOThlS3hP?oc=5)
-
----
-
-### [Can Qulipta and Ubrelvy Expand AbbVie's Reach in the Migraine Market? - Zacks Investment Research](https://news.google.com/rss/articles/CBMirAFBVV95cUxPb3o5T2FfVE5oZ1hfSUJGSkZXamZ5bWx4ZlZUZ2Z0Vm5qNWtEUElpdGRoTHpHS2lqLWIyYUY2MUU3OW1CMV9qN1daeE1HMjFGdTNHT3VacEp4dnhMMFBXeHpvMllCRG1Ca0c4RWQ5TVRSdnVOZVQycWJ2dndjRWotbGFhQVZMMkdLQWZ2N3ViWHpnUC04VS1nbktmNU1uM2VydWNqM25BQTFta0tx?oc=5)
-
-2026-12-03 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [Zacks Investment Research](https://news.google.com/rss/articles/CBMirAFBVV95cUxPb3o5T2FfVE5oZ1hfSUJGSkZXamZ5bWx4ZlZUZ2Z0Vm5qNWtEUElpdGRoTHpHS2lqLWIyYUY2MUU3OW1CMV9qN1daeE1HMjFGdTNHT3VacEp4dnhMMFBXeHpvMllCRG1Ca0c4RWQ5TVRSdnVOZVQycWJ2dndjRWotbGFhQVZMMkdLQWZ2N3ViWHpnUC04VS1nbktmNU1uM2VydWNqM25BQTFta0tx?oc=5) · [TradingView](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOR3NzTzdZcTh5SUYtd2RHZnB6cG9GVm1sMEEzRTVicmt1ODdfblo5RlFuT20xSWxEOVhQcVBMcTV6eUNxN05hTnhYaEwwNXg1OUEzT3VsZnVHOEVITThqRDM4WDFLb21pM1JheG9zaHhPc0xGcFE5UDBrMWVFLUpHV3NWdFNEMXJCbmxVR0pfRGFhVTAtT3A1MGVKdlBJY2tXZEk3ZWNTOVp1ZXhaYVNHdkRUX3RORmtpTXdlX2Zod0dGQQ?oc=5)
 
 ---
 

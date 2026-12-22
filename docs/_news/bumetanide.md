@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Bumetanide. 1 predicted indications."
 permalink: /news/bumetanide/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Bumetanide News
@@ -127,7 +127,7 @@ Source: [NeoTeo](https://news.google.com/rss/articles/CBMimgFBVV95cUxORFVXSHQ2Mj
 
 ### [Incident heart failure prediction in older adults with coexisting diabetes and coronary heart disease: an interpretable retrospective cohort model](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQczZoTk9OQzkwVGp6T2MwWDFYUmJ6bFhNZFZMVzVCRzlNNzJ3OFM4dXVQWklvSURCa2RXdnpJREpDNy1Hc2V0QnhzRjhndmhwNWp3TTlMQTN1b0xNOEJSclRyZ0xnRmhBMTItbklOMW1BWUEyQTVyOGZvbFJjSU5MM3ZvOWFFOFpZYVJlRFR1WXp2UGZIRXgydk50SnItcjZZMXpEUGIwcnA3QQ?oc=5)
 
-2026-12-09 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">heart failure</span>
+2026-12-09 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">heart failure</span>
 
 <span class="news-basis">Link: “heart failure” → original (approved) indication</span>
 
@@ -147,7 +147,7 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxOb
 
 ### [Blood transfusion strategy in ischemic heart failure with preserved ejection fraction and residual diffuse coronary artery disease - Baishideng Publishing Group](https://news.google.com/rss/articles/CBMiakFVX3lxTE42OWplc3ZxNmNGTUVUNXR4YTJ4c2h4THRFTG85YzBlbjJ4d1ZDSGdhZWNQcEJsZXZUOUtPd0lFRUhuOVFMLVNkdHljeHc3VTVFV0lmTzVvejRaT3JpaUJkYkllSFV2Nzh1OFE?oc=5)
 
-2026-12-09 <span class="news-indication-tag">heart failure</span>
+2026-12-09 <span class="news-indication-tag">coronary artery disease</span> <span class="news-indication-tag">heart failure</span>
 
 <span class="news-basis">Link: “heart failure” → original (approved) indication</span>
 

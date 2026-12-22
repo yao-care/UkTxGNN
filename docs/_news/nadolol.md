@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Nadolol. 4 predicted indications."
 permalink: /news/nadolol/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Nadolol News
@@ -140,7 +140,7 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxQU
 
 ### [Food colouring additives, both natural and synthetic, associated with higher incidence of hypertension and heart disease - The South First](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQaEFsdjBwUTBNX1cwS01tSmJ6WjRoSmh0MEVjUlR2ZzFLT2JnWURHVU9PVkdGcWNRUTFJR0JHS2NvV1JVd3FXdzFTUnlJSGp5S1ZmNXdrdjRFRE5QanFLT1Zib3lQN0hYa0pQelU0LVBDT1lHTE1OdXdudDd4NXZ0UFdSdnduUmJtRV9UNjd3dC0xU3hwTTVpODRxM1c4b19yeGw1RERTVnc2M3NzRFByUURaekR6dnpOcDRsdGlJM29EYlRvdzlLUmtQYU9sRWNSa1BmclNmOGJoRDVCTjdaR3IxcHhzT0E?oc=5)
 
-2026-12-17 <span class="news-indication-tag">hypertension</span>
+2026-12-17 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">heart disease</span>
 
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
@@ -280,7 +280,7 @@ Source: [Wales Online](https://news.google.com/rss/articles/CBMijAFBVV95cUxPa0Ju
 
 ### [Winter heart attack risk: Why cold weather can raise blood pressure, increase the heart's workload and put people with diabetes, high cholesterol or existing heart disease at greater risk, and what precautions can help protect your heart during the colder month - The Times of India](https://news.google.com/rss/articles/CBMizgNBVV95cUxPUmlwMVZqX0Z4bEdtbVpRQjlQNTJxRzd2cmtDdjNYSFQ2a2RXTDN4R0w0MDBvUVFhQUlGcUgtWTd5TUltcUltdFJTc3c0d3MyWnd2NEs2aXhSUWh4TVVCUFFWODR1QkpzWkNZUFF6dTRLTXYzeVB5UVdlQ1MxcW91bHdzX1VXOHl2c0NrWGxweWhUU1dyRzNWOGxEUVlPcHh1QzVWQ1ctSXRpUWxlQ1otaURKSkQzb2h0ZlA4T0ZSRXIxcmNrU3pJUEt0Y2dYck5SNlY0WEhIMjM2YlNGbUZHcjgzYTc1Vk9ONEhsdkZpWnZJSUFKM3VCTng1Q2xadmZOQmdSRUdQUU92ZklaellJZ0VqSlowREhMZFJpSDh1TnA3S25teF9JbzV1MmpEcnBfZ0ZaNWRGYUFjdkphYi1BYzZaRWFEb3Z6MjhVaTdqZ2VaT3l0eVhvYUc0UjNZU1YxeUtGOVRldEhqdGU5MW5fQmtMRWhHZFFzOGVaZzRnN2NqNUFscHMzVDlxbnE0dkxsdW5FRERFWjU2d3NSY3VCWm1GMDAySkNhLTY1TkdIY1RnYi1leFU0MGk4eHpleHM2N0hfVEoyRGdYZVVwdmfSAdYDQVVfeXFMTkxhNWlQT1NoaEpxNTJtb2xldG5uNG0xMEVPU3dISjBzREdPcTNLNjNveG9RbXpvNVV5bGxPUUVjcUJGdl9temI3dGlSQmtJZlp2NzJQS2JEMnBmQTJVWFV3UUd6eElUZUVucGdvdGZtS0pnanNPN09WZktDdVpyYUlYVlhESDM0ZmpwaEJWdmlwMHN0RFZCOXFiOEk1cFRUbWl6bE9WNnVvd3I4ODJDSTlWZlNJLWxZMHJjVnc2angtT29DWlJ5bzlFT1c5aUprTGp3dm9NWWRyRlY1M2JuMWdHNksweVJ6cWdlTjN3dWVwYUwzZUluRGQ3eVZuUmhfZmdtQnFzSkl4ZVNaNkE1Vl9ncnNPRFN6ZXM1a0VPRldJTlMzc2JvSGRHSUVfaDBnR0pjZWtwWmcyS1BJVGUzS0hEaG9JcF9Yb1B6aXdWVXM2cFhyNF9fLU5YZ205YnBWZERjd296NS1NSEd5Qm1jR3lENTVCMDZrMmhuZkpKUmU1VXNEaS0xZzJ1OV93UnRkWWlTc21icGdjbC1BM3ZiaXA2bGlkT1U5bjBGMk91MHMxNjZkSEFTeDJJeDMzcnZVOG5PdFg0ZDRabEpvdlRNUzd1dlp3LXc?oc=5)
 
-2026-12-12 <span class="news-drug-tag">Cholesterol</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">blood pressure</span> <span class="news-indication-tag">high cholesterol</span>
+2026-12-12 <span class="news-drug-tag">Cholesterol</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">blood pressure</span> <span class="news-indication-tag">high cholesterol</span> <span class="news-indication-tag">heart disease</span>
 
 <span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
 
@@ -350,7 +350,7 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 
 ### [Food Colouring, Additives Linked To High Risk Of Heart Disease, High Blood Pressure, Others - Channels Television](https://news.google.com/rss/articles/CBMixgFBVV95cUxOa2xVaThIcXFVVUhoZF9qM1JZNTdjcHFWT04wVTBXWEpmQnkwRmwxWWFfNGg4b185NnFrc1daOGMzUnpDTml0dXBCamZReUNaRnVhRjFoR1lmSGc4YmpmbE1wMHhhdHI2SkpsQW9jeFpUQWVvNDdIUEdFSExpS1lIQ1FobFRCbndHRVQzU3c2S3labEF1MWNVakY5NF9mUUlkTXg1dEcyQS1Hc1dKUVpTSTRBNUdMQmJ5Y2U4UzRpWUNuVVROc2c?oc=5)
 
-2026-12-08 <span class="news-indication-tag">high blood pressure</span>
+2026-12-08 <span class="news-indication-tag">high blood pressure</span> <span class="news-indication-tag">heart disease</span>
 
 <span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
 
@@ -370,7 +370,7 @@ Source: [MedPage Today](https://news.google.com/rss/articles/CBMickFVX3lxTE56Q3N
 
 ### [Food Packaging Contaminants Tied to Hypertension, Diabetes and Cardiovascular Disease - News and Statistics](https://news.google.com/rss/articles/CBMixgFBVV95cUxQckp0VHhIa19PSUZjVExfY3ZvdC1Kd3FSWVZiZXNqczFYY2hXZ0xtblhUZnB4WlBGQllINS0tOGlNZGwyN2lXQ2xWZGdxVUpjd05IV2xCUEdJaFFxdDV6bFVOSlhrNkhnWTl0VTRIMEdhUzZWcHZMSmRJeXRDRVlzVjNxTVY2VnNuSkRoQUlLdHNELTNKei1ucGhueldjNWpvOWx2UGI0SFVIVWp1c2xOM3V4NHZmVmZ6N0NaOWgxdl9LcUtyelE?oc=5)
 
-2026-12-08 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">hypertension</span>
+2026-12-08 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">cardiovascular disease</span>
 
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
@@ -380,7 +380,7 @@ Source: [IndexBox](https://news.google.com/rss/articles/CBMixgFBVV95cUxQckp0VHhI
 
 ### [Study Links Food Chemicals to Hypertension and Heart Disease](https://news.google.com/rss/articles/CBMiakFVX3lxTE5oTG80dEhEbWc4LVRNQ0xXQnppSUVoNVRWUXdBWm1QSDlvWVF5T293TmtycmRmUVFPTjZROGZxZW5VZ2dYQTJjQnlabEVFa0t0STVVb3N5bVA2VjRMSTgtOWlXTmUzRWdybUE?oc=5)
 
-2026-12-08 <span class="news-indication-tag">hypertension</span>
+2026-12-08 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">heart disease</span>
 
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
@@ -390,7 +390,7 @@ Source: [cwibc.co.id](https://news.google.com/rss/articles/CBMiakFVX3lxTE5oTG80d
 
 ### [Common chemicals in food may raise risk of hypertension and heart disease: Studies](https://news.google.com/rss/articles/CBMitgFBVV95cUxOZV9qSGV0MVh6cVpNR05tSmVULTV4R216dXk5V3NSbXJfMGhJejhRQjJkeW1VdTQxWTRYWXNRbGJHeHRtbjFPak41YkhjWFlxbDhjQkphY3ZzRWN2V1oyNWEtZlhuLWJ3R2U5QzU5Zl9PTXNKci1sMl9hQ0IxMlotcVl3cUJMWUhna0stOTFvYm5JYVhXdmVvMjFwTTlEb3dMWnhLdE96WjhmbXVXelY0LWYwbnYxQQ?oc=5)
 
-2026-12-08 <span class="news-indication-tag">hypertension</span>
+2026-12-08 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">heart disease</span>
 
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
@@ -400,7 +400,7 @@ Source: [联合早报](https://news.google.com/rss/articles/CBMitgFBVV95cUxOZV9q
 
 ### [Chemicals in everyday foods linked to high blood pressure, diabetes and heart disease, study finds](https://news.google.com/rss/articles/CBMiigFBVV95cUxOejNtUm80QVFwU0ZQaFRuVnJyeXI1N3dOeG9HOUhsb1V0c2ZFQUplWVJYZU9jUlFmX3RQZlRZN0dkanpBUXl0MjljWkN0QktVd2tIQUhkOUFiTkFINmlKN2g2akUtZDlHNWU2VjJ2UlQyU1k5eTJzeU9PaURxNmctSFZZNmhJMGNiV2c?oc=5)
 
-2026-12-08 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">high blood pressure</span>
+2026-12-08 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">high blood pressure</span> <span class="news-indication-tag">heart disease</span>
 
 <span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
 
@@ -430,7 +430,7 @@ Source: [Queen Mary University of London](https://news.google.com/rss/articles/C
 
 ### [Vegetarian diets offer no clear advantage against diabetes, hypertension or heart disease, study finds - The South First](https://news.google.com/rss/articles/CBMizwFBVV95cUxNeEVOOUlMRnlDcExRR3ZYaGdKcXQwSHFwWEc2blVqZDFOb210VFdjVlNqNkRId3owUFdfM0s1ZGJmVHhkd0Y1R1d1VWs1Z3JFd2VrVktsYlhyLUpsOUZRbnY0ektaUEpnTFBsS0hlNzFBM3A5OFF2TUdWSF91NGtwa1J6eWpueXkxd0FLMzhSSXJKOHpadHV1UjA4N09ZZ3QybjRSNnpzdXFnbUJtcHlLMm5FQ1k0QkRSYVd3NXZoTWZUbmt1Z1loWTh0SVBwbG8?oc=5)
 
-2026-12-05 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">hypertension</span>
+2026-12-05 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">heart disease</span>
 
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 

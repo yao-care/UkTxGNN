@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Flavoxate. 8 predicted indications."
 permalink: /news/flavoxate/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Flavoxate News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Flavoxate?">
-<strong>Flavoxate</strong> currently has <strong>45 news articles</strong>, with 8 predicted indications.
+<strong>Flavoxate</strong> currently has <strong>50 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,57 @@ This page combines the AI-predicted indications for Flavoxate with the latest he
 <p><a href="{{ '/drugs/flavoxate/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (45)
+## Related News (50)
+
+### [Fungal Ulcer in Patient With Rheumatoid Arthritis Preceded Cancer Diagnosis](https://news.google.com/rss/articles/CBMiogFBVV95cUxQS3Ixdm00UW4zWjN6X3lwMlB1dkZ6dHdpT3dVMzU2SVJrV2hDdjJ0SGM4d1hBa2JQc01IMFFGNWZmLTVnVklKZzJhZHFpdG8tdEpxMC13OVc3akhGX3JneEhSQUFLa2FBUmY4UGZwUktYVmJ4QnNTU0VZcGxkRTRvRk5NR0RUV21RQWR0dm1NRDRUQ2hoUDM4ZV9vSlhGbnNBNVE?oc=5)
+
+2026-12-22 <span class="news-indication-tag">ulcer</span> <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “ulcer” → predicted indication “peptic ulcer disease” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxQS3Ixdm00UW4zWjN6X3lwMlB1dkZ6dHdpT3dVMzU2SVJrV2hDdjJ0SGM4d1hBa2JQc01IMFFGNWZmLTVnVklKZzJhZHFpdG8tdEpxMC13OVc3akhGX3JneEhSQUFLa2FBUmY4UGZwUktYVmJ4QnNTU0VZcGxkRTRvRk5NR0RUV21RQWR0dm1NRDRUQ2hoUDM4ZV9vSlhGbnNBNVE?oc=5)
+
+---
+
+### [Sanqidan Add-On Linked to Better Ulcer Repair in Diabetic Rats](https://news.google.com/rss/articles/CBMikAFBVV95cUxOM0FfQVhjVWUzaTl2QkR0RlVMcUNCWjNGRU9pSkdfYXY2bFRabVZ0VXhxTnZnMllRWktwc3V4bmE2N0ZMeEpfMk9QZXl1S0s5em96aE1SRHA1a0RiQUlBQnBCV1ZLdW5UcGpRRFJ3bXp0ZUN6YS1FRWk1SmN2SW9EUWlwc0ptYnNHZWZLbGdGaXc?oc=5)
+
+2026-12-22 <span class="news-indication-tag">ulcer</span>
+
+<span class="news-basis">Link: “ulcer” → predicted indication “peptic ulcer disease” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikAFBVV95cUxOM0FfQVhjVWUzaTl2QkR0RlVMcUNCWjNGRU9pSkdfYXY2bFRabVZ0VXhxTnZnMllRWktwc3V4bmE2N0ZMeEpfMk9QZXl1S0s5em96aE1SRHA1a0RiQUlBQnBCV1ZLdW5UcGpRRFJ3bXp0ZUN6YS1FRWk1SmN2SW9EUWlwc0ptYnNHZWZLbGdGaXc?oc=5)
+
+---
+
+### [FibroBiologics Eyes February for Diabetic Foot Ulcer Data](https://news.google.com/rss/articles/CBMijgFBVV95cUxPVTZURFd3UXl0cWQ4MTZWTUVKazcxYTFaUXd5cFhEbllqek9UVlNVTzI2cWR5WVl0U2g1SU15ZTNJRE55RXdhVm5RcjV1RE43c1JpU0VhSkFGQzlqV05FU1QyUVNNQlRrVF9zaXFaNzJDMmp2elRoSk5JRWV2WEFqR0J0V0w0NWhrX2diXzZR?oc=5)
+
+2026-12-21 <span class="news-indication-tag">ulcer</span>
+
+<span class="news-basis">Link: “ulcer” → predicted indication “peptic ulcer disease” (L5)</span>
+
+Source: [StockTitan](https://news.google.com/rss/articles/CBMijgFBVV95cUxPVTZURFd3UXl0cWQ4MTZWTUVKazcxYTFaUXd5cFhEbllqek9UVlNVTzI2cWR5WVl0U2g1SU15ZTNJRE55RXdhVm5RcjV1RE43c1JpU0VhSkFGQzlqV05FU1QyUVNNQlRrVF9zaXFaNzJDMmp2elRoSk5JRWV2WEFqR0J0V0w0NWhrX2diXzZR?oc=5)
+
+---
+
+### [Ilyang Pharmaceutical Jumps 17% After Noltec Ulcer-Prevention Trial Meets Goal - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE1ockNpdTRUNlpvS3dWUXFwWkoyeElhSUVCQmg1YjZ3ZEtQSE04eTFoakJPS1dUZXRyN3FYRXJ4T3d0cFFzY2FaR1l4Um83Y2tjVllhaWxyTG5FZXo5OWV2Z082bFVaQTJEMkFTdk9PNFh6UnlSeFE?oc=5)
+
+2026-12-21 <span class="news-indication-tag">ulcer</span>
+
+<span class="news-basis">Link: “ulcer” → predicted indication “peptic ulcer disease” (L5)</span>
+
+Source: [BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE1ockNpdTRUNlpvS3dWUXFwWkoyeElhSUVCQmg1YjZ3ZEtQSE04eTFoakJPS1dUZXRyN3FYRXJ4T3d0cFFzY2FaR1l4Um83Y2tjVllhaWxyTG5FZXo5OWV2Z082bFVaQTJEMkFTdk9PNFh6UnlSeFE?oc=5)
+
+---
+
+### [Ilyang Pharmaceutical shares rise 10% after ulcer prevention trial](https://news.google.com/rss/articles/CBMigAFBVV95cUxNeG5OUk53c0NhaVNkYVQ3RXNGQUZ4M2R5STk2bGxDT3pUQWlGZWQyQXNvaGx4X2xGbE5peXc4TmtmbW5KYUptOXpQdEJKMVhLUDNYRzRnUU4zMmJUNHVCMnVuaVhOcHlDVV9wNm12a2hRWlR1X1Z1WFJuLTQ0NHpIWdIBlAFBVV95cUxNVmdTSHB6Y0NlMXdrNE9jQzFzbkNPZFBRQTlSaDZhMkNvaElfaVNUMFdmNnRZdlpPMjlxMXpkMDAwb3QtOG5wRUYyY3pTUEF6R2JHWXNwcTBYeUNENUZUa1MxWUN3emxOLUQzaU5Nc0phZU9JWS1ObjQtRm1Dbm4tNmRZT3NGMTFNNHFUMXdoTF93Wm9N?oc=5)
+
+2026-12-21 <span class="news-indication-tag">ulcer</span>
+
+<span class="news-basis">Link: “ulcer” → predicted indication “peptic ulcer disease” (L5)</span>
+
+Source: [Chosunbiz](https://news.google.com/rss/articles/CBMigAFBVV95cUxNeG5OUk53c0NhaVNkYVQ3RXNGQUZ4M2R5STk2bGxDT3pUQWlGZWQyQXNvaGx4X2xGbE5peXc4TmtmbW5KYUptOXpQdEJKMVhLUDNYRzRnUU4zMmJUNHVCMnVuaVhOcHlDVV9wNm12a2hRWlR1X1Z1WFJuLTQ0NHpIWdIBlAFBVV95cUxNVmdTSHB6Y0NlMXdrNE9jQzFzbkNPZFBRQTlSaDZhMkNvaElfaVNUMFdmNnRZdlpPMjlxMXpkMDAwb3QtOG5wRUYyY3pTUEF6R2JHWXNwcTBYeUNENUZUa1MxWUN3emxOLUQzaU5Nc0phZU9JWS1ObjQtRm1Dbm4tNmRZT3NGMTFNNHFUMXdoTF93Wm9N?oc=5)
+
+---
 
 ### [ADHD Sleep Hypothesis Proposes Testing Wakefulness and Alzheimer’s Biomarkers](https://news.google.com/rss/articles/CBMiowFBVV95cUxPUjh0VDNFbFotYzhvMDA1YlN0ajRuNmtQUWlxcFRncFZNNmdNMk1vRGZyRnU0aEtKV2FScERiRXQ4NkRscGVUXzFSUzBndFRMV0ZMb3RwbmxaZVpjNDlaSTZnN1dELWNrbzZRaFhCV241VEVvY1EtSTVTMEpyX1VCN3M2elZuazlNMGFWcTVQcjZwRjRCa3NoSlFRRzRnU05DUHZ3?oc=5)
 

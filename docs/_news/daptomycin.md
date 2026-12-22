@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Daptomycin. 9 predicted indications."
 permalink: /news/daptomycin/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # Daptomycin News
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Daptomycin with the latest h
 </div>
 
 ## Related News (50)
+
+### [Fungal Ulcer in Patient With Rheumatoid Arthritis Preceded Cancer Diagnosis](https://news.google.com/rss/articles/CBMiogFBVV95cUxQS3Ixdm00UW4zWjN6X3lwMlB1dkZ6dHdpT3dVMzU2SVJrV2hDdjJ0SGM4d1hBa2JQc01IMFFGNWZmLTVnVklKZzJhZHFpdG8tdEpxMC13OVc3akhGX3JneEhSQUFLa2FBUmY4UGZwUktYVmJ4QnNTU0VZcGxkRTRvRk5NR0RUV21RQWR0dm1NRDRUQ2hoUDM4ZV9vSlhGbnNBNVE?oc=5)
+
+2026-12-22 <span class="news-indication-tag">ulcer</span> <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5); “arthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxQS3Ixdm00UW4zWjN6X3lwMlB1dkZ6dHdpT3dVMzU2SVJrV2hDdjJ0SGM4d1hBa2JQc01IMFFGNWZmLTVnVklKZzJhZHFpdG8tdEpxMC13OVc3akhGX3JneEhSQUFLa2FBUmY4UGZwUktYVmJ4QnNTU0VZcGxkRTRvRk5NR0RUV21RQWR0dm1NRDRUQ2hoUDM4ZV9vSlhGbnNBNVE?oc=5)
+
+---
 
 ### [New cartilage model to aid testing of arthritis treatments - Irish Medical Times](https://news.google.com/rss/articles/CBMimgFBVV95cUxOWUhqazNCU3pfRGZjYTdsQmNyVzlabm84OGRuY2lqTVNPREtZWUxXamJnd18yTFR5RVV5NXVsT1YwMzltSUdPOFlUUDBkVE1SVy15MTF3ZVI4M2NhWWtwNVlkcXJVRjh3dVM4Z2ZrS2ZxT0plQjVUT3VJajB4YzhGLUc4TU1qSHV3Q2lrclBEMUZxNGFXalRaSWpn?oc=5)
 
@@ -530,16 +540,6 @@ Source: [New York Post](https://news.google.com/rss/articles/CBMingFBVV95cUxPR1V
 <span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
 
 Source: [EMJ](https://news.google.com/rss/articles/CBMisgFBVV95cUxNUWI5S1RFQm91aVRwQUdRWXJJZ2E1S2dRY0NrbGx0TFNxSWxTX3pYeGhtNm9zeXRtUVA4c21VTF9JdWdraGpuOHF0VkJzTTA0UTNkd0dfclRZeks2RWFfWEs3QUdqZU5WUm12bkFvbG4weGxUODF6cW9WLW5EdFFFVzlWamtoNnZxbzVzOWVMcUJBLUZIYlpOR05LWDhtQUVFWDRDb3RWZy0yOElSQVN3Y25B?oc=5)
-
----
-
-### [Ultraprocessed foods associated with increased risk for rheumatoid arthritis](https://news.google.com/rss/articles/CBMixAFBVV95cUxQTV9DRlJ1UE1ncGVoZUo5ZTdfVk03eFFUVkhmMFRUN0ZnZWR2ejFTclZDREFRWFJQZFduZS1veUFzWFpBSVd3eThZNTZWWHBKT2Jyc1daNFZMYkZpbFdPclN6aDgycjBaVWVQSGprQWE1cVc3WUR3MjRvNTI0TzdGTDdTc0JTeDlWUGg0VUpCVWQ1SGJQaWhMbHhnMlppbzNGZlhuckRQeHd6clVNMkJaa0NtaEhxV3kxdmRmdzMxbUZZR3Js?oc=5)
-
-2026-11-30 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5); “arthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [Healio](https://news.google.com/rss/articles/CBMixAFBVV95cUxQTV9DRlJ1UE1ncGVoZUo5ZTdfVk03eFFUVkhmMFRUN0ZnZWR2ejFTclZDREFRWFJQZFduZS1veUFzWFpBSVd3eThZNTZWWHBKT2Jyc1daNFZMYkZpbFdPclN6aDgycjBaVWVQSGprQWE1cVc3WUR3MjRvNTI0TzdGTDdTc0JTeDlWUGg0VUpCVWQ1SGJQaWhMbHhnMlppbzNGZlhuckRQeHd6clVNMkJaa0NtaEhxV3kxdmRmdzMxbUZZR3Js?oc=5)
 
 ---
 

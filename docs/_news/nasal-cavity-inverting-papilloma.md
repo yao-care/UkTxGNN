@@ -3,9 +3,9 @@ layout: default
 title: "inverted papilloma (nasal cavity inverting papilloma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about inverted papilloma (nasal cavity inverting papilloma). 1 articles, 1 related drugs."
+description: "Health news about inverted papilloma (nasal cavity inverting papilloma). 1 articles, 2 related drugs."
 permalink: /news/nasal-cavity-inverting-papilloma/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-22
 ---
 
 # inverted papilloma (nasal cavity inverting papilloma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about inverted papilloma (nasal cavity inverting papilloma)?">
-<strong>inverted papilloma (nasal cavity inverting papilloma)</strong> currently has <strong>1 news articles</strong> and 1 related drugs.
+<strong>inverted papilloma (nasal cavity inverting papilloma)</strong> currently has <strong>1 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -27,6 +27,7 @@ This page brings together the latest health news about “inverted papilloma” 
 <p>The AI-predicted indications of the following drugs include this disease. Predictions have not been clinically validated:</p>
 <ul>
 <li><a href="{{ '/drugs/podofilox/' | relative_url }}">Podofilox</a></li>
+<li><a href="{{ '/drugs/podophyllotoxin/' | relative_url }}">Podophyllotoxin</a></li>
 </ul>
 </div>
 

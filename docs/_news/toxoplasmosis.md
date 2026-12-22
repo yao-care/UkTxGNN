@@ -3,9 +3,9 @@ layout: default
 title: "toxoplasmosis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about toxoplasmosis. 1 articles, 1 related drugs."
+description: "Health news about toxoplasmosis. 3 articles, 1 related drugs."
 permalink: /news/toxoplasmosis/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-22
 ---
 
 # toxoplasmosis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about toxoplasmosis?">
-<strong>toxoplasmosis</strong> currently has <strong>1 news articles</strong> and 1 related drugs.
+<strong>toxoplasmosis</strong> currently has <strong>3 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “toxoplasmosis” and l
 </ul>
 </div>
 
-## Related News (1)
+## Related News (3)
+
+### [Review Highlights C3’s Role in Mouse Toxoplasmosis Synapse Loss](https://news.google.com/rss/articles/CBMikAFBVV95cUxNRzlzZndVZnVJam9PdThkYUxfY0JwMlQtWExvOEQ2eHBjNFRlOGRsYVVrcXIzQ3JsRU1rYVdBRnladmY2QlVwZzloeTVjb1U5ckF2Mk82bGxXMkY3ZGZ3N1FYQWt6Yjh6NkIyZXRMWHVzSmZrbkh3WmZ5V2dQQ1BldzhFeE5EYWw2bUp4VzJtTHo?oc=5)
+
+2026-12-22
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikAFBVV95cUxNRzlzZndVZnVJam9PdThkYUxfY0JwMlQtWExvOEQ2eHBjNFRlOGRsYVVrcXIzQ3JsRU1rYVdBRnladmY2QlVwZzloeTVjb1U5ckF2Mk82bGxXMkY3ZGZ3N1FYQWt6Yjh6NkIyZXRMWHVzSmZrbkh3WmZ5V2dQQ1BldzhFeE5EYWw2bUp4VzJtTHo?oc=5)
+
+---
+
+### [Review Finds RH Strains Dominate Congenital Toxoplasmosis Models](https://news.google.com/rss/articles/CBMikwFBVV95cUxNVFBxbHpMQXNuM0NjcVo4UVlWOVVQNk5yLUROTnRaOWVuUFJILXVfcmtBZW5ubkVtTVU0Y2hEMGM0OE9lVWp1SkJkeVRvSVJTeWM1WURWUWphblJTQ3prVnlUUmowd2JOT2phOVR5QUc1bW9uNmdHTlBUbkZsbDlzRDFvRGpCdlV6OU1SYk9uSlFsUmM?oc=5)
+
+2026-12-22
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikwFBVV95cUxNVFBxbHpMQXNuM0NjcVo4UVlWOVVQNk5yLUROTnRaOWVuUFJILXVfcmtBZW5ubkVtTVU0Y2hEMGM0OE9lVWp1SkJkeVRvSVJTeWM1WURWUWphblJTQ3prVnlUUmowd2JOT2phOVR5QUc1bW9uNmdHTlBUbkZsbDlzRDFvRGpCdlV6OU1SYk9uSlFsUmM?oc=5)
+
+---
 
 ### [Kidney transplant fever traced to toxoplasmosis by blood sequencing](https://news.google.com/rss/articles/CBMilwFBVV95cUxNckx6SkVrV0xXeU9GQnNjRlNCQjVudW95dGxlbzIzZ1BSTzA4QjcwbWZhLXpDSUFnTnVoTmdZeVJhSHg2dGFDNUFtdFBjcHlZX0tDcjJ1dFJkSHBVT2NYMkJxX0xmQWhIa29ybE1JNGZfRzFacW1QUDdSUVdtcmFKUTBObXdNLVNZWTdBZDNpUWlUX1RBZEtz?oc=5)
 

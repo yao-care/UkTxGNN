@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Nepafenac. 10 predicted indications."
 permalink: /news/nepafenac/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-22
 ---
 
 # Nepafenac News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Nepafenac?">
-<strong>Nepafenac</strong> currently has <strong>16 news articles</strong>, with 10 predicted indications.
+<strong>Nepafenac</strong> currently has <strong>18 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Nepafenac with the latest he
 <p><a href="{{ '/drugs/nepafenac/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (16)
+## Related News (18)
+
+### [Paley Gets Funding to Study Gut-Eye Disease Link - Mirage News](https://news.google.com/rss/articles/CBMijAFBVV95cUxOdHpoUWR0bERIdEtCWXRhbWNiVDhpajhiQUtrUnR6aFVxeFNzT2JPNU1xMUlfa3J5c0tvdVJ3dnFkREpBM3h1ZmxQZTliRG9ucDV0SXVjaTRtMjItMkNhZDhpSDlZYVA4N1dNOHZCajAxTjk4cGFtVnNQS0F4Uy1FVlN0ZDNoQWtVQWR1Xw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">eye disease</span>
+
+<span class="news-basis">Link: “eye disease” → predicted indication “eye disease” (L1)</span>
+
+Source: [Mirage News](https://news.google.com/rss/articles/CBMijAFBVV95cUxOdHpoUWR0bERIdEtCWXRhbWNiVDhpajhiQUtrUnR6aFVxeFNzT2JPNU1xMUlfa3J5c0tvdVJ3dnFkREpBM3h1ZmxQZTliRG9ucDV0SXVjaTRtMjItMkNhZDhpSDlZYVA4N1dNOHZCajAxTjk4cGFtVnNQS0F4Uy1FVlN0ZDNoQWtVQWR1Xw?oc=5)
+
+---
+
+### [Paley receives funding to study connection between gut inflammation, eye disease](https://news.google.com/rss/articles/CBMiswFBVV95cUxOYjlrU0FpTG9nc1RNLUVORUpMS2xvektDcFlhLXlEeVpuV19pRVhZNnc5TDFjNmtVME1CMDNwLXdQa0s4czNSN2E4VjFmVUVxQ1l2TEZ4cFhrR1EwWWdLRjFSVk9PTktUVGQ3SWNPcTVvQTNyU2JnZ2l1TVdqdWlmbEZXU3MxY2E2ZWxqTWRNV040NXhCdEgyVmM2QlFEVUZvMTlXU2otN2RnOG5vTFN5c1Bnbw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">eye disease</span>
+
+<span class="news-basis">Link: “eye disease” → predicted indication “eye disease” (L1)</span>
+
+Source: [WashU](https://news.google.com/rss/articles/CBMiswFBVV95cUxOYjlrU0FpTG9nc1RNLUVORUpMS2xvektDcFlhLXlEeVpuV19pRVhZNnc5TDFjNmtVME1CMDNwLXdQa0s4czNSN2E4VjFmVUVxQ1l2TEZ4cFhrR1EwWWdLRjFSVk9PTktUVGQ3SWNPcTVvQTNyU2JnZ2l1TVdqdWlmbEZXU3MxY2E2ZWxqTWRNV040NXhCdEgyVmM2QlFEVUZvMTlXU2otN2RnOG5vTFN5c1Bnbw?oc=5)
+
+---
 
 ### [Celltrion Launches Eye Disease Biosimilar in Brazil, Expanding Its Latin American Presence - Korea IT Times](https://news.google.com/rss/articles/CBMicEFVX3lxTE5kRnZQeEVXNld5Sk9yUkd3Q2hOZjFMNkwyLUZNNGpLNjZqZXFwT0dfbUxzb2dkb0o5dmZnZWFMXzVueWg4UWx4U2J3cG40RXdqRlIwUU5DUVFPRDZXWHczZGlQVG9QdDEtSHdSTFpENTA?oc=5)
 

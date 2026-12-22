@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Famciclovir. 9 predicted indications."
 permalink: /news/famciclovir/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Famciclovir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Famciclovir?">
-<strong>Famciclovir</strong> currently has <strong>35 news articles</strong>, with 9 predicted indications.
+<strong>Famciclovir</strong> currently has <strong>36 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Famciclovir with the latest 
 <li class="indication-matched">malignant pleural mesothelioma<span class="indication-tag">📰 malignant pleural mesothelioma</span></li>
 <li>AIDS-related disorder</li>
 <li>malignant epithelioid mesothelioma</li>
-<li>chickenpox</li>
+<li class="indication-matched">chickenpox<span class="indication-tag">📰 chickenpox</span></li>
 <li>sarcomatoid mesothelioma</li>
 <li>malignant visceral pleura tumor</li>
 </ul></li>
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Famciclovir with the latest 
 <p><a href="{{ '/drugs/famciclovir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (35)
+## Related News (36)
+
+### [Kwai Chung Hospital reports chickenpox cluster in male ward - The Standard (HK)](https://news.google.com/rss/articles/CBMirwFBVV95cUxOMEJRRU5PNWIxdzVlX1diaTdfV1piSi1sTjJNY1pjaUZPV3dYZTRlUU51dnFic19KRkhaSnpaTDh5eW5nd0EwLW1zSGNLMjZ5OS15RGRQOVhPbWNOMGROalVmUjQwYmcwbnpZLVRkc3J0S3dwWjBjakNyOGRjOFFzRk4wWTJ3M0lOUVNuMlUyUzFQb1BQa0s0WnpQc2MyLVU3NVdKeVdsQUpWZFBZdVJV?oc=5)
+
+2026-12-21 <span class="news-indication-tag">chickenpox</span>
+
+<span class="news-basis">Link: “chickenpox” → predicted indication “chickenpox” (L5)</span>
+
+Source: [The Standard (HK)](https://news.google.com/rss/articles/CBMirwFBVV95cUxOMEJRRU5PNWIxdzVlX1diaTdfV1piSi1sTjJNY1pjaUZPV3dYZTRlUU51dnFic19KRkhaSnpaTDh5eW5nd0EwLW1zSGNLMjZ5OS15RGRQOVhPbWNOMGROalVmUjQwYmcwbnpZLVRkc3J0S3dwWjBjakNyOGRjOFFzRk4wWTJ3M0lOUVNuMlUyUzFQb1BQa0s0WnpQc2MyLVU3NVdKeVdsQUpWZFBZdVJV?oc=5)
+
+---
 
 ### [Exploring Lingering Mystery Of Long COVID - Mirage News](https://news.google.com/rss/articles/CBMigwFBVV95cUxPZGdnR1ZhM1hGR25OYkhHdFBLR0VSWE93ZVNhQlp0NVBiSm9WZHloWmxMNm14Q3ppR0lsV3A1LVdWRUtKRkVfZDFhQ01BUXFEelpqTkRSTHdUQlM1RFRBbHdhSTlGYlQxUFNpQnRnSXNGajhWZm5VUnJadHpYQ1d0T29GRQ?oc=5)
 

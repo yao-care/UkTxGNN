@@ -3,9 +3,9 @@ layout: default
 title: "photosensitivity (photosensitivity disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about photosensitivity (photosensitivity disease). 3 articles, 1 related drugs."
+description: "Health news about photosensitivity (photosensitivity disease). 3 articles, 2 related drugs."
 permalink: /news/photosensitivity-disease/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-22
 ---
 
 # photosensitivity (photosensitivity disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about photosensitivity (photosensitivity disease)?">
-<strong>photosensitivity (photosensitivity disease)</strong> currently has <strong>3 news articles</strong> and 1 related drugs.
+<strong>photosensitivity (photosensitivity disease)</strong> currently has <strong>3 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -27,6 +27,7 @@ This page brings together the latest health news about “photosensitivity” an
 <p>The AI-predicted indications of the following drugs include this disease. Predictions have not been clinically validated:</p>
 <ul>
 <li><a href="{{ '/drugs/podofilox/' | relative_url }}">Podofilox</a></li>
+<li><a href="{{ '/drugs/podophyllotoxin/' | relative_url }}">Podophyllotoxin</a></li>
 </ul>
 </div>
 

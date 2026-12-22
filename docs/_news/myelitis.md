@@ -3,9 +3,9 @@ layout: default
 title: "myelitis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about myelitis. 3 articles, 5 related drugs."
+description: "Health news about myelitis. 3 articles, 8 related drugs."
 permalink: /news/myelitis/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # myelitis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about myelitis?">
-<strong>myelitis</strong> currently has <strong>3 news articles</strong> and 5 related drugs.
+<strong>myelitis</strong> currently has <strong>3 news articles</strong> and 8 related drugs.
 </p>
 
 <div class="key-takeaway">

@@ -3,9 +3,9 @@ layout: default
 title: "sore throat (pharyngitis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about sore throat (pharyngitis). 5 articles, 9 related drugs."
+description: "Health news about sore throat (pharyngitis). 5 articles, 11 related drugs."
 permalink: /news/pharyngitis/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-22
 ---
 
 # sore throat (pharyngitis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about sore throat (pharyngitis)?">
-<strong>sore throat (pharyngitis)</strong> currently has <strong>5 news articles</strong> and 9 related drugs.
+<strong>sore throat (pharyngitis)</strong> currently has <strong>5 news articles</strong> and 11 related drugs.
 </p>
 
 <div class="key-takeaway">

@@ -3,9 +3,9 @@ layout: default
 title: "salmonellosis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about salmonellosis. 1 articles, 2 related drugs."
+description: "Health news about salmonellosis. 1 articles, 3 related drugs."
 permalink: /news/salmonellosis/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-22
 ---
 
 # salmonellosis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about salmonellosis?">
-<strong>salmonellosis</strong> currently has <strong>1 news articles</strong> and 2 related drugs.
+<strong>salmonellosis</strong> currently has <strong>1 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">

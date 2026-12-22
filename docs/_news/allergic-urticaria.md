@@ -3,9 +3,9 @@ layout: default
 title: "hives (allergic urticaria) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about hives (allergic urticaria). 14 articles, 10 related drugs."
+description: "Health news about hives (allergic urticaria). 14 articles, 15 related drugs."
 permalink: /news/allergic-urticaria/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-22
 ---
 
 # hives (allergic urticaria) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about hives (allergic urticaria)?">
-<strong>hives (allergic urticaria)</strong> currently has <strong>14 news articles</strong> and 10 related drugs.
+<strong>hives (allergic urticaria)</strong> currently has <strong>14 news articles</strong> and 15 related drugs.
 </p>
 
 <div class="key-takeaway">

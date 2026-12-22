@@ -3,9 +3,9 @@ layout: default
 title: "ulcer (peptic ulcer disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about ulcer (peptic ulcer disease). 11 articles, 4 related drugs."
+description: "Health news about ulcer (peptic ulcer disease). 16 articles, 6 related drugs."
 permalink: /news/peptic-ulcer-disease/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-22
 ---
 
 # ulcer (peptic ulcer disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about ulcer (peptic ulcer disease)?">
-<strong>ulcer (peptic ulcer disease)</strong> currently has <strong>11 news articles</strong> and 4 related drugs.
+<strong>ulcer (peptic ulcer disease)</strong> currently has <strong>16 news articles</strong> and 6 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,47 @@ This page brings together the latest health news about “ulcer” and lists the
 </ul>
 </div>
 
-## Related News (11)
+## Related News (16)
+
+### [Fungal Ulcer in Patient With Rheumatoid Arthritis Preceded Cancer Diagnosis](https://news.google.com/rss/articles/CBMiogFBVV95cUxQS3Ixdm00UW4zWjN6X3lwMlB1dkZ6dHdpT3dVMzU2SVJrV2hDdjJ0SGM4d1hBa2JQc01IMFFGNWZmLTVnVklKZzJhZHFpdG8tdEpxMC13OVc3akhGX3JneEhSQUFLa2FBUmY4UGZwUktYVmJ4QnNTU0VZcGxkRTRvRk5NR0RUV21RQWR0dm1NRDRUQ2hoUDM4ZV9vSlhGbnNBNVE?oc=5)
+
+2026-12-22
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxQS3Ixdm00UW4zWjN6X3lwMlB1dkZ6dHdpT3dVMzU2SVJrV2hDdjJ0SGM4d1hBa2JQc01IMFFGNWZmLTVnVklKZzJhZHFpdG8tdEpxMC13OVc3akhGX3JneEhSQUFLa2FBUmY4UGZwUktYVmJ4QnNTU0VZcGxkRTRvRk5NR0RUV21RQWR0dm1NRDRUQ2hoUDM4ZV9vSlhGbnNBNVE?oc=5)
+
+---
+
+### [Sanqidan Add-On Linked to Better Ulcer Repair in Diabetic Rats](https://news.google.com/rss/articles/CBMikAFBVV95cUxOM0FfQVhjVWUzaTl2QkR0RlVMcUNCWjNGRU9pSkdfYXY2bFRabVZ0VXhxTnZnMllRWktwc3V4bmE2N0ZMeEpfMk9QZXl1S0s5em96aE1SRHA1a0RiQUlBQnBCV1ZLdW5UcGpRRFJ3bXp0ZUN6YS1FRWk1SmN2SW9EUWlwc0ptYnNHZWZLbGdGaXc?oc=5)
+
+2026-12-22
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikAFBVV95cUxOM0FfQVhjVWUzaTl2QkR0RlVMcUNCWjNGRU9pSkdfYXY2bFRabVZ0VXhxTnZnMllRWktwc3V4bmE2N0ZMeEpfMk9QZXl1S0s5em96aE1SRHA1a0RiQUlBQnBCV1ZLdW5UcGpRRFJ3bXp0ZUN6YS1FRWk1SmN2SW9EUWlwc0ptYnNHZWZLbGdGaXc?oc=5)
+
+---
+
+### [FibroBiologics Eyes February for Diabetic Foot Ulcer Data](https://news.google.com/rss/articles/CBMijgFBVV95cUxPVTZURFd3UXl0cWQ4MTZWTUVKazcxYTFaUXd5cFhEbllqek9UVlNVTzI2cWR5WVl0U2g1SU15ZTNJRE55RXdhVm5RcjV1RE43c1JpU0VhSkFGQzlqV05FU1QyUVNNQlRrVF9zaXFaNzJDMmp2elRoSk5JRWV2WEFqR0J0V0w0NWhrX2diXzZR?oc=5)
+
+2026-12-21
+
+Source: [StockTitan](https://news.google.com/rss/articles/CBMijgFBVV95cUxPVTZURFd3UXl0cWQ4MTZWTUVKazcxYTFaUXd5cFhEbllqek9UVlNVTzI2cWR5WVl0U2g1SU15ZTNJRE55RXdhVm5RcjV1RE43c1JpU0VhSkFGQzlqV05FU1QyUVNNQlRrVF9zaXFaNzJDMmp2elRoSk5JRWV2WEFqR0J0V0w0NWhrX2diXzZR?oc=5)
+
+---
+
+### [Ilyang Pharmaceutical Jumps 17% After Noltec Ulcer-Prevention Trial Meets Goal - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE1ockNpdTRUNlpvS3dWUXFwWkoyeElhSUVCQmg1YjZ3ZEtQSE04eTFoakJPS1dUZXRyN3FYRXJ4T3d0cFFzY2FaR1l4Um83Y2tjVllhaWxyTG5FZXo5OWV2Z082bFVaQTJEMkFTdk9PNFh6UnlSeFE?oc=5)
+
+2026-12-21
+
+Source: [BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE1ockNpdTRUNlpvS3dWUXFwWkoyeElhSUVCQmg1YjZ3ZEtQSE04eTFoakJPS1dUZXRyN3FYRXJ4T3d0cFFzY2FaR1l4Um83Y2tjVllhaWxyTG5FZXo5OWV2Z082bFVaQTJEMkFTdk9PNFh6UnlSeFE?oc=5)
+
+---
+
+### [Ilyang Pharmaceutical shares rise 10% after ulcer prevention trial](https://news.google.com/rss/articles/CBMigAFBVV95cUxNeG5OUk53c0NhaVNkYVQ3RXNGQUZ4M2R5STk2bGxDT3pUQWlGZWQyQXNvaGx4X2xGbE5peXc4TmtmbW5KYUptOXpQdEJKMVhLUDNYRzRnUU4zMmJUNHVCMnVuaVhOcHlDVV9wNm12a2hRWlR1X1Z1WFJuLTQ0NHpIWdIBlAFBVV95cUxNVmdTSHB6Y0NlMXdrNE9jQzFzbkNPZFBRQTlSaDZhMkNvaElfaVNUMFdmNnRZdlpPMjlxMXpkMDAwb3QtOG5wRUYyY3pTUEF6R2JHWXNwcTBYeUNENUZUa1MxWUN3emxOLUQzaU5Nc0phZU9JWS1ObjQtRm1Dbm4tNmRZT3NGMTFNNHFUMXdoTF93Wm9N?oc=5)
+
+2026-12-21
+
+Source: [Chosunbiz](https://news.google.com/rss/articles/CBMigAFBVV95cUxNeG5OUk53c0NhaVNkYVQ3RXNGQUZ4M2R5STk2bGxDT3pUQWlGZWQyQXNvaGx4X2xGbE5peXc4TmtmbW5KYUptOXpQdEJKMVhLUDNYRzRnUU4zMmJUNHVCMnVuaVhOcHlDVV9wNm12a2hRWlR1X1Z1WFJuLTQ0NHpIWdIBlAFBVV95cUxNVmdTSHB6Y0NlMXdrNE9jQzFzbkNPZFBRQTlSaDZhMkNvaElfaVNUMFdmNnRZdlpPMjlxMXpkMDAwb3QtOG5wRUYyY3pTUEF6R2JHWXNwcTBYeUNENUZUa1MxWUN3emxOLUQzaU5Nc0phZU9JWS1ObjQtRm1Dbm4tNmRZT3NGMTFNNHFUMXdoTF93Wm9N?oc=5)
+
+---
 
 ### [Duodenal Ulcer Treatment Market Set to Reach US$ 7.2 Billion by 2035 - Market.us Media](https://news.google.com/rss/articles/CBMibkFVX3lxTE84YWVoUF9uMkwyQTN4QnE0SC1lOU5XLTBJaUhUZ2luU2E0LTRzb0VQYVpYQ0puNWNLQml5SG41QVczTVpNc0gzNUN3dmZZLWRnYU9mN05xaFVIVUR1WHVPWWxLWWxKLWl6dGdnNWVB?oc=5)
 

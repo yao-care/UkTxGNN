@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dexketoprofen. 10 predicted indications."
 permalink: /news/dexketoprofen/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Dexketoprofen News
@@ -44,6 +44,28 @@ This page combines the AI-predicted indications for Dexketoprofen with the lates
 
 ## Related News (50)
 
+### [Michigan State basketball's Coen Carr scored 11 of his 17 points against Gonzags in the second half, a sign the senior's knee tendinitis is healing. See link below ⬇️
+
+📸 Griffin C. Hooper, Getty Images](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNYzA3MFNsVWo1Ull2TzRwTUI0NnB2eHRRbm5qTE1aYURDRUhzMlJQUVotM1lQQ1c2LWhfanNuZ1BNVU1HM0lWMnM2SXRocjh2enJBTVZ1eFFNY3NiUHlfaTVTWEhwdS1ObDZqa1pJblJnaldkRUlQZUs4N0ZmTUVNUGRpblVyMW55NHFGTE9DSFk1T0lIclBWUnhCTU9Xd2hsTFp3NHZBdGlFdUxNMElwOGxTVjZHMENuYjlGdjE1TEZJVlVUZ3ZqbkQxOHNBek9hclo4ZG41QjltV2lrZHc?oc=5)
+
+2026-12-22 <span class="news-indication-tag">tendinitis</span>
+
+<span class="news-basis">Link: “tendinitis” → predicted indication “tendinitis” (L5)</span>
+
+Source: [Facebook](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNYzA3MFNsVWo1Ull2TzRwTUI0NnB2eHRRbm5qTE1aYURDRUhzMlJQUVotM1lQQ1c2LWhfanNuZ1BNVU1HM0lWMnM2SXRocjh2enJBTVZ1eFFNY3NiUHlfaTVTWEhwdS1ObDZqa1pJblJnaldkRUlQZUs4N0ZmTUVNUGRpblVyMW55NHFGTE9DSFk1T0lIclBWUnhCTU9Xd2hsTFp3NHZBdGlFdUxNMElwOGxTVjZHMENuYjlGdjE1TEZJVlVUZ3ZqbkQxOHNBek9hclo4ZG41QjltV2lrZHc?oc=5) · [Facebook](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOYUxfY3Z2WUtkTF9aVEZzNmkxdExLa1ZuV2lZckl6TEVoN3Z2d3lFRlZfaGM5cnJCQnd5VXE1VEpiSkVPQVVMWjNvNWc0ZFQzbUtrRGR2MS1VZ1lmcnZKZDBYOWNhZFhrM29mMl9ScFFtLUl0dUhBOFM0SUg0NWw2SXljbVRtck9aYVg3OG9zcmtMbTg4aENVNnFHLWpYVlZxMDZmTGkzR3hCMG1faFlzZGRQM01uNXVYMG84TUFKVXBTcmdBZTE0VHl6aWZaQ1VDT1BJZE5XdXNLUTdPeWNJNQ?oc=5)
+
+---
+
+### [Fungal Ulcer in Patient With Rheumatoid Arthritis Preceded Cancer Diagnosis](https://news.google.com/rss/articles/CBMiogFBVV95cUxQS3Ixdm00UW4zWjN6X3lwMlB1dkZ6dHdpT3dVMzU2SVJrV2hDdjJ0SGM4d1hBa2JQc01IMFFGNWZmLTVnVklKZzJhZHFpdG8tdEpxMC13OVc3akhGX3JneEhSQUFLa2FBUmY4UGZwUktYVmJ4QnNTU0VZcGxkRTRvRk5NR0RUV21RQWR0dm1NRDRUQ2hoUDM4ZV9vSlhGbnNBNVE?oc=5)
+
+2026-12-22 <span class="news-indication-tag">ulcer</span> <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxQS3Ixdm00UW4zWjN6X3lwMlB1dkZ6dHdpT3dVMzU2SVJrV2hDdjJ0SGM4d1hBa2JQc01IMFFGNWZmLTVnVklKZzJhZHFpdG8tdEpxMC13OVc3akhGX3JneEhSQUFLa2FBUmY4UGZwUktYVmJ4QnNTU0VZcGxkRTRvRk5NR0RUV21RQWR0dm1NRDRUQ2hoUDM4ZV9vSlhGbnNBNVE?oc=5)
+
+---
+
 ### [Migraine Impact, Not Vestibular Diagnosis, Linked to Illness Perception](https://news.google.com/rss/articles/CBMimgFBVV95cUxNNDUtVkV5R2hMaUZraVNtR1VRbmRSanRId3NfUDJBQ3FXV051bFdMSU9GRVpqNjd1cUIyd0lGNVhGUW95TzdkS3lZVllkb2NqVW5XMmJ1WFV5NDVhUVdyY3owd3I3WXhuY20wLV8ySkhuaW5jR1ZocDhrQ0JoRy1fazRyUlF6YkFrVnNNbkJWR0FJWjdrREhRN1dR?oc=5)
 
 2026-12-21 <span class="news-indication-tag">migraine</span>
@@ -54,6 +76,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxNN
 
 ---
 
+### [Aaron Wiggins out for at least 10 games with Achilles tendinitis - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1wFBVV95cUxONE9GWk1yY0g3QW95V2RLZU81NVlCNmZmcG5xTklKSkpiaGE5Q3ZOVFUzY3BCM0V1Tjd6WjhxNm9FVTRCN1F1S0M3MEtuMUdpQ2M1RDF6LVJtMnlPOXItRzltNXU2VW5oQ0xTN0x4b0d2R2VLczJ0TFJaOHQwNUpjSEJHOHZQLUdsejZrOElpYktGUEMwQzVfYW1xcXJrYVFVRWN1YjdSMEhNai10TUNrdEh3Szg4TmhMUFVNaVVwWDdsbFo4ODBpVlpKMWZXLVpZZEU5b1pQYw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">tendinitis</span>
+
+<span class="news-basis">Link: “tendinitis” → predicted indication “tendinitis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1wFBVV95cUxONE9GWk1yY0g3QW95V2RLZU81NVlCNmZmcG5xTklKSkpiaGE5Q3ZOVFUzY3BCM0V1Tjd6WjhxNm9FVTRCN1F1S0M3MEtuMUdpQ2M1RDF6LVJtMnlPOXItRzltNXU2VW5oQ0xTN0x4b0d2R2VLczJ0TFJaOHQwNUpjSEJHOHZQLUdsejZrOElpYktGUEMwQzVfYW1xcXJrYVFVRWN1YjdSMEhNai10TUNrdEh3Szg4TmhMUFVNaVVwWDdsbFo4ODBpVlpKMWZXLVpZZEU5b1pQYw?oc=5)
+
+---
+
 ### [Woman with migraine and vision loss in Mt Pleasant, Mt Pleasant PA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZ3QtMlVIN0JLaEVGcHVhRERyc2JyNVhKbmk1RnFRc3llVkJwb0JGNmVvbDdwWXdWc1ludkx6NXFjUEdCbWh6WmNpRlNQeG84WXJIek1QbDE1WFNIOXoxMERGVUlHbHNmdFRPdHBLMkZHTVRVRGZUOEtjUTdMbHI2WUxnT0wtalgxVlRhb3lMTlMtZW5oMG52Y09GV19kcjROcTJVZHR3YUNnUG5yQmNmVWVMdTBybm51OFpyWmFQMVI?oc=5)
 
 2026-12-20 <span class="news-indication-tag">migraine</span>
@@ -61,6 +93,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxNN
 <span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZ3QtMlVIN0JLaEVGcHVhRERyc2JyNVhKbmk1RnFRc3llVkJwb0JGNmVvbDdwWXdWc1ludkx6NXFjUEdCbWh6WmNpRlNQeG84WXJIek1QbDE1WFNIOXoxMERGVUlHbHNmdFRPdHBLMkZHTVRVRGZUOEtjUTdMbHI2WUxnT0wtalgxVlRhb3lMTlMtZW5oMG52Y09GV19kcjROcTJVZHR3YUNnUG5yQmNmVWVMdTBybm51OFpyWmFQMVI?oc=5)
+
+---
+
+### [49ers WR Mike Evans Has Achilles Tendinitis In Both Ankles - BVM Sports](https://news.google.com/rss/articles/CBMilwFBVV95cUxNMGlDMXUtM2RiUWJ5UkxGQlZlZDVLb1pOb2R2RTdMSVZsS2s4OWZEZnJQLXc4SEZ3cWtsZHFaZndYZEtiZGdfSVdvUG5ta1RNSVhIUFFLRVVZbDdMVGZZM3hXck1BWVotZWlvWklQNy1ycW1JSTkxdGNlR212MmNWYkEyZUlReXJQY2J1MmJySDBkYmhodTAw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">tendinitis</span>
+
+<span class="news-basis">Link: “tendinitis” → predicted indication “tendinitis” (L5)</span>
+
+Source: [BVM Sports](https://news.google.com/rss/articles/CBMilwFBVV95cUxNMGlDMXUtM2RiUWJ5UkxGQlZlZDVLb1pOb2R2RTdMSVZsS2s4OWZEZnJQLXc4SEZ3cWtsZHFaZndYZEtiZGdfSVdvUG5ta1RNSVhIUFFLRVVZbDdMVGZZM3hXck1BWVotZWlvWklQNy1ycW1JSTkxdGNlR212MmNWYkEyZUlReXJQY2J1MmJySDBkYmhodTAw?oc=5) · [NFLTradeRumors.co](https://news.google.com/rss/articles/CBMijgFBVV95cUxQNklLZjhDWEhTT2lDRTV6eXNUZzdsQ3lOWVlHYzZtWV9POUdiUkh3T0NnWE4wQTVHdHVWTzkyTFFSdUlPZS1EQ1NiQTlocDhZcW5hdHdsd0tOaVdVSlN2M3dhT3ZGVXJralllUktmNzZGVmNmS2lKRm1DdExLZWNSNjg0bmFaeHBlMW5GYVJ3?oc=5)
 
 ---
 
@@ -111,6 +153,26 @@ Source: [gadget.qoo10.co.id](https://news.google.com/rss/articles/CBMiiwFBVV95cU
 <span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
 
 Source: [Neurology® Journals](https://news.google.com/rss/articles/CBMiakFVX3lxTE41ZUhnMjFlSWszTDBTMkJIZTNaUnA4VkVlU1RDNS1IUGt5LTlFdlhIWXgtSmhKTDNXbFpuTXZmYm4zTnNBcmRnSlF1ckhITG9Cb2VFdFVZdXZYeWF1blpuQkFBc1pCS3A3bFE?oc=5)
+
+---
+
+### [Aaron Wiggins Out At Least 10-14 Days With Achilles Tendinitis - Hoops Rumors](https://news.google.com/rss/articles/CBMipgFBVV95cUxOTHpnblFTbUNMZS0tYU9GNDlSejNaTDhWQldyLWRMVlV0cGFfOU9pLWpGSXBCMnlzUk95cm9KRWxoNmJZOWt1a1BjdjRfRFVReGlOQ3dfVmVTVHBndG9vYzI0MV83VzBpenJxZ3BFbno0cHRsTEJobWlweVczelhsaHZlVjFhSEZaOVI5MVVLeWRYdDBZOU9JMFp0WFZLOVA0ckYzWXV3?oc=5)
+
+2026-12-19 <span class="news-indication-tag">tendinitis</span>
+
+<span class="news-basis">Link: “tendinitis” → predicted indication “tendinitis” (L5)</span>
+
+Source: [Hoops Rumors](https://news.google.com/rss/articles/CBMipgFBVV95cUxOTHpnblFTbUNMZS0tYU9GNDlSejNaTDhWQldyLWRMVlV0cGFfOU9pLWpGSXBCMnlzUk95cm9KRWxoNmJZOWt1a1BjdjRfRFVReGlOQ3dfVmVTVHBndG9vYzI0MV83VzBpenJxZ3BFbno0cHRsTEJobWlweVczelhsaHZlVjFhSEZaOVI5MVVLeWRYdDBZOU9JMFp0WFZLOVA0ckYzWXV3?oc=5)
+
+---
+
+### [Aaron Wiggins out for at least 10 games with Achilles tendinitis](https://news.google.com/rss/articles/CBMiggFBVV95cUxPejU1UnlnWG5BSUo1eW5xQ1EzYnJTOWsyYzlVZVdoZ2h6eUE5TG83QVdMRHFTSlU5Q0VuTWNIbUpWT2FyejNkb0hvTGNkNi02MkJtVGtLdzVaWTNXZGliS0J2UVpxanlZcldVYWJ5Wm90TzJZTlY0ZUVUem5tLWs4dm1R?oc=5)
+
+2026-12-19 <span class="news-indication-tag">tendinitis</span>
+
+<span class="news-basis">Link: “tendinitis” → predicted indication “tendinitis” (L5)</span>
+
+Source: [Yahoo](https://news.google.com/rss/articles/CBMiggFBVV95cUxPejU1UnlnWG5BSUo1eW5xQ1EzYnJTOWsyYzlVZVdoZ2h6eUE5TG83QVdMRHFTSlU5Q0VuTWNIbUpWT2FyejNkb0hvTGNkNi02MkJtVGtLdzVaWTNXZGliS0J2UVpxanlZcldVYWJ5Wm90TzJZTlY0ZUVUem5tLWs4dm1R?oc=5)
 
 ---
 
@@ -481,66 +543,6 @@ Source: [Yahoo Sports](https://news.google.com/rss/articles/CBMikwFBVV95cUxOVDdy
 <span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
 
 Source: [MDLinx](https://news.google.com/rss/articles/CBMivgFBVV95cUxNLTRBb3UxN1NoMFRKLWF4YnhaTmcwZFhMSTZLWDRlRjNUc09Tckh4Q0w5eWhZRks5TG4xMUw2S1dYN0hlZ3lza0lwY3cyV1VzQk11ZTlIOVN5a1ZwZHFPNmpLQzM1eTdxeEJBQzdWTDI5MFdWRWlPTUJtVGoyYVZZckxNUDJ3QmMzYWFKTjh0YjQyQXFnWjRjVTRYNVlVdTdBNUNaSmpnblVyY2xTa1ZaRmE2VmZ4aVZLMGV5REFR?oc=5)
-
----
-
-### [Warriors' Gui Santos nearing return after left knee soreness, tendinitis - NBC Sports Bay Area & California](https://news.google.com/rss/articles/CBMitgFBVV95cUxQOF9BRGRBM3kzUWtFUWlCcURjWnpPOV9RQTJxYmVnek5SbVN6OTRxSmpVeEo5TEstaFZ6c2k1RF9sYTBqMHVDSkZIZkgySTVfeklzNkNzeEw2Ulkyemdjeng4RDFGVHFWVUFHV2tDVW5NVVZUeDJsRkpHcTB4cFp1Ulg0bjVjalFKdDR3aWZsUW5fS2Ntam9iMHduUFdEaFZBZGc3ckNGQWhEUlozSzFxWmh1R3pkUdIBvgFBVV95cUxNSTVrc3F3b0t5RWtDd3doS0NfODZyUER4dmZfVmZrcEdWcEcyTTBxZ1dIeE82QkREZzdkaGVkSUwzejQxUlc5WTJJdWFMckxsc1FmS2FGajRpNC0zeDBzOTJWOTBPNHlVUEZxcWgyeEVUOEtlSENtVlFrbGtYRVc4YWJYc19qalJjUDhjLU1GZTJ5a3VuQ1ROQzhtWG9VWUxsampxRTAyUDRkTjlpRi1rVTdNYmJ6MW1RM0lNYnZn?oc=5)
-
-2026-12-04 <span class="news-indication-tag">tendinitis</span>
-
-<span class="news-basis">Link: “tendinitis” → predicted indication “tendinitis” (L5)</span>
-
-Source: [NBC Sports Bay Area & California](https://news.google.com/rss/articles/CBMitgFBVV95cUxQOF9BRGRBM3kzUWtFUWlCcURjWnpPOV9RQTJxYmVnek5SbVN6OTRxSmpVeEo5TEstaFZ6c2k1RF9sYTBqMHVDSkZIZkgySTVfeklzNkNzeEw2Ulkyemdjeng4RDFGVHFWVUFHV2tDVW5NVVZUeDJsRkpHcTB4cFp1Ulg0bjVjalFKdDR3aWZsUW5fS2Ntam9iMHduUFdEaFZBZGc3ckNGQWhEUlozSzFxWmh1R3pkUdIBvgFBVV95cUxNSTVrc3F3b0t5RWtDd3doS0NfODZyUER4dmZfVmZrcEdWcEcyTTBxZ1dIeE82QkREZzdkaGVkSUwzejQxUlc5WTJJdWFMckxsc1FmS2FGajRpNC0zeDBzOTJWOTBPNHlVUEZxcWgyeEVUOEtlSENtVlFrbGtYRVc4YWJYc19qalJjUDhjLU1GZTJ5a3VuQ1ROQzhtWG9VWUxsampxRTAyUDRkTjlpRi1rVTdNYmJ6MW1RM0lNYnZn?oc=5)
-
----
-
-### [What Is Behind AbbVie (NYSE:ABBV) Edging Up 1.09% After Positive Phase 3 UBRELVY Menstrual Migraine Data?](https://news.google.com/rss/articles/CBMizwFBVV95cUxOWFhYWjNHOFdLcmlCSXkyRUIweVNfSVYtM0sxMndGWndmS0otNXN0c0kzcW8zb3NIMWFzUDJiRnlobDNTMXVRTk1BZjU2M0o1RzVTNE1qcGx1NWEyazJVU1VZMFJqRWJlMGQ0Sjg4dWJ4Q0dEUEx4R0g1Mklzd2Voa0syOWpNXzRRTUhYUkZoUXFkZUlPcVQ1OEh0NGc1UUFMTi1xbmVtckFUTHVwbzBKR0ZMZGhQOHNSRFZRaktjeEpvTnZvejlSWmlyUU1RNE0?oc=5)
-
-2026-12-04 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [kalkine.ca](https://news.google.com/rss/articles/CBMizwFBVV95cUxOWFhYWjNHOFdLcmlCSXkyRUIweVNfSVYtM0sxMndGWndmS0otNXN0c0kzcW8zb3NIMWFzUDJiRnlobDNTMXVRTk1BZjU2M0o1RzVTNE1qcGx1NWEyazJVU1VZMFJqRWJlMGQ0Sjg4dWJ4Q0dEUEx4R0g1Mklzd2Voa0syOWpNXzRRTUhYUkZoUXFkZUlPcVQ1OEh0NGc1UUFMTi1xbmVtckFUTHVwbzBKR0ZMZGhQOHNSRFZRaktjeEpvTnZvejlSWmlyUU1RNE0?oc=5)
-
----
-
-### [American Headache Society Launches “Just Ask” Campaign to Empower Clinicians to Start the Conversation About Migraine - Business Wire](https://news.google.com/rss/articles/CBMiggJBVV95cUxPQTFBaFROSVhEZmlva1VFVHRLRThtaG9PS2hoTTFfYTVOMnI2Mk9kTjBKWElQdkxQcUsyM0gtckdFLVR6cXROb01uRXFyT2RTMEthdk1HY2NYYnNJc1FLaTM2Smt0cHMyNDd0c3ZCNmdnN0VfNkZEZHNMWnVVUlkwT3hBQzFiX2c0UHRyXzNlNm1LT2llWGFNV3h6eDZoSEtZejgxdjhVVDFjOGpGS0FiM2FDM1A5WTc5MnZMZ3RHU1RQdlU4U2hFR1Fhd3lScVhkdUc1YVpPYmRnQ1RGVkItT0FhYzVETE9ENTBwUWZWSlVkcnNRNEVwWjRLS0N4d01OT0E?oc=5)
-
-2026-12-04 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [Business Wire](https://news.google.com/rss/articles/CBMiggJBVV95cUxPQTFBaFROSVhEZmlva1VFVHRLRThtaG9PS2hoTTFfYTVOMnI2Mk9kTjBKWElQdkxQcUsyM0gtckdFLVR6cXROb01uRXFyT2RTMEthdk1HY2NYYnNJc1FLaTM2Smt0cHMyNDd0c3ZCNmdnN0VfNkZEZHNMWnVVUlkwT3hBQzFiX2c0UHRyXzNlNm1LT2llWGFNV3h6eDZoSEtZejgxdjhVVDFjOGpGS0FiM2FDM1A5WTc5MnZMZ3RHU1RQdlU4U2hFR1Fhd3lScVhkdUc1YVpPYmRnQ1RGVkItT0FhYzVETE9ENTBwUWZWSlVkcnNRNEVwWjRLS0N4d01OT0E?oc=5)
-
----
-
-### [Beyond triptans: Rethinking migraine rescue therapy in patients with vascular disease](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMGNKWkxBbVRicnpJaFBXUmlCMms4elBfVUxkYnh1RnpOWkhYODg0ZlhtVkJlSTB2VHVHRzBscXd6TGNGaTRwRzgzRDNSbWZnSEsyZVlqa2dYbkpDRVhxMTJkMF85b1prTjkwYllJTFpSWk9Mb1VOemhGQklvbWdyYzFCTmRQbXlsSjdFb2RiUURFRnJqNWxXUWRVYXdwS2hXMG1nVzRoLTVYa2lLMnZjR3JNWHZZTUZrR3hTZ0R3TlJFa0tjZkZhLTNCdkVmNnE1VmQ4cQ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">migraine</span> <span class="news-indication-tag">vascular disease</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [MDLinx](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMGNKWkxBbVRicnpJaFBXUmlCMms4elBfVUxkYnh1RnpOWkhYODg0ZlhtVkJlSTB2VHVHRzBscXd6TGNGaTRwRzgzRDNSbWZnSEsyZVlqa2dYbkpDRVhxMTJkMF85b1prTjkwYllJTFpSWk9Mb1VOemhGQklvbWdyYzFCTmRQbXlsSjdFb2RiUURFRnJqNWxXUWRVYXdwS2hXMG1nVzRoLTVYa2lLMnZjR3JNWHZZTUZrR3hTZ0R3TlJFa0tjZkZhLTNCdkVmNnE1VmQ4cQ?oc=5)
-
----
-
-### [Addressing Fear of Movement Paramount in Juvenile Fibromyalgia Care - Pain Medicine News](https://news.google.com/rss/articles/CBMizAFBVV95cUxQUjdmWHZiY0hiUGNfYnNtQ3NiS3FVd1RJUUVwaUtHSWlFWWFTc2dvUU9vZXh4STZoMVppeEFHVDBtSDJaRGxUSlVfWG5RSEY2a2o1TTdwdEx1eXl4VUhLdjMweGczRzZVeHFIQktqUUNpQW1XYThPZUt3Y1ljdDVwRUlhY2FOVkowTERWYXlkeHFPTWNZT3pWMERhNmFWcHVvR3JvYWt5TXlxVFhjVEhaME51TEYxUFNfWGtfd3RKc2Q0ZWVwV2JIcmJzMGw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">fibromyalgia</span>
-
-<span class="news-basis">Link: “fibromyalgia” → predicted indication “fibromyalgia” (L5)</span>
-
-Source: [Pain Medicine News](https://news.google.com/rss/articles/CBMizAFBVV95cUxQUjdmWHZiY0hiUGNfYnNtQ3NiS3FVd1RJUUVwaUtHSWlFWWFTc2dvUU9vZXh4STZoMVppeEFHVDBtSDJaRGxUSlVfWG5RSEY2a2o1TTdwdEx1eXl4VUhLdjMweGczRzZVeHFIQktqUUNpQW1XYThPZUt3Y1ljdDVwRUlhY2FOVkowTERWYXlkeHFPTWNZT3pWMERhNmFWcHVvR3JvYWt5TXlxVFhjVEhaME51TEYxUFNfWGtfd3RKc2Q0ZWVwV2JIcmJzMGw?oc=5)
-
----
-
-### [AbbVie (NYSE:ABBV) Advances UBRELVY With Positive Migraine Trial Results - Kalkine Media](https://news.google.com/rss/articles/CBMitgFBVV95cUxOY0FLUzluZXJKaEZTZmw3VnJwMzgxMnJpRXBFQWNISHl5T0VtazJicTJJXzVxUkNyX01XWnRfWThrdUdnRjM0cDFFSUItWjBhTGxrQ3hjaFZLRWxqMHVWdzB4YU43MGM3TUJFWHZTNjNZZ2JEMzg5X3pyUW5LaGx0NTZ4aExKZERrbUJ5RmtPN3VPWjM0RE5wRThFTkNSdXZWdjVrZzQ1MDQ5WkRzRjJHX1p3NWpvQQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [Kalkine Media](https://news.google.com/rss/articles/CBMitgFBVV95cUxOY0FLUzluZXJKaEZTZmw3VnJwMzgxMnJpRXBFQWNISHl5T0VtazJicTJJXzVxUkNyX01XWnRfWThrdUdnRjM0cDFFSUItWjBhTGxrQ3hjaFZLRWxqMHVWdzB4YU43MGM3TUJFWHZTNjNZZ2JEMzg5X3pyUW5LaGx0NTZ4aExKZERrbUJ5RmtPN3VPWjM0RE5wRThFTkNSdXZWdjVrZzQ1MDQ5WkRzRjJHX1p3NWpvQQ?oc=5)
 
 ---
 

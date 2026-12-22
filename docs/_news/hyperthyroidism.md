@@ -3,9 +3,9 @@ layout: default
 title: "hyperthyroidism News"
 parent: Health News
 nav_exclude: true
-description: "Health news about hyperthyroidism. 4 articles, 2 related drugs."
+description: "Health news about hyperthyroidism. 4 articles, 3 related drugs."
 permalink: /news/hyperthyroidism/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # hyperthyroidism News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about hyperthyroidism?">
-<strong>hyperthyroidism</strong> currently has <strong>4 news articles</strong> and 2 related drugs.
+<strong>hyperthyroidism</strong> currently has <strong>4 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -27,6 +27,7 @@ This page brings together the latest health news about “hyperthyroidism” and
 <p>The AI-predicted indications of the following drugs include this disease. Predictions have not been clinically validated:</p>
 <ul>
 <li><a href="{{ '/drugs/aminophylline/' | relative_url }}">Aminophylline</a></li>
+<li><a href="{{ '/drugs/l-tyrosine/' | relative_url }}">L-Tyrosine</a></li>
 <li><a href="{{ '/drugs/tyrosine/' | relative_url }}">Tyrosine</a></li>
 </ul>
 </div>

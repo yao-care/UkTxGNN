@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dronedarone. 9 predicted indications."
 permalink: /news/dronedarone/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Dronedarone News
@@ -65,7 +65,7 @@ Source: [Neurology® Journals](https://news.google.com/rss/articles/CBMiakFVX3lx
 
 ### [Stroke and angina patient near Handy Road in Kalkaska, Howell MI - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQXlJVHNkczlFbnJESFdHN0lOYUl2V21JN2Q4bWFEU01pb2FQaDdvVnBucWkyVW5sMjhXNTc5V2ZsOW5VcGVqSk5VUy1vZFF5SHo0T1N4NVAwMUIxMVVrbXpDejBwWFpVSjItSjlTclhKMFJkWUtIQWU2aFE4alpzQ2djYU1pd05nQ3ZiNWxlN0J1V3ZSLW9Da2x0WTBIVlF5bWZ3aWlNUVhncW1lWXgta2E4SGxjZjFlQ1Q2YUtGOURNdw?oc=5)
 
-2026-12-19 <span class="news-indication-tag">stroke</span>
+2026-12-19 <span class="news-indication-tag">angina</span> <span class="news-indication-tag">stroke</span>
 
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
 

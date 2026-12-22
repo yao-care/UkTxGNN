@@ -3,9 +3,9 @@ layout: default
 title: "movement disorder (extrapyramidal and movement disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about movement disorder (extrapyramidal and movement disease). 2 articles, 4 related drugs."
+description: "Health news about movement disorder (extrapyramidal and movement disease). 2 articles, 5 related drugs."
 permalink: /news/extrapyramidal-and-movement-disease/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-22
 ---
 
 # movement disorder (extrapyramidal and movement disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about movement disorder (extrapyramidal and movement disease)?">
-<strong>movement disorder (extrapyramidal and movement disease)</strong> currently has <strong>2 news articles</strong> and 4 related drugs.
+<strong>movement disorder (extrapyramidal and movement disease)</strong> currently has <strong>2 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">

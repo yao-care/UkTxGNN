@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clioquinol. 2 predicted indications."
 permalink: /news/clioquinol/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-22
 ---
 
 # Clioquinol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Clioquinol?">
-<strong>Clioquinol</strong> currently has <strong>1 news articles</strong>, with 2 predicted indications.
+<strong>Clioquinol</strong> currently has <strong>2 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ This page combines the AI-predicted indications for Clioquinol with the latest h
 <p><a href="{{ '/drugs/clioquinol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Pustular Tinea Corporis in an Immunocompromised Patient: A Case Report](https://news.google.com/rss/articles/CBMirAFBVV95cUxOaWhiVThra1pLcmtyRkVMR0ZINENTTmJ2YjN4UG9yUHpDTjNZYkh6c0JWNm10QUdmcU5pWUtKYjFXWDZNdk51SkJlRWhlWGhOZGtNZzRVd1BtN1U2MG52U0E0STFESUF3Y3hlcGQ0U0RYWjJYUnZxbnVJbnpRRk1hRHlHNWcwVXppekhnUFVTRmZ0a3RqUFFRQkVMUk5Gb1lsSThvdDMyRzZCLXY4?oc=5)
+
+2026-12-21 <span class="news-indication-tag">tinea corporis</span>
+
+<span class="news-basis">Link: “tinea corporis” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMirAFBVV95cUxOaWhiVThra1pLcmtyRkVMR0ZINENTTmJ2YjN4UG9yUHpDTjNZYkh6c0JWNm10QUdmcU5pWUtKYjFXWDZNdk51SkJlRWhlWGhOZGtNZzRVd1BtN1U2MG52U0E0STFESUF3Y3hlcGQ0U0RYWjJYUnZxbnVJbnpRRk1hRHlHNWcwVXppekhnUFVTRmZ0a3RqUFFRQkVMUk5Gb1lsSThvdDMyRzZCLXY4?oc=5)
+
+---
 
 ### [Ziggy the hedgehog was left with hardly any prickles by ringworm](https://news.google.com/rss/articles/CBMioAFBVV95cUxNQVRsOVpwaWlPMlFqMTQtY3hQWDBzU0NmZnN5ZTZqYjFlUE9YVm9mVzNkd0J1Uzg1MGNxeC1KeVFfZFVWMHYwZzFoejE4dlluTGZRcmxFM1ZQTExiMXk4Tmg4VVlva1NCTTFDWElJSDhYMHFSR2t2WkkzZzE0cDl0eUR0MnNfem9VeXRGYjBmMjdmT2U0QVhONWNfbkVnU2dC?oc=5)
 

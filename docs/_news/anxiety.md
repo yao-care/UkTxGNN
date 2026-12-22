@@ -3,9 +3,9 @@ layout: default
 title: "anxiety News"
 parent: Health News
 nav_exclude: true
-description: "Health news about anxiety. 2 articles, 6 related drugs."
+description: "Health news about anxiety. 2 articles, 7 related drugs."
 permalink: /news/anxiety/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-22
 ---
 
 # anxiety News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about anxiety?">
-<strong>anxiety</strong> currently has <strong>2 news articles</strong> and 6 related drugs.
+<strong>anxiety</strong> currently has <strong>2 news articles</strong> and 7 related drugs.
 </p>
 
 <div class="key-takeaway">

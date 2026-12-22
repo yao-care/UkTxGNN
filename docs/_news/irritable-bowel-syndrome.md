@@ -3,9 +3,9 @@ layout: default
 title: "irritable bowel syndrome News"
 parent: Health News
 nav_exclude: true
-description: "Health news about irritable bowel syndrome. 1 articles, 11 related drugs."
+description: "Health news about irritable bowel syndrome. 1 articles, 14 related drugs."
 permalink: /news/irritable-bowel-syndrome/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-22
 ---
 
 # irritable bowel syndrome News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about irritable bowel syndrome?">
-<strong>irritable bowel syndrome</strong> currently has <strong>1 news articles</strong> and 11 related drugs.
+<strong>irritable bowel syndrome</strong> currently has <strong>1 news articles</strong> and 14 related drugs.
 </p>
 
 <div class="key-takeaway">

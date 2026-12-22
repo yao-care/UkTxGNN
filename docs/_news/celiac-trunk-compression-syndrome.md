@@ -3,9 +3,9 @@ layout: default
 title: "median arcuate ligament syndrome (celiac trunk compression syndrome) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about median arcuate ligament syndrome (celiac trunk compression syndrome). 1 articles, 2 related drugs."
+description: "Health news about median arcuate ligament syndrome (celiac trunk compression syndrome). 1 articles, 3 related drugs."
 permalink: /news/celiac-trunk-compression-syndrome/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-22
 ---
 
 # median arcuate ligament syndrome (celiac trunk compression syndrome) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about median arcuate ligament syndrome (celiac trunk compression syndrome)?">
-<strong>median arcuate ligament syndrome (celiac trunk compression syndrome)</strong> currently has <strong>1 news articles</strong> and 2 related drugs.
+<strong>median arcuate ligament syndrome (celiac trunk compression syndrome)</strong> currently has <strong>1 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
