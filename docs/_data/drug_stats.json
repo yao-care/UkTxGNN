@@ -1,12 +1,12 @@
 {
   "generated": "2026-12-22",
-  "total_drugs": 678,
+  "total_drugs": 677,
   "level_counts": {
-    "L1": 9,
-    "L2": 24,
+    "L1": 10,
+    "L2": 25,
     "L3": 20,
     "L4": 41,
-    "L5": 537
+    "L5": 535
   },
   "all_drugs": [
     {
@@ -534,7 +534,7 @@
     {
       "name": "Bupropion Hcl",
       "slug": "bupropion_hcl",
-      "level": "L5",
+      "level": "L1",
       "indication_count": 10
     },
     {
@@ -858,7 +858,7 @@
     {
       "name": "Clomipramine Hcl",
       "slug": "clomipramine_hcl",
-      "level": "L5",
+      "level": "L2",
       "indication_count": 8
     },
     {
@@ -1164,12 +1164,6 @@
     {
       "name": "Diltiazem",
       "slug": "diltiazem",
-      "level": "N/A",
-      "indication_count": 0
-    },
-    {
-      "name": "Diltiazem Hcl",
-      "slug": "diltiazem_hcl",
       "level": "N/A",
       "indication_count": 0
     },

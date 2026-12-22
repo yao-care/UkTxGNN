@@ -1,6 +1,6 @@
 {
   "generated": "2026-12-22",
-  "total_count": 678,
+  "total_count": 677,
   "source": "UkTxGNN",
   "drugs": [
     {
@@ -876,7 +876,7 @@
     {
       "slug": "bupropion-hcl",
       "name": "Bupropion Hcl",
-      "evidence_level": "L5",
+      "evidence_level": "L1",
       "indication_count": 10,
       "original_indication": "",
       "predicted_indication": "",
@@ -1416,7 +1416,7 @@
     {
       "slug": "clomipramine-hcl",
       "name": "Clomipramine Hcl",
-      "evidence_level": "L5",
+      "evidence_level": "L2",
       "indication_count": 8,
       "original_indication": "",
       "predicted_indication": "",
@@ -1932,16 +1932,6 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/diltiazem/"
-    },
-    {
-      "slug": "diltiazem-hcl",
-      "name": "Diltiazem Hcl",
-      "evidence_level": "N/A",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/diltiazem-hcl/"
     },
     {
       "slug": "dimenhydrinate",

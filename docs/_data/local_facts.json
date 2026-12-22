@@ -1,14 +1,14 @@
 {
  "_about": "本檔由 scripts/local_facts.py 產生（母目錄 .claude/local_facts_lib.py），勿手改；cross 欄位由母目錄 .claude/gen_local_pages_20261119.py 更新",
- "drugs_total": 678,
+ "drugs_total": 677,
  "level_counts": {
-  "L1": 9,
-  "L2": 24,
+  "L1": 10,
+  "L2": 25,
   "L3": 20,
   "L4": 41,
-  "L5": 537
+  "L5": 535
  },
- "level_na": 47,
+ "level_na": 46,
  "public_pages": 677,
  "licence_snapshot": "uk_licenses.json.gz",
  "licence": {
@@ -30,7 +30,7 @@
   }
  },
  "fhir": {
-  "medication_knowledge": 678,
+  "medication_knowledge": 677,
   "clinical_use_definition": 3680
  },
  "top_licensed": [
@@ -372,7 +372,7 @@
  ],
  "files": {
   "search_index": 678,
-  "drugs_json": 678
+  "drugs_json": 677
  },
  "by_level": {
   "L1": {

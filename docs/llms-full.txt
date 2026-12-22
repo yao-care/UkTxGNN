@@ -14,7 +14,7 @@ Evidence levels range from L1 (stronger clinical evidence) to L5 (model predicti
 ## Site data
 
 - Drug dataset: NHSBSA BNF code information, current year (latest monthly BNF_CODE_CURRENT CSV; prescribing presentation codes, not an MHRA licence register) — https://opendata.nhsbsa.net/api/3/action/package_show?id=bnf-code-information-current-year
-- Evidence levels of the 678 drug reports: L1 9 · L2 24 · L3 20 · L4 41 · L5 537 · N/A 47 (N/A = Known Uses Only (No New Predictions))
+- Evidence levels of the 677 drug reports: L1 10 · L2 25 · L3 20 · L4 41 · L5 535 · N/A 46 (N/A = Known Uses Only (No New Predictions))
 <!-- site-data:end -->
 
 ## Main content
