@@ -3,9 +3,9 @@ layout: default
 title: "brain bleed (intracerebral hemorrhage) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about brain bleed (intracerebral hemorrhage). 16 articles, 3 related drugs."
+description: "Health news about brain bleed (intracerebral hemorrhage). 20 articles, 3 related drugs."
 permalink: /news/intracerebral-hemorrhage/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # brain bleed (intracerebral hemorrhage) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about brain bleed (intracerebral hemorrhage)?">
-<strong>brain bleed (intracerebral hemorrhage)</strong> currently has <strong>16 news articles</strong> and 3 related drugs.
+<strong>brain bleed (intracerebral hemorrhage)</strong> currently has <strong>20 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ This page brings together the latest health news about “brain bleed” and lis
 </ul>
 </div>
 
-## Related News (16)
+## Related News (20)
 
 ### [New Stroke Guideline Urges Hospitals to Launch Code ICH Protocols and Scan Brain Bleed Patients Within 25 Minutes - Medical Daily](https://news.google.com/rss/articles/CBMihAFBVV95cUxONURYeEt1NVplOEQxRnBac1VaV0xwNXN3NHNjYVRXRnlQY3hHNUhGRWM4N3ozUVJ4Z2dTczZMeDBheHZWT25lYjZwTkNBVkxpckZpQlZtVzgxZ0hrOGFsNHdOeDNvZm12Tzk5cXRreDR0b1V4WkVtZ3FvdmJsbVZoNXUwSDE?oc=5)
 
@@ -58,6 +58,14 @@ Source: [Patient Care Online](https://news.google.com/rss/articles/CBMiqgFBVV95c
 
 ---
 
+### [Updated AHA guideline offers recommendations for treating adults with intracerebral hemorrhage - McKnight's Long-Term Care News](https://news.google.com/rss/articles/CBMixAFBVV95cUxNQi1URXdTR2NVaU5wQjVTbmpmM1drQ0doTS1DUnRkRGozc29yYzhMb3QwWVgzWS14US1lZ2pGSWhxV0EzcmRaOHplSm9RMW5uNEh1Vkd5ZkFtNFdFbnNTLThHZGV3M3kyeVRfV2w4RnhwQWV1LTAwemhUYk9lVGF5SWdHaXd3OS1URlc3YnNEenFFWlRyNUY4ekkxSW5VNF9YNmEtLXBqOGFVWVlHLWMxbk13aGowUUpzbFdoTFFNZzVPVWF4?oc=5)
+
+2026-12-17
+
+Source: [McKnight's Long-Term Care News](https://news.google.com/rss/articles/CBMixAFBVV95cUxNQi1URXdTR2NVaU5wQjVTbmpmM1drQ0doTS1DUnRkRGozc29yYzhMb3QwWVgzWS14US1lZ2pGSWhxV0EzcmRaOHplSm9RMW5uNEh1Vkd5ZkFtNFdFbnNTLThHZGV3M3kyeVRfV2w4RnhwQWV1LTAwemhUYk9lVGF5SWdHaXd3OS1URlc3YnNEenFFWlRyNUY4ekkxSW5VNF9YNmEtLXBqOGFVWVlHLWMxbk13aGowUUpzbFdoTFFNZzVPVWF4?oc=5)
+
+---
+
 ### [Man says he suffered brain bleed after alleged beer bottle attack at Shreveport casino](https://news.google.com/rss/articles/CBMivwFBVV95cUxPSFFqajJRbDRCUDlBMzVFRDAwWjNic0J3aWtMR0NKNUJuMzI4OS1nelZVLUxuSVhOYThxNGtmOEZjMmlwSUtNdGNNbEVFN21sLVFsanpVM3F3RG9DUjFsbDZ5Ylgzd21xeWE2S2hWTjR1akhsMjhobDVNLU1NLS1zYy1TWGxNTUdfY0FfTXdiNE1RUW1sX1E3X2VEbER0NDg1X0RyamhLMVV4QldiVG9pQ1g4Ql9uRUltWlQyLTJDMA?oc=5)
 
 2026-12-17
@@ -66,11 +74,35 @@ Source: [KSLA](https://news.google.com/rss/articles/CBMivwFBVV95cUxPSFFqajJRbDRC
 
 ---
 
+### [US Guidelines Tighten Intracerebral Hemorrhage Standards](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSFBHenFtWWhPX0FhSEhwYURaeVpSRGJicXRRdXBKTVZ4OTY4N201REpDZmIyRm1hcFRScW9KSzNTbXh0ZHZWVklJMzRhN2djdXRQaUNPMUhYMEZCbmRQQXZXZ0prR2JfS2hTQ2x6Z2V4cWxmcUxNWktRYXQ0NjgwSGJOLXdOeWp0YWxj?oc=5)
+
+2026-12-17
+
+Source: [TCTMD.com](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSFBHenFtWWhPX0FhSEhwYURaeVpSRGJicXRRdXBKTVZ4OTY4N201REpDZmIyRm1hcFRScW9KSzNTbXh0ZHZWVklJMzRhN2djdXRQaUNPMUhYMEZCbmRQQXZXZ0prR2JfS2hTQ2x6Z2V4cWxmcUxNWktRYXQ0NjgwSGJOLXdOeWp0YWxj?oc=5)
+
+---
+
+### [New stroke guidelines urge faster hospital response for intracerebral hemorrhage](https://news.google.com/rss/articles/CBMixwFBVV95cUxPQmt4VFM4TEV5Z193TU5hWjJuR2tBd3lzM2xFblh6SjcxZmZHMWQ5T2JXWUYtSlRwX0ZUdjFVR191VTN3M0RfQ05GV0hRMldMZlI5WmVOdDZHaEpuUFBqVmp6ZXNJQXNVcXVEQk5lc1lGcFZvbFlCeVZLdmxKS0xMRktmUFAzeU4zak5lWXBvTnNpWmw0bkRnU1hSMmpfbTREUlVZS0pPdEtROWRwbk1XZGZIVG54cVZINjZhOVJMZUhsSmpjVE0w?oc=5)
+
+2026-12-17
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMixwFBVV95cUxPQmt4VFM4TEV5Z193TU5hWjJuR2tBd3lzM2xFblh6SjcxZmZHMWQ5T2JXWUYtSlRwX0ZUdjFVR191VTN3M0RfQ05GV0hRMldMZlI5WmVOdDZHaEpuUFBqVmp6ZXNJQXNVcXVEQk5lc1lGcFZvbFlCeVZLdmxKS0xMRktmUFAzeU4zak5lWXBvTnNpWmw0bkRnU1hSMmpfbTREUlVZS0pPdEtROWRwbk1XZGZIVG54cVZINjZhOVJMZUhsSmpjVE0w?oc=5)
+
+---
+
 ### [Hospitals record surge in cardiac, brain haemorrhage cases in city - The Times of India](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPN1pCTmV3c3c4UDlVdUI1b0FBeEY0Q2phZFlURGFIemVFQ3p1dE50SDBfU0ZaT1BJQm1mM0JVMFcxUzAyNkkxQzlZdlZYLUUxcFpPSHhPaVc4LTU2dFhXMlp0QlhabnhrVjlidnFWNW5nelZZLW54R0tVdWxDRjdlVklXUnJmR0kwWGpMMTd4TzNLb0RXSUVjN25sd3NVamFsZlZUa3FhbVVFQ1I5NU5LNlExQVVSSDJCVE91allGVnp5ZUxUMHQ1bE8xamJzdnF4S3c0S9IB2gFBVV95cUxNaGdxc1AycjdKNWFlUFE0SVdvZm1tVXdpVzZRbkd3QldOYUZDcnN4TUY4U2pNM1RrNXdVSlJ1YnhjcEdRTXdWemRyejd5VWpQaTRtOHR2enN6ZlAxSTNiV1lMaEcybERiSTNHa3NrQXdib3lFRExUb3NjbHdLMUY5aE5HYTJvOEVpR0Joa1pWaktjU3k4YUZWU1JoVnZLVEhtay1YcTktMHFDaWF1VVJiNWJyVnZNY1dxTkhsaC16SkdZOGpFNXFKcXdyOHdxd2htN2NvelAyYXhOdw?oc=5)
 
 2026-12-17
 
 Source: [The Times of India](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPN1pCTmV3c3c4UDlVdUI1b0FBeEY0Q2phZFlURGFIemVFQ3p1dE50SDBfU0ZaT1BJQm1mM0JVMFcxUzAyNkkxQzlZdlZYLUUxcFpPSHhPaVc4LTU2dFhXMlp0QlhabnhrVjlidnFWNW5nelZZLW54R0tVdWxDRjdlVklXUnJmR0kwWGpMMTd4TzNLb0RXSUVjN25sd3NVamFsZlZUa3FhbVVFQ1I5NU5LNlExQVVSSDJCVE91allGVnp5ZUxUMHQ1bE8xamJzdnF4S3c0S9IB2gFBVV95cUxNaGdxc1AycjdKNWFlUFE0SVdvZm1tVXdpVzZRbkd3QldOYUZDcnN4TUY4U2pNM1RrNXdVSlJ1YnhjcEdRTXdWemRyejd5VWpQaTRtOHR2enN6ZlAxSTNiV1lMaEcybERiSTNHa3NrQXdib3lFRExUb3NjbHdLMUY5aE5HYTJvOEVpR0Joa1pWaktjU3k4YUZWU1JoVnZLVEhtay1YcTktMHFDaWF1VVJiNWJyVnZNY1dxTkhsaC16SkdZOGpFNXFKcXdyOHdxd2htN2NvelAyYXhOdw?oc=5)
+
+---
+
+### [2026 Guideline for the Management of Spontaneous Intracerebral Hemorrhage](https://news.google.com/rss/articles/CBMivAFBVV95cUxOSEd4MTJnX0lCa0RNMVRmRExSd3lNY3lqYTZMS0FXd2c1d1RCTXZhYmwtMjl0Mmp2aEhCY1FLdDhBcFhISmZOYzlrRDRSb1JYdVZwcUxaT3RRam9veGVhbFFJRG1KWmlXUFY4ZVMzZ25weEIyQ0xpZU83anlSTmpfbF9NYWRJNkd4VUF3ZU94YTJVZ0htdGlWWmRFR0syNXdDcWtTdWtVNTNJTkxteTE5bllONUpfaFUzRzNFNg?oc=5)
+
+2026-12-17
+
+Source: [professional.heart.org](https://news.google.com/rss/articles/CBMivAFBVV95cUxOSEd4MTJnX0lCa0RNMVRmRExSd3lNY3lqYTZMS0FXd2c1d1RCTXZhYmwtMjl0Mmp2aEhCY1FLdDhBcFhISmZOYzlrRDRSb1JYdVZwcUxaT3RRam9veGVhbFFJRG1KWmlXUFY4ZVMzZ25weEIyQ0xpZU83anlSTmpfbF9NYWRJNkd4VUF3ZU94YTJVZ0htdGlWWmRFR0syNXdDcWtTdWtVNTNJTkxteTE5bllONUpfaFUzRzNFNg?oc=5)
 
 ---
 

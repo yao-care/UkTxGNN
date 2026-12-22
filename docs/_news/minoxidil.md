@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Minoxidil. 10 predicted indications."
 permalink: /news/minoxidil/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Minoxidil News
@@ -43,6 +43,36 @@ This page combines the AI-predicted indications for Minoxidil with the latest he
 </div>
 
 ## Related News (50)
+
+### [Scientists invent electric comb that reverses hair loss ‘nearly 100%’ - The Independent](https://news.google.com/rss/articles/CBMihwFBVV95cUxPLTV0Q2xwN0tpWDFiZTA2U01SQTc5WFl3dmwxVG11d0MtV0ZpbzRmTmdKNHhobVNVa0RRbHdDSjdOVXZjdWdoU1VUcHY4N0tFM0plNE5zWUlVRHhxcDRtRWxHSktfSXZPYjVxcEpHYUlwTGZjVHBzMnRyS2gxN0JjQ2FyRWEwVTg?oc=5)
+
+2026-12-21 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → original (approved) indication</span>
+
+Source: [The Independent](https://news.google.com/rss/articles/CBMihwFBVV95cUxPLTV0Q2xwN0tpWDFiZTA2U01SQTc5WFl3dmwxVG11d0MtV0ZpbzRmTmdKNHhobVNVa0RRbHdDSjdOVXZjdWdoU1VUcHY4N0tFM0plNE5zWUlVRHhxcDRtRWxHSktfSXZPYjVxcEpHYUlwTGZjVHBzMnRyS2gxN0JjQ2FyRWEwVTg?oc=5)
+
+---
+
+### [Does Creatine Actually Cause Hair Loss? Here's What the Science Says - Esquire India](https://news.google.com/rss/articles/CBMixgFBVV95cUxPbkNEb1RFczZvWEpVMmVLWThyVVJDZk9uUnJiSnVmZS1GY0RpeGhGZWRaWHBqakY4QlBVbDRZeHhUd21rNnNaZGFQMGVrRDhzdndVSzZrb29sTG01dERjbk9qcTFEU3IyR3lGVXVFU3BnR2Qtai1kOXRrblpLQ0dwalV2V0VrYlViMVE5TmFsb0l1TE5NeUNjTVBHcnBIQ214dGhoTThCSTQ5dkNQU0NtS1FsM2FVXzVoMnJYaGhPNWI0a25La1HSAdMBQVVfeXFMTjFGSVR4ZWZGZ2lHYVJNYnVlcEY2Z1NlTTk5VEZ6M3VVRWVoajdCVTBlYWdwb3lmTzBXeEdwQ0plWTRhZkhsVkQtMzAwVG9falkxOEJyZDFieG9NcjI2N0RLTWJGLXVWa29VM25wSFk3Y2hCdkVWaUljYk1LeVVzVldsWDFqWHdVNmZZU3Zpby1pMTI3cnc5V2RHREdZaEFVTTBiOFZCenVaQkRqcDNpWFg2emZteEV0ZEFXdlMtTFJUNUNHX1N4dkY3WE1oM0tUeWhKRQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → original (approved) indication</span>
+
+Source: [Esquire India](https://news.google.com/rss/articles/CBMixgFBVV95cUxPbkNEb1RFczZvWEpVMmVLWThyVVJDZk9uUnJiSnVmZS1GY0RpeGhGZWRaWHBqakY4QlBVbDRZeHhUd21rNnNaZGFQMGVrRDhzdndVSzZrb29sTG01dERjbk9qcTFEU3IyR3lGVXVFU3BnR2Qtai1kOXRrblpLQ0dwalV2V0VrYlViMVE5TmFsb0l1TE5NeUNjTVBHcnBIQ214dGhoTThCSTQ5dkNQU0NtS1FsM2FVXzVoMnJYaGhPNWI0a25La1HSAdMBQVVfeXFMTjFGSVR4ZWZGZ2lHYVJNYnVlcEY2Z1NlTTk5VEZ6M3VVRWVoajdCVTBlYWdwb3lmTzBXeEdwQ0plWTRhZkhsVkQtMzAwVG9falkxOEJyZDFieG9NcjI2N0RLTWJGLXVWa29VM25wSFk3Y2hCdkVWaUljYk1LeVVzVldsWDFqWHdVNmZZU3Zpby1pMTI3cnc5V2RHREdZaEFVTTBiOFZCenVaQkRqcDNpWFg2emZteEV0ZEFXdlMtTFJUNUNHX1N4dkY3WE1oM0tUeWhKRQ?oc=5)
+
+---
+
+### [7 Best Minoxidil for Men and Women](https://news.google.com/rss/articles/CBMiXEFVX3lxTE8yOGlNYnQ2REhGMmotQnJaSlEtb3BZamdYTVZUUzB0TDBFYV9CSVdfZ3RYdFN5bmRnS3NObGFjMUFyRWgzUUJmNkR4OVlqMS1PbWNOeVZjMWg5UzR4?oc=5)
+
+2026-12-21 <span class="news-drug-tag">Minoxidil</span>
+
+<span class="news-basis">Link: “minoxidil” → the news mentions this drug</span>
+
+Source: [Healthline](https://news.google.com/rss/articles/CBMiXEFVX3lxTE8yOGlNYnQ2REhGMmotQnJaSlEtb3BZamdYTVZUUzB0TDBFYV9CSVdfZ3RYdFN5bmRnS3NObGFjMUFyRWgzUUJmNkR4OVlqMS1PbWNOeVZjMWg5UzR4?oc=5)
+
+---
 
 ### [Baseline SALT Score Predicts Response in Pediatric Alopecia Areata - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMilwFBVV95cUxNTDFLY1Z6ZUlVSXNyRjhIOFB5N0FiRVRCRk5pNVI1WU4wZWNwdE1EZ0FOdGZSakRHQ1o2RTdjMmxZQkdFWXFDb2NBb0ZQM19Xci1sTHZWVEN3ckFjRGFwUTIyZDllUGtUSTd3ZW5yZldINS1hLVR2bk5ZU2lsUFA1cUY1S0VTUEVrZ3c2czJWVmw5Tm15cTJJ?oc=5)
 
@@ -94,16 +124,6 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 
 ---
 
-### [7 Best Minoxidil for Men and Women](https://news.google.com/rss/articles/CBMiXEFVX3lxTE8yOGlNYnQ2REhGMmotQnJaSlEtb3BZamdYTVZUUzB0TDBFYV9CSVdfZ3RYdFN5bmRnS3NObGFjMUFyRWgzUUJmNkR4OVlqMS1PbWNOeVZjMWg5UzR4?oc=5)
-
-2026-12-18 <span class="news-drug-tag">Minoxidil</span>
-
-<span class="news-basis">Link: “minoxidil” → the news mentions this drug</span>
-
-Source: [Healthline](https://news.google.com/rss/articles/CBMiXEFVX3lxTE8yOGlNYnQ2REhGMmotQnJaSlEtb3BZamdYTVZUUzB0TDBFYV9CSVdfZ3RYdFN5bmRnS3NObGFjMUFyRWgzUUJmNkR4OVlqMS1PbWNOeVZjMWg5UzR4?oc=5)
-
----
-
 ### [94-year-old treated for low blood pressure in Gainesville, Gainesville FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxQdm1VWE5MX0pFbEVUUm9sM0hSSkw2MTFsSnhrT0s1VHAxdGhiVVBkeW4yVXl6Wk9Hb2tqRlVGTk9DQlkwT1Jic3JkTldqaVpaX2FkOW0zU09hYUtpcVppXzdVTjJYd0prcUFkTXR4LUhybjFWV2FaSGxhbk56RlVXVlNoei1YMjZXNmdQMllXckg0NFJIS20xeDByeVBUOERvY0hkZGRmVTFKZVlaVmhQN3EweHRLYUxqMk9WMEJlUFBJQlFlaGhKeEtHcw?oc=5)
 
 2026-12-18 <span class="news-indication-tag">blood pressure</span> <span class="news-indication-tag">low blood pressure</span>
@@ -111,6 +131,16 @@ Source: [Healthline](https://news.google.com/rss/articles/CBMiXEFVX3lxTE8yOGlNYn
 <span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxQdm1VWE5MX0pFbEVUUm9sM0hSSkw2MTFsSnhrT0s1VHAxdGhiVVBkeW4yVXl6Wk9Hb2tqRlVGTk9DQlkwT1Jic3JkTldqaVpaX2FkOW0zU09hYUtpcVppXzdVTjJYd0prcUFkTXR4LUhybjFWV2FaSGxhbk56RlVXVlNoei1YMjZXNmdQMllXckg0NFJIS20xeDByeVBUOERvY0hkZGRmVTFKZVlaVmhQN3EweHRLYUxqMk9WMEJlUFBJQlFlaGhKeEtHcw?oc=5)
+
+---
+
+### [A Dietitian Explains What Vitamin D Supplements Can Do for Your Blood Pressure - Verywell Health](https://news.google.com/rss/articles/CBMiggFBVV95cUxQTkp1a2x0S0RuZkctckZMaWZkQzZ4YVo1Y1JXQUFEeVlyZHpkSk9HTlRtRG53WWNFcTFIX1FrdG9GcG90a19rQ2FZbmIxclBYNy1xNHVRakpHTHV2OTlQZHpKa2o3WjVQWU9ZVHFtd2d5Qlk4VTBvUXdrRnZrQnRhb0pR?oc=5)
+
+2026-12-18 <span class="news-indication-tag">blood pressure</span>
+
+<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
+
+Source: [Verywell Health](https://news.google.com/rss/articles/CBMiggFBVV95cUxQTkp1a2x0S0RuZkctckZMaWZkQzZ4YVo1Y1JXQUFEeVlyZHpkSk9HTlRtRG53WWNFcTFIX1FrdG9GcG90a19rQ2FZbmIxclBYNy1xNHVRakpHTHV2OTlQZHpKa2o3WjVQWU9ZVHFtd2d5Qlk4VTBvUXdrRnZrQnRhb0pR?oc=5)
 
 ---
 
@@ -131,6 +161,16 @@ Source: [ZME Science](https://news.google.com/rss/articles/CBMiekFVX3lxTFBCbzh4Z
 <span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOT09XeFBVcVRaZlRCZ0J4cklhbGw2b2lNb09EdFpJeERmMmg0SzNrV0Fmc1JkV1lDY2hVTW9FbXpCbVVFR09UcmZWVGg1LTFRTDNDNW8tS0RmU3AxRVE0WXFWMVpRU0pQb3d6d0lEc001QnFuTDU2UW9MLXA1c3NOX3hsUVNmSTNlNG5xMWNIaWpjaWdLbnNhTk1FUjY5MUdGcmRaNjFsRkRUcHItNHNLcVEwcTVKS2ZJdm0yclNFY1FsRHVTMmd4Rkc0OXhEWkgxYU5Ucg?oc=5)
+
+---
+
+### [Can Microbiome Treatment Help Alopecia?](https://news.google.com/rss/articles/CBMikgFBVV95cUxNYTVxWC1QSjhGLXlnckJjRFMtMzYzYmFlakMzSDFNZjNsWGhBS2pNV2E5NjM3TEVFRm9tNjFLamxMNHhBd1o3TG0wQnF0Z2lyOEZGUnZUMjlGX3VnWnpvYmlkUGFxZi16OVJMMTduMHlXaFItcWQwMjJMNFhmc1M4cVlnYkwyRlBaZEkxRjc2bzZFUQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">alopecia</span>
+
+<span class="news-basis">Link: “alopecia” → original (approved) indication</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMikgFBVV95cUxNYTVxWC1QSjhGLXlnckJjRFMtMzYzYmFlakMzSDFNZjNsWGhBS2pNV2E5NjM3TEVFRm9tNjFLamxMNHhBd1o3TG0wQnF0Z2lyOEZGUnZUMjlGX3VnWnpvYmlkUGFxZi16OVJMMTduMHlXaFItcWQwMjJMNFhmc1M4cVlnYkwyRlBaZEkxRjc2bzZFUQ?oc=5)
 
 ---
 
@@ -344,13 +384,13 @@ Source: [HCPLive](https://news.google.com/rss/articles/CBMinAFBVV95cUxOUVBNRHk0M
 
 ---
 
-### [Long-Term JAK Inhibitor Safety and Lab Monitoring in Alopecia Areata](https://news.google.com/rss/articles/CBMingFBVV95cUxNYVBHc05tTWVKdE9hM1NVRkRCOGc0c053aWNfQkE4N3lja25SOTdqVWxvYTNzbWY1emhsWENHd2ItUlM0Y2RiOGJ6NGVlMmdJOTJNS3JDY0FwTkZxaTMxWUdwR3hPLWxyNDFIYUIxV0o3dkRSRUIxRDB3bkdXemN6cmh5NWxDMkpDMllyeF9hcTZLUWxYelE1ZWFtYzVvUQ?oc=5)
+### [Long-Term JAK Inhibitor Safety and Lab Monitoring in Alopecia Areata - HCP Live](https://news.google.com/rss/articles/CBMingFBVV95cUxNYVBHc05tTWVKdE9hM1NVRkRCOGc0c053aWNfQkE4N3lja25SOTdqVWxvYTNzbWY1emhsWENHd2ItUlM0Y2RiOGJ6NGVlMmdJOTJNS3JDY0FwTkZxaTMxWUdwR3hPLWxyNDFIYUIxV0o3dkRSRUIxRDB3bkdXemN6cmh5NWxDMkpDMllyeF9hcTZLUWxYelE1ZWFtYzVvUQ?oc=5)
 
 2026-12-15 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
 
 <span class="news-basis">Link: “alopecia” → original (approved) indication</span>
 
-Source: [HCPLive](https://news.google.com/rss/articles/CBMingFBVV95cUxNYVBHc05tTWVKdE9hM1NVRkRCOGc0c053aWNfQkE4N3lja25SOTdqVWxvYTNzbWY1emhsWENHd2ItUlM0Y2RiOGJ6NGVlMmdJOTJNS3JDY0FwTkZxaTMxWUdwR3hPLWxyNDFIYUIxV0o3dkRSRUIxRDB3bkdXemN6cmh5NWxDMkpDMllyeF9hcTZLUWxYelE1ZWFtYzVvUQ?oc=5)
+Source: [HCP Live](https://news.google.com/rss/articles/CBMingFBVV95cUxNYVBHc05tTWVKdE9hM1NVRkRCOGc0c053aWNfQkE4N3lja25SOTdqVWxvYTNzbWY1emhsWENHd2ItUlM0Y2RiOGJ6NGVlMmdJOTJNS3JDY0FwTkZxaTMxWUdwR3hPLWxyNDFIYUIxV0o3dkRSRUIxRDB3bkdXemN6cmh5NWxDMkpDMllyeF9hcTZLUWxYelE1ZWFtYzVvUQ?oc=5)
 
 ---
 
@@ -501,46 +541,6 @@ Source: [懂球帝](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1vTkx3TDN
 <span class="news-basis">Link: “alopecia” → original (approved) indication</span>
 
 Source: [SEScoops](https://news.google.com/rss/articles/CBMigAFBVV95cUxQNXR2dkl6OEhMZjF6cVd4UmJVazZyNzIxYjNOV3Q1VS1uRW82NUJNT3UxU3NfMUJqa000OGVZSG1QT2VBVWlTZnNPNE9jTlFQZ2ZIZmZtX25TYlEzdjJRbTREWXJySjdUSm5GLXB3NjZwWjREM1pIdk5vRHdqckl2ZQ?oc=5)
-
----
-
-### [Why Did WWE Star Thea Hail Shave Her Head? Her Battle With Alopecia Explained](https://news.google.com/rss/articles/CBMic0FVX3lxTE9hLTh1bHhaU3VKMEItNlNQb2M2MjhBOUdfTzJJU21aQUpwM3ZvWHluenJXRzYxQU9sbDRuSHRfTmpyMloxNXlLVXpZRmVKY3JXNlBXQlBuOTBtdk9xT1hiRW4yTHo0U2FUUTVFT3VqTjlOaDA?oc=5)
-
-2026-12-12 <span class="news-indication-tag">alopecia</span>
-
-<span class="news-basis">Link: “alopecia” → original (approved) indication</span>
-
-Source: [AOL.com](https://news.google.com/rss/articles/CBMic0FVX3lxTE9hLTh1bHhaU3VKMEItNlNQb2M2MjhBOUdfTzJJU21aQUpwM3ZvWHluenJXRzYxQU9sbDRuSHRfTmpyMloxNXlLVXpZRmVKY3JXNlBXQlBuOTBtdk9xT1hiRW4yTHo0U2FUUTVFT3VqTjlOaDA?oc=5)
-
----
-
-### [Elderly woman dizzy with low blood pressure at home, Panama City FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWkdHTHBCTXBUM0hxdlpCY2g3NmNuREswWmxsc0pvd2V0LUx2QWRHZ192OWswUUJMYnhkeHFuRzY5bTdZdUJkRUlxYlBoV09qVW95MGdzWjNzLTJqdG5aR3cwZk82UDBtYU5mSF9ZT3VWRmJwVndqUmNXd0xtMlVFSlhSREhGME1IRl9FYnpOTkMyelVVZEpyX2RkeW5wM09Da2NUaVQzazFCME1mWWlmbTRoSFdUdlhveG5VLVhUZDBHZw?oc=5)
-
-2026-12-12 <span class="news-indication-tag">blood pressure</span> <span class="news-indication-tag">low blood pressure</span>
-
-<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWkdHTHBCTXBUM0hxdlpCY2g3NmNuREswWmxsc0pvd2V0LUx2QWRHZ192OWswUUJMYnhkeHFuRzY5bTdZdUJkRUlxYlBoV09qVW95MGdzWjNzLTJqdG5aR3cwZk82UDBtYU5mSF9ZT3VWRmJwVndqUmNXd0xtMlVFSlhSREhGME1IRl9FYnpOTkMyelVVZEpyX2RkeW5wM09Da2NUaVQzazFCME1mWWlmbTRoSFdUdlhveG5VLVhUZDBHZw?oc=5)
-
----
-
-### [69-year-old male with low blood pressure and dizziness, Antioch CA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxNdFVTMXR3bmU0cm5tdVpTWjBkX2lsQ3Q0RHJBQ0hCbkx6S2M5aXZfWWMzZG1Xc1pBcWhQTXZuMm1mTU5sUFZPX0dPLTZKT3lsQ09yc3hJMVRVNGxMcUJWWFRaN1NCYWw2bk9xYUh2dm1tQXVhRjJjX3VxU21QSWc3RGExMEhkLWc5c1FkdHRhOU5QejJHLUZLSURRS0oycDRSNlFpbzI3ZVhacW1ZTENKbG5hUno2d3l1TnpTalVjWjMtSGJkUlE?oc=5)
-
-2026-12-12 <span class="news-indication-tag">blood pressure</span> <span class="news-indication-tag">low blood pressure</span>
-
-<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxNdFVTMXR3bmU0cm5tdVpTWjBkX2lsQ3Q0RHJBQ0hCbkx6S2M5aXZfWWMzZG1Xc1pBcWhQTXZuMm1mTU5sUFZPX0dPLTZKT3lsQ09yc3hJMVRVNGxMcUJWWFRaN1NCYWw2bk9xYUh2dm1tQXVhRjJjX3VxU21QSWc3RGExMEhkLWc5c1FkdHRhOU5QejJHLUZLSURRS0oycDRSNlFpbzI3ZVhacW1ZTENKbG5hUno2d3l1TnpTalVjWjMtSGJkUlE?oc=5) · [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivwFBVV95cUxQNFQxblZIOWc1ZmdkVDBPclRoUUR1cE5iWV9qMHRlQ3JyTEhKUTE1VVUzeDBNeHk2cnRWNjZia1ZRdUF4M2F6SGdTZFFiQThYb1cxelNOdTJybDIzYTduNGJyMFVuNmpTNHRhYWVuNUFNYkFKRXFjZm10WWZOTmZvaGdyOGtjWEZLU3BKT0lnZXRxZi1WOUVHaER0MUFzVVVaUkdrOS0tWVNfcktfbVllZmFoblY5aVFxSGQ4ZFp2OA?oc=5)
-
----
-
-### [Winter and heart health: Why cold weather can raise blood pressure, increase the heart's workload and tri - The Times of India](https://news.google.com/rss/articles/CBMirANBVV95cUxQUnlFU2g1eWo5bk5Oams2UU00elZYdExjcmlCdElOWGpsdktubzZaOXlvWkRoTGFTVXNFQlJ2WVl3LUJ2RENCS2tHNnBTLXlKMElNS2UzakRDYmMwYTZuS2ttVkFUc0JDOEVNSkp0VEZ5cXpSNnJ3UG5wcVlQZTczbUdkbklQbHpCcE84T2N6bC1ZWkNuSWVSZHB6X05INmtWSWlkNWZyTFJpUkZSQWNINlNkcnkxeEljUnNkd1podWFha2dJNjZUR1RaUWcyUjZBOVVPQnJubEhFTkgtR2xYV2dMUGdjakNKcDdzalNwUEdzYmhHd20zeWV3TEFQUG5EVGVLUWV2U3ZXNW5CUDVVSEJRems4YVdZakJQREZlRHdZVWZHcW9wc1c4WWRUMmF0eUJHYWhZVk9paEJiZjJKSGpQd25yWXVNNkJCUjdiMGRjMTBKX0FmZndpaEFDVm15TkNEblAtRUVjNk9WRVljTmhxWlNtTS1VbDV5Y2ZpTGRvMFJqNDZOUWtGQXVvYzZSNVBpR1lVT1dKSm1LTU81eUhRczR5aVo5S2tIb9IBsgNBVV95cUxOZFFrY25ULXNkQ0F4N1Qtc0tWWTlOWVhaXzB5R3piN3lpVVdyTFZUUEVPMGlmS2JkMzVUSTNLR19rcVo5RDVETWxwWmlqU3lLemdqQTdKTFE3cU96MWJuZE9oNER0RVdEMDQyS1BBRXVPc09HRU5LbDNDcGs0bElWTGpiSXNkNVQtejVRVHlSQUxfV29OUk9aaWNNa3B3RHFaUFJSZm5oaVpPcmxkZ1hXaDFCbFhxQThKcTVIVTUxczhWTjFoV3pWSXFJaGFaTWc1OEd1dTYwLTVPMF9HQXhCUlo5VEFOSE9VdmljQkFCeFRqZGpET1RHcUNoZ09JTW1rSkNzeUlzc21VTUF4V2IzNjZCQXpKU0UxTW1LZ3Y5a0hqVjFJSU5WTjMyTXJ0cEE5X2piT3prRFYyWDd3S2dEX1RRb2t2YU1tY2pyTGEyd1drYzJXa3d6dUdtdG14elVreFE1amNHUm55T1pVLUd6d0RLX0JiUVFFSExLa1RkSTRqZG1yTTVpcFZ2SktUNGwxYl9hcTdjQmd1Q1JYck81dGFuNWtXQmx4Y01tMUYxQkFTdw?oc=5)
-
-2026-12-12 <span class="news-indication-tag">blood pressure</span>
-
-<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
-
-Source: [The Times of India](https://news.google.com/rss/articles/CBMirANBVV95cUxQUnlFU2g1eWo5bk5Oams2UU00elZYdExjcmlCdElOWGpsdktubzZaOXlvWkRoTGFTVXNFQlJ2WVl3LUJ2RENCS2tHNnBTLXlKMElNS2UzakRDYmMwYTZuS2ttVkFUc0JDOEVNSkp0VEZ5cXpSNnJ3UG5wcVlQZTczbUdkbklQbHpCcE84T2N6bC1ZWkNuSWVSZHB6X05INmtWSWlkNWZyTFJpUkZSQWNINlNkcnkxeEljUnNkd1podWFha2dJNjZUR1RaUWcyUjZBOVVPQnJubEhFTkgtR2xYV2dMUGdjakNKcDdzalNwUEdzYmhHd20zeWV3TEFQUG5EVGVLUWV2U3ZXNW5CUDVVSEJRems4YVdZakJQREZlRHdZVWZHcW9wc1c4WWRUMmF0eUJHYWhZVk9paEJiZjJKSGpQd25yWXVNNkJCUjdiMGRjMTBKX0FmZndpaEFDVm15TkNEblAtRUVjNk9WRVljTmhxWlNtTS1VbDV5Y2ZpTGRvMFJqNDZOUWtGQXVvYzZSNVBpR1lVT1dKSm1LTU81eUhRczR5aVo5S2tIb9IBsgNBVV95cUxOZFFrY25ULXNkQ0F4N1Qtc0tWWTlOWVhaXzB5R3piN3lpVVdyTFZUUEVPMGlmS2JkMzVUSTNLR19rcVo5RDVETWxwWmlqU3lLemdqQTdKTFE3cU96MWJuZE9oNER0RVdEMDQyS1BBRXVPc09HRU5LbDNDcGs0bElWTGpiSXNkNVQtejVRVHlSQUxfV29OUk9aaWNNa3B3RHFaUFJSZm5oaVpPcmxkZ1hXaDFCbFhxQThKcTVIVTUxczhWTjFoV3pWSXFJaGFaTWc1OEd1dTYwLTVPMF9HQXhCUlo5VEFOSE9VdmljQkFCeFRqZGpET1RHcUNoZ09JTW1rSkNzeUlzc21VTUF4V2IzNjZCQXpKU0UxTW1LZ3Y5a0hqVjFJSU5WTjMyTXJ0cEE5X2piT3prRFYyWDd3S2dEX1RRb2t2YU1tY2pyTGEyd1drYzJXa3d6dUdtdG14elVreFE1amNHUm55T1pVLUd6d0RLX0JiUVFFSExLa1RkSTRqZG1yTTVpcFZ2SktUNGwxYl9hcTdjQmd1Q1JYck81dGFuNWtXQmx4Y01tMUYxQkFTdw?oc=5)
 
 ---
 

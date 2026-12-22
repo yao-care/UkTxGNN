@@ -3,9 +3,9 @@ layout: default
 title: "insomnia (sleep disorder, initiating and maintaining sleep) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about insomnia (sleep disorder, initiating and maintaining sleep). 7 articles, 2 related drugs."
+description: "Health news about insomnia (sleep disorder, initiating and maintaining sleep). 15 articles, 2 related drugs."
 permalink: /news/sleep-disorder-initiating-and-maintaining-sleep/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # insomnia (sleep disorder, initiating and maintaining sleep) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about insomnia (sleep disorder, initiating and maintaining sleep)?">
-<strong>insomnia (sleep disorder, initiating and maintaining sleep)</strong> currently has <strong>7 news articles</strong> and 2 related drugs.
+<strong>insomnia (sleep disorder, initiating and maintaining sleep)</strong> currently has <strong>15 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -38,13 +38,77 @@ This page brings together the latest health news about “insomnia” and lists 
 </ul>
 </div>
 
-## Related News (7)
+## Related News (15)
+
+### [So You Think You Have Insomnia. Sleep Experts Explain Where To Go For Help. - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxOZVpSMFlJcUxpeVN2ODU5WGNleS1lVS1GSzRnUTQ5REtJemlrcy12c0tFLTFQdWRSUklqeEQ4SjBfb3VURnQ2YUNrUGxEMlhWRjhZSW1FTFJYeW1ZbHlkbWdIemk0Y1p0TXpXQzRoZ1BWLWNxSjVhb3IycHpDOHlmRWhEaEs5ZFZ1bkdxQXZMWURxb09pNVJ4djNxRmNzREZncjRUc2V5NlVvVzh1S19hakU4VjR2bEFpOFFsS2ZlMXVpX0U3bkV2V29wZVA?oc=5)
+
+2026-12-20
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxOZVpSMFlJcUxpeVN2ODU5WGNleS1lVS1GSzRnUTQ5REtJemlrcy12c0tFLTFQdWRSUklqeEQ4SjBfb3VURnQ2YUNrUGxEMlhWRjhZSW1FTFJYeW1ZbHlkbWdIemk0Y1p0TXpXQzRoZ1BWLWNxSjVhb3IycHpDOHlmRWhEaEs5ZFZ1bkdxQXZMWURxb09pNVJ4djNxRmNzREZncjRUc2V5NlVvVzh1S19hakU4VjR2bEFpOFFsS2ZlMXVpX0U3bkV2V29wZVA?oc=5)
+
+---
+
+### [6 Sleep & Hormone Links Explaining Insomnia In PCOS](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQjF2RnF2UjB2bGFNeUs0azl4OUJaT3lUY2d4Y3laR3J3QTJCZDhNX0JIY2R6cEplbUFvM2tmQmR6VkMtTnp1c1JlQ1FPSkZrR0RuRHB1VHpUMWtGbmQzdTNXNXZ0WUo5OXhmT05HNFM0ME9TRDRPVmQ4QnBtVDh4TzBnNXJpWEVZenY3bjFaVy1mMTB6WnYtSm5WUU1tVTNEdEdHSGpTR1lsajNfUDNLbUtNb1A2WmQt0gG4AUFVX3lxTE9CMXZGcXZSMHZsYU15SzRrOXg5QlpPeVRjZ3hjeVpHcndBMkJkOE1fQkhjZHpwSmVtQW8za2ZCZHpWQy1OenVzUmVDUU9KRmtHRG5EcHVUelQxa0ZuZDN1M1c1dnRZSjk5eGZPTkc0UzQwT1NENE9WZDhCcG1UOHhPMGc1cmlYRVl6djduMVpXLWYxMHpadi1KblZRTW1VM0R0R0dIalNHWWxqM19QM0ttS01vUDZaZC0?oc=5)
+
+2026-12-19
+
+Source: [Femina](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQjF2RnF2UjB2bGFNeUs0azl4OUJaT3lUY2d4Y3laR3J3QTJCZDhNX0JIY2R6cEplbUFvM2tmQmR6VkMtTnp1c1JlQ1FPSkZrR0RuRHB1VHpUMWtGbmQzdTNXNXZ0WUo5OXhmT05HNFM0ME9TRDRPVmQ4QnBtVDh4TzBnNXJpWEVZenY3bjFaVy1mMTB6WnYtSm5WUU1tVTNEdEdHSGpTR1lsajNfUDNLbUtNb1A2WmQt0gG4AUFVX3lxTE9CMXZGcXZSMHZsYU15SzRrOXg5QlpPeVRjZ3hjeVpHcndBMkJkOE1fQkhjZHpwSmVtQW8za2ZCZHpWQy1OenVzUmVDUU9KRmtHRG5EcHVUelQxa0ZuZDN1M1c1dnRZSjk5eGZPTkc0UzQwT1NENE9WZDhCcG1UOHhPMGc1cmlYRVl6djduMVpXLWYxMHpadi1KblZRTW1VM0R0R0dIalNHWWxqM19QM0ttS01vUDZaZC0?oc=5)
+
+---
+
+### [Experts link asthma drug to insomnia, nightmares and sleepwalking in children - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUmVvVDFDaGdEb3pPQzZMdGtEcm8xOHBSM0lPNzFHYktUNER3QVRiRTk5Um5aa0hrNml5WVNmOU8yMGFaaDRoMWZIdUY0QVVvc0xFVlAwd2E1d0dXaDRMeUpzdlNULTdrVk1rNVU3eDR3WnFqT1h1a1dmMHFYd1l3WUVVczRxaDlmUVJKR3oxYnlBVVZYZzN1N09PbFZiMlZ5dFpjdnlCbVVadGNvMHJ0c3ZLWE9FR0dub25fLXpEcVc1bWRLLUFCLVY3MGxKOS03V1d5MGpR?oc=5)
+
+2026-12-19
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUmVvVDFDaGdEb3pPQzZMdGtEcm8xOHBSM0lPNzFHYktUNER3QVRiRTk5Um5aa0hrNml5WVNmOU8yMGFaaDRoMWZIdUY0QVVvc0xFVlAwd2E1d0dXaDRMeUpzdlNULTdrVk1rNVU3eDR3WnFqT1h1a1dmMHFYd1l3WUVVczRxaDlmUVJKR3oxYnlBVVZYZzN1N09PbFZiMlZ5dFpjdnlCbVVadGNvMHJ0c3ZLWE9FR0dub25fLXpEcVc1bWRLLUFCLVY3MGxKOS03V1d5MGpR?oc=5)
+
+---
+
+### [Popular asthma drug increases risk of insomnia, nightmares among preschool kids - Medical Xpress](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQV2Z1Mnk0WUtnYjZjOXA5YnpUNmdzbjlsQWFDOEh6WVVjWXRUMXdlbGRReVdSVmp3THZlSm1oQVlKZjB4U3puV0h6Xzk4blNOeFVzbjRuU2lxcmliVUgwYXNEMENuNWp6QkhOSDRNOVhFaDFQX24xcXVUdGVXakNtWmg0Y09jakM2YWdB?oc=5)
+
+2026-12-19
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQV2Z1Mnk0WUtnYjZjOXA5YnpUNmdzbjlsQWFDOEh6WVVjWXRUMXdlbGRReVdSVmp3THZlSm1oQVlKZjB4U3puV0h6Xzk4blNOeFVzbjRuU2lxcmliVUgwYXNEMENuNWp6QkhOSDRNOVhFaDFQX24xcXVUdGVXakNtWmg0Y09jakM2YWdB?oc=5)
+
+---
+
+### [Thai woman shares ordeal of severe insomnia after 96 hours without sleep - Pattaya Mail](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdWdSYzhmQ253OGctLWx1bWVTVWFmR0RTSDdwQXR0cVFCdmx5NUJyLVBRQkVXOXotS3RSaXV0Qk90NjlEUUJ3TkpoUmc3bXROaFE4T2VyMmRjLWF6N285cnRwZkZyZkpLY1RVOEtfT1ZGblgxZnBlYzFfRTMwMjRpQk16cEV1c1dJbnJ0QkctTjhnU1NtaDYwdlVQTDM5LW9RQ18tQkJXSGhfZFhiSHZua3phb2RKTjRFTVEzWmV2OWc?oc=5)
+
+2026-12-18
+
+Source: [Pattaya Mail](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdWdSYzhmQ253OGctLWx1bWVTVWFmR0RTSDdwQXR0cVFCdmx5NUJyLVBRQkVXOXotS3RSaXV0Qk90NjlEUUJ3TkpoUmc3bXROaFE4T2VyMmRjLWF6N285cnRwZkZyZkpLY1RVOEtfT1ZGblgxZnBlYzFfRTMwMjRpQk16cEV1c1dJbnJ0QkctTjhnU1NtaDYwdlVQTDM5LW9RQ18tQkJXSGhfZFhiSHZua3phb2RKTjRFTVEzWmV2OWc?oc=5)
+
+---
+
+### [Asthma drug linked to higher risk of nightmares and insomnia in young children](https://news.google.com/rss/articles/CBMirwFBVV95cUxQOW5zbG5BRm1VVm81OXFGUUZTMlBET3NpNWVNUUhmeDFRM1RsMWdBckhNOXRVQVVTTERFUHgwUEcxRHY4MFY5eGFFY0JYMWdrVFctY3dtZFRpaFRONG9QZVhfN3kxRWRLWm1kQ29QY0Z0VFdNcXFZZUdTMUJ3d1c3TjNFa05Ld0k5bThRR1NhaUhQNEhudEROSUxGOFU0elUzZHhYX3IzZ0JaZ0NOVldj?oc=5)
+
+2026-12-18
+
+Source: [Doctors.net.uk](https://news.google.com/rss/articles/CBMirwFBVV95cUxQOW5zbG5BRm1VVm81OXFGUUZTMlBET3NpNWVNUUhmeDFRM1RsMWdBckhNOXRVQVVTTERFUHgwUEcxRHY4MFY5eGFFY0JYMWdrVFctY3dtZFRpaFRONG9QZVhfN3kxRWRLWm1kQ29QY0Z0VFdNcXFZZUdTMUJ3d1c3TjNFa05Ld0k5bThRR1NhaUhQNEhudEROSUxGOFU0elUzZHhYX3IzZ0JaZ0NOVldj?oc=5)
+
+---
+
+### [Asthma Drug Linked to Sleepwalking, Insomnia - MedPage Today](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9wejZSdE02d01JWnJCbWJrVUtUR2VRa2FOa2R5YW5tOFpKeU8xeFR5enNxbDFWVFVhbHpHMGNWTVFGSy10cGxyX3Y1dHJZZzZfZnhjNE8tRkdBNUlzR04tNXpWbw?oc=5)
+
+2026-12-18
+
+Source: [MedPage Today](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9wejZSdE02d01JWnJCbWJrVUtUR2VRa2FOa2R5YW5tOFpKeU8xeFR5enNxbDFWVFVhbHpHMGNWTVFGSy10cGxyX3Y1dHJZZzZfZnhjNE8tRkdBNUlzR04tNXpWbw?oc=5)
+
+---
 
 ### [Experiencing itching and insomnia, a teenage boy went to the doctor and was found to be infected with dog and cat roundworms and liver flukes.](https://news.google.com/rss/articles/CBMirAFBVV95cUxQUDFQLURkalZtd25SLUxKUFpaVmp3dnc1NDBHTnRBWUJ4V2U0WWIzc2FseUtQUUxBUkp6a3ZpaUsyTHdpRkRxeGhYVk5xdkxHTXdscThtYmxGYS05MnAyWElBY2xKcDB0LW5uWWhKUUxDRzJkR0s3YUtCRGY2SkxEN05NekNsSjQyQmZMdmJYclRsVFlZOGc1Q1RBejZmMU5PX2V4QUlXUVQwRGVa?oc=5)
 
 2026-12-17
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMirAFBVV95cUxQUDFQLURkalZtd25SLUxKUFpaVmp3dnc1NDBHTnRBWUJ4V2U0WWIzc2FseUtQUUxBUkp6a3ZpaUsyTHdpRkRxeGhYVk5xdkxHTXdscThtYmxGYS05MnAyWElBY2xKcDB0LW5uWWhKUUxDRzJkR0s3YUtCRGY2SkxEN05NekNsSjQyQmZMdmJYclRsVFlZOGc1Q1RBejZmMU5PX2V4QUlXUVQwRGVa?oc=5)
+
+---
+
+### [Persistent post-herpetic neuralgia: Beware of complications that can cause insomnia.](https://news.google.com/rss/articles/CBMipAFBVV95cUxNMXlnT3UtYUtyVExTaHVWbk9nSlNqQzlVVUdWT05sbVo2WmlsMzltWFdoa2N0azA4LVdfenRDUE5EX3VFdHAxbHFkM1g1RkFJR20tRi1qVG05NDVCSG1tRFlaLW9ZamZtaGtLaHFPXzVmX3o2Y29hV0tJWmNFcVkyNnV4YXNaWWpOY0NvMWUwYUxSN1lpYVlCMm1GTXlVTkRBVmdPeQ?oc=5)
+
+2026-12-16
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxNMXlnT3UtYUtyVExTaHVWbk9nSlNqQzlVVUdWT05sbVo2WmlsMzltWFdoa2N0azA4LVdfenRDUE5EX3VFdHAxbHFkM1g1RkFJR20tRi1qVG05NDVCSG1tRFlaLW9ZamZtaGtLaHFPXzVmX3o2Y29hV0tJWmNFcVkyNnV4YXNaWWpOY0NvMWUwYUxSN1lpYVlCMm1GTXlVTkRBVmdPeQ?oc=5)
 
 ---
 

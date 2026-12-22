@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dronedarone. 9 predicted indications."
 permalink: /news/dronedarone/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
 # Dronedarone News
@@ -43,6 +43,26 @@ This page combines the AI-predicted indications for Dronedarone with the latest 
 
 ## Related News (50)
 
+### [With temperatures plummeting, doctors warn of 5 principles to protect cardiovascular health and prevent stroke.](https://news.google.com/rss/articles/CBMipAFBVV95cUxOdTRwd2pYdjZVbFpqd21fem8tak9FZnIyenB5UE9vRWxPMXNZWGhDTHVLaGUwOG8xSzFZWmRUMFh1VUUyeWNZbHZwd0R3cl91WG1CRDBvQl90dFhmTkFKVnQzWWtZcnNWT2ZUZE5NczhuVDB0SUVkT0puYzdsZ2duUk9YUjN4RjZzcFNiMERBenp6Rmt1eV84eVBPejh5MjIzeW9iSw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxOdTRwd2pYdjZVbFpqd21fem8tak9FZnIyenB5UE9vRWxPMXNZWGhDTHVLaGUwOG8xSzFZWmRUMFh1VUUyeWNZbHZwd0R3cl91WG1CRDBvQl90dFhmTkFKVnQzWWtZcnNWT2ZUZE5NczhuVDB0SUVkT0puYzdsZ2duUk9YUjN4RjZzcFNiMERBenp6Rmt1eV84eVBPejh5MjIzeW9iSw?oc=5)
+
+---
+
+### [Ninety-Day Acute Ischemic Stroke Readmission in People Hospitalized With Migraine With Aura - Neurology® Journals](https://news.google.com/rss/articles/CBMiakFVX3lxTE41ZUhnMjFlSWszTDBTMkJIZTNaUnA4VkVlU1RDNS1IUGt5LTlFdlhIWXgtSmhKTDNXbFpuTXZmYm4zTnNBcmRnSlF1ckhITG9Cb2VFdFVZdXZYeWF1blpuQkFBc1pCS3A3bFE?oc=5)
+
+2026-12-20 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
+
+Source: [Neurology® Journals](https://news.google.com/rss/articles/CBMiakFVX3lxTE41ZUhnMjFlSWszTDBTMkJIZTNaUnA4VkVlU1RDNS1IUGt5LTlFdlhIWXgtSmhKTDNXbFpuTXZmYm4zTnNBcmRnSlF1ckhITG9Cb2VFdFVZdXZYeWF1blpuQkFBc1pCS3A3bFE?oc=5)
+
+---
+
 ### [Stroke and angina patient near Handy Road in Kalkaska, Howell MI - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQXlJVHNkczlFbnJESFdHN0lOYUl2V21JN2Q4bWFEU01pb2FQaDdvVnBucWkyVW5sMjhXNTc5V2ZsOW5VcGVqSk5VUy1vZFF5SHo0T1N4NVAwMUIxMVVrbXpDejBwWFpVSjItSjlTclhKMFJkWUtIQWU2aFE4alpzQ2djYU1pd05nQ3ZiNWxlN0J1V3ZSLW9Da2x0WTBIVlF5bWZ3aWlNUVhncW1lWXgta2E4SGxjZjFlQ1Q2YUtGOURNdw?oc=5)
 
 2026-12-19 <span class="news-indication-tag">stroke</span>
@@ -50,6 +70,26 @@ This page combines the AI-predicted indications for Dronedarone with the latest 
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQXlJVHNkczlFbnJESFdHN0lOYUl2V21JN2Q4bWFEU01pb2FQaDdvVnBucWkyVW5sMjhXNTc5V2ZsOW5VcGVqSk5VUy1vZFF5SHo0T1N4NVAwMUIxMVVrbXpDejBwWFpVSjItSjlTclhKMFJkWUtIQWU2aFE4alpzQ2djYU1pd05nQ3ZiNWxlN0J1V3ZSLW9Da2x0WTBIVlF5bWZ3aWlNUVhncW1lWXgta2E4SGxjZjFlQ1Q2YUtGOURNdw?oc=5)
+
+---
+
+### [One-Day Heart Monitoring Found Atrial Fibrillation in 1.4% After Stroke](https://news.google.com/rss/articles/CBMimwFBVV95cUxPNjVjMm9wN1VIeXdaLU9XekZfLW9EY3hDOHlPWFNFMGJZTHZueGgxWTViTXZfWWRwRnlIdW4yOW9TZVo0V0NBQnZXOFBOeGE0ZVRYTzY5enVkRFpCRjRIclVXbW1TSHlRTzRmVm5rMC1nWFRfRDREUjhOaHFnM2Z1SGwzNHBoc0tKdEpucVVlV0VIbDhlMHYzWS1vRQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">atrial fibrillation</span> <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “atrial fibrillation” → original (approved) indication; “stroke” → predicted indication “stroke disorder” (L4)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxPNjVjMm9wN1VIeXdaLU9XekZfLW9EY3hDOHlPWFNFMGJZTHZueGgxWTViTXZfWWRwRnlIdW4yOW9TZVo0V0NBQnZXOFBOeGE0ZVRYTzY5enVkRFpCRjRIclVXbW1TSHlRTzRmVm5rMC1nWFRfRDREUjhOaHFnM2Z1SGwzNHBoc0tKdEpucVVlV0VIbDhlMHYzWS1vRQ?oc=5)
+
+---
+
+### [Shanghai doctor rewrites US and European stroke treatment guidelines](https://news.google.com/rss/articles/CBMiWEFVX3lxTE54emtjcXA2WWVnTzJCbTFQZUFzUmRMT1dETk1NMVdvalp4aWRncUE2bTRjcGd5ZnpxbFF5QVhPUE9MMENGM3didUgwWTlYZEVrZ3plMnNpbGQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
+
+Source: [chinadailyhk](https://news.google.com/rss/articles/CBMiWEFVX3lxTE54emtjcXA2WWVnTzJCbTFQZUFzUmRMT1dETk1NMVdvalp4aWRncUE2bTRjcGd5ZnpxbFF5QVhPUE9MMENGM3didUgwWTlYZEVrZ3plMnNpbGQ?oc=5)
 
 ---
 
@@ -83,6 +123,16 @@ Source: [Patient Care Online](https://news.google.com/rss/articles/CBMiqgFBVV95c
 
 ---
 
+### [New stroke guidelines highlight MRI’s role in assessing Alzheimer’s treatment-related bleeds - Radiology Business](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQUGpTc2lPaEVCVGJBYV9vRXFYTmtmU1JlYVVWLW8xTWNUeV9mYmoydXk2ZmJFWlVTYnAyanZUYmdkcDdfR1diVmQ3azYwdlhWT29YUUE2dVV0ZmFWNEZocGVtZkFBQmJyOFNDNFdVWC1VU28xRDNUNEZpTU5zQ0NlS0JTZzdybE9Qc2Z1cTJrcnQzaFlnM21qZjB4OEZ2eXpyMHF5dDFXdHJad3pfRGxFSWt6cV9tazMzSk4xV0xYd1NrRktpdEVjU3hPNXJXdC1LSTVLNnFjS0tfdjR6dFl0Mm1mTDJ0bHJfeWxNREJ3?oc=5)
+
+2026-12-18 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
+
+Source: [Radiology Business](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQUGpTc2lPaEVCVGJBYV9vRXFYTmtmU1JlYVVWLW8xTWNUeV9mYmoydXk2ZmJFWlVTYnAyanZUYmdkcDdfR1diVmQ3azYwdlhWT29YUUE2dVV0ZmFWNEZocGVtZkFBQmJyOFNDNFdVWC1VU28xRDNUNEZpTU5zQ0NlS0JTZzdybE9Qc2Z1cTJrcnQzaFlnM21qZjB4OEZ2eXpyMHF5dDFXdHJad3pfRGxFSWt6cV9tazMzSk4xV0xYd1NrRktpdEVjU3hPNXJXdC1LSTVLNnFjS0tfdjR6dFl0Mm1mTDJ0bHJfeWxNREJ3?oc=5)
+
+---
+
 ### [Shingles vaccine may lower rate of heart stroke and disease, here's what new study has to say - Industry Odisha](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNaVE5aU1CV3Q0V3huRnotQm5pZEFpRVloY2dtb1FtY0NDNW5WZmFvM3JPYWo5aGMzNzVaMTB6U1ZZWkppRWJKelhpeThCSFQwWl9fVDRUeVE0ODNTTnJfWEd5NFZzU1k1RnpyOVNrOWVlS2dkcXBmbzBTbUsyZnJ3WlcwWmRybWtDSEJ0ZGJaMkRuVGYwNDFtS29mVGpTU2NldTZnXzBjb2phZHAzUzNsblpZNmptR2NjRFNOcFYwSWpLVGNXZ2J1ag?oc=5)
 
 2026-12-18 <span class="news-indication-tag">stroke</span>
@@ -100,6 +150,16 @@ Source: [Industry Odisha](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNa
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
 
 Source: [Inkorr](https://news.google.com/rss/articles/CBMixgFBVV95cUxQZW5iNi1rVWRfb28tTkZtVjVYVFkyc0xDcWl5QVZfcERRNHhlY3ZvdUVBbUdRX2VOemxmUGpNaDNLM3I2VTBtOE1OcFNfRnpCVEtIUmRyTmRDQTlFcUd2eDhGSzdkVWozUXV0ZlNlbG9hMURJdFpMTGUzUmhwSXg3YzV1RzhjQzcwUTUtY3dFYV9uWHhRM3VwTDQ0c3FTNEFidmZibXhWZVJVNVZpLUpUd0MzUWdTZ1ZqaUNuSXlJTFlpRVAxb0HSAcsBQVVfeXFMUFpoRWRraEhQRHZmbFhZM1RITnBnUnFBS0RVaHhmOE9vbDJXVEVZUWdobC1hQThmcVRoamdCRU5meFFyTGRTcXZPVGZDbWg1b1hrb0YzSlo3ZVdYQjhkOHlMbDhGdmVNM3hfdmVNdUNNeF9oMmZHWHE1aUU2Z20xRkZKcV9DU0xrQVdEd1pCSFNiU3hGUmExQ0RSM0otTEItVnF5NmkyX2pXNUN3Y3RTWU1CdGVHTmpyXzRYRlFBWDg3SXpPeVJMMjVmdFk?oc=5) · [SSBCrack](https://news.google.com/rss/articles/CBMipAFBVV95cUxQOVFvQlgxLTNDaUxsRWtnSzRIbHJXYXhqVUI3SGF0bGRiVDlXVE5TV1NHOU9rZDZMN1Nxajk2YTRGLThCWlBOVE5GdHFyanZ3UThkdTFldDNhZDlzMVZWWW5IaHFnUUJBVWJnaGRKdE5ZclZnNFNzZzVCeGM3R2VwSUMtY3hMdG1uaFpNZDA5LS1ZYzI4dXIxWVhNU0VZREdwMS1NMw?oc=5)
+
+---
+
+### [New stroke guidelines urge faster hospital response for intracerebral hemorrhage](https://news.google.com/rss/articles/CBMixwFBVV95cUxPQmt4VFM4TEV5Z193TU5hWjJuR2tBd3lzM2xFblh6SjcxZmZHMWQ5T2JXWUYtSlRwX0ZUdjFVR191VTN3M0RfQ05GV0hRMldMZlI5WmVOdDZHaEpuUFBqVmp6ZXNJQXNVcXVEQk5lc1lGcFZvbFlCeVZLdmxKS0xMRktmUFAzeU4zak5lWXBvTnNpWmw0bkRnU1hSMmpfbTREUlVZS0pPdEtROWRwbk1XZGZIVG54cVZINjZhOVJMZUhsSmpjVE0w?oc=5)
+
+2026-12-17 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">intracerebral hemorrhage</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMixwFBVV95cUxPQmt4VFM4TEV5Z193TU5hWjJuR2tBd3lzM2xFblh6SjcxZmZHMWQ5T2JXWUYtSlRwX0ZUdjFVR191VTN3M0RfQ05GV0hRMldMZlI5WmVOdDZHaEpuUFBqVmp6ZXNJQXNVcXVEQk5lc1lGcFZvbFlCeVZLdmxKS0xMRktmUFAzeU4zak5lWXBvTnNpWmw0bkRnU1hSMmpfbTREUlVZS0pPdEtROWRwbk1XZGZIVG54cVZINjZhOVJMZUhsSmpjVE0w?oc=5)
 
 ---
 
@@ -143,6 +203,26 @@ Source: [AD HOC NEWS](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQNjRUT
 
 ---
 
+### [Retrospective NICM Comparison Links Summed CMR Fat Thickness to Recorded Arrhythmia](https://news.google.com/rss/articles/CBMirAFBVV95cUxQWHRXOWZEdVFlQXJPNEFuWVF5LWJmbUtSaUpZRnRKQUk0NkZLM0xDNG9PSjN0ZnE2bC1BaXpqUE5Hem1BV0JnbDBUUFRYVkVISTRtbWNyMERoaG1UY0ItQW5UakRNeWUxOVMtMFV0ak9mdG93Rnd1eGtvNVItanBrVnJXY2hrWmJGdS1DdHVEVlV6dzJUNlpralR4akdJOFBONG5sX0lfYUROVFpG?oc=5)
+
+2026-12-16 <span class="news-indication-tag">arrhythmia</span>
+
+<span class="news-basis">Link: “arrhythmia” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirAFBVV95cUxQWHRXOWZEdVFlQXJPNEFuWVF5LWJmbUtSaUpZRnRKQUk0NkZLM0xDNG9PSjN0ZnE2bC1BaXpqUE5Hem1BV0JnbDBUUFRYVkVISTRtbWNyMERoaG1UY0ItQW5UakRNeWUxOVMtMFV0ak9mdG93Rnd1eGtvNVItanBrVnJXY2hrWmJGdS1DdHVEVlV6dzJUNlpralR4akdJOFBONG5sX0lfYUROVFpG?oc=5)
+
+---
+
+### [Intervention for 17 patients in 6 days in Van! Cold weather increases the risk of stroke](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNG81SWdsY016RHlCQ1F1OW84TG1td0Jjb3lERGlYTDRMMWI0T2JpdU9jZmxsV2JGZ2pXOGRURG5SSzZBWElWRG9hbTE4UURKWjFXNVJTVVJYOF9OenhpdU1lcFF0OXpHbjV4SDdTcERrWWxNSjc4NVZ3cllzTXlWNXp4NDJDUHNtSlow?oc=5)
+
+2026-12-16 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
+
+Source: [Haberler.com](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNG81SWdsY016RHlCQ1F1OW84TG1td0Jjb3lERGlYTDRMMWI0T2JpdU9jZmxsV2JGZ2pXOGRURG5SSzZBWElWRG9hbTE4UURKWjFXNVJTVVJYOF9OenhpdU1lcFF0OXpHbjV4SDdTcERrWWxNSjc4NVZ3cllzTXlWNXp4NDJDUHNtSlow?oc=5)
+
+---
+
 ### [India records over 12 lakh new stroke cases annually; doctors warn of heightened risk during winter](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOUEzVlU3QjhlLUZSNHNXX2gwdkNCRlBrTXNMRlNoSHVmSGw4SjMyVWwtTG5ST3FZdXJkWW1Hbm9qdHVXeWNHU190N1dhN00waTlPcTBYNlN5ejRueHpaTjFIc3JsZjJLcEtzVW5kVm1kS1kweHJ3aEQwbUMzRzgzTWF1Yy1BMWIyb2dFWklTTVA2QnFpbjEyNG5Xc3pjNUctbHdRQURlam5fckFJaUFFV2FRM1VuOENZWWxGeGdwRzVEcy1aSFo0VnpUTEY0bkxEQTVhVjVPODh0dw?oc=5)
 
 2026-12-16 <span class="news-indication-tag">stroke</span>
@@ -160,6 +240,16 @@ Source: [https://www.indiagazette.com/](https://news.google.com/rss/articles/CBM
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
 
 Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxPLVZtbm8tN3JCSzE4dGV3bWFTWmZicDRqUmcydGNiZmU3TW9oQzFXdGU5alpZcjRrNjRmWnVjVU5vZ3E5OE05ZU41dS1FTUJSX2Vfa1ZlNFZMXzhqZnZOaXdHeUZBNVgwNkNWa3hBRW5QSlNKR2FWVGJyRUZfUmN4bXZXaldVU0lmTHc?oc=5)
+
+---
+
+### [Shingles: increased risk of heart attack and stroke; new studies on vaccines - Il Sole 24 ORE](https://news.google.com/rss/articles/CBMitAFBVV95cUxNcWNyU0taQkRqM0x5R1dJdXhoR0pQLTl3cVF3NnJ6ODVibU80Z21vQUpSMUtVaWtpUC1qZG8tTjFXaUx6SnQwc3ZlbWR0OGhRNkRJeFN4Nm9RZnlqUzdMYVRMa2VvcjZNOTJ4MVJYTTF3ZVU4WTYxT3RrVUlhWHZmQ0J6RjVidG1BT0tEUElQVktic1QwZGNsMXdNcFpJeEtrNUdLV295RlcxcWwyS1RKc3dNTlk?oc=5)
+
+2026-12-15 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
+
+Source: [Il Sole 24 ORE](https://news.google.com/rss/articles/CBMitAFBVV95cUxNcWNyU0taQkRqM0x5R1dJdXhoR0pQLTl3cVF3NnJ6ODVibU80Z21vQUpSMUtVaWtpUC1qZG8tTjFXaUx6SnQwc3ZlbWR0OGhRNkRJeFN4Nm9RZnlqUzdMYVRMa2VvcjZNOTJ4MVJYTTF3ZVU4WTYxT3RrVUlhWHZmQ0J6RjVidG1BT0tEUElQVktic1QwZGNsMXdNcFpJeEtrNUdLV295RlcxcWwyS1RKc3dNTlk?oc=5)
 
 ---
 
@@ -450,96 +540,6 @@ Source: [Healthline](https://news.google.com/rss/articles/CBMilwFBVV95cUxOZUlQT2
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
 
 Source: [Medscape](https://news.google.com/rss/articles/CBMisgFBVV95cUxPaUV0aXd5dWQxb0lUbXpkZG84YTQyOTBLSkl3dTJlTjk5M3JhQnVJcWFGaFo3NWlEVmU1ejY1dkhYRFpxQUhueU8zeC03dHgwVGc3U1EteDFja3N2U3JjR3pVSlBwMEZiclZQT3hUZzRtOFM1SjQ2YnhFbjMxNmlwejVjWDBFZTlqVDhyaE1PSDRGYUluTEVPV3p1azljdnhjOFlYRVVLNzl4WDVrYVlIT3Vn?oc=5)
-
----
-
-### [FDA grants fast track status to Basking’s stroke therapy BB-031 - Pharmaceutical Technology](https://news.google.com/rss/articles/CBMihAFBVV95cUxONTdiUEZUUTBSZXJPcTNsa2FwZ3h2d244OXE1eUNzQ2NmNGRxODkyLUc2dzlzNS1YazFrektCTnhqcFRRTl9xZGN5YVJQeGxIYXF6aklvSG1nVGd6eTEtMWhfZG03bW1rdUlBR0pFOXliRkEwOVdidlh1eW5GQk9PWEFjeEE?oc=5)
-
-2026-12-02 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
-
-Source: [Pharmaceutical Technology](https://news.google.com/rss/articles/CBMihAFBVV95cUxONTdiUEZUUTBSZXJPcTNsa2FwZ3h2d244OXE1eUNzQ2NmNGRxODkyLUc2dzlzNS1YazFrektCTnhqcFRRTl9xZGN5YVJQeGxIYXF6aklvSG1nVGd6eTEtMWhfZG03bW1rdUlBR0pFOXliRkEwOVdidlh1eW5GQk9PWEFjeEE?oc=5)
-
----
-
-### [Stroke Survivors Still Face Elevated Dementia Risk](https://news.google.com/rss/articles/CBMijwFBVV95cUxPUExsWGtUVGdjczZ2dFdSSldOb01pbmhwYVVkRE5oWGhoZGJ2MmNvMER4VE50Q0xtY1FmdlpBaHplbDVCUlJUMjJlUEYwRnd6Z3U4MGE1cGNwV2M3RFEyV3FwcUMteWVzWDEyZER4RW9WWjhTVXdLWEtpVkZManAzVEJ3bzNzSHhnRTg4a2t1RQ?oc=5)
-
-2026-12-02 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
-
-Source: [Wisevoter](https://news.google.com/rss/articles/CBMijwFBVV95cUxPUExsWGtUVGdjczZ2dFdSSldOb01pbmhwYVVkRE5oWGhoZGJ2MmNvMER4VE50Q0xtY1FmdlpBaHplbDVCUlJUMjJlUEYwRnd6Z3U4MGE1cGNwV2M3RFEyV3FwcUMteWVzWDEyZER4RW9WWjhTVXdLWEtpVkZManAzVEJ3bzNzSHhnRTg4a2t1RQ?oc=5)
-
----
-
-### [CatBoost Tops External Evaluation for MAKE30 in Hemorrhagic Stroke ICU Patients](https://news.google.com/rss/articles/CBMipwFBVV95cUxOQ1dsQ1A4QThOaGh2VTJ1dzZjTTNNMzg2Zkw4RVRpbDZXQVZhYnp6OFZvdDROdXBJTm5qUG5Lb0pmdXNFNkNhS3ZUM1IyZ2F4UEVWdjhjY1FGb2diNktwT1l1NTRfV2NOUWl4WWJnSWRRcW4zemRrWFhzVDRQaVZyQ2NFV2pQTU1JdHdDcXM4cTh6aGJhelAtTHctQjhsTTRFMWJ2dmZQVQ?oc=5)
-
-2026-12-02 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipwFBVV95cUxOQ1dsQ1A4QThOaGh2VTJ1dzZjTTNNMzg2Zkw4RVRpbDZXQVZhYnp6OFZvdDROdXBJTm5qUG5Lb0pmdXNFNkNhS3ZUM1IyZ2F4UEVWdjhjY1FGb2diNktwT1l1NTRfV2NOUWl4WWJnSWRRcW4zemRrWFhzVDRQaVZyQ2NFV2pQTU1JdHdDcXM4cTh6aGJhelAtTHctQjhsTTRFMWJ2dmZQVQ?oc=5)
-
----
-
-### [Machine Learning Model Internally Validated for Postoperative Atrial Fibrillation After Valve Surgery](https://news.google.com/rss/articles/CBMixAFBVV95cUxPTm9haVpBdlFqbzBTUVczMXBfLTZuS045UmhrY1FUazByWVB6WlZaNHpicU5JNHA1WHA4dUdvM2EyMGptbWNkZnVGaVZlYUUyWm5KdFZzYkpodWxWS1BocW5mOGhXUnFRR2lDZXBJRVRxRG5IaEFIVXFfVTd2TXpabWpIZlR6dElzcE5ydzVrcTVKVkJzTGl3UHBtUTE0UFNCdW9PbUs0MGNsWmNYSUZyM0xEdmlad2FlUHBDbFNzeGk3WXJj?oc=5)
-
-2026-12-02 <span class="news-indication-tag">atrial fibrillation</span>
-
-<span class="news-basis">Link: “atrial fibrillation” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMixAFBVV95cUxPTm9haVpBdlFqbzBTUVczMXBfLTZuS045UmhrY1FUazByWVB6WlZaNHpicU5JNHA1WHA4dUdvM2EyMGptbWNkZnVGaVZlYUUyWm5KdFZzYkpodWxWS1BocW5mOGhXUnFRR2lDZXBJRVRxRG5IaEFIVXFfVTd2TXpabWpIZlR6dElzcE5ydzVrcTVKVkJzTGl3UHBtUTE0UFNCdW9PbUs0MGNsWmNYSUZyM0xEdmlad2FlUHBDbFNzeGk3WXJj?oc=5)
-
----
-
-### [Dual Antiplatelet Therapy Offers Optimal Benefit-Risk Balance in Minor Ischemic Stroke: JAMA - Medical Dialogues](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOY2VpaWxsZF9tYjRtamlMVlNHVTFQM0xKd190cG1STThucFROYkZBWmFadzdLei0xQlpUVTNGYk1qMTEya3AwTUFIUWFwTHhIZmctZDItRThzQjJqZjk0R2pCcmYyU0dtSnhfVmZpcVdoZERUeHhhRTNpTmhDeWRFMV9hTjFYTllRQXhkYTlNVFNybXJLbjNVSFRNbUtFM3ZDNVlNUXJZVl9xSEJQNlY0Ynl1c19wdWdqMmd2YWNPQWpxX2lXN1N1OW44RnlhN0FzTDRPY3dDanY4UU1nbnl1MnVLNFlONU5Ob2poTkFyc9IB7wFBVV95cUxOY2VpaWxsZF9tYjRtamlMVlNHVTFQM0xKd190cG1STThucFROYkZBWmFadzdLei0xQlpUVTNGYk1qMTEya3AwTUFIUWFwTHhIZmctZDItRThzQjJqZjk0R2pCcmYyU0dtSnhfVmZpcVdoZERUeHhhRTNpTmhDeWRFMV9hTjFYTllRQXhkYTlNVFNybXJLbjNVSFRNbUtFM3ZDNVlNUXJZVl9xSEJQNlY0Ynl1c19wdWdqMmd2YWNPQWpxX2lXN1N1OW44RnlhN0FzTDRPY3dDanY4UU1nbnl1MnVLNFlONU5Ob2poTkFycw?oc=5)
-
-2026-12-01 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
-
-Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOY2VpaWxsZF9tYjRtamlMVlNHVTFQM0xKd190cG1STThucFROYkZBWmFadzdLei0xQlpUVTNGYk1qMTEya3AwTUFIUWFwTHhIZmctZDItRThzQjJqZjk0R2pCcmYyU0dtSnhfVmZpcVdoZERUeHhhRTNpTmhDeWRFMV9hTjFYTllRQXhkYTlNVFNybXJLbjNVSFRNbUtFM3ZDNVlNUXJZVl9xSEJQNlY0Ynl1c19wdWdqMmd2YWNPQWpxX2lXN1N1OW44RnlhN0FzTDRPY3dDanY4UU1nbnl1MnVLNFlONU5Ob2poTkFyc9IB7wFBVV95cUxOY2VpaWxsZF9tYjRtamlMVlNHVTFQM0xKd190cG1STThucFROYkZBWmFadzdLei0xQlpUVTNGYk1qMTEya3AwTUFIUWFwTHhIZmctZDItRThzQjJqZjk0R2pCcmYyU0dtSnhfVmZpcVdoZERUeHhhRTNpTmhDeWRFMV9hTjFYTllRQXhkYTlNVFNybXJLbjNVSFRNbUtFM3ZDNVlNUXJZVl9xSEJQNlY0Ynl1c19wdWdqMmd2YWNPQWpxX2lXN1N1OW44RnlhN0FzTDRPY3dDanY4UU1nbnl1MnVLNFlONU5Ob2poTkFycw?oc=5)
-
----
-
-### [Stroke Survivor Terence Ang Calls for Aphasia Mental Health Recognition](https://news.google.com/rss/articles/CBMiygFBVV95cUxQQUlqeXd0NnFodzBsd3Zqc2pwUWp5WjlKSFNBbHktRDl6dDJJajF6UWdDVnlmdldMbkJTVjFoT05ISkJmdXZsdU8xZjJNcU1HUi12VVhlNFlmRXBfb216UkUwNHVvb1JVOV9TcEUtTXNEcFV4WHhXWFpTS1pESE0xVy13ZF8zZEZzTFlRYTJxa2oyUGlsYlcxbUs1NnM4Zl9jd1BuNzh3aFVfbzZKbUpXZlJzX25aYWNKUWhtMWZ5anNkbW9KX3dIWk9R?oc=5)
-
-2026-12-01 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
-
-Source: [Delawareonline.com](https://news.google.com/rss/articles/CBMiygFBVV95cUxQQUlqeXd0NnFodzBsd3Zqc2pwUWp5WjlKSFNBbHktRDl6dDJJajF6UWdDVnlmdldMbkJTVjFoT05ISkJmdXZsdU8xZjJNcU1HUi12VVhlNFlmRXBfb216UkUwNHVvb1JVOV9TcEUtTXNEcFV4WHhXWFpTS1pESE0xVy13ZF8zZEZzTFlRYTJxa2oyUGlsYlcxbUs1NnM4Zl9jd1BuNzh3aFVfbzZKbUpXZlJzX25aYWNKUWhtMWZ5anNkbW9KX3dIWk9R?oc=5)
-
----
-
-### [Post-Stroke Lysine Lactylation Governs Context-Dependent Brain Injury and Neural Repair Pathways](https://news.google.com/rss/articles/CBMivgFBVV95cUxQQkZZVkdZT2JZaFg2cklkUXNtWTF1MGVLaXBRT0doOXhtc3EtUGIwbXNWRWo5cVlQZjNZaTAwMmxsRUdFR3ZkXzd1dkZWY3hRZ0dBeWdkRWRtcWpOMGFjUTFoUXZHcGNQejNDU05Cc1I1RUxDaWlwM3VGUjRVQmVLdGtuUnBqMjRsVGhYeFVqT28yNXhEUkpYczhFQnRNNEFxemtTRTU4OEFXYkdZRnhMN1lwTlM0Q3JoUWFuXzRn?oc=5)
-
-2026-11-30 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMivgFBVV95cUxQQkZZVkdZT2JZaFg2cklkUXNtWTF1MGVLaXBRT0doOXhtc3EtUGIwbXNWRWo5cVlQZjNZaTAwMmxsRUdFR3ZkXzd1dkZWY3hRZ0dBeWdkRWRtcWpOMGFjUTFoUXZHcGNQejNDU05Cc1I1RUxDaWlwM3VGUjRVQmVLdGtuUnBqMjRsVGhYeFVqT28yNXhEUkpYczhFQnRNNEFxemtTRTU4OEFXYkdZRnhMN1lwTlM0Q3JoUWFuXzRn?oc=5)
-
----
-
-### [‘Make your wishes known,’ says daughter of two-time stroke survivor ahead of £20,000 fundraiser](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPanhQYlQtbTlvZDRJLWFwX1RSQ0lnZXJPNlByWGVGejFfU21pMTVkRkZtbk5JUWRqZVBtOUUtbVBuUmIzSkVmMVhvdUo4NXUzTHh1WlJxTWMyLVFnb185T2dvdFNBclNLYWxxSi04b1F1WlU2aVdudkxOVi14Z3FZM3djYzdhZXJNR0VxeGlJUFhsazA2LVQ2U1pjVmNJMFktc09CM1ZpMXM?oc=5)
-
-2026-11-30 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
-
-Source: [LincsOnline](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPanhQYlQtbTlvZDRJLWFwX1RSQ0lnZXJPNlByWGVGejFfU21pMTVkRkZtbk5JUWRqZVBtOUUtbVBuUmIzSkVmMVhvdUo4NXUzTHh1WlJxTWMyLVFnb185T2dvdFNBclNLYWxxSi04b1F1WlU2aVdudkxOVi14Z3FZM3djYzdhZXJNR0VxeGlJUFhsazA2LVQ2U1pjVmNJMFktc09CM1ZpMXM?oc=5)
-
----
-
-### [Stroke admissions rise 45 per cent in 12 years - Irish Medical Times](https://news.google.com/rss/articles/CBMiigFBVV95cUxNMzFhekJCZ0YtZ1BTOGx2eU5WQ29jaUxmN05BRDdZZ2FfQmFRaldGUkVqWVV0S0RBRFRlaXBKVXp6U3E4SGNmeWpSOXRnWndxeTlsWmFhMWRmbzcyRFc2Q3ZXcjB5Zk5ad0J6Uk5DSVRVM2V5WmQ1WC1icG5CUzh4UERacHcyNjlDYXc?oc=5)
-
-2026-11-28 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
-
-Source: [Irish Medical Times](https://news.google.com/rss/articles/CBMiigFBVV95cUxNMzFhekJCZ0YtZ1BTOGx2eU5WQ29jaUxmN05BRDdZZ2FfQmFRaldGUkVqWVV0S0RBRFRlaXBKVXp6U3E4SGNmeWpSOXRnWndxeTlsWmFhMWRmbzcyRFc2Q3ZXcjB5Zk5ad0J6Uk5DSVRVM2V5WmQ1WC1icG5CUzh4UERacHcyNjlDYXc?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "allergies (allergic rhinitis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about allergies (allergic rhinitis). 7 articles, 2 related drugs."
+description: "Health news about allergies (allergic rhinitis). 8 articles, 2 related drugs."
 permalink: /news/allergic-rhinitis/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # allergies (allergic rhinitis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about allergies (allergic rhinitis)?">
-<strong>allergies (allergic rhinitis)</strong> currently has <strong>7 news articles</strong> and 2 related drugs.
+<strong>allergies (allergic rhinitis)</strong> currently has <strong>8 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “allergies” and lists
 </ul>
 </div>
 
-## Related News (7)
+## Related News (8)
+
+### [MHRA urges people with severe food allergies to carry two adrenaline auto-injectors this Christmas - News Anyway](https://news.google.com/rss/articles/CBMinAFBVV95cUxQUkNBOW8zTk9CbU5EcTVMdUxOQmJvbWxiU0NwdlpwX3BZQV81RHRfb3ZWU3JVc3gzekM2RlBVTTU1M0t1Uldha3BzajFaMmkwUUlKTHV5QlZ6YWVuSmRsdklHbERDUWRKSFotU2d3b0FjZkZRNjVFN2MxSWVuck8xODE5Zlc5VExYLUhqeWs3cnViakhyaTJBejFOa1Q?oc=5)
+
+2026-12-21
+
+Source: [News Anyway](https://news.google.com/rss/articles/CBMinAFBVV95cUxQUkNBOW8zTk9CbU5EcTVMdUxOQmJvbWxiU0NwdlpwX3BZQV81RHRfb3ZWU3JVc3gzekM2RlBVTTU1M0t1Uldha3BzajFaMmkwUUlKTHV5QlZ6YWVuSmRsdklHbERDUWRKSFotU2d3b0FjZkZRNjVFN2MxSWVuck8xODE5Zlc5VExYLUhqeWs3cnViakhyaTJBejFOa1Q?oc=5)
+
+---
 
 ### [Why the Allergic Rhinitis Market Is Expected to Grow Significantly by 2036: Key Drivers, Trends, and Opportunities](https://news.google.com/rss/articles/CBMikgFBVV95cUxNdk41ZjFVNVoxTXVSX0lNOGVaTG0yeGlDeTlQSnRJUlg5b1BDTklXVExadGZoRjZaeXo4RU1MSXZGWnM4cU5aTVdPY2NQSV9DN3VhRi1ZdXgzWkdCbTdGTGJpLXpvaVhOQ0VMa1IzbDA3b2Z4anEwXzlPRzA2QlRNZ29ma2lxRmliNjFKNWdxUmNydw?oc=5)
 

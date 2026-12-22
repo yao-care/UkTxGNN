@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "blood sugar (diabetes mellitus) News"
+title: "diabetes (diabetes mellitus) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about blood sugar (diabetes mellitus). 48 articles, 3 related drugs."
+description: "Health news about diabetes (diabetes mellitus). 50 articles, 3 related drugs."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
-# blood sugar (diabetes mellitus) News
+# diabetes (diabetes mellitus) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about blood sugar (diabetes mellitus)?">
-<strong>blood sugar (diabetes mellitus)</strong> currently has <strong>48 news articles</strong> and 3 related drugs.
+<p class="key-answer" data-question="What news is there about diabetes (diabetes mellitus)?">
+<strong>diabetes (diabetes mellitus)</strong> currently has <strong>50 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “blood sugar” and lists the drugs in the UkTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “diabetes” and lists the drugs in the UkTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -32,7 +32,15 @@ This page brings together the latest health news about “blood sugar” and lis
 </ul>
 </div>
 
-## Related News (48)
+## Related News (50)
+
+### [High-Dose Ozempic Pill Approved for Diabetes - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMirAFBVV95cUxOOExtOFVHaUMyQW1MMUljaDA3Vk1OdjV5cEJmbUlhT1ZSeUxDV0Z0QzhPYl9QS2xueTNYbkNUeXpBU1poSnlkcXpzc3Vad3FlTm1OZ1FPT0lYeUI3TjJIZ3ZpRlk4aHJpZ0YxOUg5aVY5THFlMDNHQmw2YUN0Y1IwX2VYdGt6eDBnOGJ3TkhPa0V0dnVGS2NMTGctMC1kRk05WTBaWlg2RWd6X0RO?oc=5)
+
+2026-12-20
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMirAFBVV95cUxOOExtOFVHaUMyQW1MMUljaDA3Vk1OdjV5cEJmbUlhT1ZSeUxDV0Z0QzhPYl9QS2xueTNYbkNUeXpBU1poSnlkcXpzc3Vad3FlTm1OZ1FPT0lYeUI3TjJIZ3ZpRlk4aHJpZ0YxOUg5aVY5THFlMDNHQmw2YUN0Y1IwX2VYdGt6eDBnOGJ3TkhPa0V0dnVGS2NMTGctMC1kRk05WTBaWlg2RWd6X0RO?oc=5)
+
+---
 
 ### [What Medicine To Take For High Blood Sugar , Implications for Chronic Conditions](https://news.google.com/rss/articles/CBMinwFBVV95cUxOakNxUTZkVU1TN2l1bUZHa1hvRnYxU2NkS3RBejhiclZ5b3d2dTZaUy1DbF93cHYxT2tHRGZ4Z3J3eFhqOXB4dzEyWE51S3hlRmczNzhCMVNiRFRCWVdLT0ZabDlVS3Z5NEgwU2lJT1BkcWZOYkMtVjVYNHp0cFI2Y2hWaDlXSndnZmFHTFVKbE4yNEVOamVHQzdQYXlZcUE?oc=5)
 
@@ -103,6 +111,14 @@ Source: [The Diabetes Times](https://news.google.com/rss/articles/CBMirwFBVV95cU
 2026-12-14
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxQQW96ZndOd1I4M09XQnNnOU1TbGpyRG9jeUwwMTVZaURJeVlFTThIVDBKRDFVUkdrNGtoS3R2RHQyVms1TkhFWFcyUU9EY1JiMHgza1FTazhzejRxNXJ0dGNJYnJ2bjNpSnJuaEFYZlRUelAzVzM0SlJnRzJYaXV4a3FxVDc0V2J0QUpoQi1QeEZmNzF4TTUxSV9UcnM?oc=5)
+
+---
+
+### [Common diabetes drug fights heart-damaging inflammation in just two weeks - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9sV3p4U29DU2YxVmZ4Qy1HWHBrVW85SnJEV0JkclI5RXFwNkp2TU9kRjczZWFhb2Z4eGVWMHZGVWxkNXM0elppVWF3T3NUY2JTZVRRcE1EYVFJRWdRdUlRWG1nbG5Lb1R0OTdwVUJ1OA?oc=5)
+
+2026-12-14
+
+Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9sV3p4U29DU2YxVmZ4Qy1HWHBrVW85SnJEV0JkclI5RXFwNkp2TU9kRjczZWFhb2Z4eGVWMHZGVWxkNXM0elppVWF3T3NUY2JTZVRRcE1EYVFJRWdRdUlRWG1nbG5Lb1R0OTdwVUJ1OA?oc=5)
 
 ---
 

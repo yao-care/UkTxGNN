@@ -3,9 +3,9 @@ layout: default
 title: "MenB (meningococcal infection) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about MenB (meningococcal infection). 24 articles, 4 related drugs."
+description: "Health news about MenB (meningococcal infection). 32 articles, 4 related drugs."
 permalink: /news/meningococcal-infection/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-21
 ---
 
 # MenB (meningococcal infection) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about MenB (meningococcal infection)?">
-<strong>MenB (meningococcal infection)</strong> currently has <strong>24 news articles</strong> and 4 related drugs.
+<strong>MenB (meningococcal infection)</strong> currently has <strong>32 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,71 @@ This page brings together the latest health news about “MenB” and lists the 
 </ul>
 </div>
 
-## Related News (24)
+## Related News (32)
+
+### [Northern Ireland extends first MenB vaccine deadline to 12 February - Love Ballymena](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQ0ZFVkk1dVc1U0VGVk1YdHBxeDhYdFlobExXZGpkcUp2Vy1TdDF3VnY1cWFOSVg5RkY1RlN0OHVod3ZKYm1abEo4eGgzS2V6cFYzOWFpc1JxTnhzSlFNdklRZ3I3d1M5S3NRbWp6VUV0V1ZwbDVsdUJkZlJHZjl6Rlg5R1NydnNYTnI5YzBKT0FzTjZCOEdoTmRsZ3lkOGw4bXhpaDd0bXU?oc=5)
+
+2026-12-20
+
+Source: [Love Ballymena](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQ0ZFVkk1dVc1U0VGVk1YdHBxeDhYdFlobExXZGpkcUp2Vy1TdDF3VnY1cWFOSVg5RkY1RlN0OHVod3ZKYm1abEo4eGgzS2V6cFYzOWFpc1JxTnhzSlFNdklRZ3I3d1M5S3NRbWp6VUV0V1ZwbDVsdUJkZlJHZjl6Rlg5R1NydnNYTnI5YzBKT0FzTjZCOEdoTmRsZ3lkOGw4bXhpaDd0bXU?oc=5)
+
+---
+
+### [Get protected: MenB vaccine deadline extended for Welsh young people - Tenby Observer](https://news.google.com/rss/articles/CBMiggFBVV95cUxQamtvTzFsSm9VQUpKNUYzazc1MGlWYkVEOFlTa3ZsX1U4bGFOQ1pVNVlmcC12V3JEckEyaVc4R1F0WWNDM3BrVzE4ci1QdktDSXlZVTFBX3drQnZ0UkVVbWZDOF90Qk5YOS15NVdhT290ZjBoUFMwV2JlZ01nN2ZPVjZ3?oc=5)
+
+2026-12-20
+
+Source: [Tenby Observer](https://news.google.com/rss/articles/CBMiggFBVV95cUxQamtvTzFsSm9VQUpKNUYzazc1MGlWYkVEOFlTa3ZsX1U4bGFOQ1pVNVlmcC12V3JEckEyaVc4R1F0WWNDM3BrVzE4ci1QdktDSXlZVTFBX3drQnZ0UkVVbWZDOF90Qk5YOS15NVdhT290ZjBoUFMwV2JlZ01nN2ZPVjZ3?oc=5)
+
+---
+
+### [NHS extends free MenB meningitis jab deadline for young people in England - Birmingham Live](https://news.google.com/rss/articles/CBMimAFBVV95cUxNcE0ya2ZocXNIcnhwb2JsT2lkNlBlUzNILUk4TGs0X2xfQUI3ckJndTlMVlJaaGdGYVBzVWRzcnNaVmtjWm55ZkNUcUhrOUZPVTM4aU9yc1pibVZKdUR2eU9weXR5X1JxMlpfd0h6eXNmSGZocUh3S3d2WkMzV0FWNVNhZFloREU0dXJsZFFBTEtJc3oxT0hIag?oc=5)
+
+2026-12-19
+
+Source: [Birmingham Live](https://news.google.com/rss/articles/CBMimAFBVV95cUxNcE0ya2ZocXNIcnhwb2JsT2lkNlBlUzNILUk4TGs0X2xfQUI3ckJndTlMVlJaaGdGYVBzVWRzcnNaVmtjWm55ZkNUcUhrOUZPVTM4aU9yc1pibVZKdUR2eU9weXR5X1JxMlpfd0h6eXNmSGZocUh3S3d2WkMzV0FWNVNhZFloREU0dXJsZFFBTEtJc3oxT0hIag?oc=5)
+
+---
+
+### [MenB jab deadline extended as government urges young people to get vaccinated - The Pharmaceutical Journal](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdXNpdTRYRnJhMTQ3VmN5bEx6NjJIdU5Jckx4Q2ZFaXBMWVB6TV9UVVM3VTFYSGFfSTRMck9RM3NYNWFqNThvSVBvVnpjeVR4M0ozTzBVaFQ1b2E3SlRLMjdRNkM5R2NLeVI3dW9FRGIzRnFEUGpzTEpZdE1BeDRKN3RaNHZkUE5Ua2k5a19GQXRxUEZaZzlUVFFSNVJtY0RKZC1lUWJtOEZadHREeC05ZmtYekNHa2dKVEZ1TC14UE5wMXc?oc=5)
+
+2026-12-19
+
+Source: [The Pharmaceutical Journal](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdXNpdTRYRnJhMTQ3VmN5bEx6NjJIdU5Jckx4Q2ZFaXBMWVB6TV9UVVM3VTFYSGFfSTRMck9RM3NYNWFqNThvSVBvVnpjeVR4M0ozTzBVaFQ1b2E3SlRLMjdRNkM5R2NLeVI3dW9FRGIzRnFEUGpzTEpZdE1BeDRKN3RaNHZkUE5Ua2k5a19GQXRxUEZaZzlUVFFSNVJtY0RKZC1lUWJtOEZadHREeC05ZmtYekNHa2dKVEZ1TC14UE5wMXc?oc=5)
+
+---
+
+### [England Extends MenB Vaccine First Dose Deadline to February](https://news.google.com/rss/articles/CBMieEFVX3lxTE9NTWhIQU9ySE5Ib09rTXVCZlliZ1VfVFk5NTNvcGc4STlfcFZUaDNldUpDQkFVSXhETHVYWm1zUnV2YVhaV0R0RHQ4VC1xRG5ZWjktNjlQd2NYc3V4UnRFSVlKRjZIamtOZUJvektjMFpkeHR0OW82Rg?oc=5)
+
+2026-12-18
+
+Source: [BeritaJejaring.co.id](https://news.google.com/rss/articles/CBMieEFVX3lxTE9NTWhIQU9ySE5Ib09rTXVCZlliZ1VfVFk5NTNvcGc4STlfcFZUaDNldUpDQkFVSXhETHVYWm1zUnV2YVhaV0R0RHQ4VC1xRG5ZWjktNjlQd2NYc3V4UnRFSVlKRjZIamtOZUJvektjMFpkeHR0OW82Rg?oc=5) · [Demokratis.co.id](https://news.google.com/rss/articles/CBMie0FVX3lxTE9UNDV4OHlfUlJQeHFPdS1oUGtWaUdDTVVBcHdGWFlFbUJLUGIzYkt6ckN2czlHc3pXRHYyazlRcXVwcjUyWndfWXVCMXREQV9yV1BBRG9xZXg0VWNGOV9MMk1UNnItMmlvMi1tTGdaSkVsNjF3NHlrc3E5dw?oc=5)
+
+---
+
+### [Free MenB jab: Cornwall teens now have until 12 February](https://news.google.com/rss/articles/CBMijgFBVV95cUxNdjR2NmVCSVVuWWNzNF9WY0JJcEViUlZjakk3emRKQ2FmLWNOaktSc2xrZy1BY1V2cmFxLUktYTdVa284UGljYUMzY2JwQWlCS1lQMW42WlVQV0tGOVpib1lmaGlOLXl2TndUNXprZ2ljR2ZneUUxajdReXFNUDluZzRxTmg0VnpkRFhvQ25R?oc=5)
+
+2026-12-18
+
+Source: [CornishStuff](https://news.google.com/rss/articles/CBMijgFBVV95cUxNdjR2NmVCSVVuWWNzNF9WY0JJcEViUlZjakk3emRKQ2FmLWNOaktSc2xrZy1BY1V2cmFxLUktYTdVa284UGljYUMzY2JwQWlCS1lQMW42WlVQV0tGOVpib1lmaGlOLXl2TndUNXprZ2ljR2ZneUUxajdReXFNUDluZzRxTmg0VnpkRFhvQ25R?oc=5)
+
+---
+
+### [Diana Johnson extends MenB first-dose deadline to 12 February](https://news.google.com/rss/articles/CBMilAFBVV95cUxOaEphLTRobnM2bmRWV2xwRlIyemdVS3dNd2xYcVB4RFg5T0d2OFQ1QzNJeXFxakF0UmtLZ3FuTzVJT1BPMnR1LWxIM1VzV0JVSVM3TjJ2RmZjakhpOFp1c1NDOGtNR1hmcWg1UzRXTThlUXN1V21HblAtVnpnMUkxcjRsLVV4cWRuVExaZVpJV282ZFd0?oc=5)
+
+2026-12-18
+
+Source: [www.labourhome.co.uk](https://news.google.com/rss/articles/CBMilAFBVV95cUxOaEphLTRobnM2bmRWV2xwRlIyemdVS3dNd2xYcVB4RFg5T0d2OFQ1QzNJeXFxakF0UmtLZ3FuTzVJT1BPMnR1LWxIM1VzV0JVSVM3TjJ2RmZjakhpOFp1c1NDOGtNR1hmcWg1UzRXTThlUXN1V21HblAtVnpnMUkxcjRsLVV4cWRuVExaZVpJV282ZFd0?oc=5)
+
+---
+
+### [MenB vaccine deadline extended as almost 60% of eligible young people in Wales yet to receive first dose](https://news.google.com/rss/articles/CBMiyAFBVV95cUxONVZwcUo1VEhsVjdCNkpvci1UQkhrRE9aNU1CbmJXNUhzdWpRNUxJcmdQZHJaZXhROGItV3g4MHVZMncyemFoWWItemRsVGVWaWFOQUEySWRiR2xOV3NhTmtwc2FuM3hqdjNmcjZoMnlqbzNDN0hXRlR4ZHF2Sm9wTEx4dEtfbDh1TkhsSEYzVF9HQkxDMDJRcmdEd1E3RzJEZ1B1RkZOYkhxNHBTSmhRNV9YZVhlQ3p1NE9BQ3VzVzlXZEpSaFd4VA?oc=5)
+
+2026-12-18
+
+Source: [Nation.Cymru](https://news.google.com/rss/articles/CBMiyAFBVV95cUxONVZwcUo1VEhsVjdCNkpvci1UQkhrRE9aNU1CbmJXNUhzdWpRNUxJcmdQZHJaZXhROGItV3g4MHVZMncyemFoWWItemRsVGVWaWFOQUEySWRiR2xOV3NhTmtwc2FuM3hqdjNmcjZoMnlqbzNDN0hXRlR4ZHF2Sm9wTEx4dEtfbDh1TkhsSEYzVF9HQkxDMDJRcmdEd1E3RzJEZ1B1RkZOYkhxNHBTSmhRNV9YZVhlQ3p1NE9BQ3VzVzlXZEpSaFd4VA?oc=5)
+
+---
 
 ### [Kent Meningitis Victim Family Demands Permanent MenB Vaccine Access](https://news.google.com/rss/articles/CBMib0FVX3lxTE0wOHV2M282LUh0eHBId1NxZXRvR1I1bVdkS0hBblNvRWNlQ0gtdXRSQXVOcUVJMGVKTXJUY3ZLTkNKRzBWRGV0WUpuaVk1VUhORnU3QU5yYVZ4OGJhaEVKeUs1RFpTd0x4d3JmSU9vQQ?oc=5)
 

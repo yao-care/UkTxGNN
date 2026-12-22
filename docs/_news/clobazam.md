@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clobazam. 10 predicted indications."
 permalink: /news/clobazam/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
 # Clobazam News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Clobazam?">
-<strong>Clobazam</strong> currently has <strong>20 news articles</strong>, with 10 predicted indications.
+<strong>Clobazam</strong> currently has <strong>30 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,107 @@ This page combines the AI-predicted indications for Clobazam with the latest hea
 <p><a href="{{ '/drugs/clobazam/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (20)
+## Related News (30)
+
+### [Two Vessels Hit by Unidentified Projectiles in Strait of Hormuz, Fires Reported - WANA News Agency](https://news.google.com/rss/articles/CBMinwFBVV95cUxPNFU0NTJ3U0RPTjUtVlZ0QS1JQnhBbEp3bHFTQzI1c0IxWUJneEg1M2R0M0wyb1hTd0ROUnU4TXQ2RTJpQmVrWGE0VFBELVQ5VF9TOTlNSWZJem41WWZ3eVpidXVfaXdfOV9GeEhXWERMOUpZUWFleWRISEc5MFJQQUNFaGtYVG9jLVZBcFdLdzZmOVZiZXFRRWpCclJlZFU?oc=5)
+
+2026-12-21 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Link: “FIRES” → predicted indication “febrile infection-related epilepsy syndrome” (L5)</span>
+
+Source: [WANA News Agency](https://news.google.com/rss/articles/CBMinwFBVV95cUxPNFU0NTJ3U0RPTjUtVlZ0QS1JQnhBbEp3bHFTQzI1c0IxWUJneEg1M2R0M0wyb1hTd0ROUnU4TXQ2RTJpQmVrWGE0VFBELVQ5VF9TOTlNSWZJem41WWZ3eVpidXVfaXdfOV9GeEhXWERMOUpZUWFleWRISEc5MFJQQUNFaGtYVG9jLVZBcFdLdzZmOVZiZXFRRWpCclJlZFU?oc=5)
+
+---
+
+### [Two Vessels Struck by Unknown Projectiles in Strait of Hormuz, Fires Reported](https://news.google.com/rss/articles/CBMivAFBVV95cUxObEktTURVOEFSaFduQS0ycjU2Y3M1d21VSmF0bkMwZnNLbU9xUVI5TDVWSFNhTmpoazV0VERJYlFtWUlmeWJZenJpNWpQLTlTM3k1MlRhWHltLVhjaHZhTHhrSnlJZzlvS2JpY0UxanU2aUh4bWZkWmJvTXI3R0dPbkh6RnBpa0pzbEhDVi10d205Z2ZOOHpoQjc0YzJwakhxOUdsMWprZ0FRWjlVUU56OGlBeXhBQjJEdVdyYg?oc=5)
+
+2026-12-21 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Link: “FIRES” → predicted indication “febrile infection-related epilepsy syndrome” (L5)</span>
+
+Source: [Kurdistan24](https://news.google.com/rss/articles/CBMivAFBVV95cUxObEktTURVOEFSaFduQS0ycjU2Y3M1d21VSmF0bkMwZnNLbU9xUVI5TDVWSFNhTmpoazV0VERJYlFtWUlmeWJZenJpNWpQLTlTM3k1MlRhWHltLVhjaHZhTHhrSnlJZzlvS2JpY0UxanU2aUh4bWZkWmJvTXI3R0dPbkh6RnBpa0pzbEhDVi10d205Z2ZOOHpoQjc0YzJwakhxOUdsMWprZ0FRWjlVUU56OGlBeXhBQjJEdVdyYg?oc=5)
+
+---
+
+### [Ipswich Town fires head coach Gary O’Neil after loss against Brighton](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNOUxycm1HWWNYYndzbWUwMnAwb2dUbkNyOFB5QkRVME9yZG80aUo4cUdCS2NlV3JPaVM5WF80N21JdEVOd19SMHZTZ0J6YkU2SlFuRzF2akVmV05lbk11anlYamJ2UnVlRGN3bzNKR2pEY0dvWEE3M3drT3NHRDREUE9vN1RJd3BLdlpQVUJVOXJyeGZDTVhYYUtZb2ZiWXV0Q3QtUUs5YUZxcE9uSG5IN3lFWWd6MzBPRjFYMzVFZ2hUSDY2c2hteS1OMDdOVUJzczF6T0x3QUNibzFOWUFwTUItYknSAesBQVVfeXFMUEdlRjE0OTlYTkNLdGhleFV0c3p5NjNlVFhRNVV0Z2cwTzNHaGREamhyRnBnWmtvQ2VVSXhpcnRKd3pOR3pSd1JUZTMxeW1SVjAtVktxR2Uxa2V4UENoaHlDVmJOLVJkcG1GQUV0NzFaYW5uRkwyZnhfNVEybWdTbWhoZDk2dDdMODQtQjhmZ01hTGxnN0FmRndwSkswU01vRjBzbjdkMjhmazJzb2ZYTEpDRHNSQXRoeWZTVlpBNDZqLXh6SzF0aUxYLUJ3MnFzOWFINVFDdGJyOVVReGFTeVRVMGlTRXo0dHhVaw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Link: “FIRES” → predicted indication “febrile infection-related epilepsy syndrome” (L5)</span>
+
+Source: [Sportstar](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNOUxycm1HWWNYYndzbWUwMnAwb2dUbkNyOFB5QkRVME9yZG80aUo4cUdCS2NlV3JPaVM5WF80N21JdEVOd19SMHZTZ0J6YkU2SlFuRzF2akVmV05lbk11anlYamJ2UnVlRGN3bzNKR2pEY0dvWEE3M3drT3NHRDREUE9vN1RJd3BLdlpQVUJVOXJyeGZDTVhYYUtZb2ZiWXV0Q3QtUUs5YUZxcE9uSG5IN3lFWWd6MzBPRjFYMzVFZ2hUSDY2c2hteS1OMDdOVUJzczF6T0x3QUNibzFOWUFwTUItYknSAesBQVVfeXFMUEdlRjE0OTlYTkNLdGhleFV0c3p5NjNlVFhRNVV0Z2cwTzNHaGREamhyRnBnWmtvQ2VVSXhpcnRKd3pOR3pSd1JUZTMxeW1SVjAtVktxR2Uxa2V4UENoaHlDVmJOLVJkcG1GQUV0NzFaYW5uRkwyZnhfNVEybWdTbWhoZDk2dDdMODQtQjhmZ01hTGxnN0FmRndwSkswU01vRjBzbjdkMjhmazJzb2ZYTEpDRHNSQXRoeWZTVlpBNDZqLXh6SzF0aUxYLUJ3MnFzOWFINVFDdGJyOVVReGFTeVRVMGlTRXo0dHhVaw?oc=5)
+
+---
+
+### [Fires Break Out On Two Ships After Separate Strikes In Strait Of Hormuz | LIVE BLOG](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbHpxSEczTWtoUlRfS3ByNGZfNlpBbGpsZTk3Z0p3dVIxUXJ0M1l3YW03cFlsVl9HZmRoT2NuRHdQQUJ6a3JKeEtXQzZMY1djcC1SY2M0TGxCSGFPcmRvOXhsdERQRkVlS0tUcFdNRVRiSVctWjFDSmNMMmxLWUFUUGdUQ3I1TnE5cW9CeVNFWFRBYURxV2xOdDlTNVZaUWRiV2dzTHA0bFJYWnZSdklUWEhBOHRBOHBjUWxqN2NBazl1WGNadlVfUA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Link: “FIRES” → predicted indication “febrile infection-related epilepsy syndrome” (L5)</span>
+
+Source: [i24NEWS](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbHpxSEczTWtoUlRfS3ByNGZfNlpBbGpsZTk3Z0p3dVIxUXJ0M1l3YW03cFlsVl9HZmRoT2NuRHdQQUJ6a3JKeEtXQzZMY1djcC1SY2M0TGxCSGFPcmRvOXhsdERQRkVlS0tUcFdNRVRiSVctWjFDSmNMMmxLWUFUUGdUQ3I1TnE5cW9CeVNFWFRBYURxV2xOdDlTNVZaUWRiV2dzTHA0bFJYWnZSdklUWEhBOHRBOHBjUWxqN2NBazl1WGNadlVfUA?oc=5)
+
+---
+
+### [Indonesia Supreme Court issues landmark decision on haze-causing fires](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPR01fWTNUV3NfWENXNTlzTXF6d05tUlJmejBYZzJjbU9uOWUzcWs2MF9Nal9lS0xOWVZwSURhMkR6RDRlT0VHUUtpdm1BcUJqTWlzbmxXN0xpai1DVGxYVnZheVRHTU1FTXhaQXJPem5IOUJkbjlDZUtzcTk4dkZqQmtNYVBKNGlEX3pSdWJyalExZEhyaVF4T3J3UmhLemprRS05aHc3a2M?oc=5)
+
+2026-12-21 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Link: “FIRES” → predicted indication “febrile infection-related epilepsy syndrome” (L5)</span>
+
+Source: [Eco-Business](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPR01fWTNUV3NfWENXNTlzTXF6d05tUlJmejBYZzJjbU9uOWUzcWs2MF9Nal9lS0xOWVZwSURhMkR6RDRlT0VHUUtpdm1BcUJqTWlzbmxXN0xpai1DVGxYVnZheVRHTU1FTXhaQXJPem5IOUJkbjlDZUtzcTk4dkZqQmtNYVBKNGlEX3pSdWJyalExZEhyaVF4T3J3UmhLemprRS05aHc3a2M?oc=5)
+
+---
+
+### [Burrows hat-trick fires Magpies to six-goal victory over nine-man Worcester - Dorset Echo](https://news.google.com/rss/articles/CBMingFBVV95cUxQYWZiSW5VVEVYRmlZb2ZtWlhXY0JGNHpmY0txOUIxcTBpRG8xZk92N0EwdUFGcGpPUGJMVF9xSUFZRXlzdnh3MjUyT2RGbng0Mi1nMTNUOVNqM1ViR19iU1lVbE53V0Rhc2tJRjBvMjFFcWRuUXVqM0lkTHNaYllsUjhlc2hBV092NWVQejNvMVNRVS1DMkRHQzBUZXdldw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Link: “FIRES” → predicted indication “febrile infection-related epilepsy syndrome” (L5)</span>
+
+Source: [Dorset Echo](https://news.google.com/rss/articles/CBMingFBVV95cUxQYWZiSW5VVEVYRmlZb2ZtWlhXY0JGNHpmY0txOUIxcTBpRG8xZk92N0EwdUFGcGpPUGJMVF9xSUFZRXlzdnh3MjUyT2RGbng0Mi1nMTNUOVNqM1ViR19iU1lVbE53V0Rhc2tJRjBvMjFFcWRuUXVqM0lkTHNaYllsUjhlc2hBV092NWVQejNvMVNRVS1DMkRHQzBUZXdldw?oc=5)
+
+---
+
+### [European wrap: Birthday boy Mbappe fires brace for Real](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPa3p6MDd1UlU4NXFfQkxORkRubEtjRTN6TzI0YTZHZWVFaTV2U1pUZk5ZNlZGdzMyZ1pLaW42Q0xjaEtleUpSbjNIWktfMEdSN2xxRUNoQkRGUktLOTd1eFV2SzZ1YnRGUmk1SG1tMy1QZTVpZTM1dFdieW93eWEwSUtuU1VkOHlVdm5aNmZpV2NiVUZ2S05pSjBXbS04YnpFczI0LUtmVmU?oc=5)
+
+2026-12-20 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Link: “FIRES” → predicted indication “febrile infection-related epilepsy syndrome” (L5)</span>
+
+Source: [RTE.ie](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPa3p6MDd1UlU4NXFfQkxORkRubEtjRTN6TzI0YTZHZWVFaTV2U1pUZk5ZNlZGdzMyZ1pLaW42Q0xjaEtleUpSbjNIWktfMEdSN2xxRUNoQkRGUktLOTd1eFV2SzZ1YnRGUmk1SG1tMy1QZTVpZTM1dFdieW93eWEwSUtuU1VkOHlVdm5aNmZpV2NiVUZ2S05pSjBXbS04YnpFczI0LUtmVmU?oc=5)
+
+---
+
+### [Ipswich fires manager O’Neil after six months - Peoples Gazette Nigeria](https://news.google.com/rss/articles/CBMid0FVX3lxTFBDREN0N1JJZHBPWGZmVXd1Q1JoNXFHTFI5RnJkQTB2dk82dzg2SG9zNV90R21ONE4zZXEzUkM5ZTV6VTBqdG1HUmRjZ1k0czJOWTJjNk8wX0cxeGNkbU5pSnlOazhmWDVZUW1BM2JFZ243bmYwNl9V?oc=5)
+
+2026-12-20 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Link: “FIRES” → predicted indication “febrile infection-related epilepsy syndrome” (L5)</span>
+
+Source: [Peoples Gazette Nigeria](https://news.google.com/rss/articles/CBMid0FVX3lxTFBDREN0N1JJZHBPWGZmVXd1Q1JoNXFHTFI5RnJkQTB2dk82dzg2SG9zNV90R21ONE4zZXEzUkM5ZTV6VTBqdG1HUmRjZ1k0czJOWTJjNk8wX0cxeGNkbU5pSnlOazhmWDVZUW1BM2JFZ243bmYwNl9V?oc=5)
+
+---
+
+### [Wu Yize fires in century to seal Scottish Open triumph with victory over Zhou Yuelong in Edinburgh - TNT Sports](https://news.google.com/rss/articles/CBMigwJBVV95cUxNcDc0MFVydDR0elZyeFp4SmpYaU5fbUxuZ1o3bXFrNkhtSnVxX3F2VTRMc2VYaGpPaGpOLWMzd3Z4ZUhoQ3Fqa3QtemJKN1hPM0MwWTA3aklMLXVNck02by1fZ1ZEOWZnNEE5V0JTbllad2RMTjdodWRXbmFaNTVNOUVNalRjMTIyVUJuSDJTLXQzck1PM3NHbmJVNlEwdzR2Ykc5OHJHM2hYY2x4TnB3QlYzVVFTVHJIVUhHcERwSWE0Z2hmT0dHSVdIaldfT2d4TllmVjhuLU01blVqQXpsUjZxUlBGYjlROXIwNGJZLURPZUlwT2dGYkpsVXdoNDQ5RUhF?oc=5)
+
+2026-12-20 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Link: “FIRES” → predicted indication “febrile infection-related epilepsy syndrome” (L5)</span>
+
+Source: [TNT Sports](https://news.google.com/rss/articles/CBMigwJBVV95cUxNcDc0MFVydDR0elZyeFp4SmpYaU5fbUxuZ1o3bXFrNkhtSnVxX3F2VTRMc2VYaGpPaGpOLWMzd3Z4ZUhoQ3Fqa3QtemJKN1hPM0MwWTA3aklMLXVNck02by1fZ1ZEOWZnNEE5V0JTbllad2RMTjdodWRXbmFaNTVNOUVNalRjMTIyVUJuSDJTLXQzck1PM3NHbmJVNlEwdzR2Ykc5OHJHM2hYY2x4TnB3QlYzVVFTVHJIVUhHcERwSWE0Z2hmT0dHSVdIaldfT2d4TllmVjhuLU01blVqQXpsUjZxUlBGYjlROXIwNGJZLURPZUlwT2dGYkpsVXdoNDQ5RUhF?oc=5)
+
+---
+
+### [Warning about chimney soot causing fires in North Yorkshire](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaTJjMEZwUnJjWEhSa21uaTZpUGNfbzVueW9sMU5XZzJxemw1d2hqTjVFT1RCalpjeXpja0NDU3U0OG92Q0FqNm9IRmRWTE50MUZERFZpZzFEZlJ3cmlKNDd4QXRpTUdCNHpkR1NPTi0yLWNfU2JVdWZMaXUza3BiSGs0aHRnOF92aS1z?oc=5)
+
+2026-12-20 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Link: “FIRES” → predicted indication “febrile infection-related epilepsy syndrome” (L5)</span>
+
+Source: [YorkMix](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaTJjMEZwUnJjWEhSa21uaTZpUGNfbzVueW9sMU5XZzJxemw1d2hqTjVFT1RCalpjeXpja0NDU3U0OG92Q0FqNm9IRmRWTE50MUZERFZpZzFEZlJ3cmlKNDd4QXRpTUdCNHpkR1NPTi0yLWNfU2JVdWZMaXUza3BiSGs0aHRnOF92aS1z?oc=5)
+
+---
 
 ### [First responders attend mental health event following recent tragic fires - Orleans Hub](https://news.google.com/rss/articles/CBMingFBVV95cUxQLWVHQXNUb0xhTTlPQ01jcDRDblJhWVBhbmpOSVpvcl9VTkxLZDlja3N3aXRmY3ptREZFdGdKREZDdjNBajJtdGxiV01tQ1lIUGF3aDNLSjBYU1ZwMkhxTzM4bEplZFI0TExKdWxBblk2b2NMVUQ3LXlqSG5OSlJ3bGtCWWFJeXFteWF0YVNaX1EyUmR5Und1QmlieHVkQQ?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Camphor. 9 predicted indications."
 permalink: /news/camphor/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
 # Camphor News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Camphor?">
-<strong>Camphor</strong> currently has <strong>46 news articles</strong>, with 9 predicted indications.
+<strong>Camphor</strong> currently has <strong>50 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,77 @@ This page combines the AI-predicted indications for Camphor with the latest heal
 <p><a href="{{ '/drugs/camphor/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (46)
+## Related News (50)
+
+### [Migraine Impact, Not Vestibular Diagnosis, Linked to Illness Perception](https://news.google.com/rss/articles/CBMimgFBVV95cUxNNDUtVkV5R2hMaUZraVNtR1VRbmRSanRId3NfUDJBQ3FXV051bFdMSU9GRVpqNjd1cUIyd0lGNVhGUW95TzdkS3lZVllkb2NqVW5XMmJ1WFV5NDVhUVdyY3owd3I3WXhuY20wLV8ySkhuaW5jR1ZocDhrQ0JoRy1fazRyUlF6YkFrVnNNbkJWR0FJWjdrREhRN1dR?oc=5)
+
+2026-12-21 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxNNDUtVkV5R2hMaUZraVNtR1VRbmRSanRId3NfUDJBQ3FXV051bFdMSU9GRVpqNjd1cUIyd0lGNVhGUW95TzdkS3lZVllkb2NqVW5XMmJ1WFV5NDVhUVdyY3owd3I3WXhuY20wLV8ySkhuaW5jR1ZocDhrQ0JoRy1fazRyUlF6YkFrVnNNbkJWR0FJWjdrREhRN1dR?oc=5)
+
+---
+
+### [Woman with migraine and vision loss in Mt Pleasant, Mt Pleasant PA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZ3QtMlVIN0JLaEVGcHVhRERyc2JyNVhKbmk1RnFRc3llVkJwb0JGNmVvbDdwWXdWc1ludkx6NXFjUEdCbWh6WmNpRlNQeG84WXJIek1QbDE1WFNIOXoxMERGVUlHbHNmdFRPdHBLMkZHTVRVRGZUOEtjUTdMbHI2WUxnT0wtalgxVlRhb3lMTlMtZW5oMG52Y09GV19kcjROcTJVZHR3YUNnUG5yQmNmVWVMdTBybm51OFpyWmFQMVI?oc=5)
+
+2026-12-20 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZ3QtMlVIN0JLaEVGcHVhRERyc2JyNVhKbmk1RnFRc3llVkJwb0JGNmVvbDdwWXdWc1ludkx6NXFjUEdCbWh6WmNpRlNQeG84WXJIek1QbDE1WFNIOXoxMERGVUlHbHNmdFRPdHBLMkZHTVRVRGZUOEtjUTdMbHI2WUxnT0wtalgxVlRhb3lMTlMtZW5oMG52Y09GV19kcjROcTJVZHR3YUNnUG5yQmNmVWVMdTBybm51OFpyWmFQMVI?oc=5)
+
+---
+
+### [Woman with cluster migraine treated near Beech Street, Vincennes IN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdks5MVo2X1ctVURnczJtWFlLeWY4MFhtSU5ycjZQNDBXQWlXNnM0R0JqbjhOcVNiODVsQnFxVFNIRllnZEhYdmU0YUVSVHdEVDVXanlYaFRxQ2JvbXoyajJSbWFmb0MwakhadDVfMm4yM3d1enFEMXVPSERoX1l6ZHNVREJrblZ5V0RCcVVYdWw0ZVRFVl96S1NfSmlDU2lyQldzNGpqNE96eHFlRGtlRzQ0bEpmdkxjQ2hjUmxNaW9aUDdmNkk1NQ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdks5MVo2X1ctVURnczJtWFlLeWY4MFhtSU5ycjZQNDBXQWlXNnM0R0JqbjhOcVNiODVsQnFxVFNIRllnZEhYdmU0YUVSVHdEVDVXanlYaFRxQ2JvbXoyajJSbWFmb0MwakhadDVfMm4yM3d1enFEMXVPSERoX1l6ZHNVREJrblZ5V0RCcVVYdWw0ZVRFVl96S1NfSmlDU2lyQldzNGpqNE96eHFlRGtlRzQ0bEpmdkxjQ2hjUmxNaW9aUDdmNkk1NQ?oc=5)
+
+---
+
+### [Christiane Endler misses OL Lyonnes' 5-0 win with migraine - Tu Futbolero](https://news.google.com/rss/articles/CBMiogFBVV95cUxOYVlWSGxMMmtmZk5ySWRlbTBkYTNTRVRUTEZHcWhfaFFmSnh3cGU3d04zTzBOUE9NLUstQmd2eF9ZSl95ZWU3Tk93ZDk2NWlTVW1MeFRFLTExUmZ5TGhlWkJOMENQRHE3NE5WQ1JvRnBfQkozZ1lrcnNram9GVWtnTEQtbU1DdE83aUlMYTdUTGVSaldCMjE3dHdSNHREalIwQlE?oc=5)
+
+2026-12-20 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Tu Futbolero](https://news.google.com/rss/articles/CBMiogFBVV95cUxOYVlWSGxMMmtmZk5ySWRlbTBkYTNTRVRUTEZHcWhfaFFmSnh3cGU3d04zTzBOUE9NLUstQmd2eF9ZSl95ZWU3Tk93ZDk2NWlTVW1MeFRFLTExUmZ5TGhlWkJOMENQRHE3NE5WQ1JvRnBfQkozZ1lrcnNram9GVWtnTEQtbU1DdE83aUlMYTdUTGVSaldCMjE3dHdSNHREalIwQlE?oc=5)
+
+---
+
+### [Breakthrough in medicine: device created that relieves migraine pain without medication](https://news.google.com/rss/articles/CBMisAFBVV95cUxQUW4xVE5tTF80czFfRzhVQTBnWkFFVHFXRmh1UktSQVk5VVFwRjNxS3NOZm1lOVdLY2ZjQXlWYnpkdUpGakxiVjllXy04OG1YQ1A3WU91NEw4Q2VfUjllZnBHYWxIZUg4NXh5czhDM0FyUmtHZGhrcEhVVVBZRUVLb29FaXBpN2JqWjZZUDgxR18wSmtlVlVVclJUbldGXzQ0NHZ3SnNleXY4bGJwQ25vUg?oc=5)
+
+2026-12-20 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Baku.ws](https://news.google.com/rss/articles/CBMisAFBVV95cUxQUW4xVE5tTF80czFfRzhVQTBnWkFFVHFXRmh1UktSQVk5VVFwRjNxS3NOZm1lOVdLY2ZjQXlWYnpkdUpGakxiVjllXy04OG1YQ1A3WU91NEw4Q2VfUjllZnBHYWxIZUg4NXh5czhDM0FyUmtHZGhrcEhVVVBZRUVLb29FaXBpN2JqWjZZUDgxR18wSmtlVlVVclJUbldGXzQ0NHZ3SnNleXY4bGJwQ25vUg?oc=5)
+
+---
+
+### [Atogepant Trial Points to New Preventive Option for Menstrual Migraine](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVnFjci1URk9nczFSZ0o2MjYyRWxTQ1JZWkVkVFo3bElfam9GSnJoaU00SVJKS2wyOENpUjFjRC1HSGhNU2FTODg4ZVJyb3BlWEtrNHVpcENfbHVtRDROR3RmYmVBbHd2cHFtaUQybko0WEJIZW9aQm5hb0k4YUQzNDVyYzFET1ZidEdR?oc=5)
+
+2026-12-20 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [gadget.qoo10.co.id](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVnFjci1URk9nczFSZ0o2MjYyRWxTQ1JZWkVkVFo3bElfam9GSnJoaU00SVJKS2wyOENpUjFjRC1HSGhNU2FTODg4ZVJyb3BlWEtrNHVpcENfbHVtRDROR3RmYmVBbHd2cHFtaUQybko0WEJIZW9aQm5hb0k4YUQzNDVyYzFET1ZidEdR?oc=5)
+
+---
+
+### [Ninety-Day Acute Ischemic Stroke Readmission in People Hospitalized With Migraine With Aura - Neurology® Journals](https://news.google.com/rss/articles/CBMiakFVX3lxTE41ZUhnMjFlSWszTDBTMkJIZTNaUnA4VkVlU1RDNS1IUGt5LTlFdlhIWXgtSmhKTDNXbFpuTXZmYm4zTnNBcmRnSlF1ckhITG9Cb2VFdFVZdXZYeWF1blpuQkFBc1pCS3A3bFE?oc=5)
+
+2026-12-20 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Neurology® Journals](https://news.google.com/rss/articles/CBMiakFVX3lxTE41ZUhnMjFlSWszTDBTMkJIZTNaUnA4VkVlU1RDNS1IUGt5LTlFdlhIWXgtSmhKTDNXbFpuTXZmYm4zTnNBcmRnSlF1ckhITG9Cb2VFdFVZdXZYeWF1blpuQkFBc1pCS3A3bFE?oc=5)
+
+---
 
 ### [Review Maps Migraine Treatment Choices Across Mood Disorders](https://news.google.com/rss/articles/CBMijgFBVV95cUxNWTEzMXdDMHVTZjRwZW1LSzY4VUZRVklfNUZNSWtYVVo5SlNMRUdmTDFnSHVac1lfWUY5eXlmMDFiYXROUDk5MFRjT3FBUXh1eU9IUGtibXhKQXV2aWg1M3hiTnVZdlhBYTFKQTNzRi14M2plUFlBYldtZmtFemxLamVhM3Q4QVE4dFRvNnJB?oc=5)
 
@@ -470,36 +540,6 @@ Source: [arabcanadanews.ca](https://news.google.com/rss/articles/CBMi0gFBVV95cUx
 <span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
 
 Source: [grafa.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxQYV9VMlRsYWFUQzFQX2ZPUjZ0RVY2dkdVclRNVldZX0FWR1BzSmpxOW5lLUdhR3R2dlNiUEprVk9YWDdGVUdTVURvYkNKS0tnZjZzT1d1ai1hTnNrVmhUT2VyUF8tM205LUV1U0JhbXh5TWE2S2NZSEk3ay1KQzYyWmN5ZHlnTUx2cTBKaHFPWTlla1M1QlRaWFJqSFE?oc=5)
-
----
-
-### [Calgarian with Tourette syndrome calls for change at city hall after public hearing cut off](https://news.google.com/rss/articles/CBMiigFBVV95cUxOZ2ZteWVTR0kxd1FwMnNHUWNyemtqUVAxMWtMbkV4SThJUV9fRV9VaXR1ZjVuX0dxQklfeDNiTUpEcDdfd3V0OGw5TC1hdzA5RDNRbmhYeDFvUjZ2QVJ4MndaX1dIcTBZNFFBNDMxYndUOVlGMmQtUHlHLUNITWxpSUxBelQzYVFvSVE?oc=5)
-
-2026-12-01 <span class="news-indication-tag">tourette syndrome</span>
-
-<span class="news-basis">Link: “tourette syndrome” → predicted indication “Tourette syndrome” (L5)</span>
-
-Source: [CBC](https://news.google.com/rss/articles/CBMiigFBVV95cUxOZ2ZteWVTR0kxd1FwMnNHUWNyemtqUVAxMWtMbkV4SThJUV9fRV9VaXR1ZjVuX0dxQklfeDNiTUpEcDdfd3V0OGw5TC1hdzA5RDNRbmhYeDFvUjZ2QVJ4MndaX1dIcTBZNFFBNDMxYndUOVlGMmQtUHlHLUNITWxpSUxBelQzYVFvSVE?oc=5)
-
----
-
-### [Farkas apologizes to Calgary resident with Tourette syndrome over Friday council mishap - CTV News](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRnJ4ZF9CMGNsUUppQVp2dVd4SlV6U0gyOEFLQU94ckZjWXhqcFd6Z243WUN5ck94MUtHNnQ3aENtVjRFeUFTSm9Jcy11ZWp0UDAySWVoRnpGZ2JjZzIybGNKVWFEQnRrOExwRlRyY0JYZ043TlloeHlkOVFlYU16WVY3amNya3BpR095SndPa29iQ0VKbHgtMEhHeURrMWpPV2F1dVdvdHFVc2QtY09sd1RRX0VXa05lTlpv?oc=5)
-
-2026-11-30 <span class="news-indication-tag">tourette syndrome</span>
-
-<span class="news-basis">Link: “tourette syndrome” → predicted indication “Tourette syndrome” (L5)</span>
-
-Source: [CTV News](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRnJ4ZF9CMGNsUUppQVp2dVd4SlV6U0gyOEFLQU94ckZjWXhqcFd6Z243WUN5ck94MUtHNnQ3aENtVjRFeUFTSm9Jcy11ZWp0UDAySWVoRnpGZ2JjZzIybGNKVWFEQnRrOExwRlRyY0JYZ043TlloeHlkOVFlYU16WVY3amNya3BpR095SndPa29iQ0VKbHgtMEhHeURrMWpPV2F1dVdvdHFVc2QtY09sd1RRX0VXa05lTlpv?oc=5)
-
----
-
-### [Calgarian with Tourette syndrome interrupted by councillor during budget public hearing - Global News](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNemNZUng3VTJNeFRZcUhyYzJRaWZvdWlfNHdLRUVwQlVOOUNLMy15Sk9pNFlMXzJVZklLUHYxTjlxNy1lZlNZUU0zZWpzMVRLazE3NS1obGNNbXBWbmg2Q3ZSLWJiY2duNW9aSkM5MEpESm14UFVFTFM3MGt6RG05MVBxOEhxRzVwY1NYWk56dTdrZkRndzF0VzAwZENxbnRBOVcwR0IweGFDMXFrY0JVdWJIbVlsUlVPem1CYk5wdVdidw?oc=5)
-
-2026-11-28 <span class="news-indication-tag">tourette syndrome</span>
-
-<span class="news-basis">Link: “tourette syndrome” → predicted indication “Tourette syndrome” (L5)</span>
-
-Source: [Global News](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNemNZUng3VTJNeFRZcUhyYzJRaWZvdWlfNHdLRUVwQlVOOUNLMy15Sk9pNFlMXzJVZklLUHYxTjlxNy1lZlNZUU0zZWpzMVRLazE3NS1obGNNbXBWbmg2Q3ZSLWJiY2duNW9aSkM5MEpESm14UFVFTFM3MGt6RG05MVBxOEhxRzVwY1NYWk56dTdrZkRndzF0VzAwZENxbnRBOVcwR0IweGFDMXFrY0JVdWJIbVlsUlVPem1CYk5wdVdidw?oc=5)
 
 ---
 

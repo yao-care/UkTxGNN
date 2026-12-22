@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clarithromycin. 5 predicted indications."
 permalink: /news/clarithromycin/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-20
 ---
 
 # Clarithromycin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Clarithromycin?">
-<strong>Clarithromycin</strong> currently has <strong>5 news articles</strong>, with 5 predicted indications.
+<strong>Clarithromycin</strong> currently has <strong>6 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ This page combines the AI-predicted indications for Clarithromycin with the late
 <p><a href="{{ '/drugs/clarithromycin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (6)
 
 ### [Protect Your Lung Health with Vaccines for Flu, COVID‑19, RSV & Pneumonia - American Lung Association](https://news.google.com/rss/articles/CBMia0FVX3lxTFBYYm5MN095NFN1eFZNWlJmSXp2dl82aGJEeTNwZENlQzE3RVAyUmttRVhDd3B2RHhONUtKU3llRERHaC05MmhPcmpWdFNzaks4RVVIYWN0THlscFkwSGYtWmVGZ09XX19xdF9F?oc=5)
 
@@ -46,6 +46,16 @@ This page combines the AI-predicted indications for Clarithromycin with the late
 <span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
 
 Source: [American Lung Association](https://news.google.com/rss/articles/CBMia0FVX3lxTFBYYm5MN095NFN1eFZNWlJmSXp2dl82aGJEeTNwZENlQzE3RVAyUmttRVhDd3B2RHhONUtKU3llRERHaC05MmhPcmpWdFNzaks4RVVIYWN0THlscFkwSGYtWmVGZ09XX19xdF9F?oc=5)
+
+---
+
+### [Brittany Murphy Cause of Death Explained: Pneumonia, Anaemia and the Accidental Ruling — Why Did Her Husband Die Months Later Too?](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9oMXlHX2oyWnl6Ry1pMXpSbXhJdVplTFF6TTlOUWk0NVItdHgtSlh4eDZySmY0bF9xZ09xOGJyanZVMWY4cnVPLXVhX1ZoSk5xTW9EeXpaN3RPYzNMdllOREN1bW5ncmM?oc=5)
+
+2026-12-14 <span class="news-indication-tag">pneumonia</span>
+
+<span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
+
+Source: [www.mcgoo.com.au](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9oMXlHX2oyWnl6Ry1pMXpSbXhJdVplTFF6TTlOUWk0NVItdHgtSlh4eDZySmY0bF9xZ09xOGJyanZVMWY4cnVPLXVhX1ZoSk5xTW9EeXpaN3RPYzNMdllOREN1bW5ncmM?oc=5)
 
 ---
 
