@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Nicorandil. 6 predicted indications."
 permalink: /news/nicorandil/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Nicorandil News
@@ -32,13 +32,33 @@ This page combines the AI-predicted indications for Nicorandil with the latest h
 <li>hypotrichosis simplex of the scalp</li>
 <li>congenital hypotrichosis milia</li>
 <li>diffuse alopecia areata</li>
-<li class="indication-matched">osteoarthritis<span class="indication-tag">📰 osteoarthritis</span></li>
+<li class="indication-matched">osteoarthritis<span class="indication-tag">📰 arthritis</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/nicorandil/' | relative_url }}">View full drug report →</a></p>
 </div>
 
 ## Related News (50)
+
+### [Scientists invent electric comb that reverses hair loss ‘nearly 100%’ - The Independent](https://news.google.com/rss/articles/CBMihwFBVV95cUxPLTV0Q2xwN0tpWDFiZTA2U01SQTc5WFl3dmwxVG11d0MtV0ZpbzRmTmdKNHhobVNVa0RRbHdDSjdOVXZjdWdoU1VUcHY4N0tFM0plNE5zWUlVRHhxcDRtRWxHSktfSXZPYjVxcEpHYUlwTGZjVHBzMnRyS2gxN0JjQ2FyRWEwVTg?oc=5)
+
+2026-12-21 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [The Independent](https://news.google.com/rss/articles/CBMihwFBVV95cUxPLTV0Q2xwN0tpWDFiZTA2U01SQTc5WFl3dmwxVG11d0MtV0ZpbzRmTmdKNHhobVNVa0RRbHdDSjdOVXZjdWdoU1VUcHY4N0tFM0plNE5zWUlVRHhxcDRtRWxHSktfSXZPYjVxcEpHYUlwTGZjVHBzMnRyS2gxN0JjQ2FyRWEwVTg?oc=5)
+
+---
+
+### [Does Creatine Actually Cause Hair Loss? Here's What the Science Says - Esquire India](https://news.google.com/rss/articles/CBMixgFBVV95cUxPbkNEb1RFczZvWEpVMmVLWThyVVJDZk9uUnJiSnVmZS1GY0RpeGhGZWRaWHBqakY4QlBVbDRZeHhUd21rNnNaZGFQMGVrRDhzdndVSzZrb29sTG01dERjbk9qcTFEU3IyR3lGVXVFU3BnR2Qtai1kOXRrblpLQ0dwalV2V0VrYlViMVE5TmFsb0l1TE5NeUNjTVBHcnBIQ214dGhoTThCSTQ5dkNQU0NtS1FsM2FVXzVoMnJYaGhPNWI0a25La1HSAdMBQVVfeXFMTjFGSVR4ZWZGZ2lHYVJNYnVlcEY2Z1NlTTk5VEZ6M3VVRWVoajdCVTBlYWdwb3lmTzBXeEdwQ0plWTRhZkhsVkQtMzAwVG9falkxOEJyZDFieG9NcjI2N0RLTWJGLXVWa29VM25wSFk3Y2hCdkVWaUljYk1LeVVzVldsWDFqWHdVNmZZU3Zpby1pMTI3cnc5V2RHREdZaEFVTTBiOFZCenVaQkRqcDNpWFg2emZteEV0ZEFXdlMtTFJUNUNHX1N4dkY3WE1oM0tUeWhKRQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [Esquire India](https://news.google.com/rss/articles/CBMixgFBVV95cUxPbkNEb1RFczZvWEpVMmVLWThyVVJDZk9uUnJiSnVmZS1GY0RpeGhGZWRaWHBqakY4QlBVbDRZeHhUd21rNnNaZGFQMGVrRDhzdndVSzZrb29sTG01dERjbk9qcTFEU3IyR3lGVXVFU3BnR2Qtai1kOXRrblpLQ0dwalV2V0VrYlViMVE5TmFsb0l1TE5NeUNjTVBHcnBIQ214dGhoTThCSTQ5dkNQU0NtS1FsM2FVXzVoMnJYaGhPNWI0a25La1HSAdMBQVVfeXFMTjFGSVR4ZWZGZ2lHYVJNYnVlcEY2Z1NlTTk5VEZ6M3VVRWVoajdCVTBlYWdwb3lmTzBXeEdwQ0plWTRhZkhsVkQtMzAwVG9falkxOEJyZDFieG9NcjI2N0RLTWJGLXVWa29VM25wSFk3Y2hCdkVWaUljYk1LeVVzVldsWDFqWHdVNmZZU3Zpby1pMTI3cnc5V2RHREdZaEFVTTBiOFZCenVaQkRqcDNpWFg2emZteEV0ZEFXdlMtTFJUNUNHX1N4dkY3WE1oM0tUeWhKRQ?oc=5)
+
+---
 
 ### [Baseline SALT Score Predicts Response in Pediatric Alopecia Areata - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMilwFBVV95cUxNTDFLY1Z6ZUlVSXNyRjhIOFB5N0FiRVRCRk5pNVI1WU4wZWNwdE1EZ0FOdGZSakRHQ1o2RTdjMmxZQkdFWXFDb2NBb0ZQM19Xci1sTHZWVEN3ckFjRGFwUTIyZDllUGtUSTd3ZW5yZldINS1hLVR2bk5ZU2lsUFA1cUY1S0VTUEVrZ3c2czJWVmw5Tm15cTJJ?oc=5)
 
@@ -380,13 +400,13 @@ Source: [HCPLive](https://news.google.com/rss/articles/CBMinAFBVV95cUxOUVBNRHk0M
 
 ---
 
-### [Long-Term JAK Inhibitor Safety and Lab Monitoring in Alopecia Areata](https://news.google.com/rss/articles/CBMingFBVV95cUxNYVBHc05tTWVKdE9hM1NVRkRCOGc0c053aWNfQkE4N3lja25SOTdqVWxvYTNzbWY1emhsWENHd2ItUlM0Y2RiOGJ6NGVlMmdJOTJNS3JDY0FwTkZxaTMxWUdwR3hPLWxyNDFIYUIxV0o3dkRSRUIxRDB3bkdXemN6cmh5NWxDMkpDMllyeF9hcTZLUWxYelE1ZWFtYzVvUQ?oc=5)
+### [Long-Term JAK Inhibitor Safety and Lab Monitoring in Alopecia Areata - HCP Live](https://news.google.com/rss/articles/CBMingFBVV95cUxNYVBHc05tTWVKdE9hM1NVRkRCOGc0c053aWNfQkE4N3lja25SOTdqVWxvYTNzbWY1emhsWENHd2ItUlM0Y2RiOGJ6NGVlMmdJOTJNS3JDY0FwTkZxaTMxWUdwR3hPLWxyNDFIYUIxV0o3dkRSRUIxRDB3bkdXemN6cmh5NWxDMkpDMllyeF9hcTZLUWxYelE1ZWFtYzVvUQ?oc=5)
 
 2026-12-15 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
 
 <span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
 
-Source: [HCPLive](https://news.google.com/rss/articles/CBMingFBVV95cUxNYVBHc05tTWVKdE9hM1NVRkRCOGc0c053aWNfQkE4N3lja25SOTdqVWxvYTNzbWY1emhsWENHd2ItUlM0Y2RiOGJ6NGVlMmdJOTJNS3JDY0FwTkZxaTMxWUdwR3hPLWxyNDFIYUIxV0o3dkRSRUIxRDB3bkdXemN6cmh5NWxDMkpDMllyeF9hcTZLUWxYelE1ZWFtYzVvUQ?oc=5)
+Source: [HCP Live](https://news.google.com/rss/articles/CBMingFBVV95cUxNYVBHc05tTWVKdE9hM1NVRkRCOGc0c053aWNfQkE4N3lja25SOTdqVWxvYTNzbWY1emhsWENHd2ItUlM0Y2RiOGJ6NGVlMmdJOTJNS3JDY0FwTkZxaTMxWUdwR3hPLWxyNDFIYUIxV0o3dkRSRUIxRDB3bkdXemN6cmh5NWxDMkpDMllyeF9hcTZLUWxYelE1ZWFtYzVvUQ?oc=5)
 
 ---
 
@@ -517,26 +537,6 @@ Source: [EMJ](https://news.google.com/rss/articles/CBMirwFBVV95cUxQQTI0RkFoZDJRe
 <span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxNLWdfNXc5aUtsVzRrbFNVa1ZMTlItaGZkNjZzWG5NTDRwRktOV2M0bmFVeGJSRUcwU1Ztbnp0N1dWemtVYWg5aWhrZ2o2WTZjQmxjVGx4MjQ5ZFJMaV9kMTFtMmRTTkYxVFhTNl84Ni05bnZNWDNRWHczTHJ0VF9XUWxaeXNBREY4SDVFMnJHWmY4N1EyYVg3Vm9Odw?oc=5)
-
----
-
-### [Widely used osteoarthritis drug just failed its biggest clinical test yet - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE5ZaEJ5LXR5ZDByMlpZQnVIWlc1SXctRU9KaWZLcEJna0FjTHpxVEpfcFphd21MR05wbTBWWk5ZNDVpXzNYZjJzTHR1ZHNuVTFqUWZuWTE5aDVsMDgwcVdtb21pY2hnQ0lRQ0tWam9paw?oc=5)
-
-2026-12-14 <span class="news-indication-tag">osteoarthritis</span>
-
-<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE5ZaEJ5LXR5ZDByMlpZQnVIWlc1SXctRU9KaWZLcEJna0FjTHpxVEpfcFphd21MR05wbTBWWk5ZNDVpXzNYZjJzTHR1ZHNuVTFqUWZuWTE5aDVsMDgwcVdtb21pY2hnQ0lRQ0tWam9paw?oc=5)
-
----
-
-### [NXT Star Thea Hail Fires Back At Claims She Faked Alopecia - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUE5JNjlkVXJfN19VSGZjdVhuUV9YeFRhRUdTbktkN01CczBpWUhwOGl0YnM1UEJLQ2NXajNON3JKMlFjLWRvbjhJeExlTEJuSWVRZVdJdmpqTUhBc0hEY2F6clRqRll6UmZpT09VNF9vX18wWnVvbmJBZ1pSTUI0TnN2YnFiTmEyLXB0WHI3WVFrRUU4TE9KdXRTQWo5TEFMV2tJWnFtVjl3aDduYkRqUUpLenJ4ekg3?oc=5)
-
-2026-12-13 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">FIRES</span>
-
-<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUE5JNjlkVXJfN19VSGZjdVhuUV9YeFRhRUdTbktkN01CczBpWUhwOGl0YnM1UEJLQ2NXajNON3JKMlFjLWRvbjhJeExlTEJuSWVRZVdJdmpqTUhBc0hEY2F6clRqRll6UmZpT09VNF9vX18wWnVvbmJBZ1pSTUI0TnN2YnFiTmEyLXB0WHI3WVFrRUU4TE9KdXRTQWo5TEFMV2tJWnFtVjl3aDduYkRqUUpLenJ4ekg3?oc=5)
 
 ---
 

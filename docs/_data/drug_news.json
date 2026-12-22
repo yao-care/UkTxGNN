@@ -3,17 +3,17 @@
     {
       "url": "/news/abacavir/",
       "title": "Abacavir News",
-      "count": 30
+      "count": 39
     },
     {
       "url": "/news/hivaids/",
       "title": "hiv/aids (HIV/AIDS) News",
-      "count": 30
+      "count": 39
     },
     {
       "url": "/news/aids/",
       "title": "aids News",
-      "count": 30
+      "count": 39
     }
   ],
   "/drugs/acarbose/": [
@@ -59,12 +59,12 @@
     {
       "url": "/news/acrivastine/",
       "title": "Acrivastine News",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/allergic-rhinitis/",
       "title": "allergies (allergic rhinitis) News",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/rhinitis/",
@@ -182,12 +182,12 @@
     {
       "url": "/news/amifampridine/",
       "title": "Amifampridine News",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/glaucoma/",
       "title": "glaucoma News",
-      "count": 25
+      "count": 26
     }
   ],
   "/drugs/amikacin/": [
@@ -221,7 +221,7 @@
     {
       "url": "/news/aminophylline/",
       "title": "Aminophylline News",
-      "count": 47
+      "count": 48
     },
     {
       "url": "/news/migraine-disorder/",
@@ -237,6 +237,11 @@
       "url": "/news/hyperthyroidism/",
       "title": "hyperthyroidism News",
       "count": 4
+    },
+    {
+      "url": "/news/prinzmetal-angina/",
+      "title": "vasospastic angina (prinzmetal angina) News",
+      "count": 1
     }
   ],
   "/drugs/amiodarone/": [
@@ -418,17 +423,17 @@
     {
       "url": "/news/artemether/",
       "title": "Artemether News",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/angioedema/",
       "title": "angioedema News",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/hereditary-angioedema/",
       "title": "hereditary angioedema News",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/conjunctivitis/",
@@ -447,17 +452,17 @@
     {
       "url": "/news/atazanavir/",
       "title": "Atazanavir News",
-      "count": 30
+      "count": 39
     },
     {
       "url": "/news/hivaids/",
       "title": "hiv/aids (HIV/AIDS) News",
-      "count": 30
+      "count": 39
     },
     {
       "url": "/news/aids/",
       "title": "aids News",
-      "count": 30
+      "count": 39
     }
   ],
   "/drugs/atenolol/": [
@@ -666,7 +671,7 @@
     {
       "url": "/news/glaucoma/",
       "title": "glaucoma News",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/open-angle-glaucoma/",
@@ -794,12 +799,12 @@
     {
       "url": "/news/cabergoline/",
       "title": "Cabergoline News",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/glaucoma/",
       "title": "glaucoma News",
-      "count": 25
+      "count": 26
     }
   ],
   "/drugs/caffeine/": [
@@ -1053,12 +1058,17 @@
     {
       "url": "/news/ciclesonide/",
       "title": "Ciclesonide News",
-      "count": 17
+      "count": 20
     },
     {
       "url": "/news/asthma/",
       "title": "asthma News",
-      "count": 16
+      "count": 19
+    },
+    {
+      "url": "/news/allergic-asthma/",
+      "title": "allergic asthma News",
+      "count": 1
     },
     {
       "url": "/news/contact-dermatitis/",
@@ -1296,12 +1306,12 @@
     {
       "url": "/news/cocaine/",
       "title": "Cocaine News",
-      "count": 21
+      "count": 25
     },
     {
       "url": "/news/anaphylaxis/",
       "title": "anaphylactic shock (anaphylaxis) News",
-      "count": 9
+      "count": 13
     },
     {
       "url": "/news/rhinitis/",
@@ -1512,17 +1522,17 @@
     {
       "url": "/news/darunavir/",
       "title": "Darunavir News",
-      "count": 30
+      "count": 39
     },
     {
       "url": "/news/hivaids/",
       "title": "hiv/aids (HIV/AIDS) News",
-      "count": 30
+      "count": 39
     },
     {
       "url": "/news/aids/",
       "title": "aids News",
-      "count": 30
+      "count": 39
     }
   ],
   "/drugs/dasatinib/": [
@@ -1687,17 +1697,17 @@
     {
       "url": "/news/didanosine/",
       "title": "Didanosine News",
-      "count": 30
+      "count": 39
     },
     {
       "url": "/news/hivaids/",
       "title": "hiv/aids (HIV/AIDS) News",
-      "count": 30
+      "count": 39
     },
     {
       "url": "/news/aids/",
       "title": "aids News",
-      "count": 30
+      "count": 39
     }
   ],
   "/drugs/dienogest/": [
@@ -1731,6 +1741,18 @@
     {
       "url": "/news/ankylosing-spondylitis/",
       "title": "ankylosing spondylitis News",
+      "count": 1
+    }
+  ],
+  "/drugs/digoxin/": [
+    {
+      "url": "/news/digoxin/",
+      "title": "Digoxin News",
+      "count": 1
+    },
+    {
+      "url": "/news/prinzmetal-angina/",
+      "title": "vasospastic angina (prinzmetal angina) News",
       "count": 1
     }
   ],
@@ -1791,7 +1813,7 @@
     {
       "url": "/news/diphenhydramine/",
       "title": "Diphenhydramine News",
-      "count": 24
+      "count": 25
     },
     {
       "url": "/news/sleep-disorder-initiating-and-maintaining-sleep/",
@@ -1801,7 +1823,7 @@
     {
       "url": "/news/allergic-rhinitis/",
       "title": "allergies (allergic rhinitis) News",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/rhinitis/",
@@ -1930,34 +1952,34 @@
     {
       "url": "/news/efavirenz/",
       "title": "Efavirenz News",
-      "count": 30
+      "count": 39
     },
     {
       "url": "/news/hivaids/",
       "title": "hiv/aids (HIV/AIDS) News",
-      "count": 30
+      "count": 39
     },
     {
       "url": "/news/aids/",
       "title": "aids News",
-      "count": 30
+      "count": 39
     }
   ],
   "/drugs/emtricitabine/": [
     {
       "url": "/news/emtricitabine/",
       "title": "Emtricitabine News",
-      "count": 30
+      "count": 39
     },
     {
       "url": "/news/hivaids/",
       "title": "hiv/aids (HIV/AIDS) News",
-      "count": 30
+      "count": 39
     },
     {
       "url": "/news/aids/",
       "title": "aids News",
-      "count": 30
+      "count": 39
     }
   ],
   "/drugs/entacapone/": [
@@ -2129,17 +2151,17 @@
     {
       "url": "/news/etravirine/",
       "title": "Etravirine News",
-      "count": 30
+      "count": 39
     },
     {
       "url": "/news/hivaids/",
       "title": "hiv/aids (HIV/AIDS) News",
-      "count": 30
+      "count": 39
     },
     {
       "url": "/news/aids/",
       "title": "aids News",
-      "count": 30
+      "count": 39
     }
   ],
   "/drugs/everolimus/": [
@@ -2387,12 +2409,17 @@
     {
       "url": "/news/flunisolide/",
       "title": "Flunisolide News",
-      "count": 16
+      "count": 19
     },
     {
       "url": "/news/asthma/",
       "title": "asthma News",
-      "count": 16
+      "count": 19
+    },
+    {
+      "url": "/news/allergic-asthma/",
+      "title": "allergic asthma News",
+      "count": 1
     }
   ],
   "/drugs/fluocinonide/": [
@@ -2435,12 +2462,17 @@
     {
       "url": "/news/fluticasone/",
       "title": "Fluticasone News",
-      "count": 38
+      "count": 39
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "migraine (migraine disorder) News",
       "count": 38
+    },
+    {
+      "url": "/news/prinzmetal-angina/",
+      "title": "vasospastic angina (prinzmetal angina) News",
+      "count": 1
     }
   ],
   "/drugs/formaldehyde/": [
@@ -2573,7 +2605,7 @@
     {
       "url": "/news/granisetron/",
       "title": "Granisetron News",
-      "count": 39
+      "count": 40
     },
     {
       "url": "/news/allergic-urticaria/",
@@ -2583,7 +2615,7 @@
     {
       "url": "/news/angioedema/",
       "title": "angioedema News",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -2748,12 +2780,12 @@
     {
       "url": "/news/ipratropium/",
       "title": "Ipratropium News",
-      "count": 14
+      "count": 18
     },
     {
       "url": "/news/anaphylaxis/",
       "title": "anaphylactic shock (anaphylaxis) News",
-      "count": 9
+      "count": 13
     },
     {
       "url": "/news/pharyngitis/",
@@ -3103,17 +3135,17 @@
     {
       "url": "/news/lopinavir/",
       "title": "Lopinavir News",
-      "count": 30
+      "count": 39
     },
     {
       "url": "/news/hivaids/",
       "title": "hiv/aids (HIV/AIDS) News",
-      "count": 30
+      "count": 39
     },
     {
       "url": "/news/aids/",
       "title": "aids News",
-      "count": 30
+      "count": 39
     }
   ],
   "/drugs/lormetazepam/": [
@@ -3337,12 +3369,12 @@
     {
       "url": "/news/methocarbamol/",
       "title": "Methocarbamol News",
-      "count": 20
+      "count": 24
     },
     {
       "url": "/news/anaphylaxis/",
       "title": "anaphylactic shock (anaphylaxis) News",
-      "count": 9
+      "count": 13
     },
     {
       "url": "/news/uveitis/",
@@ -3451,12 +3483,12 @@
     {
       "url": "/news/mianserin/",
       "title": "Mianserin News",
-      "count": 37
+      "count": 38
     },
     {
       "url": "/news/depression/",
       "title": "depression News",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/agoraphobia/",
@@ -3512,12 +3544,12 @@
     {
       "url": "/news/mirtazapine/",
       "title": "Mirtazapine News",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/depression/",
       "title": "depression News",
-      "count": 25
+      "count": 26
     }
   ],
   "/drugs/mizolastine/": [
@@ -3664,17 +3696,17 @@
     {
       "url": "/news/nevirapine/",
       "title": "Nevirapine News",
-      "count": 30
+      "count": 39
     },
     {
       "url": "/news/hivaids/",
       "title": "hiv/aids (HIV/AIDS) News",
-      "count": 30
+      "count": 39
     },
     {
       "url": "/news/aids/",
       "title": "aids News",
-      "count": 30
+      "count": 39
     }
   ],
   "/drugs/nicardipine/": [
@@ -3883,6 +3915,11 @@
       "count": 5
     },
     {
+      "url": "/news/prinzmetal-angina/",
+      "title": "vasospastic angina (prinzmetal angina) News",
+      "count": 1
+    },
+    {
       "url": "/news/open-angle-glaucoma/",
       "title": "open-angle glaucoma News",
       "count": 1
@@ -3892,7 +3929,7 @@
     {
       "url": "/news/omalizumab/",
       "title": "Omalizumab News",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/dermatitis/",
@@ -4488,6 +4525,11 @@
       "url": "/news/rhinitis/",
       "title": "rhinitis News",
       "count": 5
+    },
+    {
+      "url": "/news/allergic-asthma/",
+      "title": "allergic asthma News",
+      "count": 1
     }
   ],
   "/drugs/primaquine/": [
@@ -4574,12 +4616,17 @@
     {
       "url": "/news/propafenone/",
       "title": "Propafenone News",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/trichotillomania/",
       "title": "trichotillomania News",
       "count": 2
+    },
+    {
+      "url": "/news/prinzmetal-angina/",
+      "title": "vasospastic angina (prinzmetal angina) News",
+      "count": 1
     }
   ],
   "/drugs/prucalopride/": [
@@ -4644,17 +4691,17 @@
     {
       "url": "/news/raltegravir/",
       "title": "Raltegravir News",
-      "count": 30
+      "count": 39
     },
     {
       "url": "/news/hivaids/",
       "title": "hiv/aids (HIV/AIDS) News",
-      "count": 30
+      "count": 39
     },
     {
       "url": "/news/aids/",
       "title": "aids News",
-      "count": 30
+      "count": 39
     }
   ],
   "/drugs/ramipril/": [
@@ -4674,6 +4721,11 @@
       "count": 20
     },
     {
+      "url": "/news/prinzmetal-angina/",
+      "title": "vasospastic angina (prinzmetal angina) News",
+      "count": 1
+    },
+    {
       "url": "/news/cerebral-artery-occlusion/",
       "title": "ischaemic stroke (cerebral artery occlusion) News",
       "count": 1
@@ -4690,12 +4742,12 @@
     {
       "url": "/news/reboxetine/",
       "title": "Reboxetine News",
-      "count": 37
+      "count": 38
     },
     {
       "url": "/news/depression/",
       "title": "depression News",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/agoraphobia/",
@@ -4836,12 +4888,12 @@
     {
       "url": "/news/rivastigmine/",
       "title": "Rivastigmine News",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/glaucoma/",
       "title": "glaucoma News",
-      "count": 25
+      "count": 26
     }
   ],
   "/drugs/ropinirole/": [
@@ -4909,12 +4961,12 @@
     {
       "url": "/news/salbutamol/",
       "title": "Salbutamol News",
-      "count": 18
+      "count": 22
     },
     {
       "url": "/news/anaphylaxis/",
       "title": "anaphylactic shock (anaphylaxis) News",
-      "count": 9
+      "count": 13
     },
     {
       "url": "/news/pharyngitis/",
@@ -5042,7 +5094,7 @@
     {
       "url": "/news/hereditary-angioedema/",
       "title": "hereditary angioedema News",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/hemoglobinuria/",
@@ -5088,12 +5140,12 @@
     {
       "url": "/news/sulthiame/",
       "title": "Sulthiame News",
-      "count": 13
+      "count": 17
     },
     {
       "url": "/news/anaphylaxis/",
       "title": "anaphylactic shock (anaphylaxis) News",
-      "count": 9
+      "count": 13
     },
     {
       "url": "/news/autonomic-nervous-system-disease/",
@@ -5209,12 +5261,17 @@
     {
       "url": "/news/telmisartan/",
       "title": "Telmisartan News",
-      "count": 21
+      "count": 22
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
       "title": "brain bleed (intracerebral hemorrhage) News",
       "count": 20
+    },
+    {
+      "url": "/news/prinzmetal-angina/",
+      "title": "vasospastic angina (prinzmetal angina) News",
+      "count": 1
     },
     {
       "url": "/news/cerebral-artery-occlusion/",
@@ -5313,12 +5370,12 @@
     {
       "url": "/news/theophylline/",
       "title": "Theophylline News",
-      "count": 31
+      "count": 34
     },
     {
       "url": "/news/asthma/",
       "title": "asthma News",
-      "count": 16
+      "count": 19
     },
     {
       "url": "/news/thrombotic-disease/",
@@ -5391,12 +5448,12 @@
     {
       "url": "/news/tinidazole/",
       "title": "Tinidazole News",
-      "count": 32
+      "count": 41
     },
     {
       "url": "/news/aids/",
       "title": "aids News",
-      "count": 30
+      "count": 39
     },
     {
       "url": "/news/postmenopausal-atrophic-vaginitis/",
@@ -5527,7 +5584,7 @@
     {
       "url": "/news/glaucoma/",
       "title": "glaucoma News",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/idiopathic-spontaneous-coronary-artery-dissection/",
@@ -5693,6 +5750,18 @@
       "count": 6
     }
   ],
+  "/drugs/valsartan/": [
+    {
+      "url": "/news/valsartan/",
+      "title": "Valsartan News",
+      "count": 1
+    },
+    {
+      "url": "/news/prinzmetal-angina/",
+      "title": "vasospastic angina (prinzmetal angina) News",
+      "count": 1
+    }
+  ],
   "/drugs/vancomycin/": [
     {
       "url": "/news/vancomycin/",
@@ -5816,7 +5885,7 @@
     {
       "url": "/news/zonisamide/",
       "title": "Zonisamide News",
-      "count": 30
+      "count": 31
     },
     {
       "url": "/news/fibromyalgia/",
@@ -5847,6 +5916,11 @@
       "url": "/news/trichotillomania/",
       "title": "trichotillomania News",
       "count": 2
+    },
+    {
+      "url": "/news/prinzmetal-angina/",
+      "title": "vasospastic angina (prinzmetal angina) News",
+      "count": 1
     }
   ]
 }

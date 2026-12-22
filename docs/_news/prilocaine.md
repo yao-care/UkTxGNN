@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Prilocaine. 10 predicted indications."
 permalink: /news/prilocaine/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Prilocaine News
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Prilocaine with the latest h
 <li class="indication-matched">neuralgia<span class="indication-tag">📰 nerve pain</span></li>
 <li>migraine with brainstem aura</li>
 <li>atopic eczema</li>
-<li>allergic asthma</li>
+<li class="indication-matched">allergic asthma<span class="indication-tag">📰 allergic asthma</span></li>
 <li class="indication-matched">rhinitis<span class="indication-tag">📰 rhinitis</span></li>
 <li>rosacea conjunctivitis</li>
 </ul></li>
@@ -61,6 +61,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxPN
 <span class="news-basis">Link: “nerve pain” → predicted indication “neuralgia” (L5)</span>
 
 Source: [The Economic Times](https://news.google.com/rss/articles/CBMiogJBVV95cUxPam9jY2ZLNlQ4LUNqZzNTT19JLUp1S2RLMnI2X2N5akNnT29vRUJlMTcyaFU5Z3RKZGFrSlJVd2RTLV9qYmVOY1RGMVhLLVF1aXBXeWlDaUhleExfZkhZWS1mQmJ3N1lTZllTalBFdnpRZmtSeHJoRVo1WUc1am9xTGJCS2lTdmM2NVVYNGZjLUlHV2t1NDFBc2dqNWg0dlJJLUw0TGxIYzFxVGdjVHpZSlg4SVRZajhGaHJVWTQzdTNMbHowdFpDUnAtbVdjUjR6X19RVE9FYzJ3UFEzU05rdUg5c3VfOC1MdUlpZEdaNDdPN1BJSGc4cWpST1NHY2RDOVB4dzVkY0RnT3Yzb2s4OUtDYXlfSDJMa0VsRDY5NjRfUdIBpwJBVV95cUxPX0oyYUZQRlZzbDBTVUMwS2JNamxGTFNEYm1VNDJ0VHlzNUgwMHl0NDJ1WWhzcWxwNjM3eDZaNjY5b3VnbG1YZWVZXzhWSzFDREU5bnZLQnhxZm1PeTlfQllXVzdqMEJlWFFVbzBSOGNTYWl4SDE5Sl9ybHoydE5aanNmemlyVXBST2M3SHluTHpNU1MtMDM2S1FDZi1pVUltRzEyUERCMUxyQjJGbVdXSkNXZFBjRGxRY01Hc3VTZThaZlM4Nm9ONmJ6MUhqanRRVTZyOVF3N2N0MGFqbHZ0aVppS0hpMUZlSVY1S1VOcW81NUNaT2UzeXJCNG9HUndqX096TXNNZnc1dUg1U09LTU1qWUx5Tm1lOVdLMEhGUHZwTVFxalpN?oc=5)
+
+---
+
+### [Colon-to-lung migration of IgA plasma cells drives a mucosal immune trade-off in allergic asthma](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5oU3lfaWF0LV9iLTZQY0FidkdfN0otV1Z1Vll0MndZNlFlMDd0eFpnc21Zbk0wT3FvRmdpaFJFVmJ3cmNNMUF1cklSY3hLdGpmZ2plY0JtNjdnMmtWdGxz?oc=5)
+
+2026-12-21 <span class="news-indication-tag">asthma</span> <span class="news-indication-tag">allergic asthma</span>
+
+<span class="news-basis">Link: “allergic asthma” → predicted indication “allergic asthma” (L5)</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5oU3lfaWF0LV9iLTZQY0FidkdfN0otV1Z1Vll0MndZNlFlMDd0eFpnc21Zbk0wT3FvRmdpaFJFVmJ3cmNNMUF1cklSY3hLdGpmZ2plY0JtNjdnMmtWdGxz?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Source: [qz.com](https://news.google.com/rss/articles/CBMidEFVX3lxTE5LNmhPV0trQz
 <span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
 
 Source: [Medical Xpress](https://news.google.com/rss/articles/CBMidEFVX3lxTE1hazE3d3B6RXVYQmxXSGc3UVNsUlN0ZFk3V3JwVWRwZzVLQzFTZ01kQWtXTXNkUHVMRmJnbEZaRGJnVzNWLUNVaWVEQzBOOF9Gem96bFNUWTBZcWh0YzZhd0J4dkREYUNqVTZRSDlBZnE5UnU4?oc=5)
-
----
-
-### [Lundbeck moves migraine drug bocunebart into Phase 3](https://news.google.com/rss/articles/CBMib0FVX3lxTE5JZ1VPejQxRWJRRzNHT3NHSDZzNXhWc01rWEI2c2V5X09LT0tvd2MxMTdVUG1yZl9GaTRXbTFZWXRMd1RqdTJtSWNubkJaTU9feXJIdDQtSkg4dnludThpelRteW9WVGlBNWF3cklYOA?oc=5)
-
-2026-12-03 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [MedWatch](https://news.google.com/rss/articles/CBMib0FVX3lxTE5JZ1VPejQxRWJRRzNHT3NHSDZzNXhWc01rWEI2c2V5X09LT0tvd2MxMTdVUG1yZl9GaTRXbTFZWXRMd1RqdTJtSWNubkJaTU9feXJIdDQtSkg4dnludThpelRteW9WVGlBNWF3cklYOA?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Diphenhydramine. 1 predicted indications."
 permalink: /news/diphenhydramine/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Diphenhydramine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about Diphenhydramine?">
-<strong>Diphenhydramine</strong> currently has <strong>24 news articles</strong>, with 1 predicted indications.
+<strong>Diphenhydramine</strong> currently has <strong>25 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Diphenhydramine with the lat
 <p><a href="{{ '/drugs/diphenhydramine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (24)
+## Related News (25)
+
+### [MHRA urges people with severe food allergies to carry two adrenaline auto-injectors this Christmas - News Anyway](https://news.google.com/rss/articles/CBMinAFBVV95cUxQUkNBOW8zTk9CbU5EcTVMdUxOQmJvbWxiU0NwdlpwX3BZQV81RHRfb3ZWU3JVc3gzekM2RlBVTTU1M0t1Uldha3BzajFaMmkwUUlKTHV5QlZ6YWVuSmRsdklHbERDUWRKSFotU2d3b0FjZkZRNjVFN2MxSWVuck8xODE5Zlc5VExYLUhqeWs3cnViakhyaTJBejFOa1Q?oc=5)
+
+2026-12-21 <span class="news-indication-tag">allergies</span>
+
+<span class="news-basis">Link: “allergies” → original (approved) indication</span>
+
+Source: [News Anyway](https://news.google.com/rss/articles/CBMinAFBVV95cUxQUkNBOW8zTk9CbU5EcTVMdUxOQmJvbWxiU0NwdlpwX3BZQV81RHRfb3ZWU3JVc3gzekM2RlBVTTU1M0t1Uldha3BzajFaMmkwUUlKTHV5QlZ6YWVuSmRsdklHbERDUWRKSFotU2d3b0FjZkZRNjVFN2MxSWVuck8xODE5Zlc5VExYLUhqeWs3cnViakhyaTJBejFOa1Q?oc=5)
+
+---
 
 ### [So You Think You Have Insomnia. Sleep Experts Explain Where To Go For Help. - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxOZVpSMFlJcUxpeVN2ODU5WGNleS1lVS1GSzRnUTQ5REtJemlrcy12c0tFLTFQdWRSUklqeEQ4SjBfb3VURnQ2YUNrUGxEMlhWRjhZSW1FTFJYeW1ZbHlkbWdIemk0Y1p0TXpXQzRoZ1BWLWNxSjVhb3IycHpDOHlmRWhEaEs5ZFZ1bkdxQXZMWURxb09pNVJ4djNxRmNzREZncjRUc2V5NlVvVzh1S19hakU4VjR2bEFpOFFsS2ZlMXVpX0U3bkV2V29wZVA?oc=5)
 

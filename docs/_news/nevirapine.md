@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Nevirapine. 3 predicted indications."
 permalink: /news/nevirapine/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Nevirapine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about Nevirapine?">
-<strong>Nevirapine</strong> currently has <strong>30 news articles</strong>, with 3 predicted indications.
+<strong>Nevirapine</strong> currently has <strong>39 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,97 @@ This page combines the AI-predicted indications for Nevirapine with the latest h
 <p><a href="{{ '/drugs/nevirapine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (30)
+## Related News (39)
+
+### [What's new in the World Development Indicators: December 2026 update: latest data on HIV/AIDS, school enrollment, GDP, and internet use - World Bank Blogs](https://news.google.com/rss/articles/CBMipwFBVV95cUxPbHBidWJHNkNPalJ4c19XQXB6Rm9pS3ZQMmJqMldEUDR4SG5NSEdRS2VETXlWOEs4dnFFYWZfRnBGc2pPUGc5Uk1MRkE3T0hMM2JVWkVmMFkwZEhJS0Q3LVdMa200V0dMTHBmV2FPZHVjaXdvS0FlQ3Vra0ZNTF8yemh1TzJDSUR5UVplRkU3RzJOajRoU1E4SkRXSFJPaHRHMnE3Rm1lNA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">hiv/aids</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “hiv/aids” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [World Bank Blogs](https://news.google.com/rss/articles/CBMipwFBVV95cUxPbHBidWJHNkNPalJ4c19XQXB6Rm9pS3ZQMmJqMldEUDR4SG5NSEdRS2VETXlWOEs4dnFFYWZfRnBGc2pPUGc5Uk1MRkE3T0hMM2JVWkVmMFkwZEhJS0Q3LVdMa200V0dMTHBmV2FPZHVjaXdvS0FlQ3Vra0ZNTF8yemh1TzJDSUR5UVplRkU3RzJOajRoU1E4SkRXSFJPaHRHMnE3Rm1lNA?oc=5)
+
+---
+
+### [AIDS Quilt - Connecticut College](https://news.google.com/rss/articles/CBMia0FVX3lxTE53a2stcmdMRktkWURmV0JlM01yYnFzblduMFBtSlMtTUZhdklieXE1NjY3UW0yeHdMdmNVTFVuZ1NRdlczdjR2OVJNenh5SmJMelA4UFJMa0dINDA1QmY3VGxqeHVIS3VPUkZF?oc=5)
+
+2026-12-21 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [Connecticut College](https://news.google.com/rss/articles/CBMia0FVX3lxTE53a2stcmdMRktkWURmV0JlM01yYnFzblduMFBtSlMtTUZhdklieXE1NjY3UW0yeHdMdmNVTFVuZ1NRdlczdjR2OVJNenh5SmJMelA4UFJMa0dINDA1QmY3VGxqeHVIS3VPUkZF?oc=5)
+
+---
+
+### [ClearCast Introduces AI-Powered Listening Aids Designed to Isolate Human Speech - The Hearing Review](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQd1JNU2ZZbVN1R3FJc3gyUnJ2cGE3VHBlTDI0dHNxYUgzdkotSF9BdktvOVVEN0ZUdTVjajJQY2ZLY211cWMzWUx4X3ZrbG9RMkozZHRTY2otY3BwQ1B4NWRXdUdhNGhCaWdPS0tRbkxzelBzM2Q4TmI5TjRZLWd5N0ZoVExobHNKSHZHY19uSXZSeWhLQUVlRTFHX08wUkpCMm9FQ1BXZ1E1Zkc3bGZvd09weEtsQURGU29NODNhN00wZ3I5Y1h0Q2ptdVVGRk9md1VSQ2VTZzlma2RnUGxmN3dpSlEtUFFWMlE?oc=5)
+
+2026-12-21 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [The Hearing Review](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQd1JNU2ZZbVN1R3FJc3gyUnJ2cGE3VHBlTDI0dHNxYUgzdkotSF9BdktvOVVEN0ZUdTVjajJQY2ZLY211cWMzWUx4X3ZrbG9RMkozZHRTY2otY3BwQ1B4NWRXdUdhNGhCaWdPS0tRbkxzelBzM2Q4TmI5TjRZLWd5N0ZoVExobHNKSHZHY19uSXZSeWhLQUVlRTFHX08wUkpCMm9FQ1BXZ1E1Zkc3bGZvd09weEtsQURGU29NODNhN00wZ3I5Y1h0Q2ptdVVGRk9md1VSQ2VTZzlma2RnUGxmN3dpSlEtUFFWMlE?oc=5)
+
+---
+
+### [Ten years without HIV action plan, four left to end AIDS - EU Perspectives](https://news.google.com/rss/articles/CBMiekFVX3lxTE1fYVJ0eDMxTnFIc29sYUtYZjAyalpCZDYyYU53dFo4eUFSZXBqUExZQ2l4aGhPV1ZUTmRIZUpBSjJKTFdtRFNub21ZcXl0VlVxQ2owWU1ZN3NTaDhmbHQwTHNxLW1CWU9wUmRlV1FGUmsyaFZRb1hZR0dn?oc=5)
+
+2026-12-21 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [EU Perspectives](https://news.google.com/rss/articles/CBMiekFVX3lxTE1fYVJ0eDMxTnFIc29sYUtYZjAyalpCZDYyYU53dFo4eUFSZXBqUExZQ2l4aGhPV1ZUTmRIZUpBSjJKTFdtRFNub21ZcXl0VlVxQ2owWU1ZN3NTaDhmbHQwTHNxLW1CWU9wUmRlV1FGUmsyaFZRb1hZR0dn?oc=5)
+
+---
+
+### [Otowahr Canary™ POC for Hearing Aids Design at CES 2027 - Detroit Free Press](https://news.google.com/rss/articles/CBMipwFBVV95cUxPWmZGaERrNnMzNm1fSndFS3ZyT3hyY3VHeGRhdzVJSlJtd0hOb0MweHhyY0NfMlpfdXloRkdSWFo2Q0tmcjR2S0dBUVBfMzVqbFc5ZGtlSDljaEg0N0ZTSUtNdUNIZG0xR3FMdWFXOTBlY0FoNEJ1MG1Od3FvSnNUY09OQXJ5NmhVN3ljT05LSlJ6dm1QcnFmd1otUXNzREpOZUxrMG8tRQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [Detroit Free Press](https://news.google.com/rss/articles/CBMipwFBVV95cUxPWmZGaERrNnMzNm1fSndFS3ZyT3hyY3VHeGRhdzVJSlJtd0hOb0MweHhyY0NfMlpfdXloRkdSWFo2Q0tmcjR2S0dBUVBfMzVqbFc5ZGtlSDljaEg0N0ZTSUtNdUNIZG0xR3FMdWFXOTBlY0FoNEJ1MG1Od3FvSnNUY09OQXJ5NmhVN3ljT05LSlJ6dm1QcnFmd1otUXNzREpOZUxrMG8tRQ?oc=5)
+
+---
+
+### [Monkey’s manicure aids surgery recovery](https://news.google.com/rss/articles/CBMifkFVX3lxTFBnb1l5cXZWYkdXb1lDUmYwdGpaRGFJTnVmQlFZNFd1SVkyRVZ2dmg2ZUJhS3ZldXllaFZKZkJSWW1DQUpJaXl5aVBVZEZKcUdSb1dyQUZ1YUY2X2MzLXk0RTNVRXM2eVhtMzRjRWFyazlabTFoV2dvbzl5YnlrUQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [MRCVSonline](https://news.google.com/rss/articles/CBMifkFVX3lxTFBnb1l5cXZWYkdXb1lDUmYwdGpaRGFJTnVmQlFZNFd1SVkyRVZ2dmg2ZUJhS3ZldXllaFZKZkJSWW1DQUpJaXl5aVBVZEZKcUdSb1dyQUZ1YUY2X2MzLXk0RTNVRXM2eVhtMzRjRWFyazlabTFoV2dvbzl5YnlrUQ?oc=5)
+
+---
+
+### [The dangerous myth of the ‘gay plague’: Why HIV/AIDS awareness still matters - The Badger Herald](https://news.google.com/rss/articles/CBMiugFBVV95cUxQZkRwM1otZkZKb3F4ZkVrWjNfYWlocjBHUTJiLTJLVW9wMWt6SkZsRnVsV0Q5MXltN2hRX18tc1NEQVR1YlVqbWpwcEJtV2lObnhSaUJvaGl6VEdSVkx2M2wxdFdiYXJrSHIyUk9iTm5NcThEd0RFRTJMOEVGcjFsdE9MRnQyQTNCdXR0Q0NTaW9Ya3hncXJFaTJwdmk2NVYzNDRqOVdRVWlDUE9MbUFQeERZblgwbHJiSkE?oc=5)
+
+2026-12-21 <span class="news-indication-tag">hiv/aids</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “hiv/aids” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [The Badger Herald](https://news.google.com/rss/articles/CBMiugFBVV95cUxQZkRwM1otZkZKb3F4ZkVrWjNfYWlocjBHUTJiLTJLVW9wMWt6SkZsRnVsV0Q5MXltN2hRX18tc1NEQVR1YlVqbWpwcEJtV2lObnhSaUJvaGl6VEdSVkx2M2wxdFdiYXJrSHIyUk9iTm5NcThEd0RFRTJMOEVGcjFsdE9MRnQyQTNCdXR0Q0NTaW9Ya3hncXJFaTJwdmk2NVYzNDRqOVdRVWlDUE9MbUFQeERZblgwbHJiSkE?oc=5)
+
+---
+
+### [Ending AIDS by 2030: Why partner communication matters - Open Access Government](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMl9VX2xmMmNpUlRPblg2SC1EZ2xFVWdESlo3TWxaSjhERUt3TEJqZFZoYjRYVEtja0xXRWFsTHd5VTRDbGhHTUFoRkN2eHBZMzV0dnJnZng4UlhZN241MUZyWFNKZ1FZWFlzNnRoaHNPcjhYNmRja05GdUQ4MUxPZ2VscDRtUVo3dFBqeWhwZTJpOG5hOFBDS2ZjTFhkcmFpeVloMjB4ZVYtdw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [Open Access Government](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMl9VX2xmMmNpUlRPblg2SC1EZ2xFVWdESlo3TWxaSjhERUt3TEJqZFZoYjRYVEtja0xXRWFsTHd5VTRDbGhHTUFoRkN2eHBZMzV0dnJnZng4UlhZN241MUZyWFNKZ1FZWFlzNnRoaHNPcjhYNmRja05GdUQ4MUxPZ2VscDRtUVo3dFBqeWhwZTJpOG5hOFBDS2ZjTFhkcmFpeVloMjB4ZVYtdw?oc=5)
+
+---
+
+### [Real Thrift-Store Gowns Will Ride AIDS Healthcare Foundation’s ‘Cinderella Dreams’ Float in the Rose Parade - Pasadena Now](https://news.google.com/rss/articles/CBMizgFBVV95cUxPWm9RNS03R2VGVUFJNkVCMFIybmpRUDhrWDQ3YnlFTjY4ekNGQ3IxNmk3ek5pWW02TWhiSTU2bEYyVjBNQnBfdS1DTFFtclVhUnlKcGd1MTlOVGFoZGZrOWFqaUpjc2ZTLW1EWW96WEtTeXZPNEZIRmhxVm1XdlRnY0tqVk9HanR6bG5jaF9GQUtSbTl6YUJkM1lOWElXWlgyV1FTX2tLVVR2alJOQy1jb1Bjd1NFR3RZcUxHRUJxLTBZdmNETF95emxIdHY4QQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [Pasadena Now](https://news.google.com/rss/articles/CBMizgFBVV95cUxPWm9RNS03R2VGVUFJNkVCMFIybmpRUDhrWDQ3YnlFTjY4ekNGQ3IxNmk3ek5pWW02TWhiSTU2bEYyVjBNQnBfdS1DTFFtclVhUnlKcGd1MTlOVGFoZGZrOWFqaUpjc2ZTLW1EWW96WEtTeXZPNEZIRmhxVm1XdlRnY0tqVk9HanR6bG5jaF9GQUtSbTl6YUJkM1lOWElXWlgyV1FTX2tLVVR2alJOQy1jb1Bjd1NFR3RZcUxHRUJxLTBZdmNETF95emxIdHY4QQ?oc=5)
+
+---
 
 ### [Proactive prevention and control of infectious diseases and HIV/AIDS.](https://news.google.com/rss/articles/CBMiggFBVV95cUxQd05yNU9lV0VKLU04WWMxTkRYUGFVQ2gwSjJMdHMtMHBlWUI2WmRidEp2Z3RNMF8xVlhlakEzOWRGZlBlYUxzQV9Pb0NtVy13eFBnREx4WlBFSlpOVzhLUnlYZlg2TmN5U1MxSmVQYm9DNW5YNG9ETmNQcE5ha08tcXdn?oc=5)
 
