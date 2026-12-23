@@ -1,7 +1,1237 @@
 {
-  "generated": "2026-12-23T06:31:02.615733+00:00",
-  "count": 1500,
+  "generated": "2026-12-23T14:17:50.096432+00:00",
+  "count": 1535,
   "news": [
+    {
+      "id": "5f48a3f6faae",
+      "title": "Palmoplantar Pustulosis Differential Diagnosis: Tinea, Eczema, and ACH - HCP Live",
+      "published": "2026-12-23T12:10:51+00:00",
+      "sources": [
+        {
+          "name": "HCP Live",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUnozd0NCSjlWdDE3MzNzMTZkTnY3aWtMNHN3UGNyN2FxXzZNWGtCVDdVUWVBMkt6ejFnZ3hhM1prb3RzTzZybkpORVp0cHdfWng4a1JaNGpGZ0plX1o3Y2tTbWxIc0pUbnBldVVpYzJYeFRmclo4bnhYdGJGYjB3Y25SVUdtVVE4MEZNeW1hZ0kzclVYZ19qaVRzN1Y?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eczema",
+          "keyword": "eczema",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "4cf951e84cc4",
+      "title": "Adults With Atopic Dermatitis Had More Positive Patch Reactions in Study",
+      "published": "2026-12-23T10:24:30+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOLVlxNWwzLUl6dnduX1JrNUtIV3NaZ0g2ekZzWjRQU3AxblFyY3UxUDhXRVl2dXlwVlJGNzBQbURPaFpCd2VRTXhwWXU2bWV2Y0F1VENJejh5YTVLOEJTUGZZQ2xlemRRSTBQS2NCMzZWdGhwcUlXZzRSckFuelFwVHZCb0JGTHRYTDU0YWxrdjVUc0xYdWxEbnI0dFF1dw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eczema",
+          "keyword": "atopic dermatitis",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "dermatitis",
+          "keyword": "dermatitis",
+          "related_drugs": [
+            {
+              "slug": "hyaluronidase",
+              "name": "Hyaluronidase",
+              "url": "/drugs/hyaluronidase/"
+            },
+            {
+              "slug": "l-glutamine",
+              "name": "L-Glutamine",
+              "url": "/drugs/l-glutamine/"
+            },
+            {
+              "slug": "omalizumab",
+              "name": "Omalizumab",
+              "url": "/drugs/omalizumab/"
+            },
+            {
+              "slug": "rimexolone",
+              "name": "Rimexolone",
+              "url": "/drugs/rimexolone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "da54f80843f4",
+      "title": "Review Links Workplace Dermatitis to Barrier Damage and Sensitization",
+      "published": "2026-12-23T08:14:18+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQ1UzUEFwOU5GYmt6TFlfOEI2QnlDUHY1Sl9QT2JNLXNpWFFHNHRaNU5acFZoQzVCR2VWdF9KWFJOcENWUW0yTTFDZTY2UzNiaUo2eUc1bG43elMwZEFLN2tWTnBKUTgyYjVXY3dwU3VBTl9oNFBEZFI1aE8zWEtHSjdXWTZFUUZzT3dJZTlQLWhveXlKS1BEZU53?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eczema",
+          "keyword": "dermatitis",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "16525f4cfec3",
+      "title": "AI in Ophthalmology: Transforming Eye Disease Detection and Clinical Decision-Making - eHealth Magazine",
+      "published": "2026-12-23T05:02:04+00:00",
+      "sources": [
+        {
+          "name": "eHealth Magazine",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZWhISTZvMnJmU29YdWc5R0NYR3ZWSUZlN3JzWEIxN0hYODhyQjBFMWdVblhfMFZCc1JjRFQzTVFHYVhWeWZpdkdxb3FVYzFKWGlrcjYtbmduSUwyMHhXc1kxV1VJMUN6TWlacUY1dmN4UFF1UXpjUlpDWlU2WDZ3UEt5d0RxSFdONUdXLV9xNFpyaTVMd0FLWTZMRm5GOVZ5c0h6MmV1dTNJbGg1TlRRM1FnM0lyNWUxTjNIaHZfMDRTdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eye disease",
+          "keyword": "eye disease",
+          "related_drugs": [
+            {
+              "slug": "bromfenac",
+              "name": "Bromfenac",
+              "url": "/drugs/bromfenac/"
+            },
+            {
+              "slug": "nepafenac",
+              "name": "Nepafenac",
+              "url": "/drugs/nepafenac/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f13708356815",
+      "title": "Social factors influence accuracy of genetic heart disease risk scores",
+      "published": "2026-12-23T02:41:00+00:00",
+      "sources": [
+        {
+          "name": "News-Medical",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYURTamc3SkRqalZkeVVBZ0pwRWlyRlVnU2NNcG83Sl9zOXFmMC1ka1RMX2swdk5ESzlVTWpfTXdFeHVMZ054VE0xY3JicU5ESUxsMTVRYVp1UGVMcnNQNzNHazBqRzRfai1MSmpzeV9FS2tzc0otNGVncng0Um1BZ0JpMmp3SEtybkpyUEFjbDdiRmdtQkU2UTRKR21NODkxZjJGZjZZc2ktaUlYWUxETHFRQVM4LVhyblE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "coronary artery disease",
+          "keyword": "heart disease",
+          "related_drugs": [
+            {
+              "slug": "peppermint",
+              "name": "Peppermint",
+              "url": "/drugs/peppermint/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a71b4cee3731",
+      "title": "No fingerprints? Woman with eczema toe-printed for LTO student permit",
+      "published": "2026-12-22T23:41:34+00:00",
+      "sources": [
+        {
+          "name": "ABS-CBN",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQX1FUUmpwT3JaUG9jRGc4Mll0cF80bmRybkVKbGJteGEtWDRYNUJTSGVNSl9iWmtuWVFZR1ZsR2hRRmJ5UGcwRE1iVUVPTHVoLVBxeXBqSkpMNUplU25FMkpTWk1hZlBnd2loWV92QTEyVFNYbHNvNmNyaXloUjVuVWx5ZU1wdUFfMTdmR2pYazNNb3o5LXdCV1Z6TUM2WHc4Qkxaem9GSW1URW1JaC00bW9tcjJxaDJaQ0ljdA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eczema",
+          "keyword": "eczema",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "3c938596833a",
+      "title": "Diabetic Retinopathy Drugs in Development 2026: Pipeline",
+      "published": "2026-12-22T19:59:31+00:00",
+      "sources": [
+        {
+          "name": "openPR.com",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUUNGcmdnQ2Q3Nk5vVXdZNWtKaURSQ3AzbDRzaEFVS0o3OHRtcmw4anBjNnRqcU1uY0FnYTdkUkV6cHE4UHh5XzF0QU44dTZIa0NxN3N1WVY0NTRaMC0zMExsMnU4LTB3S05YSm9ZMl8zWGdPNjJuRUR6bklST2tFQVNtVUVtZkt2WkxzMDktRDlmUlRJUFE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetic retinopathy",
+          "keyword": "diabetic retinopathy",
+          "related_drugs": [
+            {
+              "slug": "denosumab",
+              "name": "Denosumab",
+              "url": "/drugs/denosumab/"
+            },
+            {
+              "slug": "felypressin",
+              "name": "Felypressin",
+              "url": "/drugs/felypressin/"
+            },
+            {
+              "slug": "hyaluronidase",
+              "name": "Hyaluronidase",
+              "url": "/drugs/hyaluronidase/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "35f71df5c9ba",
+      "title": "Study finds inherited eye disease variants across unexpected dog breeds",
+      "published": "2026-12-22T19:23:00+00:00",
+      "sources": [
+        {
+          "name": "News-Medical",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQT3dvTlk4ZHRwSFlUMWNKLXpWOUZpZ2JFWkNpcXBTeTlPZGh3Z3Btc0NUbmJzV3dsbFBCVXlGeGpQbHFLZ2dwaHNCRHB4MkJEQnRFRmkyNGVxTTBCbmIxQUpRd0M5M1N3cjRqbUpvYnlfblNoWDY4eDJWc2laaXlMTE1ES25aZUN5Sko3Q1RIN05GcEFfLVJXNlllT2I3c3NqUXRIQ0lXOVBBX095N3FDdFVqRHpCSUNBYUVr?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eye disease",
+          "keyword": "eye disease",
+          "related_drugs": [
+            {
+              "slug": "bromfenac",
+              "name": "Bromfenac",
+              "url": "/drugs/bromfenac/"
+            },
+            {
+              "slug": "nepafenac",
+              "name": "Nepafenac",
+              "url": "/drugs/nepafenac/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c5f34bc76a9b",
+      "title": "Mycosis Fungoides Lawsuit Claims Dupixent Caused or Accelerated Rare Form of Lymphoma",
+      "published": "2026-12-22T15:00:00+00:00",
+      "sources": [
+        {
+          "name": "AboutLawsuits.com",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcWoyTWthZ0kxUW50UVJBMGxDQXZUYTNzdzdLYUF3Ukl2UWZWMEltMGF6UEducUdiYkxFcTN0SEd2MkpLMVFtMm1TT2tQaXJoeV83M2hoN1daNjcxMUpMR1dqamlhSWRMLTVWOW5sVDNCd0o5RmFvWFpfNnUycU5YbG0taExFeUFZT3pfeGdMcmkzYXFZZU0zRmZjbnBBVFJXQ1pwVm9SQkNCNDBtN3Zn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "primary cutaneous t-cell lymphoma",
+          "keyword": "mycosis fungoides",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "maraviroc",
+              "name": "Maraviroc",
+              "url": "/drugs/maraviroc/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "136c17b6f1eb",
+      "title": "Sequencing dry eye treatment around cataract and refractive surgery - Ophthalmology Times",
+      "published": "2026-12-22T14:15:00+00:00",
+      "sources": [
+        {
+          "name": "Ophthalmology Times",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQS1kxdnJjcUY3TldXS1FIb05zaHRiSnpvNEZjRzRlTDlxazdOU2Jra1hUYV94cUROa1NXQVJueGVvWmZzei1vYndqbWpVd213ZXVDc3lJekpfdG55TXZsa0ctVHU2RGJxR1FNa2pqZjNZOU90NklzWlVOOVZHX0VhUDhZUVJ1OVV5OGMyb205eGROdzQ5dnY5MGZHRC1naF9vXzR5UzcxT19MSkU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dry eye syndrome",
+          "keyword": "dry eye",
+          "related_drugs": [
+            {
+              "slug": "cysteine",
+              "name": "Cysteine",
+              "url": "/drugs/cysteine/"
+            },
+            {
+              "slug": "phenol",
+              "name": "Phenol",
+              "url": "/drugs/phenol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "00df58a84870",
+      "title": "Fewer Patients Report Constant Hand Eczema After Early Care",
+      "published": "2026-12-22T14:04:19+00:00",
+      "sources": [
+        {
+          "name": "Medscape",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQWF1OFVHakp4amp1STU2c1BPcDNHRDJLTUZBaUJ2Q3dWVTJ1Zm1GOFZld1JFb0JOQnEwN0tJWUR3eExoUkJhYlhJcV9oOERaT3RsZElydkhna0cwZF9XX3NUVTNSbjdmbXNKV2lDVy0zWHRIQkpuS2YxVDdkLXZ4aGtSbEpCU3FjMXNKWWxoLUZlREdaS2cteEpwUi1GNjRfRHlhVHVGNA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eczema",
+          "keyword": "eczema",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "7ffc5e4f7fd7",
+      "title": "Topical Treatments Shift Inflammatory Markers in Mouse Dermatitis Study",
+      "published": "2026-12-22T12:21:45+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSjNfekhIRUpkTTJlbHFXNmFsVUNENFFxLUotWUpVajRya2ROR3ZNYUtjZmxTdDlTUTZ0ajNvMDVPMVFGaW9mcVVmeHhYV2ZiNjRHV1hfRE5FSHRRSTl1YURuOW5HU04wVzBWOHlWMHJnNnRaTUt1eU5QOXR5UFc0VnotNU5qSTRrR1VHeW9WU24zSW9VbXM0UjRjYVo?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eczema",
+          "keyword": "dermatitis",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "3344bab0fe74",
+      "title": "Diabetes-Associated Ophthalmic Treatment Market to Reach USD",
+      "published": "2026-12-22T12:11:42+00:00",
+      "sources": [
+        {
+          "name": "openPR.com",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQWVjczNuVGlqZ0o1VkFjTzBfT19DSTZpcWpxYThJVDBLUVl5QUY1QXlsU1REZU5JOW1xUXpnZi1haUVSaWEyMFJBRnZlQkxnOGYyMUpQdVNNZS1hSE80RWdpQlB3QUl3cFhDUElJNnVSYkJpVVprRVRxQ0ZocHRHSTBNLVdoeWVFRG5vdHltakNHRDBVdC1kU2p1QXI?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "114351715d05",
+      "title": "BMU holds seminar on diabetic retinopathy - New Age BD",
+      "published": "2026-12-22T11:20:00+00:00",
+      "sources": [
+        {
+          "name": "New Age BD",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVEppMFROdHpkdkZ1eEpCYmRFN1YtRmVMVnhURkFTZmVGdzhac2dlb3pCYWpZbm8xRXB5WWdBWW1Ka2NOQ3FEaUpCN0Q0aHh3aFloQVBKLUdLNnpCNWZsWjIwa05QVlRXWm5wakg1Y2NILWQ1aC1JbEFOb1JjYV9kWUw4VmljV3cwczNVZ1ZZMUNiV0k?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetic retinopathy",
+          "keyword": "diabetic retinopathy",
+          "related_drugs": [
+            {
+              "slug": "denosumab",
+              "name": "Denosumab",
+              "url": "/drugs/denosumab/"
+            },
+            {
+              "slug": "felypressin",
+              "name": "Felypressin",
+              "url": "/drugs/felypressin/"
+            },
+            {
+              "slug": "hyaluronidase",
+              "name": "Hyaluronidase",
+              "url": "/drugs/hyaluronidase/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dc500a7f794b",
+      "title": "Active-Ingredient Emollient Improved Local Atopic Dermatitis Scores",
+      "published": "2026-12-22T09:06:35+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVkZvSHVRbWdtaWFQY01KZW9Mdk02ZG4ySmZ0UGI5dGVNRUhObGlpR05sdkFmSHdvZWpzQnRpaEE2elp6cW5yVlJKd0EwVGFYVnkzMDhfZlhjTzlNRVBUdWhEQWNsZmZ4OWVBMFZsWlQ1WUpNWFFyM005V1FIck5pWlRNTFJJcnhsODNLWkxFYWQzRlpfMmFB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eczema",
+          "keyword": "atopic dermatitis",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "dermatitis",
+          "keyword": "dermatitis",
+          "related_drugs": [
+            {
+              "slug": "hyaluronidase",
+              "name": "Hyaluronidase",
+              "url": "/drugs/hyaluronidase/"
+            },
+            {
+              "slug": "l-glutamine",
+              "name": "L-Glutamine",
+              "url": "/drugs/l-glutamine/"
+            },
+            {
+              "slug": "omalizumab",
+              "name": "Omalizumab",
+              "url": "/drugs/omalizumab/"
+            },
+            {
+              "slug": "rimexolone",
+              "name": "Rimexolone",
+              "url": "/drugs/rimexolone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "df3f1b8ee561",
+      "title": "Researchers Propose Extracellular Matrix Model Linking Long COVID and Hypermobility",
+      "published": "2026-12-22T08:51:35+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcnR6RFN0aXlRdGc1VWpIWWxEVFk0WTN1aFVtcXdYTVcwb0JhejNQeUtTSGFCakg0REZ0c211d2ZoVHIwX0kxYURkZGt4UjQwaG1BTWFYbWxDS2hlc05lLUNHNFI1aFR2UlR6UWNZQXRoV1hHNnBxS2RickEtWEIxcDdLM3JRN0JlMldFakFRNjdFNGxTZ2ZSd1ZCX3l1emh6dGhFbVRGdExIQ0Rs?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sequela of covid-19",
+          "keyword": "long covid",
+          "related_drugs": [
+            {
+              "slug": "acyclovir",
+              "name": "Acyclovir",
+              "url": "/drugs/acyclovir/"
+            },
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03e62386ea85",
+      "title": "Diabetic Kidney Disease Is Not One Disease: South Korean Team Proposes Four-Step Precision Model",
+      "published": "2026-12-22T08:25:29+00:00",
+      "sources": [
+        {
+          "name": "스포츠조선",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWFk4dkxjTkRFb2hPTE1hMnoyXzJ0d3AzNzZlMHRGWF96dU9KZGNPeXBkMlhHMkltU0xIUkVIWjBPTEJIa2FyX2hOV1I4OURxUWhHb0FJQzVnNmZTay1Xb2hwTWxJVzhfNjlHOHNxbkVRdlVQajdmZnRfcVdsekNLbg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "impaired renal function disease",
+          "keyword": "kidney disease",
+          "related_drugs": [
+            {
+              "slug": "dihydrotachysterol",
+              "name": "Dihydrotachysterol",
+              "url": "/drugs/dihydrotachysterol/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "diabetic nephropathy",
+          "keyword": "diabetic kidney disease",
+          "related_drugs": [
+            {
+              "slug": "levocarnitine",
+              "name": "Levocarnitine",
+              "url": "/drugs/levocarnitine/"
+            },
+            {
+              "slug": "nitrofurantoin",
+              "name": "Nitrofurantoin",
+              "url": "/drugs/nitrofurantoin/"
+            },
+            {
+              "slug": "piperacillin",
+              "name": "Piperacillin",
+              "url": "/drugs/piperacillin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ce70046e7ebf",
+      "title": "SNUH researchers propose precision medicine approach to diabetic kidney disease - Korea Biomedical Review",
+      "published": "2026-12-22T07:48:03+00:00",
+      "sources": [
+        {
+          "name": "Korea Biomedical Review",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE15cVY4LU51dnhoN2Nsci1xclJmRG9Gb2dCOFEzc1k5ZGtpclVlX05HM19feEd1WnNSSngtSjk1RTJGelBEejVXbHhUUkEyVGJBMUZCRW53WFpFSXRNWk1HcUtZd0ZaT0tzbW5qaFFB0gFyQVVfeXFMTklVZ280WFNNbnhGVWZCcE1IMlcwNUkwNGVhQmkwMTR2YWxmNFYxWnl0NjB0SEhUdVJVN0k2Vl9PWEs2ZmtQRFNxNlM0MktyTXg5MUVDTTA4YkdiWlpGUkRuaUo4OUhEU09wcTU2OC1Yd0tR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "impaired renal function disease",
+          "keyword": "kidney disease",
+          "related_drugs": [
+            {
+              "slug": "dihydrotachysterol",
+              "name": "Dihydrotachysterol",
+              "url": "/drugs/dihydrotachysterol/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "diabetic nephropathy",
+          "keyword": "diabetic kidney disease",
+          "related_drugs": [
+            {
+              "slug": "levocarnitine",
+              "name": "Levocarnitine",
+              "url": "/drugs/levocarnitine/"
+            },
+            {
+              "slug": "nitrofurantoin",
+              "name": "Nitrofurantoin",
+              "url": "/drugs/nitrofurantoin/"
+            },
+            {
+              "slug": "piperacillin",
+              "name": "Piperacillin",
+              "url": "/drugs/piperacillin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a1e4a47a5952",
+      "title": "Why Is the Stem Cell Therapy for Diabetes and Related Conditions",
+      "published": "2026-12-22T06:49:58+00:00",
+      "sources": [
+        {
+          "name": "openPR.com",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQc1J6d2pfNnEyZnVnYzZGTUhfNnROZnNlQkVwaVdYZTk2UWxTZmpfZWdLb0NHOTcxTUp2T1Z2WTF1bVhYVVJxdHJwZHc0YWw2WlV5aVNhQnBkd0ZrdVY3RVF2MzAweEhXWVZVZ2F2NTN0bWFyTEtDcWFtdFVWUVpISmNvSDEyaVIxQkFldVlKcC13Y2lGTHBWbUpLUXhYdkpfVmc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "7dfd8628dad5",
+      "title": "Kidney Disease Review Finds DUB Effects Depend on Cellular Context",
+      "published": "2026-12-22T06:01:30+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTzkzbktMbndia01oVE00R2RaV25WUURQT18xa05PSjJ3dGNrcVk0eTV4TW5oN3FBdE4zOXBka1h5c2QxTkZPNUxsVDVnMlJuZ2llQVlWRlRCMXZTWkRjeUlPWjV4a0tJQWxsTWNESzB2Q2QtbkhrUTN5VGNiMzRaMHpwb0Z4WjgtVjNRc0VDRDFoVlF3bHc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "impaired renal function disease",
+          "keyword": "kidney disease",
+          "related_drugs": [
+            {
+              "slug": "dihydrotachysterol",
+              "name": "Dihydrotachysterol",
+              "url": "/drugs/dihydrotachysterol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a9d3aa4d8fa3",
+      "title": "'Diabetes causes kidney failure — but only half the time': Seoul researchers call for precision medicine approach",
+      "published": "2026-12-22T02:29:17+00:00",
+      "sources": [
+        {
+          "name": "헤럴드경제",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1LR0JHMmFPZ2t3cjNFalNObHRPaURhdjBpT0wzcmJZN2hncXBMYmYxZDgyNVpVdGVyT3BGc2k0SjFiYTh6Tng2LWI0WlluWmpaSTJwTTN3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "8ad090296f24",
+      "title": "Kidney Disease in Diabetic Patients Has Different Causes in About Half of Cases, Study Finds",
+      "published": "2026-12-22T01:18:28+00:00",
+      "sources": [
+        {
+          "name": "헬스조선",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcGZCM0RGUHRjaWZ3NkotUlV6THA0bDVuSkRGRHFxYmNLdHg0cTI0LVVQN3dlTy05c08wejN6MHpEYVpLNXNMTnpxblJ2NGpFcnBoNmV6UFlXOTQzNXlpWHhjMi1kZk5ocFVwTXJtdXhybXdPOWRXMTFVWmYzWEhOZ0VUdzFxNGhNMlE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "impaired renal function disease",
+          "keyword": "kidney disease",
+          "related_drugs": [
+            {
+              "slug": "dihydrotachysterol",
+              "name": "Dihydrotachysterol",
+              "url": "/drugs/dihydrotachysterol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f0691975c96f",
+      "title": "Cross-Sectional Study Finds Thicker Central Macula in Diabetes",
+      "published": "2026-12-21T23:56:25+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeUhudTJzMm45MUJoR2dOVG9iWWptVDFhZ2hGOV9JX0JPemt1WFhBdFExanhSTmMxVENRM3I3S1BaOHI2STR2RHZqNndOdFlUSmRObEYzS2pZdGZCVDRwbjFuUklJT3BzX3EzdU9ZekJSYjdNdUpYMlRwOUhoNFUwS1Vtd1pXb3FpMy11QzdHX3Y?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "0f669b37d3dd",
+      "title": "How to Protect Your Vision From Atopic Dermatitis Eye Complications - Yahoo News Singapore",
+      "published": "2026-12-21T22:10:24+00:00",
+      "sources": [
+        {
+          "name": "Yahoo News Singapore",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTUYyY3o1cmYwTFlkLThmampqV2pDOEZiSlhva2w3UVZTLVhmWGtuUWpjdldQcENBM0Q0ZVdTSVIwdWZ4TlFaa1VSX3BwVTJNYzAwVTA5Mkh4enh0M1lKS3hoV24yakhjNnl5bV9ldlhVWlczanQ2akJ4V1o3OGFRNDhFbw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eczema",
+          "keyword": "atopic dermatitis",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "dermatitis",
+          "keyword": "dermatitis",
+          "related_drugs": [
+            {
+              "slug": "hyaluronidase",
+              "name": "Hyaluronidase",
+              "url": "/drugs/hyaluronidase/"
+            },
+            {
+              "slug": "l-glutamine",
+              "name": "L-Glutamine",
+              "url": "/drugs/l-glutamine/"
+            },
+            {
+              "slug": "omalizumab",
+              "name": "Omalizumab",
+              "url": "/drugs/omalizumab/"
+            },
+            {
+              "slug": "rimexolone",
+              "name": "Rimexolone",
+              "url": "/drugs/rimexolone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6f6a2bd50135",
+      "title": "FDA says start with pediatric patients in atopic dermatitis trials - Dermatology Times",
+      "published": "2026-12-21T21:00:56+00:00",
+      "sources": [
+        {
+          "name": "Dermatology Times",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMjBwRW1sWmM4STF2NEE3VDN6MzNKbENPeV9MeE1aaGZpUmJhRnRhX1l5VEVRM1VtRl9uckh4OHZSRDdEMWVQOTBjdzBYZWZhM3p4NUhSZ0oyMklMaTBFSXl0a3FFMFU2MzYtZUx2eVNGN2FSN1FQT3U5c2xsWWtwUzdLOTFXTFJ2VUdGX2xMeHYyWHZncU1sNGZVLUk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eczema",
+          "keyword": "atopic dermatitis",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "dermatitis",
+          "keyword": "dermatitis",
+          "related_drugs": [
+            {
+              "slug": "hyaluronidase",
+              "name": "Hyaluronidase",
+              "url": "/drugs/hyaluronidase/"
+            },
+            {
+              "slug": "l-glutamine",
+              "name": "L-Glutamine",
+              "url": "/drugs/l-glutamine/"
+            },
+            {
+              "slug": "omalizumab",
+              "name": "Omalizumab",
+              "url": "/drugs/omalizumab/"
+            },
+            {
+              "slug": "rimexolone",
+              "name": "Rimexolone",
+              "url": "/drugs/rimexolone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "45251aa1f518",
+      "title": "Diabetic Kidney Disease Pipeline Analysis 2026: Phase III",
+      "published": "2026-12-21T20:09:29+00:00",
+      "sources": [
+        {
+          "name": "openPR.com",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPM0xHU3YtTGdwNTJCSVhmRWhlMXEyVFZvXzJ1S05ybjBod2V5WWo2c2J6TzZYcE43QUloLUtucHRyZExIZHY5ak1WVnpEUFlzQVZTdk9EQ1FTZE1KVFJzNmhFNXB0TjMzYkx3cEhHWGE5MzJiTXR6c3dhaFQtTWpIQkhRUmhwOTVfV25hZldLNkg5X3FlUTFJ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "impaired renal function disease",
+          "keyword": "kidney disease",
+          "related_drugs": [
+            {
+              "slug": "dihydrotachysterol",
+              "name": "Dihydrotachysterol",
+              "url": "/drugs/dihydrotachysterol/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "diabetic nephropathy",
+          "keyword": "diabetic kidney disease",
+          "related_drugs": [
+            {
+              "slug": "levocarnitine",
+              "name": "Levocarnitine",
+              "url": "/drugs/levocarnitine/"
+            },
+            {
+              "slug": "nitrofurantoin",
+              "name": "Nitrofurantoin",
+              "url": "/drugs/nitrofurantoin/"
+            },
+            {
+              "slug": "piperacillin",
+              "name": "Piperacillin",
+              "url": "/drugs/piperacillin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f305096e8311",
+      "title": "Physicians stress regular eye check-ups to prevent diabetes-related blindness - Bangladesh Sangbad Sangstha (BSS)",
+      "published": "2026-12-21T17:06:42+00:00",
+      "sources": [
+        {
+          "name": "Bangladesh Sangbad Sangstha (BSS)",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1mNmVfRWh5WVlEZWVYNjF1aldHUzdDUUVmRlNyOFRmbE9BSjRhNWlmRU5WRW5EeDd1Si1yUEF6SGJ4cVlZbmVPTzBMRnFYQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "403c244fb47d",
+      "title": "BMU holds seminar on prevention, treatment of diabetic retinopathy - The Business Standard",
+      "published": "2026-12-21T13:22:09+00:00",
+      "sources": [
+        {
+          "name": "The Business Standard",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaklmQ3pYVUFvejh1dnZ6UVQ4eWwyaUNSbHlzblNvcWNaMV9xdUdHOE5VNEpJTWowRGR4M1hOd2FZLUhvc1FTbmxhbDVGVWhaSTg3azd2VWhmQXdKV3p6SW5FMTV1NGtmVUsyT2pOS0Y1RkRlS1FLZVBSRExNeEtPSVQyMUxDSWZUamhZRkxmdDgzSWh3UEpEYzhyZVJSM3FqRmk1VTFZTGRvMU9qMElV?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetic retinopathy",
+          "keyword": "diabetic retinopathy",
+          "related_drugs": [
+            {
+              "slug": "denosumab",
+              "name": "Denosumab",
+              "url": "/drugs/denosumab/"
+            },
+            {
+              "slug": "felypressin",
+              "name": "Felypressin",
+              "url": "/drugs/felypressin/"
+            },
+            {
+              "slug": "hyaluronidase",
+              "name": "Hyaluronidase",
+              "url": "/drugs/hyaluronidase/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "72dc3bfd178e",
+      "title": "Diabetes complications and metabolic target achievement in a Turkish primary care centre: a cross-sectional study",
+      "published": "2026-12-21T11:58:48+00:00",
+      "sources": [
+        {
+          "name": "Nature",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1mYURzOTdYelVVYTBmUlVIbC1ZbW40aTg2cnhWSEU4TXNmWm1SYWhEd0ZXa0h2RjJUaVZJMUR4NTlMbjl5dDVWYWxvN0RyNGw0Zmt5YWREWWoyT1NpTmM0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "4cc526520f04",
+      "title": "Baiyunshan's Wanglaoji Pharmaceutical Wins China NMPA Approval for Pediatric Functional Dyspepsia Clinical Trial of Baoji Oral Liquid - BigGo Finance",
+      "published": "2026-12-21T11:35:00+00:00",
+      "sources": [
+        {
+          "name": "BigGo Finance",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1UWlZR2lieDdiZ2ZLQ2MydnItR2U3RTYxYWl3TDBOYjA5amI5X0VWUk54N25zVmR3X3k3eDh4aUVWNG05dThlM3VqZ2dDR3loNkFSZERjS292XzlVQVFUc3NLS1RpTF90cVBqQ1J4RWliWGRKMUE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dyspepsia",
+          "keyword": "dyspepsia",
+          "related_drugs": [
+            {
+              "slug": "biotin",
+              "name": "Biotin",
+              "url": "/drugs/biotin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "575cb9f47974",
+      "title": "Autonomous Diabetic Retinopathy AI Screening Market Growth Mapping and Forecast Study 2026 to 2035",
+      "published": "2026-12-21T10:40:08+00:00",
+      "sources": [
+        {
+          "name": "openPR.com",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPOVMxVnVYaUd2Z2s2R0M5a3cxbTlBSHI5bGdNOS1CN1NHZHFnR1pqMERMb0c1OFBVYy1Jc2hhdHFTYzdWdEdydjZtX0JYSXN2Ykk2dnRORU9qSEYxWEVWclBTakFUQl9BSHQwYkFIZ2NUTFRvLXZNSmRvcnItRFIyNnIwYjN1clVfcU1VNHhoaVFKNkZNcURmdW9B?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetic retinopathy",
+          "keyword": "diabetic retinopathy",
+          "related_drugs": [
+            {
+              "slug": "denosumab",
+              "name": "Denosumab",
+              "url": "/drugs/denosumab/"
+            },
+            {
+              "slug": "felypressin",
+              "name": "Felypressin",
+              "url": "/drugs/felypressin/"
+            },
+            {
+              "slug": "hyaluronidase",
+              "name": "Hyaluronidase",
+              "url": "/drugs/hyaluronidase/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9284b38d41c1",
+      "title": "Children With Allergic Rhinitis Had Higher Atopic Dermatitis Prevalence",
+      "published": "2026-12-21T09:04:37+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaURUWmVid3E5TEdjWk5oeUEzWF9KNmxhUGN2QURQaldwRzVGSFdSWEY1RW1IX2tualBXQXVUVUVTelNYOVUtU0k2QnZhaERMUldHZFB6Rnd6Q0FobkgxSHNzQ3VvaVpQQ043Q3NvQXpxYjBndjJ0VzEzQlFkZjFvQlRTa0cwWVBrODBpVGVwWUcyOC0tMkREbWJPbWc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eczema",
+          "keyword": "atopic dermatitis",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "allergic rhinitis",
+          "keyword": "allergic rhinitis",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "rhinitis",
+          "keyword": "rhinitis",
+          "related_drugs": [
+            {
+              "slug": "cocaine",
+              "name": "Cocaine",
+              "url": "/drugs/cocaine/"
+            },
+            {
+              "slug": "paraldehyde",
+              "name": "Paraldehyde",
+              "url": "/drugs/paraldehyde/"
+            },
+            {
+              "slug": "prilocaine",
+              "name": "Prilocaine",
+              "url": "/drugs/prilocaine/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "dermatitis",
+          "keyword": "dermatitis",
+          "related_drugs": [
+            {
+              "slug": "hyaluronidase",
+              "name": "Hyaluronidase",
+              "url": "/drugs/hyaluronidase/"
+            },
+            {
+              "slug": "l-glutamine",
+              "name": "L-Glutamine",
+              "url": "/drugs/l-glutamine/"
+            },
+            {
+              "slug": "omalizumab",
+              "name": "Omalizumab",
+              "url": "/drugs/omalizumab/"
+            },
+            {
+              "slug": "rimexolone",
+              "name": "Rimexolone",
+              "url": "/drugs/rimexolone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "adbcb42c59eb",
+      "title": "Why dry eyes get worse in winter: How heaters, cold winds, screen time and smog affect your eyes",
+      "published": "2026-12-21T04:10:07+00:00",
+      "sources": [
+        {
+          "name": "Firstpost",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPLXdENWVXeXhyS21kZkpFYmFLZHZtY1JkZFY4N1VGc0tudnF4S1BMYlVPb3ZlaUwzNlpEWWlTeDc0eS11bnBSQ3BTNWx1a1VRNFVGVV9qVGU3Wk1LSHM5Z3FSR3RZbElRaXNJOExkY1VYTWNYc3k0bmZPa0dGWnZkbnUweGRtWWY4N1htOVdvQmRHbng3V1VMZG9yNzRnYXpXYlNaMzhRcnR6NlYwYXN5RThscXVkOXBHbVN4VW9ZN3FXY0JwT0RjLUhmdUhGNTVsWG9hbzJHMGt3aUdwWFHSAeMBQVVfeXFMUDJlSVhwTFdtNG0xTWFJRXdEOTFLVUtYUzVGbGR4N3lTWFd1UWx1N3pKRVpUX2NkRWRFUkFWM0xteDJoMENnYURheHdhdGY3VF9HMm10ellyX2ZHUFNmM19sR0JjcTk5ZlhreWVoWFJ3OHFJbUplZWFuaVFiRWNELWFQTkNoaGt5Zi04TkFTN0pjZC1BdWVkcExZWVJFRXNqaHFQZHk5akRmbHotZW1haXU4UG9vdWpaTU5BLWU0NWJGUUQyZjVMUWp5ZVhnRU9UVk9PM0Q5MXpNOTJLSVE5Y013Wjg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dry eye syndrome",
+          "keyword": "dry eyes",
+          "related_drugs": [
+            {
+              "slug": "cysteine",
+              "name": "Cysteine",
+              "url": "/drugs/cysteine/"
+            },
+            {
+              "slug": "phenol",
+              "name": "Phenol",
+              "url": "/drugs/phenol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f59cda3015cd",
+      "title": "Spike in early menopause worries Ugandan medics",
+      "published": "2026-12-21T03:50:40+00:00",
+      "sources": [
+        {
+          "name": "NewVision.co.ug",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUGZVWURqOU5LSVdKWjFRaC1USXFrZ2tLV3liRFB0ci11bjNCLWN6UFUwNDBBcjRtS0R5UzRfV0hjTE9nOHptU0YybC1qVThCdG5VSE5qaHNtaUFkT3hYd3lRZWFTdmJmYXNyMzlKTDFQV1pvUEF6elA1ZHNabHdyeDk3V1g5NkZuMDFuV2RhRHFSQXJqWXY4U1hkOHNGQkdZbEJtb2lhTQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "primary ovarian failure",
+          "keyword": "early menopause",
+          "related_drugs": [
+            {
+              "slug": "desogestrel",
+              "name": "Desogestrel",
+              "url": "/drugs/desogestrel/"
+            },
+            {
+              "slug": "dienogest",
+              "name": "Dienogest",
+              "url": "/drugs/dienogest/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ed74aeb6d903",
+      "title": "Watery Eyes, Yet Dry Eyes? The Hidden Eye Health Problem That Gets Worse In Winter - Times Now",
+      "published": "2026-12-19T00:31:00+00:00",
+      "sources": [
+        {
+          "name": "Times Now",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZmZVSDZ6X2hvUERiaVFyMmVrS1pSTm5PdFp3Z3Z1X2RZcFdya1JMYl9OUWdLenJjWVRyUG1aenJvNVY1bVl5bVduOFhNQnRmOU45UTVOSHNNOHFtTzdrUUpmVy1HenJjWl9TQVZhcWVhR3BKZ1l3bDRCa0gxWkNNYkcwa05qeWpNUktxSWFVYnYtUC01VXA3bFJQRUVPQUhLWFBLU3RUQjM2Y3lDVV9tVkxGNXdZQXp6Rjk5dXV1RFYyQjB4ZUpPdEFnUTNKVFXSAdQBQVVfeXFMTS0yd1lJQURFSEZEclktTlF1WU8yVVVLbWNOWHljaGZBbUc0MnBYOU5SMUJqNDZ6cENydHpPck41U3R3VDA0SU83SV9tRmJDNy1lMk9SblAtdVMzenVTMnNlV1NNSUVFSXJwenZpOW5YcTV0Q29jNzVRMGRwNC0tTE8weTRPZm15TS1VVmdvcVJuRU9MUEhYN1JRbHNrRnpTTmNSWFpXY1MyUUl6elJBZmFSS0NodmZyVFRoWEdCMzI3UEJCRkJ5QUlPU09CLURBQWhjNlA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dry eye syndrome",
+          "keyword": "dry eyes",
+          "related_drugs": [
+            {
+              "slug": "cysteine",
+              "name": "Cysteine",
+              "url": "/drugs/cysteine/"
+            },
+            {
+              "slug": "phenol",
+              "name": "Phenol",
+              "url": "/drugs/phenol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "364ac52aca13",
+      "title": "Restarting the Clock: Valve Cultures and Antibiotic Duration After Endocarditis Surgery",
+      "published": "2026-12-18T19:01:29+00:00",
+      "sources": [
+        {
+          "name": "IDSA",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxONEZ2c2hQTDhtZlV5Q3RucWw3T1h3NTRtZGJ3U21lU1dPdC1LQ0l1REd5bThsQXdXaWxuVlVOenZYQnJpclpXZXJaWUxGYkd2bFF0LWxlYUNmVG9uazlJX2hpLVl1ZDhpQS1fWmZUeUp2Ui1wQkNBQ2REWTJNTHJLLWRLczU0M0g1MGhpd2lGdkZpM1hBVjFfX0MwaW9Tc2tnWC1adjM2N2s3N0FKMkdDZ2gxOFNZM0VRa185YlNRNU44cHppTXFQMXU4d2s5UQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "endocarditis",
+          "keyword": "endocarditis",
+          "related_drugs": [
+            {
+              "slug": "rifabutin",
+              "name": "Rifabutin",
+              "url": "/drugs/rifabutin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c4d9391bae62",
+      "title": "SGLT2 Inhibitors or GLP-1 Drugs: Which Is Safer for Diabetic Retinopathy in CKD? - Medical Dialogues",
+      "published": "2026-12-18T14:30:45+00:00",
+      "sources": [
+        {
+          "name": "Medical Dialogues",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQ3RCWE9DdjR2ekRmSlhNTnctVlRHQ3p2VjZaQnd2UFBxV2FfbUwxQ29zNFBaZGdRZEJfN2l0RUw0bHcxOTJ1QzdRS09XdTZHMGowcnQtY2JSX2RBaUZpdzMzX3JtUDZ1aUlwWEw2SFJFR0JJeFZSaGVFeEpUU0Vienp6bFM3MHVreXdHeHpLdEhVM0VNQWVyVGtURlFESU1lUVZCOUFwM1g0UHVQbmVFa0FVamhiZ05ZanlENkNTbDR6RGlKYWZ1dtIBzgFBVV95cUxPOWhhZnlWRTdnc0kxaC1HVm04OEN2ZHdFM3ZsTW5KREVnS2ZaRGZLUnJoRW5EVThuUHJ3aWY2bmkwTS1BaWlYUktzcGx3VTBRd2t6a1lKNGVLLXgxeGozMzFQa0lLaHR2M1IxSzUxQ0h3TDRjVnpCSW0xdmt1M2duSUlxWmxzV0dsNzl3Z19ZdXlwVzhHS1NGOFFKanRhaEZPNUVrLWIwd2N3X2ZRQl9UYXlHOUtidVZDQ0JCVkxfWWMtZENrRWJrM1ViQXRTdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetic retinopathy",
+          "keyword": "diabetic retinopathy",
+          "related_drugs": [
+            {
+              "slug": "denosumab",
+              "name": "Denosumab",
+              "url": "/drugs/denosumab/"
+            },
+            {
+              "slug": "felypressin",
+              "name": "Felypressin",
+              "url": "/drugs/felypressin/"
+            },
+            {
+              "slug": "hyaluronidase",
+              "name": "Hyaluronidase",
+              "url": "/drugs/hyaluronidase/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4992af174fc3",
+      "title": "Inflammation Markers Track Mortality in Diabetic Kidney Disease, but Evidence Is Weak",
+      "published": "2026-12-16T17:36:23+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdnNhdFU2aGpIR1ZzSzRMaFZSWGRkOExwaG9HQUd2Znc1blFIRWVVSkg5a0g2cGh0ZmNpUXRmMUEzaFR1S0hrNkJLRnpSNmRwWElVWHNmVTY0OWdWa1hESTAtQkNGa2c3eDhuaktWMkZmejA1UmpqcWZ6QUEtbjk1NE1nR2ZiamI0UG15Z3ByUjVqbzhTQ1VXMnBjM1QyekFZOHU1SmU0RHFuYi1WZlE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "impaired renal function disease",
+          "keyword": "kidney disease",
+          "related_drugs": [
+            {
+              "slug": "dihydrotachysterol",
+              "name": "Dihydrotachysterol",
+              "url": "/drugs/dihydrotachysterol/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "diabetic nephropathy",
+          "keyword": "diabetic kidney disease",
+          "related_drugs": [
+            {
+              "slug": "levocarnitine",
+              "name": "Levocarnitine",
+              "url": "/drugs/levocarnitine/"
+            },
+            {
+              "slug": "nitrofurantoin",
+              "name": "Nitrofurantoin",
+              "url": "/drugs/nitrofurantoin/"
+            },
+            {
+              "slug": "piperacillin",
+              "name": "Piperacillin",
+              "url": "/drugs/piperacillin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9f9ac08881f7",
+      "title": "The Early Puberty ‘Mystery’ Isn’t As Mysterious As We Think - The Daily Wire",
+      "published": "2026-12-16T16:31:20+00:00",
+      "sources": [
+        {
+          "name": "The Daily Wire",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWFpOdXo2VmpvYUNyVm5fNFdWMktGRmtFQ1BGVUMzWl9hcnNGNmlRSm5vSmxuc1lLTnRRUWo2YWxDVGxhc3loQ1R6aGswemdvcE1wclNaa2tmM2IyOEc2aGh4aktEcE92UVlLWU1xOUdmVGJ4QzRRNmFEWTQxX210RExFWmxlRVB5ZndtczBrbHQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "centra precocious puberty 1",
+          "keyword": "early puberty",
+          "related_drugs": [
+            {
+              "slug": "cetrorelix",
+              "name": "Cetrorelix",
+              "url": "/drugs/cetrorelix/"
+            },
+            {
+              "slug": "degarelix",
+              "name": "Degarelix",
+              "url": "/drugs/degarelix/"
+            },
+            {
+              "slug": "ganirelix",
+              "name": "Ganirelix",
+              "url": "/drugs/ganirelix/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "9a999903f845",
       "title": "Horizon FCB’s ‘Melodic Therapy’ helps Arabic-speaking stroke survivors find their voice again - Campaign Brief Asia",
@@ -10304,31 +11534,6 @@
       ]
     },
     {
-      "id": "364ac52aca13",
-      "title": "Restarting the Clock: Valve Cultures and Antibiotic Duration After Endocarditis Surgery",
-      "published": "2026-12-18T19:01:29+00:00",
-      "sources": [
-        {
-          "name": "IDSA",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxONEZ2c2hQTDhtZlV5Q3RucWw3T1h3NTRtZGJ3U21lU1dPdC1LQ0l1REd5bThsQXdXaWxuVlVOenZYQnJpclpXZXJaWUxGYkd2bFF0LWxlYUNmVG9uazlJX2hpLVl1ZDhpQS1fWmZUeUp2Ui1wQkNBQ2REWTJNTHJLLWRLczU0M0g1MGhpd2lGdkZpM1hBVjFfX0MwaW9Tc2tnWC1adjM2N2s3N0FKMkdDZ2gxOFNZM0VRa185YlNRNU44cHppTXFQMXU4d2s5UQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "endocarditis",
-          "keyword": "endocarditis",
-          "related_drugs": [
-            {
-              "slug": "rifabutin",
-              "name": "Rifabutin",
-              "url": "/drugs/rifabutin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "f3de9fa82fb7",
       "title": "Asthma drug linked to higher risk of nightmares and insomnia in young children",
       "published": "2026-12-18T17:30:40+00:00",
@@ -19701,41 +20906,6 @@
       ]
     },
     {
-      "id": "9f9ac08881f7",
-      "title": "The Early Puberty ‘Mystery’ Isn’t As Mysterious As We Think - The Daily Wire",
-      "published": "2026-12-16T16:30:13+00:00",
-      "sources": [
-        {
-          "name": "The Daily Wire",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWFpOdXo2VmpvYUNyVm5fNFdWMktGRmtFQ1BGVUMzWl9hcnNGNmlRSm5vSmxuc1lLTnRRUWo2YWxDVGxhc3loQ1R6aGswemdvcE1wclNaa2tmM2IyOEc2aGh4aktEcE92UVlLWU1xOUdmVGJ4QzRRNmFEWTQxX210RExFWmxlRVB5ZndtczBrbHQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "centra precocious puberty 1",
-          "keyword": "early puberty",
-          "related_drugs": [
-            {
-              "slug": "cetrorelix",
-              "name": "Cetrorelix",
-              "url": "/drugs/cetrorelix/"
-            },
-            {
-              "slug": "degarelix",
-              "name": "Degarelix",
-              "url": "/drugs/degarelix/"
-            },
-            {
-              "slug": "ganirelix",
-              "name": "Ganirelix",
-              "url": "/drugs/ganirelix/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "fae6a3fdc87a",
       "title": "Entera Bio's Osteoporosis Pill Could Expand The Market For Teriparatide (NASDAQ:ENTX) - Seeking Alpha",
       "published": "2026-12-16T14:28:28+00:00",
@@ -23980,53 +25150,6 @@
               "slug": "dihydrotachysterol",
               "name": "Dihydrotachysterol",
               "url": "/drugs/dihydrotachysterol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "4992af174fc3",
-      "title": "Inflammation Markers Track Mortality in Diabetic Kidney Disease, but Evidence Is Weak",
-      "published": "2026-12-16T17:36:23+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdnNhdFU2aGpIR1ZzSzRMaFZSWGRkOExwaG9HQUd2Znc1blFIRWVVSkg5a0g2cGh0ZmNpUXRmMUEzaFR1S0hrNkJLRnpSNmRwWElVWHNmVTY0OWdWa1hESTAtQkNGa2c3eDhuaktWMkZmejA1UmpqcWZ6QUEtbjk1NE1nR2ZiamI0UG15Z3ByUjVqbzhTQ1VXMnBjM1QyekFZOHU1SmU0RHFuYi1WZlE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "impaired renal function disease",
-          "keyword": "kidney disease",
-          "related_drugs": [
-            {
-              "slug": "dihydrotachysterol",
-              "name": "Dihydrotachysterol",
-              "url": "/drugs/dihydrotachysterol/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "diabetic nephropathy",
-          "keyword": "diabetic kidney disease",
-          "related_drugs": [
-            {
-              "slug": "levocarnitine",
-              "name": "Levocarnitine",
-              "url": "/drugs/levocarnitine/"
-            },
-            {
-              "slug": "nitrofurantoin",
-              "name": "Nitrofurantoin",
-              "url": "/drugs/nitrofurantoin/"
-            },
-            {
-              "slug": "piperacillin",
-              "name": "Piperacillin",
-              "url": "/drugs/piperacillin/"
             }
           ]
         }
@@ -38897,36 +40020,6 @@
         {
           "name": "The Times of India",
           "link": "https://news.google.com/rss/articles/CBMihwNBVV95cUxNUWdvTmVSMWVwb01pcnBmZkhiWWRzb3BJMzFkYlVfWkI4S3JUZF91ZzNOdFJkTDJvM01CMEtWbVluSXMxNEIxQW9Uc2I4eWhsWEtfTXRtUHdET0RYbU01V0lIekZzcGYybFZuVUU5NGNfajJXLVZ0UE9NcjhPWmt4Zm9jOWVKTE5sRW8xQVF2TFFrczJVV1R2RXFDUXNUNzVYZVctbjBwclhVMFAyS3BFNGc3QzRWOWx2elR6Y2JVT2lfN19Ici05WHJGNUFsYUZmV0ZxR2NSN0h6ellfTTZ5WWppYnFFU3ZCdEwtLWxoUWY1TUs3Z0RZRjhsRzNyei1pZ2htN3lzSnNfYmdhbFVDZGJhazRPSnotLW5CMnBYR2pUMEtreV9zenlBckk3UnVfRkhfdlc3MXNRTFNNNHhkbVNWQ2RhZnZtZ0NVNkF3S1gzWC1tNlo2RkdIMXYtUThtVzE3OE1KUTNOMXVJeWdpRUthRkV6WXNQWmlmaDkyTDI5RkFTTDU40gGMA0FVX3lxTE01RHVqSjBOS0ltV2d2TXVmZGN2ek5RSXBIb18tTXh6T2NIemNyam1TTGVzeGliZzdLRDVCSllBdlktaUh1aWpjUjVRYWNzZHRDdEUyLWU5YV9oZG1pQUNlVEJFUWk4STh5U21vTEFBY3JNMkNjckxoaktxLXUwSXc4MlJYUWtQTzZoM0NxTmxQR2tiTXAxVmxsOW90WUNWNzd4ejRONHU2aTA1MW8ydFpYN1RzSWZHbmc1RUtVNXBsRTdPRV92cS00cmVvTGF0R0xBdW5PQkI5SE9FUnllMEw3aWExWVZqeENRX21hcHg4a0hSY3owU2FyTldtVU9rYS1qWDZFUmVoNFJDVTdiWFMwVkpnM3VXNl8tM01rU2lweHNHY1lsLTVXMjZ2a0VKLUpKUldJQURoZUoyLXI5YUE3UTFmcF9XbzBfdExVYy1NU0dkQ0VwbmZFS2k3U3hzdzNIZ2hjVHpZdWo0SVF0REVfdVJWWElTeUNQU1ctYzEwcTBxR2RlemRDMklTZg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "dry eye syndrome",
-          "keyword": "dry eye",
-          "related_drugs": [
-            {
-              "slug": "cysteine",
-              "name": "Cysteine",
-              "url": "/drugs/cysteine/"
-            },
-            {
-              "slug": "phenol",
-              "name": "Phenol",
-              "url": "/drugs/phenol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "136c17b6f1eb",
-      "title": "Sequencing dry eye treatment around cataract and refractive surgery - Ophthalmology Times",
-      "published": "2026-12-07T20:00:00+00:00",
-      "sources": [
-        {
-          "name": "Ophthalmology Times",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQS1kxdnJjcUY3TldXS1FIb05zaHRiSnpvNEZjRzRlTDlxazdOU2Jra1hUYV94cUROa1NXQVJueGVvWmZzei1vYndqbWpVd213ZXVDc3lJekpfdG55TXZsa0ctVHU2RGJxR1FNa2pqZjNZOU90NklzWlVOOVZHX0VhUDhZUVJ1OVV5OGMyb205eGROdzQ5dnY5MGZHRC1naF9vXzR5UzcxT19MSkU?oc=5"
         }
       ],
       "keywords": [

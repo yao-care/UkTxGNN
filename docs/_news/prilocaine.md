@@ -84,6 +84,16 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5oU3lfaWF0LV
 
 ---
 
+### [Children With Allergic Rhinitis Had Higher Atopic Dermatitis Prevalence](https://news.google.com/rss/articles/CBMinAFBVV95cUxOaURUWmVid3E5TEdjWk5oeUEzWF9KNmxhUGN2QURQaldwRzVGSFdSWEY1RW1IX2tualBXQXVUVUVTelNYOVUtU0k2QnZhaERMUldHZFB6Rnd6Q0FobkgxSHNzQ3VvaVpQQ043Q3NvQXpxYjBndjJ0VzEzQlFkZjFvQlRTa0cwWVBrODBpVGVwWUcyOC0tMkREbWJPbWc?oc=5)
+
+2026-12-21 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">allergic rhinitis</span> <span class="news-indication-tag">rhinitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “rhinitis” → predicted indication “rhinitis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxOaURUWmVid3E5TEdjWk5oeUEzWF9KNmxhUGN2QURQaldwRzVGSFdSWEY1RW1IX2tualBXQXVUVUVTelNYOVUtU0k2QnZhaERMUldHZFB6Rnd6Q0FobkgxSHNzQ3VvaVpQQ043Q3NvQXpxYjBndjJ0VzEzQlFkZjFvQlRTa0cwWVBrODBpVGVwWUcyOC0tMkREbWJPbWc?oc=5)
+
+---
+
 ### [Migraine Impact, Not Vestibular Diagnosis, Linked to Illness Perception](https://news.google.com/rss/articles/CBMimgFBVV95cUxNNDUtVkV5R2hMaUZraVNtR1VRbmRSanRId3NfUDJBQ3FXV051bFdMSU9GRVpqNjd1cUIyd0lGNVhGUW95TzdkS3lZVllkb2NqVW5XMmJ1WFV5NDVhUVdyY3owd3I3WXhuY20wLV8ySkhuaW5jR1ZocDhrQ0JoRy1fazRyUlF6YkFrVnNNbkJWR0FJWjdrREhRN1dR?oc=5)
 
 2026-12-21 <span class="news-indication-tag">migraine</span>
@@ -531,16 +541,6 @@ Source: [European Pharmaceutical Review](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
 
 Source: [Zacks Investment Research](https://news.google.com/rss/articles/CBMirAFBVV95cUxPb3o5T2FfVE5oZ1hfSUJGSkZXamZ5bWx4ZlZUZ2Z0Vm5qNWtEUElpdGRoTHpHS2lqLWIyYUY2MUU3OW1CMV9qN1daeE1HMjFGdTNHT3VacEp4dnhMMFBXeHpvMllCRG1Ca0c4RWQ5TVRSdnVOZVQycWJ2dndjRWotbGFhQVZMMkdLQWZ2N3ViWHpnUC04VS1nbktmNU1uM2VydWNqM25BQTFta0tx?oc=5) · [TradingView](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOR3NzTzdZcTh5SUYtd2RHZnB6cG9GVm1sMEEzRTVicmt1ODdfblo5RlFuT20xSWxEOVhQcVBMcTV6eUNxN05hTnhYaEwwNXg1OUEzT3VsZnVHOEVITThqRDM4WDFLb21pM1JheG9zaHhPc0xGcFE5UDBrMWVFLUpHV3NWdFNEMXJCbmxVR0pfRGFhVTAtT3A1MGVKdlBJY2tXZEk3ZWNTOVp1ZXhaYVNHdkRUX3RORmtpTXdlX2Zod0dGQQ?oc=5)
-
----
-
-### [Lundbeck initiates Phase III development of bocunebart for chronic migraine with ESTABLISH program](https://news.google.com/rss/articles/CBMijAFBVV95cUxQV3hsWTFoY0NIUkdiRlVRNkgtZWtPN2s1cjN0WVdhb1hoSFNQek95YmlKN1hVa0NGN3hWNlBNTFM2VWxSbkdBNmFIb0JOb1BaRlhnNHRxNFNhc2ZneGVXZHJpcUZSVU4tblN3U3hCWlVrV2hxQnRKZTdkZk16RjJrQ1BGWTdFb3J6VXlPdQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [AllSci](https://news.google.com/rss/articles/CBMijAFBVV95cUxQV3hsWTFoY0NIUkdiRlVRNkgtZWtPN2s1cjN0WVdhb1hoSFNQek95YmlKN1hVa0NGN3hWNlBNTFM2VWxSbkdBNmFIb0JOb1BaRlhnNHRxNFNhc2ZneGVXZHJpcUZSVU4tblN3U3hCWlVrV2hxQnRKZTdkZk16RjJrQ1BGWTdFb3J6VXlPdQ?oc=5)
 
 ---
 

@@ -64,29 +64,29 @@
     {
       "url": "/news/acrivastine/",
       "title": "Acrivastine News",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/allergic-rhinitis/",
       "title": "allergies (allergic rhinitis) News",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/rhinitis/",
       "title": "rhinitis News",
-      "count": 5
+      "count": 6
     }
   ],
   "/drugs/acyclovir/": [
     {
       "url": "/news/acyclovir/",
       "title": "Acyclovir News",
-      "count": 39
+      "count": 40
     },
     {
       "url": "/news/sequela-of-covid-19/",
       "title": "long covid (sequela of covid-19) News",
-      "count": 32
+      "count": 33
     },
     {
       "url": "/news/common-wart/",
@@ -695,12 +695,12 @@
     {
       "url": "/news/biotin/",
       "title": "Biotin News",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/dyspepsia/",
       "title": "indigestion (dyspepsia) News",
-      "count": 7
+      "count": 8
     }
   ],
   "/drugs/bosentan/": [
@@ -724,12 +724,12 @@
     {
       "url": "/news/bromfenac/",
       "title": "Bromfenac News",
-      "count": 18
+      "count": 20
     },
     {
       "url": "/news/eye-disease/",
       "title": "eye disease News",
-      "count": 17
+      "count": 19
     },
     {
       "url": "/news/lagophthalmos/",
@@ -1162,12 +1162,12 @@
     {
       "url": "/news/clobetasol/",
       "title": "Clobetasol News",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/primary-cutaneous-t-cell-lymphoma/",
       "title": "mycosis fungoides (primary cutaneous t-cell lymphoma) News",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/clofazimine/": [
@@ -1323,7 +1323,7 @@
     {
       "url": "/news/cocaine/",
       "title": "Cocaine News",
-      "count": 32
+      "count": 33
     },
     {
       "url": "/news/anaphylaxis/",
@@ -1338,7 +1338,7 @@
     {
       "url": "/news/rhinitis/",
       "title": "rhinitis News",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/neurocirculatory-asthenia/",
@@ -1449,12 +1449,12 @@
     {
       "url": "/news/cysteine/",
       "title": "Cysteine News",
-      "count": 32
+      "count": 34
     },
     {
       "url": "/news/dry-eye-syndrome/",
       "title": "dry eye (dry eye syndrome) News",
-      "count": 25
+      "count": 27
     },
     {
       "url": "/news/pharyngitis/",
@@ -1499,13 +1499,13 @@
     },
     {
       "url": "/news/eczema/",
-      "title": "dermatitis (eczema) News",
+      "title": "atopic dermatitis (eczema) News",
       "count": 50
     },
     {
       "url": "/news/dermatitis/",
       "title": "dermatitis News",
-      "count": 19
+      "count": 24
     },
     {
       "url": "/news/leprosy/",
@@ -1612,12 +1612,12 @@
     {
       "url": "/news/denosumab/",
       "title": "Denosumab News",
-      "count": 19
+      "count": 24
     },
     {
       "url": "/news/diabetic-retinopathy/",
       "title": "diabetic eye disease (diabetic retinopathy) News",
-      "count": 10
+      "count": 15
     },
     {
       "url": "/news/osteoporosis/",
@@ -1629,12 +1629,12 @@
     {
       "url": "/news/desogestrel/",
       "title": "Desogestrel News",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/primary-ovarian-failure/",
       "title": "early menopause (primary ovarian failure) News",
-      "count": 10
+      "count": 11
     }
   ],
   "/drugs/dexibuprofen/": [
@@ -1731,12 +1731,12 @@
     {
       "url": "/news/dienogest/",
       "title": "Dienogest News",
-      "count": 14
+      "count": 15
     },
     {
       "url": "/news/primary-ovarian-failure/",
       "title": "early menopause (primary ovarian failure) News",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/isolated-growth-hormone-deficiency/",
@@ -1794,12 +1794,12 @@
     {
       "url": "/news/dihydrotachysterol/",
       "title": "Dihydrotachysterol News",
-      "count": 27
+      "count": 32
     },
     {
       "url": "/news/impaired-renal-function-disease/",
       "title": "kidney disease (impaired renal function disease) News",
-      "count": 26
+      "count": 31
     },
     {
       "url": "/news/obsolete-vitamin-d-deficiency/",
@@ -1830,7 +1830,7 @@
     {
       "url": "/news/diphenhydramine/",
       "title": "Diphenhydramine News",
-      "count": 27
+      "count": 28
     },
     {
       "url": "/news/sleep-disorder-initiating-and-maintaining-sleep/",
@@ -1840,12 +1840,12 @@
     {
       "url": "/news/allergic-rhinitis/",
       "title": "allergies (allergic rhinitis) News",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/rhinitis/",
       "title": "rhinitis News",
-      "count": 5
+      "count": 6
     }
   ],
   "/drugs/disopyramide/": [
@@ -2221,12 +2221,12 @@
     {
       "url": "/news/famciclovir/",
       "title": "Famciclovir News",
-      "count": 36
+      "count": 37
     },
     {
       "url": "/news/sequela-of-covid-19/",
       "title": "long covid (sequela of covid-19) News",
-      "count": 32
+      "count": 33
     },
     {
       "url": "/news/malignant-pleural-mesothelioma/",
@@ -2291,12 +2291,12 @@
     {
       "url": "/news/felypressin/",
       "title": "Felypressin News",
-      "count": 10
+      "count": 15
     },
     {
       "url": "/news/diabetic-retinopathy/",
       "title": "diabetic eye disease (diabetic retinopathy) News",
-      "count": 10
+      "count": 15
     }
   ],
   "/drugs/fenofibrate/": [
@@ -2418,7 +2418,7 @@
     },
     {
       "url": "/news/eczema/",
-      "title": "dermatitis (eczema) News",
+      "title": "atopic dermatitis (eczema) News",
       "count": 50
     },
     {
@@ -2707,17 +2707,17 @@
     {
       "url": "/news/hyaluronidase/",
       "title": "Hyaluronidase News",
-      "count": 29
+      "count": 39
     },
     {
       "url": "/news/dermatitis/",
       "title": "dermatitis News",
-      "count": 19
+      "count": 24
     },
     {
       "url": "/news/diabetic-retinopathy/",
       "title": "diabetic eye disease (diabetic retinopathy) News",
-      "count": 10
+      "count": 15
     }
   ],
   "/drugs/hydromorphone/": [
@@ -2915,12 +2915,12 @@
     {
       "url": "/news/l-glutamine/",
       "title": "L-Glutamine News",
-      "count": 20
+      "count": 25
     },
     {
       "url": "/news/dermatitis/",
       "title": "dermatitis News",
-      "count": 19
+      "count": 24
     },
     {
       "url": "/news/hemorrhagic-disease-of-newborn/",
@@ -3101,7 +3101,7 @@
     {
       "url": "/news/levocarnitine/",
       "title": "Levocarnitine News",
-      "count": 36
+      "count": 39
     },
     {
       "url": "/news/gout/",
@@ -3111,7 +3111,7 @@
     {
       "url": "/news/diabetic-nephropathy/",
       "title": "diabetic kidney disease (diabetic nephropathy) News",
-      "count": 10
+      "count": 13
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -3239,7 +3239,7 @@
     {
       "url": "/news/maraviroc/",
       "title": "Maraviroc News",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/candidiasis/",
@@ -3249,7 +3249,7 @@
     {
       "url": "/news/primary-cutaneous-t-cell-lymphoma/",
       "title": "mycosis fungoides (primary cutaneous t-cell lymphoma) News",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/mazindol/": [
@@ -3756,12 +3756,12 @@
     {
       "url": "/news/nepafenac/",
       "title": "Nepafenac News",
-      "count": 18
+      "count": 20
     },
     {
       "url": "/news/eye-disease/",
       "title": "eye disease News",
-      "count": 17
+      "count": 19
     },
     {
       "url": "/news/lagophthalmos/",
@@ -3872,7 +3872,7 @@
     {
       "url": "/news/nitrofurantoin/",
       "title": "Nitrofurantoin News",
-      "count": 38
+      "count": 41
     },
     {
       "url": "/news/gout/",
@@ -3882,7 +3882,7 @@
     {
       "url": "/news/diabetic-nephropathy/",
       "title": "diabetic kidney disease (diabetic nephropathy) News",
-      "count": 10
+      "count": 13
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -4006,12 +4006,12 @@
     {
       "url": "/news/omalizumab/",
       "title": "Omalizumab News",
-      "count": 26
+      "count": 31
     },
     {
       "url": "/news/dermatitis/",
       "title": "dermatitis News",
-      "count": 19
+      "count": 24
     }
   ],
   "/drugs/omeprazole/": [
@@ -4146,12 +4146,12 @@
     {
       "url": "/news/paraldehyde/",
       "title": "Paraldehyde News",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/rhinitis/",
       "title": "rhinitis News",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/neurocirculatory-asthenia/",
@@ -4192,12 +4192,12 @@
     {
       "url": "/news/peppermint/",
       "title": "Peppermint News",
-      "count": 30
+      "count": 31
     },
     {
       "url": "/news/coronary-artery-disease/",
       "title": "heart disease (coronary artery disease) News",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/leprosy/",
@@ -4257,18 +4257,18 @@
     },
     {
       "url": "/news/eczema/",
-      "title": "dermatitis (eczema) News",
+      "title": "atopic dermatitis (eczema) News",
       "count": 50
     },
     {
       "url": "/news/dry-eye-syndrome/",
       "title": "dry eye (dry eye syndrome) News",
-      "count": 25
+      "count": 27
     },
     {
       "url": "/news/dermatitis/",
       "title": "dermatitis News",
-      "count": 19
+      "count": 24
     }
   ],
   "/drugs/phenoxymethylpenicillin/": [
@@ -4401,12 +4401,12 @@
     {
       "url": "/news/piperacillin/",
       "title": "Piperacillin News",
-      "count": 21
+      "count": 24
     },
     {
       "url": "/news/diabetic-nephropathy/",
       "title": "diabetic kidney disease (diabetic nephropathy) News",
-      "count": 10
+      "count": 13
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -4518,12 +4518,12 @@
     {
       "url": "/news/povidone/",
       "title": "Povidone News",
-      "count": 25
+      "count": 27
     },
     {
       "url": "/news/dry-eye-syndrome/",
       "title": "dry eye (dry eye syndrome) News",
-      "count": 25
+      "count": 27
     }
   ],
   "/drugs/pramipexole/": [
@@ -4650,7 +4650,7 @@
     {
       "url": "/news/rhinitis/",
       "title": "rhinitis News",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/allergic-asthma/",
@@ -4963,12 +4963,12 @@
     {
       "url": "/news/rimexolone/",
       "title": "Rimexolone News",
-      "count": 23
+      "count": 28
     },
     {
       "url": "/news/dermatitis/",
       "title": "dermatitis News",
-      "count": 19
+      "count": 24
     },
     {
       "url": "/news/seborrheic-dermatitis/",
@@ -5204,13 +5204,13 @@
     },
     {
       "url": "/news/eczema/",
-      "title": "dermatitis (eczema) News",
+      "title": "atopic dermatitis (eczema) News",
       "count": 50
     },
     {
       "url": "/news/dermatitis/",
       "title": "dermatitis News",
-      "count": 19
+      "count": 24
     },
     {
       "url": "/news/autoimmune-hemolytic-anemia/",

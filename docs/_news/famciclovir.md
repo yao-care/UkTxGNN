@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Famciclovir. 9 predicted indications."
 permalink: /news/famciclovir/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Famciclovir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Famciclovir?">
-<strong>Famciclovir</strong> currently has <strong>36 news articles</strong>, with 9 predicted indications.
+<strong>Famciclovir</strong> currently has <strong>37 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Famciclovir with the latest 
 <p><a href="{{ '/drugs/famciclovir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (36)
+## Related News (37)
+
+### [Researchers Propose Extracellular Matrix Model Linking Long COVID and Hypermobility](https://news.google.com/rss/articles/CBMirAFBVV95cUxQcnR6RFN0aXlRdGc1VWpIWWxEVFk0WTN1aFVtcXdYTVcwb0JhejNQeUtTSGFCakg0REZ0c211d2ZoVHIwX0kxYURkZGt4UjQwaG1BTWFYbWxDS2hlc05lLUNHNFI1aFR2UlR6UWNZQXRoV1hHNnBxS2RickEtWEIxcDdLM3JRN0JlMldFakFRNjdFNGxTZ2ZSd1ZCX3l1emh6dGhFbVRGdExIQ0Rs?oc=5)
+
+2026-12-22 <span class="news-indication-tag">long covid</span>
+
+<span class="news-basis">Link: “long covid” → predicted indication “sequela of COVID-19” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirAFBVV95cUxQcnR6RFN0aXlRdGc1VWpIWWxEVFk0WTN1aFVtcXdYTVcwb0JhejNQeUtTSGFCakg0REZ0c211d2ZoVHIwX0kxYURkZGt4UjQwaG1BTWFYbWxDS2hlc05lLUNHNFI1aFR2UlR6UWNZQXRoV1hHNnBxS2RickEtWEIxcDdLM3JRN0JlMldFakFRNjdFNGxTZ2ZSd1ZCX3l1emh6dGhFbVRGdExIQ0Rs?oc=5)
+
+---
 
 ### [Kwai Chung Hospital reports chickenpox cluster in male ward - The Standard (HK)](https://news.google.com/rss/articles/CBMirwFBVV95cUxOMEJRRU5PNWIxdzVlX1diaTdfV1piSi1sTjJNY1pjaUZPV3dYZTRlUU51dnFic19KRkhaSnpaTDh5eW5nd0EwLW1zSGNLMjZ5OS15RGRQOVhPbWNOMGROalVmUjQwYmcwbnpZLVRkc3J0S3dwWjBjakNyOGRjOFFzRk4wWTJ3M0lOUVNuMlUyUzFQb1BQa0s0WnpQc2MyLVU3NVdKeVdsQUpWZFBZdVJV?oc=5)
 

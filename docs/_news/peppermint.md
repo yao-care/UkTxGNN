@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Peppermint?">
-<strong>Peppermint</strong> currently has <strong>30 news articles</strong>, with 10 predicted indications.
+<strong>Peppermint</strong> currently has <strong>31 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Peppermint with the latest h
 <p><a href="{{ '/drugs/peppermint/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (30)
+## Related News (31)
+
+### [Social factors influence accuracy of genetic heart disease risk scores](https://news.google.com/rss/articles/CBMiugFBVV95cUxNYURTamc3SkRqalZkeVVBZ0pwRWlyRlVnU2NNcG83Sl9zOXFmMC1ka1RMX2swdk5ESzlVTWpfTXdFeHVMZ054VE0xY3JicU5ESUxsMTVRYVp1UGVMcnNQNzNHazBqRzRfai1MSmpzeV9FS2tzc0otNGVncng0Um1BZ0JpMmp3SEtybkpyUEFjbDdiRmdtQkU2UTRKR21NODkxZjJGZjZZc2ktaUlYWUxETHFRQVM4LVhyblE?oc=5)
+
+2026-12-23 <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “coronary artery disease” (L5)</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMiugFBVV95cUxNYURTamc3SkRqalZkeVVBZ0pwRWlyRlVnU2NNcG83Sl9zOXFmMC1ka1RMX2swdk5ESzlVTWpfTXdFeHVMZ054VE0xY3JicU5ESUxsMTVRYVp1UGVMcnNQNzNHazBqRzRfai1MSmpzeV9FS2tzc0otNGVncng0Um1BZ0JpMmp3SEtybkpyUEFjbDdiRmdtQkU2UTRKR21NODkxZjJGZjZZc2ktaUlYWUxETHFRQVM4LVhyblE?oc=5)
+
+---
 
 ### [Q&A: How social factors influence genetic risk predictions for heart disease - Medical Xpress](https://news.google.com/rss/articles/CBMigAFBVV95cUxNMnMtZm5obFd0ZllxQ0RreVc0VjFld3ZZaHpzTTVieWRxQVdlU2hKMXd5SThzeHlydE9EblY2SWtsaGxCUm02bFlzZDBTVXdtZ1R6WXd4Nk15VzZicFBNMmNXRkl0WUR4RWVCZVhBSkFGQVhtbGR4N0ZTTW9PTXZaTA?oc=5)
 

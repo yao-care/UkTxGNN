@@ -3,9 +3,9 @@ layout: default
 title: "heart disease (coronary artery disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart disease (coronary artery disease). 18 articles, 2 related drugs."
+description: "Health news about heart disease (coronary artery disease). 19 articles, 2 related drugs."
 permalink: /news/coronary-artery-disease/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # heart disease (coronary artery disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about heart disease (coronary artery disease)?">
-<strong>heart disease (coronary artery disease)</strong> currently has <strong>18 news articles</strong> and 2 related drugs.
+<strong>heart disease (coronary artery disease)</strong> currently has <strong>19 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “heart disease” and l
 </ul>
 </div>
 
-## Related News (18)
+## Related News (19)
+
+### [Social factors influence accuracy of genetic heart disease risk scores](https://news.google.com/rss/articles/CBMiugFBVV95cUxNYURTamc3SkRqalZkeVVBZ0pwRWlyRlVnU2NNcG83Sl9zOXFmMC1ka1RMX2swdk5ESzlVTWpfTXdFeHVMZ054VE0xY3JicU5ESUxsMTVRYVp1UGVMcnNQNzNHazBqRzRfai1MSmpzeV9FS2tzc0otNGVncng0Um1BZ0JpMmp3SEtybkpyUEFjbDdiRmdtQkU2UTRKR21NODkxZjJGZjZZc2ktaUlYWUxETHFRQVM4LVhyblE?oc=5)
+
+2026-12-23
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMiugFBVV95cUxNYURTamc3SkRqalZkeVVBZ0pwRWlyRlVnU2NNcG83Sl9zOXFmMC1ka1RMX2swdk5ESzlVTWpfTXdFeHVMZ054VE0xY3JicU5ESUxsMTVRYVp1UGVMcnNQNzNHazBqRzRfai1MSmpzeV9FS2tzc0otNGVncng0Um1BZ0JpMmp3SEtybkpyUEFjbDdiRmdtQkU2UTRKR21NODkxZjJGZjZZc2ktaUlYWUxETHFRQVM4LVhyblE?oc=5)
+
+---
 
 ### [Q&A: How social factors influence genetic risk predictions for heart disease - Medical Xpress](https://news.google.com/rss/articles/CBMigAFBVV95cUxNMnMtZm5obFd0ZllxQ0RreVc0VjFld3ZZaHpzTTVieWRxQVdlU2hKMXd5SThzeHlydE9EblY2SWtsaGxCUm02bFlzZDBTVXdtZ1R6WXd4Nk15VzZicFBNMmNXRkl0WUR4RWVCZVhBSkFGQVhtbGR4N0ZTTW9PTXZaTA?oc=5)
 

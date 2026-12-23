@@ -3,9 +3,9 @@ layout: default
 title: "long covid (sequela of covid-19) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about long covid (sequela of covid-19). 32 articles, 2 related drugs."
+description: "Health news about long covid (sequela of covid-19). 33 articles, 2 related drugs."
 permalink: /news/sequela-of-covid-19/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-23
 ---
 
 # long covid (sequela of covid-19) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about long covid (sequela of covid-19)?">
-<strong>long covid (sequela of covid-19)</strong> currently has <strong>32 news articles</strong> and 2 related drugs.
+<strong>long covid (sequela of covid-19)</strong> currently has <strong>33 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “long covid” and list
 </ul>
 </div>
 
-## Related News (32)
+## Related News (33)
+
+### [Researchers Propose Extracellular Matrix Model Linking Long COVID and Hypermobility](https://news.google.com/rss/articles/CBMirAFBVV95cUxQcnR6RFN0aXlRdGc1VWpIWWxEVFk0WTN1aFVtcXdYTVcwb0JhejNQeUtTSGFCakg0REZ0c211d2ZoVHIwX0kxYURkZGt4UjQwaG1BTWFYbWxDS2hlc05lLUNHNFI1aFR2UlR6UWNZQXRoV1hHNnBxS2RickEtWEIxcDdLM3JRN0JlMldFakFRNjdFNGxTZ2ZSd1ZCX3l1emh6dGhFbVRGdExIQ0Rs?oc=5)
+
+2026-12-22
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirAFBVV95cUxQcnR6RFN0aXlRdGc1VWpIWWxEVFk0WTN1aFVtcXdYTVcwb0JhejNQeUtTSGFCakg0REZ0c211d2ZoVHIwX0kxYURkZGt4UjQwaG1BTWFYbWxDS2hlc05lLUNHNFI1aFR2UlR6UWNZQXRoV1hHNnBxS2RickEtWEIxcDdLM3JRN0JlMldFakFRNjdFNGxTZ2ZSd1ZCX3l1emh6dGhFbVRGdExIQ0Rs?oc=5)
+
+---
 
 ### [Exploring Lingering Mystery Of Long COVID - Mirage News](https://news.google.com/rss/articles/CBMigwFBVV95cUxPZGdnR1ZhM1hGR25OYkhHdFBLR0VSWE93ZVNhQlp0NVBiSm9WZHloWmxMNm14Q3ppR0lsV3A1LVdWRUtKRkVfZDFhQ01BUXFEelpqTkRSTHdUQlM1RFRBbHdhSTlGYlQxUFNpQnRnSXNGajhWZm5VUnJadHpYQ1d0T29GRQ?oc=5)
 

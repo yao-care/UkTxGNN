@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dihydrotachysterol. 6 predicted indications."
 permalink: /news/dihydrotachysterol/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-23
 ---
 
 # Dihydrotachysterol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Dihydrotachysterol?">
-<strong>Dihydrotachysterol</strong> currently has <strong>27 news articles</strong>, with 6 predicted indications.
+<strong>Dihydrotachysterol</strong> currently has <strong>32 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,57 @@ This page combines the AI-predicted indications for Dihydrotachysterol with the 
 <p><a href="{{ '/drugs/dihydrotachysterol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (27)
+## Related News (32)
+
+### [Diabetic Kidney Disease Is Not One Disease: South Korean Team Proposes Four-Step Precision Model](https://news.google.com/rss/articles/CBMigAFBVV95cUxNWFk4dkxjTkRFb2hPTE1hMnoyXzJ0d3AzNzZlMHRGWF96dU9KZGNPeXBkMlhHMkltU0xIUkVIWjBPTEJIa2FyX2hOV1I4OURxUWhHb0FJQzVnNmZTay1Xb2hwTWxJVzhfNjlHOHNxbkVRdlVQajdmZnRfcVdsekNLbg?oc=5)
+
+2026-12-22 <span class="news-indication-tag">kidney disease</span> <span class="news-indication-tag">diabetic kidney disease</span>
+
+<span class="news-basis">Link: “kidney disease” → predicted indication “impaired renal function disease” (L5)</span>
+
+Source: [스포츠조선](https://news.google.com/rss/articles/CBMigAFBVV95cUxNWFk4dkxjTkRFb2hPTE1hMnoyXzJ0d3AzNzZlMHRGWF96dU9KZGNPeXBkMlhHMkltU0xIUkVIWjBPTEJIa2FyX2hOV1I4OURxUWhHb0FJQzVnNmZTay1Xb2hwTWxJVzhfNjlHOHNxbkVRdlVQajdmZnRfcVdsekNLbg?oc=5)
+
+---
+
+### [SNUH researchers propose precision medicine approach to diabetic kidney disease - Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE15cVY4LU51dnhoN2Nsci1xclJmRG9Gb2dCOFEzc1k5ZGtpclVlX05HM19feEd1WnNSSngtSjk1RTJGelBEejVXbHhUUkEyVGJBMUZCRW53WFpFSXRNWk1HcUtZd0ZaT0tzbW5qaFFB0gFyQVVfeXFMTklVZ280WFNNbnhGVWZCcE1IMlcwNUkwNGVhQmkwMTR2YWxmNFYxWnl0NjB0SEhUdVJVN0k2Vl9PWEs2ZmtQRFNxNlM0MktyTXg5MUVDTTA4YkdiWlpGUkRuaUo4OUhEU09wcTU2OC1Yd0tR?oc=5)
+
+2026-12-22 <span class="news-indication-tag">kidney disease</span> <span class="news-indication-tag">diabetic kidney disease</span>
+
+<span class="news-basis">Link: “kidney disease” → predicted indication “impaired renal function disease” (L5)</span>
+
+Source: [Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE15cVY4LU51dnhoN2Nsci1xclJmRG9Gb2dCOFEzc1k5ZGtpclVlX05HM19feEd1WnNSSngtSjk1RTJGelBEejVXbHhUUkEyVGJBMUZCRW53WFpFSXRNWk1HcUtZd0ZaT0tzbW5qaFFB0gFyQVVfeXFMTklVZ280WFNNbnhGVWZCcE1IMlcwNUkwNGVhQmkwMTR2YWxmNFYxWnl0NjB0SEhUdVJVN0k2Vl9PWEs2ZmtQRFNxNlM0MktyTXg5MUVDTTA4YkdiWlpGUkRuaUo4OUhEU09wcTU2OC1Yd0tR?oc=5)
+
+---
+
+### [Kidney Disease Review Finds DUB Effects Depend on Cellular Context](https://news.google.com/rss/articles/CBMilgFBVV95cUxQTzkzbktMbndia01oVE00R2RaV25WUURQT18xa05PSjJ3dGNrcVk0eTV4TW5oN3FBdE4zOXBka1h5c2QxTkZPNUxsVDVnMlJuZ2llQVlWRlRCMXZTWkRjeUlPWjV4a0tJQWxsTWNESzB2Q2QtbkhrUTN5VGNiMzRaMHpwb0Z4WjgtVjNRc0VDRDFoVlF3bHc?oc=5)
+
+2026-12-22 <span class="news-indication-tag">kidney disease</span>
+
+<span class="news-basis">Link: “kidney disease” → predicted indication “impaired renal function disease” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxQTzkzbktMbndia01oVE00R2RaV25WUURQT18xa05PSjJ3dGNrcVk0eTV4TW5oN3FBdE4zOXBka1h5c2QxTkZPNUxsVDVnMlJuZ2llQVlWRlRCMXZTWkRjeUlPWjV4a0tJQWxsTWNESzB2Q2QtbkhrUTN5VGNiMzRaMHpwb0Z4WjgtVjNRc0VDRDFoVlF3bHc?oc=5)
+
+---
+
+### [Kidney Disease in Diabetic Patients Has Different Causes in About Half of Cases, Study Finds](https://news.google.com/rss/articles/CBMiigFBVV95cUxOcGZCM0RGUHRjaWZ3NkotUlV6THA0bDVuSkRGRHFxYmNLdHg0cTI0LVVQN3dlTy05c08wejN6MHpEYVpLNXNMTnpxblJ2NGpFcnBoNmV6UFlXOTQzNXlpWHhjMi1kZk5ocFVwTXJtdXhybXdPOWRXMTFVWmYzWEhOZ0VUdzFxNGhNMlE?oc=5)
+
+2026-12-22 <span class="news-indication-tag">kidney disease</span>
+
+<span class="news-basis">Link: “kidney disease” → predicted indication “impaired renal function disease” (L5)</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxOcGZCM0RGUHRjaWZ3NkotUlV6THA0bDVuSkRGRHFxYmNLdHg0cTI0LVVQN3dlTy05c08wejN6MHpEYVpLNXNMTnpxblJ2NGpFcnBoNmV6UFlXOTQzNXlpWHhjMi1kZk5ocFVwTXJtdXhybXdPOWRXMTFVWmYzWEhOZ0VUdzFxNGhNMlE?oc=5)
+
+---
+
+### [Diabetic Kidney Disease Pipeline Analysis 2026: Phase III](https://news.google.com/rss/articles/CBMilwFBVV95cUxPM0xHU3YtTGdwNTJCSVhmRWhlMXEyVFZvXzJ1S05ybjBod2V5WWo2c2J6TzZYcE43QUloLUtucHRyZExIZHY5ak1WVnpEUFlzQVZTdk9EQ1FTZE1KVFJzNmhFNXB0TjMzYkx3cEhHWGE5MzJiTXR6c3dhaFQtTWpIQkhRUmhwOTVfV25hZldLNkg5X3FlUTFJ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">kidney disease</span> <span class="news-indication-tag">diabetic kidney disease</span>
+
+<span class="news-basis">Link: “kidney disease” → predicted indication “impaired renal function disease” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMilwFBVV95cUxPM0xHU3YtTGdwNTJCSVhmRWhlMXEyVFZvXzJ1S05ybjBod2V5WWo2c2J6TzZYcE43QUloLUtucHRyZExIZHY5ak1WVnpEUFlzQVZTdk9EQ1FTZE1KVFJzNmhFNXB0TjMzYkx3cEhHWGE5MzJiTXR6c3dhaFQtTWpIQkhRUmhwOTVfV25hZldLNkg5X3FlUTFJ?oc=5)
+
+---
 
 ### [ADC candidate accuses Jigawa gov of neglecting kidney disease in Hadejia - Daily Post Nigeria](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcWd6VzIzTVVOZ2pyUHR6Q3F4eFdqSzlibEVNU0xWRDZMQ3ZqWU82RlBvZ19tVXQySl9rbGs2VU1hMmNCWEUtbmU2M1NlYUtMbmRTTW9nUzNKRTh6QW9NdnZlaFhSRFF5RjB2dFBwYmhvSjBCcGM0ZW5ydnp5cW5xcllqUHdhZ3puV0RLaVVHOHhCYnkzYUtUajhSNXZCRXRubzBMNzV3ZTE?oc=5)
 
