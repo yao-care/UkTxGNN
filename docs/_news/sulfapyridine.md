@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Sulfapyridine. 10 predicted indications."
 permalink: /news/sulfapyridine/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Sulfapyridine News
@@ -71,6 +71,26 @@ Source: [Medscape Reference](https://news.google.com/rss/articles/CBMipAFBVV95cU
 <span class="news-basis">Link: “hereditary angioedema” → predicted indication “hereditary angioedema” (L5)</span>
 
 Source: [The Manila Times](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPbWNfMmNfMkF0NWRCVFJRcmM2ZkFLdW5fZXVldTRJamR5Y0FQb0RiblE0NjJMV1lrT1ZraTlUc0Q1cXlDTmtFejZfTWc2VjdzMGxnbnJSZm9wNmNCcVFqSEZIc1hpSFo4X2l5amZmWGNEdU1ZeU1kb1NFRTR4U2tJMkZCZjE1ZUROdkw2dDhPZFo3RDlTbGNVZmttZ0FPYzEtSTJxU0pBeTg4a050T29NS0N6VU8wVTRaM3B2Ry16b3JPT1kyR3VrVERnbkJGbjhEVFRCSXBrWTBhQ0lveC0zeEFzZnM2MloxVXQ3aGdzOTRrWU9SdjlXSkxVb9IBgAJBVV95cUxOd1AwRlpHWnE0T1VlcXEtdXl0ZXlFaW4yMWpfTzR6Nkx4VllxSEtzck51N0dmR0dYa2gxcEpDQ0lILXFCR0tCRU8xUDZkcFpUV3htdEJYOGJlQWRtLXVjMEVJZENJTXJTemVUaXlaZk1pV19xR3NkMF9Ea2ZmaEFzSjlCcm9jaHZaY3UxSG9vVVd1elNEclVnUzlCazU2WTZ6V3dIallObG54SEtkYU9kSG5sazBYR09DalRFczBOdTlzNWxvejFUcVduSVM2MXdFOE1vT1VnWkNUdlR4ZkNkNjRkdWlzUTVpdEo0NzRLcXpxZUdDNE9Sa0NIM2ZjRmtw?oc=5)
+
+---
+
+### [Emerging Nonsteroidal Options for Seborrheic Dermatitis - Dermatology Times](https://news.google.com/rss/articles/CBMimAFBVV95cUxNcF9mNGZnSkZkTGR5U0xVNEhURTQxcUVKR05McnhCcldPajJKVE9IUWhCUXkwLXUzYjhWMVRBSW5yMC1MUjlnM1BZUGwwQkEyLTNSdWlfXy1iS1kwTEgtUmNwNGk4bmhMWEJWQ202clNtTmljV2hPcEZFS0pWQzF1N0NrcGpUcHBDeTVPYkpyRjNULWxEeGtRcQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">seborrheic dermatitis</span>
+
+<span class="news-basis">Link: “dermatitis” → original (approved) indication</span>
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMimAFBVV95cUxNcF9mNGZnSkZkTGR5U0xVNEhURTQxcUVKR05McnhCcldPajJKVE9IUWhCUXkwLXUzYjhWMVRBSW5yMC1MUjlnM1BZUGwwQkEyLTNSdWlfXy1iS1kwTEgtUmNwNGk4bmhMWEJWQ202clNtTmljV2hPcEZFS0pWQzF1N0NrcGpUcHBDeTVPYkpyRjNULWxEeGtRcQ?oc=5)
+
+---
+
+### [Long-Term Control and Real-World Seborrheic Dermatitis Care - Dermatology Times](https://news.google.com/rss/articles/CBMingFBVV95cUxOUVlKdnJUa3VaTjBrV3VMbjJMTy1JeThfTVpaOTIyTTlUQXl1Y1JrbUFzaU1vMmVnZzh1clNWWmdBUHZQeHZUYkhyM3pXVTBOdERudUx0QUJSUlpNTERNREpMRWpqd3dVSWhZTm1NTFk4aWFsZVdFTERsSXhhd2hsQ3lpcWc4LUp6Y0dNNy1LRUEyamVKbEVaYVZwYWpuUQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">seborrheic dermatitis</span>
+
+<span class="news-basis">Link: “dermatitis” → original (approved) indication</span>
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMingFBVV95cUxOUVlKdnJUa3VaTjBrV3VMbjJMTy1JeThfTVpaOTIyTTlUQXl1Y1JrbUFzaU1vMmVnZzh1clNWWmdBUHZQeHZUYkhyM3pXVTBOdERudUx0QUJSUlpNTERNREpMRWpqd3dVSWhZTm1NTFk4aWFsZVdFTERsSXhhd2hsQ3lpcWc4LUp6Y0dNNy1LRUEyamVKbEVaYVZwYWpuUQ?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ Source: [PMLiVE](https://news.google.com/rss/articles/CBMiswFBVV95cUxPa1U2M1huaD
 <span class="news-basis">Link: “eczema” → original (approved) indication</span>
 
 Source: [Beef + Lamb New Zealand](https://news.google.com/rss/articles/CBMirwFBVV95cUxPaGM1emxJQWo4S2EtZUNIdWdPU19iSHE5VzZtTDRlZl9pRTJQZzNrRWFGVElfQkVMMkxIMUZ6TEMwRHI0cFNJVlotTHdvaUdkVjg1SUJXdHU0QUFkdHFNV3FZYXNfRUY2UzhzZzZrNm5lWlI5R3c4TmRVZTdNdFZWMGpFbGRDQS1ISm5xRzlBVnlRanNkNzJNVFBuVFczdHc3YlJmRDBXanlKajQ2dmlJ?oc=5)
-
----
-
-### [Study debunks myth of South Island and facial eczema - Farmers Weekly](https://news.google.com/rss/articles/CBMirgFBVV95cUxNYU44ZDBrQ1NyQUVtbUNjOHN4TUlRbnlhSGpqWU9mRjhDcW1reEkyZDFEd0J2c2FIQ2x2YjEtQS1GcXVBcGZGN2x1enZjVEtEYzc5cVN2MFl6cWRVS0g3UjlyUWVJdXAwNE9lSkpUS3ZhQ0ZheHJGaVN0SEZBZ19mTXpmSWdScUY2ZnJSRF9ObVVwaC12aFY4d2hzT0gtWms3NHVuRGZGYkQ3RlJ3bGc?oc=5)
-
-2026-12-08 <span class="news-indication-tag">eczema</span>
-
-<span class="news-basis">Link: “eczema” → original (approved) indication</span>
-
-Source: [Farmers Weekly](https://news.google.com/rss/articles/CBMirgFBVV95cUxNYU44ZDBrQ1NyQUVtbUNjOHN4TUlRbnlhSGpqWU9mRjhDcW1reEkyZDFEd0J2c2FIQ2x2YjEtQS1GcXVBcGZGN2x1enZjVEtEYzc5cVN2MFl6cWRVS0g3UjlyUWVJdXAwNE9lSkpUS3ZhQ0ZheHJGaVN0SEZBZ19mTXpmSWdScUY2ZnJSRF9ObVVwaC12aFY4d2hzT0gtWms3NHVuRGZGYkQ3RlJ3bGc?oc=5)
-
----
-
-### [Top 12 Best Ear Drops for Eczema in Ear Canal Revealed!](https://news.google.com/rss/articles/CBMifkFVX3lxTE9jcDRuNzBlZXdKQm5jU0hjOHpMWEozM2VWQ1JTdDlyUUF2NnJjd0xwWERidUJGaE9xckZ2aGNaNEFWMlBuNGZDLXA5T0FtMm13ZUpkNTg5b29DUF9JNVJjM3RtcVdFdGlfOHlsUWFoQkRuYnNET1pvVl9BVHg5QQ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">eczema</span>
-
-<span class="news-basis">Link: “eczema” → original (approved) indication</span>
-
-Source: [capefearinvestigative.com](https://news.google.com/rss/articles/CBMifkFVX3lxTE9jcDRuNzBlZXdKQm5jU0hjOHpMWEozM2VWQ1JTdDlyUUF2NnJjd0xwWERidUJGaE9xckZ2aGNaNEFWMlBuNGZDLXA5T0FtMm13ZUpkNTg5b29DUF9JNVJjM3RtcVdFdGlfOHlsUWFoQkRuYnNET1pvVl9BVHg5QQ?oc=5)
 
 ---
 

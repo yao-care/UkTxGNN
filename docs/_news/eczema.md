@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about dermatitis (eczema). 50 articles, 4 related drugs."
 permalink: /news/eczema/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-23
 ---
 
 # dermatitis (eczema) News
@@ -40,6 +40,22 @@ This page brings together the latest health news about “dermatitis” and list
 2026-12-21
 
 Source: [Medscape Reference](https://news.google.com/rss/articles/CBMipAFBVV95cUxQdG9fbHFRVEQ5NEpIOHNhcnRwSkJLR1JJa1RjZVFJdXA2czJ4UmNLSFZobHBpbHFhQTBGS1dIMzlIaGc4N0FHcHB6dEl6a0lSU0N0TTh3eG00UHhTcVdTa0FHbFBERU50Q0ltWHdMTng2TUFPeDhzSVhoV3c5MWtLNjREU3JTdDhsZUtrRTc5UWtyUmc4WkNjN2xraXRkZ3QyR25KcA?oc=5)
+
+---
+
+### [Emerging Nonsteroidal Options for Seborrheic Dermatitis - Dermatology Times](https://news.google.com/rss/articles/CBMimAFBVV95cUxNcF9mNGZnSkZkTGR5U0xVNEhURTQxcUVKR05McnhCcldPajJKVE9IUWhCUXkwLXUzYjhWMVRBSW5yMC1MUjlnM1BZUGwwQkEyLTNSdWlfXy1iS1kwTEgtUmNwNGk4bmhMWEJWQ202clNtTmljV2hPcEZFS0pWQzF1N0NrcGpUcHBDeTVPYkpyRjNULWxEeGtRcQ?oc=5)
+
+2026-12-18
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMimAFBVV95cUxNcF9mNGZnSkZkTGR5U0xVNEhURTQxcUVKR05McnhCcldPajJKVE9IUWhCUXkwLXUzYjhWMVRBSW5yMC1MUjlnM1BZUGwwQkEyLTNSdWlfXy1iS1kwTEgtUmNwNGk4bmhMWEJWQ202clNtTmljV2hPcEZFS0pWQzF1N0NrcGpUcHBDeTVPYkpyRjNULWxEeGtRcQ?oc=5)
+
+---
+
+### [Long-Term Control and Real-World Seborrheic Dermatitis Care - Dermatology Times](https://news.google.com/rss/articles/CBMingFBVV95cUxOUVlKdnJUa3VaTjBrV3VMbjJMTy1JeThfTVpaOTIyTTlUQXl1Y1JrbUFzaU1vMmVnZzh1clNWWmdBUHZQeHZUYkhyM3pXVTBOdERudUx0QUJSUlpNTERNREpMRWpqd3dVSWhZTm1NTFk4aWFsZVdFTERsSXhhd2hsQ3lpcWc4LUp6Y0dNNy1LRUEyamVKbEVaYVZwYWpuUQ?oc=5)
+
+2026-12-18
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMingFBVV95cUxOUVlKdnJUa3VaTjBrV3VMbjJMTy1JeThfTVpaOTIyTTlUQXl1Y1JrbUFzaU1vMmVnZzh1clNWWmdBUHZQeHZUYkhyM3pXVTBOdERudUx0QUJSUlpNTERNREpMRWpqd3dVSWhZTm1NTFk4aWFsZVdFTERsSXhhd2hsQ3lpcWc4LUp6Y0dNNy1LRUEyamVKbEVaYVZwYWpuUQ?oc=5)
 
 ---
 
@@ -416,22 +432,6 @@ Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMixwFBVV95cUx
 2026-12-04
 
 Source: [Allure](https://news.google.com/rss/articles/CBMid0FVX3lxTE9fX3UzTjdESWJ4VjlNQzF3V0ZCWmZxR2pzR0ZYdUFmdE1scTRaTXFBTloxbjZXZFpxX0NFdnlEOC1sV0gtbF9IQXpaU2ZZM3AxMHU2RnZ2UXZXM2t4RW1WNmFkYjVsdUZ2dkNhQmtLc01SNVJIeWs0?oc=5)
-
----
-
-### [Tralokinumab may offer efficacy advantages over dupilumab in atopic hand eczema - Hospital Healthcare Europe](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUHlZUWNqYk0zSDFCVGtOREFtek5BdlFtalNtV1R0dm9wUExDWC16VEVqcnhBdm04ZW9fdjZrRDJuaEx6QmVQOC1lZUlFN09ZWFlzSmZOUk40eXNkWm80VXVBbjBHZWh4aFVLMi14ZnE4S3dmU0ZQNW9YRG41cHpTY1ZQM21rd1UtbkxfTF9QeEF5WEZrTDhMTDRYRUNueURYclFuVVlaQmV4RF9vcTZWX0ptOF9xRVFGc1p4aW9pc2RhOElYbGdYa05sWGxKTlEw?oc=5)
-
-2026-12-04
-
-Source: [Hospital Healthcare Europe](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUHlZUWNqYk0zSDFCVGtOREFtek5BdlFtalNtV1R0dm9wUExDWC16VEVqcnhBdm04ZW9fdjZrRDJuaEx6QmVQOC1lZUlFN09ZWFlzSmZOUk40eXNkWm80VXVBbjBHZWh4aFVLMi14ZnE4S3dmU0ZQNW9YRG41cHpTY1ZQM21rd1UtbkxfTF9QeEF5WEZrTDhMTDRYRUNueURYclFuVVlaQmV4RF9vcTZWX0ptOF9xRVFGc1p4aW9pc2RhOElYbGdYa05sWGxKTlEw?oc=5)
-
----
-
-### [Expert Consensus: Managing Pediatric Atopic Dermatitis in Primary Care - Patient Care Online](https://news.google.com/rss/articles/CBMirAFBVV95cUxOYUV4eGhPT3ROVExPbjF5OW1rM1hTWDNvVDg4VWdMTm51THQ1VTdab194c0trb2NPRzN0RGJNcy1JbWZvbzEyenROZ2ZoWVV0bnBDOXhMallKQXRkSDR3R1N5bkZfeWJCdlYzc1J3enVua0VPajFwOHc4N1h5N2h0bzZVSk5rMUNZWTEyaWViOG5hd3lfcXFHNjJJYVBlblNVVHl4WVVvZVBCVG1L?oc=5)
-
-2026-12-03
-
-Source: [Patient Care Online](https://news.google.com/rss/articles/CBMirAFBVV95cUxOYUV4eGhPT3ROVExPbjF5OW1rM1hTWDNvVDg4VWdMTm51THQ1VTdab194c0trb2NPRzN0RGJNcy1JbWZvbzEyenROZ2ZoWVV0bnBDOXhMallKQXRkSDR3R1N5bkZfeWJCdlYzc1J3enVua0VPajFwOHc4N1h5N2h0bzZVSk5rMUNZWTEyaWViOG5hd3lfcXFHNjJJYVBlblNVVHl4WVVvZVBCVG1L?oc=5)
 
 ---
 

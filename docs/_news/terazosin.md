@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Terazosin. 10 predicted indications."
 permalink: /news/terazosin/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Terazosin News
@@ -54,6 +54,16 @@ Source: [The Independent](https://news.google.com/rss/articles/CBMihwFBVV95cUxPL
 
 ---
 
+### [High-sensitivity C-reactive protein and ischemic stroke in young migraine patients: a case-control study](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBfVkw0R1d5Q3VrQW9CdExFeFlJcFBGMkQzT0VYaWhkT2pjb3V6VDFya3FHODRHODRWUElZd1l5alpBaXJEQ2lqTEdiWFo2MVZoaG5KY0VRdUVqQ2tsLVgw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBfVkw0R1d5Q3VrQW9CdExFeFlJcFBGMkQzT0VYaWhkT2pjb3V6VDFya3FHODRHODRWUElZd1l5alpBaXJEQ2lqTEdiWFo2MVZoaG5KY0VRdUVqQ2tsLVgw?oc=5)
+
+---
+
 ### [Your own blood, a hidden danger: what to check before PRP hair loss injections](https://news.google.com/rss/articles/CBMiakFVX3lxTE5Sb3pqMDVNbWRIRDdremMyRWFQbnlobnE0eG1hX1MyczREWTZJZXN6Yi1YV180bFVvaU1vZXhjdTV6VWJpYTVfNnJvQmEyUTJjdTF6Z0RmRk5YeVNFN2RDanphbFFFdXliX3c?oc=5)
 
 2026-12-22 <span class="news-indication-tag">hair loss</span>
@@ -81,6 +91,16 @@ Source: [PMLiVE](https://news.google.com/rss/articles/CBMimAFBVV95cUxPXzJQOHVSMD
 <span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
 
 Source: [联合早报](https://news.google.com/rss/articles/CBMixwFBVV95cUxPRHAyUjF6c0xxejBxUWhxZ0xJOGNqcU41bmp4LVVERVNmWEpCQWp5RzRxOUNWLUF3NmppR0MwbmRJNWdIYXhOSkdSaEtucGs2SGhhWWdnLS1OaFk2aEVBWi1QR1lvWHRUeUU5VEhmWGV6ajlDd3paSVRQQWFYU1NXdDRqRU1YTUdVYjd3R2QydGdwWUtBbUxzNHBhUnNlQk5YeWYxTW9ya0lfOV9McFlVeVNyMFlucHEzU3k1cEFMWkZfX0NMenFJ?oc=5)
+
+---
+
+### [What To Know About Vitamin D Deficiency and Hair Loss - Cleveland Clinic Health Essentials](https://news.google.com/rss/articles/CBMic0FVX3lxTFAzYVBscURCamtvYk5jdk1oX3Ezak1UeU50WFRPcmE3N2FyZmNYaTF6cDFmNG5DQkZzazEweVhTbU1tSS1lU1BQRWw4S1NfbUpONTJ1ZHpUUEc1TG9yTy1idzVqNlZMdG1OelRqcEtEbEhiV2M?oc=5)
+
+2026-12-22 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [Cleveland Clinic Health Essentials](https://news.google.com/rss/articles/CBMic0FVX3lxTFAzYVBscURCamtvYk5jdk1oX3Ezak1UeU50WFRPcmE3N2FyZmNYaTF6cDFmNG5DQkZzazEweVhTbU1tSS1lU1BQRWw4S1NfbUpONTJ1ZHpUUEc1TG9yTy1idzVqNlZMdG1OelRqcEtEbEhiV2M?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ Source: [懂球帝](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1vTkx3TDN
 <span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
 
 Source: [SEScoops](https://news.google.com/rss/articles/CBMigAFBVV95cUxQNXR2dkl6OEhMZjF6cVd4UmJVazZyNzIxYjNOV3Q1VS1uRW82NUJNT3UxU3NfMUJqa000OGVZSG1QT2VBVWlTZnNPNE9jTlFQZ2ZIZmZtX25TYlEzdjJRbTREWXJySjdUSm5GLXB3NjZwWjREM1pIdk5vRHdqckl2ZQ?oc=5)
-
----
-
-### [Why Did WWE Star Thea Hail Shave Her Head? Her Battle With Alopecia Explained](https://news.google.com/rss/articles/CBMic0FVX3lxTE9hLTh1bHhaU3VKMEItNlNQb2M2MjhBOUdfTzJJU21aQUpwM3ZvWHluenJXRzYxQU9sbDRuSHRfTmpyMloxNXlLVXpZRmVKY3JXNlBXQlBuOTBtdk9xT1hiRW4yTHo0U2FUUTVFT3VqTjlOaDA?oc=5)
-
-2026-12-12 <span class="news-indication-tag">alopecia</span>
-
-<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
-
-Source: [AOL.com](https://news.google.com/rss/articles/CBMic0FVX3lxTE9hLTh1bHhaU3VKMEItNlNQb2M2MjhBOUdfTzJJU21aQUpwM3ZvWHluenJXRzYxQU9sbDRuSHRfTmpyMloxNXlLVXpZRmVKY3JXNlBXQlBuOTBtdk9xT1hiRW4yTHo0U2FUUTVFT3VqTjlOaDA?oc=5)
-
----
-
-### [Self-Guided Migraine App Yields Milder Pain, Higher Quality Of Life, Clinical Trial Finds](https://news.google.com/rss/articles/CBMiZEFVX3lxTE80UlFPRUU2LUlldXZEcUloR3BMNm9sV21jc1kyR1h0QzdkZzFlaFZxc21ieXNmbFVXVG96RXdMelFaNXF4dVNBRF9ad01Lcm9HTDR2cXR4d0YwRmV3YksxeTJndmc?oc=5)
-
-2026-12-12 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [StudyFinds](https://news.google.com/rss/articles/CBMiZEFVX3lxTE80UlFPRUU2LUlldXZEcUloR3BMNm9sV21jc1kyR1h0QzdkZzFlaFZxc21ieXNmbFVXVG96RXdMelFaNXF4dVNBRF9ad01Lcm9HTDR2cXR4d0YwRmV3YksxeTJndmc?oc=5)
 
 ---
 

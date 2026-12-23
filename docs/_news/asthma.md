@@ -3,9 +3,9 @@ layout: default
 title: "asthma News"
 parent: Health News
 nav_exclude: true
-description: "Health news about asthma. 19 articles, 3 related drugs."
+description: "Health news about asthma. 20 articles, 3 related drugs."
 permalink: /news/asthma/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # asthma News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about asthma?">
-<strong>asthma</strong> currently has <strong>19 news articles</strong> and 3 related drugs.
+<strong>asthma</strong> currently has <strong>20 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ This page brings together the latest health news about “asthma” and lists th
 </ul>
 </div>
 
-## Related News (19)
+## Related News (20)
 
 ### [Colon-to-lung migration of IgA plasma cells drives a mucosal immune trade-off in allergic asthma](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5oU3lfaWF0LV9iLTZQY0FidkdfN0otV1Z1Vll0MndZNlFlMDd0eFpnc21Zbk0wT3FvRmdpaFJFVmJ3cmNNMUF1cklSY3hLdGpmZ2plY0JtNjdnMmtWdGxz?oc=5)
 
@@ -95,6 +95,14 @@ Source: [MedPage Today](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9wejZ
 2026-12-18
 
 Source: [European Lung Foundation | ELF](https://news.google.com/rss/articles/CBMixgFBVV95cUxNYzN2djd5RWV1aFdicGlvVEpMSHJONFdTY28xeHVSdTl6cXhwcy13VHdWSld6TmVyaHpVeEVKVk1IUmNxWlFWc1NTdGI1WUtaQjJ4dXVUREZPUUsxN1lEc2FPM09sVHZFbEhHVW96TnE5eUVtU0sxdm5kREhkTE1VLTFaMEEzSk1NYWhGNXVDa2UwSUsxT05IR1QxcHlEVWJ2NG5MT1hvS1djYnZjdWZHV2J4Ny04SUw2VzhyUEw0QjA3aTZENlE?oc=5)
+
+---
+
+### [Asthma drug linked to sleeplessness and nightmares in children - The Times](https://news.google.com/rss/articles/CBMirgFBVV95cUxPSmlEU2YxY1B0dk90eVRXVGtjLXMzZjF6LUJ2UVA1R0c0SUltbEttdlRSTHhyOTNLZlRSdnZISFBhZk1DZ28wa2x2OENiNHhCN3k4R0FQWGlIRkNndUNESVFkMDhWcS14MFJpd05BSHVXUzRfR2VoTURmQ29vbFh4OXdvb19Zam05cjUzcEZwTkstNmxFVHR6QUYyZ3loZTVocW1PWHF6d2steEZiQWc?oc=5)
+
+2026-12-17
+
+Source: [The Times](https://news.google.com/rss/articles/CBMirgFBVV95cUxPSmlEU2YxY1B0dk90eVRXVGtjLXMzZjF6LUJ2UVA1R0c0SUltbEttdlRSTHhyOTNLZlRSdnZISFBhZk1DZ28wa2x2OENiNHhCN3k4R0FQWGlIRkNndUNESVFkMDhWcS14MFJpd05BSHVXUzRfR2VoTURmQ29vbFh4OXdvb19Zam05cjUzcEZwTkstNmxFVHR6QUYyZ3loZTVocW1PWHF6d2steEZiQWc?oc=5)
 
 ---
 

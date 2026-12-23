@@ -3,9 +3,9 @@ layout: default
 title: "SCLC (small cell lung carcinoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about SCLC (small cell lung carcinoma). 24 articles, 2 related drugs."
+description: "Health news about SCLC (small cell lung carcinoma). 25 articles, 2 related drugs."
 permalink: /news/small-cell-lung-carcinoma/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-23
 ---
 
 # SCLC (small cell lung carcinoma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about SCLC (small cell lung carcinoma)?">
-<strong>SCLC (small cell lung carcinoma)</strong> currently has <strong>24 news articles</strong> and 2 related drugs.
+<strong>SCLC (small cell lung carcinoma)</strong> currently has <strong>25 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “SCLC” and lists the 
 </ul>
 </div>
 
-## Related News (24)
+## Related News (25)
+
+### [Retrospective SCLC Study Combines Four Measures to Predict Early Recurrence](https://news.google.com/rss/articles/CBMiogFBVV95cUxQbkVjOEh2UF8wREQxcGhyWWNLX09VendFbnRLQmNkcnMxRS1TSk5VYzQwQVZoeFhQUlY1RmwwNXg4dW14bkVfZHBtZmMxZzRfbnFiaThKZDBEd3gtQlFkb2FncWNhd0FKV09sVk14RlJXWjczWkFlYU9PQkdFY2VMT2pHaF9lM1ZYT3NnY0dmMkRhWXpCUFhLQ3lTcUdVUTZ6Y2c?oc=5)
+
+2026-12-22
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxQbkVjOEh2UF8wREQxcGhyWWNLX09VendFbnRLQmNkcnMxRS1TSk5VYzQwQVZoeFhQUlY1RmwwNXg4dW14bkVfZHBtZmMxZzRfbnFiaThKZDBEd3gtQlFkb2FncWNhd0FKV09sVk14RlJXWjczWkFlYU9PQkdFY2VMT2pHaF9lM1ZYT3NnY0dmMkRhWXpCUFhLQ3lTcUdVUTZ6Y2c?oc=5)
+
+---
 
 ### [Meta-analysis Links PCI to Fewer Brain Metastases in Extensive-Stage SCLC](https://news.google.com/rss/articles/CBMinwFBVV95cUxPT1FHbjgwRFRVYUlIYUZUUjYtQkFjZ0JHTEdYWjFqbmNLek9sa1d6Y0RMbWMzZ0Q1ZTRTVzRadE1lR3hqaHRqQ3NJNzU3QWt0ekFZZDVmRmpDeWY0alBOY1pkTnlzeThJQWpxZVUxZEdfXzViaUVJX3BDLUptRWtSZHZhc29fai1lUjJzb1Ayd0JNTUFOVDM3b2FROHp3YWM?oc=5)
 

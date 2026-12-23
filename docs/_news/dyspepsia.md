@@ -3,9 +3,9 @@ layout: default
 title: "indigestion (dyspepsia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about indigestion (dyspepsia). 6 articles, 1 related drugs."
+description: "Health news about indigestion (dyspepsia). 7 articles, 1 related drugs."
 permalink: /news/dyspepsia/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-23
 ---
 
 # indigestion (dyspepsia) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about indigestion (dyspepsia)?">
-<strong>indigestion (dyspepsia)</strong> currently has <strong>6 news articles</strong> and 1 related drugs.
+<strong>indigestion (dyspepsia)</strong> currently has <strong>7 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “indigestion” and lis
 </ul>
 </div>
 
-## Related News (6)
+## Related News (7)
+
+### [The ‘old wives tales’ that are science-backed from indigestion to immunity - The Sun](https://news.google.com/rss/articles/CBMioAFBVV95cUxNS2RWRUJoQV95bDdzaWVjRlpKQmZkaEd1WF80SGM1ZW1rUGdBajNhUThUWGtZSXF4UE03dVdwX1RLdVdzZUFfdFlWV1RVY0plVXQxRHdCQnJDWVd3cGZfUlFEaFJ1TXozdkNrYjd5R2lZUjJGaHJJRkFhbmVMcU9EVjhNTmJaMnpEOUVwQUtaZDZ6Rnc4bC1LdTR4OGxKa2pW?oc=5)
+
+2026-12-22
+
+Source: [The Sun](https://news.google.com/rss/articles/CBMioAFBVV95cUxNS2RWRUJoQV95bDdzaWVjRlpKQmZkaEd1WF80SGM1ZW1rUGdBajNhUThUWGtZSXF4UE03dVdwX1RLdVdzZUFfdFlWV1RVY0plVXQxRHdCQnJDWVd3cGZfUlFEaFJ1TXozdkNrYjd5R2lZUjJGaHJJRkFhbmVMcU9EVjhNTmJaMnpEOUVwQUtaZDZ6Rnc4bC1LdTR4OGxKa2pW?oc=5)
+
+---
 
 ### [Review Finds Early Trial Signals for Ear Stimulation in Dyspepsia and Sleep](https://news.google.com/rss/articles/CBMiogFBVV95cUxORG53LTY3ZVF6U2kxQXB1aWtiZjljRWhrT3RJSWsxVEppMm9tQlhKeVY0OThDTUhPdEJaTmw0a2VkY2t5RVJ3WTFCT2FhQVFHaklieWNmREUtVnFvRU56UDc0eGNLLU1jNEpLTWZvZHlCUFV2aDRqQ1k5RGR6ZWxNZFFKVlI4TlpNekt1NDBma21uM284T2E4V29IZVdwc1RXZGc?oc=5)
 

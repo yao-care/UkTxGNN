@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about stroke. 50 articles, 1 related drugs."
 permalink: /news/stroke/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # stroke News
@@ -31,6 +31,86 @@ This page brings together the latest health news about “stroke” and lists th
 </div>
 
 ## Related News (50)
+
+### [Horizon FCB’s ‘Melodic Therapy’ helps Arabic-speaking stroke survivors find their voice again - Campaign Brief Asia](https://news.google.com/rss/articles/CBMizAFBVV95cUxQajJ2Wm82THAwQ2pRSkNhb1pfdHpwR0dCTmttWkNPVmE5MjZkc3YxUEZhbDBIcVZKQW53SFJ3X3FnUFpWbWdMai1WRHFpdVVpbXE4bWc0Nk10aGtwbW9ZNjZuT1FsV25KSFk0UjczWmc5QWt3TGkyU0pCRi03Y2xYQkhNTUtHTktIcWRFRmVjTU9EZTFqSlJfQ1dhLWVvUl9TbDBKeEpYMUx3eUg0elhCcjNVWmxCWUNhWG1sODFKbVY2U2xYdTYtUkt4QUU?oc=5)
+
+2026-12-23
+
+Source: [Campaign Brief Asia](https://news.google.com/rss/articles/CBMizAFBVV95cUxQajJ2Wm82THAwQ2pRSkNhb1pfdHpwR0dCTmttWkNPVmE5MjZkc3YxUEZhbDBIcVZKQW53SFJ3X3FnUFpWbWdMai1WRHFpdVVpbXE4bWc0Nk10aGtwbW9ZNjZuT1FsV25KSFk0UjczWmc5QWt3TGkyU0pCRi03Y2xYQkhNTUtHTktIcWRFRmVjTU9EZTFqSlJfQ1dhLWVvUl9TbDBKeEpYMUx3eUg0elhCcjNVWmxCWUNhWG1sODFKbVY2U2xYdTYtUkt4QUU?oc=5)
+
+---
+
+### [Rethinking Secondary Stroke Prevention, With Andrew Russman, DO - HCP Live](https://news.google.com/rss/articles/CBMigAFBVV95cUxOOTBaRFBMa3RMenFDazlXbTNhYmVXZGNhOWFKQ0s2ZjRHQ2hGVWtmUlBGUGRDN3B4UXdMMm5tZ3FXVk1GSVZEbVpmWW84aTNHb0JzbFRwdmRrLXVEeENodjZHMEM2VkQ4TlIxVkp5WmpNU2JYci1vcTZ2cFZ6NG5JYQ?oc=5)
+
+2026-12-22
+
+Source: [HCP Live](https://news.google.com/rss/articles/CBMigAFBVV95cUxOOTBaRFBMa3RMenFDazlXbTNhYmVXZGNhOWFKQ0s2ZjRHQ2hGVWtmUlBGUGRDN3B4UXdMMm5tZ3FXVk1GSVZEbVpmWW84aTNHb0JzbFRwdmRrLXVEeENodjZHMEM2VkQ4TlIxVkp5WmpNU2JYci1vcTZ2cFZ6NG5JYQ?oc=5)
+
+---
+
+### [GLP-1s and Cannabis; Acromegaly Drug Rejected Again; Cushing Stroke Risk - MedPage Today](https://news.google.com/rss/articles/CBMiekFVX3lxTE41bkg2NzRiTVdxNFBXVU4zMk9OcUFCTXRPS01UbnRJNzVLQ29qUzVOVXVRMU0xaHNRY2ZUYXFtdVp2eTZhZkNGdDBvV3lVY1hhVnA2VEY0Rm9oT2J4d0V4OHBvU1k1UHNmSzJ2Nnp5YUlmdWJBVnpYR1VR?oc=5)
+
+2026-12-22
+
+Source: [MedPage Today](https://news.google.com/rss/articles/CBMiekFVX3lxTE41bkg2NzRiTVdxNFBXVU4zMk9OcUFCTXRPS01UbnRJNzVLQ29qUzVOVXVRMU0xaHNRY2ZUYXFtdVp2eTZhZkNGdDBvV3lVY1hhVnA2VEY0Rm9oT2J4d0V4OHBvU1k1UHNmSzJ2Nnp5YUlmdWJBVnpYR1VR?oc=5)
+
+---
+
+### [Combining exercise with RNA therapy boosts stroke recovery in rats](https://news.google.com/rss/articles/CBMitAFBVV95cUxOaXNKZUVsdE5JY1FlVTBhdXZIT01TbWRIVEJ2YW5VdEZvQVY5MFltdkplVEJpcllGZnE4WDhfbFFEZGpFak1ZdHhFckJqdGtmUzdEZ19BVDZMVmVpbW0tM1E3NV9fOHBTUWEzX2VpaE5PM19SejlRTVcyWTdUV1hUV0J6SG1yUmVGYVVrcVhnME9vTy11VDR1RUo5SDdjdTdWZlhWNUswQkRkdmNzaldaUDAzM3g?oc=5)
+
+2026-12-22
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMitAFBVV95cUxOaXNKZUVsdE5JY1FlVTBhdXZIT01TbWRIVEJ2YW5VdEZvQVY5MFltdkplVEJpcllGZnE4WDhfbFFEZGpFak1ZdHhFckJqdGtmUzdEZ19BVDZMVmVpbW0tM1E3NV9fOHBTUWEzX2VpaE5PM19SejlRTVcyWTdUV1hUV0J6SG1yUmVGYVVrcVhnME9vTy11VDR1RUo5SDdjdTdWZlhWNUswQkRkdmNzaldaUDAzM3g?oc=5)
+
+---
+
+### [High-sensitivity C-reactive protein and ischemic stroke in young migraine patients: a case-control study](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBfVkw0R1d5Q3VrQW9CdExFeFlJcFBGMkQzT0VYaWhkT2pjb3V6VDFya3FHODRHODRWUElZd1l5alpBaXJEQ2lqTEdiWFo2MVZoaG5KY0VRdUVqQ2tsLVgw?oc=5)
+
+2026-12-22
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBfVkw0R1d5Q3VrQW9CdExFeFlJcFBGMkQzT0VYaWhkT2pjb3V6VDFya3FHODRHODRWUElZd1l5alpBaXJEQ2lqTEdiWFo2MVZoaG5KY0VRdUVqQ2tsLVgw?oc=5)
+
+---
+
+### [102-year-old stroke survivor makes remarkable recovery after thrombectomy - UC Davis Health](https://news.google.com/rss/articles/CBMizwFBVV95cUxNWFk0M2JqUlQ0UEVHRlpYa0VHZmF5WHNpZldZeExXQ1dFaTJqYXhLdlV1aGxva2prdk9Pcktzc016S2tuLTZGS1hjWUZjczhmdGlJYmZYNkRocndqUlA5SkNYZ0dOSkY5RTlaMjRsUXlRckJxYWxJb21VM0V1YlF4a2hvamk0ZTdlTjhHdUdTd2NObGYta0lGM2ljZTZHZU1QaXV3N0ZJalAyYTNEUWtBN3NxT3JDNFFtMFUzcWo3ckc4VmF0U3FaWi01UUxlTG8?oc=5)
+
+2026-12-22
+
+Source: [UC Davis Health](https://news.google.com/rss/articles/CBMizwFBVV95cUxNWFk0M2JqUlQ0UEVHRlpYa0VHZmF5WHNpZldZeExXQ1dFaTJqYXhLdlV1aGxva2prdk9Pcktzc016S2tuLTZGS1hjWUZjczhmdGlJYmZYNkRocndqUlA5SkNYZ0dOSkY5RTlaMjRsUXlRckJxYWxJb21VM0V1YlF4a2hvamk0ZTdlTjhHdUdTd2NObGYta0lGM2ljZTZHZU1QaXV3N0ZJalAyYTNEUWtBN3NxT3JDNFFtMFUzcWo3ckc4VmF0U3FaWi01UUxlTG8?oc=5)
+
+---
+
+### [Stroke: a new drug has been developed to prevent the risk of a second stroke - Il Sole 24 ORE](https://news.google.com/rss/articles/CBMitAFBVV95cUxQek1JU21NaDZpSGRxdVAwVG1UQ2QwaU42Yl83VnJVSnVsa1RmQ1AyZlBfUTJuOWZxTVVNU3VHOXBKVzZuT1liNWpFX2ZPdVJOWjlqVERXdmlfT1pLREU5MUhleTktaTRCMmppaHBpN3ZxYW1pR21zdUhTZlpRLTlyS3dGZmhrd18yaHp5S1prR3E0SkFabmhnazA4UnhlYXZSSUZPbkk2WEVYcmgyV1F6T2lWaDg?oc=5)
+
+2026-12-22
+
+Source: [Il Sole 24 ORE](https://news.google.com/rss/articles/CBMitAFBVV95cUxQek1JU21NaDZpSGRxdVAwVG1UQ2QwaU42Yl83VnJVSnVsa1RmQ1AyZlBfUTJuOWZxTVVNU3VHOXBKVzZuT1liNWpFX2ZPdVJOWjlqVERXdmlfT1pLREU5MUhleTktaTRCMmppaHBpN3ZxYW1pR21zdUhTZlpRLTlyS3dGZmhrd18yaHp5S1prR3E0SkFabmhnazA4UnhlYXZSSUZPbkk2WEVYcmgyV1F6T2lWaDg?oc=5)
+
+---
+
+### [Turning Recovery into Acts of Kindness: Recovery after a stroke is a journey made easier through connection and support. Through South Texas Health System’s Stroke Survivors Support Group, survivors, caregivers and loved ones come together to share ex](https://news.google.com/rss/articles/CBMiUkFVX3lxTE54VU92bDZfc3BGcDFwYmxRWEdLc0FoZ2RSSzgtcU5WeFlfaXR6Vzd3NkhVLXRnbmxMM01CeG9wNERPaUlsRDhBSF9pN01XQThfcmc?oc=5)
+
+2026-12-22
+
+Source: [Instagram](https://news.google.com/rss/articles/CBMiUkFVX3lxTE54VU92bDZfc3BGcDFwYmxRWEdLc0FoZ2RSSzgtcU5WeFlfaXR6Vzd3NkhVLXRnbmxMM01CeG9wNERPaUlsRDhBSF9pN01XQThfcmc?oc=5)
+
+---
+
+### [Questions remain over adjunctive intra-arterial cooling therapy for acute ischemic stroke](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNNXAyeXVFRDRoUGd2S0o3VGNWalNfRGgxVUtBaVM0Q0VWYmVqQkxwbGEzeXBxUUdmUEw1ZmxYMVc3SWJGUzU5LWJwelE5SVUxZDZmSk03a0xqVE5raTg2UDB6VUh4cjRjRFBZQUxaaFV5Y0NMeG5rX3JrTUgzUHVCQTJreUMxSVEzNWc5YU0zQTVWR3d0YWp0OVBXTDdWbWE4TEw0b0dRakp6LUZfQkJOb2tzdXBkcV9lVl92SExUdzdvakpVRzRfV1I5dTN0ZWdPRUZabDR2dzA?oc=5)
+
+2026-12-22
+
+Source: [springermedicine.com](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNNXAyeXVFRDRoUGd2S0o3VGNWalNfRGgxVUtBaVM0Q0VWYmVqQkxwbGEzeXBxUUdmUEw1ZmxYMVc3SWJGUzU5LWJwelE5SVUxZDZmSk03a0xqVE5raTg2UDB6VUh4cjRjRFBZQUxaaFV5Y0NMeG5rX3JrTUgzUHVCQTJreUMxSVEzNWc5YU0zQTVWR3d0YWp0OVBXTDdWbWE4TEw0b0dRakp6LUZfQkJOb2tzdXBkcV9lVl92SExUdzdvakpVRzRfV1I5dTN0ZWdPRUZabDR2dzA?oc=5)
+
+---
+
+### [Myo19-dependent mitochondrial fragments transfer from microglia promotes neuronal death in ischemic stroke](https://news.google.com/rss/articles/CBMiX0FVX3lxTE40OGtheXZ3QndKemNQZXMtX2tmVjMyX0VvZklrNV93ZVRyNloxd29lUktKaGRqeHJGRTg5dDZuaWVENlZoLWhpNFFzOHV0QXVjTTk5VnprWEFXeHpHNFdv?oc=5)
+
+2026-12-22
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE40OGtheXZ3QndKemNQZXMtX2tmVjMyX0VvZklrNV93ZVRyNloxd29lUktKaGRqeHJGRTg5dDZuaWVENlZoLWhpNFFzOHV0QXVjTTk5VnprWEFXeHpHNFdv?oc=5)
+
+---
 
 ### [From Golden Globes Week to New Delhi: Singaporean Stroke Survivor Terence Ang’s Global Showcases and Aphasia Exhibition - Knoxville News Sentinel](https://news.google.com/rss/articles/CBMi_wFBVV95cUxNTU9WSXRGTDk0QWk1ZC1NQVVuYl9GZXgzQl9GWk9PYnhzR2xqcHpQcE54OUVEbkxaQWRDdXdIb2cwMzdUX1ZLSko1eGMwenA0VXBMdGFaZVhOZ0s3VWg3SmRLV1VDWDI0R1BVUzRnemRadFpDTUIydTI0UzhHNUZnM3lnWDJnU1hQZnFqU1pTV1NrQTBXQl8tR1lwZVpuNlJZSk8wek8wY0ZmN2JWZ0hhT3ljSUV6VTFva3BPQU5YWHJJVkg5SmNBOEJOaWg1Umw2MDktc0lPc1RmMlI4QTRDNVllSHlsbWV1NTRCRWstdEJlbVJNLVNYZnBCYTMzc2M?oc=5)
 
@@ -349,86 +429,6 @@ Source: [The Sun](https://news.google.com/rss/articles/CBMimgFBVV95cUxPVGRQYlZrQ
 2026-12-05
 
 Source: [London Evening Standard](https://news.google.com/rss/articles/CBMiigFBVV95cUxQRHhrVUNjVkhzU3B1UU1jN0otbnVoSVpzNG5IRDM4VWNWQ0FwT2FjUVpkTFFZZEduTGZVV25WVXpNdEdYdDZrcHp2MVFEWFAyRG1JaHdPTXpPdWNrdUszeHJUSTNrbGNLa1VRS3ltQ3dMOVh4VjdKSFE2akZuS1dGeUdWRzdTLTkyTUE?oc=5)
-
----
-
-### [Women with high blood pressure during pregnancy are twice as likely to have a heart attack or stroke in later life - Queen Mary University of London](https://news.google.com/rss/articles/CBMimwJBVV95cUxPazZtNVA3Q3NmaEJDUVAwQkhsRnN6Vm1mRkdRUHJqb21lX2tHaEYyWmJIV2tPemZYTy01djF2VkkwbEpPekNoZlNrTi1oUHdrZzl2bFZKZmowU1NqU1pKMlhzQTgwd20zZGZQTHc2Vm9ISFdYRDl2T0pmcVd2VVlQVF9IWF80dU1JZGh0T2ZVMWowZkNCbGdxNlBlMGZ6YlNXSEp3em9KNHZGdl9MYTZaOW9KU3hkbklaSlpHdmozaHk3WEhrNHlYY285YjZXTXJaVTlOMkFzSHVaRXN6WnNXZklLelR0d0JMRkNVMnQzVmpFYkoycTdtLW5CVU9fMlhwNkRCTkp5a1pIQnhXel8tTGFEbmpBMllWYm80?oc=5)
-
-2026-12-05
-
-Source: [Queen Mary University of London](https://news.google.com/rss/articles/CBMimwJBVV95cUxPazZtNVA3Q3NmaEJDUVAwQkhsRnN6Vm1mRkdRUHJqb21lX2tHaEYyWmJIV2tPemZYTy01djF2VkkwbEpPekNoZlNrTi1oUHdrZzl2bFZKZmowU1NqU1pKMlhzQTgwd20zZGZQTHc2Vm9ISFdYRDl2T0pmcVd2VVlQVF9IWF80dU1JZGh0T2ZVMWowZkNCbGdxNlBlMGZ6YlNXSEp3em9KNHZGdl9MYTZaOW9KU3hkbklaSlpHdmozaHk3WEhrNHlYY285YjZXTXJaVTlOMkFzSHVaRXN6WnNXZklLelR0d0JMRkNVMnQzVmpFYkoycTdtLW5CVU9fMlhwNkRCTkp5a1pIQnhXel8tTGFEbmpBMllWYm80?oc=5)
-
----
-
-### [This Bonkers 750cc Six-Cylinder 2-Stroke GP Replica Is Going Into Limited Production](https://news.google.com/rss/articles/CBMimwFBVV95cUxOQWc5anZwdnV5a0dOWk5VNmhkNmM4SUoyNVNZSF9wQzNsS3VZQXdJdlZiWGJKX2swX1pMU2l2MEtMNURqUkJ5TnJuc0tqYkk1djIxaERSRzBuTXN1T21HMVVUcTVpS0h0dDRVaXdXZ0tDRHQ1TWNCMHAxZnNvdFM0RkhROVhqSzhxSVM3LVJrSzcyQ255Q1VoR1hwRQ?oc=5)
-
-2026-12-05
-
-Source: [RideApart.com](https://news.google.com/rss/articles/CBMimwFBVV95cUxOQWc5anZwdnV5a0dOWk5VNmhkNmM4SUoyNVNZSF9wQzNsS3VZQXdJdlZiWGJKX2swX1pMU2l2MEtMNURqUkJ5TnJuc0tqYkk1djIxaERSRzBuTXN1T21HMVVUcTVpS0h0dDRVaXdXZ0tDRHQ1TWNCMHAxZnNvdFM0RkhROVhqSzhxSVM3LVJrSzcyQ255Q1VoR1hwRQ?oc=5)
-
----
-
-### [Preventing Stroke with AI Blood Pressure Monitoring](https://news.google.com/rss/articles/CBMiigFBVV95cUxQQkFMbWI4aXdwOU5YYXo5ZW56RWZuY1lKbjc3aldiT29QTXpjLURsekxVWE5fYjllZVdYLW04YU0wUEZYZkt3UEZQSjlMeXEtOWM3U3VsOFpXR0FwVXhzckdnVWpUVVRHZjhaQVJUMGNyemthWFNycFFZLUxKUW9fYVhpeElHT2NrOXc?oc=5)
-
-2026-12-04
-
-Source: [HCPLive](https://news.google.com/rss/articles/CBMiigFBVV95cUxQQkFMbWI4aXdwOU5YYXo5ZW56RWZuY1lKbjc3aldiT29QTXpjLURsekxVWE5fYjllZVdYLW04YU0wUEZYZkt3UEZQSjlMeXEtOWM3U3VsOFpXR0FwVXhzckdnVWpUVVRHZjhaQVJUMGNyemthWFNycFFZLUxKUW9fYVhpeElHT2NrOXc?oc=5)
-
----
-
-### [Retreat & Refresh: UNM Hospital Hosts Stroke Camp for New Mexico Stroke Survivors and Caregivers - UNM HSC Newsroom](https://news.google.com/rss/articles/CBMivwFBVV95cUxPSk9EVURaVVhQQlFPRzJkanJ1QjBTNHpRaGozdnN6amdPa3pqdnJtdXlaVTZFZGY4dWZyZzBKYWVsaUpHdjZ1eF9sQ1lRaDdSWWlvMDFWSkt4M0cyb3AyelYxemFIcDZFdHllS2ZGVVBmc285MDFmNnlMd2RZVnZXaldScS1hTnVnSTdMNm0ydmZ1Uk1mNWRJTjcwSWdBOFdtRURMX3ZSRklOZmE0MnhYejJReW4wZ2pRakNlQ1ZqTQ?oc=5)
-
-2026-12-04
-
-Source: [UNM HSC Newsroom](https://news.google.com/rss/articles/CBMivwFBVV95cUxPSk9EVURaVVhQQlFPRzJkanJ1QjBTNHpRaGozdnN6amdPa3pqdnJtdXlaVTZFZGY4dWZyZzBKYWVsaUpHdjZ1eF9sQ1lRaDdSWWlvMDFWSkt4M0cyb3AyelYxemFIcDZFdHllS2ZGVVBmc285MDFmNnlMd2RZVnZXaldScS1hTnVnSTdMNm0ydmZ1Uk1mNWRJTjcwSWdBOFdtRURMX3ZSRklOZmE0MnhYejJReW4wZ2pRakNlQ1ZqTQ?oc=5)
-
----
-
-### [Health board confirms Withybush will not retain specialist stroke rehabilitation beds - The Pembrokeshire Herald](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSmVvYmh2WFU1amx3ZV9ybjc3SERlWnVYdTJMY3FELWVwX2NHNzlfcGQ2UGg4Y0JuQXJuMTJJMUlkYl9vMjRVeFBTVzQzOGRCbU1NQWJCQmNjN3FXNjVsU1lMeXp5NUlsTVVuWDlWM3JuNjlhbkFlc0tkQUQyN1pMRlpON3Z3a1c0SlRxZUV6c0cyaWhCRmVpeUp3MDhTczhLaGRLOElaX25NZw?oc=5)
-
-2026-12-04
-
-Source: [The Pembrokeshire Herald](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSmVvYmh2WFU1amx3ZV9ybjc3SERlWnVYdTJMY3FELWVwX2NHNzlfcGQ2UGg4Y0JuQXJuMTJJMUlkYl9vMjRVeFBTVzQzOGRCbU1NQWJCQmNjN3FXNjVsU1lMeXp5NUlsTVVuWDlWM3JuNjlhbkFlc0tkQUQyN1pMRlpON3Z3a1c0SlRxZUV6c0cyaWhCRmVpeUp3MDhTczhLaGRLOElaX25NZw?oc=5)
-
----
-
-### [Bristol Charity Advent Calendar 2026, day 5: Bristol After Stroke](https://news.google.com/rss/articles/CBMitAFBVV95cUxOOHpnRDRsV0xaMlQ4Z2NKUFktSFFmcXNDcjdHOVBGLTRmUi15TVU1MzVyOW9YWXFvVWtRS3pXZlI2dHBIMURSVml6ZUktWE13UkJoSVNFbVB3bnBrTEVnUkoyYkRrcWt0dXBZUldyVUNJbFRsenFMdUFRZlJvcFllTUZzNFhNQkRQemFFQ3NPMXA0akhVaFUzQVpXTWRna0llQmlYUkdiajFUQndGb3hsTFZhX1M?oc=5)
-
-2026-12-04
-
-Source: [Bristol24/7](https://news.google.com/rss/articles/CBMitAFBVV95cUxOOHpnRDRsV0xaMlQ4Z2NKUFktSFFmcXNDcjdHOVBGLTRmUi15TVU1MzVyOW9YWXFvVWtRS3pXZlI2dHBIMURSVml6ZUktWE13UkJoSVNFbVB3bnBrTEVnUkoyYkRrcWt0dXBZUldyVUNJbFRsenFMdUFRZlJvcFllTUZzNFhNQkRQemFFQ3NPMXA0akhVaFUzQVpXTWRna0llQmlYUkdiajFUQndGb3hsTFZhX1M?oc=5)
-
----
-
-### [Blood Pressure Meds Significantly Lower Risk of Heart Attack, Stroke](https://news.google.com/rss/articles/CBMilwFBVV95cUxOZUlQT2JLWGJudEh1Q2hlSkNONHdlbEdLTGJWZ0RlcFp4c0RST2w5S0hXTm1Odk5XSE9rTE94WXMydllQaGpUMDFyc3p0OW9rMjhnZFF2UFlaY001NnJyb19hV1lvMW9uMm9kcUpyMi1ZQmsydDlUbFVYaVZuZ3N0UFg3enp1dXA3LVlvcHVrRjdEelE2ajY4?oc=5)
-
-2026-12-02
-
-Source: [Healthline](https://news.google.com/rss/articles/CBMilwFBVV95cUxOZUlQT2JLWGJudEh1Q2hlSkNONHdlbEdLTGJWZ0RlcFp4c0RST2w5S0hXTm1Odk5XSE9rTE94WXMydllQaGpUMDFyc3p0OW9rMjhnZFF2UFlaY001NnJyb19hV1lvMW9uMm9kcUpyMi1ZQmsydDlUbFVYaVZuZ3N0UFg3enp1dXA3LVlvcHVrRjdEelE2ajY4?oc=5)
-
----
-
-### [Thrombectomy Use Rises in Stroke, but Mortality Stays Stable](https://news.google.com/rss/articles/CBMisgFBVV95cUxPaUV0aXd5dWQxb0lUbXpkZG84YTQyOTBLSkl3dTJlTjk5M3JhQnVJcWFGaFo3NWlEVmU1ejY1dkhYRFpxQUhueU8zeC03dHgwVGc3U1EteDFja3N2U3JjR3pVSlBwMEZiclZQT3hUZzRtOFM1SjQ2YnhFbjMxNmlwejVjWDBFZTlqVDhyaE1PSDRGYUluTEVPV3p1azljdnhjOFlYRVVLNzl4WDVrYVlIT3Vn?oc=5)
-
-2026-12-02
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMisgFBVV95cUxPaUV0aXd5dWQxb0lUbXpkZG84YTQyOTBLSkl3dTJlTjk5M3JhQnVJcWFGaFo3NWlEVmU1ejY1dkhYRFpxQUhueU8zeC03dHgwVGc3U1EteDFja3N2U3JjR3pVSlBwMEZiclZQT3hUZzRtOFM1SjQ2YnhFbjMxNmlwejVjWDBFZTlqVDhyaE1PSDRGYUluTEVPV3p1azljdnhjOFlYRVVLNzl4WDVrYVlIT3Vn?oc=5)
-
----
-
-### [FDA grants fast track status to Basking’s stroke therapy BB-031 - Pharmaceutical Technology](https://news.google.com/rss/articles/CBMihAFBVV95cUxONTdiUEZUUTBSZXJPcTNsa2FwZ3h2d244OXE1eUNzQ2NmNGRxODkyLUc2dzlzNS1YazFrektCTnhqcFRRTl9xZGN5YVJQeGxIYXF6aklvSG1nVGd6eTEtMWhfZG03bW1rdUlBR0pFOXliRkEwOVdidlh1eW5GQk9PWEFjeEE?oc=5)
-
-2026-12-02
-
-Source: [Pharmaceutical Technology](https://news.google.com/rss/articles/CBMihAFBVV95cUxONTdiUEZUUTBSZXJPcTNsa2FwZ3h2d244OXE1eUNzQ2NmNGRxODkyLUc2dzlzNS1YazFrektCTnhqcFRRTl9xZGN5YVJQeGxIYXF6aklvSG1nVGd6eTEtMWhfZG03bW1rdUlBR0pFOXliRkEwOVdidlh1eW5GQk9PWEFjeEE?oc=5)
-
----
-
-### [Stroke Survivors Still Face Elevated Dementia Risk](https://news.google.com/rss/articles/CBMijwFBVV95cUxPUExsWGtUVGdjczZ2dFdSSldOb01pbmhwYVVkRE5oWGhoZGJ2MmNvMER4VE50Q0xtY1FmdlpBaHplbDVCUlJUMjJlUEYwRnd6Z3U4MGE1cGNwV2M3RFEyV3FwcUMteWVzWDEyZER4RW9WWjhTVXdLWEtpVkZManAzVEJ3bzNzSHhnRTg4a2t1RQ?oc=5)
-
-2026-12-02
-
-Source: [Wisevoter](https://news.google.com/rss/articles/CBMijwFBVV95cUxPUExsWGtUVGdjczZ2dFdSSldOb01pbmhwYVVkRE5oWGhoZGJ2MmNvMER4VE50Q0xtY1FmdlpBaHplbDVCUlJUMjJlUEYwRnd6Z3U4MGE1cGNwV2M3RFEyV3FwcUMteWVzWDEyZER4RW9WWjhTVXdLWEtpVkZManAzVEJ3bzNzSHhnRTg4a2t1RQ?oc=5)
 
 ---
 
