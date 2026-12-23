@@ -32,6 +32,78 @@ This page brings together the latest health news about “stroke” and lists th
 
 ## Related News (50)
 
+### [Dave Keuning To Undergo Heart Surgery After Stroke And Home Invasion](https://news.google.com/rss/articles/CBMie0FVX3lxTFA4Z21LSlB0cnBVNXM2TFA5V3lQTzE4NFlQd2llNFdfaDYwelNIcEpzcnFvQ09Sd2FlY1lMeDNIRHVoNFFkcTJxdEZLUVBPSklqRFVVandhUEhmT1FweWxWUkpTcVl2SFViWTJFS2MwRW9Za0tZa05VcXJuVQ?oc=5)
+
+2026-12-23
+
+Source: [Noise11](https://news.google.com/rss/articles/CBMie0FVX3lxTFA4Z21LSlB0cnBVNXM2TFA5V3lQTzE4NFlQd2llNFdfaDYwelNIcEpzcnFvQ09Sd2FlY1lMeDNIRHVoNFFkcTJxdEZLUVBPSklqRFVVandhUEhmT1FweWxWUkpTcVl2SFViWTJFS2MwRW9Za0tZa05VcXJuVQ?oc=5)
+
+---
+
+### [BioAge Labs showed its drug could reduce heart attack and stroke risk. Here's why the stock still fell. - The Business Journals](https://news.google.com/rss/articles/CBMipwFBVV95cUxOcEtMMTFOa3pqa1F1OWQxck1VbUc2ZVBadTVVM2tCclVXODkyTk81M1B4eDNnWk1HMEVUS1RJTndXcC1FeGp0Q3k2RW1xdG92RkFCZ3htTThkWXhsb1ZJejVicUItalFpeV91SGJVSjhsaW0wMldITHpCd0d5Y3NNSTRDS2dwRFJtUWZHRUZtUjM5N1VEOXpEckNFS2l4Q2F1OTVOWUJENA?oc=5)
+
+2026-12-23
+
+Source: [The Business Journals](https://news.google.com/rss/articles/CBMipwFBVV95cUxOcEtMMTFOa3pqa1F1OWQxck1VbUc2ZVBadTVVM2tCclVXODkyTk81M1B4eDNnWk1HMEVUS1RJTndXcC1FeGp0Q3k2RW1xdG92RkFCZ3htTThkWXhsb1ZJejVicUItalFpeV91SGJVSjhsaW0wMldITHpCd0d5Y3NNSTRDS2dwRFJtUWZHRUZtUjM5N1VEOXpEckNFS2l4Q2F1OTVOWUJENA?oc=5)
+
+---
+
+### [The Killers' star set to undergo more surgery after suffering stroke and terrifying home raid - The Mirror](https://news.google.com/rss/articles/CBMikgFBVV95cUxPUjFyWjVmV215dk41WlJLVF92WmxzY0RqblBGdUllUk12cy1rbHRkNnAxdWYtX2ItOGRqeTNmUUxzZTFOdFRZNmtJOGxuSmFCMUdSdVpMMzlRdWpCZThiM2N4UDBjMHZJTEE4X01xaVhwQW0yeS1fMHZQSmJveE42djVDa2pwT0xieUNRUVJaX3Y2d9IBlwFBVV95cUxOeVJ3eWpRR1NtN0dzeDMtQ01wVTFRdmZOdEdOdFpZWUkwWHdYSkpNdm1UaUptREFEVHUxNnhvVjQwQVBIcUZzZXlKTjFBSlRVSE5LVTFxLS1wcGpyMW1CSHZKWlZxLTFIQlRDc1VMWlptS081cFNBb1hpY2lNSThmcDliNkNOUmRZZENJZlliWGNMVUwtSXRv?oc=5)
+
+2026-12-23
+
+Source: [The Mirror](https://news.google.com/rss/articles/CBMikgFBVV95cUxPUjFyWjVmV215dk41WlJLVF92WmxzY0RqblBGdUllUk12cy1rbHRkNnAxdWYtX2ItOGRqeTNmUUxzZTFOdFRZNmtJOGxuSmFCMUdSdVpMMzlRdWpCZThiM2N4UDBjMHZJTEE4X01xaVhwQW0yeS1fMHZQSmJveE42djVDa2pwT0xieUNRUVJaX3Y2d9IBlwFBVV95cUxOeVJ3eWpRR1NtN0dzeDMtQ01wVTFRdmZOdEdOdFpZWUkwWHdYSkpNdm1UaUptREFEVHUxNnhvVjQwQVBIcUZzZXlKTjFBSlRVSE5LVTFxLS1wcGpyMW1CSHZKWlZxLTFIQlRDc1VMWlptS081cFNBb1hpY2lNSThmcDliNkNOUmRZZENJZlliWGNMVUwtSXRv?oc=5)
+
+---
+
+### [Occupational therapist wins award for helping stroke patient return home - Lynn News](https://news.google.com/rss/articles/CBMiowFBVV95cUxNbDJ0amwzV3J1V3lwT1JxZ01ueDdqUWFabkVCSTdXNmRSYVlQaHhPaWI4bFk1UE1LOWdWdFI3bGVIb2FZWDVoelk2Skl4RHhCY3JNNFNTVDl4M3BGU2lpTExlRjBLVHAxYjZHZjNxVWF5MnpqUWlrOGZ6cVp5QkRXVGpVazlfcEpLTUhLdVYtdHg5X1dnLXY1WkJ6c1Z0a003RUV3?oc=5)
+
+2026-12-23
+
+Source: [Lynn News](https://news.google.com/rss/articles/CBMiowFBVV95cUxNbDJ0amwzV3J1V3lwT1JxZ01ueDdqUWFabkVCSTdXNmRSYVlQaHhPaWI4bFk1UE1LOWdWdFI3bGVIb2FZWDVoelk2Skl4RHhCY3JNNFNTVDl4M3BGU2lpTExlRjBLVHAxYjZHZjNxVWF5MnpqUWlrOGZ6cVp5QkRXVGpVazlfcEpLTUhLdVYtdHg5X1dnLXY1WkJ6c1Z0a003RUV3?oc=5)
+
+---
+
+### [A multi-session EEG and upper extremity assessment dataset during stroke rehabilitation with the ReHand-BCI](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ScE9yQTFmYy1YbFVRcnlrdUlTeTFxVWlaSnkwZnV2bTh0UmtuVWtSQ0ZQR2Y3Y0diNXd4dmdvU25yb21SZFlqbzUwellvbWdPLWlYSlRDMy1fN3htdElN?oc=5)
+
+2026-12-23
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ScE9yQTFmYy1YbFVRcnlrdUlTeTFxVWlaSnkwZnV2bTh0UmtuVWtSQ0ZQR2Y3Y0diNXd4dmdvU25yb21SZFlqbzUwellvbWdPLWlYSlRDMy1fN3htdElN?oc=5)
+
+---
+
+### [QEH Occupational Therapist recognised for supporting stroke patient - QEH Media Hub](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZjA3S1djRmFZT0FwMnpoQTZaUG1rbDhaejNFeEFnZmo4cEdWUlEtNVdEc00tTXlaXzZCWHlOQ094LU40SWZ1U3pJdkV1OEIyenJNN1djdUl0YkMyX0F1VjNneUpXTHloWHBfdVlvcmVCRUNuR1pCZkFDOFRPOWhwemEtbVZDLUdpcV9GNWpnQ3N0dDJqWW9xQ3drSUxjTGM1Vmh1T3Fsekw?oc=5)
+
+2026-12-23
+
+Source: [QEH Media Hub](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZjA3S1djRmFZT0FwMnpoQTZaUG1rbDhaejNFeEFnZmo4cEdWUlEtNVdEc00tTXlaXzZCWHlOQ094LU40SWZ1U3pJdkV1OEIyenJNN1djdUl0YkMyX0F1VjNneUpXTHloWHBfdVlvcmVCRUNuR1pCZkFDOFRPOWhwemEtbVZDLUdpcV9GNWpnQ3N0dDJqWW9xQ3drSUxjTGM1Vmh1T3Fsekw?oc=5)
+
+---
+
+### [Busy and festive time for Bexhill Stroke Support Group](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPX0JNQW9oNW9tQjNqcG5tQklpTkhFRm5PamZ6RFBqNlVockdUazJEZldCOEtXWk1YTVk5Wm5hVnRUUFE4aEV1SkJyN2hjaW1mLXdBZWRrTDJGRlliNDFiQjBSSjBzS1lOQlVVdk05ekhOcTRfNGlTUDZZUmExSVNnbVZ5SVhHbTBHYVZuQ0F4Q3NKX1RZcjNTb2JXUldheXdxVGhiUU9weVE?oc=5)
+
+2026-12-23
+
+Source: [SussexWorld](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPX0JNQW9oNW9tQjNqcG5tQklpTkhFRm5PamZ6RFBqNlVockdUazJEZldCOEtXWk1YTVk5Wm5hVnRUUFE4aEV1SkJyN2hjaW1mLXdBZWRrTDJGRlliNDFiQjBSSjBzS1lOQlVVdk05ekhOcTRfNGlTUDZZUmExSVNnbVZ5SVhHbTBHYVZuQ0F4Q3NKX1RZcjNTb2JXUldheXdxVGhiUU9weVE?oc=5)
+
+---
+
+### [Stroke After Lymphoma Linked to Higher Risk for Mortality](https://news.google.com/rss/articles/CBMirAFBVV95cUxNTVdZZWZGZnlDTFR3aUkzYm5MZ2tCc1NoWDRGWElJeTZhNlljSXJYOGhKLTQ2WkJPdldXRWczaEt3TjkyYWNKVGJrZUVPMXpWeklITFpRa1A2anItcWRNOVRnY3czeUpCVjl6U25GaHhnWXBpR08xY0pxZFloX0xELUNKeGk0WHc4dWN6dnAySmNXUHE4VWRaSm1hNkdwc1F1REg1RHhsMXVxQUNQ?oc=5)
+
+2026-12-23
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMirAFBVV95cUxNTVdZZWZGZnlDTFR3aUkzYm5MZ2tCc1NoWDRGWElJeTZhNlljSXJYOGhKLTQ2WkJPdldXRWczaEt3TjkyYWNKVGJrZUVPMXpWeklITFpRa1A2anItcWRNOVRnY3czeUpCVjl6U25GaHhnWXBpR08xY0pxZFloX0xELUNKeGk0WHc4dWN6dnAySmNXUHE4VWRaSm1hNkdwc1F1REg1RHhsMXVxQUNQ?oc=5)
+
+---
+
+### [Ribo Submits Phase 2 CTA for RBD1119 in Secondary Stroke Prevention - The Clinical Trial Vanguard](https://news.google.com/rss/articles/CBMisAFBVV95cUxNdEY5Yy1HZ0tfNnViN0cydlU1RHVNSDlMd3FuLWxKMDFjM0dvTDdhTEtPUjVkb3ZuRDhiMU0xX2ZZWlJ0dU9FSDVaVW5WWFEtam9ybGFGZThIc0ZmaTdTTkJfZlNiRXBCeHBNU3N3ODlMSTVSTWpwSFhjWWQxT0Q5Q1FsMWVWMnp0SGdnVUx5MnBsRFVXTUNpNnBBV2luakZVcE80WjRhQnFINmhobXZLQw?oc=5)
+
+2026-12-23
+
+Source: [The Clinical Trial Vanguard](https://news.google.com/rss/articles/CBMisAFBVV95cUxNdEY5Yy1HZ0tfNnViN0cydlU1RHVNSDlMd3FuLWxKMDFjM0dvTDdhTEtPUjVkb3ZuRDhiMU0xX2ZZWlJ0dU9FSDVaVW5WWFEtam9ybGFGZThIc0ZmaTdTTkJfZlNiRXBCeHBNU3N3ODlMSTVSTWpwSFhjWWQxT0Q5Q1FsMWVWMnp0SGdnVUx5MnBsRFVXTUNpNnBBV2luakZVcE80WjRhQnFINmhobXZLQw?oc=5)
+
+---
+
 ### [Horizon FCB’s ‘Melodic Therapy’ helps Arabic-speaking stroke survivors find their voice again - Campaign Brief Asia](https://news.google.com/rss/articles/CBMizAFBVV95cUxQajJ2Wm82THAwQ2pRSkNhb1pfdHpwR0dCTmttWkNPVmE5MjZkc3YxUEZhbDBIcVZKQW53SFJ3X3FnUFpWbWdMai1WRHFpdVVpbXE4bWc0Nk10aGtwbW9ZNjZuT1FsV25KSFk0UjczWmc5QWt3TGkyU0pCRi03Y2xYQkhNTUtHTktIcWRFRmVjTU9EZTFqSlJfQ1dhLWVvUl9TbDBKeEpYMUx3eUg0elhCcjNVWmxCWUNhWG1sODFKbVY2U2xYdTYtUkt4QUU?oc=5)
 
 2026-12-23
@@ -357,78 +429,6 @@ Source: [Wisevoter](https://news.google.com/rss/articles/CBMijgFBVV95cUxOYzY0ZmN
 2026-12-11
 
 Source: [Cambridge News](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOd0VISTBnNjRvTFlBQ1Y5ek9iRDB5S3pXVF9xWkdEVlEwMm5qTnZIOHpLeWVLYlRwbTFkYnZId1ZZdk1CbGI2SjRHaWs2LUx2UFNpYWM1dGJ3Q0kyV0NLRHhQZGxtMjZiNXU2eTNBSGQ4bWR2V2w1MnJ0N2U5R0xqSTNKaWRBR3JZc2Rj?oc=5)
-
----
-
-### [Eamonn Holmes death - doctor's stroke symptom warning to over-35s - Cambridge News](https://news.google.com/rss/articles/CBMikgFBVV95cUxQcm9aTWlpcjRMYTFOSnJIa3c2YTBoQ21WblEyNTlLc1Y2V203SVozdFlVM19fRXc1VzlreUZXRm00S2RCUU4wLURRTk9UbVNfVEtvQlRCc3FCVE5lOFNIREYwLXltdndpc1pwbXduXy1FdTF6bFU3QkNKUFRGX3pIM3EtZV9Xd080NnRlamRTWGhxQQ?oc=5)
-
-2026-12-10
-
-Source: [Cambridge News](https://news.google.com/rss/articles/CBMikgFBVV95cUxQcm9aTWlpcjRMYTFOSnJIa3c2YTBoQ21WblEyNTlLc1Y2V203SVozdFlVM19fRXc1VzlreUZXRm00S2RCUU4wLURRTk9UbVNfVEtvQlRCc3FCVE5lOFNIREYwLXltdndpc1pwbXduXy1FdTF6bFU3QkNKUFRGX3pIM3EtZV9Xd080NnRlamRTWGhxQQ?oc=5)
-
----
-
-### [Eamonn Holmes death at 67 - doctor's stroke symptom warning to over-35s - Yorkshire Live](https://news.google.com/rss/articles/CBMilAFBVV95cUxQRDdhSGxVNl9hNEl3dXZqaXl0RTlpeDhKSlBJcE1Nc2QzbFN0V0oyWDJ2WXV1MnpyWk1US1VLdDhZMVdGbGNSMWs2dG1hU3M5cERTWkc2Ym1uTl9qbWdvc1hPbVF3dHVqT2h3SVNVTkttLUw3LWhxaVJVaXVCcG95aW9mcFhOQ05qSU5Nc24wWUJmaHRa0gGUAUFVX3lxTFBEN2FIbFU2X2E0SXd1dmppeXRFOWl4OEpKUElwTU1zZDNsU3RXSjJYMnZZdXUyenJaTVRLVUt0OFkxV0ZsY1IxazZ0bWFTczlwRFNaRzZibW5OX2ptZ29zWE9tUXd0dWpPaHdJU1VOS20tTDctaHFpUlVpdUJwb3lpb2ZwWE5DTmpJTk1zbjBZQmZodFo?oc=5)
-
-2026-12-10
-
-Source: [Yorkshire Live](https://news.google.com/rss/articles/CBMilAFBVV95cUxQRDdhSGxVNl9hNEl3dXZqaXl0RTlpeDhKSlBJcE1Nc2QzbFN0V0oyWDJ2WXV1MnpyWk1US1VLdDhZMVdGbGNSMWs2dG1hU3M5cERTWkc2Ym1uTl9qbWdvc1hPbVF3dHVqT2h3SVNVTkttLUw3LWhxaVJVaXVCcG95aW9mcFhOQ05qSU5Nc24wWUJmaHRa0gGUAUFVX3lxTFBEN2FIbFU2X2E0SXd1dmppeXRFOWl4OEpKUElwTU1zZDNsU3RXSjJYMnZZdXUyenJaTVRLVUt0OFkxV0ZsY1IxazZ0bWFTczlwRFNaRzZibW5OX2ptZ29zWE9tUXd0dWpPaHdJU1VOS20tTDctaHFpUlVpdUJwb3lpb2ZwWE5DTmpJTk1zbjBZQmZodFo?oc=5)
-
----
-
-### [Stroke awareness and prevention - Diabetes Australia](https://news.google.com/rss/articles/CBMif0FVX3lxTE9hYU8wSjltZnJzbnVIX1pyTUpkQk85RDFucWc1MlpGQWFBX2t6ajliSmN6Nzl2Yk90MTFTT1NrUUw2MzQ2V2JyV1liUmdsTnJ4TjFyN1ZhYlN3cFZ2Xy1NdnRfZkQ5eUVFU01iSlhzZU1lME1CbEdHMm14dklYb3c?oc=5)
-
-2026-12-10
-
-Source: [Diabetes Australia](https://news.google.com/rss/articles/CBMif0FVX3lxTE9hYU8wSjltZnJzbnVIX1pyTUpkQk85RDFucWc1MlpGQWFBX2t6ajliSmN6Nzl2Yk90MTFTT1NrUUw2MzQ2V2JyV1liUmdsTnJ4TjFyN1ZhYlN3cFZ2Xy1NdnRfZkQ5eUVFU01iSlhzZU1lME1CbEdHMm14dklYb3c?oc=5)
-
----
-
-### [Smoking and migraine together raise stroke risk in women](https://news.google.com/rss/articles/CBMiSkFVX3lxTFA2emtma25pam1POVRKQ1dGdlJQMGhTaXJTaGRlMW9WbDJ1MmZXX214cHc2Z0M5eFBSakc2VjRfd2lKUnRNV1d4cERB?oc=5)
-
-2026-12-10
-
-Source: [سانا](https://news.google.com/rss/articles/CBMiSkFVX3lxTFA2emtma25pam1POVRKQ1dGdlJQMGhTaXJTaGRlMW9WbDJ1MmZXX214cHc2Z0M5eFBSakc2VjRfd2lKUnRNV1d4cERB?oc=5)
-
----
-
-### [Stroke explained: warning signs, risk factors and prevention (WHO) - Head Topics](https://news.google.com/rss/articles/CBMinwFBVV95cUxNWTF3NXhfM2pHaXcxa3BtcTFGanhRNkl5WVJmTlplSUZtejF6SG5xRnFLd05BSTJwMUFZZVVHdWdWeXpBYm5VTndQVEJRZ3BiR3VHWXNWSVM4QlZDQXhRQWIzU0tTUExrRmlXdm91a0lhNTBPRXNwRS15WG5JSWV3ak1MczNvSjMxUDJVRnoxMEgtcVRFenZwWFlMbEZ1d3M?oc=5)
-
-2026-12-10
-
-Source: [Head Topics](https://news.google.com/rss/articles/CBMinwFBVV95cUxNWTF3NXhfM2pHaXcxa3BtcTFGanhRNkl5WVJmTlplSUZtejF6SG5xRnFLd05BSTJwMUFZZVVHdWdWeXpBYm5VTndQVEJRZ3BiR3VHWXNWSVM4QlZDQXhRQWIzU0tTUExrRmlXdm91a0lhNTBPRXNwRS15WG5JSWV3ak1MczNvSjMxUDJVRnoxMEgtcVRFenZwWFlMbEZ1d3M?oc=5)
-
----
-
-### [Non-invasive brain stimulation therapy attempting to ‘break the stroke recovery plateau’ lands US$125,000 SVINnovation prize - NeuroNews International](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPdlFHV1l4OFNxOUpxaWJKY2hwLXpEN3VnZlZ4Z1h5OUxJaUZEeks0dXduc1VORms5TFJVMmVwbVNwclN1dkItb2F2eVRyVHJ2bzBJYmpzSFpQOVpYSzZmbVVid3ZLRVZ4T3VycGZXS2VBdWhPb0tlMnRaZEhNLUZuRklKeXFEdDluZkp1LXdscEJXWFV2ZHMtOVJGTkFTemVLcF9IYzlGMkJndUdic2QxTUJteFVFYmdxbXpoS3BLZ2VDMmF6T0ZQRjduWmhqTWhtSmpzbTh2MVhqdTJERDlHVnRtaXpmUlpCWjc3Qg?oc=5)
-
-2026-12-07
-
-Source: [NeuroNews International](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPdlFHV1l4OFNxOUpxaWJKY2hwLXpEN3VnZlZ4Z1h5OUxJaUZEeks0dXduc1VORms5TFJVMmVwbVNwclN1dkItb2F2eVRyVHJ2bzBJYmpzSFpQOVpYSzZmbVVid3ZLRVZ4T3VycGZXS2VBdWhPb0tlMnRaZEhNLUZuRklKeXFEdDluZkp1LXdscEJXWFV2ZHMtOVJGTkFTemVLcF9IYzlGMkJndUdic2QxTUJteFVFYmdxbXpoS3BLZ2VDMmF6T0ZQRjduWmhqTWhtSmpzbTh2MVhqdTJERDlHVnRtaXpmUlpCWjc3Qg?oc=5)
-
----
-
-### [Elon Musk’s father Errol hospitalized in Rome after suspected mini-stroke](https://news.google.com/rss/articles/CBMid0FVX3lxTFB1SkIxdm95SExMSXNxSmhCYWNmNUtPekxIUXo3cmV1NWJRU3lHbG5lbk1qT084RW1SM05LdnIxNC1xdkdhb3dPQzhDNkFWandPOXdFUy1kc0Jrckd4cVljSEpoZGp3NEZHQkMzRXpfNjlFaUhyZmFr?oc=5)
-
-2026-12-05
-
-Source: [CNN](https://news.google.com/rss/articles/CBMid0FVX3lxTFB1SkIxdm95SExMSXNxSmhCYWNmNUtPekxIUXo3cmV1NWJRU3lHbG5lbk1qT084RW1SM05LdnIxNC1xdkdhb3dPQzhDNkFWandPOXdFUy1kc0Jrckd4cVljSEpoZGp3NEZHQkMzRXpfNjlFaUhyZmFr?oc=5) · [Reuters](https://news.google.com/rss/articles/CBMiugFBVV95cUxQOXdUcVk3QXZjSUQxcDFfV3JGVXR0OC1sQ0VBWTdGSFJHZE11ZVBTU19wOWxTR3IwODBpSTFWMFNIRm5DX2QtcGJHQlhvekpVdGRsZ2QzZnRSWGFHWHIwYTh3NndwelBqeDRPeExYU2xGMkVCSV9vYUFOZGR5ZzAzNVp2VDBvaDZKTFg0cnpUN09EamdLNlRRSzNDODY1M1BrVTQ1dEVqWS1oVTVHRldWMHRBMnZaWlkxdnc?oc=5)
-
----
-
-### [Bodybuilder Josue Fabiano in coma after stroke as family ask fans for prayers - The Sun](https://news.google.com/rss/articles/CBMimgFBVV95cUxPVGRQYlZrQUlpVWxrTFFlVUR3b3ZIX3lxTzVkQm5nN29fQm1MbEZHZFJEOXVCSmJfd18yZDFZdFJGa1FiT0w4dnE3Y0NKVDlTLTJsbnNXWG5yMWYzNkxHM1RMcXpaTmd3WG1SU0NGbHBFZ3h3X3BTRC1CWW5FbU9BN2tDeGU1enFwNkZXUDZDNk9vcVNDYWRpUXJn?oc=5)
-
-2026-12-05
-
-Source: [The Sun](https://news.google.com/rss/articles/CBMimgFBVV95cUxPVGRQYlZrQUlpVWxrTFFlVUR3b3ZIX3lxTzVkQm5nN29fQm1MbEZHZFJEOXVCSmJfd18yZDFZdFJGa1FiT0w4dnE3Y0NKVDlTLTJsbnNXWG5yMWYzNkxHM1RMcXpaTmd3WG1SU0NGbHBFZ3h3X3BTRC1CWW5FbU9BN2tDeGU1enFwNkZXUDZDNk9vcVNDYWRpUXJn?oc=5)
-
----
-
-### [Eamonn Holmes’ son shares tough message as star remains in hospital after stroke - London Evening Standard](https://news.google.com/rss/articles/CBMiigFBVV95cUxQRHhrVUNjVkhzU3B1UU1jN0otbnVoSVpzNG5IRDM4VWNWQ0FwT2FjUVpkTFFZZEduTGZVV25WVXpNdEdYdDZrcHp2MVFEWFAyRG1JaHdPTXpPdWNrdUszeHJUSTNrbGNLa1VRS3ltQ3dMOVh4VjdKSFE2akZuS1dGeUdWRzdTLTkyTUE?oc=5)
-
-2026-12-05
-
-Source: [London Evening Standard](https://news.google.com/rss/articles/CBMiigFBVV95cUxQRHhrVUNjVkhzU3B1UU1jN0otbnVoSVpzNG5IRDM4VWNWQ0FwT2FjUVpkTFFZZEduTGZVV25WVXpNdEdYdDZrcHp2MVFEWFAyRG1JaHdPTXpPdWNrdUszeHJUSTNrbGNLa1VRS3ltQ3dMOVh4VjdKSFE2akZuS1dGeUdWRzdTLTkyTUE?oc=5)
 
 ---
 

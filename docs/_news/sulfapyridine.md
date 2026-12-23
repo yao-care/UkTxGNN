@@ -44,6 +44,26 @@ This page combines the AI-predicted indications for Sulfapyridine with the lates
 
 ## Related News (50)
 
+### [‘I Played Volleyball Through Eczema Flares for Years—Here’s What Finally Helped’ - Parade Magazine](https://news.google.com/rss/articles/CBMieEFVX3lxTE9pYzlSUHQtbnlYUXU5NDlWZDFsaHJFQXFEWTV5b2lYOXhwelhpX2RwOTRpYWp4Wld3dVdpZXdaN3NXMFhsdnB2YUo1WTBYeXd0VFFMRldTZkRJUmFEVHFZT1dHVTRoTlR2XzRRQ3JSclFTb0VqMFFDZQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">eczema</span>
+
+<span class="news-basis">Link: “eczema” → original (approved) indication</span>
+
+Source: [Parade Magazine](https://news.google.com/rss/articles/CBMieEFVX3lxTE9pYzlSUHQtbnlYUXU5NDlWZDFsaHJFQXFEWTV5b2lYOXhwelhpX2RwOTRpYWp4Wld3dVdpZXdaN3NXMFhsdnB2YUo1WTBYeXd0VFFMRldTZkRJUmFEVHFZT1dHVTRoTlR2XzRRQ3JSclFTb0VqMFFDZQ?oc=5)
+
+---
+
+### [Spinal cord nerve activity drives chronic itch in dermatitis](https://news.google.com/rss/articles/CBMirAFBVV95cUxPd1FiWWRMcVgzSEtMMENWcGdsZzg0aldiSlFYeC1STVl5aGtjQWxIS19nckdIcDdLaE1TcXU4R3dfbHdzSmRGaktJSF9kU3dzY3FBd1NlOXdjMWhUZ0ZPemJ2aEcwWTVaS1lRSThYaFNaaFgzNVlsMnlNc1ExMFFRWFVoSVJWRkk2ZktYcTQwOTREY3pwMmoyTlRnRnNwWDl6SVRfQV9JVU5ZMWJL?oc=5)
+
+2026-12-23 <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “dermatitis” → original (approved) indication</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMirAFBVV95cUxPd1FiWWRMcVgzSEtMMENWcGdsZzg0aldiSlFYeC1STVl5aGtjQWxIS19nckdIcDdLaE1TcXU4R3dfbHdzSmRGaktJSF9kU3dzY3FBd1NlOXdjMWhUZ0ZPemJ2aEcwWTVaS1lRSThYaFNaaFgzNVlsMnlNc1ExMFFRWFVoSVJWRkk2ZktYcTQwOTREY3pwMmoyTlRnRnNwWDl6SVRfQV9JVU5ZMWJL?oc=5)
+
+---
+
 ### [Palmoplantar Pustulosis Differential Diagnosis: Tinea, Eczema, and ACH - HCP Live](https://news.google.com/rss/articles/CBMinAFBVV95cUxOUnozd0NCSjlWdDE3MzNzMTZkTnY3aWtMNHN3UGNyN2FxXzZNWGtCVDdVUWVBMkt6ejFnZ3hhM1prb3RzTzZybkpORVp0cHdfWng4a1JaNGpGZ0plX1o3Y2tTbWxIc0pUbnBldVVpYzJYeFRmclo4bnhYdGJGYjB3Y25SVUdtVVE4MEZNeW1hZ0kzclVYZ19qaVRzN1Y?oc=5)
 
 2026-12-23 <span class="news-indication-tag">eczema</span>
@@ -521,26 +541,6 @@ Source: [EIN Presswire](https://news.google.com/rss/articles/CBMi8wFBVV95cUxQQTZ
 <span class="news-basis">Link: “hemoglobinuria” → predicted indication “hemoglobinuria” (L5)</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxPaEVFUnZaa1NkYkJxcGlxQzZQQjdzbnVLd1VtZWtxSmU5QmVBM1hLR3F1NzZKdUp2X29FMjFyZnVzMHJsVUZhajZvZDNFdFgtYWVjU1Y3QnQ2LVlYbVpOeThyNDFmVVJYVDJMdHRxT21WZ1Zyb1ZkTng0TjhUYnl4a1M3c2tFaDZPOEhWSFZ0TXNMYkZTWjZRT0x6T1A?oc=5)
-
----
-
-### [AI Readiness Guide for Hotels (by AIHA) - Hospitality Net](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcXVqaGdFNWJtdjZZaVQ1ei1kWHJhbE5IY1VGMmt1aVlicTlHNE43X0tuVTg0enhFdnU3M3pIemZaRC0tVFBGSFF4OTRGWURveWo1N1ZtcFA5dXRyVzM2UlVyZ3FOX1NBX1F2QUJFY3QwTG03WW42RFRmdFBxcHZqZ3hHMlhDbUpI?oc=5)
-
-2026-12-09 <span class="news-indication-tag">AIHA</span>
-
-<span class="news-basis">Link: “AIHA” → predicted indication “autoimmune hemolytic anemia” (L5)</span>
-
-Source: [Hospitality Net](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcXVqaGdFNWJtdjZZaVQ1ei1kWHJhbE5IY1VGMmt1aVlicTlHNE43X0tuVTg0enhFdnU3M3pIemZaRC0tVFBGSFF4OTRGWURveWo1N1ZtcFA5dXRyVzM2UlVyZ3FOX1NBX1F2QUJFY3QwTG03WW42RFRmdFBxcHZqZ3hHMlhDbUpI?oc=5)
-
----
-
-### [Beyond the Itch: Nigeria’s Eczema Education Gap](https://news.google.com/rss/articles/CBMiigFBVV95cUxQaUpaa2s5b2N3Mi1FQU9JSk1MVzlLZ0p2cGl1eXFtV3huMmxVZW9pTGp1eFhCOGtMblYyc0FvallxOHdCcWQwV0x1QVdLUExTMHJ2V2ZJcUhCTm5SaFMxSUtXU2RpcDkweEFMME1KN21sOW5iUzdYTUtHMlg1U0haYlFJR3J4bUZkaUE?oc=5)
-
-2026-12-09 <span class="news-indication-tag">eczema</span>
-
-<span class="news-basis">Link: “eczema” → original (approved) indication</span>
-
-Source: [Countercurrents.org](https://news.google.com/rss/articles/CBMiigFBVV95cUxQaUpaa2s5b2N3Mi1FQU9JSk1MVzlLZ0p2cGl1eXFtV3huMmxVZW9pTGp1eFhCOGtMblYyc0FvallxOHdCcWQwV0x1QVdLUExTMHJ2V2ZJcUhCTm5SaFMxSUtXU2RpcDkweEFMME1KN21sOW5iUzdYTUtHMlg1U0haYlFJR3J4bUZkaUE?oc=5)
 
 ---
 

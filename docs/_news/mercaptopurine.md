@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Mercaptopurine?">
-<strong>Mercaptopurine</strong> currently has <strong>36 news articles</strong>, with 8 predicted indications.
+<strong>Mercaptopurine</strong> currently has <strong>38 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,27 @@ This page combines the AI-predicted indications for Mercaptopurine with the late
 <p><a href="{{ '/drugs/mercaptopurine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (36)
+## Related News (38)
+
+### [Nuvation Bio Announces Positive CHMP Opinion for Taletrectinib for Patients with Advanced ROS1-Positive Non-Small Cell Lung Cancer - Investing News Network](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOTWMyMDdWR09yQlI2SzZRMkNtTmh6R0ZzbkJtRnlBbWY3Yk94LVpwN2FSNkNLbGp0LWxqTDliR29acnpYUnhnbzk0b3BTM19rc2xxTnVVTmdwdmpVcFV4N3ZQcFpiazlPYVUxQ1NOWkt3ZFZpVmhKUHphdlZuRXZTS3A4Y25NSU5xeTVHbWI4SkxudUJENnZ6RGdaZm92UTE2NHdxSm9qT3lTajJ0SXpfRk5leFhXOXFFU2lSR2s0WWF1VnpaQ2xfMEdTZk5yQ2xLTVIzSVVmMXhGNDJhSjNPMUNadDdEWEdXZVROcHZn?oc=5)
+
+2026-12-23 <span class="news-indication-tag">small cell lung cancer</span>
+
+<span class="news-basis">Link: “small cell lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
+
+Source: [Investing News Network](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOTWMyMDdWR09yQlI2SzZRMkNtTmh6R0ZzbkJtRnlBbWY3Yk94LVpwN2FSNkNLbGp0LWxqTDliR29acnpYUnhnbzk0b3BTM19rc2xxTnVVTmdwdmpVcFV4N3ZQcFpiazlPYVUxQ1NOWkt3ZFZpVmhKUHphdlZuRXZTS3A4Y25NSU5xeTVHbWI4SkxudUJENnZ6RGdaZm92UTE2NHdxSm9qT3lTajJ0SXpfRk5leFhXOXFFU2lSR2s0WWF1VnpaQ2xfMEdTZk5yQ2xLTVIzSVVmMXhGNDJhSjNPMUNadDdEWEdXZVROcHZn?oc=5)
+
+---
+
+### [Multiregional CT radiomics and clinical data for predicting benefit during immune checkpoint inhibitor-based therapy in advanced non-small cell lung cancer](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBPUWhzcUl6UmE0V01laFB3SGpaLV9TM0J0MXhKV2RldFdtMjZ1akFic1ltSU1WUko1X2VtRS1FRkFndVFLZ3A5aEI4Q2JneXNDdEM3c1JXNmRuNFh1Z3lF?oc=5)
+
+2026-12-23 <span class="news-indication-tag">small cell lung cancer</span>
+
+<span class="news-basis">Link: “small cell lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBPUWhzcUl6UmE0V01laFB3SGpaLV9TM0J0MXhKV2RldFdtMjZ1akFic1ltSU1WUko1X2VtRS1FRkFndVFLZ3A5aEI4Q2JneXNDdEM3c1JXNmRuNFh1Z3lF?oc=5)
+
+---
 
 ### [Retrospective SCLC Study Combines Four Measures to Predict Early Recurrence](https://news.google.com/rss/articles/CBMiogFBVV95cUxQbkVjOEh2UF8wREQxcGhyWWNLX09VendFbnRLQmNkcnMxRS1TSk5VYzQwQVZoeFhQUlY1RmwwNXg4dW14bkVfZHBtZmMxZzRfbnFiaThKZDBEd3gtQlFkb2FncWNhd0FKV09sVk14RlJXWjczWkFlYU9PQkdFY2VMT2pHaF9lM1ZYT3NnY0dmMkRhWXpCUFhLQ3lTcUdVUTZ6Y2c?oc=5)
 

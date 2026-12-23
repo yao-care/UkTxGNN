@@ -44,6 +44,26 @@ This page combines the AI-predicted indications for Flumethasone with the latest
 
 ## Related News (50)
 
+### [‘I Played Volleyball Through Eczema Flares for Years—Here’s What Finally Helped’ - Parade Magazine](https://news.google.com/rss/articles/CBMieEFVX3lxTE9pYzlSUHQtbnlYUXU5NDlWZDFsaHJFQXFEWTV5b2lYOXhwelhpX2RwOTRpYWp4Wld3dVdpZXdaN3NXMFhsdnB2YUo1WTBYeXd0VFFMRldTZkRJUmFEVHFZT1dHVTRoTlR2XzRRQ3JSclFTb0VqMFFDZQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">eczema</span>
+
+<span class="news-basis">Link: “eczema” → original (approved) indication</span>
+
+Source: [Parade Magazine](https://news.google.com/rss/articles/CBMieEFVX3lxTE9pYzlSUHQtbnlYUXU5NDlWZDFsaHJFQXFEWTV5b2lYOXhwelhpX2RwOTRpYWp4Wld3dVdpZXdaN3NXMFhsdnB2YUo1WTBYeXd0VFFMRldTZkRJUmFEVHFZT1dHVTRoTlR2XzRRQ3JSclFTb0VqMFFDZQ?oc=5)
+
+---
+
+### [Spinal cord nerve activity drives chronic itch in dermatitis](https://news.google.com/rss/articles/CBMirAFBVV95cUxPd1FiWWRMcVgzSEtMMENWcGdsZzg0aldiSlFYeC1STVl5aGtjQWxIS19nckdIcDdLaE1TcXU4R3dfbHdzSmRGaktJSF9kU3dzY3FBd1NlOXdjMWhUZ0ZPemJ2aEcwWTVaS1lRSThYaFNaaFgzNVlsMnlNc1ExMFFRWFVoSVJWRkk2ZktYcTQwOTREY3pwMmoyTlRnRnNwWDl6SVRfQV9JVU5ZMWJL?oc=5)
+
+2026-12-23 <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “dermatitis” → original (approved) indication</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMirAFBVV95cUxPd1FiWWRMcVgzSEtMMENWcGdsZzg0aldiSlFYeC1STVl5aGtjQWxIS19nckdIcDdLaE1TcXU4R3dfbHdzSmRGaktJSF9kU3dzY3FBd1NlOXdjMWhUZ0ZPemJ2aEcwWTVaS1lRSThYaFNaaFgzNVlsMnlNc1ExMFFRWFVoSVJWRkk2ZktYcTQwOTREY3pwMmoyTlRnRnNwWDl6SVRfQV9JVU5ZMWJL?oc=5)
+
+---
+
 ### [Palmoplantar Pustulosis Differential Diagnosis: Tinea, Eczema, and ACH - HCP Live](https://news.google.com/rss/articles/CBMinAFBVV95cUxOUnozd0NCSjlWdDE3MzNzMTZkTnY3aWtMNHN3UGNyN2FxXzZNWGtCVDdVUWVBMkt6ejFnZ3hhM1prb3RzTzZybkpORVp0cHdfWng4a1JaNGpGZ0plX1o3Y2tTbWxIc0pUbnBldVVpYzJYeFRmclo4bnhYdGJGYjB3Y25SVUdtVVE4MEZNeW1hZ0kzclVYZ19qaVRzN1Y?oc=5)
 
 2026-12-23 <span class="news-indication-tag">eczema</span>
@@ -521,26 +541,6 @@ Source: [조선일보](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUlpk
 <span class="news-basis">Link: “atopic dermatitis” → original (approved) indication</span>
 
 Source: [The Dermatology Digest](https://news.google.com/rss/articles/CBMiswFBVV95cUxPd1pMYXFwZUVMMmp5X0FDYWNnT3cyNnRHRTNZY0diSHNyYVAyNFM0WEd3R19UVlJWdjZ1MkhsNkNWcUdMLWJXZmdBUEVRTE1YVlViYUdLaE5uaTk4ejQ0aGNSRm5oV0VfMzQzNEFvRDdabjRzQmtheXhxQV9mUGl0RDNJMTdIcGF2X1BpNWttMWlkTk1ROFdRbUZLdEhmUXgweUwyZXg1UlJ2ZnkxX2lYRjYwRQ?oc=5)
-
----
-
-### [Physician Views Results: Dermatologists and primary care physicians weigh in on potential role of Kymera's KT-621 in atopic dermatitis - FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTE15YksxUzFFN29FQWpHeU1ONTJoSEtoR2M0N2JSRmxTcGhMV2p6THdQaDI4UjAyWUk5V3hnSDNuT2p5cy1QSzlxbjFzTHVwOGpoTHEw?oc=5)
-
-2026-12-08 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
-
-<span class="news-basis">Link: “atopic dermatitis” → original (approved) indication</span>
-
-Source: [FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTE15YksxUzFFN29FQWpHeU1ONTJoSEtoR2M0N2JSRmxTcGhMV2p6THdQaDI4UjAyWUk5V3hnSDNuT2p5cy1QSzlxbjFzTHVwOGpoTHEw?oc=5)
-
----
-
-### [Almirall enrols first patient in ADface study for face and neck atopic dermatitis](https://news.google.com/rss/articles/CBMiswFBVV95cUxPa1U2M1huaDhja2dsNUdOZktrbmdsT0VyYWRsRUpmVkNRblAtX1g4VGxOUnVCdW5mb1pUUVY5VUlfenp3SXVzajN0OW8wUVpldXNwVTV6ZnhoTVhoVC1mZXR4Nl9ZZko0WGJuVzE0R2ZqUm16OUMxcWVSLW9lb0cxbld6ckIyZHE2TTVZcWZaX2pDLVk3TFBscjhJYjR4SXJDQThnOGRRUlNxU050b2JJWGFURQ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
-
-<span class="news-basis">Link: “atopic dermatitis” → original (approved) indication</span>
-
-Source: [PMLiVE](https://news.google.com/rss/articles/CBMiswFBVV95cUxPa1U2M1huaDhja2dsNUdOZktrbmdsT0VyYWRsRUpmVkNRblAtX1g4VGxOUnVCdW5mb1pUUVY5VUlfenp3SXVzajN0OW8wUVpldXNwVTV6ZnhoTVhoVC1mZXR4Nl9ZZko0WGJuVzE0R2ZqUm16OUMxcWVSLW9lb0cxbld6ckIyZHE2TTVZcWZaX2pDLVk3TFBscjhJYjR4SXJDQThnOGRRUlNxU050b2JJWGFURQ?oc=5)
 
 ---
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "atopic dermatitis (eczema) News"
+title: "dermatitis (eczema) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about atopic dermatitis (eczema). 50 articles, 4 related drugs."
+description: "Health news about dermatitis (eczema). 50 articles, 4 related drugs."
 permalink: /news/eczema/
 last_modified_at: 2026-12-23
 ---
 
-# atopic dermatitis (eczema) News
+# dermatitis (eczema) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about atopic dermatitis (eczema)?">
-<strong>atopic dermatitis (eczema)</strong> currently has <strong>50 news articles</strong> and 4 related drugs.
+<p class="key-answer" data-question="What news is there about dermatitis (eczema)?">
+<strong>dermatitis (eczema)</strong> currently has <strong>50 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “atopic dermatitis” and lists the drugs in the UkTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “dermatitis” and lists the drugs in the UkTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -34,6 +34,22 @@ This page brings together the latest health news about “atopic dermatitis” a
 </div>
 
 ## Related News (50)
+
+### [‘I Played Volleyball Through Eczema Flares for Years—Here’s What Finally Helped’ - Parade Magazine](https://news.google.com/rss/articles/CBMieEFVX3lxTE9pYzlSUHQtbnlYUXU5NDlWZDFsaHJFQXFEWTV5b2lYOXhwelhpX2RwOTRpYWp4Wld3dVdpZXdaN3NXMFhsdnB2YUo1WTBYeXd0VFFMRldTZkRJUmFEVHFZT1dHVTRoTlR2XzRRQ3JSclFTb0VqMFFDZQ?oc=5)
+
+2026-12-23
+
+Source: [Parade Magazine](https://news.google.com/rss/articles/CBMieEFVX3lxTE9pYzlSUHQtbnlYUXU5NDlWZDFsaHJFQXFEWTV5b2lYOXhwelhpX2RwOTRpYWp4Wld3dVdpZXdaN3NXMFhsdnB2YUo1WTBYeXd0VFFMRldTZkRJUmFEVHFZT1dHVTRoTlR2XzRRQ3JSclFTb0VqMFFDZQ?oc=5)
+
+---
+
+### [Spinal cord nerve activity drives chronic itch in dermatitis](https://news.google.com/rss/articles/CBMirAFBVV95cUxPd1FiWWRMcVgzSEtMMENWcGdsZzg0aldiSlFYeC1STVl5aGtjQWxIS19nckdIcDdLaE1TcXU4R3dfbHdzSmRGaktJSF9kU3dzY3FBd1NlOXdjMWhUZ0ZPemJ2aEcwWTVaS1lRSThYaFNaaFgzNVlsMnlNc1ExMFFRWFVoSVJWRkk2ZktYcTQwOTREY3pwMmoyTlRnRnNwWDl6SVRfQV9JVU5ZMWJL?oc=5)
+
+2026-12-23
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMirAFBVV95cUxPd1FiWWRMcVgzSEtMMENWcGdsZzg0aldiSlFYeC1STVl5aGtjQWxIS19nckdIcDdLaE1TcXU4R3dfbHdzSmRGaktJSF9kU3dzY3FBd1NlOXdjMWhUZ0ZPemJ2aEcwWTVaS1lRSThYaFNaaFgzNVlsMnlNc1ExMFFRWFVoSVJWRkk2ZktYcTQwOTREY3pwMmoyTlRnRnNwWDl6SVRfQV9JVU5ZMWJL?oc=5)
+
+---
 
 ### [Palmoplantar Pustulosis Differential Diagnosis: Tinea, Eczema, and ACH - HCP Live](https://news.google.com/rss/articles/CBMinAFBVV95cUxOUnozd0NCSjlWdDE3MzNzMTZkTnY3aWtMNHN3UGNyN2FxXzZNWGtCVDdVUWVBMkt6ejFnZ3hhM1prb3RzTzZybkpORVp0cHdfWng4a1JaNGpGZ0plX1o3Y2tTbWxIc0pUbnBldVVpYzJYeFRmclo4bnhYdGJGYjB3Y25SVUdtVVE4MEZNeW1hZ0kzclVYZ19qaVRzN1Y?oc=5)
 
@@ -416,22 +432,6 @@ Source: [capefearinvestigative.com](https://news.google.com/rss/articles/CBMifkF
 2026-12-07
 
 Source: [NewBeauty](https://news.google.com/rss/articles/CBMiggFBVV95cUxON2VHeXlnbm9CbklrQnlpc0tUMF9GUW1kQ1ZmYXVNX0hOcnpzRktUT2hpS0cyWHRfQzQ1cUEwN3VqMWZyaHE5UklfVzFYSDA3UlpWNFUyc2lfYXNlVGdhNTdWSkVYVmhGY3FuZjJ5VFJqVXlMcEpRWGYxRUYwYTNrX2VB?oc=5)
-
----
-
-### [Kelly Rowland Says Her Eczema Has a Mind of Its Own](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5hVzdEVThERFFlWHhHMlJMb0Q5aXdRSW9XLTZfdlZ3ZlpLN3A4YVgyYjcxQVlDQlRibXhXcWJpbC1kelRISlZuTV9iTklnYTBWYlZfaXBKQUxhNmZnZmhKeg?oc=5)
-
-2026-12-07
-
-Source: [NewBeauty](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5hVzdEVThERFFlWHhHMlJMb0Q5aXdRSW9XLTZfdlZ3ZlpLN3A4YVgyYjcxQVlDQlRibXhXcWJpbC1kelRISlZuTV9iTklnYTBWYlZfaXBKQUxhNmZnZmhKeg?oc=5)
-
----
-
-### [Kids' Eczema May Come With a Second Skin Problem](https://news.google.com/rss/articles/CBMilAFBVV95cUxQM0c5MTN5VG1TQmxPQjdvaGRZVmlPWEZoRHotSmFUV1FvV1o0bVY1eW41SDY0WFVySVNKaFU4OF90UkFrS0JYZXJ6d1FjVHZNTEtaMHRIdmg4MndORkRjT0tKdVFoUTJYdXlaS0FMZ2VOalJaSmI5R3A2S1Bpc1B4Q0RTcXNJcHBpWktIRjBYcWhzR0FO?oc=5)
-
-2026-12-07
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMilAFBVV95cUxQM0c5MTN5VG1TQmxPQjdvaGRZVmlPWEZoRHotSmFUV1FvV1o0bVY1eW41SDY0WFVySVNKaFU4OF90UkFrS0JYZXJ6d1FjVHZNTEtaMHRIdmg4MndORkRjT0tKdVFoUTJYdXlaS0FMZ2VOalJaSmI5R3A2S1Bpc1B4Q0RTcXNJcHBpWktIRjBYcWhzR0FO?oc=5)
 
 ---
 

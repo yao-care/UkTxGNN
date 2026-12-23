@@ -43,6 +43,96 @@ This page combines the AI-predicted indications for Dronedarone with the latest 
 
 ## Related News (50)
 
+### [Dave Keuning To Undergo Heart Surgery After Stroke And Home Invasion](https://news.google.com/rss/articles/CBMie0FVX3lxTFA4Z21LSlB0cnBVNXM2TFA5V3lQTzE4NFlQd2llNFdfaDYwelNIcEpzcnFvQ09Sd2FlY1lMeDNIRHVoNFFkcTJxdEZLUVBPSklqRFVVandhUEhmT1FweWxWUkpTcVl2SFViWTJFS2MwRW9Za0tZa05VcXJuVQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
+
+Source: [Noise11](https://news.google.com/rss/articles/CBMie0FVX3lxTFA4Z21LSlB0cnBVNXM2TFA5V3lQTzE4NFlQd2llNFdfaDYwelNIcEpzcnFvQ09Sd2FlY1lMeDNIRHVoNFFkcTJxdEZLUVBPSklqRFVVandhUEhmT1FweWxWUkpTcVl2SFViWTJFS2MwRW9Za0tZa05VcXJuVQ?oc=5)
+
+---
+
+### [BioAge Labs showed its drug could reduce heart attack and stroke risk. Here's why the stock still fell. - The Business Journals](https://news.google.com/rss/articles/CBMipwFBVV95cUxOcEtMMTFOa3pqa1F1OWQxck1VbUc2ZVBadTVVM2tCclVXODkyTk81M1B4eDNnWk1HMEVUS1RJTndXcC1FeGp0Q3k2RW1xdG92RkFCZ3htTThkWXhsb1ZJejVicUItalFpeV91SGJVSjhsaW0wMldITHpCd0d5Y3NNSTRDS2dwRFJtUWZHRUZtUjM5N1VEOXpEckNFS2l4Q2F1OTVOWUJENA?oc=5)
+
+2026-12-23 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
+
+Source: [The Business Journals](https://news.google.com/rss/articles/CBMipwFBVV95cUxOcEtMMTFOa3pqa1F1OWQxck1VbUc2ZVBadTVVM2tCclVXODkyTk81M1B4eDNnWk1HMEVUS1RJTndXcC1FeGp0Q3k2RW1xdG92RkFCZ3htTThkWXhsb1ZJejVicUItalFpeV91SGJVSjhsaW0wMldITHpCd0d5Y3NNSTRDS2dwRFJtUWZHRUZtUjM5N1VEOXpEckNFS2l4Q2F1OTVOWUJENA?oc=5)
+
+---
+
+### [The Killers' star set to undergo more surgery after suffering stroke and terrifying home raid - The Mirror](https://news.google.com/rss/articles/CBMikgFBVV95cUxPUjFyWjVmV215dk41WlJLVF92WmxzY0RqblBGdUllUk12cy1rbHRkNnAxdWYtX2ItOGRqeTNmUUxzZTFOdFRZNmtJOGxuSmFCMUdSdVpMMzlRdWpCZThiM2N4UDBjMHZJTEE4X01xaVhwQW0yeS1fMHZQSmJveE42djVDa2pwT0xieUNRUVJaX3Y2d9IBlwFBVV95cUxOeVJ3eWpRR1NtN0dzeDMtQ01wVTFRdmZOdEdOdFpZWUkwWHdYSkpNdm1UaUptREFEVHUxNnhvVjQwQVBIcUZzZXlKTjFBSlRVSE5LVTFxLS1wcGpyMW1CSHZKWlZxLTFIQlRDc1VMWlptS081cFNBb1hpY2lNSThmcDliNkNOUmRZZENJZlliWGNMVUwtSXRv?oc=5)
+
+2026-12-23 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
+
+Source: [The Mirror](https://news.google.com/rss/articles/CBMikgFBVV95cUxPUjFyWjVmV215dk41WlJLVF92WmxzY0RqblBGdUllUk12cy1rbHRkNnAxdWYtX2ItOGRqeTNmUUxzZTFOdFRZNmtJOGxuSmFCMUdSdVpMMzlRdWpCZThiM2N4UDBjMHZJTEE4X01xaVhwQW0yeS1fMHZQSmJveE42djVDa2pwT0xieUNRUVJaX3Y2d9IBlwFBVV95cUxOeVJ3eWpRR1NtN0dzeDMtQ01wVTFRdmZOdEdOdFpZWUkwWHdYSkpNdm1UaUptREFEVHUxNnhvVjQwQVBIcUZzZXlKTjFBSlRVSE5LVTFxLS1wcGpyMW1CSHZKWlZxLTFIQlRDc1VMWlptS081cFNBb1hpY2lNSThmcDliNkNOUmRZZENJZlliWGNMVUwtSXRv?oc=5)
+
+---
+
+### [Occupational therapist wins award for helping stroke patient return home - Lynn News](https://news.google.com/rss/articles/CBMiowFBVV95cUxNbDJ0amwzV3J1V3lwT1JxZ01ueDdqUWFabkVCSTdXNmRSYVlQaHhPaWI4bFk1UE1LOWdWdFI3bGVIb2FZWDVoelk2Skl4RHhCY3JNNFNTVDl4M3BGU2lpTExlRjBLVHAxYjZHZjNxVWF5MnpqUWlrOGZ6cVp5QkRXVGpVazlfcEpLTUhLdVYtdHg5X1dnLXY1WkJ6c1Z0a003RUV3?oc=5)
+
+2026-12-23 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
+
+Source: [Lynn News](https://news.google.com/rss/articles/CBMiowFBVV95cUxNbDJ0amwzV3J1V3lwT1JxZ01ueDdqUWFabkVCSTdXNmRSYVlQaHhPaWI4bFk1UE1LOWdWdFI3bGVIb2FZWDVoelk2Skl4RHhCY3JNNFNTVDl4M3BGU2lpTExlRjBLVHAxYjZHZjNxVWF5MnpqUWlrOGZ6cVp5QkRXVGpVazlfcEpLTUhLdVYtdHg5X1dnLXY1WkJ6c1Z0a003RUV3?oc=5)
+
+---
+
+### [A multi-session EEG and upper extremity assessment dataset during stroke rehabilitation with the ReHand-BCI](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ScE9yQTFmYy1YbFVRcnlrdUlTeTFxVWlaSnkwZnV2bTh0UmtuVWtSQ0ZQR2Y3Y0diNXd4dmdvU25yb21SZFlqbzUwellvbWdPLWlYSlRDMy1fN3htdElN?oc=5)
+
+2026-12-23 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ScE9yQTFmYy1YbFVRcnlrdUlTeTFxVWlaSnkwZnV2bTh0UmtuVWtSQ0ZQR2Y3Y0diNXd4dmdvU25yb21SZFlqbzUwellvbWdPLWlYSlRDMy1fN3htdElN?oc=5)
+
+---
+
+### [QEH Occupational Therapist recognised for supporting stroke patient - QEH Media Hub](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZjA3S1djRmFZT0FwMnpoQTZaUG1rbDhaejNFeEFnZmo4cEdWUlEtNVdEc00tTXlaXzZCWHlOQ094LU40SWZ1U3pJdkV1OEIyenJNN1djdUl0YkMyX0F1VjNneUpXTHloWHBfdVlvcmVCRUNuR1pCZkFDOFRPOWhwemEtbVZDLUdpcV9GNWpnQ3N0dDJqWW9xQ3drSUxjTGM1Vmh1T3Fsekw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
+
+Source: [QEH Media Hub](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZjA3S1djRmFZT0FwMnpoQTZaUG1rbDhaejNFeEFnZmo4cEdWUlEtNVdEc00tTXlaXzZCWHlOQ094LU40SWZ1U3pJdkV1OEIyenJNN1djdUl0YkMyX0F1VjNneUpXTHloWHBfdVlvcmVCRUNuR1pCZkFDOFRPOWhwemEtbVZDLUdpcV9GNWpnQ3N0dDJqWW9xQ3drSUxjTGM1Vmh1T3Fsekw?oc=5)
+
+---
+
+### [Busy and festive time for Bexhill Stroke Support Group](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPX0JNQW9oNW9tQjNqcG5tQklpTkhFRm5PamZ6RFBqNlVockdUazJEZldCOEtXWk1YTVk5Wm5hVnRUUFE4aEV1SkJyN2hjaW1mLXdBZWRrTDJGRlliNDFiQjBSSjBzS1lOQlVVdk05ekhOcTRfNGlTUDZZUmExSVNnbVZ5SVhHbTBHYVZuQ0F4Q3NKX1RZcjNTb2JXUldheXdxVGhiUU9weVE?oc=5)
+
+2026-12-23 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
+
+Source: [SussexWorld](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPX0JNQW9oNW9tQjNqcG5tQklpTkhFRm5PamZ6RFBqNlVockdUazJEZldCOEtXWk1YTVk5Wm5hVnRUUFE4aEV1SkJyN2hjaW1mLXdBZWRrTDJGRlliNDFiQjBSSjBzS1lOQlVVdk05ekhOcTRfNGlTUDZZUmExSVNnbVZ5SVhHbTBHYVZuQ0F4Q3NKX1RZcjNTb2JXUldheXdxVGhiUU9weVE?oc=5)
+
+---
+
+### [Stroke After Lymphoma Linked to Higher Risk for Mortality](https://news.google.com/rss/articles/CBMirAFBVV95cUxNTVdZZWZGZnlDTFR3aUkzYm5MZ2tCc1NoWDRGWElJeTZhNlljSXJYOGhKLTQ2WkJPdldXRWczaEt3TjkyYWNKVGJrZUVPMXpWeklITFpRa1A2anItcWRNOVRnY3czeUpCVjl6U25GaHhnWXBpR08xY0pxZFloX0xELUNKeGk0WHc4dWN6dnAySmNXUHE4VWRaSm1hNkdwc1F1REg1RHhsMXVxQUNQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMirAFBVV95cUxNTVdZZWZGZnlDTFR3aUkzYm5MZ2tCc1NoWDRGWElJeTZhNlljSXJYOGhKLTQ2WkJPdldXRWczaEt3TjkyYWNKVGJrZUVPMXpWeklITFpRa1A2anItcWRNOVRnY3czeUpCVjl6U25GaHhnWXBpR08xY0pxZFloX0xELUNKeGk0WHc4dWN6dnAySmNXUHE4VWRaSm1hNkdwc1F1REg1RHhsMXVxQUNQ?oc=5)
+
+---
+
+### [Ribo Submits Phase 2 CTA for RBD1119 in Secondary Stroke Prevention - The Clinical Trial Vanguard](https://news.google.com/rss/articles/CBMisAFBVV95cUxNdEY5Yy1HZ0tfNnViN0cydlU1RHVNSDlMd3FuLWxKMDFjM0dvTDdhTEtPUjVkb3ZuRDhiMU0xX2ZZWlJ0dU9FSDVaVW5WWFEtam9ybGFGZThIc0ZmaTdTTkJfZlNiRXBCeHBNU3N3ODlMSTVSTWpwSFhjWWQxT0Q5Q1FsMWVWMnp0SGdnVUx5MnBsRFVXTUNpNnBBV2luakZVcE80WjRhQnFINmhobXZLQw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
+
+Source: [The Clinical Trial Vanguard](https://news.google.com/rss/articles/CBMisAFBVV95cUxNdEY5Yy1HZ0tfNnViN0cydlU1RHVNSDlMd3FuLWxKMDFjM0dvTDdhTEtPUjVkb3ZuRDhiMU0xX2ZZWlJ0dU9FSDVaVW5WWFEtam9ybGFGZThIc0ZmaTdTTkJfZlNiRXBCeHBNU3N3ODlMSTVSTWpwSFhjWWQxT0Q5Q1FsMWVWMnp0SGdnVUx5MnBsRFVXTUNpNnBBV2luakZVcE80WjRhQnFINmhobXZLQw?oc=5)
+
+---
+
 ### [Horizon FCB’s ‘Melodic Therapy’ helps Arabic-speaking stroke survivors find their voice again - Campaign Brief Asia](https://news.google.com/rss/articles/CBMizAFBVV95cUxQajJ2Wm82THAwQ2pRSkNhb1pfdHpwR0dCTmttWkNPVmE5MjZkc3YxUEZhbDBIcVZKQW53SFJ3X3FnUFpWbWdMai1WRHFpdVVpbXE4bWc0Nk10aGtwbW9ZNjZuT1FsV25KSFk0UjczWmc5QWt3TGkyU0pCRi03Y2xYQkhNTUtHTktIcWRFRmVjTU9EZTFqSlJfQ1dhLWVvUl9TbDBKeEpYMUx3eUg0elhCcjNVWmxCWUNhWG1sODFKbVY2U2xYdTYtUkt4QUU?oc=5)
 
 2026-12-23 <span class="news-indication-tag">stroke</span>
@@ -450,96 +540,6 @@ Source: [Cambridge News](https://news.google.com/rss/articles/CBMikAFBVV95cUxNSH
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
 
 Source: [Wales Online](https://news.google.com/rss/articles/CBMijAFBVV95cUxPa0JuMkhITTI4X2xxQmhSREZKbldJVnNmRTU4SWdoVmpwXzk2WDQ3YWlfUURfYjZLSmZpelJmZWpsMkE3UExDdnE0QXk3SUZ0X0tYWXVNQUhBTVlDcjVuTnh6VFR5VHBZaEZ4Z1EzV3I4TUNvQm8tZXNpZE1xZVdORmtpUFQyZVJKc19LWNIBkgFBVV95cUxPZkxQVF8xdDlHN0ZiNUd6bkVaN3hvNnFSYVE0TWF6RVFmOTZNamNsOFBLdHVVRVVrbmFWMTdrRC1MQzNjVGhkWWJSUWxUNHlNSFhJRVkyWHlrZk5FdkJ1bmJzRWdOUm5BbmpoZzhiWi02NHNHMG95cUoyazFaUEFxYm01M3puNkpicFZBNWoxZUNXZw?oc=5)
-
----
-
-### [History of Migraines, Smoking Tied to Increased Early Stroke Risk in Women - Respiratory Therapy](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQRHpCRF9Vd3VfSjNua0tWRUMzZjhlTHY4LThVeThnRkZuSjJ4WUF3d2lhbjFuMU5ZTEdRMW01QWFwbXNTY0hPR3dMdXJieXVJVXlrRnBJQVdPUWxlMGNnbEdFTmh0OUdNbGotb0hrNzJtQy03X3huMkZ0TmVBNm94UXlMV1gyeW90QXRVUUxQVXdaTDBnc0wtNlF2MEVoaWF2bzBLTFlpSzdnTWpaTFdobUttb1pVaVIxUmQwbURtMkxhMGpSMWNhUmVKTEJHQkNZdXc?oc=5)
-
-2026-12-11 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
-
-Source: [Respiratory Therapy](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQRHpCRF9Vd3VfSjNua0tWRUMzZjhlTHY4LThVeThnRkZuSjJ4WUF3d2lhbjFuMU5ZTEdRMW01QWFwbXNTY0hPR3dMdXJieXVJVXlrRnBJQVdPUWxlMGNnbEdFTmh0OUdNbGotb0hrNzJtQy03X3huMkZ0TmVBNm94UXlMV1gyeW90QXRVUUxQVXdaTDBnc0wtNlF2MEVoaWF2bzBLTFlpSzdnTWpaTFdobUttb1pVaVIxUmQwbURtMkxhMGpSMWNhUmVKTEJHQkNZdXc?oc=5)
-
----
-
-### [Migraine and Smoking Each Raise Premature Stroke Risk, Danish Study Finds, With Highest Risk in Women With Both](https://news.google.com/rss/articles/CBMijgFBVV95cUxOYzY0ZmNfWVd3bE01VE81eXM1WmR0YVU2bl9qT3BaQ2taZjlaNW1jbTlNYk52eU5PWENMX3JnaUZ1OWNVVFg2OUZCVDZRZ2E4WmhWSHotVHFDN2RZaDVFWC1PcnVPT1AxajVFQzAzUjBfZ1VsX3Bkcm1zYUdwRjRKZ3lCS3FHRm9pOGxQdXJn?oc=5)
-
-2026-12-11 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
-
-Source: [Wisevoter](https://news.google.com/rss/articles/CBMijgFBVV95cUxOYzY0ZmNfWVd3bE01VE81eXM1WmR0YVU2bl9qT3BaQ2taZjlaNW1jbTlNYk52eU5PWENMX3JnaUZ1OWNVVFg2OUZCVDZRZ2E4WmhWSHotVHFDN2RZaDVFWC1PcnVPT1AxajVFQzAzUjBfZ1VsX3Bkcm1zYUdwRjRKZ3lCS3FHRm9pOGxQdXJn?oc=5)
-
----
-
-### [BBC doctor's 3am stroke advice after teen's holiday nightmare - Cambridge News](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOd0VISTBnNjRvTFlBQ1Y5ek9iRDB5S3pXVF9xWkdEVlEwMm5qTnZIOHpLeWVLYlRwbTFkYnZId1ZZdk1CbGI2SjRHaWs2LUx2UFNpYWM1dGJ3Q0kyV0NLRHhQZGxtMjZiNXU2eTNBSGQ4bWR2V2w1MnJ0N2U5R0xqSTNKaWRBR3JZc2Rj?oc=5)
-
-2026-12-11 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
-
-Source: [Cambridge News](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOd0VISTBnNjRvTFlBQ1Y5ek9iRDB5S3pXVF9xWkdEVlEwMm5qTnZIOHpLeWVLYlRwbTFkYnZId1ZZdk1CbGI2SjRHaWs2LUx2UFNpYWM1dGJ3Q0kyV0NLRHhQZGxtMjZiNXU2eTNBSGQ4bWR2V2w1MnJ0N2U5R0xqSTNKaWRBR3JZc2Rj?oc=5)
-
----
-
-### [Eamonn Holmes death - doctor's stroke symptom warning to over-35s - Cambridge News](https://news.google.com/rss/articles/CBMikgFBVV95cUxQcm9aTWlpcjRMYTFOSnJIa3c2YTBoQ21WblEyNTlLc1Y2V203SVozdFlVM19fRXc1VzlreUZXRm00S2RCUU4wLURRTk9UbVNfVEtvQlRCc3FCVE5lOFNIREYwLXltdndpc1pwbXduXy1FdTF6bFU3QkNKUFRGX3pIM3EtZV9Xd080NnRlamRTWGhxQQ?oc=5)
-
-2026-12-10 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
-
-Source: [Cambridge News](https://news.google.com/rss/articles/CBMikgFBVV95cUxQcm9aTWlpcjRMYTFOSnJIa3c2YTBoQ21WblEyNTlLc1Y2V203SVozdFlVM19fRXc1VzlreUZXRm00S2RCUU4wLURRTk9UbVNfVEtvQlRCc3FCVE5lOFNIREYwLXltdndpc1pwbXduXy1FdTF6bFU3QkNKUFRGX3pIM3EtZV9Xd080NnRlamRTWGhxQQ?oc=5)
-
----
-
-### [Eamonn Holmes death at 67 - doctor's stroke symptom warning to over-35s - Yorkshire Live](https://news.google.com/rss/articles/CBMilAFBVV95cUxQRDdhSGxVNl9hNEl3dXZqaXl0RTlpeDhKSlBJcE1Nc2QzbFN0V0oyWDJ2WXV1MnpyWk1US1VLdDhZMVdGbGNSMWs2dG1hU3M5cERTWkc2Ym1uTl9qbWdvc1hPbVF3dHVqT2h3SVNVTkttLUw3LWhxaVJVaXVCcG95aW9mcFhOQ05qSU5Nc24wWUJmaHRa0gGUAUFVX3lxTFBEN2FIbFU2X2E0SXd1dmppeXRFOWl4OEpKUElwTU1zZDNsU3RXSjJYMnZZdXUyenJaTVRLVUt0OFkxV0ZsY1IxazZ0bWFTczlwRFNaRzZibW5OX2ptZ29zWE9tUXd0dWpPaHdJU1VOS20tTDctaHFpUlVpdUJwb3lpb2ZwWE5DTmpJTk1zbjBZQmZodFo?oc=5)
-
-2026-12-10 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
-
-Source: [Yorkshire Live](https://news.google.com/rss/articles/CBMilAFBVV95cUxQRDdhSGxVNl9hNEl3dXZqaXl0RTlpeDhKSlBJcE1Nc2QzbFN0V0oyWDJ2WXV1MnpyWk1US1VLdDhZMVdGbGNSMWs2dG1hU3M5cERTWkc2Ym1uTl9qbWdvc1hPbVF3dHVqT2h3SVNVTkttLUw3LWhxaVJVaXVCcG95aW9mcFhOQ05qSU5Nc24wWUJmaHRa0gGUAUFVX3lxTFBEN2FIbFU2X2E0SXd1dmppeXRFOWl4OEpKUElwTU1zZDNsU3RXSjJYMnZZdXUyenJaTVRLVUt0OFkxV0ZsY1IxazZ0bWFTczlwRFNaRzZibW5OX2ptZ29zWE9tUXd0dWpPaHdJU1VOS20tTDctaHFpUlVpdUJwb3lpb2ZwWE5DTmpJTk1zbjBZQmZodFo?oc=5)
-
----
-
-### [Stroke awareness and prevention - Diabetes Australia](https://news.google.com/rss/articles/CBMif0FVX3lxTE9hYU8wSjltZnJzbnVIX1pyTUpkQk85RDFucWc1MlpGQWFBX2t6ajliSmN6Nzl2Yk90MTFTT1NrUUw2MzQ2V2JyV1liUmdsTnJ4TjFyN1ZhYlN3cFZ2Xy1NdnRfZkQ5eUVFU01iSlhzZU1lME1CbEdHMm14dklYb3c?oc=5)
-
-2026-12-10 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
-
-Source: [Diabetes Australia](https://news.google.com/rss/articles/CBMif0FVX3lxTE9hYU8wSjltZnJzbnVIX1pyTUpkQk85RDFucWc1MlpGQWFBX2t6ajliSmN6Nzl2Yk90MTFTT1NrUUw2MzQ2V2JyV1liUmdsTnJ4TjFyN1ZhYlN3cFZ2Xy1NdnRfZkQ5eUVFU01iSlhzZU1lME1CbEdHMm14dklYb3c?oc=5)
-
----
-
-### [Smoking and migraine together raise stroke risk in women](https://news.google.com/rss/articles/CBMiSkFVX3lxTFA2emtma25pam1POVRKQ1dGdlJQMGhTaXJTaGRlMW9WbDJ1MmZXX214cHc2Z0M5eFBSakc2VjRfd2lKUnRNV1d4cERB?oc=5)
-
-2026-12-10 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
-
-Source: [سانا](https://news.google.com/rss/articles/CBMiSkFVX3lxTFA2emtma25pam1POVRKQ1dGdlJQMGhTaXJTaGRlMW9WbDJ1MmZXX214cHc2Z0M5eFBSakc2VjRfd2lKUnRNV1d4cERB?oc=5)
-
----
-
-### [Stroke explained: warning signs, risk factors and prevention (WHO) - Head Topics](https://news.google.com/rss/articles/CBMinwFBVV95cUxNWTF3NXhfM2pHaXcxa3BtcTFGanhRNkl5WVJmTlplSUZtejF6SG5xRnFLd05BSTJwMUFZZVVHdWdWeXpBYm5VTndQVEJRZ3BiR3VHWXNWSVM4QlZDQXhRQWIzU0tTUExrRmlXdm91a0lhNTBPRXNwRS15WG5JSWV3ak1MczNvSjMxUDJVRnoxMEgtcVRFenZwWFlMbEZ1d3M?oc=5)
-
-2026-12-10 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
-
-Source: [Head Topics](https://news.google.com/rss/articles/CBMinwFBVV95cUxNWTF3NXhfM2pHaXcxa3BtcTFGanhRNkl5WVJmTlplSUZtejF6SG5xRnFLd05BSTJwMUFZZVVHdWdWeXpBYm5VTndQVEJRZ3BiR3VHWXNWSVM4QlZDQXhRQWIzU0tTUExrRmlXdm91a0lhNTBPRXNwRS15WG5JSWV3ak1MczNvSjMxUDJVRnoxMEgtcVRFenZwWFlMbEZ1d3M?oc=5)
-
----
-
-### [Non-invasive brain stimulation therapy attempting to ‘break the stroke recovery plateau’ lands US$125,000 SVINnovation prize - NeuroNews International](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPdlFHV1l4OFNxOUpxaWJKY2hwLXpEN3VnZlZ4Z1h5OUxJaUZEeks0dXduc1VORms5TFJVMmVwbVNwclN1dkItb2F2eVRyVHJ2bzBJYmpzSFpQOVpYSzZmbVVid3ZLRVZ4T3VycGZXS2VBdWhPb0tlMnRaZEhNLUZuRklKeXFEdDluZkp1LXdscEJXWFV2ZHMtOVJGTkFTemVLcF9IYzlGMkJndUdic2QxTUJteFVFYmdxbXpoS3BLZ2VDMmF6T0ZQRjduWmhqTWhtSmpzbTh2MVhqdTJERDlHVnRtaXpmUlpCWjc3Qg?oc=5)
-
-2026-12-07 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
-
-Source: [NeuroNews International](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPdlFHV1l4OFNxOUpxaWJKY2hwLXpEN3VnZlZ4Z1h5OUxJaUZEeks0dXduc1VORms5TFJVMmVwbVNwclN1dkItb2F2eVRyVHJ2bzBJYmpzSFpQOVpYSzZmbVVid3ZLRVZ4T3VycGZXS2VBdWhPb0tlMnRaZEhNLUZuRklKeXFEdDluZkp1LXdscEJXWFV2ZHMtOVJGTkFTemVLcF9IYzlGMkJndUdic2QxTUJteFVFYmdxbXpoS3BLZ2VDMmF6T0ZQRjduWmhqTWhtSmpzbTh2MVhqdTJERDlHVnRtaXpmUlpCWjc3Qg?oc=5)
 
 ---
 

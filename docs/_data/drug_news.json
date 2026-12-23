@@ -622,7 +622,7 @@
     {
       "url": "/news/baclofen/",
       "title": "Baclofen News",
-      "count": 38
+      "count": 39
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -631,8 +631,8 @@
     },
     {
       "url": "/news/nicotine-dependence/",
-      "title": "nicotine addiction (nicotine dependence) News",
-      "count": 5
+      "title": "tobacco addiction (nicotine dependence) News",
+      "count": 6
     }
   ],
   "/drugs/benzbromarone/": [
@@ -1017,12 +1017,12 @@
     {
       "url": "/news/chlorambucil/",
       "title": "Chlorambucil News",
-      "count": 25
+      "count": 27
     },
     {
       "url": "/news/small-cell-lung-carcinoma/",
-      "title": "SCLC (small cell lung carcinoma) News",
-      "count": 25
+      "title": "small cell lung cancer (small cell lung carcinoma) News",
+      "count": 27
     }
   ],
   "/drugs/chloroquine/": [
@@ -1499,7 +1499,7 @@
     },
     {
       "url": "/news/eczema/",
-      "title": "atopic dermatitis (eczema) News",
+      "title": "dermatitis (eczema) News",
       "count": 50
     },
     {
@@ -2418,7 +2418,7 @@
     },
     {
       "url": "/news/eczema/",
-      "title": "atopic dermatitis (eczema) News",
+      "title": "dermatitis (eczema) News",
       "count": 50
     },
     {
@@ -2850,12 +2850,12 @@
     {
       "url": "/news/isocarboxazid/",
       "title": "Isocarboxazid News",
-      "count": 33
+      "count": 34
     },
     {
       "url": "/news/post-traumatic-stress-disorder/",
-      "title": "PTSD (post-traumatic stress disorder) News",
-      "count": 14
+      "title": "shell shock (post-traumatic stress disorder) News",
+      "count": 15
     },
     {
       "url": "/news/agoraphobia/",
@@ -3336,12 +3336,12 @@
     {
       "url": "/news/mercaptopurine/",
       "title": "Mercaptopurine News",
-      "count": 36
+      "count": 38
     },
     {
       "url": "/news/small-cell-lung-carcinoma/",
-      "title": "SCLC (small cell lung carcinoma) News",
-      "count": 25
+      "title": "small cell lung cancer (small cell lung carcinoma) News",
+      "count": 27
     },
     {
       "url": "/news/myeloid-leukemia/",
@@ -4257,7 +4257,7 @@
     },
     {
       "url": "/news/eczema/",
-      "title": "atopic dermatitis (eczema) News",
+      "title": "dermatitis (eczema) News",
       "count": 50
     },
     {
@@ -5204,7 +5204,7 @@
     },
     {
       "url": "/news/eczema/",
-      "title": "atopic dermatitis (eczema) News",
+      "title": "dermatitis (eczema) News",
       "count": 50
     },
     {

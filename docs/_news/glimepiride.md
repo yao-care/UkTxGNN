@@ -53,13 +53,13 @@ Source: [Minichart](https://news.google.com/rss/articles/CBMinAJBVV95cUxOSEZ5V2V
 
 ---
 
-### [Mivocabtagene Autoleucel Gets FDA Priority Review for Stiff Person Syndrome - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivAFBVV95cUxQejlOX0FDRmgtelNzeE1Hd1dkeENtc0hoYzFJb1A5VUNSUUM4LVo1V1NfODVZVVQzd0wxZUxuektQMllucXVpdWlGbVJoclpoR0dfNElzaUdmQl9wa2Y5VGhFY2dvLXBpRXdzRTZGT21EY2xzV3QwQ0paekZWcFgyb3VrLWhnVHFYeHN3SGt5Y1MyQjVER21hTzZBaXZHOFRfeFBreHNrYVFBTHVyeWlEOURYT1B4NkxQMnJtNQ?oc=5)
+### [Mivocabtagene Autoleucel Gets FDA Priority Review for Stiff Person Syndrome - Neurology Advisor](https://news.google.com/rss/articles/CBMiswFBVV95cUxQdGNBWWtWcVktdGNYdGJfMElRbjl0ZFBWY203SnBEdGhyc0tLYkk5ZWFlSV9xYXZNNUN0WEpPdC1heTdUWTRsSXRBRm13VmdWRlFUQTZOSjRGdVowcXZBcDc2clNQWURES1hUQkRwQkliVDJJT0dCYWQzSko4NFFCaHFOdXZFTHdUVjZmUVhMdFFMWURsd3ZpR2xsMmFDYkI5UkVET1YwSmh0cjVCNlU3Zm9tdw?oc=5)
 
 2026-12-21 <span class="news-indication-tag">stiff person syndrome</span>
 
 <span class="news-basis">Link: “stiff person syndrome” → predicted indication “classic stiff person syndrome” (L5)</span>
 
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivAFBVV95cUxQejlOX0FDRmgtelNzeE1Hd1dkeENtc0hoYzFJb1A5VUNSUUM4LVo1V1NfODVZVVQzd0wxZUxuektQMllucXVpdWlGbVJoclpoR0dfNElzaUdmQl9wa2Y5VGhFY2dvLXBpRXdzRTZGT21EY2xzV3QwQ0paekZWcFgyb3VrLWhnVHFYeHN3SGt5Y1MyQjVER21hTzZBaXZHOFRfeFBreHNrYVFBTHVyeWlEOURYT1B4NkxQMnJtNQ?oc=5) · [Neurology Advisor](https://news.google.com/rss/articles/CBMiswFBVV95cUxQdGNBWWtWcVktdGNYdGJfMElRbjl0ZFBWY203SnBEdGhyc0tLYkk5ZWFlSV9xYXZNNUN0WEpPdC1heTdUWTRsSXRBRm13VmdWRlFUQTZOSjRGdVowcXZBcDc2clNQWURES1hUQkRwQkliVDJJT0dCYWQzSko4NFFCaHFOdXZFTHdUVjZmUVhMdFFMWURsd3ZpR2xsMmFDYkI5UkVET1YwSmh0cjVCNlU3Zm9tdw?oc=5)
+Source: [Neurology Advisor](https://news.google.com/rss/articles/CBMiswFBVV95cUxQdGNBWWtWcVktdGNYdGJfMElRbjl0ZFBWY203SnBEdGhyc0tLYkk5ZWFlSV9xYXZNNUN0WEpPdC1heTdUWTRsSXRBRm13VmdWRlFUQTZOSjRGdVowcXZBcDc2clNQWURES1hUQkRwQkliVDJJT0dCYWQzSko4NFFCaHFOdXZFTHdUVjZmUVhMdFFMWURsd3ZpR2xsMmFDYkI5UkVET1YwSmh0cjVCNlU3Zm9tdw?oc=5)
 
 ---
 

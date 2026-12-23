@@ -1,7 +1,1570 @@
 {
-  "generated": "2026-12-23T14:17:50.096432+00:00",
-  "count": 1535,
+  "generated": "2026-12-23T23:30:24.207551+00:00",
+  "count": 1550,
   "news": [
+    {
+      "id": "1fff836c516a",
+      "title": "Dave Keuning To Undergo Heart Surgery After Stroke And Home Invasion",
+      "published": "2026-12-23T22:38:46+00:00",
+      "sources": [
+        {
+          "name": "Noise11",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA4Z21LSlB0cnBVNXM2TFA5V3lQTzE4NFlQd2llNFdfaDYwelNIcEpzcnFvQ09Sd2FlY1lMeDNIRHVoNFFkcTJxdEZLUVBPSklqRFVVandhUEhmT1FweWxWUkpTcVl2SFViWTJFS2MwRW9Za0tZa05VcXJuVQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "stroke",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4bb3c7fdafeb",
+      "title": "BioAge Labs showed its drug could reduce heart attack and stroke risk. Here's why the stock still fell. - The Business Journals",
+      "published": "2026-12-23T20:58:00+00:00",
+      "sources": [
+        {
+          "name": "The Business Journals",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcEtMMTFOa3pqa1F1OWQxck1VbUc2ZVBadTVVM2tCclVXODkyTk81M1B4eDNnWk1HMEVUS1RJTndXcC1FeGp0Q3k2RW1xdG92RkFCZ3htTThkWXhsb1ZJejVicUItalFpeV91SGJVSjhsaW0wMldITHpCd0d5Y3NNSTRDS2dwRFJtUWZHRUZtUjM5N1VEOXpEckNFS2l4Q2F1OTVOWUJENA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "stroke",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4fe2544a0da8",
+      "title": "‘I Played Volleyball Through Eczema Flares for Years—Here’s What Finally Helped’ - Parade Magazine",
+      "published": "2026-12-23T19:48:29+00:00",
+      "sources": [
+        {
+          "name": "Parade Magazine",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9pYzlSUHQtbnlYUXU5NDlWZDFsaHJFQXFEWTV5b2lYOXhwelhpX2RwOTRpYWp4Wld3dVdpZXdaN3NXMFhsdnB2YUo1WTBYeXd0VFFMRldTZkRJUmFEVHFZT1dHVTRoTlR2XzRRQ3JSclFTb0VqMFFDZQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eczema",
+          "keyword": "eczema",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "3c11261e2413",
+      "title": "The Killers' star set to undergo more surgery after suffering stroke and terrifying home raid - The Mirror",
+      "published": "2026-12-23T18:43:09+00:00",
+      "sources": [
+        {
+          "name": "The Mirror",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUjFyWjVmV215dk41WlJLVF92WmxzY0RqblBGdUllUk12cy1rbHRkNnAxdWYtX2ItOGRqeTNmUUxzZTFOdFRZNmtJOGxuSmFCMUdSdVpMMzlRdWpCZThiM2N4UDBjMHZJTEE4X01xaVhwQW0yeS1fMHZQSmJveE42djVDa2pwT0xieUNRUVJaX3Y2d9IBlwFBVV95cUxOeVJ3eWpRR1NtN0dzeDMtQ01wVTFRdmZOdEdOdFpZWUkwWHdYSkpNdm1UaUptREFEVHUxNnhvVjQwQVBIcUZzZXlKTjFBSlRVSE5LVTFxLS1wcGpyMW1CSHZKWlZxLTFIQlRDc1VMWlptS081cFNBb1hpY2lNSThmcDliNkNOUmRZZENJZlliWGNMVUwtSXRv?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "stroke",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2803a3696db1",
+      "title": "Spinal cord nerve activity drives chronic itch in dermatitis",
+      "published": "2026-12-23T18:23:00+00:00",
+      "sources": [
+        {
+          "name": "News-Medical",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPd1FiWWRMcVgzSEtMMENWcGdsZzg0aldiSlFYeC1STVl5aGtjQWxIS19nckdIcDdLaE1TcXU4R3dfbHdzSmRGaktJSF9kU3dzY3FBd1NlOXdjMWhUZ0ZPemJ2aEcwWTVaS1lRSThYaFNaaFgzNVlsMnlNc1ExMFFRWFVoSVJWRkk2ZktYcTQwOTREY3pwMmoyTlRnRnNwWDl6SVRfQV9JVU5ZMWJL?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eczema",
+          "keyword": "dermatitis",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "37bc147fc51c",
+      "title": "Nuvation Bio Announces Positive CHMP Opinion for Taletrectinib for Patients with Advanced ROS1-Positive Non-Small Cell Lung Cancer - Investing News Network",
+      "published": "2026-12-23T16:54:39+00:00",
+      "sources": [
+        {
+          "name": "Investing News Network",
+          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOTWMyMDdWR09yQlI2SzZRMkNtTmh6R0ZzbkJtRnlBbWY3Yk94LVpwN2FSNkNLbGp0LWxqTDliR29acnpYUnhnbzk0b3BTM19rc2xxTnVVTmdwdmpVcFV4N3ZQcFpiazlPYVUxQ1NOWkt3ZFZpVmhKUHphdlZuRXZTS3A4Y25NSU5xeTVHbWI4SkxudUJENnZ6RGdaZm92UTE2NHdxSm9qT3lTajJ0SXpfRk5leFhXOXFFU2lSR2s0WWF1VnpaQ2xfMEdTZk5yQ2xLTVIzSVVmMXhGNDJhSjNPMUNadDdEWEdXZVROcHZn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "small cell lung carcinoma",
+          "keyword": "small cell lung cancer",
+          "related_drugs": [
+            {
+              "slug": "chlorambucil",
+              "name": "Chlorambucil",
+              "url": "/drugs/chlorambucil/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2011b1067e4d",
+      "title": "Multiregional CT radiomics and clinical data for predicting benefit during immune checkpoint inhibitor-based therapy in advanced non-small cell lung cancer",
+      "published": "2026-12-23T15:17:41+00:00",
+      "sources": [
+        {
+          "name": "Nature",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBPUWhzcUl6UmE0V01laFB3SGpaLV9TM0J0MXhKV2RldFdtMjZ1akFic1ltSU1WUko1X2VtRS1FRkFndVFLZ3A5aEI4Q2JneXNDdEM3c1JXNmRuNFh1Z3lF?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "small cell lung carcinoma",
+          "keyword": "small cell lung cancer",
+          "related_drugs": [
+            {
+              "slug": "chlorambucil",
+              "name": "Chlorambucil",
+              "url": "/drugs/chlorambucil/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fc10044e5557",
+      "title": "Occupational therapist wins award for helping stroke patient return home - Lynn News",
+      "published": "2026-12-23T14:49:00+00:00",
+      "sources": [
+        {
+          "name": "Lynn News",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbDJ0amwzV3J1V3lwT1JxZ01ueDdqUWFabkVCSTdXNmRSYVlQaHhPaWI4bFk1UE1LOWdWdFI3bGVIb2FZWDVoelk2Skl4RHhCY3JNNFNTVDl4M3BGU2lpTExlRjBLVHAxYjZHZjNxVWF5MnpqUWlrOGZ6cVp5QkRXVGpVazlfcEpLTUhLdVYtdHg5X1dnLXY1WkJ6c1Z0a003RUV3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "stroke",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "872dd0d50a28",
+      "title": "A multi-session EEG and upper extremity assessment dataset during stroke rehabilitation with the ReHand-BCI",
+      "published": "2026-12-23T13:43:41+00:00",
+      "sources": [
+        {
+          "name": "Nature",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ScE9yQTFmYy1YbFVRcnlrdUlTeTFxVWlaSnkwZnV2bTh0UmtuVWtSQ0ZQR2Y3Y0diNXd4dmdvU25yb21SZFlqbzUwellvbWdPLWlYSlRDMy1fN3htdElN?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "stroke",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9535763c96cf",
+      "title": "QEH Occupational Therapist recognised for supporting stroke patient - QEH Media Hub",
+      "published": "2026-12-23T13:30:40+00:00",
+      "sources": [
+        {
+          "name": "QEH Media Hub",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZjA3S1djRmFZT0FwMnpoQTZaUG1rbDhaejNFeEFnZmo4cEdWUlEtNVdEc00tTXlaXzZCWHlOQ094LU40SWZ1U3pJdkV1OEIyenJNN1djdUl0YkMyX0F1VjNneUpXTHloWHBfdVlvcmVCRUNuR1pCZkFDOFRPOWhwemEtbVZDLUdpcV9GNWpnQ3N0dDJqWW9xQ3drSUxjTGM1Vmh1T3Fsekw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "stroke",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "af0d356db2fa",
+      "title": "Alcohol and tobacco addiction taking hold among schoolchildren",
+      "published": "2026-12-23T12:54:24+00:00",
+      "sources": [
+        {
+          "name": "myRepublica",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQb3VBSnVSaXRTdGdLcHZYZnlkUFRmbmNkYWQtNFdzeHNtdC0yWEVoaVlOYm8wTldQam82bHJwLUhfc1UzZE9FT1RnbmExcHlLbVIxeU1rYThqS0NmMVZTOGE1c0hnRVdMRENSYzBNeGozRWlUT0RnM1NUWE5VRGxTNU1LVWJoUXlkRHM4YWEzT1F0azljU2RmLVFNRUlkeWFnRnZ0Z2hlQTN1Xzl4TWJtMHM5S0o1bU5U?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "nicotine dependence",
+          "keyword": "tobacco addiction",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "091d501f54a7",
+      "title": "Busy and festive time for Bexhill Stroke Support Group",
+      "published": "2026-12-23T12:52:00+00:00",
+      "sources": [
+        {
+          "name": "SussexWorld",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPX0JNQW9oNW9tQjNqcG5tQklpTkhFRm5PamZ6RFBqNlVockdUazJEZldCOEtXWk1YTVk5Wm5hVnRUUFE4aEV1SkJyN2hjaW1mLXdBZWRrTDJGRlliNDFiQjBSSjBzS1lOQlVVdk05ekhOcTRfNGlTUDZZUmExSVNnbVZ5SVhHbTBHYVZuQ0F4Q3NKX1RZcjNTb2JXUldheXdxVGhiUU9weVE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "stroke",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "56a972be7df3",
+      "title": "Taking ibuprofen daily? Here's a safer way to ease pain - Daily Mail",
+      "published": "2026-12-23T12:34:22+00:00",
+      "sources": [
+        {
+          "name": "Daily Mail",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSjZFUWhpd2xCZjAyLXZKQVg2WkFySjdjLW1jN0owQ0NjYS1HQ1ZJOURiN1o0Mm5vb0NwZENHSW9jcG5zQzRMdWdPTnRxZERVTXE2YVFiWDI4S1BIcms5Q1NVcTBBVXY4dktKQXZhUXFyOWNJMWtGZ1gtN2g3Y0wxa1dkckFnVVY3b2pyX3lKQkZEZ3RVYjZ1Y09LdUktRUwzRmNFaGEzSlVLU2ZKMVRZ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "ibuprofen",
+          "name": "Ibuprofen",
+          "slug": "ibuprofen",
+          "url": "/drugs/ibuprofen/"
+        }
+      ]
+    },
+    {
+      "id": "62a80ba443c2",
+      "title": "Stroke After Lymphoma Linked to Higher Risk for Mortality",
+      "published": "2026-12-23T10:27:26+00:00",
+      "sources": [
+        {
+          "name": "Medscape",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTVdZZWZGZnlDTFR3aUkzYm5MZ2tCc1NoWDRGWElJeTZhNlljSXJYOGhKLTQ2WkJPdldXRWczaEt3TjkyYWNKVGJrZUVPMXpWeklITFpRa1A2anItcWRNOVRnY3czeUpCVjl6U25GaHhnWXBpR08xY0pxZFloX0xELUNKeGk0WHc4dWN6dnAySmNXUHE4VWRaSm1hNkdwc1F1REg1RHhsMXVxQUNQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "stroke",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c7577f538b42",
+      "title": "Ribo Submits Phase 2 CTA for RBD1119 in Secondary Stroke Prevention - The Clinical Trial Vanguard",
+      "published": "2026-12-23T07:41:18+00:00",
+      "sources": [
+        {
+          "name": "The Clinical Trial Vanguard",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdEY5Yy1HZ0tfNnViN0cydlU1RHVNSDlMd3FuLWxKMDFjM0dvTDdhTEtPUjVkb3ZuRDhiMU0xX2ZZWlJ0dU9FSDVaVW5WWFEtam9ybGFGZThIc0ZmaTdTTkJfZlNiRXBCeHBNU3N3ODlMSTVSTWpwSFhjWWQxT0Q5Q1FsMWVWMnp0SGdnVUx5MnBsRFVXTUNpNnBBV2luakZVcE80WjRhQnFINmhobXZLQw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "stroke",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9a999903f845",
+      "title": "Horizon FCB’s ‘Melodic Therapy’ helps Arabic-speaking stroke survivors find their voice again - Campaign Brief Asia",
+      "published": "2026-12-23T05:33:27+00:00",
+      "sources": [
+        {
+          "name": "Campaign Brief Asia",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQajJ2Wm82THAwQ2pRSkNhb1pfdHpwR0dCTmttWkNPVmE5MjZkc3YxUEZhbDBIcVZKQW53SFJ3X3FnUFpWbWdMai1WRHFpdVVpbXE4bWc0Nk10aGtwbW9ZNjZuT1FsV25KSFk0UjczWmc5QWt3TGkyU0pCRi03Y2xYQkhNTUtHTktIcWRFRmVjTU9EZTFqSlJfQ1dhLWVvUl9TbDBKeEpYMUx3eUg0elhCcjNVWmxCWUNhWG1sODFKbVY2U2xYdTYtUkt4QUU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "stroke",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dfb12b6fad7e",
+      "title": "Tennessee Woman Calls Out CVS Pharmacist for Eating Peanut Butter M&M’s Before She Suffered an Alleged Severe Allergic Reaction: ‘You’re Going to Be Fine’ - NewsBreak: Local News & Alerts",
+      "published": "2026-12-23T03:00:00+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOYllvWThwRVpnX1p4cFdMMlhLbl9kZkpOR2lNU19aWm0zeVFldEN5Mm1JbWNDQk5kV0tDRFhuVEI0SDMySGJ1eDVqeldmS3VPdGVxYUN5M0VoMTAzV04wUlhBSUR6a25tZXZ6SE5qbVo5a0ROdnpSbS1ZQzhLYnFDNW00RWhma2l3VU4xUVhLcnBfNVV5VC1xTHBzN2ZlQWtaUTV4TzB2eHJQN09oR2dLVjZJeFdtak1PZFNnS0h3SVNTZFNKT3ZHR0VWS3FGYjVKRy1rdUxLQjRSU2NXR2RvZHVqVk5DMF9iSkxZZHNpUVhwN1pUX19TdlpVaHNZVkhfVmFqRXJsOEJoY0FNWnFMQzNJbHNLSVR1RDdLUDh3RGVsQQ?oc=5"
+        },
+        {
+          "name": "The Nerd Stash",
+          "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPbFhTM2YtTm4weFNNTEhWNWFnTVo3MDBFdjFwcjhUOVpOWmVpWGx4NHNMRmhPWUdGNF8xSWJSSXVmTDYycXFFLXg0c1BaVUZYdDZnUGh4eHZVNXVEVGgzU0RXTTlBUlp0cXp2eTZMU1U4dXZPT0NNYV9Sb3dGRTg5Ul9PWU0zUTRyY2NOdTE4VUdYc3ZudnZMZS11M1Qzbm9IYlgxSWJQYUhDQVRYYThSZFdQZ0hIbWxRVF9wM2hPZG1uaFJNYy1PSEhpS2QzR21weXVtOFZOZndaSGprcHlna1hXN3l0Z3ZCUHVtWUF1bEtCUVF3MnZYbThCczlmd2hxVENTVw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anaphylaxis",
+          "keyword": "severe allergic reaction",
+          "related_drugs": [
+            {
+              "slug": "cocaine",
+              "name": "Cocaine",
+              "url": "/drugs/cocaine/"
+            },
+            {
+              "slug": "ipratropium",
+              "name": "Ipratropium",
+              "url": "/drugs/ipratropium/"
+            },
+            {
+              "slug": "methocarbamol",
+              "name": "Methocarbamol",
+              "url": "/drugs/methocarbamol/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            },
+            {
+              "slug": "sulthiame",
+              "name": "Sulthiame",
+              "url": "/drugs/sulthiame/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a71b4cee3731",
+      "title": "No fingerprints? Woman with eczema toe-printed for LTO student permit",
+      "published": "2026-12-22T23:41:34+00:00",
+      "sources": [
+        {
+          "name": "ABS-CBN",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQX1FUUmpwT3JaUG9jRGc4Mll0cF80bmRybkVKbGJteGEtWDRYNUJTSGVNSl9iWmtuWVFZR1ZsR2hRRmJ5UGcwRE1iVUVPTHVoLVBxeXBqSkpMNUplU25FMkpTWk1hZlBnd2loWV92QTEyVFNYbHNvNmNyaXloUjVuVWx5ZU1wdUFfMTdmR2pYazNNb3o5LXdCV1Z6TUM2WHc4Qkxaem9GSW1URW1JaC00bW9tcjJxaDJaQ0ljdA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eczema",
+          "keyword": "eczema",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "999517f325ca",
+      "title": "Kyverna (KYTX) 8-K: FDA Accepts BLA for Miv-cel in Stiff Person Syndrome, Grants Priority Review — PDUFA Set for June 15, 2027",
+      "published": "2026-12-22T18:03:00+00:00",
+      "sources": [
+        {
+          "name": "Minichart",
+          "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOSEZ5V2VyWkZNVWxnemJ3ekZhYm93aUpNZ2VXZ1NHbkFlVXVTcWdoYXA0QWdodVczaDdza05QS2d0SElRMjRHUjU5b2xjOVVRWFVqWHQ1clZhME85M0huTmRVNFF4a0JpUjM3T0g4bkZ4Um8tTmZGRVFFYmpwMy0wNUdTVnhZYW9tdTRRTjI0T0hEWXV4am9lajI2YWpqUHpqWlpGSjlrREhTMEJWOTk2YzBDLVpFb0d6MXloV1Bmc3dTNjU0Z3ZOUWwwSWphQU5GMjY1VWJPQ2Q5RzZ1QU4yZUFiamY1Q2RfQWJkUGlFQjE0Ym81LS1RVEVuMk0tNUUtWFZtUTFMdmxwZGsta2xIVURSeTB1WkNlWWlGNQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "classic stiff person syndrome",
+          "keyword": "stiff person syndrome",
+          "related_drugs": [
+            {
+              "slug": "acarbose",
+              "name": "Acarbose",
+              "url": "/drugs/acarbose/"
+            },
+            {
+              "slug": "glimepiride",
+              "name": "Glimepiride",
+              "url": "/drugs/glimepiride/"
+            },
+            {
+              "slug": "metformin",
+              "name": "Metformin",
+              "url": "/drugs/metformin/"
+            },
+            {
+              "slug": "pioglitazone",
+              "name": "Pioglitazone",
+              "url": "/drugs/pioglitazone/"
+            },
+            {
+              "slug": "vildagliptin",
+              "name": "Vildagliptin",
+              "url": "/drugs/vildagliptin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5c13c021a939",
+      "title": "Michigan State basketball's Coen Carr scored 11 of his 17 points against Gonzags in the second half, a sign the senior's knee tendinitis is healing. See link below ⬇️\n\n📸 Griffin C. Hooper, Getty Images",
+      "published": "2026-12-22T13:30:07+00:00",
+      "sources": [
+        {
+          "name": "Facebook",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOYUxfY3Z2WUtkTF9aVEZzNmkxdExLa1ZuV2lZckl6TEVoN3Z2d3lFRlZfaGM5cnJCQnd5VXE1VEpiSkVPQVVMWjNvNWc0ZFQzbUtrRGR2MS1VZ1lmcnZKZDBYOWNhZFhrM29mMl9ScFFtLUl0dUhBOFM0SUg0NWw2SXljbVRtck9aYVg3OG9zcmtMbTg4aENVNnFHLWpYVlZxMDZmTGkzR3hCMG1faFlzZGRQM01uNXVYMG84TUFKVXBTcmdBZTE0VHl6aWZaQ1VDT1BJZE5XdXNLUTdPeWNJNQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "tendinitis",
+          "keyword": "tendinitis",
+          "related_drugs": [
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "pregabalin",
+              "name": "Pregabalin",
+              "url": "/drugs/pregabalin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fdeb8dba659c",
+      "title": "\"Thought it was a skin tag\": Nick Ferrari reveals how a routine This Morning visit led to his skin cancer diagnosis - Soap Central",
+      "published": "2026-12-22T12:56:57+00:00",
+      "sources": [
+        {
+          "name": "Soap Central",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNM1I1T0NUSVhzYzY3UjBFQ1BaaWoxdUlQSHVKUUFmTWNYM0NGenFIdGJOeGxOUW1HYUZaWGtRQnZpTndwT0JETk4xNGY1WUEyRUtuOGVwbXNVcjJ1c05saVFRTS0xeldGankzazFNNzJBc0F4R0ktYWRuT3R6MFpUbGMwOG1KVnBVZ0ZSWWpVUGhWYUxYNENhYVAzSzlSbWFkMzZGYmZCNWU3TmJ5VENzc2ZiRHp0UGF5T3lGNUgza3A1aVpGTHplemFrU2k?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fibroepithelial polyp",
+          "keyword": "skin tag",
+          "related_drugs": [
+            {
+              "slug": "budesonide",
+              "name": "Budesonide",
+              "url": "/drugs/budesonide/"
+            },
+            {
+              "slug": "flunisolide",
+              "name": "Flunisolide",
+              "url": "/drugs/flunisolide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1eda9014841b",
+      "title": "Woman suffers severe allergic reaction near Lakeside Drive, Macon MO - NewsBreak: Local News & Alerts",
+      "published": "2026-12-22T11:33:40+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSWhYODFFSTNoUHIwMGFVeTY1ZUx6RFRYRlJ0NkZ3dk9kWU91dDdIWXpGZkJlWmRrTFRFamNpa1FYYnZITTU2cjlwaFJ1cTFhOEh3WWV3bF9oaW1BaFQ2Z01pM3Q0djZnX214Q1YxblF6bzFpR3JpMUVYaHduRUJQR1NKQkhJdkk3eVJvd0Z1dVVETk1KUmhJQVBfQmwzaU5sWVZKcnUybUVVNDNUS2tCZ2lMeHA5Sy1CcGgwT3dES0lhUDQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anaphylaxis",
+          "keyword": "severe allergic reaction",
+          "related_drugs": [
+            {
+              "slug": "cocaine",
+              "name": "Cocaine",
+              "url": "/drugs/cocaine/"
+            },
+            {
+              "slug": "ipratropium",
+              "name": "Ipratropium",
+              "url": "/drugs/ipratropium/"
+            },
+            {
+              "slug": "methocarbamol",
+              "name": "Methocarbamol",
+              "url": "/drugs/methocarbamol/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            },
+            {
+              "slug": "sulthiame",
+              "name": "Sulthiame",
+              "url": "/drugs/sulthiame/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "76199c9f379a",
+      "title": "What To Know About Vitamin D Deficiency and Hair Loss - Cleveland Clinic Health Essentials",
+      "published": "2026-12-22T05:08:25+00:00",
+      "sources": [
+        {
+          "name": "Cleveland Clinic Health Essentials",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAzYVBscURCamtvYk5jdk1oX3Ezak1UeU50WFRPcmE3N2FyZmNYaTF6cDFmNG5DQkZzazEweVhTbU1tSS1lU1BQRWw4S1NfbUpONTJ1ZHpUUEc1TG9yTy1idzVqNlZMdG1OelRqcEtEbEhiV2M?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "hair loss",
+          "related_drugs": [
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "diazoxide",
+              "name": "Diazoxide",
+              "url": "/drugs/diazoxide/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "moxonidine",
+              "name": "Moxonidine",
+              "url": "/drugs/moxonidine/"
+            },
+            {
+              "slug": "naphazoline",
+              "name": "Naphazoline",
+              "url": "/drugs/naphazoline/"
+            },
+            {
+              "slug": "nicorandil",
+              "name": "Nicorandil",
+              "url": "/drugs/nicorandil/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            },
+            {
+              "slug": "tenoxicam",
+              "name": "Tenoxicam",
+              "url": "/drugs/tenoxicam/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cf667b1fa0a9",
+      "title": "Fighter Jon Jones in pain to sleeplessness, UFC reappearance dream shaken",
+      "published": "2026-12-22T02:35:12+00:00",
+      "sources": [
+        {
+          "name": "Laodong.vn",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOY1dhVFZBa3hjUnVnRWR6a1QzdnRlcmZBcU1MMFF3TnhOdnZkSjRJRUREZFZBTndna3JvMldjOVJ4VkRBa2wtVkRYZzdMS1hLSDBhNUd1T1dSTzhCNC00cGdneTVRLUVrNWtEMnNFeC1vZnhfYlVwYTFKZHN3OVY3NUdkQXR4dU1XVVVpME41eGd1cmM4UlBGQjg0dWJvVGQ5eVhRWERNRTQyWVRZREVj?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sleep disorder, initiating and maintaining sleep",
+          "keyword": "sleeplessness",
+          "related_drugs": [
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0ce8458b825f",
+      "title": "Mike Evans Dealing With Bilateral Achilles Tendinitis and Why Protecting Him Is the Ultimate Priority for the 49ers - NewsBreak: Local News & Alerts",
+      "published": "2026-12-22T00:46:58+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxObW1ENEl1dk9iZVU0WWZvbjB5WGpaN0s5UWRuMDk4S0pPaWVRUGFyQzNzSWQ0WHBab3d4d1c2b1dYUjNIZDBYb0JDSkJ4ejdiTG1MTk9xT0NwNzR5ME9TOUM3bEl4cmktUE1Zd1Z2UUNjMlUtMFNiSHQzRFZITUhmOF8wbGRWNzd1azR6SW16eXY3U3I0MW1MaW1pWVNiTDh2eURKSnNON21KT0ZkVTg3N003Z0RCV3BnZjZ2bVlobWU1bkZGUm9sckNWTTgxUnZxSV83NUZVaEFGeDhKMWJCTmtDUF81UExOWnpvMHpMS1BJZVJiZWF0X1RSU011NjZXdVlodE5ORHdOOUly?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "tendinitis",
+          "keyword": "tendinitis",
+          "related_drugs": [
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "pregabalin",
+              "name": "Pregabalin",
+              "url": "/drugs/pregabalin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b4cfe1cc1921",
+      "title": "Person has severe allergic reaction in Cupertino, Cupertino CA - NewsBreak: Local News & Alerts",
+      "published": "2026-12-21T13:24:40+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPLUJUTnRmaFUzQ3l3SGloWkQzZHMtMjZPYTJVd2lzbDRDeXAweGFubGh6Y1pHWDl6OEVhWkxCSkZvckFpcGhVOGc1S05JRzE2MmhLeEYycUFiV1JDcFVKQzlFVk5xX2N0R1o4a0lzLTBSZkMzLU8xcm9hZ3pTRjFsbGpuLUdZc3NMTFlmMkVtVVJMUVVDcEVBd3Fzc2hwcng2WHBvWnAwb0sxYml4YVJLVm5vWk1yRG00TUFaeU00RmFwTGNzZ2RnNzNpNndzVWl6LTBJ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anaphylaxis",
+          "keyword": "severe allergic reaction",
+          "related_drugs": [
+            {
+              "slug": "cocaine",
+              "name": "Cocaine",
+              "url": "/drugs/cocaine/"
+            },
+            {
+              "slug": "ipratropium",
+              "name": "Ipratropium",
+              "url": "/drugs/ipratropium/"
+            },
+            {
+              "slug": "methocarbamol",
+              "name": "Methocarbamol",
+              "url": "/drugs/methocarbamol/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            },
+            {
+              "slug": "sulthiame",
+              "name": "Sulthiame",
+              "url": "/drugs/sulthiame/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cd2f2fd56571",
+      "title": "Treating combat fatigue (shell shock) during World War I",
+      "published": "2026-12-21T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Britannica",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQV1piTFJfcjNpRXljN2JSc0ZxLWNpNS1pUjhTZUVadE5UMWt3ZV9LUnJoN3NxeVU5eElmNDFPQWRzNEpmMXlTSy1oMGRadW5XUTdqQjRKMXdMZFNNRGxCVGhya3lQeUZzeXpJRGNkcDhOMnBWalJmVklxc2NRWmx1LUpuWWk2S3MtbDhoVzlUUkV5Ql82Zm4xeWtzZW1mUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "post-traumatic stress disorder",
+          "keyword": "shell shock",
+          "related_drugs": [
+            {
+              "slug": "isocarboxazid",
+              "name": "Isocarboxazid",
+              "url": "/drugs/isocarboxazid/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7b61426046e6",
+      "title": "Mivocabtagene Autoleucel Gets FDA Priority Review for Stiff Person Syndrome - Neurology Advisor",
+      "published": "2026-12-21T05:00:00+00:00",
+      "sources": [
+        {
+          "name": "Neurology Advisor",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdGNBWWtWcVktdGNYdGJfMElRbjl0ZFBWY203SnBEdGhyc0tLYkk5ZWFlSV9xYXZNNUN0WEpPdC1heTdUWTRsSXRBRm13VmdWRlFUQTZOSjRGdVowcXZBcDc2clNQWURES1hUQkRwQkliVDJJT0dCYWQzSko4NFFCaHFOdXZFTHdUVjZmUVhMdFFMWURsd3ZpR2xsMmFDYkI5UkVET1YwSmh0cjVCNlU3Zm9tdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "classic stiff person syndrome",
+          "keyword": "stiff person syndrome",
+          "related_drugs": [
+            {
+              "slug": "acarbose",
+              "name": "Acarbose",
+              "url": "/drugs/acarbose/"
+            },
+            {
+              "slug": "glimepiride",
+              "name": "Glimepiride",
+              "url": "/drugs/glimepiride/"
+            },
+            {
+              "slug": "metformin",
+              "name": "Metformin",
+              "url": "/drugs/metformin/"
+            },
+            {
+              "slug": "pioglitazone",
+              "name": "Pioglitazone",
+              "url": "/drugs/pioglitazone/"
+            },
+            {
+              "slug": "vildagliptin",
+              "name": "Vildagliptin",
+              "url": "/drugs/vildagliptin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4840bd638209",
+      "title": "Ilyang Pharmaceutical Jumps 17% After Noltec Ulcer-Prevention Trial Meets Goal - BigGo Finance",
+      "published": "2026-12-21T01:35:00+00:00",
+      "sources": [
+        {
+          "name": "BigGo Finance",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ockNpdTRUNlpvS3dWUXFwWkoyeElhSUVCQmg1YjZ3ZEtQSE04eTFoakJPS1dUZXRyN3FYRXJ4T3d0cFFzY2FaR1l4Um83Y2tjVllhaWxyTG5FZXo5OWV2Z082bFVaQTJEMkFTdk9PNFh6UnlSeFE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "peptic ulcer disease",
+          "keyword": "ulcer",
+          "related_drugs": [
+            {
+              "slug": "flavoxate",
+              "name": "Flavoxate",
+              "url": "/drugs/flavoxate/"
+            },
+            {
+              "slug": "oxybutynin",
+              "name": "Oxybutynin",
+              "url": "/drugs/oxybutynin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1a9992b9059b",
+      "title": "Ilyang Pharmaceutical shares rise 10% after ulcer prevention trial",
+      "published": "2026-12-21T00:23:00+00:00",
+      "sources": [
+        {
+          "name": "Chosunbiz",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNeG5OUk53c0NhaVNkYVQ3RXNGQUZ4M2R5STk2bGxDT3pUQWlGZWQyQXNvaGx4X2xGbE5peXc4TmtmbW5KYUptOXpQdEJKMVhLUDNYRzRnUU4zMmJUNHVCMnVuaVhOcHlDVV9wNm12a2hRWlR1X1Z1WFJuLTQ0NHpIWdIBlAFBVV95cUxNVmdTSHB6Y0NlMXdrNE9jQzFzbkNPZFBRQTlSaDZhMkNvaElfaVNUMFdmNnRZdlpPMjlxMXpkMDAwb3QtOG5wRUYyY3pTUEF6R2JHWXNwcTBYeUNENUZUa1MxWUN3emxOLUQzaU5Nc0phZU9JWS1ObjQtRm1Dbm4tNmRZT3NGMTFNNHFUMXdoTF93Wm9N?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "peptic ulcer disease",
+          "keyword": "ulcer",
+          "related_drugs": [
+            {
+              "slug": "flavoxate",
+              "name": "Flavoxate",
+              "url": "/drugs/flavoxate/"
+            },
+            {
+              "slug": "oxybutynin",
+              "name": "Oxybutynin",
+              "url": "/drugs/oxybutynin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4f855697a7da",
+      "title": "Person has severe allergic reaction at Groton apartment, Groton CT - NewsBreak: Local News & Alerts",
+      "published": "2026-12-20T19:47:30+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQTRUWWFwNWQzdjZLMTQ5Z0NvYlhIS21qMHVZQlJ3QmdIX09BbU9fUE1pUkhjSGdzUzdHOXJuY252NmpwbjlodnlFZkxhQ29adkdOQklOMzB1SHByUTBDWkJtNlNqbGFtTjNnMVd1MDJaN2RTcERIODJ3dC11TU5mTWJadEtidXhIVEZfUWlWODdQeFZmQUlfeC03SjAzRTVlbkFGRnBaR3VKb0lWdGN6WW1SZXJsa3UyS1FEclltVzU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anaphylaxis",
+          "keyword": "severe allergic reaction",
+          "related_drugs": [
+            {
+              "slug": "cocaine",
+              "name": "Cocaine",
+              "url": "/drugs/cocaine/"
+            },
+            {
+              "slug": "ipratropium",
+              "name": "Ipratropium",
+              "url": "/drugs/ipratropium/"
+            },
+            {
+              "slug": "methocarbamol",
+              "name": "Methocarbamol",
+              "url": "/drugs/methocarbamol/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            },
+            {
+              "slug": "sulthiame",
+              "name": "Sulthiame",
+              "url": "/drugs/sulthiame/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "23a59ea5195b",
+      "title": "Phoenix Woman Finds Relief From Trigeminal Neuralgia Pain",
+      "published": "2026-12-20T13:56:54+00:00",
+      "sources": [
+        {
+          "name": "Hoodline",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWFVDN3JRSG9BYVZIOGpqY0FKMERtS0ktd0NjTVJkdFJQbzBxcGJ3c0dQMXhha1FHcUdzRi1LelBZaHRfZXlpd3VlTmxJYjNUOXloSUhYQzE0Zk02NFJmSlZEbVV1eGJYUGtoVmVnVW40TG4tNmtMTEpsNkRkbThkcjJSV3BTWXpGaENDUllGZTF6a2xsclk4?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "neuralgia",
+          "keyword": "neuralgia",
+          "related_drugs": [
+            {
+              "slug": "caffeine",
+              "name": "Caffeine",
+              "url": "/drugs/caffeine/"
+            },
+            {
+              "slug": "prilocaine",
+              "name": "Prilocaine",
+              "url": "/drugs/prilocaine/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "trigeminal neuralgia",
+          "keyword": "trigeminal neuralgia",
+          "related_drugs": [
+            {
+              "slug": "felbamate",
+              "name": "Felbamate",
+              "url": "/drugs/felbamate/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "phenytoin",
+              "name": "Phenytoin",
+              "url": "/drugs/phenytoin/"
+            },
+            {
+              "slug": "primidone",
+              "name": "Primidone",
+              "url": "/drugs/primidone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "978ece7b894a",
+      "title": "Accepting the ‘Suicide Disease’ with love and hope - Santa Clarita Valley Signal",
+      "published": "2026-12-19T22:08:41+00:00",
+      "sources": [
+        {
+          "name": "Santa Clarita Valley Signal",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMUxfRWczRUpYaDEwVkMxWWhmQW1ONnRkUjh6a0RRelB0YXdpTUNDQVhoTGlTWXIzUmp5QjktSWFBOU5FODZJU09BSVZMbXpZN2JvTnFxVElFWmZZUk81SldORmhVSEFVMGNRYWNoSll4LVB6LUJjakJfZXZWaUNaM005X1l5QQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "trigeminal neuralgia",
+          "keyword": "suicide disease",
+          "related_drugs": [
+            {
+              "slug": "felbamate",
+              "name": "Felbamate",
+              "url": "/drugs/felbamate/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "phenytoin",
+              "name": "Phenytoin",
+              "url": "/drugs/phenytoin/"
+            },
+            {
+              "slug": "primidone",
+              "name": "Primidone",
+              "url": "/drugs/primidone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e029ee5c56cf",
+      "title": "Spontaneous Coronary Artery Dissection Can Mimic a Panic Attack in Women, Heart Attack Symptoms Explained",
+      "published": "2026-12-19T13:00:00+00:00",
+      "sources": [
+        {
+          "name": "헬스조선",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSFZiSFJIcDBvaFRYT3hNQXV0aFViWUkweHdIWjlheXhFQ1h3bktoMU9KZXIzdEJhc1cySEJQMk92eGdIVXNNcUhyQUVlY19VRlE4eDhOMFBkODNKVXRUTFM1QmR5ai1PVVNnR1BRNzlGUzdhbHczSWJLaTltRm5yRTlUS0RtbFlOREE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "idiopathic spontaneous coronary artery dissection",
+          "keyword": "spontaneous coronary artery dissection",
+          "related_drugs": [
+            {
+              "slug": "travoprost",
+              "name": "Travoprost",
+              "url": "/drugs/travoprost/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "decb92540467",
+      "title": "Women’s Health Update 2027: Cardiovascular Disease, Menopause, and Reproductive Health - San Diego - Coronado Eagle & Journal",
+      "published": "2026-12-19T10:29:00+00:00",
+      "sources": [
+        {
+          "name": "Coronado Eagle & Journal",
+          "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNZHVMWE9qRXlZUGFITERTb3EzbHg5VDZuZ25GMGFDaU0tWDFaQVh3TGF3M2dsNFFfODluNHJhX1RPNnhDOVNCa1NLekRTSG9YU0JGRHhmSlZXdUN3SVZfNUJhWEtaOGJqLUVWdVhpOHNBdl93MEtoYm9MY3MxZURlSlhieU10bmo1czhCdm9QMTBRMTJNWWFyczdlNkZkc1RjVVVrbGR2NkFSQnhFQnlCek1Nb04tLVhZN0pCUkVkcXhtNkVmM1pHa2JidkZ0LWFXRTVlN295VjMtenpsdDRTeVZNVzUwRl8yazMzbUVsY0U4NjBJR2VQZUFhQWtkVmt3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cardiovascular disease",
+          "keyword": "cardiovascular disease",
+          "related_drugs": [
+            {
+              "slug": "peppermint",
+              "name": "Peppermint",
+              "url": "/drugs/peppermint/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8cb6b341af2c",
+      "title": "One-Day Heart Monitoring Found Atrial Fibrillation in 1.4% After Stroke",
+      "published": "2026-12-18T17:53:40+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNjVjMm9wN1VIeXdaLU9XekZfLW9EY3hDOHlPWFNFMGJZTHZueGgxWTViTXZfWWRwRnlIdW4yOW9TZVo0V0NBQnZXOFBOeGE0ZVRYTzY5enVkRFpCRjRIclVXbW1TSHlRTzRmVm5rMC1nWFRfRDREUjhOaHFnM2Z1SGwzNHBoc0tKdEpucVVlV0VIbDhlMHYzWS1vRQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "atrial fibrillation",
+          "keyword": "atrial fibrillation",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "stroke",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1417f3b8ef3a",
+      "title": "Valley woman finds relief from 'suicide disease' after years of debilitating facial pain - NewsBreak: Local News & Alerts",
+      "published": "2026-12-18T05:24:00+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQNkNxSVpWX0gxWENtclNhT0xuZzQ5NWJXeEhUYUFLZWJMaVVjTEEwRzJTdUhmMlpENmhiblkzTkZBZXRGaWxsT0lpOGNLRmlybkd2cmhHR0lCNmN3MjJOT2t1OTNjZFVCbGJwTVRIQlVoSDNrV2xUdTVFbENEZUNSb2o3UVFxejBfbGR5RXdKTWV4UlhELTI5UFVzT29xVmFEcklwYlJDcWk4UU9JTWoydE9wZm1LS0RsaTVvd09YNFNPdUZmdmg2QS1VOHllYmQ3OFo2SE81bEc?oc=5"
+        },
+        {
+          "name": "12News",
+          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPZTdCVkc3WUc1VVdWOHJieUtEcU9xSTZiSlVSaG5FbE5sdXk0YndrVU13WDJrVDg0QjRRWWp4WF9MZVhSYVUwRlhoMGJfU2x5RTFuVUgyU29ZaFQ1SHB4dUJ5a2d2d2dBZU52Q0M5RTI3elFON25aazV0LWhfQkJnYndZZUFjZ2V5SDRlTGhUdTQtNjRsZlJoSlJGZVhORUNBSENHeHJGZFlQZjNxamt3TmxSQlFvVEoyYW9qdzBsQi0yNGxSVjFwUC1INUhmR0ZteUpWU19PTmtzeUZHYTRuT0toZVg1VW5ZWHdiZE9kemhyalNnYUZIelpQN3ROZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "trigeminal neuralgia",
+          "keyword": "suicide disease",
+          "related_drugs": [
+            {
+              "slug": "felbamate",
+              "name": "Felbamate",
+              "url": "/drugs/felbamate/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "phenytoin",
+              "name": "Phenytoin",
+              "url": "/drugs/phenytoin/"
+            },
+            {
+              "slug": "primidone",
+              "name": "Primidone",
+              "url": "/drugs/primidone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2e00ae803783",
+      "title": "Emerging Nonsteroidal Options for Seborrheic Dermatitis - Dermatology Times",
+      "published": "2026-12-18T13:11:43+00:00",
+      "sources": [
+        {
+          "name": "Dermatology Times",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcF9mNGZnSkZkTGR5U0xVNEhURTQxcUVKR05McnhCcldPajJKVE9IUWhCUXkwLXUzYjhWMVRBSW5yMC1MUjlnM1BZUGwwQkEyLTNSdWlfXy1iS1kwTEgtUmNwNGk4bmhMWEJWQ202clNtTmljV2hPcEZFS0pWQzF1N0NrcGpUcHBDeTVPYkpyRjNULWxEeGtRcQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eczema",
+          "keyword": "dermatitis",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "seborrheic dermatitis",
+          "keyword": "seborrheic dermatitis",
+          "related_drugs": [
+            {
+              "slug": "oxymetholone",
+              "name": "Oxymetholone",
+              "url": "/drugs/oxymetholone/"
+            },
+            {
+              "slug": "pimecrolimus",
+              "name": "Pimecrolimus",
+              "url": "/drugs/pimecrolimus/"
+            },
+            {
+              "slug": "rimexolone",
+              "name": "Rimexolone",
+              "url": "/drugs/rimexolone/"
+            },
+            {
+              "slug": "tacrolimus",
+              "name": "Tacrolimus",
+              "url": "/drugs/tacrolimus/"
+            },
+            {
+              "slug": "tazarotene",
+              "name": "Tazarotene",
+              "url": "/drugs/tazarotene/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c55bf7b6e1c0",
+      "title": "Long-Term Control and Real-World Seborrheic Dermatitis Care - Dermatology Times",
+      "published": "2026-12-18T13:06:43+00:00",
+      "sources": [
+        {
+          "name": "Dermatology Times",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUVlKdnJUa3VaTjBrV3VMbjJMTy1JeThfTVpaOTIyTTlUQXl1Y1JrbUFzaU1vMmVnZzh1clNWWmdBUHZQeHZUYkhyM3pXVTBOdERudUx0QUJSUlpNTERNREpMRWpqd3dVSWhZTm1NTFk4aWFsZVdFTERsSXhhd2hsQ3lpcWc4LUp6Y0dNNy1LRUEyamVKbEVaYVZwYWpuUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eczema",
+          "keyword": "dermatitis",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "seborrheic dermatitis",
+          "keyword": "seborrheic dermatitis",
+          "related_drugs": [
+            {
+              "slug": "oxymetholone",
+              "name": "Oxymetholone",
+              "url": "/drugs/oxymetholone/"
+            },
+            {
+              "slug": "pimecrolimus",
+              "name": "Pimecrolimus",
+              "url": "/drugs/pimecrolimus/"
+            },
+            {
+              "slug": "rimexolone",
+              "name": "Rimexolone",
+              "url": "/drugs/rimexolone/"
+            },
+            {
+              "slug": "tacrolimus",
+              "name": "Tacrolimus",
+              "url": "/drugs/tacrolimus/"
+            },
+            {
+              "slug": "tazarotene",
+              "name": "Tazarotene",
+              "url": "/drugs/tazarotene/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5ee93264fa59",
+      "title": "New drug candidate targets staph toxin to treat severe pneumonia - Drug Target Review",
+      "published": "2026-12-18T10:42:48+00:00",
+      "sources": [
+        {
+          "name": "Drug Target Review",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcFh6RXpjaHhIeTZkMHRMbVl1ZWhQYUtFS2V3QWNZaUpOdGdoNmM1c2VOekJrQ2hQcHRCY3hUTnJadHpvYkpuQkhpQ2hwVDVmSk02b1NDbkcydV8zRDlzbkFJVWpnMmpodi0wTW0tR2JDSnFNczJjVTk4V0xnTFk2M0JnZnhYUmxSTzhlVEpWTmEwQmV6T2hRTmdBbGdpSFcyeV9LbzdEMExrN1ZQaHFIU3Izdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pneumonia",
+          "keyword": "pneumonia",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "398cbcb180a2",
+      "title": "Kyverna Shares Jump 25% as FDA Grants Priority Review to First CAR T-Cell Candidate for Stiff Person Syndrome - BigGo Finance",
+      "published": "2026-12-18T00:26:00+00:00",
+      "sources": [
+        {
+          "name": "BigGo Finance",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE90cWZNblJoSFNtdmxxSGlmX1pMSGtnVi1uN0hCcE9XakxmaEdxLTktNENQZnlYMkd0Y3oyWXNKUmR5X09lNXBaS1otWVFVeklZWXFyR2xZQlRqc0JfaUk3Z3ZrRi1RaTBTMTJfQllOblRRYTVmeHc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "classic stiff person syndrome",
+          "keyword": "stiff person syndrome",
+          "related_drugs": [
+            {
+              "slug": "acarbose",
+              "name": "Acarbose",
+              "url": "/drugs/acarbose/"
+            },
+            {
+              "slug": "glimepiride",
+              "name": "Glimepiride",
+              "url": "/drugs/glimepiride/"
+            },
+            {
+              "slug": "metformin",
+              "name": "Metformin",
+              "url": "/drugs/metformin/"
+            },
+            {
+              "slug": "pioglitazone",
+              "name": "Pioglitazone",
+              "url": "/drugs/pioglitazone/"
+            },
+            {
+              "slug": "vildagliptin",
+              "name": "Vildagliptin",
+              "url": "/drugs/vildagliptin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "748e1b28f343",
+      "title": "Asthma drug linked to sleeplessness and nightmares in children - The Times",
+      "published": "2026-12-17T23:30:00+00:00",
+      "sources": [
+        {
+          "name": "The Times",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSmlEU2YxY1B0dk90eVRXVGtjLXMzZjF6LUJ2UVA1R0c0SUltbEttdlRSTHhyOTNLZlRSdnZISFBhZk1DZ28wa2x2OENiNHhCN3k4R0FQWGlIRkNndUNESVFkMDhWcS14MFJpd05BSHVXUzRfR2VoTURmQ29vbFh4OXdvb19Zam05cjUzcEZwTkstNmxFVHR6QUYyZ3loZTVocW1PWHF6d2steEZiQWc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "asthma",
+          "keyword": "asthma",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "sleep disorder, initiating and maintaining sleep",
+          "keyword": "sleeplessness",
+          "related_drugs": [
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "697c87d7d680",
+      "title": "Highly pathogenic avian influenza: Prevention and control in wild birds - American Animal Hospital Association",
+      "published": "2026-12-17T22:07:03+00:00",
+      "sources": [
+        {
+          "name": "American Animal Hospital Association - AAHA",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMWwyTXpXQ3JrT1d6Y0hsY24tRklJMlJ2Y0pEbUNLWDhnY25UYjZHb2JkdF9lUW9icmhOcVJyalUzQ3o1ekJUaFVaUVBsVFFoaHpIQzVMWjMwLU10TmlEUTVPbERZYW4tVVo3bXkzOG41dEE4cVdzU0swaDB0Tmg4V09vMFA3Z05aOHBPaUZUa3ZzLVhDYUNxVHpyRnpZTXNfZURBMmc0WFkwSkw4UlhJTXJJRFkyc256YnFJQlZR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "influenza",
+          "keyword": "influenza",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "4bfa61231ff2",
+      "title": "KYTX Stock On Track For Best Week In Over A Year After FDA Accepts Stiff Person Syndrome Therapy Application, Grants Priority Review",
+      "published": "2026-12-17T19:22:23+00:00",
+      "sources": [
+        {
+          "name": "TradingView",
+          "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxONGdGRWltSS14eUhfeGFsaVNKVGRkZXNhaEwzMVRQYXloejdndEZrV2pxQ0lVLVJnMGRjMWdqMDZSZ0dCUE8zZUtHb1ljX0NhaTZ3dVZTWWV1eEMzdE1yZFNLWmpCcEJxS21sZ1FLMmpaRU95QmtyZ1dlRGwzdEFaZUZwSWJFaWV0TzFoaUtGVW1LT2I0d3NQN0FiRmd0ZmNDa3JhdTQ2OWRMNzg0WHRoZU41eUROTkdnSUVLSjhibEpMWDU4alJRal8zOGV6ay1XZmlJTDQ1N1FTcVQtZUZ3R1Z3dHVobFptTGRyNWhwVEZUQ0lUaEpQZUU1NEVfUTNha0NQY2JnNW1yOFk1cktBc2pZakEwc29oVjRaSg?oc=5"
+        },
+        {
+          "name": "Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSGxWdm4zTnBSWjd4WWdwcFF0cXhKa2htQXR2cXliWHR1U0oyS1RQdUxJLThvYks1dmtqVy1EdThIQ1ZLSU00a3VGYWFwZEtRT3FQLWt2eDRFc3JBNDVVOEJIdXdmS09JSTdwcUJVZEhCYldZdFE4RUFJdC0wQnUwQTB2ZUpQcnR4YnJyM2FOOUJyYzkydUE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "classic stiff person syndrome",
+          "keyword": "stiff person syndrome",
+          "related_drugs": [
+            {
+              "slug": "acarbose",
+              "name": "Acarbose",
+              "url": "/drugs/acarbose/"
+            },
+            {
+              "slug": "glimepiride",
+              "name": "Glimepiride",
+              "url": "/drugs/glimepiride/"
+            },
+            {
+              "slug": "metformin",
+              "name": "Metformin",
+              "url": "/drugs/metformin/"
+            },
+            {
+              "slug": "pioglitazone",
+              "name": "Pioglitazone",
+              "url": "/drugs/pioglitazone/"
+            },
+            {
+              "slug": "vildagliptin",
+              "name": "Vildagliptin",
+              "url": "/drugs/vildagliptin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c4bed7529de7",
+      "title": "Itchiness, dandruff, and hair loss: 8 signs you aren't washing your hair enough",
+      "published": "2026-12-17T16:20:00+00:00",
+      "sources": [
+        {
+          "name": "www.unian.info",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQb0J1VzJORDUtZlVLVi1VUjl2SlpFQXRCWFpsWXN3ZlJrcmpCYURuTTNMV0FQM3N3MHUxSVBGQTZsdTJsbjlQaGpLVWM3QzFfbVpxZHVPbU5oRUpXamRyZnI1emNNbU5xYlZGTTNkSlM1N3lsM0I5WFBBR1ZHdTNjeVgxc2ZROXR6ZExTdlJYVlVVQVc4OE9oU2p5TUlFdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "hair loss",
+          "related_drugs": [
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "diazoxide",
+              "name": "Diazoxide",
+              "url": "/drugs/diazoxide/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "moxonidine",
+              "name": "Moxonidine",
+              "url": "/drugs/moxonidine/"
+            },
+            {
+              "slug": "naphazoline",
+              "name": "Naphazoline",
+              "url": "/drugs/naphazoline/"
+            },
+            {
+              "slug": "nicorandil",
+              "name": "Nicorandil",
+              "url": "/drugs/nicorandil/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            },
+            {
+              "slug": "tenoxicam",
+              "name": "Tenoxicam",
+              "url": "/drugs/tenoxicam/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0e4aeb8f2591",
+      "title": "Leg Abscess Due to Edwardsiella tarda After Freshwater Exposure, Progression Despite Doxycycline, and Operative Debridement: A Case Report",
+      "published": "2026-12-17T14:05:09+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPOHNLLUpyc2dhcDZobnFXcGFfRWxXY1BVZzZWZktMTS1xdElTOUNhbWUzQ1hQaFNhT1lGanpSamlkaHZzNnhhS1pDaUdxbmhuREIzVUpHal9MRU5WeVpRSXpsSkk1V2dyNFV1Rk1BYWV1cmdQbXl3TUh1LU8zS1IyYnY5eFlvel9QajBJV193NWZLZ1hmdi1YOS1lVmQyQVpRc1hudmRkRlVYeEtta0hXYzRBRkJmc2w1dHdjaVVBUnJ0eFhMalRuSWRtNnV1T0pOU1liVElHV1ZhcERnVDlua0VpUHlWTlZBUnRaVnJOc3Q3S1dXcTUycEJFNjBJMzR0UlRLaA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "doxycycline",
+          "name": "Doxycycline",
+          "slug": "doxycycline",
+          "url": "/drugs/doxycycline/"
+        }
+      ]
+    },
+    {
+      "id": "06f4e73327b1",
+      "title": "Arginine reduces amyloid aggregation in animal models",
+      "published": "2026-12-17T00:28:16+00:00",
+      "sources": [
+        {
+          "name": "Denkstrom",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWEdSZXdXWldPbkd2a1FSRFZsODhkY2RxbGwyS1NIeUxOeFR1UnptQkNoZTIxMTFDcDdmX1J2YUxQakg1eHJ3YUJ5N05sc1ZrZHp6VjBkaTIzaHBVaXYwWFJSTEpPajNzS2g4Zktmc0Y2TTFlSmlKdGhuZDMtUG5HcHE2WGwzaFR2bU5rUmZUR0laZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "arginine",
+          "name": "Arginine",
+          "slug": "arginine",
+          "url": "/drugs/arginine/"
+        }
+      ]
+    },
     {
       "id": "5f48a3f6faae",
       "title": "Palmoplantar Pustulosis Differential Diagnosis: Tinea, Eczema, and ACH - HCP Live",
@@ -138,25 +1701,6 @@
               "url": "/drugs/peppermint/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "a71b4cee3731",
-      "title": "No fingerprints? Woman with eczema toe-printed for LTO student permit",
-      "published": "2026-12-22T23:41:34+00:00",
-      "sources": [
-        {
-          "name": "ABS-CBN",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQX1FUUmpwT3JaUG9jRGc4Mll0cF80bmRybkVKbGJteGEtWDRYNUJTSGVNSl9iWmtuWVFZR1ZsR2hRRmJ5UGcwRE1iVUVPTHVoLVBxeXBqSkpMNUplU25FMkpTWk1hZlBnd2loWV92QTEyVFNYbHNvNmNyaXloUjVuVWx5ZU1wdUFfMTdmR2pYazNNb3o5LXdCV1Z6TUM2WHc4Qkxaem9GSW1URW1JaC00bW9tcjJxaDJaQ0ljdA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "eczema",
-          "keyword": "eczema",
-          "related_drugs": []
         }
       ]
     },
@@ -1233,31 +2777,6 @@
       ]
     },
     {
-      "id": "9a999903f845",
-      "title": "Horizon FCB’s ‘Melodic Therapy’ helps Arabic-speaking stroke survivors find their voice again - Campaign Brief Asia",
-      "published": "2026-12-23T05:33:27+00:00",
-      "sources": [
-        {
-          "name": "Campaign Brief Asia",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQajJ2Wm82THAwQ2pRSkNhb1pfdHpwR0dCTmttWkNPVmE5MjZkc3YxUEZhbDBIcVZKQW53SFJ3X3FnUFpWbWdMai1WRHFpdVVpbXE4bWc0Nk10aGtwbW9ZNjZuT1FsV25KSFk0UjczWmc5QWt3TGkyU0pCRi03Y2xYQkhNTUtHTktIcWRFRmVjTU9EZTFqSlJfQ1dhLWVvUl9TbDBKeEpYMUx3eUg0elhCcjNVWmxCWUNhWG1sODFKbVY2U2xYdTYtUkt4QUU?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "stroke",
-          "keyword": "stroke",
-          "related_drugs": [
-            {
-              "slug": "dronedarone",
-              "name": "Dronedarone",
-              "url": "/drugs/dronedarone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "18b33ea92639",
       "title": "Synovial Fluid Collection Tube Market Demand Rises on Arthritis Diagnostics, Forecast Points Higher by 2035",
       "published": "2026-12-23T04:16:17+00:00",
@@ -1317,51 +2836,6 @@
               "slug": "tretinoin",
               "name": "Tretinoin",
               "url": "/drugs/tretinoin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "1be537061dea",
-      "title": "Tennessee Woman Calls Out CVS Pharmacist for Eating Peanut Butter M&M’s Before She Suffered an Alleged Severe Allergic Reaction: ‘You’re Going to Be Fine’ - The Nerd Stash",
-      "published": "2026-12-23T03:00:00+00:00",
-      "sources": [
-        {
-          "name": "The Nerd Stash",
-          "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPbFhTM2YtTm4weFNNTEhWNWFnTVo3MDBFdjFwcjhUOVpOWmVpWGx4NHNMRmhPWUdGNF8xSWJSSXVmTDYycXFFLXg0c1BaVUZYdDZnUGh4eHZVNXVEVGgzU0RXTTlBUlp0cXp2eTZMU1U4dXZPT0NNYV9Sb3dGRTg5Ul9PWU0zUTRyY2NOdTE4VUdYc3ZudnZMZS11M1Qzbm9IYlgxSWJQYUhDQVRYYThSZFdQZ0hIbWxRVF9wM2hPZG1uaFJNYy1PSEhpS2QzR21weXVtOFZOZndaSGprcHlna1hXN3l0Z3ZCUHVtWUF1bEtCUVF3MnZYbThCczlmd2hxVENTVw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anaphylaxis",
-          "keyword": "severe allergic reaction",
-          "related_drugs": [
-            {
-              "slug": "cocaine",
-              "name": "Cocaine",
-              "url": "/drugs/cocaine/"
-            },
-            {
-              "slug": "ipratropium",
-              "name": "Ipratropium",
-              "url": "/drugs/ipratropium/"
-            },
-            {
-              "slug": "methocarbamol",
-              "name": "Methocarbamol",
-              "url": "/drugs/methocarbamol/"
-            },
-            {
-              "slug": "salbutamol",
-              "name": "Salbutamol",
-              "url": "/drugs/salbutamol/"
-            },
-            {
-              "slug": "sulthiame",
-              "name": "Sulthiame",
-              "url": "/drugs/sulthiame/"
             }
           ]
         }
@@ -1509,51 +2983,6 @@
               "slug": "dronedarone",
               "name": "Dronedarone",
               "url": "/drugs/dronedarone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "999517f325ca",
-      "title": "Kyverna (KYTX) 8-K: FDA Accepts BLA for Miv-cel in Stiff Person Syndrome, Grants Priority Review — PDUFA Set for June 15, 2027",
-      "published": "2026-12-22T18:03:00+00:00",
-      "sources": [
-        {
-          "name": "Minichart",
-          "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOSEZ5V2VyWkZNVWxnemJ3ekZhYm93aUpNZ2VXZ1NHbkFlVXVTcWdoYXA0QWdodVczaDdza05QS2d0SElRMjRHUjU5b2xjOVVRWFVqWHQ1clZhME85M0huTmRVNFF4a0JpUjM3T0g4bkZ4Um8tTmZGRVFFYmpwMy0wNUdTVnhZYW9tdTRRTjI0T0hEWXV4am9lajI2YWpqUHpqWlpGSjlrREhTMEJWOTk2YzBDLVpFb0d6MXloV1Bmc3dTNjU0Z3ZOUWwwSWphQU5GMjY1VWJPQ2Q5RzZ1QU4yZUFiamY1Q2RfQWJkUGlFQjE0Ym81LS1RVEVuMk0tNUUtWFZtUTFMdmxwZGsta2xIVURSeTB1WkNlWWlGNQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "classic stiff person syndrome",
-          "keyword": "stiff person syndrome",
-          "related_drugs": [
-            {
-              "slug": "acarbose",
-              "name": "Acarbose",
-              "url": "/drugs/acarbose/"
-            },
-            {
-              "slug": "glimepiride",
-              "name": "Glimepiride",
-              "url": "/drugs/glimepiride/"
-            },
-            {
-              "slug": "metformin",
-              "name": "Metformin",
-              "url": "/drugs/metformin/"
-            },
-            {
-              "slug": "pioglitazone",
-              "name": "Pioglitazone",
-              "url": "/drugs/pioglitazone/"
-            },
-            {
-              "slug": "vildagliptin",
-              "name": "Vildagliptin",
-              "url": "/drugs/vildagliptin/"
             }
           ]
         }
@@ -1826,45 +3255,6 @@
       ]
     },
     {
-      "id": "bd4565715e1d",
-      "title": "Michigan State basketball's Coen Carr scored 11 of his 17 points against Gonzags in the second half, a sign the senior's knee tendinitis is healing. See link below ⬇️\n\n📸 Griffin C. Hooper, Getty Images",
-      "published": "2026-12-22T13:30:07+00:00",
-      "sources": [
-        {
-          "name": "Facebook",
-          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNYzA3MFNsVWo1Ull2TzRwTUI0NnB2eHRRbm5qTE1aYURDRUhzMlJQUVotM1lQQ1c2LWhfanNuZ1BNVU1HM0lWMnM2SXRocjh2enJBTVZ1eFFNY3NiUHlfaTVTWEhwdS1ObDZqa1pJblJnaldkRUlQZUs4N0ZmTUVNUGRpblVyMW55NHFGTE9DSFk1T0lIclBWUnhCTU9Xd2hsTFp3NHZBdGlFdUxNMElwOGxTVjZHMENuYjlGdjE1TEZJVlVUZ3ZqbkQxOHNBek9hclo4ZG41QjltV2lrZHc?oc=5"
-        },
-        {
-          "name": "Facebook",
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOYUxfY3Z2WUtkTF9aVEZzNmkxdExLa1ZuV2lZckl6TEVoN3Z2d3lFRlZfaGM5cnJCQnd5VXE1VEpiSkVPQVVMWjNvNWc0ZFQzbUtrRGR2MS1VZ1lmcnZKZDBYOWNhZFhrM29mMl9ScFFtLUl0dUhBOFM0SUg0NWw2SXljbVRtck9aYVg3OG9zcmtMbTg4aENVNnFHLWpYVlZxMDZmTGkzR3hCMG1faFlzZGRQM01uNXVYMG84TUFKVXBTcmdBZTE0VHl6aWZaQ1VDT1BJZE5XdXNLUTdPeWNJNQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "tendinitis",
-          "keyword": "tendinitis",
-          "related_drugs": [
-            {
-              "slug": "clopidogrel",
-              "name": "Clopidogrel",
-              "url": "/drugs/clopidogrel/"
-            },
-            {
-              "slug": "dexketoprofen",
-              "name": "Dexketoprofen",
-              "url": "/drugs/dexketoprofen/"
-            },
-            {
-              "slug": "pregabalin",
-              "name": "Pregabalin",
-              "url": "/drugs/pregabalin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "24b819bb7ed1",
       "title": "Questions remain over adjunctive intra-arterial cooling therapy for acute ischemic stroke",
       "published": "2026-12-22T13:26:12+00:00",
@@ -1886,56 +3276,6 @@
               "url": "/drugs/dronedarone/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "fdeb8dba659c",
-      "title": "\"Thought it was a skin tag\": Nick Ferrari reveals how a routine This Morning visit led to his skin cancer diagnosis - Soap Central",
-      "published": "2026-12-22T12:56:57+00:00",
-      "sources": [
-        {
-          "name": "Soap Central",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNM1I1T0NUSVhzYzY3UjBFQ1BaaWoxdUlQSHVKUUFmTWNYM0NGenFIdGJOeGxOUW1HYUZaWGtRQnZpTndwT0JETk4xNGY1WUEyRUtuOGVwbXNVcjJ1c05saVFRTS0xeldGankzazFNNzJBc0F4R0ktYWRuT3R6MFpUbGMwOG1KVnBVZ0ZSWWpVUGhWYUxYNENhYVAzSzlSbWFkMzZGYmZCNWU3TmJ5VENzc2ZiRHp0UGF5T3lGNUgza3A1aVpGTHplemFrU2k?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "fibroepithelial polyp",
-          "keyword": "skin tag",
-          "related_drugs": [
-            {
-              "slug": "budesonide",
-              "name": "Budesonide",
-              "url": "/drugs/budesonide/"
-            },
-            {
-              "slug": "flunisolide",
-              "name": "Flunisolide",
-              "url": "/drugs/flunisolide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "56a972be7df3",
-      "title": "Taking ibuprofen daily? Here's a safer way to ease pain - Daily Mail",
-      "published": "2026-12-22T12:31:51+00:00",
-      "sources": [
-        {
-          "name": "Daily Mail",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSjZFUWhpd2xCZjAyLXZKQVg2WkFySjdjLW1jN0owQ0NjYS1HQ1ZJOURiN1o0Mm5vb0NwZENHSW9jcG5zQzRMdWdPTnRxZERVTXE2YVFiWDI4S1BIcms5Q1NVcTBBVXY4dktKQXZhUXFyOWNJMWtGZ1gtN2g3Y0wxa1dkckFnVVY3b2pyX3lKQkZEZ3RVYjZ1Y09LdUktRUwzRmNFaGEzSlVLU2ZKMVRZ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "ibuprofen",
-          "name": "Ibuprofen",
-          "slug": "ibuprofen",
-          "url": "/drugs/ibuprofen/"
         }
       ]
     },
@@ -2056,51 +3396,6 @@
               "slug": "mercaptopurine",
               "name": "Mercaptopurine",
               "url": "/drugs/mercaptopurine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "1eda9014841b",
-      "title": "Woman suffers severe allergic reaction near Lakeside Drive, Macon MO - NewsBreak: Local News & Alerts",
-      "published": "2026-12-22T11:33:40+00:00",
-      "sources": [
-        {
-          "name": "NewsBreak: Local News & Alerts",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSWhYODFFSTNoUHIwMGFVeTY1ZUx6RFRYRlJ0NkZ3dk9kWU91dDdIWXpGZkJlWmRrTFRFamNpa1FYYnZITTU2cjlwaFJ1cTFhOEh3WWV3bF9oaW1BaFQ2Z01pM3Q0djZnX214Q1YxblF6bzFpR3JpMUVYaHduRUJQR1NKQkhJdkk3eVJvd0Z1dVVETk1KUmhJQVBfQmwzaU5sWVZKcnUybUVVNDNUS2tCZ2lMeHA5Sy1CcGgwT3dES0lhUDQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anaphylaxis",
-          "keyword": "severe allergic reaction",
-          "related_drugs": [
-            {
-              "slug": "cocaine",
-              "name": "Cocaine",
-              "url": "/drugs/cocaine/"
-            },
-            {
-              "slug": "ipratropium",
-              "name": "Ipratropium",
-              "url": "/drugs/ipratropium/"
-            },
-            {
-              "slug": "methocarbamol",
-              "name": "Methocarbamol",
-              "url": "/drugs/methocarbamol/"
-            },
-            {
-              "slug": "salbutamol",
-              "name": "Salbutamol",
-              "url": "/drugs/salbutamol/"
-            },
-            {
-              "slug": "sulthiame",
-              "name": "Sulthiame",
-              "url": "/drugs/sulthiame/"
             }
           ]
         }
@@ -2306,185 +3601,6 @@
       ]
     },
     {
-      "id": "76199c9f379a",
-      "title": "What To Know About Vitamin D Deficiency and Hair Loss - Cleveland Clinic Health Essentials",
-      "published": "2026-12-22T05:08:25+00:00",
-      "sources": [
-        {
-          "name": "Cleveland Clinic Health Essentials",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAzYVBscURCamtvYk5jdk1oX3Ezak1UeU50WFRPcmE3N2FyZmNYaTF6cDFmNG5DQkZzazEweVhTbU1tSS1lU1BQRWw4S1NfbUpONTJ1ZHpUUEc1TG9yTy1idzVqNlZMdG1OelRqcEtEbEhiV2M?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "alopecia",
-          "keyword": "hair loss",
-          "related_drugs": [
-            {
-              "slug": "bimatoprost",
-              "name": "Bimatoprost",
-              "url": "/drugs/bimatoprost/"
-            },
-            {
-              "slug": "diazoxide",
-              "name": "Diazoxide",
-              "url": "/drugs/diazoxide/"
-            },
-            {
-              "slug": "dorzolamide",
-              "name": "Dorzolamide",
-              "url": "/drugs/dorzolamide/"
-            },
-            {
-              "slug": "moxonidine",
-              "name": "Moxonidine",
-              "url": "/drugs/moxonidine/"
-            },
-            {
-              "slug": "naphazoline",
-              "name": "Naphazoline",
-              "url": "/drugs/naphazoline/"
-            },
-            {
-              "slug": "nicorandil",
-              "name": "Nicorandil",
-              "url": "/drugs/nicorandil/"
-            },
-            {
-              "slug": "olmesartan",
-              "name": "Olmesartan",
-              "url": "/drugs/olmesartan/"
-            },
-            {
-              "slug": "tamsulosin",
-              "name": "Tamsulosin",
-              "url": "/drugs/tamsulosin/"
-            },
-            {
-              "slug": "tenoxicam",
-              "name": "Tenoxicam",
-              "url": "/drugs/tenoxicam/"
-            },
-            {
-              "slug": "terazosin",
-              "name": "Terazosin",
-              "url": "/drugs/terazosin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "5dab57870960",
-      "title": "Mivocabtagene Autoleucel Gets FDA Priority Review for Stiff Person Syndrome - NewsBreak: Local News & Alerts",
-      "published": "2026-12-21T05:00:00+00:00",
-      "sources": [
-        {
-          "name": "NewsBreak: Local News & Alerts",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQejlOX0FDRmgtelNzeE1Hd1dkeENtc0hoYzFJb1A5VUNSUUM4LVo1V1NfODVZVVQzd0wxZUxuektQMllucXVpdWlGbVJoclpoR0dfNElzaUdmQl9wa2Y5VGhFY2dvLXBpRXdzRTZGT21EY2xzV3QwQ0paekZWcFgyb3VrLWhnVHFYeHN3SGt5Y1MyQjVER21hTzZBaXZHOFRfeFBreHNrYVFBTHVyeWlEOURYT1B4NkxQMnJtNQ?oc=5"
-        },
-        {
-          "name": "Neurology Advisor",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdGNBWWtWcVktdGNYdGJfMElRbjl0ZFBWY203SnBEdGhyc0tLYkk5ZWFlSV9xYXZNNUN0WEpPdC1heTdUWTRsSXRBRm13VmdWRlFUQTZOSjRGdVowcXZBcDc2clNQWURES1hUQkRwQkliVDJJT0dCYWQzSko4NFFCaHFOdXZFTHdUVjZmUVhMdFFMWURsd3ZpR2xsMmFDYkI5UkVET1YwSmh0cjVCNlU3Zm9tdw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "classic stiff person syndrome",
-          "keyword": "stiff person syndrome",
-          "related_drugs": [
-            {
-              "slug": "acarbose",
-              "name": "Acarbose",
-              "url": "/drugs/acarbose/"
-            },
-            {
-              "slug": "glimepiride",
-              "name": "Glimepiride",
-              "url": "/drugs/glimepiride/"
-            },
-            {
-              "slug": "metformin",
-              "name": "Metformin",
-              "url": "/drugs/metformin/"
-            },
-            {
-              "slug": "pioglitazone",
-              "name": "Pioglitazone",
-              "url": "/drugs/pioglitazone/"
-            },
-            {
-              "slug": "vildagliptin",
-              "name": "Vildagliptin",
-              "url": "/drugs/vildagliptin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "cf667b1fa0a9",
-      "title": "Fighter Jon Jones in pain to sleeplessness, UFC reappearance dream shaken",
-      "published": "2026-12-22T02:35:12+00:00",
-      "sources": [
-        {
-          "name": "Laodong.vn",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOY1dhVFZBa3hjUnVnRWR6a1QzdnRlcmZBcU1MMFF3TnhOdnZkSjRJRUREZFZBTndna3JvMldjOVJ4VkRBa2wtVkRYZzdMS1hLSDBhNUd1T1dSTzhCNC00cGdneTVRLUVrNWtEMnNFeC1vZnhfYlVwYTFKZHN3OVY3NUdkQXR4dU1XVVVpME41eGd1cmM4UlBGQjg0dWJvVGQ5eVhRWERNRTQyWVRZREVj?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "sleep disorder, initiating and maintaining sleep",
-          "keyword": "sleeplessness",
-          "related_drugs": [
-            {
-              "slug": "diazepam",
-              "name": "Diazepam",
-              "url": "/drugs/diazepam/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "0ce8458b825f",
-      "title": "Mike Evans Dealing With Bilateral Achilles Tendinitis and Why Protecting Him Is the Ultimate Priority for the 49ers - NewsBreak: Local News & Alerts",
-      "published": "2026-12-22T00:46:58+00:00",
-      "sources": [
-        {
-          "name": "NewsBreak: Local News & Alerts",
-          "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxObW1ENEl1dk9iZVU0WWZvbjB5WGpaN0s5UWRuMDk4S0pPaWVRUGFyQzNzSWQ0WHBab3d4d1c2b1dYUjNIZDBYb0JDSkJ4ejdiTG1MTk9xT0NwNzR5ME9TOUM3bEl4cmktUE1Zd1Z2UUNjMlUtMFNiSHQzRFZITUhmOF8wbGRWNzd1azR6SW16eXY3U3I0MW1MaW1pWVNiTDh2eURKSnNON21KT0ZkVTg3N003Z0RCV3BnZjZ2bVlobWU1bkZGUm9sckNWTTgxUnZxSV83NUZVaEFGeDhKMWJCTmtDUF81UExOWnpvMHpMS1BJZVJiZWF0X1RSU011NjZXdVlodE5ORHdOOUly?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "tendinitis",
-          "keyword": "tendinitis",
-          "related_drugs": [
-            {
-              "slug": "clopidogrel",
-              "name": "Clopidogrel",
-              "url": "/drugs/clopidogrel/"
-            },
-            {
-              "slug": "dexketoprofen",
-              "name": "Dexketoprofen",
-              "url": "/drugs/dexketoprofen/"
-            },
-            {
-              "slug": "pregabalin",
-              "name": "Pregabalin",
-              "url": "/drugs/pregabalin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "c13f7e6b253b",
       "title": "Influenza on the Rise in Southwestern Nebraska - North Platte Post",
       "published": "2026-12-21T23:35:32+00:00",
@@ -2564,111 +3680,6 @@
       ]
     },
     {
-      "id": "b4cfe1cc1921",
-      "title": "Person has severe allergic reaction in Cupertino, Cupertino CA - NewsBreak: Local News & Alerts",
-      "published": "2026-12-21T13:24:40+00:00",
-      "sources": [
-        {
-          "name": "NewsBreak: Local News & Alerts",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPLUJUTnRmaFUzQ3l3SGloWkQzZHMtMjZPYTJVd2lzbDRDeXAweGFubGh6Y1pHWDl6OEVhWkxCSkZvckFpcGhVOGc1S05JRzE2MmhLeEYycUFiV1JDcFVKQzlFVk5xX2N0R1o4a0lzLTBSZkMzLU8xcm9hZ3pTRjFsbGpuLUdZc3NMTFlmMkVtVVJMUVVDcEVBd3Fzc2hwcng2WHBvWnAwb0sxYml4YVJLVm5vWk1yRG00TUFaeU00RmFwTGNzZ2RnNzNpNndzVWl6LTBJ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anaphylaxis",
-          "keyword": "severe allergic reaction",
-          "related_drugs": [
-            {
-              "slug": "cocaine",
-              "name": "Cocaine",
-              "url": "/drugs/cocaine/"
-            },
-            {
-              "slug": "ipratropium",
-              "name": "Ipratropium",
-              "url": "/drugs/ipratropium/"
-            },
-            {
-              "slug": "methocarbamol",
-              "name": "Methocarbamol",
-              "url": "/drugs/methocarbamol/"
-            },
-            {
-              "slug": "salbutamol",
-              "name": "Salbutamol",
-              "url": "/drugs/salbutamol/"
-            },
-            {
-              "slug": "sulthiame",
-              "name": "Sulthiame",
-              "url": "/drugs/sulthiame/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "4840bd638209",
-      "title": "Ilyang Pharmaceutical Jumps 17% After Noltec Ulcer-Prevention Trial Meets Goal - BigGo Finance",
-      "published": "2026-12-21T01:35:00+00:00",
-      "sources": [
-        {
-          "name": "BigGo Finance",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ockNpdTRUNlpvS3dWUXFwWkoyeElhSUVCQmg1YjZ3ZEtQSE04eTFoakJPS1dUZXRyN3FYRXJ4T3d0cFFzY2FaR1l4Um83Y2tjVllhaWxyTG5FZXo5OWV2Z082bFVaQTJEMkFTdk9PNFh6UnlSeFE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "peptic ulcer disease",
-          "keyword": "ulcer",
-          "related_drugs": [
-            {
-              "slug": "flavoxate",
-              "name": "Flavoxate",
-              "url": "/drugs/flavoxate/"
-            },
-            {
-              "slug": "oxybutynin",
-              "name": "Oxybutynin",
-              "url": "/drugs/oxybutynin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "1a9992b9059b",
-      "title": "Ilyang Pharmaceutical shares rise 10% after ulcer prevention trial",
-      "published": "2026-12-21T00:23:00+00:00",
-      "sources": [
-        {
-          "name": "Chosunbiz",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNeG5OUk53c0NhaVNkYVQ3RXNGQUZ4M2R5STk2bGxDT3pUQWlGZWQyQXNvaGx4X2xGbE5peXc4TmtmbW5KYUptOXpQdEJKMVhLUDNYRzRnUU4zMmJUNHVCMnVuaVhOcHlDVV9wNm12a2hRWlR1X1Z1WFJuLTQ0NHpIWdIBlAFBVV95cUxNVmdTSHB6Y0NlMXdrNE9jQzFzbkNPZFBRQTlSaDZhMkNvaElfaVNUMFdmNnRZdlpPMjlxMXpkMDAwb3QtOG5wRUYyY3pTUEF6R2JHWXNwcTBYeUNENUZUa1MxWUN3emxOLUQzaU5Nc0phZU9JWS1ObjQtRm1Dbm4tNmRZT3NGMTFNNHFUMXdoTF93Wm9N?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "peptic ulcer disease",
-          "keyword": "ulcer",
-          "related_drugs": [
-            {
-              "slug": "flavoxate",
-              "name": "Flavoxate",
-              "url": "/drugs/flavoxate/"
-            },
-            {
-              "slug": "oxybutynin",
-              "name": "Oxybutynin",
-              "url": "/drugs/oxybutynin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "a59d8e6b329d",
       "title": "Sequential External Beam Radiotherapy Boost for Neoadjuvant Therapy for Bismuth Type IV Perihilar Cholangiocarcinoma Prior to Liver Transplantation With Long-Term Disease-Free Survival: A Case Report",
       "published": "2026-12-21T00:06:13+00:00",
@@ -2729,51 +3740,6 @@
       ]
     },
     {
-      "id": "4f855697a7da",
-      "title": "Person has severe allergic reaction at Groton apartment, Groton CT - NewsBreak: Local News & Alerts",
-      "published": "2026-12-20T19:47:30+00:00",
-      "sources": [
-        {
-          "name": "NewsBreak: Local News & Alerts",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQTRUWWFwNWQzdjZLMTQ5Z0NvYlhIS21qMHVZQlJ3QmdIX09BbU9fUE1pUkhjSGdzUzdHOXJuY252NmpwbjlodnlFZkxhQ29adkdOQklOMzB1SHByUTBDWkJtNlNqbGFtTjNnMVd1MDJaN2RTcERIODJ3dC11TU5mTWJadEtidXhIVEZfUWlWODdQeFZmQUlfeC03SjAzRTVlbkFGRnBaR3VKb0lWdGN6WW1SZXJsa3UyS1FEclltVzU?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anaphylaxis",
-          "keyword": "severe allergic reaction",
-          "related_drugs": [
-            {
-              "slug": "cocaine",
-              "name": "Cocaine",
-              "url": "/drugs/cocaine/"
-            },
-            {
-              "slug": "ipratropium",
-              "name": "Ipratropium",
-              "url": "/drugs/ipratropium/"
-            },
-            {
-              "slug": "methocarbamol",
-              "name": "Methocarbamol",
-              "url": "/drugs/methocarbamol/"
-            },
-            {
-              "slug": "salbutamol",
-              "name": "Salbutamol",
-              "url": "/drugs/salbutamol/"
-            },
-            {
-              "slug": "sulthiame",
-              "name": "Sulthiame",
-              "url": "/drugs/sulthiame/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "4e86476eea2c",
       "title": "49ers WR Mike Evans Has Achilles Tendinitis In Both Ankles - BVM Sports",
       "published": "2026-12-20T17:08:00+00:00",
@@ -2809,208 +3775,6 @@
               "url": "/drugs/pregabalin/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "e029ee5c56cf",
-      "title": "Spontaneous Coronary Artery Dissection Can Mimic a Panic Attack in Women, Heart Attack Symptoms Explained",
-      "published": "2026-12-19T13:00:00+00:00",
-      "sources": [
-        {
-          "name": "헬스조선",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSFZiSFJIcDBvaFRYT3hNQXV0aFViWUkweHdIWjlheXhFQ1h3bktoMU9KZXIzdEJhc1cySEJQMk92eGdIVXNNcUhyQUVlY19VRlE4eDhOMFBkODNKVXRUTFM1QmR5ai1PVVNnR1BRNzlGUzdhbHczSWJLaTltRm5yRTlUS0RtbFlOREE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "idiopathic spontaneous coronary artery dissection",
-          "keyword": "spontaneous coronary artery dissection",
-          "related_drugs": [
-            {
-              "slug": "travoprost",
-              "name": "Travoprost",
-              "url": "/drugs/travoprost/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "decb92540467",
-      "title": "Women’s Health Update 2027: Cardiovascular Disease, Menopause, and Reproductive Health - San Diego - Coronado Eagle & Journal",
-      "published": "2026-12-19T10:29:00+00:00",
-      "sources": [
-        {
-          "name": "Coronado Eagle & Journal",
-          "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNZHVMWE9qRXlZUGFITERTb3EzbHg5VDZuZ25GMGFDaU0tWDFaQVh3TGF3M2dsNFFfODluNHJhX1RPNnhDOVNCa1NLekRTSG9YU0JGRHhmSlZXdUN3SVZfNUJhWEtaOGJqLUVWdVhpOHNBdl93MEtoYm9MY3MxZURlSlhieU10bmo1czhCdm9QMTBRMTJNWWFyczdlNkZkc1RjVVVrbGR2NkFSQnhFQnlCek1Nb04tLVhZN0pCUkVkcXhtNkVmM1pHa2JidkZ0LWFXRTVlN295VjMtenpsdDRTeVZNVzUwRl8yazMzbUVsY0U4NjBJR2VQZUFhQWtkVmt3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cardiovascular disease",
-          "keyword": "cardiovascular disease",
-          "related_drugs": [
-            {
-              "slug": "peppermint",
-              "name": "Peppermint",
-              "url": "/drugs/peppermint/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "8cb6b341af2c",
-      "title": "One-Day Heart Monitoring Found Atrial Fibrillation in 1.4% After Stroke",
-      "published": "2026-12-18T17:53:40+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNjVjMm9wN1VIeXdaLU9XekZfLW9EY3hDOHlPWFNFMGJZTHZueGgxWTViTXZfWWRwRnlIdW4yOW9TZVo0V0NBQnZXOFBOeGE0ZVRYTzY5enVkRFpCRjRIclVXbW1TSHlRTzRmVm5rMC1nWFRfRDREUjhOaHFnM2Z1SGwzNHBoc0tKdEpucVVlV0VIbDhlMHYzWS1vRQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "atrial fibrillation",
-          "keyword": "atrial fibrillation",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "stroke",
-          "keyword": "stroke",
-          "related_drugs": [
-            {
-              "slug": "dronedarone",
-              "name": "Dronedarone",
-              "url": "/drugs/dronedarone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2e00ae803783",
-      "title": "Emerging Nonsteroidal Options for Seborrheic Dermatitis - Dermatology Times",
-      "published": "2026-12-18T13:11:43+00:00",
-      "sources": [
-        {
-          "name": "Dermatology Times",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcF9mNGZnSkZkTGR5U0xVNEhURTQxcUVKR05McnhCcldPajJKVE9IUWhCUXkwLXUzYjhWMVRBSW5yMC1MUjlnM1BZUGwwQkEyLTNSdWlfXy1iS1kwTEgtUmNwNGk4bmhMWEJWQ202clNtTmljV2hPcEZFS0pWQzF1N0NrcGpUcHBDeTVPYkpyRjNULWxEeGtRcQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "eczema",
-          "keyword": "dermatitis",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "seborrheic dermatitis",
-          "keyword": "seborrheic dermatitis",
-          "related_drugs": [
-            {
-              "slug": "oxymetholone",
-              "name": "Oxymetholone",
-              "url": "/drugs/oxymetholone/"
-            },
-            {
-              "slug": "pimecrolimus",
-              "name": "Pimecrolimus",
-              "url": "/drugs/pimecrolimus/"
-            },
-            {
-              "slug": "rimexolone",
-              "name": "Rimexolone",
-              "url": "/drugs/rimexolone/"
-            },
-            {
-              "slug": "tacrolimus",
-              "name": "Tacrolimus",
-              "url": "/drugs/tacrolimus/"
-            },
-            {
-              "slug": "tazarotene",
-              "name": "Tazarotene",
-              "url": "/drugs/tazarotene/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "c55bf7b6e1c0",
-      "title": "Long-Term Control and Real-World Seborrheic Dermatitis Care - Dermatology Times",
-      "published": "2026-12-18T13:06:43+00:00",
-      "sources": [
-        {
-          "name": "Dermatology Times",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUVlKdnJUa3VaTjBrV3VMbjJMTy1JeThfTVpaOTIyTTlUQXl1Y1JrbUFzaU1vMmVnZzh1clNWWmdBUHZQeHZUYkhyM3pXVTBOdERudUx0QUJSUlpNTERNREpMRWpqd3dVSWhZTm1NTFk4aWFsZVdFTERsSXhhd2hsQ3lpcWc4LUp6Y0dNNy1LRUEyamVKbEVaYVZwYWpuUQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "eczema",
-          "keyword": "dermatitis",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "seborrheic dermatitis",
-          "keyword": "seborrheic dermatitis",
-          "related_drugs": [
-            {
-              "slug": "oxymetholone",
-              "name": "Oxymetholone",
-              "url": "/drugs/oxymetholone/"
-            },
-            {
-              "slug": "pimecrolimus",
-              "name": "Pimecrolimus",
-              "url": "/drugs/pimecrolimus/"
-            },
-            {
-              "slug": "rimexolone",
-              "name": "Rimexolone",
-              "url": "/drugs/rimexolone/"
-            },
-            {
-              "slug": "tacrolimus",
-              "name": "Tacrolimus",
-              "url": "/drugs/tacrolimus/"
-            },
-            {
-              "slug": "tazarotene",
-              "name": "Tazarotene",
-              "url": "/drugs/tazarotene/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "5ee93264fa59",
-      "title": "New drug candidate targets staph toxin to treat severe pneumonia - Drug Target Review",
-      "published": "2026-12-18T10:42:48+00:00",
-      "sources": [
-        {
-          "name": "Drug Target Review",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcFh6RXpjaHhIeTZkMHRMbVl1ZWhQYUtFS2V3QWNZaUpOdGdoNmM1c2VOekJrQ2hQcHRCY3hUTnJadHpvYkpuQkhpQ2hwVDVmSk02b1NDbkcydV8zRDlzbkFJVWpnMmpodi0wTW0tR2JDSnFNczJjVTk4V0xnTFk2M0JnZnhYUmxSTzhlVEpWTmEwQmV6T2hRTmdBbGdpSFcyeV9LbzdEMExrN1ZQaHFIU3Izdw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "pneumonia",
-          "keyword": "pneumonia",
-          "related_drugs": []
         }
       ]
     },
@@ -3056,260 +3820,6 @@
               "url": "/drugs/sulthiame/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "398cbcb180a2",
-      "title": "Kyverna Shares Jump 25% as FDA Grants Priority Review to First CAR T-Cell Candidate for Stiff Person Syndrome - BigGo Finance",
-      "published": "2026-12-18T00:26:00+00:00",
-      "sources": [
-        {
-          "name": "BigGo Finance",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE90cWZNblJoSFNtdmxxSGlmX1pMSGtnVi1uN0hCcE9XakxmaEdxLTktNENQZnlYMkd0Y3oyWXNKUmR5X09lNXBaS1otWVFVeklZWXFyR2xZQlRqc0JfaUk3Z3ZrRi1RaTBTMTJfQllOblRRYTVmeHc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "classic stiff person syndrome",
-          "keyword": "stiff person syndrome",
-          "related_drugs": [
-            {
-              "slug": "acarbose",
-              "name": "Acarbose",
-              "url": "/drugs/acarbose/"
-            },
-            {
-              "slug": "glimepiride",
-              "name": "Glimepiride",
-              "url": "/drugs/glimepiride/"
-            },
-            {
-              "slug": "metformin",
-              "name": "Metformin",
-              "url": "/drugs/metformin/"
-            },
-            {
-              "slug": "pioglitazone",
-              "name": "Pioglitazone",
-              "url": "/drugs/pioglitazone/"
-            },
-            {
-              "slug": "vildagliptin",
-              "name": "Vildagliptin",
-              "url": "/drugs/vildagliptin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "748e1b28f343",
-      "title": "Asthma drug linked to sleeplessness and nightmares in children - The Times",
-      "published": "2026-12-17T23:30:00+00:00",
-      "sources": [
-        {
-          "name": "The Times",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSmlEU2YxY1B0dk90eVRXVGtjLXMzZjF6LUJ2UVA1R0c0SUltbEttdlRSTHhyOTNLZlRSdnZISFBhZk1DZ28wa2x2OENiNHhCN3k4R0FQWGlIRkNndUNESVFkMDhWcS14MFJpd05BSHVXUzRfR2VoTURmQ29vbFh4OXdvb19Zam05cjUzcEZwTkstNmxFVHR6QUYyZ3loZTVocW1PWHF6d2steEZiQWc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "asthma",
-          "keyword": "asthma",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "sleep disorder, initiating and maintaining sleep",
-          "keyword": "sleeplessness",
-          "related_drugs": [
-            {
-              "slug": "diazepam",
-              "name": "Diazepam",
-              "url": "/drugs/diazepam/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "697c87d7d680",
-      "title": "Highly pathogenic avian influenza: Prevention and control in wild birds - American Animal Hospital Association",
-      "published": "2026-12-17T22:07:03+00:00",
-      "sources": [
-        {
-          "name": "American Animal Hospital Association - AAHA",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMWwyTXpXQ3JrT1d6Y0hsY24tRklJMlJ2Y0pEbUNLWDhnY25UYjZHb2JkdF9lUW9icmhOcVJyalUzQ3o1ekJUaFVaUVBsVFFoaHpIQzVMWjMwLU10TmlEUTVPbERZYW4tVVo3bXkzOG41dEE4cVdzU0swaDB0Tmg4V09vMFA3Z05aOHBPaUZUa3ZzLVhDYUNxVHpyRnpZTXNfZURBMmc0WFkwSkw4UlhJTXJJRFkyc256YnFJQlZR?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "influenza",
-          "keyword": "influenza",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "4bfa61231ff2",
-      "title": "KYTX Stock On Track For Best Week In Over A Year After FDA Accepts Stiff Person Syndrome Therapy Application, Grants Priority Review",
-      "published": "2026-12-17T19:22:23+00:00",
-      "sources": [
-        {
-          "name": "TradingView",
-          "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxONGdGRWltSS14eUhfeGFsaVNKVGRkZXNhaEwzMVRQYXloejdndEZrV2pxQ0lVLVJnMGRjMWdqMDZSZ0dCUE8zZUtHb1ljX0NhaTZ3dVZTWWV1eEMzdE1yZFNLWmpCcEJxS21sZ1FLMmpaRU95QmtyZ1dlRGwzdEFaZUZwSWJFaWV0TzFoaUtGVW1LT2I0d3NQN0FiRmd0ZmNDa3JhdTQ2OWRMNzg0WHRoZU41eUROTkdnSUVLSjhibEpMWDU4alJRal8zOGV6ay1XZmlJTDQ1N1FTcVQtZUZ3R1Z3dHVobFptTGRyNWhwVEZUQ0lUaEpQZUU1NEVfUTNha0NQY2JnNW1yOFk1cktBc2pZakEwc29oVjRaSg?oc=5"
-        },
-        {
-          "name": "Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSGxWdm4zTnBSWjd4WWdwcFF0cXhKa2htQXR2cXliWHR1U0oyS1RQdUxJLThvYks1dmtqVy1EdThIQ1ZLSU00a3VGYWFwZEtRT3FQLWt2eDRFc3JBNDVVOEJIdXdmS09JSTdwcUJVZEhCYldZdFE4RUFJdC0wQnUwQTB2ZUpQcnR4YnJyM2FOOUJyYzkydUE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "classic stiff person syndrome",
-          "keyword": "stiff person syndrome",
-          "related_drugs": [
-            {
-              "slug": "acarbose",
-              "name": "Acarbose",
-              "url": "/drugs/acarbose/"
-            },
-            {
-              "slug": "glimepiride",
-              "name": "Glimepiride",
-              "url": "/drugs/glimepiride/"
-            },
-            {
-              "slug": "metformin",
-              "name": "Metformin",
-              "url": "/drugs/metformin/"
-            },
-            {
-              "slug": "pioglitazone",
-              "name": "Pioglitazone",
-              "url": "/drugs/pioglitazone/"
-            },
-            {
-              "slug": "vildagliptin",
-              "name": "Vildagliptin",
-              "url": "/drugs/vildagliptin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "c4bed7529de7",
-      "title": "Itchiness, dandruff, and hair loss: 8 signs you aren't washing your hair enough",
-      "published": "2026-12-17T16:20:00+00:00",
-      "sources": [
-        {
-          "name": "www.unian.info",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQb0J1VzJORDUtZlVLVi1VUjl2SlpFQXRCWFpsWXN3ZlJrcmpCYURuTTNMV0FQM3N3MHUxSVBGQTZsdTJsbjlQaGpLVWM3QzFfbVpxZHVPbU5oRUpXamRyZnI1emNNbU5xYlZGTTNkSlM1N3lsM0I5WFBBR1ZHdTNjeVgxc2ZROXR6ZExTdlJYVlVVQVc4OE9oU2p5TUlFdw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "alopecia",
-          "keyword": "hair loss",
-          "related_drugs": [
-            {
-              "slug": "bimatoprost",
-              "name": "Bimatoprost",
-              "url": "/drugs/bimatoprost/"
-            },
-            {
-              "slug": "diazoxide",
-              "name": "Diazoxide",
-              "url": "/drugs/diazoxide/"
-            },
-            {
-              "slug": "dorzolamide",
-              "name": "Dorzolamide",
-              "url": "/drugs/dorzolamide/"
-            },
-            {
-              "slug": "moxonidine",
-              "name": "Moxonidine",
-              "url": "/drugs/moxonidine/"
-            },
-            {
-              "slug": "naphazoline",
-              "name": "Naphazoline",
-              "url": "/drugs/naphazoline/"
-            },
-            {
-              "slug": "nicorandil",
-              "name": "Nicorandil",
-              "url": "/drugs/nicorandil/"
-            },
-            {
-              "slug": "olmesartan",
-              "name": "Olmesartan",
-              "url": "/drugs/olmesartan/"
-            },
-            {
-              "slug": "tamsulosin",
-              "name": "Tamsulosin",
-              "url": "/drugs/tamsulosin/"
-            },
-            {
-              "slug": "tenoxicam",
-              "name": "Tenoxicam",
-              "url": "/drugs/tenoxicam/"
-            },
-            {
-              "slug": "terazosin",
-              "name": "Terazosin",
-              "url": "/drugs/terazosin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "0e4aeb8f2591",
-      "title": "Leg Abscess Due to Edwardsiella tarda After Freshwater Exposure, Progression Despite Doxycycline, and Operative Debridement: A Case Report",
-      "published": "2026-12-17T14:05:09+00:00",
-      "sources": [
-        {
-          "name": "Cureus",
-          "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPOHNLLUpyc2dhcDZobnFXcGFfRWxXY1BVZzZWZktMTS1xdElTOUNhbWUzQ1hQaFNhT1lGanpSamlkaHZzNnhhS1pDaUdxbmhuREIzVUpHal9MRU5WeVpRSXpsSkk1V2dyNFV1Rk1BYWV1cmdQbXl3TUh1LU8zS1IyYnY5eFlvel9QajBJV193NWZLZ1hmdi1YOS1lVmQyQVpRc1hudmRkRlVYeEtta0hXYzRBRkJmc2w1dHdjaVVBUnJ0eFhMalRuSWRtNnV1T0pOU1liVElHV1ZhcERnVDlua0VpUHlWTlZBUnRaVnJOc3Q3S1dXcTUycEJFNjBJMzR0UlRLaA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "doxycycline",
-          "name": "Doxycycline",
-          "slug": "doxycycline",
-          "url": "/drugs/doxycycline/"
-        }
-      ]
-    },
-    {
-      "id": "06f4e73327b1",
-      "title": "Arginine reduces amyloid aggregation in animal models",
-      "published": "2026-12-17T00:28:16+00:00",
-      "sources": [
-        {
-          "name": "Denkstrom",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWEdSZXdXWldPbkd2a1FSRFZsODhkY2RxbGwyS1NIeUxOeFR1UnptQkNoZTIxMTFDcDdmX1J2YUxQakg1eHJ3YUJ5N05sc1ZrZHp6VjBkaTIzaHBVaXYwWFJSTEpPajNzS2g4Zktmc0Y2TTFlSmlKdGhuZDMtUG5HcHE2WGwzaFR2bU5rUmZUR0laZw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "arginine",
-          "name": "Arginine",
-          "slug": "arginine",
-          "url": "/drugs/arginine/"
         }
       ]
     },
@@ -5454,63 +5964,6 @@
       ]
     },
     {
-      "id": "23a59ea5195b",
-      "title": "Phoenix Woman Finds Relief From Trigeminal Neuralgia Pain",
-      "published": "2026-12-20T13:56:54+00:00",
-      "sources": [
-        {
-          "name": "Hoodline",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWFVDN3JRSG9BYVZIOGpqY0FKMERtS0ktd0NjTVJkdFJQbzBxcGJ3c0dQMXhha1FHcUdzRi1LelBZaHRfZXlpd3VlTmxJYjNUOXloSUhYQzE0Zk02NFJmSlZEbVV1eGJYUGtoVmVnVW40TG4tNmtMTEpsNkRkbThkcjJSV3BTWXpGaENDUllGZTF6a2xsclk4?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "neuralgia",
-          "keyword": "neuralgia",
-          "related_drugs": [
-            {
-              "slug": "caffeine",
-              "name": "Caffeine",
-              "url": "/drugs/caffeine/"
-            },
-            {
-              "slug": "prilocaine",
-              "name": "Prilocaine",
-              "url": "/drugs/prilocaine/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "trigeminal neuralgia",
-          "keyword": "trigeminal neuralgia",
-          "related_drugs": [
-            {
-              "slug": "felbamate",
-              "name": "Felbamate",
-              "url": "/drugs/felbamate/"
-            },
-            {
-              "slug": "lamotrigine",
-              "name": "Lamotrigine",
-              "url": "/drugs/lamotrigine/"
-            },
-            {
-              "slug": "phenytoin",
-              "name": "Phenytoin",
-              "url": "/drugs/phenytoin/"
-            },
-            {
-              "slug": "primidone",
-              "name": "Primidone",
-              "url": "/drugs/primidone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "1ec5798be3ea",
       "title": "Short-Term Pain Relief After Combined Arachnoid Dissection and Internal Neurolysis for Trigeminal Neuralgia Without Neurovascular Compression: A Case Report",
       "published": "2026-12-20T13:16:13+00:00",
@@ -5638,46 +6091,6 @@
       ]
     },
     {
-      "id": "978ece7b894a",
-      "title": "Accepting the ‘Suicide Disease’ with love and hope - Santa Clarita Valley Signal",
-      "published": "2026-12-19T22:08:41+00:00",
-      "sources": [
-        {
-          "name": "Santa Clarita Valley Signal",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMUxfRWczRUpYaDEwVkMxWWhmQW1ONnRkUjh6a0RRelB0YXdpTUNDQVhoTGlTWXIzUmp5QjktSWFBOU5FODZJU09BSVZMbXpZN2JvTnFxVElFWmZZUk81SldORmhVSEFVMGNRYWNoSll4LVB6LUJjakJfZXZWaUNaM005X1l5QQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "trigeminal neuralgia",
-          "keyword": "suicide disease",
-          "related_drugs": [
-            {
-              "slug": "felbamate",
-              "name": "Felbamate",
-              "url": "/drugs/felbamate/"
-            },
-            {
-              "slug": "lamotrigine",
-              "name": "Lamotrigine",
-              "url": "/drugs/lamotrigine/"
-            },
-            {
-              "slug": "phenytoin",
-              "name": "Phenytoin",
-              "url": "/drugs/phenytoin/"
-            },
-            {
-              "slug": "primidone",
-              "name": "Primidone",
-              "url": "/drugs/primidone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "a7e1acba0a19",
       "title": "Drug-Induced Uveitis: When Cancer Treatment Can Harm Vision",
       "published": "2026-12-18T12:47:17+00:00",
@@ -5702,46 +6115,6 @@
               "slug": "methocarbamol",
               "name": "Methocarbamol",
               "url": "/drugs/methocarbamol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "87979ee32077",
-      "title": "Valley woman finds relief from 'suicide disease' after years of debilitating facial pain",
-      "published": "2026-12-18T05:24:00+00:00",
-      "sources": [
-        {
-          "name": "12News",
-          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPZTdCVkc3WUc1VVdWOHJieUtEcU9xSTZiSlVSaG5FbE5sdXk0YndrVU13WDJrVDg0QjRRWWp4WF9MZVhSYVUwRlhoMGJfU2x5RTFuVUgyU29ZaFQ1SHB4dUJ5a2d2d2dBZU52Q0M5RTI3elFON25aazV0LWhfQkJnYndZZUFjZ2V5SDRlTGhUdTQtNjRsZlJoSlJGZVhORUNBSENHeHJGZFlQZjNxamt3TmxSQlFvVEoyYW9qdzBsQi0yNGxSVjFwUC1INUhmR0ZteUpWU19PTmtzeUZHYTRuT0toZVg1VW5ZWHdiZE9kemhyalNnYUZIelpQN3ROZw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "trigeminal neuralgia",
-          "keyword": "suicide disease",
-          "related_drugs": [
-            {
-              "slug": "felbamate",
-              "name": "Felbamate",
-              "url": "/drugs/felbamate/"
-            },
-            {
-              "slug": "lamotrigine",
-              "name": "Lamotrigine",
-              "url": "/drugs/lamotrigine/"
-            },
-            {
-              "slug": "phenytoin",
-              "name": "Phenytoin",
-              "url": "/drugs/phenytoin/"
-            },
-            {
-              "slug": "primidone",
-              "name": "Primidone",
-              "url": "/drugs/primidone/"
             }
           ]
         }

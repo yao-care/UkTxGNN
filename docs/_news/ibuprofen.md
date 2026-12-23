@@ -43,7 +43,7 @@ This page combines the AI-predicted indications for Ibuprofen with the latest he
 
 ### [Taking ibuprofen daily? Here's a safer way to ease pain - Daily Mail](https://news.google.com/rss/articles/CBMirwFBVV95cUxQSjZFUWhpd2xCZjAyLXZKQVg2WkFySjdjLW1jN0owQ0NjYS1HQ1ZJOURiN1o0Mm5vb0NwZENHSW9jcG5zQzRMdWdPTnRxZERVTXE2YVFiWDI4S1BIcms5Q1NVcTBBVXY4dktKQXZhUXFyOWNJMWtGZ1gtN2g3Y0wxa1dkckFnVVY3b2pyX3lKQkZEZ3RVYjZ1Y09LdUktRUwzRmNFaGEzSlVLU2ZKMVRZ?oc=5)
 
-2026-12-22 <span class="news-drug-tag">Ibuprofen</span>
+2026-12-23 <span class="news-drug-tag">Ibuprofen</span>
 
 <span class="news-basis">Link: “ibuprofen” → the news mentions this drug</span>
 
