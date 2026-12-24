@@ -3,9 +3,9 @@ layout: default
 title: "depression News"
 parent: Health News
 nav_exclude: true
-description: "Health news about depression. 26 articles, 3 related drugs."
+description: "Health news about depression. 27 articles, 3 related drugs."
 permalink: /news/depression/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # depression News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about depression?">
-<strong>depression</strong> currently has <strong>26 news articles</strong> and 3 related drugs.
+<strong>depression</strong> currently has <strong>27 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ This page brings together the latest health news about “depression” and list
 </ul>
 </div>
 
-## Related News (26)
+## Related News (27)
+
+### [Measuring Gene Expression in Parkinson's Patients With Depression](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSm9QNHZzOUJxR2hLOXNNd1RObTc1Sk1Kak1xdldoSzViQ3ozYmZiR2RfUlIyWEJuRVVVQlE5ZzJ4WHdrc2VYT3BUdUI2Ml84SUV0M2x1eThlMkRFMmhvX2o5RnRvNUR3S3E5ZlpmWU5pV2ZvN1VCQ3hRVDk5aTJNYjl1Q1dqUzJBZW9iYlRWNEdhemh3dWlvTTZWMkhVMGtFOU5OX2ZLTktkd9IBrwFBVV95cUxQdGhjUHo3QTNSNk5fNWVZMFRxYll5ZUNydUxYdklYbzd5QWg3UjFpY2Y1emEzdDZxNnhwV2w4S2ZJOWlrMkpYRjc4SmNESGlxNWgwOXltZ0tvTzdRUEg3enZBMXFLNkFjQTJ0alFGY3hIMnU3VWJKQ2NaRXJDblZLT0lyRHlVX2RFOTRscTBqQUJNZ1VCSjVHYl8xQUg4REc0RUV1U0lNTWtyUl91cWlZ?oc=5)
+
+2026-12-22
+
+Source: [Labroots](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSm9QNHZzOUJxR2hLOXNNd1RObTc1Sk1Kak1xdldoSzViQ3ozYmZiR2RfUlIyWEJuRVVVQlE5ZzJ4WHdrc2VYT3BUdUI2Ml84SUV0M2x1eThlMkRFMmhvX2o5RnRvNUR3S3E5ZlpmWU5pV2ZvN1VCQ3hRVDk5aTJNYjl1Q1dqUzJBZW9iYlRWNEdhemh3dWlvTTZWMkhVMGtFOU5OX2ZLTktkd9IBrwFBVV95cUxQdGhjUHo3QTNSNk5fNWVZMFRxYll5ZUNydUxYdklYbzd5QWg3UjFpY2Y1emEzdDZxNnhwV2w4S2ZJOWlrMkpYRjc4SmNESGlxNWgwOXltZ0tvTzdRUEg3enZBMXFLNkFjQTJ0alFGY3hIMnU3VWJKQ2NaRXJDblZLT0lyRHlVX2RFOTRscTBqQUJNZ1VCSjVHYl8xQUg4REc0RUV1U0lNTWtyUl91cWlZ?oc=5)
+
+---
 
 ### [Veterans report lasting drops in PTSD, depression, and anxiety after ibogaine and 5-MeO-DMT treatment](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZ054cFp0RkYzcjJHQm5FaGY0bkR3NldDYkxxNXRyTkNTWTRCVzZBTDY3Q2haemZDN0dqbFpBUDR0d1NMbU1ocHpwdFlta1VTRGt0SjBUWGRMS2s1UVFHbUZsdFM3TnZUQmhaSV9HMWNGTUdmZ2c4cEYtNFdLS2xvdEFFdGlMdm1KNm1GU2FJTWNGbVFTY3d1S2RpOTQ4WTAxUXVHeGpBRXUwUmdSQjBvUkRDTURCY2UzUTNqVlIwU2RPUQ?oc=5)
 

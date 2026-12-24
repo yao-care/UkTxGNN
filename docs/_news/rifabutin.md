@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Rifabutin. 10 predicted indications."
 permalink: /news/rifabutin/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-23
 ---
 
 # Rifabutin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about Rifabutin?">
-<strong>Rifabutin</strong> currently has <strong>21 news articles</strong>, with 10 predicted indications.
+<strong>Rifabutin</strong> currently has <strong>22 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Rifabutin with the latest he
 <p><a href="{{ '/drugs/rifabutin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (21)
+## Related News (22)
+
+### [Oral Vancomycin Therapy in Adults With Primary Sclerosing Cholangitis: A Single-Center Experience](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZ2FuRW1RMVJmbGphTEtLa2g5MnVkRU1VOW9BYmhOem0yTERqR1lIOWlKZE4tOVV0UXdHcUczOEc5VDdRdkVXeGRwaFoySkVwVWNpZFlHMFFXYXpsMVhGWmR2c29mTEhYXzFFMFR3WE5memx1Y09jWHFlWFdIcWJLRXItbnlkaXBoVzl3ZDJVX210YVpLR0k2UzBSUkg1OXZsQUQ1ekQxbHlkbktWNzllZS00M09iUklQU3Eyc3lRaG1Ta2tlUW5LRkhpUWRucE15?oc=5)
+
+2026-12-22 <span class="news-drug-tag">Vancomycin</span> <span class="news-indication-tag">sclerosing cholangitis</span>
+
+<span class="news-basis">Link: “sclerosing cholangitis” → predicted indication “sclerosing cholangitis” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZ2FuRW1RMVJmbGphTEtLa2g5MnVkRU1VOW9BYmhOem0yTERqR1lIOWlKZE4tOVV0UXdHcUczOEc5VDdRdkVXeGRwaFoySkVwVWNpZFlHMFFXYXpsMVhGWmR2c29mTEhYXzFFMFR3WE5memx1Y09jWHFlWFdIcWJLRXItbnlkaXBoVzl3ZDJVX210YVpLR0k2UzBSUkg1OXZsQUQ1ekQxbHlkbktWNzllZS00M09iUklQU3Eyc3lRaG1Ta2tlUW5LRkhpUWRucE15?oc=5)
+
+---
 
 ### [Orissa HC stays 1-day jail term for Leprosy home superintendent - The New Indian Express](https://news.google.com/rss/articles/CBMivwFBVV95cUxONDlMMnJweXBGYXltMmI5UkVMc1ZjTGFKTHQ0Ym1nclI1T3R0dDMzRTlqLUQ5WnhzR0pnb290d3NxTnlrdzlqU2c3ZlFaOFNoR1dUX292WS1oY2xDUUVuMTVYNUV4V1FjODduaS1fdXM3b3JtY3JXU19BWkpIVlRzOUhxTF9kQUhZSGE0N0tBZDUyZll6T211WVVvWG1QU2N4cF9RZ0VpRDJSbEVaMXV0dFg4cnBOVVlwM3ZGMW54a9IBzAFBVV95cUxPQWlEckJwbkNkWGYwMldIZWUteWdId2E3N1BseFIwRkVrYThGdlVjbV9rbUZIbllyVXVlbHE3d19JZ2pSeW40aUtFdjFGUGFleWFGa1VnWmVUUFpDRml1dVdIUnQtZzVUVkEyU3I4ZXJ6RnVwNFdpQzF4d19Fak01MlBKTWRSSW5mSUZzcDlCallXeWF4ZmNpaEpHTWVfMDRLdjhOUFFpaVdyTGxiYmFJbmh6NEd4a0tGd2VKbVF4Qk9HSzYzYXFZLS1NQ1M?oc=5)
 

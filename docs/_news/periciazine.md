@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Periciazine. 5 predicted indications."
 permalink: /news/periciazine/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-23
 ---
 
 # Periciazine News
@@ -38,6 +38,16 @@ This page combines the AI-predicted indications for Periciazine with the latest 
 </div>
 
 ## Related News (50)
+
+### [High-sensitivity C-reactive protein and ischemic stroke in young migraine patients: a case-control study](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBfVkw0R1d5Q3VrQW9CdExFeFlJcFBGMkQzT0VYaWhkT2pjb3V6VDFya3FHODRHODRWUElZd1l5alpBaXJEQ2lqTEdiWFo2MVZoaG5KY0VRdUVqQ2tsLVgw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBfVkw0R1d5Q3VrQW9CdExFeFlJcFBGMkQzT0VYaWhkT2pjb3V6VDFya3FHODRHODRWUElZd1l5alpBaXJEQ2lqTEdiWFo2MVZoaG5KY0VRdUVqQ2tsLVgw?oc=5)
+
+---
 
 ### [Migraine Impact, Not Vestibular Diagnosis, Linked to Illness Perception](https://news.google.com/rss/articles/CBMimgFBVV95cUxNNDUtVkV5R2hMaUZraVNtR1VRbmRSanRId3NfUDJBQ3FXV051bFdMSU9GRVpqNjd1cUIyd0lGNVhGUW95TzdkS3lZVllkb2NqVW5XMmJ1WFV5NDVhUVdyY3owd3I3WXhuY20wLV8ySkhuaW5jR1ZocDhrQ0JoRy1fazRyUlF6YkFrVnNNbkJWR0FJWjdrREhRN1dR?oc=5)
 
@@ -126,6 +136,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijgFBVV95cUxNW
 <span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
 
 Source: [Herald Sun](https://news.google.com/rss/articles/CBMijwJBVV95cUxQMjluYVVydmVXOFItMXgwTWVNQnhBXzBXZGQ0U01GV2l2Y0RvbVlvSXBKbHdXR3Q0X3BSeW55M2NNTGFGYmJNdjBjYjJxZmJsNWYtZGtoODRFT2FTemxURG9iSEJNeFZaVElmY3VtRzZGaFpFQ21zc1dFam5TNTFfbHI0RlVwNmM3azNkcHM1NmN5bEl3anpucC0yLVBfMlNoZXgzSDRjS1VoSW1mdk5BVlBWN3Q5Z2hINV9UUkNzVFE4ZzZiY25hWlFpZXJoZ21BU293OUQyTkVXWkdsZno5cWlUamtvV3dZZzExVFNiY3JaVWlpbGUxbzNPNWc1bnk1R2d4VGlaV1NxWWw1d0tn?oc=5)
+
+---
+
+### [Raw roadkill for migraine relief? Inside the risks of ‘dark nutrition’](https://news.google.com/rss/articles/CBMivgFBVV95cUxPNHBTbWN5Zzg2VHpJdWU5N3AwQmlZVG1wRlUtV0tUQkJyeURlOGlzVFM2aVhoT0Q1RWI5SVNjZk10cEZRZktfUEpXSDFPeWhCMm9pcUdZTS1SX1FUREwydmdZYUxsMUtkOW8yc1dpOERURlNVdm1wbDgzbFVNVVBkbmlnZnFyM043X01nbTZYbEtJci1LOUZNMWk4T1dDVTdiMHFWQUthNXR2M3BPRDF3ZTVZMkU4d25Pakw5NjN3?oc=5)
+
+2026-12-18 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [MDLinx](https://news.google.com/rss/articles/CBMivgFBVV95cUxPNHBTbWN5Zzg2VHpJdWU5N3AwQmlZVG1wRlUtV0tUQkJyeURlOGlzVFM2aVhoT0Q1RWI5SVNjZk10cEZRZktfUEpXSDFPeWhCMm9pcUdZTS1SX1FUREwydmdZYUxsMUtkOW8yc1dpOERURlNVdm1wbDgzbFVNVVBkbmlnZnFyM043X01nbTZYbEtJci1LOUZNMWk4T1dDVTdiMHFWQUthNXR2M3BPRDF3ZTVZMkU4d25Pakw5NjN3?oc=5)
 
 ---
 
@@ -516,26 +536,6 @@ Source: [MDLinx](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMGNKWkxBbV
 <span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
 
 Source: [Kalkine Media](https://news.google.com/rss/articles/CBMitgFBVV95cUxOY0FLUzluZXJKaEZTZmw3VnJwMzgxMnJpRXBFQWNISHl5T0VtazJicTJJXzVxUkNyX01XWnRfWThrdUdnRjM0cDFFSUItWjBhTGxrQ3hjaFZLRWxqMHVWdzB4YU43MGM3TUJFWHZTNjNZZ2JEMzg5X3pyUW5LaGx0NTZ4aExKZERrbUJ5RmtPN3VPWjM0RE5wRThFTkNSdXZWdjVrZzQ1MDQ5WkRzRjJHX1p3NWpvQQ?oc=5)
-
----
-
-### [Lundbeck advances migraine drug bocunebart into Phase III - European Pharmaceutical Review](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPWW9tYU1rTWtPSV81Q2hTdm1SaFBMLUZtSklFZzkzOUpDUUhTRXpKWWdPczhlT3RSaWM4Nm5FTmpsa252TWRxeWh0NEVLRVViMk1HM2FlNDBkbFNiWm1XWThVaFlabDcyaWxWY0JZZGtJVHdMQ1FkeGs1NDVKcHlXRFYzaFIxSm9zV2ZUQXBJRXJZSXUzZmY2NzY4NFE0Q3p0Q1ZkbTVTTGVLeU52QmpSVzJnOUNmeGJGVm5VYzQxeHpJM1dZS0N2YjYwREl6bzBXVEtqdmdtOThlS3hP?oc=5)
-
-2026-12-03 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [European Pharmaceutical Review](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPWW9tYU1rTWtPSV81Q2hTdm1SaFBMLUZtSklFZzkzOUpDUUhTRXpKWWdPczhlT3RSaWM4Nm5FTmpsa252TWRxeWh0NEVLRVViMk1HM2FlNDBkbFNiWm1XWThVaFlabDcyaWxWY0JZZGtJVHdMQ1FkeGs1NDVKcHlXRFYzaFIxSm9zV2ZUQXBJRXJZSXUzZmY2NzY4NFE0Q3p0Q1ZkbTVTTGVLeU52QmpSVzJnOUNmeGJGVm5VYzQxeHpJM1dZS0N2YjYwREl6bzBXVEtqdmdtOThlS3hP?oc=5)
-
----
-
-### [Can Qulipta and Ubrelvy Expand AbbVie's Reach in the Migraine Market? - Zacks Investment Research](https://news.google.com/rss/articles/CBMirAFBVV95cUxPb3o5T2FfVE5oZ1hfSUJGSkZXamZ5bWx4ZlZUZ2Z0Vm5qNWtEUElpdGRoTHpHS2lqLWIyYUY2MUU3OW1CMV9qN1daeE1HMjFGdTNHT3VacEp4dnhMMFBXeHpvMllCRG1Ca0c4RWQ5TVRSdnVOZVQycWJ2dndjRWotbGFhQVZMMkdLQWZ2N3ViWHpnUC04VS1nbktmNU1uM2VydWNqM25BQTFta0tx?oc=5)
-
-2026-12-03 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [Zacks Investment Research](https://news.google.com/rss/articles/CBMirAFBVV95cUxPb3o5T2FfVE5oZ1hfSUJGSkZXamZ5bWx4ZlZUZ2Z0Vm5qNWtEUElpdGRoTHpHS2lqLWIyYUY2MUU3OW1CMV9qN1daeE1HMjFGdTNHT3VacEp4dnhMMFBXeHpvMllCRG1Ca0c4RWQ5TVRSdnVOZVQycWJ2dndjRWotbGFhQVZMMkdLQWZ2N3ViWHpnUC04VS1nbktmNU1uM2VydWNqM25BQTFta0tx?oc=5) · [TradingView](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOR3NzTzdZcTh5SUYtd2RHZnB6cG9GVm1sMEEzRTVicmt1ODdfblo5RlFuT20xSWxEOVhQcVBMcTV6eUNxN05hTnhYaEwwNXg1OUEzT3VsZnVHOEVITThqRDM4WDFLb21pM1JheG9zaHhPc0xGcFE5UDBrMWVFLUpHV3NWdFNEMXJCbmxVR0pfRGFhVTAtT3A1MGVKdlBJY2tXZEk3ZWNTOVp1ZXhaYVNHdkRUX3RORmtpTXdlX2Zod0dGQQ?oc=5)
 
 ---
 

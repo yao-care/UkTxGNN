@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Minoxidil. 10 predicted indications."
 permalink: /news/minoxidil/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Minoxidil News
@@ -46,11 +46,61 @@ This page combines the AI-predicted indications for Minoxidil with the latest he
 
 ### [Scientists invent electric comb that reverses hair loss ‘nearly 100%’ - The Independent](https://news.google.com/rss/articles/CBMihwFBVV95cUxPLTV0Q2xwN0tpWDFiZTA2U01SQTc5WFl3dmwxVG11d0MtV0ZpbzRmTmdKNHhobVNVa0RRbHdDSjdOVXZjdWdoU1VUcHY4N0tFM0plNE5zWUlVRHhxcDRtRWxHSktfSXZPYjVxcEpHYUlwTGZjVHBzMnRyS2gxN0JjQ2FyRWEwVTg?oc=5)
 
-2026-12-21 <span class="news-indication-tag">hair loss</span>
+2026-12-22 <span class="news-indication-tag">hair loss</span>
 
 <span class="news-basis">Link: “hair loss” → original (approved) indication</span>
 
 Source: [The Independent](https://news.google.com/rss/articles/CBMihwFBVV95cUxPLTV0Q2xwN0tpWDFiZTA2U01SQTc5WFl3dmwxVG11d0MtV0ZpbzRmTmdKNHhobVNVa0RRbHdDSjdOVXZjdWdoU1VUcHY4N0tFM0plNE5zWUlVRHhxcDRtRWxHSktfSXZPYjVxcEpHYUlwTGZjVHBzMnRyS2gxN0JjQ2FyRWEwVTg?oc=5)
+
+---
+
+### [7 Best Minoxidil for Men and Women](https://news.google.com/rss/articles/CBMiXEFVX3lxTE8yOGlNYnQ2REhGMmotQnJaSlEtb3BZamdYTVZUUzB0TDBFYV9CSVdfZ3RYdFN5bmRnS3NObGFjMUFyRWgzUUJmNkR4OVlqMS1PbWNOeVZjMWg5UzR4?oc=5)
+
+2026-12-22 <span class="news-drug-tag">Minoxidil</span>
+
+<span class="news-basis">Link: “minoxidil” → the news mentions this drug</span>
+
+Source: [Healthline](https://news.google.com/rss/articles/CBMiXEFVX3lxTE8yOGlNYnQ2REhGMmotQnJaSlEtb3BZamdYTVZUUzB0TDBFYV9CSVdfZ3RYdFN5bmRnS3NObGFjMUFyRWgzUUJmNkR4OVlqMS1PbWNOeVZjMWg5UzR4?oc=5)
+
+---
+
+### [Your own blood, a hidden danger: what to check before PRP hair loss injections](https://news.google.com/rss/articles/CBMiakFVX3lxTE5Sb3pqMDVNbWRIRDdremMyRWFQbnlobnE0eG1hX1MyczREWTZJZXN6Yi1YV180bFVvaU1vZXhjdTV6VWJpYTVfNnJvQmEyUTJjdTF6Z0RmRk5YeVNFN2RDanphbFFFdXliX3c?oc=5)
+
+2026-12-22 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → original (approved) indication</span>
+
+Source: [Ynetnews](https://news.google.com/rss/articles/CBMiakFVX3lxTE5Sb3pqMDVNbWRIRDdremMyRWFQbnlobnE0eG1hX1MyczREWTZJZXN6Yi1YV180bFVvaU1vZXhjdTV6VWJpYTVfNnJvQmEyUTJjdTF6Z0RmRk5YeVNFN2RDanphbFFFdXliX3c?oc=5)
+
+---
+
+### [Absci Corporation reports phase 2a data for pattern hair loss](https://news.google.com/rss/articles/CBMimAFBVV95cUxPXzJQOHVSMDRmWVgxQmt3RUJsdXQ3YzQ4V1hlTi1iazcxODdxRmVYMnJPNlhqQ08yWVk0dnNENk1BZjh4NEVjZW03clJsdWc0d3lkNEdTbER0S0xPcW5MUXE2aUplZ3VfUC1ETlNEdWZqQUppYjFJeWQ2RGlBeUxqQmtESFVVSU0xSjI5SDBwcVFqb3VIdWpZbA?oc=5)
+
+2026-12-22 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → original (approved) indication</span>
+
+Source: [PMLiVE](https://news.google.com/rss/articles/CBMimAFBVV95cUxPXzJQOHVSMDRmWVgxQmt3RUJsdXQ3YzQ4V1hlTi1iazcxODdxRmVYMnJPNlhqQ08yWVk0dnNENk1BZjh4NEVjZW03clJsdWc0d3lkNEdTbER0S0xPcW5MUXE2aUplZ3VfUC1ETlNEdWZqQUppYjFJeWQ2RGlBeUxqQmtESFVVSU0xSjI5SDBwcVFqb3VIdWpZbA?oc=5)
+
+---
+
+### [Undeterred by hair loss since childhood, medical student hopes to develop new treatments for alopecia](https://news.google.com/rss/articles/CBMixwFBVV95cUxPRHAyUjF6c0xxejBxUWhxZ0xJOGNqcU41bmp4LVVERVNmWEpCQWp5RzRxOUNWLUF3NmppR0MwbmRJNWdIYXhOSkdSaEtucGs2SGhhWWdnLS1OaFk2aEVBWi1QR1lvWHRUeUU5VEhmWGV6ajlDd3paSVRQQWFYU1NXdDRqRU1YTUdVYjd3R2QydGdwWUtBbUxzNHBhUnNlQk5YeWYxTW9ya0lfOV9McFlVeVNyMFlucHEzU3k1cEFMWkZfX0NMenFJ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">alopecia</span>
+
+<span class="news-basis">Link: “alopecia” → original (approved) indication</span>
+
+Source: [联合早报](https://news.google.com/rss/articles/CBMixwFBVV95cUxPRHAyUjF6c0xxejBxUWhxZ0xJOGNqcU41bmp4LVVERVNmWEpCQWp5RzRxOUNWLUF3NmppR0MwbmRJNWdIYXhOSkdSaEtucGs2SGhhWWdnLS1OaFk2aEVBWi1QR1lvWHRUeUU5VEhmWGV6ajlDd3paSVRQQWFYU1NXdDRqRU1YTUdVYjd3R2QydGdwWUtBbUxzNHBhUnNlQk5YeWYxTW9ya0lfOV9McFlVeVNyMFlucHEzU3k1cEFMWkZfX0NMenFJ?oc=5)
+
+---
+
+### [What To Know About Vitamin D Deficiency and Hair Loss - Cleveland Clinic Health Essentials](https://news.google.com/rss/articles/CBMic0FVX3lxTFAzYVBscURCamtvYk5jdk1oX3Ezak1UeU50WFRPcmE3N2FyZmNYaTF6cDFmNG5DQkZzazEweVhTbU1tSS1lU1BQRWw4S1NfbUpONTJ1ZHpUUEc1TG9yTy1idzVqNlZMdG1OelRqcEtEbEhiV2M?oc=5)
+
+2026-12-22 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → original (approved) indication</span>
+
+Source: [Cleveland Clinic Health Essentials](https://news.google.com/rss/articles/CBMic0FVX3lxTFAzYVBscURCamtvYk5jdk1oX3Ezak1UeU50WFRPcmE3N2FyZmNYaTF6cDFmNG5DQkZzazEweVhTbU1tSS1lU1BQRWw4S1NfbUpONTJ1ZHpUUEc1TG9yTy1idzVqNlZMdG1OelRqcEtEbEhiV2M?oc=5)
 
 ---
 
@@ -61,16 +111,6 @@ Source: [The Independent](https://news.google.com/rss/articles/CBMihwFBVV95cUxPL
 <span class="news-basis">Link: “hair loss” → original (approved) indication</span>
 
 Source: [Esquire India](https://news.google.com/rss/articles/CBMixgFBVV95cUxPbkNEb1RFczZvWEpVMmVLWThyVVJDZk9uUnJiSnVmZS1GY0RpeGhGZWRaWHBqakY4QlBVbDRZeHhUd21rNnNaZGFQMGVrRDhzdndVSzZrb29sTG01dERjbk9qcTFEU3IyR3lGVXVFU3BnR2Qtai1kOXRrblpLQ0dwalV2V0VrYlViMVE5TmFsb0l1TE5NeUNjTVBHcnBIQ214dGhoTThCSTQ5dkNQU0NtS1FsM2FVXzVoMnJYaGhPNWI0a25La1HSAdMBQVVfeXFMTjFGSVR4ZWZGZ2lHYVJNYnVlcEY2Z1NlTTk5VEZ6M3VVRWVoajdCVTBlYWdwb3lmTzBXeEdwQ0plWTRhZkhsVkQtMzAwVG9falkxOEJyZDFieG9NcjI2N0RLTWJGLXVWa29VM25wSFk3Y2hCdkVWaUljYk1LeVVzVldsWDFqWHdVNmZZU3Zpby1pMTI3cnc5V2RHREdZaEFVTTBiOFZCenVaQkRqcDNpWFg2emZteEV0ZEFXdlMtTFJUNUNHX1N4dkY3WE1oM0tUeWhKRQ?oc=5)
-
----
-
-### [7 Best Minoxidil for Men and Women](https://news.google.com/rss/articles/CBMiXEFVX3lxTE8yOGlNYnQ2REhGMmotQnJaSlEtb3BZamdYTVZUUzB0TDBFYV9CSVdfZ3RYdFN5bmRnS3NObGFjMUFyRWgzUUJmNkR4OVlqMS1PbWNOeVZjMWg5UzR4?oc=5)
-
-2026-12-21 <span class="news-drug-tag">Minoxidil</span>
-
-<span class="news-basis">Link: “minoxidil” → the news mentions this drug</span>
-
-Source: [Healthline](https://news.google.com/rss/articles/CBMiXEFVX3lxTE8yOGlNYnQ2REhGMmotQnJaSlEtb3BZamdYTVZUUzB0TDBFYV9CSVdfZ3RYdFN5bmRnS3NObGFjMUFyRWgzUUJmNkR4OVlqMS1PbWNOeVZjMWg5UzR4?oc=5)
 
 ---
 
@@ -501,46 +541,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxNL
 <span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiswFBVV95cUxOY1RpdERCRlpYcno2dGpOaXVCM2F0bE1nZ2VzMjUyWXZOZkx4OXFBSEozMFE5SE1nMGR0cXlQTE40TGMwRHFxRnRIMTNsSUpJbElxeGFLVGV3TUhjZk80cDNiZUJYUEVnemtFUndCOHRMQ0ppV21tS3lqUDJ5cE5vVjFaYWdjRkVveUZEcjJPVXNRM1RleU8zXzFmWF83NjNoOVo2MWl3NW9WQUttUHJLeDZnVQ?oc=5)
-
----
-
-### [67-year-old man with low blood pressure in Willingboro, Willingboro NJ - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxOb0E2TXRBdTJxckJSTHNnM3lNaGdLaFVNWDF2Yy1GQ3NhX0pYRndGY2V0anlqS2JvVUhfVGNYbzY4d19OWXBIR0FBX3hpd2VnNVJoX2paZkYzeTVzbVJzT244d2YyaFB5RFZYN0JOV212Q05lWFhINEdDMUNUbFVxMFVDWC1JcnBTd0NIVnFkSkdtTlRXS0ZlZE1jcGhIdWYwSy0xT1lYNWRablRjUGt5UXNBU2UzRExaLXk5R1ZxUVhNR1p6WFFEYzdlRQ?oc=5)
-
-2026-12-13 <span class="news-indication-tag">blood pressure</span> <span class="news-indication-tag">low blood pressure</span>
-
-<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxOb0E2TXRBdTJxckJSTHNnM3lNaGdLaFVNWDF2Yy1GQ3NhX0pYRndGY2V0anlqS2JvVUhfVGNYbzY4d19OWXBIR0FBX3hpd2VnNVJoX2paZkYzeTVzbVJzT244d2YyaFB5RFZYN0JOV212Q05lWFhINEdDMUNUbFVxMFVDWC1JcnBTd0NIVnFkSkdtTlRXS0ZlZE1jcGhIdWYwSy0xT1lYNWRablRjUGt5UXNBU2UzRExaLXk5R1ZxUVhNR1p6WFFEYzdlRQ?oc=5)
-
----
-
-### [NXT Star Thea Hail Fires Back At Claims She Faked Alopecia - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUE5JNjlkVXJfN19VSGZjdVhuUV9YeFRhRUdTbktkN01CczBpWUhwOGl0YnM1UEJLQ2NXajNON3JKMlFjLWRvbjhJeExlTEJuSWVRZVdJdmpqTUhBc0hEY2F6clRqRll6UmZpT09VNF9vX18wWnVvbmJBZ1pSTUI0TnN2YnFiTmEyLXB0WHI3WVFrRUU4TE9KdXRTQWo5TEFMV2tJWnFtVjl3aDduYkRqUUpLenJ4ekg3?oc=5)
-
-2026-12-13 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">FIRES</span>
-
-<span class="news-basis">Link: “alopecia” → original (approved) indication</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUE5JNjlkVXJfN19VSGZjdVhuUV9YeFRhRUdTbktkN01CczBpWUhwOGl0YnM1UEJLQ2NXajNON3JKMlFjLWRvbjhJeExlTEJuSWVRZVdJdmpqTUhBc0hEY2F6clRqRll6UmZpT09VNF9vX18wWnVvbmJBZ1pSTUI0TnN2YnFiTmEyLXB0WHI3WVFrRUU4TE9KdXRTQWo5TEFMV2tJWnFtVjl3aDduYkRqUUpLenJ4ekg3?oc=5)
-
----
-
-### [Thea Hail denies faking alopecia, says she has lost about 40 percent of her hair](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1vTkx3TDNmc1ZBclNJTTBUd19MeWQ4d3EtUEtVYURia1lQbEpUSktwWWtoQXhuTEVCVDdsY0E3WHVyVWI2THJhb29uYnVqNFE?oc=5)
-
-2026-12-13 <span class="news-indication-tag">alopecia</span>
-
-<span class="news-basis">Link: “alopecia” → original (approved) indication</span>
-
-Source: [懂球帝](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1vTkx3TDNmc1ZBclNJTTBUd19MeWQ4d3EtUEtVYURia1lQbEpUSktwWWtoQXhuTEVCVDdsY0E3WHVyVWI2THJhb29uYnVqNFE?oc=5)
-
----
-
-### [NXT Star Thea Hail Fires Back At Claims She Faked Alopecia](https://news.google.com/rss/articles/CBMigAFBVV95cUxQNXR2dkl6OEhMZjF6cVd4UmJVazZyNzIxYjNOV3Q1VS1uRW82NUJNT3UxU3NfMUJqa000OGVZSG1QT2VBVWlTZnNPNE9jTlFQZ2ZIZmZtX25TYlEzdjJRbTREWXJySjdUSm5GLXB3NjZwWjREM1pIdk5vRHdqckl2ZQ?oc=5)
-
-2026-12-13 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">FIRES</span>
-
-<span class="news-basis">Link: “alopecia” → original (approved) indication</span>
-
-Source: [SEScoops](https://news.google.com/rss/articles/CBMigAFBVV95cUxQNXR2dkl6OEhMZjF6cVd4UmJVazZyNzIxYjNOV3Q1VS1uRW82NUJNT3UxU3NfMUJqa000OGVZSG1QT2VBVWlTZnNPNE9jTlFQZ2ZIZmZtX25TYlEzdjJRbTREWXJySjdUSm5GLXB3NjZwWjREM1pIdk5vRHdqckl2ZQ?oc=5)
 
 ---
 

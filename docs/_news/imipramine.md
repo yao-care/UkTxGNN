@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Imipramine. 7 predicted indications."
 permalink: /news/imipramine/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-24
 ---
 
 # Imipramine News
@@ -40,6 +40,16 @@ This page combines the AI-predicted indications for Imipramine with the latest h
 </div>
 
 ## Related News (50)
+
+### [Chronic illness resource utilization, cardiac anxiety, and cardiac health behaviors among older adults with coronary heart disease: a cross-sectional path analysis](https://news.google.com/rss/articles/CBMikwJBVV95cUxPLWtNZGppS2stZ3U4YllUNXY4NHUxVEFWR3lseFFsWEU5dVdkcDRzSzVvMWhMbGZ0NDBiSUcyTHZQT2g2c2xqNjJzWWZ4dllQa2FNZE5xZ3gxVGR4YzROWkRsVGZISE1iaDdnTG8wMlQ2bTdWYTBraGZsSHA3cmp0OWdOeFZNcXA5YksyRWJVbFpNMzZRNlFsMjNaTjl4QnMzeHhvZEd0ckM3V0FLS3dxczFuZW9oNEprN0xSeUpxeDZnM3dZQUpwSVhDLXVaQU1pUVQ4S0NxN1BKcHNSYlM4UDJ6aDhzR0lTbG40MWJSU2xQdnd6MmczcnRVZmxtRnZjaEtiRG1oX09yTFZhUHpERVM2RQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikwJBVV95cUxPLWtNZGppS2stZ3U4YllUNXY4NHUxVEFWR3lseFFsWEU5dVdkcDRzSzVvMWhMbGZ0NDBiSUcyTHZQT2g2c2xqNjJzWWZ4dllQa2FNZE5xZ3gxVGR4YzROWkRsVGZISE1iaDdnTG8wMlQ2bTdWYTBraGZsSHA3cmp0OWdOeFZNcXA5YksyRWJVbFpNMzZRNlFsMjNaTjl4QnMzeHhvZEd0ckM3V0FLS3dxczFuZW9oNEprN0xSeUpxeDZnM3dZQUpwSVhDLXVaQU1pUVQ4S0NxN1BKcHNSYlM4UDJ6aDhzR0lTbG40MWJSU2xQdnd6MmczcnRVZmxtRnZjaEtiRG1oX09yTFZhUHpERVM2RQ?oc=5)
+
+---
 
 ### [Veterans report lasting drops in PTSD, depression, and anxiety after ibogaine and 5-MeO-DMT treatment](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZ054cFp0RkYzcjJHQm5FaGY0bkR3NldDYkxxNXRyTkNTWTRCVzZBTDY3Q2haemZDN0dqbFpBUDR0d1NMbU1ocHpwdFlta1VTRGt0SjBUWGRMS2s1UVFHbUZsdFM3TnZUQmhaSV9HMWNGTUdmZ2c4cEYtNFdLS2xvdEFFdGlMdm1KNm1GU2FJTWNGbVFTY3d1S2RpOTQ4WTAxUXVHeGpBRXUwUmdSQjBvUkRDTURCY2UzUTNqVlIwU2RPUQ?oc=5)
 
@@ -528,16 +538,6 @@ Source: [Wigan Today](https://news.google.com/rss/articles/CBMihwFBVV95cUxPaDRPR
 <span class="news-basis">Link: “neurosis” → original (approved) indication</span>
 
 Source: [Spectrum Culture](https://news.google.com/rss/articles/CBMicEFVX3lxTE0yTC1SdE1jVzNmODQyb2ZOcVlKT2p4VUhMSENnY1RZVmpIbFdxN0JYMHhzaURZa0lWaFBzUEpjY0NwNmt5LUZ6dFNqVjVsdnhCazNmMzJkTnp4T1BmNmRRbG5RTjRqbWZ3akRtLU9CYTA?oc=5)
-
----
-
-### [Game-Based Anxiety Intervention Linked to Fewer Flashforwards in Early Study](https://news.google.com/rss/articles/CBMiowFBVV95cUxOc0VUWmJWMkFZMUdtUFBucV9wbVdxbXdMMjk1cmF1WXJnOS1zTURmN1J0MVQ1eG9yN3h6RVoyR2IxQzZmOVZSWXZxUXNWTWtWOTJRQk8zQXYwa2thYTlUSVdzdXZaUHVTcndPSmppd1IxaU9ZdHV6dWdpRC1fb2ctUWtiZXJXb3d2SzY4d044UmNXbHFsS2hrMUJ1TkhCM21YVGk0?oc=5)
-
-2026-12-12 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiowFBVV95cUxOc0VUWmJWMkFZMUdtUFBucV9wbVdxbXdMMjk1cmF1WXJnOS1zTURmN1J0MVQ1eG9yN3h6RVoyR2IxQzZmOVZSWXZxUXNWTWtWOTJRQk8zQXYwa2thYTlUSVdzdXZaUHVTcndPSmppd1IxaU9ZdHV6dWdpRC1fb2ctUWtiZXJXb3d2SzY4d044UmNXbHFsS2hrMUJ1TkhCM21YVGk0?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Benzbromarone. 1 predicted indications."
 permalink: /news/benzbromarone/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-22
 ---
 
 # Benzbromarone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Benzbromarone?">
-<strong>Benzbromarone</strong> currently has <strong>12 news articles</strong>, with 1 predicted indications.
+<strong>Benzbromarone</strong> currently has <strong>15 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,37 @@ This page combines the AI-predicted indications for Benzbromarone with the lates
 <p><a href="{{ '/drugs/benzbromarone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (12)
+## Related News (15)
+
+### [Chronic Refractory Gout Market Outlook 2036: Growth Trends,](https://news.google.com/rss/articles/CBMimAFBVV95cUxOdEx1WDZ5bjZndTE5ZDE4VlJaTEVjSFZzVkc4eThyQzBVQm5XVjI2LVVtUHNFYUkzalpvM3lVQ2M4bzBhWHZ2OGlKbFRzUWpXb1dNQm1fUVROd1d1NkxXQ2pfNEt5OUpRX01fNDA5QXlZQmZFSmVsd29Ualp3dlkzZDV5b0RWaDdzbHJ6ZU5VYmZManQ3QTdpRw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → original (approved) indication</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxOdEx1WDZ5bjZndTE5ZDE4VlJaTEVjSFZzVkc4eThyQzBVQm5XVjI2LVVtUHNFYUkzalpvM3lVQ2M4bzBhWHZ2OGlKbFRzUWpXb1dNQm1fUVROd1d1NkxXQ2pfNEt5OUpRX01fNDA5QXlZQmZFSmVsd29Ualp3dlkzZDV5b0RWaDdzbHJ6ZU5VYmZManQ3QTdpRw?oc=5)
+
+---
+
+### [Gout Spreads to Koreans in Their 20s and 30s - Seoul Economic Daily](https://news.google.com/rss/articles/CBMijwFBVV95cUxNS0NFOUZ5aU9lRnJldThDMG1IQ0NJMDVsMmhCcDgtYkxuLVRjU2xWVjBNLXlaTDFLLW02ektjOGM5OXJVeUh1bVVLZTdfSHdJUXBpd2t6ano0Y25mZ093OUFBelcwbDQtZ1llZDg2TGczWHN2OG1nOXJFcWRha2dEZzk0dzJnUlhNY1FVYjUwOA?oc=5)
+
+2026-12-22 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → original (approved) indication</span>
+
+Source: [Seoul Economic Daily](https://news.google.com/rss/articles/CBMijwFBVV95cUxNS0NFOUZ5aU9lRnJldThDMG1IQ0NJMDVsMmhCcDgtYkxuLVRjU2xWVjBNLXlaTDFLLW02ektjOGM5OXJVeUh1bVVLZTdfSHdJUXBpd2t6ano0Y25mZ093OUFBelcwbDQtZ1llZDg2TGczWHN2OG1nOXJFcWRha2dEZzk0dzJnUlhNY1FVYjUwOA?oc=5)
+
+---
+
+### [Frequent Alcohol and Sweet Drinks: Gout Surges Among People in Their 30s - SBS 뉴스](https://news.google.com/rss/articles/CBMibkFVX3lxTE01MXoxU2JKM012Qk9KQVU4VFVMYTlCVDEwbkpKa0EzenRoUzYtUHRuYnRnZFJvNjF5UnRHT2k5bmJNbHV3X0VOcEZuOEZzNmtGTDlndmtLdnNWVFBocS1iNFhFRFVMVFVMR2F6cm130gFmQVVfeXFMUDdjNmJINGlfRFVDRnEtZVBuTlNPd1RZNTg4ZUZrMmU5RG5WeXFBZ0VNWHVFODFFVFJHd0drdHFmWE5Kc1hhejRpWWtLVHVaRjVOQWJ5QmFhdklZYnlFblNFVzRxTUlR?oc=5)
+
+2026-12-20 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → original (approved) indication</span>
+
+Source: [SBS 뉴스](https://news.google.com/rss/articles/CBMibkFVX3lxTE01MXoxU2JKM012Qk9KQVU4VFVMYTlCVDEwbkpKa0EzenRoUzYtUHRuYnRnZFJvNjF5UnRHT2k5bmJNbHV3X0VOcEZuOEZzNmtGTDlndmtLdnNWVFBocS1iNFhFRFVMVFVMR2F6cm130gFmQVVfeXFMUDdjNmJINGlfRFVDRnEtZVBuTlNPd1RZNTg4ZUZrMmU5RG5WeXFBZ0VNWHVFODFFVFJHd0drdHFmWE5Kc1hhejRpWWtLVHVaRjVOQWJ5QmFhdklZYnlFblNFVzRxTUlR?oc=5)
+
+---
 
 ### [McAvaney’s shock Ch.9 signing to call Gout’s Olympic debut - The Australian](https://news.google.com/rss/articles/CBMihAJBVV95cUxNQUt5ckluUGtqUEZERXZDelpOQkxIbWlqSzlhektGMVE5SVBQejhRbS1oQWIwSk1mTEctQi1qQVphV1VjU1FqOFpwVXBtTFN1MVFtSHY1WWlJdVJLdkFlNnQzSW82aWVrQkt5SWo4SF83MmI4TXJLRmpSdEVUNWZHVVFUR3gwbEtoUTItZ1pVMEs4OS16N09qNDJBOEVLS25XRnVSaWZGQ0RsTWw4a0NsOTZ2OXVMTWFEZDk3R204anVTZWF1anA1ekJyTF9vUFJJcVkxZjJQQjI3SHYwZnMxakN3WGFFVnpjbVl4dGROMXlJTEJqZ0xsMGh4TVl4TFJzcEtWNg?oc=5)
 

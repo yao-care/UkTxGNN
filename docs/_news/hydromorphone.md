@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Hydromorphone. 6 predicted indications."
 permalink: /news/hydromorphone/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-23
 ---
 
 # Hydromorphone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Hydromorphone?">
-<strong>Hydromorphone</strong> currently has <strong>19 news articles</strong>, with 6 predicted indications.
+<strong>Hydromorphone</strong> currently has <strong>23 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,47 @@ This page combines the AI-predicted indications for Hydromorphone with the lates
 <p><a href="{{ '/drugs/hydromorphone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (19)
+## Related News (23)
+
+### [Still Getting Hives? Here’s Why Your Treatment Might Not Be Enough - Black Doctor](https://news.google.com/rss/articles/CBMikwFBVV95cUxQTWc1ZXgySUR0UzJHamhoZjJWOWlDUFNPLTZvVlVTYlptV2ZxZDVZb01xak1FNjlMd1Z0WC1kbV9YRzVTdmx0VzRZcUZweDVMXzN1MnkwU2pGMlBvekluclVxelZ4RUx1eVhQejhIbHVYTWhYY0NJeGdqcXNlaXJkYldTT2JQdmNQdUtlYVhkSk5TVVE?oc=5)
+
+2026-12-22 <span class="news-indication-tag">hives</span>
+
+<span class="news-basis">Link: “hives” → predicted indication “allergic urticaria” (L5)</span>
+
+Source: [Black Doctor](https://news.google.com/rss/articles/CBMikwFBVV95cUxQTWc1ZXgySUR0UzJHamhoZjJWOWlDUFNPLTZvVlVTYlptV2ZxZDVZb01xak1FNjlMd1Z0WC1kbV9YRzVTdmx0VzRZcUZweDVMXzN1MnkwU2pGMlBvekluclVxelZ4RUx1eVhQejhIbHVYTWhYY0NJeGdqcXNlaXJkYldTT2JQdmNQdUtlYVhkSk5TVVE?oc=5)
+
+---
+
+### [Flurbiprofen Spray Eased Hoarseness but Not Sore Throat After Intubation](https://news.google.com/rss/articles/CBMingFBVV95cUxQb3EtNkZjdURKODRJU29KdVFoSDB1Z3pfblM2em11a1RxaUluODBudzNNWi10YW13Q2NVS1FYanEwdDduY244bS1LUjJ4VXBTbUlZaTZ3MHBZMU5DZHZoZXp0SUN5TUp3b21zOTUyb1dJampsX2h1dEE3eHpfSjNHNGI3QjJSb2djN2J5TVZOUmRqRnp0Yk9YNG81c0h1Zw?oc=5)
+
+2026-12-22 <span class="news-drug-tag">Flurbiprofen</span> <span class="news-indication-tag">sore throat</span>
+
+<span class="news-basis">Link: “sore throat” → predicted indication “pharyngitis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxQb3EtNkZjdURKODRJU29KdVFoSDB1Z3pfblM2em11a1RxaUluODBudzNNWi10YW13Q2NVS1FYanEwdDduY244bS1LUjJ4VXBTbUlZaTZ3MHBZMU5DZHZoZXp0SUN5TUp3b21zOTUyb1dJampsX2h1dEE3eHpfSjNHNGI3QjJSb2djN2J5TVZOUmRqRnp0Yk9YNG81c0h1Zw?oc=5)
+
+---
+
+### [Sanofi and Regeneron win Japan approval for Dupixent in children as young as two with chronic hives - Indian Pharma Post](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOd2I1S1JlekE4WE44dm9kaERCRnpjSlBOZThzZEpGMjZRMURfZ2Zzb2hhWE5ZcXlKZUZvQjBaZlc0TGl3ai11XzJxSlBGelRJZ3VDYjZWSEpvNXN0cFNpR3AwTUlLSml2NDVPMXpjM3VYMDdYZm9NZW10YjBmV1lOcmZqbXlXb2xnWmNXaThVbG0ycVpSaE9tUWlVYzRWYV9DcERhWjdDZVlfSkRBXy1jdTJ1cFdHRGFHNGYyaFR3SVg4ZnhvbG9QbWR6aENMX3VsZmFGQjVKVXFWd2V0OWNqRDh5SdIB6gFBVV95cUxNNER5TEpWaldEZzBkM3hhaW56SjczWmFfWGJuU3huOHpjeUlUQ3pqUFNkZzQtZVREVnZkejdYSktsR3l3TnBkZ1VHY2loN0hsYUx4R0pkQXVYRk5oQmdDcXRQVGM2TGF0ZlNDRExCU2xCYWQwQWhzS2JGelJsNUlZRF9fa2MtMmRjdTRMalp0UkJxWVdPY0FXVXFmaEV1WTNGWjlaRGZuUGZoQVgtaUFSRHlKZmdqdVJXZEplczZDdE5rMGRLbUptakp3OGpsVk5tRUZuXzdkakFDXzN1OWE2OEZSVS0tSUZKclE?oc=5)
+
+2026-12-22 <span class="news-indication-tag">hives</span>
+
+<span class="news-basis">Link: “hives” → predicted indication “allergic urticaria” (L5)</span>
+
+Source: [Indian Pharma Post](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOd2I1S1JlekE4WE44dm9kaERCRnpjSlBOZThzZEpGMjZRMURfZ2Zzb2hhWE5ZcXlKZUZvQjBaZlc0TGl3ai11XzJxSlBGelRJZ3VDYjZWSEpvNXN0cFNpR3AwTUlLSml2NDVPMXpjM3VYMDdYZm9NZW10YjBmV1lOcmZqbXlXb2xnWmNXaThVbG0ycVpSaE9tUWlVYzRWYV9DcERhWjdDZVlfSkRBXy1jdTJ1cFdHRGFHNGYyaFR3SVg4ZnhvbG9QbWR6aENMX3VsZmFGQjVKVXFWd2V0OWNqRDh5SdIB6gFBVV95cUxNNER5TEpWaldEZzBkM3hhaW56SjczWmFfWGJuU3huOHpjeUlUQ3pqUFNkZzQtZVREVnZkejdYSktsR3l3TnBkZ1VHY2loN0hsYUx4R0pkQXVYRk5oQmdDcXRQVGM2TGF0ZlNDRExCU2xCYWQwQWhzS2JGelJsNUlZRF9fa2MtMmRjdTRMalp0UkJxWVdPY0FXVXFmaEV1WTNGWjlaRGZuUGZoQVgtaUFSRHlKZmdqdVJXZEplczZDdE5rMGRLbUptakp3OGpsVk5tRUZuXzdkakFDXzN1OWE2OEZSVS0tSUZKclE?oc=5)
+
+---
+
+### [Does your kid have a sore throat? New dashboard tracks respiratory illnesses among Atlanta-area children - Atlanta News First](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOOHMyY2JtQm1LMW02ZjBhTHIxQzRva2tEX2h1aTA4WEQ1Zks0V3ZpTmNHOW5vaGRGc2Uyd2VLUmlKSVBSVmhaalhOZkhuWlNaUkZPeHltNWdTOEdRNER5Q1dNemhUNUwwcG9ETFR1VTdNOHRfZUxfTzZpMlkzWVhUeVFKNlFsQ2hEd2lvaFlTeDZweldLWHo5ZzUwRnBxcUMzT3ZrRUlyWXJxNS1vSF96UVFpSTF3eWUzMnI5Y2pHdG9iU0lWbTBHNTc5YVpKMF9faFpqalVLcF84ZXJoR2ZV0gHzAUFVX3lxTE5PSFpvWTUtb2xLSTZkdmx5Yk9NZ3B3bXJta1l1b3h3anh0SkJxbjdwUFhHS1NZWnI1NDl3eEZtNXRzSHVPcTdzR0FZcHNsT1k4bUlfeE00YWJOWFk4SkVZOEhaRnBwSHd5ZENIeDdxbjlMM0JfNUt4Sm0ycWVnUlkxaTMzam9NdlZVbG83bUQ4TmYwZk1PQ3lEcnp4cldWT2x3Q1BCX0p4R2NWNUdyQlZhZU1nLXB2eG1aLVp3TnFUeUkwZFFQSjVOcklqRVpJdnhBSzlBY2xDOWEtaXVaV245WU1JX1EyTjhDa3dmSERpUjlCaw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">sore throat</span>
+
+<span class="news-basis">Link: “sore throat” → predicted indication “pharyngitis” (L5)</span>
+
+Source: [Atlanta News First](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOOHMyY2JtQm1LMW02ZjBhTHIxQzRva2tEX2h1aTA4WEQ1Zks0V3ZpTmNHOW5vaGRGc2Uyd2VLUmlKSVBSVmhaalhOZkhuWlNaUkZPeHltNWdTOEdRNER5Q1dNemhUNUwwcG9ETFR1VTdNOHRfZUxfTzZpMlkzWVhUeVFKNlFsQ2hEd2lvaFlTeDZweldLWHo5ZzUwRnBxcUMzT3ZrRUlyWXJxNS1vSF96UVFpSTF3eWUzMnI5Y2pHdG9iU0lWbTBHNTc5YVpKMF9faFpqalVLcF84ZXJoR2ZV0gHzAUFVX3lxTE5PSFpvWTUtb2xLSTZkdmx5Yk9NZ3B3bXJta1l1b3h3anh0SkJxbjdwUFhHS1NZWnI1NDl3eEZtNXRzSHVPcTdzR0FZcHNsT1k4bUlfeE00YWJOWFk4SkVZOEhaRnBwSHd5ZENIeDdxbjlMM0JfNUt4Sm0ycWVnUlkxaTMzam9NdlZVbG83bUQ4TmYwZk1PQ3lEcnp4cldWT2x3Q1BCX0p4R2NWNUdyQlZhZU1nLXB2eG1aLVp3TnFUeUkwZFFQSjVOcklqRVpJdnhBSzlBY2xDOWEtaXVaV245WU1JX1EyTjhDa3dmSERpUjlCaw?oc=5)
+
+---
 
 ### [Hives for No Reason? Watch a Derm Explain Why](https://news.google.com/rss/articles/CBMifkFVX3lxTFBFU0tMWGQ3ZnJKZ1FEeVcyYWl2NWJFU0VueXhXYTZ1ckFITzhaY2dUUS1JQWdXaU9qSE8yTXVXMm5jWnVZbFMwNmNjS25YczF3Yjk3NWZoeTRQRld1NkJsQnRhaDRVVVhydEVTN0JiV19WX2dZRzFBdVNHQkxpdw?oc=5)
 

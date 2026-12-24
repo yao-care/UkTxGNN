@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Pioglitazone. 9 predicted indications."
 permalink: /news/pioglitazone/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Pioglitazone News
@@ -29,7 +29,7 @@ This page combines the AI-predicted indications for Pioglitazone with the latest
 <li><strong>Predicted indications (9)</strong>:<ul>
 <li>opsismodysplasia</li>
 <li>focal stiff limb syndrome</li>
-<li>classic stiff person syndrome</li>
+<li class="indication-matched">classic stiff person syndrome<span class="indication-tag">📰 stiff person syndrome</span></li>
 <li>thiamine-responsive dysfunction syndrome</li>
 <li>drug-induced localized lipodystrophy</li>
 <li>centrifugal lipodystrophy</li>
@@ -42,6 +42,86 @@ This page combines the AI-predicted indications for Pioglitazone with the latest
 </div>
 
 ## Related News (50)
+
+### [Kyverna (KYTX) 8-K: FDA Accepts BLA for Miv-cel in Stiff Person Syndrome, Grants Priority Review — PDUFA Set for June 15, 2027](https://news.google.com/rss/articles/CBMinAJBVV95cUxOSEZ5V2VyWkZNVWxnemJ3ekZhYm93aUpNZ2VXZ1NHbkFlVXVTcWdoYXA0QWdodVczaDdza05QS2d0SElRMjRHUjU5b2xjOVVRWFVqWHQ1clZhME85M0huTmRVNFF4a0JpUjM3T0g4bkZ4Um8tTmZGRVFFYmpwMy0wNUdTVnhZYW9tdTRRTjI0T0hEWXV4am9lajI2YWpqUHpqWlpGSjlrREhTMEJWOTk2YzBDLVpFb0d6MXloV1Bmc3dTNjU0Z3ZOUWwwSWphQU5GMjY1VWJPQ2Q5RzZ1QU4yZUFiamY1Q2RfQWJkUGlFQjE0Ym81LS1RVEVuMk0tNUUtWFZtUTFMdmxwZGsta2xIVURSeTB1WkNlWWlGNQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">stiff person syndrome</span>
+
+<span class="news-basis">Link: “stiff person syndrome” → predicted indication “classic stiff person syndrome” (L5)</span>
+
+Source: [Minichart](https://news.google.com/rss/articles/CBMinAJBVV95cUxOSEZ5V2VyWkZNVWxnemJ3ekZhYm93aUpNZ2VXZ1NHbkFlVXVTcWdoYXA0QWdodVczaDdza05QS2d0SElRMjRHUjU5b2xjOVVRWFVqWHQ1clZhME85M0huTmRVNFF4a0JpUjM3T0g4bkZ4Um8tTmZGRVFFYmpwMy0wNUdTVnhZYW9tdTRRTjI0T0hEWXV4am9lajI2YWpqUHpqWlpGSjlrREhTMEJWOTk2YzBDLVpFb0d6MXloV1Bmc3dTNjU0Z3ZOUWwwSWphQU5GMjY1VWJPQ2Q5RzZ1QU4yZUFiamY1Q2RfQWJkUGlFQjE0Ym81LS1RVEVuMk0tNUUtWFZtUTFMdmxwZGsta2xIVURSeTB1WkNlWWlGNQ?oc=5)
+
+---
+
+### [Diabetes-Associated Ophthalmic Treatment Market to Reach USD](https://news.google.com/rss/articles/CBMinAFBVV95cUxNQWVjczNuVGlqZ0o1VkFjTzBfT19DSTZpcWpxYThJVDBLUVl5QUY1QXlsU1REZU5JOW1xUXpnZi1haUVSaWEyMFJBRnZlQkxnOGYyMUpQdVNNZS1hSE80RWdpQlB3QUl3cFhDUElJNnVSYkJpVVprRVRxQ0ZocHRHSTBNLVdoeWVFRG5vdHltakNHRDBVdC1kU2p1QXI?oc=5)
+
+2026-12-22 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxNQWVjczNuVGlqZ0o1VkFjTzBfT19DSTZpcWpxYThJVDBLUVl5QUY1QXlsU1REZU5JOW1xUXpnZi1haUVSaWEyMFJBRnZlQkxnOGYyMUpQdVNNZS1hSE80RWdpQlB3QUl3cFhDUElJNnVSYkJpVVprRVRxQ0ZocHRHSTBNLVdoeWVFRG5vdHltakNHRDBVdC1kU2p1QXI?oc=5)
+
+---
+
+### [Why Is the Stem Cell Therapy for Diabetes and Related Conditions](https://news.google.com/rss/articles/CBMiogFBVV95cUxQc1J6d2pfNnEyZnVnYzZGTUhfNnROZnNlQkVwaVdYZTk2UWxTZmpfZWdLb0NHOTcxTUp2T1Z2WTF1bVhYVVJxdHJwZHc0YWw2WlV5aVNhQnBkd0ZrdVY3RVF2MzAweEhXWVZVZ2F2NTN0bWFyTEtDcWFtdFVWUVpISmNvSDEyaVIxQkFldVlKcC13Y2lGTHBWbUpLUXhYdkpfVmc?oc=5)
+
+2026-12-22 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMiogFBVV95cUxQc1J6d2pfNnEyZnVnYzZGTUhfNnROZnNlQkVwaVdYZTk2UWxTZmpfZWdLb0NHOTcxTUp2T1Z2WTF1bVhYVVJxdHJwZHc0YWw2WlV5aVNhQnBkd0ZrdVY3RVF2MzAweEhXWVZVZ2F2NTN0bWFyTEtDcWFtdFVWUVpISmNvSDEyaVIxQkFldVlKcC13Y2lGTHBWbUpLUXhYdkpfVmc?oc=5)
+
+---
+
+### ['Diabetes causes kidney failure — but only half the time': Seoul researchers call for precision medicine approach](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1LR0JHMmFPZ2t3cjNFalNObHRPaURhdjBpT0wzcmJZN2hncXBMYmYxZDgyNVpVdGVyT3BGc2k0SjFiYTh6Tng2LWI0WlluWmpaSTJwTTN3?oc=5)
+
+2026-12-22 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [헤럴드경제](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1LR0JHMmFPZ2t3cjNFalNObHRPaURhdjBpT0wzcmJZN2hncXBMYmYxZDgyNVpVdGVyT3BGc2k0SjFiYTh6Tng2LWI0WlluWmpaSTJwTTN3?oc=5)
+
+---
+
+### [Cross-Sectional Study Finds Thicker Central Macula in Diabetes](https://news.google.com/rss/articles/CBMikAFBVV95cUxQeUhudTJzMm45MUJoR2dOVG9iWWptVDFhZ2hGOV9JX0JPemt1WFhBdFExanhSTmMxVENRM3I3S1BaOHI2STR2RHZqNndOdFlUSmRObEYzS2pZdGZCVDRwbjFuUklJT3BzX3EzdU9ZekJSYjdNdUpYMlRwOUhoNFUwS1Vtd1pXb3FpMy11QzdHX3Y?oc=5)
+
+2026-12-21 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikAFBVV95cUxQeUhudTJzMm45MUJoR2dOVG9iWWptVDFhZ2hGOV9JX0JPemt1WFhBdFExanhSTmMxVENRM3I3S1BaOHI2STR2RHZqNndOdFlUSmRObEYzS2pZdGZCVDRwbjFuUklJT3BzX3EzdU9ZekJSYjdNdUpYMlRwOUhoNFUwS1Vtd1pXb3FpMy11QzdHX3Y?oc=5)
+
+---
+
+### [Physicians stress regular eye check-ups to prevent diabetes-related blindness - Bangladesh Sangbad Sangstha (BSS)](https://news.google.com/rss/articles/CBMiTkFVX3lxTE1mNmVfRWh5WVlEZWVYNjF1aldHUzdDUUVmRlNyOFRmbE9BSjRhNWlmRU5WRW5EeDd1Si1yUEF6SGJ4cVlZbmVPTzBMRnFYQQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Bangladesh Sangbad Sangstha (BSS)](https://news.google.com/rss/articles/CBMiTkFVX3lxTE1mNmVfRWh5WVlEZWVYNjF1aldHUzdDUUVmRlNyOFRmbE9BSjRhNWlmRU5WRW5EeDd1Si1yUEF6SGJ4cVlZbmVPTzBMRnFYQQ?oc=5)
+
+---
+
+### [Diabetes complications and metabolic target achievement in a Turkish primary care centre: a cross-sectional study](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1mYURzOTdYelVVYTBmUlVIbC1ZbW40aTg2cnhWSEU4TXNmWm1SYWhEd0ZXa0h2RjJUaVZJMUR4NTlMbjl5dDVWYWxvN0RyNGw0Zmt5YWREWWoyT1NpTmM0?oc=5)
+
+2026-12-21 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1mYURzOTdYelVVYTBmUlVIbC1ZbW40aTg2cnhWSEU4TXNmWm1SYWhEd0ZXa0h2RjJUaVZJMUR4NTlMbjl5dDVWYWxvN0RyNGw0Zmt5YWREWWoyT1NpTmM0?oc=5)
+
+---
+
+### [Mivocabtagene Autoleucel Gets FDA Priority Review for Stiff Person Syndrome - Neurology Advisor](https://news.google.com/rss/articles/CBMiswFBVV95cUxQdGNBWWtWcVktdGNYdGJfMElRbjl0ZFBWY203SnBEdGhyc0tLYkk5ZWFlSV9xYXZNNUN0WEpPdC1heTdUWTRsSXRBRm13VmdWRlFUQTZOSjRGdVowcXZBcDc2clNQWURES1hUQkRwQkliVDJJT0dCYWQzSko4NFFCaHFOdXZFTHdUVjZmUVhMdFFMWURsd3ZpR2xsMmFDYkI5UkVET1YwSmh0cjVCNlU3Zm9tdw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">stiff person syndrome</span>
+
+<span class="news-basis">Link: “stiff person syndrome” → predicted indication “classic stiff person syndrome” (L5)</span>
+
+Source: [Neurology Advisor](https://news.google.com/rss/articles/CBMiswFBVV95cUxQdGNBWWtWcVktdGNYdGJfMElRbjl0ZFBWY203SnBEdGhyc0tLYkk5ZWFlSV9xYXZNNUN0WEpPdC1heTdUWTRsSXRBRm13VmdWRlFUQTZOSjRGdVowcXZBcDc2clNQWURES1hUQkRwQkliVDJJT0dCYWQzSko4NFFCaHFOdXZFTHdUVjZmUVhMdFFMWURsd3ZpR2xsMmFDYkI5UkVET1YwSmh0cjVCNlU3Zm9tdw?oc=5)
+
+---
 
 ### [High-Dose Ozempic Pill Approved for Diabetes - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMirAFBVV95cUxOOExtOFVHaUMyQW1MMUljaDA3Vk1OdjV5cEJmbUlhT1ZSeUxDV0Z0QzhPYl9QS2xueTNYbkNUeXpBU1poSnlkcXpzc3Vad3FlTm1OZ1FPT0lYeUI3TjJIZ3ZpRlk4aHJpZ0YxOUg5aVY5THFlMDNHQmw2YUN0Y1IwX2VYdGt6eDBnOGJ3TkhPa0V0dnVGS2NMTGctMC1kRk05WTBaWlg2RWd6X0RO?oc=5)
 
@@ -73,6 +153,16 @@ Source: [The Indian Express](https://news.google.com/rss/articles/CBMi0wFBVV95cU
 
 ---
 
+### [Kyverna Shares Jump 25% as FDA Grants Priority Review to First CAR T-Cell Candidate for Stiff Person Syndrome - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE90cWZNblJoSFNtdmxxSGlmX1pMSGtnVi1uN0hCcE9XakxmaEdxLTktNENQZnlYMkd0Y3oyWXNKUmR5X09lNXBaS1otWVFVeklZWXFyR2xZQlRqc0JfaUk3Z3ZrRi1RaTBTMTJfQllOblRRYTVmeHc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">stiff person syndrome</span>
+
+<span class="news-basis">Link: “stiff person syndrome” → predicted indication “classic stiff person syndrome” (L5)</span>
+
+Source: [BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE90cWZNblJoSFNtdmxxSGlmX1pMSGtnVi1uN0hCcE9XakxmaEdxLTktNENQZnlYMkd0Y3oyWXNKUmR5X09lNXBaS1otWVFVeklZWXFyR2xZQlRqc0JfaUk3Z3ZrRi1RaTBTMTJfQllOblRRYTVmeHc?oc=5)
+
+---
+
 ### [Sotagliflozin Lowers Heart Attack and Stroke Risk in Type 2 Diabetes by Preventing Blood Clots](https://news.google.com/rss/articles/CBMixgFBVV95cUxQZW5iNi1rVWRfb28tTkZtVjVYVFkyc0xDcWl5QVZfcERRNHhlY3ZvdUVBbUdRX2VOemxmUGpNaDNLM3I2VTBtOE1OcFNfRnpCVEtIUmRyTmRDQTlFcUd2eDhGSzdkVWozUXV0ZlNlbG9hMURJdFpMTGUzUmhwSXg3YzV1RzhjQzcwUTUtY3dFYV9uWHhRM3VwTDQ0c3FTNEFidmZibXhWZVJVNVZpLUpUd0MzUWdTZ1ZqaUNuSXlJTFlpRVAxb0HSAcsBQVVfeXFMUFpoRWRraEhQRHZmbFhZM1RITnBnUnFBS0RVaHhmOE9vbDJXVEVZUWdobC1hQThmcVRoamdCRU5meFFyTGRTcXZPVGZDbWg1b1hrb0YzSlo3ZVdYQjhkOHlMbDhGdmVNM3hfdmVNdUNNeF9oMmZHWHE1aUU2Z20xRkZKcV9DU0xrQVdEd1pCSFNiU3hGUmExQ0RSM0otTEItVnF5NmkyX2pXNUN3Y3RTWU1CdGVHTmpyXzRYRlFBWDg3SXpPeVJMMjVmdFk?oc=5)
 
 2026-12-17 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">blood clots</span>
@@ -80,6 +170,16 @@ Source: [The Indian Express](https://news.google.com/rss/articles/CBMi0wFBVV95cU
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [Inkorr](https://news.google.com/rss/articles/CBMixgFBVV95cUxQZW5iNi1rVWRfb28tTkZtVjVYVFkyc0xDcWl5QVZfcERRNHhlY3ZvdUVBbUdRX2VOemxmUGpNaDNLM3I2VTBtOE1OcFNfRnpCVEtIUmRyTmRDQTlFcUd2eDhGSzdkVWozUXV0ZlNlbG9hMURJdFpMTGUzUmhwSXg3YzV1RzhjQzcwUTUtY3dFYV9uWHhRM3VwTDQ0c3FTNEFidmZibXhWZVJVNVZpLUpUd0MzUWdTZ1ZqaUNuSXlJTFlpRVAxb0HSAcsBQVVfeXFMUFpoRWRraEhQRHZmbFhZM1RITnBnUnFBS0RVaHhmOE9vbDJXVEVZUWdobC1hQThmcVRoamdCRU5meFFyTGRTcXZPVGZDbWg1b1hrb0YzSlo3ZVdYQjhkOHlMbDhGdmVNM3hfdmVNdUNNeF9oMmZHWHE1aUU2Z20xRkZKcV9DU0xrQVdEd1pCSFNiU3hGUmExQ0RSM0otTEItVnF5NmkyX2pXNUN3Y3RTWU1CdGVHTmpyXzRYRlFBWDg3SXpPeVJMMjVmdFk?oc=5) · [SSBCrack](https://news.google.com/rss/articles/CBMipAFBVV95cUxQOVFvQlgxLTNDaUxsRWtnSzRIbHJXYXhqVUI3SGF0bGRiVDlXVE5TV1NHOU9rZDZMN1Nxajk2YTRGLThCWlBOVE5GdHFyanZ3UThkdTFldDNhZDlzMVZWWW5IaHFnUUJBVWJnaGRKdE5ZclZnNFNzZzVCeGM3R2VwSUMtY3hMdG1uaFpNZDA5LS1ZYzI4dXIxWVhNU0VZREdwMS1NMw?oc=5)
+
+---
+
+### [KYTX Stock On Track For Best Week In Over A Year After FDA Accepts Stiff Person Syndrome Therapy Application, Grants Priority Review](https://news.google.com/rss/articles/CBMinAJBVV95cUxONGdGRWltSS14eUhfeGFsaVNKVGRkZXNhaEwzMVRQYXloejdndEZrV2pxQ0lVLVJnMGRjMWdqMDZSZ0dCUE8zZUtHb1ljX0NhaTZ3dVZTWWV1eEMzdE1yZFNLWmpCcEJxS21sZ1FLMmpaRU95QmtyZ1dlRGwzdEFaZUZwSWJFaWV0TzFoaUtGVW1LT2I0d3NQN0FiRmd0ZmNDa3JhdTQ2OWRMNzg0WHRoZU41eUROTkdnSUVLSjhibEpMWDU4alJRal8zOGV6ay1XZmlJTDQ1N1FTcVQtZUZ3R1Z3dHVobFptTGRyNWhwVEZUQ0lUaEpQZUU1NEVfUTNha0NQY2JnNW1yOFk1cktBc2pZakEwc29oVjRaSg?oc=5)
+
+2026-12-17 <span class="news-indication-tag">stiff person syndrome</span>
+
+<span class="news-basis">Link: “stiff person syndrome” → predicted indication “classic stiff person syndrome” (L5)</span>
+
+Source: [TradingView](https://news.google.com/rss/articles/CBMinAJBVV95cUxONGdGRWltSS14eUhfeGFsaVNKVGRkZXNhaEwzMVRQYXloejdndEZrV2pxQ0lVLVJnMGRjMWdqMDZSZ0dCUE8zZUtHb1ljX0NhaTZ3dVZTWWV1eEMzdE1yZFNLWmpCcEJxS21sZ1FLMmpaRU95QmtyZ1dlRGwzdEFaZUZwSWJFaWV0TzFoaUtGVW1LT2I0d3NQN0FiRmd0ZmNDa3JhdTQ2OWRMNzg0WHRoZU41eUROTkdnSUVLSjhibEpMWDU4alJRal8zOGV6ay1XZmlJTDQ1N1FTcVQtZUZ3R1Z3dHVobFptTGRyNWhwVEZUQ0lUaEpQZUU1NEVfUTNha0NQY2JnNW1yOFk1cktBc2pZakEwc29oVjRaSg?oc=5) · [Yahoo Finance](https://news.google.com/rss/articles/CBMilgFBVV95cUxPSGxWdm4zTnBSWjd4WWdwcFF0cXhKa2htQXR2cXliWHR1U0oyS1RQdUxJLThvYks1dmtqVy1EdThIQ1ZLSU00a3VGYWFwZEtRT3FQLWt2eDRFc3JBNDVVOEJIdXdmS09JSTdwcUJVZEhCYldZdFE4RUFJdC0wQnUwQTB2ZUpQcnR4YnJyM2FOOUJyYzkydUE?oc=5)
 
 ---
 
@@ -440,106 +540,6 @@ Source: [Onlymyhealth](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOU3E5
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [India News Network](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQ212UVVST0dDanh5NER6dDl1YXBIbEhaSlhTZnVEUF9LNXcwZnE1akw5QUpZQkFFUFc2eTNlVEk2T2dBcW9BOVNYRDVMc2xOZmpGSVhsYzdYeGxnWnVXSHJpdnF3TDlRLTZ5WnpzYVZ6ekV1RkpyRnpmd3NYVjVkNVVvSUZ5VW03bzdvcGlDM0VYZ3NHX3JFVVVqTTJfTkFWalFQY056YUJQRnc?oc=5)
-
----
-
-### [Vegetarian diets offer no clear advantage against diabetes, hypertension or heart disease, study finds - The South First](https://news.google.com/rss/articles/CBMizwFBVV95cUxNeEVOOUlMRnlDcExRR3ZYaGdKcXQwSHFwWEc2blVqZDFOb210VFdjVlNqNkRId3owUFdfM0s1ZGJmVHhkd0Y1R1d1VWs1Z3JFd2VrVktsYlhyLUpsOUZRbnY0ektaUEpnTFBsS0hlNzFBM3A5OFF2TUdWSF91NGtwa1J6eWpueXkxd0FLMzhSSXJKOHpadHV1UjA4N09ZZ3QybjRSNnpzdXFnbUJtcHlLMm5FQ1k0QkRSYVd3NXZoTWZUbmt1Z1loWTh0SVBwbG8?oc=5)
-
-2026-12-05 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">heart disease</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [The South First](https://news.google.com/rss/articles/CBMizwFBVV95cUxNeEVOOUlMRnlDcExRR3ZYaGdKcXQwSHFwWEc2blVqZDFOb210VFdjVlNqNkRId3owUFdfM0s1ZGJmVHhkd0Y1R1d1VWs1Z3JFd2VrVktsYlhyLUpsOUZRbnY0ektaUEpnTFBsS0hlNzFBM3A5OFF2TUdWSF91NGtwa1J6eWpueXkxd0FLMzhSSXJKOHpadHV1UjA4N09ZZ3QybjRSNnpzdXFnbUJtcHlLMm5FQ1k0QkRSYVd3NXZoTWZUbmt1Z1loWTh0SVBwbG8?oc=5)
-
----
-
-### [Study explores vision health trends in diabetes over two decades - Medical Xpress](https://news.google.com/rss/articles/CBMiigFBVV95cUxNMnJGUUZCT0M5NkVhSEdjU2Q3a3NkU2ZFUFVyUzRMcUNuNV92VFJfYVpsRXllV0g3dUhTb21yTGRITkdxWUpOSHFfekRtRWgzdFAwYXZFVGhWWXVLaGNaSmlxSkEweUZYWFc0T1QwRjYxM3RPVlJpWC1Xa29sM3hhWmxRWWdrYkhpSHc?oc=5)
-
-2026-12-05 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiigFBVV95cUxNMnJGUUZCT0M5NkVhSEdjU2Q3a3NkU2ZFUFVyUzRMcUNuNV92VFJfYVpsRXllV0g3dUhTb21yTGRITkdxWUpOSHFfekRtRWgzdFAwYXZFVGhWWXVLaGNaSmlxSkEweUZYWFc0T1QwRjYxM3RPVlJpWC1Xa29sM3hhWmxRWWdrYkhpSHc?oc=5)
-
----
-
-### [Diabetes Vision Trouble Drops, Then Plateaus](https://news.google.com/rss/articles/CBMijgFBVV95cUxPSEJmRTVjMi1DamNZSjVWbjB6RFhQLW1nM241Q0loWGRuX0VFLW5PbXc2eWRKRFlaOUdHcGhWV0NadjhEeWRUM3NoVVRqZ1VsVm1TZTVBOTJWcW5pQ1JHRFZkMmQ3b19RSnhZWldrWWprcU9FbFFLdmJ6dzJZR280T3VHd1NxUmVIVkxnZDNB?oc=5)
-
-2026-12-04 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Wisevoter](https://news.google.com/rss/articles/CBMijgFBVV95cUxPSEJmRTVjMi1DamNZSjVWbjB6RFhQLW1nM241Q0loWGRuX0VFLW5PbXc2eWRKRFlaOUdHcGhWV0NadjhEeWRUM3NoVVRqZ1VsVm1TZTVBOTJWcW5pQ1JHRFZkMmQ3b19RSnhZWldrWWprcU9FbFFLdmJ6dzJZR280T3VHd1NxUmVIVkxnZDNB?oc=5)
-
----
-
-### [Diabetes drug could hold promise for treating autoimmune disorder - Duncan Banner](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQSzdlRnctUkhMbWRsY1JMel9zb2VoUHpJTUpud1QzbWFTTEtGNUtuek4xbGJ3MXRmdDFGWkZzYWgwTGFTLXlkekQ1R2RuQ0hTWW1YOHBTUXhrQTIwMnFUd2FNNGtCWU12YUl5SFh3OHlKeE5Tc1FLVGNmQjBUa2FKNUR5czVpcFJTeVppZ0xJMEpuZnlKamUwbG1xTlFiLWV0cFNPUU1QRXhkaWdnM1dKRy1iTFJYODZVa29QVmMxMldpbm9kenZZZDVkSXAzbUdDc2RIZjFtVEdIbTFwWTR4UmN5Yw?oc=5)
-
-2026-12-04 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Duncan Banner](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQSzdlRnctUkhMbWRsY1JMel9zb2VoUHpJTUpud1QzbWFTTEtGNUtuek4xbGJ3MXRmdDFGWkZzYWgwTGFTLXlkekQ1R2RuQ0hTWW1YOHBTUXhrQTIwMnFUd2FNNGtCWU12YUl5SFh3OHlKeE5Tc1FLVGNmQjBUa2FKNUR5czVpcFJTeVppZ0xJMEpuZnlKamUwbG1xTlFiLWV0cFNPUU1QRXhkaWdnM1dKRy1iTFJYODZVa29QVmMxMldpbm9kenZZZDVkSXAzbUdDc2RIZjFtVEdIbTFwWTR4UmN5Yw?oc=5)
-
----
-
-### [Oral care and diabetes go hand in hand - Rolling Out](https://news.google.com/rss/articles/CBMia0FVX3lxTFBJLVFxNVpBczN1UVZOZkg4S1FTYUQ4QWpBUUZPU2Ezb2RXUi10SWRHTG9tb002eUdaZDU0U3FRSWtxUFJRMGIyM2U5aE15LWU1NVM4cTlqRWlyRlFpeUEtd3MzUWxIdlg4RE9n?oc=5)
-
-2026-12-04 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Rolling Out](https://news.google.com/rss/articles/CBMia0FVX3lxTFBJLVFxNVpBczN1UVZOZkg4S1FTYUQ4QWpBUUZPU2Ezb2RXUi10SWRHTG9tb002eUdaZDU0U3FRSWtxUFJRMGIyM2U5aE15LWU1NVM4cTlqRWlyRlFpeUEtd3MzUWxIdlg4RE9n?oc=5)
-
----
-
-### [Updated dialysis guideline recommends wider use of continuous glucose monitoring - The Diabetes Times](https://news.google.com/rss/articles/CBMirgFBVV95cUxQd3duekdXNmNPUHJVU1MwYUNkZEdMRWJVTm0tYXlrMkZYT2JDZTBtRXJubUZjUlVBbkg2LTZOd2d0SklET2tBWWhRdlhtZ2VWTGllcTY0S0Vhc3JhLXpfcTVCUllTNUFVXzF6QUdaRW1MdGNzZ0FoUm83Ym9fNkN1OE5VT3otTlJyUFRPY0l4NlN2aTZQeXMxZ2UyNk53djA5anBYWG5Tbk1peC1saGc?oc=5)
-
-2026-12-03 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [The Diabetes Times](https://news.google.com/rss/articles/CBMirgFBVV95cUxQd3duekdXNmNPUHJVU1MwYUNkZEdMRWJVTm0tYXlrMkZYT2JDZTBtRXJubUZjUlVBbkg2LTZOd2d0SklET2tBWWhRdlhtZ2VWTGllcTY0S0Vhc3JhLXpfcTVCUllTNUFVXzF6QUdaRW1MdGNzZ0FoUm83Ym9fNkN1OE5VT3otTlJyUFRPY0l4NlN2aTZQeXMxZ2UyNk53djA5anBYWG5Tbk1peC1saGc?oc=5)
-
----
-
-### [Looking To Manage Blood Sugar? This Small Green Vegetable May Be Worth Trying](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPMkhnUkhGY0pLcTNNX1dOVFVtd3dKaEc0dlp6WS1aOG1Ja3hpODUya0Z4WmhsWGNsNXRnSUJsSzBhRG9XM19Zd3RleWpFTEhzUG9BWWZsUnBrZFlDN3FFTW44V1k4NVQ5VjhVcjdaWWFxREVQOTJacFY2UkREZkIyb3pXSmdtcnZxbEJod2c3RzBqdmNvcU9xc0tGQ3lZb3dhdXhSd2dzSlk1VUFzN3A0c1lwZlROM2c1cXQ2bWJaY0x5cFFIOFl0M054bmJnOV9tZ1U4cVZsTEfSAdgBQVVfeXFMTzJIZ1JIRmNKS3EzTV9XTlRVbXd3SmhHNHZaelktWjhtSWt4aTg1MmtGeFpobFhjbDV0Z0lCbEswYURvVzNfWXd0ZXlqRUxIc1BvQVlmbFJwa2RZQzdxRU1uOFdZODVUOVY4VXI3WllhcURFUDkyWnBWNlJERGZCMm96V0pnbXJ2cWxCaHdnN0cwanZjb3FPcXNLRkN5WW93YXV4Undnc0pZNVVBczdwNHNZcGZUTjNnNXF0Nm1iWmNMeXBRSDhZdDNOeG5iZzlfbWdVOHFWbExH?oc=5)
-
-2026-12-02 <span class="news-indication-tag">blood sugar</span>
-
-<span class="news-basis">Link: “blood sugar” → original (approved) indication</span>
-
-Source: [News18](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPMkhnUkhGY0pLcTNNX1dOVFVtd3dKaEc0dlp6WS1aOG1Ja3hpODUya0Z4WmhsWGNsNXRnSUJsSzBhRG9XM19Zd3RleWpFTEhzUG9BWWZsUnBrZFlDN3FFTW44V1k4NVQ5VjhVcjdaWWFxREVQOTJacFY2UkREZkIyb3pXSmdtcnZxbEJod2c3RzBqdmNvcU9xc0tGQ3lZb3dhdXhSd2dzSlk1VUFzN3A0c1lwZlROM2c1cXQ2bWJaY0x5cFFIOFl0M054bmJnOV9tZ1U4cVZsTEfSAdgBQVVfeXFMTzJIZ1JIRmNKS3EzTV9XTlRVbXd3SmhHNHZaelktWjhtSWt4aTg1MmtGeFpobFhjbDV0Z0lCbEswYURvVzNfWXd0ZXlqRUxIc1BvQVlmbFJwa2RZQzdxRU1uOFdZODVUOVY4VXI3WllhcURFUDkyWnBWNlJERGZCMm96V0pnbXJ2cWxCaHdnN0cwanZjb3FPcXNLRkN5WW93YXV4Undnc0pZNVVBczdwNHNZcGZUTjNnNXF0Nm1iWmNMeXBRSDhZdDNOeG5iZzlfbWdVOHFWbExH?oc=5)
-
----
-
-### [What Keep Blood Sugar Low Is and Who It Fits Best - Comité Asesor de Vacunas de la AEP](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNMTc1SUdMMGo0cUdTOHpxOXVXVzFrTUpwZVZ5SmxNSHJIQzV3U0J4SXJONnprM21GWWZtX3hyb0tEeVlTem8yUmdCUTFnX1BmOGNpLWhLdFNCNHFFcXNJWWtfN0VacjduUFVuckZRMWZyck5HUWNVR2FKUXQ4RE1yX0duZ2VzdnFSVEdsTEs1QlN2VERxN21Sa2JQNUozZDNxeGlSY3ppQ3BmRlZYTlB1dEF2RXhudkc5S2hJeV9XLXRQTkNxSzIwVmZPV2hOdkR2V1pQLVg1X2FOYlNHS2l4Z2FDYmhHZXc?oc=5)
-
-2026-12-01 <span class="news-indication-tag">blood sugar</span> <span class="news-indication-tag">fits</span>
-
-<span class="news-basis">Link: “blood sugar” → original (approved) indication</span>
-
-Source: [Comité Asesor de Vacunas de la AEP](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNMTc1SUdMMGo0cUdTOHpxOXVXVzFrTUpwZVZ5SmxNSHJIQzV3U0J4SXJONnprM21GWWZtX3hyb0tEeVlTem8yUmdCUTFnX1BmOGNpLWhLdFNCNHFFcXNJWWtfN0VacjduUFVuckZRMWZyck5HUWNVR2FKUXQ4RE1yX0duZ2VzdnFSVEdsTEs1QlN2VERxN21Sa2JQNUozZDNxeGlSY3ppQ3BmRlZYTlB1dEF2RXhudkc5S2hJeV9XLXRQTkNxSzIwVmZPV2hOdkR2V1pQLVg1X2FOYlNHS2l4Z2FDYmhHZXc?oc=5)
-
----
-
-### [Korea expands insurance support for rare diseases and severe diabetes](https://news.google.com/rss/articles/CBMigAFBVV95cUxNM3JKUDlGbjZmTUNwZVRVSTNtV1FacDZDY1c5T01Cd29UMjRnN0lLMzBubDdqekRVSDJGYzVtQ0FCSlRDc0k2YjN5SjRNbmpWYmN2ZUdOX0JGT0pPV09lVkxvMHRlQXF6TUI3MFVuanpNY1BQdFlZMWsyOEZBRURxZ9IBlAFBVV95cUxQN0pkMURodVk0a01oOXRNWVRtWVAzX0pRMkc5NDVFaHdqMC1vLW9qS0VsbjRDbXAxaVU1enMtWkRkSlRTYk1KUkJ5Q1hYcWpXRmFDWmc1QzRrZjJwb0NnU3NFejlIaDVIOGthU04xZTB4eGFnd2hJcEJuSlRUMzlPUFoxXzVReGZWcHVrMzZnaVMycndl?oc=5)
-
-2026-11-30 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Chosunbiz](https://news.google.com/rss/articles/CBMigAFBVV95cUxNM3JKUDlGbjZmTUNwZVRVSTNtV1FacDZDY1c5T01Cd29UMjRnN0lLMzBubDdqekRVSDJGYzVtQ0FCSlRDc0k2YjN5SjRNbmpWYmN2ZUdOX0JGT0pPV09lVkxvMHRlQXF6TUI3MFVuanpNY1BQdFlZMWsyOEZBRURxZ9IBlAFBVV95cUxQN0pkMURodVk0a01oOXRNWVRtWVAzX0pRMkc5NDVFaHdqMC1vLW9qS0VsbjRDbXAxaVU1enMtWkRkSlRTYk1KUkJ5Q1hYcWpXRmFDWmc1QzRrZjJwb0NnU3NFejlIaDVIOGthU04xZTB4eGFnd2hJcEJuSlRUMzlPUFoxXzVReGZWcHVrMzZnaVMycndl?oc=5)
-
----
-
-### [A rare fungal infection revealed undiagnosed diabetes in a 19-year-old—and left him with permanent facial paralysis - Medical Daily](https://news.google.com/rss/articles/CBMilgFBVV95cUxNNlpubWwyV3IwOXRJVTYzWnZQelU3RnNBdkNzc2N3eEJGQW1UcWc1ZW1uUDROSzJmU2JVeFhjQjlpdE9zODJwZDJleWFfSFlLZnRaaWw0TFFjYkY0djVhOHU1RzlzdXZGbXk4eFYta2lCMllvbG5FaC1MSUplZDFZY2puVTQzWUFKaHZWdFRYNnZqLWJuZ1E?oc=5)
-
-2026-11-27 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Medical Daily](https://news.google.com/rss/articles/CBMilgFBVV95cUxNNlpubWwyV3IwOXRJVTYzWnZQelU3RnNBdkNzc2N3eEJGQW1UcWc1ZW1uUDROSzJmU2JVeFhjQjlpdE9zODJwZDJleWFfSFlLZnRaaWw0TFFjYkY0djVhOHU1RzlzdXZGbXk4eFYta2lCMllvbG5FaC1MSUplZDFZY2puVTQzWUFKaHZWdFRYNnZqLWJuZ1E?oc=5)
 
 ---
 

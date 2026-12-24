@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Isocarboxazid. 7 predicted indications."
 permalink: /news/isocarboxazid/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-23
 ---
 
 # Isocarboxazid News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about Isocarboxazid?">
-<strong>Isocarboxazid</strong> currently has <strong>33 news articles</strong>, with 7 predicted indications.
+<strong>Isocarboxazid</strong> currently has <strong>34 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Isocarboxazid with the lates
 <p><a href="{{ '/drugs/isocarboxazid/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (33)
+## Related News (34)
+
+### [Treating combat fatigue (shell shock) during World War I](https://news.google.com/rss/articles/CBMingFBVV95cUxQV1piTFJfcjNpRXljN2JSc0ZxLWNpNS1pUjhTZUVadE5UMWt3ZV9LUnJoN3NxeVU5eElmNDFPQWRzNEpmMXlTSy1oMGRadW5XUTdqQjRKMXdMZFNNRGxCVGhya3lQeUZzeXpJRGNkcDhOMnBWalJmVklxc2NRWmx1LUpuWWk2S3MtbDhoVzlUUkV5Ql82Zm4xeWtzZW1mUQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">shell shock</span>
+
+<span class="news-basis">Link: “shell shock” → predicted indication “post-traumatic stress disorder” (L5)</span>
+
+Source: [Britannica](https://news.google.com/rss/articles/CBMingFBVV95cUxQV1piTFJfcjNpRXljN2JSc0ZxLWNpNS1pUjhTZUVadE5UMWt3ZV9LUnJoN3NxeVU5eElmNDFPQWRzNEpmMXlTSy1oMGRadW5XUTdqQjRKMXdMZFNNRGxCVGhya3lQeUZzeXpJRGNkcDhOMnBWalJmVklxc2NRWmx1LUpuWWk2S3MtbDhoVzlUUkV5Ql82Zm4xeWtzZW1mUQ?oc=5)
+
+---
 
 ### [Australia Leads With Legal MDMA Therapy Offering Hope For PTSD Patients](https://news.google.com/rss/articles/CBMivwFBVV95cUxQZlZVRVJVZ2VxUHlUTzlEdlYzYVhLZDF1b3ZkdVBDbjUwNWphZnh0bWxmQlRPMHZ3UEQxbHlDWU1hZTYwM1l5b1lWSmFORTNsRWs2NjBNaHJzamgyZl94OFlBZ3pkbFRzbE9vUTdyZmZJbVk5RHBvY21GZ2lWNGdfeVdOdlA1c0JLaXpFMVB4WkJNaTBuOHhYLVA5TWRVY0Z4OU1IYURkWTcyZUxYSmdPQWlwYXVMQmZ1UkNXMHlFSQ?oc=5)
 

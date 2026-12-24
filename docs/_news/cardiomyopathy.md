@@ -3,9 +3,9 @@ layout: default
 title: "heart muscle disease (cardiomyopathy) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart muscle disease (cardiomyopathy). 12 articles, 1 related drugs."
+description: "Health news about heart muscle disease (cardiomyopathy). 13 articles, 1 related drugs."
 permalink: /news/cardiomyopathy/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # heart muscle disease (cardiomyopathy) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about heart muscle disease (cardiomyopathy)?">
-<strong>heart muscle disease (cardiomyopathy)</strong> currently has <strong>12 news articles</strong> and 1 related drugs.
+<strong>heart muscle disease (cardiomyopathy)</strong> currently has <strong>13 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “heart muscle disease�
 </ul>
 </div>
 
-## Related News (12)
+## Related News (13)
+
+### [Children’s Nebraska, Nebraska Medicine Named National Hypertrophic Cardiomyopathy (HCM) Centers of Excellence - Midwest Medical Edition](https://news.google.com/rss/articles/CBMihAFBVV95cUxQRzZKYlB4TFJEVlFxRmhsa3A4TXVQTng5c0o4VFJLOEtkWHBldDRJcUZYWGY5UVU4N2NXNVp6X1FrNC1YYmdmQWI1Rl92TW5DS2NzTVFBd2UwZEgxT1BzbkZGd1Z6dklNYWJBcXpsXzFQT1VpQlRQLU5pZ1FSdC1xSHBnSWw?oc=5)
+
+2026-12-22
+
+Source: [Midwest Medical Edition](https://news.google.com/rss/articles/CBMihAFBVV95cUxQRzZKYlB4TFJEVlFxRmhsa3A4TXVQTng5c0o4VFJLOEtkWHBldDRJcUZYWGY5UVU4N2NXNVp6X1FrNC1YYmdmQWI1Rl92TW5DS2NzTVFBd2UwZEgxT1BzbkZGd1Z6dklNYWJBcXpsXzFQT1VpQlRQLU5pZ1FSdC1xSHBnSWw?oc=5)
+
+---
 
 ### [Top 5 Most Read Cardiomyopathy Content of 2026 - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMifEFVX3lxTE1VRUlOS1BJNVRpbHZDQW9hWlItTjM1dlByTjlWcTByQThtR0ZsUHAzeEFSOWlOQzlsU1hGaTRLSk82M1Z2VzVrOFM0VUdjeHhqcm9DeEZVTVhWSnBzM1RTWmxIQTdxQmtUdkFKTlJHZVU1ckRyNUplTUFGOGI?oc=5)
 

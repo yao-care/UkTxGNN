@@ -3,9 +3,9 @@ layout: default
 title: "sore throat (pharyngitis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about sore throat (pharyngitis). 5 articles, 11 related drugs."
+description: "Health news about sore throat (pharyngitis). 7 articles, 9 related drugs."
 permalink: /news/pharyngitis/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # sore throat (pharyngitis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about sore throat (pharyngitis)?">
-<strong>sore throat (pharyngitis)</strong> currently has <strong>5 news articles</strong> and 11 related drugs.
+<strong>sore throat (pharyngitis)</strong> currently has <strong>7 news articles</strong> and 9 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,23 @@ This page brings together the latest health news about “sore throat” and lis
 </ul>
 </div>
 
-## Related News (5)
+## Related News (7)
+
+### [Flurbiprofen Spray Eased Hoarseness but Not Sore Throat After Intubation](https://news.google.com/rss/articles/CBMingFBVV95cUxQb3EtNkZjdURKODRJU29KdVFoSDB1Z3pfblM2em11a1RxaUluODBudzNNWi10YW13Q2NVS1FYanEwdDduY244bS1LUjJ4VXBTbUlZaTZ3MHBZMU5DZHZoZXp0SUN5TUp3b21zOTUyb1dJampsX2h1dEE3eHpfSjNHNGI3QjJSb2djN2J5TVZOUmRqRnp0Yk9YNG81c0h1Zw?oc=5)
+
+2026-12-22
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxQb3EtNkZjdURKODRJU29KdVFoSDB1Z3pfblM2em11a1RxaUluODBudzNNWi10YW13Q2NVS1FYanEwdDduY244bS1LUjJ4VXBTbUlZaTZ3MHBZMU5DZHZoZXp0SUN5TUp3b21zOTUyb1dJampsX2h1dEE3eHpfSjNHNGI3QjJSb2djN2J5TVZOUmRqRnp0Yk9YNG81c0h1Zw?oc=5)
+
+---
+
+### [Does your kid have a sore throat? New dashboard tracks respiratory illnesses among Atlanta-area children - Atlanta News First](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOOHMyY2JtQm1LMW02ZjBhTHIxQzRva2tEX2h1aTA4WEQ1Zks0V3ZpTmNHOW5vaGRGc2Uyd2VLUmlKSVBSVmhaalhOZkhuWlNaUkZPeHltNWdTOEdRNER5Q1dNemhUNUwwcG9ETFR1VTdNOHRfZUxfTzZpMlkzWVhUeVFKNlFsQ2hEd2lvaFlTeDZweldLWHo5ZzUwRnBxcUMzT3ZrRUlyWXJxNS1vSF96UVFpSTF3eWUzMnI5Y2pHdG9iU0lWbTBHNTc5YVpKMF9faFpqalVLcF84ZXJoR2ZV0gHzAUFVX3lxTE5PSFpvWTUtb2xLSTZkdmx5Yk9NZ3B3bXJta1l1b3h3anh0SkJxbjdwUFhHS1NZWnI1NDl3eEZtNXRzSHVPcTdzR0FZcHNsT1k4bUlfeE00YWJOWFk4SkVZOEhaRnBwSHd5ZENIeDdxbjlMM0JfNUt4Sm0ycWVnUlkxaTMzam9NdlZVbG83bUQ4TmYwZk1PQ3lEcnp4cldWT2x3Q1BCX0p4R2NWNUdyQlZhZU1nLXB2eG1aLVp3TnFUeUkwZFFQSjVOcklqRVpJdnhBSzlBY2xDOWEtaXVaV245WU1JX1EyTjhDa3dmSERpUjlCaw?oc=5)
+
+2026-12-21
+
+Source: [Atlanta News First](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOOHMyY2JtQm1LMW02ZjBhTHIxQzRva2tEX2h1aTA4WEQ1Zks0V3ZpTmNHOW5vaGRGc2Uyd2VLUmlKSVBSVmhaalhOZkhuWlNaUkZPeHltNWdTOEdRNER5Q1dNemhUNUwwcG9ETFR1VTdNOHRfZUxfTzZpMlkzWVhUeVFKNlFsQ2hEd2lvaFlTeDZweldLWHo5ZzUwRnBxcUMzT3ZrRUlyWXJxNS1vSF96UVFpSTF3eWUzMnI5Y2pHdG9iU0lWbTBHNTc5YVpKMF9faFpqalVLcF84ZXJoR2ZV0gHzAUFVX3lxTE5PSFpvWTUtb2xLSTZkdmx5Yk9NZ3B3bXJta1l1b3h3anh0SkJxbjdwUFhHS1NZWnI1NDl3eEZtNXRzSHVPcTdzR0FZcHNsT1k4bUlfeE00YWJOWFk4SkVZOEhaRnBwSHd5ZENIeDdxbjlMM0JfNUt4Sm0ycWVnUlkxaTMzam9NdlZVbG83bUQ4TmYwZk1PQ3lEcnp4cldWT2x3Q1BCX0p4R2NWNUdyQlZhZU1nLXB2eG1aLVp3TnFUeUkwZFFQSjVOcklqRVpJdnhBSzlBY2xDOWEtaXVaV245WU1JX1EyTjhDa3dmSERpUjlCaw?oc=5)
+
+---
 
 ### [When a sore throat calls for a strep test](https://news.google.com/rss/articles/CBMiigFBVV95cUxNSU1tZVA4Njh2eGhOZGozQTlCa1JGaXhSNjZlYzZkdnFWUDI3c2JtUnZVblJpYkxDTlJsUWhFaE9TOWpLblQzM0pOdXlKTnk1YTB4Y0NsN2xxYVZlV3Q5WlhzeTdDdGVRUGFsYkhPYXpmWFJhcE9NX0lLb1JPbXFibXpKUlVUamxEc0E?oc=5)
 

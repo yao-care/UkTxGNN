@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Peppermint. 10 predicted indications."
 permalink: /news/peppermint/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Peppermint News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Peppermint?">
-<strong>Peppermint</strong> currently has <strong>25 news articles</strong>, with 10 predicted indications.
+<strong>Peppermint</strong> currently has <strong>39 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,107 @@ This page combines the AI-predicted indications for Peppermint with the latest h
 <p><a href="{{ '/drugs/peppermint/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (25)
+## Related News (39)
+
+### [Association between high-density lipoprotein cholesterol-related inflammatory index and major adverse cardiovascular events in hypertensive patients with coronary artery disease: a cohort study](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYlZKZkpYSlhFdm5yY3gtNWxXZnJmemdiN3FmcENiS1owQmJyRjhVWVZxak5oMU9qM3Q0bzhkeENJbnVuVUZldm8tZUN0NThoNHFMYWNMV3Fza2RaazJyWkdoMnVCbGdTVGNxeW1GV3lEeURLX3kzRjA2UVJnRkZqcF9aRl9VNGxGMEd4NXNva1pjOFVHRkNhbU9NS0pWendISTl6TG9uaDBCUQ?oc=5)
+
+2026-12-23 <span class="news-drug-tag">Cholesterol</span> <span class="news-indication-tag">cholesterol</span> <span class="news-indication-tag">coronary artery disease</span>
+
+<span class="news-basis">Link: “coronary artery disease” → predicted indication “coronary artery disease” (L5)</span>
+
+Source: [springermedicine.com](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYlZKZkpYSlhFdm5yY3gtNWxXZnJmemdiN3FmcENiS1owQmJyRjhVWVZxak5oMU9qM3Q0bzhkeENJbnVuVUZldm8tZUN0NThoNHFMYWNMV3Fza2RaazJyWkdoMnVCbGdTVGNxeW1GV3lEeURLX3kzRjA2UVJnRkZqcF9aRl9VNGxGMEd4NXNva1pjOFVHRkNhbU9NS0pWendISTl6TG9uaDBCUQ?oc=5)
+
+---
+
+### [Heart Disease Review Finds Vesicle Effects on Ferroptosis Depend on Context](https://news.google.com/rss/articles/CBMiogFBVV95cUxQb0ZqNW9HVTZCNXc3ci1RYWUwNEh3RlEzbUVKMTAxNkdNNFU1MXVfLUFpRjkydllaTkpyS2p3SUgzd1lPYWsyejlUbVdsWWQ3Y0hLZVNIVU1OdEZBTjV1R0E2eVZBM1hyX0pjZFJIZDRjdV9tMXhYeElzOXZtZThGWkJrM2luWV9JR0Zia09uTF9zQ2pPVl82VS1pT1F1Zm5aWGc?oc=5)
+
+2026-12-23 <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “coronary artery disease” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxQb0ZqNW9HVTZCNXc3ci1RYWUwNEh3RlEzbUVKMTAxNkdNNFU1MXVfLUFpRjkydllaTkpyS2p3SUgzd1lPYWsyejlUbVdsWWQ3Y0hLZVNIVU1OdEZBTjV1R0E2eVZBM1hyX0pjZFJIZDRjdV9tMXhYeElzOXZtZThGWkJrM2luWV9JR0Zia09uTF9zQ2pPVl82VS1pT1F1Zm5aWGc?oc=5)
+
+---
+
+### [C18:0 sphingomyelin is a potential mediator of pneumonia towards cardiovascular disease](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5hb1NjcV9TMmJ6S08xMjRrRlZlUFN5NlRualZGWXJhMUtNLUhDZERfRnRCOVY0N19vWXdiRDlaNVo1SkxyRER6SDFEQm9ESnlXbk1uQlQxSHd6cUUwRV9n?oc=5)
+
+2026-12-23 <span class="news-indication-tag">pneumonia</span> <span class="news-indication-tag">cardiovascular disease</span>
+
+<span class="news-basis">Link: “cardiovascular disease” → predicted indication “cardiovascular disease” (L5)</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5hb1NjcV9TMmJ6S08xMjRrRlZlUFN5NlRualZGWXJhMUtNLUhDZERfRnRCOVY0N19vWXdiRDlaNVo1SkxyRER6SDFEQm9ESnlXbk1uQlQxSHd6cUUwRV9n?oc=5)
+
+---
+
+### [Social factors influence accuracy of genetic heart disease risk scores](https://news.google.com/rss/articles/CBMiugFBVV95cUxNYURTamc3SkRqalZkeVVBZ0pwRWlyRlVnU2NNcG83Sl9zOXFmMC1ka1RMX2swdk5ESzlVTWpfTXdFeHVMZ054VE0xY3JicU5ESUxsMTVRYVp1UGVMcnNQNzNHazBqRzRfai1MSmpzeV9FS2tzc0otNGVncng0Um1BZ0JpMmp3SEtybkpyUEFjbDdiRmdtQkU2UTRKR21NODkxZjJGZjZZc2ktaUlYWUxETHFRQVM4LVhyblE?oc=5)
+
+2026-12-23 <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “coronary artery disease” (L5)</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMiugFBVV95cUxNYURTamc3SkRqalZkeVVBZ0pwRWlyRlVnU2NNcG83Sl9zOXFmMC1ka1RMX2swdk5ESzlVTWpfTXdFeHVMZ054VE0xY3JicU5ESUxsMTVRYVp1UGVMcnNQNzNHazBqRzRfai1MSmpzeV9FS2tzc0otNGVncng0Um1BZ0JpMmp3SEtybkpyUEFjbDdiRmdtQkU2UTRKR21NODkxZjJGZjZZc2ktaUlYWUxETHFRQVM4LVhyblE?oc=5)
+
+---
+
+### [Q&A: How social factors influence genetic risk predictions for heart disease - Medical Xpress](https://news.google.com/rss/articles/CBMigAFBVV95cUxNMnMtZm5obFd0ZllxQ0RreVc0VjFld3ZZaHpzTTVieWRxQVdlU2hKMXd5SThzeHlydE9EblY2SWtsaGxCUm02bFlzZDBTVXdtZ1R6WXd4Nk15VzZicFBNMmNXRkl0WUR4RWVCZVhBSkFGQVhtbGR4N0ZTTW9PTXZaTA?oc=5)
+
+2026-12-22 <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “coronary artery disease” (L5)</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMigAFBVV95cUxNMnMtZm5obFd0ZllxQ0RreVc0VjFld3ZZaHpzTTVieWRxQVdlU2hKMXd5SThzeHlydE9EblY2SWtsaGxCUm02bFlzZDBTVXdtZ1R6WXd4Nk15VzZicFBNMmNXRkl0WUR4RWVCZVhBSkFGQVhtbGR4N0ZTTW9PTXZaTA?oc=5)
+
+---
+
+### [Oxidative Markers Differed Across Chagas Heart Disease Groups in Spain](https://news.google.com/rss/articles/CBMimwFBVV95cUxNeE5iSDFiMF9UcjI4ak5zMm5QQ2w4dTlfYWhrWEJKalBNSEVyUDkzckRfaVNaRDVwTWtGQkM0ckJPbjVqUkttczlBMVlBMXBJN0dUVFB5djBzMXYtZ0RZdGo1OVFRM2pHLXBMUldrRWFQZllPcW9qeW5FbDhmOVc4QjFyZnZBNTJWd3RNT2M1ZVV6ZE5FelZyUkFaQQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “coronary artery disease” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxNeE5iSDFiMF9UcjI4ak5zMm5QQ2w4dTlfYWhrWEJKalBNSEVyUDkzckRfaVNaRDVwTWtGQkM0ckJPbjVqUkttczlBMVlBMXBJN0dUVFB5djBzMXYtZ0RZdGo1OVFRM2pHLXBMUldrRWFQZllPcW9qeW5FbDhmOVc4QjFyZnZBNTJWd3RNT2M1ZVV6ZE5FelZyUkFaQQ?oc=5)
+
+---
+
+### [Genetic risk shapes heart failure progression in coronary artery disease patients](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQajluU0VHamhLQk9xUXRnN0dzRFQ2STd1d2QtQXkwOGFaMEs0dUNjV29fTDJubWNJTVMtMjdZVkRsN0NGT1pqczVjLS1MQkhyLW05ZGR5RlpjUkVHejRNYUlWRVZ4akVvQ3l1UDFzTU1wMXItWjBxRWpEZHFvT0tjV3Z4WkpnblAxYlFDUEZ2NjBUaENCengwV2NlLUsycF9DR09zaFIzaHJTdUUzc2J1OGRWMXplVlI0OF9NdW9fY2YwbUE1VG43Mw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">coronary artery disease</span> <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “coronary artery disease” → predicted indication “coronary artery disease” (L5)</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQajluU0VHamhLQk9xUXRnN0dzRFQ2STd1d2QtQXkwOGFaMEs0dUNjV29fTDJubWNJTVMtMjdZVkRsN0NGT1pqczVjLS1MQkhyLW05ZGR5RlpjUkVHejRNYUlWRVZ4akVvQ3l1UDFzTU1wMXItWjBxRWpEZHFvT0tjV3Z4WkpnblAxYlFDUEZ2NjBUaENCengwV2NlLUsycF9DR09zaFIzaHJTdUUzc2J1OGRWMXplVlI0OF9NdW9fY2YwbUE1VG43Mw?oc=5)
+
+---
+
+### [Integrated Clinic Finds Hidden Heart Disease in Selected COPD Patients](https://news.google.com/rss/articles/CBMimwFBVV95cUxQdXpGa1ltaTR5TWpMSjRWa3QxbmtTOFNNQUVMSGhIT2MxYmZEZ3hPRERwbHYtT2pjVkVXNXJJUTJJSF84czRaMkRTWHhzQ1ZxamFFbFdQdHpuVlBLZ2dMeG5mQWE5S3FPZlAxSnZJYjN2Um9yZTk0S3lxdk4zZENKTDRFc3JMU0dGYS1rY2ZuTDVid29sMjJGSEFBZw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">COPD</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “coronary artery disease” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxQdXpGa1ltaTR5TWpMSjRWa3QxbmtTOFNNQUVMSGhIT2MxYmZEZ3hPRERwbHYtT2pjVkVXNXJJUTJJSF84czRaMkRTWHhzQ1ZxamFFbFdQdHpuVlBLZ2dMeG5mQWE5S3FPZlAxSnZJYjN2Um9yZTk0S3lxdk4zZENKTDRFc3JMU0dGYS1rY2ZuTDVid29sMjJGSEFBZw?oc=5)
+
+---
+
+### [A widely used tool may underestimate heart disease risk among breast cancer survivors - Medical Xpress](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNTlWOUF1dUhpc0lmN2tIZFVTTGpkLVdIWFc2Q21GVGxSelE1TkVITy1CUE5OeDRjeGZFd3gwLXdtYXZvYUdaWVcwb2F6VVVtdThxdi11NnZ1VFlaNDI4alFpMF8yQkdCU1o1M1l4UW5mTDB2dGVialNJb0paSFU4M3ZKblczWlVQejZZ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “coronary artery disease” (L5)</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNTlWOUF1dUhpc0lmN2tIZFVTTGpkLVdIWFc2Q21GVGxSelE1TkVITy1CUE5OeDRjeGZFd3gwLXdtYXZvYUdaWVcwb2F6VVVtdThxdi11NnZ1VFlaNDI4alFpMF8yQkdCU1o1M1l4UW5mTDB2dGVialNJb0paSFU4M3ZKblczWlVQejZZ?oc=5)
+
+---
+
+### [Chronic illness resource utilization, cardiac anxiety, and cardiac health behaviors among older adults with coronary heart disease: a cross-sectional path analysis](https://news.google.com/rss/articles/CBMikwJBVV95cUxPLWtNZGppS2stZ3U4YllUNXY4NHUxVEFWR3lseFFsWEU5dVdkcDRzSzVvMWhMbGZ0NDBiSUcyTHZQT2g2c2xqNjJzWWZ4dllQa2FNZE5xZ3gxVGR4YzROWkRsVGZISE1iaDdnTG8wMlQ2bTdWYTBraGZsSHA3cmp0OWdOeFZNcXA5YksyRWJVbFpNMzZRNlFsMjNaTjl4QnMzeHhvZEd0ckM3V0FLS3dxczFuZW9oNEprN0xSeUpxeDZnM3dZQUpwSVhDLXVaQU1pUVQ4S0NxN1BKcHNSYlM4UDJ6aDhzR0lTbG40MWJSU2xQdnd6MmczcnRVZmxtRnZjaEtiRG1oX09yTFZhUHpERVM2RQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “coronary artery disease” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikwJBVV95cUxPLWtNZGppS2stZ3U4YllUNXY4NHUxVEFWR3lseFFsWEU5dVdkcDRzSzVvMWhMbGZ0NDBiSUcyTHZQT2g2c2xqNjJzWWZ4dllQa2FNZE5xZ3gxVGR4YzROWkRsVGZISE1iaDdnTG8wMlQ2bTdWYTBraGZsSHA3cmp0OWdOeFZNcXA5YksyRWJVbFpNMzZRNlFsMjNaTjl4QnMzeHhvZEd0ckM3V0FLS3dxczFuZW9oNEprN0xSeUpxeDZnM3dZQUpwSVhDLXVaQU1pUVQ4S0NxN1BKcHNSYlM4UDJ6aDhzR0lTbG40MWJSU2xQdnd6MmczcnRVZmxtRnZjaEtiRG1oX09yTFZhUHpERVM2RQ?oc=5)
+
+---
 
 ### [Heart Strain Improved After Vasospastic Angina Treatment in Pilot Study](https://news.google.com/rss/articles/CBMinAFBVV95cUxObzQySGh0RjIyMVpFd1FXOTBnVFVwQk1LSWJnbl9TMlhwVUFieXh1X2tOUDdoRWYya3B5T05MRlNhWHR3aWZRSlVubUlLSWJrZDBtLW1rTW9LWldobVQxY1hNQWMtc2VqMjBFQ1RIa3A2dDVHek9FcjduNGlCc2hWT2VpV2IzMklRN3VhTEhVa0FKUHA2RmhOb1FVdDA?oc=5)
 
@@ -54,6 +154,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxOb
 
 ---
 
+### [Breastfeeding may lower mothers’ long-term heart disease risk](https://news.google.com/rss/articles/CBMiakFVX3lxTE53YTBraVpINnR3R0x6SXRhR29iaUZvMTFMdm1sMUlVQkZDclAwV1ltZy01VDBFUTRNT0J6ZlIwb0FFdjBTUUMycW9wRlBMSVdlR2puTjE2d2tGWFpjNk1rd19qNTdRWU1taFE?oc=5)
+
+2026-12-20 <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “coronary artery disease” (L5)</span>
+
+Source: [Daijiworld](https://news.google.com/rss/articles/CBMiakFVX3lxTE53YTBraVpINnR3R0x6SXRhR29iaUZvMTFMdm1sMUlVQkZDclAwV1ltZy01VDBFUTRNT0J6ZlIwb0FFdjBTUUMycW9wRlBMSVdlR2puTjE2d2tGWFpjNk1rd19qNTdRWU1taFE?oc=5)
+
+---
+
 ### [Orissa HC stays 1-day jail term for Leprosy home superintendent - The New Indian Express](https://news.google.com/rss/articles/CBMivwFBVV95cUxONDlMMnJweXBGYXltMmI5UkVMc1ZjTGFKTHQ0Ym1nclI1T3R0dDMzRTlqLUQ5WnhzR0pnb290d3NxTnlrdzlqU2c3ZlFaOFNoR1dUX292WS1oY2xDUUVuMTVYNUV4V1FjODduaS1fdXM3b3JtY3JXU19BWkpIVlRzOUhxTF9kQUhZSGE0N0tBZDUyZll6T211WVVvWG1QU2N4cF9RZ0VpRDJSbEVaMXV0dFg4cnBOVVlwM3ZGMW54a9IBzAFBVV95cUxPQWlEckJwbkNkWGYwMldIZWUteWdId2E3N1BseFIwRkVrYThGdlVjbV9rbUZIbllyVXVlbHE3d19JZ2pSeW40aUtFdjFGUGFleWFGa1VnWmVUUFpDRml1dVdIUnQtZzVUVkEyU3I4ZXJ6RnVwNFdpQzF4d19Fak01MlBKTWRSSW5mSUZzcDlCallXeWF4ZmNpaEpHTWVfMDRLdjhOUFFpaVdyTGxiYmFJbmh6NEd4a0tGd2VKbVF4Qk9HSzYzYXFZLS1NQ1M?oc=5)
 
 2026-12-20 <span class="news-indication-tag">leprosy</span>
@@ -61,6 +171,26 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxOb
 <span class="news-basis">Link: “leprosy” → predicted indication “Leprosy” (L5)</span>
 
 Source: [The New Indian Express](https://news.google.com/rss/articles/CBMivwFBVV95cUxONDlMMnJweXBGYXltMmI5UkVMc1ZjTGFKTHQ0Ym1nclI1T3R0dDMzRTlqLUQ5WnhzR0pnb290d3NxTnlrdzlqU2c3ZlFaOFNoR1dUX292WS1oY2xDUUVuMTVYNUV4V1FjODduaS1fdXM3b3JtY3JXU19BWkpIVlRzOUhxTF9kQUhZSGE0N0tBZDUyZll6T211WVVvWG1QU2N4cF9RZ0VpRDJSbEVaMXV0dFg4cnBOVVlwM3ZGMW54a9IBzAFBVV95cUxPQWlEckJwbkNkWGYwMldIZWUteWdId2E3N1BseFIwRkVrYThGdlVjbV9rbUZIbllyVXVlbHE3d19JZ2pSeW40aUtFdjFGUGFleWFGa1VnWmVUUFpDRml1dVdIUnQtZzVUVkEyU3I4ZXJ6RnVwNFdpQzF4d19Fak01MlBKTWRSSW5mSUZzcDlCallXeWF4ZmNpaEpHTWVfMDRLdjhOUFFpaVdyTGxiYmFJbmh6NEd4a0tGd2VKbVF4Qk9HSzYzYXFZLS1NQ1M?oc=5)
+
+---
+
+### [Westfield Health Bulletin: AHA, ACC issue new heart disease prevention guidelines](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOc1NtMF9XZWp0QWtGcS1DRUdTQUZkbmJQVzdZSmNKcTlGQVlEVDhVN2RkOVBmVzVmdGtKdElya1Nic1VuMkc5dklxempmME9TVHk2eXkxODB3TW15MHhsNzBoSWM2TEVuUEl4aXZkMHVpOXdNRXhkQmo1bWNUVE9vbEZuLW9Fb09iMk14cjNycmpxQ0pjOVQ0c0JTRk1Mbk5kQW00dGFDVE8?oc=5)
+
+2026-12-19 <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “coronary artery disease” (L5)</span>
+
+Source: [MassLive](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOc1NtMF9XZWp0QWtGcS1DRUdTQUZkbmJQVzdZSmNKcTlGQVlEVDhVN2RkOVBmVzVmdGtKdElya1Nic1VuMkc5dklxempmME9TVHk2eXkxODB3TW15MHhsNzBoSWM2TEVuUEl4aXZkMHVpOXdNRXhkQmo1bWNUVE9vbEZuLW9Fb09iMk14cjNycmpxQ0pjOVQ0c0JTRk1Mbk5kQW00dGFDVE8?oc=5)
+
+---
+
+### [Women’s Health Update 2027: Cardiovascular Disease, Menopause, and Reproductive Health - San Diego - Coronado Eagle & Journal](https://news.google.com/rss/articles/CBMigAJBVV95cUxNZHVMWE9qRXlZUGFITERTb3EzbHg5VDZuZ25GMGFDaU0tWDFaQVh3TGF3M2dsNFFfODluNHJhX1RPNnhDOVNCa1NLekRTSG9YU0JGRHhmSlZXdUN3SVZfNUJhWEtaOGJqLUVWdVhpOHNBdl93MEtoYm9MY3MxZURlSlhieU10bmo1czhCdm9QMTBRMTJNWWFyczdlNkZkc1RjVVVrbGR2NkFSQnhFQnlCek1Nb04tLVhZN0pCUkVkcXhtNkVmM1pHa2JidkZ0LWFXRTVlN295VjMtenpsdDRTeVZNVzUwRl8yazMzbUVsY0U4NjBJR2VQZUFhQWtkVmt3?oc=5)
+
+2026-12-19 <span class="news-indication-tag">cardiovascular disease</span>
+
+<span class="news-basis">Link: “cardiovascular disease” → predicted indication “cardiovascular disease” (L5)</span>
+
+Source: [Coronado Eagle & Journal](https://news.google.com/rss/articles/CBMigAJBVV95cUxNZHVMWE9qRXlZUGFITERTb3EzbHg5VDZuZ25GMGFDaU0tWDFaQVh3TGF3M2dsNFFfODluNHJhX1RPNnhDOVNCa1NLekRTSG9YU0JGRHhmSlZXdUN3SVZfNUJhWEtaOGJqLUVWdVhpOHNBdl93MEtoYm9MY3MxZURlSlhieU10bmo1czhCdm9QMTBRMTJNWWFyczdlNkZkc1RjVVVrbGR2NkFSQnhFQnlCek1Nb04tLVhZN0pCUkVkcXhtNkVmM1pHa2JidkZ0LWFXRTVlN295VjMtenpsdDRTeVZNVzUwRl8yazMzbUVsY0U4NjBJR2VQZUFhQWtkVmt3?oc=5)
 
 ---
 
@@ -111,6 +241,16 @@ Source: [Medium](https://news.google.com/rss/articles/CBMixgFBVV95cUxNbFE2X2NGUW
 <span class="news-basis">Link: “leprosy” → predicted indication “Leprosy” (L5)</span>
 
 Source: [Health Business](https://news.google.com/rss/articles/CBMisAJBVV95cUxPYlkzbjVncGZjY2YxTkNoTWRSRG4taGtKRzJPM1dpWTFDYlhZNWJ1WmtWajFtYlB5TktkVjBZNTlIN0Y3S3BMQ0pkbG9OVEZxUnpjRjl3cWtmdnU2MVRYS2YweXloc3pnRjRJaW1Rek92cXRjZjEyOTB2N3BtdE8tZkU5eGVVOG1uWGt0QVpqa2V6ZGhIdE1KTE03ZVNLTUFBUTcwd1lTMlcyZGpIR21LTlhLeVphUENkM0NvZW9xMEF5T1Q4bnlSS3dfVlF4M0xVVlpXZm5EMHlzWWh3OUU4TzA3cjF0a0RLa290cG83aFFKdUpGc0FkVnpUQS1jTDhoTVpIdUY4b2xfN1dDS3lIV29QX2JPUGwwYjl3OHhhUEFITjVLU3lWeEMwbWtvZmRu?oc=5)
+
+---
+
+### [CSL licenses UWA peptides to tackle deadly 'big heart disease](https://news.google.com/rss/articles/CBMimgFBVV95cUxQaUJ1OXZUY2d3MW1nSmZlTUsxUk13RnkwZjRVeWlqQkkycmJkVXZmTVl5S210ZVBwSXowNGMzOTU2RExnRUpIV1o0SldBYlBWZ0JOU3FYYWxDbXQyR3hodTRJYWZGZEp0ZzJWRGNmS1NLYzFfWlRnZUxxb19VN3Jqb3poODh3ejZpaTAzbjhJTDh3ZktFRE51SEhn?oc=5)
+
+2026-12-18 <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “coronary artery disease” (L5)</span>
+
+Source: [Dealroom](https://news.google.com/rss/articles/CBMimgFBVV95cUxQaUJ1OXZUY2d3MW1nSmZlTUsxUk13RnkwZjRVeWlqQkkycmJkVXZmTVl5S210ZVBwSXowNGMzOTU2RExnRUpIV1o0SldBYlBWZ0JOU3FYYWxDbXQyR3hodTRJYWZGZEp0ZzJWRGNmS1NLYzFfWlRnZUxxb19VN3Jqb3poODh3ejZpaTAzbjhJTDh3ZktFRE51SEhn?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "allergies (allergic rhinitis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about allergies (allergic rhinitis). 8 articles, 2 related drugs."
+description: "Health news about allergies (allergic rhinitis). 11 articles, 2 related drugs."
 permalink: /news/allergic-rhinitis/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # allergies (allergic rhinitis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about allergies (allergic rhinitis)?">
-<strong>allergies (allergic rhinitis)</strong> currently has <strong>8 news articles</strong> and 2 related drugs.
+<strong>allergies (allergic rhinitis)</strong> currently has <strong>11 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,13 +31,37 @@ This page brings together the latest health news about “allergies” and lists
 </ul>
 </div>
 
-## Related News (8)
+## Related News (11)
+
+### [Be vigilant for autoimmune diseases and chronic allergies during intensely cold weather.](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNV3JPemtNcWxBOVlrcTBuM1pIUFZlN29faXJic2JzWGRfMVZVQ1IxSWtrMUxLdHU5bTVoMm5VUWhTYTQ0RWRoNGhNMjQ1UTc3LUNUeFcxak9BWVQxZnBSNGZwaUZDT2JDaG1TRnVLZTcwODRDczFJY1hTa1p4VVMtcjFoanVHOE1C?oc=5)
+
+2026-12-24
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNV3JPemtNcWxBOVlrcTBuM1pIUFZlN29faXJic2JzWGRfMVZVQ1IxSWtrMUxLdHU5bTVoMm5VUWhTYTQ0RWRoNGhNMjQ1UTc3LUNUeFcxak9BWVQxZnBSNGZwaUZDT2JDaG1TRnVLZTcwODRDczFJY1hTa1p4VVMtcjFoanVHOE1C?oc=5)
+
+---
+
+### [Winter-to-extreme-summer transition period can trigger these allergies: Doctor's tips for safety](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNc2swT3JjeTlta0NZbGlBLW1mYm9qOEpMd2l0emNZTTB2NU9YOC1PZHRKM2x5TmllalQxaGs5c3k0NkRIcm5UQ0VwV3JKSHc5S0R2M01kVUR3OENTWnMyUGtLdkNldXVsakdESURpZU5RSTQ5aUtxb1BRcFB1bFNaTjVSek01NGduUnZCU002SjBUX0ZCVDBpSVJ5V0RqQnJiM0VxcjhLaV92WVU?oc=5)
+
+2026-12-22
+
+Source: [Onmanorama](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNc2swT3JjeTlta0NZbGlBLW1mYm9qOEpMd2l0emNZTTB2NU9YOC1PZHRKM2x5TmllalQxaGs5c3k0NkRIcm5UQ0VwV3JKSHc5S0R2M01kVUR3OENTWnMyUGtLdkNldXVsakdESURpZU5RSTQ5aUtxb1BRcFB1bFNaTjVSek01NGduUnZCU002SjBUX0ZCVDBpSVJ5V0RqQnJiM0VxcjhLaV92WVU?oc=5)
+
+---
 
 ### [MHRA urges people with severe food allergies to carry two adrenaline auto-injectors this Christmas - News Anyway](https://news.google.com/rss/articles/CBMinAFBVV95cUxQUkNBOW8zTk9CbU5EcTVMdUxOQmJvbWxiU0NwdlpwX3BZQV81RHRfb3ZWU3JVc3gzekM2RlBVTTU1M0t1Uldha3BzajFaMmkwUUlKTHV5QlZ6YWVuSmRsdklHbERDUWRKSFotU2d3b0FjZkZRNjVFN2MxSWVuck8xODE5Zlc5VExYLUhqeWs3cnViakhyaTJBejFOa1Q?oc=5)
 
 2026-12-21
 
 Source: [News Anyway](https://news.google.com/rss/articles/CBMinAFBVV95cUxQUkNBOW8zTk9CbU5EcTVMdUxOQmJvbWxiU0NwdlpwX3BZQV81RHRfb3ZWU3JVc3gzekM2RlBVTTU1M0t1Uldha3BzajFaMmkwUUlKTHV5QlZ6YWVuSmRsdklHbERDUWRKSFotU2d3b0FjZkZRNjVFN2MxSWVuck8xODE5Zlc5VExYLUhqeWs3cnViakhyaTJBejFOa1Q?oc=5)
+
+---
+
+### [Children With Allergic Rhinitis Had Higher Atopic Dermatitis Prevalence](https://news.google.com/rss/articles/CBMinAFBVV95cUxOaURUWmVid3E5TEdjWk5oeUEzWF9KNmxhUGN2QURQaldwRzVGSFdSWEY1RW1IX2tualBXQXVUVUVTelNYOVUtU0k2QnZhaERMUldHZFB6Rnd6Q0FobkgxSHNzQ3VvaVpQQ043Q3NvQXpxYjBndjJ0VzEzQlFkZjFvQlRTa0cwWVBrODBpVGVwWUcyOC0tMkREbWJPbWc?oc=5)
+
+2026-12-21
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxOaURUWmVid3E5TEdjWk5oeUEzWF9KNmxhUGN2QURQaldwRzVGSFdSWEY1RW1IX2tualBXQXVUVUVTelNYOVUtU0k2QnZhaERMUldHZFB6Rnd6Q0FobkgxSHNzQ3VvaVpQQ043Q3NvQXpxYjBndjJ0VzEzQlFkZjFvQlRTa0cwWVBrODBpVGVwWUcyOC0tMkREbWJPbWc?oc=5)
 
 ---
 

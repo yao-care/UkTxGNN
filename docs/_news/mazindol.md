@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Mazindol. 7 predicted indications."
 permalink: /news/mazindol/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-24
 ---
 
 # Mazindol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about Mazindol?">
-<strong>Mazindol</strong> currently has <strong>18 news articles</strong>, with 7 predicted indications.
+<strong>Mazindol</strong> currently has <strong>19 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ This page combines the AI-predicted indications for Mazindol with the latest hea
 <p><a href="{{ '/drugs/mazindol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (18)
+## Related News (19)
 
 ### [FDA Approves New Class of Obesity Drug - MedPage Today](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5hVnAwWkNId0tZRVA0RHRRNTJiVDVxY3lwamF6TVdfT1pRYlhWMDVUSUo5a3RUeFlFU3YtWHVZMVRfX1A3N25CM19WWEROYndaM0N0ZnRLSW9BM2x3UEJpaWdtYnlNeWlJ?oc=5)
 
@@ -58,6 +58,16 @@ Source: [MedPage Today](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5hVnA
 <span class="news-basis">Link: “obesity” → original (approved) indication</span>
 
 Source: [Medscape](https://news.google.com/rss/articles/CBMipgFBVV95cUxPQy1Ecy1fSUlrbjJ4UXRubmZ1M1p1VEczTUFpLUduV0gxZW5yTWNzNTdJVUpEYWpUaHQ0bXdjZlJZZURVVllYVmZERU05aTJBdUtOcnZUWlJIUF9yYURvNk5kZUx1SG9EUzk0eW9JaWRuT2ZVakczV2U2ck9KZlBpTXZJdnBXTnBXX1hTNWlFdUFRVDA4d3VZVW4xcEFWOVNqY2o3NGZn?oc=5)
+
+---
+
+### [Zealand halts an obesity trial; Tenaya stops gene therapies; antimicrobial data and deals - Endpoints News](https://news.google.com/rss/articles/CBMipAFBVV95cUxQVDFZSGw5S2JUZG1TbE5mN1l1TzRjR05uN3lQUzNVOV9VQ2dmZ2pXX2NMUDdDS3VKRy1mSXBVR0FRbXJ0c2Z0cnBZbl85VFVjX3VZb0tkR2xmRUgzUnMtekt6MmJNNm01X21LZkk2ckRwRFp5dHkwekQzVXpuV0llRlN3SkF6ZU5tOTlCYVpYaUw4Y2Zka19VZGxoQWtXRUNYMEpXUw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [Endpoints News](https://news.google.com/rss/articles/CBMipAFBVV95cUxQVDFZSGw5S2JUZG1TbE5mN1l1TzRjR05uN3lQUzNVOV9VQ2dmZ2pXX2NMUDdDS3VKRy1mSXBVR0FRbXJ0c2Z0cnBZbl85VFVjX3VZb0tkR2xmRUgzUnMtekt6MmJNNm01X21LZkk2ckRwRFp5dHkwekQzVXpuV0llRlN3SkF6ZU5tOTlCYVpYaUw4Y2Zka19VZGxoQWtXRUNYMEpXUw?oc=5)
 
 ---
 

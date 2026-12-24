@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "PTSD (post-traumatic stress disorder) News"
+title: "shell shock (post-traumatic stress disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about PTSD (post-traumatic stress disorder). 14 articles, 1 related drugs."
+description: "Health news about shell shock (post-traumatic stress disorder). 15 articles, 1 related drugs."
 permalink: /news/post-traumatic-stress-disorder/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-23
 ---
 
-# PTSD (post-traumatic stress disorder) News
+# shell shock (post-traumatic stress disorder) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about PTSD (post-traumatic stress disorder)?">
-<strong>PTSD (post-traumatic stress disorder)</strong> currently has <strong>14 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about shell shock (post-traumatic stress disorder)?">
+<strong>shell shock (post-traumatic stress disorder)</strong> currently has <strong>15 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “PTSD” and lists the drugs in the UkTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “shell shock” and lists the drugs in the UkTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “PTSD” and lists the 
 </ul>
 </div>
 
-## Related News (14)
+## Related News (15)
+
+### [Treating combat fatigue (shell shock) during World War I](https://news.google.com/rss/articles/CBMingFBVV95cUxQV1piTFJfcjNpRXljN2JSc0ZxLWNpNS1pUjhTZUVadE5UMWt3ZV9LUnJoN3NxeVU5eElmNDFPQWRzNEpmMXlTSy1oMGRadW5XUTdqQjRKMXdMZFNNRGxCVGhya3lQeUZzeXpJRGNkcDhOMnBWalJmVklxc2NRWmx1LUpuWWk2S3MtbDhoVzlUUkV5Ql82Zm4xeWtzZW1mUQ?oc=5)
+
+2026-12-21
+
+Source: [Britannica](https://news.google.com/rss/articles/CBMingFBVV95cUxQV1piTFJfcjNpRXljN2JSc0ZxLWNpNS1pUjhTZUVadE5UMWt3ZV9LUnJoN3NxeVU5eElmNDFPQWRzNEpmMXlTSy1oMGRadW5XUTdqQjRKMXdMZFNNRGxCVGhya3lQeUZzeXpJRGNkcDhOMnBWalJmVklxc2NRWmx1LUpuWWk2S3MtbDhoVzlUUkV5Ql82Zm4xeWtzZW1mUQ?oc=5)
+
+---
 
 ### [Australia Leads With Legal MDMA Therapy Offering Hope For PTSD Patients](https://news.google.com/rss/articles/CBMivwFBVV95cUxQZlZVRVJVZ2VxUHlUTzlEdlYzYVhLZDF1b3ZkdVBDbjUwNWphZnh0bWxmQlRPMHZ3UEQxbHlDWU1hZTYwM1l5b1lWSmFORTNsRWs2NjBNaHJzamgyZl94OFlBZ3pkbFRzbE9vUTdyZmZJbVk5RHBvY21GZ2lWNGdfeVdOdlA1c0JLaXpFMVB4WkJNaTBuOHhYLVA5TWRVY0Z4OU1IYURkWTcyZUxYSmdPQWlwYXVMQmZ1UkNXMHlFSQ?oc=5)
 

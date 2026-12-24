@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ribavirin. 9 predicted indications."
 permalink: /news/ribavirin/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-22
 ---
 
 # Ribavirin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Ribavirin?">
-<strong>Ribavirin</strong> currently has <strong>18 news articles</strong>, with 9 predicted indications.
+<strong>Ribavirin</strong> currently has <strong>22 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,47 @@ This page combines the AI-predicted indications for Ribavirin with the latest he
 <p><a href="{{ '/drugs/ribavirin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (18)
+## Related News (22)
+
+### [Hepatitis C, finger amputation, and hand paresis: man challenged mobilization, but the court sided with the Territorial Recruitment Center - Судово-юридична газета](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNS3kwS3JPV2lBbUtaRFM0WnBTRWNleGJWSEhjTlVQdUdQSXc3aDdpZFNrM1dWOERNSDBaNF9qWUlPWHdFa2hyRjJwN0twN1prTDRMakgwX25TV0JSRnRFTXFXcmp4TlA4cHR5V2p2U0RPdGZlc0dFaWNJdF96bnQ0bFFHNkNMeHE3S1RPdmV3aTl3MEJrbmpscHdMOGZld3FGYUlvRG5BWVFkVHNjQWlpc0FfemZHSEFDWGFGYWNrNVRvMFVRVTgzUk1QVlE0b2hnTGt0WkdHSnRqeWJUVnl5UQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">hepatitis c</span>
+
+<span class="news-basis">Link: “hepatitis c” → original (approved) indication</span>
+
+Source: [Судово-юридична газета](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNS3kwS3JPV2lBbUtaRFM0WnBTRWNleGJWSEhjTlVQdUdQSXc3aDdpZFNrM1dWOERNSDBaNF9qWUlPWHdFa2hyRjJwN0twN1prTDRMakgwX25TV0JSRnRFTXFXcmp4TlA4cHR5V2p2U0RPdGZlc0dFaWNJdF96bnQ0bFFHNkNMeHE3S1RPdmV3aTl3MEJrbmpscHdMOGZld3FGYUlvRG5BWVFkVHNjQWlpc0FfemZHSEFDWGFGYWNrNVRvMFVRVTgzUk1QVlE0b2hnTGt0WkdHSnRqeWJUVnl5UQ?oc=5)
+
+---
+
+### [How hepatitis C evades the immune system with a decoy, shield and now a 'viral dial' - Medical Xpress](https://news.google.com/rss/articles/CBMihwFBVV95cUxQM3NmMVZZTWdtY3dKX0hmeVRwTUFJUGZwa0pNdGMwcWVTMFNPdnZhTWtqLUNGelBkcng2SlVQXzRJdnlkY2Y1R2E1NXN5ZVV3ek44NWNFLWpyM2d1TERZMWhFVDdQaVNRMDF4bElyRmhsSFU5TEZqM1hqY2hBckFmMEF2NEZyenc?oc=5)
+
+2026-12-22 <span class="news-indication-tag">hepatitis c</span> <span class="news-indication-tag">hepatitis C</span>
+
+<span class="news-basis">Link: “hepatitis c” → original (approved) indication; “hepatitis C” → original (approved) indication</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMihwFBVV95cUxQM3NmMVZZTWdtY3dKX0hmeVRwTUFJUGZwa0pNdGMwcWVTMFNPdnZhTWtqLUNGelBkcng2SlVQXzRJdnlkY2Y1R2E1NXN5ZVV3ek44NWNFLWpyM2d1TERZMWhFVDdQaVNRMDF4bElyRmhsSFU5TEZqM1hqY2hBckFmMEF2NEZyenc?oc=5)
+
+---
+
+### [Five New Jurisdictions Join National Effort to Expand Hepatitis C Cures - HCI Innovation Group](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQMTE1UTMzZy1xNXJMTDVXekY5S0VQTDRsRTZhRk1KVkkybEtLeEpTeFFjSFFwZE9wVDRHdHBxWmtva2JVV1JtUllQWGVWX3pmTzY0Ujc4aTlvbWNkWE1Oakx2S0JVWDZCVi1qZ2JrcmlRVS00VGVhVW9halpUU0psQnl1ODhHRk93REllZ0diTUhjdzZhXzB4b1ZMUFc2aEtJYjNnX2pDQUN6V1RkOVUwWTh3YlljUE5LdlFTT1hDVjluYV9SbTZIdldpN1NnNVE1V3lxVm10MjlXbHEwUGVUV2ZUVzh1UDA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">hepatitis c</span>
+
+<span class="news-basis">Link: “hepatitis c” → original (approved) indication</span>
+
+Source: [HCI Innovation Group](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQMTE1UTMzZy1xNXJMTDVXekY5S0VQTDRsRTZhRk1KVkkybEtLeEpTeFFjSFFwZE9wVDRHdHBxWmtva2JVV1JtUllQWGVWX3pmTzY0Ujc4aTlvbWNkWE1Oakx2S0JVWDZCVi1qZ2JrcmlRVS00VGVhVW9halpUU0psQnl1ODhHRk93REllZ0diTUhjdzZhXzB4b1ZMUFc2aEtJYjNnX2pDQUN6V1RkOVUwWTh3YlljUE5LdlFTT1hDVjluYV9SbTZIdldpN1NnNVE1V3lxVm10MjlXbHEwUGVUV2ZUVzh1UDA?oc=5)
+
+---
+
+### [Islamabad Offers Free Hepatitis C Screening and Treatment](https://news.google.com/rss/articles/CBMimgFBVV95cUxORkRtVnpLc3V3WlRkYmlheWRGUjRLV0trUGFFS0NMTzAxTzlWUWZJSVMxOHQ2LWhROUZJWkxaZDFMNEI5Y2VkaS1ZaUpBeXRYSDdJczEtMWRyRGRlUm51YWZFX3dFbWZ4a3NJLTJ5RER4VnNnV2xURjNvOWhiS1ctLU5QMmtvQm5UZHpUMmpmUFB5a0NvMC1SaGFR?oc=5)
+
+2026-12-21 <span class="news-indication-tag">hepatitis c</span>
+
+<span class="news-basis">Link: “hepatitis c” → original (approved) indication</span>
+
+Source: [UrduPoint](https://news.google.com/rss/articles/CBMimgFBVV95cUxORkRtVnpLc3V3WlRkYmlheWRGUjRLV0trUGFFS0NMTzAxTzlWUWZJSVMxOHQ2LWhROUZJWkxaZDFMNEI5Y2VkaS1ZaUpBeXRYSDdJczEtMWRyRGRlUm51YWZFX3dFbWZ4a3NJLTJ5RER4VnNnV2xURjNvOWhiS1ctLU5QMmtvQm5UZHpUMmpmUFB5a0NvMC1SaGFR?oc=5)
+
+---
 
 ### [Hepatitis C Market Set to Expand Rapidly, Projected to Reach $153.67 Billion by 2030 - EIN Presswire](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNk93VTBWVU9scmNXdzAxUDlDSUIyay05OUNmZXhwYkxSVnplX1lUbXNrekNZN2tTUzMzNnAydUJMOGFKX2JzRnZCcGRITm10SnlFWVA3VlcwOWVSWU5JR2VSZVdvYWF2SW5GNFBaVkF6OTQ1cDBVWWlYZUpCaGhPLUJQY1hpN2VJaUJMNjlOcENRaEdGb3M2T2VNNTFYOHd5ZklHMUVHYUN0eUctZmkyZmFIV3RsTEE5b21WNm5QRzluellfNURSUQ?oc=5)
 

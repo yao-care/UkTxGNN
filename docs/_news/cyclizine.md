@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cyclizine. 7 predicted indications."
 permalink: /news/cyclizine/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-24
 ---
 
 # Cyclizine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Cyclizine?">
-<strong>Cyclizine</strong> currently has <strong>14 news articles</strong>, with 7 predicted indications.
+<strong>Cyclizine</strong> currently has <strong>18 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -29,7 +29,7 @@ This page combines the AI-predicted indications for Cyclizine with the latest he
 <li><strong>Predicted indications (7)</strong>:<ul>
 <li class="indication-matched">allergic urticaria<span class="indication-tag">📰 hives</span></li>
 <li>nasal cavity disease</li>
-<li>cold urticaria</li>
+<li class="indication-matched">cold urticaria<span class="indication-tag">📰 cold urticaria</span></li>
 <li>rosacea conjunctivitis</li>
 <li>headache disorder</li>
 <li>trigeminal autonomic cephalalgia</li>
@@ -39,7 +39,47 @@ This page combines the AI-predicted indications for Cyclizine with the latest he
 <p><a href="{{ '/drugs/cyclizine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (14)
+## Related News (18)
+
+### [Still Getting Hives? Here’s Why Your Treatment Might Not Be Enough - Black Doctor](https://news.google.com/rss/articles/CBMikwFBVV95cUxQTWc1ZXgySUR0UzJHamhoZjJWOWlDUFNPLTZvVlVTYlptV2ZxZDVZb01xak1FNjlMd1Z0WC1kbV9YRzVTdmx0VzRZcUZweDVMXzN1MnkwU2pGMlBvekluclVxelZ4RUx1eVhQejhIbHVYTWhYY0NJeGdqcXNlaXJkYldTT2JQdmNQdUtlYVhkSk5TVVE?oc=5)
+
+2026-12-22 <span class="news-indication-tag">hives</span>
+
+<span class="news-basis">Link: “hives” → predicted indication “allergic urticaria” (L5)</span>
+
+Source: [Black Doctor](https://news.google.com/rss/articles/CBMikwFBVV95cUxQTWc1ZXgySUR0UzJHamhoZjJWOWlDUFNPLTZvVlVTYlptV2ZxZDVZb01xak1FNjlMd1Z0WC1kbV9YRzVTdmx0VzRZcUZweDVMXzN1MnkwU2pGMlBvekluclVxelZ4RUx1eVhQejhIbHVYTWhYY0NJeGdqcXNlaXJkYldTT2JQdmNQdUtlYVhkSk5TVVE?oc=5)
+
+---
+
+### [Sanofi and Regeneron win Japan approval for Dupixent in children as young as two with chronic hives - Indian Pharma Post](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOd2I1S1JlekE4WE44dm9kaERCRnpjSlBOZThzZEpGMjZRMURfZ2Zzb2hhWE5ZcXlKZUZvQjBaZlc0TGl3ai11XzJxSlBGelRJZ3VDYjZWSEpvNXN0cFNpR3AwTUlLSml2NDVPMXpjM3VYMDdYZm9NZW10YjBmV1lOcmZqbXlXb2xnWmNXaThVbG0ycVpSaE9tUWlVYzRWYV9DcERhWjdDZVlfSkRBXy1jdTJ1cFdHRGFHNGYyaFR3SVg4ZnhvbG9QbWR6aENMX3VsZmFGQjVKVXFWd2V0OWNqRDh5SdIB6gFBVV95cUxNNER5TEpWaldEZzBkM3hhaW56SjczWmFfWGJuU3huOHpjeUlUQ3pqUFNkZzQtZVREVnZkejdYSktsR3l3TnBkZ1VHY2loN0hsYUx4R0pkQXVYRk5oQmdDcXRQVGM2TGF0ZlNDRExCU2xCYWQwQWhzS2JGelJsNUlZRF9fa2MtMmRjdTRMalp0UkJxWVdPY0FXVXFmaEV1WTNGWjlaRGZuUGZoQVgtaUFSRHlKZmdqdVJXZEplczZDdE5rMGRLbUptakp3OGpsVk5tRUZuXzdkakFDXzN1OWE2OEZSVS0tSUZKclE?oc=5)
+
+2026-12-22 <span class="news-indication-tag">hives</span>
+
+<span class="news-basis">Link: “hives” → predicted indication “allergic urticaria” (L5)</span>
+
+Source: [Indian Pharma Post](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOd2I1S1JlekE4WE44dm9kaERCRnpjSlBOZThzZEpGMjZRMURfZ2Zzb2hhWE5ZcXlKZUZvQjBaZlc0TGl3ai11XzJxSlBGelRJZ3VDYjZWSEpvNXN0cFNpR3AwTUlLSml2NDVPMXpjM3VYMDdYZm9NZW10YjBmV1lOcmZqbXlXb2xnWmNXaThVbG0ycVpSaE9tUWlVYzRWYV9DcERhWjdDZVlfSkRBXy1jdTJ1cFdHRGFHNGYyaFR3SVg4ZnhvbG9QbWR6aENMX3VsZmFGQjVKVXFWd2V0OWNqRDh5SdIB6gFBVV95cUxNNER5TEpWaldEZzBkM3hhaW56SjczWmFfWGJuU3huOHpjeUlUQ3pqUFNkZzQtZVREVnZkejdYSktsR3l3TnBkZ1VHY2loN0hsYUx4R0pkQXVYRk5oQmdDcXRQVGM2TGF0ZlNDRExCU2xCYWQwQWhzS2JGelJsNUlZRF9fa2MtMmRjdTRMalp0UkJxWVdPY0FXVXFmaEV1WTNGWjlaRGZuUGZoQVgtaUFSRHlKZmdqdVJXZEplczZDdE5rMGRLbUptakp3OGpsVk5tRUZuXzdkakFDXzN1OWE2OEZSVS0tSUZKclE?oc=5)
+
+---
+
+### [Does cold weather make your skin itch?: It could be cold urticaria: 7 warning signs you shouldn't ignore - Bhaskar English](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQlhsUHNaSlZzTTlRTjN4OFo4bWh3T0JyVjJYVjdQNksxVjhvdzRENjY5WDhtUi02MnEwTmlHVTRlZE14c0Q2QzdDUWZJcmY1Z0RJdThfMHZic1QtQXVBY2tveGhtRzFZbjlWanNZX3VMNlpHY2htYXQ1V2lhR0EzYUlRR2lBUmloRTYybVNEd1Y0TzdKZWxLdmN6enJqQS1CQ1hfeGVxT2RvbDZWT2JOeGFXNE0tdXdwNEFRbXlOdlJnRzhBQjJBdg?oc=5)
+
+2026-12-21 <span class="news-indication-tag">cold urticaria</span>
+
+<span class="news-basis">Link: “cold urticaria” → predicted indication “cold urticaria” (L5)</span>
+
+Source: [Bhaskar English](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQlhsUHNaSlZzTTlRTjN4OFo4bWh3T0JyVjJYVjdQNksxVjhvdzRENjY5WDhtUi02MnEwTmlHVTRlZE14c0Q2QzdDUWZJcmY1Z0RJdThfMHZic1QtQXVBY2tveGhtRzFZbjlWanNZX3VMNlpHY2htYXQ1V2lhR0EzYUlRR2lBUmloRTYybVNEd1Y0TzdKZWxLdmN6enJqQS1CQ1hfeGVxT2RvbDZWT2JOeGFXNE0tdXdwNEFRbXlOdlJnRzhBQjJBdg?oc=5) · [Bhaskar English](https://news.google.com/rss/articles/CBMiugFBVV95cUxQZkVpVExoZ1JIRVphdE82WmZ3SkMxV0hPTG9fbjZtTkpBLW9FclpVQW5jNkJ4aUVmWjVTSUMzalhhZE56Zm5OZ1Vjb2F2cWpadW9FVWg1aGh3TDFoV29wN09qZ2ZYQTF5c1k5VEd2TjZwQ2FnaExuZElsamRqNGN2S0RFcWtXX3BmS29mMVRqQlAzbjV1TndDeV93ZHRvUUZBOU1JR3BVbTdydmE0RnVnV0Z6QndVdC05Wnc?oc=5)
+
+---
+
+### [Can you be allergic to winter? Cold urticaria can turn an ice cream into a health risk](https://news.google.com/rss/articles/CBMikwFBVV95cUxPYlRHSFdMT19ocFRrWTR5OUVodUNiNjl4Y2NVOW91TjAydEtUX1k1UEVyLUJVZTg2X0lKQ2F0QjR1YmlvdWljNUZKZV9RSVpRcUJNZ2pRUnVSS3lJS3h0dFZ4OC0xQmZ6NGRrUDlFQkNfaU9fdTQ3NXJNVmhRckh2N3dfTnRtd3FDV1pFY25zT1ZNYlXSAZgBQVVfeXFMTkQya0FZWUVGVmh3ODR5YjM1M1c5ODItbTlXMmZBYzVtWXB4ZjVXRlVaWmRSMXVUNDNfTHZLcnR0bkFTQ2lsWG40aE5BMjdKUDZGUkZCUWtzanBtVGpSc29jeHFpbk44V1RxYXJVQ01xaHhEZTktQmJ2OE90Vk9RV0JobzNncTR6dFJnRnRTTTJoVFMzbnJoMDk?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cold urticaria</span>
+
+<span class="news-basis">Link: “cold urticaria” → predicted indication “cold urticaria” (L5)</span>
+
+Source: [ThePrint](https://news.google.com/rss/articles/CBMikwFBVV95cUxPYlRHSFdMT19ocFRrWTR5OUVodUNiNjl4Y2NVOW91TjAydEtUX1k1UEVyLUJVZTg2X0lKQ2F0QjR1YmlvdWljNUZKZV9RSVpRcUJNZ2pRUnVSS3lJS3h0dFZ4OC0xQmZ6NGRrUDlFQkNfaU9fdTQ3NXJNVmhRckh2N3dfTnRtd3FDV1pFY25zT1ZNYlXSAZgBQVVfeXFMTkQya0FZWUVGVmh3ODR5YjM1M1c5ODItbTlXMmZBYzVtWXB4ZjVXRlVaWmRSMXVUNDNfTHZLcnR0bkFTQ2lsWG40aE5BMjdKUDZGUkZCUWtzanBtVGpSc29jeHFpbk44V1RxYXJVQ01xaHhEZTktQmJ2OE90Vk9RV0JobzNncTR6dFJnRnRTTTJoVFMzbnJoMDk?oc=5)
+
+---
 
 ### [Hives for No Reason? Watch a Derm Explain Why](https://news.google.com/rss/articles/CBMifkFVX3lxTFBFU0tMWGQ3ZnJKZ1FEeVcyYWl2NWJFU0VueXhXYTZ1ckFITzhaY2dUUS1JQWdXaU9qSE8yTXVXMm5jWnVZbFMwNmNjS25YczF3Yjk3NWZoeTRQRld1NkJsQnRhaDRVVVhydEVTN0JiV19WX2dZRzFBdVNHQkxpdw?oc=5)
 
