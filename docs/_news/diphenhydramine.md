@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Diphenhydramine. 1 predicted indications."
 permalink: /news/diphenhydramine/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Diphenhydramine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Diphenhydramine?">
-<strong>Diphenhydramine</strong> currently has <strong>28 news articles</strong>, with 1 predicted indications.
+<strong>Diphenhydramine</strong> currently has <strong>30 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,27 @@ This page combines the AI-predicted indications for Diphenhydramine with the lat
 <p><a href="{{ '/drugs/diphenhydramine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (28)
+## Related News (30)
+
+### [Be vigilant for autoimmune diseases and chronic allergies during intensely cold weather.](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNV3JPemtNcWxBOVlrcTBuM1pIUFZlN29faXJic2JzWGRfMVZVQ1IxSWtrMUxLdHU5bTVoMm5VUWhTYTQ0RWRoNGhNMjQ1UTc3LUNUeFcxak9BWVQxZnBSNGZwaUZDT2JDaG1TRnVLZTcwODRDczFJY1hTa1p4VVMtcjFoanVHOE1C?oc=5)
+
+2026-12-24 <span class="news-indication-tag">allergies</span>
+
+<span class="news-basis">Link: “allergies” → original (approved) indication</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNV3JPemtNcWxBOVlrcTBuM1pIUFZlN29faXJic2JzWGRfMVZVQ1IxSWtrMUxLdHU5bTVoMm5VUWhTYTQ0RWRoNGhNMjQ1UTc3LUNUeFcxak9BWVQxZnBSNGZwaUZDT2JDaG1TRnVLZTcwODRDczFJY1hTa1p4VVMtcjFoanVHOE1C?oc=5)
+
+---
+
+### [Winter-to-extreme-summer transition period can trigger these allergies: Doctor's tips for safety](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNc2swT3JjeTlta0NZbGlBLW1mYm9qOEpMd2l0emNZTTB2NU9YOC1PZHRKM2x5TmllalQxaGs5c3k0NkRIcm5UQ0VwV3JKSHc5S0R2M01kVUR3OENTWnMyUGtLdkNldXVsakdESURpZU5RSTQ5aUtxb1BRcFB1bFNaTjVSek01NGduUnZCU002SjBUX0ZCVDBpSVJ5V0RqQnJiM0VxcjhLaV92WVU?oc=5)
+
+2026-12-22 <span class="news-indication-tag">allergies</span>
+
+<span class="news-basis">Link: “allergies” → original (approved) indication</span>
+
+Source: [Onmanorama](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNc2swT3JjeTlta0NZbGlBLW1mYm9qOEpMd2l0emNZTTB2NU9YOC1PZHRKM2x5TmllalQxaGs5c3k0NkRIcm5UQ0VwV3JKSHc5S0R2M01kVUR3OENTWnMyUGtLdkNldXVsakdESURpZU5RSTQ5aUtxb1BRcFB1bFNaTjVSek01NGduUnZCU002SjBUX0ZCVDBpSVJ5V0RqQnJiM0VxcjhLaV92WVU?oc=5)
+
+---
 
 ### [Fighter Jon Jones in pain to sleeplessness, UFC reappearance dream shaken](https://news.google.com/rss/articles/CBMirwFBVV95cUxOY1dhVFZBa3hjUnVnRWR6a1QzdnRlcmZBcU1MMFF3TnhOdnZkSjRJRUREZFZBTndna3JvMldjOVJ4VkRBa2wtVkRYZzdMS1hLSDBhNUd1T1dSTzhCNC00cGdneTVRLUVrNWtEMnNFeC1vZnhfYlVwYTFKZHN3OVY3NUdkQXR4dU1XVVVpME41eGd1cmM4UlBGQjg0dWJvVGQ5eVhRWERNRTQyWVRZREVj?oc=5)
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "dermatitis (eczema) News"
+title: "atopic dermatitis (eczema) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about dermatitis (eczema). 50 articles, 4 related drugs."
+description: "Health news about atopic dermatitis (eczema). 50 articles, 4 related drugs."
 permalink: /news/eczema/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
-# dermatitis (eczema) News
+# atopic dermatitis (eczema) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about dermatitis (eczema)?">
-<strong>dermatitis (eczema)</strong> currently has <strong>50 news articles</strong> and 4 related drugs.
+<p class="key-answer" data-question="What news is there about atopic dermatitis (eczema)?">
+<strong>atopic dermatitis (eczema)</strong> currently has <strong>50 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “dermatitis” and lists the drugs in the UkTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “atopic dermatitis” and lists the drugs in the UkTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -35,6 +35,30 @@ This page brings together the latest health news about “dermatitis” and list
 
 ## Related News (50)
 
+### [Eczema Pathophysiology: Skin Barrier and Type 2 Inflammation Explained - Patient Care Online](https://news.google.com/rss/articles/CBMirAFBVV95cUxNaXlfSDg4ZmtNZG9ORGpwTlc4Z3pTdXZRX09SNTkyNEc0eThydlZYZ2RtZU1yVWoyZGkyQ2dYSDJlZzg2NHZZYV92azRGaFNVb003NkVnWVYzWmZ2dHNTSFhOU0JXVnVWMVI1eXlYNWJKekRuVFd5RmRGOGwwaGlreV9ZblY4V2NJSU9kcERUY2hPRXNiU0FJXzlHekxONmlBaDVCOWU0bnNhRl9J?oc=5)
+
+2026-12-24
+
+Source: [Patient Care Online](https://news.google.com/rss/articles/CBMirAFBVV95cUxNaXlfSDg4ZmtNZG9ORGpwTlc4Z3pTdXZRX09SNTkyNEc0eThydlZYZ2RtZU1yVWoyZGkyQ2dYSDJlZzg2NHZZYV92azRGaFNVb003NkVnWVYzWmZ2dHNTSFhOU0JXVnVWMVI1eXlYNWJKekRuVFd5RmRGOGwwaGlreV9ZblY4V2NJSU9kcERUY2hPRXNiU0FJXzlHekxONmlBaDVCOWU0bnNhRl9J?oc=5)
+
+---
+
+### [Placental Transfer and Pregnancy Outcomes With Psoriasis and Atopic Dermatitis Biologics - Dermatology Times](https://news.google.com/rss/articles/CBMixAFBVV95cUxQX3RWN1FfZVl4cWZTaWRvZDdrWVdseDBMeHBwLVQxRG9aVFFoWnJvR3RMTTJIN3J4dzAxazc1YzNvQk5yaGFyXzVLMFhhTHBSNDZoVjJ3UGVJRkJyMTlMZnZMN29pLUg2c2w2aURKSGYxUDBZb29TSnZyeDVsQnYxeFFHeHVzWmdYZFZDNWFtc2tMMUxobl9LcU1MaTdsTDZ2TTZkb0x5aFIyZWFkQV80RkhCLXoyZXNCcDJUZHNweUlKRjJM?oc=5)
+
+2026-12-23
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMixAFBVV95cUxQX3RWN1FfZVl4cWZTaWRvZDdrWVdseDBMeHBwLVQxRG9aVFFoWnJvR3RMTTJIN3J4dzAxazc1YzNvQk5yaGFyXzVLMFhhTHBSNDZoVjJ3UGVJRkJyMTlMZnZMN29pLUg2c2w2aURKSGYxUDBZb29TSnZyeDVsQnYxeFFHeHVzWmdYZFZDNWFtc2tMMUxobl9LcU1MaTdsTDZ2TTZkb0x5aFIyZWFkQV80RkhCLXoyZXNCcDJUZHNweUlKRjJM?oc=5)
+
+---
+
+### [Decoding The Neuroscience Of Chronic Itch In Atopic Dermatitis - Eurasia Review](https://news.google.com/rss/articles/CBMipAFBVV95cUxQMFM3QjczRmN6V09FdUY1c0NfU0tOZnRJN3NoUGg1OXBoS2V0aUlXVHJmb1hYMWliT2VLNmpIZ0FQVnFTT3N4TFpDQWs5U0prUnFqTGZYX0NsbUdFTDdBMkZVT3hUcFVOb1ZhVC13cU0yR1VtOVd6eldzMEFXZEtTNXowZlozbXR6OU1EOU90ZHFRR3luTlJrV05sUEtfOUdQQ2VocQ?oc=5)
+
+2026-12-23
+
+Source: [Eurasia Review](https://news.google.com/rss/articles/CBMipAFBVV95cUxQMFM3QjczRmN6V09FdUY1c0NfU0tOZnRJN3NoUGg1OXBoS2V0aUlXVHJmb1hYMWliT2VLNmpIZ0FQVnFTT3N4TFpDQWs5U0prUnFqTGZYX0NsbUdFTDdBMkZVT3hUcFVOb1ZhVC13cU0yR1VtOVd6eldzMEFXZEtTNXowZlozbXR6OU1EOU90ZHFRR3luTlJrV05sUEtfOUdQQ2VocQ?oc=5)
+
+---
+
 ### [‘I Played Volleyball Through Eczema Flares for Years—Here’s What Finally Helped’ - Parade Magazine](https://news.google.com/rss/articles/CBMieEFVX3lxTE9pYzlSUHQtbnlYUXU5NDlWZDFsaHJFQXFEWTV5b2lYOXhwelhpX2RwOTRpYWp4Wld3dVdpZXdaN3NXMFhsdnB2YUo1WTBYeXd0VFFMRldTZkRJUmFEVHFZT1dHVTRoTlR2XzRRQ3JSclFTb0VqMFFDZQ?oc=5)
 
 2026-12-23
@@ -43,11 +67,35 @@ Source: [Parade Magazine](https://news.google.com/rss/articles/CBMieEFVX3lxTE9pY
 
 ---
 
+### [Biologics in Pregnancy: Safety Considerations for Psoriasis and Atopic Dermatitis - Dermatology Times](https://news.google.com/rss/articles/CBMiugFBVV95cUxNM0cyckNPc3lkT3VTTHBBSVlyYzZUUkFYYzRnNmdSV2lrekhzb2w5dVRHRS1JMzVYbE43XzNFZTd1Y0ZZeW0yazd0UGRhcm44YmtXOFkySTFyTFlLYTE5V3FZeGJHM1VlMlRPX3V0MnotalJDd2NVRHA1U3FPcUdubFJhSFhKdXFaZzA4a2Rza0FmeUlHTFdTeFlFYWhGWVdIQXZwbmJkajluWXZBZjJISVZWSnoybDRadFE?oc=5)
+
+2026-12-23
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMiugFBVV95cUxNM0cyckNPc3lkT3VTTHBBSVlyYzZUUkFYYzRnNmdSV2lrekhzb2w5dVRHRS1JMzVYbE43XzNFZTd1Y0ZZeW0yazd0UGRhcm44YmtXOFkySTFyTFlLYTE5V3FZeGJHM1VlMlRPX3V0MnotalJDd2NVRHA1U3FPcUdubFJhSFhKdXFaZzA4a2Rza0FmeUlHTFdTeFlFYWhGWVdIQXZwbmJkajluWXZBZjJISVZWSnoybDRadFE?oc=5)
+
+---
+
 ### [Spinal cord nerve activity drives chronic itch in dermatitis](https://news.google.com/rss/articles/CBMirAFBVV95cUxPd1FiWWRMcVgzSEtMMENWcGdsZzg0aldiSlFYeC1STVl5aGtjQWxIS19nckdIcDdLaE1TcXU4R3dfbHdzSmRGaktJSF9kU3dzY3FBd1NlOXdjMWhUZ0ZPemJ2aEcwWTVaS1lRSThYaFNaaFgzNVlsMnlNc1ExMFFRWFVoSVJWRkk2ZktYcTQwOTREY3pwMmoyTlRnRnNwWDl6SVRfQV9JVU5ZMWJL?oc=5)
 
 2026-12-23
 
 Source: [News-Medical](https://news.google.com/rss/articles/CBMirAFBVV95cUxPd1FiWWRMcVgzSEtMMENWcGdsZzg0aldiSlFYeC1STVl5aGtjQWxIS19nckdIcDdLaE1TcXU4R3dfbHdzSmRGaktJSF9kU3dzY3FBd1NlOXdjMWhUZ0ZPemJ2aEcwWTVaS1lRSThYaFNaaFgzNVlsMnlNc1ExMFFRWFVoSVJWRkk2ZktYcTQwOTREY3pwMmoyTlRnRnNwWDl6SVRfQV9JVU5ZMWJL?oc=5)
+
+---
+
+### [Decoding the neuroscience of chronic itch in atopic dermatitis](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9pM1ZmWjQ3aXR0Um5rMUVwYUZKak1GcGlJbjNOZzZRemVLQWI5TWtsR0tHYk43RUZpRnRjSk9KdmREN0NWdTZ1SXpBaUFLSWFoYmdRMDl5RVpyYjh1?oc=5)
+
+2026-12-23
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9pM1ZmWjQ3aXR0Um5rMUVwYUZKak1GcGlJbjNOZzZRemVLQWI5TWtsR0tHYk43RUZpRnRjSk9KdmREN0NWdTZ1SXpBaUFLSWFoYmdRMDl5RVpyYjh1?oc=5) · [Medical Xpress](https://news.google.com/rss/articles/CBMilgFBVV95cUxONzFJWVpqUjFxbng1aWljU2xTam0tLWpfZ1JjVkRiN2dKMThKQVBTMFQ2S3RJVlYyeFF0dDhvZGZVYWhlc1JCWXpVYkJwbEdXUkFCYmFaTGJHMWdXTWJ0akN1ZHptaTB4bUJCT1RwNEVMWkZvbGRrekdLMXo3VXRoY2VjMFFTT2pMRHRpeElhUGR2Vlc5UXc?oc=5)
+
+---
+
+### [Atopic Dermatitis Doubles Herpes Simplex Risk Independent of Treatment, Suggests Study - Medical Dialogues](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNaVFfVmJGNE56Uzg0SEFSY2hKb3NGZW9STXBOUHpzV0podlBOTExFV25YVzZZalVKZkxWRGVBck11UTNfQXhEVkxCaUxJb25VbjB4RjM1cFcyX2tHdDM5MG9CNTBlSC1jS3k4WmZyZDU3aEZ1V09zOTBZdnpDZ0FfZ2N6ZVFaNDNXaHlmaXhlYlJOb01URlE3ZUhKWERzcmExMERzXzBFWDRGVzBybWZOS25QSkJxTWtlWDJQdDBkTm1jLWktY0lsTGVrbHdILTlsV2Fr0gHYAUFVX3lxTE90SWtWVmtqWDR3TGNVb2RJOFFGcGJCLUx5MmFrLW1uZkVMZUtTM05xMngwTlFvN2FjTnZrWTEwVkRhZmc4TEdlc2pXSFdVdE55NHZBNllCMW4yRnplRzdha1R4aXhrbnFNQURhQTdiR3B6QTk1Q0I5TG14NXFleW4xbWxOVWR1UDh6UHVVaGxINjZlWmFlYXVZUDhHbEdVc2d1Q0M0dF8tU2dpdjVLZ3E3QjlzRk9nM3hrclpiYjhURjl2U2F5R1lVZGRLRVJIX0J3bjZrZW5QcA?oc=5)
+
+2026-12-23
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNaVFfVmJGNE56Uzg0SEFSY2hKb3NGZW9STXBOUHpzV0podlBOTExFV25YVzZZalVKZkxWRGVBck11UTNfQXhEVkxCaUxJb25VbjB4RjM1cFcyX2tHdDM5MG9CNTBlSC1jS3k4WmZyZDU3aEZ1V09zOTBZdnpDZ0FfZ2N6ZVFaNDNXaHlmaXhlYlJOb01URlE3ZUhKWERzcmExMERzXzBFWDRGVzBybWZOS25QSkJxTWtlWDJQdDBkTm1jLWktY0lsTGVrbHdILTlsV2Fr0gHYAUFVX3lxTE90SWtWVmtqWDR3TGNVb2RJOFFGcGJCLUx5MmFrLW1uZkVMZUtTM05xMngwTlFvN2FjTnZrWTEwVkRhZmc4TEdlc2pXSFdVdE55NHZBNllCMW4yRnplRzdha1R4aXhrbnFNQURhQTdiR3B6QTk1Q0I5TG14NXFleW4xbWxOVWR1UDh6UHVVaGxINjZlWmFlYXVZUDhHbEdVc2d1Q0M0dF8tU2dpdjVLZ3E3QjlzRk9nM3hrclpiYjhURjl2U2F5R1lVZGRLRVJIX0J3bjZrZW5QcA?oc=5)
 
 ---
 
@@ -384,54 +432,6 @@ Source: [조선일보](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUlpk
 2026-12-08
 
 Source: [The Dermatology Digest](https://news.google.com/rss/articles/CBMiswFBVV95cUxPd1pMYXFwZUVMMmp5X0FDYWNnT3cyNnRHRTNZY0diSHNyYVAyNFM0WEd3R19UVlJWdjZ1MkhsNkNWcUdMLWJXZmdBUEVRTE1YVlViYUdLaE5uaTk4ejQ0aGNSRm5oV0VfMzQzNEFvRDdabjRzQmtheXhxQV9mUGl0RDNJMTdIcGF2X1BpNWttMWlkTk1ROFdRbUZLdEhmUXgweUwyZXg1UlJ2ZnkxX2lYRjYwRQ?oc=5)
-
----
-
-### [Physician Views Results: Dermatologists and primary care physicians weigh in on potential role of Kymera's KT-621 in atopic dermatitis - FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTE15YksxUzFFN29FQWpHeU1ONTJoSEtoR2M0N2JSRmxTcGhMV2p6THdQaDI4UjAyWUk5V3hnSDNuT2p5cy1QSzlxbjFzTHVwOGpoTHEw?oc=5)
-
-2026-12-08
-
-Source: [FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTE15YksxUzFFN29FQWpHeU1ONTJoSEtoR2M0N2JSRmxTcGhMV2p6THdQaDI4UjAyWUk5V3hnSDNuT2p5cy1QSzlxbjFzTHVwOGpoTHEw?oc=5)
-
----
-
-### [Almirall enrols first patient in ADface study for face and neck atopic dermatitis](https://news.google.com/rss/articles/CBMiswFBVV95cUxPa1U2M1huaDhja2dsNUdOZktrbmdsT0VyYWRsRUpmVkNRblAtX1g4VGxOUnVCdW5mb1pUUVY5VUlfenp3SXVzajN0OW8wUVpldXNwVTV6ZnhoTVhoVC1mZXR4Nl9ZZko0WGJuVzE0R2ZqUm16OUMxcWVSLW9lb0cxbld6ckIyZHE2TTVZcWZaX2pDLVk3TFBscjhJYjR4SXJDQThnOGRRUlNxU050b2JJWGFURQ?oc=5)
-
-2026-12-08
-
-Source: [PMLiVE](https://news.google.com/rss/articles/CBMiswFBVV95cUxPa1U2M1huaDhja2dsNUdOZktrbmdsT0VyYWRsRUpmVkNRblAtX1g4VGxOUnVCdW5mb1pUUVY5VUlfenp3SXVzajN0OW8wUVpldXNwVTV6ZnhoTVhoVC1mZXR4Nl9ZZko0WGJuVzE0R2ZqUm16OUMxcWVSLW9lb0cxbld6ckIyZHE2TTVZcWZaX2pDLVk3TFBscjhJYjR4SXJDQThnOGRRUlNxU050b2JJWGFURQ?oc=5)
-
----
-
-### [Getting to the bottom of it: what the Sheep Poo Study tells us about facial eczema - Beef + Lamb New Zealand](https://news.google.com/rss/articles/CBMirwFBVV95cUxPaGM1emxJQWo4S2EtZUNIdWdPU19iSHE5VzZtTDRlZl9pRTJQZzNrRWFGVElfQkVMMkxIMUZ6TEMwRHI0cFNJVlotTHdvaUdkVjg1SUJXdHU0QUFkdHFNV3FZYXNfRUY2UzhzZzZrNm5lWlI5R3c4TmRVZTdNdFZWMGpFbGRDQS1ISm5xRzlBVnlRanNkNzJNVFBuVFczdHc3YlJmRDBXanlKajQ2dmlJ?oc=5)
-
-2026-12-08
-
-Source: [Beef + Lamb New Zealand](https://news.google.com/rss/articles/CBMirwFBVV95cUxPaGM1emxJQWo4S2EtZUNIdWdPU19iSHE5VzZtTDRlZl9pRTJQZzNrRWFGVElfQkVMMkxIMUZ6TEMwRHI0cFNJVlotTHdvaUdkVjg1SUJXdHU0QUFkdHFNV3FZYXNfRUY2UzhzZzZrNm5lWlI5R3c4TmRVZTdNdFZWMGpFbGRDQS1ISm5xRzlBVnlRanNkNzJNVFBuVFczdHc3YlJmRDBXanlKajQ2dmlJ?oc=5)
-
----
-
-### [Study debunks myth of South Island and facial eczema - Farmers Weekly](https://news.google.com/rss/articles/CBMirgFBVV95cUxNYU44ZDBrQ1NyQUVtbUNjOHN4TUlRbnlhSGpqWU9mRjhDcW1reEkyZDFEd0J2c2FIQ2x2YjEtQS1GcXVBcGZGN2x1enZjVEtEYzc5cVN2MFl6cWRVS0g3UjlyUWVJdXAwNE9lSkpUS3ZhQ0ZheHJGaVN0SEZBZ19mTXpmSWdScUY2ZnJSRF9ObVVwaC12aFY4d2hzT0gtWms3NHVuRGZGYkQ3RlJ3bGc?oc=5)
-
-2026-12-08
-
-Source: [Farmers Weekly](https://news.google.com/rss/articles/CBMirgFBVV95cUxNYU44ZDBrQ1NyQUVtbUNjOHN4TUlRbnlhSGpqWU9mRjhDcW1reEkyZDFEd0J2c2FIQ2x2YjEtQS1GcXVBcGZGN2x1enZjVEtEYzc5cVN2MFl6cWRVS0g3UjlyUWVJdXAwNE9lSkpUS3ZhQ0ZheHJGaVN0SEZBZ19mTXpmSWdScUY2ZnJSRF9ObVVwaC12aFY4d2hzT0gtWms3NHVuRGZGYkQ3RlJ3bGc?oc=5)
-
----
-
-### [Top 12 Best Ear Drops for Eczema in Ear Canal Revealed!](https://news.google.com/rss/articles/CBMifkFVX3lxTE9jcDRuNzBlZXdKQm5jU0hjOHpMWEozM2VWQ1JTdDlyUUF2NnJjd0xwWERidUJGaE9xckZ2aGNaNEFWMlBuNGZDLXA5T0FtMm13ZUpkNTg5b29DUF9JNVJjM3RtcVdFdGlfOHlsUWFoQkRuYnNET1pvVl9BVHg5QQ?oc=5)
-
-2026-12-08
-
-Source: [capefearinvestigative.com](https://news.google.com/rss/articles/CBMifkFVX3lxTE9jcDRuNzBlZXdKQm5jU0hjOHpMWEozM2VWQ1JTdDlyUUF2NnJjd0xwWERidUJGaE9xckZ2aGNaNEFWMlBuNGZDLXA5T0FtMm13ZUpkNTg5b29DUF9JNVJjM3RtcVdFdGlfOHlsUWFoQkRuYnNET1pvVl9BVHg5QQ?oc=5)
-
----
-
-### [JNJ-7528: Two-Target Eczema Shot Meets Key Trial Goal](https://news.google.com/rss/articles/CBMiggFBVV95cUxON2VHeXlnbm9CbklrQnlpc0tUMF9GUW1kQ1ZmYXVNX0hOcnpzRktUT2hpS0cyWHRfQzQ1cUEwN3VqMWZyaHE5UklfVzFYSDA3UlpWNFUyc2lfYXNlVGdhNTdWSkVYVmhGY3FuZjJ5VFJqVXlMcEpRWGYxRUYwYTNrX2VB?oc=5)
-
-2026-12-07
-
-Source: [NewBeauty](https://news.google.com/rss/articles/CBMiggFBVV95cUxON2VHeXlnbm9CbklrQnlpc0tUMF9GUW1kQ1ZmYXVNX0hOcnpzRktUT2hpS0cyWHRfQzQ1cUEwN3VqMWZyaHE5UklfVzFYSDA3UlpWNFUyc2lfYXNlVGdhNTdWSkVYVmhGY3FuZjJ5VFJqVXlMcEpRWGYxRUYwYTNrX2VB?oc=5)
 
 ---
 

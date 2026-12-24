@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Telithromycin. 10 predicted indications."
 permalink: /news/telithromycin/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Telithromycin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Telithromycin?">
-<strong>Telithromycin</strong> currently has <strong>10 news articles</strong>, with 10 predicted indications.
+<strong>Telithromycin</strong> currently has <strong>11 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Telithromycin with the lates
 <p><a href="{{ '/drugs/telithromycin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (11)
+
+### [C18:0 sphingomyelin is a potential mediator of pneumonia towards cardiovascular disease](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5hb1NjcV9TMmJ6S08xMjRrRlZlUFN5NlRualZGWXJhMUtNLUhDZERfRnRCOVY0N19vWXdiRDlaNVo1SkxyRER6SDFEQm9ESnlXbk1uQlQxSHd6cUUwRV9n?oc=5)
+
+2026-12-23 <span class="news-indication-tag">pneumonia</span> <span class="news-indication-tag">cardiovascular disease</span>
+
+<span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5hb1NjcV9TMmJ6S08xMjRrRlZlUFN5NlRualZGWXJhMUtNLUhDZERfRnRCOVY0N19vWXdiRDlaNVo1SkxyRER6SDFEQm9ESnlXbk1uQlQxSHd6cUUwRV9n?oc=5)
+
+---
 
 ### [New drug candidate targets staph toxin to treat severe pneumonia - Drug Target Review](https://news.google.com/rss/articles/CBMiswFBVV95cUxOcFh6RXpjaHhIeTZkMHRMbVl1ZWhQYUtFS2V3QWNZaUpOdGdoNmM1c2VOekJrQ2hQcHRCY3hUTnJadHpvYkpuQkhpQ2hwVDVmSk02b1NDbkcydV8zRDlzbkFJVWpnMmpodi0wTW0tR2JDSnFNczJjVTk4V0xnTFk2M0JnZnhYUmxSTzhlVEpWTmEwQmV6T2hRTmdBbGdpSFcyeV9LbzdEMExrN1ZQaHFIU3Izdw?oc=5)
 

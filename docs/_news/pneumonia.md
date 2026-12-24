@@ -3,9 +3,9 @@ layout: default
 title: "pneumonia News"
 parent: Health News
 nav_exclude: true
-description: "Health news about pneumonia. 7 articles, 4 related drugs."
+description: "Health news about pneumonia. 8 articles, 4 related drugs."
 permalink: /news/pneumonia/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # pneumonia News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about pneumonia?">
-<strong>pneumonia</strong> currently has <strong>7 news articles</strong> and 4 related drugs.
+<strong>pneumonia</strong> currently has <strong>8 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,15 @@ This page brings together the latest health news about “pneumonia” and lists
 </ul>
 </div>
 
-## Related News (7)
+## Related News (8)
+
+### [C18:0 sphingomyelin is a potential mediator of pneumonia towards cardiovascular disease](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5hb1NjcV9TMmJ6S08xMjRrRlZlUFN5NlRualZGWXJhMUtNLUhDZERfRnRCOVY0N19vWXdiRDlaNVo1SkxyRER6SDFEQm9ESnlXbk1uQlQxSHd6cUUwRV9n?oc=5)
+
+2026-12-23
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5hb1NjcV9TMmJ6S08xMjRrRlZlUFN5NlRualZGWXJhMUtNLUhDZERfRnRCOVY0N19vWXdiRDlaNVo1SkxyRER6SDFEQm9ESnlXbk1uQlQxSHd6cUUwRV9n?oc=5)
+
+---
 
 ### [New drug candidate targets staph toxin to treat severe pneumonia - Drug Target Review](https://news.google.com/rss/articles/CBMiswFBVV95cUxOcFh6RXpjaHhIeTZkMHRMbVl1ZWhQYUtFS2V3QWNZaUpOdGdoNmM1c2VOekJrQ2hQcHRCY3hUTnJadHpvYkpuQkhpQ2hwVDVmSk02b1NDbkcydV8zRDlzbkFJVWpnMmpodi0wTW0tR2JDSnFNczJjVTk4V0xnTFk2M0JnZnhYUmxSTzhlVEpWTmEwQmV6T2hRTmdBbGdpSFcyeV9LbzdEMExrN1ZQaHFIU3Izdw?oc=5)
 

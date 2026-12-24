@@ -3,9 +3,9 @@ layout: default
 title: "heart failure News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart failure. 16 articles, 1 related drugs."
+description: "Health news about heart failure. 17 articles, 1 related drugs."
 permalink: /news/heart-failure/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # heart failure News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about heart failure?">
-<strong>heart failure</strong> currently has <strong>16 news articles</strong> and 1 related drugs.
+<strong>heart failure</strong> currently has <strong>17 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “heart failure” and l
 </ul>
 </div>
 
-## Related News (16)
+## Related News (17)
+
+### [Elderly man with heart failure unable to walk, Brookings SD - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitwFBVV95cUxPSjFrU1gteHRScDJIeC1BSmR3RFhmOE1jTkh6TmExcU1QYjUxSm9wQm5XLVpyd012RjdpNmRrbVNRaU9Pc3NlZGhFeHFCakduYjFURWE4R1pidlV1eEpXRzdYdXAwN3dYNVF3VGFRODN6RnpzRkVoT1BjVVpSMlA5cFhDMGVqbEtWSzNaNDFYZnMtZlRkc2RwRkh6dWhYX1l6RWViWWFvS2htcnRGS3Z3dTdDQkxURmc?oc=5)
+
+2026-12-23
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitwFBVV95cUxPSjFrU1gteHRScDJIeC1BSmR3RFhmOE1jTkh6TmExcU1QYjUxSm9wQm5XLVpyd012RjdpNmRrbVNRaU9Pc3NlZGhFeHFCakduYjFURWE4R1pidlV1eEpXRzdYdXAwN3dYNVF3VGFRODN6RnpzRkVoT1BjVVpSMlA5cFhDMGVqbEtWSzNaNDFYZnMtZlRkc2RwRkh6dWhYX1l6RWViWWFvS2htcnRGS3Z3dTdDQkxURmc?oc=5)
+
+---
 
 ### [Genetic risk shapes heart failure progression in coronary artery disease patients](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQajluU0VHamhLQk9xUXRnN0dzRFQ2STd1d2QtQXkwOGFaMEs0dUNjV29fTDJubWNJTVMtMjdZVkRsN0NGT1pqczVjLS1MQkhyLW05ZGR5RlpjUkVHejRNYUlWRVZ4akVvQ3l1UDFzTU1wMXItWjBxRWpEZHFvT0tjV3Z4WkpnblAxYlFDUEZ2NjBUaENCengwV2NlLUsycF9DR09zaFIzaHJTdUUzc2J1OGRWMXplVlI0OF9NdW9fY2YwbUE1VG43Mw?oc=5)
 

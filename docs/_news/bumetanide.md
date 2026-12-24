@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Bumetanide. 1 predicted indications."
 permalink: /news/bumetanide/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Bumetanide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Bumetanide?">
-<strong>Bumetanide</strong> currently has <strong>20 news articles</strong>, with 1 predicted indications.
+<strong>Bumetanide</strong> currently has <strong>21 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Bumetanide with the latest h
 <p><a href="{{ '/drugs/bumetanide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (20)
+## Related News (21)
+
+### [Elderly man with heart failure unable to walk, Brookings SD - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitwFBVV95cUxPSjFrU1gteHRScDJIeC1BSmR3RFhmOE1jTkh6TmExcU1QYjUxSm9wQm5XLVpyd012RjdpNmRrbVNRaU9Pc3NlZGhFeHFCakduYjFURWE4R1pidlV1eEpXRzdYdXAwN3dYNVF3VGFRODN6RnpzRkVoT1BjVVpSMlA5cFhDMGVqbEtWSzNaNDFYZnMtZlRkc2RwRkh6dWhYX1l6RWViWWFvS2htcnRGS3Z3dTdDQkxURmc?oc=5)
+
+2026-12-23 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitwFBVV95cUxPSjFrU1gteHRScDJIeC1BSmR3RFhmOE1jTkh6TmExcU1QYjUxSm9wQm5XLVpyd012RjdpNmRrbVNRaU9Pc3NlZGhFeHFCakduYjFURWE4R1pidlV1eEpXRzdYdXAwN3dYNVF3VGFRODN6RnpzRkVoT1BjVVpSMlA5cFhDMGVqbEtWSzNaNDFYZnMtZlRkc2RwRkh6dWhYX1l6RWViWWFvS2htcnRGS3Z3dTdDQkxURmc?oc=5)
+
+---
 
 ### [Genetic risk shapes heart failure progression in coronary artery disease patients](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQajluU0VHamhLQk9xUXRnN0dzRFQ2STd1d2QtQXkwOGFaMEs0dUNjV29fTDJubWNJTVMtMjdZVkRsN0NGT1pqczVjLS1MQkhyLW05ZGR5RlpjUkVHejRNYUlWRVZ4akVvQ3l1UDFzTU1wMXItWjBxRWpEZHFvT0tjV3Z4WkpnblAxYlFDUEZ2NjBUaENCengwV2NlLUsycF9DR09zaFIzaHJTdUUzc2J1OGRWMXplVlI0OF9NdW9fY2YwbUE1VG43Mw?oc=5)
 

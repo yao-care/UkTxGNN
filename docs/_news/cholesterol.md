@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cholesterol. 0 predicted indications."
 permalink: /news/cholesterol/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Cholesterol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Cholesterol?">
-<strong>Cholesterol</strong> currently has <strong>3 news articles</strong>, with 0 predicted indications.
+<strong>Cholesterol</strong> currently has <strong>5 news articles</strong>, with 0 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,27 @@ This page combines the AI-predicted indications for Cholesterol with the latest 
 <p><a href="{{ '/drugs/cholesterol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (5)
+
+### [Rare LDLR Variants Found in One Woman With Severe Familial Cholesterol Disorder](https://news.google.com/rss/articles/CBMipwFBVV95cUxPczV0ZXpsWDdyY3N0NjFZczZYekpyTmJIbEgxWXF2Ym5SOGtJcmZlemFiX0JQVjFjZlBwNm5faXdqYTJ6T19pNWNrWFk2QXRRX29yZE5HbmFHeUI4Umh4UU0teFlTc05fN2JSWUhKZ05qUEd2Z05rOFRNZ2ZGZm9sQWNBWEk4V3dRRy1wRHFaYmJJOXE5bTNlTS11WkE3c29vZGhzQ1pNVQ?oc=5)
+
+2026-12-23 <span class="news-drug-tag">Cholesterol</span> <span class="news-indication-tag">cholesterol</span>
+
+<span class="news-basis">Link: “cholesterol” → the news mentions this drug</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipwFBVV95cUxPczV0ZXpsWDdyY3N0NjFZczZYekpyTmJIbEgxWXF2Ym5SOGtJcmZlemFiX0JQVjFjZlBwNm5faXdqYTJ6T19pNWNrWFk2QXRRX29yZE5HbmFHeUI4Umh4UU0teFlTc05fN2JSWUhKZ05qUEd2Z05rOFRNZ2ZGZm9sQWNBWEk4V3dRRy1wRHFaYmJJOXE5bTNlTS11WkE3c29vZGhzQ1pNVQ?oc=5)
+
+---
+
+### [Association between high-density lipoprotein cholesterol-related inflammatory index and major adverse cardiovascular events in hypertensive patients with coronary artery disease: a cohort study](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYlZKZkpYSlhFdm5yY3gtNWxXZnJmemdiN3FmcENiS1owQmJyRjhVWVZxak5oMU9qM3Q0bzhkeENJbnVuVUZldm8tZUN0NThoNHFMYWNMV3Fza2RaazJyWkdoMnVCbGdTVGNxeW1GV3lEeURLX3kzRjA2UVJnRkZqcF9aRl9VNGxGMEd4NXNva1pjOFVHRkNhbU9NS0pWendISTl6TG9uaDBCUQ?oc=5)
+
+2026-12-23 <span class="news-drug-tag">Cholesterol</span> <span class="news-indication-tag">cholesterol</span> <span class="news-indication-tag">coronary artery disease</span>
+
+<span class="news-basis">Link: “cholesterol” → the news mentions this drug</span>
+
+Source: [springermedicine.com](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYlZKZkpYSlhFdm5yY3gtNWxXZnJmemdiN3FmcENiS1owQmJyRjhVWVZxak5oMU9qM3Q0bzhkeENJbnVuVUZldm8tZUN0NThoNHFMYWNMV3Fza2RaazJyWkdoMnVCbGdTVGNxeW1GV3lEeURLX3kzRjA2UVJnRkZqcF9aRl9VNGxGMEd4NXNva1pjOFVHRkNhbU9NS0pWendISTl6TG9uaDBCUQ?oc=5)
+
+---
 
 ### [Infant’s cholesterol normalized after transplant in single HoFH case](https://news.google.com/rss/articles/CBMilwFBVV95cUxNSVZDZ2tySk9WdjYyZHNRZ1Y3b2lhXzNTb0g0aER4WkVnVWhaVkFTaWJseGtFc0JsUnczR0FDRnM4TWxZY3RxUmlieGpkaW1wWm11eS0wdWUyVE5vbm16bWVzZGVRYXNvaUt4QlhsSms5TGF5MFlXNU0yVjFNSERFcENfN1ZVQl8yRUZtNmU5b0t2NHdNVmE4?oc=5)
 
