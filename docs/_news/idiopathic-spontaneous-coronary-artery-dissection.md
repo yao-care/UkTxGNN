@@ -3,9 +3,9 @@ layout: default
 title: "SCAD (idiopathic spontaneous coronary artery dissection) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about SCAD (idiopathic spontaneous coronary artery dissection). 6 articles, 1 related drugs."
+description: "Health news about SCAD (idiopathic spontaneous coronary artery dissection). 8 articles, 1 related drugs."
 permalink: /news/idiopathic-spontaneous-coronary-artery-dissection/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # SCAD (idiopathic spontaneous coronary artery dissection) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about SCAD (idiopathic spontaneous coronary artery dissection)?">
-<strong>SCAD (idiopathic spontaneous coronary artery dissection)</strong> currently has <strong>6 news articles</strong> and 1 related drugs.
+<strong>SCAD (idiopathic spontaneous coronary artery dissection)</strong> currently has <strong>8 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “SCAD” and lists the 
 </ul>
 </div>
 
-## Related News (6)
+## Related News (8)
+
+### [Partners in the Arts: After impressive Broadway careers, Mike and Tiffany Evariste are molding SCAD’s next stars - ARTS ATL](https://news.google.com/rss/articles/CBMizwFBVV95cUxOekFjR1QyUXdweFpnb21yUFBMSTdjZF9FZld0bHRrZDZFcFJVRUpEUjR1Zkp5Q2tSVUk5QnNKeURrM2VjOUNUT0xtWnFCVHc5dGxWUXVnajJ3bE0yejBZUzZVSkZSNVRDb0N5VVBfMTdqS0Z5YTRTMkhXRmpQbjBLVUhIemUwS3NtQ3dRSTdrV05DdmowZ1NObExhOU52bU5BcDFRejIyQnlHM3F4cTYwWGVHSzRPdlFTdldPTjRQcDVtaDJsT1VmbzBtVVNtMms?oc=5)
+
+2026-12-23
+
+Source: [ARTS ATL](https://news.google.com/rss/articles/CBMizwFBVV95cUxOekFjR1QyUXdweFpnb21yUFBMSTdjZF9FZld0bHRrZDZFcFJVRUpEUjR1Zkp5Q2tSVUk5QnNKeURrM2VjOUNUT0xtWnFCVHc5dGxWUXVnajJ3bE0yejBZUzZVSkZSNVRDb0N5VVBfMTdqS0Z5YTRTMkhXRmpQbjBLVUhIemUwS3NtQ3dRSTdrV05DdmowZ1NObExhOU52bU5BcDFRejIyQnlHM3F4cTYwWGVHSzRPdlFTdldPTjRQcDVtaDJsT1VmbzBtVVNtMms?oc=5)
+
+---
+
+### [A woman from the coastal region shares tips on choosing fresh scad fish amidst price controversy.](https://news.google.com/rss/articles/CBMinwFBVV95cUxPNjNFTGRqNXlnSURwUURwTnppUF9TYU9NbEtEVnFEWGg1aEdWZ1Z1LTVwY01ON2QzaTNTZHBVYUpvdHF2MF9Pd0prdFNGdnpHOUtRUnpOYUFydlQ5Rk95LUtNdlJhMzV6Z2pWRnh6VzlnN2VlMXpYczVtWlI1aTdLNThzd3lOVFUwZ1dZWkZ0cmxfSUlUV2JGVmh2NThxcFk?oc=5)
+
+2026-12-23
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxPNjNFTGRqNXlnSURwUURwTnppUF9TYU9NbEtEVnFEWGg1aEdWZ1Z1LTVwY01ON2QzaTNTZHBVYUpvdHF2MF9Pd0prdFNGdnpHOUtRUnpOYUFydlQ5Rk95LUtNdlJhMzV6Z2pWRnh6VzlnN2VlMXpYczVtWlI1aTdLNThzd3lOVFUwZ1dZWkZ0cmxfSUlUV2JGVmh2NThxcFk?oc=5)
+
+---
 
 ### [MKA Welcomes Tony Award Winner Leslie Odom Jr. and SCAD President Paula Wallace - Montclair Local News](https://news.google.com/rss/articles/CBMitgFBVV95cUxOZUt2R1oxaWdQc01GcngzblNiajZ5aThkMUxvcmtPdWVnalI4bE9TdVF6TDVFYjZHUXZ2UFdPcTQ4elVLaDJQQmpCRVdja0JYOEZUMGcxdldBQ09vT2N4Z1J0eGpYY011dGtNUXNLMlFfN1dLUXVLRXoxLVI5eEh6OHQxNlpxcXVXbV9zTG1MLTRFM085RFRoUzRadWpiZm03dy14ZXZRUzYzb0ZrUGNQblBVRVQ5Zw?oc=5)
 

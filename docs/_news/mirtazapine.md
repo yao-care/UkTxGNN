@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about Mirtazapine?">
-<strong>Mirtazapine</strong> currently has <strong>27 news articles</strong>, with 3 predicted indications.
+<strong>Mirtazapine</strong> currently has <strong>28 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ This page combines the AI-predicted indications for Mirtazapine with the latest 
 <p><a href="{{ '/drugs/mirtazapine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (27)
+## Related News (28)
+
+### [FDA will decide next year whether to approve the first psychedelic medicine for depression - The Independent](https://news.google.com/rss/articles/CBMilgFBVV95cUxQYllmSkJWNUJrNGFSeUdHRk84WDN3aXpCR19WMU0tUktmLWRrd0pUdlAwQ09XQUJsQjRHY0VUcG9VNnF5em5hWkMyLV83RENmYVZHOGZjN1lqd2ZqUEwyUXQ4dGx5Qm4yeEp1SVJjWWFXbGx6U1c5U0dZak5hY0V1QzdMd3F0Yllfb2ZrV2JEWWd5bWNnNFE?oc=5)
+
+2026-12-23 <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [The Independent](https://news.google.com/rss/articles/CBMilgFBVV95cUxQYllmSkJWNUJrNGFSeUdHRk84WDN3aXpCR19WMU0tUktmLWRrd0pUdlAwQ09XQUJsQjRHY0VUcG9VNnF5em5hWkMyLV83RENmYVZHOGZjN1lqd2ZqUEwyUXQ4dGx5Qm4yeEp1SVJjWWFXbGx6U1c5U0dZak5hY0V1QzdMd3F0Yllfb2ZrV2JEWWd5bWNnNFE?oc=5)
+
+---
 
 ### [Measuring Gene Expression in Parkinson's Patients With Depression](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSm9QNHZzOUJxR2hLOXNNd1RObTc1Sk1Kak1xdldoSzViQ3ozYmZiR2RfUlIyWEJuRVVVQlE5ZzJ4WHdrc2VYT3BUdUI2Ml84SUV0M2x1eThlMkRFMmhvX2o5RnRvNUR3S3E5ZlpmWU5pV2ZvN1VCQ3hRVDk5aTJNYjl1Q1dqUzJBZW9iYlRWNEdhemh3dWlvTTZWMkhVMGtFOU5OX2ZLTktkd9IBrwFBVV95cUxQdGhjUHo3QTNSNk5fNWVZMFRxYll5ZUNydUxYdklYbzd5QWg3UjFpY2Y1emEzdDZxNnhwV2w4S2ZJOWlrMkpYRjc4SmNESGlxNWgwOXltZ0tvTzdRUEg3enZBMXFLNkFjQTJ0alFGY3hIMnU3VWJKQ2NaRXJDblZLT0lyRHlVX2RFOTRscTBqQUJNZ1VCSjVHYl8xQUg4REc0RUV1U0lNTWtyUl91cWlZ?oc=5)
 

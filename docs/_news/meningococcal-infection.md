@@ -3,9 +3,9 @@ layout: default
 title: "MenB (meningococcal infection) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about MenB (meningococcal infection). 32 articles, 4 related drugs."
+description: "Health news about MenB (meningococcal infection). 38 articles, 4 related drugs."
 permalink: /news/meningococcal-infection/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # MenB (meningococcal infection) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about MenB (meningococcal infection)?">
-<strong>MenB (meningococcal infection)</strong> currently has <strong>32 news articles</strong> and 4 related drugs.
+<strong>MenB (meningococcal infection)</strong> currently has <strong>38 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,55 @@ This page brings together the latest health news about “MenB” and lists the 
 </ul>
 </div>
 
-## Related News (32)
+## Related News (38)
+
+### [Young people in Kettering, Corby, Wellingborough and Rushden urged to get free MenB jab as deadline extended - Northamptonshire Telegraph](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOaWhyVDRGRWtzbDhWcVFfOFdkaUJHNHRvS0p6RTBQUVpkR04xaVJmY0RBTWlHSFd4clJWX1JfaXVDNzB1bWkxM1MyWFNFT056Q0EyelZNdmFrM0ljbEpzSHJTaElBQVo0NXVwU3o2RF8tbDM0SmpCTE1PV1FkZEdFX0V6OTFCUTJZWlhLVFQzTDk1WFJLVjZ3d0E5ZTd5UnpoV2RGd3h0bmVsLVpfOG1OTkpfSkpORUU2VlhCSUhzNDYxblg0bEV2VDNsSTlMX2NleWRVSUp2UVJTYVNIX21UY1hxZVVTaHIwTzk4cA?oc=5)
+
+2026-12-23
+
+Source: [Northamptonshire Telegraph](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOaWhyVDRGRWtzbDhWcVFfOFdkaUJHNHRvS0p6RTBQUVpkR04xaVJmY0RBTWlHSFd4clJWX1JfaXVDNzB1bWkxM1MyWFNFT056Q0EyelZNdmFrM0ljbEpzSHJTaElBQVo0NXVwU3o2RF8tbDM0SmpCTE1PV1FkZEdFX0V6OTFCUTJZWlhLVFQzTDk1WFJLVjZ3d0E5ZTd5UnpoV2RGd3h0bmVsLVpfOG1OTkpfSkpORUU2VlhCSUhzNDYxblg0bEV2VDNsSTlMX2NleWRVSUp2UVJTYVNIX21UY1hxZVVTaHIwTzk4cA?oc=5)
+
+---
+
+### [NHS confirms change to MenB vaccine with new February rule introduced - Birmingham Live](https://news.google.com/rss/articles/CBMimAFBVV95cUxNbWJuUWlOYW5rNnFEQVpWZkp3RWtsX21tWHpoNThGNmJGN29rblBBQ1lmTHUzTnlzM1RCckZnWGw2UHU5TTNEdnRURUk2WDlXVHVtUTgzWnNJeEQzcWgtRGVkcDBPWU9FUEc5RjJqNkRpWEExYlk4ODBGa1paVFRkT1o0WGlUUDNTamtQdm14Y3F5VVRBMDB4btIBngFBVV95cUxPSGRpTDhvdWNhcGFfX3ZHdS15TGtxb1hLTWRfSEpFTFlYMm1JTlpGbWowVVZNX1haS2NWdTJfb0t2WDVrLVpVaTdSN1dqWlRMWDFiUDdpMnhzWTJ3c1ZiVjJSVDhvRTh5MV9pSUVPVWJNekNXZUZMRG1PakZXVFNnQW1DaWJ3dW9fenBrMGJvbHllckFPMkM2NmprX3lnZw?oc=5)
+
+2026-12-23
+
+Source: [Birmingham Live](https://news.google.com/rss/articles/CBMimAFBVV95cUxNbWJuUWlOYW5rNnFEQVpWZkp3RWtsX21tWHpoNThGNmJGN29rblBBQ1lmTHUzTnlzM1RCckZnWGw2UHU5TTNEdnRURUk2WDlXVHVtUTgzWnNJeEQzcWgtRGVkcDBPWU9FUEc5RjJqNkRpWEExYlk4ODBGa1paVFRkT1o0WGlUUDNTamtQdm14Y3F5VVRBMDB4btIBngFBVV95cUxPSGRpTDhvdWNhcGFfX3ZHdS15TGtxb1hLTWRfSEpFTFlYMm1JTlpGbWowVVZNX1haS2NWdTJfb0t2WDVrLVpVaTdSN1dqWlRMWDFiUDdpMnhzWTJ3c1ZiVjJSVDhvRTh5MV9pSUVPVWJNekNXZUZMRG1PakZXVFNnQW1DaWJ3dW9fenBrMGJvbHllckFPMkM2NmprX3lnZw?oc=5)
+
+---
+
+### [More time for young people to get protected against MenB as thousands still not vaccinated | ITV News Meridian](https://news.google.com/rss/articles/CBMiowFBVV95cUxNYS0zNlk0cmdvZF9rSGhZZDlMdHpYMW1CZldEMmp1UjZYSmhnWXFCRE9JWmFZRTgyd05uaDRnYWNFUzVQRF9IWHNqTVl3VXVBeE9SRGdwS0JMaUEzYnQ0dzAyZzdvcWNNWllxNHF6QzJWcFhNUGF4RzlTMnJSQlc1YUtPREVOWWM0dFJVSUNrdFQ5c05oemlJckN4cEFIMC1SNUw4?oc=5)
+
+2026-12-23
+
+Source: [ITVX](https://news.google.com/rss/articles/CBMiowFBVV95cUxNYS0zNlk0cmdvZF9rSGhZZDlMdHpYMW1CZldEMmp1UjZYSmhnWXFCRE9JWmFZRTgyd05uaDRnYWNFUzVQRF9IWHNqTVl3VXVBeE9SRGdwS0JMaUEzYnQ0dzAyZzdvcWNNWllxNHF6QzJWcFhNUGF4RzlTMnJSQlc1YUtPREVOWWM0dFJVSUNrdFQ5c05oemlJckN4cEFIMC1SNUw4?oc=5)
+
+---
+
+### [MenB vaccine extension offers more young people chance to get protected - Kent County Council](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPXzJWcTVvMUd0cXkycmpQaDdDaksyMW5SRWg4RTJhQXkzYjd1Y2h3cThMQWZHNDhnbEFqZi1UUHgwNjZyV3lHT2FqX0ZINklWeC13TEZUTjJ4eXA5VjZYWEtDNVV6bjVsTnVrNzJ4M1gycWx1VUUtZDFkV2kxbG1teUdJOG9aRjF0c0QyN09TTVR2SWw0SXh4Rm5uXzVvb2xRS0ZpempCZk8?oc=5)
+
+2026-12-22
+
+Source: [Kent County Council](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPXzJWcTVvMUd0cXkycmpQaDdDaksyMW5SRWg4RTJhQXkzYjd1Y2h3cThMQWZHNDhnbEFqZi1UUHgwNjZyV3lHT2FqX0ZINklWeC13TEZUTjJ4eXA5VjZYWEtDNVV6bjVsTnVrNzJ4M1gycWx1VUUtZDFkV2kxbG1teUdJOG9aRjF0c0QyN09TTVR2SWw0SXh4Rm5uXzVvb2xRS0ZpempCZk8?oc=5)
+
+---
+
+### [GSK Says Bexsero Receives EU Approval For MenB Booster](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNS3pzcGE4dlZPbHhnREp1dmJXS0p5eGp4cFpGVzBqT0ZSRUJJd18teXRiVktJM1BCTEd5cGRiTHY5UHZUQUQ1Nzhpclc3Z1M1aEJYQWdpZE16aUtHWHNMdFc5TWpNbXZJZ3hOTmpxOGpGU0YzT3FuSlhvVDV5YTRyWlFDckpnU1ZOZzNNand0NGJqdTIzbWRzVjZvRFlyckkzYTk1Qm9uSVJaQnI4NFBTX3cyX1hzZ0hGQTZLV1RubDY?oc=5)
+
+2026-12-22
+
+Source: [TradingView](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNS3pzcGE4dlZPbHhnREp1dmJXS0p5eGp4cFpGVzBqT0ZSRUJJd18teXRiVktJM1BCTEd5cGRiTHY5UHZUQUQ1Nzhpclc3Z1M1aEJYQWdpZE16aUtHWHNMdFc5TWpNbXZJZ3hOTmpxOGpGU0YzT3FuSlhvVDV5YTRyWlFDckpnU1ZOZzNNand0NGJqdTIzbWRzVjZvRFlyckkzYTk1Qm9uSVJaQnI4NFBTX3cyX1hzZ0hGQTZLV1RubDY?oc=5)
+
+---
+
+### [Young people given extra time to get free MenB vaccine - Open Access Government](https://news.google.com/rss/articles/CBMioAFBVV95cUxQb2h4REl6T19QT3NSa04xbmFkVkp1TllMY2pwQndEZEFNRFpGYmIyNnZab0E1dnFuZ1lWcVBOOEVXMzc0NzYwUTdkWU1MYm9faGZTbVM1NjdtZ2U5OHlBQ3ByWHNrbU5mMVlVZ1gyLWxiUTJaN3pRa0pXbV90SEljdms2dldIX0tuNjEyaFJ1cFBPMDgyem9HeU9yWm53YlRE?oc=5)
+
+2026-12-21
+
+Source: [Open Access Government](https://news.google.com/rss/articles/CBMioAFBVV95cUxQb2h4REl6T19QT3NSa04xbmFkVkp1TllMY2pwQndEZEFNRFpGYmIyNnZab0E1dnFuZ1lWcVBOOEVXMzc0NzYwUTdkWU1MYm9faGZTbVM1NjdtZ2U5OHlBQ3ByWHNrbU5mMVlVZ1gyLWxiUTJaN3pRa0pXbV90SEljdms2dldIX0tuNjEyaFJ1cFBPMDgyem9HeU9yWm53YlRE?oc=5)
+
+---
 
 ### [Northern Ireland extends first MenB vaccine deadline to 12 February - Love Ballymena](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQ0ZFVkk1dVc1U0VGVk1YdHBxeDhYdFlobExXZGpkcUp2Vy1TdDF3VnY1cWFOSVg5RkY1RlN0OHVod3ZKYm1abEo4eGgzS2V6cFYzOWFpc1JxTnhzSlFNdklRZ3I3d1M5S3NRbWp6VUV0V1ZwbDVsdUJkZlJHZjl6Rlg5R1NydnNYTnI5YzBKT0FzTjZCOEdoTmRsZ3lkOGw4bXhpaDd0bXU?oc=5)
 

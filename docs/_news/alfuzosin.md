@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Alfuzosin. 10 predicted indications."
 permalink: /news/alfuzosin/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Alfuzosin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Alfuzosin?">
-<strong>Alfuzosin</strong> currently has <strong>16 news articles</strong>, with 10 predicted indications.
+<strong>Alfuzosin</strong> currently has <strong>17 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Alfuzosin with the latest he
 <li>isolated genetic hair shaft abnormality</li>
 <li>familial isolated trichomegaly</li>
 <li class="indication-matched">allergic urticaria<span class="indication-tag">📰 hives</span></li>
-<li>persistent fetal circulation syndrome</li>
+<li class="indication-matched">persistent fetal circulation syndrome<span class="indication-tag">📰 PPHN</span></li>
 <li>hypotrichosis simplex of the scalp</li>
 <li>congenital hypotrichosis milia</li>
 </ul></li>
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Alfuzosin with the latest he
 <p><a href="{{ '/drugs/alfuzosin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (16)
+## Related News (17)
 
 ### [Still Getting Hives? Here’s Why Your Treatment Might Not Be Enough - Black Doctor](https://news.google.com/rss/articles/CBMikwFBVV95cUxQTWc1ZXgySUR0UzJHamhoZjJWOWlDUFNPLTZvVlVTYlptV2ZxZDVZb01xak1FNjlMd1Z0WC1kbV9YRzVTdmx0VzRZcUZweDVMXzN1MnkwU2pGMlBvekluclVxelZ4RUx1eVhQejhIbHVYTWhYY0NJeGdqcXNlaXJkYldTT2JQdmNQdUtlYVhkSk5TVVE?oc=5)
 
@@ -51,6 +51,16 @@ This page combines the AI-predicted indications for Alfuzosin with the latest he
 <span class="news-basis">Link: “hives” → predicted indication “allergic urticaria” (L5)</span>
 
 Source: [Black Doctor](https://news.google.com/rss/articles/CBMikwFBVV95cUxQTWc1ZXgySUR0UzJHamhoZjJWOWlDUFNPLTZvVlVTYlptV2ZxZDVZb01xak1FNjlMd1Z0WC1kbV9YRzVTdmx0VzRZcUZweDVMXzN1MnkwU2pGMlBvekluclVxelZ4RUx1eVhQejhIbHVYTWhYY0NJeGdqcXNlaXJkYldTT2JQdmNQdUtlYVhkSk5TVVE?oc=5)
+
+---
+
+### [MPR Reviews Limited Amendment to the 1945 Constitution for PPHN, Other Issues Yet to be Discussed](https://news.google.com/rss/articles/CBMixwFBVV95cUxOYmZDRXZpMWE4UmFYemZNTEF0RDUxUHpxZV9sLTJuTlBZeXZoWDlaclFYOVh1WDlSX2lfWjNXQS02enB4V0dQT1NXX2hCRWE0QVFQanBkRlpPeXc1RlBhVmF2STk4dVRUcG1vUnRWaU9QSTAyeHBOQ05xVUkwZ2wxU3dqNXk1Yl9Tb3c3dDJzSVRQaDNBdW9ZRUh6Q3h1am11eElia0JsMzJFbXZIRGxqd0FGYXloRzRPMHRhS1YxaV9ES0Zjam9N?oc=5)
+
+2026-12-22 <span class="news-indication-tag">PPHN</span>
+
+<span class="news-basis">Link: “PPHN” → predicted indication “persistent fetal circulation syndrome” (L5)</span>
+
+Source: [Kompas.com](https://news.google.com/rss/articles/CBMixwFBVV95cUxOYmZDRXZpMWE4UmFYemZNTEF0RDUxUHpxZV9sLTJuTlBZeXZoWDlaclFYOVh1WDlSX2lfWjNXQS02enB4V0dQT1NXX2hCRWE0QVFQanBkRlpPeXc1RlBhVmF2STk4dVRUcG1vUnRWaU9QSTAyeHBOQ05xVUkwZ2wxU3dqNXk1Yl9Tb3c3dDJzSVRQaDNBdW9ZRUh6Q3h1am11eElia0JsMzJFbXZIRGxqd0FGYXloRzRPMHRhS1YxaV9ES0Zjam9N?oc=5)
 
 ---
 
