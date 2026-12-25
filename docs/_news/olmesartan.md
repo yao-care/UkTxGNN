@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Olmesartan. 10 predicted indications."
 permalink: /news/olmesartan/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 ---
 
 # Olmesartan News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Olmesartan with the latest h
 </div>
 
 ## Related News (50)
+
+### [Factors Associated With Clinical Response to Janus Kinase (JAK) Inhibitors in Adults With Alopecia Areata: A Retrospective Cohort Study](https://news.google.com/rss/articles/CBMigAJBVV95cUxOOGNrcGpEQTJXU3V0OVRITndNWnhqZFd3UUU5ZE9PeE14aVAyTFo3UlFBRU5IcWNFYkVmdGJwQWoyUkpnNjJ6b2JtcUU1S0oxMHBaY1d0YUIxMXFLRDlWTGI2VURPSDZnZjJwVDBhbG5MWHVseHVqU2lkU2pPZ0hjOEVSdXgzYzhaYnZtczViRUplZElRaU1NcElxMnZNSFVsSTNyOGFfQnBPdkYxTzBwX0JfMXBhZk9jOWtwNWE2ZXprR1F6blRqLVdmeFE0YUtYeUZLWDkyYmk0Y0lEQjdnVEVjX3F2ejl4Y2NzdVFNQS1aMjRDS3B3VENNTjFpOFZ0?oc=5)
+
+2026-12-24 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
+
+<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L4)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMigAJBVV95cUxOOGNrcGpEQTJXU3V0OVRITndNWnhqZFd3UUU5ZE9PeE14aVAyTFo3UlFBRU5IcWNFYkVmdGJwQWoyUkpnNjJ6b2JtcUU1S0oxMHBaY1d0YUIxMXFLRDlWTGI2VURPSDZnZjJwVDBhbG5MWHVseHVqU2lkU2pPZ0hjOEVSdXgzYzhaYnZtczViRUplZElRaU1NcElxMnZNSFVsSTNyOGFfQnBPdkYxTzBwX0JfMXBhZk9jOWtwNWE2ZXprR1F6blRqLVdmeFE0YUtYeUZLWDkyYmk0Y0lEQjdnVEVjX3F2ejl4Y2NzdVFNQS1aMjRDS3B3VENNTjFpOFZ0?oc=5)
+
+---
 
 ### [Scientists invent electric comb that reverses hair loss ‘nearly 100%’ - The Independent](https://news.google.com/rss/articles/CBMihwFBVV95cUxPLTV0Q2xwN0tpWDFiZTA2U01SQTc5WFl3dmwxVG11d0MtV0ZpbzRmTmdKNHhobVNVa0RRbHdDSjdOVXZjdWdoU1VUcHY4N0tFM0plNE5zWUlVRHhxcDRtRWxHSktfSXZPYjVxcEpHYUlwTGZjVHBzMnRyS2gxN0JjQ2FyRWEwVTg?oc=5)
 
@@ -211,6 +221,16 @@ Source: [The American Journal of Managed Care](https://news.google.com/rss/artic
 <span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L4)</span>
 
 Source: [Yahoo](https://news.google.com/rss/articles/CBMimgFBVV95cUxNaWwxX1IwaWRkam9XZkJnTHdYSzI4YnlrUzZWNTloMkhoSmZ6dG1wQnJmNmpBakVWZUJ0eG9tLWp3QUY5ZF9jbjRfZ1htX2prenlWNnlaMjNhbXRZbXl1cVVJWDh2WnhNV3pBUk4zZDk3SWEyVlpkS1gydnlDUEFrNUNpUTlPc1pySUs1UmcyVDNWNVVFVW44a0dn?oc=5)
+
+---
+
+### [Scalp cooling may help reduce hair loss during chemotherapy | Hindustan Times - Hindustan Times](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVHVaSF9WbW5YQW85cUt2Q1BYdnBOWjBrWEk1YURiNkhsNmdoTnlwRHRMVF9MU1QwY3hPT2t5NHp1bHlJQmJhTl9JQldGT2N6aklOajlxZlNiZDFBYzNHdjZvOFlYbEV2czIxOU1DZnNLT3E1LUlWMmpnQ3ZLWHlydFNBb0t0YUV5Qm5qSGVUMjc5SjJrTnBDSmt5SDVoOHpjbVM2WFViUnp0ekU2cTFrUWNobHA3RnFiUlVj0gHAAUFVX3lxTE44SzZHNFdRWmk5Q1MzajJrR21tZHNteHdIRUZwcGkzWEhGQkJkY3E1bEQwTGNIbzdaRk5PNjN4bFFLYXg1Q1B3VDJNeHRmYlNtVzNjSkxaWW5fSnZlVHpybXc1aU9OTXhkaWZyaTktSXRFUXkxRGNTQnlCX2k3MlNQWXVXMHhJRm1QREVoYWxkYWN3enlhbFRkYm5aVGNwTDl4UGVjNGUtTWFmUlRHanMxVGNWZGE5N2lUQUZRcG9ZOA?oc=5)
+
+2026-12-19 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L4)</span>
+
+Source: [Hindustan Times](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVHVaSF9WbW5YQW85cUt2Q1BYdnBOWjBrWEk1YURiNkhsNmdoTnlwRHRMVF9MU1QwY3hPT2t5NHp1bHlJQmJhTl9JQldGT2N6aklOajlxZlNiZDFBYzNHdjZvOFlYbEV2czIxOU1DZnNLT3E1LUlWMmpnQ3ZLWHlydFNBb0t0YUV5Qm5qSGVUMjc5SjJrTnBDSmt5SDVoOHpjbVM2WFViUnp0ekU2cTFrUWNobHA3RnFiUlVj0gHAAUFVX3lxTE44SzZHNFdRWmk5Q1MzajJrR21tZHNteHdIRUZwcGkzWEhGQkJkY3E1bEQwTGNIbzdaRk5PNjN4bFFLYXg1Q1B3VDJNeHRmYlNtVzNjSkxaWW5fSnZlVHpybXc1aU9OTXhkaWZyaTktSXRFUXkxRGNTQnlCX2k3MlNQWXVXMHhJRm1QREVoYWxkYWN3enlhbFRkYm5aVGNwTDl4UGVjNGUtTWFmUlRHanMxVGNWZGE5N2lUQUZRcG9ZOA?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ Source: [Asianet Newsable](https://news.google.com/rss/articles/CBMi6gFBVV95cUxP
 <span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L4)</span>
 
 Source: [ABP Live English](https://news.google.com/rss/articles/CBMivAFBVV95cUxNdklnOFNVLUkwYjdDenI3R1MtNGdXX25aLXJ3NncyMW5YNDlDT3lzdWlzVnE5Sk1KMFA4blJpcjRpVjN0bk9KaWVvZ1ZHMnRpemNHTDc0VHY4a3kzY2VYaHROTnROMHhUbFZPV0NZX3ZMdW4tWVZPem9BODBiSktKU3R6djk1Tzd5VG1lMER4anZBRjZvUzR5Sm5jMHRCakhtMzUxNzVRLXlFdC1yeVEyQnh6bklPWkt0SlVNS9IBvAFBVV95cUxNdklnOFNVLUkwYjdDenI3R1MtNGdXX25aLXJ3NncyMW5YNDlDT3lzdWlzVnE5Sk1KMFA4blJpcjRpVjN0bk9KaWVvZ1ZHMnRpemNHTDc0VHY4a3kzY2VYaHROTnROMHhUbFZPV0NZX3ZMdW4tWVZPem9BODBiSktKU3R6djk1Tzd5VG1lMER4anZBRjZvUzR5Sm5jMHRCakhtMzUxNzVRLXlFdC1yeVEyQnh6bklPWkt0SlVNSw?oc=5)
-
----
-
-### [Review Finds Limited Evidence for Mometasone in Patchy Alopecia Areata](https://news.google.com/rss/articles/CBMimwFBVV95cUxNLWdfNXc5aUtsVzRrbFNVa1ZMTlItaGZkNjZzWG5NTDRwRktOV2M0bmFVeGJSRUcwU1Ztbnp0N1dWemtVYWg5aWhrZ2o2WTZjQmxjVGx4MjQ5ZFJMaV9kMTFtMmRTTkYxVFhTNl84Ni05bnZNWDNRWHczTHJ0VF9XUWxaeXNBREY4SDVFMnJHWmY4N1EyYVg3Vm9Odw?oc=5)
-
-2026-12-14 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
-
-<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L4)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxNLWdfNXc5aUtsVzRrbFNVa1ZMTlItaGZkNjZzWG5NTDRwRktOV2M0bmFVeGJSRUcwU1Ztbnp0N1dWemtVYWg5aWhrZ2o2WTZjQmxjVGx4MjQ5ZFJMaV9kMTFtMmRTTkYxVFhTNl84Ni05bnZNWDNRWHczTHJ0VF9XUWxaeXNBREY4SDVFMnJHWmY4N1EyYVg3Vm9Odw?oc=5)
-
----
-
-### [Phase 3 LUNA Data Strengthen Evidence for Intermittent Atogepant in Menstrual Migraine](https://news.google.com/rss/articles/CBMitAFBVV95cUxNcU0ybGl4QlNCa2FxdjdwZlpJVXQ1OEh6YW44cDVWUXFQWThSQW5sV2h2WFU2V241VkJBQXFmQm9fUzlCZzFsQWk4NUk4OG9wY250LVMxM3RFdmdjSnVJYUJ2YnFoX21zM3dfYVpCbHBCQWMydldOR3VLY2ZfMHFmeXQ3U29wbjlncTF5ckVXUmdRempZQ1hVTWY2M2JPUEhCVXA5UHptbHlPSExhcDNXcFl3eUI?oc=5)
-
-2026-12-13 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L4)</span>
-
-Source: [NeurologyLive](https://news.google.com/rss/articles/CBMitAFBVV95cUxNcU0ybGl4QlNCa2FxdjdwZlpJVXQ1OEh6YW44cDVWUXFQWThSQW5sV2h2WFU2V241VkJBQXFmQm9fUzlCZzFsQWk4NUk4OG9wY250LVMxM3RFdmdjSnVJYUJ2YnFoX21zM3dfYVpCbHBCQWMydldOR3VLY2ZfMHFmeXQ3U29wbjlncTF5ckVXUmdRempZQ1hVTWY2M2JPUEhCVXA5UHptbHlPSExhcDNXcFl3eUI?oc=5)
 
 ---
 

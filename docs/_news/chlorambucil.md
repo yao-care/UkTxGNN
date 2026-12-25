@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Chlorambucil. 5 predicted indications."
 permalink: /news/chlorambucil/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Chlorambucil News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Chlorambucil?">
-<strong>Chlorambucil</strong> currently has <strong>27 news articles</strong>, with 5 predicted indications.
+<strong>Chlorambucil</strong> currently has <strong>31 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ This page combines the AI-predicted indications for Chlorambucil with the latest
 <p><a href="{{ '/drugs/chlorambucil/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (27)
+## Related News (31)
 
 ### [Nuvation Bio Announces Positive CHMP Opinion for Taletrectinib for Patients with Advanced ROS1-Positive Non-Small Cell Lung Cancer - Investing News Network](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOTWMyMDdWR09yQlI2SzZRMkNtTmh6R0ZzbkJtRnlBbWY3Yk94LVpwN2FSNkNLbGp0LWxqTDliR29acnpYUnhnbzk0b3BTM19rc2xxTnVVTmdwdmpVcFV4N3ZQcFpiazlPYVUxQ1NOWkt3ZFZpVmhKUHphdlZuRXZTS3A4Y25NSU5xeTVHbWI4SkxudUJENnZ6RGdaZm92UTE2NHdxSm9qT3lTajJ0SXpfRk5leFhXOXFFU2lSR2s0WWF1VnpaQ2xfMEdTZk5yQ2xLTVIzSVVmMXhGNDJhSjNPMUNadDdEWEdXZVROcHZn?oc=5)
 
@@ -59,6 +59,26 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBPUWhzcUl6Um
 
 ---
 
+### [Martin Luther King, Jr. - Civil Rights, SCLC, Nonviolence](https://news.google.com/rss/articles/CBMipgFBVV95cUxObFY3cHlORWNuWWgyRTB0cEwxYjI5T1VyQXQyNDBqQUpUVHRTSlhCQjMyS0JOR250OUtBa0ZBbF9TR3gwZkktV0RKQ2l6Z2ZXaERTV3RETVJHSEw1Qk5vWlFxakhTWnRpS1h1VTZCcndhMHV6QzJ5Zm9aTTZaMHo0S1VWampUbWh5ZDRLekVLaEJOTDc3cGNib3h0cGREVXNGOG5VWnNn?oc=5)
+
+2026-12-23 <span class="news-indication-tag">SCLC</span>
+
+<span class="news-basis">Link: “SCLC” → predicted indication “small cell lung carcinoma” (L5)</span>
+
+Source: [Britannica](https://news.google.com/rss/articles/CBMipgFBVV95cUxObFY3cHlORWNuWWgyRTB0cEwxYjI5T1VyQXQyNDBqQUpUVHRTSlhCQjMyS0JOR250OUtBa0ZBbF9TR3gwZkktV0RKQ2l6Z2ZXaERTV3RETVJHSEw1Qk5vWlFxakhTWnRpS1h1VTZCcndhMHV6QzJ5Zm9aTTZaMHo0S1VWampUbWh5ZDRLekVLaEJOTDc3cGNib3h0cGREVXNGOG5VWnNn?oc=5)
+
+---
+
+### [After 70 years of civil rights organizing, the SCLC looks to a new generation - Georgia Public Broadcasting](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOR1JoQnU4M3FGWm9DWklVY0xNa1pPRVJFVTFHV1JDU05WMWp5bGkxbFUyUkZINDZOSGl2MDh3WlF3blRIX2lsSGUyWGR0N0RTQi0xbzhKdXI0YVBsbEFZSnpqdzczUkxXd0FMVkNEY2ZXYWdHRjJGZUZLc2lGdjNGakhmUDREWWN4alk1OFBuakdNMUJmXy0xdmpyUTB4YWdZRkU0cTd2VW1KU3M?oc=5)
+
+2026-12-22 <span class="news-indication-tag">SCLC</span>
+
+<span class="news-basis">Link: “SCLC” → predicted indication “small cell lung carcinoma” (L5)</span>
+
+Source: [Georgia Public Broadcasting](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOR1JoQnU4M3FGWm9DWklVY0xNa1pPRVJFVTFHV1JDU05WMWp5bGkxbFUyUkZINDZOSGl2MDh3WlF3blRIX2lsSGUyWGR0N0RTQi0xbzhKdXI0YVBsbEFZSnpqdzczUkxXd0FMVkNEY2ZXYWdHRjJGZUZLc2lGdjNGakhmUDREWWN4alk1OFBuakdNMUJmXy0xdmpyUTB4YWdZRkU0cTd2VW1KU3M?oc=5)
+
+---
+
 ### [Retrospective SCLC Study Combines Four Measures to Predict Early Recurrence](https://news.google.com/rss/articles/CBMiogFBVV95cUxQbkVjOEh2UF8wREQxcGhyWWNLX09VendFbnRLQmNkcnMxRS1TSk5VYzQwQVZoeFhQUlY1RmwwNXg4dW14bkVfZHBtZmMxZzRfbnFiaThKZDBEd3gtQlFkb2FncWNhd0FKV09sVk14RlJXWjczWkFlYU9PQkdFY2VMT2pHaF9lM1ZYT3NnY0dmMkRhWXpCUFhLQ3lTcUdVUTZ6Y2c?oc=5)
 
 2026-12-22 <span class="news-indication-tag">SCLC</span>
@@ -66,6 +86,36 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBPUWhzcUl6Um
 <span class="news-basis">Link: “SCLC” → predicted indication “small cell lung carcinoma” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxQbkVjOEh2UF8wREQxcGhyWWNLX09VendFbnRLQmNkcnMxRS1TSk5VYzQwQVZoeFhQUlY1RmwwNXg4dW14bkVfZHBtZmMxZzRfbnFiaThKZDBEd3gtQlFkb2FncWNhd0FKV09sVk14RlJXWjczWkFlYU9PQkdFY2VMT2pHaF9lM1ZYT3NnY0dmMkRhWXpCUFhLQ3lTcUdVUTZ6Y2c?oc=5)
+
+---
+
+### [SKAP2 promotes chemoresistance in small cell lung cancer via matrix stiffness-induced NETosis](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBaWlB3X1dlM1VkNjkwclhFc1ZHWW9LRGlNNGRuakRULXJRa0tydktWOEgwNDhxdC0zelROTTFsUk45SmlSd3ZuNGJyTFRVTDBnVTVHMVZWQW9GVTJWZk1n?oc=5)
+
+2026-12-21 <span class="news-indication-tag">small cell lung cancer</span>
+
+<span class="news-basis">Link: “small cell lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBaWlB3X1dlM1VkNjkwclhFc1ZHWW9LRGlNNGRuakRULXJRa0tydktWOEgwNDhxdC0zelROTTFsUk45SmlSd3ZuNGJyTFRVTDBnVTVHMVZWQW9GVTJWZk1n?oc=5)
+
+---
+
+### [Rethinking Brain Metastases Management and MRI Surveillance in SCLC](https://news.google.com/rss/articles/CBMinAFBVV95cUxQWkpMNlNEM2FmaXh2ZUNqS3Q5WDNMczVrenRPUEc4NjdsNzJfQXdLeVNFMGdjU2xmVXo2MVA5aGt4UFk0bTZxcVc0UVpsYUtSQklPUUxFaWJDSWdpVnZ0aFdGelZhbWJnR1hVRW5LUTJfLTVqUXZMZ1ZlMGMtQ21CZDN5UXZQNGRKc1E1RlZFZkl4eUVwb3B4V3cwVEU?oc=5)
+
+2026-12-21 <span class="news-indication-tag">SCLC</span>
+
+<span class="news-basis">Link: “SCLC” → predicted indication “small cell lung carcinoma” (L5)</span>
+
+Source: [OncLive](https://news.google.com/rss/articles/CBMinAFBVV95cUxQWkpMNlNEM2FmaXh2ZUNqS3Q5WDNMczVrenRPUEc4NjdsNzJfQXdLeVNFMGdjU2xmVXo2MVA5aGt4UFk0bTZxcVc0UVpsYUtSQklPUUxFaWJDSWdpVnZ0aFdGelZhbWJnR1hVRW5LUTJfLTVqUXZMZ1ZlMGMtQ21CZDN5UXZQNGRKc1E1RlZFZkl4eUVwb3B4V3cwVEU?oc=5)
+
+---
+
+### [Treating Patients Beyond Clinical Trial Eligibility in SCLC](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPUi12dU9raWRNQXRpSHdzeGM3VmhiME5zSDJqaE5kOGJieW5GOEREUGhCUGQ1MEIwLU8xQ3o3LW1XTTdnZWhCZUNDSXRtbGp0a2JhRWNfVGhTbGRMdmluTGZjWGZLYldkdk5ORnJJSEVPSFZCbHp2b1VzTFNxZktsaG9mLS0yV3pNcy1FTHJTT1dzYzFYSUJRMXEyN05Vay1XdE9fQjFnbVdlREQ4ZWJyY01aSEFUYjhLQk9icE9QMW1hbEc1dV9pbUpNSVNDQldIczNMcDU5RFp2ZFhlZ2lNVHdhVW5zRTA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">SCLC</span>
+
+<span class="news-basis">Link: “SCLC” → predicted indication “small cell lung carcinoma” (L5)</span>
+
+Source: [OncLive](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPUi12dU9raWRNQXRpSHdzeGM3VmhiME5zSDJqaE5kOGJieW5GOEREUGhCUGQ1MEIwLU8xQ3o3LW1XTTdnZWhCZUNDSXRtbGp0a2JhRWNfVGhTbGRMdmluTGZjWGZLYldkdk5ORnJJSEVPSFZCbHp2b1VzTFNxZktsaG9mLS0yV3pNcy1FTHJTT1dzYzFYSUJRMXEyN05Vay1XdE9fQjFnbVdlREQ4ZWJyY01aSEFUYjhLQk9icE9QMW1hbEc1dV9pbUpNSVNDQldIczNMcDU5RFp2ZFhlZ2lNVHdhVW5zRTA?oc=5)
 
 ---
 
@@ -286,16 +336,6 @@ Source: [The ASCO Post](https://news.google.com/rss/articles/CBMitwFBVV95cUxNSHB
 <span class="news-basis">Link: “SCLC” → predicted indication “small cell lung carcinoma” (L5)</span>
 
 Source: [NAVLIN DAILY](https://news.google.com/rss/articles/CBMitgFBVV95cUxObXRjT3VaVUswNzVjWFJvd09pRHRLZ25sMFhGaktkRUFjQk01MElrQVZ3UHRIdHJMS1F1NEtuWEw4MTlkaWdSWXFWM3VfclVPdk9uOWlhdzBrczJfelVZNjFQcG9LTWl6blR6TnBuTDY2cE9VVWRqbzlIUWl3OFBoWTZTb1VwajJLam9yUkhRVENaSjJuWVVjNVhMUDhMNXF3blpYRGRLZXdSWS01UWd3eEVCSktRQQ?oc=5)
-
----
-
-### [Martin Luther King, Jr. - Civil Rights, SCLC, Nonviolence](https://news.google.com/rss/articles/CBMipgFBVV95cUxObFY3cHlORWNuWWgyRTB0cEwxYjI5T1VyQXQyNDBqQUpUVHRTSlhCQjMyS0JOR250OUtBa0ZBbF9TR3gwZkktV0RKQ2l6Z2ZXaERTV3RETVJHSEw1Qk5vWlFxakhTWnRpS1h1VTZCcndhMHV6QzJ5Zm9aTTZaMHo0S1VWampUbWh5ZDRLekVLaEJOTDc3cGNib3h0cGREVXNGOG5VWnNn?oc=5)
-
-2026-12-02 <span class="news-indication-tag">SCLC</span>
-
-<span class="news-basis">Link: “SCLC” → predicted indication “small cell lung carcinoma” (L5)</span>
-
-Source: [Britannica](https://news.google.com/rss/articles/CBMipgFBVV95cUxObFY3cHlORWNuWWgyRTB0cEwxYjI5T1VyQXQyNDBqQUpUVHRTSlhCQjMyS0JOR250OUtBa0ZBbF9TR3gwZkktV0RKQ2l6Z2ZXaERTV3RETVJHSEw1Qk5vWlFxakhTWnRpS1h1VTZCcndhMHV6QzJ5Zm9aTTZaMHo0S1VWampUbWh5ZDRLekVLaEJOTDc3cGNib3h0cGREVXNGOG5VWnNn?oc=5)
 
 ---
 

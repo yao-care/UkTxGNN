@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about Azithromycin?">
-<strong>Azithromycin</strong> currently has <strong>11 news articles</strong>, with 10 predicted indications.
+<strong>Azithromycin</strong> currently has <strong>12 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Azithromycin with the latest
 <p><a href="{{ '/drugs/azithromycin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (12)
 
 ### [C18:0 sphingomyelin is a potential mediator of pneumonia towards cardiovascular disease](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5hb1NjcV9TMmJ6S08xMjRrRlZlUFN5NlRualZGWXJhMUtNLUhDZERfRnRCOVY0N19vWXdiRDlaNVo1SkxyRER6SDFEQm9ESnlXbk1uQlQxSHd6cUUwRV9n?oc=5)
 
@@ -51,6 +51,16 @@ This page combines the AI-predicted indications for Azithromycin with the latest
 <span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5hb1NjcV9TMmJ6S08xMjRrRlZlUFN5NlRualZGWXJhMUtNLUhDZERfRnRCOVY0N19vWXdiRDlaNVo1SkxyRER6SDFEQm9ESnlXbk1uQlQxSHd6cUUwRV9n?oc=5)
+
+---
+
+### [MGUS on Your Blood Test: 3 Questions to Ask Your Doctor](https://news.google.com/rss/articles/CBMiQkFVX3lxTE04Z3g5eUM1elFySnNvYkdaS3lrVS1idTY3N2hpMGx3a1dQSE16SzJRdExfbUtuOGRrV2poVEYwTFNVUQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">MGUS</span>
+
+<span class="news-basis">Link: “MGUS” → predicted indication “monoclonal gammopathy” (L5)</span>
+
+Source: [YouTube](https://news.google.com/rss/articles/CBMiQkFVX3lxTE04Z3g5eUM1elFySnNvYkdaS3lrVS1idTY3N2hpMGx3a1dQSE16SzJRdExfbUtuOGRrV2poVEYwTFNVUQ?oc=5)
 
 ---
 

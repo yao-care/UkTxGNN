@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Flavoxate. 8 predicted indications."
 permalink: /news/flavoxate/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 ---
 
 # Flavoxate News
@@ -28,7 +28,7 @@ This page combines the AI-predicted indications for Flavoxate with the latest he
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (8)</strong>:<ul>
 <li>attention deficit hyperactivity disorder, inattentive type</li>
-<li class="indication-matched">irritable bowel syndrome<span class="indication-tag">📰 irritable bowel syndrome</span></li>
+<li>irritable bowel syndrome</li>
 <li>specific developmental disorder</li>
 <li class="indication-matched">attention deficit-hyperactivity disorder<span class="indication-tag">📰 ADHD</span></li>
 <li>cauda equina syndrome</li>
@@ -41,6 +41,26 @@ This page combines the AI-predicted indications for Flavoxate with the latest he
 </div>
 
 ## Related News (50)
+
+### [IlDong Pharmaceutical applies for product approval of new ulcer treatment drug 'CuraZan'… kicks off commercialization](https://news.google.com/rss/articles/CBMibkFVX3lxTE1TSHlQbVpMUjk1cThmMDVJc2JtRjVYZTZuVHYwRW5xMXk1WjhzWExvVFpOOXc5TlhUdENpd0xsOVA1TXNmVGJ6TVJ4clRqVTd6NXVmMlQ2WG1vUl9oUjMtOVo0TnFYYjdUUEJxSEZn?oc=5)
+
+2026-12-24 <span class="news-indication-tag">ulcer</span>
+
+<span class="news-basis">Link: “ulcer” → predicted indication “peptic ulcer disease” (L5)</span>
+
+Source: [머니투데이](https://news.google.com/rss/articles/CBMibkFVX3lxTE1TSHlQbVpMUjk1cThmMDVJc2JtRjVYZTZuVHYwRW5xMXk1WjhzWExvVFpOOXc5TlhUdENpd0xsOVA1TXNmVGJ6TVJ4clRqVTd6NXVmMlQ2WG1vUl9oUjMtOVo0TnFYYjdUUEJxSEZn?oc=5)
+
+---
+
+### [Winter Cold Hands May Signal Raynaud’s Phenomenon, With Skin Color Changes and Ulcer Risks](https://news.google.com/rss/articles/CBMiigFBVV95cUxQeEQwVW94WlNWSE5TLUs1S0NNYUFoOHJudmdNLTB0cmEzYVhqVW5WRWM5Z2pNeEtzMGVGZGFBWTlLRXZlNHRZVkl3bFN5V2VOdk9DaWtEamxFeDhSUnRiemNIVlFoRzZSNnE0T1lNUldCZ08tZ1JVTUNVZTJfUklzcmRKZUtrOXY3cVE?oc=5)
+
+2026-12-23 <span class="news-indication-tag">ulcer</span>
+
+<span class="news-basis">Link: “ulcer” → predicted indication “peptic ulcer disease” (L5)</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxQeEQwVW94WlNWSE5TLUs1S0NNYUFoOHJudmdNLTB0cmEzYVhqVW5WRWM5Z2pNeEtzMGVGZGFBWTlLRXZlNHRZVkl3bFN5V2VOdk9DaWtEamxFeDhSUnRiemNIVlFoRzZSNnE0T1lNUldCZ08tZ1JVTUNVZTJfUklzcmRKZUtrOXY3cVE?oc=5)
+
+---
 
 ### [Fungal Ulcer in Patient With Rheumatoid Arthritis Preceded Cancer Diagnosis](https://news.google.com/rss/articles/CBMiogFBVV95cUxQS3Ixdm00UW4zWjN6X3lwMlB1dkZ6dHdpT3dVMzU2SVJrV2hDdjJ0SGM4d1hBa2JQc01IMFFGNWZmLTVnVklKZzJhZHFpdG8tdEpxMC13OVc3akhGX3JneEhSQUFLa2FBUmY4UGZwUktYVmJ4QnNTU0VZcGxkRTRvRk5NR0RUV21RQWR0dm1NRDRUQ2hoUDM4ZV9vSlhGbnNBNVE?oc=5)
 
@@ -519,26 +539,6 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMiowFBVV95cUxNTjhaSU
 <span class="news-basis">Link: “ulcer” → predicted indication “peptic ulcer disease” (L5)</span>
 
 Source: [EIN Presswire](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNSWkyU2dGN2k5RXJsRDJPMHRpenVabTJzZzIyaWdxa09pT29mMXpIOG1Ud3NGNFdNSHMyMmxaaW5hUWZUQzBHOFFyNEVPZVYxd21sbjZvZ3pzOVkxUlFRNEg4MzlSSktjU0QtamhBZlNpYUxuVnMwVHdPU1ppTFFKajh2TW5xbnpnRU9IQ1poclFSTzY1bkJKOGpoWVRQeXFrVHo5czdqTmZtaklHbmRxMXNONnhQVU5WSG13ZFFLMHNkOThDNlFaOTFNbFBIbWZEemVVMTlGazZvX195V2Jiak1keGVJeGlmdXlr?oc=5)
-
----
-
-### [Review proposes task-feature framework for physical activity in pediatric ADHD](https://news.google.com/rss/articles/CBMipgFBVV95cUxQT3JVLW5jYk8yVWlpX1dDQU9zMnFudHJNRlllOXR1ZzNybWRDQjBfUnZIbnctQ2ZxdmhDOE1VN0kzNTduOEQxQkdSLWhIbW5BblR1VjExZUFlRGVqWnctb3U3cWNTTE9ZOTA3eWQ0Q0FUbkU2bUk2NWgtSWotQXU1SGdlSkVBa2lQSEpQWElWcVRld0hZN2h6QU1UdEJ5bld2TjZHOWJ3?oc=5)
-
-2026-12-01 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipgFBVV95cUxQT3JVLW5jYk8yVWlpX1dDQU9zMnFudHJNRlllOXR1ZzNybWRDQjBfUnZIbnctQ2ZxdmhDOE1VN0kzNTduOEQxQkdSLWhIbW5BblR1VjExZUFlRGVqWnctb3U3cWNTTE9ZOTA3eWQ0Q0FUbkU2bUk2NWgtSWotQXU1SGdlSkVBa2lQSEpQWElWcVRld0hZN2h6QU1UdEJ5bld2TjZHOWJ3?oc=5)
-
----
-
-### [UEG Week 2026: Highlights in Irritable Bowel Syndrome Research](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcXpKWmk5Z09FR2lmMnJNS3IzY2s5UlZsLXRUV2c2V0JJRkotU3g2cmxhUmRwNmdsYWYxVnJFMTFHNXJ1Q1Y5SFM0UVJlcGo1MTU3WURpX3NvLUJ2RnJPb1NTQlVEMjNGeklaNXdWcjJfZldHV2dZMEhiOS1OSUIzcm0xRE15OGg1Ql9QSS1rQXA1X29MdHVPanltZjF0UEpTNHdyZEl2dkp5d3hfT25GdW93Q2J3RUhJYXByWGtoZTZQWWJqbHRTNw?oc=5)
-
-2026-12-01 <span class="news-indication-tag">irritable bowel syndrome</span>
-
-<span class="news-basis">Link: “irritable bowel syndrome” → predicted indication “irritable bowel syndrome” (L5)</span>
-
-Source: [EMJ](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcXpKWmk5Z09FR2lmMnJNS3IzY2s5UlZsLXRUV2c2V0JJRkotU3g2cmxhUmRwNmdsYWYxVnJFMTFHNXJ1Q1Y5SFM0UVJlcGo1MTU3WURpX3NvLUJ2RnJPb1NTQlVEMjNGeklaNXdWcjJfZldHV2dZMEhiOS1OSUIzcm0xRE15OGg1Ql9QSS1rQXA1X29MdHVPanltZjF0UEpTNHdyZEl2dkp5d3hfT25GdW93Q2J3RUhJYXByWGtoZTZQWWJqbHRTNw?oc=5)
 
 ---
 

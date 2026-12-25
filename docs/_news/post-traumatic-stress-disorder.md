@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "shell shock (post-traumatic stress disorder) News"
+title: "PTSD (post-traumatic stress disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about shell shock (post-traumatic stress disorder). 15 articles, 1 related drugs."
+description: "Health news about PTSD (post-traumatic stress disorder). 23 articles, 1 related drugs."
 permalink: /news/post-traumatic-stress-disorder/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
-# shell shock (post-traumatic stress disorder) News
+# PTSD (post-traumatic stress disorder) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about shell shock (post-traumatic stress disorder)?">
-<strong>shell shock (post-traumatic stress disorder)</strong> currently has <strong>15 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about PTSD (post-traumatic stress disorder)?">
+<strong>PTSD (post-traumatic stress disorder)</strong> currently has <strong>23 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “shell shock” and lists the drugs in the UkTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “PTSD” and lists the drugs in the UkTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,71 @@ This page brings together the latest health news about “shell shock” and lis
 </ul>
 </div>
 
-## Related News (15)
+## Related News (23)
+
+### [Niv Nirel, a PTSD clinic born of ‘Shakespearean’ Oct. 7 loss, draws U.S. and Ukrainian experts](https://news.google.com/rss/articles/CBMivgFBVV95cUxQbl9kY01EOUhiNVNGMHkxRmI5cVc5R0dQSUZibGNZZVo4T2MyZ0FUNWtndHVXZTBVcWRUSF9NWGNqMDg5WnBGNUUxcmM5UTk5Sk1uYjl1OUJjNjNIaHc2Y1Fmd3k1NzA3QktCV2htd2V6eDhHTldwSzkxN0w5NmRKb2N0SUowLXhuNU1CZUYxSTByanRiRmFyNVlkMk1CR0F3S1VXQUc4dmVwR0lhRXZ4aHdnbnZmZjBfbFZGZzRn?oc=5)
+
+2026-12-24
+
+Source: [eJewishPhilanthropy](https://news.google.com/rss/articles/CBMivgFBVV95cUxQbl9kY01EOUhiNVNGMHkxRmI5cVc5R0dQSUZibGNZZVo4T2MyZ0FUNWtndHVXZTBVcWRUSF9NWGNqMDg5WnBGNUUxcmM5UTk5Sk1uYjl1OUJjNjNIaHc2Y1Fmd3k1NzA3QktCV2htd2V6eDhHTldwSzkxN0w5NmRKb2N0SUowLXhuNU1CZUYxSTByanRiRmFyNVlkMk1CR0F3S1VXQUc4dmVwR0lhRXZ4aHdnbnZmZjBfbFZGZzRn?oc=5)
+
+---
+
+### [Arim Roshi • Healing Women with Army-Related PTSD](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNR2lvbmRhMkVLeUQzX3F1SjY5cmU4aG4ydzMydzI0MXJZemYweU9CUks0a3J6cGNlWjV1eEVqaGpEZG54UERXQThOM1JlcEU5QXJGaUQyVWFORXRRajU5b3hXeHRaYlVUaXJaSnI1STNxYk1ScVVxVXU4T0JiVk5tRXo3TWRKUVdEalNjREgxM01rN0FsTDRISHhWS016SVBDbFpkd3pEVEQwa2dnZXo2ZGkwdXNQLUZjRmlINzQtazlDMDIzWnRZakxHT3Vtalh6NmNBMm4xWW5wMDVxYkxSdA?oc=5)
+
+2026-12-24
+
+Source: [Haaretz](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNR2lvbmRhMkVLeUQzX3F1SjY5cmU4aG4ydzMydzI0MXJZemYweU9CUks0a3J6cGNlWjV1eEVqaGpEZG54UERXQThOM1JlcEU5QXJGaUQyVWFORXRRajU5b3hXeHRaYlVUaXJaSnI1STNxYk1ScVVxVXU4T0JiVk5tRXo3TWRKUVdEalNjREgxM01rN0FsTDRISHhWS016SVBDbFpkd3pEVEQwa2dnZXo2ZGkwdXNQLUZjRmlINzQtazlDMDIzWnRZakxHT3Vtalh6NmNBMm4xWW5wMDVxYkxSdA?oc=5)
+
+---
+
+### [Teddi Mellencamp opens up about cancer ‘PTSD,’ EW reports](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBzbFZPcV9XMzJKbWdzRHQ4c3NZcVl5LURtQmZhMjM0NnFGcHlHTkJjNG1QcUZzTHRhS3VMUkNzSUYzZXRvUThqT1FxX1BTQVgx?oc=5)
+
+2026-12-24
+
+Source: [Digg](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBzbFZPcV9XMzJKbWdzRHQ4c3NZcVl5LURtQmZhMjM0NnFGcHlHTkJjNG1QcUZzTHRhS3VMUkNzSUYzZXRvUThqT1FxX1BTQVgx?oc=5)
+
+---
+
+### [‘RHOBH’ alum Teddi Mellcamp details her emotional struggles with ‘cancer PTSD’ - Entertainment Weekly](https://news.google.com/rss/articles/CBMidkFVX3lxTE9qSk5oQmxIT09kMk1PeG1kYzBaNEs0WlhkQmQ2TlJocnEyOVZ2TXBISkJkUDZkVnRDRlRfZnRzQWNWOFotcnlvS01jc1RKOVRpZV9QZ1VxT0FZWW52X09pZlBCbmJxSHpiZWxYR1JucjJxY1Jha1E?oc=5)
+
+2026-12-23
+
+Source: [Entertainment Weekly](https://news.google.com/rss/articles/CBMidkFVX3lxTE9qSk5oQmxIT09kMk1PeG1kYzBaNEs0WlhkQmQ2TlJocnEyOVZ2TXBISkJkUDZkVnRDRlRfZnRzQWNWOFotcnlvS01jc1RKOVRpZV9QZ1VxT0FZWW52X09pZlBCbmJxSHpiZWxYR1JucjJxY1Jha1E?oc=5)
+
+---
+
+### [“RHOBH” alum Teddi Mellencamp details cancer ‘PTSD’ and crying ‘7 times’ a day](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOc085WU5lUnkxNy1sVWxmWkk5N1l2MnUxZDNCdE1TTkJRUW55N0d2QnAxR21kVVJVRGQ5SnZWVlR4U1ZwM3JLbTlBNlJvSXQ5X0FjSzAySXJwMWx2cUp4ZU8xY2ZFeExTLXQ2SzlCbjdTUE5IRUZBSzZjYXlVU2hyVXAwYlR3SHRY?oc=5)
+
+2026-12-23
+
+Source: [AOL.co.uk](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOc085WU5lUnkxNy1sVWxmWkk5N1l2MnUxZDNCdE1TTkJRUW55N0d2QnAxR21kVVJVRGQ5SnZWVlR4U1ZwM3JLbTlBNlJvSXQ5X0FjSzAySXJwMWx2cUp4ZU8xY2ZFeExTLXQ2SzlCbjdTUE5IRUZBSzZjYXlVU2hyVXAwYlR3SHRY?oc=5)
+
+---
+
+### [Rescued Puppy Named Ruby Joins Smithtown FDNY Lieutenant Battling PTSD - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitgFBVV95cUxPdVkwU2dzTUhNTkpfSWQwTGluQVdKejI2Wm01V01DUUNwZ3h6ZVZIN2s5N2pIV2piQ3p4MUVITlloWml2YXVqUGdGVU9EeEZwM1BoNE90ZXJzT21FcDBrMmxDS2JvZ05yd1RWUXJSYjgzN25LY1V4RGZLakVkX2UwVmJlaVhMVVdFRVRwdWprNTdTR21ERUxmampQaXZZY3hPbktySTZka2p1RW9wV1ZpeXBreUZEUQ?oc=5)
+
+2026-12-23
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitgFBVV95cUxPdVkwU2dzTUhNTkpfSWQwTGluQVdKejI2Wm01V01DUUNwZ3h6ZVZIN2s5N2pIV2piQ3p4MUVITlloWml2YXVqUGdGVU9EeEZwM1BoNE90ZXJzT21FcDBrMmxDS2JvZ05yd1RWUXJSYjgzN25LY1V4RGZLakVkX2UwVmJlaVhMVVdFRVRwdWprNTdTR21ERUxmampQaXZZY3hPbktySTZka2p1RW9wV1ZpeXBreUZEUQ?oc=5)
+
+---
+
+### [Firing was ‘tipping point,’ not cause, of worker’s PTSD in New Brunswick - HR Law Canada](https://news.google.com/rss/articles/CBMiogFBVV95cUxNT3l1V05Za21wRlY5YXF2bXlvSVpaN1p5bGZZTS10SE5lMDBkZmRKbjhtQk5wdUpLTlU5OUxxTEtvVkV3bXBYejY4MWVSZFJIM3Zya01oMmZOZGdNMS00MkpBRm40TkkyVFc0V040Y0wyMmlYVmc1ZE1EbE1YOWxpMEJSY196d1d6R1BBQVdBbEc5dEhxZVd6UmVnVWNFY2tubmc?oc=5)
+
+2026-12-23
+
+Source: [HR Law Canada](https://news.google.com/rss/articles/CBMiogFBVV95cUxNT3l1V05Za21wRlY5YXF2bXlvSVpaN1p5bGZZTS10SE5lMDBkZmRKbjhtQk5wdUpLTlU5OUxxTEtvVkV3bXBYejY4MWVSZFJIM3Zya01oMmZOZGdNMS00MkpBRm40TkkyVFc0V040Y0wyMmlYVmc1ZE1EbE1YOWxpMEJSY196d1d6R1BBQVdBbEc5dEhxZVd6UmVnVWNFY2tubmc?oc=5)
+
+---
+
+### [Young Israelis with PTSD symptoms far more likely to report addiction, ICA finds - The Jerusalem Post](https://news.google.com/rss/articles/CBMifEFVX3lxTE9lQlJqeXhMZGMzZVhKMTFUSV8wUmNFWmloUFFFNUFodEtxMDU1QmFBTVFLTnlZclJVQWoxbThSeWE1V0RxLVJiU2VaeEM1Snhtd1FhN1Z0cDJhV3l3Y1ZLRjZwRm1fQXI3Y2hzOGJ2Z2c4OERlb0RBRU90U0k?oc=5)
+
+2026-12-23
+
+Source: [The Jerusalem Post](https://news.google.com/rss/articles/CBMifEFVX3lxTE9lQlJqeXhMZGMzZVhKMTFUSV8wUmNFWmloUFFFNUFodEtxMDU1QmFBTVFLTnlZclJVQWoxbThSeWE1V0RxLVJiU2VaeEM1Snhtd1FhN1Z0cDJhV3l3Y1ZLRjZwRm1fQXI3Y2hzOGJ2Z2c4OERlb0RBRU90U0k?oc=5)
+
+---
 
 ### [Treating combat fatigue (shell shock) during World War I](https://news.google.com/rss/articles/CBMingFBVV95cUxQV1piTFJfcjNpRXljN2JSc0ZxLWNpNS1pUjhTZUVadE5UMWt3ZV9LUnJoN3NxeVU5eElmNDFPQWRzNEpmMXlTSy1oMGRadW5XUTdqQjRKMXdMZFNNRGxCVGhya3lQeUZzeXpJRGNkcDhOMnBWalJmVklxc2NRWmx1LUpuWWk2S3MtbDhoVzlUUkV5Ql82Zm4xeWtzZW1mUQ?oc=5)
 
