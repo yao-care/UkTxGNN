@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Imipramine. 7 predicted indications."
 permalink: /news/imipramine/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Imipramine News
@@ -40,6 +40,26 @@ This page combines the AI-predicted indications for Imipramine with the latest h
 </div>
 
 ## Related News (50)
+
+### [Cbd Anxiety Gummies For Dogs — For Peak Performance & Confidence - View V2Mu8iS10](https://news.google.com/rss/articles/CBMilwFBVV95cUxOS05hZEs3bDVXQi1ZZy12cU1SbHF0ZlhCNXRiaXRCYzhfZExZYVhfVThUOVhkZEV0N1FyT2t4Vll5czZaMjhrQl83VktpcHZoYTZ5bk1ibjd3Qk0zRHA5T0htQWpxejJ2V0UtSFh1NUd5OWRaWndTMGxBbUlPSGd4LUE0UkYzeURsWmtJNWhRLTZLVnJvekxj?oc=5)
+
+2026-12-23 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [NTNU](https://news.google.com/rss/articles/CBMilwFBVV95cUxOS05hZEs3bDVXQi1ZZy12cU1SbHF0ZlhCNXRiaXRCYzhfZExZYVhfVThUOVhkZEV0N1FyT2t4Vll5czZaMjhrQl83VktpcHZoYTZ5bk1ibjd3Qk0zRHA5T0htQWpxejJ2V0UtSFh1NUd5OWRaWndTMGxBbUlPSGd4LUE0UkYzeURsWmtJNWhRLTZLVnJvekxj?oc=5)
+
+---
+
+### [Young people with anxiety disorders have older brains - Mare Online](https://news.google.com/rss/articles/CBMilAFBVV95cUxNSk8xeXBrZWZIZVluc2NrS1hYWjBmWmFYSFdKZ3JpQ0ZJcHAyNTlQb3lTM0tBdWZ1NVBLOHRJWllMS2hocm9PM3JKZkdULWUtbjJBSlJNd1FHc21qeTNudEVTNTdQOGZfRi1mOTNfREc5MWRMdmZWb2tFTmw4clRHV1l1LXhLaXBjVGU1UTdfUEtseW9Q?oc=5)
+
+2026-12-21 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [Mare Online](https://news.google.com/rss/articles/CBMilAFBVV95cUxNSk8xeXBrZWZIZVluc2NrS1hYWjBmWmFYSFdKZ3JpQ0ZJcHAyNTlQb3lTM0tBdWZ1NVBLOHRJWllMS2hocm9PM3JKZkdULWUtbjJBSlJNd1FHc21qeTNudEVTNTdQOGZfRi1mOTNfREc5MWRMdmZWb2tFTmw4clRHV1l1LXhLaXBjVGU1UTdfUEtseW9Q?oc=5)
+
+---
 
 ### [Chronic illness resource utilization, cardiac anxiety, and cardiac health behaviors among older adults with coronary heart disease: a cross-sectional path analysis](https://news.google.com/rss/articles/CBMikwJBVV95cUxPLWtNZGppS2stZ3U4YllUNXY4NHUxVEFWR3lseFFsWEU5dVdkcDRzSzVvMWhMbGZ0NDBiSUcyTHZQT2g2c2xqNjJzWWZ4dllQa2FNZE5xZ3gxVGR4YzROWkRsVGZISE1iaDdnTG8wMlQ2bTdWYTBraGZsSHA3cmp0OWdOeFZNcXA5YksyRWJVbFpNMzZRNlFsMjNaTjl4QnMzeHhvZEd0ckM3V0FLS3dxczFuZW9oNEprN0xSeUpxeDZnM3dZQUpwSVhDLXVaQU1pUVQ4S0NxN1BKcHNSYlM4UDJ6aDhzR0lTbG40MWJSU2xQdnd6MmczcnRVZmxtRnZjaEtiRG1oX09yTFZhUHpERVM2RQ?oc=5)
 
@@ -518,26 +538,6 @@ Source: [CBS News](https://news.google.com/rss/articles/CBMilwFBVV95cUxPR3k1bzBx
 <span class="news-basis">Link: “anxiety” → original (approved) indication</span>
 
 Source: [NOLA.com](https://news.google.com/rss/articles/CBMirAFBVV95cUxPUGJ1Tms2RVJfZEpPWTFLSEV3c2pUWHNlZ1lTMGtKWGNHQ0E4Vk1LXzNnMjZKRUs3cEdneWtYX196NFJ0MHhBWElyeHpBMkMzUjhuVUpqeGVjaGtHYVFkUllUcWozMEJvMVEtbi03cmNNRzFYVHZ6bV9ON3diODJRNVZzYUdIVGhfR1lUdmdGT1Y2bkp5dWYyNFFpU0VfS3dDZzZQOWJvUVM0WUtE0gGyAUFVX3lxTFA3cFdtNHZ6ellocUNKMWVzUTBFbFBhTmQ1emRtVVVpb2pfLVJ5T3hTdy1Sc1pSbk5LSFNvRW1fdDJxTWFCN2ZYdDZaN3RpTEFVSkJoTGQ3N0cyMXd0MFA4bW5WWkttcHNyR1dPZjJDVmVKSXJTaktyVWhSR2dDaGR6eXMzZ3pCNFZFTHo5VzFHVVVhb0pDYzA4SDVMNlVsTm1BdnRYWnd1VlVsVmV3UmpLZnc?oc=5)
-
----
-
-### [Coroner highlights concerns for people with suspected ADHD after Wigan man’s death - Wigan Today](https://news.google.com/rss/articles/CBMihwFBVV95cUxPaDRPR2V4Rlp4a1RYLTQ0Y25Za2Z3LVNGVmtSRmYwWG0yVk9FRVhRSks2YnltblJHSVNFN2ltTzYyMTFHa1ViYVlRMHo1cHduc2Z6NVlIeXhjMU9kMzc4YUlzOUxGSkY4djQ5OHBZWkZHZHhhSkRLWkJyaXpMdTN0dXE0YmpkbWc?oc=5)
-
-2026-12-13 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [Wigan Today](https://news.google.com/rss/articles/CBMihwFBVV95cUxPaDRPR2V4Rlp4a1RYLTQ0Y25Za2Z3LVNGVmtSRmYwWG0yVk9FRVhRSks2YnltblJHSVNFN2ltTzYyMTFHa1ViYVlRMHo1cHduc2Z6NVlIeXhjMU9kMzc4YUlzOUxGSkY4djQ5OHBZWkZHZHhhSkRLWkJyaXpMdTN0dXE0YmpkbWc?oc=5)
-
----
-
-### [Concert Review: Neurosis - Spectrum Culture](https://news.google.com/rss/articles/CBMicEFVX3lxTE0yTC1SdE1jVzNmODQyb2ZOcVlKT2p4VUhMSENnY1RZVmpIbFdxN0JYMHhzaURZa0lWaFBzUEpjY0NwNmt5LUZ6dFNqVjVsdnhCazNmMzJkTnp4T1BmNmRRbG5RTjRqbWZ3akRtLU9CYTA?oc=5)
-
-2026-12-12 <span class="news-indication-tag">neurosis</span>
-
-<span class="news-basis">Link: “neurosis” → original (approved) indication</span>
-
-Source: [Spectrum Culture](https://news.google.com/rss/articles/CBMicEFVX3lxTE0yTC1SdE1jVzNmODQyb2ZOcVlKT2p4VUhMSENnY1RZVmpIbFdxN0JYMHhzaURZa0lWaFBzUEpjY0NwNmt5LUZ6dFNqVjVsdnhCazNmMzJkTnp4T1BmNmRRbG5RTjRqbWZ3akRtLU9CYTA?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Acarbose. 9 predicted indications."
 permalink: /news/acarbose/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 ---
 
 # Acarbose News
@@ -42,6 +42,26 @@ This page combines the AI-predicted indications for Acarbose with the latest hea
 </div>
 
 ## Related News (50)
+
+### [Diabetes Dialogue: Glemway Approval Adds Amylin to Semaglutide for Obesity - HCP Live](https://news.google.com/rss/articles/CBMipAFBVV95cUxQaXR0Z0ZQMVd6bG1xNVo1Z2M2UEIzRU1jWnpRRDgteGNvQjJtSUNLelNyMnB5SDkydmtwZlFxcjc2TXJaeG81b2dHVmlCRTltVUN4cWMyNXZQNVQzZ1RLM1BPT1pNS1lacTFSMFh2RzhJTEZEbHVnY1RpT1k0ai1TdFJKY0VzSEdPLUxsZzlmYnc4RWdSOWNmLXhhOUlHRjNtYzgxQg?oc=5)
+
+2026-12-23 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [HCP Live](https://news.google.com/rss/articles/CBMipAFBVV95cUxQaXR0Z0ZQMVd6bG1xNVo1Z2M2UEIzRU1jWnpRRDgteGNvQjJtSUNLelNyMnB5SDkydmtwZlFxcjc2TXJaeG81b2dHVmlCRTltVUN4cWMyNXZQNVQzZ1RLM1BPT1pNS1lacTFSMFh2RzhJTEZEbHVnY1RpT1k0ai1TdFJKY0VzSEdPLUxsZzlmYnc4RWdSOWNmLXhhOUlHRjNtYzgxQg?oc=5)
+
+---
+
+### [Nelson Advisors: Beyond Obesity and Diabetes - Strategic Analysis of Oviva’s Acquisition of HelloBetter](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPdWxXWjZOaWRCVERnVUpGUm9RcEUzLTltNk8wdU81S25KZ3VCa0dGVmZnRTJLRmZObkdtQW10N05JeFExRWNWMmE2TFY1b09oNjBMR3VaUkFEaVNrZVVmQThnS2dGN2E3RVUxam94am84dXd1cWZrU3NyMXF1YUw1eFVHTEo4ZFI5cTk4WXFUR1V5WFlaNk5YVmNOYTFISm9pelI1LVBHdVpCUkZxdVMyOGJpUTNGNXdUdGtDcXF2anVWYmZoWE50Y29NUGtIdnI1UEhxTk9VUQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [https://www.healthcare.digital/](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPdWxXWjZOaWRCVERnVUpGUm9RcEUzLTltNk8wdU81S25KZ3VCa0dGVmZnRTJLRmZObkdtQW10N05JeFExRWNWMmE2TFY1b09oNjBMR3VaUkFEaVNrZVVmQThnS2dGN2E3RVUxam94am84dXd1cWZrU3NyMXF1YUw1eFVHTEo4ZFI5cTk4WXFUR1V5WFlaNk5YVmNOYTFISm9pelI1LVBHdVpCUkZxdVMyOGJpUTNGNXdUdGtDcXF2anVWYmZoWE50Y29NUGtIdnI1UEhxTk9VUQ?oc=5)
+
+---
 
 ### [Kyverna (KYTX) 8-K: FDA Accepts BLA for Miv-cel in Stiff Person Syndrome, Grants Priority Review — PDUFA Set for June 15, 2027](https://news.google.com/rss/articles/CBMinAJBVV95cUxOSEZ5V2VyWkZNVWxnemJ3ekZhYm93aUpNZ2VXZ1NHbkFlVXVTcWdoYXA0QWdodVczaDdza05QS2d0SElRMjRHUjU5b2xjOVVRWFVqWHQ1clZhME85M0huTmRVNFF4a0JpUjM3T0g4bkZ4Um8tTmZGRVFFYmpwMy0wNUdTVnhZYW9tdTRRTjI0T0hEWXV4am9lajI2YWpqUHpqWlpGSjlrREhTMEJWOTk2YzBDLVpFb0d6MXloV1Bmc3dTNjU0Z3ZOUWwwSWphQU5GMjY1VWJPQ2Q5RzZ1QU4yZUFiamY1Q2RfQWJkUGlFQjE0Ym81LS1RVEVuMk0tNUUtWFZtUTFMdmxwZGsta2xIVURSeTB1WkNlWWlGNQ?oc=5)
 
@@ -520,26 +540,6 @@ Source: [Mayo Clinic](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZTZYM
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMirwFBVV95cUxPZ3ZMTUZrektjSnlxZlRuUTllTUhFcDJVOTY2TUgxUlNjaGJGazNKOWNOTjNmNGVESUxib1RNMUt2U0V0cTN1YkJXSnQ5X2thc0dyNVFpRk9yTTVaUDJheVpoandReks3ZXlzRGdHVkRCOGNMajBWRDY3SlVobUNQLTVKQTF1Z2YxOXlVNFM4Rm5veWR0dlk2OU9ELWRCNEs3SndRS3hDYW1QdFJIeEYw?oc=5)
-
----
-
-### [Vegetarian Diet Does Not Guarantee Protection From Diabetes or Heart Disease, Study Finds](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOU3E5LVA3bTdnS2VtUDdZWVg5cGdMX3RWN3hYelFXN29tQVMzV2xaTnc1Q3g5LTA3c1BsLUhYMjdnM0I5NnRIc01ycWtfdTk0WmliMVQ3bTh0cjZ0UXRNTFFVX0J1WS1Telc5SHRadXFaZzJ6anBSRWxzMTltNjhvS2FiSlQyV3I0bTUzV3pkckUxMVg0Rk16VkYxVmFiR0RKNlZRRjI1cWxfd3dYWkNFSm02RDViYlI5YlQzbUhjZVQ?oc=5)
-
-2026-12-05 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">heart disease</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Onlymyhealth](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOU3E5LVA3bTdnS2VtUDdZWVg5cGdMX3RWN3hYelFXN29tQVMzV2xaTnc1Q3g5LTA3c1BsLUhYMjdnM0I5NnRIc01ycWtfdTk0WmliMVQ3bTh0cjZ0UXRNTFFVX0J1WS1Telc5SHRadXFaZzJ6anBSRWxzMTltNjhvS2FiSlQyV3I0bTUzV3pkckUxMVg0Rk16VkYxVmFiR0RKNlZRRjI1cWxfd3dYWkNFSm02RDViYlI5YlQzbUhjZVQ?oc=5)
-
----
-
-### [Diabetes-Related Vision Difficulty in US Adults Stalls After 2006 - India News Network](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQ212UVVST0dDanh5NER6dDl1YXBIbEhaSlhTZnVEUF9LNXcwZnE1akw5QUpZQkFFUFc2eTNlVEk2T2dBcW9BOVNYRDVMc2xOZmpGSVhsYzdYeGxnWnVXSHJpdnF3TDlRLTZ5WnpzYVZ6ekV1RkpyRnpmd3NYVjVkNVVvSUZ5VW03bzdvcGlDM0VYZ3NHX3JFVVVqTTJfTkFWalFQY056YUJQRnc?oc=5)
-
-2026-12-05 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [India News Network](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQ212UVVST0dDanh5NER6dDl1YXBIbEhaSlhTZnVEUF9LNXcwZnE1akw5QUpZQkFFUFc2eTNlVEk2T2dBcW9BOVNYRDVMc2xOZmpGSVhsYzdYeGxnWnVXSHJpdnF3TDlRLTZ5WnpzYVZ6ekV1RkpyRnpmd3NYVjVkNVVvSUZ5VW03bzdvcGlDM0VYZ3NHX3JFVVVqTTJfTkFWalFQY056YUJQRnc?oc=5)
 
 ---
 

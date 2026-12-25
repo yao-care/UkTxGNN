@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tretinoin. 9 predicted indications."
 permalink: /news/tretinoin/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 ---
 
 # Tretinoin News
@@ -32,7 +32,7 @@ This page combines the AI-predicted indications for Tretinoin with the latest he
 <li class="indication-matched">juvenile idiopathic arthritis<span class="indication-tag">📰 juvenile arthritis</span></li>
 <li>juvenile chronic polyarthritis</li>
 <li>juvenile arthritis due to defect in LACC1</li>
-<li class="indication-matched">osteoarthritis<span class="indication-tag">📰 arthritis</span></li>
+<li class="indication-matched">osteoarthritis<span class="indication-tag">📰 osteoarthritis</span></li>
 <li>pseudoachondroplasia</li>
 <li>acromesomelic dysplasia, Hunter-Thompson type</li>
 <li>Quinquaud's folliculitis decalvans</li>
@@ -42,6 +42,56 @@ This page combines the AI-predicted indications for Tretinoin with the latest he
 </div>
 
 ## Related News (50)
+
+### [Arch Support Insoles Cost More but Do Not Improve Midfoot Osteoarthritis Pain and May Increase Hip Pain](https://news.google.com/rss/articles/CBMiigFBVV95cUxPNHNaQlcwVWZ1S0pVQ0JSNURQU1RRQU9YdTdmQUlfSnU4djJ2WGtBZmNTbGNTc3lBNmlxem5UZUl5NUxUWFVudlVJaW9FblBLd2I1OGhHSW9UUFc5VEpFRk8zNWV0cVdJV2dua25WdXFyY2pJWDBrYzNnd2MtWUNXLWg5SFJEQmNua2c?oc=5)
+
+2026-12-25 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxPNHNaQlcwVWZ1S0pVQ0JSNURQU1RRQU9YdTdmQUlfSnU4djJ2WGtBZmNTbGNTc3lBNmlxem5UZUl5NUxUWFVudlVJaW9FblBLd2I1OGhHSW9UUFc5VEpFRk8zNWV0cVdJV2dua25WdXFyY2pJWDBrYzNnd2MtWUNXLWg5SFJEQmNua2c?oc=5)
+
+---
+
+### [Russia’s Sechenov University unveils intra-articular drug delivery system for osteoarthritis - Новости GxP](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNLXcxWW1LUXZ3cXhsenBYUWlpUGpQV3VrMWFRUUFVQ1ZBcUJLaE5EcWhobFVLSW94MzFwZ3lSSlFiZURJc1VfdVlRaEJvOXpycW96XzB6SFNNS3BoVHV0UE8wWXZOa1I2eS1vNzNjVkhtR0ZwblRLMHk3WXN3VkJuSEgzOVM4Z2VUUXFPVlVBd1VtNng4aENrYnhNSk01LWZlQTZVd0JJVlNWbkJsMHBoQ1lpV1dxQjVscDN5UmZmUXTSAcABQVVfeXFMTS13MVltS1F2d3F4bHpwWFFpaVBqUFd1azFhUVFBVUNWQXFCS2hORHFoaGxVS0lveDMxcGd5UkpRYmVESXNVX3VZUWhCbzl6cnFvel8wekhTTUtwaFR1dFBPMFl2TmtSNnktbzczY1ZIbUdGcG5USzB5N1lzd1ZCbkhIMzlTOGdlVFFxT1ZVQXdVbTZ4OGhDa2J4TUpNNS1mZUE2VXdCSVZTVm5CbDBwaENZaVdXcUI1bHAzeVJmZlF0?oc=5)
+
+2026-12-24 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [Новости GxP](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNLXcxWW1LUXZ3cXhsenBYUWlpUGpQV3VrMWFRUUFVQ1ZBcUJLaE5EcWhobFVLSW94MzFwZ3lSSlFiZURJc1VfdVlRaEJvOXpycW96XzB6SFNNS3BoVHV0UE8wWXZOa1I2eS1vNzNjVkhtR0ZwblRLMHk3WXN3VkJuSEgzOVM4Z2VUUXFPVlVBd1VtNng4aENrYnhNSk01LWZlQTZVd0JJVlNWbkJsMHBoQ1lpV1dxQjVscDN5UmZmUXTSAcABQVVfeXFMTS13MVltS1F2d3F4bHpwWFFpaVBqUFd1azFhUVFBVUNWQXFCS2hORHFoaGxVS0lveDMxcGd5UkpRYmVESXNVX3VZUWhCbzl6cnFvel8wekhTTUtwaFR1dFBPMFl2TmtSNnktbzczY1ZIbUdGcG5USzB5N1lzd1ZCbkhIMzlTOGdlVFFxT1ZVQXdVbTZ4OGhDa2J4TUpNNS1mZUE2VXdCSVZTVm5CbDBwaENZaVdXcUI1bHAzeVJmZlF0?oc=5)
+
+---
+
+### [South Korea Sees 15% More Knee Osteoarthritis Patients in Spring](https://news.google.com/rss/articles/CBMigAFBVV95cUxNUXlwUGVUcmRCcHJJZUstaUJMamNRMFVRMjl6YWtkaGtLaWM0TlM1T3ZLdVNrUk82NXBlZ1dfczJadkN3b1BoYzluYU1fY0V2MVcySDlxdWFaY2xoZDhwNzJuLXJxcVdNRHU1SGVka00yZ3RmSl94dmR5OXB4MmdtWQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [스포츠조선](https://news.google.com/rss/articles/CBMigAFBVV95cUxNUXlwUGVUcmRCcHJJZUstaUJMamNRMFVRMjl6YWtkaGtLaWM0TlM1T3ZLdVNrUk82NXBlZ1dfczJadkN3b1BoYzluYU1fY0V2MVcySDlxdWFaY2xoZDhwNzJuLXJxcVdNRHU1SGVka00yZ3RmSl94dmR5OXB4MmdtWQ?oc=5)
+
+---
+
+### [Exercise May Be the Best First-Line Treatment for Osteoarthritis, Experts Say](https://news.google.com/rss/articles/CBMipgFBVV95cUxNYkpQVFZ1S1hWY0VjZVRaVm95cTdsSEZEUE9JUjZuUjV1eHZmcU9kSVhPWXdmcWdKRG5Dcm5EaVBUM0dfa3dvTE9hSURvNTJmaTVacGp5V210OG9rOG1UY3diWGJQVC1MNEZ6b05jRkFsV0lpWkoyeGdYdWNUajRkMHpMaV80VlRubTc2emIyYkpvUEtTSzN6SEIyQ21fV25aLXVFUmV3?oc=5)
+
+2026-12-23 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [SSBCrack](https://news.google.com/rss/articles/CBMipgFBVV95cUxNYkpQVFZ1S1hWY0VjZVRaVm95cTdsSEZEUE9JUjZuUjV1eHZmcU9kSVhPWXdmcWdKRG5Dcm5EaVBUM0dfa3dvTE9hSURvNTJmaTVacGp5V210OG9rOG1UY3diWGJQVC1MNEZ6b05jRkFsV0lpWkoyeGdYdWNUajRkMHpMaV80VlRubTc2emIyYkpvUEtTSzN6SEIyQ21fV25aLXVFUmV3?oc=5)
+
+---
+
+### [Osteoarthritis: Why Exercise May Be the Best First Step](https://news.google.com/rss/articles/CBMibkFVX3lxTFBqR1JQRGRZZUh3UV9FRVBsaVNZXzZnelhsUnlfRXFQT1I5dzBMaTFGeVR6R1YwLUQ4Y2dhYl9POUlBS3F4cjd5MDlKdXoyTTZZbjFCWnNXdXMxWnYyaXU3SWJXWlNsRTZTSDNic2N3?oc=5)
+
+2026-12-23 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [Periskopi](https://news.google.com/rss/articles/CBMibkFVX3lxTFBqR1JQRGRZZUh3UV9FRVBsaVNZXzZnelhsUnlfRXFQT1I5dzBMaTFGeVR6R1YwLUQ4Y2dhYl9POUlBS3F4cjd5MDlKdXoyTTZZbjFCWnNXdXMxWnYyaXU3SWJXWlNsRTZTSDNic2N3?oc=5)
+
+---
 
 ### [Synovial Fluid Collection Tube Market Demand Rises on Arthritis Diagnostics, Forecast Points Higher by 2035](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQWHZYRS1DaTJMVy1STHhkZVRWaklEWE1JY2R5NzJkTEJ1d0ZGZXJDX3lHdUczY1RIWXJmSGI3RnBoczFmanlsZ3FMYU1BeG1MQ181bEtETy1lN3l0cUlSV3FQSVhzZGhsc091RnNOZUFXOXJRMVRjaFl3azkwdjIwU05XMVZ6cUc3dDNOcnV0eGZnZEZOVzhFMEQ5R2xocmlwcUM2aEhNcnphZGxnY2pmeENpcDlEUzJpREFqWndMd0VZMXBYRk1JVjYzMENCd1RuU2c?oc=5)
 
@@ -490,56 +540,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxNd
 <span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
 
 Source: [Wisevoter](https://news.google.com/rss/articles/CBMimAFBVV95cUxNQVUtR2l6MnlJUUp4Y3RJRGwxVGpDa1dhai14a2lBLTNncHhlN2p1eW96bE9XN2ZtbUd3QW9reHFUS1RiSjV5T0FvZkU5RzV1cmlCY1pXdm9tSk4yTkRNTXlSRTV5Z29zUW5Kb2U0N0VhRzZFT2h3ODJ2aFl5ZEpfc3BkVVBmUHlQSUw0VzhxaVFiSWxnTmhNaA?oc=5)
-
----
-
-### [Diagnosed With Leukaemia At 9, US Woman Returns To Same Hospital As Child Cancer Doctor - Asianet Newsable](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNakhKVFVDNExEdE0zWUdzeTc2c2x5dWlKRHM0bk15clVFeW9kb1FtbDRCNFk3OTJlQUdjNlEzNzBZY2xyRVFQRHF4dk40MHRLb3FwTlVxYlpIOGgxSEU2aTUtazVZQk81Y3ltMW9WUnc2eURDVEhwd3ItU1hMRjEyRUxOVTVuZFpsVl9jQXV4TXFEaGVIOTU5Wm9zMElxdFN2V2xpWWplSXNkdkJjNURObDROUl9HeUpMb2pxV2FXZ0tqeFplLTJzdV9Odzd0VnFWNTY5RdIB2gFBVV95cUxPMExSUEljSnlJRFljcmFqczdsWEpsZFlMbzV6Wms3cnBadXFEUllZNEVkQjVHaV9hWUliNGdoNGJ1SGxvWjJMTXJZMU1Vcmdibi10X2JTX1M3VW0zZEdSMTJyZUJ6eTVnZ2lNR2dGWEc1aUZEQ0ItdlZPQXI0T3JFWUFDclpCakR3ekM4S3lGZHlQR1d4R2NxVjg2U3IwTGZ4cDVzNlhZa1huT0JPdkJ2OGxWV1hST1BXWnV6OWlDSlZXZlZYVFkwU1U2bkNHWnlieEY0ZUxLYVN2dw?oc=5)
-
-2026-12-11 <span class="news-indication-tag">leukaemia</span>
-
-<span class="news-basis">Link: “leukaemia” → original (approved) indication</span>
-
-Source: [Asianet Newsable](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNakhKVFVDNExEdE0zWUdzeTc2c2x5dWlKRHM0bk15clVFeW9kb1FtbDRCNFk3OTJlQUdjNlEzNzBZY2xyRVFQRHF4dk40MHRLb3FwTlVxYlpIOGgxSEU2aTUtazVZQk81Y3ltMW9WUnc2eURDVEhwd3ItU1hMRjEyRUxOVTVuZFpsVl9jQXV4TXFEaGVIOTU5Wm9zMElxdFN2V2xpWWplSXNkdkJjNURObDROUl9HeUpMb2pxV2FXZ0tqeFplLTJzdV9Odzd0VnFWNTY5RdIB2gFBVV95cUxPMExSUEljSnlJRFljcmFqczdsWEpsZFlMbzV6Wms3cnBadXFEUllZNEVkQjVHaV9hWUliNGdoNGJ1SGxvWjJMTXJZMU1Vcmdibi10X2JTX1M3VW0zZEdSMTJyZUJ6eTVnZ2lNR2dGWEc1aUZEQ0ItdlZPQXI0T3JFWUFDclpCakR3ekM4S3lGZHlQR1d4R2NxVjg2U3IwTGZ4cDVzNlhZa1huT0JPdkJ2OGxWV1hST1BXWnV6OWlDSlZXZlZYVFkwU1U2bkNHWnlieEY0ZUxLYVN2dw?oc=5)
-
----
-
-### [Blood disease - Leukemia, Cancer, Treatment](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5IcGZGYm1iVGFPeThNMGZGNmgzY2V1V3VOSUNhRHJaR2Ezdno4RVRjVHVNY3NDVW9HME8wQUVBZFlFTG9kUUZwSXpzSmJFUnBSSlRWOE4tMThsWkxnVEdpdU1ncEFmVlpC?oc=5)
-
-2026-12-10 <span class="news-indication-tag">leukemia</span>
-
-<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
-
-Source: [Britannica](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5IcGZGYm1iVGFPeThNMGZGNmgzY2V1V3VOSUNhRHJaR2Ezdno4RVRjVHVNY3NDVW9HME8wQUVBZFlFTG9kUUZwSXpzSmJFUnBSSlRWOE4tMThsWkxnVEdpdU1ncEFmVlpC?oc=5)
-
----
-
-### [Heartbreak as 'perfect' Swindon mum dies after rare leukaemia battle - Swindon Advertiser](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUFZLWDRvd2E1Z2FyTTNxWGNsdWF4dUl4X3hDSHZSRlIyMy1yWnAwcFp5YTV0S1gxVDZhLWU0M1ZoSHpDSXFydzNWSlYtTFhvckQydGtGRFBwWlg4RlRmZTl4M0p0RXg1T2FqRG1PbjJ0VnVDWkNneFFNZmFIN0ptNGo1UUhVVEhGVUotRUhURzRpQ3hkSm1ZV2cybnFFX2tNTGVRR2VRVkU2Zw?oc=5)
-
-2026-12-10 <span class="news-indication-tag">leukaemia</span>
-
-<span class="news-basis">Link: “leukaemia” → original (approved) indication</span>
-
-Source: [Swindon Advertiser](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUFZLWDRvd2E1Z2FyTTNxWGNsdWF4dUl4X3hDSHZSRlIyMy1yWnAwcFp5YTV0S1gxVDZhLWU0M1ZoSHpDSXFydzNWSlYtTFhvckQydGtGRFBwWlg4RlRmZTl4M0p0RXg1T2FqRG1PbjJ0VnVDWkNneFFNZmFIN0ptNGo1UUhVVEhGVUotRUhURzRpQ3hkSm1ZV2cybnFFX2tNTGVRR2VRVkU2Zw?oc=5)
-
----
-
-### [“Revenue From Samsung Electronics Makes Up 44% of Rainbow Robotics’ Total”... HanAll Biopharma’s Treatment-Resistant Rheumatoid Arthritis Trial Succeeds [Stocktopia]](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBwVmxmT1R2ejJBMWR1ZGNMUVZ3UHk0R2VhUG80bzhmV0tyeDZFZlFmRHo3N2xpempKb1NXTEhtajBRalFlY2hhcjNBV0dBNXQzeXptTWYteEM?oc=5)
-
-2026-12-10 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBwVmxmT1R2ejJBMWR1ZGNMUVZ3UHk0R2VhUG80bzhmV0tyeDZFZlFmRHo3N2xpempKb1NXTEhtajBRalFlY2hhcjNBV0dBNXQzeXptTWYteEM?oc=5)
-
----
-
-### [Former football coach Mark Emmerton beats leukaemia and climbs Ben Nevis - Lancashire Evening Post](https://news.google.com/rss/articles/CBMimAFBVV95cUxPS0RDSlhHRjN2MXgtRW16ZUZtV2RHdTlsOFBXMmxLYm5qV1JMZnJCM0c2dTNuSFlCbXRQRExCTE9fNHNvZDMtZF8yOGFiUGFhOWtmLUg3TFgzRHlVZGVSaExuMXFOTHF2NzY2Ul9DNXdWbHU4ZUpQU29tVW5hUUppbE9NZ1VvOFlpQ2hXZFE2UVRnT0FSclBJcg?oc=5)
-
-2026-12-08 <span class="news-indication-tag">leukaemia</span>
-
-<span class="news-basis">Link: “leukaemia” → original (approved) indication</span>
-
-Source: [Lancashire Evening Post](https://news.google.com/rss/articles/CBMimAFBVV95cUxPS0RDSlhHRjN2MXgtRW16ZUZtV2RHdTlsOFBXMmxLYm5qV1JMZnJCM0c2dTNuSFlCbXRQRExCTE9fNHNvZDMtZF8yOGFiUGFhOWtmLUg3TFgzRHlVZGVSaExuMXFOTHF2NzY2Ul9DNXdWbHU4ZUpQU29tVW5hUUppbE9NZ1VvOFlpQ2hXZFE2UVRnT0FSclBJcg?oc=5)
 
 ---
 

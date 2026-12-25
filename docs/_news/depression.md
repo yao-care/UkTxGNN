@@ -3,9 +3,9 @@ layout: default
 title: "depression News"
 parent: Health News
 nav_exclude: true
-description: "Health news about depression. 28 articles, 3 related drugs."
+description: "Health news about depression. 29 articles, 3 related drugs."
 permalink: /news/depression/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # depression News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about depression?">
-<strong>depression</strong> currently has <strong>28 news articles</strong> and 3 related drugs.
+<strong>depression</strong> currently has <strong>29 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ This page brings together the latest health news about “depression” and list
 </ul>
 </div>
 
-## Related News (28)
+## Related News (29)
 
 ### [FDA will decide next year whether to approve the first psychedelic medicine for depression - The Independent](https://news.google.com/rss/articles/CBMilgFBVV95cUxQYllmSkJWNUJrNGFSeUdHRk84WDN3aXpCR19WMU0tUktmLWRrd0pUdlAwQ09XQUJsQjRHY0VUcG9VNnF5em5hWkMyLV83RENmYVZHOGZjN1lqd2ZqUEwyUXQ4dGx5Qm4yeEp1SVJjWWFXbGx6U1c5U0dZak5hY0V1QzdMd3F0Yllfb2ZrV2JEWWd5bWNnNFE?oc=5)
 
@@ -47,6 +47,14 @@ Source: [The Independent](https://news.google.com/rss/articles/CBMilgFBVV95cUxQY
 2026-12-22
 
 Source: [Labroots](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSm9QNHZzOUJxR2hLOXNNd1RObTc1Sk1Kak1xdldoSzViQ3ozYmZiR2RfUlIyWEJuRVVVQlE5ZzJ4WHdrc2VYT3BUdUI2Ml84SUV0M2x1eThlMkRFMmhvX2o5RnRvNUR3S3E5ZlpmWU5pV2ZvN1VCQ3hRVDk5aTJNYjl1Q1dqUzJBZW9iYlRWNEdhemh3dWlvTTZWMkhVMGtFOU5OX2ZLTktkd9IBrwFBVV95cUxQdGhjUHo3QTNSNk5fNWVZMFRxYll5ZUNydUxYdklYbzd5QWg3UjFpY2Y1emEzdDZxNnhwV2w4S2ZJOWlrMkpYRjc4SmNESGlxNWgwOXltZ0tvTzdRUEg3enZBMXFLNkFjQTJ0alFGY3hIMnU3VWJKQ2NaRXJDblZLT0lyRHlVX2RFOTRscTBqQUJNZ1VCSjVHYl8xQUg4REc0RUV1U0lNTWtyUl91cWlZ?oc=5)
+
+---
+
+### [John Muir Health and Jovive Psychiatry Offer TMS Treatment for Depression and OCD - Contra Costa News](https://news.google.com/rss/articles/CBMivwFBVV95cUxNMHNFbHpfLTRkdGRSQXZBLUNGaUtHTmh2cVp3QV9FNUFQajhzaUNzZ0hBR1loakhENHV6Nnd6ZEJYMEdoZlRYV3l2cHRfRi1JdVluYU83cTI5ZXBmN2NCMF9CWWFvNFMwS1FTMlg4Q09GVDVWMVpYMm5VN3B3YUQ4WlNldUlRQ3hQeGlGR24tMVdJb1A1SHdnVFdIQkh6VnBZWHZKRnZZSjlQTzlsTllHZXd0RkdhTTBIMDVXT3B3TQ?oc=5)
+
+2026-12-22
+
+Source: [Contra Costa News](https://news.google.com/rss/articles/CBMivwFBVV95cUxNMHNFbHpfLTRkdGRSQXZBLUNGaUtHTmh2cVp3QV9FNUFQajhzaUNzZ0hBR1loakhENHV6Nnd6ZEJYMEdoZlRYV3l2cHRfRi1JdVluYU83cTI5ZXBmN2NCMF9CWWFvNFMwS1FTMlg4Q09GVDVWMVpYMm5VN3B3YUQ4WlNldUlRQ3hQeGlGR24tMVdJb1A1SHdnVFdIQkh6VnBZWHZKRnZZSjlQTzlsTllHZXd0RkdhTTBIMDVXT3B3TQ?oc=5)
 
 ---
 

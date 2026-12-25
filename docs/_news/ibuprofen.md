@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ibuprofen. 7 predicted indications."
 permalink: /news/ibuprofen/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 ---
 
 # Ibuprofen News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Ibuprofen?">
-<strong>Ibuprofen</strong> currently has <strong>1 news articles</strong>, with 7 predicted indications.
+<strong>Ibuprofen</strong> currently has <strong>2 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Ibuprofen with the latest he
 <p><a href="{{ '/drugs/ibuprofen/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Urgent warning to Brits taking ibuprofen - 'could be fatal'](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUS05VlQxRVJocmNRamlibVBrYmtucExrcU9BMU9hdmtlWW5zazBvTHczS3lxVUhyakRyMjdwVjJBMzZOTHhyQXdnQkVGYjhyNzFtLUdHdHA2dmdiWllOWUVVNDJ5VFloRnJxLVpnY180NmdJU2pfQUltVEM2eTRaQnBYdVVDOGo0MTJF?oc=5)
+
+2026-12-24 <span class="news-drug-tag">Ibuprofen</span>
+
+<span class="news-basis">Link: “ibuprofen” → the news mentions this drug</span>
+
+Source: [AOL.co.uk](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUS05VlQxRVJocmNRamlibVBrYmtucExrcU9BMU9hdmtlWW5zazBvTHczS3lxVUhyakRyMjdwVjJBMzZOTHhyQXdnQkVGYjhyNzFtLUdHdHA2dmdiWllOWUVVNDJ5VFloRnJxLVpnY180NmdJU2pfQUltVEM2eTRaQnBYdVVDOGo0MTJF?oc=5)
+
+---
 
 ### [Taking ibuprofen daily? Here's a safer way to ease pain - Daily Mail](https://news.google.com/rss/articles/CBMirwFBVV95cUxQSjZFUWhpd2xCZjAyLXZKQVg2WkFySjdjLW1jN0owQ0NjYS1HQ1ZJOURiN1o0Mm5vb0NwZENHSW9jcG5zQzRMdWdPTnRxZERVTXE2YVFiWDI4S1BIcms5Q1NVcTBBVXY4dktKQXZhUXFyOWNJMWtGZ1gtN2g3Y0wxa1dkckFnVVY3b2pyX3lKQkZEZ3RVYjZ1Y09LdUktRUwzRmNFaGEzSlVLU2ZKMVRZ?oc=5)
 

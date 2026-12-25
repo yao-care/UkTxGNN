@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Mazindol. 7 predicted indications."
 permalink: /news/mazindol/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Mazindol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about Mazindol?">
-<strong>Mazindol</strong> currently has <strong>19 news articles</strong>, with 7 predicted indications.
+<strong>Mazindol</strong> currently has <strong>29 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,107 @@ This page combines the AI-predicted indications for Mazindol with the latest hea
 <p><a href="{{ '/drugs/mazindol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (19)
+## Related News (29)
+
+### [Higher ultraprocessed food intake associated with cardiovascular events, cancer, obesity/overweight, and mortality in meta-analysis of 8.8 million adults. - 2 Minute Medicine](https://news.google.com/rss/articles/CBMikAJBVV95cUxPdFJKaEVqLUxxemstQklJeEVfM25HMEJsVWpLNk1tYXJlMW9RdjE2WDE1NlNWSE1mcXlDYjFvZW9xMmxTVnVTQUsyejZ2b1BpNjdEbmxYY1RJbHZsb0p1STY3Z1lWWU1FTWpMdXFDc2tCM1djazhPM2E3TXZTT09kM29pM0xKVHM4cU5RaGRBVlp3SkMyZVN4LUJteXFYMmRKdWVOSnFSdlhsRzgzUE9xcFVXS0hpeWZheDlyZG13NHZpa0J3YXRDamJWd1VjNi00QW1LSzlpLXVadi1fSDdvQkc2bUhPVzFFelZxQU8yanNMSTNiUzNaUEUxbGlDZjRPQlNIYmR5S3ljZ005bXUweA?oc=5)
+
+2026-12-25 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [2 Minute Medicine](https://news.google.com/rss/articles/CBMikAJBVV95cUxPdFJKaEVqLUxxemstQklJeEVfM25HMEJsVWpLNk1tYXJlMW9RdjE2WDE1NlNWSE1mcXlDYjFvZW9xMmxTVnVTQUsyejZ2b1BpNjdEbmxYY1RJbHZsb0p1STY3Z1lWWU1FTWpMdXFDc2tCM1djazhPM2E3TXZTT09kM29pM0xKVHM4cU5RaGRBVlp3SkMyZVN4LUJteXFYMmRKdWVOSnFSdlhsRzgzUE9xcFVXS0hpeWZheDlyZG13NHZpa0J3YXRDamJWd1VjNi00QW1LSzlpLXVadi1fSDdvQkc2bUhPVzFFelZxQU8yanNMSTNiUzNaUEUxbGlDZjRPQlNIYmR5S3ljZ005bXUweA?oc=5)
+
+---
+
+### [Brain cell map points to obesity drugs with fewer nausea-related side effects - Medical Xpress](https://news.google.com/rss/articles/CBMigAFBVV95cUxOS2tfWlNjMWpJX0hwTEtZRGc1b200dEtJY0VIbnR6UmZxcDd4d191aHR2MTc0Yl8xeGVFWDVJUEFwT05iVEdJa2V4OWVzZlVxby00cExUZE1Yb2VERmNWY3NQcThOMHQ5amlHU2RGMWlvQlp1STFxUTg0V194S3k3dg?oc=5)
+
+2026-12-24 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMigAFBVV95cUxOS2tfWlNjMWpJX0hwTEtZRGc1b200dEtJY0VIbnR6UmZxcDd4d191aHR2MTc0Yl8xeGVFWDVJUEFwT05iVEdJa2V4OWVzZlVxby00cExUZE1Yb2VERmNWY3NQcThOMHQ5amlHU2RGMWlvQlp1STFxUTg0V194S3k3dg?oc=5)
+
+---
+
+### [Lilly’s obesity drug Foundayo approved in Japan - The Pharma Letter](https://news.google.com/rss/articles/CBMilAFBVV95cUxPUENwN1h4NFlPRXVvUjN4RWZYOG5qZzZEMnpJN3FhVkRLV25zaVlVa2RUTjZrbS14ZzI4NWVEdGE2SGFtUjMxV0swMnYzaFFoRzcxOENjczRXZnlldjRPQU9FSjBINFA0UWFqVi1WUWI2VFpVbWpkVmk1NkhtNWczRXp4VzVGc20yeUNvX244RjlkeVZT?oc=5)
+
+2026-12-24 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [The Pharma Letter](https://news.google.com/rss/articles/CBMilAFBVV95cUxPUENwN1h4NFlPRXVvUjN4RWZYOG5qZzZEMnpJN3FhVkRLV25zaVlVa2RUTjZrbS14ZzI4NWVEdGE2SGFtUjMxV0swMnYzaFFoRzcxOENjczRXZnlldjRPQU9FSjBINFA0UWFqVi1WUWI2VFpVbWpkVmk1NkhtNWczRXp4VzVGc20yeUNvX244RjlkeVZT?oc=5)
+
+---
+
+### [Skill Checkup: A 56-Year-Old Woman With T2D and Obesity - Medscape Reference](https://news.google.com/rss/articles/CBMisAFBVV95cUxOUVltRmhpRlNqM1pqeFE0Z1FONU9NeEhpLTdmYmdBY2k3WEJlbk1GVHlJQ1RObTJDWEhXTUNUZElYSTlHM0NaeGllVGMybHpKeTVXRWlVYnAwMTc4RXlWQmVUcmtvNkxBTTE2WmdBMW02U2xsN0dXRnc3c285Wlh2emZSUFA2bjU5TkFuVGZrSGdHZzNTamFOc1M1ZmlyNG5SOFJkZDhkd2NXUVZpeV9ETA?oc=5)
+
+2026-12-23 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [Medscape Reference](https://news.google.com/rss/articles/CBMisAFBVV95cUxOUVltRmhpRlNqM1pqeFE0Z1FONU9NeEhpLTdmYmdBY2k3WEJlbk1GVHlJQ1RObTJDWEhXTUNUZElYSTlHM0NaeGllVGMybHpKeTVXRWlVYnAwMTc4RXlWQmVUcmtvNkxBTTE2WmdBMW02U2xsN0dXRnc3c285Wlh2emZSUFA2bjU5TkFuVGZrSGdHZzNTamFOc1M1ZmlyNG5SOFJkZDhkd2NXUVZpeV9ETA?oc=5)
+
+---
+
+### [When rare obesity joins us at the Christmas dinner table - Genetic Obesity News](https://news.google.com/rss/articles/CBMijwFBVV95cUxOcXBtVXNIdzdCZnFSb1J2ZndaRFE2NGwybFVRR3hXaVFWdTQ4TVJPVzBmOURkSWhvakZaMHdsODd0OS1YLVg3bGh2R3NMOGdlZWRuSFlUVkFHMGFoWWh6eElxcEY2YV9UcC02UGx5TWhyQzZ1NWJTcHFfNjktSTczS1lBX2VmOGNwZHdhUlN2SQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [Genetic Obesity News](https://news.google.com/rss/articles/CBMijwFBVV95cUxOcXBtVXNIdzdCZnFSb1J2ZndaRFE2NGwybFVRR3hXaVFWdTQ4TVJPVzBmOURkSWhvakZaMHdsODd0OS1YLVg3bGh2R3NMOGdlZWRuSFlUVkFHMGFoWWh6eElxcEY2YV9UcC02UGx5TWhyQzZ1NWJTcHFfNjktSTczS1lBX2VmOGNwZHdhUlN2SQ?oc=5)
+
+---
+
+### [The muscle problem in obesity drug development - Drug Discovery News](https://news.google.com/rss/articles/CBMijwFBVV95cUxNYnN1XzZfNzZtVTBwMVJJcExGM3RKcFp0aFRRVnBrQUVSdDVwcE5yOFFEMU1EVmxENnlUcjZwNEp6TUVIRFlFWTZCRlBCejdWUUxOMlA3X3g0SS1oNWJXTFJBa1RKYk1wNk1MYWFScFpWOFFzZUNmZG14djhlZGdOcFpuaFNfb0ExcVlWNjJGNA?oc=5)
+
+2026-12-23 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [Drug Discovery News](https://news.google.com/rss/articles/CBMijwFBVV95cUxNYnN1XzZfNzZtVTBwMVJJcExGM3RKcFp0aFRRVnBrQUVSdDVwcE5yOFFEMU1EVmxENnlUcjZwNEp6TUVIRFlFWTZCRlBCejdWUUxOMlA3X3g0SS1oNWJXTFJBa1RKYk1wNk1MYWFScFpWOFFzZUNmZG14djhlZGdOcFpuaFNfb0ExcVlWNjJGNA?oc=5)
+
+---
+
+### [Diabetes Dialogue: Glemway Approval Adds Amylin to Semaglutide for Obesity - HCP Live](https://news.google.com/rss/articles/CBMipAFBVV95cUxQaXR0Z0ZQMVd6bG1xNVo1Z2M2UEIzRU1jWnpRRDgteGNvQjJtSUNLelNyMnB5SDkydmtwZlFxcjc2TXJaeG81b2dHVmlCRTltVUN4cWMyNXZQNVQzZ1RLM1BPT1pNS1lacTFSMFh2RzhJTEZEbHVnY1RpT1k0ai1TdFJKY0VzSEdPLUxsZzlmYnc4RWdSOWNmLXhhOUlHRjNtYzgxQg?oc=5)
+
+2026-12-23 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [HCP Live](https://news.google.com/rss/articles/CBMipAFBVV95cUxQaXR0Z0ZQMVd6bG1xNVo1Z2M2UEIzRU1jWnpRRDgteGNvQjJtSUNLelNyMnB5SDkydmtwZlFxcjc2TXJaeG81b2dHVmlCRTltVUN4cWMyNXZQNVQzZ1RLM1BPT1pNS1lacTFSMFh2RzhJTEZEbHVnY1RpT1k0ai1TdFJKY0VzSEdPLUxsZzlmYnc4RWdSOWNmLXhhOUlHRjNtYzgxQg?oc=5)
+
+---
+
+### [AbbVie licenses China’s Raynovent obesity assets in $2.2 B deal - BioSpectrum Asia](https://news.google.com/rss/articles/CBMisgFBVV95cUxOMFZpUHRFMkx2Z2EwSDdBNWx4Rm5iWFlQQUFWOU1aV2o5a2FvdTluNTlPblRXVlFuY1RBUDkwNmk2X3hlZmFTaEhNcUZrNGFBYm5QbG11cXlXNEE2ZDczNkNBZVNwelMxUE1qZ0hKcmZGQ0I5N0RvR1g4U2hXTS1XMEt2b3VVbXpFTzh0cWEyTFkxNXgtVThTUlZLUVpVZkcwNWFiUTFma3dXQ1N6dS1XMjVR?oc=5)
+
+2026-12-23 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [BioSpectrum Asia](https://news.google.com/rss/articles/CBMisgFBVV95cUxOMFZpUHRFMkx2Z2EwSDdBNWx4Rm5iWFlQQUFWOU1aV2o5a2FvdTluNTlPblRXVlFuY1RBUDkwNmk2X3hlZmFTaEhNcUZrNGFBYm5QbG11cXlXNEE2ZDczNkNBZVNwelMxUE1qZ0hKcmZGQ0I5N0RvR1g4U2hXTS1XMEt2b3VVbXpFTzh0cWEyTFkxNXgtVThTUlZLUVpVZkcwNWFiUTFma3dXQ1N6dS1XMjVR?oc=5)
+
+---
+
+### [SBIO Rebalance Adds Obesity & RNA Catalysts Heading Into 2027 - ETF Database](https://news.google.com/rss/articles/CBMiogFBVV95cUxNWjJmSjZ6azhqblBGTWtxTFpaOS1BODBDYVlfaXpVaDRlaDloVllObW8xM0FYUDR3eWFmc1RLTDdzOE1YRjRqRHBsU1U5YnRrWE9VR0pMSnhjT3FZd1l2VnZuWkVEWnVXbE1CSGRWVGNMTy1fU2xTUzVTT3M1VmxmWGdJU3RBWXF6UHNHWXMySmJpU0lqNEpya0c4YTZocG9rV3c?oc=5)
+
+2026-12-23 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [ETF Database](https://news.google.com/rss/articles/CBMiogFBVV95cUxNWjJmSjZ6azhqblBGTWtxTFpaOS1BODBDYVlfaXpVaDRlaDloVllObW8xM0FYUDR3eWFmc1RLTDdzOE1YRjRqRHBsU1U5YnRrWE9VR0pMSnhjT3FZd1l2VnZuWkVEWnVXbE1CSGRWVGNMTy1fU2xTUzVTT3M1VmxmWGdJU3RBWXF6UHNHWXMySmJpU0lqNEpya0c4YTZocG9rV3c?oc=5)
+
+---
+
+### [Nelson Advisors: Beyond Obesity and Diabetes - Strategic Analysis of Oviva’s Acquisition of HelloBetter](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPdWxXWjZOaWRCVERnVUpGUm9RcEUzLTltNk8wdU81S25KZ3VCa0dGVmZnRTJLRmZObkdtQW10N05JeFExRWNWMmE2TFY1b09oNjBMR3VaUkFEaVNrZVVmQThnS2dGN2E3RVUxam94am84dXd1cWZrU3NyMXF1YUw1eFVHTEo4ZFI5cTk4WXFUR1V5WFlaNk5YVmNOYTFISm9pelI1LVBHdVpCUkZxdVMyOGJpUTNGNXdUdGtDcXF2anVWYmZoWE50Y29NUGtIdnI1UEhxTk9VUQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [https://www.healthcare.digital/](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPdWxXWjZOaWRCVERnVUpGUm9RcEUzLTltNk8wdU81S25KZ3VCa0dGVmZnRTJLRmZObkdtQW10N05JeFExRWNWMmE2TFY1b09oNjBMR3VaUkFEaVNrZVVmQThnS2dGN2E3RVUxam94am84dXd1cWZrU3NyMXF1YUw1eFVHTEo4ZFI5cTk4WXFUR1V5WFlaNk5YVmNOYTFISm9pelI1LVBHdVpCUkZxdVMyOGJpUTNGNXdUdGtDcXF2anVWYmZoWE50Y29NUGtIdnI1UEhxTk9VUQ?oc=5)
+
+---
 
 ### [FDA Approves New Class of Obesity Drug - MedPage Today](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5hVnAwWkNId0tZRVA0RHRRNTJiVDVxY3lwamF6TVdfT1pRYlhWMDVUSUo5a3RUeFlFU3YtWHVZMVRfX1A3N25CM19WWEROYndaM0N0ZnRLSW9BM2x3UEJpaWdtYnlNeWlJ?oc=5)
 

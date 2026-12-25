@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Podophyllotoxin. 9 predicted indications."
 permalink: /news/podophyllotoxin/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 ---
 
 # Podophyllotoxin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Podophyllotoxin?">
-<strong>Podophyllotoxin</strong> currently has <strong>5 news articles</strong>, with 9 predicted indications.
+<strong>Podophyllotoxin</strong> currently has <strong>6 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Podophyllotoxin with the lat
 <p><a href="{{ '/drugs/podophyllotoxin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [Jiangsu Kuangshun Photosensitivity New Material Stock Co. Ltd. Class A Market Cap – SZSE:300537](https://news.google.com/rss/articles/CBMiekFVX3lxTE5ST3JwWDU4REZmdU1ISEpOSmpQLVJhWmtpbllId05YZ2ljRlJ1ZU5hYUZ5alFqTFNGaDlOMzVIODRCRTVPQXViRHAtb19sUy1PM29zMzR1bi1kVTkwcGhTdEJwbDNraHRZRUN2QzhUbjdnTWtscURUWkpR?oc=5)
+
+2026-12-23 <span class="news-indication-tag">photosensitivity</span>
+
+<span class="news-basis">Link: “photosensitivity” → predicted indication “photosensitivity disease” (L5)</span>
+
+Source: [TradingView](https://news.google.com/rss/articles/CBMiekFVX3lxTE5ST3JwWDU4REZmdU1ISEpOSmpQLVJhWmtpbllId05YZ2ljRlJ1ZU5hYUZ5alFqTFNGaDlOMzVIODRCRTVPQXViRHAtb19sUy1PM29zMzR1bi1kVTkwcGhTdEJwbDNraHRZRUN2QzhUbjdnTWtscURUWkpR?oc=5)
+
+---
 
 ### [‘Saturday Night Live’ Called Out for Playing Fast-and-Loose with Photosensitivity Precautions](https://news.google.com/rss/articles/CBMizwFBVV95cUxOa0pyR0ZSWjZPcnVVd1hXdTlpMENITWJ4aGU0WVY5YV8wSmZXSkJxTkNFbEZyVUJZYm5sVXpsdEhGZVZ5RG9ETkY5SkdjTlcwWkUwSV9aQ3hEbk55QmhxOFh5SmVZQVl6SW5vdzFhUXVVejcwOUZmU0NWNkJCb2FmcDFGbUhCcU9CQ1lObW56YTIxOHhISzBRQjNNc3lIdThTUkdBYTRFYVJiS19MTTdnZUllTk9RY0wwd083QTMySlFJcjF0NlUtTl9vdnYxdnM?oc=5)
 
@@ -49,7 +59,7 @@ This page combines the AI-predicted indications for Podophyllotoxin with the lat
 
 <span class="news-basis">Link: “photosensitivity” → predicted indication “photosensitivity disease” (L5)</span>
 
-Source: [Cracked.com](https://news.google.com/rss/articles/CBMizwFBVV95cUxOa0pyR0ZSWjZPcnVVd1hXdTlpMENITWJ4aGU0WVY5YV8wSmZXSkJxTkNFbEZyVUJZYm5sVXpsdEhGZVZ5RG9ETkY5SkdjTlcwWkUwSV9aQ3hEbk55QmhxOFh5SmVZQVl6SW5vdzFhUXVVejcwOUZmU0NWNkJCb2FmcDFGbUhCcU9CQ1lObW56YTIxOHhISzBRQjNNc3lIdThTUkdBYTRFYVJiS19MTTdnZUllTk9RY0wwd083QTMySlFJcjF0NlUtTl9vdnYxdnM?oc=5) · [Yahoo](https://news.google.com/rss/articles/CBMikgFBVV95cUxPdndCTG5Tdk5oc3ptOS1jbXJLYlRuWkJNV3VzMkJ5TFJQT1RNeE4yZmRZdE54MUtpWG9pa2JxR3BLYVZHODhSaWR6SFpGV0tiUVM3YWJmenRuaEdqZnlTVTVXYmRwd01MNGVqcXI1OUpVbmVpTnNXYldZM0VFM2txNWtHcDZDU0dZMkNzYUduTFpYZw?oc=5)
+Source: [Cracked.com](https://news.google.com/rss/articles/CBMizwFBVV95cUxOa0pyR0ZSWjZPcnVVd1hXdTlpMENITWJ4aGU0WVY5YV8wSmZXSkJxTkNFbEZyVUJZYm5sVXpsdEhGZVZ5RG9ETkY5SkdjTlcwWkUwSV9aQ3hEbk55QmhxOFh5SmVZQVl6SW5vdzFhUXVVejcwOUZmU0NWNkJCb2FmcDFGbUhCcU9CQ1lObW56YTIxOHhISzBRQjNNc3lIdThTUkdBYTRFYVJiS19MTTdnZUllTk9RY0wwd083QTMySlFJcjF0NlUtTl9vdnYxdnM?oc=5)
 
 ---
 
