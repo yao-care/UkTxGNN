@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Daptomycin with the latest h
 <ul>
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (9)</strong>:<ul>
-<li class="indication-matched">osteoarthritis<span class="indication-tag">📰 osteoarthritis</span></li>
+<li class="indication-matched">osteoarthritis<span class="indication-tag">📰 arthritis</span></li>
 <li class="indication-matched">rheumatoid arthritis<span class="indication-tag">📰 rheumatoid arthritis</span></li>
 <li class="indication-matched">gout<span class="indication-tag">📰 gout</span></li>
 <li>pseudoachondroplasia</li>
@@ -53,6 +53,16 @@ Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxPNHNa
 
 ---
 
+### [Top 5 youngest athletes who made headlines in 2026: Lamine Yamal, Max Dowman and Gout Gout lead the list - Sports Tiger](https://news.google.com/rss/articles/CBMilAFBVV95cUxOTzlmbmVCWFNnVEpITGRaUk1ObkgzR1NMVEFFdkJRSElCUXBWQUpaNUhKczFWLW8wTlBNWlRmR0JGLWJnbFNrYVlaeDA4QS1GOHVqYi1BR3BCU051ZHRKb01ObUVtSWxlRHVOb0RxM2E3RnNMN2RMSFlfT2M4SS0wTnhtVlA5ZU1FQnRoWDlhdmdab3Bs?oc=5)
+
+2026-12-24 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
+
+Source: [Sports Tiger](https://news.google.com/rss/articles/CBMilAFBVV95cUxOTzlmbmVCWFNnVEpITGRaUk1ObkgzR1NMVEFFdkJRSElCUXBWQUpaNUhKczFWLW8wTlBNWlRmR0JGLWJnbFNrYVlaeDA4QS1GOHVqYi1BR3BCU051ZHRKb01ObUVtSWxlRHVOb0RxM2E3RnNMN2RMSFlfT2M4SS0wTnhtVlA5ZU1FQnRoWDlhdmdab3Bs?oc=5)
+
+---
+
 ### [Russia’s Sechenov University unveils intra-articular drug delivery system for osteoarthritis - Новости GxP](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNLXcxWW1LUXZ3cXhsenBYUWlpUGpQV3VrMWFRUUFVQ1ZBcUJLaE5EcWhobFVLSW94MzFwZ3lSSlFiZURJc1VfdVlRaEJvOXpycW96XzB6SFNNS3BoVHV0UE8wWXZOa1I2eS1vNzNjVkhtR0ZwblRLMHk3WXN3VkJuSEgzOVM4Z2VUUXFPVlVBd1VtNng4aENrYnhNSk01LWZlQTZVd0JJVlNWbkJsMHBoQ1lpV1dxQjVscDN5UmZmUXTSAcABQVVfeXFMTS13MVltS1F2d3F4bHpwWFFpaVBqUFd1azFhUVFBVUNWQXFCS2hORHFoaGxVS0lveDMxcGd5UkpRYmVESXNVX3VZUWhCbzl6cnFvel8wekhTTUtwaFR1dFBPMFl2TmtSNnktbzczY1ZIbUdGcG5USzB5N1lzd1ZCbkhIMzlTOGdlVFFxT1ZVQXdVbTZ4OGhDa2J4TUpNNS1mZUE2VXdCSVZTVm5CbDBwaENZaVdXcUI1bHAzeVJmZlF0?oc=5)
 
 2026-12-24 <span class="news-indication-tag">osteoarthritis</span>
@@ -73,6 +83,36 @@ Source: [스포츠조선](https://news.google.com/rss/articles/CBMigAFBVV95cUxNU
 
 ---
 
+### [Black beans and foods suitable for people with gout](https://news.google.com/rss/articles/CBMioAFBVV95cUxPb0VTQll3VGxYWmN4T3ZibG1xSi1mc01PTUpPTGxHOVF3aGpnUmpLSHR2eTFlZlZXblZQTk9ReFZtcHNQcDh4bFdPSGFjMXBJRzlNd1lWMERYYVN6RkRMTGw0Y25VeV9XNWwwSVpsenhsLVg3TmJjV1dxakI2RktpeEgwNTFOMlprWW12OUdvRHpjZHJLb2pBb1JQR1pHX2d6?oc=5)
+
+2026-12-24 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
+
+Source: [Laodong.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxPb0VTQll3VGxYWmN4T3ZibG1xSi1mc01PTUpPTGxHOVF3aGpnUmpLSHR2eTFlZlZXblZQTk9ReFZtcHNQcDh4bFdPSGFjMXBJRzlNd1lWMERYYVN6RkRMTGw0Y25VeV9XNWwwSVpsenhsLVg3TmJjV1dxakI2RktpeEgwNTFOMlprWW12OUdvRHpjZHJLb2pBb1JQR1pHX2d6?oc=5)
+
+---
+
+### [Alcohol's Age-Specific Health Risks: Brain Damage in Teens and Older Adults, Gout in 20s and 30s, Chronic Disease in 40s and 50s](https://news.google.com/rss/articles/CBMiigFBVV95cUxNd2FLS3Rta3FuVWRMVDJoSDQ2YTlHc0RSTU9RUl90NTZGQjZzQWJIWi14VjJ6T0Y2eHJXQzNrLVg4amJtdGQtd1NSYzNlNmE3dmZ1RlY3cEllTkZtcWl2cjJ5Y1UyclFLbnc4OURLSHJEV1NLc0RYczFwcnN0MmdhSzVrS3hmT2UxMGc?oc=5)
+
+2026-12-24 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxNd2FLS3Rta3FuVWRMVDJoSDQ2YTlHc0RSTU9RUl90NTZGQjZzQWJIWi14VjJ6T0Y2eHJXQzNrLVg4amJtdGQtd1NSYzNlNmE3dmZ1RlY3cEllTkZtcWl2cjJ5Y1UyclFLbnc4OURLSHJEV1NLc0RYczFwcnN0MmdhSzVrS3hmT2UxMGc?oc=5)
+
+---
+
+### [Cold season gout: 7 care tips to help reduce pain and control uric acid](https://news.google.com/rss/articles/CBMivwFBVV95cUxOMkJpRElaVGRFT0VxTTZhSTZhZV9CVjRvRjhwYkFLRVVzci00N3JvTmNhcWFSaV80Qy1JMV9xQUFpalFUYW40d2FmdFBhTG5oSmpLTEVtd050S0UxdFRGVDZrVm1JVUw4T1JFNXJZQ1JjTEdXZ0dndzU2ajBhSlNyQVhOM0FLQUc1RjUyZ05wOHRYXzNvSU0xZHhOMnp0bWFJZmZnWU1qQWpvMnJQZjIybjhOejRJQzFHc1laYlY1MA?oc=5)
+
+2026-12-23 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
+
+Source: [Laodong.vn](https://news.google.com/rss/articles/CBMivwFBVV95cUxOMkJpRElaVGRFT0VxTTZhSTZhZV9CVjRvRjhwYkFLRVVzci00N3JvTmNhcWFSaV80Qy1JMV9xQUFpalFUYW40d2FmdFBhTG5oSmpLTEVtd050S0UxdFRGVDZrVm1JVUw4T1JFNXJZQ1JjTEdXZ0dndzU2ajBhSlNyQVhOM0FLQUc1RjUyZ05wOHRYXzNvSU0xZHhOMnp0bWFJZmZnWU1qQWpvMnJQZjIybjhOejRJQzFHc1laYlY1MA?oc=5)
+
+---
+
 ### [Exercise May Be the Best First-Line Treatment for Osteoarthritis, Experts Say](https://news.google.com/rss/articles/CBMipgFBVV95cUxNYkpQVFZ1S1hWY0VjZVRaVm95cTdsSEZEUE9JUjZuUjV1eHZmcU9kSVhPWXdmcWdKRG5Dcm5EaVBUM0dfa3dvTE9hSURvNTJmaTVacGp5V210OG9rOG1UY3diWGJQVC1MNEZ6b05jRkFsV0lpWkoyeGdYdWNUajRkMHpMaV80VlRubTc2emIyYkpvUEtTSzN6SEIyQ21fV25aLXVFUmV3?oc=5)
 
 2026-12-23 <span class="news-indication-tag">osteoarthritis</span>
@@ -80,6 +120,26 @@ Source: [스포츠조선](https://news.google.com/rss/articles/CBMigAFBVV95cUxNU
 <span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
 
 Source: [SSBCrack](https://news.google.com/rss/articles/CBMipgFBVV95cUxNYkpQVFZ1S1hWY0VjZVRaVm95cTdsSEZEUE9JUjZuUjV1eHZmcU9kSVhPWXdmcWdKRG5Dcm5EaVBUM0dfa3dvTE9hSURvNTJmaTVacGp5V210OG9rOG1UY3diWGJQVC1MNEZ6b05jRkFsV0lpWkoyeGdYdWNUajRkMHpMaV80VlRubTc2emIyYkpvUEtTSzN6SEIyQ21fV25aLXVFUmV3?oc=5)
+
+---
+
+### [Young Gout Patients Face Higher Kidney and Bladder Cancer Risk](https://news.google.com/rss/articles/CBMijAFBVV95cUxQejVJNl83NkNGUDF2dlNMSnd5NkM4WV9nNXNXaUFHWXdmeUs3bkJDR1NtQ3ZyTEZBSzZsdnpxSURUY05ES3NZNGhqQ2liWTI2VXQ2ZFc5NzVpVlZwREtFSmFGQjNMWmxVSGdjdk1hdFY5Z0d6eHJidlFoS0xmenVDNFJUS2VtWWtYR1cxVg?oc=5)
+
+2026-12-23 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
+
+Source: [조선일보](https://news.google.com/rss/articles/CBMijAFBVV95cUxQejVJNl83NkNGUDF2dlNMSnd5NkM4WV9nNXNXaUFHWXdmeUs3bkJDR1NtQ3ZyTEZBSzZsdnpxSURUY05ES3NZNGhqQ2liWTI2VXQ2ZFc5NzVpVlZwREtFSmFGQjNMWmxVSGdjdk1hdFY5Z0d6eHJidlFoS0xmenVDNFJUS2VtWWtYR1cxVg?oc=5)
+
+---
+
+### [Winkler staying busy despite recent battle with gout - Gulf Breeze News](https://news.google.com/rss/articles/CBMimgFBVV95cUxQS1hmTm9DblB2Y1A1S1RlNnpSODhoS3JibjJaTlV3azJIRl82SEZxVURvb1RqZHIwTkxFNEluQXdXN09GUmRnY3lVLUVwUTFYVU5KanBTVWY4MUJmZnhucUVaLTI4ZXVwVlM1bkNNNE15V1FHdnBPeTd5NzNsNHF6dXkzZlZtSGczS1RESDI3T1ltT3ZuV1pJUGJR?oc=5)
+
+2026-12-23 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
+
+Source: [Gulf Breeze News](https://news.google.com/rss/articles/CBMimgFBVV95cUxQS1hmTm9DblB2Y1A1S1RlNnpSODhoS3JibjJaTlV3azJIRl82SEZxVURvb1RqZHIwTkxFNEluQXdXN09GUmRnY3lVLUVwUTFYVU5KanBTVWY4MUJmZnhucUVaLTI4ZXVwVlM1bkNNNE15V1FHdnBPeTd5NzNsNHF6dXkzZlZtSGczS1RESDI3T1ltT3ZuV1pJUGJR?oc=5)
 
 ---
 
@@ -480,66 +540,6 @@ Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi0AFBVV95cUx
 <span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5); “arthritis” → predicted indication “osteoarthritis” (L5)</span>
 
 Source: [파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBwVmxmT1R2ejJBMWR1ZGNMUVZ3UHk0R2VhUG80bzhmV0tyeDZFZlFmRHo3N2xpempKb1NXTEhtajBRalFlY2hhcjNBV0dBNXQzeXptTWYteEM?oc=5)
-
----
-
-### [Data Support Genetic Variant Screening Before Starting Allopurinol for Gout - MedPage Today](https://news.google.com/rss/articles/CBMidEFVX3lxTE11WlRXYVNRTWZQT0ttNjRDaVI3TGxkaFkzN0JHb05NQ1dBbXFqUWZtNVp5YkptWGo4Vk5CVXZGTEUxWk1IdmdiSnVNbHZvclVkVmVBeVZ3cFFKWE5sa0pHdEp4SWVfUmVQbUZyTmdCLUFzVVB2?oc=5)
-
-2026-12-09 <span class="news-drug-tag">Allopurinol</span> <span class="news-indication-tag">gout</span>
-
-<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
-
-Source: [MedPage Today](https://news.google.com/rss/articles/CBMidEFVX3lxTE11WlRXYVNRTWZQT0ttNjRDaVI3TGxkaFkzN0JHb05NQ1dBbXFqUWZtNVp5YkptWGo4Vk5CVXZGTEUxWk1IdmdiSnVNbHZvclVkVmVBeVZ3cFFKWE5sa0pHdEp4SWVfUmVQbUZyTmdCLUFzVVB2?oc=5)
-
----
-
-### [Methicillin-Resistant Staphylococcus aureus Bacteremia and Septic Arthritis Complicated by Eustachian Valve Endocarditis in a Neonate](https://news.google.com/rss/articles/CBMiggJBVV95cUxQVC14NGpVWEk0NU9WYk4wMks2NjI0OUlJYWFLQkk5YmJRQ0JhWmU1V0RoLWJYM1otbGY3TTlFWmpsZFdoOTV2T0xPM2pUZm5EQTJyWjBwdlM0d2dKa2liNjNFNzhlc3lyRnZaVjRNWm1LVzNHZ19vbTMwYmh4UHVZVC1NeXdyekNjZjFfeDFsX2Q1UkY5Tl9XUkdxNHFISFJGUFZpakFqSlRqZlZFdDVIQzNoXzNjcGZQVVRmcFJHTkFVNDMzRUtnVlF2MV9UMUNDaXNmRm1JMGNRekE0WS16R0F0RDhKaGRSVFhrYjZ4a0NER1BNTEhsSWVpLWtlMmxwY2c?oc=5)
-
-2026-12-06 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">septic arthritis</span> <span class="news-indication-tag">endocarditis</span>
-
-<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMiggJBVV95cUxQVC14NGpVWEk0NU9WYk4wMks2NjI0OUlJYWFLQkk5YmJRQ0JhWmU1V0RoLWJYM1otbGY3TTlFWmpsZFdoOTV2T0xPM2pUZm5EQTJyWjBwdlM0d2dKa2liNjNFNzhlc3lyRnZaVjRNWm1LVzNHZ19vbTMwYmh4UHVZVC1NeXdyekNjZjFfeDFsX2Q1UkY5Tl9XUkdxNHFISFJGUFZpakFqSlRqZlZFdDVIQzNoXzNjcGZQVVRmcFJHTkFVNDMzRUtnVlF2MV9UMUNDaXNmRm1JMGNRekE0WS16R0F0RDhKaGRSVFhrYjZ4a0NER1BNTEhsSWVpLWtlMmxwY2c?oc=5)
-
----
-
-### [Methicillin-Resistant Staphylococcus aureus Bacteremia and Septic Arthritis Complicated by Eustachian Valve Endocarditis in a Neonate](https://news.google.com/rss/articles/CBMimwJBVV95cUxNSkhRXzVndzY0cW1Fem5QTlVNTHVLanQxTXRVUDF6YlUtX1M3S2JqeW9NUkpxVTM2b3lTYjJ5ZFdfOEJKMkZlLVJ4R2JMZHNib2tEZU5OVnJ1Q3NpSk9uTFRfVk93ZFFJR3A5UkcxRG5GOXpWSmZ6RWsza2hlVFpIMS1vd2Vwb0FyekJMbjg3eHdRY0ZlYUFsbTh2NGFRaWhtX3BUMnZ6akxSWWctTUdHREtsZFhsdzdldVNVQVZfMW1DSF9WRGJwWS13X1Rkd2hZcjI3MWpYQUFUMWZCb3RJNFpHTF9QV3dUREV3UEs3MXUxZTBTUHhlYVFCTy0xeURnM1dHM2hXTF9HQ2I0XzFPMEJoVC1WVFpIX1hr?oc=5)
-
-2026-12-06 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">septic arthritis</span> <span class="news-indication-tag">endocarditis</span>
-
-<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMimwJBVV95cUxNSkhRXzVndzY0cW1Fem5QTlVNTHVLanQxTXRVUDF6YlUtX1M3S2JqeW9NUkpxVTM2b3lTYjJ5ZFdfOEJKMkZlLVJ4R2JMZHNib2tEZU5OVnJ1Q3NpSk9uTFRfVk93ZFFJR3A5UkcxRG5GOXpWSmZ6RWsza2hlVFpIMS1vd2Vwb0FyekJMbjg3eHdRY0ZlYUFsbTh2NGFRaWhtX3BUMnZ6akxSWWctTUdHREtsZFhsdzdldVNVQVZfMW1DSF9WRGJwWS13X1Rkd2hZcjI3MWpYQUFUMWZCb3RJNFpHTF9QV3dUREV3UEs3MXUxZTBTUHhlYVFCTy0xeURnM1dHM2hXTF9HQ2I0XzFPMEJoVC1WVFpIX1hr?oc=5)
-
----
-
-### [Conditional TERT Expression Reduces Cartilage Degradation in a Mouse Osteoarthritis Model](https://news.google.com/rss/articles/CBMitAFBVV95cUxPSVJySllIejZzQTRlR2MzYVlCZy1pb2owNjZPQ093NTI4eHR6ZnIwX3lrM0VUemR3a3g3RXJQRklHU2swYTVxN2xHRVZxa3BJdDFtVW94bDVkMGVGb0VSeXJ3SG5SMkJrbW9mTkdEMHo5VTVOLXJkUUhyQkFaR2h2akw0Ukw2S3dqck12WW95OW50QlZCUWh4NDdURGk1T3ZXbEJneXgwTUllMHRxVkcwM0c5Z3I?oc=5)
-
-2026-12-05 <span class="news-indication-tag">osteoarthritis</span>
-
-<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMitAFBVV95cUxPSVJySllIejZzQTRlR2MzYVlCZy1pb2owNjZPQ093NTI4eHR6ZnIwX3lrM0VUemR3a3g3RXJQRklHU2swYTVxN2xHRVZxa3BJdDFtVW94bDVkMGVGb0VSeXJ3SG5SMkJrbW9mTkdEMHo5VTVOLXJkUUhyQkFaR2h2akw0Ukw2S3dqck12WW95OW50QlZCUWh4NDdURGk1T3ZXbEJneXgwTUllMHRxVkcwM0c5Z3I?oc=5)
-
----
-
-### [Even if gout patients only eat vegetables in hot pot broth, they still risk a relapse.](https://news.google.com/rss/articles/CBMilAFBVV95cUxQYndrc3ZlbnBnOTYwanZFNXVpUWZaNFR0aHM0TG9nRElHa0VjbkhDbGVXV2M1NU9hSnNRRHRDdlVXTmQ4S0dZZHlRU0VvdC1mRTFMdHpZVW1ncWVTanEyVGZrOTZKUjlwWlpRY1pkdHhMTkJWbkdFZDJZS1FxbEdiS05rUWdsdnVUT3padmFCMGFVWkpB?oc=5)
-
-2026-12-05 <span class="news-indication-tag">gout</span>
-
-<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxQYndrc3ZlbnBnOTYwanZFNXVpUWZaNFR0aHM0TG9nRElHa0VjbkhDbGVXV2M1NU9hSnNRRHRDdlVXTmQ4S0dZZHlRU0VvdC1mRTFMdHpZVW1ncWVTanEyVGZrOTZKUjlwWlpRY1pkdHhMTkJWbkdFZDJZS1FxbEdiS05rUWdsdnVUT3padmFCMGFVWkpB?oc=5)
-
----
-
-### [Gout research leads to uncovering of Hawaiʻi’s health disparities - John A. Burns School of Medicine](https://news.google.com/rss/articles/CBMigwFBVV95cUxNdGktMm9VNWs2aE5zemVpNlFQUTl4Y1hKWEs2bHpPN2ozY0lFNVR5X1RjS0F3dXFKWnpmRnFkN2dSVjVaTHRtUkRYT0YtSGVqaUkweFQ0UWJsOWZkNUNuSnBIajFjeEtzaW5ObmVMMVlkcEctZVlabXM3MlJxMWJVQ2RFQQ?oc=5)
-
-2026-12-05 <span class="news-indication-tag">gout</span>
-
-<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
-
-Source: [John A. Burns School of Medicine](https://news.google.com/rss/articles/CBMigwFBVV95cUxNdGktMm9VNWs2aE5zemVpNlFQUTl4Y1hKWEs2bHpPN2ozY0lFNVR5X1RjS0F3dXFKWnpmRnFkN2dSVjVaTHRtUkRYT0YtSGVqaUkweFQ0UWJsOWZkNUNuSnBIajFjeEtzaW5ObmVMMVlkcEctZVlabXM3MlJxMWJVQ2RFQQ?oc=5)
 
 ---
 

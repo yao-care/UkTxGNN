@@ -182,6 +182,16 @@ Source: [Contemporary Pediatrics](https://news.google.com/rss/articles/CBMivAFBV
 
 ---
 
+### [A man with asthma, ulcer, and hernia was mobilized without proper medical examination: the court canceled the MMC conclusion but not the conscription - Судово-юридична газета](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNOEtkVWI4Q2h6YkUyOVJYdUljcThfZmZKUV9XR1dTbm4wZHJUdDZpSm5vRHd4NlpYa3QySnlWaFJIblNfS0xtanIyN1Z3ZWx4cnY0V09MTklRLUtoSjRFa2l4dUxGeHJEcjhYSGtRcEtfazRFWHVZQV9lTnQ0OVo3cEQyeVEzUnhnci1DVVRITlNFdU5qc0x5OE1md3ZwY3RTMllsODNtZGRJTG95UU9CbmVmTW9ub0x1VjhXWFFtbGRWM1FyaDNTUHdpOHg2YUhnM3JWOUlGRHJpNFk5bHpoc0EyamFkS2ppTzhoY2hHcGF5LUF0Tld3QzZB?oc=5)
+
+2026-12-18 <span class="news-indication-tag">asthma</span> <span class="news-indication-tag">ulcer</span>
+
+<span class="news-basis">Link: “ulcer” → predicted indication “peptic ulcer disease” (L5)</span>
+
+Source: [Судово-юридична газета](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNOEtkVWI4Q2h6YkUyOVJYdUljcThfZmZKUV9XR1dTbm4wZHJUdDZpSm5vRHd4NlpYa3QySnlWaFJIblNfS0xtanIyN1Z3ZWx4cnY0V09MTklRLUtoSjRFa2l4dUxGeHJEcjhYSGtRcEtfazRFWHVZQV9lTnQ0OVo3cEQyeVEzUnhnci1DVVRITlNFdU5qc0x5OE1md3ZwY3RTMllsODNtZGRJTG95UU9CbmVmTW9ub0x1VjhXWFFtbGRWM1FyaDNTUHdpOHg2YUhnM3JWOUlGRHJpNFk5bHpoc0EyamFkS2ppTzhoY2hHcGF5LUF0Tld3QzZB?oc=5)
+
+---
+
 ### [Jessica McCabe makes 'How to ADHD' with the help of these digital organization tools](https://news.google.com/rss/articles/CBMigwFBVV95cUxOS1RPQXJYT0pMeWFDY0VvQkZzbjdQaWlBRTdoQnBoeEFDR2RsMWtZRHQyS3M0ZTJYNzBCdUtMN3BjbUdIVjhMSTh2U2tTUG9UcWZaeFhXdU5Xb3FkX3VxaWI3RTN6YUQ4SzhBVUhVRUZrUDdFa1J6WjNzVzNPdWEyQUljNA?oc=5)
 
 2026-12-18 <span class="news-indication-tag">ADHD</span>
@@ -529,16 +539,6 @@ Source: [EIN Presswire](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOQ01
 <span class="news-basis">Link: “ulcer” → predicted indication “peptic ulcer disease” (L5)</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMiowFBVV95cUxNTjhaSUdVOElPN1BLdzc3NkNkTVBXNHVEajNUekxZQmFNUzc3a3pnMjV2bU1kVVhlbHZlekw4LVU2dl9uV25CdzdkYTVrRUg4RDBXUEpDNlFPNHZHQWM0el93azZVSWdxb1RjZmlWOHJXXzctSnlhemlHMU9NMTlZOXRiNjlvODBTUHI1ZFlvYXJRMXZNZXRNVnppZW1WOERHbnln?oc=5)
-
----
-
-### [Duodenal Ulcer Treatment Market Report Focuses on Key Segments, Regional Developments, and Leading Competitors - EIN Presswire](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNSWkyU2dGN2k5RXJsRDJPMHRpenVabTJzZzIyaWdxa09pT29mMXpIOG1Ud3NGNFdNSHMyMmxaaW5hUWZUQzBHOFFyNEVPZVYxd21sbjZvZ3pzOVkxUlFRNEg4MzlSSktjU0QtamhBZlNpYUxuVnMwVHdPU1ppTFFKajh2TW5xbnpnRU9IQ1poclFSTzY1bkJKOGpoWVRQeXFrVHo5czdqTmZtaklHbmRxMXNONnhQVU5WSG13ZFFLMHNkOThDNlFaOTFNbFBIbWZEemVVMTlGazZvX195V2Jiak1keGVJeGlmdXlr?oc=5)
-
-2026-12-02 <span class="news-indication-tag">ulcer</span>
-
-<span class="news-basis">Link: “ulcer” → predicted indication “peptic ulcer disease” (L5)</span>
-
-Source: [EIN Presswire](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNSWkyU2dGN2k5RXJsRDJPMHRpenVabTJzZzIyaWdxa09pT29mMXpIOG1Ud3NGNFdNSHMyMmxaaW5hUWZUQzBHOFFyNEVPZVYxd21sbjZvZ3pzOVkxUlFRNEg4MzlSSktjU0QtamhBZlNpYUxuVnMwVHdPU1ppTFFKajh2TW5xbnpnRU9IQ1poclFSTzY1bkJKOGpoWVRQeXFrVHo5czdqTmZtaklHbmRxMXNONnhQVU5WSG13ZFFLMHNkOThDNlFaOTFNbFBIbWZEemVVMTlGazZvX195V2Jiak1keGVJeGlmdXlr?oc=5)
 
 ---
 

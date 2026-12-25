@@ -3,9 +3,9 @@ layout: default
 title: "fibro (fibromyalgia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about fibro (fibromyalgia). 11 articles, 4 related drugs."
+description: "Health news about fibro (fibromyalgia). 13 articles, 4 related drugs."
 permalink: /news/fibromyalgia/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-25
 ---
 
 # fibro (fibromyalgia) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about fibro (fibromyalgia)?">
-<strong>fibro (fibromyalgia)</strong> currently has <strong>11 news articles</strong> and 4 related drugs.
+<strong>fibro (fibromyalgia)</strong> currently has <strong>13 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,23 @@ This page brings together the latest health news about “fibro” and lists the
 </ul>
 </div>
 
-## Related News (11)
+## Related News (13)
+
+### [Tonix’s TONMYA Fibromyalgia Treatment Expands Medicare Coverage to 48 Million Lives - citybuzz -](https://news.google.com/rss/articles/CBMiugFBVV95cUxNQ3RZRlVacmVjVE1nUFdHWlpuSEhPZEdhMnNDVFp3dE5sNXpaeFF6WWJQN0hzRHNvU2lZMzk5YXg2VWRfR1hfdDJiaUZnbzByVFQtVDBBX2hzakVMZXlZb1JEVnVLMC03UW5EVDVqSGo3bzNVbDA5QjNUZm9mRzVUdkVMU2ZiVzJ4SG5NRjV0N0NjcTh3QnZVNTJoeDFWY3dybnpITUJidVppeFJJVjNvQUpFX2p3dk9kMkE?oc=5)
+
+2026-12-24
+
+Source: [citybuzz -](https://news.google.com/rss/articles/CBMiugFBVV95cUxNQ3RZRlVacmVjVE1nUFdHWlpuSEhPZEdhMnNDVFp3dE5sNXpaeFF6WWJQN0hzRHNvU2lZMzk5YXg2VWRfR1hfdDJiaUZnbzByVFQtVDBBX2hzakVMZXlZb1JEVnVLMC03UW5EVDVqSGo3bzNVbDA5QjNUZm9mRzVUdkVMU2ZiVzJ4SG5NRjV0N0NjcTh3QnZVNTJoeDFWY3dybnpITUJidVppeFJJVjNvQUpFX2p3dk9kMkE?oc=5)
+
+---
+
+### [Fibromat (M) Bhd. Market Cap – MYX:FIBRO](https://news.google.com/rss/articles/CBMid0FVX3lxTE5VV0ZmYTdySlNfT2d2MFFQWHZUTm9tNG41X2k5TzFhbFBJSnI4S2ZBa0szZEg4RTAxNWN5SjJkdEduQmV4THBDMHEydVgza3NyWkNkaWxVRXN6anZHclVHTVVGTVg5RnZ2b1JwaGpQRGlyWnp3QXdv?oc=5)
+
+2026-12-22
+
+Source: [TradingView](https://news.google.com/rss/articles/CBMid0FVX3lxTE5VV0ZmYTdySlNfT2d2MFFQWHZUTm9tNG41X2k5TzFhbFBJSnI4S2ZBa0szZEg4RTAxNWN5SjJkdEduQmV4THBDMHEydVgza3NyWkNkaWxVRXN6anZHclVHTVVGTVg5RnZ2b1JwaGpQRGlyWnp3QXdv?oc=5)
+
+---
 
 ### [Women With Fibromyalgia Show Higher Brain Morphometric Similarity](https://news.google.com/rss/articles/CBMilAFBVV95cUxOeGZGZkl6UDhUTDB5dERDWXMxX1EwSk1nUnotTWZMUmJ0dGpVUm9NU2NiTUtGZzlTMjR3WmpmU2dtUDBrVEtmZGt1WWQxaHUxTHRENnd0UE45NlVPNGgyYlNhUG82TTd2c1lzaVJJX3lKNEtXNjZLQmVhLXFsZXZMRU5mYnNDa0piSEt1MEJuQlROMkp3?oc=5)
 

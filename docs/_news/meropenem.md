@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Meropenem. 7 predicted indications."
 permalink: /news/meropenem/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-25
 ---
 
 # Meropenem News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Meropenem?">
-<strong>Meropenem</strong> currently has <strong>18 news articles</strong>, with 7 predicted indications.
+<strong>Meropenem</strong> currently has <strong>19 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Meropenem with the latest he
 <p><a href="{{ '/drugs/meropenem/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (18)
+## Related News (19)
+
+### [Gastro, gonorrhoea and the bugs that made NSW sick in 2026](https://news.google.com/rss/articles/CBMihAFBVV95cUxOcHlmOVczRW5mQjRKNERnazJSZWRWUW5YZk0tbFhQbExsS0QtT3h4Qnl3N3FXend3bEhfZkdvc1JjMjZCYjJGTWhGR0h3RUkxcGFuQWQtNUpoeFFXVDAyV0EyUEJUUktGVUZyZnA3OWxGeXY2VEpDODYtM01WLTNGaDc1SkQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">gonorrhoea</span>
+
+<span class="news-basis">Link: “gonorrhoea” → predicted indication “gonococcal urethritis” (L5)</span>
+
+Source: [HMRI](https://news.google.com/rss/articles/CBMihAFBVV95cUxOcHlmOVczRW5mQjRKNERnazJSZWRWUW5YZk0tbFhQbExsS0QtT3h4Qnl3N3FXend3bEhfZkdvc1JjMjZCYjJGTWhGR0h3RUkxcGFuQWQtNUpoeFFXVDAyV0EyUEJUUktGVUZyZnA3OWxGeXY2VEpDODYtM01WLTNGaDc1SkQ?oc=5)
+
+---
 
 ### [Woman's South Pole mission to support Lyme disease charity - Bournemouth Echo](https://news.google.com/rss/articles/CBMiowFBVV95cUxQMklYNUhTbnpNWmRXNFBka1lNdEp3M3RmNTBnaTk4dUQyaXBEVWt2SXhkaWp5OFozZGxFS1o3V0lTWHFCSTFvRkxGTHJYaEdCUk5QTDQ5NFltMjZkdFczVGtRSmEycERZb3RUZ1EyRGh3RlV6eFR5VC13Tk5DbWlxYWFKVWxZMlhGZzRRN1V1MnI0Wk5HQi1kelJYZExsdm4zY3JZ?oc=5)
 

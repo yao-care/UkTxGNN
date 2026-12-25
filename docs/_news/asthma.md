@@ -3,9 +3,9 @@ layout: default
 title: "asthma News"
 parent: Health News
 nav_exclude: true
-description: "Health news about asthma. 20 articles, 3 related drugs."
+description: "Health news about asthma. 21 articles, 3 related drugs."
 permalink: /news/asthma/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 ---
 
 # asthma News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about asthma?">
-<strong>asthma</strong> currently has <strong>20 news articles</strong> and 3 related drugs.
+<strong>asthma</strong> currently has <strong>21 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ This page brings together the latest health news about “asthma” and lists th
 </ul>
 </div>
 
-## Related News (20)
+## Related News (21)
 
 ### [Colon-to-lung migration of IgA plasma cells drives a mucosal immune trade-off in allergic asthma](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5oU3lfaWF0LV9iLTZQY0FidkdfN0otV1Z1Vll0MndZNlFlMDd0eFpnc21Zbk0wT3FvRmdpaFJFVmJ3cmNNMUF1cklSY3hLdGpmZ2plY0JtNjdnMmtWdGxz?oc=5)
 
@@ -71,6 +71,14 @@ Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQV2
 2026-12-19
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5aNlBON0FGcjcxZmVYSFoxNkJJdFpTekNjSkJwTGpORTdhbkN1bmZCTjRNcVRvaDlNU0QxOTd0N1ZKMExGeHdQM1FuOWRrTGpSWGd3Unc3aHdOWG5UdzVR?oc=5)
+
+---
+
+### [A man with asthma, ulcer, and hernia was mobilized without proper medical examination: the court canceled the MMC conclusion but not the conscription - Судово-юридична газета](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNOEtkVWI4Q2h6YkUyOVJYdUljcThfZmZKUV9XR1dTbm4wZHJUdDZpSm5vRHd4NlpYa3QySnlWaFJIblNfS0xtanIyN1Z3ZWx4cnY0V09MTklRLUtoSjRFa2l4dUxGeHJEcjhYSGtRcEtfazRFWHVZQV9lTnQ0OVo3cEQyeVEzUnhnci1DVVRITlNFdU5qc0x5OE1md3ZwY3RTMllsODNtZGRJTG95UU9CbmVmTW9ub0x1VjhXWFFtbGRWM1FyaDNTUHdpOHg2YUhnM3JWOUlGRHJpNFk5bHpoc0EyamFkS2ppTzhoY2hHcGF5LUF0Tld3QzZB?oc=5)
+
+2026-12-18
+
+Source: [Судово-юридична газета](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNOEtkVWI4Q2h6YkUyOVJYdUljcThfZmZKUV9XR1dTbm4wZHJUdDZpSm5vRHd4NlpYa3QySnlWaFJIblNfS0xtanIyN1Z3ZWx4cnY0V09MTklRLUtoSjRFa2l4dUxGeHJEcjhYSGtRcEtfazRFWHVZQV9lTnQ0OVo3cEQyeVEzUnhnci1DVVRITlNFdU5qc0x5OE1md3ZwY3RTMllsODNtZGRJTG95UU9CbmVmTW9ub0x1VjhXWFFtbGRWM1FyaDNTUHdpOHg2YUhnM3JWOUlGRHJpNFk5bHpoc0EyamFkS2ppTzhoY2hHcGF5LUF0Tld3QzZB?oc=5)
 
 ---
 

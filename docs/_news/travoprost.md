@@ -44,6 +44,26 @@ This page combines the AI-predicted indications for Travoprost with the latest h
 
 ## Related News (50)
 
+### [PolyU study reveals molecular mechanism of hypertension-induced retinal degeneration and identifies endothelin-2 as therapeutic target to prevent vision loss](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9QNmtmc05ocmNwUmdoQnc1NUJnbno1UFZ5VWhJMnlEaWZrTE5fMDhNMWE3bFV6eHUxY2I1d09takE1c3gtcnZiTnp6MkxRTG0wWDBoMk05aVRRSFo2?oc=5)
+
+2026-12-24 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9QNmtmc05ocmNwUmdoQnc1NUJnbno1UFZ5VWhJMnlEaWZrTE5fMDhNMWE3bFV6eHUxY2I1d09takE1c3gtcnZiTnp6MkxRTG0wWDBoMk05aVRRSFo2?oc=5)
+
+---
+
+### [Nova Eye Medical (ASX:EYE): How Are Glaucoma Device Sales Progressing?](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOM282Tl9hUnVzZkJSaXQtNkFWR21aNVV2eFAzNERhY0hhdXFfbVM4cHR0aFRiX3ZvZEVXRkRSYU5UVHNEZWZucFYyUEF5czJFd0oxd040Ql9PRktYZHIxVVBCVkxUR3dNTTNlNVU5cG54anhhRlZGbWFoMjhweDBIX1J1MTl0UUY3NVBpbDRpX3lfUEtKR1N5X1dOc3dYd0szZTg0Yi1iRlJPSGs?oc=5)
+
+2026-12-24 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [Kalkine](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOM282Tl9hUnVzZkJSaXQtNkFWR21aNVV2eFAzNERhY0hhdXFfbVM4cHR0aFRiX3ZvZEVXRkRSYU5UVHNEZWZucFYyUEF5czJFd0oxd040Ql9PRktYZHIxVVBCVkxUR3dNTTNlNVU5cG54anhhRlZGbWFoMjhweDBIX1J1MTl0UUY3NVBpbDRpX3lfUEtKR1N5X1dOc3dYd0szZTg0Yi1iRlJPSGs?oc=5)
+
+---
+
 ### [Bausch + Lomb stock gains FDA clearance for ELIOS glaucoma system - AD HOC NEWS](https://news.google.com/rss/articles/CBMivwFBVV95cUxNc1pWdTlnZHVOMUtHZkp4UExVeTNJWk9CQ1dodFJtbHNEREdjSHljUUVVV28yVm9iRE9NMFdkUm03SkI3ZUxxdHE0cHAtRzhrdzVFeWlkUGw1YTJnXzRMOGIwSVNsbTBiTTJBclV0UDJyVTZMRXBsQVlRRVYxQUJ6NnlLd2dYT0s4Tk5jaEFGelFGczNXMXkxbE5SdE1RenNxTDB0YzZwbVNqUDdLN1N4M3JCZkM3dXBxQ1VvMFJCSQ?oc=5)
 
 2026-12-24 <span class="news-indication-tag">glaucoma</span>
@@ -521,26 +541,6 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxPWXgtdU1xZWRsXzd4MFBQakZkWXBuaGRwOXpXZ2R6S21fYXpRLVlFVE5xazB3cnRMdTNBM0pqUEFDTm1ocGpFUUFIY2YwbkVvUHZzMDFfWkZ6Zzg1bGVYdGVMNWJzQXJPMy1wOHZSZmZpcnFSNnJwQ1g4UTdjTldISUtCLUFaLXdPRmU2QzM2XzhyTGJ4bV9oUUlZVng0bjlmOVo1MnF4SWdVT2Z4cFphNTA1Rm8wa0xreGZyOHI1Q2ZqbzRCYk13?oc=5)
-
----
-
-### [Routine HIV care can also help patients manage high blood pressure - Medical Xpress](https://news.google.com/rss/articles/CBMigAFBVV95cUxPYUpXOTF5OWlzSE0yajhNZlpPY0RucHFIazlnaUpBN0hLT29yb1VOVVdkSldlWmdfSHdHNFFGUmo0a1hVakpLYXlWUW5QTjk5SWUyQy1nYmMzLWpyb1Q4eWlYal9jam1LSS04bnRBVXV2SGtLZEpkbkV4al83SWhXZw?oc=5)
-
-2026-12-12 <span class="news-indication-tag">high blood pressure</span>
-
-<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
-
-Source: [Medical Xpress](https://news.google.com/rss/articles/CBMigAFBVV95cUxPYUpXOTF5OWlzSE0yajhNZlpPY0RucHFIazlnaUpBN0hLT29yb1VOVVdkSldlWmdfSHdHNFFGUmo0a1hVakpLYXlWUW5QTjk5SWUyQy1nYmMzLWpyb1Q4eWlYal9jam1LSS04bnRBVXV2SGtLZEpkbkV4al83SWhXZw?oc=5)
-
----
-
-### [Parkinson’s Disease Linked to Larger Postmeal Blood Pressure Drops](https://news.google.com/rss/articles/CBMilAFBVV95cUxONmZEZ1c3NWt6V3F0MTFGd0tBQ2EwSjNUZHpFYlN5X1c4M3gxbTgySTlRYklzUmcxU3V5OW05VUtNT3c3dXJmUjg0bHNKZ0JtZnIydUZLb21scEh1cEdYMENQall5TjF2MTRVc0lzMXY0dERhV3hsd1FjV2hXSHRaVTRTX1lVZVJ4bTB2SjlFd05DUUVF?oc=5)
-
-2026-12-12 <span class="news-indication-tag">blood pressure</span>
-
-<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilAFBVV95cUxONmZEZ1c3NWt6V3F0MTFGd0tBQ2EwSjNUZHpFYlN5X1c4M3gxbTgySTlRYklzUmcxU3V5OW05VUtNT3c3dXJmUjg0bHNKZ0JtZnIydUZLb21scEh1cEdYMENQall5TjF2MTRVc0lzMXY0dERhV3hsd1FjV2hXSHRaVTRTX1lVZVJ4bTB2SjlFd05DUUVF?oc=5)
 
 ---
 

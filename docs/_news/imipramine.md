@@ -71,6 +71,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikwJBVV95cUxPL
 
 ---
 
+### [Chris Hemsworth Reveals His Battle With Anxiety: Here Is What He Does](https://news.google.com/rss/articles/CBMirgFBVV95cUxNY0twWXVoWGZOejQxRF9aR3F2U1JwWTQ2STktQXp4SjJXekkxZ25pVkVwOUtnQjY0WDN1VGVWRElaR0k1N2YwLW5JNDA2ZjB1T2NBNldkQnM5S21Idy1ZYUdEZzRPeVJhaVpxS0VsaEhfQ1pEa05tWHEwQTVUOTdYNjVMYVRmaEI0b2NNNkNlbjFnM3c1bjRGdV9oMVdsWXFLR0hJaDRCcHpQb25IdHc?oc=5)
+
+2026-12-21 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [Onlymyhealth](https://news.google.com/rss/articles/CBMirgFBVV95cUxNY0twWXVoWGZOejQxRF9aR3F2U1JwWTQ2STktQXp4SjJXekkxZ25pVkVwOUtnQjY0WDN1VGVWRElaR0k1N2YwLW5JNDA2ZjB1T2NBNldkQnM5S21Idy1ZYUdEZzRPeVJhaVpxS0VsaEhfQ1pEa05tWHEwQTVUOTdYNjVMYVRmaEI0b2NNNkNlbjFnM3c1bjRGdV9oMVdsWXFLR0hJaDRCcHpQb25IdHc?oc=5)
+
+---
+
 ### [Veterans report lasting drops in PTSD, depression, and anxiety after ibogaine and 5-MeO-DMT treatment](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZ054cFp0RkYzcjJHQm5FaGY0bkR3NldDYkxxNXRyTkNTWTRCVzZBTDY3Q2haemZDN0dqbFpBUDR0d1NMbU1ocHpwdFlta1VTRGt0SjBUWGRMS2s1UVFHbUZsdFM3TnZUQmhaSV9HMWNGTUdmZ2c4cEYtNFdLS2xvdEFFdGlMdm1KNm1GU2FJTWNGbVFTY3d1S2RpOTQ4WTAxUXVHeGpBRXUwUmdSQjBvUkRDTURCY2UzUTNqVlIwU2RPUQ?oc=5)
 
 2026-12-20 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">PTSD</span>
@@ -528,16 +538,6 @@ Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1iUkszN
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [CBS News](https://news.google.com/rss/articles/CBMilwFBVV95cUxPR3k1bzBxYWdKeEVLZW5vV01tcWd2cGhIZ3VNRFNlVlFSTFp2T0FEQWgtcE9sVUxabFVKZ2Z1TWFfVC1WNUxGbEtYZkdVMU9aYno2c0dULWhUbENHUWwzOHpZQ3VyV3dLVWtkcU5XSUVsSzVlZzdvOGhfZE1VaVJTNEM5d0djZHExWnl1azI5UjdGeG96MFhR?oc=5)
-
----
-
-### [Fear of needles? You’re not alone. Here’s how therapists can help with shot anxiety.](https://news.google.com/rss/articles/CBMirAFBVV95cUxPUGJ1Tms2RVJfZEpPWTFLSEV3c2pUWHNlZ1lTMGtKWGNHQ0E4Vk1LXzNnMjZKRUs3cEdneWtYX196NFJ0MHhBWElyeHpBMkMzUjhuVUpqeGVjaGtHYVFkUllUcWozMEJvMVEtbi03cmNNRzFYVHZ6bV9ON3diODJRNVZzYUdIVGhfR1lUdmdGT1Y2bkp5dWYyNFFpU0VfS3dDZzZQOWJvUVM0WUtE0gGyAUFVX3lxTFA3cFdtNHZ6ellocUNKMWVzUTBFbFBhTmQ1emRtVVVpb2pfLVJ5T3hTdy1Sc1pSbk5LSFNvRW1fdDJxTWFCN2ZYdDZaN3RpTEFVSkJoTGQ3N0cyMXd0MFA4bW5WWkttcHNyR1dPZjJDVmVKSXJTaktyVWhSR2dDaGR6eXMzZ3pCNFZFTHo5VzFHVVVhb0pDYzA4SDVMNlVsTm1BdnRYWnd1VlVsVmV3UmpLZnc?oc=5)
-
-2026-12-13 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [NOLA.com](https://news.google.com/rss/articles/CBMirAFBVV95cUxPUGJ1Tms2RVJfZEpPWTFLSEV3c2pUWHNlZ1lTMGtKWGNHQ0E4Vk1LXzNnMjZKRUs3cEdneWtYX196NFJ0MHhBWElyeHpBMkMzUjhuVUpqeGVjaGtHYVFkUllUcWozMEJvMVEtbi03cmNNRzFYVHZ6bV9ON3diODJRNVZzYUdIVGhfR1lUdmdGT1Y2bkp5dWYyNFFpU0VfS3dDZzZQOWJvUVM0WUtE0gGyAUFVX3lxTFA3cFdtNHZ6ellocUNKMWVzUTBFbFBhTmQ1emRtVVVpb2pfLVJ5T3hTdy1Sc1pSbk5LSFNvRW1fdDJxTWFCN2ZYdDZaN3RpTEFVSkJoTGQ3N0cyMXd0MFA4bW5WWkttcHNyR1dPZjJDVmVKSXJTaktyVWhSR2dDaGR6eXMzZ3pCNFZFTHo5VzFHVVVhb0pDYzA4SDVMNlVsTm1BdnRYWnd1VlVsVmV3UmpLZnc?oc=5)
 
 ---
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "fits (epilepsy) News"
+title: "seizures (epilepsy) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about fits (epilepsy). 3 articles, 7 related drugs."
+description: "Health news about seizures (epilepsy). 4 articles, 7 related drugs."
 permalink: /news/epilepsy/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-25
 ---
 
-# fits (epilepsy) News
+# seizures (epilepsy) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about fits (epilepsy)?">
-<strong>fits (epilepsy)</strong> currently has <strong>3 news articles</strong> and 7 related drugs.
+<p class="key-answer" data-question="What news is there about seizures (epilepsy)?">
+<strong>seizures (epilepsy)</strong> currently has <strong>4 news articles</strong> and 7 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “fits” and lists the drugs in the UkTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “seizures” and lists the drugs in the UkTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -36,7 +36,15 @@ This page brings together the latest health news about “fits” and lists the 
 </ul>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Hearing voices in patients with functional seizures: Case reports and insights into mechanisms and treatments](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOLWxyOG9ZTjBlOUhsZ0o2NUw0b0U1MktmaDNuVHZKa0d0elFWcGJiUXZwRzhpeWtlUVNTaFVZMnhRUy1fYWNJOVBfTGdQWmlZVHVfUllWWFQwcThGMURGSWNxbC1hem8zdTdFbmtaclZOcjlnTTN5NjZDakRkYWthSW42d1hFa0Q1MzdxOVNZWk9iR2RzWUhOUGlZQlpmY0lKaTFOMU1VUVpkTkpkbEI2NEN6N1NfREprenM1RUlPcTh2RVU?oc=5)
+
+2026-12-21
+
+Source: [www.elsevier.com](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOLWxyOG9ZTjBlOUhsZ0o2NUw0b0U1MktmaDNuVHZKa0d0elFWcGJiUXZwRzhpeWtlUVNTaFVZMnhRUy1fYWNJOVBfTGdQWmlZVHVfUllWWFQwcThGMURGSWNxbC1hem8zdTdFbmtaclZOcjlnTTN5NjZDakRkYWthSW42d1hFa0Q1MzdxOVNZWk9iR2RzWUhOUGlZQlpmY0lKaTFOMU1VUVpkTkpkbEI2NEN6N1NfREprenM1RUlPcTh2RVU?oc=5)
+
+---
 
 ### [Where Oral Azacitidine Fits in AML Maintenance - Pharmacy Times](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVU54N1hyR1prMHZFUW1TUEprdGc4U2d1VC1xblBEaVJ6ZXZhNWFfUExOeVd5dDJjbDVfemNvRTFxRDFpMGdjT3RablhMOW03TXVhem5MVFRydlF6Um5SelRsekVtcFVDLVJZQ3BBLXc4TE5NMU1aQXl3MjQxNFVHTE03Nl93Rjla?oc=5)
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about Oxybutynin?">
-<strong>Oxybutynin</strong> currently has <strong>24 news articles</strong>, with 3 predicted indications.
+<strong>Oxybutynin</strong> currently has <strong>25 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ This page combines the AI-predicted indications for Oxybutynin with the latest h
 <p><a href="{{ '/drugs/oxybutynin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (24)
+## Related News (25)
 
 ### [IlDong Pharmaceutical applies for product approval of new ulcer treatment drug 'CuraZan'… kicks off commercialization](https://news.google.com/rss/articles/CBMibkFVX3lxTE1TSHlQbVpMUjk1cThmMDVJc2JtRjVYZTZuVHYwRW5xMXk1WjhzWExvVFpOOXc5TlhUdENpd0xsOVA1TXNmVGJ6TVJ4clRqVTd6NXVmMlQ2WG1vUl9oUjMtOVo0TnFYYjdUUEJxSEZn?oc=5)
 
@@ -104,6 +104,16 @@ Source: [BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE1ockN
 <span class="news-basis">Link: “ulcer” → predicted indication “peptic ulcer disease” (L5)</span>
 
 Source: [Chosunbiz](https://news.google.com/rss/articles/CBMigAFBVV95cUxNeG5OUk53c0NhaVNkYVQ3RXNGQUZ4M2R5STk2bGxDT3pUQWlGZWQyQXNvaGx4X2xGbE5peXc4TmtmbW5KYUptOXpQdEJKMVhLUDNYRzRnUU4zMmJUNHVCMnVuaVhOcHlDVV9wNm12a2hRWlR1X1Z1WFJuLTQ0NHpIWdIBlAFBVV95cUxNVmdTSHB6Y0NlMXdrNE9jQzFzbkNPZFBRQTlSaDZhMkNvaElfaVNUMFdmNnRZdlpPMjlxMXpkMDAwb3QtOG5wRUYyY3pTUEF6R2JHWXNwcTBYeUNENUZUa1MxWUN3emxOLUQzaU5Nc0phZU9JWS1ObjQtRm1Dbm4tNmRZT3NGMTFNNHFUMXdoTF93Wm9N?oc=5)
+
+---
+
+### [A man with asthma, ulcer, and hernia was mobilized without proper medical examination: the court canceled the MMC conclusion but not the conscription - Судово-юридична газета](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNOEtkVWI4Q2h6YkUyOVJYdUljcThfZmZKUV9XR1dTbm4wZHJUdDZpSm5vRHd4NlpYa3QySnlWaFJIblNfS0xtanIyN1Z3ZWx4cnY0V09MTklRLUtoSjRFa2l4dUxGeHJEcjhYSGtRcEtfazRFWHVZQV9lTnQ0OVo3cEQyeVEzUnhnci1DVVRITlNFdU5qc0x5OE1md3ZwY3RTMllsODNtZGRJTG95UU9CbmVmTW9ub0x1VjhXWFFtbGRWM1FyaDNTUHdpOHg2YUhnM3JWOUlGRHJpNFk5bHpoc0EyamFkS2ppTzhoY2hHcGF5LUF0Tld3QzZB?oc=5)
+
+2026-12-18 <span class="news-indication-tag">asthma</span> <span class="news-indication-tag">ulcer</span>
+
+<span class="news-basis">Link: “ulcer” → predicted indication “peptic ulcer disease” (L5)</span>
+
+Source: [Судово-юридична газета](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNOEtkVWI4Q2h6YkUyOVJYdUljcThfZmZKUV9XR1dTbm4wZHJUdDZpSm5vRHd4NlpYa3QySnlWaFJIblNfS0xtanIyN1Z3ZWx4cnY0V09MTklRLUtoSjRFa2l4dUxGeHJEcjhYSGtRcEtfazRFWHVZQV9lTnQ0OVo3cEQyeVEzUnhnci1DVVRITlNFdU5qc0x5OE1md3ZwY3RTMllsODNtZGRJTG95UU9CbmVmTW9ub0x1VjhXWFFtbGRWM1FyaDNTUHdpOHg2YUhnM3JWOUlGRHJpNFk5bHpoc0EyamFkS2ppTzhoY2hHcGF5LUF0Tld3QzZB?oc=5)
 
 ---
 

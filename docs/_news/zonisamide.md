@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Zonisamide. 9 predicted indications."
 permalink: /news/zonisamide/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 ---
 
 # Zonisamide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Zonisamide?">
-<strong>Zonisamide</strong> currently has <strong>31 news articles</strong>, with 9 predicted indications.
+<strong>Zonisamide</strong> currently has <strong>34 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,37 @@ This page combines the AI-predicted indications for Zonisamide with the latest h
 <p><a href="{{ '/drugs/zonisamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (31)
+## Related News (34)
+
+### [Tonix’s TONMYA Fibromyalgia Treatment Expands Medicare Coverage to 48 Million Lives - citybuzz -](https://news.google.com/rss/articles/CBMiugFBVV95cUxNQ3RZRlVacmVjVE1nUFdHWlpuSEhPZEdhMnNDVFp3dE5sNXpaeFF6WWJQN0hzRHNvU2lZMzk5YXg2VWRfR1hfdDJiaUZnbzByVFQtVDBBX2hzakVMZXlZb1JEVnVLMC03UW5EVDVqSGo3bzNVbDA5QjNUZm9mRzVUdkVMU2ZiVzJ4SG5NRjV0N0NjcTh3QnZVNTJoeDFWY3dybnpITUJidVppeFJJVjNvQUpFX2p3dk9kMkE?oc=5)
+
+2026-12-24 <span class="news-indication-tag">fibromyalgia</span>
+
+<span class="news-basis">Link: “fibromyalgia” → predicted indication “fibromyalgia” (L5)</span>
+
+Source: [citybuzz -](https://news.google.com/rss/articles/CBMiugFBVV95cUxNQ3RZRlVacmVjVE1nUFdHWlpuSEhPZEdhMnNDVFp3dE5sNXpaeFF6WWJQN0hzRHNvU2lZMzk5YXg2VWRfR1hfdDJiaUZnbzByVFQtVDBBX2hzakVMZXlZb1JEVnVLMC03UW5EVDVqSGo3bzNVbDA5QjNUZm9mRzVUdkVMU2ZiVzJ4SG5NRjV0N0NjcTh3QnZVNTJoeDFWY3dybnpITUJidVppeFJJVjNvQUpFX2p3dk9kMkE?oc=5)
+
+---
+
+### [Fibromat (M) Bhd. Market Cap – MYX:FIBRO](https://news.google.com/rss/articles/CBMid0FVX3lxTE5VV0ZmYTdySlNfT2d2MFFQWHZUTm9tNG41X2k5TzFhbFBJSnI4S2ZBa0szZEg4RTAxNWN5SjJkdEduQmV4THBDMHEydVgza3NyWkNkaWxVRXN6anZHclVHTVVGTVg5RnZ2b1JwaGpQRGlyWnp3QXdv?oc=5)
+
+2026-12-22 <span class="news-indication-tag">fibro</span>
+
+<span class="news-basis">Link: “fibro” → predicted indication “fibromyalgia” (L5)</span>
+
+Source: [TradingView](https://news.google.com/rss/articles/CBMid0FVX3lxTE5VV0ZmYTdySlNfT2d2MFFQWHZUTm9tNG41X2k5TzFhbFBJSnI4S2ZBa0szZEg4RTAxNWN5SjJkdEduQmV4THBDMHEydVgza3NyWkNkaWxVRXN6anZHclVHTVVGTVg5RnZ2b1JwaGpQRGlyWnp3QXdv?oc=5)
+
+---
+
+### [Hearing voices in patients with functional seizures: Case reports and insights into mechanisms and treatments](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOLWxyOG9ZTjBlOUhsZ0o2NUw0b0U1MktmaDNuVHZKa0d0elFWcGJiUXZwRzhpeWtlUVNTaFVZMnhRUy1fYWNJOVBfTGdQWmlZVHVfUllWWFQwcThGMURGSWNxbC1hem8zdTdFbmtaclZOcjlnTTN5NjZDakRkYWthSW42d1hFa0Q1MzdxOVNZWk9iR2RzWUhOUGlZQlpmY0lKaTFOMU1VUVpkTkpkbEI2NEN6N1NfREprenM1RUlPcTh2RVU?oc=5)
+
+2026-12-21 <span class="news-indication-tag">seizures</span>
+
+<span class="news-basis">Link: “seizures” → original (approved) indication</span>
+
+Source: [www.elsevier.com](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOLWxyOG9ZTjBlOUhsZ0o2NUw0b0U1MktmaDNuVHZKa0d0elFWcGJiUXZwRzhpeWtlUVNTaFVZMnhRUy1fYWNJOVBfTGdQWmlZVHVfUllWWFQwcThGMURGSWNxbC1hem8zdTdFbmtaclZOcjlnTTN5NjZDakRkYWthSW42d1hFa0Q1MzdxOVNZWk9iR2RzWUhOUGlZQlpmY0lKaTFOMU1VUVpkTkpkbEI2NEN6N1NfREprenM1RUlPcTh2RVU?oc=5)
+
+---
 
 ### [Heart Strain Improved After Vasospastic Angina Treatment in Pilot Study](https://news.google.com/rss/articles/CBMinAFBVV95cUxObzQySGh0RjIyMVpFd1FXOTBnVFVwQk1LSWJnbl9TMlhwVUFieXh1X2tOUDdoRWYya3B5T05MRlNhWHR3aWZRSlVubUlLSWJrZDBtLW1rTW9LWldobVQxY1hNQWMtc2VqMjBFQ1RIa3A2dDVHek9FcjduNGlCc2hWT2VpV2IzMklRN3VhTEhVa0FKUHA2RmhOb1FVdDA?oc=5)
 

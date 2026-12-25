@@ -3,9 +3,9 @@ layout: default
 title: "long covid (sequela of covid-19) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about long covid (sequela of covid-19). 33 articles, 2 related drugs."
+description: "Health news about long covid (sequela of covid-19). 34 articles, 2 related drugs."
 permalink: /news/sequela-of-covid-19/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 ---
 
 # long covid (sequela of covid-19) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about long covid (sequela of covid-19)?">
-<strong>long covid (sequela of covid-19)</strong> currently has <strong>33 news articles</strong> and 2 related drugs.
+<strong>long covid (sequela of covid-19)</strong> currently has <strong>34 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “long covid” and list
 </ul>
 </div>
 
-## Related News (33)
+## Related News (34)
+
+### [NIH launches 1st large trial examining possible Long COVID treatment in youth - ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMimwFBVV95cUxPdXVZMkl0cnhURGIxRU9ybkdfUnNkNW1SN1RqQV83OHBmY0VmelRwVnBZbkRhclJMUzFjTlh5VWFFLTB2eWFucmVad0lUbENzalM4UVBoNEtkOVZHOGpkcWRZMVNmSWlPckRTYzh5cGFCMXRvbDd6MTdBWnVfM01aTENxcW55T2dHeHc0YUtoRk5SOXNubk1xZ3JLc9IBoAFBVV95cUxOai0zcFpfYVl0aF96Yk84Z2RzX1k1VG4tNktYYTRXNjFsU21hY2NGVmRKeEljSWFiN0FwWWtRdHJBWGpzZVBMSC1PVUwxa0F4V19ieTJzS0l0ZjNjb3AxWVZjVFUtc2VWOVFrU2VWRVRqMDkzWko4aTdGeWplWnplVVJIeThDYzdVU0pJMDBvdF8tLVA0TDZKRGVLNy1PSmQ5?oc=5)
+
+2026-12-22
+
+Source: [ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMimwFBVV95cUxPdXVZMkl0cnhURGIxRU9ybkdfUnNkNW1SN1RqQV83OHBmY0VmelRwVnBZbkRhclJMUzFjTlh5VWFFLTB2eWFucmVad0lUbENzalM4UVBoNEtkOVZHOGpkcWRZMVNmSWlPckRTYzh5cGFCMXRvbDd6MTdBWnVfM01aTENxcW55T2dHeHc0YUtoRk5SOXNubk1xZ3JLc9IBoAFBVV95cUxOai0zcFpfYVl0aF96Yk84Z2RzX1k1VG4tNktYYTRXNjFsU21hY2NGVmRKeEljSWFiN0FwWWtRdHJBWGpzZVBMSC1PVUwxa0F4V19ieTJzS0l0ZjNjb3AxWVZjVFUtc2VWOVFrU2VWRVRqMDkzWko4aTdGeWplWnplVVJIeThDYzdVU0pJMDBvdF8tLVA0TDZKRGVLNy1PSmQ5?oc=5)
+
+---
 
 ### [Researchers Propose Extracellular Matrix Model Linking Long COVID and Hypermobility](https://news.google.com/rss/articles/CBMirAFBVV95cUxQcnR6RFN0aXlRdGc1VWpIWWxEVFk0WTN1aFVtcXdYTVcwb0JhejNQeUtTSGFCakg0REZ0c211d2ZoVHIwX0kxYURkZGt4UjQwaG1BTWFYbWxDS2hlc05lLUNHNFI1aFR2UlR6UWNZQXRoV1hHNnBxS2RickEtWEIxcDdLM3JRN0JlMldFakFRNjdFNGxTZ2ZSd1ZCX3l1emh6dGhFbVRGdExIQ0Rs?oc=5)
 

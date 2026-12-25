@@ -3,9 +3,9 @@ layout: default
 title: "glycogen storage disease News"
 parent: Health News
 nav_exclude: true
-description: "Health news about glycogen storage disease. 3 articles, 1 related drugs."
+description: "Health news about glycogen storage disease. 4 articles, 1 related drugs."
 permalink: /news/glycogen-storage-disease/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-25
 ---
 
 # glycogen storage disease News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about glycogen storage disease?">
-<strong>glycogen storage disease</strong> currently has <strong>3 news articles</strong> and 1 related drugs.
+<strong>glycogen storage disease</strong> currently has <strong>4 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “glycogen storage disea
 </ul>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Three Routine Blood Markers May Help Distinguish Childhood Liver Glycogen Storage Disease Subtypes - Clinical Lab Products](https://news.google.com/rss/articles/CBMivgFBVV95cUxNNHViTHNjQW1Hd3JKZ25lbkE5NzVDVGM2cjA0WjNvc0tIQkt0R0xNeXVHcTBYQzFUVWE3Mk8wdXpyaHp5M1lvU2tidHlJUjFaWV9aQ3UycUNySGdpVW8yakNBOFBad09IUUNUTlVhVlJ1aVQ0LUd0bnhhRldURm1hQjBMZzVyUWRjWEt6cFVUU3BXc3NvbUY4c0o5YlNRUEprRU5SRXk1Mlp0RUJUbWlweHh3ZHBkU0hQX1FlNTV3?oc=5)
+
+2026-12-21
+
+Source: [Clinical Lab Products](https://news.google.com/rss/articles/CBMivgFBVV95cUxNNHViTHNjQW1Hd3JKZ25lbkE5NzVDVGM2cjA0WjNvc0tIQkt0R0xNeXVHcTBYQzFUVWE3Mk8wdXpyaHp5M1lvU2tidHlJUjFaWV9aQ3UycUNySGdpVW8yakNBOFBad09IUUNUTlVhVlJ1aVQ0LUd0bnhhRldURm1hQjBMZzVyUWRjWEt6cFVUU3BXc3NvbUY4c0o5YlNRUEprRU5SRXk1Mlp0RUJUbWlweHh3ZHBkU0hQX1FlNTV3?oc=5)
+
+---
 
 ### [Gene Therapy Eases the Daily Burden of Glycogen Storage Disease - Cleveland Clinic](https://news.google.com/rss/articles/CBMimwFBVV95cUxOX1ZicjQ3UmJuNUdWbXVNay1JZWNVeTFENmotRXJmSDlGRU5jWU1GdVRlUzdnN1JkZ0FPS25CdU56cEkyYjM2YThaU05Sbk1Jb3RuUFNHRlpodS1ZN01CUFU2VFZJMXVEenhFNHZVdnE3alU2MVRfeHcwa2tGaUdUMDhMVTRRanhYcjB1XzdPcjhTdFI3a0NTUnRPMA?oc=5)
 

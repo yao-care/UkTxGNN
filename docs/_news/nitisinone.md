@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Nitisinone. 10 predicted indications."
 permalink: /news/nitisinone/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-25
 ---
 
 # Nitisinone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about Nitisinone?">
-<strong>Nitisinone</strong> currently has <strong>7 news articles</strong>, with 10 predicted indications.
+<strong>Nitisinone</strong> currently has <strong>8 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Nitisinone with the latest h
 <p><a href="{{ '/drugs/nitisinone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (8)
+
+### [Three Routine Blood Markers May Help Distinguish Childhood Liver Glycogen Storage Disease Subtypes - Clinical Lab Products](https://news.google.com/rss/articles/CBMivgFBVV95cUxNNHViTHNjQW1Hd3JKZ25lbkE5NzVDVGM2cjA0WjNvc0tIQkt0R0xNeXVHcTBYQzFUVWE3Mk8wdXpyaHp5M1lvU2tidHlJUjFaWV9aQ3UycUNySGdpVW8yakNBOFBad09IUUNUTlVhVlJ1aVQ0LUd0bnhhRldURm1hQjBMZzVyUWRjWEt6cFVUU3BXc3NvbUY4c0o5YlNRUEprRU5SRXk1Mlp0RUJUbWlweHh3ZHBkU0hQX1FlNTV3?oc=5)
+
+2026-12-21 <span class="news-indication-tag">glycogen storage disease</span>
+
+<span class="news-basis">Link: “glycogen storage disease” → predicted indication “glycogen storage disease” (L5)</span>
+
+Source: [Clinical Lab Products](https://news.google.com/rss/articles/CBMivgFBVV95cUxNNHViTHNjQW1Hd3JKZ25lbkE5NzVDVGM2cjA0WjNvc0tIQkt0R0xNeXVHcTBYQzFUVWE3Mk8wdXpyaHp5M1lvU2tidHlJUjFaWV9aQ3UycUNySGdpVW8yakNBOFBad09IUUNUTlVhVlJ1aVQ0LUd0bnhhRldURm1hQjBMZzVyUWRjWEt6cFVUU3BXc3NvbUY4c0o5YlNRUEprRU5SRXk1Mlp0RUJUbWlweHh3ZHBkU0hQX1FlNTV3?oc=5)
+
+---
 
 ### [Gene Therapy Eases the Daily Burden of Glycogen Storage Disease - Cleveland Clinic](https://news.google.com/rss/articles/CBMimwFBVV95cUxOX1ZicjQ3UmJuNUdWbXVNay1JZWNVeTFENmotRXJmSDlGRU5jWU1GdVRlUzdnN1JkZ0FPS25CdU56cEkyYjM2YThaU05Sbk1Jb3RuUFNHRlpodS1ZN01CUFU2VFZJMXVEenhFNHZVdnE3alU2MVRfeHcwa2tGaUdUMDhMVTRRanhYcjB1XzdPcjhTdFI3a0NTUnRPMA?oc=5)
 
