@@ -68,6 +68,30 @@ Currently no related clinical trials registered.
 
 Currently no related literature available.
 
+<!-- review:begin uk-lt-20261225-certolizumab_pegol-1 -->
+
+## Registered Clinical Trials in the United Kingdom
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Certolizumab Pegol as an intervention and have at least one trial site in the United Kingdom. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in the United Kingdom. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in the UK | Period |
+|------|------|------|------|------|------|------|
+| [NCT01500278](https://clinicaltrials.gov/study/NCT01500278) | Study to Assess the Short- and Long-term Efficacy of Certolizumab Pegol Plus Methotrexate Compared to Adalimumab Plus Methotrexate in Subjects With Mo… | Phase 4 | Completed | 915 | 86 · 78 · 59 and 5 more site(s) | 2011-12 – 2016-01 |
+| [NCT01295151](https://clinicaltrials.gov/study/NCT01295151) | SWITCH Clinical Trial for Patients With Rheumatoid Arthritis Who Have Failed an Initial TNF-blocking Drug. | Phase 4 | Completed | 122 | Institute of Rheumatic & Musculoskeletal Medicine, Chapel Allerton Hospital | 2011-08 – 2015-11 |
+| [NCT01519791](https://clinicaltrials.gov/study/NCT01519791) | A Multi-center, Randomized, Double-blind, Placebo-controlled Study to Evaluate the Efficacy and Safety of Certolizumab Pegol in Combination With Metho… | Phase 3 | Completed | 880 | 125 · 105 · 56 and 4 more site(s) | 2012-01 – 2015-09 |
+| [NCT02505542](https://clinicaltrials.gov/study/NCT02505542) | Study to Evaluate Maintenance of Sustained Remission of axSpA With CZP Compared to Placebo | Phase 3 | Completed | 736 | As0005 1603 · As0005 1601 | 2015-07 – 2019-04 |
+| [NCT02346240](https://clinicaltrials.gov/study/NCT02346240) | Efficacy and Safety Study of Certolizumab Pegol (CZP) Versus Active Comparator and Placebo in Subjects With Plaque Psoriasis (PSO) | Phase 3 | Completed | 559 | Ps0003 390 · Ps0003 391 · Ps0003 395 and 3 more site(s) | 2015-02-11 – 2018-12-17 |
+| [NCT00308581](https://clinicaltrials.gov/study/NCT00308581) | Certolizumab in Crohn's Disease Patients With Loss of Response or Intolerance to Infliximab | Phase 3 | Completed | 539 | Bristol · Cambridge · Edinburgh and 4 more site(s) | 2006-04 – 2008-04 |
+| [NCT00160693](https://clinicaltrials.gov/study/NCT00160693) | Open Label Long-Term Safety Study of Certolizumab Pegol (CZP) for Patients With Rheumatoid Arthritis | Phase 3 | Completed | 402 | Birmingham · Cannock · Colchester and 7 more site(s) | 2003-03 – 2011-02 |
+| [NCT01521923](https://clinicaltrials.gov/study/NCT01521923) | A Multi-center, Randomized, Double-blind, Placebo-controlled Study to Evaluate the Efficacy and Safety of Certolizumab Pegol in Combination With Metho… | Phase 3 | Completed | 359 | 125 · 105 · 56 and 4 more site(s) | 2012-01 – 2015-09 |
+| [NCT00333788](https://clinicaltrials.gov/study/NCT00333788) | Follow-up to Welcome Study C87042 [NCT00308581] Examining Certolizumab Pegol (CDP870) in Subjects With Crohn's Disease | Phase 3 | Completed | 233 | Bristol · London · Oxford | 2006-10 – 2010-04 |
+| [NCT02430909](https://clinicaltrials.gov/study/NCT02430909) | Multiple Dose Study of UCB4940 as add-on to Certolizumab Pegol in Subjects With Rheumatoid Arthritis | Phase 2 | Completed | 159 | Ra0123 601 | 2015-04 – 2017-04 |
+| [NCT06028438](https://clinicaltrials.gov/study/NCT06028438) | A Study to Evaluate the Nipocalimab and Certolizumab Combination Therapy in Participants With Active Rheumatoid Arthritis | Phase 2 | Completed | 103 | Western General Hospital · Medway NHS Foundation Trust · Kings College Hospital | 2023-08-15 – 2024-10-29 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]United Kingdom AND AREA[StudyType]INTERVENTIONAL). 11 record(s) found; 11 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end uk-lt-20261225-certolizumab_pegol-1 -->
+
 ## UK Market Information
 
 <!-- licenses:begin -->
@@ -92,6 +116,24 @@ Check the current SmPC and BNF entries for authorised uses and administration.
 > **Review correction (2026-11-24)**: Originally stated: "Local regulatory records show the drug as marketed in the UK, with a valid single-ingredient licence (subcutaneous injection, 200 mg/1 mL pre-filled syringe). The licence records carry no indication text or dosage-form details. Check the current SmPC and BNF entries for authorised uses and administration." Removed: it treated BNF prescribing codes as MHRA licences or stated a licence status or count; this site's market data is the NHSBSA BNF prescribing code list, rebuilt by ingredient on 2026-11-06, which lists NHS prescribing codes and does not include MHRA licence status. The Quick Overview and the BNF code table under UK Market Information show the current number of BNF presentation codes. Source: [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification).
 
 <!-- review:end uk-lic-20261106-certolizumab_pegol-1 -->
+
+<!-- review:begin uk-lf-20261225-certolizumab_pegol-1 -->
+
+## NHS BNF Prescribing Code Facts for the UK
+
+This table is generated by a program from the NHSBSA BNF prescribing code data used in this report. For Certolizumab Pegol the data hold 6 BNF presentation code(s). These are NHS prescribing codes, not MHRA PL licences: the BNF list carries no licence status, so every code in the data is counted. The values in the «Value» column are copied from the BNF wording.
+
+| Category | Value (BNF wording) | BNF presentation codes |
+|------|------|------|
+| BNF chapter | Musculoskeletal and Joint Diseases | 6 |
+| Single ingredient or combination | Single ingredient | 3 |
+| Single ingredient or combination | Combination product | 3 |
+| BNF product | Certolizumab pegol | 3 |
+| BNF product | Cimzia | 3 |
+
+Source: NHSBSA BNF presentation codes as held in the data used for this report; counted over 6 code(s) for the UK. The program recalculates the table whenever the BNF data change. Accessed 2026-12-25
+
+<!-- review:end uk-lf-20261225-certolizumab_pegol-1 -->
 
 ## Safety Considerations
 
@@ -125,6 +167,8 @@ Below is the review log for this page: statements checked against the official d
 |------|------|------|------|
 | 2026-11-24 | Removed: "Local regulatory records show the drug as marketed in the UK, with a valid single-ingredient licence (subcutaneous injection, 200 mg/1 mL pr" | Corrected (revised 2026-11-24; earlier version kept in the record) | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
 | 2026-11-19 | "Detailed mechanism-of-action data were not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Cimzia (certolizumab pegol) prescribing information, UCB, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b4c2c9dc-a0bb-4d64-a667-a67ebe88392d) |
+| 2026-12-25 | NHS BNF prescribing code facts for the UK (counted over 6 presentation code(s)) | Added a sourced section | [NHSBSA — BNF prescribing code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-snomed-mapping) |
+| 2026-12-25 | Registered trials in the United Kingdom: 11 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

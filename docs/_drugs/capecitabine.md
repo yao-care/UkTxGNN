@@ -79,6 +79,31 @@ Currently no related literature available.
 
 ---
 
+<!-- review:begin uk-lt-20261225-capecitabine-1 -->
+
+## Registered Clinical Trials in the United Kingdom
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Capecitabine as an intervention and have at least one trial site in the United Kingdom. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in the United Kingdom. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in the UK | Period |
+|------|------|------|------|------|------|------|
+| [NCT05203172](https://clinicaltrials.gov/study/NCT05203172) | The FLOTILLA Study: Providing Continued Access to The Study Medicines Encorafenib and Binimetinib for Participants in Prior Clinical Trials | Phase 4 | Recruiting | 210 | Lancashire Teaching Hospitals NHS Foundation Trust - Royal Preston Hospital | 2022-07-05 – 2032-06-30 |
+| [NCT00220168](https://clinicaltrials.gov/study/NCT00220168) | Phase II Trial Evaluating Irinotecan and Capecitabine Relapsed/Refractory Upper GI Tumours | Phase 4 | Completed | 33 | Royal Marsden Hospital | 2003-01 |
+| [NCT00854477](https://clinicaltrials.gov/study/NCT00854477) | Pharmacokinetic Study of Adjuvant Capecitabine After Resection of Pancreatic Adenocarcinoma | Phase 4 | Completed | 13 | Cambridge University Hospitals NHS Foundation Trust, University of Cambridge Oncology Centre · Edinburgh Cancer Centre, Western General Hospital | 2009-11 – 2012-08 |
+| [NCT00871273](https://clinicaltrials.gov/study/NCT00871273) | Pharmacokinetic Study of Capecitabine After Total Gastrectomy for Stomach Adenocarcinoma | Phase 4 | Terminated | 13 | Cambridge University Hospitals NHS Foundation Trust, University of Cambridge Oncology Centre · Edinburgh Cancer Centre, Western General Hospital | 2009-11 – 2014-10 |
+| [NCT00749450](https://clinicaltrials.gov/study/NCT00749450) | Combination Chemotherapy After Surgery in Treating Patients With High-Risk Stage II or Stage III Colorectal Cancer | Phase 3 | Completed | 6088 | Beatson West of Scotland Cancer Centre | 2008-03 |
+| [NCT00301925](https://clinicaltrials.gov/study/NCT00301925) | Combination Chemotherapy in Treating Patients With Early Stage Breast Cancer That Has Been Removed By Surgery | Phase 3 | Unknown | 4400 | William Harvey Hospital · Wansbeck General Hospital · Tameside General Hospital and 147 more site(s) | 2005-12-16 – 2024-09 |
+| [NCT00182715](https://clinicaltrials.gov/study/NCT00182715) | Combination Chemotherapy With or Without Cetuximab as First-Line Therapy in Treating Patients With Metastatic Colorectal Cancer | Phase 3 | Unknown | 2421 | North Hampshire Hospital · Queen Elizabeth Hospital at University Hospital of Birmingham NHS Trust · Blackpool Victoria Hospital and 68 more site(s) | 2005-03 |
+| [NCT06966700](https://clinicaltrials.gov/study/NCT06966700) | A Clinical Study of Sacituzumab Tirumotecan (Sac-TMT, MK-2870) in People With Breast Cancer (MK-2870-032) | Phase 3 | Recruiting | 2400 | University College London Hospital ( Site 5301) · Ninewells Hospital and Medical School ( Site 5300) · Huddersfield Royal Infirmary ( Site 5313) and 7 more site(s) | 2025-06-30 – 2034-12-29 |
+| [NCT07431281](https://clinicaltrials.gov/study/NCT07431281) | Sonesitatug Vedotin in Combination With Capecitabine With or Without Rilvegostomig in Participants With Advanced or Metastatic Gastric, Gastroesophage… | Phase 3 | Recruiting | 2130 | Research Site | 2026-02-03 – 2031-10-27 |
+| [NCT00069095](https://clinicaltrials.gov/study/NCT00069095) | A Study of Capecitabine (Xeloda) and Bevacizumab as a First-line Therapy in Patients With Metastatic Colorectal Cancer | Phase 3 | Completed | 2035 | Aberdeen · Birmingham · Cardiff and 14 more site(s) | 2003-07 – 2009-04 |
+| [NCT02872116](https://clinicaltrials.gov/study/NCT02872116) | Efficacy Study of Nivolumab Plus Ipilimumab or Nivolumab Plus Chemotherapy Against Chemotherapy in Stomach Cancer or Stomach/Esophagus Junction Cancer | Phase 3 | Completed | 2031 | Local Institution - 0074 · Local Institution - 0073 · Local Institution - 0076 and 2 more site(s) | 2016-10-12 – 2024-06-06 |
+| [NCT00009737](https://clinicaltrials.gov/study/NCT00009737) | A Study of Xeloda (Capecitabine) Compared With 5-Fluorouracil in Combination With Low-Dose Leucovorin in Patients Who Have Undergone Surgery for Colon… | Phase 3 | Completed | 1987 | Aberdeen · Belfast · Cardiff and 11 more site(s) | 1998-11 – 2004-04 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]United Kingdom AND AREA[StudyType]INTERVENTIONAL). 144 record(s) found; 12 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end uk-lt-20261225-capecitabine-1 -->
+
 ## UK Market Information
 
 <!-- licenses:begin -->
@@ -104,6 +129,24 @@ The identifier is not in the usual MHRA "PL" format and should be verified again
 <!-- review:end uk-lic-20261106-capecitabine-1 -->
 
 ---
+
+<!-- review:begin uk-lf-20261225-capecitabine-1 -->
+
+## NHS BNF Prescribing Code Facts for the UK
+
+This table is generated by a program from the NHSBSA BNF prescribing code data used in this report. For Capecitabine the data hold 5 BNF presentation code(s). These are NHS prescribing codes, not MHRA PL licences: the BNF list carries no licence status, so every code in the data is counted. The values in the «Value» column are copied from the BNF wording.
+
+| Category | Value (BNF wording) | BNF presentation codes |
+|------|------|------|
+| BNF chapter | Malignant Disease and Immunosuppression | 5 |
+| Single ingredient or combination | Single ingredient | 3 |
+| Single ingredient or combination | Combination product | 2 |
+| BNF product | Capecitabine | 3 |
+| BNF product | Xeloda | 2 |
+
+Source: NHSBSA BNF presentation codes as held in the data used for this report; counted over 5 code(s) for the UK. The program recalculates the table whenever the BNF data change. Accessed 2026-12-25
+
+<!-- review:end uk-lf-20261225-capecitabine-1 -->
 
 ## Cytotoxicity
 
@@ -156,6 +199,8 @@ Below is the review log for this page: statements checked against the official d
 | 2026-11-24 | Removed: "The data list one single-ingredient authorisation with valid status" | Corrected (revised 2026-11-24; earlier version kept in the record) | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Xeloda (capecitabine) prescribing information, H2-Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e702d84d-7162-4751-bf37-d724cc7e45a5) |
 | 2026-11-24 | Corrected: "Label-based warnings, contraindications and the approved indication text for the UK authorisation" | Corrected | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
+| 2026-12-25 | NHS BNF prescribing code facts for the UK (counted over 5 presentation code(s)) | Added a sourced section | [NHSBSA — BNF prescribing code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-snomed-mapping) |
+| 2026-12-25 | Registered trials in the United Kingdom: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

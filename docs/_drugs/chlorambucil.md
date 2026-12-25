@@ -101,6 +101,31 @@ Two further papers (PMIDs 11250989 and 9000608) describe lung cancer and second 
 
 ---
 
+<!-- review:begin uk-lt-20261225-chlorambucil-1 -->
+
+## Registered Clinical Trials in the United Kingdom
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Chlorambucil as an intervention and have at least one trial site in the United Kingdom. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in the United Kingdom. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in the UK | Period |
+|------|------|------|------|------|------|------|
+| [NCT01056510](https://clinicaltrials.gov/study/NCT01056510) | A Study of MabThera Added to Bendamustine or Chlorambucil in Patients With Chronic Lymphocytic Leukemia (MaBLe) | Phase 4 | Completed | 357 | Blackpool · Bournemouth · Edinburgh and 8 more site(s) | 2010-03 – 2014-03 |
+| [NCT00003421](https://clinicaltrials.gov/study/NCT00003421) | Combination Chemotherapy in Treating Patients With Advanced Hodgkin's Disease | Phase 3 | Completed | 800 | St. James's Hospital · Weston Park Hospital | 1998-06 – 2005-11 |
+| [NCT01010061](https://clinicaltrials.gov/study/NCT01010061) | CLL11: A Study of Obinutuzumab (RO5072759 [GA101]) With Chlorambucil in Patients With Previously Untreated Chronic Lymphocytic Leukemia (Stage 1a) | Phase 3 | Completed | 787 | Bournemouth · Cambridge · Canterbury and 8 more site(s) | 2009-12-21 – 2017-08-23 |
+| [NCT01998880](https://clinicaltrials.gov/study/NCT01998880) | CLL11: A Study of Rituximab With Chlorambucil or Chlorambucil Alone in Patients With Previously Untreated Chronic Lymphocytic Leukemia (Stage 1b) | Phase 3 | Completed | 787 | Bournemouth · Cambridge · Canterbury and 8 more site(s) | 2009-12-22 – 2017-08-23 |
+| [NCT02053610](https://clinicaltrials.gov/study/NCT02053610) | CLL11: A Study of Obinutuzumab (RO5072759 [GA101]) With Chlorambucil in Patients With Previously Untreated Chronic Lymphocytic Leukemia (Stage 2) | Phase 3 | Completed | 787 | Bournemouth · Cambridge · Canterbury and 8 more site(s) | 2009-12-31 – 2017-08-23 |
+| [NCT01678430](https://clinicaltrials.gov/study/NCT01678430) | A Trial Looking at Ofatumumab for People With Chronic Lymphocytic Leukaemia Who Cannot Have More Intensive Treatment | Phase 3 | Unknown | 670 | Countess of Chester Hospital · Derriford Hospital · Torbay Hospital and 23 more site(s) | 2011-12 – 2017-12 |
+| [NCT02612311](https://clinicaltrials.gov/study/NCT02612311) | Ublituximab + TGR-1202 Compared to Obinutuzumab + Chlorambucil in Participants With Untreated and Previously Treated Chronic Lymphocytic Leukemia | Phase 3 | Terminated | 603 | TG Therapeutics Investigational Trial Site | 2015-11-19 – 2023-02-22 |
+| [NCT02475681](https://clinicaltrials.gov/study/NCT02475681) | Acalabrutinib, Obinutuzumab and Chlorambucil in Treatment naïve CLL | Phase 3 | Completed | 535 | Research Site | 2015-06-26 – 2026-09-03 |
+| [NCT00006250](https://clinicaltrials.gov/study/NCT00006250) | Combination Chemotherapy in Treating Patients With Newly Diagnosed Stage III or Stage IV Non-Hodgkin's Lymphoma | Phase 3 | Unknown | 500 | Stoke Mandeville Hospital · Basildon University Hospital · Birmingham Heartlands Hospital and 56 more site(s) | 2000-05 |
+| [NCT00210353](https://clinicaltrials.gov/study/NCT00210353) | Randomized Trial of Chlorambucil Versus Chlorambucil Plus Rituximab Versus Rituximab in MALT Lymphoma | Phase 3 | Completed | 454 | Aberdeen Royal Infirmary · Heartlands · Victoria Hospital and 23 more site(s) | 2003-01 – 2016-02-17 |
+| [NCT00910910](https://clinicaltrials.gov/study/NCT00910910) | Study Of The Effectiveness & Safety Of Lenalidomide Versus Chlorambucil As First Line Therapy For Elderly Patients With B-Cell CLL (The ORIGIN Trial) | Phase 3 | Completed | 450 | Royal Bournemouth General Hospital · St. Bartholomew's and The Royal London Hospital · St George's Healthcare NHS Trust | 2009-10-13 – 2018-05-09 |
+| [NCT00748189](https://clinicaltrials.gov/study/NCT00748189) | Ofatumumab + Chlorambucil vs Chlorambucil Monotherapy in Previously Untreated Patients With Chronic Lymphocytic Leukemia | Phase 3 | Terminated | 447 | Novartis Investigative Site | 2008-12-22 – 2018-05-17 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]United Kingdom AND AREA[StudyType]INTERVENTIONAL). 25 record(s) found; 12 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end uk-lt-20261225-chlorambucil-1 -->
+
 ## UK Market Information
 
 <!-- licenses:begin -->
@@ -125,6 +150,24 @@ Please check the current MHRA-approved indications in the SmPC and the BNF.
 <!-- review:end uk-lic-20261106-chlorambucil-1 -->
 
 ---
+
+<!-- review:begin uk-lf-20261225-chlorambucil-1 -->
+
+## NHS BNF Prescribing Code Facts for the UK
+
+This table is generated by a program from the NHSBSA BNF prescribing code data used in this report. For Chlorambucil the data hold 4 BNF presentation code(s). These are NHS prescribing codes, not MHRA PL licences: the BNF list carries no licence status, so every code in the data is counted. The values in the «Value» column are copied from the BNF wording.
+
+| Category | Value (BNF wording) | BNF presentation codes |
+|------|------|------|
+| BNF chapter | Malignant Disease and Immunosuppression | 4 |
+| Single ingredient or combination | Single ingredient | 2 |
+| Single ingredient or combination | Combination product | 2 |
+| BNF product | Chlorambucil | 2 |
+| BNF product | Leukeran | 2 |
+
+Source: NHSBSA BNF presentation codes as held in the data used for this report; counted over 4 code(s) for the UK. The program recalculates the table whenever the BNF data change. Accessed 2026-12-25
+
+<!-- review:end uk-lf-20261225-chlorambucil-1 -->
 
 ## Cytotoxicity
 
@@ -179,6 +222,8 @@ Below is the review log for this page: statements checked against the official d
 |------|------|------|------|
 | 2026-11-24 | Removed: "One valid single-ingredient authorisation was recorded" | Corrected (revised 2026-11-24; earlier version kept in the record) | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
 | 2026-11-19 | "Detailed mechanism of action data is not currently available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Leukeran (chlorambucil) prescribing information, Waylis Therapeutics LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=58a3c995-5ad6-465d-8437-5970c9088213) |
+| 2026-12-25 | NHS BNF prescribing code facts for the UK (counted over 4 presentation code(s)) | Added a sourced section | [NHSBSA — BNF prescribing code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-snomed-mapping) |
+| 2026-12-25 | Registered trials in the United Kingdom: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

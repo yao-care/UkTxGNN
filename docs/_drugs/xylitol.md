@@ -74,6 +74,20 @@ Invasive meningococcal disease is life-threatening. Xylitol would not be expecte
 
 <!-- review:end uk-lic-20261106-xylitol-1 -->
 
+<!-- review:begin uk-lt-20261225-xylitol-1 -->
+
+## Registered Clinical Trials in the United Kingdom
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Xylitol as an intervention and have at least one trial site in the United Kingdom. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in the United Kingdom. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in the UK | Period |
+|------|------|------|------|------|------|------|
+| [NCT01038479](https://clinicaltrials.gov/study/NCT01038479) | Maternal Consumption of Xylitol to Reduce Early Childhood Decay (MaXED Study) | N/A | Unknown | 1064 | Brett Duane, NHS Fife | 2009-12 – 2016-05 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]United Kingdom AND AREA[StudyType]INTERVENTIONAL). 1 record(s) found; 1 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end uk-lt-20261225-xylitol-1 -->
+
 ## UK Market Information
 
 <!-- licenses:begin -->
@@ -115,6 +129,7 @@ Below is the review log for this page: statements checked against the official d
 |------|------|------|------|
 | 2026-11-24 | Removed: "This is a single-ingredient authorisation record that is currently valid. The identifier shown is as supplied in the compiled data and is no" | Corrected (revised 2026-11-24; earlier version kept in the record) | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
 | 2026-11-24 | Corrected: "Xylitol is a sugar alcohol sold in the UK as part of a mucin/xylitol/sorbitol lozenge, but no approved indication" | Corrected | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
+| 2026-12-25 | Registered trials in the United Kingdom: 1 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

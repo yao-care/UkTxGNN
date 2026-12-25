@@ -87,6 +87,29 @@ Because no cited study tests entecavir as a treatment for HCV itself, the eviden
 | [24868325](https://pubmed.ncbi.nlm.nih.gov/24868325/) | 2014 | Not classified | World J Hepatol | Management of hepatitis B and C around liver and kidney transplantation. Entecavir and tenofovir are described as high-barrier agents for HBV. |
 | [32173307](https://pubmed.ncbi.nlm.nih.gov/32173307/) | 2020 | Not classified | Clin Res Hepatol Gastroenterol | Current and future management of hepatitis B and C in children. |
 
+<!-- review:begin uk-lt-20261225-entecavir-1 -->
+
+## Registered Clinical Trials in the United Kingdom
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Entecavir as an intervention and have at least one trial site in the United Kingdom. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in the United Kingdom. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in the UK | Period |
+|------|------|------|------|------|------|------|
+| [NCT00065507](https://clinicaltrials.gov/study/NCT00065507) | Comparison of Entecavir to Adefovir in Chronic Hepatitis B Virus (HBV) Patients With Hepatic Decompensation | Phase 3 | Completed | 195 | Local Institution | 2003-08 – 2013-05 |
+| [NCT01079806](https://clinicaltrials.gov/study/NCT01079806) | A Phase III Study of the Safety and Efficacy of Entecavir in Pediatric Patients With Chronic Hepatitis B Virus Infection | Phase 3 | Completed | 180 | Local Institution | 2010-06-30 – 2018-03-31 |
+| [NCT02263079](https://clinicaltrials.gov/study/NCT02263079) | A Study of Pegylated Interferon Alfa-2A in Combination With Lamivudine or Entecavir Compared With Untreated Control Group in Children With Hepatitis B… | Phase 3 | Completed | 62 | Birmingham Children'S Hopsital; Liver Unit · Leeds Teaching Hospitals NHS Trust · Kings College Hospital NHS Foundation Trust and 1 more site(s) | 2014-06-16 – 2020-01-29 |
+| [NCT04129554](https://clinicaltrials.gov/study/NCT04129554) | A Study of JNJ 73763989+JNJ 56136379+Nucleos(t)Ide Analog (NA) Regimen Compared to NA Alone in e Antigen Negative Virologically Suppressed Participant… | Phase 2 | Completed | 130 | Queen Elizabeth Hospital · North Manchester General Hospital · Glasgow Royal Infirmary and 3 more site(s) | 2019-11-06 – 2022-06-09 |
+| [NCT04398134](https://clinicaltrials.gov/study/NCT04398134) | A Study of ABI-H2158-containing Regimens in Participants With Chronic Hepatitis B Virus Infection | Phase 2 | Terminated | 88 | King's College Hospital | 2020-08-28 – 2021-12-28 |
+| [NCT00423891](https://clinicaltrials.gov/study/NCT00423891) | A Study of Entecavir in Pediatric Patients With Chronic Hepatitis B Virus (HBV)-Infection | Phase 1/2 | Completed | 64 | Local Institution | 2007-06-30 – 2017-09-04 |
+| [NCT04535544](https://clinicaltrials.gov/study/NCT04535544) | A Study of JNJ-73763989 + Nucleos(t)Ide Analog in Participants Co-Infected With Hepatitis B and Hepatitis D Virus | Phase 2 | Completed | 52 | Kings College Hospital | 2020-09-17 – 2025-03-05 |
+| [NCT03109730](https://clinicaltrials.gov/study/NCT03109730) | Phase 1b/2a Study of ABI-H0731 in Patients With Chronic Hepatitis B | Phase 1/2 | Completed | 38 | King's College Hospital · Royal Free Hospital NHS Foundation Trust · Royal London Hospital | 2017-06-15 – 2018-06-12 |
+| [NCT05275023](https://clinicaltrials.gov/study/NCT05275023) | An Efficacy and Safety Study of a Combination of JNJ-73763989, Nucleos(t)Ide Analogs (NA), and a Programmed Cell Death Protein Receptor-1 (PD-1) Inhib… | Phase 2 | Completed | 37 | Glasgow Royal Infirmary · Kings College Hospital · Imperial College London and Imperial College Healthcare NHS Trust | 2022-06-30 – 2024-05-31 |
+| [NCT04585789](https://clinicaltrials.gov/study/NCT04585789) | A Study to Assess Intrahepatic and Peripheral Changes of Immunologic and Virologic Markers in Chronic Hepatitis B Virus Infection | Phase 2 | Completed | 24 | Grahame Hayton Unit · Kings College Hospital | 2021-03-11 – 2024-01-09 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]United Kingdom AND AREA[StudyType]INTERVENTIONAL). 10 record(s) found; 10 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end uk-lt-20261225-entecavir-1 -->
+
 ## UK Market Information
 
 <!-- licenses:begin -->
@@ -103,6 +126,24 @@ Because no cited study tests entecavir as a treatment for HCV itself, the eviden
 Source: NHSBSA BNF code information (NHS prescribing codes). These are not MHRA licences, and MHRA licence status is not included in this data.
 
 <!-- licenses:end -->
+
+<!-- review:begin uk-lf-20261225-entecavir-1 -->
+
+## NHS BNF Prescribing Code Facts for the UK
+
+This table is generated by a program from the NHSBSA BNF prescribing code data used in this report. For Entecavir the data hold 6 BNF presentation code(s). These are NHS prescribing codes, not MHRA PL licences: the BNF list carries no licence status, so every code in the data is counted. The values in the «Value» column are copied from the BNF wording.
+
+| Category | Value (BNF wording) | BNF presentation codes |
+|------|------|------|
+| BNF chapter | Infections | 6 |
+| Single ingredient or combination | Single ingredient | 3 |
+| Single ingredient or combination | Combination product | 3 |
+| BNF product | Entecavir | 3 |
+| BNF product | Baraclude | 3 |
+
+Source: NHSBSA BNF presentation codes as held in the data used for this report; counted over 6 code(s) for the UK. The program recalculates the table whenever the BNF data change. Accessed 2026-12-25
+
+<!-- review:end uk-lf-20261225-entecavir-1 -->
 
 ## Safety Considerations
 
@@ -141,6 +182,8 @@ Below is the review log for this page: statements checked against the official d
 |------|------|------|------|
 | 2026-11-24 | Removed: "One valid single-ingredient record is present" | Corrected (revised 2026-11-24; earlier version kept in the record) | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
 | 2026-11-20 | "Detailed mechanism of action data is not otherwise available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Baraclude (entecavir) prescribing information, E.R. Squibb & Sons, L.L.C.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=046e61c9-9298-4b2e-b76e-b26b81fecd20) |
+| 2026-12-25 | NHS BNF prescribing code facts for the UK (counted over 6 presentation code(s)) | Added a sourced section | [NHSBSA — BNF prescribing code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-snomed-mapping) |
+| 2026-12-25 | Registered trials in the United Kingdom: 10 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

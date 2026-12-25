@@ -79,6 +79,31 @@ Currently no related literature available.
 
 <!-- review:end uk-lic-20261106-salbutamol-1 -->
 
+<!-- review:begin uk-lt-20261225-salbutamol-1 -->
+
+## Registered Clinical Trials in the United Kingdom
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Salbutamol as an intervention and have at least one trial site in the United Kingdom. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in the United Kingdom. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in the UK | Period |
+|------|------|------|------|------|------|------|
+| [NCT03380429](https://clinicaltrials.gov/study/NCT03380429) | A Clinical Study to Evaluate the Effect of the Connected Inhaler System (CIS) on Adherence to Maintenance Therapy in Poorly Controlled Asthmatic Subje… | Phase 4 | Completed | 437 | GSK Investigational Site | 2018-01-31 – 2019-01-24 |
+| [NCT02799784](https://clinicaltrials.gov/study/NCT02799784) | An Efficacy Study of Umeclidinium/Vilanterol With Tiotropium/Olodaterol in COPD Patients | Phase 4 | Completed | 236 | GSK Investigational Site | 2016-07-14 – 2017-04-27 |
+| [NCT04159519](https://clinicaltrials.gov/study/NCT04159519) | A Study to Assess the Reduction of Daily Maintenance ICS/LABA Treatment Towards Anti-Inflammatory Reliever Treatment in Patients With Severe Eosinophi… | Phase 4 | Completed | 170 | Research Site | 2020-07-27 – 2023-01-31 |
+| [NCT01721291](https://clinicaltrials.gov/study/NCT01721291) | Inhaler Lung Deposition in Chronic Obstructive Pulmonary Disease (COPD) | Phase 4 | Completed | 64 | Royal Brompton Hospital & Imperial College London | 2012-10-01 – 2017-11-27 |
+| [NCT01691482](https://clinicaltrials.gov/study/NCT01691482) | A Study to Look at Day to Day Changes in Lung Function in COPD Subjects Taking Albuterol/Salbutamol and Ipratropium | Phase 4 | Completed | 56 | GSK Investigational Site | 2012-07-23 – 2012-10-22 |
+| [NCT03924635](https://clinicaltrials.gov/study/NCT03924635) | An Exploratory Study to Characterise Changes in Airway Inflammation, Symptoms, Lung Function and Reliever Use in Adult Asthma Patients | Phase 4 | Completed | 42 | Research Site | 2019-08-01 – 2022-12-16 |
+| [NCT00831376](https://clinicaltrials.gov/study/NCT00831376) | Trough Bronchoprotection Conferred by Levosalbutamol and Racemic Salbutamol | Phase 4 | Completed | 30 | Asthma and Allergy Research Group | 2009-01 – 2012-04 |
+| [NCT00830882](https://clinicaltrials.gov/study/NCT00830882) | Peak Bronchoprotection Conferred by Levosalbutamol and Racemic Salbutamol | Phase 4 | Withdrawn | 0 | Asthma and Allergy Research Group | 2009-01 – 2010-01 |
+| [NCT02924688](https://clinicaltrials.gov/study/NCT02924688) | A Phase III Parallel Group Study, Comparing the Efficacy, Safety and Tolerability of the Fixed Dose Combination (FDC) of Fluticasone Furoate+Umeclidin… | Phase 3 | Completed | 2436 | GSK Investigational Site | 2016-10-13 – 2019-02-22 |
+| [NCT01120691](https://clinicaltrials.gov/study/NCT01120691) | Effect of QVA149 Versus NVA237 and Tiotropium on Chronic Obstructive Pulmonary Disorder (COPD) Exacerbations | Phase 3 | Completed | 2224 | Novartis Investigative Site | 2010-04 – 2012-07 |
+| [NCT02414854](https://clinicaltrials.gov/study/NCT02414854) | Evaluation of Dupilumab in Patients With Persistent Asthma (Liberty Asthma Quest) | Phase 3 | Completed | 1902 | Investigational Site Number 826001 · Investigational Site Number 826002 · Investigational Site Number 826005 and 3 more site(s) | 2015-04-27 – 2017-11-23 |
+| [NCT00861926](https://clinicaltrials.gov/study/NCT00861926) | Study on Foster Efficacy Maintenance and Reliever vs Foster Maintenance + Salbutamol Reliever in Asthmatics (MART2) | Phase 3 | Completed | 1714 | Chiesi Site No 1301 · Chiesi Site No 1306 · Chiesi Site No 1305 | 2009-03-20 – 2010-12-07 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]United Kingdom AND AREA[StudyType]INTERVENTIONAL). 33 record(s) found; 12 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end uk-lt-20261225-salbutamol-1 -->
+
 ## UK Market Information
 
 <!-- licenses:begin -->
@@ -109,6 +134,29 @@ Currently no related literature available.
 Showing 20 of 94 BNF presentation codes. Source: NHSBSA BNF code information (NHS prescribing codes). These are not MHRA licences, and MHRA licence status is not included in this data.
 
 <!-- licenses:end -->
+
+<!-- review:begin uk-lf-20261225-salbutamol-1 -->
+
+## NHS BNF Prescribing Code Facts for the UK
+
+This table is generated by a program from the NHSBSA BNF prescribing code data used in this report. For Salbutamol the data hold 94 BNF presentation code(s). These are NHS prescribing codes, not MHRA PL licences: the BNF list carries no licence status, so every code in the data is counted. The values in the «Value» column are copied from the BNF wording.
+
+| Category | Value (BNF wording) | BNF presentation codes |
+|------|------|------|
+| BNF chapter | Respiratory System | 94 |
+| Single ingredient or combination | Combination product | 64 |
+| Single ingredient or combination | Single ingredient | 30 |
+| BNF product | Salbutamol | 30 |
+| BNF product | Ventolin | 10 |
+| BNF product | Salamol | 5 |
+| BNF product | Ventodisks | 4 |
+| BNF product | Beclometasone dipropionate (Inhalation) | 3 |
+| BNF product | Salbutamol/ipratropium bromide | 3 |
+| BNF product | 25 further value(s) | 39 |
+
+Source: NHSBSA BNF presentation codes as held in the data used for this report; counted over 94 code(s) for the UK. The program recalculates the table whenever the BNF data change. Accessed 2026-12-25
+
+<!-- review:end uk-lf-20261225-salbutamol-1 -->
 
 ## Safety Considerations
 
@@ -149,6 +197,8 @@ Below is the review log for this page: statements checked against the official d
 | 2026-11-24 | Removed: "since the only UK licence recorded is an inhalation product" | Corrected (revised 2026-11-24; earlier version kept in the record) | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Albuterol Sulfate Inhalation (albuterol sulfate) prescribing information, Amneal Pharmaceuticals NY LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2e449282-ee58-4e36-b983-85c4e6f0864d) |
 | 2026-11-25 | Corrected: "Salbutamol is an established beta-2 adrenergic agonist marketed in the UK." | Corrected | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
+| 2026-12-25 | NHS BNF prescribing code facts for the UK (counted over 94 presentation code(s)) | Added a sourced section | [NHSBSA — BNF prescribing code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-snomed-mapping) |
+| 2026-12-25 | Registered trials in the United Kingdom: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -80,6 +80,31 @@ Currently no related clinical trials registered.
 
 Currently no related literature available.
 
+<!-- review:begin uk-lt-20261225-metformin-1 -->
+
+## Registered Clinical Trials in the United Kingdom
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Metformin as an intervention and have at least one trial site in the United Kingdom. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in the United Kingdom. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in the UK | Period |
+|------|------|------|------|------|------|------|
+| [NCT01864174](https://clinicaltrials.gov/study/NCT01864174) | Phase 4: Investigational Study to Evaluate Metformin XR Monotherapy Versus Metformin IR Monotherapy in Subjects With Type 2 Diabetes | Phase 4 | Completed | 1736 | Local Institution | 2013-06-20 – 2016-06-01 |
+| [NCT01758380](https://clinicaltrials.gov/study/NCT01758380) | Vildagliptin Compared to Gliclazide as Dual Therapy With Metformin in Muslim Patients With Type 2 Diabetes Fasting During Ramadan | Phase 4 | Completed | 557 | Novartis Investigative Site | 2013-01 – 2013-09 |
+| [NCT00751114](https://clinicaltrials.gov/study/NCT00751114) | Evaluation of Insulin Glargine Versus Sitagliptin in Insulin-naive Patients | Phase 4 | Completed | 515 | Sanofi-Aventis Administrative Office | 2008-11 – 2011-07 |
+| [NCT01006590](https://clinicaltrials.gov/study/NCT01006590) | Efficacy and Tolerability of Saxagliptin add-on Compared to Uptitration of Metformin in Patients With Type 2 Diabetes | Phase 4 | Completed | 286 | Research Site | 2009-10 – 2010-12 |
+| [NCT02072096](https://clinicaltrials.gov/study/NCT02072096) | A Comparison of Two Treatment Strategies in Older Participants With Type 2 Diabetes Mellitus (T2DM) | Phase 4 | Terminated | 192 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2014-02 – 2015-10 |
+| [NCT02511665](https://clinicaltrials.gov/study/NCT02511665) | Metformin And Longevity | Phase 4 | Unknown | 185 | Guy's Hospital | 2015-07 – 2017-07 |
+| [NCT00723307](https://clinicaltrials.gov/study/NCT00723307) | Carotid Atherosclerosis: MEtformin for Insulin ResistAnce Study | Phase 4 | Completed | 173 | Glasgow Clinical Research Facility, NHS Greater Glasgow and Clyde | 2009-02 – 2012-12 |
+| [NCT02394158](https://clinicaltrials.gov/study/NCT02394158) | Preventing Recurrent Gestational Diabetes With Metformin | Phase 4 | Unknown | 112 | Imperial College NHS Trust · London North West Healthcare Trust | 2015-01-27 – 2019-09-30 |
+| [NCT00360698](https://clinicaltrials.gov/study/NCT00360698) | Insulin Glulisine in Type 2 Diabetic Patients | Phase 4 | Completed | 106 | Sanofi-aventis | 2006-07 – 2008-08 |
+| [NCT02226510](https://clinicaltrials.gov/study/NCT02226510) | MetfoRmin and Its Effects on Left Ventricular Hypertrophy in Normotensive Patients With Coronary Artery Disease | Phase 4 | Completed | 68 | Ninewells Hospital & Medical School | 2015-03 – 2017-12 |
+| [NCT00473876](https://clinicaltrials.gov/study/NCT00473876) | Metformin in Insulin Resistant Left Ventricular (LV) Dysfunction (TAYSIDE Trial) | Phase 4 | Completed | 62 | Medicine and Therapeutics, Ninewells Hospital | 2007-08 – 2009-04 |
+| [NCT02586636](https://clinicaltrials.gov/study/NCT02586636) | Impact of OCT1 on Metformin Tolerance | Phase 4 | Completed | 61 | Ninewells Hospital | 2016-03 – 2018-04-09 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]United Kingdom AND AREA[StudyType]INTERVENTIONAL). 93 record(s) found; 12 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end uk-lt-20261225-metformin-1 -->
+
 ## UK Market Information
 
 <!-- licenses:begin -->
@@ -118,6 +143,29 @@ The identifier is not in the standard MHRA "PL" format and may be a BNF-style pr
 > **Review correction (2026-11-24)**: Originally stated: "The record is a single valid, single-ingredient product. The identifier is not in the standard MHRA "PL" format and may be a BNF-style product code, so it should be checked against the MHRA register." Removed: it treated BNF prescribing codes as MHRA licences or stated a licence status or count; this site's market data is the NHSBSA BNF prescribing code list, rebuilt by ingredient on 2026-11-06, which lists NHS prescribing codes and does not include MHRA licence status. The Quick Overview and the BNF code table under UK Market Information show the current number of BNF presentation codes. Source: [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification).
 
 <!-- review:end uk-lic-20261106-metformin-1 -->
+
+<!-- review:begin uk-lf-20261225-metformin-1 -->
+
+## NHS BNF Prescribing Code Facts for the UK
+
+This table is generated by a program from the NHSBSA BNF prescribing code data used in this report. For Metformin the data hold 101 BNF presentation code(s). These are NHS prescribing codes, not MHRA PL licences: the BNF list carries no licence status, so every code in the data is counted. The values in the «Value» column are copied from the BNF wording.
+
+| Category | Value (BNF wording) | BNF presentation codes |
+|------|------|------|
+| BNF chapter | Endocrine System | 101 |
+| Single ingredient or combination | Combination product | 82 |
+| Single ingredient or combination | Single ingredient | 19 |
+| BNF product | Metformin hydrochloride | 19 |
+| BNF product | Glucophage | 8 |
+| BNF product | Avandamet | 4 |
+| BNF product | Empagliflozin/metformin | 4 |
+| BNF product | Metabet | 4 |
+| BNF product | Metformin hydrochloride/rosiglitazone | 4 |
+| BNF product | 30 further value(s) | 58 |
+
+Source: NHSBSA BNF presentation codes as held in the data used for this report; counted over 101 code(s) for the UK. The program recalculates the table whenever the BNF data change. Accessed 2026-12-25
+
+<!-- review:end uk-lf-20261225-metformin-1 -->
 
 ## Safety Considerations
 
@@ -170,6 +218,8 @@ Below is the review log for this page: statements checked against the official d
 | 2026-11-24 | Removed: "The record is a single valid, single-ingredient product" | Corrected (revised 2026-11-24; earlier version kept in the record) | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Metformin Hydrochloride Er (metformin hydrochloride) prescribing information, Leading Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3dca884d-ec44-496f-9eeb-31fd8fa3f574) |
 | 2026-11-24 | Corrected: "Approved indication text and dosage form for the UK licence, plus confirmation of the MHRA licence number" | Corrected | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
+| 2026-12-25 | NHS BNF prescribing code facts for the UK (counted over 101 presentation code(s)) | Added a sourced section | [NHSBSA — BNF prescribing code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-snomed-mapping) |
+| 2026-12-25 | Registered trials in the United Kingdom: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

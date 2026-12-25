@@ -75,6 +75,31 @@ Currently no related clinical trials registered.
 
 Currently no related literature available.
 
+<!-- review:begin uk-lt-20261225-aspirin-1 -->
+
+## Registered Clinical Trials in the United Kingdom
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Aspirin as an intervention and have at least one trial site in the United Kingdom. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in the United Kingdom. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in the UK | Period |
+|------|------|------|------|------|------|------|
+| [NCT02415400](https://clinicaltrials.gov/study/NCT02415400) | A Study of Apixaban in Patients With Atrial Fibrillation, Not Caused by a Heart Valve Problem, Who Are at Risk for Thrombosis (Blood Clots) Due to Hav… | Phase 4 | Completed | 4614 | Local Institution | 2015-06-04 – 2018-11-10 |
+| [NCT01938248](https://clinicaltrials.gov/study/NCT01938248) | Apixaban for the Reduction of Thrombo-Embolism in Patients With Device-Detected Sub-Clinical Atrial Fibrillation | Phase 4 | Completed | 4012 | Dorset County Hospital NHS Foundation Trust · Hampshire Hospitals (NHS Foundation Trust) · Portsmouth Hospitals NHS Trust and 6 more site(s) | 2015-05 – 2023-11-03 |
+| [NCT07683923](https://clinicaltrials.gov/study/NCT07683923) | Spontaneous Coronary Artery Dissection - AntipLatelet Therapy Intensity in Guided coNservative Management (SCAD-ALIGN) Trial | Phase 4 | Not Yet Recruiting | 3518 | University Hospitals of Leicester NHS Trust | 2027-03-01 – 2033-02-28 |
+| [NCT01464983](https://clinicaltrials.gov/study/NCT01464983) | Placebo and Active Controlled, Double Dummy Study to Compare Efficacy of Aspirin and Ibuprofen in Treatment of Episodic Tension-type Headache | Phase 4 | Completed | 1115 | Reading · Manchester · Chorley and 7 more site(s) | 2004-01 – 2004-08 |
+| [NCT01465009](https://clinicaltrials.gov/study/NCT01465009) | Placebo and Active Controlled Study to Compare the Efficacy of Aspirin and Paracetamol in Treatment of Sore Throat Associated With a Common Cold | Phase 4 | Completed | 508 | Reading · Manchester · Chorley and 4 more site(s) | 2003-11 – 2005-03 |
+| [NCT02090413](https://clinicaltrials.gov/study/NCT02090413) | Phase 4 Study of Effect of Aspirin on Flushing in Dimethyl Fumarate-Treated Participants With Relapsing-Remitting Multiple Sclerosis | Phase 4 | Completed | 241 | Research Site | 2014-05 – 2015-11 |
+| [NCT02735707](https://clinicaltrials.gov/study/NCT02735707) | Randomized, Embedded, Multifactorial Adaptive Platform Trial for Community- Acquired Pneumonia | Phase 3 | Recruiting | 20000 | Basildon Hospital · Basingstoke and North Hampshire Hospital · Royal United Hospital, Bath and 150 more site(s) | 2016-04-11 – 2029-02 |
+| [NCT01813435](https://clinicaltrials.gov/study/NCT01813435) | GLOBAL LEADERS: A Clinical Study Comparing Two Forms of Anti-platelet Therapy After Stent Implantation | Phase 3 | Completed | 15991 | Research centre Belfast, 4420 · Research Centre Belfast, 4423 · Research centre Blackburn, 4404 and 15 more site(s) | 2013-07-01 – 2018-04-26 |
+| [NCT00501059](https://clinicaltrials.gov/study/NCT00501059) | A Study to Assess the Efficacy and Safety of Enteric-Coated Acetylsalicylic Acid in Patients at Moderate Risk of Cardiovascular Disease | Phase 3 | Completed | 12546 | Ballymena · Crumlin · Newtonabbey and 89 more site(s) | 2007-07-05 – 2016-11-15 |
+| [NCT02313909](https://clinicaltrials.gov/study/NCT02313909) | Rivaroxaban Versus Aspirin in Secondary Prevention of Stroke and Prevention of Systemic Embolism in Patients With Recent Embolic Stroke of Undetermine… | Phase 3 | Terminated | 7213 | High Wycombe · Milton Keynes · Cambridge and 27 more site(s) | 2014-12-23 – 2018-02-15 |
+| [NCT00496769](https://clinicaltrials.gov/study/NCT00496769) | A Phase III Study of Apixaban in Patients With Atrial Fibrillation | Phase 3 | Completed | 6421 | Local Institution | 2007-08-31 – 2017-05-25 |
+| [NCT02556203](https://clinicaltrials.gov/study/NCT02556203) | Global Study Comparing a rivAroxaban-based Antithrombotic Strategy to an antipLatelet-based Strategy After Transcatheter aortIc vaLve rEplacement to O… | Phase 3 | Terminated | 1653 | Brighton · Southampton · Blackpool and 7 more site(s) | 2015-12-16 – 2018-11-27 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]United Kingdom AND AREA[StudyType]INTERVENTIONAL). 23 record(s) found; 12 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end uk-lt-20261225-aspirin-1 -->
+
 ## UK Market Information
 
 A selection is shown below. Licence indication text is not recorded in the local data, and the list is not exhaustive.
@@ -116,6 +141,30 @@ None of the UK BNF presentation code records compiled for this report lists atro
 
 <!-- review:end uk-lic-20261124d-aspirin-1 -->
 
+<!-- review:begin uk-lf-20261225-aspirin-1 -->
+
+## NHS BNF Prescribing Code Facts for the UK
+
+This table is generated by a program from the NHSBSA BNF prescribing code data used in this report. For Aspirin the data hold 78 BNF presentation code(s). These are NHS prescribing codes, not MHRA PL licences: the BNF list carries no licence status, so every code in the data is counted. The values in the «Value» column are copied from the BNF wording.
+
+| Category | Value (BNF wording) | BNF presentation codes |
+|------|------|------|
+| BNF chapter | Cardiovascular System | 41 |
+| BNF chapter | Central Nervous System | 37 |
+| Single ingredient or combination | Combination product | 48 |
+| Single ingredient or combination | Single ingredient | 30 |
+| BNF product | Aspirin (Antiplatelet) | 17 |
+| BNF product | Aspirin (Analgesic) | 13 |
+| BNF product | Bisoprolol fumarate/aspirin | 4 |
+| BNF product | Disprin | 3 |
+| BNF product | Isosorbide mononitrate/aspirin | 2 |
+| BNF product | Aspirin/caffeine | 2 |
+| BNF product | 32 further value(s) | 37 |
+
+Source: NHSBSA BNF presentation codes as held in the data used for this report; counted over 78 code(s) for the UK. The program recalculates the table whenever the BNF data change. Accessed 2026-12-25
+
+<!-- review:end uk-lf-20261225-aspirin-1 -->
+
 ## Safety Considerations
 
 Specific warning, contraindication and interaction data were not available in the data compiled for this report. Please refer to the SmPC and BNF for safety information. Report suspected adverse reactions via the Yellow Card Scheme.
@@ -149,6 +198,8 @@ Below is the review log for this page: statements checked against the official d
 | 2026-11-19 | "Currently, detailed mechanism of action data for this drug is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Aspirin And Extended - Release Dipyridamole Capsules, 25 Mg / 200 Mg (aspirin and extended - release dipyridamole) prescribing information, Major Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a6e652e1-b2e4-47ba-bed2-c5e902f8b8f1) |
 | 2026-11-24 | Corrected: "No licence reviewed for this report lists atrophoderma vermiculata as an approved use." | Corrected | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
 | 2026-11-25 | Corrected: "Aspirin is a long-established cyclooxygenase inhibitor with antiplatelet activity, marketed in the UK in many single-ingredient products." | Corrected | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
+| 2026-12-25 | NHS BNF prescribing code facts for the UK (counted over 78 presentation code(s)) | Added a sourced section | [NHSBSA — BNF prescribing code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-snomed-mapping) |
+| 2026-12-25 | Registered trials in the United Kingdom: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

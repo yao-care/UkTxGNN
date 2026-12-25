@@ -92,6 +92,31 @@ Literature for related ovarian germ cell tumours is limited to a single case rep
 
 ---
 
+<!-- review:begin uk-lt-20261225-melphalan-1 -->
+
+## Registered Clinical Trials in the United Kingdom
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Melphalan as an intervention and have at least one trial site in the United Kingdom. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in the United Kingdom. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in the UK | Period |
+|------|------|------|------|------|------|------|
+| [NCT01554852](https://clinicaltrials.gov/study/NCT01554852) | Use of Thalidomide, Lenalidomide, Carfilzomib, Bortezomib and Vorinostat in the Initial Treatment of Newly Diagnosed Multiple Myeloma Patients | Phase 3 | Unknown | 4420 | 112 sites UK wide | 2010-05 – 2022-12 |
+| [NCT01704716](https://clinicaltrials.gov/study/NCT01704716) | High Risk Neuroblastoma Study 1 of SIOP-Europe (SIOPEN) | Phase 3 | Completed | 3569 | Aberdeen: Royal Aberdeen Children's Hospital · Royal Belfast Hospital for Sick Children · Birmingham Children's Hospital and 18 more site(s) | 2002-02-01 – 2025-01-30 |
+| [NCT00454480](https://clinicaltrials.gov/study/NCT00454480) | Combination Chemotherapy With or Without Gemtuzumab Ozogamicin or Tipifarnib in Treating Patients With Acute Myeloid Leukemia or High-Risk Myelodyspla… | Phase 2/3 | Completed | 2000 | Basingstoke and North Hampshire NHS Foundation Trust · Royal United Hospital · Queen Elizabeth Hospital at University Hospital of Birmingham NHS Trust and 93 more site(s) | 2006-08 |
+| [NCT00689936](https://clinicaltrials.gov/study/NCT00689936) | Study to Determine Efficacy and Safety of Lenalidomide Plus Low-dose Dexamethasone Versus Melphalan, Prednisone, Thalidomide in Patients With Previous… | Phase 3 | Completed | 1623 | Gwynedd Hospital · Royal United Hospital · Belfast City Hospital Haematology Department and 14 more site(s) | 2008-08-21 – 2016-07-14 |
+| [NCT00002653](https://clinicaltrials.gov/study/NCT00002653) | Combination Chemotherapy With or Without Cyclophosphamide and Prednisone in Treating Older Patients With Multiple Myeloma | Phase 3 | Unknown | 1000 | MRC Myelomatosis Trials Office | 1993-09 |
+| [NCT01818752](https://clinicaltrials.gov/study/NCT01818752) | Phase 3 Study of Carfilzomib, Melphalan, Prednisone vs Bortezomib, Melphalan, Prednisone in Newly Diagnosed Multiple Myeloma | Phase 3 | Completed | 955 | Kent and Canterbury Hospital · Maidstone Hospital, Kent Oncology Centre · Northwick Park Hospital and 5 more site(s) | 2013-07-08 – 2016-11-04 |
+| [NCT04221035](https://clinicaltrials.gov/study/NCT04221035) | High-Risk Neuroblastoma Study 2 of SIOP-Europa-Neuroblastoma (SIOPEN) | Phase 3 | Recruiting | 800 | Royal Aberdeen Children's Hospital · Royal Belfast Hospital for Sick Children · Birmingham children's Hospital and 15 more site(s) | 2019-11-05 – 2032-11 |
+| [NCT00002599](https://clinicaltrials.gov/study/NCT00002599) | Combination Chemotherapy and Interferon Alfa With or Without Bone Marrow or Peripheral Stem Cell Transplantation in Treating Patients With Myeloma | Phase 3 | Unknown | 750 | Leeds Teaching Hospital Trust | 1994-09 |
+| [NCT07735637](https://clinicaltrials.gov/study/NCT07735637) | A Phase III, Multicentre Study to Evaluate Consolidation Treatment With AZD0120 Compared With ASCT, in Participants With Newly Diagnosed Multiple Myel… | Phase 3 | Recruiting | 750 | Research Site | 2026-09-24 – 2039-11-17 |
+| [NCT02195479](https://clinicaltrials.gov/study/NCT02195479) | A Study of Combination of Daratumumab and Velcade (Bortezomib) Melphalan-Prednisone (DVMP) Compared to Velcade Melphalan-Prednisone (VMP) in Participa… | Phase 3 | Completed | 706 | Birmingham · Cambridge · Colchester and 5 more site(s) | 2014-12-09 – 2024-08-07 |
+| [NCT00003603](https://clinicaltrials.gov/study/NCT00003603) | Chemotherapy Plus Steroid Therapy in Treating Patients With Multiple Myeloma | Phase 3 | Unknown | 660 | Hammersmith Hospital | 1998-03 |
+| [NCT00003578](https://clinicaltrials.gov/study/NCT00003578) | High Dose Chemotherapy With or Without Bone Marrow Transplantation in Treating Patients With Intermediate- or High-Grade Non-Hodgkin's Lymphoma | Phase 3 | Unknown | 500 | Stoke Mandeville Hospital · Royal United Hospital · City Hospital - Birmingham and 63 more site(s) | 1993-01 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]United Kingdom AND AREA[StudyType]INTERVENTIONAL). 38 record(s) found; 12 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end uk-lt-20261225-melphalan-1 -->
+
 ## UK Market Information
 
 <!-- licenses:begin -->
@@ -119,6 +144,25 @@ Please check the current MHRA record, the SmPC and the BNF for the licensed indi
 <!-- review:end uk-lic-20261106-melphalan-1 -->
 
 ---
+
+<!-- review:begin uk-lf-20261225-melphalan-1 -->
+
+## NHS BNF Prescribing Code Facts for the UK
+
+This table is generated by a program from the NHSBSA BNF prescribing code data used in this report. For Melphalan the data hold 7 BNF presentation code(s). These are NHS prescribing codes, not MHRA PL licences: the BNF list carries no licence status, so every code in the data is counted. The values in the «Value» column are copied from the BNF wording.
+
+| Category | Value (BNF wording) | BNF presentation codes |
+|------|------|------|
+| BNF chapter | Malignant Disease and Immunosuppression | 7 |
+| Single ingredient or combination | Combination product | 4 |
+| Single ingredient or combination | Single ingredient | 3 |
+| BNF product | Melphalan | 3 |
+| BNF product | Alkeran | 3 |
+| BNF product | Phelinun | 1 |
+
+Source: NHSBSA BNF presentation codes as held in the data used for this report; counted over 7 code(s) for the UK. The program recalculates the table whenever the BNF data change. Accessed 2026-12-25
+
+<!-- review:end uk-lf-20261225-melphalan-1 -->
 
 ## Cytotoxicity
 
@@ -168,6 +212,8 @@ Below is the review log for this page: statements checked against the official d
 |------|------|------|------|
 | 2026-11-24 | Removed: "Only one valid single-ingredient authorisation was recorded" | Corrected (revised 2026-11-24; earlier version kept in the record) | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
 | 2026-11-20 | "Detailed mechanism of action data were not available in the data compiled for this report, so this description is based on general pharmacological knowledge of the drug class" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-11-20; earlier version kept in the record) | [DailyMed: Evomela (melphalan) prescribing information, Acrotech Biopharma Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=69f55869-dc11-408e-8fc7-47634269a52c) |
+| 2026-12-25 | NHS BNF prescribing code facts for the UK (counted over 7 presentation code(s)) | Added a sourced section | [NHSBSA — BNF prescribing code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-snomed-mapping) |
+| 2026-12-25 | Registered trials in the United Kingdom: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

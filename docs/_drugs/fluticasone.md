@@ -88,6 +88,31 @@ Currently no related clinical trials registered.
 
 ---
 
+<!-- review:begin uk-lt-20261225-fluticasone-1 -->
+
+## Registered Clinical Trials in the United Kingdom
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Fluticasone as an intervention and have at least one trial site in the United Kingdom. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in the United Kingdom. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in the UK | Period |
+|------|------|------|------|------|------|------|
+| [NCT01475721](https://clinicaltrials.gov/study/NCT01475721) | SAS115359: A 6-month Study to Assess the Safety and Benefit of Inhaled Fluticasone Propionate/Salmeterol Combination Compared With Inhaled Fluticasone… | Phase 4 | Completed | 11751 | GSK Investigational Site | 2011-11-18 – 2015-06-23 |
+| [NCT01462344](https://clinicaltrials.gov/study/NCT01462344) | 6-month Safety and Benefit Study of ADVAIR in Children 4-11 Years Old | Phase 4 | Completed | 6250 | GSK Investigational Site | 2011-11-17 – 2015-11-03 |
+| [NCT00975195](https://clinicaltrials.gov/study/NCT00975195) | Inhaled Corticosteroid Withdrawal in Patients With Chronic Obstructive Pulmonary Disease | Phase 4 | Completed | 2488 | 352.2046.44008 Boehringer Ingelheim Investigational Site · 352.2046.44009 Boehringer Ingelheim Investigational Site · 352.2046.44018 Boehringer Ingelheim Investigational Site and 13 more site(s) | 2009-02 – 2013-07 |
+| [NCT00361959](https://clinicaltrials.gov/study/NCT00361959) | SERETIDE 50/500mcg Versus Tiotropium Bromide On Exacerbation Rates In Severe Chronic Obstructive Pulmonary Disease | Phase 4 | Completed | 1270 | GSK Investigational Site | 2003-06 – 2006-02 |
+| [NCT02603393](https://clinicaltrials.gov/study/NCT02603393) | Evaluation of the Efficacy and Safety of QVA149 (110/50 μg o.d.) vs Tiotropium (18 µg o.d.) + Salmeterol/Fluticasone Propionate FDC (50/500 µg b.i.d.)… | Phase 4 | Completed | 1053 | Novartis Investigative Site | 2015-11-20 – 2017-07-18 |
+| [NCT00479739](https://clinicaltrials.gov/study/NCT00479739) | CONCEPT: A 1-Year Comparison Of A Stable Dose Of SERETIDE® Inhaler With An Adjustable Maintenance Dose Of SYMBICORT® Inhaler. SERETIDE® Inhaler is a T… | Phase 4 | Completed | 700 | GSK Investigational Site | 2002-11 – 2004-07 |
+| [NCT00542880](https://clinicaltrials.gov/study/NCT00542880) | Evaluation of Onset of Effect in Patients With Severe Chronic Obstructive Pulmonary Disease (COPD) Treated With Symbicort® Compared to Seretide® | Phase 4 | Completed | 442 | Research Site | 2007-09 – 2008-08 |
+| [NCT00440687](https://clinicaltrials.gov/study/NCT00440687) | Withdrawal of Inhaled Corticosteroids in Patients With COPD in Primary Care | Phase 4 | Completed | 256 | Centre for Health Sciences, Queen Mary's School of Medicine and Dentistry, Barts and The London, 2 Newark Street,. | 2001-01 – 2004-03 |
+| [NCT02388373](https://clinicaltrials.gov/study/NCT02388373) | A Guideline Approach to Therapy Step-down Utilising Flutiform Change and Step-down | Phase 4 | Completed | 225 | Research in Real Life Ltd | 2014-07 – 2016-03 |
+| [NCT02972476](https://clinicaltrials.gov/study/NCT02972476) | Microbiome Use to Stratify Use of Inhaled Corticosteroids: MUSIC Trial | Phase 4 | Completed | 158 | NHS Tayside · Blackpool Teaching Hospital NHS Foundation Trust · NHS Lothian and 3 more site(s) | 2016-12 – 2019-07-22 |
+| [NCT03152149](https://clinicaltrials.gov/study/NCT03152149) | INvestigating COPD Outcomes, Genomics and Neutrophilic Inflammation With Tiotropium and Olodaterol | Phase 4 | Completed | 80 | NHS Tayside · NHS Greater Glasgow and Clyde · Northumbria Healthcare NHS Foundation Trust and 1 more site(s) | 2017-06-01 – 2019-11-26 |
+| [NCT00169546](https://clinicaltrials.gov/study/NCT00169546) | Study In Airway Physiology In Children SERETIDE DISKUS ® Inhlaer and FLIXOTIDE® Inhaler Are Trademarks of GSK Group of Companies. | Phase 4 | Completed | 64 | GSK Investigational Site | 2003-01 – 2005-12 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]United Kingdom AND AREA[StudyType]INTERVENTIONAL). 68 record(s) found; 12 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end uk-lt-20261225-fluticasone-1 -->
+
 ## UK Market Information
 
 <!-- licenses:begin -->
@@ -129,6 +154,31 @@ The identifiers shown are those in the compiled data and are not in the standard
 
 ---
 
+<!-- review:begin uk-lf-20261225-fluticasone-1 -->
+
+## NHS BNF Prescribing Code Facts for the UK
+
+This table is generated by a program from the NHSBSA BNF prescribing code data used in this report. For Fluticasone the data hold 119 BNF presentation code(s). These are NHS prescribing codes, not MHRA PL licences: the BNF list carries no licence status, so every code in the data is counted. The values in the «Value» column are copied from the BNF wording.
+
+| Category | Value (BNF wording) | BNF presentation codes |
+|------|------|------|
+| BNF chapter | Respiratory System | 95 |
+| BNF chapter | Ear, Nose and Oropharynx | 20 |
+| BNF chapter | Skin | 4 |
+| Single ingredient or combination | Combination product | 96 |
+| Single ingredient or combination | Single ingredient | 23 |
+| BNF product | Fluticasone propionate (Inhalation) | 31 |
+| BNF product | Flixotide | 18 |
+| BNF product | Seretide | 6 |
+| BNF product | Flutiform | 5 |
+| BNF product | Sereflo | 4 |
+| BNF product | AirFluSal | 3 |
+| BNF product | 31 further value(s) | 52 |
+
+Source: NHSBSA BNF presentation codes as held in the data used for this report; counted over 119 code(s) for the UK. The program recalculates the table whenever the BNF data change. Accessed 2026-12-25
+
+<!-- review:end uk-lf-20261225-fluticasone-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 474 potential interactions were identified in the interaction database. Those with a defined severity include:
@@ -165,6 +215,8 @@ Below is the review log for this page: statements checked against the official d
 | 2026-11-24 | Removed: "Both products are listed as valid single-entry records" | Corrected (revised 2026-11-24; earlier version kept in the record) | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Xhance (fluticasone propionate) prescribing information, Paratek Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=44fcea33-8cfa-3a5c-e063-6394a90aafb2) |
 | 2026-11-25 | Corrected: "Fluticasone is an inhaled glucocorticoid, available in the UK within combination inhalers with salmeterol or formoterol." | Corrected | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
+| 2026-12-25 | NHS BNF prescribing code facts for the UK (counted over 119 presentation code(s)) | Added a sourced section | [NHSBSA — BNF prescribing code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-snomed-mapping) |
+| 2026-12-25 | Registered trials in the United Kingdom: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

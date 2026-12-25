@@ -78,6 +78,30 @@ Currently no related clinical trials registered.
 |------|-----|------|------|---------|
 | [29414870](https://pubmed.ncbi.nlm.nih.gov/29414870/) | 2018 | Preclinical (biomaterials delivery) | Bioengineering (Basel) | Delivery of mesenchymal stem cells from gelatin-alginate hydrogels to the stomach lumen as a possible gastroparesis therapy. It does not involve L-Lysine and is not evidence for this drug. |
 
+<!-- review:begin uk-lt-20261225-l-lysine-1 -->
+
+## Registered Clinical Trials in the United Kingdom
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name L-Lysine as an intervention and have at least one trial site in the United Kingdom. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in the United Kingdom. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in the UK | Period |
+|------|------|------|------|------|------|------|
+| [NCT04524442](https://clinicaltrials.gov/study/NCT04524442) | Post-Authorization Safety Study (PASS) of LysaKare® in Adult Gastroenteropancreatic Neuroendocrine Tumor (GEP-NET) Patients | Phase 4 | Completed | 42 | University Hospitals Birmingham NHS Foundation Trust · University Hospitals Coventry & Warwickshire NHS Trust · Royal Surrey Country Hospital and 1 more site(s) | 2021-01-25 – 2023-11-18 |
+| [NCT03696290](https://clinicaltrials.gov/study/NCT03696290) | Value of Inhaled Treatment With Aztreonam Lysine in Bronchiectasis | Phase 4 | Terminated | 34 | Torbay Hospital · Royal Papworth hospital NHS Foundation Trust · Cardiff & Vale University Local Health Board and 11 more site(s) | 2019-10-19 – 2025-03-04 |
+| [NCT03972488](https://clinicaltrials.gov/study/NCT03972488) | Study to Evaluate the Efficacy and Safety of Lutathera in Patients With Grade 2 and Grade 3 Advanced GEP-NET | Phase 3 | Active Not Recruiting | 226 | Bristol Haematology and Oncology Centre · Guys And St Thomas Hospital · Kings College Hospital - Oncology and 2 more site(s) | 2020-01-08 – 2027-10-29 |
+| [NCT03612869](https://clinicaltrials.gov/study/NCT03612869) | Study of AAVrh10-h.SGSH Gene Therapy in Patients With Mucopolysaccharidosis Type IIIA (MPS IIIA) | Phase 2/3 | Unknown | 20 | Great Ormond Street Hospital | 2018-12-17 – 2022-03 |
+| [NCT04273269](https://clinicaltrials.gov/study/NCT04273269) | A Safety and Efficacy Study of LYS-GM101 Gene Therapy in Patients With GM1 Gangliosidosis | Phase 1/2 | Terminated | 5 | Manchester University NHS Foundation Trust | 2021-05-11 – 2023-05-22 |
+| [NCT04802967](https://clinicaltrials.gov/study/NCT04802967) | A Study on Ketoprofen Lysine Salt (KLS) + Gabapentin (GABA) vs KLS to Investigate Their Pharmacodynamic in Healthy Males | Phase 1 | Completed | 141 | MAC Clinical Research Early Phase Unit | 2021-02-08 – 2022-04-25 |
+| [NCT03180879](https://clinicaltrials.gov/study/NCT03180879) | Ibuprofen Bioavailability Study | Phase 1 | Completed | 36 | Simbec Research | 2017-04-10 – 2017-06-13 |
+| [NCT02744820](https://clinicaltrials.gov/study/NCT02744820) | Multiple Ascending Dose Study of GMC-252-L-Lys Salt in Healthy Subjects and Type 2 Diabetics | Phase 1 | Terminated | 34 | BioKinetic Europe Ltd. · Simbec Research Ltd | 2016-04 – 2017-09 |
+| [NCT06379217](https://clinicaltrials.gov/study/NCT06379217) | NEPC Study: An Exploratory Safety and Efficacy Study With PSMA, SSTR2 and GRPR Targeted Radioligand Therapy in Metastatic Neuroendocrine Prostate Canc… | Phase 1 | Terminated | 31 | Novartis Investigative Site | 2024-07-29 – 2026-10-16 |
+| [NCT02974361](https://clinicaltrials.gov/study/NCT02974361) | Impact of Excipients on Pharmacokinetics of OXPzero(TM) Ibuprofen | Phase 1 | Completed | 30 | Simbec Orion Ltd | 2016-12 – 2017-05-03 |
+| [NCT02686281](https://clinicaltrials.gov/study/NCT02686281) | Safety and Pharmacokinetics Study of a New Drug for Type 2 Diabetes | Phase 1 | Terminated | 19 | Simbec Research Ltd | 2012-09 – 2014-04 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]United Kingdom AND AREA[StudyType]INTERVENTIONAL). 11 record(s) found; 11 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end uk-lt-20261225-l-lysine-1 -->
+
 ## UK Market Information
 
 <!-- licenses:begin -->
@@ -99,6 +123,26 @@ Source: NHSBSA BNF code information (NHS prescribing codes). These are not MHRA 
 <!-- licenses:end -->
 
 The authorisation number above is shown as it appears in the compiled data. It does not follow the usual MHRA PL format, so it should be verified against MHRA records.
+
+<!-- review:begin uk-lf-20261225-l-lysine-1 -->
+
+## NHS BNF Prescribing Code Facts for the UK
+
+This table is generated by a program from the NHSBSA BNF prescribing code data used in this report. For L-Lysine the data hold 9 BNF presentation code(s). These are NHS prescribing codes, not MHRA PL licences: the BNF list carries no licence status, so every code in the data is counted. The values in the «Value» column are copied from the BNF wording.
+
+| Category | Value (BNF wording) | BNF presentation codes |
+|------|------|------|
+| BNF chapter | Nutrition and Blood | 9 |
+| Single ingredient or combination | Combination product | 7 |
+| Single ingredient or combination | Single ingredient | 2 |
+| BNF product | Proprietary compound preparation BNF 0911010 | 5 |
+| BNF product | Generic compound preparation BNF 0911010 | 2 |
+| BNF product | L-Lysine pdr disc/non ACBS single L-amino acid supplement | 1 |
+| BNF product | Pdr disc/non ACBS single L-amino acid supplement (0913445) | 1 |
+
+Source: NHSBSA BNF presentation codes as held in the data used for this report; counted over 9 code(s) for the UK. The program recalculates the table whenever the BNF data change. Accessed 2026-12-25
+
+<!-- review:end uk-lf-20261225-l-lysine-1 -->
 
 ## Safety Considerations
 
@@ -136,6 +180,8 @@ Below is the review log for this page: statements checked against the official d
 |------|------|------|------|
 | 2026-11-24 | Corrected: "L-Lysine is an essential amino acid marketed in a single-ingredient 1 g tablet," | Corrected | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
 | 2026-11-24 | Corrected: "Original indication and approved indication text for the UK authorisation (including dosage form), verified against MHRA records" | Corrected | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
+| 2026-12-25 | NHS BNF prescribing code facts for the UK (counted over 9 presentation code(s)) | Added a sourced section | [NHSBSA — BNF prescribing code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-snomed-mapping) |
+| 2026-12-25 | Registered trials in the United Kingdom: 11 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

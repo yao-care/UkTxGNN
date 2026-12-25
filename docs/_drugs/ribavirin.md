@@ -111,6 +111,31 @@ The retrieved publications are almost entirely reviews. None is a randomised tri
 
 ---
 
+<!-- review:begin uk-lt-20261225-ribavirin-1 -->
+
+## Registered Clinical Trials in the United Kingdom
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Ribavirin as an intervention and have at least one trial site in the United Kingdom. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in the United Kingdom. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in the UK | Period |
+|------|------|------|------|------|------|------|
+| [NCT00394277](https://clinicaltrials.gov/study/NCT00394277) | A Study of Induction Dosing With PEGASYS (Peginterferon Alfa-2a [40KD]) Plus Copegus in Treatment-Naive Patients With Chronic Hepatitis C | Phase 4 | Completed | 1175 | London · Newcastle upon Tyne · Plymouth and 1 more site(s) | 2007-02 – 2009-04 |
+| [NCT00087646](https://clinicaltrials.gov/study/NCT00087646) | REPEAT Study - A Study of PEGASYS (Peginterferon Alfa-2a (40KD)) Therapy in Combination With COPEGUS (Ribavirin) in Patients With Chronic Hepatitis C… | Phase 4 | Completed | 948 | Birmingham | 2003-09 – 2008-05 |
+| [NCT01364090](https://clinicaltrials.gov/study/NCT01364090) | A Collaborative Trial in Injectors of Individualized Treatment for Genotype 2/3 | Phase 4 | Completed | 93 | East London Foundation NHS Trust · Nottingham University Hospitals NHS Trust | 2012-06 – 2015-10 |
+| [NCT00152581](https://clinicaltrials.gov/study/NCT00152581) | Analysis of the Duration of Combination Therapy That is Necessary for HCV Genotype 1 Eradication | Phase 4 | Completed | 40 | Hepatitis Clinic | 2002-04 |
+| [NCT02087111](https://clinicaltrials.gov/study/NCT02087111) | Telaprevir in Genotype 3 HCV | Phase 4 | Completed | 14 | Bradford Teaching Hospitals NHS Foundation Trust · Barts Health NHS Trust · Ste Georges Healthcare NHS Trust and 1 more site(s) | 2014-04 – 2016-11-01 |
+| [NCT02219490](https://clinicaltrials.gov/study/NCT02219490) | A Study to Evaluate Long-term Outcomes Following Treatment With ABT-450/Ritonavir/ABT-267 (ABT-450/r/ABT-267) and ABT-333 With or Without Ribavirin (R… | Phase 3 | Completed | 1596 | Duplicate_University Hospitals Dorset NHS Foundation Trust /ID# 132306 · University Hospital Southampton NHS Foundation Trust /ID# 131161 · Barts Health NHS Trust /ID# 132302 and 12 more site(s) | 2014-10-30 – 2021-05-13 |
+| [NCT00402428](https://clinicaltrials.gov/study/NCT00402428) | Efficacy of Albumin Interferon Alfa-2b With Ribavirin Compared With Peg-IFN Alfa-2a With Ribavirin in IFN Naive Patients | Phase 3 | Completed | 1331 | Queen Elizabeth Medical Centre · Royal London Hospital · Imperial College London St Mary's Hospital Campus and 2 more site(s) | 2006-12 – 2009-02 |
+| [NCT00627926](https://clinicaltrials.gov/study/NCT00627926) | A Phase 3 Study of Telaprevir in Combination With Pegasys® and Copegus® in Treatment-Naive Subjects With Genotype 1 Hepatitis C Virus (HCV) | Phase 3 | Completed | 1095 | Glasgow · Hampstead · London | 2008-03 – 2010-05 |
+| [NCT01318694](https://clinicaltrials.gov/study/NCT01318694) | Efficacy and Safety of Alisporivir Triple Therapy in Chronic Hepatitis C Genotype 1 Treatment-naïve Participants | Phase 3 | Completed | 1081 | Novartis Investigative Site | 2011-03 – 2013-08 |
+| [NCT00411385](https://clinicaltrials.gov/study/NCT00411385) | Efficacy of Albumin Interferon Alfa-2b With Ribavirin Compared to Peg-IFN Alfa-2a With Ribavirin in IFN Naive Patients Geno2/3 | Phase 3 | Completed | 933 | Barts and the London NHS Trust | 2007-02 – 2008-10 |
+| [NCT00093093](https://clinicaltrials.gov/study/NCT00093093) | Study of Viramidine to Ribavirin in Patients With Chronic Hepatitis C Who Are Treatment Naive | Phase 3 | Completed | 900 | Liver and Hepatobiliary Unit, Queen Elizabeth Hospital · Liver Unit, Royal Infirmary of Edinburgh | 2004-06 – 2006-05 |
+| [NCT01598090](https://clinicaltrials.gov/study/NCT01598090) | Phase 3 Efficacy and Safety Study of Peginterferon Lambda-1a and Ribavirin With Telaprevir | Phase 3 | Completed | 881 | Local Institution | 2012-06-14 – 2015-05-15 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]United Kingdom AND AREA[StudyType]INTERVENTIONAL). 59 record(s) found; 12 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end uk-lt-20261225-ribavirin-1 -->
+
 ## UK Market Information
 
 <!-- licenses:begin -->
@@ -143,6 +168,26 @@ It carries no indication text, so the UK approved indication cannot be stated fr
 <!-- review:end uk-lic-20261106-ribavirin-1 -->
 
 ---
+
+<!-- review:begin uk-lf-20261225-ribavirin-1 -->
+
+## NHS BNF Prescribing Code Facts for the UK
+
+This table is generated by a program from the NHSBSA BNF prescribing code data used in this report. For Ribavirin the data hold 12 BNF presentation code(s). These are NHS prescribing codes, not MHRA PL licences: the BNF list carries no licence status, so every code in the data is counted. The values in the «Value» column are copied from the BNF wording.
+
+| Category | Value (BNF wording) | BNF presentation codes |
+|------|------|------|
+| BNF chapter | Infections | 12 |
+| Single ingredient or combination | Single ingredient | 6 |
+| Single ingredient or combination | Combination product | 6 |
+| BNF product | Ribavirin | 6 |
+| BNF product | Copegus | 2 |
+| BNF product | Rebetol | 2 |
+| BNF product | Virazole | 2 |
+
+Source: NHSBSA BNF presentation codes as held in the data used for this report; counted over 12 code(s) for the UK. The program recalculates the table whenever the BNF data change. Accessed 2026-12-25
+
+<!-- review:end uk-lf-20261225-ribavirin-1 -->
 
 ## Safety Considerations
 
@@ -192,6 +237,8 @@ Below is the review log for this page: statements checked against the official d
 | 2026-11-24 | Removed: "This is one valid single-ingredient record" | Corrected (revised 2026-11-24; earlier version kept in the record) | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
 | 2026-11-19 | "Detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: ribavirin prescribing information, Aurobindo Pharma Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=eee304d0-c2ea-44f4-97d9-92a414d31b6c) |
 | 2026-11-24 | Corrected: "&#124; Original Indication &#124; Chronic hepatitis C virus infection (relation recorded in the knowledge graph; the UK licence record contains no indication text) &#124;" | Corrected | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
+| 2026-12-25 | NHS BNF prescribing code facts for the UK (counted over 12 presentation code(s)) | Added a sourced section | [NHSBSA — BNF prescribing code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-snomed-mapping) |
+| 2026-12-25 | Registered trials in the United Kingdom: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

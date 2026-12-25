@@ -74,6 +74,31 @@ Currently no related clinical trials registered.
 
 Currently no related literature available.
 
+<!-- review:begin uk-lt-20261225-donepezil-1 -->
+
+## Registered Clinical Trials in the United Kingdom
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Donepezil as an intervention and have at least one trial site in the United Kingdom. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in the United Kingdom. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in the UK | Period |
+|------|------|------|------|------|------|------|
+| [NCT00866060](https://clinicaltrials.gov/study/NCT00866060) | Donepezil and Memantine in Moderate to Severe Alzheimer's Disease | Phase 4 | Unknown | 800 | Institute of Psychiatry | 2008-02 – 2013-06 |
+| [NCT00142324](https://clinicaltrials.gov/study/NCT00142324) | CALM-AD | Phase 4 | Unknown | 190 | Queen Elizabeth Psychiatric Hospital · Department of Psychiatry for the Elderly, Leicester General Hospital · Institute of Psychiatry, King's College, London and 5 more site(s) | 2003-11 – 2005-12 |
+| [NCT01327859](https://clinicaltrials.gov/study/NCT01327859) | Safety, Tolerability, and Efficacy of Donepezil (Aricept) in Parkinson' s Disease (PD) Patients With Dementia | Phase 3 | Completed | 357 | Bath | 2003-03 – 2006-07 |
+| [NCT00096473](https://clinicaltrials.gov/study/NCT00096473) | Efficacy and Safety of Aricept in the Treatment of Severe Alzheimer's Disease | Phase 3 | Completed | 229 | Saint Leonards-on-Sea · West End · Swindon and 3 more site(s) | 2001-01 – 2005-09 |
+| [NCT00688376](https://clinicaltrials.gov/study/NCT00688376) | Efficacy and Safety of Donepezil Hydrochloride in Preadolescent and Adolescent Children With Attention Impairment Following Cancer Treatment | Phase 3 | Completed | 72 | Sutton | 2008-07-02 – 2009-05-26 |
+| [NCT01014858](https://clinicaltrials.gov/study/NCT01014858) | Multi-centre UK Study of the Acetylcholinesterase Inhibitor Donepezil in Early Dementia Associated With Parkinson's Disease | Phase 3 | Terminated | 64 | Newcastle · Royal United Hospital (RUH) Bath NHS · Sandwell and West Birmingham NHS Foundation Trust and 19 more site(s) | 2013-01 – 2014-09 |
+| [NCT00501111](https://clinicaltrials.gov/study/NCT00501111) | Proof of Concept Study of Cognitive Improvement in Patients With Alzheimer's Disease | Phase 2 | Completed | 659 | Research Site | 2007-07 – 2008-08 |
+| [NCT01677754](https://clinicaltrials.gov/study/NCT01677754) | A Study of RO4602522 in Participants With Moderate Severity Alzheimer Disease on Background Alzheimer Disease Therapy | Phase 2 | Completed | 542 | Cognitive Treatment & Research Unit · Ninewells Hospital · Glasgow Memory Clinic and 5 more site(s) | 2012-10-24 – 2015-06-12 |
+| [NCT01527916](https://clinicaltrials.gov/study/NCT01527916) | Evaluate the Efficacy and Safety of ABT-126 in Subjects With Mild to Moderate Alzheimer's Disease | Phase 2 | Completed | 438 | Site Reference ID/Investigator# 60960 · Site Reference ID/Investigator# 60963 · Site Reference ID/Investigator# 60962 and 1 more site(s) | 2012-02 – 2013-11 |
+| [NCT02337907](https://clinicaltrials.gov/study/NCT02337907) | BI 409306 in Patients With Cognitive Impairment Due to Alzheimer's Disease. | Phase 2 | Completed | 329 | Royal United Hospital · Ninewells Hospital & Medical School · West Devon (Tavistock) CMHT & Memory Clinic (EDI) and 1 more site(s) | 2015-01-21 – 2017-10-10 |
+| [NCT00948909](https://clinicaltrials.gov/study/NCT00948909) | Efficacy and Safety Study for Subjects With Mild-to-Moderate Alzheimer's Disease | Phase 2 | Completed | 274 | Site Reference ID/Investigator# 20187 · Site Reference ID/Investigator# 20183 · Site Reference ID/Investigator# 20191 and 3 more site(s) | 2009-10 – 2010-11 |
+| [NCT01137526](https://clinicaltrials.gov/study/NCT01137526) | Efficacy and Safety Study of ABT-384 in Subjects With Mild-to-Moderate Alzheimer's Disease | Phase 2 | Completed | 267 | Site Reference ID/Investigator# 36327 · Site Reference ID/Investigator# 35657 · Site Reference ID/Investigator# 36330 and 6 more site(s) | 2010-05 – 2011-07 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]United Kingdom AND AREA[StudyType]INTERVENTIONAL). 20 record(s) found; 12 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end uk-lt-20261225-donepezil-1 -->
+
 ## UK Market Information
 
 <!-- licenses:begin -->
@@ -106,6 +131,25 @@ Detailed dosage form and indication text are not available in the local data.
 > **Review correction (2026-11-24)**: Originally stated: "The licence is a single-ingredient product and is currently valid. Detailed dosage form and indication text are not available in the local data." Removed: it treated BNF prescribing codes as MHRA licences or stated a licence status or count; this site's market data is the NHSBSA BNF prescribing code list, rebuilt by ingredient on 2026-11-06, which lists NHS prescribing codes and does not include MHRA licence status. The Quick Overview and the BNF code table under UK Market Information show the current number of BNF presentation codes. Source: [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification).
 
 <!-- review:end uk-lic-20261106-donepezil-1 -->
+
+<!-- review:begin uk-lf-20261225-donepezil-1 -->
+
+## NHS BNF Prescribing Code Facts for the UK
+
+This table is generated by a program from the NHSBSA BNF prescribing code data used in this report. For Donepezil the data hold 14 BNF presentation code(s). These are NHS prescribing codes, not MHRA PL licences: the BNF list carries no licence status, so every code in the data is counted. The values in the «Value» column are copied from the BNF wording.
+
+| Category | Value (BNF wording) | BNF presentation codes |
+|------|------|------|
+| BNF chapter | Central Nervous System | 14 |
+| Single ingredient or combination | Single ingredient | 8 |
+| Single ingredient or combination | Combination product | 6 |
+| BNF product | Donepezil hydrochloride | 8 |
+| BNF product | Aricept | 4 |
+| BNF product | Apozyl | 2 |
+
+Source: NHSBSA BNF presentation codes as held in the data used for this report; counted over 14 code(s) for the UK. The program recalculates the table whenever the BNF data change. Accessed 2026-12-25
+
+<!-- review:end uk-lf-20261225-donepezil-1 -->
 
 ## Safety Considerations
 
@@ -142,6 +186,8 @@ Below is the review log for this page: statements checked against the official d
 | 2026-11-24 | Removed: "The licence is a single-ingredient product and is currently valid" | Corrected (revised 2026-11-24; earlier version kept in the record) | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Aricept (donepezil hydrochloride) prescribing information, Eisai Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=98e451e1-e4d7-4439-a675-c5457ba20975) |
 | 2026-11-25 | Corrected: "Donepezil is a cholinesterase inhibitor that is marketed in the UK." | Corrected | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
+| 2026-12-25 | NHS BNF prescribing code facts for the UK (counted over 14 presentation code(s)) | Added a sourced section | [NHSBSA — BNF prescribing code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-snomed-mapping) |
+| 2026-12-25 | Registered trials in the United Kingdom: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -78,6 +78,31 @@ The link to respiratory malformation is indirect. Bronchodilation and improved a
 | [20703071](https://pubmed.ncbi.nlm.nih.gov/20703071/) | 2010 | Case report | Arerugi | Primary ciliary dyskinesia in a patient previously treated as asthma |
 | [37327273](https://pubmed.ncbi.nlm.nih.gov/37327273/) | 2023 | Case report | Medicine | Pulmonary aspergillus infection treated with omalizumab |
 
+<!-- review:begin uk-lt-20261225-salmeterol-1 -->
+
+## Registered Clinical Trials in the United Kingdom
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Salmeterol as an intervention and have at least one trial site in the United Kingdom. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in the United Kingdom. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in the UK | Period |
+|------|------|------|------|------|------|------|
+| [NCT00563381](https://clinicaltrials.gov/study/NCT00563381) | Tiotropium Once Daily 18 Mcg Versus Salmeterol Twice Daily 50 Mcg on Time to First Exacerbation in COPD Patients. | Phase 4 | Completed | 7376 | 205.389.3601 Boehringer Ingelheim Investigational Site · 205.389.3630 Boehringer Ingelheim Investigational Site · 205.389.3636 Boehringer Ingelheim Investigational Site and 23 more site(s) | 2008-01 |
+| [NCT00975195](https://clinicaltrials.gov/study/NCT00975195) | Inhaled Corticosteroid Withdrawal in Patients With Chronic Obstructive Pulmonary Disease | Phase 4 | Completed | 2488 | 352.2046.44008 Boehringer Ingelheim Investigational Site · 352.2046.44009 Boehringer Ingelheim Investigational Site · 352.2046.44018 Boehringer Ingelheim Investigational Site and 13 more site(s) | 2009-02 – 2013-07 |
+| [NCT00361959](https://clinicaltrials.gov/study/NCT00361959) | SERETIDE 50/500mcg Versus Tiotropium Bromide On Exacerbation Rates In Severe Chronic Obstructive Pulmonary Disease | Phase 4 | Completed | 1270 | GSK Investigational Site | 2003-06 – 2006-02 |
+| [NCT02603393](https://clinicaltrials.gov/study/NCT02603393) | Evaluation of the Efficacy and Safety of QVA149 (110/50 μg o.d.) vs Tiotropium (18 µg o.d.) + Salmeterol/Fluticasone Propionate FDC (50/500 µg b.i.d.)… | Phase 4 | Completed | 1053 | Novartis Investigative Site | 2015-11-20 – 2017-07-18 |
+| [NCT00479739](https://clinicaltrials.gov/study/NCT00479739) | CONCEPT: A 1-Year Comparison Of A Stable Dose Of SERETIDE® Inhaler With An Adjustable Maintenance Dose Of SYMBICORT® Inhaler. SERETIDE® Inhaler is a T… | Phase 4 | Completed | 700 | GSK Investigational Site | 2002-11 – 2004-07 |
+| [NCT01555138](https://clinicaltrials.gov/study/NCT01555138) | Comparison of Indacaterol 150 mcg Once Daily (o.d.) With Salmeterol/Fluticasone Propionate 50 mcg/500 mcg Twice Daily (b.i.d.) | Phase 4 | Completed | 581 | Novartis Investigative Site | 2012-02 – 2014-02 |
+| [NCT00542880](https://clinicaltrials.gov/study/NCT00542880) | Evaluation of Onset of Effect in Patients With Severe Chronic Obstructive Pulmonary Disease (COPD) Treated With Symbicort® Compared to Seretide® | Phase 4 | Completed | 442 | Research Site | 2007-09 – 2008-08 |
+| [NCT02388373](https://clinicaltrials.gov/study/NCT02388373) | A Guideline Approach to Therapy Step-down Utilising Flutiform Change and Step-down | Phase 4 | Completed | 225 | Research in Real Life Ltd | 2014-07 – 2016-03 |
+| [NCT02972476](https://clinicaltrials.gov/study/NCT02972476) | Microbiome Use to Stratify Use of Inhaled Corticosteroids: MUSIC Trial | Phase 4 | Completed | 158 | NHS Tayside · Blackpool Teaching Hospital NHS Foundation Trust · NHS Lothian and 3 more site(s) | 2016-12 – 2019-07-22 |
+| [NCT00169546](https://clinicaltrials.gov/study/NCT00169546) | Study In Airway Physiology In Children SERETIDE DISKUS ® Inhlaer and FLIXOTIDE® Inhaler Are Trademarks of GSK Group of Companies. | Phase 4 | Completed | 64 | GSK Investigational Site | 2003-01 – 2005-12 |
+| [NCT00379028](https://clinicaltrials.gov/study/NCT00379028) | Airway Clearance Study | Phase 4 | Completed | 54 | Research Site | 2006-09 – 2007-07 |
+| [NCT00370591](https://clinicaltrials.gov/study/NCT00370591) | Study Of Airway Physiology In Adults. SERETIDE DISKUS® Inhaler and FLIXOTIDE® Inhaler Are Trademarks of GSK Croup of Companies. | Phase 4 | Completed | 48 | GSK Investigational Site | 2002-12 – 2004-04 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]United Kingdom AND AREA[StudyType]INTERVENTIONAL). 40 record(s) found; 12 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end uk-lt-20261225-salmeterol-1 -->
+
 ## UK Market Information
 
 <!-- licenses:begin -->
@@ -111,6 +136,29 @@ Showing 20 of 57 BNF presentation codes. Source: NHSBSA BNF code information (NH
 
 The identifier shown is a BNF-style product code (BNF chapter 3, respiratory system), not a PL number.
 
+<!-- review:begin uk-lf-20261225-salmeterol-1 -->
+
+## NHS BNF Prescribing Code Facts for the UK
+
+This table is generated by a program from the NHSBSA BNF prescribing code data used in this report. For Salmeterol the data hold 57 BNF presentation code(s). These are NHS prescribing codes, not MHRA PL licences: the BNF list carries no licence status, so every code in the data is counted. The values in the «Value» column are copied from the BNF wording.
+
+| Category | Value (BNF wording) | BNF presentation codes |
+|------|------|------|
+| BNF chapter | Respiratory System | 57 |
+| Single ingredient or combination | Combination product | 53 |
+| Single ingredient or combination | Single ingredient | 4 |
+| BNF product | Fluticasone propionate (Inhalation) | 8 |
+| BNF product | Seretide | 6 |
+| BNF product | Salmeterol | 5 |
+| BNF product | Serevent | 5 |
+| BNF product | Sereflo | 4 |
+| BNF product | AirFluSal | 3 |
+| BNF product | 14 further value(s) | 26 |
+
+Source: NHSBSA BNF presentation codes as held in the data used for this report; counted over 57 code(s) for the UK. The program recalculates the table whenever the BNF data change. Accessed 2026-12-25
+
+<!-- review:end uk-lf-20261225-salmeterol-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: Interaction data were retrieved for 100 interacting drugs. The one rated Major in the data shown is clarithromycin. Moderate-level interactions include epinephrine, acarbose, famotidine, canagliflozin, dapagliflozin, empagliflozin and several other glucose-lowering agents. Corticosteroids such as hydrocortisone, dexamethasone, budesonide and beclomethasone are rated Minor.
@@ -134,11 +182,13 @@ No clinical trial or publication in the data directly studies salmeterol in resp
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against the official data this site uses (the NHSBSA BNF prescribing code list; MHRA licence status is not included in it). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Serevent Diskus (salmeterol xinafoate) prescribing information, GlaxoSmithKline LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=12d9728e-6b5c-4aee-bfb0-745e542ed2e4) |
+| 2026-12-25 | NHS BNF prescribing code facts for the UK (counted over 57 presentation code(s)) | Added a sourced section | [NHSBSA — BNF prescribing code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-snomed-mapping) |
+| 2026-12-25 | Registered trials in the United Kingdom: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

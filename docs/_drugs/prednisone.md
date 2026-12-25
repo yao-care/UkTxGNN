@@ -78,6 +78,31 @@ Currently no related clinical trials registered.
 | [8996277](https://pubmed.ncbi.nlm.nih.gov/8996277/) | 1997 | Clinical study | J Am Acad Dermatol | Systemic cyclosporine with low-dose prednisone in chronic severe alopecia areata |
 | [24326561](https://pubmed.ncbi.nlm.nih.gov/24326561/) | 2013 | Case report | J Investig Dermatol Symp Proc | Severe alopecia areata treated with combined cyclosporine and prednisone |
 
+<!-- review:begin uk-lt-20261225-prednisone-1 -->
+
+## Registered Clinical Trials in the United Kingdom
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Prednisone as an intervention and have at least one trial site in the United Kingdom. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in the United Kingdom. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in the UK | Period |
+|------|------|------|------|------|------|------|
+| [NCT00717470](https://clinicaltrials.gov/study/NCT00717470) | A Study in Kidney Transplant Subjects to Investigate the Optimal Suppression of Immunity to Help Prevent Kidney Rejection | Phase 4 | Completed | 1252 | Birmingham · Glasgow · Leicester and 1 more site(s) | 2008-05-14 – 2010-03-02 |
+| [NCT01995513](https://clinicaltrials.gov/study/NCT01995513) | Safety Study of Continued Enzalutamide Treatment In Prostate Cancer Patients | Phase 4 | Completed | 509 | East and North Hertfordshire NHS Trust · The Royal Marsden NHS Foundation Trust · Velindre NHS Trust and 3 more site(s) | 2013-10-22 – 2022-08-31 |
+| [NCT02485691](https://clinicaltrials.gov/study/NCT02485691) | Cabazitaxel Versus the Switch to Alternative AR-targeted Agent (Enzalutamide or Abiraterone) in Metastatic Castration-resistant Prostate Cancer (mCRPC… | Phase 4 | Completed | 255 | Investigational Site Number 826001 | 2015-11-09 – 2021-03-15 |
+| [NCT03817853](https://clinicaltrials.gov/study/NCT03817853) | An Open-Label, Single Arm Study of Obinutuzumab Short Duration Infusion in Patients With Previously Untreated Advanced Follicular Lymphoma | Phase 4 | Completed | 114 | University Hospital of Wales · Portsmouth Hospitals NHS Trust - Queen Alexandra Hospital · Royal Cornwall Hospital | 2019-02-26 – 2023-01-25 |
+| [NCT02684708](https://clinicaltrials.gov/study/NCT02684708) | Second International Inter-Group Study for Classical Hodgkin Lymphoma in Children and Adolescents | Phase 3 | Completed | 2921 | University College London Hospitals | 2015-10-01 – 2025-10-31 |
+| [NCT00433459](https://clinicaltrials.gov/study/NCT00433459) | Combination Chemotherapy in Treating Young Patients With Hodgkin's Lymphoma | Phase 3 | Completed | 2134 | Royal Hospital for Sick Children | 2007-01 – 2013-01 |
+| [NCT00744497](https://clinicaltrials.gov/study/NCT00744497) | Randomized Study Comparing Docetaxel Plus Dasatinib to Docetaxel Plus Placebo in Castration-resistant Prostate Cancer | Phase 3 | Completed | 1930 | Local Institution | 2008-10 – 2015-07 |
+| [NCT00689936](https://clinicaltrials.gov/study/NCT00689936) | Study to Determine Efficacy and Safety of Lenalidomide Plus Low-dose Dexamethasone Versus Melphalan, Prednisone, Thalidomide in Patients With Previous… | Phase 3 | Completed | 1623 | Gwynedd Hospital · Royal United Hospital · Belfast City Hospital Haematology Department and 14 more site(s) | 2008-08-21 – 2016-07-14 |
+| [NCT01193244](https://clinicaltrials.gov/study/NCT01193244) | Study Comparing Orteronel Plus Prednisone in Participants With Chemotherapy-Naive Metastatic Castration-Resistant Prostate Cancer | Phase 3 | Completed | 1560 | Aberdeen · Belfast · Bristol and 8 more site(s) | 2010-10-01 – 2016-04-07 |
+| [NCT06925737](https://clinicaltrials.gov/study/NCT06925737) | A Clinical Study of Ifinatamab Deruxtecan (I-DXd) in People With Metastatic Prostate Cancer (MK-2400-001) | Phase 3 | Recruiting | 1440 | Addenbrooke's Hospital ( Site 0915) · University College London Hospital ( Site 0920) · Royal Devon & Exeter Hospital ( Site 0924) and 5 more site(s) | 2025-05-13 – 2031-01-06 |
+| [NCT01287741](https://clinicaltrials.gov/study/NCT01287741) | A Study of Obinutuzumab in Combination With CHOP Chemotherapy Versus Rituximab With CHOP in Participants With CD20-Positive Diffuse Large B-Cell Lymph… | Phase 3 | Terminated | 1418 | Aberdeen Royal Infirmary; Haematology - Ward 16 · Birmingham Heartlands Hospital; Department of Haematology · Addenbrookes Hospital; Haematology and 2 more site(s) | 2011-07-26 – 2018-01-31 |
+| [NCT01332968](https://clinicaltrials.gov/study/NCT01332968) | A Study of Obinutuzumab (RO5072759) Plus Chemotherapy in Comparison With Rituximab Plus Chemotherapy Followed by Obinutuzumab or Rituximab Maintenance… | Phase 3 | Completed | 1401 | Aberdeen Royal Infirmary; Haematology - Ward 16 · Queen Elizabeth Hospital; Centre for Clinical Haematology · Royal Bournemouth General Hospital; Haematology and 26 more site(s) | 2011-07-06 – 2021-07-30 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]United Kingdom AND AREA[StudyType]INTERVENTIONAL). 167 record(s) found; 12 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end uk-lt-20261225-prednisone-1 -->
+
 ## UK Market Information
 
 <!-- licenses:begin -->
@@ -102,6 +127,24 @@ The BNF classification code embedded in the identifier (0603020) corresponds to 
 > **Review correction (2026-11-24)**: Originally stated: "This is a single-ingredient product, and its status is valid. The BNF classification code embedded in the identifier (0603020) corresponds to the corticosteroid section." Removed: it treated BNF prescribing codes as MHRA licences or stated a licence status or count; this site's market data is the NHSBSA BNF prescribing code list, rebuilt by ingredient on 2026-11-06, which lists NHS prescribing codes and does not include MHRA licence status. The Quick Overview and the BNF code table under UK Market Information show the current number of BNF presentation codes. Source: [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification).
 
 <!-- review:end uk-lic-20261106-prednisone-1 -->
+
+<!-- review:begin uk-lf-20261225-prednisone-1 -->
+
+## NHS BNF Prescribing Code Facts for the UK
+
+This table is generated by a program from the NHSBSA BNF prescribing code data used in this report. For Prednisone the data hold 6 BNF presentation code(s). These are NHS prescribing codes, not MHRA PL licences: the BNF list carries no licence status, so every code in the data is counted. The values in the «Value» column are copied from the BNF wording.
+
+| Category | Value (BNF wording) | BNF presentation codes |
+|------|------|------|
+| BNF chapter | Endocrine System | 6 |
+| Single ingredient or combination | Single ingredient | 3 |
+| Single ingredient or combination | Combination product | 3 |
+| BNF product | Prednisone | 3 |
+| BNF product | Lodotra | 3 |
+
+Source: NHSBSA BNF presentation codes as held in the data used for this report; counted over 6 code(s) for the UK. The program recalculates the table whenever the BNF data change. Accessed 2026-12-25
+
+<!-- review:end uk-lf-20261225-prednisone-1 -->
 
 ## Safety Considerations
 
@@ -133,6 +176,8 @@ Below is the review log for this page: statements checked against the official d
 |------|------|------|------|
 | 2026-11-24 | Removed: "This is a single-ingredient product, and its status is valid" | Corrected (revised 2026-11-24; earlier version kept in the record) | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
 | 2026-11-19 | "Detailed mechanism of action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Prednisone Delayed Release (prednisone) prescribing information, Dr. Reddys Laboratories Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=01bdc479-1f1f-af94-837c-12e7e861321a) |
+| 2026-12-25 | NHS BNF prescribing code facts for the UK (counted over 6 presentation code(s)) | Added a sourced section | [NHSBSA — BNF prescribing code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-snomed-mapping) |
+| 2026-12-25 | Registered trials in the United Kingdom: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

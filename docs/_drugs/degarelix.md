@@ -92,6 +92,31 @@ Currently no related literature available.
 
 ---
 
+<!-- review:begin uk-lt-20261225-degarelix-1 -->
+
+## Registered Clinical Trials in the United Kingdom
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Degarelix as an intervention and have at least one trial site in the United Kingdom. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in the United Kingdom. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in the UK | Period |
+|------|------|------|------|------|------|------|
+| [NCT00946920](https://clinicaltrials.gov/study/NCT00946920) | A Trial of Degarelix in Patients With Prostate Cancer | Phase 3 | Completed | 859 | Castle Hill Hospital · Ipswich Hospital · Royal Liverpool University Hospital and 1 more site(s) | 2009-06 – 2011-03 |
+| [NCT00295750](https://clinicaltrials.gov/study/NCT00295750) | The Efficacy and Safety of Degarelix One Month Dosing Regimens in Prostate Cancer | Phase 3 | Completed | 620 | Derriford Hospital, Derriford Road | 2006-02 – 2007-10 |
+| [NCT02663908](https://clinicaltrials.gov/study/NCT02663908) | A Trial Comparing Cardiovascular Safety of Degarelix Versus Leuprolide in Patients With Advanced Prostate Cancer and Cardiovascular Disease | Phase 3 | Terminated | 545 | Prince Philip Hospital · Charing Cross Hospital · Scunthorpe General Hospital and 5 more site(s) | 2016-04-19 – 2021-03-29 |
+| [NCT00451958](https://clinicaltrials.gov/study/NCT00451958) | A Long-term Extension Study Evaluating a One-Month Dosing Regimen of Degarelix in Prostate Cancer Requiring Androgen Ablation Therapy | Phase 3 | Completed | 386 | Clatterbridge Centre For Oncology | 2007-03 – 2011-12 |
+| [NCT02799706](https://clinicaltrials.gov/study/NCT02799706) | Trial Comparing Irradiation Plus Long Term Adjuvant Androgen Deprivation With GnRH Antagonist Versus GnRH Agonist Plus Flare Protection in Patients Wi… | Phase 3 | Completed | 379 | Nottingham University Hospitals NHS Trust - City Hospital | 2017-09-25 – 2026-08-04 |
+| [NCT01242748](https://clinicaltrials.gov/study/NCT01242748) | A Degarelix Trial in Patients With Prostate Cancer | Phase 3 | Terminated | 288 | Ipswich Hospital · The Royal Marsden NHS Foundation Trust | 2010-10 – 2012-01 |
+| [NCT00268892](https://clinicaltrials.gov/study/NCT00268892) | Extension Study Investigating the Long-Term Safety of Degarelix Three-Month Depots in Patients With Prostate Cancer | Phase 2/3 | Completed | 278 | Mount Vernon Cancer Centre, Marie Cuire Research Wing · Castle Hill Hospital · Ward 13, NHS Forth Valley Acute Operating Division, Falkirk and District Royal Infirmary, Majors Loans and 1 more site(s) | 2006-01 – 2009-12 |
+| [NCT00833248](https://clinicaltrials.gov/study/NCT00833248) | Neoadjuvant Study Investigating Degarelix in Patients Suffering From Prostate Cancer | Phase 3 | Completed | 246 | Kent Oncology Centre Maidstone Hospital · Mount Vernon Cancer Center · Oncology Royal United Hospital Bath NHS Trust and 7 more site(s) | 2009-04 – 2011-09 |
+| [NCT00831233](https://clinicaltrials.gov/study/NCT00831233) | Symptomatic Study Investigating Degarelix in Patients Suffering From Prostate Cancer | Phase 3 | Terminated | 42 | United Bristol Healthcare NHSTrust Bristol Royal Infirmary · Falkirk and District Royal Infirmary · Southern General Hospital and 7 more site(s) | 2009-04 – 2010-07 |
+| [NCT00116753](https://clinicaltrials.gov/study/NCT00116753) | A Comparative Study of Degarelix Three-month Depot in Three Different Dosing Regimens in Patients With Prostate Cancer | Phase 2 | Completed | 460 | Ward 10, NHS Forth Valley Acute Operating Division, Falkirk and District Royal Infirmary · Mount Vernon Cancer Centre, Marie Curie Research Wing · Castle Hill Hospital, Dept. Urology and 1 more site(s) | 2005-01 – 2006-11 |
+| [NCT00819247](https://clinicaltrials.gov/study/NCT00819247) | The Efficacy and Safety of FE 200486 in Treatment of Patients Suffering From Prostate Cancer | Phase 2 | Completed | 129 | Ayr Hospital · Bristol Royal Infirmary · Southmead Hospital and 13 more site(s) | 2001-03 – 2002-08 |
+| [NCT02135445](https://clinicaltrials.gov/study/NCT02135445) | Safety and Efficacy of TAK-385 for Patients With Localized Prostate Cancer | Phase 2 | Completed | 103 | Brighton · Manchester · Metropolitan Borough of Wirral and 3 more site(s) | 2014-06 – 2015-12 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]United Kingdom AND AREA[StudyType]INTERVENTIONAL). 14 record(s) found; 12 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end uk-lt-20261225-degarelix-1 -->
+
 ## UK Market Information
 
 <!-- licenses:begin -->
@@ -116,6 +141,24 @@ It does not give a PL number, manufacturer or indication text. Please verify det
 <!-- review:end uk-lic-20261106-degarelix-1 -->
 
 ---
+
+<!-- review:begin uk-lf-20261225-degarelix-1 -->
+
+## NHS BNF Prescribing Code Facts for the UK
+
+This table is generated by a program from the NHSBSA BNF prescribing code data used in this report. For Degarelix the data hold 4 BNF presentation code(s). These are NHS prescribing codes, not MHRA PL licences: the BNF list carries no licence status, so every code in the data is counted. The values in the «Value» column are copied from the BNF wording.
+
+| Category | Value (BNF wording) | BNF presentation codes |
+|------|------|------|
+| BNF chapter | Malignant Disease and Immunosuppression | 4 |
+| Single ingredient or combination | Single ingredient | 2 |
+| Single ingredient or combination | Combination product | 2 |
+| BNF product | Degarelix | 2 |
+| BNF product | Firmagon | 2 |
+
+Source: NHSBSA BNF presentation codes as held in the data used for this report; counted over 4 code(s) for the UK. The program recalculates the table whenever the BNF data change. Accessed 2026-12-25
+
+<!-- review:end uk-lf-20261225-degarelix-1 -->
 
 ## Safety Considerations
 
@@ -156,6 +199,8 @@ Below is the review log for this page: statements checked against the official d
 | 2026-11-24 | Corrected: "Degarelix is a gonadotropin-releasing hormone (GnRH) receptor antagonist, with a UK marketing authorisation on record but no approved indication text in the data compiled for this report." | Corrected | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
 | 2026-11-24 | Corrected: "&#124; Original Indication &#124; Not stated in the available authorisation data &#124;" | Corrected | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
 | 2026-11-24 | Corrected: "Not stated in the available authorisation data" | Corrected | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
+| 2026-12-25 | NHS BNF prescribing code facts for the UK (counted over 4 presentation code(s)) | Added a sourced section | [NHSBSA — BNF prescribing code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-snomed-mapping) |
+| 2026-12-25 | Registered trials in the United Kingdom: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -76,6 +76,31 @@ Currently no related literature available.
 
 ---
 
+<!-- review:begin uk-lt-20261225-etanercept-1 -->
+
+## Registered Clinical Trials in the United Kingdom
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Etanercept as an intervention and have at least one trial site in the United Kingdom. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in the United Kingdom. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in the UK | Period |
+|------|------|------|------|------|------|------|
+| [NCT02092467](https://clinicaltrials.gov/study/NCT02092467) | Safety Study Of Tofacitinib Versus Tumor Necrosis Factor (TNF) Inhibitor In Subjects With Rheumatoid Arthritis | Phase 4 | Completed | 4372 | Poole Hospital, University Hospitals Dorset NHS Foundation Trust · Barking, Havering and Redbridge University Hospitals NHS Trust · The Royal Wolverhampton NHS Trust-Cannock Chase Hospital and 6 more site(s) | 2014-03-14 – 2020-07-22 |
+| [NCT01331837](https://clinicaltrials.gov/study/NCT01331837) | A Study of Tocilizumab in Comparison to Etanercept in Participants With Rheumatoid Arthritis and Cardiovascular Disease Risk Factors | Phase 4 | Completed | 3080 | Selly Oak Hospital; Rheumatology Dept · Addenbrooke's NHS Trust · Cannock Chase Hospital; Rheumatology and 10 more site(s) | 2011-08-02 – 2016-03-25 |
+| [NCT00565409](https://clinicaltrials.gov/study/NCT00565409) | Study Comparing Etanercept in Combination With Methotrexate in Subjects With Rheumatoid Arthritis | Phase 4 | Completed | 834 | Pfizer Investigational Site | 2008-03 – 2011-05 |
+| [NCT00245960](https://clinicaltrials.gov/study/NCT00245960) | Study Evaluating Etanercept on Skin and Joint Disease in Psoriatic Arthritis | Phase 4 | Completed | 752 | The Royal Free Hospital, Pond Street, Hampstead · Hope Hospital · Harrogate District Hospital and 5 more site(s) | 2005-12-27 – 2008-03-29 |
+| [NCT00195507](https://clinicaltrials.gov/study/NCT00195507) | Study Evaluating Etanercept in the Treatment of Subjects With Psoriasis | Phase 4 | Completed | 720 | Aberdeen · Airdrie · Birmingham and 16 more site(s) | 2004-12 – 2007-02 |
+| [NCT00247962](https://clinicaltrials.gov/study/NCT00247962) | Study Evaluating Etanercept and Sulphasalazine in Ankylosing Spondylitis | Phase 4 | Completed | 566 | Upton · Basingstoke · Cambridge and 5 more site(s) | 2005-12 – 2008-02 |
+| [NCT00913458](https://clinicaltrials.gov/study/NCT00913458) | Study Evaluating Etanercept Plus Methotrexate in Early Rheumatoid Arthritis | Phase 4 | Completed | 306 | Pfizer Investigational Site | 2009-09 – 2012-12 |
+| [NCT01021735](https://clinicaltrials.gov/study/NCT01021735) | Optimal Management of Rheumatoid Arthritis Patients Requiring Biologic Therapy | Phase 4 | Completed | 302 | NHS Fife · NHS Lanarkshire · Aberdeen Royal Infirmary and 5 more site(s) | 2010-04 – 2015-04 |
+| [NCT00992394](https://clinicaltrials.gov/study/NCT00992394) | Study Comparing 2 Different Strategies For Management of Subjects With Plaque Psoriasis Who Have Responded to Etanercept | Phase 4 | Completed | 174 | Harrogate District Hospital · Whipps Cross Hospital | 2010-01 – 2013-04 |
+| [NCT00706797](https://clinicaltrials.gov/study/NCT00706797) | Study Evaluating Efficacy / Safety of Etanercept + Methotrexate Compared to Usual Treatment in Moderate RA Subjects | Phase 4 | Terminated | 141 | Cambridge · Birmingham · Aintree and 2 more site(s) | 2008-09 – 2010-05 |
+| [NCT01295151](https://clinicaltrials.gov/study/NCT01295151) | SWITCH Clinical Trial for Patients With Rheumatoid Arthritis Who Have Failed an Initial TNF-blocking Drug. | Phase 4 | Completed | 122 | Institute of Rheumatic & Musculoskeletal Medicine, Chapel Allerton Hospital | 2011-08 – 2015-11 |
+| [NCT02433184](https://clinicaltrials.gov/study/NCT02433184) | Very Early Versus Delayed Etanercept in Patients With RA | Phase 4 | Completed | 120 | Institute of Rheumatic & Musculoskeletal Medicine, Chapel Allerton Hospital | 2011-07 – 2019-07 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]United Kingdom AND AREA[StudyType]INTERVENTIONAL). 33 record(s) found; 12 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end uk-lt-20261225-etanercept-1 -->
+
 ## UK Market Information
 
 <!-- licenses:begin -->
@@ -123,6 +148,26 @@ The approved indication text is not recorded in the local data, and the dosage f
 
 ---
 
+<!-- review:begin uk-lf-20261225-etanercept-1 -->
+
+## NHS BNF Prescribing Code Facts for the UK
+
+This table is generated by a program from the NHSBSA BNF prescribing code data used in this report. For Etanercept the data hold 21 BNF presentation code(s). These are NHS prescribing codes, not MHRA PL licences: the BNF list carries no licence status, so every code in the data is counted. The values in the «Value» column are copied from the BNF wording.
+
+| Category | Value (BNF wording) | BNF presentation codes |
+|------|------|------|
+| BNF chapter | Musculoskeletal and Joint Diseases | 21 |
+| Single ingredient or combination | Combination product | 14 |
+| Single ingredient or combination | Single ingredient | 7 |
+| BNF product | Enbrel | 8 |
+| BNF product | Etanercept | 7 |
+| BNF product | Benepali | 3 |
+| BNF product | Erelzi | 3 |
+
+Source: NHSBSA BNF presentation codes as held in the data used for this report; counted over 21 code(s) for the UK. The program recalculates the table whenever the BNF data change. Accessed 2026-12-25
+
+<!-- review:end uk-lf-20261225-etanercept-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were recorded. The main ones are:
@@ -158,6 +203,8 @@ Below is the review log for this page: statements checked against the official d
 | 2026-11-24 | Removed: "Etanercept is marketed in the UK, with one valid single-ingredient licence recorded in the local data and none cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Enbrel (etanercept) prescribing information, Immunex Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a002b40c-097d-47a5-957f-7a7b1807af7f) |
 | 2026-11-24 | Removed: "The product is listed as a 50 mg/mL pre-filled syringe injection." | Corrected | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
+| 2026-12-25 | NHS BNF prescribing code facts for the UK (counted over 21 presentation code(s)) | Added a sourced section | [NHSBSA — BNF prescribing code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-snomed-mapping) |
+| 2026-12-25 | Registered trials in the United Kingdom: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

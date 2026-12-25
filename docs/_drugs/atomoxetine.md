@@ -90,6 +90,30 @@ None of these studies directly examines a specific developmental disorder. They 
 
 ---
 
+<!-- review:begin uk-lt-20261225-atomoxetine-1 -->
+
+## Registered Clinical Trials in the United Kingdom
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Atomoxetine as an intervention and have at least one trial site in the United Kingdom. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in the United Kingdom. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in the UK | Period |
+|------|------|------|------|------|------|------|
+| [NCT04085172](https://clinicaltrials.gov/study/NCT04085172) | A Study of TAK-503 in Children and Teenagers With Attention Deficit Hyperactivity Disorder (ADHD) | Phase 4 | Completed | 396 | Tayside Children Hospital · Lister Hospital | 2019-09-18 – 2025-09-02 |
+| [NCT00760747](https://clinicaltrials.gov/study/NCT00760747) | Comparison of Slow and Fast Transition From Stimulants to Atomoxetine in Children and Adolescents With Attention Deficit/Hyperactivity Disorder(ADHD) | Phase 4 | Completed | 112 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2008-09 – 2010-09 |
+| [NCT07771595](https://clinicaltrials.gov/study/NCT07771595) | Study of the Effects of Atomoxetine on Motivation | Phase 4 | Not Yet Recruiting | 40 | Department of Psychiatry, University of Oxford | 2026-08 – 2027-10 |
+| [NCT00700427](https://clinicaltrials.gov/study/NCT00700427) | A Long Term Study of a Medication for Adults With Attention-Deficit/Hyperactivity Disorder (ADHD) | Phase 3 | Completed | 2017 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2008-06 – 2013-10 |
+| [NCT00190684](https://clinicaltrials.gov/study/NCT00190684) | Long-Term, Open Label Atomoxetine Study | Phase 3 | Completed | 1553 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon-Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2000-08 – 2009-10 |
+| [NCT07724132](https://clinicaltrials.gov/study/NCT07724132) | An Evaluation of Treatments for Sustained Clinical Response (18 Months) in Symptomatic Alzheimer's Disease | Phase 3 | Recruiting | 1200 | Windsor Research Unit · Two Bridges Research & Development Clinic | 2026-07-24 – 2031-03 |
+| [NCT00447278](https://clinicaltrials.gov/study/NCT00447278) | A Study Comparing the Effect of Atomoxetine Versus Other Standard Care Therapy on the Long Term Functioning in Attention-Deficit/Hyperactivity Disorde… | Phase 3 | Completed | 399 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2007-03 – 2009-07 |
+| [NCT01244490](https://clinicaltrials.gov/study/NCT01244490) | Efficacy and Safety of Extended-release Guanfacine Hydrochloride in Children and Adolescents Aged 6-17 Years With Attention-Deficit/Hyperactivity Diso… | Phase 3 | Completed | 338 | Victoria Hospital · James Paget University Hospital NHS Trust · Ashurt Child and Family Centre and 2 more site(s) | 2011-01-17 – 2013-05-01 |
+| [NCT01106430](https://clinicaltrials.gov/study/NCT01106430) | Comparison of Lisdexamfetamine Dimesylate With Atomoxetine HCl in Attention-Deficit/Hyperactivity Disorder (ADHD) Subjects With an Inadequate Response… | Phase 3 | Completed | 267 | Basildon Hospital · Tayside Children's Hospital | 2010-06-28 – 2012-07-19 |
+| [NCT00191698](https://clinicaltrials.gov/study/NCT00191698) | Comparison of Atomoxetine and Placebo in Children and Adolescents With ADHD and ODD | Phase 3 | Completed | 226 | For additional information regarding investigative sites for this trial, call 1-877-CTLILLY (1-877-285-4559) or 1-317-615-4559 Mon-Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2003-12 – 2007-11 |
+| [NCT00191659](https://clinicaltrials.gov/study/NCT00191659) | Study of Broader Efficacy of Atomoxetine in the Treatment of ADHD in Children/Adolescents | Phase 3 | Completed | 200 | For additional information regarding investigative sites for this trial, please call 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559), Mon - Fri 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST) or speak with your personal physician. | 2004-06 – 2006-04 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]United Kingdom AND AREA[StudyType]INTERVENTIONAL). 11 record(s) found; 11 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end uk-lt-20261225-atomoxetine-1 -->
+
 ## UK Market Information
 
 <!-- licenses:begin -->
@@ -122,6 +146,25 @@ Showing 20 of 32 BNF presentation codes. Source: NHSBSA BNF code information (NH
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin uk-lf-20261225-atomoxetine-1 -->
+
+## NHS BNF Prescribing Code Facts for the UK
+
+This table is generated by a program from the NHSBSA BNF prescribing code data used in this report. For Atomoxetine the data hold 32 BNF presentation code(s). These are NHS prescribing codes, not MHRA PL licences: the BNF list carries no licence status, so every code in the data is counted. The values in the «Value» column are copied from the BNF wording.
+
+| Category | Value (BNF wording) | BNF presentation codes |
+|------|------|------|
+| BNF chapter | Central Nervous System | 32 |
+| Single ingredient or combination | Single ingredient | 17 |
+| Single ingredient or combination | Combination product | 15 |
+| BNF product | Atomoxetine hydrochloride | 17 |
+| BNF product | Strattera | 8 |
+| BNF product | ATOMAID | 7 |
+
+Source: NHSBSA BNF presentation codes as held in the data used for this report; counted over 32 code(s) for the UK. The program recalculates the table whenever the BNF data change. Accessed 2026-12-25
+
+<!-- review:end uk-lf-20261225-atomoxetine-1 -->
 
 ## Safety Considerations
 
@@ -158,6 +201,8 @@ Below is the review log for this page: statements checked against the official d
 |------|------|------|------|
 | 2026-11-24 | Removed: "Overall status: **Marketed**. One valid single-ingredient authorisation is recorded" | No longer present after the report was regenerated (2026-11-12: the report was regenerated in 2026-11 and no longer contains this statement; was: Corrected (revised 2026-11-24; earlier version kept in the record)) | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
 | 2026-11-19 | "Detailed mechanism of action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Strattera (atomoxetine hydrochloride) prescribing information, Eli Lilly and Company](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=309de576-c318-404a-bc15-660c2b1876fb) |
+| 2026-12-25 | NHS BNF prescribing code facts for the UK (counted over 32 presentation code(s)) | Added a sourced section | [NHSBSA — BNF prescribing code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-snomed-mapping) |
+| 2026-12-25 | Registered trials in the United Kingdom: 11 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

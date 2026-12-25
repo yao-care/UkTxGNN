@@ -90,6 +90,31 @@ Currently no related clinical trials registered.
 
 ---
 
+<!-- review:begin uk-lt-20261225-lopinavir-1 -->
+
+## Registered Clinical Trials in the United Kingdom
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Lopinavir as an intervention and have at least one trial site in the United Kingdom. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in the United Kingdom. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in the UK | Period |
+|------|------|------|------|------|------|------|
+| [NCT00931463](https://clinicaltrials.gov/study/NCT00931463) | A Trial of 2 Options for Second Line Combination Antiretroviral Therapy Following Virological Failure of a Standard Non-nucleoside Reverse Transcripta… | Phase 4 | Completed | 558 | Chelsea and Westminster Hospital | 2009-09 – 2013-08 |
+| [NCT00438152](https://clinicaltrials.gov/study/NCT00438152) | Lopinavir Capsules to Kaletra or Invirase Tablets | Phase 4 | Completed | 53 | Royal Free Hampstead NHS Trust | 2006-09 – 2009-02 |
+| [NCT00122226](https://clinicaltrials.gov/study/NCT00122226) | MEDICLAS Study (Metabolic Effects of Different Classes of AntiretroviralS) | Phase 4 | Unknown | 50 | Royal Free Hospital | 2003-01 – 2008-07 |
+| [NCT04381936](https://clinicaltrials.gov/study/NCT04381936) | Randomised Evaluation of COVID-19 Therapy | Phase 3 | Recruiting | 70000 | Nuffield Department of Population Health, University of Oxford | 2020-03-19 – 2038-09-30 |
+| [NCT02735707](https://clinicaltrials.gov/study/NCT02735707) | Randomized, Embedded, Multifactorial Adaptive Platform Trial for Community- Acquired Pneumonia | Phase 3 | Recruiting | 20000 | Basildon Hospital · Basingstoke and North Hampshire Hospital · Royal United Hospital, Bath and 150 more site(s) | 2016-04-11 – 2029-02 |
+| [NCT00262522](https://clinicaltrials.gov/study/NCT00262522) | Study of Lopinavir/Ritonavir Tablets Versus Soft Gel Capsules and Once Daily Versus Twice Daily Administration, When Coadministered With Nucleoside Re… | Phase 3 | Completed | 664 | Site Reference ID/Investigator# 238 · Site Reference ID/Investigator# 232 · Site Reference ID/Investigator# 226 and 4 more site(s) | 2005-11 – 2008-07 |
+| [NCT00004583](https://clinicaltrials.gov/study/NCT00004583) | A Phase III Study Comparing Two Different Anti-HIV Drug Combinations in HIV-Positive Patients Without Previous Anti-HIV Drug Therapy | Phase 3 | Completed | 660 | Brighton Gen Hosp · Imperial College School of Medicine · Royal Free Hosp | 1999-03 |
+| [NCT00004581](https://clinicaltrials.gov/study/NCT00004581) | A Study to Compare Two Anti-HIV Drug Combinations in HIV-Infected Patients Who Have Previously Received Anti-HIV Treatment | Phase 3 | Completed | 300 | Brighton Gen Hosp · Chelsea and Westminster Hosp · Imperial College School of Medicine and 1 more site(s) | – |
+| [NCT00043966](https://clinicaltrials.gov/study/NCT00043966) | Study of Lopinavir, Ritonavir, Tenofovir and Emtricitabine in HIV-Infected Antiretroviral Naïve Subjects | Phase 3 | Completed | 200 | Brighton General Hospital · Royal Free Hospital · The Caldecot Centre King's Healthcare NHS Trust and 2 more site(s) | 2002-07 |
+| [NCT00144833](https://clinicaltrials.gov/study/NCT00144833) | Open Label Study of 908/RTV in Combination With Other PIs for the Treatment of Multi PI-Experienced HIV Subjects | Phase 3 | Terminated | 150 | GSK Clinical Trials call Center | 2005-03 |
+| [NCT00028301](https://clinicaltrials.gov/study/NCT00028301) | Atazanavir Versus Lopinavir/Ritonavir (LPV/RTV) in Patients Who Have Not Had Success With Protease Inhibitor-Containing HAART Regimen(s) | Phase 3 | Completed | – | Whittal Street Clinic · Royal Liverpool Univ Hosp | 2001-02 – 2003-09 |
+| [NCT00056641](https://clinicaltrials.gov/study/NCT00056641) | Dual Boosted - Protease Inhibitor (PI) Pharmacokinetics (PK) Trial (Tipranavir / Ritonavir) in Highly Treatment-experienced HIV-1 Infected Patients | Phase 2 | Completed | 328 | Royal Free Hospital · SSAT/Crusaid Institute · St Mary's Hospital | 2003-02-18 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]United Kingdom AND AREA[StudyType]INTERVENTIONAL). 17 record(s) found; 12 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end uk-lt-20261225-lopinavir-1 -->
+
 ## UK Market Information
 
 <!-- licenses:begin -->
@@ -118,6 +143,23 @@ The codes shown are NHSBSA BNF presentation codes, not MHRA PL numbers; MHRA lic
 <!-- review:end uk-lic-20261106-lopinavir-1 -->
 
 ---
+
+<!-- review:begin uk-lf-20261225-lopinavir-1 -->
+
+## NHS BNF Prescribing Code Facts for the UK
+
+This table is generated by a program from the NHSBSA BNF prescribing code data used in this report. For Lopinavir the data hold 8 BNF presentation code(s). These are NHS prescribing codes, not MHRA PL licences: the BNF list carries no licence status, so every code in the data is counted. The values in the «Value» column are copied from the BNF wording.
+
+| Category | Value (BNF wording) | BNF presentation codes |
+|------|------|------|
+| BNF chapter | Infections | 8 |
+| Single ingredient or combination | Combination product | 8 |
+| BNF product | Kaletra | 4 |
+| BNF product | Lopinavir/ritonavir | 4 |
+
+Source: NHSBSA BNF presentation codes as held in the data used for this report; counted over 8 code(s) for the UK. The program recalculates the table whenever the BNF data change. Accessed 2026-12-25
+
+<!-- review:end uk-lf-20261225-lopinavir-1 -->
 
 ## Safety Considerations
 
@@ -170,6 +212,8 @@ Below is the review log for this page: statements checked against the official d
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL729 (lopinavir): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL729) |
 | 2026-11-24 | Corrected: "for the two listed products" | Corrected | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
 | 2026-11-24 | Corrected: "&#124; Original Indication &#124; HIV infectious disease; AIDS (the marketing authorisation records compiled for this report contain no indication text) &#124;" | Corrected | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
+| 2026-12-25 | NHS BNF prescribing code facts for the UK (counted over 8 presentation code(s)) | Added a sourced section | [NHSBSA — BNF prescribing code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-snomed-mapping) |
+| 2026-12-25 | Registered trials in the United Kingdom: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

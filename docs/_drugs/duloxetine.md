@@ -78,6 +78,31 @@ Currently no related literature available.
 
 ---
 
+<!-- review:begin uk-lt-20261225-duloxetine-1 -->
+
+## Registered Clinical Trials in the United Kingdom
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Duloxetine as an intervention and have at least one trial site in the United Kingdom. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in the United Kingdom. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in the UK | Period |
+|------|------|------|------|------|------|------|
+| [NCT00191932](https://clinicaltrials.gov/study/NCT00191932) | Switching to Duloxetine From Other Antidepressants | Phase 4 | Completed | 360 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Monday-Friday from 9:00 AM to 5:00 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician | 2004-08 – 2006-03 |
+| [NCT01118780](https://clinicaltrials.gov/study/NCT01118780) | A Study of Duloxetine in Elderly Generalized Anxiety Disorder | Phase 4 | Completed | 291 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2010-10 – 2012-07 |
+| [NCT02612233](https://clinicaltrials.gov/study/NCT02612233) | Pain Management in Osteoarthritis Using the Centrally Acting Analgesics Duloxetine and Pregabalin | Phase 4 | Completed | 81 | Hotung Centre for Musculoskeletal Diseases | 2013-09 – 2016-07 |
+| [NCT02208778](https://clinicaltrials.gov/study/NCT02208778) | Imaging Pain Relief in Osteoarthritis | Phase 4 | Completed | 77 | University of Nottingham - School of Medicine - Radiological Sciences | 2014-12 – 2016-06 |
+| [NCT01051466](https://clinicaltrials.gov/study/NCT01051466) | A Study of the Neurobiology of Depression | Phase 4 | Completed | 60 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2010-01 – 2013-03 |
+| [NCT00190996](https://clinicaltrials.gov/study/NCT00190996) | Evaluate Safety and Efficacy of Duloxetine in Predominant Stress Urinary Incontinence | Phase 3 | Completed | 2765 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon-Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2003-01 – 2006-06 |
+| [NCT01089556](https://clinicaltrials.gov/study/NCT01089556) | A Study in Painful Diabetic Neuropathy | Phase 3 | Completed | 811 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2010-03 – 2011-11 |
+| [NCT02497287](https://clinicaltrials.gov/study/NCT02497287) | A Long-term, Safety and Efficacy Study of Intranasal Esketamine in Treatment-resistant Depression | Phase 3 | Completed | 802 | Bristol · Chesterfield · Derby and 5 more site(s) | 2015-09-30 – 2017-10-28 |
+| [NCT00190814](https://clinicaltrials.gov/study/NCT00190814) | Effectiveness and Safety of Duloxetine in Women Experiencing Urinary Leakage Due to Physical Stress and Urge. | Phase 3 | Completed | 600 | For additional information regarding investigative sites for this trial, please call 1-877-CTLILLY(1-877-285-4559, 1-317-615-4559), Monday-Friday, 9 am to 5 pm Eastern time (UTC/GMT - 5 hours, EST) or speak with your personal physician | 2003-09 – 2006-05 |
+| [NCT00122837](https://clinicaltrials.gov/study/NCT00122837) | A Comparison of Duloxetine Hydrochloride, Marketed Comparator, and Placebo in the Treatment of Generalized Anxiety Disorder | Phase 3 | Completed | 560 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. test | 2005-04 – 2007-01 |
+| [NCT00191087](https://clinicaltrials.gov/study/NCT00191087) | Duloxetine in the Treatment of Stress Urinary Incontinence. | Phase 3 | Completed | 458 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon- Fri from 9AM to 5 PM Eastern time (UTC/GMT - 5 hours, EST) or speak with your personal physician. | 2001-04 – 2006-05 |
+| [NCT00191204](https://clinicaltrials.gov/study/NCT00191204) | Open Label Phase III Duloxetine Study for Stress Urinary Incontinence | Phase 3 | Completed | 363 | For additional information regarding investigative sites for this trial contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours EST), or speak with your personal physician. | 2001-09 – 2006-05 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]United Kingdom AND AREA[StudyType]INTERVENTIONAL). 20 record(s) found; 12 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end uk-lt-20261225-duloxetine-1 -->
+
 ## UK Market Information
 
 <!-- licenses:begin -->
@@ -119,6 +144,30 @@ The BNF chemical code shown above is the identifier held in the local data.
 
 ---
 
+<!-- review:begin uk-lf-20261225-duloxetine-1 -->
+
+## NHS BNF Prescribing Code Facts for the UK
+
+This table is generated by a program from the NHSBSA BNF prescribing code data used in this report. For Duloxetine the data hold 20 BNF presentation code(s). These are NHS prescribing codes, not MHRA PL licences: the BNF list carries no licence status, so every code in the data is counted. The values in the «Value» column are copied from the BNF wording.
+
+| Category | Value (BNF wording) | BNF presentation codes |
+|------|------|------|
+| BNF chapter | Central Nervous System | 12 |
+| BNF chapter | Obstetrics, Gynaecology and Urinary-Tract Disorders | 8 |
+| Single ingredient or combination | Combination product | 12 |
+| Single ingredient or combination | Single ingredient | 8 |
+| BNF product | Duloxetine hydrochloride (Antidepressant) | 4 |
+| BNF product | Duloxetine hydrochloride | 4 |
+| BNF product | Cymbalta (Antidepressant) | 2 |
+| BNF product | Depalta | 2 |
+| BNF product | Duciltia (Antidepressant) | 2 |
+| BNF product | Dutor | 2 |
+| BNF product | 2 further value(s) | 4 |
+
+Source: NHSBSA BNF presentation codes as held in the data used for this report; counted over 20 code(s) for the UK. The program recalculates the table whenever the BNF data change. Accessed 2026-12-25
+
+<!-- review:end uk-lf-20261225-duloxetine-1 -->
+
 ## Safety Considerations
 
 No label-based warnings or contraindications are available in the data compiled for this report.
@@ -156,6 +205,8 @@ Below is the review log for this page: statements checked against the official d
 |------|------|------|------|
 | 2026-11-24 | Removed: "The single record is a valid single-ingredient product" | Corrected (revised 2026-11-24; earlier version kept in the record) | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
 | 2026-11-19 | "Detailed mechanism of action data for duloxetine are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Duloxetine Delayed-Release (duloxetine hydrochloride) prescribing information, Golden State Medical Supply, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=00628e5e-4c5b-2573-e063-6294a90a0e3b) |
+| 2026-12-25 | NHS BNF prescribing code facts for the UK (counted over 20 presentation code(s)) | Added a sourced section | [NHSBSA — BNF prescribing code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-snomed-mapping) |
+| 2026-12-25 | Registered trials in the United Kingdom: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

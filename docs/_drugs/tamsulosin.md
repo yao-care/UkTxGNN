@@ -77,6 +77,31 @@ For context, the ninth-ranked prediction, alopecia, returned two publications. N
 | [33175100](https://pubmed.ncbi.nlm.nih.gov/33175100/) | 2021 | Cohort / pharmacovigilance | JAMA Dermatology | Suicidality and psychological adverse events with finasteride, a different drug; not tamsulosin efficacy |
 | [32826647](https://pubmed.ncbi.nlm.nih.gov/32826647/) | 2021 | Cross-sectional | Cornea | Meibomian gland changes in men with BPH; unrelated to hair loss |
 
+<!-- review:begin uk-lt-20261225-tamsulosin-1 -->
+
+## Registered Clinical Trials in the United Kingdom
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Tamsulosin as an intervention and have at least one trial site in the United Kingdom. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in the United Kingdom. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in the UK | Period |
+|------|------|------|------|------|------|------|
+| [NCT01294592](https://clinicaltrials.gov/study/NCT01294592) | Comparative Efficacy of Dutasteride Plus Tamulosin With Lifestyle Advice Versus Watchful Waiting Plus Lifestyle Advice in the Management of Treatment… | Phase 4 | Completed | 742 | GSK Investigational Site | 2010-12-22 – 2013-10-17 |
+| [NCT02757768](https://clinicaltrials.gov/study/NCT02757768) | A Study to Evaluate the Efficacy, Safety, and Tolerability of Mirabegron in Men With OAB Symptoms While Taking Tamsulosin Hydrochloride for Lower Urin… | Phase 4 | Completed | 715 | Site GB44005 · Site GB44011 · Site GB44004 and 2 more site(s) | 2016-06-13 – 2018-09-11 |
+| [NCT00090103](https://clinicaltrials.gov/study/NCT00090103) | Benign Prostatic Hyperplasia Trial With Dutasteride And Tamsulosin Combination Treatment | Phase 3 | Completed | 4844 | GSK Investigational Site | 2003-11 – 2009-04 |
+| [NCT01018511](https://clinicaltrials.gov/study/NCT01018511) | Study of Solifenacin Succinate and Tamsulosin Hydrochloride OCAS in Males With Lower Urinary Tract Symptoms | Phase 3 | Completed | 1334 | Birmingham · Bristol · Cardiff and 11 more site(s) | 2010-01-11 – 2011-03-01 |
+| [NCT00359905](https://clinicaltrials.gov/study/NCT00359905) | Evaluation of the Efficacy and Safety of Silodosin in the Treatment of the Signs and Symptoms of BPH | Phase 3 | Completed | 1228 | Sheffield Teaching Hospitals NHS Foundation Trust, Royal Hallamshire Hospital | 2006-05 – 2008-01 |
+| [NCT01021332](https://clinicaltrials.gov/study/NCT01021332) | Long Term Study of Solifenacin Succinate and Tamsulosin Hydrochloride Oral Controlled Absorption System (OCAS) in Males With Lower Urinary Tract Sympt… | Phase 3 | Completed | 1067 | Cardiff · Chorley · Liverpool and 5 more site(s) | 2010-04-26 – 2011-12-14 |
+| [NCT02003742](https://clinicaltrials.gov/study/NCT02003742) | Efficacy and Safety of a Single TRUS-guided Intraprostatic Injection of NX-1207 in Patients With LUTS Due to BPH | Phase 3 | Terminated | 104 | Sheffield Teaching Hospitals NHS Foundation Trust, Royal Hallamshire Hospital | 2013-09 – 2015-01-29 |
+| [NCT00510406](https://clinicaltrials.gov/study/NCT00510406) | A Study With Combination Treatment (Tamsulosin Hydrochloride and Solifenacin Succinate) in Male Patients With LUTS/BPH | Phase 2 | Completed | 919 | Reading · Chorley · Cardiff and 1 more site(s) | 2007-01 – 2007-09 |
+| [NCT00457457](https://clinicaltrials.gov/study/NCT00457457) | Study the Effects of Different Doses of UK-369,003 in Men With Lower Urinary Tract Symptoms. | Phase 2 | Completed | 609 | Pfizer Investigational Site | 2007-05 – 2008-04 |
+| [NCT02052713](https://clinicaltrials.gov/study/NCT02052713) | Bioequivalence Study of the Second Generation Dutasteride and Tamsulosin Hydrochloride (HCL) Combination Capsule in Fasted State | Phase 1 | Completed | 78 | GSK Investigational Site | 2014-02-19 – 2014-12-29 |
+| [NCT02058576](https://clinicaltrials.gov/study/NCT02058576) | Bioequivalence Study of the Second Generation Dutasteride and Tamsulosin HCl Combination Capsule in Fed State | Phase 1 | Completed | 77 | GSK Investigational Site | 2014-02-11 – 2015-01-02 |
+| [NCT01489696](https://clinicaltrials.gov/study/NCT01489696) | A Study to Evaluate Cardiovascular Interactions Between Mirabegron and Tamsulosin | Phase 1 | Completed | 48 | Covance CRU Ltd | 2010-08 – 2011-02 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]United Kingdom AND AREA[StudyType]INTERVENTIONAL). 13 record(s) found; 12 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end uk-lt-20261225-tamsulosin-1 -->
+
 ## UK Market Information
 
 <!-- licenses:begin -->
@@ -108,6 +133,29 @@ Showing 20 of 42 BNF presentation codes. Source: NHSBSA BNF code information (NH
 
 <!-- licenses:end -->
 
+<!-- review:begin uk-lf-20261225-tamsulosin-1 -->
+
+## NHS BNF Prescribing Code Facts for the UK
+
+This table is generated by a program from the NHSBSA BNF prescribing code data used in this report. For Tamsulosin the data hold 42 BNF presentation code(s). These are NHS prescribing codes, not MHRA PL licences: the BNF list carries no licence status, so every code in the data is counted. The values in the «Value» column are copied from the BNF wording.
+
+| Category | Value (BNF wording) | BNF presentation codes |
+|------|------|------|
+| BNF chapter | Obstetrics, Gynaecology and Urinary-Tract Disorders | 42 |
+| Single ingredient or combination | Combination product | 36 |
+| Single ingredient or combination | Single ingredient | 6 |
+| BNF product | Tamsulosin hydrochloride | 6 |
+| BNF product | Contiflo | 2 |
+| BNF product | Faramsil | 2 |
+| BNF product | Flomax MR | 2 |
+| BNF product | Pamsvax | 2 |
+| BNF product | Stronazon | 2 |
+| BNF product | 25 further value(s) | 26 |
+
+Source: NHSBSA BNF presentation codes as held in the data used for this report; counted over 42 code(s) for the UK. The program recalculates the table whenever the BNF data change. Accessed 2026-12-25
+
+<!-- review:end uk-lf-20261225-tamsulosin-1 -->
+
 ## Safety Considerations
 
 - **Conditions flagged as contraindications or cautions in the knowledge graph** (these are graph associations, not label text): multiple system atrophy, postural orthostatic tachycardia syndrome, orthostatic hypotension, liver disease, gallbladder disease, priapism and intraoperative floppy iris syndrome.
@@ -133,11 +181,13 @@ The prediction is supported by the model score only (L5). No trials or publicati
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against the official data this site uses (the NHSBSA BNF prescribing code list; MHRA licence status is not included in it). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: tamsulosin hydrochloride prescribing information, PD-Rx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f6b6aeab-bedd-4254-8811-4f65cf8a351f) |
+| 2026-12-25 | NHS BNF prescribing code facts for the UK (counted over 42 presentation code(s)) | Added a sourced section | [NHSBSA — BNF prescribing code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-snomed-mapping) |
+| 2026-12-25 | Registered trials in the United Kingdom: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -103,6 +103,31 @@ Other retrieved publications mainly concern ketamine in depression, alcohol use 
 
 <!-- review:end uk-lic-20261106-ketamine-1 -->
 
+<!-- review:begin uk-lt-20261225-ketamine-1 -->
+
+## Registered Clinical Trials in the United Kingdom
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Ketamine as an intervention and have at least one trial site in the United Kingdom. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in the United Kingdom. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in the UK | Period |
+|------|------|------|------|------|------|------|
+| [NCT01480765](https://clinicaltrials.gov/study/NCT01480765) | Preventing Pain After Heart Surgery | Phase 4 | Completed | 150 | Pain and Ananesthesia Research Centre, Barts and The London NHS Trust | 2011-12-12 – 2013-03-07 |
+| [NCT01140620](https://clinicaltrials.gov/study/NCT01140620) | Effects of Ketamine and Risperidone on Cognition | Phase 4 | Completed | 87 | Institute of Psychiatry, King's College London · University of Manchester (Dept of Neuropyschiatry) · School of Psychology, University of Cardiff | 2010-06 – 2010-12 |
+| [NCT01296347](https://clinicaltrials.gov/study/NCT01296347) | Low Dose Peri-operative IV Ketamine for Chronic Post-surgery Pain Prevention | Phase 4 | Completed | 77 | Imperial College Healthcare NHS Trust | 2011-04 – 2015-07 |
+| [NCT01306760](https://clinicaltrials.gov/study/NCT01306760) | The Use of Ketamine as an Anaesthetic During Electroconvulsive Therapy | Phase 4 | Completed | 40 | Royal Cornhill Hospital, NHS Grampian | 2011-03 – 2014-02 |
+| [NCT02782104](https://clinicaltrials.gov/study/NCT02782104) | A Long-term Safety Study of Esketamine Nasal Spray in Treatment-resistant Depression | Phase 3 | Completed | 1148 | Chesterfield · Derby · London and 2 more site(s) | 2016-06-09 – 2022-12-30 |
+| [NCT02497287](https://clinicaltrials.gov/study/NCT02497287) | A Long-term, Safety and Efficacy Study of Intranasal Esketamine in Treatment-resistant Depression | Phase 3 | Completed | 802 | Bristol · Chesterfield · Derby and 5 more site(s) | 2015-09-30 – 2017-10-28 |
+| [NCT05973851](https://clinicaltrials.gov/study/NCT05973851) | The Effect of a Six Week Intensified Pharmacological Treatment for Major Depressive Disorder Compared to Treatment as Usual in Subjects Who Had a Firs… | Phase 3 | Recruiting | 418 | King's College London, Psychiatry & Cognitive Neuroscience | 2024-08-31 – 2028-06-30 |
+| [NCT01316744](https://clinicaltrials.gov/study/NCT01316744) | Ketamine Hydrochloride and Best Pain Management in Treating Cancer Patients With Neuropathic Pain | Phase 3 | Unknown | 214 | Royal Brompton Hospital · Edinburgh Cancer Centre at Western General Hospital · Beatson West of Scotland Cancer Centre | 2009-04 |
+| [NCT02422186](https://clinicaltrials.gov/study/NCT02422186) | A Study to Evaluate the Efficacy, Safety, and Tolerability of Intranasal Esketamine Plus an Oral Antidepressant in Elderly Participants With Treatment… | Phase 3 | Completed | 139 | Derbyshire · Oxford · Preston | 2015-08-20 – 2017-08-10 |
+| [NCT02649231](https://clinicaltrials.gov/study/NCT02649231) | Ketamine for Reduction of Alcoholic Relapse | Phase 2 | Completed | 96 | NIHR Exeter Clinical Research Facility · NIHR UCLH Clinical Research Facility | 2016-10 – 2020-02 |
+| [NCT01046630](https://clinicaltrials.gov/study/NCT01046630) | Study Where Pharmaco Magnetic Resonance Imaging (MRI) Effects of AZD6765 Will be Compared to Placebo in Depressive Male and Female Subjects | Phase 1 | Completed | 128 | Research Site | 2009-12 – 2011-03 |
+| [NCT04850911](https://clinicaltrials.gov/study/NCT04850911) | Reward Emotion Learning and Ketamine Study | N/A | Unknown | 70 | University of Oxford | 2021-08-25 – 2023-05 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]United Kingdom AND AREA[StudyType]INTERVENTIONAL). 19 record(s) found; 12 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end uk-lt-20261225-ketamine-1 -->
+
 ## UK Market Information
 
 <!-- licenses:begin -->
@@ -133,6 +158,29 @@ Other retrieved publications mainly concern ketamine in depression, alcohol use 
 Showing 20 of 27 BNF presentation codes. Source: NHSBSA BNF code information (NHS prescribing codes). These are not MHRA licences, and MHRA licence status is not included in this data.
 
 <!-- licenses:end -->
+
+<!-- review:begin uk-lf-20261225-ketamine-1 -->
+
+## NHS BNF Prescribing Code Facts for the UK
+
+This table is generated by a program from the NHSBSA BNF prescribing code data used in this report. For Ketamine the data hold 27 BNF presentation code(s). These are NHS prescribing codes, not MHRA PL licences: the BNF list carries no licence status, so every code in the data is counted. The values in the «Value» column are copied from the BNF wording.
+
+| Category | Value (BNF wording) | BNF presentation codes |
+|------|------|------|
+| BNF chapter | Central Nervous System | 14 |
+| BNF chapter | Anaesthesia | 12 |
+| BNF chapter | Musculoskeletal and Joint Diseases | 1 |
+| Single ingredient or combination | Single ingredient | 21 |
+| Single ingredient or combination | Combination product | 6 |
+| BNF product | Ketamine hydrochloride (Nausea) | 14 |
+| BNF product | Ketamine (Anaesthesia) | 7 |
+| BNF product | Ketalar | 3 |
+| BNF product | Ketamin | 2 |
+| BNF product | Generic compound preparation BNF 1003020 | 1 |
+
+Source: NHSBSA BNF presentation codes as held in the data used for this report; counted over 27 code(s) for the UK. The program recalculates the table whenever the BNF data change. Accessed 2026-12-25
+
+<!-- review:end uk-lf-20261225-ketamine-1 -->
 
 ## Safety Considerations
 
@@ -188,6 +236,8 @@ Below is the review log for this page: statements checked against the official d
 | 2026-11-19 | "Detailed mechanism of action data for ketamine were not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Ketalar (ketamine hydrochloride) prescribing information, Par Health USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=14e8f864-8b8a-4e7e-8439-e510d3107063) |
 | 2026-11-24 | Corrected: "The authorised indication, dosage form and a verified MHRA licence record for the UK product" | Corrected | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
 | 2026-11-24 | Corrected: "Assessment of route compatibility: the UK product is an oral solution, whereas the trials mainly used intranasal and intravenous routes" | Corrected | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
+| 2026-12-25 | NHS BNF prescribing code facts for the UK (counted over 27 presentation code(s)) | Added a sourced section | [NHSBSA — BNF prescribing code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-snomed-mapping) |
+| 2026-12-25 | Registered trials in the United Kingdom: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

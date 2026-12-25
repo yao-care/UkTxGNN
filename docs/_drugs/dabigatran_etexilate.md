@@ -94,6 +94,31 @@ Currently no related clinical trials registered for sclerosing cholangitis.
 
 ---
 
+<!-- review:begin uk-lt-20261225-dabigatran_etexilate-1 -->
+
+## Registered Clinical Trials in the United Kingdom
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Dabigatran Etexilate as an intervention and have at least one trial site in the United Kingdom. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in the United Kingdom. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in the UK | Period |
+|------|------|------|------|------|------|------|
+| [NCT05735639](https://clinicaltrials.gov/study/NCT05735639) | THRomboprophylaxis in Individuals Undergoing Superficial endoVEnous Treatment (THRIVE) | Phase 4 | Recruiting | 3175 | Imperial College Hospital NHS Foundation Trust | 2024-01-22 – 2027-12-31 |
+| [NCT02348723](https://clinicaltrials.gov/study/NCT02348723) | Uninterrupted Dabigatran Etexilate in Comparison to Uninterrupted Warfarin in Pulmonary Vein Ablation (RE-CIRCUIT) | Phase 4 | Completed | 678 | Royal Bournemouth and Christchurch Hospital · Royal Sussex County Hospital · Papworth Hospital and 6 more site(s) | 2015-04-28 – 2016-11-14 |
+| [NCT00262600](https://clinicaltrials.gov/study/NCT00262600) | Randomized Evaluation of Long Term Anticoagulant Therapy (RE-LY) With Dabigatran Etexilate | Phase 3 | Completed | 18113 | 1160.26.1744 Boehringer Ingelheim Investigational Site · 1160.26.1746 Boehringer Ingelheim Investigational Site · 1160.26.1747 Boehringer Ingelheim Investigational Site and 13 more site(s) | 2005-12 |
+| [NCT00808067](https://clinicaltrials.gov/study/NCT00808067) | RELY-ABLE Long Term Multi-center Extension of Dabigatran Treatment in Patients With Atrial Fibrillation Who Completed RE-LY Trial | Phase 3 | Completed | 5897 | 1160.71.1744 Boehringer Ingelheim Investigational Site · 1160.71.1746 Boehringer Ingelheim Investigational Site · 1160.71.1745 Boehringer Ingelheim Investigational Site and 7 more site(s) | 2008-11 – 2012-12 |
+| [NCT00329238](https://clinicaltrials.gov/study/NCT00329238) | Secondary Prevention of Venous Thrombo Embolism (VTE). | Phase 3 | Completed | 2867 | 1160.47.44005 Boehringer Ingelheim Investigational Site · 1160.47.44009 Boehringer Ingelheim Investigational Site · 1160.47.44011 Boehringer Ingelheim Investigational Site and 2 more site(s) | 2006-05 |
+| [NCT02164864](https://clinicaltrials.gov/study/NCT02164864) | Evaluation of Dual Therapy With Dabigatran vs. Triple Therapy With Warfarin in Patients With AF That Undergo a PCI With Stenting (REDUAL-PCI) | Phase 3 | Completed | 2725 | Birmingham City Hospital · Royal Bournemouth and Christchurch Hospital · Royal Derby Hospital and 9 more site(s) | 2014-07-22 – 2017-06-05 |
+| [NCT00152971](https://clinicaltrials.gov/study/NCT00152971) | Dabigatran Etexilate vs Enoxaparin in Prevention of Venous Thromboembolism (VTE) Post Total Knee Replacement | Phase 3 | Completed | 2615 | 1160.24.44001 Ravenscourt Park Hospital | 2004-11 |
+| [NCT00680186](https://clinicaltrials.gov/study/NCT00680186) | Phase III Study Testing Efficacy & Safety of Oral Dabigatran Etexilate vs Warfarin for 6 m Treatment for Acute Symp Venous Thromboembolism (VTE) | Phase 3 | Completed | 2589 | 1160.46.44005 Boehringer Ingelheim Investigational Site · 1160.46.44011 Boehringer Ingelheim Investigational Site · 1160.46.44006 Boehringer Ingelheim Investigational Site and 2 more site(s) | 2008-04 |
+| [NCT00291330](https://clinicaltrials.gov/study/NCT00291330) | Efficacy and Safety of Dabigatran Compared to Warfarin for 6 Month Treatment of Acute Symptomatic Venous Thromboembolism | Phase 3 | Completed | 2564 | 1160.53.44008 Boehringer Ingelheim Investigational Site · 1160.53.44005 Boehringer Ingelheim Investigational Site · 1160.53.44004 Boehringer Ingelheim Investigational Site and 4 more site(s) | 2006-02 |
+| [NCT01661101](https://clinicaltrials.gov/study/NCT01661101) | Management of Myocardial Injury After Noncardiac Surgery Trial | Phase 3 | Completed | 1754 | Belfast Health and Social Care Trust, Royal Victoria Hospital · Russell Halls Hospital, Dudley Group NHS | 2013-01 – 2018-03-01 |
+| [NCT03961334](https://clinicaltrials.gov/study/NCT03961334) | MidregiOnal Proatrial Natriuretic Peptide to Guide SEcondary Stroke Prevention | Phase 3 | Unknown | 620 | Queen Elizabeth University Hospital | 2019-12-05 – 2026-01-31 |
+| [NCT03996772](https://clinicaltrials.gov/study/NCT03996772) | PREvention of STroke in Intracerebral haemorrhaGE Survivors With Atrial Fibrillation | Phase 3 | Completed | 319 | East Kent Hospitals University NHS Foundation Trust · Northumbria Healthcare NHS Foundation Trust · Basildon and Thurrock University Hospitals NHS Trust and 9 more site(s) | 2019-06-03 – 2024-05-31 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]United Kingdom AND AREA[StudyType]INTERVENTIONAL). 17 record(s) found; 12 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end uk-lt-20261225-dabigatran_etexilate-1 -->
+
 ## UK Market Information
 
 <!-- licenses:begin -->
@@ -132,6 +157,24 @@ The identifier appears to be a BNF-style product code (BNF chapter 2, section 8:
 <!-- review:end uk-lic-20261106-dabigatran_etexilate-1 -->
 
 ---
+
+<!-- review:begin uk-lf-20261225-dabigatran_etexilate-1 -->
+
+## NHS BNF Prescribing Code Facts for the UK
+
+This table is generated by a program from the NHSBSA BNF prescribing code data used in this report. For Dabigatran Etexilate the data hold 18 BNF presentation code(s). These are NHS prescribing codes, not MHRA PL licences: the BNF list carries no licence status, so every code in the data is counted. The values in the «Value» column are copied from the BNF wording.
+
+| Category | Value (BNF wording) | BNF presentation codes |
+|------|------|------|
+| BNF chapter | Cardiovascular System | 18 |
+| Single ingredient or combination | Single ingredient | 9 |
+| Single ingredient or combination | Combination product | 9 |
+| BNF product | Dabigatran etexilate | 9 |
+| BNF product | Pradaxa | 9 |
+
+Source: NHSBSA BNF presentation codes as held in the data used for this report; counted over 18 code(s) for the UK. The program recalculates the table whenever the BNF data change. Accessed 2026-12-25
+
+<!-- review:end uk-lf-20261225-dabigatran_etexilate-1 -->
 
 ## Safety Considerations
 
@@ -176,6 +219,8 @@ Below is the review log for this page: statements checked against the official d
 | 2026-11-24 | Corrected: "&#124; Original Indication &#124; Not recorded in the UK licence data compiled for this report (the product is a direct thrombin inhibitor anticoagulant) &#124;" | Corrected | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
 | 2026-11-24 | Corrected: "Confirmation of the licensed indications and dosage form for the UK product" | Corrected | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
 | 2026-11-24 | Corrected: "Dabigatran etexilate is an oral direct thrombin inhibitor (anticoagulant) with a marketed UK product." | Corrected | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
+| 2026-12-25 | NHS BNF prescribing code facts for the UK (counted over 18 presentation code(s)) | Added a sourced section | [NHSBSA — BNF prescribing code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-snomed-mapping) |
+| 2026-12-25 | Registered trials in the United Kingdom: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

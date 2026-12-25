@@ -88,6 +88,31 @@ Currently no related clinical trials registered.
 | [20507401](https://pubmed.ncbi.nlm.nih.gov/20507401/) | 2010 | Controlled, double-blind randomised trial reported (exploratory antifibrotic skin study) | The Journal of Dermatology | Assessed whether oral ciprofloxacin reduces scleroderma severity through an antifibrotic effect on the skin; outcome data are not shown in the available abstract |
 | [7728404](https://pubmed.ncbi.nlm.nih.gov/7728404/) | 1995 | Observational | British Journal of Rheumatology | 24 systemic sclerosis patients with malabsorption symptoms investigated for small bowel bacterial overgrowth, including treatment outcome; 6 had the diffuse form |
 
+<!-- review:begin uk-lt-20261225-ciprofloxacin-1 -->
+
+## Registered Clinical Trials in the United Kingdom
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Ciprofloxacin as an intervention and have at least one trial site in the United Kingdom. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in the United Kingdom. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in the UK | Period |
+|------|------|------|------|------|------|------|
+| [NCT00367913](https://clinicaltrials.gov/study/NCT00367913) | Clarithromycin v Ciprofloxacin Added to Rifampicin + Ethambutol, for Opportunist Mycobacterial Pulmonary Disease | Phase 4 | Completed | 400 | Llandough Hospital | 1995-03 – 2004-09 |
+| [NCT02790138](https://clinicaltrials.gov/study/NCT02790138) | A Study to Evaluate the Efficacy and Safety of Vedolizumab in the Treatment of Chronic Pouchitis | Phase 4 | Completed | 102 | St. Mark's Hospital · Royal London Hospital · John Radcliffe Hospital | 2016-10-12 – 2021-02-02 |
+| [NCT01764841](https://clinicaltrials.gov/study/NCT01764841) | Ciprofloxacin Dry Powder for Inhalation in Non-cystic Fibrosis Bronchiectasis (Non-CF BE) | Phase 3 | Completed | 416 | Cambridge · Exeter · Plymouth and 8 more site(s) | 2013-05-02 – 2016-03-09 |
+| [NCT00445497](https://clinicaltrials.gov/study/NCT00445497) | Early Hospital Discharge or Standard Inpatient Care in Cancer Patients Receiving Antibiotics for Febrile Neutropenia | Phase 3 | Unknown | 400 | Gloucestershire Oncology Centre at Cheltenham General Hospital · Princess Royal Hospital at Hull and East Yorkshire NHS Trust · Leicester Royal Infirmary and 7 more site(s) | 2007-07 |
+| [NCT02104245](https://clinicaltrials.gov/study/NCT02104245) | Phase 3 Study With Ciprofloxacin Dispersion for Inhalation in Non-CF Bronchiectasis (ORBIT-4) | Phase 3 | Completed | 304 | Stockton-on-Trees · Wigan · Cambridge and 9 more site(s) | 2014-05-28 – 2016-10 |
+| [NCT01515007](https://clinicaltrials.gov/study/NCT01515007) | Phase 3 Study With Ciprofloxacin Dispersion for Inhalation in Non-CF Bronchiectasis (ORBIT-3) | Phase 3 | Completed | 278 | Glasgow · Birmingham · Bradford and 10 more site(s) | 2014-03-31 – 2016-10 |
+| [NCT02300220](https://clinicaltrials.gov/study/NCT02300220) | Targeted Retreatment of COPD Exacerbations | Phase 3 | Completed | 144 | Aintree University Hospital NHS Foundation Trust · St Georges University Hospitals NHS Foundation Trust · Royal Brompton and Harefield Hospital NHS Foundation Trust and 1 more site(s) | 2014-05-05 – 2019-01-22 |
+| [NCT00645788](https://clinicaltrials.gov/study/NCT00645788) | Study to Evaluate the Safety and Efficacy of Ciprofloxacin (Inhaled) in Patients With Cystic Fibrosis | Phase 2 | Completed | 288 | Cambridge · Southampton · Belfast and 1 more site(s) | 2008-05 – 2011-01 |
+| [NCT00930982](https://clinicaltrials.gov/study/NCT00930982) | Evaluation of Cipro Inhale in Patients With Non-cystic Fibrosis Bronchiectasis | Phase 2 | Completed | 124 | Bristol · Cambridge · Liverpool and 4 more site(s) | 2009-06 – 2010-09 |
+| [NCT00889967](https://clinicaltrials.gov/study/NCT00889967) | Safety and Efficacy Study of Ciprofloxacin for Inhalation in Patients With Non-Cystic Fibrosis Bronchiectasis "ORBIT-1" | Phase 2 | Completed | 95 | "Ground Floor, Tower Block, Lisburn Road · "1st Floor, Nuffield House, B15 2TH · "Duckworth Lane, and 9 more site(s) | 2010-02 – 2011-06 |
+| [NCT01279252](https://clinicaltrials.gov/study/NCT01279252) | CLL Empirical Antibiotic Regimen | Phase 2 | Completed | 71 | King's College Hospital NHS Foundation Trust | 2011-07 – 2016-03 |
+| [NCT01783106](https://clinicaltrials.gov/study/NCT01783106) | Antibiotics and Hydroxychloroquine in Crohn's | Phase 2 | Completed | 59 | Royal Liverpool and Broadgreen Unversity Hospitals Trust | 2014-02-01 – 2019-09-30 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]United Kingdom AND AREA[StudyType]INTERVENTIONAL). 17 record(s) found; 12 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end uk-lt-20261225-ciprofloxacin-1 -->
+
 ## UK Market Information
 
 <!-- licenses:begin -->
@@ -118,6 +143,31 @@ Currently no related clinical trials registered.
 Showing 20 of 50 BNF presentation codes. Source: NHSBSA BNF code information (NHS prescribing codes). These are not MHRA licences, and MHRA licence status is not included in this data.
 
 <!-- licenses:end -->
+
+<!-- review:begin uk-lf-20261225-ciprofloxacin-1 -->
+
+## NHS BNF Prescribing Code Facts for the UK
+
+This table is generated by a program from the NHSBSA BNF prescribing code data used in this report. For Ciprofloxacin the data hold 50 BNF presentation code(s). These are NHS prescribing codes, not MHRA PL licences: the BNF list carries no licence status, so every code in the data is counted. The values in the «Value» column are copied from the BNF wording.
+
+| Category | Value (BNF wording) | BNF presentation codes |
+|------|------|------|
+| BNF chapter | Infections | 38 |
+| BNF chapter | Ear, Nose and Oropharynx | 7 |
+| BNF chapter | Eye | 5 |
+| Single ingredient or combination | Single ingredient | 33 |
+| Single ingredient or combination | Combination product | 17 |
+| BNF product | Ciprofloxacin (Systemic) | 28 |
+| BNF product | Ciproxin | 10 |
+| BNF product | Ciprofloxacin (Eye) | 3 |
+| BNF product | Ciprofloxacin (Ear) | 2 |
+| BNF product | Ciloxan | 2 |
+| BNF product | Cetraxal (Ear) | 1 |
+| BNF product | 4 further value(s) | 4 |
+
+Source: NHSBSA BNF presentation codes as held in the data used for this report; counted over 50 code(s) for the UK. The program recalculates the table whenever the BNF data change. Accessed 2026-12-25
+
+<!-- review:end uk-lf-20261225-ciprofloxacin-1 -->
 
 ## Safety Considerations
 
@@ -153,6 +203,8 @@ Below is the review log for this page: statements checked against the official d
 | 2026-11-24 | Removed: "Both authorisations are valid and are single-ingredient products" | Corrected (revised 2026-11-24; earlier version kept in the record) | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
 | 2026-11-19 | "Detailed mechanism of action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Ciprofloxacin In Dextrose (ciprofloxacin) prescribing information, Hospira, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cbbbf939-3219-4515-a48e-ca264daa4d07) |
 | 2026-11-24 | Corrected: "Ciprofloxacin is a fluoroquinolone antibiotic that is marketed in the United Kingdom as an oral tablet and as eye drops." | Corrected | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
+| 2026-12-25 | NHS BNF prescribing code facts for the UK (counted over 50 presentation code(s)) | Added a sourced section | [NHSBSA — BNF prescribing code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-snomed-mapping) |
+| 2026-12-25 | Registered trials in the United Kingdom: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

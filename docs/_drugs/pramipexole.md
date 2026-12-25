@@ -88,6 +88,31 @@ Currently no related clinical trials registered for ADHD.
 
 ---
 
+<!-- review:begin uk-lt-20261225-pramipexole-1 -->
+
+## Registered Clinical Trials in the United Kingdom
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Pramipexole as an intervention and have at least one trial site in the United Kingdom. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in the United Kingdom. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in the UK | Period |
+|------|------|------|------|------|------|------|
+| [NCT00321854](https://clinicaltrials.gov/study/NCT00321854) | Study of (Mirapex) Pramipexole for the Early Treatment of Parkinsons Disease (PD) | Phase 4 | Completed | 535 | 248.595.44003 Boehringer Ingelheim Investigational Site · 248.595.44008 Boehringer Ingelheim Investigational Site · 248.595.44004 Boehringer Ingelheim Investigational Site and 5 more site(s) | 2006-05 |
+| [NCT00356096](https://clinicaltrials.gov/study/NCT00356096) | Phase IV Trial With Pramipexole to Evaluate Safety and Efficacy in Patients With RLS Associated With Mood Disturbances | Phase 4 | Completed | 404 | 248.604.44004 Boehringer Ingelheim Investigational Site · 248.604.44006 Boehringer Ingelheim Investigational Site · 248.604.44001 Boehringer Ingelheim Investigational Site and 4 more site(s) | 2006-07 |
+| [NCT00349531](https://clinicaltrials.gov/study/NCT00349531) | A Phase IV Trial With Pramipexole to Investigate the Effects on RLS Symptoms and Sleep Disturbance in Patients With RLS | Phase 4 | Completed | 369 | 248.615.44006 Boehringer Ingelheim Investigational Site · 248.615.44004 Boehringer Ingelheim Investigational Site · 248.615.44007 Boehringer Ingelheim Investigational Site and 3 more site(s) | 2006-07 |
+| [NCT00472199](https://clinicaltrials.gov/study/NCT00472199) | Long-term Efficacy, Safety and Tolerability of Pramipexole in Patients With Idiopathic Moderate to Severe Restless Legs Syndrome (RLS) | Phase 4 | Completed | 331 | 248.629.44003 Boehringer Ingelheim Investigational Site · 248.629.44006 Boehringer Ingelheim Investigational Site · 248.629.44004 Boehringer Ingelheim Investigational Site and 3 more site(s) | 2007-05 |
+| [NCT05763121](https://clinicaltrials.gov/study/NCT05763121) | A Study to Assess the Effect of Dexpramipexole in Adolescents and Adults With Severe Eosinophilic Asthma. | Phase 3 | Terminated | 1061 | Research Site 20044-001 · Research Site 20044-033 · Research Site 20044-046 and 29 more site(s) | 2023-01-30 – 2025-12-08 |
+| [NCT01281189](https://clinicaltrials.gov/study/NCT01281189) | Phase 3 Study of Dexpramipexole in ALS | Phase 3 | Completed | 942 | Queen Elizabeth Hospital · Walton Centre for Neurology & Neurosurgery · Kings College Hospital NHS Foundation Trust and 3 more site(s) | 2011-03 – 2012-11 |
+| [NCT05813288](https://clinicaltrials.gov/study/NCT05813288) | A Study to Assess the Effect of Dexpramipexole in Adolescents and Adults With Severe Eosinophilic Asthma (EXHALE-3) | Phase 3 | Terminated | 654 | Research Site 30044-027 · Research Site 30044-059 · Research Site 30044-039 and 1 more site(s) | 2023-03-27 – 2025-12-08 |
+| [NCT01622088](https://clinicaltrials.gov/study/NCT01622088) | Phase 3 Extension Study of Dexpramipexole in ALS | Phase 3 | Terminated | 616 | Queen Elizabeth Hospital · Walton Centre for Neurology & Neurosurgery · Kings College Hospital NHS Foundation Trust and 3 more site(s) | 2012-06 – 2013-02 |
+| [NCT05748600](https://clinicaltrials.gov/study/NCT05748600) | A Study to Assess the Effect of Dexpramipexole in Adolescents and Adults With Eosinophilic Asthma | Phase 3 | Active Not Recruiting | 600 | Research Site 40044-018 · Research Site 40044-021 · Research Site 40044-077 and 15 more site(s) | 2023-01-30 – 2025-12 |
+| [NCT00466167](https://clinicaltrials.gov/study/NCT00466167) | Pivotal Study in Advanced Parkinsons Disease Patients | Phase 3 | Completed | 517 | 248.525.44005 Boehringer Ingelheim Investigational Site · 248.525.44007 Boehringer Ingelheim Investigational Site · 248.525.44002 Boehringer Ingelheim Investigational Site and 2 more site(s) | 2007-04 |
+| [NCT06388889](https://clinicaltrials.gov/study/NCT06388889) | Phase III Long-Term Extension Study With Dexpramipexole | Phase 3 | Terminated | 509 | Research Site 20044-020 · Research Site 20044-026 | 2024-06-12 – 2025-12-08 |
+| [NCT00577460](https://clinicaltrials.gov/study/NCT00577460) | Long-term Safety Study of Open-label Pramipexole ER in Patients With Advanced PD | Phase 3 | Completed | 391 | 248.634.44007 Boehringer Ingelheim Investigational Site · 248.634.44003 Boehringer Ingelheim Investigational Site | 2007-12 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]United Kingdom AND AREA[StudyType]INTERVENTIONAL). 15 record(s) found; 12 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end uk-lt-20261225-pramipexole-1 -->
+
 ## UK Market Information
 
 <!-- licenses:begin -->
@@ -122,6 +147,27 @@ Showing 20 of 44 BNF presentation codes. Source: NHSBSA BNF code information (NH
 The identifier above is as listed in the data and is not in the standard MHRA "PL" format. It should be verified against the MHRA register. Please also consult the BNF and relevant NICE guidance for the licensed indications.
 
 ---
+
+<!-- review:begin uk-lf-20261225-pramipexole-1 -->
+
+## NHS BNF Prescribing Code Facts for the UK
+
+This table is generated by a program from the NHSBSA BNF prescribing code data used in this report. For Pramipexole the data hold 44 BNF presentation code(s). These are NHS prescribing codes, not MHRA PL licences: the BNF list carries no licence status, so every code in the data is counted. The values in the «Value» column are copied from the BNF wording.
+
+| Category | Value (BNF wording) | BNF presentation codes |
+|------|------|------|
+| BNF chapter | Central Nervous System | 44 |
+| Single ingredient or combination | Combination product | 33 |
+| Single ingredient or combination | Single ingredient | 11 |
+| BNF product | Pramipexole | 11 |
+| BNF product | Mirapexin | 11 |
+| BNF product | Oprymea | 11 |
+| BNF product | Pipexus | 7 |
+| BNF product | Neliprax | 4 |
+
+Source: NHSBSA BNF presentation codes as held in the data used for this report; counted over 44 code(s) for the UK. The program recalculates the table whenever the BNF data change. Accessed 2026-12-25
+
+<!-- review:end uk-lf-20261225-pramipexole-1 -->
 
 ## Safety Considerations
 
@@ -171,6 +217,8 @@ Below is the review log for this page: statements checked against the official d
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: pramipexole dihydrochloride prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=29b639e3-25a5-4c2f-b4ea-a119db79fe0c) |
 | 2026-11-24 | Corrected: "Verification of the UK marketing authorisation details, including the licensed indication and dosage form" | Corrected | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
+| 2026-12-25 | NHS BNF prescribing code facts for the UK (counted over 44 presentation code(s)) | Added a sourced section | [NHSBSA — BNF prescribing code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-snomed-mapping) |
+| 2026-12-25 | Registered trials in the United Kingdom: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

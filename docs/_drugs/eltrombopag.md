@@ -80,6 +80,30 @@ The high score of 0.9926 is a computational output. It probably reflects the kno
 | [28043314](https://pubmed.ncbi.nlm.nih.gov/28043314/) | 2016 | Case report | J Coll Physicians Surg Pak | Hepatitis B leading to megaloblastic anaemia and severe thrombocytopenia (indirect) |
 | [24128106](https://pubmed.ncbi.nlm.nih.gov/24128106/) | 2013 | Case report | Farm Hosp | Eltrombopag for thrombocytopenia in chronic hepatitis C, two cases (indirect) |
 
+<!-- review:begin uk-lt-20261225-eltrombopag-1 -->
+
+## Registered Clinical Trials in the United Kingdom
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Eltrombopag as an intervention and have at least one trial site in the United Kingdom. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in the United Kingdom. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in the UK | Period |
+|------|------|------|------|------|------|------|
+| [NCT00516321](https://clinicaltrials.gov/study/NCT00516321) | Eltrombopag To Initiate And Maintain Interferon Antiviral Treatment To Subjects With Hepatitis C Related Liver Disease | Phase 3 | Completed | 687 | GSK Investigational Site | 2007-10 – 2011-05 |
+| [NCT00351468](https://clinicaltrials.gov/study/NCT00351468) | EXTEND (Eltrombopag Extended Dosing Study) | Phase 3 | Completed | 302 | Novartis Investigative Site | 2006-06 – 2015-07 |
+| [NCT02099747](https://clinicaltrials.gov/study/NCT02099747) | hATG+CsA vs hATG+CsA+Eltrombopag for SAA | Phase 3 | Completed | 202 | St. James Hospital · King's College Hospital · St. Bartholomew's Hospital and 1 more site(s) | 2015-07 – 2020-12 |
+| [NCT00370331](https://clinicaltrials.gov/study/NCT00370331) | RAISE: Randomized Placebo-Controlled Idiopathic Thrombocytopenic Purpura (ITP) Study With Eltrombopag | Phase 3 | Completed | 197 | GSK Investigational Site | 2006-11 – 2008-07 |
+| [NCT05653219](https://clinicaltrials.gov/study/NCT05653219) | A Study of Efficacy and Safety of Ianalumab Versus Placebo in Addition to Eltrombopag in Primary Immune Thrombocytopenia Patients Who Failed Steroids | Phase 3 | Active Not Recruiting | 152 | Novartis Investigative Site | 2023-02-02 – 2028-04-08 |
+| [NCT01520909](https://clinicaltrials.gov/study/NCT01520909) | Study of a New Medication for Childhood Chronic Immune Thrombocytopenia (ITP), a Blood Disorder of Low Platelet Counts That Can Lead to Bruising Easil… | Phase 3 | Completed | 92 | GSK Investigational Site | 2012-03 – 2014-01 |
+| [NCT03524612](https://clinicaltrials.gov/study/NCT03524612) | A Study to Assess the Ability of Eltrombopag to Induce Sustained Response Off Treatment in Subjects With ITP | Phase 2 | Completed | 105 | Novartis Investigative Site | 2018-11-02 – 2022-10-03 |
+| [NCT00908037](https://clinicaltrials.gov/study/NCT00908037) | Efficacy and Safety Study of Eltrombopag in Pediatric Patients With Thrombocytopenia From Chronic Idiopathic Thrombocytopenic Purpura (ITP) | Phase 2 | Completed | 82 | GSK Investigational Site | 2009-09-30 – 2014-02-01 |
+| [NCT03025698](https://clinicaltrials.gov/study/NCT03025698) | A Phase II Dose-escalation Study Characterizing the PK of Eltrombopag in Pediatric Patients With Previously Untreated or Relapsed Severe Aplastic Anem… | Phase 2 | Completed | 51 | Novartis Investigative Site | 2017-09-30 – 2025-01-27 |
+| [NCT00903422](https://clinicaltrials.gov/study/NCT00903422) | Eltrombopag Treatment of Thrombocytopenia in Subjects With Advanced Myelodysplastic Syndrome (MDS) or Secondary Acute Myeloid Leukemia After MDS (sAML… | Phase 1 | Completed | 98 | GSK Investigational Site | 2009-05-14 – 2013-12-05 |
+| [NCT00688272](https://clinicaltrials.gov/study/NCT00688272) | Study In Healthy Subjects To Evaluate The Photo-Irritant Potential Of Eltrombopag | Phase 1 | Completed | 36 | GSK Investigational Site | 2008-06-02 – 2008-09-25 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]United Kingdom AND AREA[StudyType]INTERVENTIONAL). 11 record(s) found; 11 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end uk-lt-20261225-eltrombopag-1 -->
+
 ## UK Market Information
 
 <!-- licenses:begin -->
@@ -96,6 +120,24 @@ The high score of 0.9926 is a computational output. It probably reflects the kno
 Source: NHSBSA BNF code information (NHS prescribing codes). These are not MHRA licences, and MHRA licence status is not included in this data.
 
 <!-- licenses:end -->
+
+<!-- review:begin uk-lf-20261225-eltrombopag-1 -->
+
+## NHS BNF Prescribing Code Facts for the UK
+
+This table is generated by a program from the NHSBSA BNF prescribing code data used in this report. For Eltrombopag the data hold 6 BNF presentation code(s). These are NHS prescribing codes, not MHRA PL licences: the BNF list carries no licence status, so every code in the data is counted. The values in the «Value» column are copied from the BNF wording.
+
+| Category | Value (BNF wording) | BNF presentation codes |
+|------|------|------|
+| BNF chapter | Nutrition and Blood | 6 |
+| Single ingredient or combination | Single ingredient | 3 |
+| Single ingredient or combination | Combination product | 3 |
+| BNF product | Eltrombopag | 3 |
+| BNF product | Revolade | 3 |
+
+Source: NHSBSA BNF presentation codes as held in the data used for this report; counted over 6 code(s) for the UK. The program recalculates the table whenever the BNF data change. Accessed 2026-12-25
+
+<!-- review:end uk-lf-20261225-eltrombopag-1 -->
 
 ## Safety Considerations
 
@@ -121,11 +163,13 @@ No trial or publication studies eltrombopag directly for HIV infection itself. T
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against the official data this site uses (the NHSBSA BNF prescribing code list; MHRA licence status is not included in it). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Eltrombopag Olamine (eltrombopag) prescribing information, AvKARE](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4af8f855-f710-e96f-e063-6294a90abb46) |
+| 2026-12-25 | NHS BNF prescribing code facts for the UK (counted over 6 presentation code(s)) | Added a sourced section | [NHSBSA — BNF prescribing code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-snomed-mapping) |
+| 2026-12-25 | Registered trials in the United Kingdom: 11 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

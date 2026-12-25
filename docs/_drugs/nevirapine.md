@@ -91,6 +91,28 @@ The 14 publications below are the main ones identified. None is an RCT, and most
 
 Five further publications (PMIDs 27748043, 1283296, 9145853, 12176326, 23320071 and 19962871) concern other compounds or general HIV virology and do not provide direct evidence for nevirapine.
 
+<!-- review:begin uk-lt-20261225-nevirapine-1 -->
+
+## Registered Clinical Trials in the United Kingdom
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Nevirapine as an intervention and have at least one trial site in the United Kingdom. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in the United Kingdom. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in the UK | Period |
+|------|------|------|------|------|------|------|
+| [NCT00122226](https://clinicaltrials.gov/study/NCT00122226) | MEDICLAS Study (Metabolic Effects of Different Classes of AntiretroviralS) | Phase 4 | Unknown | 50 | Royal Free Hospital | 2003-01 – 2008-07 |
+| [NCT00540137](https://clinicaltrials.gov/study/NCT00540137) | The CogNaive Study: Assessing Changes in Neurocognitive Function in Treatment Naïve HIV-1 Positive Subjects | Phase 4 | Completed | 21 | Heart of England NHS Foundation Trust · St. Mary's Hospital | 2007-07 – 2012-12 |
+| [NCT00144261](https://clinicaltrials.gov/study/NCT00144261) | An Open-label, Non-randomized, Single-arm Study to Investigate the Mechanism(s) by Which Nevirapine Increases Plasma HDL in HIV+ Subjects | Phase 4 | Completed | 15 | 1100.1426.44001 Boehringer Ingelheim Investigational Site | 2003-11-01 |
+| [NCT00561925](https://clinicaltrials.gov/study/NCT00561925) | VERxVE Study on Efficacy and Safety of Nevirapine XR in Comparison to Nevirapine IR With Truvada in Naive HIV+ Patients | Phase 3 | Completed | 1068 | 1100.1486.4406 Boehringer Ingelheim Investigational Site · 1100.1486.4403 Boehringer Ingelheim Investigational Site · 1100.1486.4404 Boehringer Ingelheim Investigational Site and 5 more site(s) | 2007-11 |
+| [NCT00389207](https://clinicaltrials.gov/study/NCT00389207) | Nevirapine or Atazanavir/Ritonavir Given With Emtricitabine/Tenofovir in Human Immunodeficiency Virus (HIV)-1-infected Treatment Naive Adults | Phase 3 | Completed | 576 | 1100.1470.44004 Boehringer Ingelheim Investigational Site · 1100.1470.44001 Boehringer Ingelheim Investigational Site · 1100.1470.44002 Boehringer Ingelheim Investigational Site and 3 more site(s) | 2006-10 |
+| [NCT00819052](https://clinicaltrials.gov/study/NCT00819052) | Switching Nevirapine Immediate Release( IR) Based Regimen to Nevirapine Extended Release (XR) Based Regimen in Human Immunodeficiency Virus One (HIV-1… | Phase 3 | Completed | 445 | 1100.1526.4403 Boehringer Ingelheim Investigational Site · 1100.1526.4405 Boehringer Ingelheim Investigational Site · 1100.1526.4404 Boehringer Ingelheim Investigational Site and 1 more site(s) | 2008-12 – 2012-01 |
+| [NCT00004581](https://clinicaltrials.gov/study/NCT00004581) | A Study to Compare Two Anti-HIV Drug Combinations in HIV-Infected Patients Who Have Previously Received Anti-HIV Treatment | Phase 3 | Completed | 300 | Brighton Gen Hosp · Chelsea and Westminster Hosp · Imperial College School of Medicine and 1 more site(s) | – |
+| [NCT00162149](https://clinicaltrials.gov/study/NCT00162149) | ATV/Ritonavir Nevirapine Interaction (USPAC) | Phase 1 | Completed | 46 | Local Institution | 2005-10 – 2006-07 |
+| [NCT02202005](https://clinicaltrials.gov/study/NCT02202005) | Multiple Dose BE Study With Nevirapine 400mg PR Tablets | Phase 1 | Completed | 46 | Chelsea and Westminster NHS Foundation Trust | 2014-08 – 2015-08 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]United Kingdom AND AREA[StudyType]INTERVENTIONAL). 9 record(s) found; 9 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end uk-lt-20261225-nevirapine-1 -->
+
 ## UK Market Information
 
 <!-- licenses:begin -->
@@ -119,6 +141,24 @@ Please check the MHRA register and the SmPC for the full licence details.
 > **Review correction (2026-11-24)**: Originally stated: "The record gives a BNF-style product code rather than a PL number, and no dosage form or indication text. Please check the MHRA register and the SmPC for the full licence details." Removed: it conflicted with the NHSBSA BNF prescribing code list, rebuilt by ingredient on 2026-11-06. The Quick Overview and the BNF code table under UK Market Information show the current number of BNF presentation codes. Source: [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification).
 
 <!-- review:end uk-lic-20261106-nevirapine-1 -->
+
+<!-- review:begin uk-lf-20261225-nevirapine-1 -->
+
+## NHS BNF Prescribing Code Facts for the UK
+
+This table is generated by a program from the NHSBSA BNF prescribing code data used in this report. For Nevirapine the data hold 10 BNF presentation code(s). These are NHS prescribing codes, not MHRA PL licences: the BNF list carries no licence status, so every code in the data is counted. The values in the «Value» column are copied from the BNF wording.
+
+| Category | Value (BNF wording) | BNF presentation codes |
+|------|------|------|
+| BNF chapter | Infections | 10 |
+| Single ingredient or combination | Single ingredient | 5 |
+| Single ingredient or combination | Combination product | 5 |
+| BNF product | Nevirapine | 5 |
+| BNF product | Viramune | 5 |
+
+Source: NHSBSA BNF presentation codes as held in the data used for this report; counted over 10 code(s) for the UK. The program recalculates the table whenever the BNF data change. Accessed 2026-12-25
+
+<!-- review:end uk-lf-20261225-nevirapine-1 -->
 
 ## Safety Considerations
 
@@ -167,6 +207,8 @@ Below is the review log for this page: statements checked against the official d
 | 2026-11-24 | Removed: "The record gives a BNF-style product code rather than a PL number, and no dosage form or indication text" | Corrected (revised 2026-11-24; earlier version kept in the record) | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
 | 2026-11-19 | "Detailed mechanism of action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: nevirapine prescribing information, Aurobindo Pharma Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5f6c3eed-2a5d-46ed-9a7c-59715f338a15) |
 | 2026-11-24 | Corrected: "&#124; Original Indication &#124; HIV infection; AIDS (the licence record holds no approved indication text) &#124;" | Corrected | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
+| 2026-12-25 | NHS BNF prescribing code facts for the UK (counted over 10 presentation code(s)) | Added a sourced section | [NHSBSA — BNF prescribing code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-snomed-mapping) |
+| 2026-12-25 | Registered trials in the United Kingdom: 9 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

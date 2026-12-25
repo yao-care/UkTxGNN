@@ -76,6 +76,31 @@ Currently no related clinical trials registered.
 |------|-----|------|------|---------|
 | [33107372](https://pubmed.ncbi.nlm.nih.gov/33107372/) | 2020 | Case report/Review | J Int Med Res | Classic biphasic pulmonary blastoma managed with lobectomy and adjuvant nedaplatin plus paclitaxel; no standard treatment guidelines exist because of the rarity of the disease |
 
+<!-- review:begin uk-lt-20261225-etoposide-1 -->
+
+## Registered Clinical Trials in the United Kingdom
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Etoposide as an intervention and have at least one trial site in the United Kingdom. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in the United Kingdom. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in the UK | Period |
+|------|------|------|------|------|------|------|
+| [NCT01704716](https://clinicaltrials.gov/study/NCT01704716) | High Risk Neuroblastoma Study 1 of SIOP-Europe (SIOPEN) | Phase 3 | Completed | 3569 | Aberdeen: Royal Aberdeen Children's Hospital · Royal Belfast Hospital for Sick Children · Birmingham Children's Hospital and 18 more site(s) | 2002-02-01 – 2025-01-30 |
+| [NCT00002658](https://clinicaltrials.gov/study/NCT00002658) | Combination Chemotherapy, Biological Therapy, and Bone Marrow Transplantation in Treating Patients With Acute Myeloid Leukemia | Phase 3 | Unknown | 2000 | University of Wales College of Medicine | 1994-01 |
+| [NCT00003436](https://clinicaltrials.gov/study/NCT00003436) | Combination Chemotherapy With or Without Bone Marrow Transplantation in Treating Children With Acute Myeloid Leukemia | Phase 3 | Completed | 2000 | Christie Hospital N.H.S. Trust | 1998-07 – 2005-12 |
+| [NCT00005823](https://clinicaltrials.gov/study/NCT00005823) | Intensive Compared With Nonintensive Chemotherapy in Treating Older Patients With Acute Myeloid Leukemia or Myelodysplastic Syndrome | Phase 3 | Completed | 2000 | Queen Elizabeth Hospital at University of Birmingham · University College Hospital · University Hospital of Wales | 1998-12 – 2007-12 |
+| [NCT03067181](https://clinicaltrials.gov/study/NCT03067181) | Active Surveillance, Bleomycin, Etoposide, Carboplatin or Cisplatin in Treating Pediatric and Adult Patients With Germ Cell Tumors | Phase 3 | Recruiting | 1780 | Sheffield Children's Hospital · Addenbrookes Hospital-Medical School · Saint Bartholomew's Hospital and 12 more site(s) | 2017-05-25 – 2027-06-30 |
+| [NCT01450761](https://clinicaltrials.gov/study/NCT01450761) | Trial in Extensive-Disease Small Cell Lung Cancer (ED-SCLC) Subjects Comparing Ipilimumab Plus Etoposide and Platinum Therapy to Etoposide and Platinu… | Phase 3 | Completed | 1351 | Local Institution | 2011-12-13 – 2017-05-17 |
+| [NCT00678327](https://clinicaltrials.gov/study/NCT00678327) | Fludeoxyglucose F 18-PET/CT Imaging in Assessing Response to Chemotherapy in Patients With Newly Diagnosed Stage II, Stage III, or Stage IV Hodgkin Ly… | Phase 3 | Completed | 1202 | Southampton General Hospital | 2008-08-29 – 2024-05-01 |
+| [NCT00002757](https://clinicaltrials.gov/study/NCT00002757) | TITLE:Less Intensive Therapy for Children With Non-Hodgkin's Lymphoma | Phase 3 | Completed | 1148 | Children's Hospital - Sheffield | 2001-06 – 2009-10 |
+| [NCT00363415](https://clinicaltrials.gov/study/NCT00363415) | Study of Pemetrexed and Carboplatin Compared With Etoposide Carboplatin to Treat Extensive-Stage Small Cell Lung Cancer | Phase 3 | Completed | 908 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2006-08 – 2008-06 |
+| [NCT00006455](https://clinicaltrials.gov/study/NCT00006455) | Combination Chemotherapy in Treating Children With Anaplastic Large Cell Lymphoma (ALCL 99) | Phase 3 | Completed | 885 | Addenbrooke's Hospital | 1999-11-26 – 2020-09-03 |
+| [NCT04380636](https://clinicaltrials.gov/study/NCT04380636) | Study of Pembrolizumab With Concurrent Chemoradiation Therapy Followed by Pembrolizumab With or Without Olaparib in Stage III Non-Small Cell Lung Canc… | Phase 3 | Active Not Recruiting | 870 | Weston Park Hospital ( Site 1406) · Guys and St Thomas NHS Foundation Trust ( Site 1410) · University College Hospital NHS Foundation Trust ( Site 1403) and 4 more site(s) | 2020-07-06 – 2029-07-06 |
+| [NCT00041210](https://clinicaltrials.gov/study/NCT00041210) | Combination Chemotherapy in Treating Patients With Previously Untreated Advanced Hodgkin's Lymphoma | Phase 3 | Unknown | 850 | Basildon University Hospital · Royal United Hospital · Kent and Canterbury Hospital and 34 more site(s) | 2001-10 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]United Kingdom AND AREA[StudyType]INTERVENTIONAL). 117 record(s) found; 12 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end uk-lt-20261225-etoposide-1 -->
+
 ## UK Market Information
 
 <!-- licenses:begin -->
@@ -98,6 +123,26 @@ Currently no related clinical trials registered.
 Source: NHSBSA BNF code information (NHS prescribing codes). These are not MHRA licences, and MHRA licence status is not included in this data.
 
 <!-- licenses:end -->
+
+<!-- review:begin uk-lf-20261225-etoposide-1 -->
+
+## NHS BNF Prescribing Code Facts for the UK
+
+This table is generated by a program from the NHSBSA BNF prescribing code data used in this report. For Etoposide the data hold 12 BNF presentation code(s). These are NHS prescribing codes, not MHRA PL licences: the BNF list carries no licence status, so every code in the data is counted. The values in the «Value» column are copied from the BNF wording.
+
+| Category | Value (BNF wording) | BNF presentation codes |
+|------|------|------|
+| BNF chapter | Malignant Disease and Immunosuppression | 12 |
+| Single ingredient or combination | Single ingredient | 6 |
+| Single ingredient or combination | Combination product | 6 |
+| BNF product | Etoposide | 6 |
+| BNF product | Vepesid | 3 |
+| BNF product | Eposin | 2 |
+| BNF product | Etopophos | 1 |
+
+Source: NHSBSA BNF presentation codes as held in the data used for this report; counted over 12 code(s) for the UK. The program recalculates the table whenever the BNF data change. Accessed 2026-12-25
+
+<!-- review:end uk-lf-20261225-etoposide-1 -->
 
 ## Cytotoxicity
 
@@ -146,6 +191,8 @@ Below is the review log for this page: statements checked against the official d
 | 2026-11-24 | Removed: "At least one valid single-ingredient licence is recorded for the UK market" | Corrected (revised 2026-11-24; earlier version kept in the record) | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
 | 2026-11-19 | "Detailed mechanism of action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Avopef (etoposide) prescribing information, AVYXA Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=acc1e443-ef7b-486f-a638-710a20e81059) |
 | 2026-11-24 | Corrected: "Complete SmPC warnings and contraindications for the UK product" | Corrected | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
+| 2026-12-25 | NHS BNF prescribing code facts for the UK (counted over 12 presentation code(s)) | Added a sourced section | [NHSBSA — BNF prescribing code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-snomed-mapping) |
+| 2026-12-25 | Registered trials in the United Kingdom: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -106,6 +106,31 @@ No randomised controlled trial publication specific to myeloid leukaemia was ide
 
 ---
 
+<!-- review:begin uk-lt-20261225-lenalidomide-1 -->
+
+## Registered Clinical Trials in the United Kingdom
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Lenalidomide as an intervention and have at least one trial site in the United Kingdom. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in the United Kingdom. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in the UK | Period |
+|------|------|------|------|------|------|------|
+| [NCT01554852](https://clinicaltrials.gov/study/NCT01554852) | Use of Thalidomide, Lenalidomide, Carfilzomib, Bortezomib and Vorinostat in the Initial Treatment of Newly Diagnosed Multiple Myeloma Patients | Phase 3 | Unknown | 4420 | 112 sites UK wide | 2010-05 – 2022-12 |
+| [NCT00689936](https://clinicaltrials.gov/study/NCT00689936) | Study to Determine Efficacy and Safety of Lenalidomide Plus Low-dose Dexamethasone Versus Melphalan, Prednisone, Thalidomide in Patients With Previous… | Phase 3 | Completed | 1623 | Gwynedd Hospital · Royal United Hospital · Belfast City Hospital Haematology Department and 14 more site(s) | 2008-08-21 – 2016-07-14 |
+| [NCT05243797](https://clinicaltrials.gov/study/NCT05243797) | Phase 3 Study of Teclistamab in Combination With Lenalidomide and Teclistamab Alone Versus Lenalidomide Alone in Participants With Newly Diagnosed Mul… | Phase 3 | Active Not Recruiting | 1594 | Hammersmith Hospital - Imperial College NHS Healthcare Trust · University College London (UCL) · The Royal Marsden Hospital | 2022-09-08 – 2032-04 |
+| [NCT05552222](https://clinicaltrials.gov/study/NCT05552222) | A Study of Teclistamab in Combination With Daratumumab and Lenalidomide (Tec-DR) and Talquetamab in Combination With Daratumumab and Lenalidomide (Tal… | Phase 3 | Recruiting | 1590 | University Hospitals Birmingham NHS Foundation Trust · Blackpool Victoria Hospital · Bristol NHS Foundation Trust and 6 more site(s) | 2022-10-25 – 2033-10-28 |
+| [NCT05827016](https://clinicaltrials.gov/study/NCT05827016) | A Study to Compare Iberdomide Maintenance Versus Lenalidomide Maintenance Therapy Following Autologous Stem Cell Transplant in Participants With Newly… | Phase 3 | Active Not Recruiting | 1230 | Local Institution - 0173 · Local Institution - 0161 · Local Institution - 0156 and 6 more site(s) | 2023-06-22 – 2036-01-01 |
+| [NCT07649525](https://clinicaltrials.gov/study/NCT07649525) | Personalising Treatment for Myeloma Patients Based on Initial Response to NHS Treatment and Their Overall Fitness Level | Phase 3 | Recruiting | 1226 | Bristol Haematology and Oncology Centre · Eastbourne District General Hospital · St James University Hospital and 2 more site(s) | 2026-07-03 – 2037-06 |
+| [NCT06191744](https://clinicaltrials.gov/study/NCT06191744) | Study of Subcutaneous Epcoritamab in Combination With Intravenous Rituximab and Oral Lenalidomide (R2) to Assess Adverse Events and Change in Disease… | Phase 3 | Active Not Recruiting | 1095 | University Hospitals Plymouth NHS Trust /ID# 262671 · Hammersmith Hospital /ID# 261124 · Queen Alexandra Hospital /ID# 269708 and 3 more site(s) | 2024-02-05 – 2037-11 |
+| [NCT05623020](https://clinicaltrials.gov/study/NCT05623020) | A Study to Learn About the Effects of the Combination of Elranatamab, Daratumumab and Lenalidomide Compared With Daratumumab, Bortezomib, Lenalidomide… | Phase 3 | Recruiting | 1060 | Leicester Royal Infirmary · Freeman Hospital · Guy's & St Thomas' NHS Foundation Trust and 8 more site(s) | 2022-11-10 – 2033-10-03 |
+| [NCT00988208](https://clinicaltrials.gov/study/NCT00988208) | Study to Evaluate Safety and Effectiveness of Lenalidomide in Combination With Docetaxel and Prednisone for Patients With Castrate-Resistant Prostate… | Phase 3 | Completed | 1059 | Clatterbridge Centre for Oncology NHS Trust · Addenbrookes Hospital · Royal Surrey County Hospital and 6 more site(s) | 2009-11-11 – 2016-11-28 |
+| [NCT07665450](https://clinicaltrials.gov/study/NCT07665450) | A Study of Ramantamig Plus Daratumumab Versus Daratumumab, Bortezomib, Lenalidomide, and Dexamethasone (DVRd) or Daratumumab, Lenalidomide, and Dexame… | Phase 3 | Recruiting | 1000 | University Hospitals Birmingham NHS Foundation Trust · Blackpool Victoria Hospital · Bristol NHS Foundation Trust and 6 more site(s) | 2026-09-09 – 2035-02-02 |
+| [NCT04824092](https://clinicaltrials.gov/study/NCT04824092) | Tafasitamab + Lenalidomide + R-CHOP Versus R-CHOP in Newly Diagnosed High-intermediate and High Risk DLBCL Patients | Phase 3 | Active Not Recruiting | 899 | MorphoSys Research Site | 2021-05-11 – 2027-11-01 |
+| [NCT05317416](https://clinicaltrials.gov/study/NCT05317416) | Study With Elranatamab Versus Lenalidomide in Patients With Newly Diagnosed Multiple Myeloma After Transplant | Phase 3 | Active Not Recruiting | 854 | Addenbrooke's Hospital · Queen Elizabeth Hospital Birmingham · Belfast City Hospital and 3 more site(s) | 2022-03-25 – 2029-10-31 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]United Kingdom AND AREA[StudyType]INTERVENTIONAL). 88 record(s) found; 12 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end uk-lt-20261225-lenalidomide-1 -->
+
 ## UK Market Information
 
 <!-- licenses:begin -->
@@ -140,6 +165,24 @@ Verify the PL number and indications against the MHRA record, the SmPC and NICE 
 <!-- review:end uk-lic-20261106-lenalidomide-1 -->
 
 ---
+
+<!-- review:begin uk-lf-20261225-lenalidomide-1 -->
+
+## NHS BNF Prescribing Code Facts for the UK
+
+This table is generated by a program from the NHSBSA BNF prescribing code data used in this report. For Lenalidomide the data hold 14 BNF presentation code(s). These are NHS prescribing codes, not MHRA PL licences: the BNF list carries no licence status, so every code in the data is counted. The values in the «Value» column are copied from the BNF wording.
+
+| Category | Value (BNF wording) | BNF presentation codes |
+|------|------|------|
+| BNF chapter | Malignant Disease and Immunosuppression | 14 |
+| Single ingredient or combination | Single ingredient | 7 |
+| Single ingredient or combination | Combination product | 7 |
+| BNF product | Lenalidomide | 7 |
+| BNF product | Revlimid | 7 |
+
+Source: NHSBSA BNF presentation codes as held in the data used for this report; counted over 14 code(s) for the UK. The program recalculates the table whenever the BNF data change. Accessed 2026-12-25
+
+<!-- review:end uk-lf-20261225-lenalidomide-1 -->
 
 ## Cytotoxicity
 
@@ -203,6 +246,8 @@ Below is the review log for this page: statements checked against the official d
 | 2026-11-24 | Removed: "One single-ingredient authorisation is recorded as valid. The record carries a BNF-style code rather than a standard MHRA PL number, and no " | Corrected (revised 2026-11-24; earlier version kept in the record) | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
 | 2026-11-20 | "Detailed mechanism of action data were not available in the data compiled for this report, so this description is based on the mechanistic rationale assessed for the prediction" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-11-20; earlier version kept in the record) | [DailyMed: Revlimid (lenalidomide) prescribing information, Celgene Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5fa97bf5-28a2-48f1-8955-f56012d296be) |
 | 2026-11-24 | Corrected: "Confirmation of MHRA authorisation details and approved indications for the UK product" | Corrected | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
+| 2026-12-25 | NHS BNF prescribing code facts for the UK (counted over 14 presentation code(s)) | Added a sourced section | [NHSBSA — BNF prescribing code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-snomed-mapping) |
+| 2026-12-25 | Registered trials in the United Kingdom: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

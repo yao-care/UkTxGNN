@@ -116,6 +116,31 @@ Most trials test busulfan as one component of a multi-drug regimen in mixed AML/
 
 ---
 
+<!-- review:begin uk-lt-20261225-busulfan-1 -->
+
+## Registered Clinical Trials in the United Kingdom
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Busulfan as an intervention and have at least one trial site in the United Kingdom. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in the United Kingdom. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in the UK | Period |
+|------|------|------|------|------|------|------|
+| [NCT01704716](https://clinicaltrials.gov/study/NCT01704716) | High Risk Neuroblastoma Study 1 of SIOP-Europe (SIOPEN) | Phase 3 | Completed | 3569 | Aberdeen: Royal Aberdeen Children's Hospital · Royal Belfast Hospital for Sick Children · Birmingham Children's Hospital and 18 more site(s) | 2002-02-01 – 2025-01-30 |
+| [NCT00454480](https://clinicaltrials.gov/study/NCT00454480) | Combination Chemotherapy With or Without Gemtuzumab Ozogamicin or Tipifarnib in Treating Patients With Acute Myeloid Leukemia or High-Risk Myelodyspla… | Phase 2/3 | Completed | 2000 | Basingstoke and North Hampshire NHS Foundation Trust · Royal United Hospital · Queen Elizabeth Hospital at University Hospital of Birmingham NHS Trust and 93 more site(s) | 2006-08 |
+| [NCT04221035](https://clinicaltrials.gov/study/NCT04221035) | High-Risk Neuroblastoma Study 2 of SIOP-Europa-Neuroblastoma (SIOPEN) | Phase 3 | Recruiting | 800 | Royal Aberdeen Children's Hospital · Royal Belfast Hospital for Sick Children · Birmingham children's Hospital and 15 more site(s) | 2019-11-05 – 2032-11 |
+| [NCT00002868](https://clinicaltrials.gov/study/NCT00002868) | Interferon-alfa With or Without Chemotherapy and Peripheral Stem Cell Transplantation in Treating Patients With Newly Diagnosed Chronic Myelogenous Le… | Phase 3 | Completed | 744 | Royal Infirmary | 1997-11-20 |
+| [NCT02724163](https://clinicaltrials.gov/study/NCT02724163) | International Randomised Phase III Clinical Trial in Children With Acute Myeloid Leukaemia | Phase 3 | Active Not Recruiting | 700 | Royal Belfast Hospital for Sick Children · Royal Aberdeen Children's Hospital · Aberdeen Royal Infirmary, NHS Grampian and 17 more site(s) | 2016-04 – 2032-12 |
+| [NCT06079879](https://clinicaltrials.gov/study/NCT06079879) | A Study of Bomedemstat (IMG-7289/MK-3543) Compared to Best Available Therapy (BAT) in Participants With Essential Thrombocythemia and an Inadequate Re… | Phase 3 | Active Not Recruiting | 340 | Addenbrooke's Hospital ( Site 3303) · Gloucestershire Royal Hospital ( Site 3302) · Lincoln County Hospital ( Site 3310) and 7 more site(s) | 2023-12-31 – 2028-08-18 |
+| [NCT04217278](https://clinicaltrials.gov/study/NCT04217278) | A Trial of Treatments to Assess the Effects on Outcome of Adults With AML and MDS Undergoing Allogeneic SCT | Phase 2/3 | Active Not Recruiting | 333 | Queen Elizabeth Hospital · University Hospitals Bristol · Addenbrooke's Hospital and 11 more site(s) | 2020-01-27 – 2026-05 |
+| [NCT00334672](https://clinicaltrials.gov/study/NCT00334672) | Combination Chemotherapy Followed By Donor Stem Cell Transplant in Treating Patients With Hemophagocytic Lymphohistiocytosis | Phase 3 | Unknown | 288 | Birmingham Children's Hospital · Institute of Child Health at University of Bristol · Addenbrooke's Hospital and 9 more site(s) | 2006-03 |
+| [NCT00030719](https://clinicaltrials.gov/study/NCT00030719) | Combination Chemotherapy With or Without Filgrastim Before Surgery, High-Dose Chemotherapy, and Radiation Therapy Followed by Isotretinoin With or Wit… | Phase 3 | Unknown | 175 | Birmingham Children's Hospital · Institute of Child Health at University of Bristol · Addenbrooke's Hospital and 16 more site(s) | 2001-12 |
+| [NCT01380990](https://clinicaltrials.gov/study/NCT01380990) | Lentiviral (LV) Gene Therapy for Adenosine Deaminase (ADA) Deficiency | Phase 1/2 | Completed | 36 | Great Ormond Street Hospital for Children NHS Foundation Trust | 2012-11-15 – 2019-12-23 |
+| [NCT03765632](https://clinicaltrials.gov/study/NCT03765632) | Efficacy and Safety of the Cryopreserved Formulation of OTL-101 in Subjects With ADA-SCID | Phase 1/2 | Completed | 13 | Great Ormond Street Hospital for Children NHS Foundation Trust | 2018-01-03 – 2022-09-28 |
+| [NCT02310997](https://clinicaltrials.gov/study/NCT02310997) | Myloablative Cord Blood Transplant in Haematological Malignancies (MAC UCBT) | Phase 2 | Terminated | 11 | University College London Hospital · University Hospital Birmingham · Bristol Haematology & Oncology Centre and 9 more site(s) | 2011-07 – 2015-05 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]United Kingdom AND AREA[StudyType]INTERVENTIONAL). 16 record(s) found; 12 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end uk-lt-20261225-busulfan-1 -->
+
 ## UK Market Information
 
 <!-- licenses:begin -->
@@ -143,6 +168,25 @@ The indication text and manufacturer were not available, so please check the cur
 <!-- review:end uk-lic-20261106-busulfan-1 -->
 
 ---
+
+<!-- review:begin uk-lf-20261225-busulfan-1 -->
+
+## NHS BNF Prescribing Code Facts for the UK
+
+This table is generated by a program from the NHSBSA BNF prescribing code data used in this report. For Busulfan the data hold 7 BNF presentation code(s). These are NHS prescribing codes, not MHRA PL licences: the BNF list carries no licence status, so every code in the data is counted. The values in the «Value» column are copied from the BNF wording.
+
+| Category | Value (BNF wording) | BNF presentation codes |
+|------|------|------|
+| BNF chapter | Malignant Disease and Immunosuppression | 7 |
+| Single ingredient or combination | Single ingredient | 5 |
+| Single ingredient or combination | Combination product | 2 |
+| BNF product | Busulfan | 5 |
+| BNF product | Busilvex | 1 |
+| BNF product | Myleran | 1 |
+
+Source: NHSBSA BNF presentation codes as held in the data used for this report; counted over 7 code(s) for the UK. The program recalculates the table whenever the BNF data change. Accessed 2026-12-25
+
+<!-- review:end uk-lf-20261225-busulfan-1 -->
 
 ## Cytotoxicity
 
@@ -204,6 +248,8 @@ Below is the review log for this page: statements checked against the official d
 | 2026-11-24 | Corrected: "Busulfan is an oral alkylating (DNA cross-linking) chemotherapy agent, marketed in the UK as a 2 mg tablet." | Corrected | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
 | 2026-11-24 | Corrected: "Approved use: Not stated in the UK licence data compiled for this report" | Corrected | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
 | 2026-11-24 | Corrected: "&#124; Original Indication &#124; Not stated in the UK licence data compiled for this report &#124;" | Corrected | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
+| 2026-12-25 | NHS BNF prescribing code facts for the UK (counted over 7 presentation code(s)) | Added a sourced section | [NHSBSA — BNF prescribing code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-snomed-mapping) |
+| 2026-12-25 | Registered trials in the United Kingdom: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

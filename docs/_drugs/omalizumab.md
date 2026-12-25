@@ -76,6 +76,31 @@ According to the Mechanism of Action section of the US FDA-approved prescribing 
 | [31478531](https://pubmed.ncbi.nlm.nih.gov/31478531/) | 2019 | Case report | J Investig Allergol Clin Immunol | Plastic bronchitis after bronchial thermoplasty. No abstract available, and no efficacy conclusion for omalizumab can be drawn. |
 | [17663923](https://pubmed.ncbi.nlm.nih.gov/17663923/) | 2007 | Review | Allergol Immunopathol | General overview of monoclonal antibodies in paediatrics. Not specific to bronchitis. |
 
+<!-- review:begin uk-lt-20261225-omalizumab-1 -->
+
+## Registered Clinical Trials in the United Kingdom
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Omalizumab as an intervention and have at least one trial site in the United Kingdom. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in the United Kingdom. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in the UK | Period |
+|------|------|------|------|------|------|------|
+| [NCT00264849](https://clinicaltrials.gov/study/NCT00264849) | Omalizumab in Adult and Adolescent Patients With Severe Persistent Allergic Asthma | Phase 4 | Completed | 406 | Nottingham | 2005-11 – 2008-09 |
+| [NCT04998604](https://clinicaltrials.gov/study/NCT04998604) | EValuating trEatment RESponses of Dupilumab Versus Omalizumab in Type 2 Patients | Phase 4 | Completed | 360 | Investigational Site Number : 8260003 · Investigational Site Number : 8260002 · Investigational Site Number : 8260001 | 2021-09-27 – 2024-12-27 |
+| [NCT02300701](https://clinicaltrials.gov/study/NCT02300701) | Role of Anti-IgE in Severe Childhood Eczema | Phase 4 | Completed | 62 | Guy's and St Thomas' NHS Foundation Trust | 2014-12 – 2018-08 |
+| [NCT00670930](https://clinicaltrials.gov/study/NCT00670930) | Efficacy of Omalizumab in Adults (18-60 Years of Age) With Moderate-Severe, Persistent Allergic Asthma, Despite Receiving Inhaled Corticosteroids and… | Phase 4 | Completed | 36 | Novartis Investigative Site | 2008-04 – 2011-11 |
+| [NCT00787917](https://clinicaltrials.gov/study/NCT00787917) | An Exploratory Study to Assess Multiple Doses of Omalizumab in Patients With Cystic Fibrosis Complicated by Acute Bronchopulmonary Aspergillosis (ABPA… | Phase 4 | Terminated | 14 | Novartis Investigator Site | 2008-11 – 2010-07 |
+| [NCT03580356](https://clinicaltrials.gov/study/NCT03580356) | A Phase III Study of and Efficacy of Ligelizumab in the Treatment of CSU in Adolescents and Adults Inadequately Controlled With H1-antihistamines. | Phase 3 | Completed | 1078 | Novartis Investigative Site | 2018-10-20 – 2022-06-14 |
+| [NCT06042478](https://clinicaltrials.gov/study/NCT06042478) | Phase 3b Study to Assess the Efficacy, Safety, and Tolerability of Remibrutinib in Comparison to Placebo, With Omalizumab as Active Control, in Adult… | Phase 3 | Active Not Recruiting | 470 | Novartis Investigative Site | 2023-11-15 – 2027-07-20 |
+| [NCT01264939](https://clinicaltrials.gov/study/NCT01264939) | A Safety Study of Xolair (Omalizumab) in Patients With Chronic Idiopathic Urticaria (CIU) Who Remain Symptomatic Despite Treatment With H1 Antihistami… | Phase 3 | Completed | 336 | Cambridge · Leicester · London and 3 more site(s) | 2011-02 – 2012-11 |
+| [NCT03478930](https://clinicaltrials.gov/study/NCT03478930) | An Extension Study of Omalizumab in Participants With Chronic Rhinosinusitis With Nasal Polyps | Phase 3 | Completed | 249 | Wigan,Wrighington & Leigh NHS Trust | 2018-05-09 – 2020-03-16 |
+| [NCT03280550](https://clinicaltrials.gov/study/NCT03280550) | A Clinical Trial of Omalizumab in Participants With Chronic Rhinosinusitis With Nasal Polyps | Phase 3 | Completed | 138 | Wigan,Wrighington & Leigh NHS Trust | 2017-11-15 – 2019-03-11 |
+| [NCT01113437](https://clinicaltrials.gov/study/NCT01113437) | Omalizumab in Non-atopic Asthma | Phase 2/3 | Unknown | 40 | London Chest Hospital · Guy's Hospital, London, UK | 2010-04 |
+| [NCT01716754](https://clinicaltrials.gov/study/NCT01716754) | Efficacy and Safety of QGE031versus Placebo and Omalizumab in Patients Aged 18-75 Years With Asthma | Phase 2 | Completed | 471 | Novartis Investigative Site | 2012-12 – 2016-01 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]United Kingdom AND AREA[StudyType]INTERVENTIONAL). 13 record(s) found; 12 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end uk-lt-20261225-omalizumab-1 -->
+
 ## UK Market Information
 
 <!-- licenses:begin -->
@@ -115,6 +140,25 @@ BNF classification for omalizumab sits within the respiratory chapter (section 3
 
 <!-- review:end uk-lic-20261106-omalizumab-1 -->
 
+<!-- review:begin uk-lf-20261225-omalizumab-1 -->
+
+## NHS BNF Prescribing Code Facts for the UK
+
+This table is generated by a program from the NHSBSA BNF prescribing code data used in this report. For Omalizumab the data hold 20 BNF presentation code(s). These are NHS prescribing codes, not MHRA PL licences: the BNF list carries no licence status, so every code in the data is counted. The values in the «Value» column are copied from the BNF wording.
+
+| Category | Value (BNF wording) | BNF presentation codes |
+|------|------|------|
+| BNF chapter | Respiratory System | 20 |
+| Single ingredient or combination | Combination product | 13 |
+| Single ingredient or combination | Single ingredient | 7 |
+| BNF product | Omalizumab | 7 |
+| BNF product | Xolair | 7 |
+| BNF product | Omlyclo | 6 |
+
+Source: NHSBSA BNF presentation codes as held in the data used for this report; counted over 20 code(s) for the UK. The program recalculates the table whenever the BNF data change. Accessed 2026-12-25
+
+<!-- review:end uk-lf-20261225-omalizumab-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions** (8 recorded):
@@ -147,6 +191,8 @@ Below is the review log for this page: statements checked against the official d
 |------|------|------|------|
 | 2026-11-24 | Removed: "The local data record one valid single-ingredient licence and a market status of Marketed" | Corrected (revised 2026-11-24; earlier version kept in the record) | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
 | 2026-11-19 | "Detailed mechanism-of-action data are not available beyond this target information" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Omlyclo (omalizumab-igec) prescribing information, CELLTRION USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=dbd8709f-1636-45d9-ba94-5a3bc5f22f84) |
+| 2026-12-25 | NHS BNF prescribing code facts for the UK (counted over 20 presentation code(s)) | Added a sourced section | [NHSBSA — BNF prescribing code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-snomed-mapping) |
+| 2026-12-25 | Registered trials in the United Kingdom: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

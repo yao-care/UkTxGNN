@@ -84,6 +84,31 @@ Currently no related clinical trials registered.
 
 For the second predicted indication (feline AIDS), one further study is available: [11684314](https://pubmed.ncbi.nlm.nih.gov/11684314/) (2002, *Antiviral Research*), an animal study of combined zidovudine, lamivudine and abacavir against FIV replication in vitro.
 
+<!-- review:begin uk-lt-20261225-abacavir-1 -->
+
+## Registered Clinical Trials in the United Kingdom
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Abacavir as an intervention and have at least one trial site in the United Kingdom. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in the United Kingdom. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in the UK | Period |
+|------|------|------|------|------|------|------|
+| [NCT00340080](https://clinicaltrials.gov/study/NCT00340080) | Clinical Utility Of Genetic Screening For HLA-B*5701, On Susceptibility To Abacavir Hypersensitivity | Phase 4 | Completed | 1806 | GSK Investigational Site | 2006-04 |
+| [NCT00549198](https://clinicaltrials.gov/study/NCT00549198) | KIVEXA Vs TRUVADA, Both Administered With Efavirenz, In ART-Naive Subjects | Phase 4 | Completed | 392 | GSK Investigational Site | 2007-06 – 2009-12 |
+| [NCT01263015](https://clinicaltrials.gov/study/NCT01263015) | A Trial Comparing GSK1349572 50mg Plus Abacavir/Lamivudine Once Daily to Atripla (Also Called The SINGLE Trial) | Phase 3 | Completed | 844 | GSK Investigational Site | 2011-02-01 – 2015-12-03 |
+| [NCT01910402](https://clinicaltrials.gov/study/NCT01910402) | A Study to Determine Safety and Efficacy of Dolutegravir/Abacavir/Lamivudine (DTG/ABC/3TC) in Human Immunodeficiency Virus (HIV)-1 Infected Antiretrov… | Phase 3 | Completed | 499 | GSK Investigational Site | 2013-08-22 – 2022-08-18 |
+| [NCT05193994](https://clinicaltrials.gov/study/NCT05193994) | Triumeq in Amyotrophic Lateral Sclerosis | Phase 3 | Terminated | 419 | University of Edinburgh, Anne Rowling Regenerative Nuerology Clinic · The Walton Centre · University College London Hospital and 7 more site(s) | 2022-02-24 – 2025-06-30 |
+| [NCT00044577](https://clinicaltrials.gov/study/NCT00044577) | New Tablet Containing Two FDA Approved Anti-HIV Drugs For Antiretroviral Therapy Experienced HIV-1 Infected Subjects | Phase 3 | Completed | 166 | GSK Investigational Site | 2002-07-16 – 2004-05-25 |
+| [NCT00647946](https://clinicaltrials.gov/study/NCT00647946) | Study to Evaluate Changes in Limb Fat When Switching From a Thymidine Analogue | Phase 2 | Completed | 100 | Gilead Sciences | 2003-02 – 2006-02 |
+| [NCT04731103](https://clinicaltrials.gov/study/NCT04731103) | Inhibition of Reverse Transcription in Aicardi-Goutières Syndrome | Phase 2 | Completed | 13 | Yanick Crow | 2022-08-24 – 2024-03-11 |
+| [NCT00915655](https://clinicaltrials.gov/study/NCT00915655) | A Study to Evaluate Antiviral Activity of Darunavir + Ritonavir in HIV-1 Infected Adolescents | Phase 2 | Completed | 12 | Birmingham · Bristol · Stoke-on-Trent | 2009-07 – 2011-03 |
+| [NCT00320307](https://clinicaltrials.gov/study/NCT00320307) | Comparison of Abacavir Following Once-Daily And Twice-Daily Administration In HIV Infected Subjects | Phase 1 | Completed | 30 | GSK Investigational Site | 2005-09 |
+| [NCT00765271](https://clinicaltrials.gov/study/NCT00765271) | Abacavir Pharmacokinetic Study in the Absence/Presence of Darunavir/Ritonavir or Raltegravir in HIV-infected Subjects | Phase 1 | Completed | 29 | Chelsea and Westminster Hospital | 2008-05 – 2008-10 |
+| [NCT01973439](https://clinicaltrials.gov/study/NCT01973439) | PENTA15: Pharmacokinetic Study of Once Versus Twice Daily Abacavir in HIV-1 Infected Children Aged 3 to <36 Months | Phase 1 | Completed | 23 | Birmingham Heartlands Hospital · Evelina Children's Hospital · St. Mary's Hospital | 2006-07 – 2009-06 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]United Kingdom AND AREA[StudyType]INTERVENTIONAL). 12 record(s) found; 12 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end uk-lt-20261225-abacavir-1 -->
+
 ## UK Market Information
 
 <!-- licenses:begin -->
@@ -114,6 +139,29 @@ The identifier appears to be a BNF-style code rather than an MHRA PL number, so 
 > **Review correction (2026-11-24)**: Originally stated: "This is a single-ingredient product with valid status. The identifier appears to be a BNF-style code rather than an MHRA PL number, so the authorisation details should be checked against MHRA records." Removed: it treated BNF prescribing codes as MHRA licences or stated a licence status or count; this site's market data is the NHSBSA BNF prescribing code list, rebuilt by ingredient on 2026-11-06, which lists NHS prescribing codes and does not include MHRA licence status. The Quick Overview and the BNF code table under UK Market Information show the current number of BNF presentation codes. Source: [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification).
 
 <!-- review:end uk-lic-20261106-abacavir-1 -->
+
+<!-- review:begin uk-lf-20261225-abacavir-1 -->
+
+## NHS BNF Prescribing Code Facts for the UK
+
+This table is generated by a program from the NHSBSA BNF prescribing code data used in this report. For Abacavir the data hold 12 BNF presentation code(s). These are NHS prescribing codes, not MHRA PL licences: the BNF list carries no licence status, so every code in the data is counted. The values in the «Value» column are copied from the BNF wording.
+
+| Category | Value (BNF wording) | BNF presentation codes |
+|------|------|------|
+| BNF chapter | Infections | 12 |
+| Single ingredient or combination | Combination product | 10 |
+| Single ingredient or combination | Single ingredient | 2 |
+| BNF product | Abacavir | 2 |
+| BNF product | Dolutegravir/Abacavir/Lamivudine | 2 |
+| BNF product | Triumeq | 2 |
+| BNF product | Ziagen | 2 |
+| BNF product | Abacavir/lamivudine/zidovudine | 1 |
+| BNF product | Abacavir/lamivudine | 1 |
+| BNF product | 2 further value(s) | 2 |
+
+Source: NHSBSA BNF presentation codes as held in the data used for this report; counted over 12 code(s) for the UK. The program recalculates the table whenever the BNF data change. Accessed 2026-12-25
+
+<!-- review:end uk-lf-20261225-abacavir-1 -->
 
 ## Safety Considerations
 
@@ -158,6 +206,8 @@ Below is the review log for this page: statements checked against the official d
 | 2026-12-01 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-12-01; earlier version kept in the record) | [ChEMBL CHEMBL4303288 (abacavir sulfate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL4303288) |
 | 2026-11-24 | Corrected: "&#124; Original Indication &#124; HIV infectious disease and AIDS (relations recorded in the knowledge graph; the UK licence record has no indication text) &#124;" | Corrected | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
 | 2026-11-24 | Corrected: "Licence indication text and dosage form for the UK product" | Corrected | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
+| 2026-12-25 | NHS BNF prescribing code facts for the UK (counted over 12 presentation code(s)) | Added a sourced section | [NHSBSA — BNF prescribing code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-snomed-mapping) |
+| 2026-12-25 | Registered trials in the United Kingdom: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -83,6 +83,31 @@ Currently no related literature available for pulmonary blastoma.
 
 ---
 
+<!-- review:begin uk-lt-20261225-methotrexate-1 -->
+
+## Registered Clinical Trials in the United Kingdom
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Methotrexate as an intervention and have at least one trial site in the United Kingdom. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in the United Kingdom. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in the UK | Period |
+|------|------|------|------|------|------|------|
+| [NCT02187055](https://clinicaltrials.gov/study/NCT02187055) | An Efficacy And Safety Study Evaluating Tofacitinib With And Without Methotrexate Compared To Adalimumab With Methotrexate | Phase 4 | Completed | 1152 | The Dudley Group NHS Foundation Trust · The Royal Wolverhamptons NHS Trust · The Leeds Teaching Hospitals NHS Trust and 2 more site(s) | 2014-08 – 2016-12 |
+| [NCT00420927](https://clinicaltrials.gov/study/NCT00420927) | Study of the Optimal Protocol for Methotrexate and Adalimumab Combination Therapy in Early Rheumatoid Arthritis | Phase 4 | Completed | 1032 | Site Reference ID/Investigator# 4012 · Site Reference ID/Investigator# 8495 · Site Reference ID/Investigator# 4048 and 5 more site(s) | 2006-12 – 2010-07 |
+| [NCT01500278](https://clinicaltrials.gov/study/NCT01500278) | Study to Assess the Short- and Long-term Efficacy of Certolizumab Pegol Plus Methotrexate Compared to Adalimumab Plus Methotrexate in Subjects With Mo… | Phase 4 | Completed | 915 | 86 · 78 · 59 and 5 more site(s) | 2011-12 – 2016-01 |
+| [NCT00565409](https://clinicaltrials.gov/study/NCT00565409) | Study Comparing Etanercept in Combination With Methotrexate in Subjects With Rheumatoid Arthritis | Phase 4 | Completed | 834 | Pfizer Investigational Site | 2008-03 – 2011-05 |
+| [NCT02831855](https://clinicaltrials.gov/study/NCT02831855) | Methotrexate Withdrawal Study of Tofacitinib Modified Release Formulation in Subjects With Rheumatoid Arthritis | Phase 4 | Completed | 694 | Countess of Chester Hospital NHS Foundation Trust · Pharmacy (dispensary) · Hampshire Hospitals NHS Foundation Trust and 8 more site(s) | 2016-09-01 – 2018-12-17 |
+| [NCT01059773](https://clinicaltrials.gov/study/NCT01059773) | A Safety and Efficacy Study of Ustekinumab in Patients With Plaque Psoriasis Who Have Had an Inadequate Response to Methotrexate | Phase 4 | Completed | 490 | Aberdeen · Cardiff · Craigavon and 4 more site(s) | 2009-10 – 2011-08 |
+| [NCT01661140](https://clinicaltrials.gov/study/NCT01661140) | A Study of RoActemra/Actemra (Tocilizumab) in Combination With Methotrexate in Patients With Severe Active Rheumatoid Arthritis, Comparing Tapering Ve… | Phase 4 | Terminated | 427 | Aberdeen · Abergavenny · Ashford and 60 more site(s) | 2012-09 – 2015-02 |
+| [NCT02814175](https://clinicaltrials.gov/study/NCT02814175) | A Study of Subjects With Psoriatic Arthritis to Investigate the Effectiveness of Adalimumab Introduction Compared With Methotrexate Dose Escalation (C… | Phase 4 | Completed | 246 | Royal National Hosp for Rheuma /ID# 152767 · Western General Hospital /ID# 155195 · Altnagelvin Area Hospital /ID# 152766 and 2 more site(s) | 2016-08-05 – 2020-03-19 |
+| [NCT03739853](https://clinicaltrials.gov/study/NCT03739853) | Severe Psoriatic Arthritis - Early intervEntion to Control Disease: the SPEED Trial | Phase 4 | Completed | 192 | Oxford University Hospitals NHS Trust | 2019-05-14 – 2024-10-31 |
+| [NCT00706797](https://clinicaltrials.gov/study/NCT00706797) | Study Evaluating Efficacy / Safety of Etanercept + Methotrexate Compared to Usual Treatment in Moderate RA Subjects | Phase 4 | Terminated | 141 | Cambridge · Birmingham · Aintree and 2 more site(s) | 2008-09 – 2010-05 |
+| [NCT02433184](https://clinicaltrials.gov/study/NCT02433184) | Very Early Versus Delayed Etanercept in Patients With RA | Phase 4 | Completed | 120 | Institute of Rheumatic & Musculoskeletal Medicine, Chapel Allerton Hospital | 2011-07 – 2019-07 |
+| [NCT01308255](https://clinicaltrials.gov/study/NCT01308255) | Infliximab as Induction Therapy in Early Rheumatoid Arthritis (IDEA) | Phase 4 | Completed | 112 | Chapel Allerton Hospital | 2006-09 – 2011-02 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]United Kingdom AND AREA[StudyType]INTERVENTIONAL). 110 record(s) found; 12 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end uk-lt-20261225-methotrexate-1 -->
+
 ## UK Market Information
 
 <!-- licenses:begin -->
@@ -123,6 +148,30 @@ The identifier shown is as recorded in the data and is not in the usual PL numbe
 <!-- review:end uk-lic-20261106-methotrexate-1 -->
 
 ---
+
+<!-- review:begin uk-lf-20261225-methotrexate-1 -->
+
+## NHS BNF Prescribing Code Facts for the UK
+
+This table is generated by a program from the NHSBSA BNF prescribing code data used in this report. For Methotrexate the data hold 152 BNF presentation code(s). These are NHS prescribing codes, not MHRA PL licences: the BNF list carries no licence status, so every code in the data is counted. The values in the «Value» column are copied from the BNF wording.
+
+| Category | Value (BNF wording) | BNF presentation codes |
+|------|------|------|
+| BNF chapter | Musculoskeletal and Joint Diseases | 105 |
+| BNF chapter | Malignant Disease and Immunosuppression | 47 |
+| Single ingredient or combination | Single ingredient | 82 |
+| Single ingredient or combination | Combination product | 70 |
+| BNF product | Methotrexate (Rheumatism) | 51 |
+| BNF product | Methotrexate | 31 |
+| BNF product | Metoject (Rheumatism) | 25 |
+| BNF product | Methofill (Rheumatism) | 20 |
+| BNF product | Nordimet | 8 |
+| BNF product | Zlatal | 8 |
+| BNF product | 3 further value(s) | 9 |
+
+Source: NHSBSA BNF presentation codes as held in the data used for this report; counted over 152 code(s) for the UK. The program recalculates the table whenever the BNF data change. Accessed 2026-12-25
+
+<!-- review:end uk-lf-20261225-methotrexate-1 -->
 
 ## Cytotoxicity
 
@@ -179,6 +228,8 @@ Below is the review log for this page: statements checked against the official d
 | 2026-11-24 | Removed: "Only one single-ingredient authorisation is recorded, and it is currently valid" | Corrected (revised 2026-11-24; earlier version kept in the record) | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Jylamvo (methotrexate) prescribing information, SHORLA ONCOLOGY INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=96e931f5-51ae-4bdf-a441-bb0dd26d4c0e) |
 | 2026-11-24 | Corrected: "SmPC and BNF warnings, contraindications and approved indication text for the UK authorisation (these are currently missing)." | Corrected | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
+| 2026-12-25 | NHS BNF prescribing code facts for the UK (counted over 152 presentation code(s)) | Added a sourced section | [NHSBSA — BNF prescribing code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-snomed-mapping) |
+| 2026-12-25 | Registered trials in the United Kingdom: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -66,6 +66,28 @@ Currently no related clinical trials registered.
 
 Currently no related literature available.
 
+<!-- review:begin uk-lt-20261225-alteplase-1 -->
+
+## Registered Clinical Trials in the United Kingdom
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Alteplase as an intervention and have at least one trial site in the United Kingdom. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in the United Kingdom. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in the UK | Period |
+|------|------|------|------|------|------|------|
+| [NCT02814409](https://clinicaltrials.gov/study/NCT02814409) | Alteplase-Tenecteplase Trial Evaluation for Stroke Thrombolysis | Phase 3 | Completed | 1858 | Queen Elizabeth University Hospital | 2016-12-15 – 2024-01-10 |
+| [NCT00153036](https://clinicaltrials.gov/study/NCT00153036) | Rt-PA in the Treatment of Acute Ischemic Stroke | Phase 3 | Completed | 821 | 135.312.44025 Boehringer Ingelheim Investigational Site · 135.312.44002 Boehringer Ingelheim Investigational Site · 135.312.44023 Boehringer Ingelheim Investigational Site and 6 more site(s) | 2003-04 |
+| [NCT01525290](https://clinicaltrials.gov/study/NCT01525290) | Efficacy and Safety of MRI-based Thrombolysis in Wake-up Stroke | Phase 3 | Completed | 501 | University of Glasgow | 2012-09 – 2018-10 |
+| [NCT00784134](https://clinicaltrials.gov/study/NCT00784134) | Clot Lysis: Evaluating Accelerated Resolution of Intraventricular Hemorrhage Phase III | Phase 3 | Completed | 500 | Salford Royal NHS Foundation Trust · Newcastle General Hospital · University of Southampton Hospital | 2009-07 – 2016-01 |
+| [NCT01827046](https://clinicaltrials.gov/study/NCT01827046) | Minimally Invasive Surgery Plus Rt-PA for ICH Evacuation Phase III | Phase 3 | Completed | 499 | Salford Royal NHS Foundation Trust · South Glasgow University Hospital · Newcastle Royal Victoria Infirmary and 1 more site(s) | 2013-12-30 – 2018-09 |
+| [NCT04663750](https://clinicaltrials.gov/study/NCT04663750) | Vitrectomy, Subretinal Tissue Plasminogen Activator (TPA) and Intravitreal Gas for Submacular Haemorrhage Secondary to Exudative (Wet) Age-related Mac… | Phase 3 | Recruiting | 210 | Mid and South Essex NHS Foundation Trust · Kent & Canterbury Hospital (East Kent University) · King's College Hospital NHS Foundation Trust and 23 more site(s) | 2021-04-16 – 2028-12 |
+| [NCT02257294](https://clinicaltrials.gov/study/NCT02257294) | A Trial of Low-dose Adjunctive alTeplase During prIMary PCI | Phase 2 | Completed | 440 | Edinburgh Royal Infirmary · Golden Jubilee National Hospital · Leeds General Infirmary and 8 more site(s) | 2016-03 – 2019-05-08 |
+| [NCT01472926](https://clinicaltrials.gov/study/NCT01472926) | Alteplase-Tenecteplase Trial Evaluation for Stroke Thrombolysis- (ATTEST) | Phase 2 | Completed | 104 | Southern General Hospital | 2011-12 – 2013-12-10 |
+| [NCT00238537](https://clinicaltrials.gov/study/NCT00238537) | Echoplanar Imaging Thrombolysis Evaluation Trial (EPITHET) | Phase 2 | Completed | 100 | Southern General Hospital | 2001-08 – 2007-04 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]United Kingdom AND AREA[StudyType]INTERVENTIONAL). 9 record(s) found; 9 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end uk-lt-20261225-alteplase-1 -->
+
 ## UK Market Information
 
 <!-- licenses:begin -->
@@ -94,6 +116,24 @@ No dosage form, manufacturer or indication text is recorded for this licence. Pl
 > **Review correction (2026-11-24)**: Originally stated: "The data compiled for this report show one single-ingredient alteplase licence (injection, 20 mg vial with diluent) which is currently valid, so the product is marketed in the UK. No dosage form, manufacturer or indication text is recorded for this licence." Removed: it treated BNF prescribing codes as MHRA licences or stated a licence status or count; this site's market data is the NHSBSA BNF prescribing code list, rebuilt by ingredient on 2026-11-06, which lists NHS prescribing codes and does not include MHRA licence status. The Quick Overview and the BNF code table under UK Market Information show the current number of BNF presentation codes. Source: [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification).
 
 <!-- review:end uk-lic-20261106-alteplase-1 -->
+
+<!-- review:begin uk-lf-20261225-alteplase-1 -->
+
+## NHS BNF Prescribing Code Facts for the UK
+
+This table is generated by a program from the NHSBSA BNF prescribing code data used in this report. For Alteplase the data hold 10 BNF presentation code(s). These are NHS prescribing codes, not MHRA PL licences: the BNF list carries no licence status, so every code in the data is counted. The values in the «Value» column are copied from the BNF wording.
+
+| Category | Value (BNF wording) | BNF presentation codes |
+|------|------|------|
+| BNF chapter | Cardiovascular System | 10 |
+| Single ingredient or combination | Single ingredient | 5 |
+| Single ingredient or combination | Combination product | 5 |
+| BNF product | Alteplase | 5 |
+| BNF product | Actilyse | 5 |
+
+Source: NHSBSA BNF presentation codes as held in the data used for this report; counted over 10 code(s) for the UK. The program recalculates the table whenever the BNF data change. Accessed 2026-12-25
+
+<!-- review:end uk-lf-20261225-alteplase-1 -->
 
 ## Safety Considerations
 
@@ -134,6 +174,8 @@ Below is the review log for this page: statements checked against the official d
 | 2026-11-24 | Removed: "The data compiled for this report show one single-ingredient alteplase licence (injection, 20 mg vial with diluent) which is currently valid" | Corrected (revised 2026-11-24; earlier version kept in the record) | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
 | 2026-11-19 | "Detailed mechanism of action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Cathflo Activase (alteplase) prescribing information, Genentech, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=91ecdef2-95ff-42dd-a31c-c8a09cab3ad9) |
 | 2026-11-24 | Corrected: "Confirmation of the authorised indications and dosage form for the UK licence" | Corrected | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
+| 2026-12-25 | NHS BNF prescribing code facts for the UK (counted over 10 presentation code(s)) | Added a sourced section | [NHSBSA — BNF prescribing code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-snomed-mapping) |
+| 2026-12-25 | Registered trials in the United Kingdom: 9 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

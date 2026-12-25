@@ -71,6 +71,25 @@ Currently no related literature available for the predicted indication of polymi
 
 The publications retrieved in this analysis relate to a different prediction (an ALS susceptibility entity, which largely duplicates riluzole's existing indication) and are therefore not evidence for this one. They are mainly reviews and mechanistic or association studies of ALS, with no direct treatment evidence for the predicted condition.
 
+<!-- review:begin uk-lt-20261225-riluzole-1 -->
+
+## Registered Clinical Trials in the United Kingdom
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Riluzole as an intervention and have at least one trial site in the United Kingdom. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in the United Kingdom. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in the UK | Period |
+|------|------|------|------|------|------|------|
+| [NCT00211224](https://clinicaltrials.gov/study/NCT00211224) | Neuroprotection and Natural History in Parkinson's Plus Syndromes (NNIPPS) | Phase 3 | Terminated | 800 | Institute of Psychiatry, King's College London | 2000-04 – 2004-11 |
+| [NCT00868166](https://clinicaltrials.gov/study/NCT00868166) | Safety and Efficacy of TRO19622 as add-on Therapy to Riluzole Versus Placebo in Treatment of Patients Suffering From ALS | Phase 3 | Completed | 512 | King's MND Care and Research Center - Academic Neurosciences Building PO Box 41 Institute of Psychiatry · Academic Neurology Unit - University of Sheffield - Section of Neuroscience - Division of Genomic Medicine - School of Medicine and Biomedical Sciences | 2009-04-30 – 2011-09-30 |
+| [NCT01709149](https://clinicaltrials.gov/study/NCT01709149) | Study of Safety, Tolerability & Efficacy of CK-2017357 in Amyotrophic Lateral Sclerosis (ALS) | Phase 2 | Completed | 711 | Barts and the London MND & the Centre Royal London Hospital · Walton Centre for Neurology and Neurosurgery · Kings College Hospital NHS Foundation Trust and 3 more site(s) | 2012-10 – 2014-03 |
+| [NCT01910259](https://clinicaltrials.gov/study/NCT01910259) | MS-SMART: Multiple Sclerosis-Secondary Progressive Multi-Arm Randomisation Trial | Phase 2 | Completed | 445 | Anne Rowling Regenerative Neurology Clinic, Royal Infirmary of Edinburgh · Gartnavel Royal Hospital, 1055 Great Western Road · Brighton and Sussex University Hospitals and 10 more site(s) | 2014-12-18 – 2018-07-04 |
+| [NCT03039673](https://clinicaltrials.gov/study/NCT03039673) | MIROCALS: Modifying Immune Response and OutComes in ALS | Phase 2 | Completed | 304 | Trafford Centre for Biomedical Research · Institute of Neurological Sciences, Queen Elizabeth University Hospital · North-East London and Essex MND Regional Care Centre and 4 more site(s) | 2017-06-19 – 2021-07-22 |
+| [NCT06270108](https://clinicaltrials.gov/study/NCT06270108) | The Role of Glutamatergic Function in the Pathophysiology of Treatment-resistant Schizophrenia | Early Phase 1 | Unknown | 288 | Institute of Psychiatry, Psychology and Neuroscience | 2022-11-14 – 2024-12-31 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]United Kingdom AND AREA[StudyType]INTERVENTIONAL). 6 record(s) found; 6 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end uk-lt-20261225-riluzole-1 -->
+
 ## UK Market Information
 
 <!-- licenses:begin -->
@@ -97,6 +116,26 @@ The codes shown are NHSBSA BNF presentation codes, not MHRA PL numbers, and the 
 > **Review correction (2026-11-24)**: Originally stated: "The licence number shown is not in the usual MHRA "PL" format, and the dosage form and approved indication text were not available in the data compiled." Corrected wording only: the text described this site's UK market data as MHRA licences, marketing authorisations, licence numbers or licence records, or rested on a UK licence status. This site's UK market data is the NHSBSA BNF prescribing code list (snapshot of the Release data-20261116-160902): these are NHS prescribing codes, not MHRA licences, they carry no indication text, and MHRA licence status is not included. The wording was changed to BNF prescribing codes (or the unsupported premise was removed); the rest of the sentence is unchanged. See the Quick Overview and the BNF code table under UK Market Information. Source: [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification).
 
 <!-- review:end uk-lic-20261124d-riluzole-1 -->
+
+<!-- review:begin uk-lf-20261225-riluzole-1 -->
+
+## NHS BNF Prescribing Code Facts for the UK
+
+This table is generated by a program from the NHSBSA BNF prescribing code data used in this report. For Riluzole the data hold 8 BNF presentation code(s). These are NHS prescribing codes, not MHRA PL licences: the BNF list carries no licence status, so every code in the data is counted. The values in the «Value» column are copied from the BNF wording.
+
+| Category | Value (BNF wording) | BNF presentation codes |
+|------|------|------|
+| BNF chapter | Central Nervous System | 8 |
+| Single ingredient or combination | Single ingredient | 5 |
+| Single ingredient or combination | Combination product | 3 |
+| BNF product | Riluzole | 5 |
+| BNF product | Emylif | 1 |
+| BNF product | Rilutek | 1 |
+| BNF product | Teglutik | 1 |
+
+Source: NHSBSA BNF presentation codes as held in the data used for this report; counted over 8 code(s) for the UK. The program recalculates the table whenever the BNF data change. Accessed 2026-12-25
+
+<!-- review:end uk-lf-20261225-riluzole-1 -->
 
 ## Safety Considerations
 
@@ -135,6 +174,8 @@ Below is the review log for this page: statements checked against the official d
 |------|------|------|------|
 | 2026-12-01 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-12-01; earlier version kept in the record) | [ChEMBL CHEMBL744 (riluzole): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL744) |
 | 2026-11-24 | Corrected: "The licence number shown is not in the usual MHRA "PL" format, and the dosage form and approved indication text were not available in the data compiled." | Corrected | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
+| 2026-12-25 | NHS BNF prescribing code facts for the UK (counted over 8 presentation code(s)) | Added a sourced section | [NHSBSA — BNF prescribing code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-snomed-mapping) |
+| 2026-12-25 | Registered trials in the United Kingdom: 6 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

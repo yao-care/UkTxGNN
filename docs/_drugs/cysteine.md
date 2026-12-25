@@ -96,6 +96,22 @@ No retrieved study evaluates cysteine itself in patients with dry eye. The most 
 
 ---
 
+<!-- review:begin uk-lt-20261225-cysteine-1 -->
+
+## Registered Clinical Trials in the United Kingdom
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Cysteine as an intervention and have at least one trial site in the United Kingdom. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in the United Kingdom. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in the UK | Period |
+|------|------|------|------|------|------|------|
+| [NCT03069300](https://clinicaltrials.gov/study/NCT03069300) | N-ACetylcysteine to Reduce Infection and Mortality for Alcoholic Hepatitis | Phase 3 | Unknown | 42 | St Mary's Hospital, Imperial College | 2015-10-01 – 2025-06-01 |
+| [NCT00829205](https://clinicaltrials.gov/study/NCT00829205) | Se-Methyl-Seleno-L-Cysteine, Rituximab, Ifosfamide, Carboplatin, and Etoposide in Treating Patients With Diffuse Large B-Cell Lymphoma That Has Relaps… | Phase 1/2 | Withdrawn | 0 | Barts and the London NHS Trust · Saint Bartholomew's Hospital · Christie Hospital and 2 more site(s) | 2009-01 |
+| [NCT02794389](https://clinicaltrials.gov/study/NCT02794389) | Glutathione Levels and Compulsivity | N/A | Completed | 23 | Department of Psychiatry, University of Oxford | 2016-03 – 2017-04 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]United Kingdom AND AREA[StudyType]INTERVENTIONAL). 3 record(s) found; 3 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end uk-lt-20261225-cysteine-1 -->
+
 ## UK Market Information
 
 <!-- licenses:begin -->
@@ -143,6 +159,7 @@ Below is the review log for this page: statements checked against the official d
 | 2026-11-19 | "Detailed mechanism of action data is not currently available for cysteine" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Elcys (cysteine hydrochloride) prescribing information, Exela Pharma Sciences, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=52317b38-b2e6-4a1c-b5b0-43cada0d205e) |
 | 2026-11-24 | Corrected: "Cysteine is a sulphur-containing amino acid and a precursor of glutathione, available in the UK as a single-ingredient product." | Corrected | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
 | 2026-11-25 | Corrected: "Evidence that an ophthalmic formulation can be made safely, since the marketed product is a 5 mg tablet and no ocular route is recorded" | Corrected | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
+| 2026-12-25 | Registered trials in the United Kingdom: 3 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

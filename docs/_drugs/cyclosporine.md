@@ -78,6 +78,31 @@ Currently no related clinical trials registered.
 
 ---
 
+<!-- review:begin uk-lt-20261225-cyclosporine-1 -->
+
+## Registered Clinical Trials in the United Kingdom
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Cyclosporine as an intervention and have at least one trial site in the United Kingdom. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in the United Kingdom. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in the UK | Period |
+|------|------|------|------|------|------|------|
+| [NCT02498977](https://clinicaltrials.gov/study/NCT02498977) | Liver Immunosuppression Free Trial | Phase 4 | Terminated | 116 | King's College Hospital NHS Foundation Trust · The Newcastle upon Tyne Hospitals NHS Foundation Trust | 2015-10 – 2021-12-31 |
+| [NCT00541814](https://clinicaltrials.gov/study/NCT00541814) | Calcineurin Inhibitor Minimisation in Renal Transplant Recipients With Stable Allograft Function | Phase 4 | Unknown | 90 | University Hospital Birmingham NHS Foundation Trust | 2007-10 – 2010-02 |
+| [NCT00389870](https://clinicaltrials.gov/study/NCT00389870) | Irinotecan With or Without Panitumumab or Cyclosporine in Treating Patients With Advanced or Metastatic Colorectal Cancer That Did Not Respond to Fluo… | Phase 3 | Completed | 1198 | Royal Bournemouth Hospital · Sussex Cancer Centre at Royal Sussex County Hospital · Bristol Haematology and Oncology Centre and 30 more site(s) | 2006-12 |
+| [NCT00300274](https://clinicaltrials.gov/study/NCT00300274) | Efficacy and Safety of Everolimus in Recipients of Heart Transplants to Prevent Acute and Chronic Rejection | Phase 3 | Completed | 721 | Queen Elizabeth Hospital · Papworth Hospital · Wythenshawe Hospital | 2006-01 – 2011-07 |
+| [NCT00086346](https://clinicaltrials.gov/study/NCT00086346) | Study Evaluating of Calcineurin Inhibitor and Sirolimus (Rapamune) Treatment in Liver Transplant Recipients | Phase 3 | Terminated | 607 | Birmingham · Edinburgh · Leeds | 2002-12 – 2008-07 |
+| [NCT00048152](https://clinicaltrials.gov/study/NCT00048152) | A Study to Assess Use of Zenapax (Daclizumab) and CellCept (Mycophenolate Mofetil) to Improve Kidney Function in Kidney Transplant Patients | Phase 3 | Completed | 539 | Birmingham · Glasgow · Leicester | 2000-12 – 2006-03 |
+| [NCT00334672](https://clinicaltrials.gov/study/NCT00334672) | Combination Chemotherapy Followed By Donor Stem Cell Transplant in Treating Patients With Hemophagocytic Lymphohistiocytosis | Phase 3 | Unknown | 288 | Birmingham Children's Hospital · Institute of Child Health at University of Bristol · Addenbrooke's Hospital and 9 more site(s) | 2006-03 |
+| [NCT00884585](https://clinicaltrials.gov/study/NCT00884585) | Efficacy and Safety Study of Cyclosporine 0.010% to Treat Atopic Keratoconjunctivitis | Phase 3 | Completed | 176 | Newcastle upon Tyne | 2009-05 – 2011-07 |
+| [NCT03656926](https://clinicaltrials.gov/study/NCT03656926) | Efficacy + Safety of Liposome Cyclosporine A to Treat Bronchiolitis Obliterans Post Double Lung Transplant (BOSTON-2) | Phase 3 | Completed | 169 | Royal Papworth Hospital · University of Manchester | 2019-03-26 – 2024-03-12 |
+| [NCT04039347](https://clinicaltrials.gov/study/NCT04039347) | Extension Trial on Efficacy / Safety of L-CsA + SoC in Treating BOS in Post Single or Double Lung Transplant (BOSTON-3) | Phase 3 | Terminated | 164 | Royal Papworth Hospital NHS Foundation Trust · University of Manchester | 2020-03-12 – 2026-02-25 |
+| [NCT04877288](https://clinicaltrials.gov/study/NCT04877288) | A Study to Evaluate the Benefits and Risks of Conversion of Existing Adolescent Kidney Transplant Recipients Aged 12 to <18 Years to a Belatacept-base… | Phase 3 | Recruiting | 102 | Local Institution - 0008 · Queen's Medical Centre, Nottingham University Hospitals-Children's Clinical Research Team | 2021-07-21 – 2034-06-30 |
+| [NCT03657342](https://clinicaltrials.gov/study/NCT03657342) | Efficacy + Safety of Liposome Cyclosporine A to Treat Bronchiolitis Obliterans Post Single Lung Transplant (BOSTON-1) | Phase 3 | Completed | 62 | Royal Papworth Hospital NHS Foundation Trust · University Hospital of South Manchester NHS Foundation Trust | 2019-03-26 – 2024-04-16 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]United Kingdom AND AREA[StudyType]INTERVENTIONAL). 18 record(s) found; 12 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end uk-lt-20261225-cyclosporine-1 -->
+
 ## UK Market Information
 
 <!-- licenses:begin -->
@@ -111,6 +136,30 @@ Showing 20 of 48 BNF presentation codes. Source: NHSBSA BNF code information (NH
 
 ---
 
+<!-- review:begin uk-lf-20261225-cyclosporine-1 -->
+
+## NHS BNF Prescribing Code Facts for the UK
+
+This table is generated by a program from the NHSBSA BNF prescribing code data used in this report. For Cyclosporine the data hold 48 BNF presentation code(s). These are NHS prescribing codes, not MHRA PL licences: the BNF list carries no licence status, so every code in the data is counted. The values in the «Value» column are copied from the BNF wording.
+
+| Category | Value (BNF wording) | BNF presentation codes |
+|------|------|------|
+| BNF chapter | Malignant Disease and Immunosuppression | 32 |
+| BNF chapter | Eye | 16 |
+| Single ingredient or combination | Combination product | 30 |
+| Single ingredient or combination | Single ingredient | 18 |
+| BNF product | Ciclosporin (Eye Anti Inflammatory) | 11 |
+| BNF product | Ciclosporin (Systemic) | 7 |
+| BNF product | Sandimmun | 6 |
+| BNF product | Neoral | 5 |
+| BNF product | Capsorin | 4 |
+| BNF product | Vanquoral | 4 |
+| BNF product | 7 further value(s) | 11 |
+
+Source: NHSBSA BNF presentation codes as held in the data used for this report; counted over 48 code(s) for the UK. The program recalculates the table whenever the BNF data change. Accessed 2026-12-25
+
+<!-- review:end uk-lf-20261225-cyclosporine-1 -->
+
 ## Safety Considerations
 
 Structured warnings and contraindications are not available in the data compiled for this report. Please refer to the SmPC and BNF for full safety information. Report suspected adverse reactions via the Yellow Card Scheme.
@@ -139,11 +188,13 @@ No clinical trial or publication directly studies cyclosporine as a treatment fo
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against the official data this site uses (the NHSBSA BNF prescribing code list; MHRA licence status is not included in it). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Cyclosporine, Modfied (cyclosporine) prescribing information, Apotex Corp.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5baaf78c-90f6-abcf-52c8-814490f3cf9f) |
+| 2026-12-25 | NHS BNF prescribing code facts for the UK (counted over 48 presentation code(s)) | Added a sourced section | [NHSBSA — BNF prescribing code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-snomed-mapping) |
+| 2026-12-25 | Registered trials in the United Kingdom: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

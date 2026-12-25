@@ -97,6 +97,31 @@ Currently no related clinical trials registered for HIV infectious disease.
 
 ---
 
+<!-- review:begin uk-lt-20261225-fulvestrant-1 -->
+
+## Registered Clinical Trials in the United Kingdom
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Fulvestrant as an intervention and have at least one trial site in the United Kingdom. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in the United Kingdom. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in the UK | Period |
+|------|------|------|------|------|------|------|
+| [NCT06757634](https://clinicaltrials.gov/study/NCT06757634) | Phase 3 Study of Gedatolisib as First-Line Treatment for Patients With HR-Positive, HER2-Negative Advanced Breast Cancer (VIKTORIA-2) | Phase 3 | Recruiting | 1180 | Cambridge University Hospitals NHS Foundation Trust - Addenbrooke's Hospital · NHS Lothian - Western General Hospital · East and North Hertfordshire NHS Trust - Mount Vernon Cancer Centre and 5 more site(s) | 2025-07-24 – 2033-07-30 |
+| [NCT01610284](https://clinicaltrials.gov/study/NCT01610284) | Phase III Study of BKM120/Placebo With Fulvestrant in Postmenopausal Patients With Hormone Receptor Positive HER2-negative Locally Advanced or Metasta… | Phase 3 | Completed | 1147 | Novartis Investigative Site | 2012-08-07 – 2019-04-19 |
+| [NCT04862663](https://clinicaltrials.gov/study/NCT04862663) | Capivasertib + CDK4/6i + Fulvestrant for Advanced/Metastatic HR+/HER2- Breast Cancer (CAPItello-292) | Phase 3 | Active Not Recruiting | 893 | Research Site | 2021-05-10 – 2029-08-14 |
+| [NCT04305496](https://clinicaltrials.gov/study/NCT04305496) | Capivasertib+Fulvestrant vs Placebo+Fulvestrant as Treatment for Locally Advanced (Inoperable) or Metastatic HR+/HER2- Breast Cancer | Phase 3 | Active Not Recruiting | 818 | Research Site | 2020-04-16 – 2026-06-22 |
+| [NCT07174336](https://clinicaltrials.gov/study/NCT07174336) | A Study of Tersolisib (LY4064809/STX-478) With Other Anti-Cancer Treatments in Participants With Advanced Breast Cancer With a Genetic Change (PIK3CA) | Phase 3 | Recruiting | 800 | Western General Hospital · Huddersfield Royal Infirmary · St Bartholomew's Hospital and 5 more site(s) | 2025-12-22 – 2033-05 |
+| [NCT06380751](https://clinicaltrials.gov/study/NCT06380751) | Saruparib (AZD5305) Plus Camizestrant or Plus Endocrine Therapy, Compared With CDK4/6 Inhibitor Plus Endocrine Therapy or Plus Camizestrant in HR-Posi… | Phase 3 | Recruiting | 788 | Research Site | 2024-08-01 – 2031-12-30 |
+| [NCT02422615](https://clinicaltrials.gov/study/NCT02422615) | Study of Efficacy and Safety of LEE011 in Men and Postmenopausal Women With Advanced Breast Cancer. | Phase 3 | Completed | 726 | Novartis Investigative Site | 2015-06-09 – 2023-01-11 |
+| [NCT05501886](https://clinicaltrials.gov/study/NCT05501886) | Gedatolisib Plus Fulvestrant With or Without Palbociclib vs Standard-of-Care for the Treatment of Patients With Advanced or Metastatic HR+/HER2- Breas… | Phase 3 | Active Not Recruiting | 701 | Royal United Hospital, Department of Oncology/Hematology · Velindre Cancer Centre · Guy's Hospital and 4 more site(s) | 2022-12-08 – 2026-12-31 |
+| [NCT00253422](https://clinicaltrials.gov/study/NCT00253422) | Study of Faslodex +/- Concomitant Arimidex v Exemestane Following Progression on Non-steroidal Aromatase Inhibitors | Phase 3 | Completed | 698 | Royal Marsden - London · Institute Of Cancer Research | 2004-03-26 – 2022-11-28 |
+| [NCT00065325](https://clinicaltrials.gov/study/NCT00065325) | The Evaluation of the Efficacy and Tolerability of FASLODEX (Fulvestrant) and AROMASIN (Exemestane) in Hormone Receptor Positive Postmenopausal Women… | Phase 3 | Completed | 694 | Research Site | 2003-08 – 2014-09 |
+| [NCT05654623](https://clinicaltrials.gov/study/NCT05654623) | A Study to Learn About a New Medicine Called Vepdegestrant (ARV-471, PF-07850327) in People Who Have Advanced Metastatic Breast Cancer | Phase 3 | Active Not Recruiting | 624 | St Bartholomew's Hospital · Royal Blackburn Hospital · The Beatson West of Scotland Cancer Centre and 1 more site(s) | 2023-03-03 – 2028-05-15 |
+| [NCT05696626](https://clinicaltrials.gov/study/NCT05696626) | Evaluation of Lasofoxifene Combined With Abemaciclib Compared With Fulvestrant Combined With Abemaciclib in Locally Advanced or Metastatic ER+/HER2- B… | Phase 3 | Recruiting | 600 | Velindre Cancer Center · Princess Alexandra Hospital - Harlow · Leeds Teaching Hospitals NHS Trust and 6 more site(s) | 2023-10-31 – 2028-04 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]United Kingdom AND AREA[StudyType]INTERVENTIONAL). 77 record(s) found; 12 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end uk-lt-20261225-fulvestrant-1 -->
+
 ## UK Market Information
 
 <!-- licenses:begin -->
@@ -119,6 +144,24 @@ The dosage form and indication fields were not populated in the source data.
 <!-- review:end uk-lic-20261106-fulvestrant-1 -->
 
 ---
+
+<!-- review:begin uk-lf-20261225-fulvestrant-1 -->
+
+## NHS BNF Prescribing Code Facts for the UK
+
+This table is generated by a program from the NHSBSA BNF prescribing code data used in this report. For Fulvestrant the data hold 2 BNF presentation code(s). These are NHS prescribing codes, not MHRA PL licences: the BNF list carries no licence status, so every code in the data is counted. The values in the «Value» column are copied from the BNF wording.
+
+| Category | Value (BNF wording) | BNF presentation codes |
+|------|------|------|
+| BNF chapter | Malignant Disease and Immunosuppression | 2 |
+| Single ingredient or combination | Single ingredient | 1 |
+| Single ingredient or combination | Combination product | 1 |
+| BNF product | Fulvestrant | 1 |
+| BNF product | Faslodex | 1 |
+
+Source: NHSBSA BNF presentation codes as held in the data used for this report; counted over 2 code(s) for the UK. The program recalculates the table whenever the BNF data change. Accessed 2026-12-25
+
+<!-- review:end uk-lf-20261225-fulvestrant-1 -->
 
 ## Cytotoxicity
 
@@ -167,6 +210,8 @@ Below is the review log for this page: statements checked against the official d
 | 2026-11-19 | "Detailed mechanism of action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Cligavyx (fulvestrant) prescribing information, AVYXA Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e20d8ca3-8837-4003-8b01-1ebec342062a) |
 | 2026-11-24 | Corrected: "Approved use: Not stated in the UK licence data compiled for this report" | Corrected | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
 | 2026-11-24 | Corrected: "&#124; Original Indication &#124; Not stated in the UK licence data compiled for this report &#124;" | Corrected | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
+| 2026-12-25 | NHS BNF prescribing code facts for the UK (counted over 2 presentation code(s)) | Added a sourced section | [NHSBSA — BNF prescribing code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-snomed-mapping) |
+| 2026-12-25 | Registered trials in the United Kingdom: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -96,6 +96,31 @@ However, the available Phase 2 data suggest that activity in liposarcoma subtype
 
 ---
 
+<!-- review:begin uk-lt-20261225-sunitinib-1 -->
+
+## Registered Clinical Trials in the United Kingdom
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Sunitinib as an intervention and have at least one trial site in the United Kingdom. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in the United Kingdom. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in the UK | Period |
+|------|------|------|------|------|------|------|
+| [NCT00720941](https://clinicaltrials.gov/study/NCT00720941) | Pazopanib Versus Sunitinib in the Treatment of Locally Advanced and/or Metastatic Renal Cell Carcinoma | Phase 3 | Completed | 1110 | Novartis Investigative Site | 2008-08-14 – 2021-03-24 |
+| [NCT02231749](https://clinicaltrials.gov/study/NCT02231749) | Nivolumab Combined With Ipilimumab Versus Sunitinib in Previously Untreated Advanced or Metastatic Renal Cell Carcinoma (CheckMate 214) | Phase 3 | Completed | 1096 | Local Institution - 0010 · Local Institution - 0009 · Local Institution - 0077 and 3 more site(s) | 2014-10-16 – 2025-03-21 |
+| [NCT00699374](https://clinicaltrials.gov/study/NCT00699374) | Study Of Sunitinib Malate Versus Sorafenib In Patients With Inoperable Liver Cancer | Phase 3 | Terminated | 1075 | Pfizer Investigational Site | 2008-07 – 2011-12 |
+| [NCT02811861](https://clinicaltrials.gov/study/NCT02811861) | Lenvatinib/Everolimus or Lenvatinib/Pembrolizumab Versus Sunitinib Alone as Treatment of Advanced Renal Cell Carcinoma | Phase 3 | Active Not Recruiting | 1069 | Royal Bournemouth General Hospital · Velindre Cancer Centre · Western General Hospital and 5 more site(s) | 2016-10-13 – 2027-03-31 |
+| [NCT00457392](https://clinicaltrials.gov/study/NCT00457392) | A Study In Patients With Non-Small Cell Lung Cancer To Test If Erlotinib Plus SU011248 Is Better Than Erlotinib Alone | Phase 3 | Completed | 960 | Pfizer Investigational Site | 2007-07 – 2012-12 |
+| [NCT02420821](https://clinicaltrials.gov/study/NCT02420821) | A Study of Atezolizumab in Combination With Bevacizumab Versus Sunitinib in Participants With Untreated Advanced Renal Cell Carcinoma (RCC) | Phase 3 | Completed | 915 | Clatterbridge Cancer Centre · Queen Elizabeth Hospital · Royal Blackburn Hospital and 8 more site(s) | 2015-05-20 – 2021-12-13 |
+| [NCT02684006](https://clinicaltrials.gov/study/NCT02684006) | A Study of Avelumab With Axitinib Versus Sunitinib In Advanced Renal Cell Cancer (JAVELIN Renal 101) | Phase 3 | Completed | 886 | Cambridge University Hospital NHS Foundation Trust, Addenbrooke's Hospital · Mount Vernon Cancer Centre, East & North Herts NHS Trust · Mount Vernon Cancer Centre, Pharmacy and 9 more site(s) | 2016-03-23 – 2024-06-26 |
+| [NCT00676650](https://clinicaltrials.gov/study/NCT00676650) | Sunitinib Plus Prednisone In Patients With Metastatic Castration-Resistant Prostate Cancer After Failure Of Docetaxel Chemotherapy | Phase 3 | Terminated | 873 | Pfizer Investigational Site | 2008-07 – 2011-12 |
+| [NCT00457691](https://clinicaltrials.gov/study/NCT00457691) | Study Of FOLFIRI Chemotherapy With Or Without Sunitinib In Patients With Metastatic Colorectal Cancer | Phase 3 | Completed | 768 | Pfizer Investigational Site | 2007-06 – 2010-03 |
+| [NCT00083889](https://clinicaltrials.gov/study/NCT00083889) | SU011248 Versus Interferon-Alfa As First-Line Systemic Therapy For Patients With Metastatic Renal Cell Carcinoma | Phase 3 | Completed | 750 | Pfizer Investigational Site | 2004-08 – 2008-09 |
+| [NCT03141177](https://clinicaltrials.gov/study/NCT03141177) | A Study of Nivolumab Combined With Cabozantinib Compared to Sunitinib in Previously Untreated Advanced or Metastatic Renal Cell Carcinoma | Phase 3 | Completed | 701 | Local Institution - 0111 · Local Institution - 0109 · Local Institution - 0140 | 2017-07-23 – 2026-04-01 |
+| [NCT00375674](https://clinicaltrials.gov/study/NCT00375674) | A Clinical Trial Comparing Efficacy And Safety Of Sunitinib Versus Placebo For TheTreatment Of Patients At High Risk Of Recurrent Renal Cell Cancer | Phase 3 | Completed | 674 | The Beatson West of Scotland Cancer Centre · Ross Hall Hospital · Post Graduate Medical School, University of Surrey and 3 more site(s) | 2007-08-01 – 2017-09-07 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]United Kingdom AND AREA[StudyType]INTERVENTIONAL). 42 record(s) found; 12 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end uk-lt-20261225-sunitinib-1 -->
+
 ## UK Market Information
 
 <!-- licenses:begin -->
@@ -123,6 +148,24 @@ Dosage form, manufacturer and indication text are missing from the data compiled
 <!-- review:end uk-lic-20261106-sunitinib-1 -->
 
 ---
+
+<!-- review:begin uk-lf-20261225-sunitinib-1 -->
+
+## NHS BNF Prescribing Code Facts for the UK
+
+This table is generated by a program from the NHSBSA BNF prescribing code data used in this report. For Sunitinib the data hold 7 BNF presentation code(s). These are NHS prescribing codes, not MHRA PL licences: the BNF list carries no licence status, so every code in the data is counted. The values in the «Value» column are copied from the BNF wording.
+
+| Category | Value (BNF wording) | BNF presentation codes |
+|------|------|------|
+| BNF chapter | Malignant Disease and Immunosuppression | 7 |
+| Single ingredient or combination | Single ingredient | 4 |
+| Single ingredient or combination | Combination product | 3 |
+| BNF product | Sunitinib | 4 |
+| BNF product | Sutent | 3 |
+
+Source: NHSBSA BNF presentation codes as held in the data used for this report; counted over 7 code(s) for the UK. The program recalculates the table whenever the BNF data change. Accessed 2026-12-25
+
+<!-- review:end uk-lf-20261225-sunitinib-1 -->
 
 ## Cytotoxicity
 
@@ -181,6 +224,8 @@ Below is the review log for this page: statements checked against the official d
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Sutent (sunitinib malate) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=43a4d7f8-48ae-4a63-9108-2fa8e3ea9d9c) |
 | 2026-11-24 | Corrected: "&#124; Original Indication &#124; Nonpapillary renal cell carcinoma, renal cell adenocarcinoma, clear cell renal carcinoma, gastrointestinal stromal tumour (the UK authorisation record lists no indication text) &#124;" | Corrected | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
 | 2026-11-24 | Corrected: "Confirmation of the UK authorisation details, including formulation and approved indications" | Corrected | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
+| 2026-12-25 | NHS BNF prescribing code facts for the UK (counted over 7 presentation code(s)) | Added a sourced section | [NHSBSA — BNF prescribing code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-snomed-mapping) |
+| 2026-12-25 | Registered trials in the United Kingdom: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

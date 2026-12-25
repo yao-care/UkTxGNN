@@ -90,6 +90,31 @@ Dedifferentiated liposarcoma is typically driven by MDM2/CDK4 amplification, and
 
 ---
 
+<!-- review:begin uk-lt-20261225-everolimus-1 -->
+
+## Registered Clinical Trials in the United Kingdom
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Everolimus as an intervention and have at least one trial site in the United Kingdom. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in the United Kingdom. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in the UK | Period |
+|------|------|------|------|------|------|------|
+| [NCT00402272](https://clinicaltrials.gov/study/NCT00402272) | SPIRIT V: Post-marketing Evaluation of the XIENCE V® Everolimus Eluting Coronary Stent System in Europe | Phase 4 | Completed | 2700 | Wessex Cardiac Unit · Royal Sussex County, Brighton · Glenfield Hospital and 2 more site(s) | 2006-11 – 2010-06 |
+| [NCT02811861](https://clinicaltrials.gov/study/NCT02811861) | Lenvatinib/Everolimus or Lenvatinib/Pembrolizumab Versus Sunitinib Alone as Treatment of Advanced Renal Cell Carcinoma | Phase 3 | Active Not Recruiting | 1069 | Royal Bournemouth General Hospital · Velindre Cancer Centre · Western General Hospital and 5 more site(s) | 2016-10-13 – 2027-03-31 |
+| [NCT01668784](https://clinicaltrials.gov/study/NCT01668784) | Study of Nivolumab (BMS-936558) vs. Everolimus in Pre-Treated Advanced or Metastatic Clear-cell Renal Cell Carcinoma (CheckMate 025) | Phase 3 | Completed | 821 | Local Institution · Local Institution - 0048 | 2012-10-09 – 2021-07-19 |
+| [NCT04195750](https://clinicaltrials.gov/study/NCT04195750) | A Study of Belzutifan (MK-6482) Versus Everolimus in Participants With Advanced Renal Cell Carcinoma (MK-6482-005) | Phase 3 | Active Not Recruiting | 755 | Cambridge University Hospitals NHSFT ( Site 1405) · Western General Hospital ( Site 1400) · The Beatson West of Scotland Cancer Centre ( Site 1402) and 6 more site(s) | 2020-02-27 – 2026-11-11 |
+| [NCT00863655](https://clinicaltrials.gov/study/NCT00863655) | Everolimus in Combination With Exemestane in the Treatment of Postmenopausal Women With Estrogen Receptor Positive Locally Advanced or Metastatic Brea… | Phase 3 | Completed | 724 | Novartis Investigative Site | 2009-06-03 – 2014-12-04 |
+| [NCT00300274](https://clinicaltrials.gov/study/NCT00300274) | Efficacy and Safety of Everolimus in Recipients of Heart Transplants to Prevent Acute and Chronic Rejection | Phase 3 | Completed | 721 | Queen Elizabeth Hospital · Papworth Hospital · Wythenshawe Hospital | 2006-01 – 2011-07 |
+| [NCT00622869](https://clinicaltrials.gov/study/NCT00622869) | Efficacy and Safety of Concentration-controlled Everolimus to Eliminate or to Reduce Tacrolimus Compared to Tacrolimus in de Novo Liver Transplant Rec… | Phase 3 | Completed | 719 | Novartis Investigative Site | 2008-01 – 2012-04 |
+| [NCT00876395](https://clinicaltrials.gov/study/NCT00876395) | Everolimus in Combination With Trastuzumab and Paclitaxel in the Treatment of HER2 Positive Locally Advanced or Metastatic Breast Cancer | Phase 3 | Completed | 719 | Novartis Investigative Site | 2009-09-10 – 2017-10-23 |
+| [NCT01865747](https://clinicaltrials.gov/study/NCT01865747) | A Study of Cabozantinib (XL184) vs Everolimus in Subjects With Metastatic Renal Cell Carcinoma | Phase 3 | Completed | 658 | Birmingham · Derby · Guildford and 7 more site(s) | 2013-06 – 2021-01-15 |
+| [NCT00879333](https://clinicaltrials.gov/study/NCT00879333) | Safety and Efficacy of RAD001 (Everolimus) Monotherapy Plus Best Supportive Care in Patients With Advanced Gastric Cancer (AGC) | Phase 3 | Completed | 656 | Novartis Investigative Site | 2009-07 – 2014-01 |
+| [NCT01007942](https://clinicaltrials.gov/study/NCT01007942) | Daily Everolimus in Combination With Trastuzumab and Vinorelbine in HER2/Neu Positive Women With Locally Advanced or Metastatic Breast Cancer | Phase 3 | Completed | 569 | Novartis Investigative Site | 2009-10 – 2015-06 |
+| [NCT06943755](https://clinicaltrials.gov/study/NCT06943755) | Zanzalintinib Versus Everolimus in Participants With Locally Advanced or Metastatic Neuroendocrine Tumors | Phase 2/3 | Recruiting | 440 | University Hospitals Birmingham NHS Foundation Trust · Velindre Cancer Center · NHS Greater Glasgow and Clyde and 7 more site(s) | 2025-07-21 – 2029-06-30 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]United Kingdom AND AREA[StudyType]INTERVENTIONAL). 65 record(s) found; 12 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end uk-lt-20261225-everolimus-1 -->
+
 ## UK Market Information
 
 <!-- licenses:begin -->
@@ -122,6 +147,27 @@ Showing 20 of 23 BNF presentation codes. Source: NHSBSA BNF code information (NH
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin uk-lf-20261225-everolimus-1 -->
+
+## NHS BNF Prescribing Code Facts for the UK
+
+This table is generated by a program from the NHSBSA BNF prescribing code data used in this report. For Everolimus the data hold 23 BNF presentation code(s). These are NHS prescribing codes, not MHRA PL licences: the BNF list carries no licence status, so every code in the data is counted. The values in the «Value» column are copied from the BNF wording.
+
+| Category | Value (BNF wording) | BNF presentation codes |
+|------|------|------|
+| BNF chapter | Malignant Disease and Immunosuppression | 23 |
+| Single ingredient or combination | Combination product | 14 |
+| Single ingredient or combination | Single ingredient | 9 |
+| BNF product | Everolimus | 9 |
+| BNF product | Votubia | 6 |
+| BNF product | Afinitor | 3 |
+| BNF product | Certican | 3 |
+| BNF product | Zortress | 2 |
+
+Source: NHSBSA BNF presentation codes as held in the data used for this report; counted over 23 code(s) for the UK. The program recalculates the table whenever the BNF data change. Accessed 2026-12-25
+
+<!-- review:end uk-lf-20261225-everolimus-1 -->
 
 ## Cytotoxicity
 
@@ -177,6 +223,8 @@ Below is the review log for this page: statements checked against the official d
 | 2026-11-24 | Removed: "with a single licence recorded in the UK data compiled for this report" | Corrected (revised 2026-11-24; earlier version kept in the record) | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
 | 2026-11-24 | Removed: "for the licence record" | Corrected (revised 2026-11-24; earlier version kept in the record) | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Zortress (everolimus) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e082a024-7850-400b-a5c2-2a140612562a) |
+| 2026-12-25 | NHS BNF prescribing code facts for the UK (counted over 23 presentation code(s)) | Added a sourced section | [NHSBSA — BNF prescribing code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-snomed-mapping) |
+| 2026-12-25 | Registered trials in the United Kingdom: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

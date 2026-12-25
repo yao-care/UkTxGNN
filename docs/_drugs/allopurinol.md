@@ -74,6 +74,31 @@ Currently no related clinical trials registered.
 | [31443750](https://pubmed.ncbi.nlm.nih.gov/31443750/) | 2019 | Hypothesis/Review | Medical Hypotheses | Proposes targeting liver 5-ALAS, via tryptophan or inhibition of tryptophan 2,3-dioxygenase, as a therapy for acute hepatic porphyrias; allopurinol is not tested |
 | [1567472](https://pubmed.ncbi.nlm.nih.gov/1567472/) | 1992 | Animal study (rat) | Biochemical Pharmacology | Carbamazepine, at a very small dose, exacerbated porphyria by depleting haem in rat liver; not a study of allopurinol |
 
+<!-- review:begin uk-lt-20261225-allopurinol-1 -->
+
+## Registered Clinical Trials in the United Kingdom
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Allopurinol as an intervention and have at least one trial site in the United Kingdom. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in the United Kingdom. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in the UK | Period |
+|------|------|------|------|------|------|------|
+| [NCT02122718](https://clinicaltrials.gov/study/NCT02122718) | XILO-FIST, the Effect of Allopurinol on the Brain Heart and Blood Pressure After Stroke | Phase 4 | Completed | 464 | Altnagelvin Campus · Broomfield Hospital · Southend University Hospital and 18 more site(s) | 2014-05 – 2021-02 |
+| [NCT01550107](https://clinicaltrials.gov/study/NCT01550107) | Allopurinol in Functional Impairment (ALFIE) Trial: 'Improving Muscle Strength' | Phase 4 | Completed | 124 | University of Dundee Medical School | 2015-02-01 – 2017-09-20 |
+| [NCT01951404](https://clinicaltrials.gov/study/NCT01951404) | Does ALlopurinol Regress lefT Ventricular Hypertrophy in End Stage REnal Disease: The ALTERED Study | Phase 4 | Completed | 80 | NHS Greater Glasgow and Clyde · NHS Tayside · NHS Ayrshire and Arran | 2013-09 – 2016-08 |
+| [NCT02237339](https://clinicaltrials.gov/study/NCT02237339) | Does Allopurinol Reduce Thickening of the Left Ventricle of the Heart in Patient With Treated Hypertension? | Phase 4 | Completed | 72 | University of Dundee, Ninewells Hospital | 2014-09 – 2017-06 |
+| [NCT00688480](https://clinicaltrials.gov/study/NCT00688480) | Do Xanthine Oxidase Inhibitors Reduce Both Left Ventricular Hypertrophy and Endothelial Dysfunction in Cardiovascular Patients With Renal Dysfunction? | Phase 4 | Completed | 67 | Division of Medicine and Therapeutics, Ninewells Hospital & Medical School | 2008-01 – 2010-02 |
+| [NCT01147705](https://clinicaltrials.gov/study/NCT01147705) | Allopurinol as a Possible Oxygen Sparing Agent During Exercise in Peripheral Arterial Disease | Phase 4 | Completed | 50 | Ninewells Hospital | 2011-02 – 2012-07 |
+| [NCT00512057](https://clinicaltrials.gov/study/NCT00512057) | APEX Study: Effects of Allopurinol on Coronary and Peripheral Endothelial Function in Patients With Cardiac Syndrome X | Phase 4 | Completed | 40 | University of Dundee | 2008-06 – 2010-06 |
+| [NCT01457820](https://clinicaltrials.gov/study/NCT01457820) | Allopurinol in Acute Coronary Syndrome | Phase 4 | Terminated | 26 | NHS Tayside | 2012-04 – 2015-03 |
+| [NCT00997542](https://clinicaltrials.gov/study/NCT00997542) | Allopurinol in Chronic Heart Failure | Phase 4 | Completed | 16 | Royal Brompton Hospital | – |
+| [NCT00819585](https://clinicaltrials.gov/study/NCT00819585) | A Study of the Efficacy of Canakinumab in Prevention of Acute Flares in Chronic Gout Patients Initiating Allopurinol Therapy (Core Study) and a Long-t… | Phase 2 | Completed | 432 | Gables Medicentre · Flyde Coast Clinical Research Ltd | 2008-12 – 2010-08 |
+| [NCT01001338](https://clinicaltrials.gov/study/NCT01001338) | Allopurinol Combination Study | Phase 2 | Completed | 227 | Blackpool | 2009-10 – 2016-08 |
+| [NCT02953509](https://clinicaltrials.gov/study/NCT02953509) | Trial of Magrolimab (Hu5F9-G4) in Combination With Rituximab or Rituximab + Chemotherapy in Participants With Relapsed/Refractory B-cell Non-Hodgkin's… | Phase 1/2 | Terminated | 178 | The Churchill Hospital | 2016-11-21 – 2024-03-25 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]United Kingdom AND AREA[StudyType]INTERVENTIONAL). 13 record(s) found; 12 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end uk-lt-20261225-allopurinol-1 -->
+
 ## UK Market Information
 
 <!-- licenses:begin -->
@@ -112,6 +137,27 @@ The identifier is not in standard MHRA PL format, and the indication text is not
 > **Review correction (2026-11-24)**: Originally stated: "The data compiled for this report list one valid single-ingredient authorisation. The identifier is not in standard MHRA PL format, and the indication text is not available." Removed: it treated BNF prescribing codes as MHRA licences or stated a licence status or count; this site's market data is the NHSBSA BNF prescribing code list, rebuilt by ingredient on 2026-11-06, which lists NHS prescribing codes and does not include MHRA licence status. The Quick Overview and the BNF code table under UK Market Information show the current number of BNF presentation codes. Source: [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification).
 
 <!-- review:end uk-lic-20261106-allopurinol-1 -->
+
+<!-- review:begin uk-lf-20261225-allopurinol-1 -->
+
+## NHS BNF Prescribing Code Facts for the UK
+
+This table is generated by a program from the NHSBSA BNF prescribing code data used in this report. For Allopurinol the data hold 25 BNF presentation code(s). These are NHS prescribing codes, not MHRA PL licences: the BNF list carries no licence status, so every code in the data is counted. The values in the «Value» column are copied from the BNF wording.
+
+| Category | Value (BNF wording) | BNF presentation codes |
+|------|------|------|
+| BNF chapter | Musculoskeletal and Joint Diseases | 25 |
+| Single ingredient or combination | Single ingredient | 17 |
+| Single ingredient or combination | Combination product | 8 |
+| BNF product | Allopurinol (Systemic) | 17 |
+| BNF product | Caplenal | 2 |
+| BNF product | Uricto | 2 |
+| BNF product | Xanthomax | 2 |
+| BNF product | Zyloric | 2 |
+
+Source: NHSBSA BNF presentation codes as held in the data used for this report; counted over 25 code(s) for the UK. The program recalculates the table whenever the BNF data change. Accessed 2026-12-25
+
+<!-- review:end uk-lf-20261225-allopurinol-1 -->
 
 ## Safety Considerations
 
@@ -155,6 +201,8 @@ Below is the review log for this page: statements checked against the official d
 | 2026-11-24 | Removed: "The data compiled for this report list one valid single-ingredient authorisation" | Corrected (revised 2026-11-24; earlier version kept in the record) | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Aloprim (allopurinol) prescribing information, Mylan Institutional LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=10cc918f-aa44-415b-932d-2404695ac449) |
 | 2026-11-24 | Corrected: "Confirmation of the UK authorisation details (licence number format, dosage form and approved indication)" | Corrected | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
+| 2026-12-25 | NHS BNF prescribing code facts for the UK (counted over 25 presentation code(s)) | Added a sourced section | [NHSBSA — BNF prescribing code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-snomed-mapping) |
+| 2026-12-25 | Registered trials in the United Kingdom: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

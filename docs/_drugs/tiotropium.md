@@ -93,6 +93,31 @@ Neither publication tests tiotropium in respiratory malformation.
 
 ---
 
+<!-- review:begin uk-lt-20261225-tiotropium-1 -->
+
+## Registered Clinical Trials in the United Kingdom
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Tiotropium as an intervention and have at least one trial site in the United Kingdom. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in the United Kingdom. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in the UK | Period |
+|------|------|------|------|------|------|------|
+| [NCT00563381](https://clinicaltrials.gov/study/NCT00563381) | Tiotropium Once Daily 18 Mcg Versus Salmeterol Twice Daily 50 Mcg on Time to First Exacerbation in COPD Patients. | Phase 4 | Completed | 7376 | 205.389.3601 Boehringer Ingelheim Investigational Site · 205.389.3630 Boehringer Ingelheim Investigational Site · 205.389.3636 Boehringer Ingelheim Investigational Site and 23 more site(s) | 2008-01 |
+| [NCT00975195](https://clinicaltrials.gov/study/NCT00975195) | Inhaled Corticosteroid Withdrawal in Patients With Chronic Obstructive Pulmonary Disease | Phase 4 | Completed | 2488 | 352.2046.44008 Boehringer Ingelheim Investigational Site · 352.2046.44009 Boehringer Ingelheim Investigational Site · 352.2046.44018 Boehringer Ingelheim Investigational Site and 13 more site(s) | 2009-02 – 2013-07 |
+| [NCT00361959](https://clinicaltrials.gov/study/NCT00361959) | SERETIDE 50/500mcg Versus Tiotropium Bromide On Exacerbation Rates In Severe Chronic Obstructive Pulmonary Disease | Phase 4 | Completed | 1270 | GSK Investigational Site | 2003-06 – 2006-02 |
+| [NCT02603393](https://clinicaltrials.gov/study/NCT02603393) | Evaluation of the Efficacy and Safety of QVA149 (110/50 μg o.d.) vs Tiotropium (18 µg o.d.) + Salmeterol/Fluticasone Propionate FDC (50/500 µg b.i.d.)… | Phase 4 | Completed | 1053 | Novartis Investigative Site | 2015-11-20 – 2017-07-18 |
+| [NCT00523991](https://clinicaltrials.gov/study/NCT00523991) | Trial Comparing Tiotropium Inhalation Capsules vs Placebo in Chronic Obstructive Pulmonary Disease (COPD). | Phase 4 | Completed | 457 | 205.365.44002 Boehringer Ingelheim Investigational Site · 205.365.44003 Boehringer Ingelheim Investigational Site · 205.365.44004 Boehringer Ingelheim Investigational Site | 2007-04 |
+| [NCT00274079](https://clinicaltrials.gov/study/NCT00274079) | SPIRIVA in Ususal Care | Phase 4 | Completed | 395 | Foresterhill Healthcentre · Boehringer Ingelheim Investigational Site · The Beehive Surgery, Bath and 6 more site(s) | 2002-10 – 2003-10 |
+| [NCT00388882](https://clinicaltrials.gov/study/NCT00388882) | Trial Comparing Treatment With Tiotropium Inhalation Capsules to Combivent® Inhalation Aerosol in COPD Patients. | Phase 4 | Completed | 327 | 205.346.204 Boehringer Ingelheim Investigational Site · 205.346.203 Boehringer Ingelheim Investigational Site · 205.346.201 Boehringer Ingelheim Investigational Site and 4 more site(s) | 2006-10-04 |
+| [NCT00405236](https://clinicaltrials.gov/study/NCT00405236) | Effect of Tiotropium on Inflammation and Exacerbations in COPD | Phase 4 | Completed | 220 | London Chest Hospital | 2002-10 – 2005-01 |
+| [NCT01959516](https://clinicaltrials.gov/study/NCT01959516) | Effect of Glycopyrronium on Morning Symptoms and Pulmonary Function in Patients With Moderate to Severe COPD | Phase 4 | Completed | 124 | Novartis Investigative Site | 2014-02 – 2014-10 |
+| [NCT03152149](https://clinicaltrials.gov/study/NCT03152149) | INvestigating COPD Outcomes, Genomics and Neutrophilic Inflammation With Tiotropium and Olodaterol | Phase 4 | Completed | 80 | NHS Tayside · NHS Greater Glasgow and Clyde · Northumbria Healthcare NHS Foundation Trust and 1 more site(s) | 2017-06-01 – 2019-11-26 |
+| [NCT00335621](https://clinicaltrials.gov/study/NCT00335621) | Replacement of Nebulised Ipratropium With Inhaled Tiotropium in Stable Chronic Obstructive Pulmonary Disease (COPD) | Phase 4 | Withdrawn | 45 | Department of Respiratory Medicine, Glasgow Royal Infirmary | 2006-06 – 2007-12 |
+| [NCT00996697](https://clinicaltrials.gov/study/NCT00996697) | Differential Trough Effects of 'Triple Therapy' on Pulmonary Function in Chronic Obstructive Pulmonary Disease (COPD) | Phase 4 | Completed | 23 | Asthma and Allergy Research Group, Ninewells Hospital and Medical School | 2006-10 – 2008-09 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]United Kingdom AND AREA[StudyType]INTERVENTIONAL). 55 record(s) found; 12 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end uk-lt-20261225-tiotropium-1 -->
+
 ## UK Market Information
 
 <!-- licenses:begin -->
@@ -128,6 +153,29 @@ The BNF classification code in the identifier (0301020Q0) places the product amo
 
 ---
 
+<!-- review:begin uk-lf-20261225-tiotropium-1 -->
+
+## NHS BNF Prescribing Code Facts for the UK
+
+This table is generated by a program from the NHSBSA BNF prescribing code data used in this report. For Tiotropium the data hold 20 BNF presentation code(s). These are NHS prescribing codes, not MHRA PL licences: the BNF list carries no licence status, so every code in the data is counted. The values in the «Value» column are copied from the BNF wording.
+
+| Category | Value (BNF wording) | BNF presentation codes |
+|------|------|------|
+| BNF chapter | Respiratory System | 20 |
+| Single ingredient or combination | Combination product | 18 |
+| Single ingredient or combination | Single ingredient | 2 |
+| BNF product | Tiotropium bromide | 5 |
+| BNF product | Spiriva | 4 |
+| BNF product | Spiolto Respimat | 2 |
+| BNF product | Tiogiva | 2 |
+| BNF product | Tiotropium bromide/olodaterol | 2 |
+| BNF product | Trokide | 2 |
+| BNF product | 3 further value(s) | 3 |
+
+Source: NHSBSA BNF presentation codes as held in the data used for this report; counted over 20 code(s) for the UK. The program recalculates the table whenever the BNF data change. Accessed 2026-12-25
+
+<!-- review:end uk-lf-20261225-tiotropium-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: Additive anticholinergic effects are flagged as moderate with several other antimuscarinic drugs, including hyoscyamine, atropine, glycopyrronium, clidinium, dicyclomine, trospium, mepenzolate, methscopolamine, propantheline and scopolamine. Other moderate-level interactions are listed with eluxadoline, prucalopride and inhaled rapid-acting human insulin. Cimetidine is listed as minor. Several further interactions (for example calcitriol, pantoprazole, glimepiride, mesalazine and doxycycline) have an unclassified severity level.
@@ -159,6 +207,8 @@ Below is the review log for this page: statements checked against the official d
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Spiriva Handihaler (tiotropium bromide) prescribing information, Boehringer Ingelheim Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=820839ef-e53d-47e8-a3b9-d911ff92e6a9) |
 | 2026-11-25 | Corrected: "Tiotropium is an inhaled long-acting anticholinergic bronchodilator marketed in the UK." | Corrected | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
+| 2026-12-25 | NHS BNF prescribing code facts for the UK (counted over 20 presentation code(s)) | Added a sourced section | [NHSBSA — BNF prescribing code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-snomed-mapping) |
+| 2026-12-25 | Registered trials in the United Kingdom: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

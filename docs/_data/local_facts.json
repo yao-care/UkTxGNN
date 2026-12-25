@@ -21,12 +21,13 @@
   "items_current": 11091
  },
  "reviews": {
-  "records": 1601,
-  "pages": 640,
-  "public_pages_with_records": 540,
+  "records": 2569,
+  "pages": 688,
+  "public_pages_with_records": 588,
   "by_action": {
    "correct": 1055,
-   "mechanism": 546
+   "mechanism": 546,
+   "section": 968
   }
  },
  "fhir": {
@@ -40,7 +41,7 @@
    "l": "L5",
    "lt": 205,
    "lv": 205,
-   "r": 2,
+   "r": 4,
    "i": "acromesomelic dysplasia, Hunter-Thompson type"
   },
   {
@@ -49,7 +50,7 @@
    "l": "N/A",
    "lt": 203,
    "lv": 203,
-   "r": 0,
+   "r": 2,
    "i": ""
   },
   {
@@ -58,7 +59,7 @@
    "l": "L5",
    "lt": 168,
    "lv": 168,
-   "r": 4,
+   "r": 6,
    "i": "nephrogenic syndrome of inappropriate antidiuresis"
   },
   {
@@ -67,7 +68,7 @@
    "l": "L5",
    "lt": 152,
    "lv": 152,
-   "r": 3,
+   "r": 5,
    "i": "pulmonary blastoma"
   },
   {
@@ -76,7 +77,7 @@
    "l": "L4",
    "lt": 142,
    "lv": 142,
-   "r": 2,
+   "r": 4,
    "i": "acute intermittent porphyria"
   },
   {
@@ -85,7 +86,7 @@
    "l": "L5",
    "lt": 119,
    "lv": 119,
-   "r": 3,
+   "r": 5,
    "i": "migraine disorder"
   },
   {
@@ -94,7 +95,7 @@
    "l": "L5",
    "lt": 115,
    "lv": 115,
-   "r": 4,
+   "r": 6,
    "i": "faciodigitogenital syndrome"
   },
   {
@@ -103,7 +104,7 @@
    "l": "L5",
    "lt": 115,
    "lv": 115,
-   "r": 2,
+   "r": 4,
    "i": "acromesomelic dysplasia, Hunter-Thompson type"
   }
  ],
@@ -116,17 +117,8 @@
    "l": "L5",
    "lt": 78,
    "lv": 78,
-   "r": 7,
+   "r": 9,
    "i": "atrophoderma vermiculata"
-  },
-  {
-   "t": "Sulthiame",
-   "u": "/drugs/sulthiame/",
-   "l": "L5",
-   "lt": 7,
-   "lv": 7,
-   "r": 7,
-   "i": "cauda equina syndrome"
   },
   {
    "t": "Dabigatran Etexilate",
@@ -134,17 +126,8 @@
    "l": "L5",
    "lt": 18,
    "lv": 18,
-   "r": 6,
+   "r": 8,
    "i": "sclerosing cholangitis"
-  },
-  {
-   "t": "Fenoterol",
-   "u": "/drugs/fenoterol/",
-   "l": "L5",
-   "lt": 10,
-   "lv": 10,
-   "r": 6,
-   "i": "multiple system atrophy"
   },
   {
    "t": "Hyaluronidase",
@@ -152,7 +135,7 @@
    "l": "L5",
    "lt": 2,
    "lv": 2,
-   "r": 6,
+   "r": 8,
    "i": "esotropia"
   },
   {
@@ -161,8 +144,26 @@
    "l": "L1",
    "lt": 27,
    "lv": 27,
-   "r": 6,
+   "r": 8,
    "i": "headache disorder"
+  },
+  {
+   "t": "Nefopam",
+   "u": "/drugs/nefopam/",
+   "l": "L5",
+   "lt": 7,
+   "lv": 7,
+   "r": 8,
+   "i": "immature cataract"
+  },
+  {
+   "t": "Sulthiame",
+   "u": "/drugs/sulthiame/",
+   "l": "L5",
+   "lt": 7,
+   "lv": 7,
+   "r": 8,
+   "i": "cauda equina syndrome"
   }
  ],
  "example": {
@@ -171,205 +172,156 @@
   "l": "L1",
   "lt": 64,
   "lv": 64,
-  "r": 4,
+  "r": 6,
   "i": "seborrheic dermatitis"
  },
  "recent_reviews": [
   {
    "t": "Zonisamide",
    "u": "/drugs/zonisamide/",
-   "s": "Corrected: \"Zonisamide is an antiseizure medication marketed in the UK, and its original use is in epilepsy.\"",
-   "d": "2026-11-25"
+   "s": "Registered trials in the United Kingdom: 4 (selected from ClinicalTrials.gov by the country of the trial site)",
+   "d": "2026-12-25"
   },
   {
-   "t": "Zafirlukast",
-   "u": "/drugs/zafirlukast/",
-   "s": "Corrected: \"Zafirlukast is a cysteinyl leukotriene receptor antagonist that is currently marketed in the UK.\"",
-   "d": "2026-11-25"
+   "t": "Zidovudine",
+   "u": "/drugs/zidovudine/",
+   "s": "Registered trials in the United Kingdom: 11 (selected from ClinicalTrials.gov by the country of the trial…",
+   "d": "2026-12-25"
   },
   {
-   "t": "Yohimbine",
-   "u": "/drugs/yohimbine/",
-   "s": "Corrected: \"Yohimbine is a selective alpha-2 adrenoceptor antagonist marketed in the UK as a 5 mg tablet…",
-   "d": "2026-11-25"
+   "t": "Zanamivir",
+   "u": "/drugs/zanamivir/",
+   "s": "Registered trials in the United Kingdom: 2 (selected from ClinicalTrials.gov by the country of the trial site)",
+   "d": "2026-12-25"
   },
   {
-   "t": "Valsartan",
-   "u": "/drugs/valsartan/",
-   "s": "Corrected: \"Valsartan is an angiotensin II receptor blocker (ARB) that is marketed in the UK.\"",
-   "d": "2026-11-25"
+   "t": "Xylitol",
+   "u": "/drugs/xylitol/",
+   "s": "Registered trials in the United Kingdom: 1 (selected from ClinicalTrials.gov by the country of the trial site)",
+   "d": "2026-12-25"
   },
   {
-   "t": "Tryptophan",
-   "u": "/drugs/tryptophan/",
-   "s": "Corrected: \"The current UK approved indication, SmPC, and warnings/contraindication text for the marketed…",
-   "d": "2026-11-25"
+   "t": "Voriconazole",
+   "u": "/drugs/voriconazole/",
+   "s": "Registered trials in the United Kingdom: 9 (selected from ClinicalTrials.gov by the country of the trial site)",
+   "d": "2026-12-25"
   },
   {
-   "t": "Travoprost",
-   "u": "/drugs/travoprost/",
-   "s": "Corrected: \"Assessment of whether a systemically relevant route or formulation would be needed, since only…",
-   "d": "2026-11-25"
+   "t": "Vildagliptin",
+   "u": "/drugs/vildagliptin/",
+   "s": "Registered trials in the United Kingdom: 5 (selected from ClinicalTrials.gov by the country of the trial site)",
+   "d": "2026-12-25"
   },
   {
-   "t": "Tolfenamic Acid",
-   "u": "/drugs/tolfenamic-acid/",
-   "s": "Corrected: \"Several randomised, double-blind studies support tolfenamic acid for acute and prophylactic…",
-   "d": "2026-11-25"
+   "t": "Verapamil",
+   "u": "/drugs/verapamil/",
+   "s": "Registered trials in the United Kingdom: 7 (selected from ClinicalTrials.gov by the country of the trial site)",
+   "d": "2026-12-25"
   },
   {
-   "t": "Tocofersolan",
-   "u": "/drugs/tocofersolan/",
-   "s": "Corrected: \"The drug is a marketed vitamin E formulation, but its approved indication and safety data are…",
-   "d": "2026-11-25"
-  },
-  {
-   "t": "Tiotropium",
-   "u": "/drugs/tiotropium/",
-   "s": "Corrected: \"Tiotropium is an inhaled long-acting anticholinergic bronchodilator marketed in the UK.\"",
-   "d": "2026-11-25"
-  },
-  {
-   "t": "Terlipressin",
-   "u": "/drugs/terlipressin/",
-   "s": "Corrected: \"Terlipressin is a vasopressin analogue (V1 receptor agonist) listed in the BNF and marketed in…",
-   "d": "2026-11-25"
-  },
-  {
-   "t": "Tapentadol",
-   "u": "/drugs/tapentadol/",
-   "s": "Corrected: \"Tapentadol is an opioid analgesic that is currently marketed in the UK, although the data…",
-   "d": "2026-11-25"
-  },
-  {
-   "t": "Tacrolimus",
-   "u": "/drugs/tacrolimus/",
-   "s": "Corrected: \"The product is already marketed in the UK for atopic eczema.\"",
-   "d": "2026-11-25"
-  },
-  {
-   "t": "Sulthiame",
-   "u": "/drugs/sulthiame/",
-   "s": "Corrected: \"Sulthiame is a carbonic anhydrase inhibitor that is marketed in the UK, but the data compiled for…",
-   "d": "2026-11-25"
-  },
-  {
-   "t": "Stanozolol",
-   "u": "/drugs/stanozolol/",
-   "s": "Corrected: \"Stanozolol is an oral anabolic-androgenic steroid that is currently marketed in the UK.\"",
-   "d": "2026-11-25"
-  },
-  {
-   "t": "Stannous Fluoride",
-   "u": "/drugs/stannous-fluoride/",
-   "s": "Corrected: \"Stannous fluoride is a topical dental agent, available in the UK as a 0.4% gel.\"",
-   "d": "2026-11-25"
-  },
-  {
-   "t": "Sirolimus",
-   "u": "/drugs/sirolimus/",
-   "s": "Corrected: \"Sirolimus is an mTOR inhibitor that is marketed in the UK.\"",
-   "d": "2026-11-25"
-  },
-  {
-   "t": "Salbutamol",
-   "u": "/drugs/salbutamol/",
-   "s": "Corrected: \"Salbutamol is an established beta-2 adrenergic agonist marketed in the UK.\"",
-   "d": "2026-11-25"
-  },
-  {
-   "t": "Ropivacaine",
-   "u": "/drugs/ropivacaine/",
-   "s": "Corrected: \"Ropivacaine is a long-acting amide local anaesthetic, marketed in the UK as an injectable…",
-   "d": "2026-11-25"
-  },
-  {
-   "t": "Ranolazine",
-   "u": "/drugs/ranolazine/",
-   "s": "Corrected: \"Ranolazine is a modified-release tablet marketed in the UK; the data compiled for this report do…",
-   "d": "2026-11-25"
-  },
-  {
-   "t": "Piperacillin",
-   "u": "/drugs/piperacillin/",
-   "s": "Corrected: \"Piperacillin is a beta-lactam antibiotic, marketed in the UK as an injectable (including the…",
-   "d": "2026-11-25"
-  },
-  {
-   "t": "Peppermint Oil",
-   "u": "/drugs/peppermint-oil/",
-   "s": "Corrected: \"Peppermint oil is a long-established product marketed in the UK, but no approved indication text…",
-   "d": "2026-11-25"
-  },
-  {
-   "t": "Penciclovir",
-   "u": "/drugs/penciclovir/",
-   "s": "Corrected: \"Penciclovir is marketed in the UK as a single-ingredient topical product.\"",
-   "d": "2026-11-25"
-  },
-  {
-   "t": "Parathyroid Hormone",
-   "u": "/drugs/parathyroid-hormone/",
-   "s": "Corrected: \"Parathyroid hormone is a peptide hormone product marketed in the UK as a prefilled-cartridge…",
-   "d": "2026-11-25"
-  },
-  {
-   "t": "Oxitriptan",
-   "u": "/drugs/oxitriptan/",
-   "s": "Corrected: \"SmPC or BNF warnings and contraindications for the marketed product\"",
-   "d": "2026-11-25"
-  }
- ],
- "recent_licence_reviews": [
-  {
-   "t": "Zonisamide",
-   "u": "/drugs/zonisamide/",
-   "s": "Corrected: \"Zonisamide is an antiseizure medication marketed in the UK, and its original use is in epilepsy.\"",
-   "d": "2026-11-25"
-  },
-  {
-   "t": "Zafirlukast",
-   "u": "/drugs/zafirlukast/",
-   "s": "Corrected: \"Zafirlukast is a cysteinyl leukotriene receptor antagonist that is currently marketed in the UK.\"",
-   "d": "2026-11-25"
-  },
-  {
-   "t": "Yohimbine",
-   "u": "/drugs/yohimbine/",
-   "s": "Corrected: \"Yohimbine is a selective alpha-2 adrenoceptor antagonist marketed in the UK as a 5 mg tablet…",
-   "d": "2026-11-25"
+   "t": "Vancomycin",
+   "u": "/drugs/vancomycin/",
+   "s": "Registered trials in the United Kingdom: 12 (selected from ClinicalTrials.gov by the country of the trial…",
+   "d": "2026-12-25"
   },
   {
    "t": "Valsartan",
    "u": "/drugs/valsartan/",
-   "s": "Corrected: \"Valsartan is an angiotensin II receptor blocker (ARB) that is marketed in the UK.\"",
-   "d": "2026-11-25"
+   "s": "Registered trials in the United Kingdom: 12 (selected from ClinicalTrials.gov by the country of the trial…",
+   "d": "2026-12-25"
   },
   {
-   "t": "Tryptophan",
-   "u": "/drugs/tryptophan/",
-   "s": "Corrected: \"The current UK approved indication, SmPC, and warnings/contraindication text for the marketed…",
-   "d": "2026-11-25"
+   "t": "Ursodeoxycholic Acid",
+   "u": "/drugs/ursodeoxycholic-acid/",
+   "s": "Registered trials in the United Kingdom: 6 (selected from ClinicalTrials.gov by the country of the trial site)",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Tyrosine",
+   "u": "/drugs/tyrosine/",
+   "s": "Registered trials in the United Kingdom: 4 (selected from ClinicalTrials.gov by the country of the trial site)",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Trimethoprim",
+   "u": "/drugs/trimethoprim/",
+   "s": "Registered trials in the United Kingdom: 4 (selected from ClinicalTrials.gov by the country of the trial site)",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Trimetazidine",
+   "u": "/drugs/trimetazidine/",
+   "s": "Registered trials in the United Kingdom: 2 (selected from ClinicalTrials.gov by the country of the trial site)",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Trifluridine",
+   "u": "/drugs/trifluridine/",
+   "s": "Registered trials in the United Kingdom: 12 (selected from ClinicalTrials.gov by the country of the trial…",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Tretinoin",
+   "u": "/drugs/tretinoin/",
+   "s": "Registered trials in the United Kingdom: 4 (selected from ClinicalTrials.gov by the country of the trial site)",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Treosulfan",
+   "u": "/drugs/treosulfan/",
+   "s": "Registered trials in the United Kingdom: 1 (selected from ClinicalTrials.gov by the country of the trial site)",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Trazodone",
+   "u": "/drugs/trazodone/",
+   "s": "Registered trials in the United Kingdom: 2 (selected from ClinicalTrials.gov by the country of the trial site)",
+   "d": "2026-12-25"
   },
   {
    "t": "Travoprost",
    "u": "/drugs/travoprost/",
-   "s": "Corrected: \"Assessment of whether a systemically relevant route or formulation would be needed, since only…",
-   "d": "2026-11-25"
+   "s": "Registered trials in the United Kingdom: 1 (selected from ClinicalTrials.gov by the country of the trial site)",
+   "d": "2026-12-25"
   },
   {
-   "t": "Tolfenamic Acid",
-   "u": "/drugs/tolfenamic-acid/",
-   "s": "Corrected: \"Several randomised, double-blind studies support tolfenamic acid for acute and prophylactic…",
-   "d": "2026-11-25"
+   "t": "Trastuzumab",
+   "u": "/drugs/trastuzumab/",
+   "s": "Registered trials in the United Kingdom: 12 (selected from ClinicalTrials.gov by the country of the trial…",
+   "d": "2026-12-25"
   },
   {
-   "t": "Tocofersolan",
-   "u": "/drugs/tocofersolan/",
-   "s": "Corrected: \"The drug is a marketed vitamin E formulation, but its approved indication and safety data are…",
-   "d": "2026-11-25"
+   "t": "Tranexamic Acid",
+   "u": "/drugs/tranexamic-acid/",
+   "s": "Registered trials in the United Kingdom: 7 (selected from ClinicalTrials.gov by the country of the trial site)",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Tramadol",
+   "u": "/drugs/tramadol/",
+   "s": "Registered trials in the United Kingdom: 6 (selected from ClinicalTrials.gov by the country of the trial site)",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Topotecan",
+   "u": "/drugs/topotecan/",
+   "s": "Registered trials in the United Kingdom: 12 (selected from ClinicalTrials.gov by the country of the trial…",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Topiramate",
+   "u": "/drugs/topiramate/",
+   "s": "Registered trials in the United Kingdom: 2 (selected from ClinicalTrials.gov by the country of the trial site)",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Tolvaptan",
+   "u": "/drugs/tolvaptan/",
+   "s": "Registered trials in the United Kingdom: 10 (selected from ClinicalTrials.gov by the country of the trial…",
+   "d": "2026-12-25"
   }
  ],
+ "recent_licence_reviews": [],
  "files": {
   "search_index": 588,
   "drugs_json": 588

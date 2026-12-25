@@ -73,6 +73,31 @@ Currently no related clinical trials registered.
 
 Neither publication directly studies deferasirox as a treatment for HIV infection, so the evidence level remains L5.
 
+<!-- review:begin uk-lt-20261225-deferasirox-1 -->
+
+## Registered Clinical Trials in the United Kingdom
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Deferasirox as an intervention and have at least one trial site in the United Kingdom. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in the United Kingdom. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in the UK | Period |
+|------|------|------|------|------|------|------|
+| [NCT01709838](https://clinicaltrials.gov/study/NCT01709838) | Efficacy and Safety Study of Deferasirox in Patients With Non-transfusion Dependent Thalassemia | Phase 4 | Completed | 134 | Novartis Investigative Site | 2012-12-06 – 2019-01-17 |
+| [NCT03372083](https://clinicaltrials.gov/study/NCT03372083) | Safety Study of Crushed Deferasirox Film Coated Tablets in Pediatric Patients With Transfusional Hemosiderosis | Phase 4 | Completed | 44 | Novartis Investigative Site | 2018-01-16 – 2019-12-05 |
+| [NCT00171821](https://clinicaltrials.gov/study/NCT00171821) | A Study Assessing the Efficacy and Safety of Deferasirox in Patients With Transfusion-dependent Iron Overload | Phase 3 | Completed | 1784 | Novartis Investigative Site | 2005-04 – 2010-07 |
+| [NCT00235391](https://clinicaltrials.gov/study/NCT00235391) | Expanded Access of Deferasirox to Patients With Congenital Disorders of Red Blood Cells and Chronic Iron Overload | Phase 3 | Completed | 1683 | Evelina Hospital St. Thomas' Hospital · North Middlesex University Hospital · The Royal Hospital London and 2 more site(s) | 2005-10 – 2008-10 |
+| [NCT00171210](https://clinicaltrials.gov/study/NCT00171210) | An Extension Study of Iron Chelation Therapy With Deferasirox (ICL670) in β-thalassemia Patients With Transfusional Iron Overload | Phase 3 | Completed | 506 | Novartis Investigative Site | 2004-10 |
+| [NCT01825512](https://clinicaltrials.gov/study/NCT01825512) | Efficacy/Safety Study of Deferiprone Compared to Deferasirox in Paediatric Patients | Phase 3 | Completed | 435 | Barts Health NHS Trust · Queen's Hospital | 2014-03-17 – 2017-09-21 |
+| [NCT00940602](https://clinicaltrials.gov/study/NCT00940602) | Myelodysplastic Syndromes (MDS) Event Free Survival With Iron Chelation Therapy Study | Phase 2 | Completed | 225 | Novartis Investigative Site | 2010-03-22 – 2018-02-27 |
+| [NCT00600938](https://clinicaltrials.gov/study/NCT00600938) | Evaluating Use of Deferasirox as Compared to Deferoxamine in Treating Cardiac Iron Overload | Phase 2 | Completed | 197 | Novartis Investigative Site | 2007-11 – 2013-03 |
+| [NCT00303329](https://clinicaltrials.gov/study/NCT00303329) | Extension Study of Iron Chelation Therapy With Deferasirox in β-thalassemia and Rare Chronic Anemia Patients | Phase 2 | Completed | 184 | Novartis Investigative Site | 2004-03 – 2008-10 |
+| [NCT02125877](https://clinicaltrials.gov/study/NCT02125877) | Phase II Study to Investigate the Benefits of an Improved Deferasirox Formulation (Film-coated Tablet) | Phase 2 | Completed | 173 | Novartis Investigative Site | 2014-07-08 – 2016-02-24 |
+| [NCT00873041](https://clinicaltrials.gov/study/NCT00873041) | Efficacy and Safety of Deferasirox in Non-transfusion Dependent Thalassemia Patients With Iron Overload and a One Year Open-label Extension Study | Phase 2 | Completed | 166 | Novartis Investigative Site | 2008-11 – 2012-06 |
+| [NCT01254227](https://clinicaltrials.gov/study/NCT01254227) | Efficacy and Safety of Deferasirox in Combination With Deferoxamine Followed by Deferasirox Monotherapy in Severe Cardiac Iron Overload | Phase 2 | Completed | 60 | Novartis Investigative Site | 2011-01 – 2013-11 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]United Kingdom AND AREA[StudyType]INTERVENTIONAL). 13 record(s) found; 12 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end uk-lt-20261225-deferasirox-1 -->
+
 ## UK Market Information
 
 <!-- licenses:begin -->
@@ -103,6 +128,24 @@ No indication text, dosage form or manufacturer is recorded for it.
 > **Review correction (2026-11-24)**: Originally stated: "One valid single-ingredient licence record is present in the local data (deferasirox dispersible tablet, 500 mg). No indication text, dosage form or manufacturer is recorded for it." Removed: it treated BNF prescribing codes as MHRA licences or stated a licence status or count; this site's market data is the NHSBSA BNF prescribing code list, rebuilt by ingredient on 2026-11-06, which lists NHS prescribing codes and does not include MHRA licence status. The Quick Overview and the BNF code table under UK Market Information show the current number of BNF presentation codes. Source: [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification).
 
 <!-- review:end uk-lic-20261106-deferasirox-1 -->
+
+<!-- review:begin uk-lf-20261225-deferasirox-1 -->
+
+## NHS BNF Prescribing Code Facts for the UK
+
+This table is generated by a program from the NHSBSA BNF prescribing code data used in this report. For Deferasirox the data hold 12 BNF presentation code(s). These are NHS prescribing codes, not MHRA PL licences: the BNF list carries no licence status, so every code in the data is counted. The values in the «Value» column are copied from the BNF wording.
+
+| Category | Value (BNF wording) | BNF presentation codes |
+|------|------|------|
+| BNF chapter | Nutrition and Blood | 12 |
+| Single ingredient or combination | Single ingredient | 6 |
+| Single ingredient or combination | Combination product | 6 |
+| BNF product | Deferasirox | 6 |
+| BNF product | Exjade | 6 |
+
+Source: NHSBSA BNF presentation codes as held in the data used for this report; counted over 12 code(s) for the UK. The program recalculates the table whenever the BNF data change. Accessed 2026-12-25
+
+<!-- review:end uk-lf-20261225-deferasirox-1 -->
 
 ## Safety Considerations
 
@@ -146,6 +189,8 @@ Below is the review log for this page: statements checked against the official d
 | 2026-11-24 | Removed: "One valid single-ingredient licence record is present in the local data (deferasirox dispersible tablet, 500 mg)" | Corrected (revised 2026-11-24; earlier version kept in the record) | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Exjade (deferasirox) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3495a70c-870c-4968-940e-8baea152cf85) |
 | 2026-11-24 | Corrected: "Complete SmPC warnings and contraindications for the UK-licensed product" | Corrected | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
+| 2026-12-25 | NHS BNF prescribing code facts for the UK (counted over 12 presentation code(s)) | Added a sourced section | [NHSBSA — BNF prescribing code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-snomed-mapping) |
+| 2026-12-25 | Registered trials in the United Kingdom: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

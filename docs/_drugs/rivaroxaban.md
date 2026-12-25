@@ -79,6 +79,31 @@ Currently no related clinical trials registered for rheumatoid arthritis.
 | [29621248](https://pubmed.ncbi.nlm.nih.gov/29621248/) | 2018 | Cohort | PloS one | Adherence to rivaroxaban versus apixaban in non-valvular atrial fibrillation. Not relevant to RA treatment. |
 | [41918541](https://pubmed.ncbi.nlm.nih.gov/41918541/) | 2026 | Case report | Cureus | Embolic events despite anticoagulation in an 88-year-old woman with chronic kidney disease taking steroids for RA. Anecdotal. |
 
+<!-- review:begin uk-lt-20261225-rivaroxaban-1 -->
+
+## Registered Clinical Trials in the United Kingdom
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Rivaroxaban as an intervention and have at least one trial site in the United Kingdom. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in the United Kingdom. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in the UK | Period |
+|------|------|------|------|------|------|------|
+| [NCT05735639](https://clinicaltrials.gov/study/NCT05735639) | THRomboprophylaxis in Individuals Undergoing Superficial endoVEnous Treatment (THRIVE) | Phase 4 | Recruiting | 3175 | Imperial College Hospital NHS Foundation Trust | 2024-01-22 – 2027-12-31 |
+| [NCT03775746](https://clinicaltrials.gov/study/NCT03775746) | Can Very Low Dose Rivaroxaban in Addition to Dual Antiplatelet Therapy (DAPT) Improve Thrombotic Status in Acute Coronray Syndrome (ACS) ACS | Phase 4 | Unknown | 150 | East and North Hertfordshire NHS Trust | 2019-01-08 – 2021-12 |
+| [NCT04990791](https://clinicaltrials.gov/study/NCT04990791) | WILL lOWer Dose Aspirin be Better With Rivaroxaban in Patients With Chronic Coronary Syndromes? | Phase 4 | Completed | 48 | Sheffield Teaching Hospitals NHS Foundation Trust | 2021-08-26 – 2023-12-01 |
+| [NCT01776424](https://clinicaltrials.gov/study/NCT01776424) | Rivaroxaban for the Prevention of Major Cardiovascular Events in Coronary or Peripheral Artery Disease | Phase 3 | Completed | 27395 | Belfast · Londonderry Co. Londonderry · Basildon and 11 more site(s) | 2013-02-28 – 2021-06-15 |
+| [NCT00809965](https://clinicaltrials.gov/study/NCT00809965) | An Efficacy and Safety Study for Rivaroxaban in Patients With Acute Coronary Syndrome | Phase 3 | Completed | 15526 | Birmingham · Blackpool · Bristol and 15 more site(s) | 2008-11 – 2011-09 |
+| [NCT00403767](https://clinicaltrials.gov/study/NCT00403767) | An Efficacy and Safety Study of Rivaroxaban With Warfarin for the Prevention of Stroke and Non-Central Nervous System Systemic Embolism in Patients Wi… | Phase 3 | Completed | 14269 | Aberdeen · Belfast · Birmingham and 22 more site(s) | 2006-12 – 2010-09 |
+| [NCT02111564](https://clinicaltrials.gov/study/NCT02111564) | A Study of Rivaroxaban (JNJ-39039039) on the Venous Thromboembolic Risk in Post-Hospital Discharge Patients | Phase 3 | Completed | 12024 | Angus · Cardiff · Craigavon and 5 more site(s) | 2014-01-07 – 2018-05-03 |
+| [NCT06370273](https://clinicaltrials.gov/study/NCT06370273) | Thromboprophylaxis in Lower Limb Immobilisation | Phase 3 | Recruiting | 10044 | Epsom and St Helier University Hospitals NHS Trust · Hull Teaching Hospitals NHS Trust · Barts Health NHS Trust and 2 more site(s) | 2024-11-12 – 2028-08-31 |
+| [NCT00571649](https://clinicaltrials.gov/study/NCT00571649) | Venous Thromboembolic Event (VTE) Prophylaxis in Medically Ill Patients | Phase 3 | Completed | 8101 | Middlesbrough · Dumfries · London and 6 more site(s) | 2007-12 – 2010-11 |
+| [NCT02313909](https://clinicaltrials.gov/study/NCT02313909) | Rivaroxaban Versus Aspirin in Secondary Prevention of Stroke and Prevention of Systemic Embolism in Patients With Recent Embolic Stroke of Undetermine… | Phase 3 | Terminated | 7213 | High Wycombe · Milton Keynes · Cambridge and 27 more site(s) | 2014-12-23 – 2018-02-15 |
+| [NCT07318610](https://clinicaltrials.gov/study/NCT07318610) | Reducing Adverse Vascular Outcomes With Factor XI Inhibition in Adult Participants With Peripheral Artery Disease | Phase 3 | Recruiting | 7050 | Manchester Royal Infirmary · Doncaster and Bassetlaw Teaching Hospitals NHS Foundation Trust · Leeds Vascular Institute and 2 more site(s) | 2026-07-10 – 2029-11-16 |
+| [NCT02504216](https://clinicaltrials.gov/study/NCT02504216) | Efficacy and Safety of Rivaroxaban in Reducing the Risk of Major Thrombotic Vascular Events in Subjects With Symptomatic Peripheral Artery Disease Und… | Phase 3 | Completed | 6564 | Carlisle · Hull · Harrow and 10 more site(s) | 2015-08-18 – 2020-01-09 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]United Kingdom AND AREA[StudyType]INTERVENTIONAL). 39 record(s) found; 12 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end uk-lt-20261225-rivaroxaban-1 -->
+
 ## UK Market Information
 
 <!-- licenses:begin -->
@@ -105,6 +130,24 @@ Currently no related clinical trials registered for rheumatoid arthritis.
 Source: NHSBSA BNF code information (NHS prescribing codes). These are not MHRA licences, and MHRA licence status is not included in this data.
 
 <!-- licenses:end -->
+
+<!-- review:begin uk-lf-20261225-rivaroxaban-1 -->
+
+## NHS BNF Prescribing Code Facts for the UK
+
+This table is generated by a program from the NHSBSA BNF prescribing code data used in this report. For Rivaroxaban the data hold 16 BNF presentation code(s). These are NHS prescribing codes, not MHRA PL licences: the BNF list carries no licence status, so every code in the data is counted. The values in the «Value» column are copied from the BNF wording.
+
+| Category | Value (BNF wording) | BNF presentation codes |
+|------|------|------|
+| BNF chapter | Cardiovascular System | 16 |
+| Single ingredient or combination | Single ingredient | 10 |
+| Single ingredient or combination | Combination product | 6 |
+| BNF product | Rivaroxaban | 10 |
+| BNF product | Xarelto | 6 |
+
+Source: NHSBSA BNF presentation codes as held in the data used for this report; counted over 16 code(s) for the UK. The program recalculates the table whenever the BNF data change. Accessed 2026-12-25
+
+<!-- review:end uk-lf-20261225-rivaroxaban-1 -->
 
 ## Safety Considerations
 
@@ -159,6 +202,8 @@ Below is the review log for this page: statements checked against the official d
 | 2026-11-24 | Corrected: "Licence details for the UK product (PL number, dosage form, approved indications) and the SmPC warnings and contraindications" | Corrected | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
 | 2026-11-24 | Corrected: "&#124; Original Indication &#124; Not stated in the licence data compiled for this report (the product is a 20 mg tablet, an anticoagulant) &#124;" | Corrected | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
 | 2026-11-24 | Corrected: "Not stated in the licence data compiled for this report" | Corrected | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
+| 2026-12-25 | NHS BNF prescribing code facts for the UK (counted over 16 presentation code(s)) | Added a sourced section | [NHSBSA — BNF prescribing code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-snomed-mapping) |
+| 2026-12-25 | Registered trials in the United Kingdom: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

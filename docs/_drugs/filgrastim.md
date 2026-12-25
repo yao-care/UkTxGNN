@@ -90,6 +90,31 @@ For the related, lower-ranked prediction **platelet-type bleeding disorder** (sc
 
 ---
 
+<!-- review:begin uk-lt-20261225-filgrastim-1 -->
+
+## Registered Clinical Trials in the United Kingdom
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Filgrastim as an intervention and have at least one trial site in the United Kingdom. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in the United Kingdom. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in the UK | Period |
+|------|------|------|------|------|------|------|
+| [NCT00030758](https://clinicaltrials.gov/study/NCT00030758) | Filgrastim or Pegfilgrastim in Preventing Neutropenia in Women Receiving Chemotherapy Following Surgery for Breast Cancer | Phase 4 | Unknown | 816 | City Hospital - Birmingham · Sussex Cancer Centre at Royal Sussex County Hospital · Cheltenham General Hospital and 29 more site(s) | 2001-10 |
+| [NCT00002658](https://clinicaltrials.gov/study/NCT00002658) | Combination Chemotherapy, Biological Therapy, and Bone Marrow Transplantation in Treating Patients With Acute Myeloid Leukemia | Phase 3 | Unknown | 2000 | University of Wales College of Medicine | 1994-01 |
+| [NCT00017095](https://clinicaltrials.gov/study/NCT00017095) | Biomarker (p53 Gene) Analysis and Combination Chemotherapy Followed by Radiation Therapy and Surgery in Treating Women With Large Operable or Locally… | Phase 3 | Completed | 1856 | Northern Centre for Cancer Treatment at Newcastle General Hospital · Royal South Hants Hospital · Ninewells Hospital and Medical School and 2 more site(s) | 2001-03 |
+| [NCT00678327](https://clinicaltrials.gov/study/NCT00678327) | Fludeoxyglucose F 18-PET/CT Imaging in Assessing Response to Chemotherapy in Patients With Newly Diagnosed Stage II, Stage III, or Stage IV Hodgkin Ly… | Phase 3 | Completed | 1202 | Southampton General Hospital | 2008-08-29 – 2024-05-01 |
+| [NCT03036488](https://clinicaltrials.gov/study/NCT03036488) | Study of Pembrolizumab (MK-3475) Plus Chemotherapy vs Placebo Plus Chemotherapy as Neoadjuvant Therapy and Pembrolizumab vs Placebo as Adjuvant Therap… | Phase 3 | Completed | 1174 | Colchester General Hospital ( Site 1508) · Barts Cancer Institute ( Site 1500) · St George s Hospital ( Site 1516) and 4 more site(s) | 2017-03-07 – 2025-10-14 |
+| [NCT00002757](https://clinicaltrials.gov/study/NCT00002757) | TITLE:Less Intensive Therapy for Children With Non-Hodgkin's Lymphoma | Phase 3 | Completed | 1148 | Children's Hospital - Sheffield | 2001-06 – 2009-10 |
+| [NCT00002599](https://clinicaltrials.gov/study/NCT00002599) | Combination Chemotherapy and Interferon Alfa With or Without Bone Marrow or Peripheral Stem Cell Transplantation in Treating Patients With Myeloma | Phase 3 | Unknown | 750 | Leeds Teaching Hospital Trust | 1994-09 |
+| [NCT00002868](https://clinicaltrials.gov/study/NCT00002868) | Interferon-alfa With or Without Chemotherapy and Peripheral Stem Cell Transplantation in Treating Patients With Newly Diagnosed Chronic Myelogenous Le… | Phase 3 | Completed | 744 | Royal Infirmary | 1997-11-20 |
+| [NCT00002755](https://clinicaltrials.gov/study/NCT00002755) | Standard Chemotherapy Compared With High-Dose Combination Chemotherapy and Peripheral Stem Cell Transplantation in Treating Women With Breast Cancer | Phase 3 | Completed | 600 | Addenbrooke's NHS Trust · Cheltenham General Hospital · Royal Devon and Exeter Hospital and 16 more site(s) | 1995-11 – 1999-06 |
+| [NCT00049595](https://clinicaltrials.gov/study/NCT00049595) | Comparison of Two Combination Chemotherapy Regimens in Treating Patients With Stage III or Stage IV Hodgkin's Lymphoma | Phase 3 | Completed | 552 | Queen Elizabeth Hospital at University Hospital of Birmingham NHS Trust · Raigmore Hospital · Kent and Canterbury Hospital and 8 more site(s) | 2002-08 |
+| [NCT02582697](https://clinicaltrials.gov/study/NCT02582697) | Accelerated v's Standard BEP Chemotherapy for Patients With Intermediate and Poor-risk Metastatic Germ Cell Tumours | Phase 3 | Recruiting | 500 | Cambridge University Hosptial · Royal Preston Hospital, Lancashire · St Bartholomew's Hospital and 7 more site(s) | 2014-02 – 2029-12-31 |
+| [NCT00003643](https://clinicaltrials.gov/study/NCT00003643) | Combination Chemotherapy in Treating Men With Germ Cell Cancer | Phase 2/3 | Unknown | 498 | Addenbrooke's Hospital · Gloucestershire Oncology Centre at Cheltenham General Hospital · Leeds Cancer Centre at St. James's University Hospital and 14 more site(s) | 1998-10 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]United Kingdom AND AREA[StudyType]INTERVENTIONAL). 38 record(s) found; 12 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end uk-lt-20261225-filgrastim-1 -->
+
 ## UK Market Information
 
 <!-- licenses:begin -->
@@ -130,6 +155,29 @@ The codes shown are NHSBSA BNF presentation codes, not MHRA PL numbers; MHRA lic
 <!-- review:end uk-lic-20261124d-filgrastim-1 -->
 
 ---
+
+<!-- review:begin uk-lf-20261225-filgrastim-1 -->
+
+## NHS BNF Prescribing Code Facts for the UK
+
+This table is generated by a program from the NHSBSA BNF prescribing code data used in this report. For Filgrastim the data hold 26 BNF presentation code(s). These are NHS prescribing codes, not MHRA PL licences: the BNF list carries no licence status, so every code in the data is counted. The values in the «Value» column are copied from the BNF wording.
+
+| Category | Value (BNF wording) | BNF presentation codes |
+|------|------|------|
+| BNF chapter | Nutrition and Blood | 26 |
+| Single ingredient or combination | Combination product | 19 |
+| Single ingredient or combination | Single ingredient | 7 |
+| BNF product | Filgrastim | 7 |
+| BNF product | Accofil | 4 |
+| BNF product | Neupogen | 4 |
+| BNF product | Nivestim | 3 |
+| BNF product | Ratiograstim | 2 |
+| BNF product | Tevagrastim | 2 |
+| BNF product | 2 further value(s) | 4 |
+
+Source: NHSBSA BNF presentation codes as held in the data used for this report; counted over 26 code(s) for the UK. The program recalculates the table whenever the BNF data change. Accessed 2026-12-25
+
+<!-- review:end uk-lf-20261225-filgrastim-1 -->
 
 ## Safety Considerations
 
@@ -174,6 +222,8 @@ Below is the review log for this page: statements checked against the official d
 | 2026-11-19 | "Detailed mechanism of action data is not currently available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Releuko (filgrastim) prescribing information, Amneal Pharmaceuticals LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=74e1ec6e-1630-4654-895c-2bd355f939e7) |
 | 2026-11-24 | Corrected: "The authorisation number above is as listed in the compiled data and does not follow the usual MHRA "PL" format, so it should be verified against the MHRA register." | Corrected | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
 | 2026-11-24 | Corrected: "Verification of the marketing authorisation number against the MHRA register" | Corrected | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
+| 2026-12-25 | NHS BNF prescribing code facts for the UK (counted over 26 presentation code(s)) | Added a sourced section | [NHSBSA — BNF prescribing code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-snomed-mapping) |
+| 2026-12-25 | Registered trials in the United Kingdom: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

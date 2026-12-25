@@ -88,6 +88,31 @@ No randomised trials were identified. The most relevant publications are reviews
 | [16183151](https://pubmed.ncbi.nlm.nih.gov/16183151/) | 2006 | Animal study | International Journal of Cardiology | Folic acid reduced VCAM-1 expression in rats with hyperhomocysteinaemia; not related to biotin |
 | [13199008](https://pubmed.ncbi.nlm.nih.gov/13199008/) | 1954 | Animal study | Biologica Latina | Biotin deficiency and combined biotin and folic acid deficiency induced in rats; historical |
 
+<!-- review:begin uk-lt-20261225-folic_acid-1 -->
+
+## Registered Clinical Trials in the United Kingdom
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Folic Acid as an intervention and have at least one trial site in the United Kingdom. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in the United Kingdom. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in the UK | Period |
+|------|------|------|------|------|------|------|
+| [NCT00514410](https://clinicaltrials.gov/study/NCT00514410) | Folate Augmentation of Treatment - Evaluation for Depression: a Randomised Controlled Trial | Phase 4 | Completed | 730 | North West Wales Trust · Swansea University · Cardiff University | 2007-07 – 2011-05 |
+| [NCT01308255](https://clinicaltrials.gov/study/NCT01308255) | Infliximab as Induction Therapy in Early Rheumatoid Arthritis (IDEA) | Phase 4 | Completed | 112 | Chapel Allerton Hospital | 2006-09 – 2011-02 |
+| [NCT00124072](https://clinicaltrials.gov/study/NCT00124072) | Study of the Effectiveness of Additional Reductions in Cholesterol and Homocysteine | Phase 3 | Completed | 12064 | CTSU, Richard Doll Building, University of Oxford | 1998-07 – 2008-05 |
+| [NCT01355159](https://clinicaltrials.gov/study/NCT01355159) | High Dose Folic Acid Supplementation Throughout Pregnancy for Preeclampsia Prevention | Phase 3 | Completed | 2464 | Hinchingbrooke · Warrington and Halton Hospitals NHS Foundation Trust · Darlington Memorial Hospital and 29 more site(s) | 2011-04 – 2016-09 |
+| [NCT01711359](https://clinicaltrials.gov/study/NCT01711359) | A Study in Participants With Moderate to Severe Rheumatoid Arthritis | Phase 3 | Completed | 588 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2012-11 – 2015-08 |
+| [NCT02093026](https://clinicaltrials.gov/study/NCT02093026) | Extension Study to Assess the Efficacy and Safety of Repeat Treatment With Rituximab (MabThera) in Participants With Active Rheumatoid Arthritis (RA) | Phase 2 | Completed | 465 | Birmingham · Cambridge · Cannock and 2 more site(s) | 2002-08 – 2012-12 |
+| [NCT02504671](https://clinicaltrials.gov/study/NCT02504671) | Study to Evaluate the Efficacy and Safety of GSK3196165 Plus Methotrexate in Subjects With Active Moderate-Severe Rheumatoid Arthritis | Phase 2 | Completed | 222 | GSK Investigational Site | 2015-07-23 – 2017-12-29 |
+| [NCT00220532](https://clinicaltrials.gov/study/NCT00220532) | Folate and Protection Against Cervical Cancer | Phase 1/2 | Terminated | 180 | University of Sheffield | 2005-07 – 2007-05 |
+| [NCT02379091](https://clinicaltrials.gov/study/NCT02379091) | Dose Finding Study of Namilumab in Combination With Methotrexate in Participants With Moderate to Severe Rheumatoid Arthritis (RA) | Phase 2 | Completed | 108 | Romford · London | 2014-12-17 – 2016-12-05 |
+| [NCT01057589](https://clinicaltrials.gov/study/NCT01057589) | A Study for Patients With Recurrent or Metastatic Squamous Cell Head and Neck Cancer | Phase 2 | Completed | 66 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2010-02 – 2012-10 |
+| [NCT00300352](https://clinicaltrials.gov/study/NCT00300352) | Effect of Folic Acid Treatment in Coronary Artery Disease | Phase 2 | Unknown | 60 | University of Oxford | 2004-05 |
+| [NCT01569919](https://clinicaltrials.gov/study/NCT01569919) | A Phase II Trial to Assess TroVax® Plus Chemotherapy in Patients With Malignant Pleural Mesothelioma | Phase 2 | Unknown | 26 | Velindre Cancer Centre | 2012-12 – 2014-12 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]United Kingdom AND AREA[StudyType]INTERVENTIONAL). 23 record(s) found; 12 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end uk-lt-20261225-folic_acid-1 -->
+
 ## UK Market Information
 
 <!-- licenses:begin -->
@@ -126,6 +151,29 @@ Refer to the BNF (vitamins and minerals, folic acid) and the SmPC for the licens
 > **Review correction (2026-11-24)**: Originally stated: "One single-ingredient authorisation is recorded as valid. Refer to the BNF (vitamins and minerals, folic acid) and the SmPC for the licensed indications and dosing." Removed: it treated BNF prescribing codes as MHRA licences or stated a licence status or count; this site's market data is the NHSBSA BNF prescribing code list, rebuilt by ingredient on 2026-11-06, which lists NHS prescribing codes and does not include MHRA licence status. The Quick Overview and the BNF code table under UK Market Information show the current number of BNF presentation codes. Source: [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification).
 
 <!-- review:end uk-lic-20261106-folic_acid-1 -->
+
+<!-- review:begin uk-lf-20261225-folic_acid-1 -->
+
+## NHS BNF Prescribing Code Facts for the UK
+
+This table is generated by a program from the NHSBSA BNF prescribing code data used in this report. For Folic Acid the data hold 64 BNF presentation code(s). These are NHS prescribing codes, not MHRA PL licences: the BNF list carries no licence status, so every code in the data is counted. The values in the «Value» column are copied from the BNF wording.
+
+| Category | Value (BNF wording) | BNF presentation codes |
+|------|------|------|
+| BNF chapter | Nutrition and Blood | 64 |
+| Single ingredient or combination | Combination product | 38 |
+| Single ingredient or combination | Single ingredient | 26 |
+| BNF product | Folic acid | 26 |
+| BNF product | Iron and folic acid | 7 |
+| BNF product | Colecalciferol | 2 |
+| BNF product | Higher folic acid content | 2 |
+| BNF product | FolicA | 2 |
+| BNF product | Pro D3 Folic | 2 |
+| BNF product | 22 further value(s) | 23 |
+
+Source: NHSBSA BNF presentation codes as held in the data used for this report; counted over 64 code(s) for the UK. The program recalculates the table whenever the BNF data change. Accessed 2026-12-25
+
+<!-- review:end uk-lf-20261225-folic_acid-1 -->
 
 ## Safety Considerations
 
@@ -169,6 +217,8 @@ Below is the review log for this page: statements checked against the official d
 | 2026-11-24 | Removed: "One single-ingredient authorisation is recorded as valid" | Corrected (revised 2026-11-24; earlier version kept in the record) | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
 | 2026-11-19 | "Detailed mechanism of action data is not currently available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Quiofic (folic acid) prescribing information, Solubiomix, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b868b314-591d-458b-be82-2bcd0b73cce1) |
 | 2026-11-24 | Corrected: "&#124; Original Indication &#124; Vitamin deficiency disorder; folic acid deficiency anaemia (approved indication text not available in the UK licence data) &#124;" | Corrected | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
+| 2026-12-25 | NHS BNF prescribing code facts for the UK (counted over 64 presentation code(s)) | Added a sourced section | [NHSBSA — BNF prescribing code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-snomed-mapping) |
+| 2026-12-25 | Registered trials in the United Kingdom: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

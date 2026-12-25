@@ -84,6 +84,31 @@ The original indication is not recorded in the compiled data, so a direct compar
 | [39396546](https://pubmed.ncbi.nlm.nih.gov/39396546/) | 2025 | Case report | Trop Doct | IgA vasculitis in an HIV patient treated with steroid and MMF |
 | [19112763](https://pubmed.ncbi.nlm.nih.gov/19112763/) | 2008 | Case report | J Drugs Dermatol | Psoriasis and psoriatic arthritis in an HIV patient treated safely with MMF |
 
+<!-- review:begin uk-lt-20261225-mycophenolate_mofetil-1 -->
+
+## Registered Clinical Trials in the United Kingdom
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Mycophenolate Mofetil as an intervention and have at least one trial site in the United Kingdom. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in the United Kingdom. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in the UK | Period |
+|------|------|------|------|------|------|------|
+| [NCT00717470](https://clinicaltrials.gov/study/NCT00717470) | A Study in Kidney Transplant Subjects to Investigate the Optimal Suppression of Immunity to Help Prevent Kidney Rejection | Phase 4 | Completed | 1252 | Birmingham · Glasgow · Leicester and 1 more site(s) | 2008-05-14 – 2010-03-02 |
+| [NCT00166244](https://clinicaltrials.gov/study/NCT00166244) | Fixed Dose MMF vs Concentration Controlled MMF After Renal Transplantation | Phase 4 | Completed | 901 | Royal Free Hospital · Guys and St Thomas's Hospital · St George's Hospital | 2003-05 – 2006-04 |
+| [NCT00239005](https://clinicaltrials.gov/study/NCT00239005) | Enteric-Coated Mycophenolate Sodium on Quality of Life in Patients With Gastrointestinal Symptoms Related to Mycophenolate Mofetil Therapy After Kidne… | Phase 4 | Completed | 134 | Novartis Investigative Site | 2005-09 |
+| [NCT02498977](https://clinicaltrials.gov/study/NCT02498977) | Liver Immunosuppression Free Trial | Phase 4 | Terminated | 116 | King's College Hospital NHS Foundation Trust · The Newcastle upon Tyne Hospitals NHS Foundation Trust | 2015-10 – 2021-12-31 |
+| [NCT01101802](https://clinicaltrials.gov/study/NCT01101802) | Mycophenolate Mofetil in Systemic Lupus Erythematosus (MISSILE) | Phase 4 | Completed | 71 | Lupus Research Unit, St Thomas' Hospital | 2006-03 – 2008-10 |
+| [NCT00843856](https://clinicaltrials.gov/study/NCT00843856) | Mycophenolate Mofetil and Tacrolimus Versus Tacrolimus for the Treatment of Idiopathic Membranous Glomerulonephritis | Phase 4 | Completed | 40 | Hammersmith Hospital | 2009-03-03 – 2018-09-18 |
+| [NCT01011205](https://clinicaltrials.gov/study/NCT01011205) | Phase 3b Study to Evaluate Advagraf in Combination With Mycophenolate Mofetil and Basiliximab in Liver Transplantation | Phase 3 | Completed | 893 | 136 · 171 · 138 | 2009-09-30 – 2013-01-04 |
+| [NCT00300274](https://clinicaltrials.gov/study/NCT00300274) | Efficacy and Safety of Everolimus in Recipients of Heart Transplants to Prevent Acute and Chronic Rejection | Phase 3 | Completed | 721 | Queen Elizabeth Hospital · Papworth Hospital · Wythenshawe Hospital | 2006-01 – 2011-07 |
+| [NCT00048152](https://clinicaltrials.gov/study/NCT00048152) | A Study to Assess Use of Zenapax (Daclizumab) and CellCept (Mycophenolate Mofetil) to Improve Kidney Function in Kidney Transplant Patients | Phase 3 | Completed | 539 | Birmingham · Glasgow · Leicester | 2000-12 – 2006-03 |
+| [NCT07412470](https://clinicaltrials.gov/study/NCT07412470) | A Study to Investigate the Efficacy and Safety of Frexalimab Versus Tacrolimus in Adults Undergoing Kidney Transplantation | Phase 2/3 | Recruiting | 526 | Investigational Site Number : 8260001 | 2026-03-13 – 2033-08-15 |
+| [NCT00430677](https://clinicaltrials.gov/study/NCT00430677) | Efficacy and Safety Study of Abatacept to Treat Lupus Nephritis | Phase 2/3 | Terminated | 423 | Local Institution | 2007-06 – 2011-08 |
+| [NCT00377637](https://clinicaltrials.gov/study/NCT00377637) | A Study of Mycophenolate Mofetil (CellCept) in Management of Patients With Lupus Nephritis. | Phase 3 | Completed | 370 | Birmingham · Cambridge · Leeds and 5 more site(s) | 2005-07 – 2010-03 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]United Kingdom AND AREA[StudyType]INTERVENTIONAL). 38 record(s) found; 12 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end uk-lt-20261225-mycophenolate_mofetil-1 -->
+
 ## UK Market Information
 
 <!-- licenses:begin -->
@@ -119,6 +144,26 @@ Please check the SmPC and BNF for the licensed indications.
 > **Review correction (2026-11-24)**: Originally stated: "Only one authorisation is recorded, and its indication text and dosage form are not available in the compiled data. Please check the SmPC and BNF for the licensed indications." Removed: it treated BNF prescribing codes as MHRA licences or stated a licence status or count; this site's market data is the NHSBSA BNF prescribing code list, rebuilt by ingredient on 2026-11-06, which lists NHS prescribing codes and does not include MHRA licence status. The Quick Overview and the BNF code table under UK Market Information show the current number of BNF presentation codes. Source: [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification).
 
 <!-- review:end uk-lic-20261106-mycophenolate_mofetil-1 -->
+
+<!-- review:begin uk-lf-20261225-mycophenolate_mofetil-1 -->
+
+## NHS BNF Prescribing Code Facts for the UK
+
+This table is generated by a program from the NHSBSA BNF prescribing code data used in this report. For Mycophenolate Mofetil the data hold 17 BNF presentation code(s). These are NHS prescribing codes, not MHRA PL licences: the BNF list carries no licence status, so every code in the data is counted. The values in the «Value» column are copied from the BNF wording.
+
+| Category | Value (BNF wording) | BNF presentation codes |
+|------|------|------|
+| BNF chapter | Malignant Disease and Immunosuppression | 17 |
+| Single ingredient or combination | Single ingredient | 9 |
+| Single ingredient or combination | Combination product | 8 |
+| BNF product | Mycophenolate mofetil (Systemic) | 9 |
+| BNF product | CellCept | 4 |
+| BNF product | Arzip | 2 |
+| BNF product | Myfenax | 2 |
+
+Source: NHSBSA BNF presentation codes as held in the data used for this report; counted over 17 code(s) for the UK. The program recalculates the table whenever the BNF data change. Accessed 2026-12-25
+
+<!-- review:end uk-lf-20261225-mycophenolate_mofetil-1 -->
 
 ## Safety Considerations
 
@@ -171,6 +216,8 @@ Below is the review log for this page: statements checked against the official d
 | 2026-11-19 | "Detailed mechanism-of-action data were not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Myhibbin (mycophenolate mofetil) prescribing information, Azurity Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d9af72d6-7b3e-4c08-94b9-1d8b499cb7f9) |
 | 2026-11-24 | Corrected: "Immunosuppression in HIV adds safety concerns, and warnings and contraindications for the UK product are not available." | Corrected | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
 | 2026-11-24 | Corrected: "The original licensed indication and dosage form for the UK authorisation" | Corrected | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
+| 2026-12-25 | NHS BNF prescribing code facts for the UK (counted over 17 presentation code(s)) | Added a sourced section | [NHSBSA — BNF prescribing code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-snomed-mapping) |
+| 2026-12-25 | Registered trials in the United Kingdom: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

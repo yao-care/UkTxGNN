@@ -88,6 +88,31 @@ The publications are mainly macaque PrEP studies and reviews. Of the 20 retrieve
 | [22964889](https://pubmed.ncbi.nlm.nih.gov/22964889/) | 2012 | Review | Curr Opin HIV AIDS | Lessons from animal models of antiretroviral prophylaxis and next steps in preclinical PrEP research |
 | [22918448](https://pubmed.ncbi.nlm.nih.gov/22918448/) | 2012 | Review | Curr Opin HIV AIDS | Considerations on antiretroviral chemoprophylaxis in men who have sex with men |
 
+<!-- review:begin uk-lt-20261225-emtricitabine-1 -->
+
+## Registered Clinical Trials in the United Kingdom
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Emtricitabine as an intervention and have at least one trial site in the United Kingdom. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in the United Kingdom. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in the UK | Period |
+|------|------|------|------|------|------|------|
+| [NCT02065986](https://clinicaltrials.gov/study/NCT02065986) | Pre-exposure Option for Reducing HIV in the UK.(PROUD) | Phase 4 | Completed | 544 | MRC Clinical Trials Unit | 2012-10 – 2016-10 |
+| [NCT00549198](https://clinicaltrials.gov/study/NCT00549198) | KIVEXA Vs TRUVADA, Both Administered With Efavirenz, In ART-Naive Subjects | Phase 4 | Completed | 392 | GSK Investigational Site | 2007-06 – 2009-12 |
+| [NCT01332227](https://clinicaltrials.gov/study/NCT01332227) | Atazanavir/Ritonavir, Once Daily + Raltegravir, Twice Daily, Switch Study in HIV-1-Infected Patients | Phase 4 | Completed | 132 | Local Institution | 2011-10 – 2014-02 |
+| [NCT02285374](https://clinicaltrials.gov/study/NCT02285374) | Efavirenz to Dolutegravir Switch in Patients With CNS Toxicity | Phase 4 | Unknown | 40 | Chelsea and Westminster Hospital | 2014-11 – 2015-12 |
+| [NCT01335620](https://clinicaltrials.gov/study/NCT01335620) | The Safety, Pharmacokinetic Profile and Efficacy of Raltegravir in HIV-infected Patients at Least 60 Years of Age | Phase 4 | Completed | 19 | Chelsea & Westminster Hospital NHS Trust · Imperial College Healthcare NHS Trust | 2011-04 – 2012-12 |
+| [NCT00272779](https://clinicaltrials.gov/study/NCT00272779) | BMS-Reyataz Study in Treatment in Naive Subjects to Compare the Efficacy and Safety Between Boosted Reyataz and Kaletra When in Combination With Fixed… | Phase 3 | Completed | 1057 | Local Institution | 2005-11 – 2008-10 |
+| [NCT01345630](https://clinicaltrials.gov/study/NCT01345630) | Comparative Trial Of Maraviroc Versus Emtricitabine/Tenofovir Both With Darunavir/Ritonavir In Antiretroviral-Naive Patients Infected With CCR5 Tropic… | Phase 3 | Terminated | 813 | Dept of Sexual Health & HIV Medicine · HIV Research Department, Elton John Centre · Regional Infectious Diseases Unit and 6 more site(s) | 2011-09 – 2014-01 |
+| [NCT01066962](https://clinicaltrials.gov/study/NCT01066962) | Study of Darunavir/r + Tenofovir/Emtricitabine vs. Darunavir/r + Raltegravir in HIV-infected Antiretroviral naïve Subjects | Phase 3 | Completed | 800 | Royal Bournemouth Hospital · Southmead Hospital · Western General Hospital and 5 more site(s) | 2010-08 – 2013-10 |
+| [NCT02431247](https://clinicaltrials.gov/study/NCT02431247) | A Study to Evaluate Efficacy and Safety of Darunavir/Cobicistat/Emtricitabine/Tenofovir Alafenamide (D/C/F/TAF) Fixed Dose Combination (FDC) Versus a… | Phase 3 | Completed | 725 | Brighton · Bristol · London | 2015-07-06 – 2020-09-30 |
+| [NCT02831764](https://clinicaltrials.gov/study/NCT02831764) | An Efficacy, Safety, and Tolerability Study Comparing Dolutegravir (DTG) Plus Lamivudine (3TC) With Dolutegravir Plus Tenofovir/Emtricitabine in Treat… | Phase 3 | Completed | 722 | GSK Investigational Site | 2016-07-18 – 2022-06-29 |
+| [NCT02831673](https://clinicaltrials.gov/study/NCT02831673) | An Efficacy, Safety, and Tolerability Study Comparing Dolutegravir Plus Lamivudine With Dolutegravir Plus Tenofovir/Emtricitabine in Treatment naïve H… | Phase 3 | Completed | 719 | GSK Investigational Site | 2016-07-21 – 2022-08-15 |
+| [NCT01910402](https://clinicaltrials.gov/study/NCT01910402) | A Study to Determine Safety and Efficacy of Dolutegravir/Abacavir/Lamivudine (DTG/ABC/3TC) in Human Immunodeficiency Virus (HIV)-1 Infected Antiretrov… | Phase 3 | Completed | 499 | GSK Investigational Site | 2013-08-22 – 2022-08-18 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]United Kingdom AND AREA[StudyType]INTERVENTIONAL). 19 record(s) found; 12 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end uk-lt-20261225-emtricitabine-1 -->
+
 ## UK Market Information
 
 <!-- licenses:begin -->
@@ -126,6 +151,29 @@ BNF classification and NICE appraisal details were not available in the data com
 > **Review correction (2026-11-24)**: Originally stated: "The record is a single-ingredient product with valid status. BNF classification and NICE appraisal details were not available in the data compiled for this report." Removed: it treated BNF prescribing codes as MHRA licences or stated a licence status or count; this site's market data is the NHSBSA BNF prescribing code list, rebuilt by ingredient on 2026-11-06, which lists NHS prescribing codes and does not include MHRA licence status. The Quick Overview and the BNF code table under UK Market Information show the current number of BNF presentation codes. Source: [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification).
 
 <!-- review:end uk-lic-20261106-emtricitabine-1 -->
+
+<!-- review:begin uk-lf-20261225-emtricitabine-1 -->
+
+## NHS BNF Prescribing Code Facts for the UK
+
+This table is generated by a program from the NHSBSA BNF prescribing code data used in this report. For Emtricitabine the data hold 32 BNF presentation code(s). These are NHS prescribing codes, not MHRA PL licences: the BNF list carries no licence status, so every code in the data is counted. The values in the «Value» column are copied from the BNF wording.
+
+| Category | Value (BNF wording) | BNF presentation codes |
+|------|------|------|
+| BNF chapter | Infections | 32 |
+| Single ingredient or combination | Combination product | 30 |
+| Single ingredient or combination | Single ingredient | 2 |
+| BNF product | Emtricitabine | 2 |
+| BNF product | Bictegravir/emtricitabine/tenofovir alafenamide | 2 |
+| BNF product | Biktarvy | 2 |
+| BNF product | Descovy | 2 |
+| BNF product | Elvitegravir/Cobicistat/Emtricitabine/Tenofovir alafenamide | 2 |
+| BNF product | Emtricitabine/tenofovir alafenamide | 2 |
+| BNF product | 17 further value(s) | 20 |
+
+Source: NHSBSA BNF presentation codes as held in the data used for this report; counted over 32 code(s) for the UK. The program recalculates the table whenever the BNF data change. Accessed 2026-12-25
+
+<!-- review:end uk-lf-20261225-emtricitabine-1 -->
 
 ## Safety Considerations
 
@@ -170,6 +218,8 @@ Below is the review log for this page: statements checked against the official d
 | 2026-11-24 | Removed: "The record is a single-ingredient product with valid status" | Corrected (revised 2026-11-24; earlier version kept in the record) | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Emtriva (emtricitabine) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d6599395-3944-44f9-97f2-e0424c6b6a1f) |
 | 2026-11-24 | Corrected: "&#124; Original Indication &#124; HIV infectious disease; AIDS (the UK authorisation record has no indication text) &#124;" | Corrected | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
+| 2026-12-25 | NHS BNF prescribing code facts for the UK (counted over 32 presentation code(s)) | Added a sourced section | [NHSBSA — BNF prescribing code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-snomed-mapping) |
+| 2026-12-25 | Registered trials in the United Kingdom: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -85,6 +85,31 @@ Currently no related clinical trials registered.
 | [25855689](https://pubmed.ncbi.nlm.nih.gov/25855689/) | 2016 | Cohort (veterinary) | Journal of Feline Medicine and Surgery | Long-term (5–6 years) antiretroviral therapy follow-up in FIV-infected cats, starting with zidovudine |
 | [11684314](https://pubmed.ncbi.nlm.nih.gov/11684314/) | 2002 | Preclinical | Antiviral Research | Combined zidovudine, lamivudine and abacavir suppressed in vitro FIV replication; FIV is a recognised animal model for HIV |
 
+<!-- review:begin uk-lt-20261225-lamivudine-1 -->
+
+## Registered Clinical Trials in the United Kingdom
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Lamivudine as an intervention and have at least one trial site in the United Kingdom. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in the United Kingdom. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in the UK | Period |
+|------|------|------|------|------|------|------|
+| [NCT00549198](https://clinicaltrials.gov/study/NCT00549198) | KIVEXA Vs TRUVADA, Both Administered With Efavirenz, In ART-Naive Subjects | Phase 4 | Completed | 392 | GSK Investigational Site | 2007-06 – 2009-12 |
+| [NCT02246998](https://clinicaltrials.gov/study/NCT02246998) | Renal Effect of Stribild or Other Tenofovir DF-containing Regimens Compared to Ritonavir-boosted Atazanavir Plus Abacavir/Lamivudine in Antiretroviral… | Phase 4 | Completed | 72 | Birmingham · Bournemouth · Brighton and 7 more site(s) | 2014-12-15 – 2016-02-17 |
+| [NCT00122226](https://clinicaltrials.gov/study/NCT00122226) | MEDICLAS Study (Metabolic Effects of Different Classes of AntiretroviralS) | Phase 4 | Unknown | 50 | Royal Free Hospital | 2003-01 – 2008-07 |
+| [NCT03205566](https://clinicaltrials.gov/study/NCT03205566) | Time to Protection and Adherence Requirements of Raltegravir With or Without Lamivudine in Protection From HIV Infection | Phase 4 | Completed | 38 | Harrison Wing, Guy's Hospital | 2017-09-19 – 2018-09-24 |
+| [NCT00098293](https://clinicaltrials.gov/study/NCT00098293) | Trial of Maraviroc (UK-427,857) in Combination With Zidovudine/Lamivudine Versus Efavirenz in Combination With Zidovudine/Lamivudine | Phase 3 | Completed | 916 | Pfizer Investigational Site | 2004-11 – 2012-12 |
+| [NCT01263015](https://clinicaltrials.gov/study/NCT01263015) | A Trial Comparing GSK1349572 50mg Plus Abacavir/Lamivudine Once Daily to Atripla (Also Called The SINGLE Trial) | Phase 3 | Completed | 844 | GSK Investigational Site | 2011-02-01 – 2015-12-03 |
+| [NCT00002378](https://clinicaltrials.gov/study/NCT00002378) | A Comparison of Three Anti-HIV Drug Combinations Containing Saquinavir Soft Gelatin Capsules Used in HIV-1 Infected Patients | Phase 3 | Completed | 825 | Royal Liverpool Univ Hosp | – |
+| [NCT03446573](https://clinicaltrials.gov/study/NCT03446573) | Switch Study to Evaluate Dolutegravir Plus Lamivudine in Virologically Suppressed Human Immunodeficiency Virus Type 1 Positive Adults (TANGO) | Phase 3 | Completed | 743 | GSK Investigational Site | 2018-01-18 – 2022-05-03 |
+| [NCT02831764](https://clinicaltrials.gov/study/NCT02831764) | An Efficacy, Safety, and Tolerability Study Comparing Dolutegravir (DTG) Plus Lamivudine (3TC) With Dolutegravir Plus Tenofovir/Emtricitabine in Treat… | Phase 3 | Completed | 722 | GSK Investigational Site | 2016-07-18 – 2022-06-29 |
+| [NCT02831673](https://clinicaltrials.gov/study/NCT02831673) | An Efficacy, Safety, and Tolerability Study Comparing Dolutegravir Plus Lamivudine With Dolutegravir Plus Tenofovir/Emtricitabine in Treatment naïve H… | Phase 3 | Completed | 719 | GSK Investigational Site | 2016-07-21 – 2022-08-15 |
+| [NCT00004583](https://clinicaltrials.gov/study/NCT00004583) | A Phase III Study Comparing Two Different Anti-HIV Drug Combinations in HIV-Positive Patients Without Previous Anti-HIV Drug Therapy | Phase 3 | Completed | 660 | Brighton Gen Hosp · Imperial College School of Medicine · Royal Free Hosp | 1999-03 |
+| [NCT02607930](https://clinicaltrials.gov/study/NCT02607930) | Study to Evaluate the Safety and Efficacy of Bictegravir/Emtricitabine/Tenofovir Alafenamide Versus Abacavir/Dolutegravir/Lamivudine in Human Immunode… | Phase 3 | Completed | 631 | University Hospitals Birmingham NHS Foundation Trust · Brighton and Sussex University Hospitals NHS Trust · Barts Health NHS Trust, Royal London Hospital, Ambrose King Centre and 5 more site(s) | 2015-11-13 – 2021-07-02 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]United Kingdom AND AREA[StudyType]INTERVENTIONAL). 36 record(s) found; 12 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end uk-lt-20261225-lamivudine-1 -->
+
 ## UK Market Information
 
 <!-- licenses:begin -->
@@ -115,6 +140,29 @@ Currently no related clinical trials registered.
 Showing 20 of 25 BNF presentation codes. Source: NHSBSA BNF code information (NHS prescribing codes). These are not MHRA licences, and MHRA licence status is not included in this data.
 
 <!-- licenses:end -->
+
+<!-- review:begin uk-lf-20261225-lamivudine-1 -->
+
+## NHS BNF Prescribing Code Facts for the UK
+
+This table is generated by a program from the NHSBSA BNF prescribing code data used in this report. For Lamivudine the data hold 25 BNF presentation code(s). These are NHS prescribing codes, not MHRA PL licences: the BNF list carries no licence status, so every code in the data is counted. The values in the «Value» column are copied from the BNF wording.
+
+| Category | Value (BNF wording) | BNF presentation codes |
+|------|------|------|
+| BNF chapter | Infections | 25 |
+| Single ingredient or combination | Combination product | 20 |
+| Single ingredient or combination | Single ingredient | 5 |
+| BNF product | Lamivudine | 5 |
+| BNF product | Epivir | 3 |
+| BNF product | Dolutegravir/Abacavir/Lamivudine | 2 |
+| BNF product | Triumeq | 2 |
+| BNF product | Zeffix | 2 |
+| BNF product | Abacavir/lamivudine/zidovudine | 1 |
+| BNF product | 10 further value(s) | 10 |
+
+Source: NHSBSA BNF presentation codes as held in the data used for this report; counted over 25 code(s) for the UK. The program recalculates the table whenever the BNF data change. Accessed 2026-12-25
+
+<!-- review:end uk-lf-20261225-lamivudine-1 -->
 
 ## Cytotoxicity
 
@@ -173,6 +221,8 @@ Below is the review log for this page: statements checked against the official d
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Epivir (lamivudine) prescribing information, ViiV Healthcare Company](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=89226149-47fa-4f7d-bb1f-1aa7034486b8) |
 | 2026-11-24 | Corrected: "&#124; Original Indication &#124; Chronic hepatitis B virus infection; HIV infection; AIDS (the UK licence record contains no indication text) &#124;" | Corrected | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
 | 2026-11-24 | Corrected: "Approved indication text and licence details for the UK product, plus SmPC warnings and contraindications" | Corrected | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
+| 2026-12-25 | NHS BNF prescribing code facts for the UK (counted over 25 presentation code(s)) | Added a sourced section | [NHSBSA — BNF prescribing code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-snomed-mapping) |
+| 2026-12-25 | Registered trials in the United Kingdom: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -91,6 +91,31 @@ One limitation is that topotecan is a substrate of the efflux transporter BCRP/A
 | [15836850](https://pubmed.ncbi.nlm.nih.gov/15836850/) | 2005 | Preclinical | J Surg Res | Quercetin effect on topotecan cytotoxicity in breast cancer cell lines. |
 | [39013199](https://pubmed.ncbi.nlm.nih.gov/39013199/) | 2024 | Expert consensus | Rev Colomb Obstet Ginecol | Management of advanced epithelial ovarian cancer (original-indication context). |
 
+<!-- review:begin uk-lt-20261225-topotecan-1 -->
+
+## Registered Clinical Trials in the United Kingdom
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Topotecan as an intervention and have at least one trial site in the United Kingdom. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in the United Kingdom. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in the UK | Period |
+|------|------|------|------|------|------|------|
+| [NCT07213804](https://clinicaltrials.gov/study/NCT07213804) | A Three-Part Phase 3 Study of Sofetabart Mipitecan in Participants With Platinum-Resistant (Part A) and Platinum-Sensitive (Parts B and C) Ovarian Can… | Phase 3 | Recruiting | 1630 | Royal United Hospitals NHS Foundation Trust · St James's University Hospital · Royal Marsden Hospital (Sutton) and 3 more site(s) | 2025-10-22 – 2031-08 |
+| [NCT07218809](https://clinicaltrials.gov/study/NCT07218809) | AZD5335 vs. Mirvetuximab Soravtansine in FRα-high and AZD5335 vs. Chemotherapy in FRα-low Platinum-resistant Ovarian Cancer | Phase 3 | Recruiting | 1100 | Research Site | 2025-12-29 – 2029-12-27 |
+| [NCT06161025](https://clinicaltrials.gov/study/NCT06161025) | A Study of Raludotatug Deruxtecan (R-DXd) in Subjects With Platinum-resistant, High-grade Ovarian, Primary Peritoneal, or Fallopian Tube Cancer | Phase 2/3 | Recruiting | 920 | Royal United Hospital · Beatson West of Scotland Cancer Centre · Churchill Hospital and 2 more site(s) | 2024-02-27 – 2030-04-30 |
+| [NCT00043927](https://clinicaltrials.gov/study/NCT00043927) | Extensive Small Cell Lung Cancer Treatment Using An Investigational Drug Plus Chemotherapy In Chemotherapy-Naive Adults | Phase 3 | Completed | 760 | GSK Clinical Trials Call Center | 2001-04 |
+| [NCT00049998](https://clinicaltrials.gov/study/NCT00049998) | Oral Topotecan Versus Intravenous Docetaxel In Pretreated, Advanced Non-Small Cell Lung Cancer | Phase 3 | Completed | 760 | GSK Investigational Site | 2001-10 |
+| [NCT05153239](https://clinicaltrials.gov/study/NCT05153239) | Clinical Trial of Lurbinectedin as Single-agent or in Combination With Irinotecan Versus Topotecan or Irinotecan in Patients With Relapsed Small-cell… | Phase 3 | Completed | 705 | Belfast Health and Social Care Trust · The Princess Alexandra Hospital · Guys and St Thomas NHS Foundation Trust and 4 more site(s) | 2022-07-22 – 2026-04-10 |
+| [NCT06801834](https://clinicaltrials.gov/study/NCT06801834) | Study of Sacituzumab Govitecan Versus Standard of Care in Participants With Previously Treated Extensive Stage Small Cell Lung Cancer | Phase 3 | Recruiting | 695 | The Christie NHS Foundation Trust | 2025-04-04 – 2029-10 |
+| [NCT06459180](https://clinicaltrials.gov/study/NCT06459180) | A Study to Compare Sacituzumab Tirumotecan (MK-2870) Monotherapy Versus Treatment of Physician's Choice as Second-line Treatment for Participants With… | Phase 3 | Active Not Recruiting | 686 | ROYAL MARSDEN HOSPITAL (CHELSEA)-Gynaecology Research Centre ( Site 2807) · Royal Marsden Hospital (Sutton)-Gynaecology Unit ( Site 2801) · Gartnavel General Hospital-Clinical Trials Unit ( Site 2800) and 3 more site(s) | 2024-07-24 – 2028-06-15 |
+| [NCT00547651](https://clinicaltrials.gov/study/NCT00547651) | AMR PH GL 2007 CL001 Phase 3 Trial in Patients With Small Cell Lung Cancer After Failure of First-Line Chemotherapy | Phase 3 | Completed | 637 | Edinburgh Cancer Research Centre · Beatson West of Scotland Cancer Centre · Christie Hospital NHS Foundation Trust and 1 more site(s) | 2007-09-01 – 2011-05-01 |
+| [NCT02566993](https://clinicaltrials.gov/study/NCT02566993) | Clinical Trial of Lurbinectedin (PM01183)/Doxorubicin Versus CAV or Topotecan as Treatment in Patients With Small-Cell Lung Cancer | Phase 3 | Completed | 613 | The Christie NHS Fundation Trust · The Clatterbridge Cancer Centre NHS Foundation Trust · Bristol Cancer Institute, UHB NHS Foundation Trust and 3 more site(s) | 2016-08-30 – 2020-02-24 |
+| [NCT00379457](https://clinicaltrials.gov/study/NCT00379457) | Combination Chemotherapy in Treating Young Patients With Nonmetastatic Rhabdomyosarcoma | Phase 3 | Unknown | 600 | Birmingham Children's Hospital · Institute of Child Health at University of Bristol · Addenbrooke's Hospital and 16 more site(s) | 2006-06 |
+| [NCT02481830](https://clinicaltrials.gov/study/NCT02481830) | Effectiveness Study of Nivolumab Compared to Chemotherapy in Patients With Relapsed Small-cell Lung Cancer | Phase 3 | Completed | 569 | Local Institution - 0157 · Local Institution - 0082 · Local Institution - 0083 and 2 more site(s) | 2015-09-14 – 2022-08-30 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]United Kingdom AND AREA[StudyType]INTERVENTIONAL). 41 record(s) found; 12 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end uk-lt-20261225-topotecan-1 -->
+
 ## UK Market Information
 
 <!-- licenses:begin -->
@@ -121,6 +146,25 @@ NICE appraisal status and the BNF classification should be checked directly.
 > **Review correction (2026-11-24)**: Originally stated: "This is a single valid single-ingredient product record, and the licence record provides no dosage form or indication text. NICE appraisal status and the BNF classification should be checked directly." Removed: it treated BNF prescribing codes as MHRA licences or stated a licence status or count; this site's market data is the NHSBSA BNF prescribing code list, rebuilt by ingredient on 2026-11-06, which lists NHS prescribing codes and does not include MHRA licence status. The Quick Overview and the BNF code table under UK Market Information show the current number of BNF presentation codes. Source: [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification).
 
 <!-- review:end uk-lic-20261106-topotecan-1 -->
+
+<!-- review:begin uk-lf-20261225-topotecan-1 -->
+
+## NHS BNF Prescribing Code Facts for the UK
+
+This table is generated by a program from the NHSBSA BNF prescribing code data used in this report. For Topotecan the data hold 12 BNF presentation code(s). These are NHS prescribing codes, not MHRA PL licences: the BNF list carries no licence status, so every code in the data is counted. The values in the «Value» column are copied from the BNF wording.
+
+| Category | Value (BNF wording) | BNF presentation codes |
+|------|------|------|
+| BNF chapter | Malignant Disease and Immunosuppression | 12 |
+| Single ingredient or combination | Single ingredient | 6 |
+| Single ingredient or combination | Combination product | 6 |
+| BNF product | Topotecan | 6 |
+| BNF product | Hycamtin | 4 |
+| BNF product | Potactasol | 2 |
+
+Source: NHSBSA BNF presentation codes as held in the data used for this report; counted over 12 code(s) for the UK. The program recalculates the table whenever the BNF data change. Accessed 2026-12-25
+
+<!-- review:end uk-lf-20261225-topotecan-1 -->
 
 ## Cytotoxicity
 
@@ -174,6 +218,8 @@ Below is the review log for this page: statements checked against the official d
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Hycamtin (topotecan) prescribing information, Sandoz Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b23b46f5-c276-47f5-8bbd-940680b3f579) |
 | 2026-11-24 | Corrected: "&#124; Original Indication &#124; Ovarian cancer (the UK licence record contains no indication text) &#124;" | Corrected | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
 | 2026-11-24 | Corrected: "The full SmPC warnings and contraindications and the licence indication text for the UK product, which are missing from the compiled data" | Corrected | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
+| 2026-12-25 | NHS BNF prescribing code facts for the UK (counted over 12 presentation code(s)) | Added a sourced section | [NHSBSA — BNF prescribing code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-snomed-mapping) |
+| 2026-12-25 | Registered trials in the United Kingdom: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

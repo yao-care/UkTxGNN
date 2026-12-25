@@ -83,6 +83,31 @@ Only one report (a single case of spinal myxopapillary ependymoma) is close to t
 
 ---
 
+<!-- review:begin uk-lt-20261225-temozolomide-1 -->
+
+## Registered Clinical Trials in the United Kingdom
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Temozolomide as an intervention and have at least one trial site in the United Kingdom. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in the United Kingdom. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in the UK | Period |
+|------|------|------|------|------|------|------|
+| [NCT00943826](https://clinicaltrials.gov/study/NCT00943826) | A Study of Bevacizumab (Avastin®) in Combination With Temozolomide and Radiotherapy in Participants With Newly Diagnosed Glioblastoma | Phase 3 | Completed | 921 | Queen Elizabeth Medical Centre; Neurosurgery · Bristol Haematology and Oncology Centre · The Royal Marsden NHS Foundation Trust; Oncology and 6 more site(s) | 2009-06-29 – 2015-09-09 |
+| [NCT04221035](https://clinicaltrials.gov/study/NCT04221035) | High-Risk Neuroblastoma Study 2 of SIOP-Europa-Neuroblastoma (SIOPEN) | Phase 3 | Recruiting | 800 | Royal Aberdeen Children's Hospital · Royal Belfast Hospital for Sick Children · Birmingham children's Hospital and 15 more site(s) | 2019-11-05 – 2032-11 |
+| [NCT00626990](https://clinicaltrials.gov/study/NCT00626990) | Phase III Trial of Anaplastic Glioma Without 1p/19q Loss of Heterozygosity (LOH) | Phase 3 | Active Not Recruiting | 751 | University Hospitals Bristol NHS Foundation Trust - Bristol Haematology And Oncology Centre · Addenbrookes Hospital · Cheltenham General Hospital and 9 more site(s) | 2007-12 – 2029-12 |
+| [NCT03345095](https://clinicaltrials.gov/study/NCT03345095) | A Phase III Trial of With Marizomib in Patients With Newly Diagnosed Glioblastoma | Phase 3 | Completed | 749 | NHS Lothian - Western General Hospital · Guy's and St Thomas' NHS - Guy s and St Thomas' NHS - Guy's Hospital · Sheffield Teaching Hospitals NHS Foundation Trust - Weston Park Hospital | 2018-07-26 – 2023-06-30 |
+| [NCT01480479](https://clinicaltrials.gov/study/NCT01480479) | Phase III Study of Rindopepimut/GM-CSF in Patients With Newly Diagnosed Glioblastoma | Phase 3 | Completed | 745 | Royal Marsden NHS Foundation Trust · The Bristol Haematology and Oncology Centre · Edinburgh Cancer Centre Western General Hospital and 3 more site(s) | 2011-11 – 2016-11 |
+| [NCT06556563](https://clinicaltrials.gov/study/NCT06556563) | EF-41/KEYNOTE D58: Phase 3 Study of Optune Concomitant With Temozolomide Plus Pembrolizumab in Newly Diagnosed Glioblastoma | Phase 3 | Active Not Recruiting | 741 | Charing Cross Hospital · Mount Vernon Cancer Centre · Queen Elizabeth and 8 more site(s) | 2025-02-03 – 2029-04 |
+| [NCT02667587](https://clinicaltrials.gov/study/NCT02667587) | An Investigational Immuno-therapy Study of Temozolomide Plus Radiation Therapy With Nivolumab or Placebo, for Newly Diagnosed Patients With Glioblasto… | Phase 3 | Completed | 716 | Local Institution - 0066 · Local Institution - 0119 · Local Institution - 0068 and 1 more site(s) | 2016-05-09 – 2024-04-09 |
+| [NCT00182819](https://clinicaltrials.gov/study/NCT00182819) | Radiation Therapy or Temozolomide in Treating Patients With Gliomas | Phase 3 | Completed | 709 | University Hospitals Bristol NHS Foundation Trust - Bristol Haematology And Oncology Centre · Clatterbridge Centre for Oncology · Addenbrooke's Hospital and 12 more site(s) | 2005-07 – 2014-05 |
+| [NCT02573324](https://clinicaltrials.gov/study/NCT02573324) | A Study of ABT-414 in Participants With Newly Diagnosed Glioblastoma (GBM) With Epidermal Growth Factor Receptor (EGFR) Amplification | Phase 3 | Completed | 691 | Guys and St Thomas NHS Foundation Trust /ID# 142652 · University Hospitals Birmingham NHS Foundation Trust /ID# 154592 · Velindre University NHS Trust /ID# 141996 and 6 more site(s) | 2015-01-04 – 2022-04-04 |
+| [NCT00257205](https://clinicaltrials.gov/study/NCT00257205) | CP-675,206 Versus Either Dacarbazine Or Temozolomide In Patients Without Prior Therapy | Phase 3 | Completed | 655 | Research Site | 2006-03 – 2010-08 |
+| [NCT02617589](https://clinicaltrials.gov/study/NCT02617589) | An Investigational Immuno-therapy Study of Nivolumab Compared to Temozolomide, Each Given With Radiation Therapy, for Newly-diagnosed Patients With Gl… | Phase 3 | Completed | 560 | University College Hospital · Christie Hospital Nhs Found. Trust · Royal Marsden Hospital and 1 more site(s) | 2016-03-01 – 2022-03-04 |
+| [NCT00052455](https://clinicaltrials.gov/study/NCT00052455) | Temozolomide Compared to Procarbazine, Lomustine, and Vincristine in Treating Patients With Recurrent Malignant Glioma | Phase 3 | Completed | 500 | Medical Research Council Clinical Trials Unit | 2002-10 – 2010-09 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]United Kingdom AND AREA[StudyType]INTERVENTIONAL). 65 record(s) found; 12 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end uk-lt-20261225-temozolomide-1 -->
+
 ## UK Market Information
 
 <!-- licenses:begin -->
@@ -121,6 +146,25 @@ No approved indication text is available in the data compiled, so the original i
 <!-- review:end uk-lic-20261106-temozolomide-1 -->
 
 ---
+
+<!-- review:begin uk-lf-20261225-temozolomide-1 -->
+
+## NHS BNF Prescribing Code Facts for the UK
+
+This table is generated by a program from the NHSBSA BNF prescribing code data used in this report. For Temozolomide the data hold 18 BNF presentation code(s). These are NHS prescribing codes, not MHRA PL licences: the BNF list carries no licence status, so every code in the data is counted. The values in the «Value» column are copied from the BNF wording.
+
+| Category | Value (BNF wording) | BNF presentation codes |
+|------|------|------|
+| BNF chapter | Malignant Disease and Immunosuppression | 18 |
+| Single ingredient or combination | Combination product | 12 |
+| Single ingredient or combination | Single ingredient | 6 |
+| BNF product | Temozolomide | 6 |
+| BNF product | Temodal | 6 |
+| BNF product | Temomedac | 6 |
+
+Source: NHSBSA BNF presentation codes as held in the data used for this report; counted over 18 code(s) for the UK. The program recalculates the table whenever the BNF data change. Accessed 2026-12-25
+
+<!-- review:end uk-lf-20261225-temozolomide-1 -->
 
 ## Cytotoxicity
 
@@ -173,6 +217,8 @@ Below is the review log for this page: statements checked against the official d
 | 2026-11-24 | Removed: "The list contains one single-ingredient authorisation record, and it is complete" | Corrected (revised 2026-11-24; earlier version kept in the record) | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
 | 2026-11-20 | "Detailed mechanism of action data are not available in the data compiled for this report, so this description is based on general pharmacological knowledge" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-11-20; earlier version kept in the record) | [DailyMed: Temodar (temozolomide) prescribing information, Merck Sharp & Dohme LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=046a9011-3911-4d3f-a15f-fbb56d5aad56) |
 | 2026-11-24 | Corrected: "Licence indication text and SmPC warnings and contraindications for the UK product" | Corrected | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
+| 2026-12-25 | NHS BNF prescribing code facts for the UK (counted over 18 presentation code(s)) | Added a sourced section | [NHSBSA — BNF prescribing code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-snomed-mapping) |
+| 2026-12-25 | Registered trials in the United Kingdom: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

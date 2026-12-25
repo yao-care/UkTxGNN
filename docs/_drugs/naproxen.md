@@ -72,6 +72,31 @@ Currently no related clinical trials registered.
 
 Currently no related literature available.
 
+<!-- review:begin uk-lt-20261225-naproxen-1 -->
+
+## Registered Clinical Trials in the United Kingdom
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Naproxen as an intervention and have at least one trial site in the United Kingdom. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in the United Kingdom. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in the UK | Period |
+|------|------|------|------|------|------|------|
+| [NCT01994226](https://clinicaltrials.gov/study/NCT01994226) | Colchicine Or Naproxen Treatment for ACute gouT | Phase 4 | Completed | 399 | Keele University | 2014-01 – 2016-03 |
+| [NCT03161093](https://clinicaltrials.gov/study/NCT03161093) | A Study to Determine the Safety and the Efficacy of Fasinumab Compared to Placebo and Naproxen for Treatment of Adults With Pain From Osteoarthritis o… | Phase 3 | Completed | 3307 | Synexus Thames Valley Clinical Research Centre · Synexus Scotland Clinical Research Centre · Synexus Lancashire Clinical Research Centre and 9 more site(s) | 2017-08-17 – 2021-08-27 |
+| [NCT00279747](https://clinicaltrials.gov/study/NCT00279747) | A One Year Double-blind Trial to Investigate the Efficacy and Safety of Meloxicam Oral Suspension in Juvenile Rheumatoid Arthritis (JRA/JIA) | Phase 3 | Completed | 226 | Dept. of Child Health · Booth Hall Childrens Hospital · Paediatric Department | 2000-09 – 2003-01 |
+| [NCT02611466](https://clinicaltrials.gov/study/NCT02611466) | A Study to Assess the Analgesic Efficacy of ASP7962 in Patients With Pain Due to Osteoarthritis of the Knee | Phase 2 | Completed | 215 | Site GB44006 · Site GB44011 · Site GB44010 and 1 more site(s) | 2016-02-16 – 2017-09-29 |
+| [NCT01231490](https://clinicaltrials.gov/study/NCT01231490) | Acute Osteoarthritis Experimental Model Study. | Phase 2 | Completed | 53 | GSK Investigational Site | 2008-09 – 2009-03 |
+| [NCT03949673](https://clinicaltrials.gov/study/NCT03949673) | Study to Evaluate Arthroplasty Specimens for Osteoarthritis of the Knee and Hip | Phase 2 | Terminated | 23 | Regeneron Research Site | 2019-04-08 – 2020-08-25 |
+| [NCT02108548](https://clinicaltrials.gov/study/NCT02108548) | A Study to Assess the Safety and Tolerability, Including Gastrointestinal Safety, Pharmacokinetics and Pharmacodynamics of ASP7657 in Caucasian Health… | Phase 1 | Terminated | 89 | Parexel Early Phase Clinical Unit | 2014-04 – 2015-03 |
+| [NCT01331993](https://clinicaltrials.gov/study/NCT01331993) | A Bioequivalence Study to Compare VIMOVO Manufactured at AstraZenca AB to VIMOVO Manufactured by Patheon Pharmaceuticals and Marketed Enteric-coated N… | Phase 1 | Completed | 36 | Research Site | 2011-09 – 2011-10 |
+| [NCT00830050](https://clinicaltrials.gov/study/NCT00830050) | Brain Imaging To Examine The Effect Of Naproxen In Hand Osteoarthritis Patients | Early Phase 1 | Completed | 24 | Pfizer Investigational Site | 2010-07 – 2010-12 |
+| [NCT00945178](https://clinicaltrials.gov/study/NCT00945178) | Double-blind Placebo-controlled 2-part Study Assessing the Safety, Tolerability and PK of AZD1386 in Healthy Volunteers | Phase 1 | Terminated | 11 | Research Site | 2009-08 – 2009-09 |
+| [NCT02351024](https://clinicaltrials.gov/study/NCT02351024) | Phase I Study PK Study With OXP005 and Naprosyn | Phase 1 | Completed | – | Quotient Clinical Ltd | 2015-02 – 2015-03 |
+| [NCT02408978](https://clinicaltrials.gov/study/NCT02408978) | Pilot Study of OXP005 to Assess Gastroduodenal Irritation | Phase 1 | Completed | – | Quotient Clinical Ltd | 2015-05 – 2015-06 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]United Kingdom AND AREA[StudyType]INTERVENTIONAL). 12 record(s) found; 12 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end uk-lt-20261225-naproxen-1 -->
+
 ## UK Market Information
 
 <!-- licenses:begin -->
@@ -110,6 +135,30 @@ Please verify the authorisation details against the MHRA register and the BNF.
 > **Review correction (2026-11-24)**: Originally stated: "One valid single-ingredient authorisation is recorded. Please verify the authorisation details against the MHRA register and the BNF." Removed: it treated BNF prescribing codes as MHRA licences or stated a licence status or count; this site's market data is the NHSBSA BNF prescribing code list, rebuilt by ingredient on 2026-11-06, which lists NHS prescribing codes and does not include MHRA licence status. The Quick Overview and the BNF code table under UK Market Information show the current number of BNF presentation codes. Source: [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification).
 
 <!-- review:end uk-lic-20261106-naproxen-1 -->
+
+<!-- review:begin uk-lf-20261225-naproxen-1 -->
+
+## NHS BNF Prescribing Code Facts for the UK
+
+This table is generated by a program from the NHSBSA BNF prescribing code data used in this report. For Naproxen the data hold 53 BNF presentation code(s). These are NHS prescribing codes, not MHRA PL licences: the BNF list carries no licence status, so every code in the data is counted. The values in the «Value» column are copied from the BNF wording.
+
+| Category | Value (BNF wording) | BNF presentation codes |
+|------|------|------|
+| BNF chapter | Musculoskeletal and Joint Diseases | 51 |
+| BNF chapter | Central Nervous System | 2 |
+| Single ingredient or combination | Combination product | 34 |
+| Single ingredient or combination | Single ingredient | 19 |
+| BNF product | Naproxen | 20 |
+| BNF product | Naprosyn | 9 |
+| BNF product | Arthrosin | 4 |
+| BNF product | Nexocin | 3 |
+| BNF product | Nycopren | 2 |
+| BNF product | Naproxen sodium | 1 |
+| BNF product | 14 further value(s) | 14 |
+
+Source: NHSBSA BNF presentation codes as held in the data used for this report; counted over 53 code(s) for the UK. The program recalculates the table whenever the BNF data change. Accessed 2026-12-25
+
+<!-- review:end uk-lf-20261225-naproxen-1 -->
 
 ## Safety Considerations
 
@@ -156,6 +205,8 @@ Below is the review log for this page: statements checked against the official d
 | 2026-11-24 | Removed: "One valid single-ingredient authorisation is recorded" | Corrected (revised 2026-11-24; earlier version kept in the record) | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Naprelan (naproxen sodium) prescribing information, Upsher-Smith Laboratories, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b8a51c9a-488e-4377-a041-436f6a2f8893) |
 | 2026-11-24 | Corrected: "Confirmation of the UK authorisation details (indication text, dosage form, manufacturer) and the label warnings and contraindications from the SmPC and BNF" | Corrected | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
+| 2026-12-25 | NHS BNF prescribing code facts for the UK (counted over 53 presentation code(s)) | Added a sourced section | [NHSBSA — BNF prescribing code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-snomed-mapping) |
+| 2026-12-25 | Registered trials in the United Kingdom: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

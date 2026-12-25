@@ -86,6 +86,31 @@ A further practical advantage is its steroid-sparing profile. Long-term topical 
 | [11770914](https://pubmed.ncbi.nlm.nih.gov/11770914/) | 2001 | Review | Seminars in Cutaneous Medicine and Surgery | Topical immunomodulators explored for psoriasis, seborrheic dermatitis, lichen planus and other diseases. |
 | [20347654](https://pubmed.ncbi.nlm.nih.gov/20347654/) | 2010 | Review | Clinics in Dermatology | Tinea incognito can be masked by topical tacrolimus and mimic seborrheic or atopic dermatitis, so misdiagnosis is a safety point. |
 
+<!-- review:begin uk-lt-20261225-tacrolimus-1 -->
+
+## Registered Clinical Trials in the United Kingdom
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Tacrolimus as an intervention and have at least one trial site in the United Kingdom. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in the United Kingdom. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in the UK | Period |
+|------|------|------|------|------|------|------|
+| [NCT00717470](https://clinicaltrials.gov/study/NCT00717470) | A Study in Kidney Transplant Subjects to Investigate the Optimal Suppression of Immunity to Help Prevent Kidney Rejection | Phase 4 | Completed | 1252 | Birmingham · Glasgow · Leicester and 1 more site(s) | 2008-05-14 – 2010-03-02 |
+| [NCT02498977](https://clinicaltrials.gov/study/NCT02498977) | Liver Immunosuppression Free Trial | Phase 4 | Terminated | 116 | King's College Hospital NHS Foundation Trust · The Newcastle upon Tyne Hospitals NHS Foundation Trust | 2015-10 – 2021-12-31 |
+| [NCT00807144](https://clinicaltrials.gov/study/NCT00807144) | Standard Versus Prolonged-release Tacrolimus Monotherapy After Alemtuzumab Induction in Kidney Transplantation | Phase 4 | Completed | 102 | West London Renal & Transplant Centre, Hammersmith Hospital | 2008-12 – 2012-03 |
+| [NCT01095172](https://clinicaltrials.gov/study/NCT01095172) | RituxiMab INDuction in Renal Transplantation | Phase 4 | Unknown | 100 | South West Transplant Centre · East Kent Hospitals NHS Foundation Trust · Glasgow Renal and Transplant Unit and 3 more site(s) | 2010-11 – 2022-10 |
+| [NCT00938860](https://clinicaltrials.gov/study/NCT00938860) | Sustained Virological Response (SVR) to Antiviral Treatment of Liver Transplant Recipients With Recurrent Hepatitis C | Phase 4 | Completed | 92 | Novartis Investigative Site | 2009-09 – 2013-05 |
+| [NCT03465969](https://clinicaltrials.gov/study/NCT03465969) | A Study to Compare the Finger Prick Whole Blood MITRA Assay Method With the Established Venepuncture Whole Blood Method for Quantitative Determination… | Phase 4 | Completed | 80 | Site UK44002 · Site UK44001 | 2018-03-20 – 2018-09-14 |
+| [NCT00982072](https://clinicaltrials.gov/study/NCT00982072) | Tacrolimus Versus Prednisolone for the Treatment of Minimal Change Disease | Phase 4 | Completed | 52 | Hammersmith Hospital | 2009-12 – 2019-10-10 |
+| [NCT01371331](https://clinicaltrials.gov/study/NCT01371331) | A Study to Determine Pharmacokinetics of Children Receiving Modigraf (Tacrolimus Granules) Following Solid Organ Transplantation | Phase 4 | Completed | 52 | Site 10 · Site 13 | 2011-06-09 – 2015-02-03 |
+| [NCT01371344](https://clinicaltrials.gov/study/NCT01371344) | A Paediatric, Open, Follow up Study With Modigraf Examining Safety and Efficacy in de Novo Allograft Recipients | Phase 4 | Terminated | 47 | Site GB14 Alder Hey Children Hospital · Site GB13 Cent. Manchester Uni. Hospital | 2011-06-24 – 2017-04-02 |
+| [NCT00843856](https://clinicaltrials.gov/study/NCT00843856) | Mycophenolate Mofetil and Tacrolimus Versus Tacrolimus for the Treatment of Idiopathic Membranous Glomerulonephritis | Phase 4 | Completed | 40 | Hammersmith Hospital | 2009-03-03 – 2018-09-18 |
+| [NCT03689075](https://clinicaltrials.gov/study/NCT03689075) | Extended Release Versus Immediate Release Tacrolimus Following Renal Allograft Failure to Reduce Allosensitisation | Phase 4 | Terminated | 35 | Imperial College Healthcare NHS Trust | 2018-11-01 – 2025-02-25 |
+| [NCT04302870](https://clinicaltrials.gov/study/NCT04302870) | Motor Neurone Disease - Systematic Multi-Arm Adaptive Randomised Trial | Phase 2/3 | Recruiting | 1150 | Southern Health and Social Care Trust, Craigavon Area Hospital · Aberdeen Royal Infirmary · University Hospitals of Birmingham NHS Foundation Trust and 19 more site(s) | 2020-02-27 – 2030-12 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]United Kingdom AND AREA[StudyType]INTERVENTIONAL). 48 record(s) found; 12 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end uk-lt-20261225-tacrolimus-1 -->
+
 ## UK Market Information
 
 <!-- licenses:begin -->
@@ -124,6 +149,30 @@ The identifier is also not in the usual MHRA "PL" format, so it should be verifi
 > **Review correction (2026-11-24)**: Originally stated: "Only one authorisation record is present in the data compiled for this report, and its indication text, dosage form and manufacturer are blank. The identifier is also not in the usual MHRA "PL" format, so it should be verified against the MHRA register." Removed: it treated BNF prescribing codes as MHRA licences or stated a licence status or count; this site's market data is the NHSBSA BNF prescribing code list, rebuilt by ingredient on 2026-11-06, which lists NHS prescribing codes and does not include MHRA licence status. The Quick Overview and the BNF code table under UK Market Information show the current number of BNF presentation codes. Source: [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification).
 
 <!-- review:end uk-lic-20261106-tacrolimus-1 -->
+
+<!-- review:begin uk-lf-20261225-tacrolimus-1 -->
+
+## NHS BNF Prescribing Code Facts for the UK
+
+This table is generated by a program from the NHSBSA BNF prescribing code data used in this report. For Tacrolimus the data hold 64 BNF presentation code(s). These are NHS prescribing codes, not MHRA PL licences: the BNF list carries no licence status, so every code in the data is counted. The values in the «Value» column are copied from the BNF wording.
+
+| Category | Value (BNF wording) | BNF presentation codes |
+|------|------|------|
+| BNF chapter | Malignant Disease and Immunosuppression | 60 |
+| BNF chapter | Skin | 4 |
+| Single ingredient or combination | Combination product | 37 |
+| Single ingredient or combination | Single ingredient | 27 |
+| BNF product | Tacrolimus (Systemic) | 25 |
+| BNF product | Adoport | 5 |
+| BNF product | Dailiport | 5 |
+| BNF product | Advagraf | 4 |
+| BNF product | Prograf | 4 |
+| BNF product | Capexion | 3 |
+| BNF product | 7 further value(s) | 18 |
+
+Source: NHSBSA BNF presentation codes as held in the data used for this report; counted over 64 code(s) for the UK. The program recalculates the table whenever the BNF data change. Accessed 2026-12-25
+
+<!-- review:end uk-lf-20261225-tacrolimus-1 -->
 
 ## Safety Considerations
 
@@ -177,6 +226,8 @@ Below is the review log for this page: statements checked against the official d
 | 2026-11-19 | "Detailed mechanism of action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Envarsus Xr (tacrolimus) prescribing information, Veloxis Pharmaceuticals, Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=de2315b0-6344-43ac-9aea-3e3b68d828e7) |
 | 2026-11-24 | Corrected: "Confirmation of the UK licence details (indication, dosage form, authorisation number format) against the MHRA register" | Corrected | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
 | 2026-11-25 | Corrected: "The product is already marketed in the UK for atopic eczema." | Corrected | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
+| 2026-12-25 | NHS BNF prescribing code facts for the UK (counted over 64 presentation code(s)) | Added a sourced section | [NHSBSA — BNF prescribing code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-snomed-mapping) |
+| 2026-12-25 | Registered trials in the United Kingdom: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -77,6 +77,31 @@ None of these publications tests letrozole in nipple carcinoma. They are case re
 | [42305961](https://pubmed.ncbi.nlm.nih.gov/42305961/) | 2026 | Case report | Frontiers in Medicine | Synchronous accessory breast cancer, papillary thyroid carcinoma and nasal papilloma |
 | [42416948](https://pubmed.ncbi.nlm.nih.gov/42416948/) | 2026 | Case report | Cureus | Imaging findings in florid lobular carcinoma in situ |
 
+<!-- review:begin uk-lt-20261225-letrozole-1 -->
+
+## Registered Clinical Trials in the United Kingdom
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Letrozole as an intervention and have at least one trial site in the United Kingdom. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in the United Kingdom. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in the UK | Period |
+|------|------|------|------|------|------|------|
+| [NCT00478504](https://clinicaltrials.gov/study/NCT00478504) | Letrozole Versus Clomifene Citrate for Ovulation Induction | Phase 4 | Completed | 159 | Royal Derby Hospital | 2007-05 – 2014-09 |
+| [NCT00310180](https://clinicaltrials.gov/study/NCT00310180) | Hormone Therapy With or Without Combination Chemotherapy in Treating Women Who Have Undergone Surgery for Node-Negative Breast Cancer (The TAILORx Tri… | Phase 3 | Active Not Recruiting | 10273 | Belfast City Hospital | 2006-04-07 – 2030-09-30 |
+| [NCT05514054](https://clinicaltrials.gov/study/NCT05514054) | A Study of Imlunestrant Versus Standard Endocrine Therapy in Participants With Early Breast Cancer | Phase 3 | Active Not Recruiting | 8000 | Colchester General Hospital · Hairmyres Hospital · Western General Hospital and 10 more site(s) | 2022-10-04 – 2032-03 |
+| [NCT05952557](https://clinicaltrials.gov/study/NCT05952557) | An Adjuvant Endocrine-based Therapy Study of Camizestrant (AZD9833) in ER+/HER2- Early Breast Cancer (CAMBRIA-2) | Phase 3 | Active Not Recruiting | 5511 | Research Site | 2023-10-05 – 2037-05-06 |
+| [NCT00003140](https://clinicaltrials.gov/study/NCT00003140) | Letrozole After Tamoxifen in Treating Women With Breast Cancer | Phase 3 | Completed | 5187 | The Royal Marsden NHS Foundation Trust · Wythenshawe Hospital · Christie's Hospital NHS Trust and 1 more site(s) | 1998-08-24 – 2003-10 |
+| [NCT00553410](https://clinicaltrials.gov/study/NCT00553410) | Letrozole in Preventing Cancer in Postmenopausal Women Who Have Received 4-6 Years of Hormone Therapy for Hormone Receptor-Positive, Lymph Node-Positi… | Phase 3 | Completed | 4884 | Borders General Hospital · Dumfries & Galloway Royal Infirmary | 2007-08 – 2019-05-15 |
+| [NCT06492616](https://clinicaltrials.gov/study/NCT06492616) | A Study of Elacestrant Versus Standard Endocrine Therapy in Women and Men With ER+,HER2-, Early Breast Cancer With High Risk of Recurrence | Phase 3 | Active Not Recruiting | 4556 | Royal Cornwall Hospital (RCH) - Sunrise Centre · University Hospitals Sussex NHS Foundation Trust - Royal Sussex County Hospital · Whittington Health NHS Trust - Whittington Hospital and 13 more site(s) | 2024-09-27 – 2032-10 |
+| [NCT05774951](https://clinicaltrials.gov/study/NCT05774951) | A Study of Camizestrant in ER+/HER2- Early Breast Cancer After at Least 2 Years of Standard Adjuvant Endocrine Therapy | Phase 3 | Recruiting | 4300 | Research Site | 2023-03-31 – 2036-05-29 |
+| [NCT00248170](https://clinicaltrials.gov/study/NCT00248170) | Comparison Trial of Letrozole to Anastrozole in the Adjuvant Treatment of Postmenopausal Women With Hormone Receptor and Node Positive Breast Cancer | Phase 3 | Completed | 4172 | Novartis Investigative Site | 2005-12 – 2014-09 |
+| [NCT02941926](https://clinicaltrials.gov/study/NCT02941926) | Study to Assess the Safety and Efficacy of Ribociclib (LEE011) in Combination With Letrozole for the Treatment of Men and Pre/Postmenopausal Women Wit… | Phase 3 | Completed | 3246 | Novartis Investigative Site | 2016-11-30 – 2022-11-09 |
+| [NCT00754845](https://clinicaltrials.gov/study/NCT00754845) | Letrozole in Breast Cancer Who Have Received 5 Years of Aromatase Inhibitor Therapy | Phase 3 | Completed | 1918 | Wythenshawe Hospital | 2004-11-23 – 2017-04-19 |
+| [NCT00073528](https://clinicaltrials.gov/study/NCT00073528) | Study Comparing Lapatinib (GW572016) And Letrozole Versus Letrozole In Subjects With Advanced Or Metastatic Breast Cancer | Phase 3 | Completed | 1286 | Novartis Investigative Site | 2003-12-09 – 2018-03-22 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]United Kingdom AND AREA[StudyType]INTERVENTIONAL). 53 record(s) found; 12 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end uk-lt-20261225-letrozole-1 -->
+
 ## UK Market Information
 
 <!-- licenses:begin -->
@@ -90,6 +115,24 @@ None of these publications tests letrozole in nipple carcinoma. They are case re
 Source: NHSBSA BNF code information (NHS prescribing codes). These are not MHRA licences, and MHRA licence status is not included in this data.
 
 <!-- licenses:end -->
+
+<!-- review:begin uk-lf-20261225-letrozole-1 -->
+
+## NHS BNF Prescribing Code Facts for the UK
+
+This table is generated by a program from the NHSBSA BNF prescribing code data used in this report. For Letrozole the data hold 3 BNF presentation code(s). These are NHS prescribing codes, not MHRA PL licences: the BNF list carries no licence status, so every code in the data is counted. The values in the «Value» column are copied from the BNF wording.
+
+| Category | Value (BNF wording) | BNF presentation codes |
+|------|------|------|
+| BNF chapter | Malignant Disease and Immunosuppression | 3 |
+| Single ingredient or combination | Single ingredient | 2 |
+| Single ingredient or combination | Combination product | 1 |
+| BNF product | Letrozole | 2 |
+| BNF product | Femara | 1 |
+
+Source: NHSBSA BNF presentation codes as held in the data used for this report; counted over 3 code(s) for the UK. The program recalculates the table whenever the BNF data change. Accessed 2026-12-25
+
+<!-- review:end uk-lf-20261225-letrozole-1 -->
 
 ## Cytotoxicity
 
@@ -125,11 +168,13 @@ The prediction score is high (0.9976), but no clinical trial tests letrozole in 
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against the official data this site uses (the NHSBSA BNF prescribing code list; MHRA licence status is not included in it). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Femara (letrozole) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=82b77d74-085f-45ac-a7dd-1f5c038bf406) |
+| 2026-12-25 | NHS BNF prescribing code facts for the UK (counted over 3 presentation code(s)) | Added a sourced section | [NHSBSA — BNF prescribing code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-snomed-mapping) |
+| 2026-12-25 | Registered trials in the United Kingdom: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

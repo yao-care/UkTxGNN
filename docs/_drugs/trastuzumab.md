@@ -101,6 +101,31 @@ Benefit is expected only in HER2-positive tumours. HER2-negative PR+ tumours are
 
 ---
 
+<!-- review:begin uk-lt-20261225-trastuzumab-1 -->
+
+## Registered Clinical Trials in the United Kingdom
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Trastuzumab as an intervention and have at least one trial site in the United Kingdom. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in the United Kingdom. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in the UK | Period |
+|------|------|------|------|------|------|------|
+| [NCT00490139](https://clinicaltrials.gov/study/NCT00490139) | ALTTO (Adjuvant Lapatinib And/Or Trastuzumab Treatment Optimisation) Study; BIG 2-06/N063D | Phase 3 | Completed | 8381 | Novartis Investigative Site | 2007-05-16 – 2021-07-01 |
+| [NCT01358877](https://clinicaltrials.gov/study/NCT01358877) | A Study of Pertuzumab in Addition to Chemotherapy and Trastuzumab as Adjuvant Therapy in Participants With Human Epidermal Growth Receptor 2 (HER2)-Po… | Phase 3 | Completed | 4804 | Royal Berkshire Hospital · Velindre Cancer Centre · Cheltenham General Hospital and 22 more site(s) | 2011-11-08 – 2024-11-28 |
+| [NCT00712140](https://clinicaltrials.gov/study/NCT00712140) | Trastuzumab in Treating Women With HER2-Positive Early Breast Cancer | Phase 3 | Unknown | 4000 | Addenbrooke's Hospital · Cumberland Infirmary · Derbyshire Royal Infirmary and 8 more site(s) | 2007-10 |
+| [NCT00625898](https://clinicaltrials.gov/study/NCT00625898) | BETH Study: Treatment of HER2 Positive Breast Cancer With Chemotherapy Plus Trastuzumab vs Chemotherapy Plus Trastuzumab Plus Bevacizumab | Phase 3 | Terminated | 3509 | Royal Bournemouth Hospital · Bristol Hematology - Oncology Centre · Ipswich Hospital and 4 more site(s) | 2008-04 – 2014-07 |
+| [NCT01702571](https://clinicaltrials.gov/study/NCT01702571) | A Study of Trastuzumab Emtansine in Participants With Human Epidermal Growth Factor Receptor 2 (HER2)-Positive Breast Cancer Who Have Received Prior A… | Phase 3 | Completed | 2185 | Aberdeen Royal Infirmary · University Hospital Birmingham Queen Elizabeth Hospital · Kent & Canterbury Hospital and 26 more site(s) | 2012-11-27 – 2020-07-31 |
+| [NCT01966471](https://clinicaltrials.gov/study/NCT01966471) | A Study of Trastuzumab Emtansine (Kadcyla) Plus Pertuzumab (Perjeta) Following Anthracyclines in Comparison With Trastuzumab (Herceptin) Plus Pertuzum… | Phase 3 | Completed | 1846 | Velindre Cancer Centre; Oncology Dept · Cheltenham General Hospital; Gloucestershire Oncology Centre · Royal Cornwall Hospital; Dept of Clinical Oncology and 19 more site(s) | 2014-01-31 – 2021-06-04 |
+| [NCT01772472](https://clinicaltrials.gov/study/NCT01772472) | A Study of Trastuzumab Emtansine Versus Trastuzumab as Adjuvant Therapy in Patients With HER2-Positive Breast Cancer Who Have Residual Tumor in the Br… | Phase 3 | Completed | 1486 | University Hospital Birmingham The Cancer Centre, Queen Elizabeth Hospital · Bradford Royal Infirmary · Bristol Haematology and Oncology centre and 11 more site(s) | 2013-04-03 – 2024-05-23 |
+| [NCT01572038](https://clinicaltrials.gov/study/NCT01572038) | A Study of Pertuzumab in Combination With Trastuzumab (Herceptin) and a Taxane in First-Line Treatment in Participants With Human Epidermal Growth Fac… | Phase 3 | Completed | 1436 | Royal United Hospital; Oncology Department · City Hospital NHS Trust · Bristol Haematology and Oncology Centre and 28 more site(s) | 2012-06-01 – 2019-09-20 |
+| [NCT04873362](https://clinicaltrials.gov/study/NCT04873362) | A Study Evaluating the Efficacy and Safety of Adjuvant Atezolizumab or Placebo and Trastuzumab Emtansine for Participants With HER2-Positive Breast Ca… | Phase 3 | Active Not Recruiting | 1188 | Blackpool Victoria Hospital · Royal Sussex County Hospital · Addenbrookes Hospital and 9 more site(s) | 2021-05-04 – 2034-10-02 |
+| [NCT04784715](https://clinicaltrials.gov/study/NCT04784715) | Trastuzumab Deruxtecan (T-DXd) With or Without Pertuzumab Versus Taxane, Trastuzumab and Pertuzumab in HER2-positive Metastatic Breast Cancer (DESTINY… | Phase 3 | Active Not Recruiting | 1157 | Research Site | 2021-04-26 – 2029-12-31 |
+| [NCT01120184](https://clinicaltrials.gov/study/NCT01120184) | A Study of Trastuzumab Emtansine (T-DM1) Plus Pertuzumab/Pertuzumab Placebo Versus Trastuzumab [Herceptin] Plus a Taxane in Participants With Metastat… | Phase 3 | Completed | 1095 | Bristol Haematology and Oncology centre · Cambridge University Hospitals NHS Foundation Trust · Royal Cornwall Hospital; Dept of Clinical Oncology and 13 more site(s) | 2010-07-31 – 2016-09-16 |
+| [NCT05615818](https://clinicaltrials.gov/study/NCT05615818) | Personalized Medicine for Advanced Biliary Cancer Patients | Phase 3 | Recruiting | 1060 | Queen Elizabeth Hospital · Bristol Haematology and Oncology Centre · Cambridge Addenbrooke's Hospital and 15 more site(s) | 2024-07-18 – 2029-02 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]United Kingdom AND AREA[StudyType]INTERVENTIONAL). 117 record(s) found; 12 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end uk-lt-20261225-trastuzumab-1 -->
+
 ## UK Market Information
 
 <!-- licenses:begin -->
@@ -141,6 +166,29 @@ The identifier shown appears to be a BNF-style code (BNF section 8.1.5, monoclon
 <!-- review:end uk-lic-20261106-trastuzumab-1 -->
 
 ---
+
+<!-- review:begin uk-lf-20261225-trastuzumab-1 -->
+
+## NHS BNF Prescribing Code Facts for the UK
+
+This table is generated by a program from the NHSBSA BNF prescribing code data used in this report. For Trastuzumab the data hold 22 BNF presentation code(s). These are NHS prescribing codes, not MHRA PL licences: the BNF list carries no licence status, so every code in the data is counted. The values in the «Value» column are copied from the BNF wording.
+
+| Category | Value (BNF wording) | BNF presentation codes |
+|------|------|------|
+| BNF chapter | Malignant Disease and Immunosuppression | 22 |
+| Single ingredient or combination | Combination product | 18 |
+| Single ingredient or combination | Single ingredient | 4 |
+| BNF product | Trastuzumab | 6 |
+| BNF product | Zercepac | 3 |
+| BNF product | Herceptin | 2 |
+| BNF product | Herzuma | 2 |
+| BNF product | Kadcyla | 2 |
+| BNF product | Kanjinti | 2 |
+| BNF product | 3 further value(s) | 5 |
+
+Source: NHSBSA BNF presentation codes as held in the data used for this report; counted over 22 code(s) for the UK. The program recalculates the table whenever the BNF data change. Accessed 2026-12-25
+
+<!-- review:end uk-lf-20261225-trastuzumab-1 -->
 
 ## Cytotoxicity
 
@@ -199,6 +247,8 @@ Below is the review log for this page: statements checked against the official d
 |------|------|------|------|
 | 2026-11-24 | Removed: "One authorisation is recorded, and it is a valid single-ingredient product" | Corrected (revised 2026-11-24; earlier version kept in the record) | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
 | 2026-11-19 | "Detailed mechanism of action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Ogivri (trastuzumab-dkst) prescribing information, Biocon Biologics Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b6465b44-a6dd-f99c-d009-6851cf05169c) |
+| 2026-12-25 | NHS BNF prescribing code facts for the UK (counted over 22 presentation code(s)) | Added a sourced section | [NHSBSA — BNF prescribing code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-snomed-mapping) |
+| 2026-12-25 | Registered trials in the United Kingdom: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

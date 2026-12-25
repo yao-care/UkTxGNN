@@ -97,6 +97,31 @@ The publications retrieved are mainly general reviews and case reports on opport
 
 ---
 
+<!-- review:begin uk-lt-20261225-itraconazole-1 -->
+
+## Registered Clinical Trials in the United Kingdom
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Itraconazole as an intervention and have at least one trial site in the United Kingdom. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in the United Kingdom. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in the UK | Period |
+|------|------|------|------|------|------|------|
+| [NCT00787917](https://clinicaltrials.gov/study/NCT00787917) | An Exploratory Study to Assess Multiple Doses of Omalizumab in Patients With Cystic Fibrosis Complicated by Acute Bronchopulmonary Aspergillosis (ABPA… | Phase 4 | Terminated | 14 | Novartis Investigator Site | 2008-11 – 2010-07 |
+| [NCT00289991](https://clinicaltrials.gov/study/NCT00289991) | Voriconazole Versus Itraconazole In Primary Prophylaxis Of Invasive Fungal Infection (IFI) In Subjects With Allogeneic Hematopoietic Stem Cell Transpl… | Phase 3 | Completed | 489 | Pfizer Investigational Site | 2006-03 – 2009-02 |
+| [NCT07070232](https://clinicaltrials.gov/study/NCT07070232) | A Clinical Study to Test if an Investigational Treatment Called BNT326 is Safe and Potentially Beneficial When Used Alone or in Combination With Other… | Phase 1/2 | Recruiting | 1438 | Queen Elizabeth Hospital · Velindre Cancer Centre · Beatson West of Scotland Cancer Centre and 9 more site(s) | 2025-08-12 – 2030-03 |
+| [NCT05384626](https://clinicaltrials.gov/study/NCT05384626) | A Study of Neladalkib (NVL-655) in Patients With Advanced NSCLC and Other Solid Tumors Harboring ALK Rearrangement or Activating ALK Mutation (ALKOVE-… | Phase 1/2 | Recruiting | 840 | Royal Marsden Hospital · Edinburgh Cancer Centre · The Royal Marsden - Chelsea and 1 more site(s) | 2022-06-09 – 2028-01 |
+| [NCT01576315](https://clinicaltrials.gov/study/NCT01576315) | ATCF (Azole Therapy in Cystic Fibrosis) | Phase 2 | Completed | 11 | Manchester Adult Cystic Fibrosis Centre - University Hospital of South Manchester | 2014-06 – 2015-11 |
+| [NCT05667662](https://clinicaltrials.gov/study/NCT05667662) | Study to Evaluate Itraconazole Administered as Inhaled Dry Powder in Adults With Asthma and ABPA | Phase 2 | Terminated | 8 | University Hospitals Birmingham - Heartlands Hospital · CPS Research Limited · Royal Brompton Hospital and 1 more site(s) | 2023-02-01 – 2024-02-27 |
+| [NCT03340220](https://clinicaltrials.gov/study/NCT03340220) | Safety, Tolerability, and Pharmacokinetics (PK) of Single and Multiple Ascending Oral Doses of XEN1101. | Phase 1 | Completed | 130 | Richmond Pharmacology Ltd. | 2017-11-13 – 2021-11-26 |
+| [NCT02420782](https://clinicaltrials.gov/study/NCT02420782) | First-in-human: Single Ascending Dose, Food Effect, Drug-drug Interaction, Multiple Ascending Dose, Proof of Pharmacology | Phase 1 | Completed | 116 | Site GB44001 | 2015-05 – 2016-05 |
+| [NCT04908800](https://clinicaltrials.gov/study/NCT04908800) | A Study to Evaluate the Safety, Tolerability, and Pharmacokinetics of KRP-A218 in Healthy Subjects | Phase 1 | Completed | 99 | Labcorp Clinical Research | 2021-05-27 – 2022-04-21 |
+| [NCT05840952](https://clinicaltrials.gov/study/NCT05840952) | A First-in-Human Multi-Part Phase 1 Study in Healthy Volunteers to Evaluate the Safety, Tolerability, Pharmacokinetics, and Drug-Drug Interaction Pote… | Phase 1 | Completed | 90 | Hammersmith Medicines Research | 2023-07-04 – 2024-04-29 |
+| [NCT01900028](https://clinicaltrials.gov/study/NCT01900028) | To Assess the Effect of Itraconazole (a CYP3A4 Inhibitor) on the Pharmacokinetics of Olaparib, and the Effect of Olaparib on QT Interval Following Ora… | Phase 1 | Completed | 85 | Research Site | 2013-10 – 2016-09 |
+| [NCT03782662](https://clinicaltrials.gov/study/NCT03782662) | A Study to Learn About the Drug-drug Interactions of Sisunatovir in Healthy Adult Participants | Phase 1 | Completed | 82 | Richmond Pharmacology Ltd | 2018-11-07 – 2019-03-17 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]United Kingdom AND AREA[StudyType]INTERVENTIONAL). 39 record(s) found; 12 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end uk-lt-20261225-itraconazole-1 -->
+
 ## UK Market Information
 
 <!-- licenses:begin -->
@@ -119,6 +144,24 @@ Source: NHSBSA BNF code information (NHS prescribing codes). These are not MHRA 
 BNF classification code 0502010C relates to itraconazole within the antifungal drugs section (BNF chapter 5, infections).
 
 ---
+
+<!-- review:begin uk-lf-20261225-itraconazole-1 -->
+
+## NHS BNF Prescribing Code Facts for the UK
+
+This table is generated by a program from the NHSBSA BNF prescribing code data used in this report. For Itraconazole the data hold 8 BNF presentation code(s). These are NHS prescribing codes, not MHRA PL licences: the BNF list carries no licence status, so every code in the data is counted. The values in the «Value» column are copied from the BNF wording.
+
+| Category | Value (BNF wording) | BNF presentation codes |
+|------|------|------|
+| BNF chapter | Infections | 8 |
+| Single ingredient or combination | Combination product | 5 |
+| Single ingredient or combination | Single ingredient | 3 |
+| BNF product | Itraconazole | 4 |
+| BNF product | Sporanox | 4 |
+
+Source: NHSBSA BNF presentation codes as held in the data used for this report; counted over 8 code(s) for the UK. The program recalculates the table whenever the BNF data change. Accessed 2026-12-25
+
+<!-- review:end uk-lf-20261225-itraconazole-1 -->
 
 ## Safety Considerations
 
@@ -169,6 +212,8 @@ Below is the review log for this page: statements checked against the official d
 | 2026-11-19 | "Detailed mechanism of action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Sporanox (itraconazole) prescribing information, Janssen Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a4d555fa-787c-40fb-bb7d-b0d4f7318fd0) |
 | 2026-11-24 | Corrected: "&#124; Original Indication &#124; Fungal infections (oesophageal candidiasis, candidaemia, histoplasmosis, aspergillosis, blastomycosis, coccidioidomycosis, sporotrichosis, fusariosis and others); no approved indication text is available for the UK product &#124;" | Corrected | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
 | 2026-11-24 | Corrected: "Mechanism of action data and SmPC-based warnings and contraindications for the UK product" | Corrected | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
+| 2026-12-25 | NHS BNF prescribing code facts for the UK (counted over 8 presentation code(s)) | Added a sourced section | [NHSBSA — BNF prescribing code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-snomed-mapping) |
+| 2026-12-25 | Registered trials in the United Kingdom: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

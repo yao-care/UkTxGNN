@@ -91,6 +91,31 @@ No randomised trials or breast-specific clinical studies were found. The most re
 
 ---
 
+<!-- review:begin uk-lt-20261225-hydroxyurea-1 -->
+
+## Registered Clinical Trials in the United Kingdom
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Hydroxyurea as an intervention and have at least one trial site in the United Kingdom. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in the United Kingdom. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in the UK | Period |
+|------|------|------|------|------|------|------|
+| [NCT00005823](https://clinicaltrials.gov/study/NCT00005823) | Intensive Compared With Nonintensive Chemotherapy in Treating Older Patients With Acute Myeloid Leukemia or Myelodysplastic Syndrome | Phase 3 | Completed | 2000 | Queen Elizabeth Hospital at University of Birmingham · University College Hospital · University Hospital of Wales | 1998-12 – 2007-12 |
+| [NCT00002869](https://clinicaltrials.gov/study/NCT00002869) | Interferon Alfa in Treating Patients With Newly Diagnosed Chronic Myelogenous Leukemia | Phase 3 | Unknown | 800 | Western General Hospital | 1995-04 |
+| [NCT00002868](https://clinicaltrials.gov/study/NCT00002868) | Interferon-alfa With or Without Chemotherapy and Peripheral Stem Cell Transplantation in Treating Patients With Newly Diagnosed Chronic Myelogenous Le… | Phase 3 | Completed | 744 | Royal Infirmary | 1997-11-20 |
+| [NCT04116502](https://clinicaltrials.gov/study/NCT04116502) | MITHRIDATE: Ruxolitinib Versus Hydroxycarbamide or Interferon as First Line Therapy in High Risk Polycythemia Vera | Phase 3 | Recruiting | 586 | Aberdeen Royal Infirmary · Royal United Hospital · Belfast City Hospital and 52 more site(s) | 2019-10-25 – 2030-04-01 |
+| [NCT06456346](https://clinicaltrials.gov/study/NCT06456346) | Bomedemstat vs Hydroxyurea for Essential Thrombocythemia (MK-3543-007) | Phase 3 | Active Not Recruiting | 300 | Glan Clwyd Hospital ( Site 0528) · Gloucestershire Royal Hospital ( Site 0521) · Lincoln County Hospital ( Site 0535) and 6 more site(s) | 2024-07-16 – 2028-03-25 |
+| [NCT06093672](https://clinicaltrials.gov/study/NCT06093672) | Study on Efficacy and Safety of Givinostat Versus Hydroxyurea in Patients With Polycythemia Vera | Phase 3 | Recruiting | 220 | Belfast City Hospital · Pilgrim Hospital · Imperial College Healthcare NHS Trust and 3 more site(s) | 2024-03-26 – 2026-07 |
+| [NCT01259856](https://clinicaltrials.gov/study/NCT01259856) | Randomized Trial of Pegylated Interferon Alfa-2a Versus Hydroxyurea in Polycythemia Vera (PV) and Essential Thrombocythemia (ET) | Phase 3 | Completed | 168 | Belfast City Hospital · Heart of England NHS Foundation Trust · Guy's and St. Thomas' NHS Foundation Trust | 2011-09 – 2017-06-30 |
+| [NCT01632904](https://clinicaltrials.gov/study/NCT01632904) | Randomized Switch Study From Hydroxyurea to Ruxolitinib for RELIEF of Polycythemia Vera Symptoms: The Relief Study | Phase 3 | Completed | 110 | Boston · Leicester · Nottingham and 1 more site(s) | 2012-06 – 2016-05 |
+| [NCT02088541](https://clinicaltrials.gov/study/NCT02088541) | Selinexor (KPT-330) in Older Patients With Relapsed AML | Phase 2 | Completed | 317 | Northwick Park Hospital · Royal Liverpool University Hospital, Dept of Cellular and Molecular Physiology, Molecular and Clinical Cancer Medicine · Royal Marsden NHS Trust and 4 more site(s) | 2014-03 – 2018-01-08 |
+| [NCT00083187](https://clinicaltrials.gov/study/NCT00083187) | VNP40101M in Treating Patients With Acute Myelogenous Leukemia or High-Risk Myelodysplasia | Phase 2 | Completed | 230 | King's College Hospital | 2005-11 – 2008-08 |
+| [NCT05405114](https://clinicaltrials.gov/study/NCT05405114) | Research Study Investigating How Well NDec Works in People With Sickle Cell Disease | Phase 2 | Completed | 96 | University Hospital of Wales · Royal London Hospital_London · University College Hospital - Paediatric Services and 4 more site(s) | 2022-07-07 – 2025-07-24 |
+| [NCT07033598](https://clinicaltrials.gov/study/NCT07033598) | Pacritinib vs. Hydroxyurea in Advanced Proliferative Chronic Myelomonocytic Leukemia | Phase 2 | Recruiting | 66 | King's College Hospital, NHS Foundation Trust · The Christie, NHS Foundation Trust | 2026-01-01 – 2028-12 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]United Kingdom AND AREA[StudyType]INTERVENTIONAL). 14 record(s) found; 12 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end uk-lt-20261225-hydroxyurea-1 -->
+
 ## UK Market Information
 
 <!-- licenses:begin -->
@@ -123,6 +148,29 @@ It also has no dosage form or indication text. This record should be verified ag
 <!-- review:end uk-lic-20261106-hydroxyurea-1 -->
 
 ---
+
+<!-- review:begin uk-lf-20261225-hydroxyurea-1 -->
+
+## NHS BNF Prescribing Code Facts for the UK
+
+This table is generated by a program from the NHSBSA BNF prescribing code data used in this report. For Hydroxyurea the data hold 12 BNF presentation code(s). These are NHS prescribing codes, not MHRA PL licences: the BNF list carries no licence status, so every code in the data is counted. The values in the «Value» column are copied from the BNF wording.
+
+| Category | Value (BNF wording) | BNF presentation codes |
+|------|------|------|
+| BNF chapter | Malignant Disease and Immunosuppression | 8 |
+| BNF chapter | Nutrition and Blood | 4 |
+| Single ingredient or combination | Single ingredient | 7 |
+| Single ingredient or combination | Combination product | 5 |
+| BNF product | Hydroxycarbamide | 5 |
+| BNF product | Hydroxycarbamide (Sickle Cell) | 2 |
+| BNF product | Siklos | 2 |
+| BNF product | Droxia | 1 |
+| BNF product | Hydrea | 1 |
+| BNF product | Xromi | 1 |
+
+Source: NHSBSA BNF presentation codes as held in the data used for this report; counted over 12 code(s) for the UK. The program recalculates the table whenever the BNF data change. Accessed 2026-12-25
+
+<!-- review:end uk-lf-20261225-hydroxyurea-1 -->
 
 ## Cytotoxicity
 
@@ -177,6 +225,8 @@ Below is the review log for this page: statements checked against the official d
 |------|------|------|------|
 | 2026-11-24 | Removed: "The single authorisation recorded in the compiled data is listed under a product name (Ichthammol) that does not correspond to hydroxyurea" | Corrected (revised 2026-11-24; earlier version kept in the record) | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
 | 2026-11-19 | "Detailed mechanism-of-action data was not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Xromi (hydroxyurea) prescribing information, Nova Laboratories, Ltd.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4b37d336-86da-4363-aef1-34a7d3ba973b) |
+| 2026-12-25 | NHS BNF prescribing code facts for the UK (counted over 12 presentation code(s)) | Added a sourced section | [NHSBSA — BNF prescribing code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-snomed-mapping) |
+| 2026-12-25 | Registered trials in the United Kingdom: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

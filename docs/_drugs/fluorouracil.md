@@ -82,6 +82,31 @@ For context, the broader rhabdomyosarcoma prediction (rank 2) has only indirect 
 
 ---
 
+<!-- review:begin uk-lt-20261225-fluorouracil-1 -->
+
+## Registered Clinical Trials in the United Kingdom
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Fluorouracil as an intervention and have at least one trial site in the United Kingdom. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in the United Kingdom. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in the UK | Period |
+|------|------|------|------|------|------|------|
+| [NCT05203172](https://clinicaltrials.gov/study/NCT05203172) | The FLOTILLA Study: Providing Continued Access to The Study Medicines Encorafenib and Binimetinib for Participants in Prior Clinical Trials | Phase 4 | Recruiting | 210 | Lancashire Teaching Hospitals NHS Foundation Trust - Royal Preston Hospital | 2022-07-05 – 2032-06-30 |
+| [NCT01295099](https://clinicaltrials.gov/study/NCT01295099) | Keloid Scarring: Treatment and Pathophysiology | Phase 4 | Withdrawn | 0 | Barts and the London NHS Trust | – |
+| [NCT00749450](https://clinicaltrials.gov/study/NCT00749450) | Combination Chemotherapy After Surgery in Treating Patients With High-Risk Stage II or Stage III Colorectal Cancer | Phase 3 | Completed | 6088 | Beatson West of Scotland Cancer Centre | 2008-03 |
+| [NCT00002582](https://clinicaltrials.gov/study/NCT00002582) | Tamoxifen, Ovarian Ablation, and/or Chemotherapy in Treating Women With Stage I, Stage II, or Stage IIIA Breast Cancer | Phase 3 | Completed | 6000 | Cancer Research Campaign Trials Unit-Birmingham (CRCTU) · Beatson Oncology Centre | 1993-06 – 2007-04 |
+| [NCT01358877](https://clinicaltrials.gov/study/NCT01358877) | A Study of Pertuzumab in Addition to Chemotherapy and Trastuzumab as Adjuvant Therapy in Participants With Human Epidermal Growth Receptor 2 (HER2)-Po… | Phase 3 | Completed | 4804 | Royal Berkshire Hospital · Velindre Cancer Centre · Cheltenham General Hospital and 22 more site(s) | 2011-11-08 – 2024-11-28 |
+| [NCT00301925](https://clinicaltrials.gov/study/NCT00301925) | Combination Chemotherapy in Treating Patients With Early Stage Breast Cancer That Has Been Removed By Surgery | Phase 3 | Unknown | 4400 | William Harvey Hospital · Wansbeck General Hospital · Tameside General Hospital and 147 more site(s) | 2005-12-16 – 2024-09 |
+| [NCT00625898](https://clinicaltrials.gov/study/NCT00625898) | BETH Study: Treatment of HER2 Positive Breast Cancer With Chemotherapy Plus Trastuzumab vs Chemotherapy Plus Trastuzumab Plus Bevacizumab | Phase 3 | Terminated | 3509 | Royal Bournemouth Hospital · Bristol Hematology - Oncology Centre · Ipswich Hospital and 4 more site(s) | 2008-04 – 2014-07 |
+| [NCT00975897](https://clinicaltrials.gov/study/NCT00975897) | Study of Tumor Tissue Testing in Selecting Treatment for Patients With Metastatic or Locally Advanced Colorectal Cancer | Phase 2/3 | Completed | 3240 | Leeds Cancer Centre at St. James's University Hospital · Belfast City Hospital Trust Incorporating Belvoir Park Hospital · Velindre Cancer Center at Velindre Hospital | 2009-07 – 2012-12 |
+| [NCT00005586](https://clinicaltrials.gov/study/NCT00005586) | Leucovorin and Fluorouracil Compared With Observation in Treating Patients With Colorectal Cancer That Has Been Surgically Removed | Phase 3 | Completed | 2500 | Royal London Hospital | 1997-10 |
+| [NCT00182715](https://clinicaltrials.gov/study/NCT00182715) | Combination Chemotherapy With or Without Cetuximab as First-Line Therapy in Treating Patients With Metastatic Colorectal Cancer | Phase 3 | Unknown | 2421 | North Hampshire Hospital · Queen Elizabeth Hospital at University Hospital of Birmingham NHS Trust · Blackpool Victoria Hospital and 68 more site(s) | 2005-03 |
+| [NCT00003893](https://clinicaltrials.gov/study/NCT00003893) | Adjuvant Chemotherapy Plus Radiation Therapy in Treating Women With Early-Stage Breast Cancer | Phase 3 | Completed | 2250 | Queen Elizabeth Hospital at University of Birmingham | 1998-07 – 2006-04 |
+| [NCT07431281](https://clinicaltrials.gov/study/NCT07431281) | Sonesitatug Vedotin in Combination With Capecitabine With or Without Rilvegostomig in Participants With Advanced or Metastatic Gastric, Gastroesophage… | Phase 3 | Recruiting | 2130 | Research Site | 2026-02-03 – 2031-10-27 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]United Kingdom AND AREA[StudyType]INTERVENTIONAL). 146 record(s) found; 12 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end uk-lt-20261225-fluorouracil-1 -->
+
 ## UK Market Information
 
 <!-- licenses:begin -->
@@ -122,6 +147,30 @@ Please check the MHRA records and the BNF for current products and indications.
 <!-- review:end uk-lic-20261106-fluorouracil-1 -->
 
 ---
+
+<!-- review:begin uk-lf-20261225-fluorouracil-1 -->
+
+## NHS BNF Prescribing Code Facts for the UK
+
+This table is generated by a program from the NHSBSA BNF prescribing code data used in this report. For Fluorouracil the data hold 28 BNF presentation code(s). These are NHS prescribing codes, not MHRA PL licences: the BNF list carries no licence status, so every code in the data is counted. The values in the «Value» column are copied from the BNF wording.
+
+| Category | Value (BNF wording) | BNF presentation codes |
+|------|------|------|
+| BNF chapter | Malignant Disease and Immunosuppression | 24 |
+| BNF chapter | Skin | 4 |
+| Single ingredient or combination | Single ingredient | 22 |
+| Single ingredient or combination | Combination product | 6 |
+| BNF product | Fluorouracil (Antimetabolites) | 21 |
+| BNF product | Fluorouracil (Sunscreen) | 2 |
+| BNF product | Actikerall (Sunscreen) | 1 |
+| BNF product | Carac | 1 |
+| BNF product | Efudix (Sunscreen) | 1 |
+| BNF product | Fluoroplex | 1 |
+| BNF product | 1 further value(s) | 1 |
+
+Source: NHSBSA BNF presentation codes as held in the data used for this report; counted over 28 code(s) for the UK. The program recalculates the table whenever the BNF data change. Accessed 2026-12-25
+
+<!-- review:end uk-lf-20261225-fluorouracil-1 -->
 
 ## Cytotoxicity
 
@@ -174,6 +223,8 @@ Below is the review log for this page: statements checked against the official d
 | 2026-11-24 | Removed: "The licence list contains one single-ingredient authorisation and may not reflect the full UK product range" | Corrected (revised 2026-11-24; earlier version kept in the record) | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
 | 2026-11-20 | "Detailed mechanism of action data was not available in the data compiled for this report, so this description reflects general pharmacological knowledge" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-11-20; earlier version kept in the record) | [DailyMed: Favlyxa (fluorouracil) prescribing information, Avyxa Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1daf714b-704c-4bcc-b6e0-6f0eb2bfe66b) |
 | 2026-11-24 | Removed: "(the single listed product is a cream, which is not suited to a systemic tumour)" | Corrected | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
+| 2026-12-25 | NHS BNF prescribing code facts for the UK (counted over 28 presentation code(s)) | Added a sourced section | [NHSBSA — BNF prescribing code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-snomed-mapping) |
+| 2026-12-25 | Registered trials in the United Kingdom: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

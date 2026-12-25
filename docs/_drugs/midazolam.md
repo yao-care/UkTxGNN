@@ -92,6 +92,31 @@ Four further publications retrieved (lemborexant and delirium, zolpidem in an an
 
 ---
 
+<!-- review:begin uk-lt-20261225-midazolam-1 -->
+
+## Registered Clinical Trials in the United Kingdom
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Midazolam as an intervention and have at least one trial site in the United Kingdom. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in the United Kingdom. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in the UK | Period |
+|------|------|------|------|------|------|------|
+| [NCT01744184](https://clinicaltrials.gov/study/NCT01744184) | A Single-centre Study of Entonox Versus Midazolam Sedation in Gastroscopy | Phase 4 | Terminated | 62 | The Royal Bournemouth and Christchurch Hospitals NHS Foundation Trust | 2013-05 – 2022-02-28 |
+| [NCT00481312](https://clinicaltrials.gov/study/NCT00481312) | Dexmedetomidine Versus Midazolam for Continuous Sedation in the Intensive Care Unit (ICU) | Phase 3 | Completed | 501 | University Hospital Birmingham, Department of Anaesthesia, Queen Elizabeth Hospital, · Birmingham Heartlands Hospital, Bordesely Green East · Derriford Hospital, Dept. of Intensive Care Level 4, Derriford Road | 2007-06 – 2009-10 |
+| [NCT05208047](https://clinicaltrials.gov/study/NCT05208047) | (Peak) A Phase 3 Randomized Trial of Bezuclastinib (CGT9486)+Sunitinib vs. Sunitinib in Participants With Gastrointestinal Stromal Tumors | Phase 3 | Recruiting | 482 | Cambridge Addenbrooke's Hospital · Beatson, West of Scotland Cancer Centre · University College London Hospital and 4 more site(s) | 2022-04-14 – 2030-01 |
+| [NCT05646862](https://clinicaltrials.gov/study/NCT05646862) | A Study Evaluating the Efficacy and Safety of Inavolisib Plus Fulvestrant Compared With Alpelisib Plus Fulvestrant in Participants With HR-Positive, H… | Phase 3 | Recruiting | 420 | Basingstoke and North Hampshire Hospital · Blackpool Victoria Hospital · Dumfries and Galloway Royal Infirmary and 9 more site(s) | 2023-06-07 – 2029-03-30 |
+| [NCT03016819](https://clinicaltrials.gov/study/NCT03016819) | Phase III Trial of Anlotinib, Catequentinib in Advanced Alveolar Soft Part Sarcoma, Leiomyosarcoma, Synovial Sarcoma (APROMISS) | Phase 3 | Recruiting | 325 | Royal Marsden Hospital | 2017-08-15 – 2028-12 |
+| [NCT05220462](https://clinicaltrials.gov/study/NCT05220462) | Remimazolam vs Midazolam Cognitive and Motor Recovery After Intravenous Conscious Sedation for Dental Extractions. | Phase 3 | Unknown | 128 | Guy's and St Thomas' NHS Foundation Trust | 2022-03-09 – 2024-09-01 |
+| [NCT04684238](https://clinicaltrials.gov/study/NCT04684238) | Effect & Safety of Inhaled Isoflurane vs IV Midazolam for Sedation in Mechanically Ventilated Children 3-17 Years Old | Phase 3 | Completed | 94 | Leeds Teaching Hospitals NHS Trust · University Hospitals of Leicester NHS Trust · Imperial College Healthcare NHS Trust and 1 more site(s) | 2021-01-14 – 2023-01-19 |
+| [NCT05384626](https://clinicaltrials.gov/study/NCT05384626) | A Study of Neladalkib (NVL-655) in Patients With Advanced NSCLC and Other Solid Tumors Harboring ALK Rearrangement or Activating ALK Mutation (ALKOVE-… | Phase 1/2 | Recruiting | 840 | Royal Marsden Hospital · Edinburgh Cancer Centre · The Royal Marsden - Chelsea and 1 more site(s) | 2022-06-09 – 2028-01 |
+| [NCT04557449](https://clinicaltrials.gov/study/NCT04557449) | Study to Test the Safety and Tolerability of PF-07220060 in Participants With Advance Solid Tumors | Phase 2 | Recruiting | 430 | Cancer Research UK Edinburgh Centre · St Bartholomew's Hospital · Sarah Cannon Research Institute UK and 1 more site(s) | 2020-09-23 – 2029-10-07 |
+| [NCT02365597](https://clinicaltrials.gov/study/NCT02365597) | An Efficacy and Safety Study of Erdafitinib (JNJ-42756493) in Participants With Urothelial Cancer | Phase 2 | Active Not Recruiting | 239 | Blackburn · Dundee · Essex and 4 more site(s) | 2015-04-22 – 2027-12-31 |
+| [NCT03436485](https://clinicaltrials.gov/study/NCT03436485) | Safety and Pharmacokinetics of ODM-208 in Patients With Metastatic Castration-resistant Prostate Cancer | Phase 1/2 | Active Not Recruiting | 204 | The Rutherford Cancer Centre, North East · Velindre Cancer Centre · The Beatson West of Scotland Cancer Centre and 5 more site(s) | 2018-03-19 – 2026-10-31 |
+| [NCT03535168](https://clinicaltrials.gov/study/NCT03535168) | Repeat Doses of BAY1902607 in Healthy Males and Proof of Concept in Chronic Cough Patients | Phase 1/2 | Completed | 59 | Queen's University · Birmingham Heartlands Hospital · Castle Hill Hospital and 3 more site(s) | 2018-05-29 – 2019-10-11 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]United Kingdom AND AREA[StudyType]INTERVENTIONAL). 51 record(s) found; 12 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end uk-lt-20261225-midazolam-1 -->
+
 ## UK Market Information
 
 The authorisation numbers below are as listed in the data compiled for this report. They are not in the standard PL format, and no dosage form or approved indication text is available.
@@ -127,6 +152,30 @@ Showing 20 of 46 BNF presentation codes. Source: NHSBSA BNF code information (NH
 
 ---
 
+<!-- review:begin uk-lf-20261225-midazolam-1 -->
+
+## NHS BNF Prescribing Code Facts for the UK
+
+This table is generated by a program from the NHSBSA BNF prescribing code data used in this report. For Midazolam the data hold 46 BNF presentation code(s). These are NHS prescribing codes, not MHRA PL licences: the BNF list carries no licence status, so every code in the data is counted. The values in the «Value» column are copied from the BNF wording.
+
+| Category | Value (BNF wording) | BNF presentation codes |
+|------|------|------|
+| BNF chapter | Central Nervous System | 34 |
+| BNF chapter | Anaesthesia | 12 |
+| Single ingredient or combination | Single ingredient | 33 |
+| Single ingredient or combination | Combination product | 13 |
+| BNF product | Midazolam maleate (Buccal) | 18 |
+| BNF product | Midazolam hydrochloride | 9 |
+| BNF product | Midazolam hydrochloride (Buccal) | 6 |
+| BNF product | Buccolam | 4 |
+| BNF product | Epistatus | 4 |
+| BNF product | Dormicum | 2 |
+| BNF product | 2 further value(s) | 3 |
+
+Source: NHSBSA BNF presentation codes as held in the data used for this report; counted over 46 code(s) for the UK. The program recalculates the table whenever the BNF data change. Accessed 2026-12-25
+
+<!-- review:end uk-lf-20261225-midazolam-1 -->
+
 ## Safety Considerations
 
 - **Knowledge-graph contraindication signals** (from drug-disease links, not label text): chronic obstructive pulmonary disease (including severe early-onset), cirrhosis of the liver, angle-closure glaucoma, and chronic kidney disease (including end-stage renal failure).
@@ -154,11 +203,13 @@ The only direct evidence for insomnia is older (1981 to 1990) hypnotic studies, 
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against the official data this site uses (the NHSBSA BNF prescribing code list; MHRA licence status is not included in it). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Midazolam In Sodium Chloride (midazolam) prescribing information, WG Critical Care, LLC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f051776f-94c5-4e34-80ed-f45b9c36881e) |
+| 2026-12-25 | NHS BNF prescribing code facts for the UK (counted over 46 presentation code(s)) | Added a sourced section | [NHSBSA — BNF prescribing code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-snomed-mapping) |
+| 2026-12-25 | Registered trials in the United Kingdom: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 
