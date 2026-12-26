@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Mianserin. 4 predicted indications."
 permalink: /news/mianserin/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Mianserin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about Mianserin?">
-<strong>Mianserin</strong> currently has <strong>41 news articles</strong>, with 4 predicted indications.
+<strong>Mianserin</strong> currently has <strong>43 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,27 @@ This page combines the AI-predicted indications for Mianserin with the latest he
 <p><a href="{{ '/drugs/mianserin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (41)
+## Related News (43)
+
+### [Genetic risk for depression consistently linked to heart and metabolic disease - Medical Xpress](https://news.google.com/rss/articles/CBMijgFBVV95cUxPTC0zd0ExUldvRlNLNkgtbU1CUGdqeVYxa2czMEhWdmJXOGo4ZEVRNDF6YmFWOGNDZXRycDZ5ejZmbzNaTFVyaU13M2NyY3cydFJrelI4dTM4SXZJSnUxVDVWX3hCbVdESjdnWERRaFp3a1p5bzRrTFV4aUpOSTI5SUNxbkFaOEJXNmtFTjV3?oc=5)
+
+2026-12-24 <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMijgFBVV95cUxPTC0zd0ExUldvRlNLNkgtbU1CUGdqeVYxa2czMEhWdmJXOGo4ZEVRNDF6YmFWOGNDZXRycDZ5ejZmbzNaTFVyaU13M2NyY3cydFJrelI4dTM4SXZJSnUxVDVWX3hCbVdESjdnWERRaFp3a1p5bzRrTFV4aUpOSTI5SUNxbkFaOEJXNmtFTjV3?oc=5)
+
+---
+
+### [️Crystal❤️overcoming obesity, OCD, agoraphobia 🤝❤️ you are kicking ass keep it up #SpreadTheLove #TooFunnyToScroll - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPZjBwT2lEbmllNWJfTUtEYTN1UEdDUzlCTFBjYUJQMFlDcTBlMG84UG1ROW1lZ2FSV1BQZnRUanhqYWg3dGgtRDg1RkhyMG9GRk02SUVSb3dYRzVCZ2tyNXpJV3hxYnFxbWZWX28xbVdId05LeEpPNVZzejUyU2FlMVBBcFFMYzA1TFVRNS1fZ24ydk90TWlqN1ZmVUtWU0VYMC1sQzg2R2RTOTBsRFRsbjRFUFJSdVB0eC1KQm9KcE1oVDN0eXBZRGRhdGZFNUprSEFFTWFMVmpsa09yNV9DZGxmNXUwMlY3LU4yZWlRTDdidklWOWlRTk9PRQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">agoraphobia</span> <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “agoraphobia” → predicted indication “agoraphobia” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPZjBwT2lEbmllNWJfTUtEYTN1UEdDUzlCTFBjYUJQMFlDcTBlMG84UG1ROW1lZ2FSV1BQZnRUanhqYWg3dGgtRDg1RkhyMG9GRk02SUVSb3dYRzVCZ2tyNXpJV3hxYnFxbWZWX28xbVdId05LeEpPNVZzejUyU2FlMVBBcFFMYzA1TFVRNS1fZ24ydk90TWlqN1ZmVUtWU0VYMC1sQzg2R2RTOTBsRFRsbjRFUFJSdVB0eC1KQm9KcE1oVDN0eXBZRGRhdGZFNUprSEFFTWFMVmpsa09yNV9DZGxmNXUwMlY3LU4yZWlRTDdidklWOWlRTk9PRQ?oc=5)
+
+---
 
 ### [FDA will decide next year whether to approve the first psychedelic medicine for depression - The Independent](https://news.google.com/rss/articles/CBMilgFBVV95cUxQYllmSkJWNUJrNGFSeUdHRk84WDN3aXpCR19WMU0tUktmLWRrd0pUdlAwQ09XQUJsQjRHY0VUcG9VNnF5em5hWkMyLV83RENmYVZHOGZjN1lqd2ZqUEwyUXQ4dGx5Qm4yeEp1SVJjWWFXbGx6U1c5U0dZak5hY0V1QzdMd3F0Yllfb2ZrV2JEWWd5bWNnNFE?oc=5)
 

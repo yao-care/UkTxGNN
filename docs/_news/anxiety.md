@@ -3,9 +3,9 @@ layout: default
 title: "anxiety News"
 parent: Health News
 nav_exclude: true
-description: "Health news about anxiety. 2 articles, 6 related drugs."
+description: "Health news about anxiety. 3 articles, 6 related drugs."
 permalink: /news/anxiety/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-26
 ---
 
 # anxiety News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about anxiety?">
-<strong>anxiety</strong> currently has <strong>2 news articles</strong> and 6 related drugs.
+<strong>anxiety</strong> currently has <strong>3 news articles</strong> and 6 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,15 @@ This page brings together the latest health news about “anxiety” and lists t
 </ul>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Can Anxiety Disorder Cause Erectile Dysfunction? - View wvAPzjKod](https://news.google.com/rss/articles/CBMilwFBVV95cUxQRk44MVUtcXJYZ1EyZDcteXJ0NkJxZTdOaXJmU1lXdnplb2Y5X04yYVZUVXBoUUFPdjZtaDRWWEw2TjBibE01b1Ric2N6Ul95MlhvdkxJa2NMNDQ3aW85bFJ3cU9vRElqZm85MUVHMW1OQThtQ2Z1cUdKVFpvZG1Kc2FYNWhPUm1EZm0tSjBicXRtTDU3MWEw?oc=5)
+
+2026-12-24
+
+Source: [NTNU](https://news.google.com/rss/articles/CBMilwFBVV95cUxQRk44MVUtcXJYZ1EyZDcteXJ0NkJxZTdOaXJmU1lXdnplb2Y5X04yYVZUVXBoUUFPdjZtaDRWWEw2TjBibE01b1Ric2N6Ul95MlhvdkxJa2NMNDQ3aW85bFJ3cU9vRElqZm85MUVHMW1OQThtQ2Z1cUdKVFpvZG1Kc2FYNWhPUm1EZm0tSjBicXRtTDU3MWEw?oc=5)
+
+---
 
 ### [Review Finds Venlafaxine and Duloxetine Effective First-Line Treatments for Generalised Anxiety Disorder](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdjkxNjY2dGVrTUltV3dDbm5iVmNwQ2FqZXhnXzVhQXk1UjRWdWgtTEtfblhGdHhmYi1FdWFUb3Z4VXJaUVdwVFRGcWtvTnRCYlBDaXBYWnVsdVJYRUlNVXhORi0wSjRDQzZSU0pmbzJiZmtHdGdTTUE3ZGUwNjZUOUc1b3Y5cGlqNWJGSlVrcE1tT1Uzd2czcG0wZGtVSkR3ZG5fOUh4OGt1NE02SXRuNVBkLWNCTmlETjl6dVpwcGdjV3VnV2EzeQ?oc=5)
 

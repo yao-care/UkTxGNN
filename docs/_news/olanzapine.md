@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Olanzapine. 2 predicted indications."
 permalink: /news/olanzapine/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-26
 ---
 
 # Olanzapine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Olanzapine?">
-<strong>Olanzapine</strong> currently has <strong>31 news articles</strong>, with 2 predicted indications.
+<strong>Olanzapine</strong> currently has <strong>33 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,27 @@ This page combines the AI-predicted indications for Olanzapine with the latest h
 <p><a href="{{ '/drugs/olanzapine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (31)
+## Related News (33)
+
+### [️Crystal❤️overcoming obesity, OCD, agoraphobia 🤝❤️ you are kicking ass keep it up #SpreadTheLove #TooFunnyToScroll - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPZjBwT2lEbmllNWJfTUtEYTN1UEdDUzlCTFBjYUJQMFlDcTBlMG84UG1ROW1lZ2FSV1BQZnRUanhqYWg3dGgtRDg1RkhyMG9GRk02SUVSb3dYRzVCZ2tyNXpJV3hxYnFxbWZWX28xbVdId05LeEpPNVZzejUyU2FlMVBBcFFMYzA1TFVRNS1fZ24ydk90TWlqN1ZmVUtWU0VYMC1sQzg2R2RTOTBsRFRsbjRFUFJSdVB0eC1KQm9KcE1oVDN0eXBZRGRhdGZFNUprSEFFTWFMVmpsa09yNV9DZGxmNXUwMlY3LU4yZWlRTDdidklWOWlRTk9PRQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">agoraphobia</span> <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “agoraphobia” → predicted indication “agoraphobia” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPZjBwT2lEbmllNWJfTUtEYTN1UEdDUzlCTFBjYUJQMFlDcTBlMG84UG1ROW1lZ2FSV1BQZnRUanhqYWg3dGgtRDg1RkhyMG9GRk02SUVSb3dYRzVCZ2tyNXpJV3hxYnFxbWZWX28xbVdId05LeEpPNVZzejUyU2FlMVBBcFFMYzA1TFVRNS1fZ24ydk90TWlqN1ZmVUtWU0VYMC1sQzg2R2RTOTBsRFRsbjRFUFJSdVB0eC1KQm9KcE1oVDN0eXBZRGRhdGZFNUprSEFFTWFMVmpsa09yNV9DZGxmNXUwMlY3LU4yZWlRTDdidklWOWlRTk9PRQ?oc=5)
+
+---
+
+### [Medication for ADHD and Risk of Psychosis and Mania: A Systematic Review and Meta-Analysis](https://news.google.com/rss/articles/CBMikgFBVV95cUxQMVZla2VJYzdPX2VrSTZGaEtvZFZCVGZ6N3VjUTdoN1RaOTFReW9fWkJMMUZFNVgxd3NsOS10NU5iNlZ6Vm9GeUNYSi1HOUV1UW5KcG1RZEUtUjFKTnJhSjY3S1VVYUdHWVJlQlRjc0pXbC14c1VzSDBKMVdPbVRUd3hzY3pkZzJRMnJsZ0hiQS1vZw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">psychosis</span> <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “psychosis” → original (approved) indication</span>
+
+Source: [Psychiatrist.com](https://news.google.com/rss/articles/CBMikgFBVV95cUxQMVZla2VJYzdPX2VrSTZGaEtvZFZCVGZ6N3VjUTdoN1RaOTFReW9fWkJMMUZFNVgxd3NsOS10NU5iNlZ6Vm9GeUNYSi1HOUV1UW5KcG1RZEUtUjFKTnJhSjY3S1VVYUdHWVJlQlRjc0pXbC14c1VzSDBKMVdPbVRUd3hzY3pkZzJRMnJsZ0hiQS1vZw?oc=5)
+
+---
 
 ### ['Severe agoraphobia left me unable to open my front door - now I run my own business’ - Glasgow Live](https://news.google.com/rss/articles/CBMilwFBVV95cUxNV21EVndVbHJmSU5xMEh6b0N4SjZGVmtLYTZuTUlrV2FFQk5GUmJFSVU0dm5jX1Y3SnluRkNYNHc0bTFFM1lJMzRjaWJjd3gtMDhYMXFLMVppcnpobG5LeHJiM3JiOEI2bmQ0TkNPZHdzbkM5Vk96dmpTa0k1S2pfTlg4TnVuaEV2cHFZcDhUZDQwNmtPcXZR0gGcAUFVX3lxTFBBRVQxVlBQQzhGdkRVMFhiYUlrZ3hHaVE3QWh1eVlMWHZ6LWg0dFc0QnpGUDgwa3dXTTdZLTRlRGE0UGRiVkxBSThQN0FSSF9JTExkc2UxMkpUMjR4TlFrMERBZzJ4dGpDalc1WjU1cjJxZjFQelR5RWhrdHVQY3VoUVFZeDdMWDhic25QTFBkLXo4TzBSUXd3enZYZQ?oc=5)
 

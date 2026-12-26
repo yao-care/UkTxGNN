@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Isocarboxazid. 7 predicted indications."
 permalink: /news/isocarboxazid/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Isocarboxazid News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about Isocarboxazid?">
-<strong>Isocarboxazid</strong> currently has <strong>49 news articles</strong>, with 7 predicted indications.
+<strong>Isocarboxazid</strong> currently has <strong>50 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ This page combines the AI-predicted indications for Isocarboxazid with the lates
 <p><a href="{{ '/drugs/isocarboxazid/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (49)
+## Related News (50)
 
 ### [Niv Nirel, a PTSD clinic born of ‘Shakespearean’ Oct. 7 loss, draws U.S. and Ukrainian experts](https://news.google.com/rss/articles/CBMivgFBVV95cUxQbl9kY01EOUhiNVNGMHkxRmI5cVc5R0dQSUZibGNZZVo4T2MyZ0FUNWtndHVXZTBVcWRUSF9NWGNqMDg5WnBGNUUxcmM5UTk5Sk1uYjl1OUJjNjNIaHc2Y1Fmd3k1NzA3QktCV2htd2V6eDhHTldwSzkxN0w5NmRKb2N0SUowLXhuNU1CZUYxSTByanRiRmFyNVlkMk1CR0F3S1VXQUc4dmVwR0lhRXZ4aHdnbnZmZjBfbFZGZzRn?oc=5)
 
@@ -48,6 +48,16 @@ This page combines the AI-predicted indications for Isocarboxazid with the lates
 <span class="news-basis">Link: “PTSD” → predicted indication “post-traumatic stress disorder” (L5)</span>
 
 Source: [eJewishPhilanthropy](https://news.google.com/rss/articles/CBMivgFBVV95cUxQbl9kY01EOUhiNVNGMHkxRmI5cVc5R0dQSUZibGNZZVo4T2MyZ0FUNWtndHVXZTBVcWRUSF9NWGNqMDg5WnBGNUUxcmM5UTk5Sk1uYjl1OUJjNjNIaHc2Y1Fmd3k1NzA3QktCV2htd2V6eDhHTldwSzkxN0w5NmRKb2N0SUowLXhuNU1CZUYxSTByanRiRmFyNVlkMk1CR0F3S1VXQUc4dmVwR0lhRXZ4aHdnbnZmZjBfbFZGZzRn?oc=5)
+
+---
+
+### [️Crystal❤️overcoming obesity, OCD, agoraphobia 🤝❤️ you are kicking ass keep it up #SpreadTheLove #TooFunnyToScroll - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPZjBwT2lEbmllNWJfTUtEYTN1UEdDUzlCTFBjYUJQMFlDcTBlMG84UG1ROW1lZ2FSV1BQZnRUanhqYWg3dGgtRDg1RkhyMG9GRk02SUVSb3dYRzVCZ2tyNXpJV3hxYnFxbWZWX28xbVdId05LeEpPNVZzejUyU2FlMVBBcFFMYzA1TFVRNS1fZ24ydk90TWlqN1ZmVUtWU0VYMC1sQzg2R2RTOTBsRFRsbjRFUFJSdVB0eC1KQm9KcE1oVDN0eXBZRGRhdGZFNUprSEFFTWFMVmpsa09yNV9DZGxmNXUwMlY3LU4yZWlRTDdidklWOWlRTk9PRQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">agoraphobia</span> <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “agoraphobia” → predicted indication “agoraphobia” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPZjBwT2lEbmllNWJfTUtEYTN1UEdDUzlCTFBjYUJQMFlDcTBlMG84UG1ROW1lZ2FSV1BQZnRUanhqYWg3dGgtRDg1RkhyMG9GRk02SUVSb3dYRzVCZ2tyNXpJV3hxYnFxbWZWX28xbVdId05LeEpPNVZzejUyU2FlMVBBcFFMYzA1TFVRNS1fZ24ydk90TWlqN1ZmVUtWU0VYMC1sQzg2R2RTOTBsRFRsbjRFUFJSdVB0eC1KQm9KcE1oVDN0eXBZRGRhdGZFNUprSEFFTWFMVmpsa09yNV9DZGxmNXUwMlY3LU4yZWlRTDdidklWOWlRTk9PRQ?oc=5)
 
 ---
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "allergies (allergic rhinitis) News"
+title: "hay fever (allergic rhinitis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about allergies (allergic rhinitis). 11 articles, 2 related drugs."
+description: "Health news about hay fever (allergic rhinitis). 12 articles, 2 related drugs."
 permalink: /news/allergic-rhinitis/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
-# allergies (allergic rhinitis) News
+# hay fever (allergic rhinitis) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about allergies (allergic rhinitis)?">
-<strong>allergies (allergic rhinitis)</strong> currently has <strong>11 news articles</strong> and 2 related drugs.
+<p class="key-answer" data-question="What news is there about hay fever (allergic rhinitis)?">
+<strong>hay fever (allergic rhinitis)</strong> currently has <strong>12 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “allergies” and lists the drugs in the UkTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “hay fever” and lists the drugs in the UkTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “allergies” and lists
 </ul>
 </div>
 
-## Related News (11)
+## Related News (12)
+
+### [Pollen arning for Ireland's asthma and hay fever sufferers](https://news.google.com/rss/articles/CBMilgFBVV95cUxOQkx6emFhalU1dEtUalVablVaeEJibXdmSl9LRzNJVkpRa2NWNFZvVkVtOXdzbWRieEhvUVg5aElXQVNMa3o4U2dBMVZOaEptUmRxaHB4TTZTTU04ckJxVVZpS1VzM1pMamI2dWp0ZVItMVJkZVY5UW1PdXFENjNfeVJ3a1hZRkNubk9qa1lsZlVSdjV3Tmc?oc=5)
+
+2026-12-24
+
+Source: [rollercoaster.ie](https://news.google.com/rss/articles/CBMilgFBVV95cUxOQkx6emFhalU1dEtUalVablVaeEJibXdmSl9LRzNJVkpRa2NWNFZvVkVtOXdzbWRieEhvUVg5aElXQVNMa3o4U2dBMVZOaEptUmRxaHB4TTZTTU04ckJxVVZpS1VzM1pMamI2dWp0ZVItMVJkZVY5UW1PdXFENjNfeVJ3a1hZRkNubk9qa1lsZlVSdjV3Tmc?oc=5)
+
+---
 
 ### [Be vigilant for autoimmune diseases and chronic allergies during intensely cold weather.](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNV3JPemtNcWxBOVlrcTBuM1pIUFZlN29faXJic2JzWGRfMVZVQ1IxSWtrMUxLdHU5bTVoMm5VUWhTYTQ0RWRoNGhNMjQ1UTc3LUNUeFcxak9BWVQxZnBSNGZwaUZDT2JDaG1TRnVLZTcwODRDczFJY1hTa1p4VVMtcjFoanVHOE1C?oc=5)
 

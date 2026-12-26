@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Amlodipine. 9 predicted indications."
 permalink: /news/amlodipine/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-26
 ---
 
 # Amlodipine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Amlodipine?">
-<strong>Amlodipine</strong> currently has <strong>26 news articles</strong>, with 9 predicted indications.
+<strong>Amlodipine</strong> currently has <strong>29 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,37 @@ This page combines the AI-predicted indications for Amlodipine with the latest h
 <p><a href="{{ '/drugs/amlodipine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (26)
+## Related News (29)
+
+### [Pharmacist 'you should always check' warning for anyone on amlodipine - The Mirror](https://news.google.com/rss/articles/CBMihwFBVV95cUxQNFpHRTk2SnJPcTh0cmo3ak9wRkVBMFctY3loUVRFb3BFb3BmSEhIS3Qyb2k3THEtYXRTek9XQjFHbUtENWU4V2tEcGtoOTFpMjgxd2FqR3ZoMmpqclltdEdZUmJJR3pBdUhkTjFLRVVTSW5hZl9BNFotZWg0d282LWlYbWlxUWvSAYwBQVVfeXFMUENUN19jYmctaGs2UFFjR05MWGsyVFNTVzZEUmJmMzJRR1FpcU1MQ0psQ2U4U3E5Y3BUV056djdJc3U2amZBN2JYVVpKaGgwbVZVQWRqZkEzeVNzTWF0RWJQLWZQMlROanFKR2pCbHVNZUFkc2hXN2Utcjc5N2VGR3FJeEVsakpNWkpwNGQ?oc=5)
+
+2026-12-25 <span class="news-drug-tag">Amlodipine</span>
+
+<span class="news-basis">Link: “amlodipine” → the news mentions this drug</span>
+
+Source: [The Mirror](https://news.google.com/rss/articles/CBMihwFBVV95cUxQNFpHRTk2SnJPcTh0cmo3ak9wRkVBMFctY3loUVRFb3BFb3BmSEhIS3Qyb2k3THEtYXRTek9XQjFHbUtENWU4V2tEcGtoOTFpMjgxd2FqR3ZoMmpqclltdEdZUmJJR3pBdUhkTjFLRVVTSW5hZl9BNFotZWg0d282LWlYbWlxUWvSAYwBQVVfeXFMUENUN19jYmctaGs2UFFjR05MWGsyVFNTVzZEUmJmMzJRR1FpcU1MQ0psQ2U4U3E5Y3BUV056djdJc3U2amZBN2JYVVpKaGgwbVZVQWRqZkEzeVNzTWF0RWJQLWZQMlROanFKR2pCbHVNZUFkc2hXN2Utcjc5N2VGR3FJeEVsakpNWkpwNGQ?oc=5)
+
+---
+
+### [Pharmacist says Amlodipine users must 'always check' - Wales Online](https://news.google.com/rss/articles/CBMikgFBVV95cUxPQlJrNG5KMlBnNEZ2bVVsa1k5Z1hYLTlLcG9odDF0dlZ2OUNGVENLdHNsNXNxU2UtVnhFQzVjczI2bUZ0akFTOTJSR1FyZnF5bVVfaE5vRHNIUEhDaXpHZHE5WkgteHphSFJzMXN2d1pUMVh4dU9rZXBUNHNiVmVXeEFyN2hHT3VjUVZWQm5Fbmp4QdIBlwFBVV95cUxQUUFqLUVRcjJyLW91R09oemZtUVlfcEZOdnBMbFpHZWFOcFJMQkpuWFg3aFBkbVRzM0xzOWJ1WEpxVjY2cDd3dDVLT0JxdGVhUXp3eXNzQ3ZNOEpOMXRHU1VSQ204REtSN2EwUUFxVE1ESEwtODJTV0JleWVWWEJ4cExnckJfSXlIUGMtbWtnM0RnaHZENm53?oc=5)
+
+2026-12-25 <span class="news-drug-tag">Amlodipine</span>
+
+<span class="news-basis">Link: “amlodipine” → the news mentions this drug</span>
+
+Source: [Wales Online](https://news.google.com/rss/articles/CBMikgFBVV95cUxPQlJrNG5KMlBnNEZ2bVVsa1k5Z1hYLTlLcG9odDF0dlZ2OUNGVENLdHNsNXNxU2UtVnhFQzVjczI2bUZ0akFTOTJSR1FyZnF5bVVfaE5vRHNIUEhDaXpHZHE5WkgteHphSFJzMXN2d1pUMVh4dU9rZXBUNHNiVmVXeEFyN2hHT3VjUVZWQm5Fbmp4QdIBlwFBVV95cUxQUUFqLUVRcjJyLW91R09oemZtUVlfcEZOdnBMbFpHZWFOcFJMQkpuWFg3aFBkbVRzM0xzOWJ1WEpxVjY2cDd3dDVLT0JxdGVhUXp3eXNzQ3ZNOEpOMXRHU1VSQ204REtSN2EwUUFxVE1ESEwtODJTV0JleWVWWEJ4cExnckJfSXlIUGMtbWtnM0RnaHZENm53?oc=5)
+
+---
+
+### [Doctor lists four symptoms people taking amlodipine should never ignore - The Mirror](https://news.google.com/rss/articles/CBMigwFBVV95cUxOX09iYnhoN2NMcHBZcU1fLUY3UTVEdHh5MlBCems3X2t0SW9fRjlsaVBDSDdTOWdnWmhFU0JId3RHcmlKd3BhYUJieXpqVmNQX3cwVWRmaV9SOG5vcWUzcHdYZmVuaFRvLUtGSHJnQWVMNUtEVmhNUlVJTXR2bGtjeGhpWdIBiAFBVV95cUxPSEVvR1E0eUNwaHZ6NGQ2WjB5dUpRc1kwT3RLbVZjRW14ek9ybHgyNzBvUHVrVjhtc1hQZTlzcWNKdHRLc2hpNmNhVHB6OG1HVTlrQ0x2bkE0R3pIN2lRYnF4M2p3Vm5QN0F6VjgtZERfWjBKZDlvOU5YbkdOTzdxS3Z3Z1hVWGlX?oc=5)
+
+2026-12-22 <span class="news-drug-tag">Amlodipine</span>
+
+<span class="news-basis">Link: “amlodipine” → the news mentions this drug</span>
+
+Source: [The Mirror](https://news.google.com/rss/articles/CBMigwFBVV95cUxOX09iYnhoN2NMcHBZcU1fLUY3UTVEdHh5MlBCems3X2t0SW9fRjlsaVBDSDdTOWdnWmhFU0JId3RHcmlKd3BhYUJieXpqVmNQX3cwVWRmaV9SOG5vcWUzcHdYZmVuaFRvLUtGSHJnQWVMNUtEVmhNUlVJTXR2bGtjeGhpWdIBiAFBVV95cUxPSEVvR1E0eUNwaHZ6NGQ2WjB5dUpRc1kwT3RLbVZjRW14ek9ybHgyNzBvUHVrVjhtc1hQZTlzcWNKdHRLc2hpNmNhVHB6OG1HVTlrQ0x2bkE0R3pIN2lRYnF4M2p3Vm5QN0F6VjgtZERfWjBKZDlvOU5YbkdOTzdxS3Z3Z1hVWGlX?oc=5)
+
+---
 
 ### [New Stroke Guideline Urges Hospitals to Launch Code ICH Protocols and Scan Brain Bleed Patients Within 25 Minutes - Medical Daily](https://news.google.com/rss/articles/CBMihAFBVV95cUxONURYeEt1NVplOEQxRnBac1VaV0xwNXN3NHNjYVRXRnlQY3hHNUhGRWM4N3ozUVJ4Z2dTczZMeDBheHZWT25lYjZwTkNBVkxpckZpQlZtVzgxZ0hrOGFsNHdOeDNvZm12Tzk5cXRreDR0b1V4WkVtZ3FvdmJsbVZoNXUwSDE?oc=5)
 

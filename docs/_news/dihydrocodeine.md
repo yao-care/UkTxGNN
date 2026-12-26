@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dihydrocodeine. 8 predicted indications."
 permalink: /news/dihydrocodeine/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # Dihydrocodeine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about Dihydrocodeine?">
-<strong>Dihydrocodeine</strong> currently has <strong>20 news articles</strong>, with 8 predicted indications.
+<strong>Dihydrocodeine</strong> currently has <strong>21 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ This page combines the AI-predicted indications for Dihydrocodeine with the late
 <p><a href="{{ '/drugs/dihydrocodeine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (20)
+## Related News (21)
+
+### [Taking a cold shower can trigger an anaphylactic reaction in people with cold urticaria.](https://news.google.com/rss/articles/CBMilwFBVV95cUxOa2pTZUVqMlpyRy13emFUelJUaVBOcUc0TFN2cUlHQVcteGhIVDctRnRjVUhUc0JjTzNsS0lMUWVfcDJNNDVGZFdVQ2RLUDMxYTlvaC1CQWtjeHJSVGc4NVViZW9lX0plLWMtWUNsRFdwTHQ4dmdlME9QMHNYZ0lkWTJvYUNwSGNGbERLME5CQjhZZ2d3S2Z3?oc=5)
+
+2026-12-25 <span class="news-indication-tag">anaphylactic reaction</span> <span class="news-indication-tag">cold urticaria</span>
+
+<span class="news-basis">Link: “cold urticaria” → predicted indication “cold urticaria” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxOa2pTZUVqMlpyRy13emFUelJUaVBOcUc0TFN2cUlHQVcteGhIVDctRnRjVUhUc0JjTzNsS0lMUWVfcDJNNDVGZFdVQ2RLUDMxYTlvaC1CQWtjeHJSVGc4NVViZW9lX0plLWMtWUNsRFdwTHQ4dmdlME9QMHNYZ0lkWTJvYUNwSGNGbERLME5CQjhZZ2d3S2Z3?oc=5)
+
+---
 
 ### [RIT Research Minute: Stem Cell Therapy for Degenerative Disc Disease - Rochester Institute of Technology](https://news.google.com/rss/articles/CBMimgFBVV95cUxQNHpFLTZoTXlpcUxlVzFrTXZyTWlhbkRiYkpqRWhrc1IyM1FQakZIY3M4b2RfWjUwdHVBeGZ4X2dPRXROd2FfMjFlZlJYQ1NRSWJPcjRPQmlwYTJ1enNaTWgxenRfbHp0OXBYeEZQNTZ6V0tnX3drcDc2NFJwZk1pbkJzd1RvWWlLdzh0OHZtNkpFYjJBOGRaVGhR?oc=5)
 

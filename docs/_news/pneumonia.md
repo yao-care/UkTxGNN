@@ -3,9 +3,9 @@ layout: default
 title: "pneumonia News"
 parent: Health News
 nav_exclude: true
-description: "Health news about pneumonia. 8 articles, 4 related drugs."
+description: "Health news about pneumonia. 9 articles, 4 related drugs."
 permalink: /news/pneumonia/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # pneumonia News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about pneumonia?">
-<strong>pneumonia</strong> currently has <strong>8 news articles</strong> and 4 related drugs.
+<strong>pneumonia</strong> currently has <strong>9 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,15 @@ This page brings together the latest health news about “pneumonia” and lists
 </ul>
 </div>
 
-## Related News (8)
+## Related News (9)
+
+### [Pneumonia: symptoms, causes, treatment and when to get emergency help - Head Topics](https://news.google.com/rss/articles/CBMilgFBVV95cUxQM2tSbnZWVmNJWGFfemYyTi04LXFqS0VZZ3pYM0pBRUo4WmZXQy04QnJtTm5XaVJQWW1IY2J1N2t0VVhma2dzdUMxb0hDZDlnMXROUjVXamlXcWdPNEJCb2docTRnODBUOVdOWGZaVnlqMnVzQ3d2a2NDR05QaGFpT0l6WGJIZi16Y2wwS25oV05GQWJUREE?oc=5)
+
+2026-12-25
+
+Source: [Head Topics](https://news.google.com/rss/articles/CBMilgFBVV95cUxQM2tSbnZWVmNJWGFfemYyTi04LXFqS0VZZ3pYM0pBRUo4WmZXQy04QnJtTm5XaVJQWW1IY2J1N2t0VVhma2dzdUMxb0hDZDlnMXROUjVXamlXcWdPNEJCb2docTRnODBUOVdOWGZaVnlqMnVzQ3d2a2NDR05QaGFpT0l6WGJIZi16Y2wwS25oV05GQWJUREE?oc=5)
+
+---
 
 ### [C18:0 sphingomyelin is a potential mediator of pneumonia towards cardiovascular disease](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5hb1NjcV9TMmJ6S08xMjRrRlZlUFN5NlRualZGWXJhMUtNLUhDZERfRnRCOVY0N19vWXdiRDlaNVo1SkxyRER6SDFEQm9ESnlXbk1uQlQxSHd6cUUwRV9n?oc=5)
 

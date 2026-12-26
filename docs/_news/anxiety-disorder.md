@@ -3,9 +3,9 @@ layout: default
 title: "anxiety (anxiety disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about anxiety (anxiety disorder). 35 articles, 6 related drugs."
+description: "Health news about anxiety (anxiety disorder). 46 articles, 6 related drugs."
 permalink: /news/anxiety-disorder/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # anxiety (anxiety disorder) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about anxiety (anxiety disorder)?">
-<strong>anxiety (anxiety disorder)</strong> currently has <strong>35 news articles</strong> and 6 related drugs.
+<strong>anxiety (anxiety disorder)</strong> currently has <strong>46 news articles</strong> and 6 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,103 @@ This page brings together the latest health news about “anxiety” and lists t
 </ul>
 </div>
 
-## Related News (35)
+## Related News (46)
+
+### [‘We don’t have to be perfect’: Mum with health anxiety behind gym wear brand loved by pop star - Kent Online](https://news.google.com/rss/articles/CBMirgFBVV95cUxORDdEOEtyWjJpdlZzd1hyXzRGZVZqUzkwaThSbUF5RktraDFBYXNkZ2lLdm1yOG1TY3Q4SmswemVtVlVSOXdvUUVNQVBEN0VBRDVTb3hRUDJaMVlKcVJoM0ZZb3JCd3hFclRvRFRobVNqUzdJR1BHNTdnRHEyODJlSzFVSVRYUHU0NndRUWFXbTcyUVVfNm9RUllWT3NydWthLWcwdHpxZGFUazIyNmc?oc=5)
+
+2026-12-26
+
+Source: [Kent Online](https://news.google.com/rss/articles/CBMirgFBVV95cUxORDdEOEtyWjJpdlZzd1hyXzRGZVZqUzkwaThSbUF5RktraDFBYXNkZ2lLdm1yOG1TY3Q4SmswemVtVlVSOXdvUUVNQVBEN0VBRDVTb3hRUDJaMVlKcVJoM0ZZb3JCd3hFclRvRFRobVNqUzdJR1BHNTdnRHEyODJlSzFVSVRYUHU0NndRUWFXbTcyUVVfNm9RUllWT3NydWthLWcwdHpxZGFUazIyNmc?oc=5)
+
+---
+
+### [It's a time of collective career anxiety. Some employees are turning to 'loud working'](https://news.google.com/rss/articles/CBMiugFBVV95cUxQNDRmQ29wYlJqd0RjbnVwSE5qNFJ4WFhWRkFvSjByaWhvZ1FjN2I3TElUcGRqam1oUkdOM2t5VC1GNUdYX1B4SWdTN3dxRDdTLUtDWVFXUEZYYXkxdm52R2hNQm13enNoWVN4S3Fwd1BWTmt0WFpqQzk3Wk1xR0U4dmRoeER5Tlc4Z3p5YndENndLanNXNDdLMk5CX0tEaXVsSGtEUUttdGQzbVIyODctZFExeW1XejJSdFE?oc=5)
+
+2026-12-25
+
+Source: [PBS](https://news.google.com/rss/articles/CBMiugFBVV95cUxQNDRmQ29wYlJqd0RjbnVwSE5qNFJ4WFhWRkFvSjByaWhvZ1FjN2I3TElUcGRqam1oUkdOM2t5VC1GNUdYX1B4SWdTN3dxRDdTLUtDWVFXUEZYYXkxdm52R2hNQm13enNoWVN4S3Fwd1BWTmt0WFpqQzk3Wk1xR0U4dmRoeER5Tlc4Z3p5YndENndLanNXNDdLMk5CX0tEaXVsSGtEUUttdGQzbVIyODctZFExeW1XejJSdFE?oc=5)
+
+---
+
+### [Can Gut-Targeted Supplements Ease Anxiety? New Review Weighs In - Dr. Axe](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdUR4STBzWnJob0IxZWNuREo3RHZXZUhtT1hMRGZlcF9WYTVsRDI1TzZtTnB6Q0ZoSUUtMWdvbXNsYWQ4WUUzYXdoYm5yUGZqdnV0RWV3YUJBV3pMZUk1U2Vqb2ROTWQ1bVRFcnoyY3VEa19BR3lHd2NZMmx6elhRX2x6b2hmZm1HSW9GN2hnVVFkNVJuRkJEbWo2ZDhvWFpTZXJqWGZsSFNMdw?oc=5)
+
+2026-12-25
+
+Source: [Dr. Axe](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdUR4STBzWnJob0IxZWNuREo3RHZXZUhtT1hMRGZlcF9WYTVsRDI1TzZtTnB6Q0ZoSUUtMWdvbXNsYWQ4WUUzYXdoYm5yUGZqdnV0RWV3YUJBV3pMZUk1U2Vqb2ROTWQ1bVRFcnoyY3VEa19BR3lHd2NZMmx6elhRX2x6b2hmZm1HSW9GN2hnVVFkNVJuRkJEbWo2ZDhvWFpTZXJqWGZsSFNMdw?oc=5)
+
+---
+
+### [Forget Range Anxiety. EV Drivers Are Apparently Facing 'Hot Dog Anxiety’](https://news.google.com/rss/articles/CBMigAFBVV95cUxNeEN2MlM5OFBxdDdXck5fVFJDS013YktJMXJpbXpJMl9FcHJaamp0YTg1QnMwOW5idFFDbHpHRDByZEhrdUxKMjQ3U3htOWNHQ1BZMzhPdXdBamdCeGpTdHhGcG5uUDhyN0VobUNCSkphUzdPTmlLRElGVTdkYnk3Rw?oc=5)
+
+2026-12-25
+
+Source: [InsideEVs](https://news.google.com/rss/articles/CBMigAFBVV95cUxNeEN2MlM5OFBxdDdXck5fVFJDS013YktJMXJpbXpJMl9FcHJaamp0YTg1QnMwOW5idFFDbHpHRDByZEhrdUxKMjQ3U3htOWNHQ1BZMzhPdXdBamdCeGpTdHhGcG5uUDhyN0VobUNCSkphUzdPTmlLRElGVTdkYnk3Rw?oc=5)
+
+---
+
+### [Christians celebrating Christmas in India amid fear and anxiety: Cardinal Cleemis - The South First](https://news.google.com/rss/articles/CBMitgFBVV95cUxOVGZUM3Y3WHlYRTNLb1pLUHdNQmFoRGxqQktobmR4eUhPQXp0RGJjY0ZBZ2t4WmdXZFVsejd3cUp4ZTQtZzM4VWlOY0ZVb1ItX0tTZEhrbWdsZlU4VGVZcFJkX3BoRFRYRVJPQUtLWXhKaGh5c3E4bWZBQlFWNndwaGk0WjVZamRTaWNVWktOd1haU1NnTE9EX0ZGWkpwWkVVV3BNOWV6QTMwamJQVmNoa1dYWVAtUQ?oc=5)
+
+2026-12-25
+
+Source: [The South First](https://news.google.com/rss/articles/CBMitgFBVV95cUxOVGZUM3Y3WHlYRTNLb1pLUHdNQmFoRGxqQktobmR4eUhPQXp0RGJjY0ZBZ2t4WmdXZFVsejd3cUp4ZTQtZzM4VWlOY0ZVb1ItX0tTZEhrbWdsZlU4VGVZcFJkX3BoRFRYRVJPQUtLWXhKaGh5c3E4bWZBQlFWNndwaGk0WjVZamRTaWNVWktOd1haU1NnTE9EX0ZGWkpwWkVVV3BNOWV6QTMwamJQVmNoa1dYWVAtUQ?oc=5)
+
+---
+
+### [Loneliness and anxiety shaping global politics. India is stuck on caste, religion](https://news.google.com/rss/articles/CBMilwFBVV95cUxNdWE4YV9oN0FSeGV3LU1uZnZZdjkzZF9zQnY1cHlTei10ZU5iNnZSajZXOVlURmxKQkZWeDNRUmMyTll3ejN3N0dyMmxycTZKYm56QXRRTVZNUUVhd0NZSnQ4Tk1YTXV1alkwek8wY3F4TnBHdUdTSmlsUGNLSy1RRGYwNk53TjFpakFJNUVqcWtuaFRrdnpr0gGcAUFVX3lxTE4xUUo1ZTlUVl94UGVnc3JuY0tPYzNEaG1wRXNqTDc3UkV0cnJfcmdGeXZleVR2RzFLWFNBc0I5TXU3RE5PM2hrbW9sWHl3eUQ5YjdWWkFGWnlaUFRXSGtGN1NSZ1hGWTEzVFFFZUNScTJHbzZMS2RZaWp3RHprSDNPQno1STV2QXpaNkFVWDhjWjBrVXN3bWxqQzMzMg?oc=5)
+
+2026-12-25
+
+Source: [ThePrint](https://news.google.com/rss/articles/CBMilwFBVV95cUxNdWE4YV9oN0FSeGV3LU1uZnZZdjkzZF9zQnY1cHlTei10ZU5iNnZSajZXOVlURmxKQkZWeDNRUmMyTll3ejN3N0dyMmxycTZKYm56QXRRTVZNUUVhd0NZSnQ4Tk1YTXV1alkwek8wY3F4TnBHdUdTSmlsUGNLSy1RRGYwNk53TjFpakFJNUVqcWtuaFRrdnpr0gGcAUFVX3lxTE4xUUo1ZTlUVl94UGVnc3JuY0tPYzNEaG1wRXNqTDc3UkV0cnJfcmdGeXZleVR2RzFLWFNBc0I5TXU3RE5PM2hrbW9sWHl3eUQ5YjdWWkFGWnlaUFRXSGtGN1NSZ1hGWTEzVFFFZUNScTJHbzZMS2RZaWp3RHprSDNPQno1STV2QXpaNkFVWDhjWjBrVXN3bWxqQzMzMg?oc=5)
+
+---
+
+### [Range anxiety reducing? New survey ranks it third among Australian electric car owners’ road trip concerns - EV Central](https://news.google.com/rss/articles/CBMiygFBVV95cUxOTFJsRE5hSEt1aXU5bmU3QUVyWXlYYTEyX0RPOVlBcXFQRm1rNkhOMkxNdlBiNHZPQnUxazFzV1lvd1cza1BTd2cxZnlYTURJdndnX2xzWE1PTFZwR3Z2LVllckRxVVRmNFdpMU53U0oxellidHhiUDV4cjM5VS1Za1lnS3JJQ3NOTFFlSUhsb2lMcmUyZVRyVXhqZVZPc3NYQU1fZzBra2pIejNiRTl4alF2a2Zxa1lBdGhyLTlaWUFheWhiOG42bzV3?oc=5)
+
+2026-12-25
+
+Source: [EV Central](https://news.google.com/rss/articles/CBMiygFBVV95cUxOTFJsRE5hSEt1aXU5bmU3QUVyWXlYYTEyX0RPOVlBcXFQRm1rNkhOMkxNdlBiNHZPQnUxazFzV1lvd1cza1BTd2cxZnlYTURJdndnX2xzWE1PTFZwR3Z2LVllckRxVVRmNFdpMU53U0oxellidHhiUDV4cjM5VS1Za1lnS3JJQ3NOTFFlSUhsb2lMcmUyZVRyVXhqZVZPc3NYQU1fZzBra2pIejNiRTl4alF2a2Zxa1lBdGhyLTlaWUFheWhiOG42bzV3?oc=5)
+
+---
+
+### [Can Anxiety Disorder Cause Erectile Dysfunction? - View wvAPzjKod](https://news.google.com/rss/articles/CBMilwFBVV95cUxQRk44MVUtcXJYZ1EyZDcteXJ0NkJxZTdOaXJmU1lXdnplb2Y5X04yYVZUVXBoUUFPdjZtaDRWWEw2TjBibE01b1Ric2N6Ul95MlhvdkxJa2NMNDQ3aW85bFJ3cU9vRElqZm85MUVHMW1OQThtQ2Z1cUdKVFpvZG1Kc2FYNWhPUm1EZm0tSjBicXRtTDU3MWEw?oc=5)
+
+2026-12-24
+
+Source: [NTNU](https://news.google.com/rss/articles/CBMilwFBVV95cUxQRk44MVUtcXJYZ1EyZDcteXJ0NkJxZTdOaXJmU1lXdnplb2Y5X04yYVZUVXBoUUFPdjZtaDRWWEw2TjBibE01b1Ric2N6Ul95MlhvdkxJa2NMNDQ3aW85bFJ3cU9vRElqZm85MUVHMW1OQThtQ2Z1cUdKVFpvZG1Kc2FYNWhPUm1EZm0tSjBicXRtTDU3MWEw?oc=5)
+
+---
+
+### [Music and Virtual Reality May Ease Pain and Anxiety During Prostate Biopsy - Cancer Nursing Today](https://news.google.com/rss/articles/CBMitAFBVV95cUxNSDlUaFVRZU1DZFJ2ZU9rQVJQQ2FaZFlBUWxqZk1qbm5BZFhLMlJnR3ZBbnRreWt0eDBSQ2tZNUl1X2RzWmc2NURYLXd3RlQ5aVdFZVlEV19LVGRoc1NTVTN1N2Q1bElBOU9wWVlrQTdKSTJZRGZfMzFqNGdvV2U3bmdndnYyTXZnVG0zdExWY1U0UWZwaW1VMlBmMEhmdjFPc1JZaC1Sc3I2U3cyT2tqU1JUbUY?oc=5)
+
+2026-12-24
+
+Source: [Cancer Nursing Today](https://news.google.com/rss/articles/CBMitAFBVV95cUxNSDlUaFVRZU1DZFJ2ZU9rQVJQQ2FaZFlBUWxqZk1qbm5BZFhLMlJnR3ZBbnRreWt0eDBSQ2tZNUl1X2RzWmc2NURYLXd3RlQ5aVdFZVlEV19LVGRoc1NTVTN1N2Q1bElBOU9wWVlrQTdKSTJZRGZfMzFqNGdvV2U3bmdndnYyTXZnVG0zdExWY1U0UWZwaW1VMlBmMEhmdjFPc1JZaC1Sc3I2U3cyT2tqU1JUbUY?oc=5)
+
+---
+
+### [AI anxiety adds edge to South Korean student protests against judge impeachment - Nikkei Asia](https://news.google.com/rss/articles/CBMivgFBVV95cUxPRklMYm93QnhMNk9OX2c4NkhhdnJISk44XzB0eHFPTDZkYmhhbVNNOG9HekliM2lteVdnTWxkM2tUMEQ2VlgyNjd4QlNfZVVWT1lnUHdGcXF6bW5oeEg4Um4xOEdkQXQ4ZnA2dEZOSE4wZjh1cXQyZG5mdzNhT0RMcGpqNlpFMnYteGFjWFIxME5oQ3BpdWRTVEl3Y2Z2RHVOZTY1RUprSm9zRFgzMGZfdDhpWGVMdWdxWDRFZ0F3?oc=5)
+
+2026-12-24
+
+Source: [Nikkei Asia](https://news.google.com/rss/articles/CBMivgFBVV95cUxPRklMYm93QnhMNk9OX2c4NkhhdnJISk44XzB0eHFPTDZkYmhhbVNNOG9HekliM2lteVdnTWxkM2tUMEQ2VlgyNjd4QlNfZVVWT1lnUHdGcXF6bW5oeEg4Um4xOEdkQXQ4ZnA2dEZOSE4wZjh1cXQyZG5mdzNhT0RMcGpqNlpFMnYteGFjWFIxME5oQ3BpdWRTVEl3Y2Z2RHVOZTY1RUprSm9zRFgzMGZfdDhpWGVMdWdxWDRFZ0F3?oc=5)
+
+---
+
+### [Experts warn holiday drinking can worsen stress and anxiety, not relieve it](https://news.google.com/rss/articles/CBMitgFBVV95cUxQci1UOEtBWUVleVB6VnNCckVRWkxWcEhuTnNQSHBWSFhQSXVaajNlRklXeE93SEw4QU5DN0hBTEZuSW10Mi12cWF0VzlmcmVTMUdYUno2ejNrUzM1NlVTMTdrd19oRWV1QmtqZnIwQVRxWFlMcGZvZFRaNUZOTkZfTGRJVFBlTHR6dHdYUUFzR3N5X0hWTTlxNzhVLWtLazhqNGVXdmZfV3hJYXJtZnNqMlV3a0xsZw?oc=5)
+
+2026-12-24
+
+Source: [WKEF](https://news.google.com/rss/articles/CBMitgFBVV95cUxQci1UOEtBWUVleVB6VnNCckVRWkxWcEhuTnNQSHBWSFhQSXVaajNlRklXeE93SEw4QU5DN0hBTEZuSW10Mi12cWF0VzlmcmVTMUdYUno2ejNrUzM1NlVTMTdrd19oRWV1QmtqZnIwQVRxWFlMcGZvZFRaNUZOTkZfTGRJVFBlTHR6dHdYUUFzR3N5X0hWTTlxNzhVLWtLazhqNGVXdmZfV3hJYXJtZnNqMlV3a0xsZw?oc=5)
+
+---
+
+### [Postpartum Survey Finds 7.8% Screened Positive for Anxiety Symptoms](https://news.google.com/rss/articles/CBMilgFBVV95cUxQRlF6OWEweUNSa0xTNmtPeFlFOXFkdXY1cG1ZQ0tUNVNKV0Q1dmNXVVBmalFZSkRQQ253a2c5T1hPWFRiRF9xSnhwakdVUkdBeEs4ZU5aMGRWSW42WDlhVkNSOGRnaGZYclVsVkVGdzRySHdRZlFRM2E0TE9VZ253b0pjRUhFLVJ1OFMtRWkwdzdlUzBCM0E?oc=5)
+
+2026-12-24
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxQRlF6OWEweUNSa0xTNmtPeFlFOXFkdXY1cG1ZQ0tUNVNKV0Q1dmNXVVBmalFZSkRQQ253a2c5T1hPWFRiRF9xSnhwakdVUkdBeEs4ZU5aMGRWSW42WDlhVkNSOGRnaGZYclVsVkVGdzRySHdRZlFRM2E0TE9VZ253b0pjRUhFLVJ1OFMtRWkwdzdlUzBCM0E?oc=5)
+
+---
 
 ### [Cbd Anxiety Gummies For Dogs — For Peak Performance & Confidence - View V2Mu8iS10](https://news.google.com/rss/articles/CBMilwFBVV95cUxOS05hZEs3bDVXQi1ZZy12cU1SbHF0ZlhCNXRiaXRCYzhfZExZYVhfVThUOVhkZEV0N1FyT2t4Vll5czZaMjhrQl83VktpcHZoYTZ5bk1ibjd3Qk0zRHA5T0htQWpxejJ2V0UtSFh1NUd5OWRaWndTMGxBbUlPSGd4LUE0UkYzeURsWmtJNWhRLTZLVnJvekxj?oc=5)
 
@@ -105,14 +201,6 @@ Source: [American Academy of Ophthalmology](https://news.google.com/rss/articles
 2026-12-18
 
 Source: [The Brussels Times](https://news.google.com/rss/articles/CBMisAFBVV95cUxQdkNkMTdfT1RDSmUwNzFWd0RIQnZRMFlvbDhFMzJVRWZGUkI4T2I0TFAyajlUdHhzb3RQMlVvbmhMZDBqWm4yZDNrUnJ0SlNWTm1rdldYUWJvZVQ2V016WkI1bEVORS1hbEFwU01KM3JuWFlpT1hGaFB2M1lURVhHX2tUMERrNXY5T3NISnBEdV9tSGpGU05zQms1LTdFeWYtc0hXQUtHVnR2NDhYVXpxZA?oc=5)
-
----
-
-### [Forget Range Anxiety. EV Drivers Are Apparently Facing 'Hot Dog Anxiety’](https://news.google.com/rss/articles/CBMigAFBVV95cUxNeEN2MlM5OFBxdDdXck5fVFJDS013YktJMXJpbXpJMl9FcHJaamp0YTg1QnMwOW5idFFDbHpHRDByZEhrdUxKMjQ3U3htOWNHQ1BZMzhPdXdBamdCeGpTdHhGcG5uUDhyN0VobUNCSkphUzdPTmlLRElGVTdkYnk3Rw?oc=5)
-
-2026-12-18
-
-Source: [InsideEVs](https://news.google.com/rss/articles/CBMigAFBVV95cUxNeEN2MlM5OFBxdDdXck5fVFJDS013YktJMXJpbXpJMl9FcHJaamp0YTg1QnMwOW5idFFDbHpHRDByZEhrdUxKMjQ3U3htOWNHQ1BZMzhPdXdBamdCeGpTdHhGcG5uUDhyN0VobUNCSkphUzdPTmlLRElGVTdkYnk3Rw?oc=5)
 
 ---
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "heart disease (coronary artery disease) News"
+title: "angina (coronary artery disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart disease (coronary artery disease). 26 articles, 2 related drugs."
+description: "Health news about angina (coronary artery disease). 30 articles, 2 related drugs."
 permalink: /news/coronary-artery-disease/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
-# heart disease (coronary artery disease) News
+# angina (coronary artery disease) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about heart disease (coronary artery disease)?">
-<strong>heart disease (coronary artery disease)</strong> currently has <strong>26 news articles</strong> and 2 related drugs.
+<p class="key-answer" data-question="What news is there about angina (coronary artery disease)?">
+<strong>angina (coronary artery disease)</strong> currently has <strong>30 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “heart disease” and lists the drugs in the UkTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “angina” and lists the drugs in the UkTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “heart disease” and l
 </ul>
 </div>
 
-## Related News (26)
+## Related News (30)
+
+### [Angina Estimates After Drug-Coated Balloon Treatment Vary by Outcome](https://news.google.com/rss/articles/CBMimAFBVV95cUxNQ3pRWWNsSm5uWDJYd1REcmFOa0JiQXQzZ19xcVE3VEZIRlhRdndzY0ZzYVdiQ3g0blE3MmhvQzRIMGlMa2NFQzE5MWdta2VoVW9uYUxUN1hXeHB2Y2pEcHQ3UEUzUlA0bUpFR1Jyb1RtV3dhN21CXzF1MFlWNEhnSWttWkY1NGRibmN1SFJrS3Y0RTN4dWZuag?oc=5)
+
+2026-12-24
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxNQ3pRWWNsSm5uWDJYd1REcmFOa0JiQXQzZ19xcVE3VEZIRlhRdndzY0ZzYVdiQ3g0blE3MmhvQzRIMGlMa2NFQzE5MWdta2VoVW9uYUxUN1hXeHB2Y2pEcHQ3UEUzUlA0bUpFR1Jyb1RtV3dhN21CXzF1MFlWNEhnSWttWkY1NGRibmN1SFJrS3Y0RTN4dWZuag?oc=5)
+
+---
+
+### [Young Leosia: Angina and Concert Schedule Changes](https://news.google.com/rss/articles/CBMitwFBVV95cUxNVlZVcXVtSldtZ0lVdENVWFJIWGlFQ2M0RzBGWE53blcwNzNWbF9MMkduRXU3U3ZLSU12Qmd5ajRiMGZYcGEwSkFOMzFmY2dsX285eV9kSU1valYwTjJfcEV5UmJLS0JxX1N3RC1zU2RGWUZZVDV5X0NiX3d4RHFWMC1oU0p1WEhMR1VmY3BBblpoSGg2ajRwR2JDREtwVWQzV21TY3Q4SUVVZ2w2STNwTnRKNFdiZU0?oc=5)
+
+2026-12-24
+
+Source: [KarloBag.eu](https://news.google.com/rss/articles/CBMitwFBVV95cUxNVlZVcXVtSldtZ0lVdENVWFJIWGlFQ2M0RzBGWE53blcwNzNWbF9MMkduRXU3U3ZLSU12Qmd5ajRiMGZYcGEwSkFOMzFmY2dsX285eV9kSU1valYwTjJfcEV5UmJLS0JxX1N3RC1zU2RGWUZZVDV5X0NiX3d4RHFWMC1oU0p1WEhMR1VmY3BBblpoSGg2ajRwR2JDREtwVWQzV21TY3Q4SUVVZ2w2STNwTnRKNFdiZU0?oc=5)
+
+---
 
 ### [Association between high-density lipoprotein cholesterol-related inflammatory index and major adverse cardiovascular events in hypertensive patients with coronary artery disease: a cohort study](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYlZKZkpYSlhFdm5yY3gtNWxXZnJmemdiN3FmcENiS1owQmJyRjhVWVZxak5oMU9qM3Q0bzhkeENJbnVuVUZldm8tZUN0NThoNHFMYWNMV3Fza2RaazJyWkdoMnVCbGdTVGNxeW1GV3lEeURLX3kzRjA2UVJnRkZqcF9aRl9VNGxGMEd4NXNva1pjOFVHRkNhbU9NS0pWendISTl6TG9uaDBCUQ?oc=5)
 
@@ -45,6 +61,14 @@ Source: [springermedicine.com](https://news.google.com/rss/articles/CBMiqgFBVV95
 2026-12-23
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxQb0ZqNW9HVTZCNXc3ci1RYWUwNEh3RlEzbUVKMTAxNkdNNFU1MXVfLUFpRjkydllaTkpyS2p3SUgzd1lPYWsyejlUbVdsWWQ3Y0hLZVNIVU1OdEZBTjV1R0E2eVZBM1hyX0pjZFJIZDRjdV9tMXhYeElzOXZtZThGWkJrM2luWV9JR0Zia09uTF9zQ2pPVl82VS1pT1F1Zm5aWGc?oc=5)
+
+---
+
+### [35-year-old woman with angina transferred for treatment, Minneapolis MN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxNNmpGOUt4XzBrUDlqb0N3alBQQS1hYjRvVFkyeWpta2k5dnFkTUVXVW9lUkh6elpvOHhQMnNueUFxUU9KTUFBQzFNc0lpb3k2dmI0NmJZRjRWQmI0dFJPOV8wN1lIZmtLUUY1TjhjM01BYWhFeGdQNG5ySmRZOVNkLUZ0cFNGOFQzRS1UWnNhVng1RGh3QmFaZzhyLTVzM3JjZkwyRFNUQm9vblNoeXdTSExBWTNQcXFiSkcxdlFUeEE3dldxZm9BR0lqeEk?oc=5)
+
+2026-12-23
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxNNmpGOUt4XzBrUDlqb0N3alBQQS1hYjRvVFkyeWpta2k5dnFkTUVXVW9lUkh6elpvOHhQMnNueUFxUU9KTUFBQzFNc0lpb3k2dmI0NmJZRjRWQmI0dFJPOV8wN1lIZmtLUUY1TjhjM01BYWhFeGdQNG5ySmRZOVNkLUZ0cFNGOFQzRS1UWnNhVng1RGh3QmFaZzhyLTVzM3JjZkwyRFNUQm9vblNoeXdTSExBWTNQcXFiSkcxdlFUeEE3dldxZm9BR0lqeEk?oc=5)
 
 ---
 
@@ -77,6 +101,14 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxNe
 2026-12-22
 
 Source: [News-Medical](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQajluU0VHamhLQk9xUXRnN0dzRFQ2STd1d2QtQXkwOGFaMEs0dUNjV29fTDJubWNJTVMtMjdZVkRsN0NGT1pqczVjLS1MQkhyLW05ZGR5RlpjUkVHejRNYUlWRVZ4akVvQ3l1UDFzTU1wMXItWjBxRWpEZHFvT0tjV3Z4WkpnblAxYlFDUEZ2NjBUaENCengwV2NlLUsycF9DR09zaFIzaHJTdUUzc2J1OGRWMXplVlI0OF9NdW9fY2YwbUE1VG43Mw?oc=5)
+
+---
+
+### [Transport requested for young boy with angina and tachycardia, Lake Butler FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxOakoyQmhGR1RvdXJFNFpvUjlKTFNfc1RHSHJCMnA5UjFCakVjekF0bkhlZW9kbHRsOGpySG45YWVKWlJkUjN3eDk1bUpMSENsSThMdUF3MFlXQ1NFUFNWRWE4S1JPbHVFTlpubXVJTGQxUDlKQ3BWUUtidWRPVFRjdmlyRGZHSktVWGhtNDV1RlFEUEYwcHlVZkR3WXJhMVNULW4zbHBQQjd3RHhGNWxOVEd0Z1V6RExpdTBZREpXa2hwUUJlWHIzQnByaU1TUDA?oc=5)
+
+2026-12-22
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxOakoyQmhGR1RvdXJFNFpvUjlKTFNfc1RHSHJCMnA5UjFCakVjekF0bkhlZW9kbHRsOGpySG45YWVKWlJkUjN3eDk1bUpMSENsSThMdUF3MFlXQ1NFUFNWRWE4S1JPbHVFTlpubXVJTGQxUDlKQ3BWUUtidWRPVFRjdmlyRGZHSktVWGhtNDV1RlFEUEYwcHlVZkR3WXJhMVNULW4zbHBQQjd3RHhGNWxOVEd0Z1V6RExpdTBZREpXa2hwUUJlWHIzQnByaU1TUDA?oc=5)
 
 ---
 

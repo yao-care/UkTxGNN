@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tinidazole. 10 predicted indications."
 permalink: /news/tinidazole/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # Tinidazole News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about Tinidazole?">
-<strong>Tinidazole</strong> currently has <strong>45 news articles</strong>, with 10 predicted indications.
+<strong>Tinidazole</strong> currently has <strong>50 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,85 @@ This page combines the AI-predicted indications for Tinidazole with the latest h
 <p><a href="{{ '/drugs/tinidazole/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (45)
+## Related News (50)
+
+### [‘The Last Song’: Why Elton John finds his AIDS tribute too painful to perform - Far Out Magazine](https://news.google.com/rss/articles/CBMilAFBVV95cUxQV0FkZFl1TlNPVTg1OFd1Y0RfQThpVFVORzZEWHpGdFIzaHItZjVnMmZzLUFRVUgta21vbmVXR0ZVc1k2Y0k2aWhHR0FJbS1adW9BSXp3VDFuYUFIejFiZ0tVanEtMjZobEhJdGRmYVJsYlVLam51SGlHRUhQbHNzVDhWNVcwcHhxRmJYc1psa1ROcXZs?oc=5)
+
+2026-12-26 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “aids” → predicted indication “AIDS” (L5)</span>
+
+Source: [Far Out Magazine](https://news.google.com/rss/articles/CBMilAFBVV95cUxQV0FkZFl1TlNPVTg1OFd1Y0RfQThpVFVORzZEWHpGdFIzaHItZjVnMmZzLUFRVUgta21vbmVXR0ZVc1k2Y0k2aWhHR0FJbS1adW9BSXp3VDFuYUFIejFiZ0tVanEtMjZobEhJdGRmYVJsYlVLam51SGlHRUhQbHNzVDhWNVcwcHhxRmJYc1psa1ROcXZs?oc=5)
+
+---
+
+### [Pharma Aids Limited. Market Cap – DSEBD:PHARMAID](https://news.google.com/rss/articles/CBMifkFVX3lxTFBOcDNjNnVoV3JVWXBuLW5oUWUyLUtIU1JxZXhmcDNGZWx5RFhPaEJWSjR3MkM2UVRqaFUzaHEtNEhlcUdVNGhSekl0TVdNRkJ0M2VRSWZqQ3BXdl9sYU8yMzYwSHdNVklkd2s4cDcxeG4wUTE3a2stZEl3N2Qydw?oc=5)
+
+2026-12-25 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “aids” → predicted indication “AIDS” (L5)</span>
+
+Source: [TradingView](https://news.google.com/rss/articles/CBMifkFVX3lxTFBOcDNjNnVoV3JVWXBuLW5oUWUyLUtIU1JxZXhmcDNGZWx5RFhPaEJWSjR3MkM2UVRqaFUzaHEtNEhlcUdVNGhSekl0TVdNRkJ0M2VRSWZqQ3BXdl9sYU8yMzYwSHdNVklkd2s4cDcxeG4wUTE3a2stZEl3N2Qydw?oc=5)
+
+---
+
+### [Claire Holstead had never known a life with music in it until new hearing aids transformed her world and helped her honour her late mum at Christmas. 🎶❤️
+
+The 58-year-old from Altrincham, became deaf at two after meningitis and septicaemia.
+
+Growing up, live music was just the beat of the bass, and cassette tapes and headphones made her hearing aids whistle.
+
+But the past three years flipped everything, with Bluetooth-enabled hearing aids letting her stream audio directly from her phone.
+
+It clicked on the drive home from the hospital when she tuned into the car's radio.
+
+Claire told the Manchester Evening News: "It just sounded completely and utterly different."
+
+She added: "I thought, 'Wow this is good - turn it up a bit'."
+
+She went straight to TikTok, where she says she has over 10,000 followers, discovering jazz, swing music and audiobooks.
+
+But last Christmas brought heartbreak as her family spent the festive season in hospital with her mum, Audrey.
+
+Audrey died on January 8 in h](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOdFQwOHR3SG1nakdEOTgtRGc3SktlejZZOHFaY2lXNmJBSDAzWmJ4VXZ6eTJJdWJ2Ty1TalN2dFhuMmdxVFFMZ3k3LXRaSWkxSldfQzYwZWFhMEs0STJkTXpRRTJGOTBPWDFwWVhoYWViUmVfZnpnaDdFZURSODQyTm5EczBQUlZmREhjVk5jX2lEdTB2RTJyWWpUMFk4YWYwdVBIa09yTWxjeHRFQlg0TS1pN1lCdkJfSTNJTnlwWDlMQjUxbm1JZUhJVU5DekVWLWI3dnlLWFVkelVtYllfWDlqOUJwZTg?oc=5)
+
+2026-12-25 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “aids” → predicted indication “AIDS” (L5)</span>
+
+Source: [Facebook](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOdFQwOHR3SG1nakdEOTgtRGc3SktlejZZOHFaY2lXNmJBSDAzWmJ4VXZ6eTJJdWJ2Ty1TalN2dFhuMmdxVFFMZ3k3LXRaSWkxSldfQzYwZWFhMEs0STJkTXpRRTJGOTBPWDFwWVhoYWViUmVfZnpnaDdFZURSODQyTm5EczBQUlZmREhjVk5jX2lEdTB2RTJyWWpUMFk4YWYwdVBIa09yTWxjeHRFQlg0TS1pN1lCdkJfSTNJTnlwWDlMQjUxbm1JZUhJVU5DekVWLWI3dnlLWFVkelVtYllfWDlqOUJwZTg?oc=5)
+
+---
+
+### [About 23,000 people are living with HIV in Western Region - Ghana AIDS Commission](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNQlZ0ZDVlYklRNFVIMm5Sc3UzS2NIQXhkWVRKZTlXTVh4V2RTY1l3VzNUeGE0V2k1Z0dQcnFORG96ZWRod0x6bmRjRmtqRl8xZXQ5Ry1NeEhYYUwzYXlncjA1VzRjZnZxX212bjR3TUZRTDBVRV9pMFl4TmpWZG9yeW9SWWlvMVhaeENwRExRcTlxcGJuRi1LUjVQOURNdl9xRjZmSnJKeEt4eHpHUl9uX3hOZWk5bndrOXBLOFM0QlpCUS1NRHMzcE54amRRa29Tbm1yV055STRHV3haRUdFYzdn?oc=5)
+
+2026-12-25 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “aids” → predicted indication “AIDS” (L5)</span>
+
+Source: [GhanaWeb](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNQlZ0ZDVlYklRNFVIMm5Sc3UzS2NIQXhkWVRKZTlXTVh4V2RTY1l3VzNUeGE0V2k1Z0dQcnFORG96ZWRod0x6bmRjRmtqRl8xZXQ5Ry1NeEhYYUwzYXlncjA1VzRjZnZxX212bjR3TUZRTDBVRV9pMFl4TmpWZG9yeW9SWWlvMVhaeENwRExRcTlxcGJuRi1LUjVQOURNdl9xRjZmSnJKeEt4eHpHUl9uX3hOZWk5bndrOXBLOFM0QlpCUS1NRHMzcE54amRRa29Tbm1yV055STRHV3haRUdFYzdn?oc=5)
+
+---
+
+### [Maison Margiela Aids Jersey T-shirt "Brown/White"](https://news.google.com/rss/articles/CBMiogFBVV95cUxOa1hObE9UNV9BSy04YjlMU3dCQzlibDYtVTBmT3FWQ2FZdVJhSjR6VkZXMG55Vmd1d013MzlDWTFvTnA1QmpHWVVCdjBZNDhEY1Z5amxnMWZnSnU3a0pwX21YaG8zaVhfbUo5VzZVQndTSVJXaWlNRVVmNWk1akpnR1BkZDBvcG41cUlmMS1WdkhIMnZxY0p5UUk0bDYybENzSkE?oc=5)
+
+2026-12-24 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “aids” → predicted indication “AIDS” (L5)</span>
+
+Source: [SNKRDUNK](https://news.google.com/rss/articles/CBMiogFBVV95cUxOa1hObE9UNV9BSy04YjlMU3dCQzlibDYtVTBmT3FWQ2FZdVJhSjR6VkZXMG55Vmd1d013MzlDWTFvTnA1QmpHWVVCdjBZNDhEY1Z5amxnMWZnSnU3a0pwX21YaG8zaVhfbUo5VzZVQndTSVJXaWlNRVVmNWk1akpnR1BkZDBvcG41cUlmMS1WdkhIMnZxY0p5UUk0bDYybENzSkE?oc=5)
+
+---
+
+### [Gofundme aids Medford man injured by falling tree - Rogue Valley Times](https://news.google.com/rss/articles/CBMipwFBVV95cUxNai02ZER5akl2NjBONEtkZm8zUnRQcEVySjdEUG1oeENuRWtjc1Rrc21WQVBKRmNrMUpPdF90S3c5UGlPLWxmQnRmU19QUzl6N0N6bGlxMFYyTmR3SlVhRWYxTVUtSnJ1Z181YjhFX2FtcnZPaUxMekNpbUVDM3hfTDJkNUk3cGgyUG9DUmNjekZvUkpFajZkQXVLaE9yay1UaG5oRzltMA?oc=5)
+
+2026-12-24 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “aids” → predicted indication “AIDS” (L5)</span>
+
+Source: [Rogue Valley Times](https://news.google.com/rss/articles/CBMipwFBVV95cUxNai02ZER5akl2NjBONEtkZm8zUnRQcEVySjdEUG1oeENuRWtjc1Rrc21WQVBKRmNrMUpPdF90S3c5UGlPLWxmQnRmU19QUzl6N0N6bGlxMFYyTmR3SlVhRWYxTVUtSnJ1Z181YjhFX2FtcnZPaUxMekNpbUVDM3hfTDJkNUk3cGgyUG9DUmNjekZvUkpFajZkQXVLaE9yay1UaG5oRzltMA?oc=5)
+
+---
 
 ### [World AIDS Day: Sustaining Nigeria’s HIV Response Beyond Donor Funding - LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMilgFBVV95cUxOMDNoWlctbnlKdDRCQWoxTnNLNWZJRnFQTTU5MVhkMUdHSEdHQURYaGZRZTk0QVNtMDJ5V1k3dlZoTzFER1RDRWlFRWVoZUhtYUxiSTdPTGxfSy1tcWNXNWV3UTVIc1piZnJhUGRMUmd1NThFRWV6cS1zeUhtVHVuQ3YwUTR0SThEcU5JeFpIQUkwR3NXRUE?oc=5)
 
@@ -481,16 +559,6 @@ Source: [The Atlantic](https://news.google.com/rss/articles/CBMikgFBVV95cUxNbHI2
 <span class="news-basis">Link: “fibrocystic breast disease” → predicted indication “benign mammary dysplasia” (L5)</span>
 
 Source: [Contemporary OB/GYN](https://news.google.com/rss/articles/CBMic0FVX3lxTFBwc1hUMnNrVTVxWmwwMC03cVExTXVEQTg1NWdmVE9sa2tncXd3c2VsRUpMVE84NGQ5QWlhanBOVVpiQ0J0WFFfYmF3YkhnWGlYUndhTzNNbDctY013ZTJhMmw5Y2hEYWp0UzZZSXMwMFVhOVE?oc=5)
-
----
-
-### [﻿World AIDS Day: AHF raises concerns over rising HIV infection - Head Topics](https://news.google.com/rss/articles/CBMilAFBVV95cUxQY2p4VmEyUDFsYzcwM0EwMEkwc3Y4MDJ1OG42RnZrazRIVmhSdXMyMmVUbWRBWExkYVQzbEZkU1RJVmhYZDZfaFdsRkYyUWxrckVsRnlyNGtDYmhzeHNUU1RaYkdBamhkazB3cTE4SXdKLUtBZngxU2l2dDhwc0hJMWR4Mm40OWE3WGlXYWM1MXdjRkY3?oc=5)
-
-2026-12-02 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
-
-<span class="news-basis">Link: “aids” → predicted indication “AIDS” (L5)</span>
-
-Source: [Head Topics](https://news.google.com/rss/articles/CBMilAFBVV95cUxQY2p4VmEyUDFsYzcwM0EwMEkwc3Y4MDJ1OG42RnZrazRIVmhSdXMyMmVUbWRBWExkYVQzbEZkU1RJVmhYZDZfaFdsRkYyUWxrckVsRnlyNGtDYmhzeHNUU1RaYkdBamhkazB3cTE4SXdKLUtBZngxU2l2dDhwc0hJMWR4Mm40OWE3WGlXYWM1MXdjRkY3?oc=5)
 
 ---
 
