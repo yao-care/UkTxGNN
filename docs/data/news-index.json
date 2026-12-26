@@ -1,7 +1,1240 @@
 {
-  "generated": "2026-12-26T13:42:18.724912+00:00",
-  "count": 1783,
+  "generated": "2026-12-26T22:23:11.155057+00:00",
+  "count": 1796,
   "news": [
+    {
+      "id": "6832cccc3e36",
+      "title": "Extra time to get MenB vaccine – The NEN - North Edinburgh News",
+      "published": "2026-12-26T15:00:00+00:00",
+      "sources": [
+        {
+          "name": "North Edinburgh News",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE12cmhsd0NXWDVKR2IyRzZKcEVmMy1yMW93YTlEUGxVMVdvbzM3WmI3UDV0bHVFYkFkSllxdlN3Q2s4Y2ZuTVIxRGlTX3Q5UXBPamh6Mk14ZURUemJnWUE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "meningococcal infection",
+          "keyword": "MenB",
+          "related_drugs": [
+            {
+              "slug": "capreomycin",
+              "name": "Capreomycin",
+              "url": "/drugs/capreomycin/"
+            },
+            {
+              "slug": "ethambutol",
+              "name": "Ethambutol",
+              "url": "/drugs/ethambutol/"
+            },
+            {
+              "slug": "xylitol",
+              "name": "Xylitol",
+              "url": "/drugs/xylitol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f07cdea87124",
+      "title": "The P/PTSD Perspective: 5 Takeaways, KOC Tough Times, and Price as Thielen - Yahoo Sports",
+      "published": "2026-12-26T12:00:00+00:00",
+      "sources": [
+        {
+          "name": "Yahoo Sports",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSDdSbXZyQkNGWWZ1Q2JINUh4bVQ4V3l3Xzc2UmVYZDdSWEhoV09uT0Z1emtTNmNNdDhVWHRJRzlrY1BHQ3RpMEVRdGxLZDhleVJWeEFvQnI2cGVDMmtDMEZPeXR6TFBGSUI5MHlONjIzTVppRVlZVXJJQko5NE5BRGZiakh2aWdmVFlB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "post-traumatic stress disorder",
+          "keyword": "PTSD",
+          "related_drugs": [
+            {
+              "slug": "isocarboxazid",
+              "name": "Isocarboxazid",
+              "url": "/drugs/isocarboxazid/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ca5c3335968c",
+      "title": "OncLive Weekly News Quiz (12/25/2026): Did You Miss Crucial Myeloma, Melanoma, CNS Lymphoma, and Head and Neck Cancer Updates?",
+      "published": "2026-12-26T09:36:54+00:00",
+      "sources": [
+        {
+          "name": "OncLive",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaTJiZXJyR3hQNjFNZGJzeVNfaDJsakwyTTRHOWd6UEMyVThOZGwtbGExM1Nub0E1cjJPWThSWnZ1OHZFMDYyNzlzaDNuc2hsYkt5TDM0a3pZdnRNRHF3aTZpRVBXVERZdk9mbjJyanQ0M24tVDQ3Z2JlM21lMEd3cWhlX1BqUUhLZ3FQZklUVnh3VC1UbDYxMmk2eU43MjEzWlRabmsyeXphZjZmelRkZFZBWUM4djl5VUlSbVpFaXd5UXFNOFFWbVBWbFY5Q1MxNUc1cC1tcG4zS3lpanBpbEhR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "head and neck cancer",
+          "keyword": "head and neck cancer",
+          "related_drugs": [
+            {
+              "slug": "dactinomycin",
+              "name": "Dactinomycin",
+              "url": "/drugs/dactinomycin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5482b7652704",
+      "title": "MenB first-dose vaccination deadline extended to 12 February - London Daily News",
+      "published": "2026-12-26T08:39:41+00:00",
+      "sources": [
+        {
+          "name": "London Daily News",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaUxmcU5qdTZscGEyb2JYV21mZGJPbVFxaGp0WnB1dUhFSFViYlRORGZqMDg0Nl9sOWk1SW0wRVVqNUM0aTlEelFyYkFwVGlOTnJFeE1fSUFjWHR2dzJSOWtxUWFhR1dFZFBGLWFNcjhNNjVXM19vZ0UxRDNib2IyMW9RRHN2QjlYVDk1ajVEYm9lWHFa?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "meningococcal infection",
+          "keyword": "MenB",
+          "related_drugs": [
+            {
+              "slug": "capreomycin",
+              "name": "Capreomycin",
+              "url": "/drugs/capreomycin/"
+            },
+            {
+              "slug": "ethambutol",
+              "name": "Ethambutol",
+              "url": "/drugs/ethambutol/"
+            },
+            {
+              "slug": "xylitol",
+              "name": "Xylitol",
+              "url": "/drugs/xylitol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a97ace32e8bd",
+      "title": "Excess Mortality Persists Among Adults Surviving Hodgkin Lymphoma - Pharmacy Practice News",
+      "published": "2026-12-26T08:05:54+00:00",
+      "sources": [
+        {
+          "name": "Pharmacy Practice News",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPOUs3WDBuWWYxdVFyd0ZZS3F1Z0FoaGVhVDJ2YzN3UG9oS0JKdldoZXNJcndsUnRFR1NZY19hTW5tdTBleEI3NWVHVktWcS1QUWVDQ0RqZEljLXBaSWdySzRaSVpQOEk5RHM2X3RZYkV6TW0tUTFIeDBWaWp4ai1zYjNGckhqWDZKUG1CaDhFUWdlaTRpaFdKbGJLX2JoTklocWFaVXlOaHhOVkwxTWZpMnlSVnh3SEs3YlNRV1ljSzRwSmQtT2JUOHNjUzdrQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hodgkins lymphoma",
+          "keyword": "Hodgkin lymphoma",
+          "related_drugs": [
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "methotrexate",
+              "name": "Methotrexate",
+              "url": "/drugs/methotrexate/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f74aed4aa943",
+      "title": "Culcheth mum launches petition for tics and Tourette's national NHS care pathway - Warrington Guardian",
+      "published": "2026-12-26T05:00:00+00:00",
+      "sources": [
+        {
+          "name": "Warrington Guardian",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOLTk3dGxBVTJ3alFXdjJNVWY4dmxTdmpEbVNXVWhMek52Q0ljVnc3VURpcENpczJUNjA3SjdpbWZGZk5ZLTYxWGdJbzFTbGF0T2ZKa2pnTWlzWnVRWXVtRlE1WDlHVHBUTVdFN1d6SDUzVVRlTk9CLXJnNzNoVlBwZDV1aTdFNThNR2RySWFCLV9WeEZpSW1wSlc4YWxldw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "tourette syndrome",
+          "keyword": "Tourette's",
+          "related_drugs": [
+            {
+              "slug": "atomoxetine",
+              "name": "Atomoxetine",
+              "url": "/drugs/atomoxetine/"
+            },
+            {
+              "slug": "camphor",
+              "name": "Camphor",
+              "url": "/drugs/camphor/"
+            },
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "disopyramide",
+              "name": "Disopyramide",
+              "url": "/drugs/disopyramide/"
+            },
+            {
+              "slug": "fentanyl",
+              "name": "Fentanyl",
+              "url": "/drugs/fentanyl/"
+            },
+            {
+              "slug": "granisetron",
+              "name": "Granisetron",
+              "url": "/drugs/granisetron/"
+            },
+            {
+              "slug": "lacosamide",
+              "name": "Lacosamide",
+              "url": "/drugs/lacosamide/"
+            },
+            {
+              "slug": "methadone",
+              "name": "Methadone",
+              "url": "/drugs/methadone/"
+            },
+            {
+              "slug": "nabilone",
+              "name": "Nabilone",
+              "url": "/drugs/nabilone/"
+            },
+            {
+              "slug": "thioridazine",
+              "name": "Thioridazine",
+              "url": "/drugs/thioridazine/"
+            },
+            {
+              "slug": "tizanidine",
+              "name": "Tizanidine",
+              "url": "/drugs/tizanidine/"
+            },
+            {
+              "slug": "ziprasidone",
+              "name": "Ziprasidone",
+              "url": "/drugs/ziprasidone/"
+            },
+            {
+              "slug": "zonisamide",
+              "name": "Zonisamide",
+              "url": "/drugs/zonisamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1999eca6b011",
+      "title": "Ethan Klein Denies Cocaine Use On Livestream; Says Sniffing Is A Tourette’s Tic",
+      "published": "2026-12-25T18:08:52+00:00",
+      "sources": [
+        {
+          "name": "Howl.link",
+          "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE50U2ROdlZTZXFNQVFPSG15TGstUDZxU2NZVUNlRE96T0ZmNWszc2VudERQd2N0ZXNxN2Rj?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "cocaine",
+          "name": "Cocaine",
+          "slug": "cocaine",
+          "url": "/drugs/cocaine/"
+        }
+      ]
+    },
+    {
+      "id": "ed8230038eec",
+      "title": "‘Tiny’ dreams big on Caithness PTSD centre – Foreign Legion veteran parks up at Wick riverside and shares his story - John O'Groat Journal",
+      "published": "2026-12-25T16:00:00+00:00",
+      "sources": [
+        {
+          "name": "John O'Groat Journal",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNGFMR2wzb3k2SlFRNjlzajJ2cExhaHhiV19pblJsTG9Eelk2THJhSGpKcDUzV1NTTkoycFh5ejhkSXdwVnk4NVZhNUpfSG80U2pXOTZtX09HNzY4SjJsMy1HV2JFX1JKSlU0T24tVWFpV3BaNzhrdnlvS0lMOTRfZ283V3k1TGQ4YjhjaHgxZmpyNDEtTUNya0JVX1Q0S3pDSXh5QU9LbWs?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "post-traumatic stress disorder",
+          "keyword": "PTSD",
+          "related_drugs": [
+            {
+              "slug": "isocarboxazid",
+              "name": "Isocarboxazid",
+              "url": "/drugs/isocarboxazid/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a3a1cd9aa498",
+      "title": "Taking a cold shower can trigger an anaphylactic reaction in people with cold urticaria.",
+      "published": "2026-12-25T00:46:50+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOa2pTZUVqMlpyRy13emFUelJUaVBOcUc0TFN2cUlHQVcteGhIVDctRnRjVUhUc0JjTzNsS0lMUWVfcDJNNDVGZFdVQ2RLUDMxYTlvaC1CQWtjeHJSVGc4NVViZW9lX0plLWMtWUNsRFdwTHQ4dmdlME9QMHNYZ0lkWTJvYUNwSGNGbERLME5CQjhZZ2d3S2Z3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anaphylaxis",
+          "keyword": "anaphylactic reaction",
+          "related_drugs": [
+            {
+              "slug": "cocaine",
+              "name": "Cocaine",
+              "url": "/drugs/cocaine/"
+            },
+            {
+              "slug": "ipratropium",
+              "name": "Ipratropium",
+              "url": "/drugs/ipratropium/"
+            },
+            {
+              "slug": "methocarbamol",
+              "name": "Methocarbamol",
+              "url": "/drugs/methocarbamol/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            },
+            {
+              "slug": "sulthiame",
+              "name": "Sulthiame",
+              "url": "/drugs/sulthiame/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "cold urticaria",
+          "keyword": "cold urticaria",
+          "related_drugs": [
+            {
+              "slug": "cyclizine",
+              "name": "Cyclizine",
+              "url": "/drugs/cyclizine/"
+            },
+            {
+              "slug": "degarelix",
+              "name": "Degarelix",
+              "url": "/drugs/degarelix/"
+            },
+            {
+              "slug": "dihydrocodeine",
+              "name": "Dihydrocodeine",
+              "url": "/drugs/dihydrocodeine/"
+            },
+            {
+              "slug": "dimenhydrinate",
+              "name": "Dimenhydrinate",
+              "url": "/drugs/dimenhydrinate/"
+            },
+            {
+              "slug": "granisetron",
+              "name": "Granisetron",
+              "url": "/drugs/granisetron/"
+            },
+            {
+              "slug": "meclizine",
+              "name": "Meclizine",
+              "url": "/drugs/meclizine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6aaf43fcf536",
+      "title": "Niv Nirel, a PTSD clinic born of ‘Shakespearean’ Oct. 7 loss, draws U.S. and Ukrainian experts",
+      "published": "2026-12-24T13:00:05+00:00",
+      "sources": [
+        {
+          "name": "eJewishPhilanthropy",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbl9kY01EOUhiNVNGMHkxRmI5cVc5R0dQSUZibGNZZVo4T2MyZ0FUNWtndHVXZTBVcWRUSF9NWGNqMDg5WnBGNUUxcmM5UTk5Sk1uYjl1OUJjNjNIaHc2Y1Fmd3k1NzA3QktCV2htd2V6eDhHTldwSzkxN0w5NmRKb2N0SUowLXhuNU1CZUYxSTByanRiRmFyNVlkMk1CR0F3S1VXQUc4dmVwR0lhRXZ4aHdnbnZmZjBfbFZGZzRn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "post-traumatic stress disorder",
+          "keyword": "PTSD",
+          "related_drugs": [
+            {
+              "slug": "isocarboxazid",
+              "name": "Isocarboxazid",
+              "url": "/drugs/isocarboxazid/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "51cb1f565955",
+      "title": "Gene therapy shows promise for Phelan-McDermid syndrome",
+      "published": "2026-12-24T12:25:30+00:00",
+      "sources": [
+        {
+          "name": "RegMedNet",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxONDBWeWlZUkl3U1BQZFF3SjVWbzR6YkRHdmFaSDJ5VW5UMVBuc080dGI1QUdheGEwSjQxNjlwVFlXaDlFaGc0Zjd2Rm8zOVFFMjZCemVkSlBIbUY5VUhqalFHbnpVVnk2SGp4M011LVlDT1lEUm1kbHVZMWNiX0lGNDhSdVlzTXQ0Rnc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "phelan-mcdermid syndrome",
+          "keyword": "phelan-mcdermid syndrome",
+          "related_drugs": [
+            {
+              "slug": "aripiprazole",
+              "name": "Aripiprazole",
+              "url": "/drugs/aripiprazole/"
+            },
+            {
+              "slug": "risperidone",
+              "name": "Risperidone",
+              "url": "/drugs/risperidone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4695049330a1",
+      "title": "️Crystal❤️overcoming obesity, OCD, agoraphobia 🤝❤️ you are kicking ass keep it up #SpreadTheLove #TooFunnyToScroll - NewsBreak: Local News & Alerts",
+      "published": "2026-12-24T08:04:44+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPZjBwT2lEbmllNWJfTUtEYTN1UEdDUzlCTFBjYUJQMFlDcTBlMG84UG1ROW1lZ2FSV1BQZnRUanhqYWg3dGgtRDg1RkhyMG9GRk02SUVSb3dYRzVCZ2tyNXpJV3hxYnFxbWZWX28xbVdId05LeEpPNVZzejUyU2FlMVBBcFFMYzA1TFVRNS1fZ24ydk90TWlqN1ZmVUtWU0VYMC1sQzg2R2RTOTBsRFRsbjRFUFJSdVB0eC1KQm9KcE1oVDN0eXBZRGRhdGZFNUprSEFFTWFMVmpsa09yNV9DZGxmNXUwMlY3LU4yZWlRTDdidklWOWlRTk9PRQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "agoraphobia",
+          "keyword": "agoraphobia",
+          "related_drugs": [
+            {
+              "slug": "agomelatine",
+              "name": "Agomelatine",
+              "url": "/drugs/agomelatine/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "duloxetine",
+              "name": "Duloxetine",
+              "url": "/drugs/duloxetine/"
+            },
+            {
+              "slug": "isocarboxazid",
+              "name": "Isocarboxazid",
+              "url": "/drugs/isocarboxazid/"
+            },
+            {
+              "slug": "mianserin",
+              "name": "Mianserin",
+              "url": "/drugs/mianserin/"
+            },
+            {
+              "slug": "moclobemide",
+              "name": "Moclobemide",
+              "url": "/drugs/moclobemide/"
+            },
+            {
+              "slug": "olanzapine",
+              "name": "Olanzapine",
+              "url": "/drugs/olanzapine/"
+            },
+            {
+              "slug": "pimozide",
+              "name": "Pimozide",
+              "url": "/drugs/pimozide/"
+            },
+            {
+              "slug": "reboxetine",
+              "name": "Reboxetine",
+              "url": "/drugs/reboxetine/"
+            },
+            {
+              "slug": "trazodone",
+              "name": "Trazodone",
+              "url": "/drugs/trazodone/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "obesity disorder",
+          "keyword": "obesity",
+          "related_drugs": [
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e08023fbe3c4",
+      "title": "Arim Roshi • Healing Women with Army-Related PTSD",
+      "published": "2026-12-24T07:42:00+00:00",
+      "sources": [
+        {
+          "name": "Haaretz",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNR2lvbmRhMkVLeUQzX3F1SjY5cmU4aG4ydzMydzI0MXJZemYweU9CUks0a3J6cGNlWjV1eEVqaGpEZG54UERXQThOM1JlcEU5QXJGaUQyVWFORXRRajU5b3hXeHRaYlVUaXJaSnI1STNxYk1ScVVxVXU4T0JiVk5tRXo3TWRKUVdEalNjREgxM01rN0FsTDRISHhWS016SVBDbFpkd3pEVEQwa2dnZXo2ZGkwdXNQLUZjRmlINzQtazlDMDIzWnRZakxHT3Vtalh6NmNBMm4xWW5wMDVxYkxSdA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "post-traumatic stress disorder",
+          "keyword": "PTSD",
+          "related_drugs": [
+            {
+              "slug": "isocarboxazid",
+              "name": "Isocarboxazid",
+              "url": "/drugs/isocarboxazid/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d17239a09f9b",
+      "title": "Be vigilant for autoimmune diseases and chronic allergies during intensely cold weather.",
+      "published": "2026-12-24T00:26:02+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNV3JPemtNcWxBOVlrcTBuM1pIUFZlN29faXJic2JzWGRfMVZVQ1IxSWtrMUxLdHU5bTVoMm5VUWhTYTQ0RWRoNGhNMjQ1UTc3LUNUeFcxak9BWVQxZnBSNGZwaUZDT2JDaG1TRnVLZTcwODRDczFJY1hTa1p4VVMtcjFoanVHOE1C?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "allergic rhinitis",
+          "keyword": "allergies",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "8bade01a045c",
+      "title": "Teddi Mellencamp opens up about cancer ‘PTSD,’ EW reports",
+      "published": "2026-12-24T00:20:42+00:00",
+      "sources": [
+        {
+          "name": "Digg",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBzbFZPcV9XMzJKbWdzRHQ4c3NZcVl5LURtQmZhMjM0NnFGcHlHTkJjNG1QcUZzTHRhS3VMUkNzSUYzZXRvUThqT1FxX1BTQVgx?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "post-traumatic stress disorder",
+          "keyword": "PTSD",
+          "related_drugs": [
+            {
+              "slug": "isocarboxazid",
+              "name": "Isocarboxazid",
+              "url": "/drugs/isocarboxazid/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "901c0db528bc",
+      "title": "‘RHOBH’ alum Teddi Mellcamp details her emotional struggles with ‘cancer PTSD’ - Entertainment Weekly",
+      "published": "2026-12-23T23:28:00+00:00",
+      "sources": [
+        {
+          "name": "Entertainment Weekly",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9qSk5oQmxIT09kMk1PeG1kYzBaNEs0WlhkQmQ2TlJocnEyOVZ2TXBISkJkUDZkVnRDRlRfZnRzQWNWOFotcnlvS01jc1RKOVRpZV9QZ1VxT0FZWW52X09pZlBCbmJxSHpiZWxYR1JucjJxY1Jha1E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "post-traumatic stress disorder",
+          "keyword": "PTSD",
+          "related_drugs": [
+            {
+              "slug": "isocarboxazid",
+              "name": "Isocarboxazid",
+              "url": "/drugs/isocarboxazid/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0eced90683f9",
+      "title": "In World War I, the phrase “shell shock” described what we now call post traumatic stress disorder (PTSD)—a mix of psychological and physical effects #OddlySatisfying #ThePawfectMoment - NewsBreak: Local News & Alerts",
+      "published": "2026-12-23T21:48:40+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxQOGRZVEx1SnVvT0J2dTVkRnpyY1JjWXYtTGE1bzNIenhhN0lQQjd6NUMwNkxtc2JEN3ZFbVgxWWdTVzNRNWctU3ZzeXQyZzlFX1J6S29PMDY1SG5YVnZncW9mXzRyV0pzcVdfaHNxbFJhTkE1TDVBeHdCOFBFSk52Y0JXSzcxR0xwcDdyOTJtWG4yOHFnTF9sLVE2dlRWdzFmOWdZYUFjYnlnNjNwVm1SeDZBUDYtRzhJZmNyekYtTC12U1hER2NfbG5rMlgyN1pqS1NPQ2hqbkZuV2xIcy1NRzBTRlJ3aUlkZnA2bzhIVTE5dzNGMVFfRGVha01iX2dBUWhXSlEtY2RVZms1ZVRqVC1sNzdydWxHZmdjZXVrTUt3Z2tqMXJnNnREYU9RYXpIMFVRVEdmNnZLVkY0THIxZzhRbjhzbVhfdTI2djFfX2UydXlwZlhtSmJjbw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "post-traumatic stress disorder",
+          "keyword": "PTSD",
+          "related_drugs": [
+            {
+              "slug": "isocarboxazid",
+              "name": "Isocarboxazid",
+              "url": "/drugs/isocarboxazid/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b5525d8e6b8b",
+      "title": "Untreated RRMS Linked to More Hospitalizations, Lower Total Costs - The American Journal of Managed Care",
+      "published": "2026-12-23T21:24:23+00:00",
+      "sources": [
+        {
+          "name": "The American Journal of Managed Care",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbGtWZExyMXh4QVl3OFhsYlYzME13dnRHaE1zWjdqOG5zNTZrU1hQSFp1NFpsaXVrMW5ZYjV6cFo0RTRSbzNtTTl5clZLWGdpY3hhREtDanpUbnExME9taDBETjdqWGEtb2wyNFd2OFRxVmJkRzdzc0ZTN3ZwNU1UdzJsVE1UemxYYmhRV2FLellTWEJ2?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "relapsing-remitting multiple sclerosis",
+          "keyword": "RRMS",
+          "related_drugs": [
+            {
+              "slug": "dactinomycin",
+              "name": "Dactinomycin",
+              "url": "/drugs/dactinomycin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "964091963aa7",
+      "title": "MenB vaccine deadline extended for young people in Wales",
+      "published": "2026-12-23T21:00:38+00:00",
+      "sources": [
+        {
+          "name": "Cwmbranlife",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdnlUdk02WVVWOU42a2g1ZDB1eU9SbWRJamlYcnZ3ZElEekpoSVBvZTUxT2NaVjdwYll5ZzdnV3VxeHZPX20tRmRKaTAzTzdjTGIxeUxzeXluOWhDZkFMY01WbGxkSkpkSTI3dGhNMVlQaEZMVmVFRG0wdUtYMUtYZURMMHVxemllNE5SLTJNYw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "meningococcal infection",
+          "keyword": "MenB",
+          "related_drugs": [
+            {
+              "slug": "capreomycin",
+              "name": "Capreomycin",
+              "url": "/drugs/capreomycin/"
+            },
+            {
+              "slug": "ethambutol",
+              "name": "Ethambutol",
+              "url": "/drugs/ethambutol/"
+            },
+            {
+              "slug": "xylitol",
+              "name": "Xylitol",
+              "url": "/drugs/xylitol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9986ad86b1cd",
+      "title": "Winter Cold Hands May Signal Raynaud’s Phenomenon, With Skin Color Changes and Ulcer Risks",
+      "published": "2026-12-23T19:00:00+00:00",
+      "sources": [
+        {
+          "name": "헬스조선",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQeEQwVW94WlNWSE5TLUs1S0NNYUFoOHJudmdNLTB0cmEzYVhqVW5WRWM5Z2pNeEtzMGVGZGFBWTlLRXZlNHRZVkl3bFN5V2VOdk9DaWtEamxFeDhSUnRiemNIVlFoRzZSNnE0T1lNUldCZ08tZ1JVTUNVZTJfUklzcmRKZUtrOXY3cVE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "peptic ulcer disease",
+          "keyword": "ulcer",
+          "related_drugs": [
+            {
+              "slug": "flavoxate",
+              "name": "Flavoxate",
+              "url": "/drugs/flavoxate/"
+            },
+            {
+              "slug": "oxybutynin",
+              "name": "Oxybutynin",
+              "url": "/drugs/oxybutynin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f50c481d14f4",
+      "title": "Partners in the Arts: After impressive Broadway careers, Mike and Tiffany Evariste are molding SCAD’s next stars - ARTS ATL",
+      "published": "2026-12-23T17:00:00+00:00",
+      "sources": [
+        {
+          "name": "ARTS ATL",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOekFjR1QyUXdweFpnb21yUFBMSTdjZF9FZld0bHRrZDZFcFJVRUpEUjR1Zkp5Q2tSVUk5QnNKeURrM2VjOUNUT0xtWnFCVHc5dGxWUXVnajJ3bE0yejBZUzZVSkZSNVRDb0N5VVBfMTdqS0Z5YTRTMkhXRmpQbjBLVUhIemUwS3NtQ3dRSTdrV05DdmowZ1NObExhOU52bU5BcDFRejIyQnlHM3F4cTYwWGVHSzRPdlFTdldPTjRQcDVtaDJsT1VmbzBtVVNtMms?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "idiopathic spontaneous coronary artery dissection",
+          "keyword": "SCAD",
+          "related_drugs": [
+            {
+              "slug": "travoprost",
+              "name": "Travoprost",
+              "url": "/drugs/travoprost/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "28e8c48f5416",
+      "title": "Young people urged to get free MenB jab as deadline extended - Northamptonshire Telegraph",
+      "published": "2026-12-23T15:49:00+00:00",
+      "sources": [
+        {
+          "name": "Northamptonshire Telegraph",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOaWhyVDRGRWtzbDhWcVFfOFdkaUJHNHRvS0p6RTBQUVpkR04xaVJmY0RBTWlHSFd4clJWX1JfaXVDNzB1bWkxM1MyWFNFT056Q0EyelZNdmFrM0ljbEpzSHJTaElBQVo0NXVwU3o2RF8tbDM0SmpCTE1PV1FkZEdFX0V6OTFCUTJZWlhLVFQzTDk1WFJLVjZ3d0E5ZTd5UnpoV2RGd3h0bmVsLVpfOG1OTkpfSkpORUU2VlhCSUhzNDYxblg0bEV2VDNsSTlMX2NleWRVSUp2UVJTYVNIX21UY1hxZVVTaHIwTzk4cA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "meningococcal infection",
+          "keyword": "MenB",
+          "related_drugs": [
+            {
+              "slug": "capreomycin",
+              "name": "Capreomycin",
+              "url": "/drugs/capreomycin/"
+            },
+            {
+              "slug": "ethambutol",
+              "name": "Ethambutol",
+              "url": "/drugs/ethambutol/"
+            },
+            {
+              "slug": "xylitol",
+              "name": "Xylitol",
+              "url": "/drugs/xylitol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a5ed99736c1b",
+      "title": "Severe cold weather can cause acronecrosis of the extremities and anaphylactic shock in people with autoimmune diseases.",
+      "published": "2026-12-23T13:18:58+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQU1ZqRWN4Q1hKNC1rdEhQclctd3ZfNks1REp6ZF9VQTUxaml2LV9RcUVTQldnV0hEaHVENDJZeTgwNzZjVnN4dlc1UzN1VFd4TUllazRrWVVpamFWOW96SVhaTFdwQnNsY1pMRXY2SUo0Q2FreUViaUNKTmdsb0ppQmRxRnB0bHduYnlsNlJUYUdNUE02a2tiOG5rckxidw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anaphylaxis",
+          "keyword": "anaphylactic shock",
+          "related_drugs": [
+            {
+              "slug": "cocaine",
+              "name": "Cocaine",
+              "url": "/drugs/cocaine/"
+            },
+            {
+              "slug": "ipratropium",
+              "name": "Ipratropium",
+              "url": "/drugs/ipratropium/"
+            },
+            {
+              "slug": "methocarbamol",
+              "name": "Methocarbamol",
+              "url": "/drugs/methocarbamol/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            },
+            {
+              "slug": "sulthiame",
+              "name": "Sulthiame",
+              "url": "/drugs/sulthiame/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f63bb035487d",
+      "title": "NHS confirms change to MenB vaccine with new February rule introduced - Birmingham Live",
+      "published": "2026-12-23T09:35:00+00:00",
+      "sources": [
+        {
+          "name": "Birmingham Live",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbWJuUWlOYW5rNnFEQVpWZkp3RWtsX21tWHpoNThGNmJGN29rblBBQ1lmTHUzTnlzM1RCckZnWGw2UHU5TTNEdnRURUk2WDlXVHVtUTgzWnNJeEQzcWgtRGVkcDBPWU9FUEc5RjJqNkRpWEExYlk4ODBGa1paVFRkT1o0WGlUUDNTamtQdm14Y3F5VVRBMDB4btIBngFBVV95cUxPSGRpTDhvdWNhcGFfX3ZHdS15TGtxb1hLTWRfSEpFTFlYMm1JTlpGbWowVVZNX1haS2NWdTJfb0t2WDVrLVpVaTdSN1dqWlRMWDFiUDdpMnhzWTJ3c1ZiVjJSVDhvRTh5MV9pSUVPVWJNekNXZUZMRG1PakZXVFNnQW1DaWJ3dW9fenBrMGJvbHllckFPMkM2NmprX3lnZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "meningococcal infection",
+          "keyword": "MenB",
+          "related_drugs": [
+            {
+              "slug": "capreomycin",
+              "name": "Capreomycin",
+              "url": "/drugs/capreomycin/"
+            },
+            {
+              "slug": "ethambutol",
+              "name": "Ethambutol",
+              "url": "/drugs/ethambutol/"
+            },
+            {
+              "slug": "xylitol",
+              "name": "Xylitol",
+              "url": "/drugs/xylitol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "52293930acb4",
+      "title": "Martin Luther King, Jr. - Civil Rights, SCLC, Nonviolence",
+      "published": "2026-12-23T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Britannica",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObFY3cHlORWNuWWgyRTB0cEwxYjI5T1VyQXQyNDBqQUpUVHRTSlhCQjMyS0JOR250OUtBa0ZBbF9TR3gwZkktV0RKQ2l6Z2ZXaERTV3RETVJHSEw1Qk5vWlFxakhTWnRpS1h1VTZCcndhMHV6QzJ5Zm9aTTZaMHo0S1VWampUbWh5ZDRLekVLaEJOTDc3cGNib3h0cGREVXNGOG5VWnNn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "small cell lung carcinoma",
+          "keyword": "SCLC",
+          "related_drugs": [
+            {
+              "slug": "chlorambucil",
+              "name": "Chlorambucil",
+              "url": "/drugs/chlorambucil/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4b525c08622d",
+      "title": "More time for young people to get protected against MenB as thousands still not vaccinated | ITV News Meridian",
+      "published": "2026-12-23T06:48:44+00:00",
+      "sources": [
+        {
+          "name": "ITVX",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYS0zNlk0cmdvZF9rSGhZZDlMdHpYMW1CZldEMmp1UjZYSmhnWXFCRE9JWmFZRTgyd05uaDRnYWNFUzVQRF9IWHNqTVl3VXVBeE9SRGdwS0JMaUEzYnQ0dzAyZzdvcWNNWllxNHF6QzJWcFhNUGF4RzlTMnJSQlc1YUtPREVOWWM0dFJVSUNrdFQ5c05oemlJckN4cEFIMC1SNUw4?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "meningococcal infection",
+          "keyword": "MenB",
+          "related_drugs": [
+            {
+              "slug": "capreomycin",
+              "name": "Capreomycin",
+              "url": "/drugs/capreomycin/"
+            },
+            {
+              "slug": "ethambutol",
+              "name": "Ethambutol",
+              "url": "/drugs/ethambutol/"
+            },
+            {
+              "slug": "xylitol",
+              "name": "Xylitol",
+              "url": "/drugs/xylitol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c465208e2361",
+      "title": "A woman from the coastal region shares tips on choosing fresh scad fish amidst price controversy.",
+      "published": "2026-12-23T04:40:08+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNjNFTGRqNXlnSURwUURwTnppUF9TYU9NbEtEVnFEWGg1aEdWZ1Z1LTVwY01ON2QzaTNTZHBVYUpvdHF2MF9Pd0prdFNGdnpHOUtRUnpOYUFydlQ5Rk95LUtNdlJhMzV6Z2pWRnh6VzlnN2VlMXpYczVtWlI1aTdLNThzd3lOVFUwZ1dZWkZ0cmxfSUlUV2JGVmh2NThxcFk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "idiopathic spontaneous coronary artery dissection",
+          "keyword": "SCAD",
+          "related_drugs": [
+            {
+              "slug": "travoprost",
+              "name": "Travoprost",
+              "url": "/drugs/travoprost/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1e585a8dd724",
+      "title": "After 70 years of civil rights organizing, the SCLC looks to a new generation - Georgia Public Broadcasting",
+      "published": "2026-12-22T15:33:00+00:00",
+      "sources": [
+        {
+          "name": "Georgia Public Broadcasting",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOR1JoQnU4M3FGWm9DWklVY0xNa1pPRVJFVTFHV1JDU05WMWp5bGkxbFUyUkZINDZOSGl2MDh3WlF3blRIX2lsSGUyWGR0N0RTQi0xbzhKdXI0YVBsbEFZSnpqdzczUkxXd0FMVkNEY2ZXYWdHRjJGZUZLc2lGdjNGakhmUDREWWN4alk1OFBuakdNMUJmXy0xdmpyUTB4YWdZRkU0cTd2VW1KU3M?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "small cell lung carcinoma",
+          "keyword": "SCLC",
+          "related_drugs": [
+            {
+              "slug": "chlorambucil",
+              "name": "Chlorambucil",
+              "url": "/drugs/chlorambucil/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fefdacd4ff83",
+      "title": "Deadline for young people in Wales to get MenB vaccine is extended - Shropshire Star",
+      "published": "2026-12-22T12:47:00+00:00",
+      "sources": [
+        {
+          "name": "Shropshire Star",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMF9zX1Vva1BJTWlvSUtJTks4ZS1INV9jYUREQWpkMVBWTWhSN214WDdZUzcwd0JGNnVsUXpPTFlMTHUtdlY4WmY5NHkzS0h5ZlV0amdZSDRiUmJVbnZWb3BNOFFJMGdEWkNyNS1ncDNfRXAyR1FMM1B6Yk9RTHJjWndYR0VaS1ZSM1FKZEJBUkh2eHZrbDJyc25Wa2RLZHBDV3c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "meningococcal infection",
+          "keyword": "MenB",
+          "related_drugs": [
+            {
+              "slug": "capreomycin",
+              "name": "Capreomycin",
+              "url": "/drugs/capreomycin/"
+            },
+            {
+              "slug": "ethambutol",
+              "name": "Ethambutol",
+              "url": "/drugs/ethambutol/"
+            },
+            {
+              "slug": "xylitol",
+              "name": "Xylitol",
+              "url": "/drugs/xylitol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d5dd094677c8",
+      "title": "MenB vaccine extension offers more young people chance to get protected - Kent County Council",
+      "published": "2026-12-22T12:00:00+00:00",
+      "sources": [
+        {
+          "name": "Kent County Council",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPXzJWcTVvMUd0cXkycmpQaDdDaksyMW5SRWg4RTJhQXkzYjd1Y2h3cThMQWZHNDhnbEFqZi1UUHgwNjZyV3lHT2FqX0ZINklWeC13TEZUTjJ4eXA5VjZYWEtDNVV6bjVsTnVrNzJ4M1gycWx1VUUtZDFkV2kxbG1teUdJOG9aRjF0c0QyN09TTVR2SWw0SXh4Rm5uXzVvb2xRS0ZpempCZk8?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "meningococcal infection",
+          "keyword": "MenB",
+          "related_drugs": [
+            {
+              "slug": "capreomycin",
+              "name": "Capreomycin",
+              "url": "/drugs/capreomycin/"
+            },
+            {
+              "slug": "ethambutol",
+              "name": "Ethambutol",
+              "url": "/drugs/ethambutol/"
+            },
+            {
+              "slug": "xylitol",
+              "name": "Xylitol",
+              "url": "/drugs/xylitol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "96f008ea25e2",
+      "title": "Retrospective SCLC Study Combines Four Measures to Predict Early Recurrence",
+      "published": "2026-12-22T11:41:45+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbkVjOEh2UF8wREQxcGhyWWNLX09VendFbnRLQmNkcnMxRS1TSk5VYzQwQVZoeFhQUlY1RmwwNXg4dW14bkVfZHBtZmMxZzRfbnFiaThKZDBEd3gtQlFkb2FncWNhd0FKV09sVk14RlJXWjczWkFlYU9PQkdFY2VMT2pHaF9lM1ZYT3NnY0dmMkRhWXpCUFhLQ3lTcUdVUTZ6Y2c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "small cell lung carcinoma",
+          "keyword": "SCLC",
+          "related_drugs": [
+            {
+              "slug": "chlorambucil",
+              "name": "Chlorambucil",
+              "url": "/drugs/chlorambucil/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cc979a82cdc3",
+      "title": "MPR Reviews Limited Amendment to the 1945 Constitution for PPHN, Other Issues Yet to be Discussed",
+      "published": "2026-12-22T11:38:21+00:00",
+      "sources": [
+        {
+          "name": "Kompas.com",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOYmZDRXZpMWE4UmFYemZNTEF0RDUxUHpxZV9sLTJuTlBZeXZoWDlaclFYOVh1WDlSX2lfWjNXQS02enB4V0dQT1NXX2hCRWE0QVFQanBkRlpPeXc1RlBhVmF2STk4dVRUcG1vUnRWaU9QSTAyeHBOQ05xVUkwZ2wxU3dqNXk1Yl9Tb3c3dDJzSVRQaDNBdW9ZRUh6Q3h1am11eElia0JsMzJFbXZIRGxqd0FGYXloRzRPMHRhS1YxaV9ES0Zjam9N?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "persistent fetal circulation syndrome",
+          "keyword": "PPHN",
+          "related_drugs": [
+            {
+              "slug": "alfuzosin",
+              "name": "Alfuzosin",
+              "url": "/drugs/alfuzosin/"
+            },
+            {
+              "slug": "cetrorelix",
+              "name": "Cetrorelix",
+              "url": "/drugs/cetrorelix/"
+            },
+            {
+              "slug": "ganirelix",
+              "name": "Ganirelix",
+              "url": "/drugs/ganirelix/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2d06827671ac",
+      "title": "Treating Patients Beyond Clinical Trial Eligibility in SCLC",
+      "published": "2026-12-21T19:51:18+00:00",
+      "sources": [
+        {
+          "name": "OncLive",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOVRmZHA0bTBwN3JVMFNIN05fc21zWDBLWC05Ry02aVZFYXhNakdkbzdvd01ENzZLazBsbFhzcUUtanpaU1kzc05EbHNiTE1IbzU1TGliejZZcDF3eE90NTBZck9CV3N2ZllOY2hYSHRDTlQzYmlDNVRLakNtaXdYMnhkZWFiOEVtaG5DSW1Bb1hSdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "small cell lung carcinoma",
+          "keyword": "SCLC",
+          "related_drugs": [
+            {
+              "slug": "chlorambucil",
+              "name": "Chlorambucil",
+              "url": "/drugs/chlorambucil/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "46536d41b887",
+      "title": "SKAP2 promotes chemoresistance in small cell lung cancer via matrix stiffness-induced NETosis",
+      "published": "2026-12-21T15:14:13+00:00",
+      "sources": [
+        {
+          "name": "Nature",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBaWlB3X1dlM1VkNjkwclhFc1ZHWW9LRGlNNGRuakRULXJRa0tydktWOEgwNDhxdC0zelROTTFsUk45SmlSd3ZuNGJyTFRVTDBnVTVHMVZWQW9GVTJWZk1n?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "small cell lung carcinoma",
+          "keyword": "small cell lung cancer",
+          "related_drugs": [
+            {
+              "slug": "chlorambucil",
+              "name": "Chlorambucil",
+              "url": "/drugs/chlorambucil/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8909a9222dcd",
+      "title": "Rethinking Brain Metastases Management and MRI Surveillance in SCLC",
+      "published": "2026-12-21T14:23:44+00:00",
+      "sources": [
+        {
+          "name": "OncLive",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWkpMNlNEM2FmaXh2ZUNqS3Q5WDNMczVrenRPUEc4NjdsNzJfQXdLeVNFMGdjU2xmVXo2MVA5aGt4UFk0bTZxcVc0UVpsYUtSQklPUUxFaWJDSWdpVnZ0aFdGelZhbWJnR1hVRW5LUTJfLTVqUXZMZ1ZlMGMtQ21CZDN5UXZQNGRKc1E1RlZFZkl4eUVwb3B4V3cwVEU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "small cell lung carcinoma",
+          "keyword": "SCLC",
+          "related_drugs": [
+            {
+              "slug": "chlorambucil",
+              "name": "Chlorambucil",
+              "url": "/drugs/chlorambucil/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ee78f406bfbb",
+      "title": "FDA clears Bausch + Lomb’s ELIOS laser for glaucoma surgery - Ophthalmology Times",
+      "published": "2026-12-21T12:51:40+00:00",
+      "sources": [
+        {
+          "name": "Ophthalmology Times",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQlJtck42aldyNy1sTEllOTljT1gzcnBudkZZWGxvbWQ3MTJhTDNEVXJzbS16LU1zbmpIN0p4dmF0TDBKZUZCbVk1Z1FnX25oWWJHb2N3TXdXOFNZUHhIcER3VWVhT2c3bFZQWEZaWDFiRGw3QVdvQm1aRng5SWxFM3JORXlHRVhRMExqNnZieW5VbUwyNVFUSTFpOTFlaENvVFZ2M1prSDQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "glaucoma",
+          "keyword": "glaucoma",
+          "related_drugs": [
+            {
+              "slug": "amifampridine",
+              "name": "Amifampridine",
+              "url": "/drugs/amifampridine/"
+            },
+            {
+              "slug": "cabergoline",
+              "name": "Cabergoline",
+              "url": "/drugs/cabergoline/"
+            },
+            {
+              "slug": "rivastigmine",
+              "name": "Rivastigmine",
+              "url": "/drugs/rivastigmine/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "be4cd03f4bd8",
       "title": "Foods That Cause Kidney Stones: Avoid Spinach, Chocolate & Soda",
@@ -2802,88 +4035,6 @@
       ]
     },
     {
-      "id": "a3a1cd9aa498",
-      "title": "Taking a cold shower can trigger an anaphylactic reaction in people with cold urticaria.",
-      "published": "2026-12-25T00:46:50+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOa2pTZUVqMlpyRy13emFUelJUaVBOcUc0TFN2cUlHQVcteGhIVDctRnRjVUhUc0JjTzNsS0lMUWVfcDJNNDVGZFdVQ2RLUDMxYTlvaC1CQWtjeHJSVGc4NVViZW9lX0plLWMtWUNsRFdwTHQ4dmdlME9QMHNYZ0lkWTJvYUNwSGNGbERLME5CQjhZZ2d3S2Z3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anaphylaxis",
-          "keyword": "anaphylactic reaction",
-          "related_drugs": [
-            {
-              "slug": "cocaine",
-              "name": "Cocaine",
-              "url": "/drugs/cocaine/"
-            },
-            {
-              "slug": "ipratropium",
-              "name": "Ipratropium",
-              "url": "/drugs/ipratropium/"
-            },
-            {
-              "slug": "methocarbamol",
-              "name": "Methocarbamol",
-              "url": "/drugs/methocarbamol/"
-            },
-            {
-              "slug": "salbutamol",
-              "name": "Salbutamol",
-              "url": "/drugs/salbutamol/"
-            },
-            {
-              "slug": "sulthiame",
-              "name": "Sulthiame",
-              "url": "/drugs/sulthiame/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "cold urticaria",
-          "keyword": "cold urticaria",
-          "related_drugs": [
-            {
-              "slug": "cyclizine",
-              "name": "Cyclizine",
-              "url": "/drugs/cyclizine/"
-            },
-            {
-              "slug": "degarelix",
-              "name": "Degarelix",
-              "url": "/drugs/degarelix/"
-            },
-            {
-              "slug": "dihydrocodeine",
-              "name": "Dihydrocodeine",
-              "url": "/drugs/dihydrocodeine/"
-            },
-            {
-              "slug": "dimenhydrinate",
-              "name": "Dimenhydrinate",
-              "url": "/drugs/dimenhydrinate/"
-            },
-            {
-              "slug": "granisetron",
-              "name": "Granisetron",
-              "url": "/drugs/granisetron/"
-            },
-            {
-              "slug": "meclizine",
-              "name": "Meclizine",
-              "url": "/drugs/meclizine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "1a427e791ad0",
       "title": "Man treated for anaphylaxis after nut allergy reaction, Sacramento CA - NewsBreak: Local News & Alerts",
       "published": "2026-12-25T00:41:55+00:00",
@@ -4277,88 +5428,6 @@
               "slug": "tretinoin",
               "name": "Tretinoin",
               "url": "/drugs/tretinoin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "4695049330a1",
-      "title": "️Crystal❤️overcoming obesity, OCD, agoraphobia 🤝❤️ you are kicking ass keep it up #SpreadTheLove #TooFunnyToScroll - NewsBreak: Local News & Alerts",
-      "published": "2026-12-24T08:04:44+00:00",
-      "sources": [
-        {
-          "name": "NewsBreak: Local News & Alerts",
-          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPZjBwT2lEbmllNWJfTUtEYTN1UEdDUzlCTFBjYUJQMFlDcTBlMG84UG1ROW1lZ2FSV1BQZnRUanhqYWg3dGgtRDg1RkhyMG9GRk02SUVSb3dYRzVCZ2tyNXpJV3hxYnFxbWZWX28xbVdId05LeEpPNVZzejUyU2FlMVBBcFFMYzA1TFVRNS1fZ24ydk90TWlqN1ZmVUtWU0VYMC1sQzg2R2RTOTBsRFRsbjRFUFJSdVB0eC1KQm9KcE1oVDN0eXBZRGRhdGZFNUprSEFFTWFMVmpsa09yNV9DZGxmNXUwMlY3LU4yZWlRTDdidklWOWlRTk9PRQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "agoraphobia",
-          "keyword": "agoraphobia",
-          "related_drugs": [
-            {
-              "slug": "agomelatine",
-              "name": "Agomelatine",
-              "url": "/drugs/agomelatine/"
-            },
-            {
-              "slug": "clomipramine",
-              "name": "Clomipramine",
-              "url": "/drugs/clomipramine/"
-            },
-            {
-              "slug": "duloxetine",
-              "name": "Duloxetine",
-              "url": "/drugs/duloxetine/"
-            },
-            {
-              "slug": "isocarboxazid",
-              "name": "Isocarboxazid",
-              "url": "/drugs/isocarboxazid/"
-            },
-            {
-              "slug": "mianserin",
-              "name": "Mianserin",
-              "url": "/drugs/mianserin/"
-            },
-            {
-              "slug": "moclobemide",
-              "name": "Moclobemide",
-              "url": "/drugs/moclobemide/"
-            },
-            {
-              "slug": "olanzapine",
-              "name": "Olanzapine",
-              "url": "/drugs/olanzapine/"
-            },
-            {
-              "slug": "pimozide",
-              "name": "Pimozide",
-              "url": "/drugs/pimozide/"
-            },
-            {
-              "slug": "reboxetine",
-              "name": "Reboxetine",
-              "url": "/drugs/reboxetine/"
-            },
-            {
-              "slug": "trazodone",
-              "name": "Trazodone",
-              "url": "/drugs/trazodone/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "obesity disorder",
-          "keyword": "obesity",
-          "related_drugs": [
-            {
-              "slug": "clonidine",
-              "name": "Clonidine",
-              "url": "/drugs/clonidine/"
             }
           ]
         }
@@ -5923,41 +6992,6 @@
         {
           "name": "NewYork-Presbyterian",
           "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdTU0Qk1FSUZ3Z21vMHZ4Wml6ZnJhazFMaUt4aGdwU3pzLXNBN3NkX1cxUkgzVGd1LWlyb0RYdUl2SXg4ckpFXy1nbVViaklOUzFSTFFVQkRaVmFnckRyd2owSjhEOGFJazFIbndHOURYY3BFMVp6UFROeFJsdEdVclZReDU5anphWWFLZkIwM0FpQQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "glaucoma",
-          "keyword": "glaucoma",
-          "related_drugs": [
-            {
-              "slug": "amifampridine",
-              "name": "Amifampridine",
-              "url": "/drugs/amifampridine/"
-            },
-            {
-              "slug": "cabergoline",
-              "name": "Cabergoline",
-              "url": "/drugs/cabergoline/"
-            },
-            {
-              "slug": "rivastigmine",
-              "name": "Rivastigmine",
-              "url": "/drugs/rivastigmine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ee78f406bfbb",
-      "title": "FDA clears Bausch + Lomb’s ELIOS laser for glaucoma surgery - Ophthalmology Times",
-      "published": "2026-12-21T12:51:40+00:00",
-      "sources": [
-        {
-          "name": "Ophthalmology Times",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQlJtck42aldyNy1sTEllOTljT1gzcnBudkZZWGxvbWQ3MTJhTDNEVXJzbS16LU1zbmpIN0p4dmF0TDBKZUZCbVk1Z1FnX25oWWJHb2N3TXdXOFNZUHhIcER3VWVhT2c3bFZQWEZaWDFiRGw3QVdvQm1aRng5SWxFM3JORXlHRVhRMExqNnZieW5VbUwyNVFUSTFpOTFlaENvVFZ2M1prSDQ?oc=5"
         }
       ],
       "keywords": [
@@ -8402,31 +9436,6 @@
       ]
     },
     {
-      "id": "6aaf43fcf536",
-      "title": "Niv Nirel, a PTSD clinic born of ‘Shakespearean’ Oct. 7 loss, draws U.S. and Ukrainian experts",
-      "published": "2026-12-24T13:00:05+00:00",
-      "sources": [
-        {
-          "name": "eJewishPhilanthropy",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbl9kY01EOUhiNVNGMHkxRmI5cVc5R0dQSUZibGNZZVo4T2MyZ0FUNWtndHVXZTBVcWRUSF9NWGNqMDg5WnBGNUUxcmM5UTk5Sk1uYjl1OUJjNjNIaHc2Y1Fmd3k1NzA3QktCV2htd2V6eDhHTldwSzkxN0w5NmRKb2N0SUowLXhuNU1CZUYxSTByanRiRmFyNVlkMk1CR0F3S1VXQUc4dmVwR0lhRXZ4aHdnbnZmZjBfbFZGZzRn?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "post-traumatic stress disorder",
-          "keyword": "PTSD",
-          "related_drugs": [
-            {
-              "slug": "isocarboxazid",
-              "name": "Isocarboxazid",
-              "url": "/drugs/isocarboxazid/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "52b778426852",
       "title": "World AIDS Day: Sustaining Nigeria’s HIV Response Beyond Donor Funding - LEADERSHIP Newspapers",
       "published": "2026-12-24T09:21:21+00:00",
@@ -8483,100 +9492,6 @@
               "slug": "tinidazole",
               "name": "Tinidazole",
               "url": "/drugs/tinidazole/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "e08023fbe3c4",
-      "title": "Arim Roshi • Healing Women with Army-Related PTSD",
-      "published": "2026-12-24T07:42:00+00:00",
-      "sources": [
-        {
-          "name": "Haaretz",
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNR2lvbmRhMkVLeUQzX3F1SjY5cmU4aG4ydzMydzI0MXJZemYweU9CUks0a3J6cGNlWjV1eEVqaGpEZG54UERXQThOM1JlcEU5QXJGaUQyVWFORXRRajU5b3hXeHRaYlVUaXJaSnI1STNxYk1ScVVxVXU4T0JiVk5tRXo3TWRKUVdEalNjREgxM01rN0FsTDRISHhWS016SVBDbFpkd3pEVEQwa2dnZXo2ZGkwdXNQLUZjRmlINzQtazlDMDIzWnRZakxHT3Vtalh6NmNBMm4xWW5wMDVxYkxSdA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "post-traumatic stress disorder",
-          "keyword": "PTSD",
-          "related_drugs": [
-            {
-              "slug": "isocarboxazid",
-              "name": "Isocarboxazid",
-              "url": "/drugs/isocarboxazid/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "d17239a09f9b",
-      "title": "Be vigilant for autoimmune diseases and chronic allergies during intensely cold weather.",
-      "published": "2026-12-24T00:26:02+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNV3JPemtNcWxBOVlrcTBuM1pIUFZlN29faXJic2JzWGRfMVZVQ1IxSWtrMUxLdHU5bTVoMm5VUWhTYTQ0RWRoNGhNMjQ1UTc3LUNUeFcxak9BWVQxZnBSNGZwaUZDT2JDaG1TRnVLZTcwODRDczFJY1hTa1p4VVMtcjFoanVHOE1C?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "allergic rhinitis",
-          "keyword": "allergies",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "8bade01a045c",
-      "title": "Teddi Mellencamp opens up about cancer ‘PTSD,’ EW reports",
-      "published": "2026-12-24T00:20:42+00:00",
-      "sources": [
-        {
-          "name": "Digg",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBzbFZPcV9XMzJKbWdzRHQ4c3NZcVl5LURtQmZhMjM0NnFGcHlHTkJjNG1QcUZzTHRhS3VMUkNzSUYzZXRvUThqT1FxX1BTQVgx?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "post-traumatic stress disorder",
-          "keyword": "PTSD",
-          "related_drugs": [
-            {
-              "slug": "isocarboxazid",
-              "name": "Isocarboxazid",
-              "url": "/drugs/isocarboxazid/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "901c0db528bc",
-      "title": "‘RHOBH’ alum Teddi Mellcamp details her emotional struggles with ‘cancer PTSD’ - Entertainment Weekly",
-      "published": "2026-12-23T23:28:00+00:00",
-      "sources": [
-        {
-          "name": "Entertainment Weekly",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9qSk5oQmxIT09kMk1PeG1kYzBaNEs0WlhkQmQ2TlJocnEyOVZ2TXBISkJkUDZkVnRDRlRfZnRzQWNWOFotcnlvS01jc1RKOVRpZV9QZ1VxT0FZWW52X09pZlBCbmJxSHpiZWxYR1JucjJxY1Jha1E?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "post-traumatic stress disorder",
-          "keyword": "PTSD",
-          "related_drugs": [
-            {
-              "slug": "isocarboxazid",
-              "name": "Isocarboxazid",
-              "url": "/drugs/isocarboxazid/"
             }
           ]
         }
@@ -8695,86 +9610,6 @@
       ]
     },
     {
-      "id": "b5525d8e6b8b",
-      "title": "Untreated RRMS Linked to More Hospitalizations, Lower Total Costs - The American Journal of Managed Care",
-      "published": "2026-12-23T21:24:23+00:00",
-      "sources": [
-        {
-          "name": "The American Journal of Managed Care",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbGtWZExyMXh4QVl3OFhsYlYzME13dnRHaE1zWjdqOG5zNTZrU1hQSFp1NFpsaXVrMW5ZYjV6cFo0RTRSbzNtTTl5clZLWGdpY3hhREtDanpUbnExME9taDBETjdqWGEtb2wyNFd2OFRxVmJkRzdzc0ZTN3ZwNU1UdzJsVE1UemxYYmhRV2FLellTWEJ2?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "relapsing-remitting multiple sclerosis",
-          "keyword": "RRMS",
-          "related_drugs": [
-            {
-              "slug": "dactinomycin",
-              "name": "Dactinomycin",
-              "url": "/drugs/dactinomycin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "9986ad86b1cd",
-      "title": "Winter Cold Hands May Signal Raynaud’s Phenomenon, With Skin Color Changes and Ulcer Risks",
-      "published": "2026-12-23T19:00:00+00:00",
-      "sources": [
-        {
-          "name": "헬스조선",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQeEQwVW94WlNWSE5TLUs1S0NNYUFoOHJudmdNLTB0cmEzYVhqVW5WRWM5Z2pNeEtzMGVGZGFBWTlLRXZlNHRZVkl3bFN5V2VOdk9DaWtEamxFeDhSUnRiemNIVlFoRzZSNnE0T1lNUldCZ08tZ1JVTUNVZTJfUklzcmRKZUtrOXY3cVE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "peptic ulcer disease",
-          "keyword": "ulcer",
-          "related_drugs": [
-            {
-              "slug": "flavoxate",
-              "name": "Flavoxate",
-              "url": "/drugs/flavoxate/"
-            },
-            {
-              "slug": "oxybutynin",
-              "name": "Oxybutynin",
-              "url": "/drugs/oxybutynin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f50c481d14f4",
-      "title": "Partners in the Arts: After impressive Broadway careers, Mike and Tiffany Evariste are molding SCAD’s next stars - ARTS ATL",
-      "published": "2026-12-23T17:00:00+00:00",
-      "sources": [
-        {
-          "name": "ARTS ATL",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOekFjR1QyUXdweFpnb21yUFBMSTdjZF9FZld0bHRrZDZFcFJVRUpEUjR1Zkp5Q2tSVUk5QnNKeURrM2VjOUNUT0xtWnFCVHc5dGxWUXVnajJ3bE0yejBZUzZVSkZSNVRDb0N5VVBfMTdqS0Z5YTRTMkhXRmpQbjBLVUhIemUwS3NtQ3dRSTdrV05DdmowZ1NObExhOU52bU5BcDFRejIyQnlHM3F4cTYwWGVHSzRPdlFTdldPTjRQcDVtaDJsT1VmbzBtVVNtMms?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "idiopathic spontaneous coronary artery dissection",
-          "keyword": "SCAD",
-          "related_drugs": [
-            {
-              "slug": "travoprost",
-              "name": "Travoprost",
-              "url": "/drugs/travoprost/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "fa94ee6eacb3",
       "title": "FDA will decide next year whether to approve the first psychedelic medicine for depression - The Independent",
       "published": "2026-12-23T16:20:00+00:00",
@@ -8790,41 +9625,6 @@
           "name": "depression",
           "keyword": "depression",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "95d76dc85928",
-      "title": "Young people in Kettering, Corby, Wellingborough and Rushden urged to get free MenB jab as deadline extended - Northamptonshire Telegraph",
-      "published": "2026-12-23T15:49:00+00:00",
-      "sources": [
-        {
-          "name": "Northamptonshire Telegraph",
-          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOaWhyVDRGRWtzbDhWcVFfOFdkaUJHNHRvS0p6RTBQUVpkR04xaVJmY0RBTWlHSFd4clJWX1JfaXVDNzB1bWkxM1MyWFNFT056Q0EyelZNdmFrM0ljbEpzSHJTaElBQVo0NXVwU3o2RF8tbDM0SmpCTE1PV1FkZEdFX0V6OTFCUTJZWlhLVFQzTDk1WFJLVjZ3d0E5ZTd5UnpoV2RGd3h0bmVsLVpfOG1OTkpfSkpORUU2VlhCSUhzNDYxblg0bEV2VDNsSTlMX2NleWRVSUp2UVJTYVNIX21UY1hxZVVTaHIwTzk4cA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "meningococcal infection",
-          "keyword": "MenB",
-          "related_drugs": [
-            {
-              "slug": "capreomycin",
-              "name": "Capreomycin",
-              "url": "/drugs/capreomycin/"
-            },
-            {
-              "slug": "ethambutol",
-              "name": "Ethambutol",
-              "url": "/drugs/ethambutol/"
-            },
-            {
-              "slug": "xylitol",
-              "name": "Xylitol",
-              "url": "/drugs/xylitol/"
-            }
-          ]
         }
       ]
     },
@@ -8879,51 +9679,6 @@
       ]
     },
     {
-      "id": "a5ed99736c1b",
-      "title": "Severe cold weather can cause acronecrosis of the extremities and anaphylactic shock in people with autoimmune diseases.",
-      "published": "2026-12-23T13:18:58+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQU1ZqRWN4Q1hKNC1rdEhQclctd3ZfNks1REp6ZF9VQTUxaml2LV9RcUVTQldnV0hEaHVENDJZeTgwNzZjVnN4dlc1UzN1VFd4TUllazRrWVVpamFWOW96SVhaTFdwQnNsY1pMRXY2SUo0Q2FreUViaUNKTmdsb0ppQmRxRnB0bHduYnlsNlJUYUdNUE02a2tiOG5rckxidw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anaphylaxis",
-          "keyword": "anaphylactic shock",
-          "related_drugs": [
-            {
-              "slug": "cocaine",
-              "name": "Cocaine",
-              "url": "/drugs/cocaine/"
-            },
-            {
-              "slug": "ipratropium",
-              "name": "Ipratropium",
-              "url": "/drugs/ipratropium/"
-            },
-            {
-              "slug": "methocarbamol",
-              "name": "Methocarbamol",
-              "url": "/drugs/methocarbamol/"
-            },
-            {
-              "slug": "salbutamol",
-              "name": "Salbutamol",
-              "url": "/drugs/salbutamol/"
-            },
-            {
-              "slug": "sulthiame",
-              "name": "Sulthiame",
-              "url": "/drugs/sulthiame/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "cd47fb32b306",
       "title": "Pooled Case Reports Map 54 Hyperthyroidism-Associated Brain Clots",
       "published": "2026-12-23T09:59:23+00:00",
@@ -8953,161 +9708,6 @@
               "slug": "tyrosine",
               "name": "Tyrosine",
               "url": "/drugs/tyrosine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f63bb035487d",
-      "title": "NHS confirms change to MenB vaccine with new February rule introduced - Birmingham Live",
-      "published": "2026-12-23T09:35:00+00:00",
-      "sources": [
-        {
-          "name": "Birmingham Live",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbWJuUWlOYW5rNnFEQVpWZkp3RWtsX21tWHpoNThGNmJGN29rblBBQ1lmTHUzTnlzM1RCckZnWGw2UHU5TTNEdnRURUk2WDlXVHVtUTgzWnNJeEQzcWgtRGVkcDBPWU9FUEc5RjJqNkRpWEExYlk4ODBGa1paVFRkT1o0WGlUUDNTamtQdm14Y3F5VVRBMDB4btIBngFBVV95cUxPSGRpTDhvdWNhcGFfX3ZHdS15TGtxb1hLTWRfSEpFTFlYMm1JTlpGbWowVVZNX1haS2NWdTJfb0t2WDVrLVpVaTdSN1dqWlRMWDFiUDdpMnhzWTJ3c1ZiVjJSVDhvRTh5MV9pSUVPVWJNekNXZUZMRG1PakZXVFNnQW1DaWJ3dW9fenBrMGJvbHllckFPMkM2NmprX3lnZw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "meningococcal infection",
-          "keyword": "MenB",
-          "related_drugs": [
-            {
-              "slug": "capreomycin",
-              "name": "Capreomycin",
-              "url": "/drugs/capreomycin/"
-            },
-            {
-              "slug": "ethambutol",
-              "name": "Ethambutol",
-              "url": "/drugs/ethambutol/"
-            },
-            {
-              "slug": "xylitol",
-              "name": "Xylitol",
-              "url": "/drugs/xylitol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "52293930acb4",
-      "title": "Martin Luther King, Jr. - Civil Rights, SCLC, Nonviolence",
-      "published": "2026-12-23T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "Britannica",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObFY3cHlORWNuWWgyRTB0cEwxYjI5T1VyQXQyNDBqQUpUVHRTSlhCQjMyS0JOR250OUtBa0ZBbF9TR3gwZkktV0RKQ2l6Z2ZXaERTV3RETVJHSEw1Qk5vWlFxakhTWnRpS1h1VTZCcndhMHV6QzJ5Zm9aTTZaMHo0S1VWampUbWh5ZDRLekVLaEJOTDc3cGNib3h0cGREVXNGOG5VWnNn?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "small cell lung carcinoma",
-          "keyword": "SCLC",
-          "related_drugs": [
-            {
-              "slug": "chlorambucil",
-              "name": "Chlorambucil",
-              "url": "/drugs/chlorambucil/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "4b525c08622d",
-      "title": "More time for young people to get protected against MenB as thousands still not vaccinated | ITV News Meridian",
-      "published": "2026-12-23T06:48:44+00:00",
-      "sources": [
-        {
-          "name": "ITVX",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYS0zNlk0cmdvZF9rSGhZZDlMdHpYMW1CZldEMmp1UjZYSmhnWXFCRE9JWmFZRTgyd05uaDRnYWNFUzVQRF9IWHNqTVl3VXVBeE9SRGdwS0JMaUEzYnQ0dzAyZzdvcWNNWllxNHF6QzJWcFhNUGF4RzlTMnJSQlc1YUtPREVOWWM0dFJVSUNrdFQ5c05oemlJckN4cEFIMC1SNUw4?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "meningococcal infection",
-          "keyword": "MenB",
-          "related_drugs": [
-            {
-              "slug": "capreomycin",
-              "name": "Capreomycin",
-              "url": "/drugs/capreomycin/"
-            },
-            {
-              "slug": "ethambutol",
-              "name": "Ethambutol",
-              "url": "/drugs/ethambutol/"
-            },
-            {
-              "slug": "xylitol",
-              "name": "Xylitol",
-              "url": "/drugs/xylitol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "c465208e2361",
-      "title": "A woman from the coastal region shares tips on choosing fresh scad fish amidst price controversy.",
-      "published": "2026-12-23T04:40:08+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNjNFTGRqNXlnSURwUURwTnppUF9TYU9NbEtEVnFEWGg1aEdWZ1Z1LTVwY01ON2QzaTNTZHBVYUpvdHF2MF9Pd0prdFNGdnpHOUtRUnpOYUFydlQ5Rk95LUtNdlJhMzV6Z2pWRnh6VzlnN2VlMXpYczVtWlI1aTdLNThzd3lOVFUwZ1dZWkZ0cmxfSUlUV2JGVmh2NThxcFk?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "idiopathic spontaneous coronary artery dissection",
-          "keyword": "SCAD",
-          "related_drugs": [
-            {
-              "slug": "travoprost",
-              "name": "Travoprost",
-              "url": "/drugs/travoprost/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "1e585a8dd724",
-      "title": "After 70 years of civil rights organizing, the SCLC looks to a new generation - Georgia Public Broadcasting",
-      "published": "2026-12-22T15:33:00+00:00",
-      "sources": [
-        {
-          "name": "Georgia Public Broadcasting",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOR1JoQnU4M3FGWm9DWklVY0xNa1pPRVJFVTFHV1JDU05WMWp5bGkxbFUyUkZINDZOSGl2MDh3WlF3blRIX2lsSGUyWGR0N0RTQi0xbzhKdXI0YVBsbEFZSnpqdzczUkxXd0FMVkNEY2ZXYWdHRjJGZUZLc2lGdjNGakhmUDREWWN4alk1OFBuakdNMUJmXy0xdmpyUTB4YWdZRkU0cTd2VW1KU3M?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "small cell lung carcinoma",
-          "keyword": "SCLC",
-          "related_drugs": [
-            {
-              "slug": "chlorambucil",
-              "name": "Chlorambucil",
-              "url": "/drugs/chlorambucil/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
             }
           ]
         }
@@ -9184,106 +9784,6 @@
       ]
     },
     {
-      "id": "d5dd094677c8",
-      "title": "MenB vaccine extension offers more young people chance to get protected - Kent County Council",
-      "published": "2026-12-22T12:00:00+00:00",
-      "sources": [
-        {
-          "name": "Kent County Council",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPXzJWcTVvMUd0cXkycmpQaDdDaksyMW5SRWg4RTJhQXkzYjd1Y2h3cThMQWZHNDhnbEFqZi1UUHgwNjZyV3lHT2FqX0ZINklWeC13TEZUTjJ4eXA5VjZYWEtDNVV6bjVsTnVrNzJ4M1gycWx1VUUtZDFkV2kxbG1teUdJOG9aRjF0c0QyN09TTVR2SWw0SXh4Rm5uXzVvb2xRS0ZpempCZk8?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "meningococcal infection",
-          "keyword": "MenB",
-          "related_drugs": [
-            {
-              "slug": "capreomycin",
-              "name": "Capreomycin",
-              "url": "/drugs/capreomycin/"
-            },
-            {
-              "slug": "ethambutol",
-              "name": "Ethambutol",
-              "url": "/drugs/ethambutol/"
-            },
-            {
-              "slug": "xylitol",
-              "name": "Xylitol",
-              "url": "/drugs/xylitol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "96f008ea25e2",
-      "title": "Retrospective SCLC Study Combines Four Measures to Predict Early Recurrence",
-      "published": "2026-12-22T11:41:45+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbkVjOEh2UF8wREQxcGhyWWNLX09VendFbnRLQmNkcnMxRS1TSk5VYzQwQVZoeFhQUlY1RmwwNXg4dW14bkVfZHBtZmMxZzRfbnFiaThKZDBEd3gtQlFkb2FncWNhd0FKV09sVk14RlJXWjczWkFlYU9PQkdFY2VMT2pHaF9lM1ZYT3NnY0dmMkRhWXpCUFhLQ3lTcUdVUTZ6Y2c?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "small cell lung carcinoma",
-          "keyword": "SCLC",
-          "related_drugs": [
-            {
-              "slug": "chlorambucil",
-              "name": "Chlorambucil",
-              "url": "/drugs/chlorambucil/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "cc979a82cdc3",
-      "title": "MPR Reviews Limited Amendment to the 1945 Constitution for PPHN, Other Issues Yet to be Discussed",
-      "published": "2026-12-22T11:38:21+00:00",
-      "sources": [
-        {
-          "name": "Kompas.com",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOYmZDRXZpMWE4UmFYemZNTEF0RDUxUHpxZV9sLTJuTlBZeXZoWDlaclFYOVh1WDlSX2lfWjNXQS02enB4V0dQT1NXX2hCRWE0QVFQanBkRlpPeXc1RlBhVmF2STk4dVRUcG1vUnRWaU9QSTAyeHBOQ05xVUkwZ2wxU3dqNXk1Yl9Tb3c3dDJzSVRQaDNBdW9ZRUh6Q3h1am11eElia0JsMzJFbXZIRGxqd0FGYXloRzRPMHRhS1YxaV9ES0Zjam9N?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "persistent fetal circulation syndrome",
-          "keyword": "PPHN",
-          "related_drugs": [
-            {
-              "slug": "alfuzosin",
-              "name": "Alfuzosin",
-              "url": "/drugs/alfuzosin/"
-            },
-            {
-              "slug": "cetrorelix",
-              "name": "Cetrorelix",
-              "url": "/drugs/cetrorelix/"
-            },
-            {
-              "slug": "ganirelix",
-              "name": "Ganirelix",
-              "url": "/drugs/ganirelix/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "74740af7c83f",
       "title": "GSK Says Bexsero Receives EU Approval For MenB Booster",
       "published": "2026-12-22T07:18:00+00:00",
@@ -9313,66 +9813,6 @@
               "slug": "xylitol",
               "name": "Xylitol",
               "url": "/drugs/xylitol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "46536d41b887",
-      "title": "SKAP2 promotes chemoresistance in small cell lung cancer via matrix stiffness-induced NETosis",
-      "published": "2026-12-21T15:14:13+00:00",
-      "sources": [
-        {
-          "name": "Nature",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBaWlB3X1dlM1VkNjkwclhFc1ZHWW9LRGlNNGRuakRULXJRa0tydktWOEgwNDhxdC0zelROTTFsUk45SmlSd3ZuNGJyTFRVTDBnVTVHMVZWQW9GVTJWZk1n?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "small cell lung carcinoma",
-          "keyword": "small cell lung cancer",
-          "related_drugs": [
-            {
-              "slug": "chlorambucil",
-              "name": "Chlorambucil",
-              "url": "/drugs/chlorambucil/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "8909a9222dcd",
-      "title": "Rethinking Brain Metastases Management and MRI Surveillance in SCLC",
-      "published": "2026-12-21T14:23:44+00:00",
-      "sources": [
-        {
-          "name": "OncLive",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWkpMNlNEM2FmaXh2ZUNqS3Q5WDNMczVrenRPUEc4NjdsNzJfQXdLeVNFMGdjU2xmVXo2MVA5aGt4UFk0bTZxcVc0UVpsYUtSQklPUUxFaWJDSWdpVnZ0aFdGelZhbWJnR1hVRW5LUTJfLTVqUXZMZ1ZlMGMtQ21CZDN5UXZQNGRKc1E1RlZFZkl4eUVwb3B4V3cwVEU?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "small cell lung carcinoma",
-          "keyword": "SCLC",
-          "related_drugs": [
-            {
-              "slug": "chlorambucil",
-              "name": "Chlorambucil",
-              "url": "/drugs/chlorambucil/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
             }
           ]
         }

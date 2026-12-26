@@ -3,9 +3,9 @@ layout: default
 title: "Hodgkin lymphoma (hodgkins lymphoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about Hodgkin lymphoma (hodgkins lymphoma). 1 articles, 2 related drugs."
+description: "Health news about Hodgkin lymphoma (hodgkins lymphoma). 2 articles, 2 related drugs."
 permalink: /news/hodgkins-lymphoma/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-26
 ---
 
 # Hodgkin lymphoma (hodgkins lymphoma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about Hodgkin lymphoma (hodgkins lymphoma)?">
-<strong>Hodgkin lymphoma (hodgkins lymphoma)</strong> currently has <strong>1 news articles</strong> and 2 related drugs.
+<strong>Hodgkin lymphoma (hodgkins lymphoma)</strong> currently has <strong>2 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “Hodgkin lymphoma” an
 </ul>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Excess Mortality Persists Among Adults Surviving Hodgkin Lymphoma - Pharmacy Practice News](https://news.google.com/rss/articles/CBMizgFBVV95cUxPOUs3WDBuWWYxdVFyd0ZZS3F1Z0FoaGVhVDJ2YzN3UG9oS0JKdldoZXNJcndsUnRFR1NZY19hTW5tdTBleEI3NWVHVktWcS1QUWVDQ0RqZEljLXBaSWdySzRaSVpQOEk5RHM2X3RZYkV6TW0tUTFIeDBWaWp4ai1zYjNGckhqWDZKUG1CaDhFUWdlaTRpaFdKbGJLX2JoTklocWFaVXlOaHhOVkwxTWZpMnlSVnh3SEs3YlNRV1ljSzRwSmQtT2JUOHNjUzdrQQ?oc=5)
+
+2026-12-26
+
+Source: [Pharmacy Practice News](https://news.google.com/rss/articles/CBMizgFBVV95cUxPOUs3WDBuWWYxdVFyd0ZZS3F1Z0FoaGVhVDJ2YzN3UG9oS0JKdldoZXNJcndsUnRFR1NZY19hTW5tdTBleEI3NWVHVktWcS1QUWVDQ0RqZEljLXBaSWdySzRaSVpQOEk5RHM2X3RZYkV6TW0tUTFIeDBWaWp4ai1zYjNGckhqWDZKUG1CaDhFUWdlaTRpaFdKbGJLX2JoTklocWFaVXlOaHhOVkwxTWZpMnlSVnh3SEs3YlNRV1ljSzRwSmQtT2JUOHNjUzdrQQ?oc=5)
+
+---
 
 ### [Malini Garg: New 3 Important Frontline Treatment Updates in Classical Hodgkin Lymphoma](https://news.google.com/rss/articles/CBMibkFVX3lxTFBmcDVLS2VjRUdGeklSZ01palpJR1pBQ3A1RVFIbHBiNVcyTzVsT1NMZjJsc2t1eFJrSERrNVJtQWYtNzlGRjdzcGwwekxuMFRwYjgwazhIS3lndUswNGljUi03cklnaDJmTXh3QzR3?oc=5)
 

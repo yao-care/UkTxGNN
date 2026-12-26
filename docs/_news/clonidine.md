@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Clonidine with the latest he
 
 ## Related News (50)
 
+### [Culcheth mum launches petition for tics and Tourette's national NHS care pathway - Warrington Guardian](https://news.google.com/rss/articles/CBMingFBVV95cUxOLTk3dGxBVTJ3alFXdjJNVWY4dmxTdmpEbVNXVWhMek52Q0ljVnc3VURpcENpczJUNjA3SjdpbWZGZk5ZLTYxWGdJbzFTbGF0T2ZKa2pnTWlzWnVRWXVtRlE1WDlHVHBUTVdFN1d6SDUzVVRlTk9CLXJnNzNoVlBwZDV1aTdFNThNR2RySWFCLV9WeEZpSW1wSlc4YWxldw?oc=5)
+
+2026-12-26 <span class="news-indication-tag">Tourette's</span>
+
+<span class="news-basis">Link: “Tourette's” → predicted indication “Tourette syndrome” (L5)</span>
+
+Source: [Warrington Guardian](https://news.google.com/rss/articles/CBMingFBVV95cUxOLTk3dGxBVTJ3alFXdjJNVWY4dmxTdmpEbVNXVWhMek52Q0ljVnc3VURpcENpczJUNjA3SjdpbWZGZk5ZLTYxWGdJbzFTbGF0T2ZKa2pnTWlzWnVRWXVtRlE1WDlHVHBUTVdFN1d6SDUzVVRlTk9CLXJnNzNoVlBwZDV1aTdFNThNR2RySWFCLV9WeEZpSW1wSlc4YWxldw?oc=5)
+
+---
+
 ### [Higher ultraprocessed food intake associated with cardiovascular events, cancer, obesity/overweight, and mortality in meta-analysis of 8.8 million adults. - 2 Minute Medicine](https://news.google.com/rss/articles/CBMikAJBVV95cUxPdFJKaEVqLUxxemstQklJeEVfM25HMEJsVWpLNk1tYXJlMW9RdjE2WDE1NlNWSE1mcXlDYjFvZW9xMmxTVnVTQUsyejZ2b1BpNjdEbmxYY1RJbHZsb0p1STY3Z1lWWU1FTWpMdXFDc2tCM1djazhPM2E3TXZTT09kM29pM0xKVHM4cU5RaGRBVlp3SkMyZVN4LUJteXFYMmRKdWVOSnFSdlhsRzgzUE9xcFVXS0hpeWZheDlyZG13NHZpa0J3YXRDamJWd1VjNi00QW1LSzlpLXVadi1fSDdvQkc2bUhPVzFFelZxQU8yanNMSTNiUzNaUEUxbGlDZjRPQlNIYmR5S3ljZ005bXUweA?oc=5)
 
 2026-12-25 <span class="news-indication-tag">obesity</span>
@@ -531,16 +541,6 @@ Source: [CNBC](https://news.google.com/rss/articles/CBMihAFBVV95cUxOZUNWbXBKNmFI
 <span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
 
 Source: [Physicians Weekly](https://news.google.com/rss/articles/CBMirgFBVV95cUxQUlY2SUhLS1FfSGt4dlV2Rm84YlBOOTlzal9NWEFub3I4azI0eWxVNG1kbjNmNXpYQkgyeklzMExQNGtNVDRRN19SUTlKSUdTRk56cUNwcE1sd2liUWM3UTVKQmJGYXA2X3NQR2tyWU9Fd2Z3OHlHek9DMUZ6Z2xfang2SUx6a0Y4XzhJMmMtNWhYVTBubHRXaEhrZVYtT19kcHdBcjhHRVZPaklZRHc?oc=5)
-
----
-
-### [Autonomic Symptoms Fell During CGRP Antibody Treatment for Migraine](https://news.google.com/rss/articles/CBMilwFBVV95cUxQakFvWEtQRHhjdDhTVXJ5ZEdGdjdCbjJZcDZMUGhmM2NLSkRNWGtTeHpyaVh4NmF2d1N3azBTMEhHZFVjT0VBdy1ReFZCY0dGeVc0bkZhaDlyT0N2aWc5a3AzWW1qRDVPVXlmSFRCN0J3eWN1blNRY3cxbEsyb09iSl9YQURrQWxuelNwVjJkSnR4N3otbmVF?oc=5)
-
-2026-12-11 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxQakFvWEtQRHhjdDhTVXJ5ZEdGdjdCbjJZcDZMUGhmM2NLSkRNWGtTeHpyaVh4NmF2d1N3azBTMEhHZFVjT0VBdy1ReFZCY0dGeVc0bkZhaDlyT0N2aWc5a3AzWW1qRDVPVXlmSFRCN0J3eWN1blNRY3cxbEsyb09iSl9YQURrQWxuelNwVjJkSnR4N3otbmVF?oc=5)
 
 ---
 

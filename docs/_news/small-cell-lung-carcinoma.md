@@ -3,9 +3,9 @@ layout: default
 title: "small cell lung cancer (small cell lung carcinoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about small cell lung cancer (small cell lung carcinoma). 31 articles, 2 related drugs."
+description: "Health news about small cell lung cancer (small cell lung carcinoma). 32 articles, 2 related drugs."
 permalink: /news/small-cell-lung-carcinoma/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # small cell lung cancer (small cell lung carcinoma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about small cell lung cancer (small cell lung carcinoma)?">
-<strong>small cell lung cancer (small cell lung carcinoma)</strong> currently has <strong>31 news articles</strong> and 2 related drugs.
+<strong>small cell lung cancer (small cell lung carcinoma)</strong> currently has <strong>32 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page brings together the latest health news about “small cell lung cancer
 </ul>
 </div>
 
-## Related News (31)
+## Related News (32)
 
 ### [Nuvation Bio Announces Positive CHMP Opinion for Taletrectinib for Patients with Advanced ROS1-Positive Non-Small Cell Lung Cancer - Investing News Network](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOTWMyMDdWR09yQlI2SzZRMkNtTmh6R0ZzbkJtRnlBbWY3Yk94LVpwN2FSNkNLbGp0LWxqTDliR29acnpYUnhnbzk0b3BTM19rc2xxTnVVTmdwdmpVcFV4N3ZQcFpiazlPYVUxQ1NOWkt3ZFZpVmhKUHphdlZuRXZTS3A4Y25NSU5xeTVHbWI4SkxudUJENnZ6RGdaZm92UTE2NHdxSm9qT3lTajJ0SXpfRk5leFhXOXFFU2lSR2s0WWF1VnpaQ2xfMEdTZk5yQ2xLTVIzSVVmMXhGNDJhSjNPMUNadDdEWEdXZVROcHZn?oc=5)
 
@@ -70,6 +70,14 @@ Source: [Georgia Public Broadcasting](https://news.google.com/rss/articles/CBMiq
 2026-12-22
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxQbkVjOEh2UF8wREQxcGhyWWNLX09VendFbnRLQmNkcnMxRS1TSk5VYzQwQVZoeFhQUlY1RmwwNXg4dW14bkVfZHBtZmMxZzRfbnFiaThKZDBEd3gtQlFkb2FncWNhd0FKV09sVk14RlJXWjczWkFlYU9PQkdFY2VMT2pHaF9lM1ZYT3NnY0dmMkRhWXpCUFhLQ3lTcUdVUTZ6Y2c?oc=5)
+
+---
+
+### [Treating Patients Beyond Clinical Trial Eligibility in SCLC](https://news.google.com/rss/articles/CBMikgFBVV95cUxNOVRmZHA0bTBwN3JVMFNIN05fc21zWDBLWC05Ry02aVZFYXhNakdkbzdvd01ENzZLazBsbFhzcUUtanpaU1kzc05EbHNiTE1IbzU1TGliejZZcDF3eE90NTBZck9CV3N2ZllOY2hYSHRDTlQzYmlDNVRLakNtaXdYMnhkZWFiOEVtaG5DSW1Bb1hSdw?oc=5)
+
+2026-12-21
+
+Source: [OncLive](https://news.google.com/rss/articles/CBMikgFBVV95cUxNOVRmZHA0bTBwN3JVMFNIN05fc21zWDBLWC05Ry02aVZFYXhNakdkbzdvd01ENzZLazBsbFhzcUUtanpaU1kzc05EbHNiTE1IbzU1TGliejZZcDF3eE90NTBZck9CV3N2ZllOY2hYSHRDTlQzYmlDNVRLakNtaXdYMnhkZWFiOEVtaG5DSW1Bb1hSdw?oc=5)
 
 ---
 

@@ -43,6 +43,26 @@ This page combines the AI-predicted indications for Capreomycin with the latest 
 
 ## Related News (50)
 
+### [Extra time to get MenB vaccine – The NEN - North Edinburgh News](https://news.google.com/rss/articles/CBMiXkFVX3lxTE12cmhsd0NXWDVKR2IyRzZKcEVmMy1yMW93YTlEUGxVMVdvbzM3WmI3UDV0bHVFYkFkSllxdlN3Q2s4Y2ZuTVIxRGlTX3Q5UXBPamh6Mk14ZURUemJnWUE?oc=5)
+
+2026-12-26 <span class="news-indication-tag">MenB</span>
+
+<span class="news-basis">Link: “MenB” → predicted indication “meningococcal infection” (L5)</span>
+
+Source: [North Edinburgh News](https://news.google.com/rss/articles/CBMiXkFVX3lxTE12cmhsd0NXWDVKR2IyRzZKcEVmMy1yMW93YTlEUGxVMVdvbzM3WmI3UDV0bHVFYkFkSllxdlN3Q2s4Y2ZuTVIxRGlTX3Q5UXBPamh6Mk14ZURUemJnWUE?oc=5)
+
+---
+
+### [MenB first-dose vaccination deadline extended to 12 February - London Daily News](https://news.google.com/rss/articles/CBMilAFBVV95cUxOaUxmcU5qdTZscGEyb2JYV21mZGJPbVFxaGp0WnB1dUhFSFViYlRORGZqMDg0Nl9sOWk1SW0wRVVqNUM0aTlEelFyYkFwVGlOTnJFeE1fSUFjWHR2dzJSOWtxUWFhR1dFZFBGLWFNcjhNNjVXM19vZ0UxRDNib2IyMW9RRHN2QjlYVDk1ajVEYm9lWHFa?oc=5)
+
+2026-12-26 <span class="news-indication-tag">MenB</span>
+
+<span class="news-basis">Link: “MenB” → predicted indication “meningococcal infection” (L5)</span>
+
+Source: [London Daily News](https://news.google.com/rss/articles/CBMilAFBVV95cUxOaUxmcU5qdTZscGEyb2JYV21mZGJPbVFxaGp0WnB1dUhFSFViYlRORGZqMDg0Nl9sOWk1SW0wRVVqNUM0aTlEelFyYkFwVGlOTnJFeE1fSUFjWHR2dzJSOWtxUWFhR1dFZFBGLWFNcjhNNjVXM19vZ0UxRDNib2IyMW9RRHN2QjlYVDk1ajVEYm9lWHFa?oc=5)
+
+---
+
 ### [Disease Activity and Treatment Discontinuation According to Biologic Class in Rheumatoid Arthritis: A Cross-Sectional Study From a Moroccan Tertiary Center](https://news.google.com/rss/articles/CBMingJBVV95cUxOeVpaUE8yQS0zeW83UEFqNl9wWVBwbVhvT1dwczUxclN3TTgwSUZyQWJ1VDBqdS1CTzc1a0FLdHpERWRNMWNFNmhKczlxeVNSaG15aE5TaXJTVHY3dEYwNGJQSEw0bU5ZUWM4Wm9nT0NrVXlCVkFld3Nvcjk4X0ZNVkxLaDBiRm9NWlBDM2hyRWtxQnpTcDY3NDVkZkduM0VkMm1HQ0hvc3BHUVVlbXFDVDhuSWdSYTBhV180VllHRnhBUVdvVmthWUMzeXR1d3UzcHBLUE1lM0pobUc3M0ViYWN3WUh5YXV2V3lNTnMxMlpqOWdjdnhKV3BjQWNnbW1QcnBBZlYwVmdnekk5SkFIaGVneGowNDN2UV9CN1Zn?oc=5)
 
 2026-12-25 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span>
@@ -213,6 +233,16 @@ Source: [Laodong.vn](https://news.google.com/rss/articles/CBMivwFBVV95cUxOMkJpRE
 
 ---
 
+### [MenB vaccine deadline extended for young people in Wales](https://news.google.com/rss/articles/CBMijwFBVV95cUxNdnlUdk02WVVWOU42a2g1ZDB1eU9SbWRJamlYcnZ3ZElEekpoSVBvZTUxT2NaVjdwYll5ZzdnV3VxeHZPX20tRmRKaTAzTzdjTGIxeUxzeXluOWhDZkFMY01WbGxkSkpkSTI3dGhNMVlQaEZMVmVFRG0wdUtYMUtYZURMMHVxemllNE5SLTJNYw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">MenB</span>
+
+<span class="news-basis">Link: “MenB” → predicted indication “meningococcal infection” (L5)</span>
+
+Source: [Cwmbranlife](https://news.google.com/rss/articles/CBMijwFBVV95cUxNdnlUdk02WVVWOU42a2g1ZDB1eU9SbWRJamlYcnZ3ZElEekpoSVBvZTUxT2NaVjdwYll5ZzdnV3VxeHZPX20tRmRKaTAzTzdjTGIxeUxzeXluOWhDZkFMY01WbGxkSkpkSTI3dGhNMVlQaEZMVmVFRG0wdUtYMUtYZURMMHVxemllNE5SLTJNYw?oc=5)
+
+---
+
 ### [Indo-Canadian physician-scientist Dr. Nigil Haroon named to University of Toronto arthritis research chair - The American Bazaar](https://news.google.com/rss/articles/CBMigAJBVV95cUxNZFRXMS1VZW5TQU01cFpoazZ2Wkt3eXZJcW4yLVNrUjVCWlFIMVRiYjZ6R292TlN6Q0VEeGp5RnhCOUx3VEhJR3NZTTVOTWptcEhHSWlmLU8tSGE4QThzbGRrWGRUeXp6WnJSUkhuWGFpOVc4MjAzZ1hzVG0xTDJPWHE3ZG9ubGNqQXFfUURtaVJxcjFETnRVRzJfUnVvN2g3QWc0N0dHQ2FETm1TSG8tYjZNeHhoWEhJSGUxVmo5dnVWdmdianExQXNzd2NacFVnb01pVmJrdWlSY2xrRWV3d1d4bkttdTdWYy1iOFNidVg0dFVBWVFpYWVjWkFDN0d2?oc=5)
 
 2026-12-23 <span class="news-indication-tag">arthritis</span>
@@ -233,7 +263,7 @@ Source: [SSBCrack](https://news.google.com/rss/articles/CBMipgFBVV95cUxNYkpQVFZ1
 
 ---
 
-### [Young people in Kettering, Corby, Wellingborough and Rushden urged to get free MenB jab as deadline extended - Northamptonshire Telegraph](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOaWhyVDRGRWtzbDhWcVFfOFdkaUJHNHRvS0p6RTBQUVpkR04xaVJmY0RBTWlHSFd4clJWX1JfaXVDNzB1bWkxM1MyWFNFT056Q0EyelZNdmFrM0ljbEpzSHJTaElBQVo0NXVwU3o2RF8tbDM0SmpCTE1PV1FkZEdFX0V6OTFCUTJZWlhLVFQzTDk1WFJLVjZ3d0E5ZTd5UnpoV2RGd3h0bmVsLVpfOG1OTkpfSkpORUU2VlhCSUhzNDYxblg0bEV2VDNsSTlMX2NleWRVSUp2UVJTYVNIX21UY1hxZVVTaHIwTzk4cA?oc=5)
+### [Young people urged to get free MenB jab as deadline extended - Northamptonshire Telegraph](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOaWhyVDRGRWtzbDhWcVFfOFdkaUJHNHRvS0p6RTBQUVpkR04xaVJmY0RBTWlHSFd4clJWX1JfaXVDNzB1bWkxM1MyWFNFT056Q0EyelZNdmFrM0ljbEpzSHJTaElBQVo0NXVwU3o2RF8tbDM0SmpCTE1PV1FkZEdFX0V6OTFCUTJZWlhLVFQzTDk1WFJLVjZ3d0E5ZTd5UnpoV2RGd3h0bmVsLVpfOG1OTkpfSkpORUU2VlhCSUhzNDYxblg0bEV2VDNsSTlMX2NleWRVSUp2UVJTYVNIX21UY1hxZVVTaHIwTzk4cA?oc=5)
 
 2026-12-23 <span class="news-indication-tag">MenB</span>
 
@@ -320,6 +350,16 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZ2FuRW1RMV
 <span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
 
 Source: [Medscape](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdm1JSUFsQ3hNOWU0dnRaRFdISTctSmNic2Z1Zkx5WnpHSkljX2M5VjFwaUtaWEI1am5nUFl2YUdJRWUxVVJzenM0dGJEOGwtMXZza3AzUExfR1E5WXEwRmZFMVV0aGlPU20yQS1KV1J1eExVZzliTWU1dFRpb3pCOHVsOXFUUGJ5T2VvMkZtZGtfZTdRU3FrZkdzcmRhejBTOGZCN2ZsNVVNaTg?oc=5)
+
+---
+
+### [Deadline for young people in Wales to get MenB vaccine is extended - Shropshire Star](https://news.google.com/rss/articles/CBMiogFBVV95cUxPMF9zX1Vva1BJTWlvSUtJTks4ZS1INV9jYUREQWpkMVBWTWhSN214WDdZUzcwd0JGNnVsUXpPTFlMTHUtdlY4WmY5NHkzS0h5ZlV0amdZSDRiUmJVbnZWb3BNOFFJMGdEWkNyNS1ncDNfRXAyR1FMM1B6Yk9RTHJjWndYR0VaS1ZSM1FKZEJBUkh2eHZrbDJyc25Wa2RLZHBDV3c?oc=5)
+
+2026-12-22 <span class="news-indication-tag">MenB</span>
+
+<span class="news-basis">Link: “MenB” → predicted indication “meningococcal infection” (L5)</span>
+
+Source: [Shropshire Star](https://news.google.com/rss/articles/CBMiogFBVV95cUxPMF9zX1Vva1BJTWlvSUtJTks4ZS1INV9jYUREQWpkMVBWTWhSN214WDdZUzcwd0JGNnVsUXpPTFlMTHUtdlY4WmY5NHkzS0h5ZlV0amdZSDRiUmJVbnZWb3BNOFFJMGdEWkNyNS1ncDNfRXAyR1FMM1B6Yk9RTHJjWndYR0VaS1ZSM1FKZEJBUkh2eHZrbDJyc25Wa2RLZHBDV3c?oc=5)
 
 ---
 
@@ -500,46 +540,6 @@ Source: [www.suaralandak.co.id](https://news.google.com/rss/articles/CBMicEFVX3l
 <span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
 
 Source: [MMA Sucka](https://news.google.com/rss/articles/CBMilwFBVV95cUxOSmRwcFRSOFcxVmE0WF9WalJwazZ4dXN3TEZhdktOb052bFpSOGRzQTlreVRJUkwtMjVZaWRTUkx6QWtXZ3hYTk5rRUcxVk9VS2tpZTlXbjJGSlNPQ28tdHJhZlMwMEJFWWZQdXByZU9aQ2dEa0pKcWdZS3N3cTIyaVhUUFpsYjZtY1RkNkZtS2VwRnpIWXBn?oc=5)
-
----
-
-### [2026 Arthritis Advocacy Award Winners - Arthritis Foundation](https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEJvZkN3dTJPMzlhWHJ1Qy1JZk9hdkJPV2FOVGhaUUVZRnVpU3pORVVqTU5XU1AzMjJRem9jNmRRZmM4RjIxWW80OHc4Sk1LdXY1eW9oek5xSURzVzI1MDR1N0psX2h4b0dtRFUwdUliWmRIekJuVk5qLU43eU9fV2NZWQ?oc=5)
-
-2026-12-18 <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [Arthritis Foundation](https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEJvZkN3dTJPMzlhWHJ1Qy1JZk9hdkJPV2FOVGhaUUVZRnVpU3pORVVqTU5XU1AzMjJRem9jNmRRZmM4RjIxWW80OHc4Sk1LdXY1eW9oek5xSURzVzI1MDR1N0psX2h4b0dtRFUwdUliWmRIekJuVk5qLU43eU9fV2NZWQ?oc=5)
-
----
-
-### [Iranian Interviews Trace Four Dimensions of Life With Rheumatoid Arthritis](https://news.google.com/rss/articles/CBMioAFBVV95cUxPRlgtTFpQUi03UV9qNHFYUkVmb1RPc0hPUDlVaGFQMG5heU1OTXN2NWtCd2hNa3lod01SUUpXMVpmaEpVRHhsZGFkZnR1OXpfMHBfZS1PNWJMOUR0UE5NMVpQSVgyMWhnTFFmN0lpZXMxSnFxYlJWSUJLVkxkR05fT0p3OEVOdktPR2dxTEN0dE5TZmhDRXNNNGhTN2JWYi1O?oc=5)
-
-2026-12-18 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5); “arthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxPRlgtTFpQUi03UV9qNHFYUkVmb1RPc0hPUDlVaGFQMG5heU1OTXN2NWtCd2hNa3lod01SUUpXMVpmaEpVRHhsZGFkZnR1OXpfMHBfZS1PNWJMOUR0UE5NMVpQSVgyMWhnTFFmN0lpZXMxSnFxYlJWSUJLVkxkR05fT0p3OEVOdktPR2dxTEN0dE5TZmhDRXNNNGhTN2JWYi1O?oc=5)
-
----
-
-### [TCD: Lab-grown cartilage to help advance arthritis therapies - Engineers Ireland](https://news.google.com/rss/articles/CBMinAFBVV95cUxNb0lrdjRYMWdaVzRNaXVNRnY1d1U0ZUxaVkdZM25vVFBCS2dDeE1PbVk0emNlcjNtc1RMbGFnOG1ac2dVNGZTXzBfVGlkWjRUbm14SUFNbllZRXNVeU15Q25PbWx4Z1FaSWtoZkhPc1B1elNHakkyMlBHbjQ3VzJqOXprSmlBUEx0WG13Z1FKNTBIOV9XOE0wdDJmamw?oc=5)
-
-2026-12-18 <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [Engineers Ireland](https://news.google.com/rss/articles/CBMinAFBVV95cUxNb0lrdjRYMWdaVzRNaXVNRnY1d1U0ZUxaVkdZM25vVFBCS2dDeE1PbVk0emNlcjNtc1RMbGFnOG1ac2dVNGZTXzBfVGlkWjRUbm14SUFNbllZRXNVeU15Q25PbWx4Z1FaSWtoZkhPc1B1elNHakkyMlBHbjQ3VzJqOXprSmlBUEx0WG13Z1FKNTBIOV9XOE0wdDJmamw?oc=5)
-
----
-
-### [Jon Jones Says Arthritis Took Away His "Beautiful Gift Of Being A Really Awesome Fighter"](https://news.google.com/rss/articles/CBMilgFBVV95cUxOM0JtLW5VdjJRdjcxSmlRMlQtWFZ0MXhIUWJnbnFJMklsbmtqV0prUVlQY3liaEt3b19TRXNVUk5uY2lvakluMlZQZEhkN1dxaWotcXhNRGdwdnlpLXl6RXJPa0hDcjJ6X0o3YlF1TjJBMlZoR3VHbHphUTd1Sk9CUHJFUVY3QVI4aWdyUGc1YnVGX2E3Snc?oc=5)
-
-2026-12-18 <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [MMANews.com](https://news.google.com/rss/articles/CBMilgFBVV95cUxOM0JtLW5VdjJRdjcxSmlRMlQtWFZ0MXhIUWJnbnFJMklsbmtqV0prUVlQY3liaEt3b19TRXNVUk5uY2lvakluMlZQZEhkN1dxaWotcXhNRGdwdnlpLXl6RXJPa0hDcjJ6X0o3YlF1TjJBMlZoR3VHbHphUTd1Sk9CUHJFUVY3QVI4aWdyUGc1YnVGX2E3Snc?oc=5)
 
 ---
 

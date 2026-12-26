@@ -41,6 +41,26 @@ This page combines the AI-predicted indications for Isocarboxazid with the lates
 
 ## Related News (50)
 
+### [The P/PTSD Perspective: 5 Takeaways, KOC Tough Times, and Price as Thielen - Yahoo Sports](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSDdSbXZyQkNGWWZ1Q2JINUh4bVQ4V3l3Xzc2UmVYZDdSWEhoV09uT0Z1emtTNmNNdDhVWHRJRzlrY1BHQ3RpMEVRdGxLZDhleVJWeEFvQnI2cGVDMmtDMEZPeXR6TFBGSUI5MHlONjIzTVppRVlZVXJJQko5NE5BRGZiakh2aWdmVFlB?oc=5)
+
+2026-12-26 <span class="news-indication-tag">PTSD</span>
+
+<span class="news-basis">Link: “PTSD” → predicted indication “post-traumatic stress disorder” (L5)</span>
+
+Source: [Yahoo Sports](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSDdSbXZyQkNGWWZ1Q2JINUh4bVQ4V3l3Xzc2UmVYZDdSWEhoV09uT0Z1emtTNmNNdDhVWHRJRzlrY1BHQ3RpMEVRdGxLZDhleVJWeEFvQnI2cGVDMmtDMEZPeXR6TFBGSUI5MHlONjIzTVppRVlZVXJJQko5NE5BRGZiakh2aWdmVFlB?oc=5)
+
+---
+
+### [‘Tiny’ dreams big on Caithness PTSD centre – Foreign Legion veteran parks up at Wick riverside and shares his story - John O'Groat Journal](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNGFMR2wzb3k2SlFRNjlzajJ2cExhaHhiV19pblJsTG9Eelk2THJhSGpKcDUzV1NTTkoycFh5ejhkSXdwVnk4NVZhNUpfSG80U2pXOTZtX09HNzY4SjJsMy1HV2JFX1JKSlU0T24tVWFpV3BaNzhrdnlvS0lMOTRfZ283V3k1TGQ4YjhjaHgxZmpyNDEtTUNya0JVX1Q0S3pDSXh5QU9LbWs?oc=5)
+
+2026-12-25 <span class="news-indication-tag">PTSD</span>
+
+<span class="news-basis">Link: “PTSD” → predicted indication “post-traumatic stress disorder” (L5)</span>
+
+Source: [John O'Groat Journal](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNGFMR2wzb3k2SlFRNjlzajJ2cExhaHhiV19pblJsTG9Eelk2THJhSGpKcDUzV1NTTkoycFh5ejhkSXdwVnk4NVZhNUpfSG80U2pXOTZtX09HNzY4SjJsMy1HV2JFX1JKSlU0T24tVWFpV3BaNzhrdnlvS0lMOTRfZ283V3k1TGQ4YjhjaHgxZmpyNDEtTUNya0JVX1Q0S3pDSXh5QU9LbWs?oc=5)
+
+---
+
 ### [Niv Nirel, a PTSD clinic born of ‘Shakespearean’ Oct. 7 loss, draws U.S. and Ukrainian experts](https://news.google.com/rss/articles/CBMivgFBVV95cUxQbl9kY01EOUhiNVNGMHkxRmI5cVc5R0dQSUZibGNZZVo4T2MyZ0FUNWtndHVXZTBVcWRUSF9NWGNqMDg5WnBGNUUxcmM5UTk5Sk1uYjl1OUJjNjNIaHc2Y1Fmd3k1NzA3QktCV2htd2V6eDhHTldwSzkxN0w5NmRKb2N0SUowLXhuNU1CZUYxSTByanRiRmFyNVlkMk1CR0F3S1VXQUc4dmVwR0lhRXZ4aHdnbnZmZjBfbFZGZzRn?oc=5)
 
 2026-12-24 <span class="news-indication-tag">PTSD</span>
@@ -108,6 +128,16 @@ Source: [AOL.co.uk](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOc085WU5
 <span class="news-basis">Link: “PTSD” → predicted indication “post-traumatic stress disorder” (L5)</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitgFBVV95cUxPdVkwU2dzTUhNTkpfSWQwTGluQVdKejI2Wm01V01DUUNwZ3h6ZVZIN2s5N2pIV2piQ3p4MUVITlloWml2YXVqUGdGVU9EeEZwM1BoNE90ZXJzT21FcDBrMmxDS2JvZ05yd1RWUXJSYjgzN25LY1V4RGZLakVkX2UwVmJlaVhMVVdFRVRwdWprNTdTR21ERUxmampQaXZZY3hPbktySTZka2p1RW9wV1ZpeXBreUZEUQ?oc=5)
+
+---
+
+### [In World War I, the phrase “shell shock” described what we now call post traumatic stress disorder (PTSD)—a mix of psychological and physical effects #OddlySatisfying #ThePawfectMoment - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2wJBVV95cUxQOGRZVEx1SnVvT0J2dTVkRnpyY1JjWXYtTGE1bzNIenhhN0lQQjd6NUMwNkxtc2JEN3ZFbVgxWWdTVzNRNWctU3ZzeXQyZzlFX1J6S29PMDY1SG5YVnZncW9mXzRyV0pzcVdfaHNxbFJhTkE1TDVBeHdCOFBFSk52Y0JXSzcxR0xwcDdyOTJtWG4yOHFnTF9sLVE2dlRWdzFmOWdZYUFjYnlnNjNwVm1SeDZBUDYtRzhJZmNyekYtTC12U1hER2NfbG5rMlgyN1pqS1NPQ2hqbkZuV2xIcy1NRzBTRlJ3aUlkZnA2bzhIVTE5dzNGMVFfRGVha01iX2dBUWhXSlEtY2RVZms1ZVRqVC1sNzdydWxHZmdjZXVrTUt3Z2tqMXJnNnREYU9RYXpIMFVRVEdmNnZLVkY0THIxZzhRbjhzbVhfdTI2djFfX2UydXlwZlhtSmJjbw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">PTSD</span>
+
+<span class="news-basis">Link: “PTSD” → predicted indication “post-traumatic stress disorder” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2wJBVV95cUxQOGRZVEx1SnVvT0J2dTVkRnpyY1JjWXYtTGE1bzNIenhhN0lQQjd6NUMwNkxtc2JEN3ZFbVgxWWdTVzNRNWctU3ZzeXQyZzlFX1J6S29PMDY1SG5YVnZncW9mXzRyV0pzcVdfaHNxbFJhTkE1TDVBeHdCOFBFSk52Y0JXSzcxR0xwcDdyOTJtWG4yOHFnTF9sLVE2dlRWdzFmOWdZYUFjYnlnNjNwVm1SeDZBUDYtRzhJZmNyekYtTC12U1hER2NfbG5rMlgyN1pqS1NPQ2hqbkZuV2xIcy1NRzBTRlJ3aUlkZnA2bzhIVTE5dzNGMVFfRGVha01iX2dBUWhXSlEtY2RVZms1ZVRqVC1sNzdydWxHZmdjZXVrTUt3Z2tqMXJnNnREYU9RYXpIMFVRVEdmNnZLVkY0THIxZzhRbjhzbVhfdTI2djFfX2UydXlwZlhtSmJjbw?oc=5)
 
 ---
 
@@ -508,36 +538,6 @@ Source: [Exclaim!](https://news.google.com/rss/articles/CBMikAFBVV95cUxQVWpvZ3Zx
 <span class="news-basis">Link: “agoraphobia” → predicted indication “agoraphobia” (L5)</span>
 
 Source: [IndieWire](https://news.google.com/rss/articles/CBMihwFBVV95cUxQVmVibFVCc2VYZ2l0SFFndEROa3J0R3RETVZWWUl4OXF1Z0NIZjlMSXdKV2xZZUFHRVJiSHZGd0JhcmlmZHJrU2Jtd245dmJJRXNsTEFXZjVjTUM2aFdScGJaSGozT2p4UzdZOHg5QmhYdlAzcTlmUGJ5eGY5NUU2enBiYWVSSDQ?oc=5)
-
----
-
-### [Colin Burgess Stars in IN THE MOUTH, Cory Santilli's Black-and-White Agoraphobia Horror Film Now Available Digitally](https://news.google.com/rss/articles/CBMi-wFBVV95cUxOUTFvVUExUDY4VEozS0MxNDJ6bXFUNG5XZ1dNUUdYUkFsMXM5VTRaZjdad3RrYi1ObE01M3dzODlBSE1SaDRwOG5VbjJ5ZkViV29SQlNIRG1uSnRRZkQtckphTXZ1Y0VwRmk4a3AtU1k3MUN3QnRyNGRIVTQyYXNPTWhvRmJrOVNNbHZrWFlZeWxkQzJrRHdjQjZ3X01IVHlwYnJKY3NGdktzTHBoTV9qdS14X1pLZUJLYzJHNXg1bUxpMmRYTGdNblZxMVN3TGoxa1lWeVZ2dmFIdVBkdTdoak50RWZSeDdVR0ZlR05tc1JSV2tBN2J5WVByNA?oc=5)
-
-2026-12-09 <span class="news-indication-tag">agoraphobia</span>
-
-<span class="news-basis">Link: “agoraphobia” → predicted indication “agoraphobia” (L5)</span>
-
-Source: [BroadwayWorld](https://news.google.com/rss/articles/CBMi-wFBVV95cUxOUTFvVUExUDY4VEozS0MxNDJ6bXFUNG5XZ1dNUUdYUkFsMXM5VTRaZjdad3RrYi1ObE01M3dzODlBSE1SaDRwOG5VbjJ5ZkViV29SQlNIRG1uSnRRZkQtckphTXZ1Y0VwRmk4a3AtU1k3MUN3QnRyNGRIVTQyYXNPTWhvRmJrOVNNbHZrWFlZeWxkQzJrRHdjQjZ3X01IVHlwYnJKY3NGdktzTHBoTV9qdS14X1pLZUJLYzJHNXg1bUxpMmRYTGdNblZxMVN3TGoxa1lWeVZ2dmFIdVBkdTdoak50RWZSeDdVR0ZlR05tc1JSV2tBN2J5WVByNA?oc=5)
-
----
-
-### [The Girl teaser explores a young woman's struggle with agoraphobia - Cinema Express](https://news.google.com/rss/articles/CBMivAFBVV95cUxOUEd2c1ZxX3R1bjd5czBmNHhFd25LTDJJNmZyTXMxU3AyeWNqSzA2WXJaZEJ2cGxXVTRBRWw5ZWxxOUJSeFZqU3ltYzh3bDhyVGl4bzFPV2VjTnRuNGlMbURwY1d3bjlmSm5tTl9hNi0yT3BLX21LVmZabHVrV0VNeDFYMmNpLW4tamVpRHN2T19LajZ0djBFNG1PWWtvTlQ4VUpkTk5hVkNxZ3JjbWFJTTZnTmVEVUI2R3h4ctIBygFBVV95cUxQeTZkbUVuRnNCZ2pvQk0yM19hUTZqS1Q5R2h0eEVhR0lWRURPLTk3X3BuYXo2ZGJKc283eTJlY0pwRHJKUkR3Vk1IRm5aNTJEemRQaTd3OFpPcmliQnN3N0trb2hwSkJCZUxBNTY0TEl5VU5jaUI4d24zS0NqYmRwMi1pQWR5YmVSNGRLNDNjOGs5S0ZmdnpzR09WMElUakVWUlpFYUdLQXZSQlRneFBCT3pMUzcySVktWDN2M01MUkEzWVpwWkJubEhn?oc=5)
-
-2026-12-04 <span class="news-indication-tag">agoraphobia</span>
-
-<span class="news-basis">Link: “agoraphobia” → predicted indication “agoraphobia” (L5)</span>
-
-Source: [Cinema Express](https://news.google.com/rss/articles/CBMivAFBVV95cUxOUEd2c1ZxX3R1bjd5czBmNHhFd25LTDJJNmZyTXMxU3AyeWNqSzA2WXJaZEJ2cGxXVTRBRWw5ZWxxOUJSeFZqU3ltYzh3bDhyVGl4bzFPV2VjTnRuNGlMbURwY1d3bjlmSm5tTl9hNi0yT3BLX21LVmZabHVrV0VNeDFYMmNpLW4tamVpRHN2T19LajZ0djBFNG1PWWtvTlQ4VUpkTk5hVkNxZ3JjbWFJTTZnTmVEVUI2R3h4ctIBygFBVV95cUxQeTZkbUVuRnNCZ2pvQk0yM19hUTZqS1Q5R2h0eEVhR0lWRURPLTk3X3BuYXo2ZGJKc283eTJlY0pwRHJKUkR3Vk1IRm5aNTJEemRQaTd3OFpPcmliQnN3N0trb2hwSkJCZUxBNTY0TEl5VU5jaUI4d24zS0NqYmRwMi1pQWR5YmVSNGRLNDNjOGs5S0ZmdnpzR09WMElUakVWUlpFYUdLQXZSQlRneFBCT3pMUzcySVktWDN2M01MUkEzWVpwWkJubEhn?oc=5)
-
----
-
-### [Alien: Isolation 2 goes outside: from claustrophobia to agoraphobia](https://news.google.com/rss/articles/CBMisgFBVV95cUxOUXZOVTRMX0hXal9XRllKY3NUUTBPVVBJQ1RManNacFdDLXRyb2dUc2ZqbldFNm9QYUNsRlRTQ3lRNUtVSnpOdFNsZjdqeUJ2VFBxeTJnNVFLaEMycjJOR1ZwTFVFcVVUUVBYYW9EQmJQSXBnVENaSWk2cWJMX2Q3T0JieGFmdUV1OGo3dnhwYUc4Q3VzaGp0UGh4RFB6TmR4al85UUFCTmFwUlhTcXhfeDdB?oc=5)
-
-2026-11-29 <span class="news-indication-tag">agoraphobia</span>
-
-<span class="news-basis">Link: “agoraphobia” → predicted indication “agoraphobia” (L5)</span>
-
-Source: [GamesHub](https://news.google.com/rss/articles/CBMisgFBVV95cUxOUXZOVTRMX0hXal9XRllKY3NUUTBPVVBJQ1RManNacFdDLXRyb2dUc2ZqbldFNm9QYUNsRlRTQ3lRNUtVSnpOdFNsZjdqeUJ2VFBxeTJnNVFLaEMycjJOR1ZwTFVFcVVUUVBYYW9EQmJQSXBnVENaSWk2cWJMX2Q3T0JieGFmdUV1OGo3dnhwYUc4Q3VzaGp0UGh4RFB6TmR4al85UUFCTmFwUlhTcXhfeDdB?oc=5)
 
 ---
 

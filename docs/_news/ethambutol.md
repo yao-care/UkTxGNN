@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ethambutol. 5 predicted indications."
 permalink: /news/ethambutol/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # Ethambutol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about Ethambutol?">
-<strong>Ethambutol</strong> currently has <strong>44 news articles</strong>, with 5 predicted indications.
+<strong>Ethambutol</strong> currently has <strong>48 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,9 +37,39 @@ This page combines the AI-predicted indications for Ethambutol with the latest h
 <p><a href="{{ '/drugs/ethambutol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (44)
+## Related News (48)
 
-### [Young people in Kettering, Corby, Wellingborough and Rushden urged to get free MenB jab as deadline extended - Northamptonshire Telegraph](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOaWhyVDRGRWtzbDhWcVFfOFdkaUJHNHRvS0p6RTBQUVpkR04xaVJmY0RBTWlHSFd4clJWX1JfaXVDNzB1bWkxM1MyWFNFT056Q0EyelZNdmFrM0ljbEpzSHJTaElBQVo0NXVwU3o2RF8tbDM0SmpCTE1PV1FkZEdFX0V6OTFCUTJZWlhLVFQzTDk1WFJLVjZ3d0E5ZTd5UnpoV2RGd3h0bmVsLVpfOG1OTkpfSkpORUU2VlhCSUhzNDYxblg0bEV2VDNsSTlMX2NleWRVSUp2UVJTYVNIX21UY1hxZVVTaHIwTzk4cA?oc=5)
+### [Extra time to get MenB vaccine – The NEN - North Edinburgh News](https://news.google.com/rss/articles/CBMiXkFVX3lxTE12cmhsd0NXWDVKR2IyRzZKcEVmMy1yMW93YTlEUGxVMVdvbzM3WmI3UDV0bHVFYkFkSllxdlN3Q2s4Y2ZuTVIxRGlTX3Q5UXBPamh6Mk14ZURUemJnWUE?oc=5)
+
+2026-12-26 <span class="news-indication-tag">MenB</span>
+
+<span class="news-basis">Link: “MenB” → predicted indication “meningococcal infection” (L5)</span>
+
+Source: [North Edinburgh News](https://news.google.com/rss/articles/CBMiXkFVX3lxTE12cmhsd0NXWDVKR2IyRzZKcEVmMy1yMW93YTlEUGxVMVdvbzM3WmI3UDV0bHVFYkFkSllxdlN3Q2s4Y2ZuTVIxRGlTX3Q5UXBPamh6Mk14ZURUemJnWUE?oc=5)
+
+---
+
+### [MenB first-dose vaccination deadline extended to 12 February - London Daily News](https://news.google.com/rss/articles/CBMilAFBVV95cUxOaUxmcU5qdTZscGEyb2JYV21mZGJPbVFxaGp0WnB1dUhFSFViYlRORGZqMDg0Nl9sOWk1SW0wRVVqNUM0aTlEelFyYkFwVGlOTnJFeE1fSUFjWHR2dzJSOWtxUWFhR1dFZFBGLWFNcjhNNjVXM19vZ0UxRDNib2IyMW9RRHN2QjlYVDk1ajVEYm9lWHFa?oc=5)
+
+2026-12-26 <span class="news-indication-tag">MenB</span>
+
+<span class="news-basis">Link: “MenB” → predicted indication “meningococcal infection” (L5)</span>
+
+Source: [London Daily News](https://news.google.com/rss/articles/CBMilAFBVV95cUxOaUxmcU5qdTZscGEyb2JYV21mZGJPbVFxaGp0WnB1dUhFSFViYlRORGZqMDg0Nl9sOWk1SW0wRVVqNUM0aTlEelFyYkFwVGlOTnJFeE1fSUFjWHR2dzJSOWtxUWFhR1dFZFBGLWFNcjhNNjVXM19vZ0UxRDNib2IyMW9RRHN2QjlYVDk1ajVEYm9lWHFa?oc=5)
+
+---
+
+### [MenB vaccine deadline extended for young people in Wales](https://news.google.com/rss/articles/CBMijwFBVV95cUxNdnlUdk02WVVWOU42a2g1ZDB1eU9SbWRJamlYcnZ3ZElEekpoSVBvZTUxT2NaVjdwYll5ZzdnV3VxeHZPX20tRmRKaTAzTzdjTGIxeUxzeXluOWhDZkFMY01WbGxkSkpkSTI3dGhNMVlQaEZMVmVFRG0wdUtYMUtYZURMMHVxemllNE5SLTJNYw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">MenB</span>
+
+<span class="news-basis">Link: “MenB” → predicted indication “meningococcal infection” (L5)</span>
+
+Source: [Cwmbranlife](https://news.google.com/rss/articles/CBMijwFBVV95cUxNdnlUdk02WVVWOU42a2g1ZDB1eU9SbWRJamlYcnZ3ZElEekpoSVBvZTUxT2NaVjdwYll5ZzdnV3VxeHZPX20tRmRKaTAzTzdjTGIxeUxzeXluOWhDZkFMY01WbGxkSkpkSTI3dGhNMVlQaEZMVmVFRG0wdUtYMUtYZURMMHVxemllNE5SLTJNYw?oc=5)
+
+---
+
+### [Young people urged to get free MenB jab as deadline extended - Northamptonshire Telegraph](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOaWhyVDRGRWtzbDhWcVFfOFdkaUJHNHRvS0p6RTBQUVpkR04xaVJmY0RBTWlHSFd4clJWX1JfaXVDNzB1bWkxM1MyWFNFT056Q0EyelZNdmFrM0ljbEpzSHJTaElBQVo0NXVwU3o2RF8tbDM0SmpCTE1PV1FkZEdFX0V6OTFCUTJZWlhLVFQzTDk1WFJLVjZ3d0E5ZTd5UnpoV2RGd3h0bmVsLVpfOG1OTkpfSkpORUU2VlhCSUhzNDYxblg0bEV2VDNsSTlMX2NleWRVSUp2UVJTYVNIX21UY1hxZVVTaHIwTzk4cA?oc=5)
 
 2026-12-23 <span class="news-indication-tag">MenB</span>
 
@@ -66,6 +96,16 @@ Source: [Birmingham Live](https://news.google.com/rss/articles/CBMimAFBVV95cUxNb
 <span class="news-basis">Link: “MenB” → predicted indication “meningococcal infection” (L5)</span>
 
 Source: [ITVX](https://news.google.com/rss/articles/CBMiowFBVV95cUxNYS0zNlk0cmdvZF9rSGhZZDlMdHpYMW1CZldEMmp1UjZYSmhnWXFCRE9JWmFZRTgyd05uaDRnYWNFUzVQRF9IWHNqTVl3VXVBeE9SRGdwS0JMaUEzYnQ0dzAyZzdvcWNNWllxNHF6QzJWcFhNUGF4RzlTMnJSQlc1YUtPREVOWWM0dFJVSUNrdFQ5c05oemlJckN4cEFIMC1SNUw4?oc=5)
+
+---
+
+### [Deadline for young people in Wales to get MenB vaccine is extended - Shropshire Star](https://news.google.com/rss/articles/CBMiogFBVV95cUxPMF9zX1Vva1BJTWlvSUtJTks4ZS1INV9jYUREQWpkMVBWTWhSN214WDdZUzcwd0JGNnVsUXpPTFlMTHUtdlY4WmY5NHkzS0h5ZlV0amdZSDRiUmJVbnZWb3BNOFFJMGdEWkNyNS1ncDNfRXAyR1FMM1B6Yk9RTHJjWndYR0VaS1ZSM1FKZEJBUkh2eHZrbDJyc25Wa2RLZHBDV3c?oc=5)
+
+2026-12-22 <span class="news-indication-tag">MenB</span>
+
+<span class="news-basis">Link: “MenB” → predicted indication “meningococcal infection” (L5)</span>
+
+Source: [Shropshire Star](https://news.google.com/rss/articles/CBMiogFBVV95cUxPMF9zX1Vva1BJTWlvSUtJTks4ZS1INV9jYUREQWpkMVBWTWhSN214WDdZUzcwd0JGNnVsUXpPTFlMTHUtdlY4WmY5NHkzS0h5ZlV0amdZSDRiUmJVbnZWb3BNOFFJMGdEWkNyNS1ncDNfRXAyR1FMM1B6Yk9RTHJjWndYR0VaS1ZSM1FKZEJBUkh2eHZrbDJyc25Wa2RLZHBDV3c?oc=5)
 
 ---
 

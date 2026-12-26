@@ -3,9 +3,9 @@ layout: default
 title: "PTSD (post-traumatic stress disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about PTSD (post-traumatic stress disorder). 23 articles, 1 related drugs."
+description: "Health news about PTSD (post-traumatic stress disorder). 26 articles, 1 related drugs."
 permalink: /news/post-traumatic-stress-disorder/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # PTSD (post-traumatic stress disorder) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about PTSD (post-traumatic stress disorder)?">
-<strong>PTSD (post-traumatic stress disorder)</strong> currently has <strong>23 news articles</strong> and 1 related drugs.
+<strong>PTSD (post-traumatic stress disorder)</strong> currently has <strong>26 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “PTSD” and lists the 
 </ul>
 </div>
 
-## Related News (23)
+## Related News (26)
+
+### [The P/PTSD Perspective: 5 Takeaways, KOC Tough Times, and Price as Thielen - Yahoo Sports](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSDdSbXZyQkNGWWZ1Q2JINUh4bVQ4V3l3Xzc2UmVYZDdSWEhoV09uT0Z1emtTNmNNdDhVWHRJRzlrY1BHQ3RpMEVRdGxLZDhleVJWeEFvQnI2cGVDMmtDMEZPeXR6TFBGSUI5MHlONjIzTVppRVlZVXJJQko5NE5BRGZiakh2aWdmVFlB?oc=5)
+
+2026-12-26
+
+Source: [Yahoo Sports](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSDdSbXZyQkNGWWZ1Q2JINUh4bVQ4V3l3Xzc2UmVYZDdSWEhoV09uT0Z1emtTNmNNdDhVWHRJRzlrY1BHQ3RpMEVRdGxLZDhleVJWeEFvQnI2cGVDMmtDMEZPeXR6TFBGSUI5MHlONjIzTVppRVlZVXJJQko5NE5BRGZiakh2aWdmVFlB?oc=5)
+
+---
+
+### [‘Tiny’ dreams big on Caithness PTSD centre – Foreign Legion veteran parks up at Wick riverside and shares his story - John O'Groat Journal](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNGFMR2wzb3k2SlFRNjlzajJ2cExhaHhiV19pblJsTG9Eelk2THJhSGpKcDUzV1NTTkoycFh5ejhkSXdwVnk4NVZhNUpfSG80U2pXOTZtX09HNzY4SjJsMy1HV2JFX1JKSlU0T24tVWFpV3BaNzhrdnlvS0lMOTRfZ283V3k1TGQ4YjhjaHgxZmpyNDEtTUNya0JVX1Q0S3pDSXh5QU9LbWs?oc=5)
+
+2026-12-25
+
+Source: [John O'Groat Journal](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNGFMR2wzb3k2SlFRNjlzajJ2cExhaHhiV19pblJsTG9Eelk2THJhSGpKcDUzV1NTTkoycFh5ejhkSXdwVnk4NVZhNUpfSG80U2pXOTZtX09HNzY4SjJsMy1HV2JFX1JKSlU0T24tVWFpV3BaNzhrdnlvS0lMOTRfZ283V3k1TGQ4YjhjaHgxZmpyNDEtTUNya0JVX1Q0S3pDSXh5QU9LbWs?oc=5)
+
+---
 
 ### [Niv Nirel, a PTSD clinic born of ‘Shakespearean’ Oct. 7 loss, draws U.S. and Ukrainian experts](https://news.google.com/rss/articles/CBMivgFBVV95cUxQbl9kY01EOUhiNVNGMHkxRmI5cVc5R0dQSUZibGNZZVo4T2MyZ0FUNWtndHVXZTBVcWRUSF9NWGNqMDg5WnBGNUUxcmM5UTk5Sk1uYjl1OUJjNjNIaHc2Y1Fmd3k1NzA3QktCV2htd2V6eDhHTldwSzkxN0w5NmRKb2N0SUowLXhuNU1CZUYxSTByanRiRmFyNVlkMk1CR0F3S1VXQUc4dmVwR0lhRXZ4aHdnbnZmZjBfbFZGZzRn?oc=5)
 
@@ -77,6 +93,14 @@ Source: [AOL.co.uk](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOc085WU5
 2026-12-23
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitgFBVV95cUxPdVkwU2dzTUhNTkpfSWQwTGluQVdKejI2Wm01V01DUUNwZ3h6ZVZIN2s5N2pIV2piQ3p4MUVITlloWml2YXVqUGdGVU9EeEZwM1BoNE90ZXJzT21FcDBrMmxDS2JvZ05yd1RWUXJSYjgzN25LY1V4RGZLakVkX2UwVmJlaVhMVVdFRVRwdWprNTdTR21ERUxmampQaXZZY3hPbktySTZka2p1RW9wV1ZpeXBreUZEUQ?oc=5)
+
+---
+
+### [In World War I, the phrase “shell shock” described what we now call post traumatic stress disorder (PTSD)—a mix of psychological and physical effects #OddlySatisfying #ThePawfectMoment - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2wJBVV95cUxQOGRZVEx1SnVvT0J2dTVkRnpyY1JjWXYtTGE1bzNIenhhN0lQQjd6NUMwNkxtc2JEN3ZFbVgxWWdTVzNRNWctU3ZzeXQyZzlFX1J6S29PMDY1SG5YVnZncW9mXzRyV0pzcVdfaHNxbFJhTkE1TDVBeHdCOFBFSk52Y0JXSzcxR0xwcDdyOTJtWG4yOHFnTF9sLVE2dlRWdzFmOWdZYUFjYnlnNjNwVm1SeDZBUDYtRzhJZmNyekYtTC12U1hER2NfbG5rMlgyN1pqS1NPQ2hqbkZuV2xIcy1NRzBTRlJ3aUlkZnA2bzhIVTE5dzNGMVFfRGVha01iX2dBUWhXSlEtY2RVZms1ZVRqVC1sNzdydWxHZmdjZXVrTUt3Z2tqMXJnNnREYU9RYXpIMFVRVEdmNnZLVkY0THIxZzhRbjhzbVhfdTI2djFfX2UydXlwZlhtSmJjbw?oc=5)
+
+2026-12-23
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2wJBVV95cUxQOGRZVEx1SnVvT0J2dTVkRnpyY1JjWXYtTGE1bzNIenhhN0lQQjd6NUMwNkxtc2JEN3ZFbVgxWWdTVzNRNWctU3ZzeXQyZzlFX1J6S29PMDY1SG5YVnZncW9mXzRyV0pzcVdfaHNxbFJhTkE1TDVBeHdCOFBFSk52Y0JXSzcxR0xwcDdyOTJtWG4yOHFnTF9sLVE2dlRWdzFmOWdZYUFjYnlnNjNwVm1SeDZBUDYtRzhJZmNyekYtTC12U1hER2NfbG5rMlgyN1pqS1NPQ2hqbkZuV2xIcy1NRzBTRlJ3aUlkZnA2bzhIVTE5dzNGMVFfRGVha01iX2dBUWhXSlEtY2RVZms1ZVRqVC1sNzdydWxHZmdjZXVrTUt3Z2tqMXJnNnREYU9RYXpIMFVRVEdmNnZLVkY0THIxZzhRbjhzbVhfdTI2djFfX2UydXlwZlhtSmJjbw?oc=5)
 
 ---
 
