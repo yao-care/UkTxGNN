@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Telmisartan. 9 predicted indications."
 permalink: /news/telmisartan/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-26
 ---
 
 # Telmisartan News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Telmisartan?">
-<strong>Telmisartan</strong> currently has <strong>22 news articles</strong>, with 9 predicted indications.
+<strong>Telmisartan</strong> currently has <strong>24 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,37 @@ This page combines the AI-predicted indications for Telmisartan with the latest 
 <p><a href="{{ '/drugs/telmisartan/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (22)
+## Related News (24)
+
+### [Utilising Direct Oral Anticoagulant (DOAC) Plasma Concentration to Inform the Management of Breakthrough Cardioembolic Ischaemic Stroke](https://news.google.com/rss/articles/CBMiggJBVV95cUxQRUJodS1TdTBFeW5yay1jS0djZDVNWmN3bW1Ua3Q1RHFmRUVsNnctSzEyXzFoWEZINXU0c0poRFo1Z05JbW0xZzU0MXF3M2lqWlF4Ri1JTjhzWDNJTzJ1NDMzLWk4NnVkdEM3akR2bG9uUjFLTDVmSmhzU1dNYzdhUlBRQUNHU1pGR1NibEFxU2dXc0V1Q3ZUN1Z4eDY5SERXbGhLUWpFOXpjX3A2Tzlkdnd3eWxYb2pHU21nem1KMFYyNElkOUFXcVlxUmlyX3lwZkkyRnZYQi1NOGhSU3BSQ3dOZkFYV1NJSHpHdThuOG02LURZTTF6bzlydkY1TkprOHc?oc=5)
+
+2026-12-26 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">ischaemic stroke</span>
+
+<span class="news-basis">Link: “ischaemic stroke” → predicted indication “cerebral artery occlusion” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiggJBVV95cUxQRUJodS1TdTBFeW5yay1jS0djZDVNWmN3bW1Ua3Q1RHFmRUVsNnctSzEyXzFoWEZINXU0c0poRFo1Z05JbW0xZzU0MXF3M2lqWlF4Ri1JTjhzWDNJTzJ1NDMzLWk4NnVkdEM3akR2bG9uUjFLTDVmSmhzU1dNYzdhUlBRQUNHU1pGR1NibEFxU2dXc0V1Q3ZUN1Z4eDY5SERXbGhLUWpFOXpjX3A2Tzlkdnd3eWxYb2pHU21nem1KMFYyNElkOUFXcVlxUmlyX3lwZkkyRnZYQi1NOGhSU3BSQ3dOZkFYV1NJSHpHdThuOG02LURZTTF6bzlydkY1TkprOHc?oc=5)
+
+---
+
+### [Acute Ischaemic Stroke During Hospitalisation for Recurrent Takotsubo Cardiomyopathy: A Case Report](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMTVuZjVOSWZqYkIyN3k0UjFZdEttZkxkRlkwRkFUemRZaTVxSjNWNXVKYWlNdmpuM1p4cmI4OVloM3FCMlN4cWpreUZxMDBtUE1ETWtDang5YWpjWm53Sjl4VzR0UWRWS05VWmdVaTBaMndSWXBxYTNJUy1BV0VqUWdENWpWQ1FNN09PSGZ0djI1WnZsTE9VdXh5Ui02eGxqVWYyX0xZUEEyZTg1cnNKeHYtMmZNVjRPTXVRbDc1N1dERG1RLUZzU21WOFpEMG5RbUpB?oc=5)
+
+2026-12-26 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">cardiomyopathy</span> <span class="news-indication-tag">ischaemic stroke</span>
+
+<span class="news-basis">Link: “ischaemic stroke” → predicted indication “cerebral artery occlusion” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMTVuZjVOSWZqYkIyN3k0UjFZdEttZkxkRlkwRkFUemRZaTVxSjNWNXVKYWlNdmpuM1p4cmI4OVloM3FCMlN4cWpreUZxMDBtUE1ETWtDang5YWpjWm53Sjl4VzR0UWRWS05VWmdVaTBaMndSWXBxYTNJUy1BV0VqUWdENWpWQ1FNN09PSGZ0djI1WnZsTE9VdXh5Ui02eGxqVWYyX0xZUEEyZTg1cnNKeHYtMmZNVjRPTXVRbDc1N1dERG1RLUZzU21WOFpEMG5RbUpB?oc=5)
+
+---
+
+### [Guidelines Developed for Managing Intracerebral Hemorrhage](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcFZoNjN6eU5xMnRMQzl5MnhET0ZDWmpMT1NlMkp0LXVaNU1kZDE1ODdzZ1hXYk10WGxvSGVZLWowclJsZHpVQ0pEa1FKcHl3RXk3V1BHbGVJdkFiSnJmU0JKSy0wOW1reHpUV041MTFrWGhGVzM5LWEyc3pIcEtrb1pmZWpWU1RaRHA2NWNhRzlyNDRHTWJDbnRvRUg4czNDQ09jcnVBWXg?oc=5)
+
+2026-12-23 <span class="news-indication-tag">intracerebral hemorrhage</span>
+
+<span class="news-basis">Link: “intracerebral hemorrhage” → predicted indication “intracerebral hemorrhage” (L5)</span>
+
+Source: [HealthDay](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcFZoNjN6eU5xMnRMQzl5MnhET0ZDWmpMT1NlMkp0LXVaNU1kZDE1ODdzZ1hXYk10WGxvSGVZLWowclJsZHpVQ0pEa1FKcHl3RXk3V1BHbGVJdkFiSnJmU0JKSy0wOW1reHpUV041MTFrWGhGVzM5LWEyc3pIcEtrb1pmZWpWU1RaRHA2NWNhRzlyNDRHTWJDbnRvRUg4czNDQ09jcnVBWXg?oc=5)
+
+---
 
 ### [Heart Strain Improved After Vasospastic Angina Treatment in Pilot Study](https://news.google.com/rss/articles/CBMinAFBVV95cUxObzQySGh0RjIyMVpFd1FXOTBnVFVwQk1LSWJnbl9TMlhwVUFieXh1X2tOUDdoRWYya3B5T05MRlNhWHR3aWZRSlVubUlLSWJrZDBtLW1rTW9LWldobVQxY1hNQWMtc2VqMjBFQ1RIa3A2dDVHek9FcjduNGlCc2hWT2VpV2IzMklRN3VhTEhVa0FKUHA2RmhOb1FVdDA?oc=5)
 
@@ -264,16 +294,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOc1FMLWRZa3
 <span class="news-basis">Link: “brain bleed” → predicted indication “intracerebral hemorrhage” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNGNfRzZQQ0ZfR0JzdEdKa1BYV0N5RUVwUFMxRkxTWk5lVXhIcEFtdTM1VlRLUFdqVURsS0E1QzduWWlCaHRCb0h6dW9iTGUtSlY3OE1MTDQ3a1ZKc1ZpcVlsSmxIbmRYOXNvRERLdy1YTld5b1k4NlkxeGtMa2RxX0pCT0RyUjN0ZjBZRVBRdGpkVFlLR3lHRVA2cE5hbXZvMEtYY3JzLWtoZw?oc=5)
-
----
-
-### [Ischaemic stroke at 41: Vasyl returns to a full life at Lviv University Hospital - Голос Сокальщини](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQODVBTnkxUXdZM1BvUHV6TjJKREdvUFFGU0Fpemd2M1Y5Z3g4VzBkNmZ1b3FudUVNNlBTOWkyX0JzQ2tOX2JzTC1WeVFnbmI4ZTEtdFF0WGNwX05qMXlWVVhTWXZ1Q2xJMzhDQ3N0N2xkMFR5NnRRSUxya0xTVkpaSkxYVFExZUR0d3ktQUpSVzhTNVlpd2ZFVmJrbXlhbk1PamQybDQxR04ydUhCc2ZNWHlYTExqNzlxSmxLWjgzajlic25JRVRaWDlWLTVvZGJwYkJUZ0IySDNfZGdPcXJpbFdB?oc=5)
-
-2026-11-26 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">ischaemic stroke</span>
-
-<span class="news-basis">Link: “ischaemic stroke” → predicted indication “cerebral artery occlusion” (L5)</span>
-
-Source: [Голос Сокальщини](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQODVBTnkxUXdZM1BvUHV6TjJKREdvUFFGU0Fpemd2M1Y5Z3g4VzBkNmZ1b3FudUVNNlBTOWkyX0JzQ2tOX2JzTC1WeVFnbmI4ZTEtdFF0WGNwX05qMXlWVVhTWXZ1Q2xJMzhDQ3N0N2xkMFR5NnRRSUxya0xTVkpaSkxYVFExZUR0d3ktQUpSVzhTNVlpd2ZFVmJrbXlhbk1PamQybDQxR04ydUhCc2ZNWHlYTExqNzlxSmxLWjgzajlic25JRVRaWDlWLTVvZGJwYkJUZ0IySDNfZGdPcXJpbFdB?oc=5)
 
 ---
 

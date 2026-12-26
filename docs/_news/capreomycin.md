@@ -383,6 +383,16 @@ Source: [Open Access Government](https://news.google.com/rss/articles/CBMioAFBVV
 
 ---
 
+### [Dr. Reddy's Shares Fall Over 4% After USFDA Delays Approval For Arthritis Drug - NDTV Profit](https://news.google.com/rss/articles/CBMivAFBVV95cUxPZU1UWGZhRzZVMllTNHdtZnVlSEZTa3V4bmZ3UllEdnhQTl9WczJ3LWlLUUJER0J5ZTZIa3A4blBfNXZWTlhkOVhoNWpBcmE5WnRlN0FuUDBGenRRdUlBU2VNTkIwYU9PNDhmVHRXS19qTU5uUWlKUTd0QUs1amlwZlpPdm9oZ0JCRXRfZHFHbnVyYm1ORm44RzZFRzRERG02TGdyaVBPVDdLR3ZEYVQ5aGdSbVNzNjVYLXhSX9IBxAFBVV95cUxOeTRNdWFVVUZnQmptLU9oS0l1VFlwRG5waXJGaGozVkdFLV96anJfVllIWlkwb3NpTldrT2tuc05nY2d6T0ZoSW1ZRmZTNTkwRFE3NnZ1NURvc0Jxb1hPSEdUbDhMVHJHTHdXQmk0SzFJVTVKbGR0Y3l0RWEwZXNlcXQ1eUhiaXp3STBVTjdQN2c1YzV4cXh6RjUtYkNmc05oa3NvMmxnXzJSRVBZZGxpTDlhSkRjaEZjV1JCQjN2Rm1FeFVU?oc=5)
+
+2026-12-21 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [NDTV Profit](https://news.google.com/rss/articles/CBMivAFBVV95cUxPZU1UWGZhRzZVMllTNHdtZnVlSEZTa3V4bmZ3UllEdnhQTl9WczJ3LWlLUUJER0J5ZTZIa3A4blBfNXZWTlhkOVhoNWpBcmE5WnRlN0FuUDBGenRRdUlBU2VNTkIwYU9PNDhmVHRXS19qTU5uUWlKUTd0QUs1amlwZlpPdm9oZ0JCRXRfZHFHbnVyYm1ORm44RzZFRzRERG02TGdyaVBPVDdLR3ZEYVQ5aGdSbVNzNjVYLXhSX9IBxAFBVV95cUxOeTRNdWFVVUZnQmptLU9oS0l1VFlwRG5waXJGaGozVkdFLV96anJfVllIWlkwb3NpTldrT2tuc05nY2d6T0ZoSW1ZRmZTNTkwRFE3NnZ1NURvc0Jxb1hPSEdUbDhMVHJHTHdXQmk0SzFJVTVKbGR0Y3l0RWEwZXNlcXQ1eUhiaXp3STBVTjdQN2c1YzV4cXh6RjUtYkNmc05oa3NvMmxnXzJSRVBZZGxpTDlhSkRjaEZjV1JCQjN2Rm1FeFVU?oc=5)
+
+---
+
 ### [Frequent Alcohol and Sweet Drinks: Gout Surges Among People in Their 30s - SBS 뉴스](https://news.google.com/rss/articles/CBMibkFVX3lxTE01MXoxU2JKM012Qk9KQVU4VFVMYTlCVDEwbkpKa0EzenRoUzYtUHRuYnRnZFJvNjF5UnRHT2k5bmJNbHV3X0VOcEZuOEZzNmtGTDlndmtLdnNWVFBocS1iNFhFRFVMVFVMR2F6cm130gFmQVVfeXFMUDdjNmJINGlfRFVDRnEtZVBuTlNPd1RZNTg4ZUZrMmU5RG5WeXFBZ0VNWHVFODFFVFJHd0drdHFmWE5Kc1hhejRpWWtLVHVaRjVOQWJ5QmFhdklZYnlFblNFVzRxTUlR?oc=5)
 
 2026-12-20 <span class="news-indication-tag">gout</span>
@@ -530,16 +540,6 @@ Source: [Engineers Ireland](https://news.google.com/rss/articles/CBMinAFBVV95cUx
 <span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
 
 Source: [MMANews.com](https://news.google.com/rss/articles/CBMilgFBVV95cUxOM0JtLW5VdjJRdjcxSmlRMlQtWFZ0MXhIUWJnbnFJMklsbmtqV0prUVlQY3liaEt3b19TRXNVUk5uY2lvakluMlZQZEhkN1dxaWotcXhNRGdwdnlpLXl6RXJPa0hDcjJ6X0o3YlF1TjJBMlZoR3VHbHphUTd1Sk9CUHJFUVY3QVI4aWdyUGc1YnVGX2E3Snc?oc=5)
-
----
-
-### [Jon Jones can’t compete at same level anymore due to arthritis: “I just knew I was done”](https://news.google.com/rss/articles/CBMivgFBVV95cUxOeUZpS1dPdWU5QWk5WEkzc2FQT3dGWkZJcDdWNEdXVlpqNXNtby1Bb3RxSnVyR2VrN0R1dkwxQmpIX0hibWdKZEpHMjJKNHNwRkVfb0NLUzI3RW9KUU1EbFY0c1ZDVUE5ZnY2VmtqeHVlMzdEc0FhWHVXNjRtY1Zlb1IxVk1OQ3lRSnloRG9zRWdJeDZfRkpMR0x2ZWZGbzNWQzJXbTVFeU9CcTkwUVc2SXJLZVFYR1hXSUpmMDh3?oc=5)
-
-2026-12-18 <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [BJPenn.com](https://news.google.com/rss/articles/CBMivgFBVV95cUxOeUZpS1dPdWU5QWk5WEkzc2FQT3dGWkZJcDdWNEdXVlpqNXNtby1Bb3RxSnVyR2VrN0R1dkwxQmpIX0hibWdKZEpHMjJKNHNwRkVfb0NLUzI3RW9KUU1EbFY0c1ZDVUE5ZnY2VmtqeHVlMzdEc0FhWHVXNjRtY1Zlb1IxVk1OQ3lRSnloRG9zRWdJeDZfRkpMR0x2ZWZGbzNWQzJXbTVFeU9CcTkwUVc2SXJLZVFYR1hXSUpmMDh3?oc=5)
 
 ---
 

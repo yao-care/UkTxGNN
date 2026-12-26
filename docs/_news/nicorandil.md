@@ -410,6 +410,16 @@ Source: [Esquire India](https://news.google.com/rss/articles/CBMixgFBVV95cUxPbkN
 
 ---
 
+### [Dr. Reddy's Shares Fall Over 4% After USFDA Delays Approval For Arthritis Drug - NDTV Profit](https://news.google.com/rss/articles/CBMivAFBVV95cUxPZU1UWGZhRzZVMllTNHdtZnVlSEZTa3V4bmZ3UllEdnhQTl9WczJ3LWlLUUJER0J5ZTZIa3A4blBfNXZWTlhkOVhoNWpBcmE5WnRlN0FuUDBGenRRdUlBU2VNTkIwYU9PNDhmVHRXS19qTU5uUWlKUTd0QUs1amlwZlpPdm9oZ0JCRXRfZHFHbnVyYm1ORm44RzZFRzRERG02TGdyaVBPVDdLR3ZEYVQ5aGdSbVNzNjVYLXhSX9IBxAFBVV95cUxOeTRNdWFVVUZnQmptLU9oS0l1VFlwRG5waXJGaGozVkdFLV96anJfVllIWlkwb3NpTldrT2tuc05nY2d6T0ZoSW1ZRmZTNTkwRFE3NnZ1NURvc0Jxb1hPSEdUbDhMVHJHTHdXQmk0SzFJVTVKbGR0Y3l0RWEwZXNlcXQ1eUhiaXp3STBVTjdQN2c1YzV4cXh6RjUtYkNmc05oa3NvMmxnXzJSRVBZZGxpTDlhSkRjaEZjV1JCQjN2Rm1FeFVU?oc=5)
+
+2026-12-21 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [NDTV Profit](https://news.google.com/rss/articles/CBMivAFBVV95cUxPZU1UWGZhRzZVMllTNHdtZnVlSEZTa3V4bmZ3UllEdnhQTl9WczJ3LWlLUUJER0J5ZTZIa3A4blBfNXZWTlhkOVhoNWpBcmE5WnRlN0FuUDBGenRRdUlBU2VNTkIwYU9PNDhmVHRXS19qTU5uUWlKUTd0QUs1amlwZlpPdm9oZ0JCRXRfZHFHbnVyYm1ORm44RzZFRzRERG02TGdyaVBPVDdLR3ZEYVQ5aGdSbVNzNjVYLXhSX9IBxAFBVV95cUxOeTRNdWFVVUZnQmptLU9oS0l1VFlwRG5waXJGaGozVkdFLV96anJfVllIWlkwb3NpTldrT2tuc05nY2d6T0ZoSW1ZRmZTNTkwRFE3NnZ1NURvc0Jxb1hPSEdUbDhMVHJHTHdXQmk0SzFJVTVKbGR0Y3l0RWEwZXNlcXQ1eUhiaXp3STBVTjdQN2c1YzV4cXh6RjUtYkNmc05oa3NvMmxnXzJSRVBZZGxpTDlhSkRjaEZjV1JCQjN2Rm1FeFVU?oc=5)
+
+---
+
 ### [Baseline SALT Score Predicts Response in Pediatric Alopecia Areata - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMilwFBVV95cUxNTDFLY1Z6ZUlVSXNyRjhIOFB5N0FiRVRCRk5pNVI1WU4wZWNwdE1EZ0FOdGZSakRHQ1o2RTdjMmxZQkdFWXFDb2NBb0ZQM19Xci1sTHZWVEN3ckFjRGFwUTIyZDllUGtUSTd3ZW5yZldINS1hLVR2bk5ZU2lsUFA1cUY1S0VTUEVrZ3c2czJWVmw5Tm15cTJJ?oc=5)
 
 2026-12-19 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
@@ -527,16 +537,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxPR
 <span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
 
 Source: [Engineers Ireland](https://news.google.com/rss/articles/CBMinAFBVV95cUxNb0lrdjRYMWdaVzRNaXVNRnY1d1U0ZUxaVkdZM25vVFBCS2dDeE1PbVk0emNlcjNtc1RMbGFnOG1ac2dVNGZTXzBfVGlkWjRUbm14SUFNbllZRXNVeU15Q25PbWx4Z1FaSWtoZkhPc1B1elNHakkyMlBHbjQ3VzJqOXprSmlBUEx0WG13Z1FKNTBIOV9XOE0wdDJmamw?oc=5)
-
----
-
-### [Jon Jones Says Arthritis Took Away His "Beautiful Gift Of Being A Really Awesome Fighter"](https://news.google.com/rss/articles/CBMilgFBVV95cUxOM0JtLW5VdjJRdjcxSmlRMlQtWFZ0MXhIUWJnbnFJMklsbmtqV0prUVlQY3liaEt3b19TRXNVUk5uY2lvakluMlZQZEhkN1dxaWotcXhNRGdwdnlpLXl6RXJPa0hDcjJ6X0o3YlF1TjJBMlZoR3VHbHphUTd1Sk9CUHJFUVY3QVI4aWdyUGc1YnVGX2E3Snc?oc=5)
-
-2026-12-18 <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [MMANews.com](https://news.google.com/rss/articles/CBMilgFBVV95cUxOM0JtLW5VdjJRdjcxSmlRMlQtWFZ0MXhIUWJnbnFJMklsbmtqV0prUVlQY3liaEt3b19TRXNVUk5uY2lvakluMlZQZEhkN1dxaWotcXhNRGdwdnlpLXl6RXJPa0hDcjJ6X0o3YlF1TjJBMlZoR3VHbHphUTd1Sk9CUHJFUVY3QVI4aWdyUGc1YnVGX2E3Snc?oc=5)
 
 ---
 

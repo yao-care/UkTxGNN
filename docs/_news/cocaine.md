@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Cocaine?">
-<strong>Cocaine</strong> currently has <strong>44 news articles</strong>, with 10 predicted indications.
+<strong>Cocaine</strong> currently has <strong>45 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Cocaine with the latest heal
 <p><a href="{{ '/drugs/cocaine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (44)
+## Related News (45)
 
 ### [Person suffers anaphylactic shock near Carver Blvd, Toledo OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZlJsZEJndmkyV2pmbWo1SDBHTDhfUV9RQkhtWWpRVHhvaldrR1F2V0VjTGhtRTFUc2s5bDBMRWRfT3hnMXdzbzVQS2pNSW9oVnFIdHJsSlNHTWc1ay1yVXMydHhNZ2daYmNRY1ZGamxpRlZjWjlraTFfcFp3NWpiaDE1TTFaWWxOamEtQzZQcWpDblZSUlBWSWZFRnc2bUgzYTNra2NJNjFIdktLY0ZqS0pFSmY2dUdpSWJSODB0WGc?oc=5)
 
@@ -151,6 +151,16 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “anaphylactic shock” → predicted indication “anaphylaxis” (L5)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxQU1ZqRWN4Q1hKNC1rdEhQclctd3ZfNks1REp6ZF9VQTUxaml2LV9RcUVTQldnV0hEaHVENDJZeTgwNzZjVnN4dlc1UzN1VFd4TUllazRrWVVpamFWOW96SVhaTFdwQnNsY1pMRXY2SUo0Q2FreUViaUNKTmdsb0ppQmRxRnB0bHduYnlsNlJUYUdNUE02a2tiOG5rckxidw?oc=5)
+
+---
+
+### [Antibiotics Taken During Childhood Linked to Irritable Bowel Syndrome in Adulthood: Study - Medical Dialogues](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPRHhjYzZDMzktQ0ViWGY3bEJib1ZLTFB1bXd2TEpkZ0dEUVpIdkJZTjhQLWlnR2JxODNLWTNmSkhIOVJGa3p2b2xoUVBMUGVudTF5anhlNW56a05CdzZFZHdKUWdBUGlrQkNvRE4wNHVpR3lCbXRWR0JXdWZIZUxpN0VUcXpUZ0U2NTF3OG53R0xFV3M2dGlPXzF4WEhsRDF0dFZLVDRWQjdSc0RjUldzUm40SHRGb3ExS1dPcHA0M05jZGszN0NGanFmMFhDa0RKdGFaLW1pWEt4dTBhTkp3dlFFWlhuUUnSAewBQVVfeXFMTUFXdnl4ZmRXTS1heElyWUgyOGJIbFZtNGw5VzZLUVhONHZkM2ZaWkhFeXBOYTFMcm90QkxUTVFrWlZPNWdJRTNwTUY0TUVOYlRPN1dRYmtsVEdkVDQ1RTh4cGMzREt1dEMwVnQ3UnYyWTBoNkRrQmZpWDBjSEdILVNsd2lfZHhaRmxlTVVVVzludFA0ck10MTY2TVVSTnhJaEF2dG03WFNyM2Z1VEJlN3VXTjd1NWxJMnh2dEd3NU00TDFBVUtUZWlUMFM0U3N1R0NodnBYSlVtTEJ0d0FsX01KSm1jem9zUkRkMno?oc=5)
+
+2026-12-23 <span class="news-indication-tag">irritable bowel syndrome</span>
+
+<span class="news-basis">Link: “irritable bowel syndrome” → predicted indication “irritable bowel syndrome” (L5)</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPRHhjYzZDMzktQ0ViWGY3bEJib1ZLTFB1bXd2TEpkZ0dEUVpIdkJZTjhQLWlnR2JxODNLWTNmSkhIOVJGa3p2b2xoUVBMUGVudTF5anhlNW56a05CdzZFZHdKUWdBUGlrQkNvRE4wNHVpR3lCbXRWR0JXdWZIZUxpN0VUcXpUZ0U2NTF3OG53R0xFV3M2dGlPXzF4WEhsRDF0dFZLVDRWQjdSc0RjUldzUm40SHRGb3ExS1dPcHA0M05jZGszN0NGanFmMFhDa0RKdGFaLW1pWEt4dTBhTkp3dlFFWlhuUUnSAewBQVVfeXFMTUFXdnl4ZmRXTS1heElyWUgyOGJIbFZtNGw5VzZLUVhONHZkM2ZaWkhFeXBOYTFMcm90QkxUTVFrWlZPNWdJRTNwTUY0TUVOYlRPN1dRYmtsVEdkVDQ1RTh4cGMzREt1dEMwVnQ3UnYyWTBoNkRrQmZpWDBjSEdILVNsd2lfZHhaRmxlTVVVVzludFA0ck10MTY2TVVSTnhJaEF2dG03WFNyM2Z1VEJlN3VXTjd1NWxJMnh2dEd3NU00TDFBVUtUZWlUMFM0U3N1R0NodnBYSlVtTEJ0d0FsX01KSm1jem9zUkRkMno?oc=5)
 
 ---
 

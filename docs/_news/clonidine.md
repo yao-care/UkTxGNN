@@ -164,6 +164,16 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBfVkw0R1d5Q3
 
 ---
 
+### [AbbVie (NYSE:ABBV) Signs $150M Raynovent Obesity Deal](https://news.google.com/rss/articles/CBMingFBVV95cUxORUtkYmhTLTNwUWc4MW8tbjFOWXdodGMxVjFUREIweEljOE9YRW9sUTJvczdxY2VJVHNRRlNGdEVZOHA2cTkyNWNPYWtoZGE4SXlITU1mWS1HUDZrS2RNWDI5ejBqZF83bnpSN1htc21UMzNZeDJWRnFEU0d6OFc3WDdPN3M0bFU1WVlFMkoyRzhSNmh4a2VYbWlxeTczZw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
+
+Source: [grafa.com](https://news.google.com/rss/articles/CBMingFBVV95cUxORUtkYmhTLTNwUWc4MW8tbjFOWXdodGMxVjFUREIweEljOE9YRW9sUTJvczdxY2VJVHNRRlNGdEVZOHA2cTkyNWNPYWtoZGE4SXlITU1mWS1HUDZrS2RNWDI5ejBqZF83bnpSN1htc21UMzNZeDJWRnFEU0d6OFc3WDdPN3M0bFU1WVlFMkoyRzhSNmh4a2VYbWlxeTczZw?oc=5)
+
+---
+
 ### [Migraine Impact, Not Vestibular Diagnosis, Linked to Illness Perception](https://news.google.com/rss/articles/CBMimgFBVV95cUxNNDUtVkV5R2hMaUZraVNtR1VRbmRSanRId3NfUDJBQ3FXV051bFdMSU9GRVpqNjd1cUIyd0lGNVhGUW95TzdkS3lZVllkb2NqVW5XMmJ1WFV5NDVhUVdyY3owd3I3WXhuY20wLV8ySkhuaW5jR1ZocDhrQ0JoRy1fazRyUlF6YkFrVnNNbkJWR0FJWjdrREhRN1dR?oc=5)
 
 2026-12-21 <span class="news-indication-tag">migraine</span>
@@ -531,16 +541,6 @@ Source: [Physicians Weekly](https://news.google.com/rss/articles/CBMirgFBVV95cUx
 <span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxQakFvWEtQRHhjdDhTVXJ5ZEdGdjdCbjJZcDZMUGhmM2NLSkRNWGtTeHpyaVh4NmF2d1N3azBTMEhHZFVjT0VBdy1ReFZCY0dGeVc0bkZhaDlyT0N2aWc5a3AzWW1qRDVPVXlmSFRCN0J3eWN1blNRY3cxbEsyb09iSl9YQURrQWxuelNwVjJkSnR4N3otbmVF?oc=5)
-
----
-
-### [Dr. Egilius Spierings Challenges New Migraine Recommendations: 'Migraine Care Has Already Outgrown These Guidelines' - Cincinnati Enquirer](https://news.google.com/rss/articles/CBMi-wFBVV95cUxQUF9ocnc5SGdrWndfT2p0SF9Ud21Mc1M4d0Y5bHN3LVRFdjZVMVYyRkFCUF9BTl9Pay1Ea253UDFKTDRmQ3cyVDdOd0RGYklMeF93OTRvTlI0SWw3bnZiRWdJTlNqRmRNWDE5bWZNUkVKMHFXbklFaGJWY1dwZHRFODdQWFZhY2tEVWM5a0otZTVVLTRueTVRdjh5Y2ZuRE5CbGhyRDRaVm1YUW1OUnNpMnhoVU56VWd6eTZoT2JPdGdMY1NDTjkyT2J0LUlrb0kwajhiMzliRjdrc1hDTng5LWc3VUJ4dW1kQzF4NWNITE1tY3ZPaUMtNGhEMA?oc=5)
-
-2026-12-11 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [Cincinnati Enquirer](https://news.google.com/rss/articles/CBMi-wFBVV95cUxQUF9ocnc5SGdrWndfT2p0SF9Ud21Mc1M4d0Y5bHN3LVRFdjZVMVYyRkFCUF9BTl9Pay1Ea253UDFKTDRmQ3cyVDdOd0RGYklMeF93OTRvTlI0SWw3bnZiRWdJTlNqRmRNWDE5bWZNUkVKMHFXbklFaGJWY1dwZHRFODdQWFZhY2tEVWM5a0otZTVVLTRueTVRdjh5Y2ZuRE5CbGhyRDRaVm1YUW1OUnNpMnhoVU56VWd6eTZoT2JPdGdMY1NDTjkyT2J0LUlrb0kwajhiMzliRjdrc1hDTng5LWc3VUJ4dW1kQzF4NWNITE1tY3ZPaUMtNGhEMA?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fenofibrate. 1 predicted indications."
 permalink: /news/fenofibrate/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # Fenofibrate News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about Fenofibrate?">
-<strong>Fenofibrate</strong> currently has <strong>6 news articles</strong>, with 1 predicted indications.
+<strong>Fenofibrate</strong> currently has <strong>7 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Fenofibrate with the latest 
 <p><a href="{{ '/drugs/fenofibrate/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (7)
 
 ### [Rare LDLR Variants Found in One Woman With Severe Familial Cholesterol Disorder](https://news.google.com/rss/articles/CBMipwFBVV95cUxPczV0ZXpsWDdyY3N0NjFZczZYekpyTmJIbEgxWXF2Ym5SOGtJcmZlemFiX0JQVjFjZlBwNm5faXdqYTJ6T19pNWNrWFk2QXRRX29yZE5HbmFHeUI4Umh4UU0teFlTc05fN2JSWUhKZ05qUEd2Z05rOFRNZ2ZGZm9sQWNBWEk4V3dRRy1wRHFaYmJJOXE5bTNlTS11WkE3c29vZGhzQ1pNVQ?oc=5)
 
@@ -52,6 +52,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipwFBVV95cUxPc
 <span class="news-basis">Link: “cholesterol” → original (approved) indication</span>
 
 Source: [springermedicine.com](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYlZKZkpYSlhFdm5yY3gtNWxXZnJmemdiN3FmcENiS1owQmJyRjhVWVZxak5oMU9qM3Q0bzhkeENJbnVuVUZldm8tZUN0NThoNHFMYWNMV3Fza2RaazJyWkdoMnVCbGdTVGNxeW1GV3lEeURLX3kzRjA2UVJnRkZqcF9aRl9VNGxGMEd4NXNva1pjOFVHRkNhbU9NS0pWendISTl6TG9uaDBCUQ?oc=5)
+
+---
+
+### [How Guggul Modulates Lipids Pathways – Z – Guggulosterone And FXR Receptors Antagonism - Planet Ayurveda](https://news.google.com/rss/articles/CBMihwFBVV95cUxPSS1LMnhGREdyVXlBckVmbXRRczlXSEdxSEItTExxQWw0Rkd3TVFqQjdqNE1hYjJiNHdkN2Z4ZGZzbzVfV1h3TjNuSmZoRVlNdUFvQTFmZlZyVTc3OHJVYUh1Qlo5am5qMWNZNUlmVldUWEFiYzBqbGxJMGpNR092b1RxOWNnUTQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">lipids</span>
+
+<span class="news-basis">Link: “lipids” → original (approved) indication</span>
+
+Source: [Planet Ayurveda](https://news.google.com/rss/articles/CBMihwFBVV95cUxPSS1LMnhGREdyVXlBckVmbXRRczlXSEdxSEItTExxQWw0Rkd3TVFqQjdqNE1hYjJiNHdkN2Z4ZGZzbzVfV1h3TjNuSmZoRVlNdUFvQTFmZlZyVTc3OHJVYUh1Qlo5am5qMWNZNUlmVldUWEFiYzBqbGxJMGpNR092b1RxOWNnUTQ?oc=5)
 
 ---
 

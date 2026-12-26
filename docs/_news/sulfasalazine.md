@@ -232,6 +232,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxQS
 
 ---
 
+### [Dr. Reddy's Shares Fall Over 4% After USFDA Delays Approval For Arthritis Drug - NDTV Profit](https://news.google.com/rss/articles/CBMivAFBVV95cUxPZU1UWGZhRzZVMllTNHdtZnVlSEZTa3V4bmZ3UllEdnhQTl9WczJ3LWlLUUJER0J5ZTZIa3A4blBfNXZWTlhkOVhoNWpBcmE5WnRlN0FuUDBGenRRdUlBU2VNTkIwYU9PNDhmVHRXS19qTU5uUWlKUTd0QUs1amlwZlpPdm9oZ0JCRXRfZHFHbnVyYm1ORm44RzZFRzRERG02TGdyaVBPVDdLR3ZEYVQ5aGdSbVNzNjVYLXhSX9IBxAFBVV95cUxOeTRNdWFVVUZnQmptLU9oS0l1VFlwRG5waXJGaGozVkdFLV96anJfVllIWlkwb3NpTldrT2tuc05nY2d6T0ZoSW1ZRmZTNTkwRFE3NnZ1NURvc0Jxb1hPSEdUbDhMVHJHTHdXQmk0SzFJVTVKbGR0Y3l0RWEwZXNlcXQ1eUhiaXp3STBVTjdQN2c1YzV4cXh6RjUtYkNmc05oa3NvMmxnXzJSRVBZZGxpTDlhSkRjaEZjV1JCQjN2Rm1FeFVU?oc=5)
+
+2026-12-21 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [NDTV Profit](https://news.google.com/rss/articles/CBMivAFBVV95cUxPZU1UWGZhRzZVMllTNHdtZnVlSEZTa3V4bmZ3UllEdnhQTl9WczJ3LWlLUUJER0J5ZTZIa3A4blBfNXZWTlhkOVhoNWpBcmE5WnRlN0FuUDBGenRRdUlBU2VNTkIwYU9PNDhmVHRXS19qTU5uUWlKUTd0QUs1amlwZlpPdm9oZ0JCRXRfZHFHbnVyYm1ORm44RzZFRzRERG02TGdyaVBPVDdLR3ZEYVQ5aGdSbVNzNjVYLXhSX9IBxAFBVV95cUxOeTRNdWFVVUZnQmptLU9oS0l1VFlwRG5waXJGaGozVkdFLV96anJfVllIWlkwb3NpTldrT2tuc05nY2d6T0ZoSW1ZRmZTNTkwRFE3NnZ1NURvc0Jxb1hPSEdUbDhMVHJHTHdXQmk0SzFJVTVKbGR0Y3l0RWEwZXNlcXQ1eUhiaXp3STBVTjdQN2c1YzV4cXh6RjUtYkNmc05oa3NvMmxnXzJSRVBZZGxpTDlhSkRjaEZjV1JCQjN2Rm1FeFVU?oc=5)
+
+---
+
 ### [New cartilage model to aid testing of arthritis treatments - Irish Medical Times](https://news.google.com/rss/articles/CBMimgFBVV95cUxOWUhqazNCU3pfRGZjYTdsQmNyVzlabm84OGRuY2lqTVNPREtZWUxXamJnd18yTFR5RVV5NXVsT1YwMzltSUdPOFlUUDBkVE1SVy15MTF3ZVI4M2NhWWtwNVlkcXJVRjh3dVM4Z2ZrS2ZxT0plQjVUT3VJajB4YzhGLUc4TU1qSHV3Q2lrclBEMUZxNGFXalRaSWpn?oc=5)
 
 2026-12-19 <span class="news-indication-tag">arthritis</span>
@@ -529,16 +539,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMitAFBVV95cUxPS
 <span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
 
 Source: [The National Tribune](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQelZ0R0xuZjRjUktJd2FEMGJCOWNybWR4d2Y5Wk4xamxYT0l1bmNIWW9OWm9WLVVjRW9fX3hYajl1WHZJcU1VdWpSbko1Y3MxRmkwMzNjZG9PVzBacmF2TVpMOG9WdktGRlg0X29acHl5UjRrOGVNSkRrcXBOS1VSeDdjR2lpYm9RZDl4M0pYSjgyUFVyVmFBbHZHU19LRlRTME5VbzUya0F0S1hCYjBEb2h5Wkl3Z0I5TkRUMGFUQV9Td0dUN2Z0OFdjSnF0UTRUbDhJOWYwR0pXT3ZCdXFvVWx4RU0?oc=5)
-
----
-
-### [A medical research support minigame incorporated into 'Borderlands 3' successfully identified bacteria associated with inflammatory bowel disease.](https://news.google.com/rss/articles/CBMiggFBVV95cUxPUkptSjFjU29yblJMSGlCal9TaWFFbE81X3d2WFkzWVViWHg3SVNEa3NERlFFbFNac1c0WHF0OGxna1JiY01yTERvWld6RXE5UXRPSlhFYTlXNXNjcWZoMVJQNmdpOEVGZDJJb3RzX2xuRjZQRjJRR1Z1VGF5cmxoV19n?oc=5)
-
-2026-12-02 <span class="news-indication-tag">inflammatory bowel disease</span>
-
-<span class="news-basis">Link: “inflammatory bowel disease” → original (approved) indication</span>
-
-Source: [GIGAZINE](https://news.google.com/rss/articles/CBMiggFBVV95cUxPUkptSjFjU29yblJMSGlCal9TaWFFbE81X3d2WFkzWVViWHg3SVNEa3NERlFFbFNac1c0WHF0OGxna1JiY01yTERvWld6RXE5UXRPSlhFYTlXNXNjcWZoMVJQNmdpOEVGZDJJb3RzX2xuRjZQRjJRR1Z1VGF5cmxoV19n?oc=5)
 
 ---
 

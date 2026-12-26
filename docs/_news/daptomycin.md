@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Daptomycin with the latest h
 <ul>
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (9)</strong>:<ul>
-<li class="indication-matched">osteoarthritis<span class="indication-tag">📰 degenerative joint disease</span></li>
+<li class="indication-matched">osteoarthritis<span class="indication-tag">📰 osteoarthritis</span></li>
 <li class="indication-matched">rheumatoid arthritis<span class="indication-tag">📰 rheumatoid arthritis</span></li>
 <li class="indication-matched">gout<span class="indication-tag">📰 gout</span></li>
 <li>pseudoachondroplasia</li>
@@ -313,6 +313,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxQS
 
 ---
 
+### [Dr. Reddy's Shares Fall Over 4% After USFDA Delays Approval For Arthritis Drug - NDTV Profit](https://news.google.com/rss/articles/CBMivAFBVV95cUxPZU1UWGZhRzZVMllTNHdtZnVlSEZTa3V4bmZ3UllEdnhQTl9WczJ3LWlLUUJER0J5ZTZIa3A4blBfNXZWTlhkOVhoNWpBcmE5WnRlN0FuUDBGenRRdUlBU2VNTkIwYU9PNDhmVHRXS19qTU5uUWlKUTd0QUs1amlwZlpPdm9oZ0JCRXRfZHFHbnVyYm1ORm44RzZFRzRERG02TGdyaVBPVDdLR3ZEYVQ5aGdSbVNzNjVYLXhSX9IBxAFBVV95cUxOeTRNdWFVVUZnQmptLU9oS0l1VFlwRG5waXJGaGozVkdFLV96anJfVllIWlkwb3NpTldrT2tuc05nY2d6T0ZoSW1ZRmZTNTkwRFE3NnZ1NURvc0Jxb1hPSEdUbDhMVHJHTHdXQmk0SzFJVTVKbGR0Y3l0RWEwZXNlcXQ1eUhiaXp3STBVTjdQN2c1YzV4cXh6RjUtYkNmc05oa3NvMmxnXzJSRVBZZGxpTDlhSkRjaEZjV1JCQjN2Rm1FeFVU?oc=5)
+
+2026-12-21 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [NDTV Profit](https://news.google.com/rss/articles/CBMivAFBVV95cUxPZU1UWGZhRzZVMllTNHdtZnVlSEZTa3V4bmZ3UllEdnhQTl9WczJ3LWlLUUJER0J5ZTZIa3A4blBfNXZWTlhkOVhoNWpBcmE5WnRlN0FuUDBGenRRdUlBU2VNTkIwYU9PNDhmVHRXS19qTU5uUWlKUTd0QUs1amlwZlpPdm9oZ0JCRXRfZHFHbnVyYm1ORm44RzZFRzRERG02TGdyaVBPVDdLR3ZEYVQ5aGdSbVNzNjVYLXhSX9IBxAFBVV95cUxOeTRNdWFVVUZnQmptLU9oS0l1VFlwRG5waXJGaGozVkdFLV96anJfVllIWlkwb3NpTldrT2tuc05nY2d6T0ZoSW1ZRmZTNTkwRFE3NnZ1NURvc0Jxb1hPSEdUbDhMVHJHTHdXQmk0SzFJVTVKbGR0Y3l0RWEwZXNlcXQ1eUhiaXp3STBVTjdQN2c1YzV4cXh6RjUtYkNmc05oa3NvMmxnXzJSRVBZZGxpTDlhSkRjaEZjV1JCQjN2Rm1FeFVU?oc=5)
+
+---
+
 ### [Frequent Alcohol and Sweet Drinks: Gout Surges Among People in Their 30s - SBS 뉴스](https://news.google.com/rss/articles/CBMibkFVX3lxTE01MXoxU2JKM012Qk9KQVU4VFVMYTlCVDEwbkpKa0EzenRoUzYtUHRuYnRnZFJvNjF5UnRHT2k5bmJNbHV3X0VOcEZuOEZzNmtGTDlndmtLdnNWVFBocS1iNFhFRFVMVFVMR2F6cm130gFmQVVfeXFMUDdjNmJINGlfRFVDRnEtZVBuTlNPd1RZNTg4ZUZrMmU5RG5WeXFBZ0VNWHVFODFFVFJHd0drdHFmWE5Kc1hhejRpWWtLVHVaRjVOQWJ5QmFhdklZYnlFblNFVzRxTUlR?oc=5)
 
 2026-12-20 <span class="news-indication-tag">gout</span>
@@ -530,16 +540,6 @@ Source: [Reuters](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQMm1nYUF6a
 <span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
 
 Source: [UA.NEWS](https://news.google.com/rss/articles/CBMiugFBVV95cUxOR2g5ZzlwTzJ0cUlIVklDNWplSzBKaGpoanlyRlVJanRVWnc3alVlQWpLZmFfRHUxQUFtWGxMN2ZDVlpJUGZKUkN2aS1uTmZFVDdSdEdBMVFiWWZYSGFMendoY2E1S3haSWFhQkVrU3piS0tzMDBrZUF2MXlTaHlXVnJGRkVjcXRUcF9kRDRud1g4am1wN2wxZElXbEg4UTgwVzhJLXRoanl3RWg3YkRJbGNzdFh0MTBtdHc?oc=5)
-
----
-
-### [Senior living: Staying mobile with degenerative joint disease as you age - Orange County Register](https://news.google.com/rss/articles/CBMirwFBVV95cUxPSWRSeFBVQ0ZvWHZwcmdGbGNkRGtaZTNWeURuN0FyOUptT1pkbVJHNFlVdEJKU2I5aVpjZWRrMXcxdDZDNHU3d255Y1lzRHUzUFlMRVZSRkpfOVlTNWJucjMxbXpCRFhtelpXR1c4LWI0anNmUHRBRC1NQmE4NzVhNXR2SkNCa3Atc0pRZ3ZKLWN5ejc4Nm5FUjFvYWtzYi13V0dzZ0VId2Fkb0c5Q0Qw?oc=5)
-
-2026-12-14 <span class="news-indication-tag">degenerative joint disease</span>
-
-<span class="news-basis">Link: “degenerative joint disease” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [Orange County Register](https://news.google.com/rss/articles/CBMirwFBVV95cUxPSWRSeFBVQ0ZvWHZwcmdGbGNkRGtaZTNWeURuN0FyOUptT1pkbVJHNFlVdEJKU2I5aVpjZWRrMXcxdDZDNHU3d255Y1lzRHUzUFlMRVZSRkpfOVlTNWJucjMxbXpCRFhtelpXR1c4LWI0anNmUHRBRC1NQmE4NzVhNXR2SkNCa3Atc0pRZ3ZKLWN5ejc4Nm5FUjFvYWtzYi13V0dzZ0VId2Fkb0c5Q0Qw?oc=5)
 
 ---
 

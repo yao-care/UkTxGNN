@@ -253,6 +253,16 @@ Source: [Proactive financial news](https://news.google.com/rss/articles/CBMi6wFB
 
 ---
 
+### [Dr. Reddy's Shares Fall Over 4% After USFDA Delays Approval For Arthritis Drug - NDTV Profit](https://news.google.com/rss/articles/CBMivAFBVV95cUxPZU1UWGZhRzZVMllTNHdtZnVlSEZTa3V4bmZ3UllEdnhQTl9WczJ3LWlLUUJER0J5ZTZIa3A4blBfNXZWTlhkOVhoNWpBcmE5WnRlN0FuUDBGenRRdUlBU2VNTkIwYU9PNDhmVHRXS19qTU5uUWlKUTd0QUs1amlwZlpPdm9oZ0JCRXRfZHFHbnVyYm1ORm44RzZFRzRERG02TGdyaVBPVDdLR3ZEYVQ5aGdSbVNzNjVYLXhSX9IBxAFBVV95cUxOeTRNdWFVVUZnQmptLU9oS0l1VFlwRG5waXJGaGozVkdFLV96anJfVllIWlkwb3NpTldrT2tuc05nY2d6T0ZoSW1ZRmZTNTkwRFE3NnZ1NURvc0Jxb1hPSEdUbDhMVHJHTHdXQmk0SzFJVTVKbGR0Y3l0RWEwZXNlcXQ1eUhiaXp3STBVTjdQN2c1YzV4cXh6RjUtYkNmc05oa3NvMmxnXzJSRVBZZGxpTDlhSkRjaEZjV1JCQjN2Rm1FeFVU?oc=5)
+
+2026-12-21 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [NDTV Profit](https://news.google.com/rss/articles/CBMivAFBVV95cUxPZU1UWGZhRzZVMllTNHdtZnVlSEZTa3V4bmZ3UllEdnhQTl9WczJ3LWlLUUJER0J5ZTZIa3A4blBfNXZWTlhkOVhoNWpBcmE5WnRlN0FuUDBGenRRdUlBU2VNTkIwYU9PNDhmVHRXS19qTU5uUWlKUTd0QUs1amlwZlpPdm9oZ0JCRXRfZHFHbnVyYm1ORm44RzZFRzRERG02TGdyaVBPVDdLR3ZEYVQ5aGdSbVNzNjVYLXhSX9IBxAFBVV95cUxOeTRNdWFVVUZnQmptLU9oS0l1VFlwRG5waXJGaGozVkdFLV96anJfVllIWlkwb3NpTldrT2tuc05nY2d6T0ZoSW1ZRmZTNTkwRFE3NnZ1NURvc0Jxb1hPSEdUbDhMVHJHTHdXQmk0SzFJVTVKbGR0Y3l0RWEwZXNlcXQ1eUhiaXp3STBVTjdQN2c1YzV4cXh6RjUtYkNmc05oa3NvMmxnXzJSRVBZZGxpTDlhSkRjaEZjV1JCQjN2Rm1FeFVU?oc=5)
+
+---
+
 ### [Syndax reports 94% composite remission with Revuforj in leukemia trial](https://news.google.com/rss/articles/CBMingFBVV95cUxQQ0xnNjVLMndVVS1nSlV5blgwOHpSdmg0QVg3RHZmcEhmaXpjNHFleDNSMzJvbmlqNGxkMGVkb0Y3RldqYVg0SDN3SVJxT2tfWGw2alIxdENjNTJYRWRUUHcyOUhYWFVUV3JkU0ExTmlKQzRUYXlhR0JaTkk4U1d1eE1tYldiSmY4UDRUR0E4S1NkUzQ0TVVodnVwTXZXZw?oc=5)
 
 2026-12-21 <span class="news-indication-tag">leukemia</span>
@@ -530,16 +540,6 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMilwFBVV95cUxOeWdhbE
 <span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
 
 Source: [Reuters](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQMm1nYUF6aWk3ZDNtbm9SZHRscGFiODc3TmpoRU16WUFxQ3NxM0hPU1Z5eEJfRFJ3cjRocGRJWXF6eGlUTmZOQmRZQzZEb2hiQW03R3ZINDNMVnNIZ0NYUndtUHpQRUJoelJ1bmNMX3RwYmR0aDI4RW0wVlIxRHlhYWlNcDlPWXBWdzlMNkZoNDNUTG1vRWZnVFAtOGpSTDNsUG1STnZkUE9jVnBxeHpNM2k2MFd5RkExLVNHU2o4aHFqVndscHNtbzhlZXhHRWVnMzZSUWpJNGZwMUFGY2ZRdTBVMU1RS0U?oc=5)
-
----
-
-### [South Korean Biotechs Take On Relapsed CAR-T Patients: New Blood Cancer Drug Data Unveiled at ASH 2026 - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE11cVFFeGduZFlvRHRVZjczTThleFhWYkxwZ0RkOHpHaXBaRDBRSEJUcUVrRS14VC0tb3AtZC1naEJyaWpmSzNzcTlQQ051ZFZqaUFneE1QWmRHelUzalIxWDlGSzE4Y1dhTG1CTENVd3E4RWpRNHc?oc=5)
-
-2026-12-15 <span class="news-indication-tag">blood cancer</span>
-
-<span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
-
-Source: [BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE11cVFFeGduZFlvRHRVZjczTThleFhWYkxwZ0RkOHpHaXBaRDBRSEJUcUVrRS14VC0tb3AtZC1naEJyaWpmSzNzcTlQQ051ZFZqaUFneE1QWmRHelUzalIxWDlGSzE4Y1dhTG1CTENVd3E4RWpRNHc?oc=5)
 
 ---
 

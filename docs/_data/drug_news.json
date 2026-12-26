@@ -37,12 +37,12 @@
     {
       "url": "/news/acetazolamide/",
       "title": "Acetazolamide News",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/cardiomyopathy/",
       "title": "heart muscle disease (cardiomyopathy) News",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/intestinal-obstruction/",
@@ -280,17 +280,17 @@
     {
       "url": "/news/amlodipine/",
       "title": "Amlodipine News",
-      "count": 29
+      "count": 31
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
       "title": "brain bleed (intracerebral hemorrhage) News",
-      "count": 20
+      "count": 21
     },
     {
       "url": "/news/cerebral-artery-occlusion/",
       "title": "ischaemic stroke (cerebral artery occlusion) News",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/amorolfine/": [
@@ -358,7 +358,7 @@
     {
       "url": "/news/amylmetacresol/",
       "title": "Amylmetacresol News",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/uveitis/",
@@ -368,7 +368,7 @@
     {
       "url": "/news/irritable-bowel-syndrome/",
       "title": "irritable bowel syndrome News",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/anastrozole/": [
@@ -520,7 +520,7 @@
     {
       "url": "/news/atorvastatin/",
       "title": "Atorvastatin News",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/auranofin/": [
@@ -676,13 +676,13 @@
       "count": 50
     },
     {
-      "url": "/news/alopecia/",
-      "title": "hair loss (alopecia) News",
+      "url": "/news/hypertension/",
+      "title": "blood pressure (hypertension) News",
       "count": 50
     },
     {
-      "url": "/news/hypertension/",
-      "title": "blood pressure (hypertension) News",
+      "url": "/news/alopecia/",
+      "title": "hair loss (alopecia) News",
       "count": 50
     },
     {
@@ -700,12 +700,12 @@
     {
       "url": "/news/biotin/",
       "title": "Biotin News",
-      "count": 11
+      "count": 13
     },
     {
       "url": "/news/dyspepsia/",
       "title": "indigestion (dyspepsia) News",
-      "count": 9
+      "count": 11
     }
   ],
   "/drugs/bosentan/": [
@@ -1250,7 +1250,7 @@
     {
       "url": "/news/obesity-disorder/",
       "title": "obesity (obesity disorder) News",
-      "count": 30
+      "count": 31
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -1333,7 +1333,7 @@
     {
       "url": "/news/cocaine/",
       "title": "Cocaine News",
-      "count": 44
+      "count": 45
     },
     {
       "url": "/news/anaphylaxis/",
@@ -1351,13 +1351,13 @@
       "count": 6
     },
     {
-      "url": "/news/neurocirculatory-asthenia/",
-      "title": "soldier's heart (neurocirculatory asthenia) News",
-      "count": 1
-    },
-    {
       "url": "/news/irritable-bowel-syndrome/",
       "title": "irritable bowel syndrome News",
+      "count": 2
+    },
+    {
+      "url": "/news/neurocirculatory-asthenia/",
+      "title": "soldier's heart (neurocirculatory asthenia) News",
       "count": 1
     }
   ],
@@ -1411,12 +1411,12 @@
     {
       "url": "/news/cyclopentolate/",
       "title": "Cyclopentolate News",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
       "title": "irritable bowel syndrome News",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/cyclophosphamide/": [
@@ -1430,7 +1430,7 @@
     {
       "url": "/news/cycloserine/",
       "title": "Cycloserine News",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/pharyngitis/",
@@ -1438,14 +1438,14 @@
       "count": 7
     },
     {
-      "url": "/news/conjunctivitis/",
-      "title": "conjunctivitis News",
+      "url": "/news/irritable-bowel-syndrome/",
+      "title": "irritable bowel syndrome News",
       "count": 2
     },
     {
-      "url": "/news/irritable-bowel-syndrome/",
-      "title": "irritable bowel syndrome News",
-      "count": 1
+      "url": "/news/conjunctivitis/",
+      "title": "conjunctivitis News",
+      "count": 2
     }
   ],
   "/drugs/cyclosporine/": [
@@ -1714,8 +1714,8 @@
     },
     {
       "url": "/news/sleep-disorder-initiating-and-maintaining-sleep/",
-      "title": "sleeplessness (sleep disorder, initiating and maintaining sleep) News",
-      "count": 17
+      "title": "insomnia (sleep disorder, initiating and maintaining sleep) News",
+      "count": 18
     }
   ],
   "/drugs/diazoxide/": [
@@ -1819,12 +1819,12 @@
     {
       "url": "/news/dihydrotachysterol/",
       "title": "Dihydrotachysterol News",
-      "count": 32
+      "count": 37
     },
     {
       "url": "/news/impaired-renal-function-disease/",
       "title": "kidney disease (impaired renal function disease) News",
-      "count": 31
+      "count": 36
     },
     {
       "url": "/news/obsolete-vitamin-d-deficiency/",
@@ -1860,12 +1860,12 @@
     {
       "url": "/news/diphenhydramine/",
       "title": "Diphenhydramine News",
-      "count": 31
+      "count": 32
     },
     {
       "url": "/news/sleep-disorder-initiating-and-maintaining-sleep/",
-      "title": "sleeplessness (sleep disorder, initiating and maintaining sleep) News",
-      "count": 17
+      "title": "insomnia (sleep disorder, initiating and maintaining sleep) News",
+      "count": 18
     },
     {
       "url": "/news/allergic-rhinitis/",
@@ -1974,13 +1974,13 @@
     },
     {
       "url": "/news/atrial-fibrillation/",
-      "title": "arrhythmia (atrial fibrillation) News",
-      "count": 5
+      "title": "irregular heartbeat (atrial fibrillation) News",
+      "count": 6
     },
     {
       "url": "/news/cerebral-artery-occlusion/",
       "title": "ischaemic stroke (cerebral artery occlusion) News",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/duloxetine/": [
@@ -2033,7 +2033,7 @@
     {
       "url": "/news/entacapone/",
       "title": "Entacapone News",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/lewy-body-dementia/",
@@ -2048,7 +2048,7 @@
     {
       "url": "/news/paralysis-agitans-juvenile-of-hunt/",
       "title": "juvenile parkinsonism (paralysis agitans, juvenile, of hunt) News",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/entecavir/": [
@@ -2239,12 +2239,12 @@
     {
       "url": "/news/ezetimibe/",
       "title": "Ezetimibe News",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/hyperlipidaemia/",
       "title": "cholesterol (hyperlipidaemia) News",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/famciclovir/": [
@@ -2333,12 +2333,12 @@
     {
       "url": "/news/fenofibrate/",
       "title": "Fenofibrate News",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/hyperlipidaemia/",
       "title": "cholesterol (hyperlipidaemia) News",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/fenoprofen/": [
@@ -2425,7 +2425,7 @@
     {
       "url": "/news/irritable-bowel-syndrome/",
       "title": "irritable bowel syndrome News",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/fluconazole/": [
@@ -2679,12 +2679,12 @@
     {
       "url": "/news/glucagon/",
       "title": "Glucagon News",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
       "title": "irritable bowel syndrome News",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/granisetron/": [
@@ -3042,12 +3042,12 @@
     {
       "url": "/news/lactulose/",
       "title": "Lactulose News",
-      "count": 34
+      "count": 44
     },
     {
       "url": "/news/nephrolithiasis/",
       "title": "kidney stones (nephrolithiasis) News",
-      "count": 23
+      "count": 33
     },
     {
       "url": "/news/bile-duct-neoplasm/",
@@ -3192,12 +3192,12 @@
     {
       "url": "/news/levodopa/",
       "title": "Levodopa News",
-      "count": 10
+      "count": 13
     },
     {
       "url": "/news/parkinsons-disease/",
       "title": "Parkinson's (Parkinson's disease) News",
-      "count": 10
+      "count": 13
     }
   ],
   "/drugs/levofloxacin/": [
@@ -3308,12 +3308,12 @@
     {
       "url": "/news/mazindol/",
       "title": "Mazindol News",
-      "count": 30
+      "count": 31
     },
     {
       "url": "/news/obesity-disorder/",
       "title": "obesity (obesity disorder) News",
-      "count": 30
+      "count": 31
     }
   ],
   "/drugs/mecasermin/": [
@@ -3469,7 +3469,7 @@
     {
       "url": "/news/metformin/",
       "title": "Metformin News",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/classic-stiff-person-syndrome/",
@@ -3503,7 +3503,7 @@
     {
       "url": "/news/methocarbamol/",
       "title": "Methocarbamol News",
-      "count": 44
+      "count": 45
     },
     {
       "url": "/news/anaphylaxis/",
@@ -3521,14 +3521,14 @@
       "count": 3
     },
     {
-      "url": "/news/conjunctivitis/",
-      "title": "conjunctivitis News",
+      "url": "/news/irritable-bowel-syndrome/",
+      "title": "irritable bowel syndrome News",
       "count": 2
     },
     {
-      "url": "/news/irritable-bowel-syndrome/",
-      "title": "irritable bowel syndrome News",
-      "count": 1
+      "url": "/news/conjunctivitis/",
+      "title": "conjunctivitis News",
+      "count": 2
     }
   ],
   "/drugs/methotrexate/": [
@@ -3659,13 +3659,13 @@
       "count": 50
     },
     {
-      "url": "/news/alopecia/",
-      "title": "hair loss (alopecia) News",
+      "url": "/news/hypertension/",
+      "title": "blood pressure (hypertension) News",
       "count": 50
     },
     {
-      "url": "/news/hypertension/",
-      "title": "blood pressure (hypertension) News",
+      "url": "/news/alopecia/",
+      "title": "hair loss (alopecia) News",
       "count": 50
     },
     {
@@ -4082,12 +4082,12 @@
     {
       "url": "/news/orlistat/",
       "title": "Orlistat News",
-      "count": 30
+      "count": 31
     },
     {
       "url": "/news/obesity-disorder/",
       "title": "obesity (obesity disorder) News",
-      "count": 30
+      "count": 31
     }
   ],
   "/drugs/orphenadrine/": [
@@ -4203,7 +4203,7 @@
     {
       "url": "/news/paraldehyde/",
       "title": "Paraldehyde News",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/rhinitis/",
@@ -4211,13 +4211,13 @@
       "count": 6
     },
     {
-      "url": "/news/neurocirculatory-asthenia/",
-      "title": "soldier's heart (neurocirculatory asthenia) News",
-      "count": 1
-    },
-    {
       "url": "/news/irritable-bowel-syndrome/",
       "title": "irritable bowel syndrome News",
+      "count": 2
+    },
+    {
+      "url": "/news/neurocirculatory-asthenia/",
+      "title": "soldier's heart (neurocirculatory asthenia) News",
       "count": 1
     }
   ],
@@ -4249,12 +4249,12 @@
     {
       "url": "/news/peppermint/",
       "title": "Peppermint News",
-      "count": 43
+      "count": 45
     },
     {
       "url": "/news/coronary-artery-disease/",
-      "title": "angina (coronary artery disease) News",
-      "count": 30
+      "title": "heart disease (coronary artery disease) News",
+      "count": 32
     },
     {
       "url": "/news/leprosy/",
@@ -4480,7 +4480,7 @@
     {
       "url": "/news/pirenzepine/",
       "title": "Pirenzepine News",
-      "count": 20
+      "count": 21
     },
     {
       "url": "/news/peptic-ulcer-disease/",
@@ -4490,7 +4490,7 @@
     {
       "url": "/news/irritable-bowel-syndrome/",
       "title": "irritable bowel syndrome News",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/piroxicam/": [
@@ -4770,7 +4770,7 @@
     {
       "url": "/news/parkinsons-disease/",
       "title": "Parkinson's (Parkinson's disease) News",
-      "count": 10
+      "count": 13
     },
     {
       "url": "/news/myelitis/",
@@ -4780,7 +4780,7 @@
     {
       "url": "/news/paralysis-agitans-juvenile-of-hunt/",
       "title": "juvenile parkinsonism (paralysis agitans, juvenile, of hunt) News",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/progesterone/": [
@@ -4906,16 +4906,16 @@
     {
       "url": "/news/intracerebral-hemorrhage/",
       "title": "brain bleed (intracerebral hemorrhage) News",
-      "count": 20
-    },
-    {
-      "url": "/news/prinzmetal-angina/",
-      "title": "vasospastic angina (prinzmetal angina) News",
-      "count": 1
+      "count": 21
     },
     {
       "url": "/news/cerebral-artery-occlusion/",
       "title": "ischaemic stroke (cerebral artery occlusion) News",
+      "count": 2
+    },
+    {
+      "url": "/news/prinzmetal-angina/",
+      "title": "vasospastic angina (prinzmetal angina) News",
       "count": 1
     }
   ],
@@ -5142,7 +5142,7 @@
     {
       "url": "/news/parkinsons-disease/",
       "title": "Parkinson's (Parkinson's disease) News",
-      "count": 10
+      "count": 13
     },
     {
       "url": "/news/restless-legs-syndrome/",
@@ -5333,12 +5333,17 @@
     {
       "url": "/news/sulthiame/",
       "title": "Sulthiame News",
-      "count": 33
+      "count": 34
     },
     {
       "url": "/news/anaphylaxis/",
       "title": "anaphylactic shock (anaphylaxis) News",
       "count": 29
+    },
+    {
+      "url": "/news/irritable-bowel-syndrome/",
+      "title": "irritable bowel syndrome News",
+      "count": 2
     },
     {
       "url": "/news/autonomic-nervous-system-disease/",
@@ -5348,11 +5353,6 @@
     {
       "url": "/news/neurocirculatory-asthenia/",
       "title": "soldier's heart (neurocirculatory asthenia) News",
-      "count": 1
-    },
-    {
-      "url": "/news/irritable-bowel-syndrome/",
-      "title": "irritable bowel syndrome News",
       "count": 1
     }
   ],
@@ -5454,21 +5454,21 @@
     {
       "url": "/news/telmisartan/",
       "title": "Telmisartan News",
-      "count": 22
+      "count": 24
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
       "title": "brain bleed (intracerebral hemorrhage) News",
-      "count": 20
-    },
-    {
-      "url": "/news/prinzmetal-angina/",
-      "title": "vasospastic angina (prinzmetal angina) News",
-      "count": 1
+      "count": 21
     },
     {
       "url": "/news/cerebral-artery-occlusion/",
       "title": "ischaemic stroke (cerebral artery occlusion) News",
+      "count": 2
+    },
+    {
+      "url": "/news/prinzmetal-angina/",
+      "title": "vasospastic angina (prinzmetal angina) News",
       "count": 1
     }
   ],
@@ -5714,7 +5714,7 @@
     {
       "url": "/news/tolcapone/",
       "title": "Tolcapone News",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/lewy-body-dementia/",
@@ -5729,7 +5729,7 @@
     {
       "url": "/news/paralysis-agitans-juvenile-of-hunt/",
       "title": "juvenile parkinsonism (paralysis agitans, juvenile, of hunt) News",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/topiramate/": [
@@ -5884,12 +5884,12 @@
     {
       "url": "/news/tropicamide/",
       "title": "Tropicamide News",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
       "title": "irritable bowel syndrome News",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/tryptophan/": [
@@ -5990,8 +5990,8 @@
     },
     {
       "url": "/news/atrial-fibrillation/",
-      "title": "arrhythmia (atrial fibrillation) News",
-      "count": 5
+      "title": "irregular heartbeat (atrial fibrillation) News",
+      "count": 6
     }
   ],
   "/drugs/vildagliptin/": [

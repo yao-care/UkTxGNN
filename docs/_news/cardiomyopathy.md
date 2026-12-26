@@ -3,9 +3,9 @@ layout: default
 title: "heart muscle disease (cardiomyopathy) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart muscle disease (cardiomyopathy). 13 articles, 1 related drugs."
+description: "Health news about heart muscle disease (cardiomyopathy). 14 articles, 1 related drugs."
 permalink: /news/cardiomyopathy/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-26
 ---
 
 # heart muscle disease (cardiomyopathy) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about heart muscle disease (cardiomyopathy)?">
-<strong>heart muscle disease (cardiomyopathy)</strong> currently has <strong>13 news articles</strong> and 1 related drugs.
+<strong>heart muscle disease (cardiomyopathy)</strong> currently has <strong>14 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “heart muscle disease�
 </ul>
 </div>
 
-## Related News (13)
+## Related News (14)
+
+### [Acute Ischaemic Stroke During Hospitalisation for Recurrent Takotsubo Cardiomyopathy: A Case Report](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMTVuZjVOSWZqYkIyN3k0UjFZdEttZkxkRlkwRkFUemRZaTVxSjNWNXVKYWlNdmpuM1p4cmI4OVloM3FCMlN4cWpreUZxMDBtUE1ETWtDang5YWpjWm53Sjl4VzR0UWRWS05VWmdVaTBaMndSWXBxYTNJUy1BV0VqUWdENWpWQ1FNN09PSGZ0djI1WnZsTE9VdXh5Ui02eGxqVWYyX0xZUEEyZTg1cnNKeHYtMmZNVjRPTXVRbDc1N1dERG1RLUZzU21WOFpEMG5RbUpB?oc=5)
+
+2026-12-26
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMTVuZjVOSWZqYkIyN3k0UjFZdEttZkxkRlkwRkFUemRZaTVxSjNWNXVKYWlNdmpuM1p4cmI4OVloM3FCMlN4cWpreUZxMDBtUE1ETWtDang5YWpjWm53Sjl4VzR0UWRWS05VWmdVaTBaMndSWXBxYTNJUy1BV0VqUWdENWpWQ1FNN09PSGZ0djI1WnZsTE9VdXh5Ui02eGxqVWYyX0xZUEEyZTg1cnNKeHYtMmZNVjRPTXVRbDc1N1dERG1RLUZzU21WOFpEMG5RbUpB?oc=5)
+
+---
 
 ### [Children’s Nebraska, Nebraska Medicine Named National Hypertrophic Cardiomyopathy (HCM) Centers of Excellence - Midwest Medical Edition](https://news.google.com/rss/articles/CBMihAFBVV95cUxQRzZKYlB4TFJEVlFxRmhsa3A4TXVQTng5c0o4VFJLOEtkWHBldDRJcUZYWGY5UVU4N2NXNVp6X1FrNC1YYmdmQWI1Rl92TW5DS2NzTVFBd2UwZEgxT1BzbkZGd1Z6dklNYWJBcXpsXzFQT1VpQlRQLU5pZ1FSdC1xSHBnSWw?oc=5)
 

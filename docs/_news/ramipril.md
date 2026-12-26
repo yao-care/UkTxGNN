@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ramipril. 9 predicted indications."
 permalink: /news/ramipril/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Ramipril News
@@ -35,13 +35,33 @@ This page combines the AI-predicted indications for Ramipril with the latest hea
 <li>Prinzmetal angina</li>
 <li class="indication-matched">intracerebral hemorrhage<span class="indication-tag">📰 brain haemorrhage</span></li>
 <li>ABri amyloidosis</li>
-<li>cerebral artery occlusion</li>
+<li class="indication-matched">cerebral artery occlusion<span class="indication-tag">📰 ischaemic stroke</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/ramipril/' | relative_url }}">View full drug report →</a></p>
 </div>
 
 ## Related News (50)
+
+### [Utilising Direct Oral Anticoagulant (DOAC) Plasma Concentration to Inform the Management of Breakthrough Cardioembolic Ischaemic Stroke](https://news.google.com/rss/articles/CBMiggJBVV95cUxQRUJodS1TdTBFeW5yay1jS0djZDVNWmN3bW1Ua3Q1RHFmRUVsNnctSzEyXzFoWEZINXU0c0poRFo1Z05JbW0xZzU0MXF3M2lqWlF4Ri1JTjhzWDNJTzJ1NDMzLWk4NnVkdEM3akR2bG9uUjFLTDVmSmhzU1dNYzdhUlBRQUNHU1pGR1NibEFxU2dXc0V1Q3ZUN1Z4eDY5SERXbGhLUWpFOXpjX3A2Tzlkdnd3eWxYb2pHU21nem1KMFYyNElkOUFXcVlxUmlyX3lwZkkyRnZYQi1NOGhSU3BSQ3dOZkFYV1NJSHpHdThuOG02LURZTTF6bzlydkY1TkprOHc?oc=5)
+
+2026-12-26 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">ischaemic stroke</span>
+
+<span class="news-basis">Link: “ischaemic stroke” → predicted indication “cerebral artery occlusion” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiggJBVV95cUxQRUJodS1TdTBFeW5yay1jS0djZDVNWmN3bW1Ua3Q1RHFmRUVsNnctSzEyXzFoWEZINXU0c0poRFo1Z05JbW0xZzU0MXF3M2lqWlF4Ri1JTjhzWDNJTzJ1NDMzLWk4NnVkdEM3akR2bG9uUjFLTDVmSmhzU1dNYzdhUlBRQUNHU1pGR1NibEFxU2dXc0V1Q3ZUN1Z4eDY5SERXbGhLUWpFOXpjX3A2Tzlkdnd3eWxYb2pHU21nem1KMFYyNElkOUFXcVlxUmlyX3lwZkkyRnZYQi1NOGhSU3BSQ3dOZkFYV1NJSHpHdThuOG02LURZTTF6bzlydkY1TkprOHc?oc=5)
+
+---
+
+### [Acute Ischaemic Stroke During Hospitalisation for Recurrent Takotsubo Cardiomyopathy: A Case Report](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMTVuZjVOSWZqYkIyN3k0UjFZdEttZkxkRlkwRkFUemRZaTVxSjNWNXVKYWlNdmpuM1p4cmI4OVloM3FCMlN4cWpreUZxMDBtUE1ETWtDang5YWpjWm53Sjl4VzR0UWRWS05VWmdVaTBaMndSWXBxYTNJUy1BV0VqUWdENWpWQ1FNN09PSGZ0djI1WnZsTE9VdXh5Ui02eGxqVWYyX0xZUEEyZTg1cnNKeHYtMmZNVjRPTXVRbDc1N1dERG1RLUZzU21WOFpEMG5RbUpB?oc=5)
+
+2026-12-26 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">cardiomyopathy</span> <span class="news-indication-tag">ischaemic stroke</span>
+
+<span class="news-basis">Link: “ischaemic stroke” → predicted indication “cerebral artery occlusion” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMTVuZjVOSWZqYkIyN3k0UjFZdEttZkxkRlkwRkFUemRZaTVxSjNWNXVKYWlNdmpuM1p4cmI4OVloM3FCMlN4cWpreUZxMDBtUE1ETWtDang5YWpjWm53Sjl4VzR0UWRWS05VWmdVaTBaMndSWXBxYTNJUy1BV0VqUWdENWpWQ1FNN09PSGZ0djI1WnZsTE9VdXh5Ui02eGxqVWYyX0xZUEEyZTg1cnNKeHYtMmZNVjRPTXVRbDc1N1dERG1RLUZzU21WOFpEMG5RbUpB?oc=5)
+
+---
 
 ### [PolyU study reveals molecular mechanism of hypertension-induced retinal degeneration and identifies endothelin-2 as therapeutic target to prevent vision loss](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9QNmtmc05ocmNwUmdoQnc1NUJnbno1UFZ5VWhJMnlEaWZrTE5fMDhNMWE3bFV6eHUxY2I1d09takE1c3gtcnZiTnp6MkxRTG0wWDBoMk05aVRRSFo2?oc=5)
 
@@ -50,6 +70,26 @@ This page combines the AI-predicted indications for Ramipril with the latest hea
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9QNmtmc05ocmNwUmdoQnc1NUJnbno1UFZ5VWhJMnlEaWZrTE5fMDhNMWE3bFV6eHUxY2I1d09takE1c3gtcnZiTnp6MkxRTG0wWDBoMk05aVRRSFo2?oc=5)
+
+---
+
+### [Guidelines Developed for Managing Intracerebral Hemorrhage](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcFZoNjN6eU5xMnRMQzl5MnhET0ZDWmpMT1NlMkp0LXVaNU1kZDE1ODdzZ1hXYk10WGxvSGVZLWowclJsZHpVQ0pEa1FKcHl3RXk3V1BHbGVJdkFiSnJmU0JKSy0wOW1reHpUV041MTFrWGhGVzM5LWEyc3pIcEtrb1pmZWpWU1RaRHA2NWNhRzlyNDRHTWJDbnRvRUg4czNDQ09jcnVBWXg?oc=5)
+
+2026-12-23 <span class="news-indication-tag">intracerebral hemorrhage</span>
+
+<span class="news-basis">Link: “intracerebral hemorrhage” → predicted indication “intracerebral hemorrhage” (L5)</span>
+
+Source: [HealthDay](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcFZoNjN6eU5xMnRMQzl5MnhET0ZDWmpMT1NlMkp0LXVaNU1kZDE1ODdzZ1hXYk10WGxvSGVZLWowclJsZHpVQ0pEa1FKcHl3RXk3V1BHbGVJdkFiSnJmU0JKSy0wOW1reHpUV041MTFrWGhGVzM5LWEyc3pIcEtrb1pmZWpWU1RaRHA2NWNhRzlyNDRHTWJDbnRvRUg4czNDQ09jcnVBWXg?oc=5)
+
+---
+
+### [Winter, blood pressure and lifestyle: Why stroke risk demands attention now](https://news.google.com/rss/articles/CBMikwFBVV95cUxPYllNVzBaVXJERFRrYnJwUWlXWlZNUVNHSWduMm1HTEthU2pBZk0tcUltYmVhcjJ6TDQ4bWN4UGs5VHh2cWp0dndobWVuVlZlc1ljR0VsdnFuYkdjRkF3VDJRYkpQWW8xQUhxMmJDX2tfenV4bHAyZTJFQjh6WFltWHp4YUE0MHJwNVYwdmhPX1FqLWfSAZcBQVVfeXFMTXlPc1IzcEpqQ0Rmajd6b0JnOVZ4cjl6bi1Kc2F4bHdQakp0eVB0SUFIWFoxRmx1RVhud2lJT1k5RExGWWhxbnJmWHJ2czZ5MnFYNFZEM1BzRmxOOFNzSWtQQ2JZMjlnUUFSOVdBbnhDMEVEcmpxSXUyNS1XLVI0VlBBcjBCZHFKdEE4QXFCbWJMZW1DUWpJcw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">blood pressure</span> <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
+
+Source: [Healthshots](https://news.google.com/rss/articles/CBMikwFBVV95cUxPYllNVzBaVXJERFRrYnJwUWlXWlZNUVNHSWduMm1HTEthU2pBZk0tcUltYmVhcjJ6TDQ4bWN4UGs5VHh2cWp0dndobWVuVlZlc1ljR0VsdnFuYkdjRkF3VDJRYkpQWW8xQUhxMmJDX2tfenV4bHAyZTJFQjh6WFltWHp4YUE0MHJwNVYwdmhPX1FqLWfSAZcBQVVfeXFMTXlPc1IzcEpqQ0Rmajd6b0JnOVZ4cjl6bi1Kc2F4bHdQakp0eVB0SUFIWFoxRmx1RVhud2lJT1k5RExGWWhxbnJmWHJ2czZ5MnFYNFZEM1BzRmxOOFNzSWtQQ2JZMjlnUUFSOVdBbnhDMEVEcmpxSXUyNS1XLVI0VlBBcjBCZHFKdEE4QXFCbWJMZW1DUWpJcw?oc=5)
 
 ---
 
@@ -514,46 +554,6 @@ Source: [The Times of India](https://news.google.com/rss/articles/CBMizgNBVV95cU
 <span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxNdkVMNW0tTHI5OXQtNjlLblVSWFhjZzBJOWN5SEllaDRQWkhMOU1MSVJydnRmTzVDLTZhelE0VC1tQ2YtU2p1OFpGeXZ0Y0JMaG9CU0FuUkM5NFRCVE02X0tVdlJqNWgwV0NLdlFlRUdVVEpwMVdxVjY4d2FlZkFLbjVYc0R6NGlod1plZkY1emRoN015UkxWZTYxMUktR29INUFQOFVEWXlwVmhnb0pZYm5tbU9EamlHdzM0Mm9wd1ZBeGJiMVRxal9n?oc=5)
-
----
-
-### [Employee with low blood pressure and dizziness at Amazon, Edison NJ - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxPWXgtdU1xZWRsXzd4MFBQakZkWXBuaGRwOXpXZ2R6S21fYXpRLVlFVE5xazB3cnRMdTNBM0pqUEFDTm1ocGpFUUFIY2YwbkVvUHZzMDFfWkZ6Zzg1bGVYdGVMNWJzQXJPMy1wOHZSZmZpcnFSNnJwQ1g4UTdjTldISUtCLUFaLXdPRmU2QzM2XzhyTGJ4bV9oUUlZVng0bjlmOVo1MnF4SWdVT2Z4cFphNTA1Rm8wa0xreGZyOHI1Q2ZqbzRCYk13?oc=5)
-
-2026-12-12 <span class="news-indication-tag">blood pressure</span> <span class="news-indication-tag">low blood pressure</span>
-
-<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxPWXgtdU1xZWRsXzd4MFBQakZkWXBuaGRwOXpXZ2R6S21fYXpRLVlFVE5xazB3cnRMdTNBM0pqUEFDTm1ocGpFUUFIY2YwbkVvUHZzMDFfWkZ6Zzg1bGVYdGVMNWJzQXJPMy1wOHZSZmZpcnFSNnJwQ1g4UTdjTldISUtCLUFaLXdPRmU2QzM2XzhyTGJ4bV9oUUlZVng0bjlmOVo1MnF4SWdVT2Z4cFphNTA1Rm8wa0xreGZyOHI1Q2ZqbzRCYk13?oc=5)
-
----
-
-### [Routine HIV care can also help patients manage high blood pressure - Medical Xpress](https://news.google.com/rss/articles/CBMigAFBVV95cUxPYUpXOTF5OWlzSE0yajhNZlpPY0RucHFIazlnaUpBN0hLT29yb1VOVVdkSldlWmdfSHdHNFFGUmo0a1hVakpLYXlWUW5QTjk5SWUyQy1nYmMzLWpyb1Q4eWlYal9jam1LSS04bnRBVXV2SGtLZEpkbkV4al83SWhXZw?oc=5)
-
-2026-12-12 <span class="news-indication-tag">high blood pressure</span>
-
-<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
-
-Source: [Medical Xpress](https://news.google.com/rss/articles/CBMigAFBVV95cUxPYUpXOTF5OWlzSE0yajhNZlpPY0RucHFIazlnaUpBN0hLT29yb1VOVVdkSldlWmdfSHdHNFFGUmo0a1hVakpLYXlWUW5QTjk5SWUyQy1nYmMzLWpyb1Q4eWlYal9jam1LSS04bnRBVXV2SGtLZEpkbkV4al83SWhXZw?oc=5)
-
----
-
-### [Parkinson’s Disease Linked to Larger Postmeal Blood Pressure Drops](https://news.google.com/rss/articles/CBMilAFBVV95cUxONmZEZ1c3NWt6V3F0MTFGd0tBQ2EwSjNUZHpFYlN5X1c4M3gxbTgySTlRYklzUmcxU3V5OW05VUtNT3c3dXJmUjg0bHNKZ0JtZnIydUZLb21scEh1cEdYMENQall5TjF2MTRVc0lzMXY0dERhV3hsd1FjV2hXSHRaVTRTX1lVZVJ4bTB2SjlFd05DUUVF?oc=5)
-
-2026-12-12 <span class="news-indication-tag">blood pressure</span>
-
-<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilAFBVV95cUxONmZEZ1c3NWt6V3F0MTFGd0tBQ2EwSjNUZHpFYlN5X1c4M3gxbTgySTlRYklzUmcxU3V5OW05VUtNT3c3dXJmUjg0bHNKZ0JtZnIydUZLb21scEh1cEdYMENQall5TjF2MTRVc0lzMXY0dERhV3hsd1FjV2hXSHRaVTRTX1lVZVJ4bTB2SjlFd05DUUVF?oc=5)
-
----
-
-### [Jorge Almirón misses Clausura final press conference after blood pressure drop](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1LMXBvM09BSWRFSkxFM3pvQzl1QUx5MW9Bd2E0Z0NsV3BsamNiQi1BMXdrZFZEem54QmVRNmlmclNoMVg3dlMwT003VXZOb2s?oc=5)
-
-2026-12-12 <span class="news-indication-tag">blood pressure</span>
-
-<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
-
-Source: [懂球帝](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1LMXBvM09BSWRFSkxFM3pvQzl1QUx5MW9Bd2E0Z0NsV3BsamNiQi1BMXdrZFZEem54QmVRNmlmclNoMVg3dlMwT003VXZOb2s?oc=5)
 
 ---
 

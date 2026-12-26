@@ -54,6 +54,16 @@ Source: [Contemporary Pediatrics](https://news.google.com/rss/articles/CBMivAFBV
 
 ---
 
+### [From Insomnia to Fargo: 6 Best Winter Noir Movies of All Time, Ranked](https://news.google.com/rss/articles/CBMieEFVX3lxTE14RXNhdV9PR2VSbThMdnFhQmltOWlWRjdIZ0pLQ2JDSktranliRkNYZ29TdUFKUWxhSW8wQnVWM3c2bllMMFNlYzM5VGNHemZVb1R4YjVpYXVvRlpiRktVRnhWS1JJMkNEOUczejAtLUhyS3FEb2JQZQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">insomnia</span>
+
+<span class="news-basis">Link: “insomnia” → predicted indication “sleep disorder, initiating and maintaining sleep” (L5)</span>
+
+Source: [FandomWire](https://news.google.com/rss/articles/CBMieEFVX3lxTE14RXNhdV9PR2VSbThMdnFhQmltOWlWRjdIZ0pLQ2JDSktranliRkNYZ29TdUFKUWxhSW8wQnVWM3c2bllMMFNlYzM5VGNHemZVb1R4YjVpYXVvRlpiRktVRnhWS1JJMkNEOUczejAtLUhyS3FEb2JQZQ?oc=5)
+
+---
+
 ### [Global experts publish updated consensus statement on ADHD - DD News](https://news.google.com/rss/articles/CBMijAFBVV95cUxNb3puTkpWak9qaUFfZmV1NnlZa0lyczZHTjhzT2F4SW5jWUtGejJsZWJJNVM2MGlITUF4cHR5MUYyMEVTVE4zcVpoSTdVTlczMXQ2c1g3OEtmUkxzV1pBZ1NIaFBLUVk1ZjYySHdiU21ENkxia2Nya3NPVTIzS1kyUXhsd1lLZG5tLXRjTA?oc=5)
 
 2026-12-25 <span class="news-indication-tag">ADHD</span>
@@ -531,16 +541,6 @@ Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMifEFVX3lxTFB
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMiigFBVV95cUxPanlibV9LSTdkc2lqVHZ5WlFjNlFCMk9nclhsRnQ1dHpKd2JOTDhPalpYOWZRTDJPb1VyTW5LLUtzdEdrT1R3ZlVacXAwd0tKcFZlNmZLdnlJbVQwVzRwX29fdGd6bm52eWpoenhvYTRSVFJmZlFrdEx4QTVISHFEUGw4OGVNS0ltS2c?oc=5)
-
----
-
-### [Insomnia Cookies Celebrates National Cookie Day With a New Flavor and It's Only Available for 24 Hours - Parade Magazine](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNHJwN3Z2Y3ZTQ25iWkVfNm9yTlBfNDZWbWpZNXdtazlFRFoxcmprVDNBemx4YmFCckFIUWY0VFh6VlVqQkhZenJSVVVHUlRCUzJQV2N1WGVIckl2cXRtTXk0N0RLb0k4MGc1OXNrb3hSUXlhckMwYjlCVm96blpaMWJUakRVdG1zQzB6VUUyWjZTVkRsck5NX3pXTUFKVENmUVRkVVhxakZHTzJzazY1RG9GejJDRXp0OU5jYXh0UXhHLW8?oc=5)
-
-2026-12-04 <span class="news-indication-tag">insomnia</span>
-
-<span class="news-basis">Link: “insomnia” → predicted indication “sleep disorder, initiating and maintaining sleep” (L5)</span>
-
-Source: [Parade Magazine](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNHJwN3Z2Y3ZTQ25iWkVfNm9yTlBfNDZWbWpZNXdtazlFRFoxcmprVDNBemx4YmFCckFIUWY0VFh6VlVqQkhZenJSVVVHUlRCUzJQV2N1WGVIckl2cXRtTXk0N0RLb0k4MGc1OXNrb3hSUXlhckMwYjlCVm96blpaMWJUakRVdG1zQzB6VUUyWjZTVkRsck5NX3pXTUFKVENmUVRkVVhxakZHTzJzazY1RG9GejJDRXp0OU5jYXh0UXhHLW8?oc=5)
 
 ---
 

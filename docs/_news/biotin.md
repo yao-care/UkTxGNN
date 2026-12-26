@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Biotin?">
-<strong>Biotin</strong> currently has <strong>11 news articles</strong>, with 2 predicted indications.
+<strong>Biotin</strong> currently has <strong>13 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,27 @@ This page combines the AI-predicted indications for Biotin with the latest healt
 <p><a href="{{ '/drugs/biotin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (13)
+
+### [Couple struggles with weight gain and indigestion despite eating small meals](https://news.google.com/rss/articles/CBMickFVX3lxTFA3SUl2RDEyQ2cweXBxSDZDZ29yQ1hNTHlpcXlOeFZXb1pBLVBlUkVqb1hGVWgzTmxxUjVvVE1pUXpKVzVDamF4cUJpZlo4Y29FR21GelE0bWhiRWxIbzJfT0h3TEZ1bVFqcURJNDBtOVlsZw?oc=5)
+
+2026-12-26 <span class="news-indication-tag">indigestion</span>
+
+<span class="news-basis">Link: “indigestion” → predicted indication “dyspepsia” (L5)</span>
+
+Source: [www.famtimes.co.kr](https://news.google.com/rss/articles/CBMickFVX3lxTFA3SUl2RDEyQ2cweXBxSDZDZ29yQ1hNTHlpcXlOeFZXb1pBLVBlUkVqb1hGVWgzTmxxUjVvVE1pUXpKVzVDamF4cUJpZlo4Y29FR21GelE0bWhiRWxIbzJfT0h3TEZ1bVFqcURJNDBtOVlsZw?oc=5)
+
+---
+
+### [K-Celeb Moon Chae Won, Indigestion After Rice Cakes and the Medical Risks of Finger Pricking](https://news.google.com/rss/articles/CBMiigFBVV95cUxPLW5CUUJpWjFsRUVULThROWFRSzJuQXJuSlRFekN3alNwcUFqZFRiNkhNVXdNRDE5WC1vNGdiUW0tUGxma2xtTVg4LUluWFJ2RW1sQU5tOU03a3ZYa1k4YXhwLUpuMEdZaFpUY0RpWkUzd1pSdEc3TURQTFNtRmhtSlVnb3NiSkFNZGc?oc=5)
+
+2026-12-26 <span class="news-indication-tag">indigestion</span>
+
+<span class="news-basis">Link: “indigestion” → predicted indication “dyspepsia” (L5)</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxPLW5CUUJpWjFsRUVULThROWFRSzJuQXJuSlRFekN3alNwcUFqZFRiNkhNVXdNRDE5WC1vNGdiUW0tUGxma2xtTVg4LUluWFJ2RW1sQU5tOU03a3ZYa1k4YXhwLUpuMEdZaFpUY0RpWkUzd1pSdEc3TURQTFNtRmhtSlVnb3NiSkFNZGc?oc=5)
+
+---
 
 ### [Dr Jane Wilcock on how to ease indigestion after Christmas dinner - Lancashire Telegraph](https://news.google.com/rss/articles/CBMinAFBVV95cUxOaEJMck5BUGdGdFRYWGR3d1Q4YTdPbzI5UnRzd3FFQ1N4REVSdjZab0c0Y3duemRxblpweGVtRDFfN2FrOVUyQ01RUkFIcDlSSWVlLUVfYmVRZDFRM0w5dWVReFJxZ3RCWVMybmtZc3hud1NtWHlpaUt3cWJBQXFJaHZHZktwbzhzdVJKUEN5OWdFR1lBVU1HeTBPY1E?oc=5)
 

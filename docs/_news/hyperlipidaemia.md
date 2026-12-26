@@ -3,9 +3,9 @@ layout: default
 title: "cholesterol (hyperlipidaemia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about cholesterol (hyperlipidaemia). 6 articles, 2 related drugs."
+description: "Health news about cholesterol (hyperlipidaemia). 7 articles, 2 related drugs."
 permalink: /news/hyperlipidaemia/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # cholesterol (hyperlipidaemia) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about cholesterol (hyperlipidaemia)?">
-<strong>cholesterol (hyperlipidaemia)</strong> currently has <strong>6 news articles</strong> and 2 related drugs.
+<strong>cholesterol (hyperlipidaemia)</strong> currently has <strong>7 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page brings together the latest health news about “cholesterol” and lis
 </ul>
 </div>
 
-## Related News (6)
+## Related News (7)
 
 ### [Rare LDLR Variants Found in One Woman With Severe Familial Cholesterol Disorder](https://news.google.com/rss/articles/CBMipwFBVV95cUxPczV0ZXpsWDdyY3N0NjFZczZYekpyTmJIbEgxWXF2Ym5SOGtJcmZlemFiX0JQVjFjZlBwNm5faXdqYTJ6T19pNWNrWFk2QXRRX29yZE5HbmFHeUI4Umh4UU0teFlTc05fN2JSWUhKZ05qUEd2Z05rOFRNZ2ZGZm9sQWNBWEk4V3dRRy1wRHFaYmJJOXE5bTNlTS11WkE3c29vZGhzQ1pNVQ?oc=5)
 
@@ -46,6 +46,14 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipwFBVV95cUxPc
 2026-12-23
 
 Source: [springermedicine.com](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYlZKZkpYSlhFdm5yY3gtNWxXZnJmemdiN3FmcENiS1owQmJyRjhVWVZxak5oMU9qM3Q0bzhkeENJbnVuVUZldm8tZUN0NThoNHFMYWNMV3Fza2RaazJyWkdoMnVCbGdTVGNxeW1GV3lEeURLX3kzRjA2UVJnRkZqcF9aRl9VNGxGMEd4NXNva1pjOFVHRkNhbU9NS0pWendISTl6TG9uaDBCUQ?oc=5)
+
+---
+
+### [How Guggul Modulates Lipids Pathways – Z – Guggulosterone And FXR Receptors Antagonism - Planet Ayurveda](https://news.google.com/rss/articles/CBMihwFBVV95cUxPSS1LMnhGREdyVXlBckVmbXRRczlXSEdxSEItTExxQWw0Rkd3TVFqQjdqNE1hYjJiNHdkN2Z4ZGZzbzVfV1h3TjNuSmZoRVlNdUFvQTFmZlZyVTc3OHJVYUh1Qlo5am5qMWNZNUlmVldUWEFiYzBqbGxJMGpNR092b1RxOWNnUTQ?oc=5)
+
+2026-12-21
+
+Source: [Planet Ayurveda](https://news.google.com/rss/articles/CBMihwFBVV95cUxPSS1LMnhGREdyVXlBckVmbXRRczlXSEdxSEItTExxQWw0Rkd3TVFqQjdqNE1hYjJiNHdkN2Z4ZGZzbzVfV1h3TjNuSmZoRVlNdUFvQTFmZlZyVTc3OHJVYUh1Qlo5am5qMWNZNUlmVldUWEFiYzBqbGxJMGpNR092b1RxOWNnUTQ?oc=5)
 
 ---
 

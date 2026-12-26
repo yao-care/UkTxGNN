@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Diphenhydramine?">
-<strong>Diphenhydramine</strong> currently has <strong>31 news articles</strong>, with 1 predicted indications.
+<strong>Diphenhydramine</strong> currently has <strong>32 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Diphenhydramine with the lat
 <p><a href="{{ '/drugs/diphenhydramine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (31)
+## Related News (32)
+
+### [From Insomnia to Fargo: 6 Best Winter Noir Movies of All Time, Ranked](https://news.google.com/rss/articles/CBMieEFVX3lxTE14RXNhdV9PR2VSbThMdnFhQmltOWlWRjdIZ0pLQ2JDSktranliRkNYZ29TdUFKUWxhSW8wQnVWM3c2bllMMFNlYzM5VGNHemZVb1R4YjVpYXVvRlpiRktVRnhWS1JJMkNEOUczejAtLUhyS3FEb2JQZQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">insomnia</span>
+
+<span class="news-basis">Link: “insomnia” → original (approved) indication</span>
+
+Source: [FandomWire](https://news.google.com/rss/articles/CBMieEFVX3lxTE14RXNhdV9PR2VSbThMdnFhQmltOWlWRjdIZ0pLQ2JDSktranliRkNYZ29TdUFKUWxhSW8wQnVWM3c2bllMMFNlYzM5VGNHemZVb1R4YjVpYXVvRlpiRktVRnhWS1JJMkNEOUczejAtLUhyS3FEb2JQZQ?oc=5)
+
+---
 
 ### [Pollen arning for Ireland's asthma and hay fever sufferers](https://news.google.com/rss/articles/CBMilgFBVV95cUxOQkx6emFhalU1dEtUalVablVaeEJibXdmSl9LRzNJVkpRa2NWNFZvVkVtOXdzbWRieEhvUVg5aElXQVNMa3o4U2dBMVZOaEptUmRxaHB4TTZTTU04ckJxVVZpS1VzM1pMamI2dWp0ZVItMVJkZVY5UW1PdXFENjNfeVJ3a1hZRkNubk9qa1lsZlVSdjV3Tmc?oc=5)
 

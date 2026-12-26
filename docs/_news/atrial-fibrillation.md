@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "arrhythmia (atrial fibrillation) News"
+title: "irregular heartbeat (atrial fibrillation) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about arrhythmia (atrial fibrillation). 5 articles, 2 related drugs."
+description: "Health news about irregular heartbeat (atrial fibrillation). 6 articles, 2 related drugs."
 permalink: /news/atrial-fibrillation/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-26
 ---
 
-# arrhythmia (atrial fibrillation) News
+# irregular heartbeat (atrial fibrillation) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about arrhythmia (atrial fibrillation)?">
-<strong>arrhythmia (atrial fibrillation)</strong> currently has <strong>5 news articles</strong> and 2 related drugs.
+<p class="key-answer" data-question="What news is there about irregular heartbeat (atrial fibrillation)?">
+<strong>irregular heartbeat (atrial fibrillation)</strong> currently has <strong>6 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “arrhythmia” and lists the drugs in the UkTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “irregular heartbeat” and lists the drugs in the UkTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “arrhythmia” and list
 </ul>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [Why do some people develop an irregular heartbeat 40 years too early? - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE1KWm1WWWM2cW1LRXpiZ3Q0VkROVmlHVEwxOXhkRjZSak0ya3IxSnlFcVlBN1paN3g1YXJ0d0RJdGdta0JQM2ZIT0dCVEZxWDdiR2VNWndTdEtFdkc2eXhKV3hXV1dTWjFxSmhTNHY0TQ?oc=5)
+
+2026-12-20
+
+Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE1KWm1WWWM2cW1LRXpiZ3Q0VkROVmlHVEwxOXhkRjZSak0ya3IxSnlFcVlBN1paN3g1YXJ0d0RJdGdta0JQM2ZIT0dCVEZxWDdiR2VNWndTdEtFdkc2eXhKV3hXV1dTWjFxSmhTNHY0TQ?oc=5)
+
+---
 
 ### [One-Day Heart Monitoring Found Atrial Fibrillation in 1.4% After Stroke](https://news.google.com/rss/articles/CBMimwFBVV95cUxPNjVjMm9wN1VIeXdaLU9XekZfLW9EY3hDOHlPWFNFMGJZTHZueGgxWTViTXZfWWRwRnlIdW4yOW9TZVo0V0NBQnZXOFBOeGE0ZVRYTzY5enVkRFpCRjRIclVXbW1TSHlRTzRmVm5rMC1nWFRfRDREUjhOaHFnM2Z1SGwzNHBoc0tKdEpucVVlV0VIbDhlMHYzWS1vRQ?oc=5)
 

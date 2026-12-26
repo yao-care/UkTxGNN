@@ -3,7 +3,7 @@ layout: default
 title: "indigestion (dyspepsia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about indigestion (dyspepsia). 9 articles, 1 related drugs."
+description: "Health news about indigestion (dyspepsia). 11 articles, 1 related drugs."
 permalink: /news/dyspepsia/
 last_modified_at: 2026-12-26
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about indigestion (dyspepsia)?">
-<strong>indigestion (dyspepsia)</strong> currently has <strong>9 news articles</strong> and 1 related drugs.
+<strong>indigestion (dyspepsia)</strong> currently has <strong>11 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “indigestion” and lis
 </ul>
 </div>
 
-## Related News (9)
+## Related News (11)
+
+### [Couple struggles with weight gain and indigestion despite eating small meals](https://news.google.com/rss/articles/CBMickFVX3lxTFA3SUl2RDEyQ2cweXBxSDZDZ29yQ1hNTHlpcXlOeFZXb1pBLVBlUkVqb1hGVWgzTmxxUjVvVE1pUXpKVzVDamF4cUJpZlo4Y29FR21GelE0bWhiRWxIbzJfT0h3TEZ1bVFqcURJNDBtOVlsZw?oc=5)
+
+2026-12-26
+
+Source: [www.famtimes.co.kr](https://news.google.com/rss/articles/CBMickFVX3lxTFA3SUl2RDEyQ2cweXBxSDZDZ29yQ1hNTHlpcXlOeFZXb1pBLVBlUkVqb1hGVWgzTmxxUjVvVE1pUXpKVzVDamF4cUJpZlo4Y29FR21GelE0bWhiRWxIbzJfT0h3TEZ1bVFqcURJNDBtOVlsZw?oc=5)
+
+---
+
+### [K-Celeb Moon Chae Won, Indigestion After Rice Cakes and the Medical Risks of Finger Pricking](https://news.google.com/rss/articles/CBMiigFBVV95cUxPLW5CUUJpWjFsRUVULThROWFRSzJuQXJuSlRFekN3alNwcUFqZFRiNkhNVXdNRDE5WC1vNGdiUW0tUGxma2xtTVg4LUluWFJ2RW1sQU5tOU03a3ZYa1k4YXhwLUpuMEdZaFpUY0RpWkUzd1pSdEc3TURQTFNtRmhtSlVnb3NiSkFNZGc?oc=5)
+
+2026-12-26
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxPLW5CUUJpWjFsRUVULThROWFRSzJuQXJuSlRFekN3alNwcUFqZFRiNkhNVXdNRDE5WC1vNGdiUW0tUGxma2xtTVg4LUluWFJ2RW1sQU5tOU03a3ZYa1k4YXhwLUpuMEdZaFpUY0RpWkUzd1pSdEc3TURQTFNtRmhtSlVnb3NiSkFNZGc?oc=5)
+
+---
 
 ### [Dr Jane Wilcock on how to ease indigestion after Christmas dinner - Lancashire Telegraph](https://news.google.com/rss/articles/CBMinAFBVV95cUxOaEJMck5BUGdGdFRYWGR3d1Q4YTdPbzI5UnRzd3FFQ1N4REVSdjZab0c0Y3duemRxblpweGVtRDFfN2FrOVUyQ01RUkFIcDlSSWVlLUVfYmVRZDFRM0w5dWVReFJxZ3RCWVMybmtZc3hud1NtWHlpaUt3cWJBQXFJaHZHZktwbzhzdVJKUEN5OWdFR1lBVU1HeTBPY1E?oc=5)
 

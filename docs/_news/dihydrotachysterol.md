@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dihydrotachysterol. 6 predicted indications."
 permalink: /news/dihydrotachysterol/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-26
 ---
 
 # Dihydrotachysterol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Dihydrotachysterol?">
-<strong>Dihydrotachysterol</strong> currently has <strong>32 news articles</strong>, with 6 predicted indications.
+<strong>Dihydrotachysterol</strong> currently has <strong>37 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,57 @@ This page combines the AI-predicted indications for Dihydrotachysterol with the 
 <p><a href="{{ '/drugs/dihydrotachysterol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (32)
+## Related News (37)
+
+### [Urinary epidermal growth factor as a prognostic biomarker for chronic kidney disease progression: a systematic review and meta-analysis](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNVkJ2b0h0T3F1UDdERzUtak1KYnhfVE4xZERfWHVYMkY0VE1mSDgwZ0pNaHdiRFJYV1dVWmg2azA5RkgtaHlPTmtkWHZNek5TZTE3YkxnM29QX3RFTzRjdFE5UFptV2pJVXVVNnFMaTNyZFdueWg4SzFiMlVBS2FoWkZqQWFDVFd5VnY2N2JHZlJWWDFxT0JRZjBnVFdNUTl4ZldVNlVUOUc1bDlneFljVHR4am5KekZrazd3ZjVicVktT19URExQMXg5LU5uZ3kwTktROXNLcE1SWEczVGJ5S3VULTJVYlFrS2pBVWNvYWU?oc=5)
+
+2026-12-26 <span class="news-indication-tag">kidney disease</span>
+
+<span class="news-basis">Link: “kidney disease” → predicted indication “impaired renal function disease” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNVkJ2b0h0T3F1UDdERzUtak1KYnhfVE4xZERfWHVYMkY0VE1mSDgwZ0pNaHdiRFJYV1dVWmg2azA5RkgtaHlPTmtkWHZNek5TZTE3YkxnM29QX3RFTzRjdFE5UFptV2pJVXVVNnFMaTNyZFdueWg4SzFiMlVBS2FoWkZqQWFDVFd5VnY2N2JHZlJWWDFxT0JRZjBnVFdNUTl4ZldVNlVUOUc1bDlneFljVHR4am5KekZrazd3ZjVicVktT19URExQMXg5LU5uZ3kwTktROXNLcE1SWEczVGJ5S3VULTJVYlFrS2pBVWNvYWU?oc=5)
+
+---
+
+### [Scientists Explore Beetroot Juice Benefits for Pregnant Women With Kidney Disease - Medical Dialogues](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOT2x6Q0RuUjRFejhoNGpiZ3d2TkdaRUcyU3RDWHUxQjk1cnY3Mmw5anpTNVpzMUVEaDBVQXR5SWI1aDJpTVBGUUxOOGc5VjJtRU5qMnZ4LWZZNW1hQ1FGRnZGWHQyeXJ6Ry04YXdWS0NnclVNU296U0ROQm5RM2I5MnhLY19FeHFuYmRndXlENGx6dGJMQjdYQVdpUHJoNlh2dzljYWlpVzg4RVh0SFphcnZEMTllMmZwWFgwWFNFR1ZXT0tibm5hZk5OelJ6cjA3aDVad2xuSS1pbzjSAdsBQVVfeXFMTk9sekNEblI0RXo4aDRqYmd3dk5HWkVHMlN0Q1h1MUI5NXJ2NzJsOWp6UzVaczFFRGgwVUF0eUliNWgyaU1QRlFMTjhnOVYybUVOajJ2eC1mWTVtYUNRRkZ2Rlh0MnlyekctOGF3VktDZ3JVTVNvelNETkJuUTNiOTJ4S2NfRXhxbmJkZ3V5RDRsenRiTEI3WEFXaVByaDZYdnc5Y2FpaVc4OEVYdEhaYXJ2RDE5ZTJmcFhYMFhTRUdWV09LYm5uYWZOTnpSenIwN2g1WndsbkktaW84?oc=5)
+
+2026-12-26 <span class="news-indication-tag">kidney disease</span>
+
+<span class="news-basis">Link: “kidney disease” → predicted indication “impaired renal function disease” (L5)</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOT2x6Q0RuUjRFejhoNGpiZ3d2TkdaRUcyU3RDWHUxQjk1cnY3Mmw5anpTNVpzMUVEaDBVQXR5SWI1aDJpTVBGUUxOOGc5VjJtRU5qMnZ4LWZZNW1hQ1FGRnZGWHQyeXJ6Ry04YXdWS0NnclVNU296U0ROQm5RM2I5MnhLY19FeHFuYmRndXlENGx6dGJMQjdYQVdpUHJoNlh2dzljYWlpVzg4RVh0SFphcnZEMTllMmZwWFgwWFNFR1ZXT0tibm5hZk5OelJ6cjA3aDVad2xuSS1pbzjSAdsBQVVfeXFMTk9sekNEblI0RXo4aDRqYmd3dk5HWkVHMlN0Q1h1MUI5NXJ2NzJsOWp6UzVaczFFRGgwVUF0eUliNWgyaU1QRlFMTjhnOVYybUVOajJ2eC1mWTVtYUNRRkZ2Rlh0MnlyekctOGF3VktDZ3JVTVNvelNETkJuUTNiOTJ4S2NfRXhxbmJkZ3V5RDRsenRiTEI3WEFXaVByaDZYdnc5Y2FpaVc4OEVYdEhaYXJ2RDE5ZTJmcFhYMFhTRUdWV09LYm5uYWZOTnpSenIwN2g1WndsbkktaW84?oc=5)
+
+---
+
+### [Strict Protein Restriction May Worsen Outcomes in Chronic Kidney Disease, Suggests Study - Medical Dialogues](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNSi1peVpKVk1Ud1l0TlNRSXA3WTRMVUVCdDZsQ3A1ZG12b1F2RXlXc25nM092UDJPQU8zSEFoYzVtQUZibkVmSkp4REtmUDgyMGtMN1NCaFdwb1hFbUl0SUxINTg5Z1BfaTZHenBoY1dpYmo5VVF3T2hkUlkzZFpZbDl6WkVpUlFjVkhIUnN2WjI2a0JMSFY2cTVMWWgzT0RLSzlmdVgyeHlnYXVtc0FvS2p1SGUwQVhJNlJHalB4M05mOUFNdWlVZmhJMkdrRVpkUWxPNdIB2gFBVV95cUxOZTA1RG5DRThvMml1WXVNRlhrTnRzaTd4X3IyMEJEaS05OXYxSUdtU25GVUhXdjRNeDFMWWx0LV9neVV4YzB3TUhIbEgzTlJIbFBjQm9QakdJRHM0Q25VZjVFa0Y4cnFOem1wRkhfem5uTFdwbjdEMXdoZnJISUY3cHA3TlZGWTFvOVRTcjR0bjdzYk5CRHlFbWJHSUotMjlsWWRqWWxmTk1KVzhvVGFqTlJCRHZtR3padWw3TmlVQTNsdXZGcS1lSjFEU2cycHpfYm8xamYwSFNYZw?oc=5)
+
+2026-12-26 <span class="news-indication-tag">kidney disease</span>
+
+<span class="news-basis">Link: “kidney disease” → predicted indication “impaired renal function disease” (L5)</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNSi1peVpKVk1Ud1l0TlNRSXA3WTRMVUVCdDZsQ3A1ZG12b1F2RXlXc25nM092UDJPQU8zSEFoYzVtQUZibkVmSkp4REtmUDgyMGtMN1NCaFdwb1hFbUl0SUxINTg5Z1BfaTZHenBoY1dpYmo5VVF3T2hkUlkzZFpZbDl6WkVpUlFjVkhIUnN2WjI2a0JMSFY2cTVMWWgzT0RLSzlmdVgyeHlnYXVtc0FvS2p1SGUwQVhJNlJHalB4M05mOUFNdWlVZmhJMkdrRVpkUWxPNdIB2gFBVV95cUxOZTA1RG5DRThvMml1WXVNRlhrTnRzaTd4X3IyMEJEaS05OXYxSUdtU25GVUhXdjRNeDFMWWx0LV9neVV4YzB3TUhIbEgzTlJIbFBjQm9QakdJRHM0Q25VZjVFa0Y4cnFOem1wRkhfem5uTFdwbjdEMXdoZnJISUY3cHA3TlZGWTFvOVRTcjR0bjdzYk5CRHlFbWJHSUotMjlsWWRqWWxmTk1KVzhvVGFqTlJCRHZtR3padWw3TmlVQTNsdXZGcS1lSjFEU2cycHpfYm8xamYwSFNYZw?oc=5)
+
+---
+
+### [Community support helps four patients with end-stage kidney disease](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMGRReHlhNFpfSjhzVHM4Zm9VMGJOdktXbW5OUWRyeE5NOF94NUc5MGdGTTRaSlN6VnE3QmNoOVRSb0ZzMExtV29SOGF5X0twdUtkUXFIR2VZaXllYXl2T2xpdGgzdC1tSThDX0NVVGJ3bVdxUXJ4Wnp3OHo4TlNUaFd2ZzRVY0djRFhxRXVrTVljcHJsYldUWkg3VkYtRTJOSk91cEZKRTl4WVhyQXU5N1hkYTh3M1M0WTV3bDM2NV9tUXh5am8tTg?oc=5)
+
+2026-12-25 <span class="news-indication-tag">kidney disease</span>
+
+<span class="news-basis">Link: “kidney disease” → predicted indication “impaired renal function disease” (L5)</span>
+
+Source: [DTiNews](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMGRReHlhNFpfSjhzVHM4Zm9VMGJOdktXbW5OUWRyeE5NOF94NUc5MGdGTTRaSlN6VnE3QmNoOVRSb0ZzMExtV29SOGF5X0twdUtkUXFIR2VZaXllYXl2T2xpdGgzdC1tSThDX0NVVGJ3bVdxUXJ4Wnp3OHo4TlNUaFd2ZzRVY0djRFhxRXVrTVljcHJsYldUWkg3VkYtRTJOSk91cEZKRTl4WVhyQXU5N1hkYTh3M1M0WTV3bDM2NV9tUXh5am8tTg?oc=5)
+
+---
+
+### [Urban hubs lead Assam’s kidney disease tally; hill districts lag - The Times of India](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUTllengtaTU4dWRVMy1sNW9lY3lJUGZMUThSZUoyX2hHY1ZzNExES2hrMmxjT2Q1aUVYZk93Q3RGSmwzMDVWR2ZrZ21qVC1Lb0d2endBVTAyS2NVMDhJRjBFU19hMUJZc0lwTFg0UGJQNjhBUGpwNlVnTHlfczAtVVpYTDhQTEsydnhfNFhPeUVvUkNuUVZQc3U4YldNTWpoVjdUeVVXSWJ2d19UUUlOelh0V19GeW01dnYyNXZKVzFfOWZqMVoyM1U4UG5KZDVBMGJEV9IB2gFBVV95cUxOUk1tQWVHN2RfYzlWWTFZRjJKbTVmdkJaTlhERndMdnVDSjB5aTNyMUh3dHBVZlZBSHl5WE1iaEpEdnhNdGNuRTRhLTFfR2ZzUW81dzFrSlNXQTBHQk02VDFXRW9fTHZNVU9SVnFtYVo4SFlyM0t4M0s1SkJnTGE2WDZhWjNqWm5BVGExZXF5eWFpRHhjdWNBTUtIS1B1WkhRb0xTWkRrQ19zYzFLWXhrSDdfV2ZfWmFBN3BYeWxaVTM1Y1BNS3VLWnBZUENTX3BvaHNteGtjUVVmQQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">kidney disease</span>
+
+<span class="news-basis">Link: “kidney disease” → predicted indication “impaired renal function disease” (L5)</span>
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUTllengtaTU4dWRVMy1sNW9lY3lJUGZMUThSZUoyX2hHY1ZzNExES2hrMmxjT2Q1aUVYZk93Q3RGSmwzMDVWR2ZrZ21qVC1Lb0d2endBVTAyS2NVMDhJRjBFU19hMUJZc0lwTFg0UGJQNjhBUGpwNlVnTHlfczAtVVpYTDhQTEsydnhfNFhPeUVvUkNuUVZQc3U4YldNTWpoVjdUeVVXSWJ2d19UUUlOelh0V19GeW01dnYyNXZKVzFfOWZqMVoyM1U4UG5KZDVBMGJEV9IB2gFBVV95cUxOUk1tQWVHN2RfYzlWWTFZRjJKbTVmdkJaTlhERndMdnVDSjB5aTNyMUh3dHBVZlZBSHl5WE1iaEpEdnhNdGNuRTRhLTFfR2ZzUW81dzFrSlNXQTBHQk02VDFXRW9fTHZNVU9SVnFtYVo4SFlyM0t4M0s1SkJnTGE2WDZhWjNqWm5BVGExZXF5eWFpRHhjdWNBTUtIS1B1WkhRb0xTWkRrQ19zYzFLWXhrSDdfV2ZfWmFBN3BYeWxaVTM1Y1BNS3VLWnBZUENTX3BvaHNteGtjUVVmQQ?oc=5)
+
+---
 
 ### [Diabetic Kidney Disease Is Not One Disease: South Korean Team Proposes Four-Step Precision Model](https://news.google.com/rss/articles/CBMigAFBVV95cUxNWFk4dkxjTkRFb2hPTE1hMnoyXzJ0d3AzNzZlMHRGWF96dU9KZGNPeXBkMlhHMkltU0xIUkVIWjBPTEJIa2FyX2hOV1I4OURxUWhHb0FJQzVnNmZTay1Xb2hwTWxJVzhfNjlHOHNxbkVRdlVQajdmZnRfcVdsekNLbg?oc=5)
 
