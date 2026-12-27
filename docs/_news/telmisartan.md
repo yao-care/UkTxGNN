@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Telmisartan. 9 predicted indications."
 permalink: /news/telmisartan/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Telmisartan News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Telmisartan?">
-<strong>Telmisartan</strong> currently has <strong>24 news articles</strong>, with 9 predicted indications.
+<strong>Telmisartan</strong> currently has <strong>25 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Telmisartan with the latest 
 <p><a href="{{ '/drugs/telmisartan/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (24)
+## Related News (25)
+
+### [Straining on the Toilet Raises Brain Bleed Risk 37.6 Times for an Hour - Seoul Economic Daily](https://news.google.com/rss/articles/CBMioAFBVV95cUxOaDh3LWQyLWtmYzIwQjYteDFqUmRfVWdranBwZWlSTWpCclVkRVEzZ0lUYkxJYi02UXItU1ZaTU9jU0VnLS1IZXZ2SkwwazJwU0V1am41REZIQzE1Y0hQWXBhZGN5bFJYa1hOa2xMNFpFQkM2WjZXa1hrdEp1bUtYM292cW9OY0U3Y2pBQ0dCdFVnVU5ZczNFNmpEUFM3Wm1n?oc=5)
+
+2026-12-27 <span class="news-indication-tag">brain bleed</span>
+
+<span class="news-basis">Link: “brain bleed” → predicted indication “intracerebral hemorrhage” (L5)</span>
+
+Source: [Seoul Economic Daily](https://news.google.com/rss/articles/CBMioAFBVV95cUxOaDh3LWQyLWtmYzIwQjYteDFqUmRfVWdranBwZWlSTWpCclVkRVEzZ0lUYkxJYi02UXItU1ZaTU9jU0VnLS1IZXZ2SkwwazJwU0V1am41REZIQzE1Y0hQWXBhZGN5bFJYa1hOa2xMNFpFQkM2WjZXa1hrdEp1bUtYM292cW9OY0U3Y2pBQ0dCdFVnVU5ZczNFNmpEUFM3Wm1n?oc=5)
+
+---
 
 ### [Utilising Direct Oral Anticoagulant (DOAC) Plasma Concentration to Inform the Management of Breakthrough Cardioembolic Ischaemic Stroke](https://news.google.com/rss/articles/CBMiggJBVV95cUxQRUJodS1TdTBFeW5yay1jS0djZDVNWmN3bW1Ua3Q1RHFmRUVsNnctSzEyXzFoWEZINXU0c0poRFo1Z05JbW0xZzU0MXF3M2lqWlF4Ri1JTjhzWDNJTzJ1NDMzLWk4NnVkdEM3akR2bG9uUjFLTDVmSmhzU1dNYzdhUlBRQUNHU1pGR1NibEFxU2dXc0V1Q3ZUN1Z4eDY5SERXbGhLUWpFOXpjX3A2Tzlkdnd3eWxYb2pHU21nem1KMFYyNElkOUFXcVlxUmlyX3lwZkkyRnZYQi1NOGhSU3BSQ3dOZkFYV1NJSHpHdThuOG02LURZTTF6bzlydkY1TkprOHc?oc=5)
 

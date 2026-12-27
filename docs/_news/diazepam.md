@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Diazepam. 10 predicted indications."
 permalink: /news/diazepam/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Diazepam News
@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Diazepam with the latest hea
 
 ## Related News (50)
 
+### [Arabic Insomnia Scale Shows Reliability in Jordanian Heart Failure Study](https://news.google.com/rss/articles/CBMingFBVV95cUxQSm1QZ0JUSDZOWk9iSGs3dVBrOUVuUDB3dXpaaGpFQnFvNFZkV1dMT3lWRXpiMVRXak5iaGxLaHpUZzJIcFBDVEh3ODZCdXBVek9STHEyUnA3S0FtXzJKUktueFN6QjFNVkNXbmhWUWpmTDNGNXVOT2U3S1Z3V25GQUhVZUs5eElSWEFkX1VHczdWaDBNX2VQX3hQOWxKUQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">heart failure</span> <span class="news-indication-tag">insomnia</span>
+
+<span class="news-basis">Link: “insomnia” → predicted indication “sleep disorder, initiating and maintaining sleep” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxQSm1QZ0JUSDZOWk9iSGs3dVBrOUVuUDB3dXpaaGpFQnFvNFZkV1dMT3lWRXpiMVRXak5iaGxLaHpUZzJIcFBDVEh3ODZCdXBVek9STHEyUnA3S0FtXzJKUktueFN6QjFNVkNXbmhWUWpmTDNGNXVOT2U3S1Z3V25GQUhVZUs5eElSWEFkX1VHczdWaDBNX2VQX3hQOWxKUQ?oc=5)
+
+---
+
 ### [Journal Club: Noninvasive brain stimulation might be useful for treating ADHD - Contemporary Pediatrics](https://news.google.com/rss/articles/CBMivAFBVV95cUxNSGJnb2JJYkJRTDk3YlZHY3ZsWkJYbUs4QkpmSXB5eHBDR2dIRmV6blAzUnNyeFZ3ektEZko1azF1dTdlU0RiWEU4amlpeDV2ZVd6cUxuMjVUTFJWdG5PcThwcEJRcnFtNmZqRkVRX3lzR0thVWREZlZ6ODA2RWc4YWNGUGFQYno4VW4waW1ydUtaRkJ3c19zRnhGdW55UWNUM2dTSXprTTMwMUJhMzhERk9qN1RLUnJPdm9hWg?oc=5)
 
 2026-12-25 <span class="news-indication-tag">ADHD</span>
@@ -54,13 +64,13 @@ Source: [Contemporary Pediatrics](https://news.google.com/rss/articles/CBMivAFBV
 
 ---
 
-### [From Insomnia to Fargo: 6 Best Winter Noir Movies of All Time, Ranked](https://news.google.com/rss/articles/CBMieEFVX3lxTE14RXNhdV9PR2VSbThMdnFhQmltOWlWRjdIZ0pLQ2JDSktranliRkNYZ29TdUFKUWxhSW8wQnVWM3c2bllMMFNlYzM5VGNHemZVb1R4YjVpYXVvRlpiRktVRnhWS1JJMkNEOUczejAtLUhyS3FEb2JQZQ?oc=5)
+### [From Insomnia to Fargo: 6 Best Winter Noir Movies of All Time, Ranked](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE51eUlGanpJZUNqR2xDaVVGbTJGSFZxenlpMGhoTkNScm81T3Q0M2t2VEpraE52eWt5am1UMkhmS3dnb2FhZ3o3cDJoYVBxQ1VFcXBmTWRjd2RqYmdFOW9sc0wtLWxwNnc?oc=5)
 
 2026-12-25 <span class="news-indication-tag">insomnia</span>
 
 <span class="news-basis">Link: “insomnia” → predicted indication “sleep disorder, initiating and maintaining sleep” (L5)</span>
 
-Source: [FandomWire](https://news.google.com/rss/articles/CBMieEFVX3lxTE14RXNhdV9PR2VSbThMdnFhQmltOWlWRjdIZ0pLQ2JDSktranliRkNYZ29TdUFKUWxhSW8wQnVWM3c2bllMMFNlYzM5VGNHemZVb1R4YjVpYXVvRlpiRktVRnhWS1JJMkNEOUczejAtLUhyS3FEb2JQZQ?oc=5)
+Source: [IMDb](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE51eUlGanpJZUNqR2xDaVVGbTJGSFZxenlpMGhoTkNScm81T3Q0M2t2VEpraE52eWt5am1UMkhmS3dnb2FhZ3o3cDJoYVBxQ1VFcXBmTWRjd2RqYmdFOW9sc0wtLWxwNnc?oc=5) · [FandomWire](https://news.google.com/rss/articles/CBMieEFVX3lxTE14RXNhdV9PR2VSbThMdnFhQmltOWlWRjdIZ0pLQ2JDSktranliRkNYZ29TdUFKUWxhSW8wQnVWM3c2bllMMFNlYzM5VGNHemZVb1R4YjVpYXVvRlpiRktVRnhWS1JJMkNEOUczejAtLUhyS3FEb2JQZQ?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Source: [Drug Topics](https://news.google.com/rss/articles/CBMihgFBVV95cUxOanR0N
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMifEFVX3lxTFBwbU1Za2g5YTFfY21ULUZPTWVzeVl2eUV2a0xIN2lmcmdmaTFjaG5DaWhHd2xvMHBrajdfam9PLVAxMzJZSWxNQzFucnhja3ZiQ29pWlVJeWlxQlNjWkE0b0tfeHZ4clQtNlJ0NE1pOVhGU294cWJyb09RLWo?oc=5)
-
----
-
-### [Beyond Stimulants for ADHD: Orexin Agonists - Psychiatric Times](https://news.google.com/rss/articles/CBMiigFBVV95cUxPanlibV9LSTdkc2lqVHZ5WlFjNlFCMk9nclhsRnQ1dHpKd2JOTDhPalpYOWZRTDJPb1VyTW5LLUtzdEdrT1R3ZlVacXAwd0tKcFZlNmZLdnlJbVQwVzRwX29fdGd6bm52eWpoenhvYTRSVFJmZlFrdEx4QTVISHFEUGw4OGVNS0ltS2c?oc=5)
-
-2026-12-05 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMiigFBVV95cUxPanlibV9LSTdkc2lqVHZ5WlFjNlFCMk9nclhsRnQ1dHpKd2JOTDhPalpYOWZRTDJPb1VyTW5LLUtzdEdrT1R3ZlVacXAwd0tKcFZlNmZLdnlJbVQwVzRwX29fdGd6bm52eWpoenhvYTRSVFJmZlFrdEx4QTVISHFEUGw4OGVNS0ltS2c?oc=5)
 
 ---
 

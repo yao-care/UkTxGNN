@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Daptomycin. 9 predicted indications."
 permalink: /news/daptomycin/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Daptomycin News
@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Daptomycin with the latest h
 <ul>
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (9)</strong>:<ul>
-<li class="indication-matched">osteoarthritis<span class="indication-tag">📰 osteoarthritis</span></li>
+<li class="indication-matched">osteoarthritis<span class="indication-tag">📰 arthritis</span></li>
 <li class="indication-matched">rheumatoid arthritis<span class="indication-tag">📰 rheumatoid arthritis</span></li>
 <li class="indication-matched">gout<span class="indication-tag">📰 gout</span></li>
 <li>pseudoachondroplasia</li>
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Daptomycin with the latest h
 </div>
 
 ## Related News (50)
+
+### [Regenerative Therapies for Canine Osteoarthritis](https://news.google.com/rss/articles/CBMikgFBVV95cUxQQTR2WktaZHNTMHYwaks2c2M4V0VUTFdlUEswLTFYTGh5ZUJPX3VWR2Z1dV95dGV2czA3MjJLLTVsMnkzYk9Bc1MtUUowSXFGU3Z2T2hLSVdIMmVTMHN1QmV2OGJwa1BMNXVEbVRhREVGTGN0dm9MQnNLMmZILThjWU1DUklUTnVsbUNraDRCNmEzUQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [AOL.com](https://news.google.com/rss/articles/CBMikgFBVV95cUxQQTR2WktaZHNTMHYwaks2c2M4V0VUTFdlUEswLTFYTGh5ZUJPX3VWR2Z1dV95dGV2czA3MjJLLTVsMnkzYk9Bc1MtUUowSXFGU3Z2T2hLSVdIMmVTMHN1QmV2OGJwa1BMNXVEbVRhREVGTGN0dm9MQnNLMmZILThjWU1DUklUTnVsbUNraDRCNmEzUQ?oc=5)
+
+---
 
 ### [Disease Activity and Treatment Discontinuation According to Biologic Class in Rheumatoid Arthritis: A Cross-Sectional Study From a Moroccan Tertiary Center](https://news.google.com/rss/articles/CBMingJBVV95cUxOeVpaUE8yQS0zeW83UEFqNl9wWVBwbVhvT1dwczUxclN3TTgwSUZyQWJ1VDBqdS1CTzc1a0FLdHpERWRNMWNFNmhKczlxeVNSaG15aE5TaXJTVHY3dEYwNGJQSEw0bU5ZUWM4Wm9nT0NrVXlCVkFld3Nvcjk4X0ZNVkxLaDBiRm9NWlBDM2hyRWtxQnpTcDY3NDVkZkduM0VkMm1HQ0hvc3BHUVVlbXFDVDhuSWdSYTBhV180VllHRnhBUVdvVmthWUMzeXR1d3UzcHBLUE1lM0pobUc3M0ViYWN3WUh5YXV2V3lNTnMxMlpqOWdjdnhKV3BjQWNnbW1QcnBBZlYwVmdnekk5SkFIaGVneGowNDN2UV9CN1Zn?oc=5)
 
@@ -530,16 +540,6 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMilwFBVV95cUxOeWdhbE
 <span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
 
 Source: [Reuters](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQMm1nYUF6aWk3ZDNtbm9SZHRscGFiODc3TmpoRU16WUFxQ3NxM0hPU1Z5eEJfRFJ3cjRocGRJWXF6eGlUTmZOQmRZQzZEb2hiQW03R3ZINDNMVnNIZ0NYUndtUHpQRUJoelJ1bmNMX3RwYmR0aDI4RW0wVlIxRHlhYWlNcDlPWXBWdzlMNkZoNDNUTG1vRWZnVFAtOGpSTDNsUG1STnZkUE9jVnBxeHpNM2k2MFd5RkExLVNHU2o4aHFqVndscHNtbzhlZXhHRWVnMzZSUWpJNGZwMUFGY2ZRdTBVMU1RS0U?oc=5)
-
----
-
-### [Diacerein failed to relieve symptoms in major osteoarthritis trial](https://news.google.com/rss/articles/CBMiugFBVV95cUxOR2g5ZzlwTzJ0cUlIVklDNWplSzBKaGpoanlyRlVJanRVWnc3alVlQWpLZmFfRHUxQUFtWGxMN2ZDVlpJUGZKUkN2aS1uTmZFVDdSdEdBMVFiWWZYSGFMendoY2E1S3haSWFhQkVrU3piS0tzMDBrZUF2MXlTaHlXVnJGRkVjcXRUcF9kRDRud1g4am1wN2wxZElXbEg4UTgwVzhJLXRoanl3RWg3YkRJbGNzdFh0MTBtdHc?oc=5)
-
-2026-12-14 <span class="news-indication-tag">osteoarthritis</span>
-
-<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [UA.NEWS](https://news.google.com/rss/articles/CBMiugFBVV95cUxOR2g5ZzlwTzJ0cUlIVklDNWplSzBKaGpoanlyRlVJanRVWnc3alVlQWpLZmFfRHUxQUFtWGxMN2ZDVlpJUGZKUkN2aS1uTmZFVDdSdEdBMVFiWWZYSGFMendoY2E1S3haSWFhQkVrU3piS0tzMDBrZUF2MXlTaHlXVnJGRkVjcXRUcF9kRDRud1g4am1wN2wxZElXbEg4UTgwVzhJLXRoanl3RWg3YkRJbGNzdFh0MTBtdHc?oc=5)
 
 ---
 

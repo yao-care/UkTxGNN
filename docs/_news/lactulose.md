@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lactulose. 8 predicted indications."
 permalink: /news/lactulose/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Lactulose News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Lactulose?">
-<strong>Lactulose</strong> currently has <strong>44 news articles</strong>, with 8 predicted indications.
+<strong>Lactulose</strong> currently has <strong>47 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ This page combines the AI-predicted indications for Lactulose with the latest he
 <p><a href="{{ '/drugs/lactulose/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (44)
+## Related News (47)
 
 ### [Foods That Cause Kidney Stones: Avoid Spinach, Chocolate & Soda](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVW8tcEZLMEduYmkxenY5R1ZjQ3Q3OGNTMWJXeVh0VGZ3TklNemlGdlJQTFhSQW5VektVSGFkR09mV3lsbW41bW5LMVlHdVBFOGJQVTJJZTQ5bU1EQVhsUjMzN3Y2TDdMcHhLSGJEbEVmWWNnR18ybjA5dDhRLVJmLXY4S0M3eHVEVFJtTnhHMGpVVUdUcHFaREUwWGdFMzV1Q1NYaHF0bXVsZw?oc=5)
 
@@ -82,6 +82,16 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 
 ---
 
+### [Ambulance transfers man with kidney stone to another facility, Winona MN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdG5xRGF4OUVFbEdIbThSMGlmd3g1WnRDYXEyU2tvX1NFNHNSRW5CbnF2LUtUbzdvWW1Gd2Y2MFF1aGlRc2Mydm1pbFNFVU9BUWRUeE1sbHFIMEIxUVcxQW9mSDhPRzNJdHFWWV9yWmVHZ0tPWnFZWnhrRjJQSFFrd095TXVha3l6bjYtOXRhek54V2dFa3FXV2FoYUloLWpjQWMwRHZSaklSQ19sd0gwUVA3c0F5Ql9Bb1M5djVoOWQ0V0hJdjdOSw?oc=5)
+
+2026-12-25 <span class="news-indication-tag">kidney stone</span>
+
+<span class="news-basis">Link: “kidney stone” → predicted indication “nephrolithiasis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdG5xRGF4OUVFbEdIbThSMGlmd3g1WnRDYXEyU2tvX1NFNHNSRW5CbnF2LUtUbzdvWW1Gd2Y2MFF1aGlRc2Mydm1pbFNFVU9BUWRUeE1sbHFIMEIxUVcxQW9mSDhPRzNJdHFWWV9yWmVHZ0tPWnFZWnhrRjJQSFFrd095TXVha3l6bjYtOXRhek54V2dFa3FXV2FoYUloLWpjQWMwRHZSaklSQ19sd0gwUVA3c0F5Ql9Bb1M5djVoOWQ0V0hJdjdOSw?oc=5)
+
+---
+
 ### [68-year-old man treated for kidney stone pain, Minneapolis MN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivwFBVV95cUxNRDFpLVctdVExOGgzSkZ2NHZWaXhDNGJwWG9nS2haaWJXRDlMWnVxbWFFTUJXT29HT1FPNmFTZHl5dVc2T04xVVBOWXpNLUMyRXU3c3NLUmtfRWFkN2Z2dldOOHYzWWQ0X19FcVBuakgtVzJDSHUxS1VGNGgwQ3dZMHVDa3hjeXh6X3RVQ1FndDYtZWQySmUyTHI0UzVuNlJCV3RmaFcxVXFBNk4tYUNfVHlCc1RGdzIxWUpGazZndw?oc=5)
 
 2026-12-25 <span class="news-indication-tag">kidney stone</span>
@@ -89,6 +99,16 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “kidney stone” → predicted indication “nephrolithiasis” (L5)</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivwFBVV95cUxNRDFpLVctdVExOGgzSkZ2NHZWaXhDNGJwWG9nS2haaWJXRDlMWnVxbWFFTUJXT29HT1FPNmFTZHl5dVc2T04xVVBOWXpNLUMyRXU3c3NLUmtfRWFkN2Z2dldOOHYzWWQ0X19FcVBuakgtVzJDSHUxS1VGNGgwQ3dZMHVDa3hjeXh6X3RVQ1FndDYtZWQySmUyTHI0UzVuNlJCV3RmaFcxVXFBNk4tYUNfVHlCc1RGdzIxWUpGazZndw?oc=5)
+
+---
+
+### [61-year-old woman with back pain possibly from kidney stone, Carterville IL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxOX250TUdJY1lIMVduQVlaM25yNGNDU0lEbGVxeTVkYnlRR0ZpZ1c0Ym95YjRKOVBCTzNadENqaTZhZHJQTDZCSktYVVVTbEZHY2dCTGRBSlJIXy01eXg5bThncmxMeFY4N21WOWp1ektCbk9Ob0lzQTBDa3lhVExyYS1sZ2pKMHZSX0d6RVhNNVRadi1rWWdDRjROQUdvLWRpZzh3QTRZU1NqZUVmU3JpcWZkR2REV20zRXFMX1NodXAxMFNVTmRSbVBLOVM?oc=5)
+
+2026-12-23 <span class="news-indication-tag">kidney stone</span>
+
+<span class="news-basis">Link: “kidney stone” → predicted indication “nephrolithiasis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxOX250TUdJY1lIMVduQVlaM25yNGNDU0lEbGVxeTVkYnlRR0ZpZ1c0Ym95YjRKOVBCTzNadENqaTZhZHJQTDZCSktYVVVTbEZHY2dCTGRBSlJIXy01eXg5bThncmxMeFY4N21WOWp1ektCbk9Ob0lzQTBDa3lhVExyYS1sZ2pKMHZSX0d6RVhNNVRadi1rWWdDRjROQUdvLWRpZzh3QTRZU1NqZUVmU3JpcWZkR2REV20zRXFMX1NodXAxMFNVTmRSbVBLOVM?oc=5)
 
 ---
 
@@ -119,6 +139,16 @@ Source: [Chosunbiz](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPU2xXRUt
 <span class="news-basis">Link: “kidney stones” → predicted indication “nephrolithiasis” (L5)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTVpGTE5JSTE3MTNmM0dtUDhuXzN1YlVTbUpXVVkwamRwSF9yWVBsd2Rjc0RvVi1rdXJybU5KbHdPNFpRUDExQXpiVlA2clRfQ2tiajlDNVByRHEwNWV5NklqOENVUnBEVUQ2Z3pQUl9yZWNvMU9wUklNdFlIRDd2R3NYTkowTGY4SVF6VTI5X1dJdWU0TDdiNktBZVVyQTlYenM4S1czS0E?oc=5)
+
+---
+
+### [A Kidney Stone Trial Analysis of 1,461 Adults Found Raising Urine Output by About 470 mL a Day With Extra Fluids Went With Lower Odds of Another Stone - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivAJBVV95cUxQWllMcmJLdkxfTlhHejZaZzFZNldaalVnQjJmdUJlcWhhV3kzVXZhN1hlbnJpSXhha25aSXNGR0wzSzRnMkRtRzRCTWVVTEZpT1NGZ3hiSDdaaTB4S0tfLXFkdHRfMlJrcndBbkNXMUtQRkZBZXpHZEVFMm9WNWp5MkNNVHpHQ2VlckRMVGpaVzM1MXE3bGNOTFJFblI4UDdmUnJJaGpQWTFEQWlBZkdPUS1KV1RPQnhWQWZpZmx2N1ExNDY2bXJqZVFGbU9pZi1UMlJxUEFvM2hiTnR5X2tONUFNcHlCbXpIbWpjcFlLSTUxdnR4aFJxc2s2U2hRRjJzenM2d1NoNDFlSXdRSW1keVdzWU5xVktPSWltcnY0XzROQkpWXzZPdFZ4NXphY2FhNnNMZGdNNkdta250?oc=5)
+
+2026-12-22 <span class="news-indication-tag">kidney stone</span>
+
+<span class="news-basis">Link: “kidney stone” → predicted indication “nephrolithiasis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivAJBVV95cUxQWllMcmJLdkxfTlhHejZaZzFZNldaalVnQjJmdUJlcWhhV3kzVXZhN1hlbnJpSXhha25aSXNGR0wzSzRnMkRtRzRCTWVVTEZpT1NGZ3hiSDdaaTB4S0tfLXFkdHRfMlJrcndBbkNXMUtQRkZBZXpHZEVFMm9WNWp5MkNNVHpHQ2VlckRMVGpaVzM1MXE3bGNOTFJFblI4UDdmUnJJaGpQWTFEQWlBZkdPUS1KV1RPQnhWQWZpZmx2N1ExNDY2bXJqZVFGbU9pZi1UMlJxUEFvM2hiTnR5X2tONUFNcHlCbXpIbWpjcFlLSTUxdnR4aFJxc2s2U2hRRjJzenM2d1NoNDFlSXdRSW1keVdzWU5xVktPSWltcnY0XzROQkpWXzZPdFZ4NXphY2FhNnNMZGdNNkdta250?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Bumetanide. 1 predicted indications."
 permalink: /news/bumetanide/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-27
 ---
 
 # Bumetanide News
@@ -34,6 +34,16 @@ This page combines the AI-predicted indications for Bumetanide with the latest h
 </div>
 
 ## Related News (21)
+
+### [Arabic Insomnia Scale Shows Reliability in Jordanian Heart Failure Study](https://news.google.com/rss/articles/CBMingFBVV95cUxQSm1QZ0JUSDZOWk9iSGs3dVBrOUVuUDB3dXpaaGpFQnFvNFZkV1dMT3lWRXpiMVRXak5iaGxLaHpUZzJIcFBDVEh3ODZCdXBVek9STHEyUnA3S0FtXzJKUktueFN6QjFNVkNXbmhWUWpmTDNGNXVOT2U3S1Z3V25GQUhVZUs5eElSWEFkX1VHczdWaDBNX2VQX3hQOWxKUQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">heart failure</span> <span class="news-indication-tag">insomnia</span>
+
+<span class="news-basis">Link: “heart failure” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxQSm1QZ0JUSDZOWk9iSGs3dVBrOUVuUDB3dXpaaGpFQnFvNFZkV1dMT3lWRXpiMVRXak5iaGxLaHpUZzJIcFBDVEh3ODZCdXBVek9STHEyUnA3S0FtXzJKUktueFN6QjFNVkNXbmhWUWpmTDNGNXVOT2U3S1Z3V25GQUhVZUs5eElSWEFkX1VHczdWaDBNX2VQX3hQOWxKUQ?oc=5)
+
+---
 
 ### [Elderly man with heart failure unable to walk, Brookings SD - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitwFBVV95cUxPSjFrU1gteHRScDJIeC1BSmR3RFhmOE1jTkh6TmExcU1QYjUxSm9wQm5XLVpyd012RjdpNmRrbVNRaU9Pc3NlZGhFeHFCakduYjFURWE4R1pidlV1eEpXRzdYdXAwN3dYNVF3VGFRODN6RnpzRkVoT1BjVVpSMlA5cFhDMGVqbEtWSzNaNDFYZnMtZlRkc2RwRkh6dWhYX1l6RWViWWFvS2htcnRGS3Z3dTdDQkxURmc?oc=5)
 
@@ -232,16 +242,6 @@ Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9BMER
 <span class="news-basis">Link: “heart failure” → original (approved) indication</span>
 
 Source: [BBC](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9yM1lxZHNZWDJYWkQ1cjVXajVfZlk1NGJFbjRuMVljQlBvM2hpbXlWWTc1bFc5Uy12ZmNXbEhSTU41aGFSXzZrSnNRcFdadkMzX2Y4SDVvbS1lT0Fkamc?oc=5)
-
----
-
-### [Post-Infarction Heart Failure Risk in Women Reflects Clustered Metabolic Risk Factors](https://news.google.com/rss/articles/CBMirwFBVV95cUxQZUZoOU9ZU01TMXE4X1NzbFc1aUxseXQ0bVhQSHI0YkhKR0Z3MUppc0hvcHd5RnBjQXdQZUs3TGplU2lDcUVOdldzVWczRHdDUmVIcUpyODdqMlBNdWpQMDJtSzNRVFpVS2JIZjNSX1RsR0FJVE1BV3Y1SWk0UElZd1B1clhXUzF4SEtjeW9VOW5fQ1k3WkVnZm9zZUZxOTFLVURYM3VHSkZtSzhfZVFZ?oc=5)
-
-2026-11-26 <span class="news-indication-tag">heart failure</span>
-
-<span class="news-basis">Link: “heart failure” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirwFBVV95cUxQZUZoOU9ZU01TMXE4X1NzbFc1aUxseXQ0bVhQSHI0YkhKR0Z3MUppc0hvcHd5RnBjQXdQZUs3TGplU2lDcUVOdldzVWczRHdDUmVIcUpyODdqMlBNdWpQMDJtSzNRVFpVS2JIZjNSX1RsR0FJVE1BV3Y1SWk0UElZd1B1clhXUzF4SEtjeW9VOW5fQ1k3WkVnZm9zZUZxOTFLVURYM3VHSkZtSzhfZVFZ?oc=5)
 
 ---
 

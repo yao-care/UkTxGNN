@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Minoxidil. 10 predicted indications."
 permalink: /news/minoxidil/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Minoxidil News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Minoxidil with the latest he
 </div>
 
 ## Related News (50)
+
+### [A Sudden Increase in Blood Pressure During Checkups Could Indicate Kidney Issues](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZmQ2UUlhTWZucHc4SGNRdnFUc2ZaVkFLdkZvalN4Snpacmt5bEZ0akpZLVBzOTViSVRGMTJvVDdMMGRlTFF5bWgyVDhGSTUyMVBvOU9HeWdEdW5qTVB4TXFhVHg5UE9pd2FlRW9KeXAydjJQblBFV1cyTVdyTkw4MUthT0JkWHBM?oc=5)
+
+2026-12-26 <span class="news-indication-tag">blood pressure</span>
+
+<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
+
+Source: [AOL.com](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZmQ2UUlhTWZucHc4SGNRdnFUc2ZaVkFLdkZvalN4Snpacmt5bEZ0akpZLVBzOTViSVRGMTJvVDdMMGRlTFF5bWgyVDhGSTUyMVBvOU9HeWdEdW5qTVB4TXFhVHg5UE9pd2FlRW9KeXAydjJQblBFV1cyTVdyTkw4MUthT0JkWHBM?oc=5)
+
+---
 
 ### [7 Best Minoxidil for Men and Women](https://news.google.com/rss/articles/CBMiXEFVX3lxTE8yOGlNYnQ2REhGMmotQnJaSlEtb3BZamdYTVZUUzB0TDBFYV9CSVdfZ3RYdFN5bmRnS3NObGFjMUFyRWgzUUJmNkR4OVlqMS1PbWNOeVZjMWg5UzR4?oc=5)
 
@@ -531,16 +541,6 @@ Source: [Open Access Government](https://news.google.com/rss/articles/CBMiyAFBVV
 <span class="news-basis">Link: “alopecia” → original (approved) indication</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMioAFBVV95cUxOemtlUnRHQUsxRzNSOVVweWNIQUtZV1lLMHdMNk1Vb0FJV0xNUV9MMzk1ekhRcmxmUjZJYVBVR1Jxdl94VWdnTklzQnZzanFHQXlBekVseURUREdUVUcyREV0NjZnX19YSzY0M1VvNks3cWw2N0NGWkVWNWxZeTVOQ1lpWEdjcmEwdGJHSW9BSFd0TGJGMHhTLWxzd3p4U0tN?oc=5)
-
----
-
-### [ABS-201 Shows Promising Hair Regrowth in Phase 1/2a Pattern Hair Loss Trial - Dermatology Times](https://news.google.com/rss/articles/CBMiswFBVV95cUxNNjVJUndxOGJxdVQyVTdPazJMRkY4bWlRZThYX3FFNVIySnc4Wks2ZWtGYUp3Sl9maUptdzF4R3RVRU94Q09Gd3JacnFlZjd2VjllMl9MNlg3MFB4SGJneFF4Nms4LVlWdk9nWDI4S1VJQXJmQUtMeEZFY1cwU1I4dGZJMnN5Tk1sZ0dPMGNEMlRQX29KZkZ1bHVaZG5wcGZyZ25peF8xcUxyTl9JQnNzMUhjVQ?oc=5)
-
-2026-12-15 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → original (approved) indication</span>
-
-Source: [Dermatology Times](https://news.google.com/rss/articles/CBMiswFBVV95cUxNNjVJUndxOGJxdVQyVTdPazJMRkY4bWlRZThYX3FFNVIySnc4Wks2ZWtGYUp3Sl9maUptdzF4R3RVRU94Q09Gd3JacnFlZjd2VjllMl9MNlg3MFB4SGJneFF4Nms4LVlWdk9nWDI4S1VJQXJmQUtMeEZFY1cwU1I4dGZJMnN5Tk1sZ0dPMGNEMlRQX29KZkZ1bHVaZG5wcGZyZ25peF8xcUxyTl9JQnNzMUhjVQ?oc=5)
 
 ---
 

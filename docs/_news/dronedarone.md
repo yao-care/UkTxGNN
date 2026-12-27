@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dronedarone. 9 predicted indications."
 permalink: /news/dronedarone/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Dronedarone News
@@ -210,6 +210,16 @@ Source: [The Clinical Trial Vanguard](https://news.google.com/rss/articles/CBMis
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
 
 Source: [Campaign Brief Asia](https://news.google.com/rss/articles/CBMizAFBVV95cUxQajJ2Wm82THAwQ2pRSkNhb1pfdHpwR0dCTmttWkNPVmE5MjZkc3YxUEZhbDBIcVZKQW53SFJ3X3FnUFpWbWdMai1WRHFpdVVpbXE4bWc0Nk10aGtwbW9ZNjZuT1FsV25KSFk0UjczWmc5QWt3TGkyU0pCRi03Y2xYQkhNTUtHTktIcWRFRmVjTU9EZTFqSlJfQ1dhLWVvUl9TbDBKeEpYMUx3eUg0elhCcjNVWmxCWUNhWG1sODFKbVY2U2xYdTYtUkt4QUU?oc=5)
+
+---
+
+### [Stroke Warning Signs: The FAST Test and Why You Should Call 112 at Once - upday News](https://news.google.com/rss/articles/CBMipgFBVV95cUxQRS1OU1daYkdvUENmUTJlM0s4MUExSzI0cS1nb3M3MDVXX3dfMEVuVkFTWTBRT1VrNGl5VEtLeEg3NG43NHAwWXhDUnBBYnprMi1QX2trbTVDNEdPR0dralpfVEM4MjJzcVdkUDl3RVBJT0lQV3dFQ3l1WHozVHE0M3hXeGpSYlA0Tk00X2tXT0UzN20wc0YzUmh0b2Nnenh1T1Z1Z3JB?oc=5)
+
+2026-12-23 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
+
+Source: [upday News](https://news.google.com/rss/articles/CBMipgFBVV95cUxQRS1OU1daYkdvUENmUTJlM0s4MUExSzI0cS1nb3M3MDVXX3dfMEVuVkFTWTBRT1VrNGl5VEtLeEg3NG43NHAwWXhDUnBBYnprMi1QX2trbTVDNEdPR0dralpfVEM4MjJzcVdkUDl3RVBJT0lQV3dFQ3l1WHozVHE0M3hXeGpSYlA0Tk00X2tXT0UzN20wc0YzUmh0b2Nnenh1T1Z1Z3JB?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ Source: [Haberler.com](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNG81
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
 
 Source: [https://www.indiagazette.com/](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOUEzVlU3QjhlLUZSNHNXX2gwdkNCRlBrTXNMRlNoSHVmSGw4SjMyVWwtTG5ST3FZdXJkWW1Hbm9qdHVXeWNHU190N1dhN00waTlPcTBYNlN5ejRueHpaTjFIc3JsZjJLcEtzVW5kVm1kS1kweHJ3aEQwbUMzRzgzTWF1Yy1BMWIyb2dFWklTTVA2QnFpbjEyNG5Xc3pjNUctbHdRQURlam5fckFJaUFFV2FRM1VuOENZWWxGeGdwRzVEcy1aSFo0VnpUTEY0bkxEQTVhVjVPODh0dw?oc=5)
-
----
-
-### [Severe Headache at 20 Leads to Stroke From Rare Cerebral Venous Sinus Thrombosis](https://news.google.com/rss/articles/CBMiigFBVV95cUxPLVZtbm8tN3JCSzE4dGV3bWFTWmZicDRqUmcydGNiZmU3TW9oQzFXdGU5alpZcjRrNjRmWnVjVU5vZ3E5OE05ZU41dS1FTUJSX2Vfa1ZlNFZMXzhqZnZOaXdHeUZBNVgwNkNWa3hBRW5QSlNKR2FWVGJyRUZfUmN4bXZXaldVU0lmTHc?oc=5)
-
-2026-12-16 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
-
-Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxPLVZtbm8tN3JCSzE4dGV3bWFTWmZicDRqUmcydGNiZmU3TW9oQzFXdGU5alpZcjRrNjRmWnVjVU5vZ3E5OE05ZU41dS1FTUJSX2Vfa1ZlNFZMXzhqZnZOaXdHeUZBNVgwNkNWa3hBRW5QSlNKR2FWVGJyRUZfUmN4bXZXaldVU0lmTHc?oc=5)
 
 ---
 

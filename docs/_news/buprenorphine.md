@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Buprenorphine. 6 predicted indications."
 permalink: /news/buprenorphine/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-27
 ---
 
 # Buprenorphine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about Buprenorphine?">
-<strong>Buprenorphine</strong> currently has <strong>3 news articles</strong>, with 6 predicted indications.
+<strong>Buprenorphine</strong> currently has <strong>2 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page combines the AI-predicted indications for Buprenorphine with the lates
 <p><a href="{{ '/drugs/buprenorphine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (2)
 
 ### [Hoti says he will take half of the responsibilities from CSWs: Funds are being reallocated to other areas](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSl9WTXNfVnB0NDJoTHBaRFpqRlU1WExjYW5Qa2hUWi00OWRwNmRVNHEzUUV1MldkbklndlZ1a2N1S2k5T2szWDV3VXJqY2wtelRPUmNUYkNwRlFfMjk3dl9PYlpFQ01fMFhHeG4yMUJaQ1lnU0MweXFPOXV1SnNXNEZFM2dCc2NiaWYwRkdzbUp4WjBsOUtXMVhKbUVaZ0xpcDJYRjJDaUZkaVdvSFJ5b3VzN21QdG1URmNHMHBncGVXNVBybnNLN0JrNzRSaFd1Nm84?oc=5)
 
@@ -57,16 +57,6 @@ Source: [KOHA.net](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSl9WTXNf
 <span class="news-basis">Link: “movement disorder” → predicted indication “extrapyramidal and movement disease” (L5)</span>
 
 Source: [Neurology® Journals](https://news.google.com/rss/articles/CBMiakFVX3lxTE5POTZjTlRzUEJmNEdibUNsX1lyenFrdUtTLW1JWjlKclBldHEyS1RjazVUUF9fRklNWUlsclFMcTdCSTZ4YXBSTTBEN254RjNramZXd1V1NjZBcTJENTNWeWRNWWJaQTg4Vnc?oc=5)
-
----
-
-### [When Movement Goes Off Script: Understanding Movement Disorders : Dr. Shreyashi Jha, Attending Consultant – Neurology, Parkinson’s Disease & Movement Disorder Specialist, Electronic City, Bengaluru. - TRIPURA STAR NEWS](https://news.google.com/rss/articles/CBMiogJBVV95cUxNT3l4MDFBdm5lSElpcXhMa2huWnB4Q3dfaTY3QlUtQUpBZ3ZWNEl4Z0VmYk1fTm9vOUxyalhRYkVFTmQ2YlJDNWdSSWFsaFhPTC1BMGxtSTZ2MzVhVVBjdHFmR08taFViMzJEejQ2RjkxQ1BUSXkyTncwS2VFOHl6R21pU08tb201MU4zTjd2My1FWEE3elg4VmR4RG1FcEhSTnE5NlZoZl9Sd29SQjVEVDNFSHhDdTRIZXlTNmtTanlEdy1EbHNqT2ZfcFozYzNfb1dPY2E5VXBIWDF6NWtOOTFSM0NadmNfNXRXQUZ0X1RycmtaOWVQbHBJa0tDMHRTbTMzeV9KbEhWaUdyOE1ibkVQOFBWaW42ZU9wSjdPNkxVZw?oc=5)
-
-2026-11-27 <span class="news-indication-tag">movement disorder</span>
-
-<span class="news-basis">Link: “movement disorder” → predicted indication “extrapyramidal and movement disease” (L5)</span>
-
-Source: [TRIPURA STAR NEWS](https://news.google.com/rss/articles/CBMiogJBVV95cUxNT3l4MDFBdm5lSElpcXhMa2huWnB4Q3dfaTY3QlUtQUpBZ3ZWNEl4Z0VmYk1fTm9vOUxyalhRYkVFTmQ2YlJDNWdSSWFsaFhPTC1BMGxtSTZ2MzVhVVBjdHFmR08taFViMzJEejQ2RjkxQ1BUSXkyTncwS2VFOHl6R21pU08tb201MU4zTjd2My1FWEE3elg4VmR4RG1FcEhSTnE5NlZoZl9Sd29SQjVEVDNFSHhDdTRIZXlTNmtTanlEdy1EbHNqT2ZfcFozYzNfb1dPY2E5VXBIWDF6NWtOOTFSM0NadmNfNXRXQUZ0X1RycmtaOWVQbHBJa0tDMHRTbTMzeV9KbEhWaUdyOE1ibkVQOFBWaW42ZU9wSjdPNkxVZw?oc=5)
 
 ---
 

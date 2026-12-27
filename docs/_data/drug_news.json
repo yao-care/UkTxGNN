@@ -280,12 +280,12 @@
     {
       "url": "/news/amlodipine/",
       "title": "Amlodipine News",
-      "count": 31
+      "count": 32
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
       "title": "brain bleed (intracerebral hemorrhage) News",
-      "count": 21
+      "count": 22
     },
     {
       "url": "/news/cerebral-artery-occlusion/",
@@ -399,12 +399,12 @@
     {
       "url": "/news/aprepitant/",
       "title": "Aprepitant News",
-      "count": 14
+      "count": 18
     },
     {
       "url": "/news/leprosy/",
       "title": "leprosy News",
-      "count": 9
+      "count": 13
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -656,12 +656,12 @@
     {
       "url": "/news/bicalutamide/",
       "title": "Bicalutamide News",
-      "count": 14
+      "count": 18
     },
     {
       "url": "/news/leprosy/",
       "title": "leprosy News",
-      "count": 9
+      "count": 13
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -780,16 +780,16 @@
     {
       "url": "/news/buprenorphine/",
       "title": "Buprenorphine News",
-      "count": 3
-    },
-    {
-      "url": "/news/extrapyramidal-and-movement-disease/",
-      "title": "movement disorder (extrapyramidal and movement disease) News",
       "count": 2
     },
     {
       "url": "/news/continuous-spikes-and-waves-during-sleep/",
       "title": "CSWS (continuous spikes and waves during sleep) News",
+      "count": 1
+    },
+    {
+      "url": "/news/extrapyramidal-and-movement-disease/",
+      "title": "movement disorder (extrapyramidal and movement disease) News",
       "count": 1
     }
   ],
@@ -1530,7 +1530,7 @@
     {
       "url": "/news/leprosy/",
       "title": "leprosy News",
-      "count": 9
+      "count": 13
     }
   ],
   "/drugs/daptomycin/": [
@@ -1720,7 +1720,7 @@
     {
       "url": "/news/sleep-disorder-initiating-and-maintaining-sleep/",
       "title": "insomnia (sleep disorder, initiating and maintaining sleep) News",
-      "count": 18
+      "count": 19
     }
   ],
   "/drugs/diazoxide/": [
@@ -1865,12 +1865,12 @@
     {
       "url": "/news/diphenhydramine/",
       "title": "Diphenhydramine News",
-      "count": 32
+      "count": 33
     },
     {
       "url": "/news/sleep-disorder-initiating-and-maintaining-sleep/",
       "title": "insomnia (sleep disorder, initiating and maintaining sleep) News",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/allergic-rhinitis/",
@@ -1909,7 +1909,7 @@
     {
       "url": "/news/donepezil/",
       "title": "Donepezil News",
-      "count": 5
+      "count": 4
     },
     {
       "url": "/news/psychogenic-movement-disorders/",
@@ -1919,7 +1919,7 @@
     {
       "url": "/news/extrapyramidal-and-movement-disease/",
       "title": "movement disorder (extrapyramidal and movement disease) News",
-      "count": 2
+      "count": 1
     }
   ],
   "/drugs/dorzolamide/": [
@@ -2609,7 +2609,7 @@
     {
       "url": "/news/galantamine/",
       "title": "Galantamine News",
-      "count": 5
+      "count": 4
     },
     {
       "url": "/news/psychogenic-movement-disorders/",
@@ -2619,7 +2619,7 @@
     {
       "url": "/news/extrapyramidal-and-movement-disease/",
       "title": "movement disorder (extrapyramidal and movement disease) News",
-      "count": 2
+      "count": 1
     }
   ],
   "/drugs/ganirelix/": [
@@ -3047,12 +3047,12 @@
     {
       "url": "/news/lactulose/",
       "title": "Lactulose News",
-      "count": 44
+      "count": 47
     },
     {
       "url": "/news/nephrolithiasis/",
       "title": "kidney stones (nephrolithiasis) News",
-      "count": 33
+      "count": 36
     },
     {
       "url": "/news/bile-duct-neoplasm/",
@@ -3695,7 +3695,7 @@
     {
       "url": "/news/mizolastine/",
       "title": "Mizolastine News",
-      "count": 5
+      "count": 4
     },
     {
       "url": "/news/psychogenic-movement-disorders/",
@@ -3705,7 +3705,7 @@
     {
       "url": "/news/extrapyramidal-and-movement-disease/",
       "title": "movement disorder (extrapyramidal and movement disease) News",
-      "count": 2
+      "count": 1
     }
   ],
   "/drugs/moclobemide/": [
@@ -3867,13 +3867,13 @@
       "count": 50
     },
     {
-      "url": "/news/alopecia/",
-      "title": "hair loss (alopecia) News",
+      "url": "/news/osteoarthritis/",
+      "title": "arthritis (osteoarthritis) News",
       "count": 50
     },
     {
-      "url": "/news/osteoarthritis/",
-      "title": "arthritis (osteoarthritis) News",
+      "url": "/news/alopecia/",
+      "title": "hair loss (alopecia) News",
       "count": 50
     }
   ],
@@ -4254,7 +4254,7 @@
     {
       "url": "/news/peppermint/",
       "title": "Peppermint News",
-      "count": 45
+      "count": 49
     },
     {
       "url": "/news/coronary-artery-disease/",
@@ -4264,7 +4264,7 @@
     {
       "url": "/news/leprosy/",
       "title": "leprosy News",
-      "count": 9
+      "count": 13
     },
     {
       "url": "/news/cardiovascular-disease/",
@@ -4617,14 +4617,14 @@
       "count": 40
     },
     {
+      "url": "/news/leprosy/",
+      "title": "leprosy News",
+      "count": 13
+    },
+    {
       "url": "/news/rheumatoid-arthritis/",
       "title": "rheumatoid arthritis News",
       "count": 12
-    },
-    {
-      "url": "/news/leprosy/",
-      "title": "leprosy News",
-      "count": 9
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -4911,7 +4911,7 @@
     {
       "url": "/news/intracerebral-hemorrhage/",
       "title": "brain bleed (intracerebral hemorrhage) News",
-      "count": 21
+      "count": 22
     },
     {
       "url": "/news/cerebral-artery-occlusion/",
@@ -4974,12 +4974,12 @@
     {
       "url": "/news/rifabutin/",
       "title": "Rifabutin News",
-      "count": 22
+      "count": 26
     },
     {
       "url": "/news/leprosy/",
       "title": "leprosy News",
-      "count": 9
+      "count": 13
     },
     {
       "url": "/news/endocarditis/",
@@ -5459,12 +5459,12 @@
     {
       "url": "/news/telmisartan/",
       "title": "Telmisartan News",
-      "count": 24
+      "count": 25
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
       "title": "brain bleed (intracerebral hemorrhage) News",
-      "count": 21
+      "count": 22
     },
     {
       "url": "/news/cerebral-artery-occlusion/",

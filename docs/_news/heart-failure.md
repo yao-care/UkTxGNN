@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about heart failure. 17 articles, 1 related drugs."
 permalink: /news/heart-failure/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-27
 ---
 
 # heart failure News
@@ -31,6 +31,14 @@ This page brings together the latest health news about “heart failure” and l
 </div>
 
 ## Related News (17)
+
+### [Arabic Insomnia Scale Shows Reliability in Jordanian Heart Failure Study](https://news.google.com/rss/articles/CBMingFBVV95cUxQSm1QZ0JUSDZOWk9iSGs3dVBrOUVuUDB3dXpaaGpFQnFvNFZkV1dMT3lWRXpiMVRXak5iaGxLaHpUZzJIcFBDVEh3ODZCdXBVek9STHEyUnA3S0FtXzJKUktueFN6QjFNVkNXbmhWUWpmTDNGNXVOT2U3S1Z3V25GQUhVZUs5eElSWEFkX1VHczdWaDBNX2VQX3hQOWxKUQ?oc=5)
+
+2026-12-26
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxQSm1QZ0JUSDZOWk9iSGs3dVBrOUVuUDB3dXpaaGpFQnFvNFZkV1dMT3lWRXpiMVRXak5iaGxLaHpUZzJIcFBDVEh3ODZCdXBVek9STHEyUnA3S0FtXzJKUktueFN6QjFNVkNXbmhWUWpmTDNGNXVOT2U3S1Z3V25GQUhVZUs5eElSWEFkX1VHczdWaDBNX2VQX3hQOWxKUQ?oc=5)
+
+---
 
 ### [Elderly man with heart failure unable to walk, Brookings SD - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitwFBVV95cUxPSjFrU1gteHRScDJIeC1BSmR3RFhmOE1jTkh6TmExcU1QYjUxSm9wQm5XLVpyd012RjdpNmRrbVNRaU9Pc3NlZGhFeHFCakduYjFURWE4R1pidlV1eEpXRzdYdXAwN3dYNVF3VGFRODN6RnpzRkVoT1BjVVpSMlA5cFhDMGVqbEtWSzNaNDFYZnMtZlRkc2RwRkh6dWhYX1l6RWViWWFvS2htcnRGS3Z3dTdDQkxURmc?oc=5)
 
@@ -157,14 +165,6 @@ Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9BMER
 2026-11-28
 
 Source: [BBC](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9yM1lxZHNZWDJYWkQ1cjVXajVfZlk1NGJFbjRuMVljQlBvM2hpbXlWWTc1bFc5Uy12ZmNXbEhSTU41aGFSXzZrSnNRcFdadkMzX2Y4SDVvbS1lT0Fkamc?oc=5)
-
----
-
-### [Post-Infarction Heart Failure Risk in Women Reflects Clustered Metabolic Risk Factors](https://news.google.com/rss/articles/CBMirwFBVV95cUxQZUZoOU9ZU01TMXE4X1NzbFc1aUxseXQ0bVhQSHI0YkhKR0Z3MUppc0hvcHd5RnBjQXdQZUs3TGplU2lDcUVOdldzVWczRHdDUmVIcUpyODdqMlBNdWpQMDJtSzNRVFpVS2JIZjNSX1RsR0FJVE1BV3Y1SWk0UElZd1B1clhXUzF4SEtjeW9VOW5fQ1k3WkVnZm9zZUZxOTFLVURYM3VHSkZtSzhfZVFZ?oc=5)
-
-2026-11-26
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirwFBVV95cUxQZUZoOU9ZU01TMXE4X1NzbFc1aUxseXQ0bVhQSHI0YkhKR0Z3MUppc0hvcHd5RnBjQXdQZUs3TGplU2lDcUVOdldzVWczRHdDUmVIcUpyODdqMlBNdWpQMDJtSzNRVFpVS2JIZjNSX1RsR0FJVE1BV3Y1SWk0UElZd1B1clhXUzF4SEtjeW9VOW5fQ1k3WkVnZm9zZUZxOTFLVURYM3VHSkZtSzhfZVFZ?oc=5)
 
 ---
 
