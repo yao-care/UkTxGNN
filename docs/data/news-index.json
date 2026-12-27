@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-27T06:26:58.805692+00:00",
-  "count": 1806,
+  "generated": "2026-12-27T14:03:57.537069+00:00",
+  "count": 1804,
   "news": [
     {
       "id": "e300f7c6c4e4",
@@ -70356,25 +70356,6 @@
       ]
     },
     {
-      "id": "d234de48fc37",
-      "title": "A rare fungal infection revealed undiagnosed diabetes in a 19-year-old—and left him with permanent facial paralysis - Medical Daily",
-      "published": "2026-11-27T08:10:25+00:00",
-      "sources": [
-        {
-          "name": "Medical Daily",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNlpubWwyV3IwOXRJVTYzWnZQelU3RnNBdkNzc2N3eEJGQW1UcWc1ZW1uUDROSzJmU2JVeFhjQjlpdE9zODJwZDJleWFfSFlLZnRaaWw0TFFjYkY0djVhOHU1RzlzdXZGbXk4eFYta2lCMllvbG5FaC1MSUplZDFZY2puVTQzWUFKaHZWdFRYNnZqLWJuZ1E?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "diabetes",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
       "id": "79a499fbcbfd",
       "title": "A study of an implant for blood pressure problems after spinal cord injury has enrolled 34 people. - Stock Titan",
       "published": "2026-12-03T06:30:00+00:00",
@@ -72251,37 +72232,6 @@
               "slug": "dronedarone",
               "name": "Dronedarone",
               "url": "/drugs/dronedarone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "c50761cea632",
-      "title": "Be wary of contact dermatitis caused by blister beetles during seasonal changes.",
-      "published": "2026-11-27T10:27:44+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOUVLWXdiZm91LWIzTHVjWXlULTYydXJUVDgyaVdLLUJmaTVLM3lfNmVGNW55VjJSRUhmUnd3Wmw2X1dadjc0RWRxOThlWWIwaWlYSTJQWDVQaXNmNzJqdVB2YUFrNDRfTmtRTW9tcXZwNmVKbnpzcUpNak1oTGpQNnJLRlVIVm0zOHkw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "eczema",
-          "keyword": "dermatitis",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "contact dermatitis",
-          "keyword": "contact dermatitis",
-          "related_drugs": [
-            {
-              "slug": "ciclesonide",
-              "name": "Ciclesonide",
-              "url": "/drugs/ciclesonide/"
             }
           ]
         }

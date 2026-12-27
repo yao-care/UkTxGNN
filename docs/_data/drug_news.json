@@ -1085,7 +1085,7 @@
     {
       "url": "/news/ciclesonide/",
       "title": "Ciclesonide News",
-      "count": 24
+      "count": 23
     },
     {
       "url": "/news/asthma/",
@@ -1095,11 +1095,6 @@
     {
       "url": "/news/allergic-asthma/",
       "title": "allergic asthma News",
-      "count": 1
-    },
-    {
-      "url": "/news/contact-dermatitis/",
-      "title": "contact dermatitis News",
       "count": 1
     }
   ],
