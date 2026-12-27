@@ -3,9 +3,9 @@ layout: default
 title: "hepatitis c (hepatitis C) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about hepatitis c (hepatitis C). 22 articles, 1 related drugs."
+description: "Health news about hepatitis c (hepatitis C). 27 articles, 1 related drugs."
 permalink: /news/hepatitis-c/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-27
 ---
 
 # hepatitis c (hepatitis C) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about hepatitis c (hepatitis C)?">
-<strong>hepatitis c (hepatitis C)</strong> currently has <strong>22 news articles</strong> and 1 related drugs.
+<strong>hepatitis c (hepatitis C)</strong> currently has <strong>27 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,47 @@ This page brings together the latest health news about “hepatitis c” and lis
 </ul>
 </div>
 
-## Related News (22)
+## Related News (27)
+
+### [Free hepatitis C screening camp held - | Associated Press Of Pakistan](https://news.google.com/rss/articles/CBMie0FVX3lxTE05ZnRNQ0xEVC1pMFRJV0Rhb0RMc2RXa0FpbGV2aEtjaGZaRmlXcDlxNF9fZG5FV1FYRnRMSk9mdFhhdUdhMGs3NHk0NmVXcndRcFJjUkF5amJZSS1kSVRVZk1Da3dVWFk2LXhpQWUzaEZwb2lJVUF2ZjRNdw?oc=5)
+
+2026-12-27
+
+Source: [| Associated Press Of Pakistan](https://news.google.com/rss/articles/CBMie0FVX3lxTE05ZnRNQ0xEVC1pMFRJV0Rhb0RMc2RXa0FpbGV2aEtjaGZaRmlXcDlxNF9fZG5FV1FYRnRMSk9mdFhhdUdhMGs3NHk0NmVXcndRcFJjUkF5amJZSS1kSVRVZk1Da3dVWFk2LXhpQWUzaEZwb2lJVUF2ZjRNdw?oc=5)
+
+---
+
+### [Hepatitis C, free screening in Sassari extended until 2028](https://news.google.com/rss/articles/CBMioAFBVV95cUxQcWlCMDUxS1JVeUNKaTdYeGlIU3g0WTdVSDZ1YzZzaVdHMXMyenNUOFk1ZzVnQkZteUZfZVA4RFlWSkpFajlFamRSTkFFdVVleHh3aWlrWjJsTy1hZ3JYV3lXaXlicFRZTXF1bmI1bGY1dnJFb0FIWWdBU2Q5ZVFTcHBaTFo1N1VqTmJnS2pvaVYwVW5LWUJEMGNlQUNveU0z?oc=5)
+
+2026-12-27
+
+Source: [web.sassaresemedio.it](https://news.google.com/rss/articles/CBMioAFBVV95cUxQcWlCMDUxS1JVeUNKaTdYeGlIU3g0WTdVSDZ1YzZzaVdHMXMyenNUOFk1ZzVnQkZteUZfZVA4RFlWSkpFajlFamRSTkFFdVVleHh3aWlrWjJsTy1hZ3JYV3lXaXlicFRZTXF1bmI1bGY1dnJFb0FIWWdBU2Q5ZVFTcHBaTFo1N1VqTmJnS2pvaVYwVW5LWUJEMGNlQUNveU0z?oc=5)
+
+---
+
+### [Study reveals how hepatitis C virus evades immune system, offers clues for vaccine development](https://news.google.com/rss/articles/CBMiakFVX3lxTE5SWEhmX01tYlN6cGRSeDlHU2R2SWpEaXoya3BTT0s5NEs3WmZSYU1lREQ0NTFGRTd2amRPNVh3T0lyUnU3LWJEN1dzQ0xnanZMcGJLQ3JVVVZ6N1FmS3FsV2t5dW1NVUhlenc?oc=5)
+
+2026-12-25
+
+Source: [Daijiworld](https://news.google.com/rss/articles/CBMiakFVX3lxTE5SWEhmX01tYlN6cGRSeDlHU2R2SWpEaXoya3BTT0s5NEs3WmZSYU1lREQ0NTFGRTd2amRPNVh3T0lyUnU3LWJEN1dzQ0xnanZMcGJLQ3JVVVZ6N1FmS3FsV2t5dW1NVUhlenc?oc=5)
+
+---
+
+### [Image of Viral Structure Provides Insight into How Hepatitis C Evades Immunity](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdGlQSERJQWZtWmNCdGxsT2FoUG0wN0NhX1BTV3lKY1NCOWdqbGlZcGlsbTdYTHFoUm9OVzlGX1hNWENfdmpMQlRyVGVwdEJ6endHRnRybmRkV3lPUmVpVE1uQ2l3V0xMdWhnbVkxemZuQVhVeVJHVFk1a0JSaUQyYjRpUUJ6VE5VbnlLcXZLNzYxcXgza2F6SGdlcDNiRzBCY09BYnVxZUJjUlFfU3N6REJOc3VBN0d3WDJuN0UzZ1ZLcnBHM1NYMWVZSk80RHlwd1HSAdcBQVVfeXFMTnY5bW1WR0hCUXZ2NlZRZXd2T3d5ZkRDUTZSRFNVUnlINFZqOFIxbjEtZ3hTcXE5cXNwN1Z0R0VGRm53UW1HQlFlZE1SWkI1eWRBbS15ZHJpVEZPbF8wZ3Bxel9kVzZoUlNWcF9LRTN6S0hCelpEaXBublB1UUE4aXZKaFVkQlItYy1Ea055NXhjV0ZHNmVDRTgtU2t3TmZfMFB5Ym9NbGJfOUlQdUVoR1ZUR3JUOFc5VWtLalZvZnNPS3diUE90aTUwdzE4ZkRsQVJNOWRjMHM?oc=5)
+
+2026-12-24
+
+Source: [Labroots](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdGlQSERJQWZtWmNCdGxsT2FoUG0wN0NhX1BTV3lKY1NCOWdqbGlZcGlsbTdYTHFoUm9OVzlGX1hNWENfdmpMQlRyVGVwdEJ6endHRnRybmRkV3lPUmVpVE1uQ2l3V0xMdWhnbVkxemZuQVhVeVJHVFk1a0JSaUQyYjRpUUJ6VE5VbnlLcXZLNzYxcXgza2F6SGdlcDNiRzBCY09BYnVxZUJjUlFfU3N6REJOc3VBN0d3WDJuN0UzZ1ZLcnBHM1NYMWVZSk80RHlwd1HSAdcBQVVfeXFMTnY5bW1WR0hCUXZ2NlZRZXd2T3d5ZkRDUTZSRFNVUnlINFZqOFIxbjEtZ3hTcXE5cXNwN1Z0R0VGRm53UW1HQlFlZE1SWkI1eWRBbS15ZHJpVEZPbF8wZ3Bxel9kVzZoUlNWcF9LRTN6S0hCelpEaXBublB1UUE4aXZKaFVkQlItYy1Ea055NXhjV0ZHNmVDRTgtU2t3TmZfMFB5Ym9NbGJfOUlQdUVoR1ZUR3JUOFc5VWtLalZvZnNPS3diUE90aTUwdzE4ZkRsQVJNOWRjMHM?oc=5)
+
+---
+
+### [Health minister orders probe into high hepatitis C rates in Islamabad](https://news.google.com/rss/articles/CBMingFBVV95cUxQUldpWXpXLWJpTFYxSXhqZERCbE9kcEpJdjlNY3p0cklSSzVaSmpfYTIta09OekZPWHhkdXBPY2JjWmQ5TU9hYjh1NDJoTGFLYlBJZmlsV2hPbURiZG92d2VONG9GSTNTMkdLNUNnZkt3d2NuVHNLWjZFdE5aNlN4b3NoZm1lR2lUMHFSa2Jjc2pkQkdxTlR3cV9XcElQQQ?oc=5)
+
+2026-12-24
+
+Source: [24NewsHD](https://news.google.com/rss/articles/CBMingFBVV95cUxQUldpWXpXLWJpTFYxSXhqZERCbE9kcEpJdjlNY3p0cklSSzVaSmpfYTIta09OekZPWHhkdXBPY2JjWmQ5TU9hYjh1NDJoTGFLYlBJZmlsV2hPbURiZG92d2VONG9GSTNTMkdLNUNnZkt3d2NuVHNLWjZFdE5aNlN4b3NoZm1lR2lUMHFSa2Jjc2pkQkdxTlR3cV9XcElQQQ?oc=5)
+
+---
 
 ### [Hepatitis C, finger amputation, and hand paresis: man challenged mobilization, but the court sided with the Territorial Recruitment Center - Судово-юридична газета](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNS3kwS3JPV2lBbUtaRFM0WnBTRWNleGJWSEhjTlVQdUdQSXc3aDdpZFNrM1dWOERNSDBaNF9qWUlPWHdFa2hyRjJwN0twN1prTDRMakgwX25TV0JSRnRFTXFXcmp4TlA4cHR5V2p2U0RPdGZlc0dFaWNJdF96bnQ0bFFHNkNMeHE3S1RPdmV3aTl3MEJrbmpscHdMOGZld3FGYUlvRG5BWVFkVHNjQWlpc0FfemZHSEFDWGFGYWNrNVRvMFVRVTgzUk1QVlE0b2hnTGt0WkdHSnRqeWJUVnl5UQ?oc=5)
 

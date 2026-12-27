@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Vildagliptin. 9 predicted indications."
 permalink: /news/vildagliptin/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Vildagliptin News
@@ -50,6 +50,16 @@ This page combines the AI-predicted indications for Vildagliptin with the latest
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [Diabetes In Control](https://news.google.com/rss/articles/CBMigAFBVV95cUxPSlpYX2FuUGZyQ2R3QnZQXzVKZDFTb3hsT3oxR0ppejctN0Q5RHo0d0NaQmtLWDlGM1hrZDAtZ2FsZmNrLVgybjZhX1VtVHNnOGZ5MkZxY0tvMFg5NVB6akpmTUNaR3lQUHhqTTc0RXZxVW14dFRLMmdWNU9yS2JFVg?oc=5)
+
+---
+
+### [Lexicon Pharmaceuticals stock: HCM path follows diabetes setbacks - AD HOC NEWS](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSWFNU2trczJZUDl2T0VCazdOSWJaT1l1dzc2U0xmdnl2NzdfdTgyd2RPQUZNRkViRWFrSFhHaFIyVzBTQTBEM2Zpd05wZ2ZtVUI3SkJuRl9sRlpJZldGRmkxM2RjV0dxaS1HdUdQZGtjaWVPQnRNR21NU2MxWmhrZHNMU1RWUGtCQUJJUXMwd2pSei1QZmo5cEQySWxRVmhCZXNVTkhyelB4bzEzc3NrQnR4STJvUzBjel9Ndl9MaFk?oc=5)
+
+2026-12-24 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [AD HOC NEWS](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSWFNU2trczJZUDl2T0VCazdOSWJaT1l1dzc2U0xmdnl2NzdfdTgyd2RPQUZNRkViRWFrSFhHaFIyVzBTQTBEM2Zpd05wZ2ZtVUI3SkJuRl9sRlpJZldGRmkxM2RjV0dxaS1HdUdQZGtjaWVPQnRNR21NU2MxWmhrZHNMU1RWUGtCQUJJUXMwd2pSei1QZmo5cEQySWxRVmhCZXNVTkhyelB4bzEzc3NrQnR4STJvUzBjel9Ndl9MaFk?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ Source: [KOIN.com](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSWRMdklu
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [Судово-юридична газета](https://news.google.com/rss/articles/CBMijwJBVV95cUxPX09vcFd4a0N4RC01V2NKSDFwc2I4Qjk0WDhNYkJtYXo3N3JMZ3hQQXdKX3lRaXRNdUpoRVY2emlwdEJzQjdScEpScEtZbldfRnBCSzJzQ1FOUFBWendtSV9XaDRVN3pNWXBsS2tfZkJ5SXlVU2RWUnZxUjVOWmdjNjkySkNuRHZONXV4MzFkeVBsV1JNZGpHYjNTRE5WWFRmSWpRN3Q4N2dkZzctZUc2SWlmNENiSWlBdWFBcHlYRzY5ZEdYaXA1RlZoeHByRDlIZW5GMmcwSHdGdHluZFRPeGNCVFdTcVpUd2pjTk1xWlQwaVhWQ1YxdFY3V1hCTXRJQk9QR1pJMlQ2ZU9TbUY0?oc=5)
-
----
-
-### [Longer Sleep Duration May Be Associated With Increased Risk of Diabetic Nephropathy in Type 2 Diabetes:... - Medical Dialogues](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQSW1lTnRldHRadmpXdm9UcXV1clNHRUhzTGtoeTY2bDJMendrSUotakZPcEFDRklVM0lDWEdQYVJhd2M2SHZqSS1QZkJpa2YtTDhsaWdzdW5Jcm5KaVBtQU9qMHBtVG1SMDIwR2cyTEpjS2RmVVNRVFF4NUtpMnRqTFp1SF9zOUF3WVZGdjVybEFyT1ZEUElWZlptTVBlVTFSS0Vpcm45LXU1bkU1QjJOWm9tTF9tNTh5NWxXRmhfWXd5cmJ0ZkhDOWVOMDZTVWhWd05MUk9BV1JRaVFHcl9taDJxLUtXTWg5bDBjZWFSaHjSAfYBQVVfeXFMTlp2dWQzZnJIUFVNbFVJdEd2Skw0cTlxYnRuZDVvQmRyd1k3ZV9aRkd4QXV3M0tVanpzeVFoaFV0aF9ldW1NWkdLMUl1QXZTZzdXQXpCb0FfUkxmVUFuZlhRSFlRSElTOERFQVNjMTdlN3RCRXhIQlozaG03VWZWeEJWTHRVUjJYa2lCYjY1a3BDandJNDJwSDU5Y1Z4M2lQQXhaaTVFN0tURmhhcmFxMnl2bVotZGgzRmJVZFVWTUVXbzBBZFlXRFBTSWtBejZlX21NWHVXVktVQUg3Q3hsNGtRSUhtNmxjaUJrSUcxcDR4UXpRX3hn?oc=5)
-
-2026-12-07 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">diabetic nephropathy</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQSW1lTnRldHRadmpXdm9UcXV1clNHRUhzTGtoeTY2bDJMendrSUotakZPcEFDRklVM0lDWEdQYVJhd2M2SHZqSS1QZkJpa2YtTDhsaWdzdW5Jcm5KaVBtQU9qMHBtVG1SMDIwR2cyTEpjS2RmVVNRVFF4NUtpMnRqTFp1SF9zOUF3WVZGdjVybEFyT1ZEUElWZlptTVBlVTFSS0Vpcm45LXU1bkU1QjJOWm9tTF9tNTh5NWxXRmhfWXd5cmJ0ZkhDOWVOMDZTVWhWd05MUk9BV1JRaVFHcl9taDJxLUtXTWg5bDBjZWFSaHjSAfYBQVVfeXFMTlp2dWQzZnJIUFVNbFVJdEd2Skw0cTlxYnRuZDVvQmRyd1k3ZV9aRkd4QXV3M0tVanpzeVFoaFV0aF9ldW1NWkdLMUl1QXZTZzdXQXpCb0FfUkxmVUFuZlhRSFlRSElTOERFQVNjMTdlN3RCRXhIQlozaG03VWZWeEJWTHRVUjJYa2lCYjY1a3BDandJNDJwSDU5Y1Z4M2lQQXhaaTVFN0tURmhhcmFxMnl2bVotZGgzRmJVZFVWTUVXbzBBZFlXRFBTSWtBejZlX21NWHVXVktVQUg3Q3hsNGtRSUhtNmxjaUJrSUcxcDR4UXpRX3hn?oc=5)
 
 ---
 

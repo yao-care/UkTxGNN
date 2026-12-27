@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dihydrocodeine. 8 predicted indications."
 permalink: /news/dihydrocodeine/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Dihydrocodeine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Dihydrocodeine?">
-<strong>Dihydrocodeine</strong> currently has <strong>21 news articles</strong>, with 8 predicted indications.
+<strong>Dihydrocodeine</strong> currently has <strong>24 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,37 @@ This page combines the AI-predicted indications for Dihydrocodeine with the late
 <p><a href="{{ '/drugs/dihydrocodeine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (21)
+## Related News (24)
+
+### [Bee hives for experiments on whether its possible to pick up organic compounds and bring it back to their hive are visible at the Forensic Science Research and Training Laboratory, known informally as a body farm, at George Mason University in Manassas, Vi - The Daily News | Texas' Oldest Newspaper](https://news.google.com/rss/articles/CBMijgJBVV95cUxOaDBQT0pCRFVQS2ZLMGZyZmt0RW40bVZJeEpHNzdnQ2ZQdXZNQ1JtcEtRTmJWZE9CT1V0ek9nMGYwbkEzdFduNldNZEp0RTI2WDc4ZHpVTUxuWnVIenZ0cmM4M1QycW43MmNBUE1nOFRDTnItQTJDcjU3WGQwTmZ3cHpTTWMwcDAtZmFDUEJ1LXdrbHVYdG81ZUxialBua1hLOG5jT0Z4d3ZraHVDZDdIUkd2VDNtSDJOUTVkNHNTTklzQklVaWJVTVY1ZUdiQUNsdlpMcF9yeS13Q2dVMG44Ukp1NjVpZ2MzYzBTT3YtcjZ5RjNJVTZVOE11WmpWdUpCdWt1OUdmeWNqM2tzZVE?oc=5)
+
+2026-12-27 <span class="news-indication-tag">hives</span>
+
+<span class="news-basis">Link: “hives” → predicted indication “allergic urticaria” (L5)</span>
+
+Source: [The Daily News | Texas' Oldest Newspaper](https://news.google.com/rss/articles/CBMijgJBVV95cUxOaDBQT0pCRFVQS2ZLMGZyZmt0RW40bVZJeEpHNzdnQ2ZQdXZNQ1JtcEtRTmJWZE9CT1V0ek9nMGYwbkEzdFduNldNZEp0RTI2WDc4ZHpVTUxuWnVIenZ0cmM4M1QycW43MmNBUE1nOFRDTnItQTJDcjU3WGQwTmZ3cHpTTWMwcDAtZmFDUEJ1LXdrbHVYdG81ZUxialBua1hLOG5jT0Z4d3ZraHVDZDdIUkd2VDNtSDJOUTVkNHNTTklzQklVaWJVTVY1ZUdiQUNsdlpMcF9yeS13Q2dVMG44Ukp1NjVpZ2MzYzBTT3YtcjZ5RjNJVTZVOE11WmpWdUpCdWt1OUdmeWNqM2tzZVE?oc=5)
+
+---
+
+### [Bee hives for experiments on whether its possible to pick up organic compounds and bring it back to their hive are visible at the Forensic Science Research and Training Laboratory, known informally as a body farm, at George Mason University in Manassas, Vi - The Lufkin Daily News](https://news.google.com/rss/articles/CBMilAJBVV95cUxOWFIxbVhlNkZudG5tdEZ5MUJ2SDR0VEZ1NjdvRHpKUlhsR3dWbjc0SVhUSllnVkY0NnVXU2k2TEk5NmNYc2hES1l3WnZYVGY5S2pHeGNiT3NuNUgwN24yVTFLbHRQc3AzMFVUdkZlV3hMaUZMVjZLOExoNXBtbkF3U3MzNGp3a19HVEFDdTVTeDhiWUd4VDI3NVJkS2QtbDlVcUhqME95NF85ZklHcUY0SmF1d0xiVTlzT2pCSzFNS1pDUGs3NVhKN2Y5QXg3RW5zRFVIR0dFWVFiTnJDdm91YkxiUEtVVHk5TzNYZ0Nnc1A2RkJtTlZjRkYtTl85NGRGa2lXT042WXQtTDNUZnlLWHBkTU8?oc=5)
+
+2026-12-26 <span class="news-indication-tag">hives</span>
+
+<span class="news-basis">Link: “hives” → predicted indication “allergic urticaria” (L5)</span>
+
+Source: [The Lufkin Daily News](https://news.google.com/rss/articles/CBMilAJBVV95cUxOWFIxbVhlNkZudG5tdEZ5MUJ2SDR0VEZ1NjdvRHpKUlhsR3dWbjc0SVhUSllnVkY0NnVXU2k2TEk5NmNYc2hES1l3WnZYVGY5S2pHeGNiT3NuNUgwN24yVTFLbHRQc3AzMFVUdkZlV3hMaUZMVjZLOExoNXBtbkF3U3MzNGp3a19HVEFDdTVTeDhiWUd4VDI3NVJkS2QtbDlVcUhqME95NF85ZklHcUY0SmF1d0xiVTlzT2pCSzFNS1pDUGs3NVhKN2Y5QXg3RW5zRFVIR0dFWVFiTnJDdm91YkxiUEtVVHk5TzNYZ0Nnc1A2RkJtTlZjRkYtTl85NGRGa2lXT042WXQtTDNUZnlLWHBkTU8?oc=5)
+
+---
+
+### [Children who develop hives after eating shrimp are not necessarily allergic.](https://news.google.com/rss/articles/CBMif0FVX3lxTE5VQ0JrTXoxQmxSNXFzSHh1MzdrQWhvU1BiblF0aVI4UXRQTVFwYjY4bnpmSmgzSzZIQjhsUjZ3MmN0VUdFM0hjUnV2SUxaSzV6dFh6eHB3UnVZcmYxU19aSGhYcmR1NHdYa3ZpVmRneklWUW9uaER3cl9aQVhNZ00?oc=5)
+
+2026-12-26 <span class="news-indication-tag">hives</span>
+
+<span class="news-basis">Link: “hives” → predicted indication “allergic urticaria” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTE5VQ0JrTXoxQmxSNXFzSHh1MzdrQWhvU1BiblF0aVI4UXRQTVFwYjY4bnpmSmgzSzZIQjhsUjZ3MmN0VUdFM0hjUnV2SUxaSzV6dFh6eHB3UnVZcmYxU19aSGhYcmR1NHdYa3ZpVmRneklWUW9uaER3cl9aQVhNZ00?oc=5)
+
+---
 
 ### [Taking a cold shower can trigger an anaphylactic reaction in people with cold urticaria.](https://news.google.com/rss/articles/CBMilwFBVV95cUxOa2pTZUVqMlpyRy13emFUelJUaVBOcUc0TFN2cUlHQVcteGhIVDctRnRjVUhUc0JjTzNsS0lMUWVfcDJNNDVGZFdVQ2RLUDMxYTlvaC1CQWtjeHJSVGc4NVViZW9lX0plLWMtWUNsRFdwTHQ4dmdlME9QMHNYZ0lkWTJvYUNwSGNGbERLME5CQjhZZ2d3S2Z3?oc=5)
 

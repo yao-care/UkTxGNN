@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Famciclovir. 9 predicted indications."
 permalink: /news/famciclovir/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-27
 ---
 
 # Famciclovir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about Famciclovir?">
-<strong>Famciclovir</strong> currently has <strong>38 news articles</strong>, with 9 predicted indications.
+<strong>Famciclovir</strong> currently has <strong>37 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Famciclovir with the latest 
 <p><a href="{{ '/drugs/famciclovir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (38)
+## Related News (37)
 
 ### [NIH launches 1st large trial examining possible Long COVID treatment in youth - ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMimwFBVV95cUxPdXVZMkl0cnhURGIxRU9ybkdfUnNkNW1SN1RqQV83OHBmY0VmelRwVnBZbkRhclJMUzFjTlh5VWFFLTB2eWFucmVad0lUbENzalM4UVBoNEtkOVZHOGpkcWRZMVNmSWlPckRTYzh5cGFCMXRvbDd6MTdBWnVfM01aTENxcW55T2dHeHc0YUtoRk5SOXNubk1xZ3JLc9IBoAFBVV95cUxOai0zcFpfYVl0aF96Yk84Z2RzX1k1VG4tNktYYTRXNjFsU21hY2NGVmRKeEljSWFiN0FwWWtRdHJBWGpzZVBMSC1PVUwxa0F4V19ieTJzS0l0ZjNjb3AxWVZjVFUtc2VWOVFrU2VWRVRqMDkzWko4aTdGeWplWnplVVJIeThDYzdVU0pJMDBvdF8tLVA0TDZKRGVLNy1PSmQ5?oc=5)
 
@@ -410,16 +410,6 @@ Source: [CIDRAP](https://news.google.com/rss/articles/CBMilgFBVV95cUxNMnFUNnF0OX
 <span class="news-basis">Link: “long covid” → predicted indication “sequela of COVID-19” (L5)</span>
 
 Source: [The Sick Times](https://news.google.com/rss/articles/CBMiywFBVV95cUxPZW1lVTFkMF85c3JralJFMWZVLWFtLURfeFEwVk5HV1F2TEtCOHZyT2sxbE1SRjV2RmU3UjhJTWxyZDdpeWhaNXZPM0dzQkNwY29DaFFfRElBcnNIS2xFOTM5ZFZkSHlmME1pMjdWQTlfSFZxR2xaYlFDTkotWXNDSHJlRnNsZDhmX2NBLXVxMnVabk92VWtGcWxxOXBQS1NJZWVYdUxUTVNYMVlqREs1T2ktSUpFSmVQTmc3cU5fV3p1Q1VMak5rc3FMYw?oc=5)
-
----
-
-### [Giuseppe Banna: Rethinking Treatment Sequencing in Malignant Pleural Mesothelioma](https://news.google.com/rss/articles/CBMia0FVX3lxTE5YZ0dfVjNJYk8xZFUwVjhSNXZkcTJNelhqTkEtcDlEUDdIVy1fZ25fb3FOdmxQZHhSdnpyVzhMd1g3Q2lCVnR0RV8wZTVsRkwxcDNTaUVtcGVtU0o3VGYzb2xSUEZ6a3VVUi1r?oc=5)
-
-2026-11-27 <span class="news-indication-tag">malignant pleural mesothelioma</span>
-
-<span class="news-basis">Link: “malignant pleural mesothelioma” → predicted indication “malignant pleural mesothelioma” (L5)</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMia0FVX3lxTE5YZ0dfVjNJYk8xZFUwVjhSNXZkcTJNelhqTkEtcDlEUDdIVy1fZ25fb3FOdmxQZHhSdnpyVzhMd1g3Q2lCVnR0RV8wZTVsRkwxcDNTaUVtcGVtU0o3VGYzb2xSUEZ6a3VVUi1r?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Granisetron. 10 predicted indications."
 permalink: /news/granisetron/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Granisetron News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Granisetron?">
-<strong>Granisetron</strong> currently has <strong>48 news articles</strong>, with 10 predicted indications.
+<strong>Granisetron</strong> currently has <strong>50 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ This page combines the AI-predicted indications for Granisetron with the latest 
 <p><a href="{{ '/drugs/granisetron/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (48)
+## Related News (50)
+
+### [Bee hives for experiments on whether its possible to pick up organic compounds and bring it back to their hive are visible at the Forensic Science Research and Training Laboratory, known informally as a body farm, at George Mason University in Manassas, Vi - The Daily News | Texas' Oldest Newspaper](https://news.google.com/rss/articles/CBMijgJBVV95cUxOaDBQT0pCRFVQS2ZLMGZyZmt0RW40bVZJeEpHNzdnQ2ZQdXZNQ1JtcEtRTmJWZE9CT1V0ek9nMGYwbkEzdFduNldNZEp0RTI2WDc4ZHpVTUxuWnVIenZ0cmM4M1QycW43MmNBUE1nOFRDTnItQTJDcjU3WGQwTmZ3cHpTTWMwcDAtZmFDUEJ1LXdrbHVYdG81ZUxialBua1hLOG5jT0Z4d3ZraHVDZDdIUkd2VDNtSDJOUTVkNHNTTklzQklVaWJVTVY1ZUdiQUNsdlpMcF9yeS13Q2dVMG44Ukp1NjVpZ2MzYzBTT3YtcjZ5RjNJVTZVOE11WmpWdUpCdWt1OUdmeWNqM2tzZVE?oc=5)
+
+2026-12-27 <span class="news-indication-tag">hives</span>
+
+<span class="news-basis">Link: “hives” → predicted indication “allergic urticaria” (L5)</span>
+
+Source: [The Daily News | Texas' Oldest Newspaper](https://news.google.com/rss/articles/CBMijgJBVV95cUxOaDBQT0pCRFVQS2ZLMGZyZmt0RW40bVZJeEpHNzdnQ2ZQdXZNQ1JtcEtRTmJWZE9CT1V0ek9nMGYwbkEzdFduNldNZEp0RTI2WDc4ZHpVTUxuWnVIenZ0cmM4M1QycW43MmNBUE1nOFRDTnItQTJDcjU3WGQwTmZ3cHpTTWMwcDAtZmFDUEJ1LXdrbHVYdG81ZUxialBua1hLOG5jT0Z4d3ZraHVDZDdIUkd2VDNtSDJOUTVkNHNTTklzQklVaWJVTVY1ZUdiQUNsdlpMcF9yeS13Q2dVMG44Ukp1NjVpZ2MzYzBTT3YtcjZ5RjNJVTZVOE11WmpWdUpCdWt1OUdmeWNqM2tzZVE?oc=5)
+
+---
+
+### [Bee hives for experiments on whether its possible to pick up organic compounds and bring it back to their hive are visible at the Forensic Science Research and Training Laboratory, known informally as a body farm, at George Mason University in Manassas, Vi - The Lufkin Daily News](https://news.google.com/rss/articles/CBMilAJBVV95cUxOWFIxbVhlNkZudG5tdEZ5MUJ2SDR0VEZ1NjdvRHpKUlhsR3dWbjc0SVhUSllnVkY0NnVXU2k2TEk5NmNYc2hES1l3WnZYVGY5S2pHeGNiT3NuNUgwN24yVTFLbHRQc3AzMFVUdkZlV3hMaUZMVjZLOExoNXBtbkF3U3MzNGp3a19HVEFDdTVTeDhiWUd4VDI3NVJkS2QtbDlVcUhqME95NF85ZklHcUY0SmF1d0xiVTlzT2pCSzFNS1pDUGs3NVhKN2Y5QXg3RW5zRFVIR0dFWVFiTnJDdm91YkxiUEtVVHk5TzNYZ0Nnc1A2RkJtTlZjRkYtTl85NGRGa2lXT042WXQtTDNUZnlLWHBkTU8?oc=5)
+
+2026-12-26 <span class="news-indication-tag">hives</span>
+
+<span class="news-basis">Link: “hives” → predicted indication “allergic urticaria” (L5)</span>
+
+Source: [The Lufkin Daily News](https://news.google.com/rss/articles/CBMilAJBVV95cUxOWFIxbVhlNkZudG5tdEZ5MUJ2SDR0VEZ1NjdvRHpKUlhsR3dWbjc0SVhUSllnVkY0NnVXU2k2TEk5NmNYc2hES1l3WnZYVGY5S2pHeGNiT3NuNUgwN24yVTFLbHRQc3AzMFVUdkZlV3hMaUZMVjZLOExoNXBtbkF3U3MzNGp3a19HVEFDdTVTeDhiWUd4VDI3NVJkS2QtbDlVcUhqME95NF85ZklHcUY0SmF1d0xiVTlzT2pCSzFNS1pDUGs3NVhKN2Y5QXg3RW5zRFVIR0dFWVFiTnJDdm91YkxiUEtVVHk5TzNYZ0Nnc1A2RkJtTlZjRkYtTl85NGRGa2lXT042WXQtTDNUZnlLWHBkTU8?oc=5)
+
+---
+
+### [Children who develop hives after eating shrimp are not necessarily allergic.](https://news.google.com/rss/articles/CBMif0FVX3lxTE5VQ0JrTXoxQmxSNXFzSHh1MzdrQWhvU1BiblF0aVI4UXRQTVFwYjY4bnpmSmgzSzZIQjhsUjZ3MmN0VUdFM0hjUnV2SUxaSzV6dFh6eHB3UnVZcmYxU19aSGhYcmR1NHdYa3ZpVmRneklWUW9uaER3cl9aQVhNZ00?oc=5)
+
+2026-12-26 <span class="news-indication-tag">hives</span>
+
+<span class="news-basis">Link: “hives” → predicted indication “allergic urticaria” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTE5VQ0JrTXoxQmxSNXFzSHh1MzdrQWhvU1BiblF0aVI4UXRQTVFwYjY4bnpmSmgzSzZIQjhsUjZ3MmN0VUdFM0hjUnV2SUxaSzV6dFh6eHB3UnVZcmYxU19aSGhYcmR1NHdYa3ZpVmRneklWUW9uaER3cl9aQVhNZ00?oc=5)
+
+---
 
 ### [Culcheth mum launches petition for tics and Tourette's national NHS care pathway - Warrington Guardian](https://news.google.com/rss/articles/CBMingFBVV95cUxOLTk3dGxBVTJ3alFXdjJNVWY4dmxTdmpEbVNXVWhMek52Q0ljVnc3VURpcENpczJUNjA3SjdpbWZGZk5ZLTYxWGdJbzFTbGF0T2ZKa2pnTWlzWnVRWXVtRlE1WDlHVHBUTVdFN1d6SDUzVVRlTk9CLXJnNzNoVlBwZDV1aTdFNThNR2RySWFCLV9WeEZpSW1wSlc4YWxldw?oc=5)
 
@@ -511,16 +541,6 @@ Source: [CBC](https://news.google.com/rss/articles/CBMiigFBVV95cUxOZ2ZteWVTR0kxd
 <span class="news-basis">Link: “tourette syndrome” → predicted indication “Tourette syndrome” (L5)</span>
 
 Source: [CTV News](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRnJ4ZF9CMGNsUUppQVp2dVd4SlV6U0gyOEFLQU94ckZjWXhqcFd6Z243WUN5ck94MUtHNnQ3aENtVjRFeUFTSm9Jcy11ZWp0UDAySWVoRnpGZ2JjZzIybGNKVWFEQnRrOExwRlRyY0JYZ043TlloeHlkOVFlYU16WVY3amNya3BpR095SndPa29iQ0VKbHgtMEhHeURrMWpPV2F1dVdvdHFVc2QtY09sd1RRX0VXa05lTlpv?oc=5)
-
----
-
-### [Calgarian with Tourette syndrome interrupted by councillor during budget public hearing - Global News](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNemNZUng3VTJNeFRZcUhyYzJRaWZvdWlfNHdLRUVwQlVOOUNLMy15Sk9pNFlMXzJVZklLUHYxTjlxNy1lZlNZUU0zZWpzMVRLazE3NS1obGNNbXBWbmg2Q3ZSLWJiY2duNW9aSkM5MEpESm14UFVFTFM3MGt6RG05MVBxOEhxRzVwY1NYWk56dTdrZkRndzF0VzAwZENxbnRBOVcwR0IweGFDMXFrY0JVdWJIbVlsUlVPem1CYk5wdVdidw?oc=5)
-
-2026-11-28 <span class="news-indication-tag">tourette syndrome</span>
-
-<span class="news-basis">Link: “tourette syndrome” → predicted indication “Tourette syndrome” (L5)</span>
-
-Source: [Global News](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNemNZUng3VTJNeFRZcUhyYzJRaWZvdWlfNHdLRUVwQlVOOUNLMy15Sk9pNFlMXzJVZklLUHYxTjlxNy1lZlNZUU0zZWpzMVRLazE3NS1obGNNbXBWbmg2Q3ZSLWJiY2duNW9aSkM5MEpESm14UFVFTFM3MGt6RG05MVBxOEhxRzVwY1NYWk56dTdrZkRndzF0VzAwZENxbnRBOVcwR0IweGFDMXFrY0JVdWJIbVlsUlVPem1CYk5wdVdidw?oc=5)
 
 ---
 

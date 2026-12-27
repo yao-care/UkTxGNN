@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Bumetanide?">
-<strong>Bumetanide</strong> currently has <strong>21 news articles</strong>, with 1 predicted indications.
+<strong>Bumetanide</strong> currently has <strong>22 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Bumetanide with the latest h
 <p><a href="{{ '/drugs/bumetanide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (21)
+## Related News (22)
 
 ### [Arabic Insomnia Scale Shows Reliability in Jordanian Heart Failure Study](https://news.google.com/rss/articles/CBMingFBVV95cUxQSm1QZ0JUSDZOWk9iSGs3dVBrOUVuUDB3dXpaaGpFQnFvNFZkV1dMT3lWRXpiMVRXak5iaGxLaHpUZzJIcFBDVEh3ODZCdXBVek9STHEyUnA3S0FtXzJKUktueFN6QjFNVkNXbmhWUWpmTDNGNXVOT2U3S1Z3V25GQUhVZUs5eElSWEFkX1VHczdWaDBNX2VQX3hQOWxKUQ?oc=5)
 
@@ -72,6 +72,16 @@ Source: [News-Medical](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQajlu
 <span class="news-basis">Link: “heart failure” → original (approved) indication</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMimwJBVV95cUxNZnlTMHZBNlNGVkI1NkxBVFh0WUw5ZXYzRUp6WUpWU0ZxRWFmVkF5N3lLdTZnN09uLW9NQWRSWjU3ZGRDRzNxa1RwV1VoWkx6aFdHSmo4ZTJmWVhsWTlBVU5ENlRKUTRtbDBwT282cEFiVTN5RXJXZVpqRTJLVWY2S2Z2djJLSWxTMzBJdkF1aDJ6NmJOVFpaaVJ5UFNYUjI4cVVlcjNHTVNuWEhVM1lXN2lxZ2lEUFQ1NUxFYzlnQXdZaFVjU3FUTTlZVVBIN0plQk1paHQ1WFIzTEVfdEdxMUZOeEYzQUJkVHNaR0twTXRDNzMwM1JRUEpOS3pMeGJVd3owMnhPYVhJSGYxRmltdHk2NjBhaFYydTB3?oc=5)
+
+---
+
+### [Early Heart Failure Signs Often Mistaken for Aging - Everyday Health](https://news.google.com/rss/articles/CBMiggFBVV95cUxORzhEc2NBYzRoVHVuaWV3WFgzc3pGeHM1bm9US3hFQTNuejdXcm5XZ2lIY0xrMVgzSVF3NDhzTkdNY3Z1T0pHaGpHVzZCTGw0T1c4Z1otTkZ4M0tITUFSMzlqSUROeDQ4blBob1ctTWFfYzN4Nm5jei1wNHh2UHEyUFd3?oc=5)
+
+2026-12-22 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → original (approved) indication</span>
+
+Source: [Everyday Health](https://news.google.com/rss/articles/CBMiggFBVV95cUxORzhEc2NBYzRoVHVuaWV3WFgzc3pGeHM1bm9US3hFQTNuejdXcm5XZ2lIY0xrMVgzSVF3NDhzTkdNY3Z1T0pHaGpHVzZCTGw0T1c4Z1otTkZ4M0tITUFSMzlqSUROeDQ4blBob1ctTWFfYzN4Nm5jei1wNHh2UHEyUFd3?oc=5)
 
 ---
 

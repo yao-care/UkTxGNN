@@ -3,9 +3,9 @@ layout: default
 title: "hepatitis b (hepatitis B) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about hepatitis b (hepatitis B). 2 articles, 3 related drugs."
+description: "Health news about hepatitis b (hepatitis B). 3 articles, 3 related drugs."
 permalink: /news/hepatitis-b/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-27
 ---
 
 # hepatitis b (hepatitis B) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about hepatitis b (hepatitis B)?">
-<strong>hepatitis b (hepatitis B)</strong> currently has <strong>2 news articles</strong> and 3 related drugs.
+<strong>hepatitis b (hepatitis B)</strong> currently has <strong>3 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “hepatitis b” and lis
 </ul>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Parents be wary of Hepatitis B virus (HBV) in children](https://news.google.com/rss/articles/CBMijAFBVV95cUxQbVE5Yk9sXzl0X3NwYUpSaWVlTEVkdEZpc0JfS05xZTAzZFlsZHI2SENscDdyZVIzM2docHRRakZCYWtoZDY1YUN0R1RRZ1hGdzhmc01RYlJnN1JaTGlIODJVUC1XNTBUZ1hIc0hOa19LMGNrWnBEelR3Q2NITEw3cEUyTWF6cmx4OTRnTA?oc=5)
+
+2026-12-27
+
+Source: [Herald.co.zw](https://news.google.com/rss/articles/CBMijAFBVV95cUxQbVE5Yk9sXzl0X3NwYUpSaWVlTEVkdEZpc0JfS05xZTAzZFlsZHI2SENscDdyZVIzM2docHRRakZCYWtoZDY1YUN0R1RRZ1hGdzhmc01RYlJnN1JaTGlIODJVUC1XNTBUZ1hIc0hOa19LMGNrWnBEelR3Q2NITEw3cEUyTWF6cmx4OTRnTA?oc=5)
+
+---
 
 ### [Gut Microbiome Differences Mark Liver Failure in a Hepatitis B Study](https://news.google.com/rss/articles/CBMimAFBVV95cUxPTlpKb04zTnlQdE4zVWx6eTFvN2dUTklJLUFaNVFSMDFoUHpPdlpNN2RSVmRnMUlaVlhZMkhCMElsRGY1ci16YjFvVFM3X2M5eUpfV3dFeDhkMkhKV04tQ0Y2bnRkc1pGQWF2cnk4OTNVMTlqMGdnZDdRQlRwMlN6VVNnMXNkTW0tb2hjdkVXdUQ3OUtyMkxJdg?oc=5)
 

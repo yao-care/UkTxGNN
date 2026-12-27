@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Telbivudine. 9 predicted indications."
 permalink: /news/telbivudine/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-27
 ---
 
 # Telbivudine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Telbivudine?">
-<strong>Telbivudine</strong> currently has <strong>10 news articles</strong>, with 9 predicted indications.
+<strong>Telbivudine</strong> currently has <strong>13 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,37 @@ This page combines the AI-predicted indications for Telbivudine with the latest 
 <p><a href="{{ '/drugs/telbivudine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (13)
+
+### [Free hepatitis C screening camp held - | Associated Press Of Pakistan](https://news.google.com/rss/articles/CBMie0FVX3lxTE05ZnRNQ0xEVC1pMFRJV0Rhb0RMc2RXa0FpbGV2aEtjaGZaRmlXcDlxNF9fZG5FV1FYRnRMSk9mdFhhdUdhMGs3NHk0NmVXcndRcFJjUkF5amJZSS1kSVRVZk1Da3dVWFk2LXhpQWUzaEZwb2lJVUF2ZjRNdw?oc=5)
+
+2026-12-27 <span class="news-indication-tag">hepatitis c</span> <span class="news-indication-tag">hepatitis C</span>
+
+<span class="news-basis">Link: “hepatitis C” → predicted indication “hepatitis C virus infection” (L5)</span>
+
+Source: [| Associated Press Of Pakistan](https://news.google.com/rss/articles/CBMie0FVX3lxTE05ZnRNQ0xEVC1pMFRJV0Rhb0RMc2RXa0FpbGV2aEtjaGZaRmlXcDlxNF9fZG5FV1FYRnRMSk9mdFhhdUdhMGs3NHk0NmVXcndRcFJjUkF5amJZSS1kSVRVZk1Da3dVWFk2LXhpQWUzaEZwb2lJVUF2ZjRNdw?oc=5)
+
+---
+
+### [Study reveals how hepatitis C virus evades immune system, offers clues for vaccine development](https://news.google.com/rss/articles/CBMiakFVX3lxTE5SWEhmX01tYlN6cGRSeDlHU2R2SWpEaXoya3BTT0s5NEs3WmZSYU1lREQ0NTFGRTd2amRPNVh3T0lyUnU3LWJEN1dzQ0xnanZMcGJLQ3JVVVZ6N1FmS3FsV2t5dW1NVUhlenc?oc=5)
+
+2026-12-25 <span class="news-indication-tag">hepatitis c</span> <span class="news-indication-tag">hepatitis C</span>
+
+<span class="news-basis">Link: “hepatitis C” → predicted indication “hepatitis C virus infection” (L5)</span>
+
+Source: [Daijiworld](https://news.google.com/rss/articles/CBMiakFVX3lxTE5SWEhmX01tYlN6cGRSeDlHU2R2SWpEaXoya3BTT0s5NEs3WmZSYU1lREQ0NTFGRTd2amRPNVh3T0lyUnU3LWJEN1dzQ0xnanZMcGJLQ3JVVVZ6N1FmS3FsV2t5dW1NVUhlenc?oc=5)
+
+---
+
+### [Health minister orders probe into high hepatitis C rates in Islamabad](https://news.google.com/rss/articles/CBMingFBVV95cUxQUldpWXpXLWJpTFYxSXhqZERCbE9kcEpJdjlNY3p0cklSSzVaSmpfYTIta09OekZPWHhkdXBPY2JjWmQ5TU9hYjh1NDJoTGFLYlBJZmlsV2hPbURiZG92d2VONG9GSTNTMkdLNUNnZkt3d2NuVHNLWjZFdE5aNlN4b3NoZm1lR2lUMHFSa2Jjc2pkQkdxTlR3cV9XcElQQQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">hepatitis c</span> <span class="news-indication-tag">hepatitis C</span>
+
+<span class="news-basis">Link: “hepatitis C” → predicted indication “hepatitis C virus infection” (L5)</span>
+
+Source: [24NewsHD](https://news.google.com/rss/articles/CBMingFBVV95cUxQUldpWXpXLWJpTFYxSXhqZERCbE9kcEpJdjlNY3p0cklSSzVaSmpfYTIta09OekZPWHhkdXBPY2JjWmQ5TU9hYjh1NDJoTGFLYlBJZmlsV2hPbURiZG92d2VONG9GSTNTMkdLNUNnZkt3d2NuVHNLWjZFdE5aNlN4b3NoZm1lR2lUMHFSa2Jjc2pkQkdxTlR3cV9XcElQQQ?oc=5)
+
+---
 
 ### [How hepatitis C evades the immune system with a decoy, shield and now a 'viral dial' - Medical Xpress](https://news.google.com/rss/articles/CBMihwFBVV95cUxQM3NmMVZZTWdtY3dKX0hmeVRwTUFJUGZwa0pNdGMwcWVTMFNPdnZhTWtqLUNGelBkcng2SlVQXzRJdnlkY2Y1R2E1NXN5ZVV3ek44NWNFLWpyM2d1TERZMWhFVDdQaVNRMDF4bElyRmhsSFU5TEZqM1hqY2hBckFmMEF2NEZyenc?oc=5)
 

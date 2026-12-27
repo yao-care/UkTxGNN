@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about diabetes (diabetes mellitus). 50 articles, 3 related drugs."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # diabetes (diabetes mellitus) News
@@ -39,6 +39,14 @@ This page brings together the latest health news about “diabetes” and lists 
 2026-12-25
 
 Source: [Diabetes In Control](https://news.google.com/rss/articles/CBMigAFBVV95cUxPSlpYX2FuUGZyQ2R3QnZQXzVKZDFTb3hsT3oxR0ppejctN0Q5RHo0d0NaQmtLWDlGM1hrZDAtZ2FsZmNrLVgybjZhX1VtVHNnOGZ5MkZxY0tvMFg5NVB6akpmTUNaR3lQUHhqTTc0RXZxVW14dFRLMmdWNU9yS2JFVg?oc=5)
+
+---
+
+### [Lexicon Pharmaceuticals stock: HCM path follows diabetes setbacks - AD HOC NEWS](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSWFNU2trczJZUDl2T0VCazdOSWJaT1l1dzc2U0xmdnl2NzdfdTgyd2RPQUZNRkViRWFrSFhHaFIyVzBTQTBEM2Zpd05wZ2ZtVUI3SkJuRl9sRlpJZldGRmkxM2RjV0dxaS1HdUdQZGtjaWVPQnRNR21NU2MxWmhrZHNMU1RWUGtCQUJJUXMwd2pSei1QZmo5cEQySWxRVmhCZXNVTkhyelB4bzEzc3NrQnR4STJvUzBjel9Ndl9MaFk?oc=5)
+
+2026-12-24
+
+Source: [AD HOC NEWS](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSWFNU2trczJZUDl2T0VCazdOSWJaT1l1dzc2U0xmdnl2NzdfdTgyd2RPQUZNRkViRWFrSFhHaFIyVzBTQTBEM2Zpd05wZ2ZtVUI3SkJuRl9sRlpJZldGRmkxM2RjV0dxaS1HdUdQZGtjaWVPQnRNR21NU2MxWmhrZHNMU1RWUGtCQUJJUXMwd2pSei1QZmo5cEQySWxRVmhCZXNVTkhyelB4bzEzc3NrQnR4STJvUzBjel9Ndl9MaFk?oc=5)
 
 ---
 
@@ -423,14 +431,6 @@ Source: [Mayo Clinic](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZTZYM
 2026-12-06
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMirwFBVV95cUxPZ3ZMTUZrektjSnlxZlRuUTllTUhFcDJVOTY2TUgxUlNjaGJGazNKOWNOTjNmNGVESUxib1RNMUt2U0V0cTN1YkJXSnQ5X2thc0dyNVFpRk9yTTVaUDJheVpoandReks3ZXlzRGdHVkRCOGNMajBWRDY3SlVobUNQLTVKQTF1Z2YxOXlVNFM4Rm5veWR0dlk2OU9ELWRCNEs3SndRS3hDYW1QdFJIeEYw?oc=5)
-
----
-
-### [Vegetarian Diet Does Not Guarantee Protection From Diabetes or Heart Disease, Study Finds](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOU3E5LVA3bTdnS2VtUDdZWVg5cGdMX3RWN3hYelFXN29tQVMzV2xaTnc1Q3g5LTA3c1BsLUhYMjdnM0I5NnRIc01ycWtfdTk0WmliMVQ3bTh0cjZ0UXRNTFFVX0J1WS1Telc5SHRadXFaZzJ6anBSRWxzMTltNjhvS2FiSlQyV3I0bTUzV3pkckUxMVg0Rk16VkYxVmFiR0RKNlZRRjI1cWxfd3dYWkNFSm02RDViYlI5YlQzbUhjZVQ?oc=5)
-
-2026-12-05
-
-Source: [Onlymyhealth](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOU3E5LVA3bTdnS2VtUDdZWVg5cGdMX3RWN3hYelFXN29tQVMzV2xaTnc1Q3g5LTA3c1BsLUhYMjdnM0I5NnRIc01ycWtfdTk0WmliMVQ3bTh0cjZ0UXRNTFFVX0J1WS1Telc5SHRadXFaZzJ6anBSRWxzMTltNjhvS2FiSlQyV3I0bTUzV3pkckUxMVg0Rk16VkYxVmFiR0RKNlZRRjI1cWxfd3dYWkNFSm02RDViYlI5YlQzbUhjZVQ?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "hepatitis C (hepatitis c virus infection) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about hepatitis C (hepatitis c virus infection). 10 articles, 4 related drugs."
+description: "Health news about hepatitis C (hepatitis c virus infection). 13 articles, 4 related drugs."
 permalink: /news/hepatitis-c-virus-infection/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-27
 ---
 
 # hepatitis C (hepatitis c virus infection) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about hepatitis C (hepatitis c virus infection)?">
-<strong>hepatitis C (hepatitis c virus infection)</strong> currently has <strong>10 news articles</strong> and 4 related drugs.
+<strong>hepatitis C (hepatitis c virus infection)</strong> currently has <strong>13 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,31 @@ This page brings together the latest health news about “hepatitis C” and lis
 </ul>
 </div>
 
-## Related News (10)
+## Related News (13)
+
+### [Free hepatitis C screening camp held - | Associated Press Of Pakistan](https://news.google.com/rss/articles/CBMie0FVX3lxTE05ZnRNQ0xEVC1pMFRJV0Rhb0RMc2RXa0FpbGV2aEtjaGZaRmlXcDlxNF9fZG5FV1FYRnRMSk9mdFhhdUdhMGs3NHk0NmVXcndRcFJjUkF5amJZSS1kSVRVZk1Da3dVWFk2LXhpQWUzaEZwb2lJVUF2ZjRNdw?oc=5)
+
+2026-12-27
+
+Source: [| Associated Press Of Pakistan](https://news.google.com/rss/articles/CBMie0FVX3lxTE05ZnRNQ0xEVC1pMFRJV0Rhb0RMc2RXa0FpbGV2aEtjaGZaRmlXcDlxNF9fZG5FV1FYRnRMSk9mdFhhdUdhMGs3NHk0NmVXcndRcFJjUkF5amJZSS1kSVRVZk1Da3dVWFk2LXhpQWUzaEZwb2lJVUF2ZjRNdw?oc=5)
+
+---
+
+### [Study reveals how hepatitis C virus evades immune system, offers clues for vaccine development](https://news.google.com/rss/articles/CBMiakFVX3lxTE5SWEhmX01tYlN6cGRSeDlHU2R2SWpEaXoya3BTT0s5NEs3WmZSYU1lREQ0NTFGRTd2amRPNVh3T0lyUnU3LWJEN1dzQ0xnanZMcGJLQ3JVVVZ6N1FmS3FsV2t5dW1NVUhlenc?oc=5)
+
+2026-12-25
+
+Source: [Daijiworld](https://news.google.com/rss/articles/CBMiakFVX3lxTE5SWEhmX01tYlN6cGRSeDlHU2R2SWpEaXoya3BTT0s5NEs3WmZSYU1lREQ0NTFGRTd2amRPNVh3T0lyUnU3LWJEN1dzQ0xnanZMcGJLQ3JVVVZ6N1FmS3FsV2t5dW1NVUhlenc?oc=5)
+
+---
+
+### [Health minister orders probe into high hepatitis C rates in Islamabad](https://news.google.com/rss/articles/CBMingFBVV95cUxQUldpWXpXLWJpTFYxSXhqZERCbE9kcEpJdjlNY3p0cklSSzVaSmpfYTIta09OekZPWHhkdXBPY2JjWmQ5TU9hYjh1NDJoTGFLYlBJZmlsV2hPbURiZG92d2VONG9GSTNTMkdLNUNnZkt3d2NuVHNLWjZFdE5aNlN4b3NoZm1lR2lUMHFSa2Jjc2pkQkdxTlR3cV9XcElQQQ?oc=5)
+
+2026-12-24
+
+Source: [24NewsHD](https://news.google.com/rss/articles/CBMingFBVV95cUxQUldpWXpXLWJpTFYxSXhqZERCbE9kcEpJdjlNY3p0cklSSzVaSmpfYTIta09OekZPWHhkdXBPY2JjWmQ5TU9hYjh1NDJoTGFLYlBJZmlsV2hPbURiZG92d2VONG9GSTNTMkdLNUNnZkt3d2NuVHNLWjZFdE5aNlN4b3NoZm1lR2lUMHFSa2Jjc2pkQkdxTlR3cV9XcElQQQ?oc=5)
+
+---
 
 ### [How hepatitis C evades the immune system with a decoy, shield and now a 'viral dial' - Medical Xpress](https://news.google.com/rss/articles/CBMihwFBVV95cUxQM3NmMVZZTWdtY3dKX0hmeVRwTUFJUGZwa0pNdGMwcWVTMFNPdnZhTWtqLUNGelBkcng2SlVQXzRJdnlkY2Y1R2E1NXN5ZVV3ek44NWNFLWpyM2d1TERZMWhFVDdQaVNRMDF4bElyRmhsSFU5TEZqM1hqY2hBckFmMEF2NEZyenc?oc=5)
 
