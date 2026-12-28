@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fluconazole. 1 predicted indications."
 permalink: /news/fluconazole/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-28
 ---
 
 # Fluconazole News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about Fluconazole?">
-<strong>Fluconazole</strong> currently has <strong>8 news articles</strong>, with 1 predicted indications.
+<strong>Fluconazole</strong> currently has <strong>9 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Fluconazole with the latest 
 <p><a href="{{ '/drugs/fluconazole/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (9)
+
+### [H-E-B Updates Product Listing for 1200 mg Miconazole Nitrate Yeast Infection Treatment](https://news.google.com/rss/articles/CBMitAFBVV95cUxPT0Nob3V2UmM3RERsWDk5X25kbS1nZlNQc0c2WUNLU1lUZFZGVlhDT1VJZUdRS3FYQ2lRd18tYjFxVlRvLXFTUWozcE55TjRjY3hjeDZHM1haMDRkRVllQzVwdVBhamptOHlYOTVFVjZPX1l1emNVT3hPU0pBSk9NTTRoaU9laXUyai0yZUZiMWttSmwtNXRtNWxCc1FuaGtSYmlvaWhLV0lpWFNhY2dITTFyN3Y?oc=5)
+
+2026-12-28 <span class="news-drug-tag">Miconazole</span> <span class="news-indication-tag">yeast infection</span>
+
+<span class="news-basis">Link: “yeast infection” → original (approved) indication</span>
+
+Source: [GeneOnline](https://news.google.com/rss/articles/CBMitAFBVV95cUxPT0Nob3V2UmM3RERsWDk5X25kbS1nZlNQc0c2WUNLU1lUZFZGVlhDT1VJZUdRS3FYQ2lRd18tYjFxVlRvLXFTUWozcE55TjRjY3hjeDZHM1haMDRkRVllQzVwdVBhamptOHlYOTVFVjZPX1l1emNVT3hPU0pBSk9NTTRoaU9laXUyai0yZUZiMWttSmwtNXRtNWxCc1FuaGtSYmlvaWhLV0lpWFNhY2dITTFyN3Y?oc=5)
+
+---
 
 ### [Why skipping this simple step after using a steroid inhaler can increase your risk of oral thrush - The Indian Express](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPRG11bUlQQ2JFUzJtaW1TRlRsaDFDTGRRUmJ5eEZlTVJ0ZXJ4UUFqSGpFbkExeFFJWFR6RGdzdHpyNmdUQXY0QUlTS0lBenVCLU5jQjFPUHBrUERETzhGNVBDQXAwVlFIclBpcVVCSEdQYllPclFQWk94V1FiVTNOMkE1VWNuVkFNRFBMTVlJYUkyRU9BdldUaUZiU3ZCcHBfX3VMMUFGaXp3d2xaOW15dkZtbjhPNkN3ZTFVS0paQTFhMHJEcmk1Q1Z6dXFFWnZZakQ1YTBqT3BQTE81dzc0Ty03ZzNQSWQ4U2FzTFZkTdIB9gFBVV95cUxNTkphWW1NdWNUNGFsY2x6T05ZQjU0d21uclpDTjVwSkN4ZHZVRFlSM25ib0dDS01KN0lyakxfUlNmSEVCaTFNdjIzVlVvcTZrVG9ZSTdZa25fYl91NUdsWGh0MHg2S2ZiWV8wZFVPUlIwWGlsajZZR3FRcEVDUEF5cWkyRHpwMkRwbkFVYUw2dHhLcjdaTlhDcVA3azVwSVFHV3RFY01paXZKYzh6dmdJX0w0UUNZcy1hVjU2MDBpSmF2Y3BQWVdWR0toTW9QTmFlMHlkZzFoZ0JZbVRyaFVTQ3UtTFdfOXNvOFFJN0t2cWpaNWNPT1E?oc=5)
 

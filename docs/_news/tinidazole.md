@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tinidazole. 10 predicted indications."
 permalink: /news/tinidazole/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-28
 ---
 
 # Tinidazole News
@@ -36,13 +36,53 @@ This page combines the AI-predicted indications for Tinidazole with the latest h
 <li>apocrine adenosis of breast</li>
 <li>congenital human immunodeficiency virus</li>
 <li>AIDS related complex</li>
-<li class="indication-matched">benign mammary dysplasia<span class="indication-tag">📰 fibrocystic breast disease</span></li>
+<li>benign mammary dysplasia</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/tinidazole/' | relative_url }}">View full drug report →</a></p>
 </div>
 
 ## Related News (50)
+
+### [On World AIDS Day 2026, a Persistent Obstacle Remains in the Fight Against HIV - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxQdmUyVS1HQ2plTk1jdks5TlhOTlFLNXFzLXJQajZHRUJLQjhsQl9yZmZDYXJkN000WWpod2VXZE54d3oxNTYyUmNhYTJfa1lOemdrLUMwV2VoTUtOYlFhMTdJTHltdjN5em9kejVUMVpkQ0hoaW9NeE44TGtEaWJwWkpxdWMxeTNaVUgyX1h3ekdOSGoyR3M1RnBRTWlnRmM1TUcxb0FDWWt6YktIaTVNLVlnTmV1Ymo2RDJxZGQ3aXlFcWItWl9n?oc=5)
+
+2026-12-28 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “aids” → predicted indication “AIDS” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxQdmUyVS1HQ2plTk1jdks5TlhOTlFLNXFzLXJQajZHRUJLQjhsQl9yZmZDYXJkN000WWpod2VXZE54d3oxNTYyUmNhYTJfa1lOemdrLUMwV2VoTUtOYlFhMTdJTHltdjN5em9kejVUMVpkQ0hoaW9NeE44TGtEaWJwWkpxdWMxeTNaVUgyX1h3ekdOSGoyR3M1RnBRTWlnRmM1TUcxb0FDWWt6YktIaTVNLVlnTmV1Ymo2RDJxZGQ3aXlFcWItWl9n?oc=5)
+
+---
+
+### [How Sokoto State Is Fighting To Curb The Spread Of HIV/AIDS - LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMiigFBVV95cUxNQUZ3T1FoN043SnZGUzhJT3Ffb0stSVR6VFpQSUVLMDY4SHAxbEJpdVk3Mkt2S1lBRTJESWdfQklIQS1QNFZGaDVTRERsbzRRa0pBV3FzT1pfM1U0Qkx1cVZtekVFc3c0YnF3N1lRbjlOVDlpOTAxU01abDR2NHRJNEtwZDc3SlVXNUE?oc=5)
+
+2026-12-28 <span class="news-indication-tag">hiv/aids</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “aids” → predicted indication “AIDS” (L5)</span>
+
+Source: [LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMiigFBVV95cUxNQUZ3T1FoN043SnZGUzhJT3Ffb0stSVR6VFpQSUVLMDY4SHAxbEJpdVk3Mkt2S1lBRTJESWdfQklIQS1QNFZGaDVTRERsbzRRa0pBV3FzT1pfM1U0Qkx1cVZtekVFc3c0YnF3N1lRbjlOVDlpOTAxU01abDR2NHRJNEtwZDc3SlVXNUE?oc=5)
+
+---
+
+### [Make every day World AIDS Day - The Manila Times](https://news.google.com/rss/articles/CBMilwFBVV95cUxPaWdJNVVXRVhwdFRUN2hQV3JldGdDY1J6aWxiUU1CVUp2bm1DWGRab3lBX05NbmdGSXF6cUN2ZlRaR3BVTndHRWw5QTRib3EwMGRXWWlnVHpEQy1oTHU4SEdFb2w5RXpIcjBvazhNTENWRVgteXFtaUlMV244MHhPOTBVN2J3U01wcFRYbFB6bjlrQVo3TkxV0gGcAUFVX3lxTE9hZUZCQ3VGZGZ4RnZfelpaTi1tQzZvYVJGdktQMDk5clYwT3VDN0hmdUF1WEFkQVBpZ1VqT25KZWVBWDZPeklKVGo2WER0VnpPeWlYSHJ2QTJaMWZMSGN0MldvQTA4V1VtVzdXWXB4Q3UwcHFNaHZaU2hzWWdrcDNjM2hlMWR3VTVhd2hLY2FkME1OMU5obG9jZFBneA?oc=5)
+
+2026-12-27 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “aids” → predicted indication “AIDS” (L5)</span>
+
+Source: [The Manila Times](https://news.google.com/rss/articles/CBMilwFBVV95cUxPaWdJNVVXRVhwdFRUN2hQV3JldGdDY1J6aWxiUU1CVUp2bm1DWGRab3lBX05NbmdGSXF6cUN2ZlRaR3BVTndHRWw5QTRib3EwMGRXWWlnVHpEQy1oTHU4SEdFb2w5RXpIcjBvazhNTENWRVgteXFtaUlMV244MHhPOTBVN2J3U01wcFRYbFB6bjlrQVo3TkxV0gGcAUFVX3lxTE9hZUZCQ3VGZGZ4RnZfelpaTi1tQzZvYVJGdktQMDk5clYwT3VDN0hmdUF1WEFkQVBpZ1VqT25KZWVBWDZPeklKVGo2WER0VnpPeWlYSHJ2QTJaMWZMSGN0MldvQTA4V1VtVzdXWXB4Q3UwcHFNaHZaU2hzWWdrcDNjM2hlMWR3VTVhd2hLY2FkME1OMU5obG9jZFBneA?oc=5)
+
+---
+
+### [HIV, Aids activist receives human rights award - NewsDay Zimbabwe](https://news.google.com/rss/articles/CBMigAFBVV95cUxPSWdQR1M2NW5wTjJ5bjlncWRDN2xqeWo2dWFCYjgzSUprOGNSTE9OZE5XQ2g3T01JSUsteGVTeERjZG5mZ25YNDB6aXNhSVhQd0N6ckpocENNRndQRERpbjZvVmZOM291b2RRaXNsNlBjcm01bHRETTZYRmhTdWhDNw?oc=5)
+
+2026-12-27 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “aids” → predicted indication “AIDS” (L5)</span>
+
+Source: [NewsDay Zimbabwe](https://news.google.com/rss/articles/CBMigAFBVV95cUxPSWdQR1M2NW5wTjJ5bjlncWRDN2xqeWo2dWFCYjgzSUprOGNSTE9OZE5XQ2g3T01JSUsteGVTeERjZG5mZ25YNDB6aXNhSVhQd0N6ckpocENNRndQRERpbjZvVmZOM291b2RRaXNsNlBjcm01bHRETTZYRmhTdWhDNw?oc=5)
+
+---
 
 ### [‘The Last Song’: Why Elton John finds his AIDS tribute too painful to perform - Far Out Magazine](https://news.google.com/rss/articles/CBMilAFBVV95cUxQV0FkZFl1TlNPVTg1OFd1Y0RfQThpVFVORzZEWHpGdFIzaHItZjVnMmZzLUFRVUgta21vbmVXR0ZVc1k2Y0k2aWhHR0FJbS1adW9BSXp3VDFuYUFIejFiZ0tVanEtMjZobEhJdGRmYVJsYlVLam51SGlHRUhQbHNzVDhWNVcwcHhxRmJYc1psa1ROcXZs?oc=5)
 
@@ -149,16 +189,6 @@ Source: [Uganda Broadcasting Corporation](https://news.google.com/rss/articles/C
 <span class="news-basis">Link: “aids” → predicted indication “AIDS” (L5)</span>
 
 Source: [POZ](https://news.google.com/rss/articles/CBMiogFBVV95cUxQQUZmblMycUx5Nl9Ea2JWQWRVdVZpVExRWE5PV1NyNUpNNUVSaS04NDVUOG1rMlJIbUdIbmpvaVRkMzB6QU9GeWxvNTRVQUwwY0RjUHVqNWRMNlVmRUVaa0c0NXJxeVZ3TmgwQ1lFUHBScWhNbUw5aWVleEVPSmo2Q2x2Z2xDTXVUY0RZOW9ocXZCTHh5NEowUmNEY0ZwbXZQLVE?oc=5)
-
----
-
-### [How Sokoto State Is Fighting To Curb The Spread Of HIV/AIDS - LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMiigFBVV95cUxNQUZ3T1FoN043SnZGUzhJT3Ffb0stSVR6VFpQSUVLMDY4SHAxbEJpdVk3Mkt2S1lBRTJESWdfQklIQS1QNFZGaDVTRERsbzRRa0pBV3FzT1pfM1U0Qkx1cVZtekVFc3c0YnF3N1lRbjlOVDlpOTAxU01abDR2NHRJNEtwZDc3SlVXNUE?oc=5)
-
-2026-12-23 <span class="news-indication-tag">hiv/aids</span> <span class="news-indication-tag">aids</span>
-
-<span class="news-basis">Link: “aids” → predicted indication “AIDS” (L5)</span>
-
-Source: [LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMiigFBVV95cUxNQUZ3T1FoN043SnZGUzhJT3Ffb0stSVR6VFpQSUVLMDY4SHAxbEJpdVk3Mkt2S1lBRTJESWdfQklIQS1QNFZGaDVTRERsbzRRa0pBV3FzT1pfM1U0Qkx1cVZtekVFc3c0YnF3N1lRbjlOVDlpOTAxU01abDR2NHRJNEtwZDc3SlVXNUE?oc=5)
 
 ---
 
@@ -529,36 +559,6 @@ Source: [The Argus](https://news.google.com/rss/articles/CBMinwFBVV95cUxOTlZXb2l
 <span class="news-basis">Link: “aids” → predicted indication “AIDS” (L5)</span>
 
 Source: [Designboom](https://news.google.com/rss/articles/CBMipwFBVV95cUxPMC14Y0QwYlBGclhQclVYRUFSczRDNjhGa1N3YUlWYm9OeGtSOWdKREZncTZBSGZpNHFBalRkVjF4MExWN1hIUXF1TGN2Sk5WcmVRNzZuLVcxWkF2b2RodGliOTFab1R0SUFmZG1NSnlwYVVCSWZxSk9fLTJiblk3U3ZGX3FVT190TlBuLU03eUMzaUx0RW5NM1UtLVRXMWFzdzVleHFvQQ?oc=5)
-
----
-
-### [ACHPR Press Statement on World AIDS Day 2026 - Ending AIDS Starts With Access: Advancing Dignity, Equality and Human Rights in Africa - African Commission on Human and Peoples' Rights](https://news.google.com/rss/articles/CBMijAFBVV95cUxOaU1KajdTdzNlY2xETkZ1c1dvNnhrZFU4dXB5ZUZjX1FjMjR0YllGQm9zLUpSMDlnN0J6aDdmakdxTE5wUjNjVDMyd3pGWU1zVEx0TklQZW1Lc0thLVNUM0oyd3hPU2d2WGs5ZjZIWVNZZTR3Yzl6OEpQVi1GQ19TYnBLSDZJVExmZVJzNQ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
-
-<span class="news-basis">Link: “aids” → predicted indication “AIDS” (L5)</span>
-
-Source: [African Commission on Human and Peoples' Rights](https://news.google.com/rss/articles/CBMijAFBVV95cUxOaU1KajdTdzNlY2xETkZ1c1dvNnhrZFU4dXB5ZUZjX1FjMjR0YllGQm9zLUpSMDlnN0J6aDdmakdxTE5wUjNjVDMyd3pGWU1zVEx0TklQZW1Lc0thLVNUM0oyd3hPU2d2WGs5ZjZIWVNZZTR3Yzl6OEpQVi1GQ19TYnBLSDZJVExmZVJzNQ?oc=5)
-
----
-
-### [What the AIDS Crisis Left Behind - The Atlantic](https://news.google.com/rss/articles/CBMikgFBVV95cUxNbHI2VnZ6b05tUl9QdUFxSlVGVU8wT1NWd19QbFRUMmp0cXdNUFdtMWtJQVNPOWs0cktvUDd0TVhNMk90WWxCTHk1VGo4VEJGTGl6R29QdXdXdGFZaEVyNDREZEljNDc3NVVaNkxQRUhnXzgtRF9ueFpOUVZXUEZMVHJsQk0wTnEyYU1QM0YxM0ZNZw?oc=5)
-
-2026-12-04 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
-
-<span class="news-basis">Link: “aids” → predicted indication “AIDS” (L5)</span>
-
-Source: [The Atlantic](https://news.google.com/rss/articles/CBMikgFBVV95cUxNbHI2VnZ6b05tUl9QdUFxSlVGVU8wT1NWd19QbFRUMmp0cXdNUFdtMWtJQVNPOWs0cktvUDd0TVhNMk90WWxCTHk1VGo4VEJGTGl6R29QdXdXdGFZaEVyNDREZEljNDc3NVVaNkxQRUhnXzgtRF9ueFpOUVZXUEZMVHJsQk0wTnEyYU1QM0YxM0ZNZw?oc=5)
-
----
-
-### [Fibrocystic Breast Disease - Contemporary OB/GYN](https://news.google.com/rss/articles/CBMic0FVX3lxTFBwc1hUMnNrVTVxWmwwMC03cVExTXVEQTg1NWdmVE9sa2tncXd3c2VsRUpMVE84NGQ5QWlhanBOVVpiQ0J0WFFfYmF3YkhnWGlYUndhTzNNbDctY013ZTJhMmw5Y2hEYWp0UzZZSXMwMFVhOVE?oc=5)
-
-2026-12-02 <span class="news-indication-tag">fibrocystic breast disease</span>
-
-<span class="news-basis">Link: “fibrocystic breast disease” → predicted indication “benign mammary dysplasia” (L5)</span>
-
-Source: [Contemporary OB/GYN](https://news.google.com/rss/articles/CBMic0FVX3lxTFBwc1hUMnNrVTVxWmwwMC03cVExTXVEQTg1NWdmVE9sa2tncXd3c2VsRUpMVE84NGQ5QWlhanBOVVpiQ0J0WFFfYmF3YkhnWGlYUndhTzNNbDctY013ZTJhMmw5Y2hEYWp0UzZZSXMwMFVhOVE?oc=5)
 
 ---
 

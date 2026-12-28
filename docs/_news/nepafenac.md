@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Nepafenac. 10 predicted indications."
 permalink: /news/nepafenac/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-28
 ---
 
 # Nepafenac News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Nepafenac?">
-<strong>Nepafenac</strong> currently has <strong>20 news articles</strong>, with 10 predicted indications.
+<strong>Nepafenac</strong> currently has <strong>21 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Nepafenac with the latest he
 <p><a href="{{ '/drugs/nepafenac/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (20)
+## Related News (21)
+
+### [Bhargavee Gnana uses NIH grant to study Thyroid eye disease - New India Abroad](https://news.google.com/rss/articles/CBMitAFBVV95cUxOcGY1bFY5SW5RMUNtSTktaTV2cXRNck9nZ010b3Jmbi1KUFNaVlJ4eEdpd1Y4Sk5SRDRkZTYzTnVKRnZvOHRBcEZ4M1FfZlZON2pzQVdkNDRKMWhDODNyQnBxT25JaWFfTjhXZGc3VEt5Vk8tN0d3U2FLT0c5MmNLcXV6RzJLWUxjZlJZSEl0TUpUUFYydkNQV1VHQWc5Y2xMMWp5Z0U3Zjd3aVhSV21Gek1iRFg?oc=5)
+
+2026-12-28 <span class="news-indication-tag">eye disease</span>
+
+<span class="news-basis">Link: “eye disease” → predicted indication “eye disease” (L1)</span>
+
+Source: [New India Abroad](https://news.google.com/rss/articles/CBMitAFBVV95cUxOcGY1bFY5SW5RMUNtSTktaTV2cXRNck9nZ010b3Jmbi1KUFNaVlJ4eEdpd1Y4Sk5SRDRkZTYzTnVKRnZvOHRBcEZ4M1FfZlZON2pzQVdkNDRKMWhDODNyQnBxT25JaWFfTjhXZGc3VEt5Vk8tN0d3U2FLT0c5MmNLcXV6RzJLWUxjZlJZSEl0TUpUUFYydkNQV1VHQWc5Y2xMMWp5Z0U3Zjd3aVhSV21Gek1iRFg?oc=5)
+
+---
 
 ### [AI in Ophthalmology: Transforming Eye Disease Detection and Clinical Decision-Making - eHealth Magazine](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZWhISTZvMnJmU29YdWc5R0NYR3ZWSUZlN3JzWEIxN0hYODhyQjBFMWdVblhfMFZCc1JjRFQzTVFHYVhWeWZpdkdxb3FVYzFKWGlrcjYtbmduSUwyMHhXc1kxV1VJMUN6TWlacUY1dmN4UFF1UXpjUlpDWlU2WDZ3UEt5d0RxSFdONUdXLV9xNFpyaTVMd0FLWTZMRm5GOVZ5c0h6MmV1dTNJbGg1TlRRM1FnM0lyNWUxTjNIaHZfMDRTdw?oc=5)
 

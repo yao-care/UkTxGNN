@@ -1,7 +1,1587 @@
 {
-  "generated": "2026-12-27T22:41:23.872071+00:00",
-  "count": 1814,
+  "generated": "2026-12-28T07:21:26.328627+00:00",
+  "count": 1847,
   "news": [
+    {
+      "id": "6e3672e191d3",
+      "title": "Bhargavee Gnana uses NIH grant to study Thyroid eye disease - New India Abroad",
+      "published": "2026-12-28T07:09:37+00:00",
+      "sources": [
+        {
+          "name": "New India Abroad",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcGY1bFY5SW5RMUNtSTktaTV2cXRNck9nZ010b3Jmbi1KUFNaVlJ4eEdpd1Y4Sk5SRDRkZTYzTnVKRnZvOHRBcEZ4M1FfZlZON2pzQVdkNDRKMWhDODNyQnBxT25JaWFfTjhXZGc3VEt5Vk8tN0d3U2FLT0c5MmNLcXV6RzJLWUxjZlJZSEl0TUpUUFYydkNQV1VHQWc5Y2xMMWp5Z0U3Zjd3aVhSV21Gek1iRFg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eye disease",
+          "keyword": "eye disease",
+          "related_drugs": [
+            {
+              "slug": "bromfenac",
+              "name": "Bromfenac",
+              "url": "/drugs/bromfenac/"
+            },
+            {
+              "slug": "nepafenac",
+              "name": "Nepafenac",
+              "url": "/drugs/nepafenac/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aae77ffb3064",
+      "title": "Lockheed fires ramjet PrSM Increment 4 from HIMARS - UK Defence Journal",
+      "published": "2026-12-28T07:00:10+00:00",
+      "sources": [
+        {
+          "name": "UK Defence Journal",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUTJobW1sQTg1U1o5RlZOM1l6a2ZYMzMyUVRqdDJsTzVHU3R0MXpDZlpoOEt5U1cxc3dPVnhEYlJZbHZEeGRESjhfZDdqaXRqUXJkZzMyWnZHdHF1Z0J2MXl3M2pUY3NEQm9teXRNemlhdnhXMUgwY1hVbUk3T1dQVENPQXFUWjFEaXhZ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "febrile infection-related epilepsy syndrome",
+          "keyword": "FIRES",
+          "related_drugs": [
+            {
+              "slug": "clobazam",
+              "name": "Clobazam",
+              "url": "/drugs/clobazam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "92b107dc6cb7",
+      "title": "Celltrion Receives Japanese Marketing Approval for Blood Cancer Drug Truxima",
+      "published": "2026-12-28T06:21:00+00:00",
+      "sources": [
+        {
+          "name": "뉴스1",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE80OXVSeS10ZjJ4NjZhbjFGc3B0YkU1VUJHXzU1dEMwUXlfZzU1RGNJekJTbFNwMy01djRaNmk2QUlfRlJfcmU2Z1VHcDc4Q0NHQlRoODh3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leukaemia",
+          "keyword": "blood cancer",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "7af7679fe8e0",
+      "title": "Fires at recycling centres caused by lithium ion batteries",
+      "published": "2026-12-28T06:09:15+00:00",
+      "sources": [
+        {
+          "name": "BBC",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBpcnlUMXB3NGU0QmNIdlc5YXFkX09sTHpSeTdwWlZlUVd0MlJJd0FPaWZNWi1odmFFXzRpYk5LZVlQT1V2Q1NWdkJub0VhdC1jUDU2S1puS21pekltcEE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "febrile infection-related epilepsy syndrome",
+          "keyword": "FIRES",
+          "related_drugs": [
+            {
+              "slug": "clobazam",
+              "name": "Clobazam",
+              "url": "/drugs/clobazam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5aecf5c3eb15",
+      "title": "Russian drones attack Kyiv, setting fires during waves of air raid alerts - The Kyiv Independent",
+      "published": "2026-12-28T06:06:52+00:00",
+      "sources": [
+        {
+          "name": "The Kyiv Independent",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOam8wbnhGVWpWd2FuNkhTdUNJN3V0S3RxQl9JYWZWSjBDX2RSVlRvTnpQcnVVTWhWR3VyN0Z1czdneWNXMWgyZjBVSkNhRDNIekZPTnVsWHJzTGwyODJ6YmFIRmstakhDczZIWmRpVlZQY21KZjJjVl9RSVJ6RmphT193d0xfdE9wTHh2NThzeVVTcHVvUHAtaGxRZklWT0RBZng0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "febrile infection-related epilepsy syndrome",
+          "keyword": "FIRES",
+          "related_drugs": [
+            {
+              "slug": "clobazam",
+              "name": "Clobazam",
+              "url": "/drugs/clobazam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0141fdceb387",
+      "title": "Hormuz tanker fires: Iran claims 2 - Oil & Gas Middle East",
+      "published": "2026-12-28T05:50:00+00:00",
+      "sources": [
+        {
+          "name": "Oil & Gas Middle East",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1LU1dJZVBiVXl6S2d2d1RQMDdvVDVvUVhEem5kWWlHTURvYXgwUVZNcVh5NWlGT3o2NEo1VElvWFVBd292N1lhZmQxUzgyZFZPYm1Nc0I1SThyMGJKSjhEMGJOWUpJNkVuc3F6TlNXQks2ZTd3VWw2Wjln?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "febrile infection-related epilepsy syndrome",
+          "keyword": "FIRES",
+          "related_drugs": [
+            {
+              "slug": "clobazam",
+              "name": "Clobazam",
+              "url": "/drugs/clobazam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2969954b91b2",
+      "title": "On World AIDS Day 2026, a Persistent Obstacle Remains in the Fight Against HIV - NewsBreak: Local News & Alerts",
+      "published": "2026-12-28T04:57:06+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdmUyVS1HQ2plTk1jdks5TlhOTlFLNXFzLXJQajZHRUJLQjhsQl9yZmZDYXJkN000WWpod2VXZE54d3oxNTYyUmNhYTJfa1lOemdrLUMwV2VoTUtOYlFhMTdJTHltdjN5em9kejVUMVpkQ0hoaW9NeE44TGtEaWJwWkpxdWMxeTNaVUgyX1h3ekdOSGoyR3M1RnBRTWlnRmM1TUcxb0FDWWt6YktIaTVNLVlnTmV1Ymo2RDJxZGQ3aXlFcWItWl9n?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "HIV/AIDS",
+          "keyword": "AIDS",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "aids",
+          "keyword": "aids",
+          "related_drugs": [
+            {
+              "slug": "tinidazole",
+              "name": "Tinidazole",
+              "url": "/drugs/tinidazole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9fdb409a30dc",
+      "title": "H-E-B Updates Product Listing for 1200 mg Miconazole Nitrate Yeast Infection Treatment",
+      "published": "2026-12-28T04:45:19+00:00",
+      "sources": [
+        {
+          "name": "GeneOnline",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPT0Nob3V2UmM3RERsWDk5X25kbS1nZlNQc0c2WUNLU1lUZFZGVlhDT1VJZUdRS3FYQ2lRd18tYjFxVlRvLXFTUWozcE55TjRjY3hjeDZHM1haMDRkRVllQzVwdVBhamptOHlYOTVFVjZPX1l1emNVT3hPU0pBSk9NTTRoaU9laXUyai0yZUZiMWttSmwtNXRtNWxCc1FuaGtSYmlvaWhLV0lpWFNhY2dITTFyN3Y?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "miconazole",
+          "name": "Miconazole",
+          "slug": "miconazole",
+          "url": "/drugs/miconazole/"
+        },
+        {
+          "type": "indication",
+          "name": "candidiasis",
+          "keyword": "yeast infection",
+          "related_drugs": [
+            {
+              "slug": "maraviroc",
+              "name": "Maraviroc",
+              "url": "/drugs/maraviroc/"
+            },
+            {
+              "slug": "rifaximin",
+              "name": "Rifaximin",
+              "url": "/drugs/rifaximin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ed07e3fbba7d",
+      "title": "Celltrion adds blood cancer drug in Japan with Truxima approval - Korea Biomedical Review",
+      "published": "2026-12-28T03:16:52+00:00",
+      "sources": [
+        {
+          "name": "Korea Biomedical Review",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB6MzNvVTgxbFBJeWNwM0w3bGZMQmpRTHVhbmNINFZLMkdBc1puSzBGNk1GMzFBbFluQ3VpbnZfRDQ3WWVKN1E0UElEWTRHNUcxRm5uV2NjYlpxR3FnOWNuTHdZM2tVYnhMRFU3aGZB0gFyQVVfeXFMTlhuSEpEWVhYck9idlJiQ0VsZDlQVnFtM2poMUVJbnY1YllZeVVmMTkyakJENXViMDZVRUREZGVMYWZmOXFSb0hYZmE4SXJXUXR6cm1BOFc1dzBvNDU3ckRvd01IZkhEVjBhQTRjSG90emtB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leukaemia",
+          "keyword": "blood cancer",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "1be96080265a",
+      "title": "Celltrion wins Japan approval for blood cancer drug Truxima - The Korea Times",
+      "published": "2026-12-28T02:38:03+00:00",
+      "sources": [
+        {
+          "name": "The Korea Times",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUWNSbXJLRF9jT2dCWElSeTFqU1FEYmtraG1ZcnV6a2JqUDh1MTM2SDlKdXJSdjJfVTc4cWV5ZmtEOVZCeFVmaVRxWGNHcGdMRnM2MEZNNTVPRUwzeGRsSFlPSkRxNXlJLVVBN1FqZ190cEU3Z3pEY1BsQVB4cDZfcG9XLXNGNjZNTHc4NV81VzlWaTRfQ2lfWlZqVVM4R3JQTmtFQXc0eUx0MDNBME1ZU2NNNVBhNFXSAbwBQVVfeXFMT01Ba3hqMGs3TThJZEdJNDVScnZ4cmFOUGRYQ1AzTHM3MHVsNDdVLVhYLWN6N2hHUzFqSzBjc1JhSFM5dlJqcnVGelFnaU5BOHN1U2EycGZydzloT1o3c2pPSjVBOWwta1dsOTZYMjUtN0lZOWd6cE95MXNQWFphdnM4YUVoNW5KcTNVd01UOXRJaUZSaXkta0NLMmphZHhoYlZQTW50b2RNTUFYd29DZlhTM2FVTExMTlpkemo?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leukaemia",
+          "keyword": "blood cancer",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "48b6ec1dbb3f",
+      "title": "Jaipur’s Shivani Modi Maurya Builds Not So Typical, an ADHD Support Community - The Better India",
+      "published": "2026-12-28T02:30:37+00:00",
+      "sources": [
+        {
+          "name": "The Better India",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPaFNtQnVmTHdBTS04N1pIUmNhZm0wdWZOazFIczRIdGx3eFJfZU5tQ1I5QllqVUt6ajZwVlFMVlo4djduUE5NQm5FX0JlWmhldFVib1hNUW1tdldRdVMxcFcxdEN6SkJUYjdaU0I0T2hhdmhLVHVNZHFlaUg1VlZ5ZVVtZTZwQXVoLWxmM3BZbzMzMllGOG91UFZrYTV1bFo0WDM2RnhVcDFMSnk4ZkV4SVFNR01OYUdSZHgtZFFQT19aLXFG0gHKAUFVX3lxTFA2RExmV1FpZ3FuQmZpVXF2dkNqd1NyY3BYc2x3cVNvTEFNNDU0NHZOR0dBWTJvX09lRHFCRkU5bTNSRTJOcGtsTHl6VzFEcWhuS0o0MmNLeGlOcXFZbF95ZHJtb1lJLU9JVnhrb19LTjNLcnVNOVpTbG9kZlNrRm9jRjZxNXZmN0lkblNNTUF3Y2VhRU5kOU5WNzg1VGxadU1EdHF0UlBJSmFCb0d1R3RONTA2eHR2REFfaHpVcURWZHpNT0xmUGstWEE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            },
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "disopyramide",
+              "name": "Disopyramide",
+              "url": "/drugs/disopyramide/"
+            },
+            {
+              "slug": "flavoxate",
+              "name": "Flavoxate",
+              "url": "/drugs/flavoxate/"
+            },
+            {
+              "slug": "imipramine",
+              "name": "Imipramine",
+              "url": "/drugs/imipramine/"
+            },
+            {
+              "slug": "midodrine",
+              "name": "Midodrine",
+              "url": "/drugs/midodrine/"
+            },
+            {
+              "slug": "nortriptyline",
+              "name": "Nortriptyline",
+              "url": "/drugs/nortriptyline/"
+            },
+            {
+              "slug": "pimozide",
+              "name": "Pimozide",
+              "url": "/drugs/pimozide/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "procyclidine",
+              "name": "Procyclidine",
+              "url": "/drugs/procyclidine/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "thioridazine",
+              "name": "Thioridazine",
+              "url": "/drugs/thioridazine/"
+            },
+            {
+              "slug": "trihexyphenidyl",
+              "name": "Trihexyphenidyl",
+              "url": "/drugs/trihexyphenidyl/"
+            },
+            {
+              "slug": "yohimbine",
+              "name": "Yohimbine",
+              "url": "/drugs/yohimbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "55e902e87b68",
+      "title": "One More Option for Japanese Blood Cancer Patients... Celltrion Wins Truxima Approval",
+      "published": "2026-12-28T02:14:08+00:00",
+      "sources": [
+        {
+          "name": "파이낸셜뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBmc05NM1pzQlNtMUJDV2E5TnpVMG5pRm02Z2laSHBKQ0Q2V3VIY012ZUg3VlR4SlpncGlzTThUa1BJVXV3ZE8yZTUwWFF5OWswaGQybWRibDU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leukaemia",
+          "keyword": "blood cancer",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "a931a85974b7",
+      "title": "South Korea's Celltrion Wins Japanese Approval for Blood Cancer Drug Truxima, Completing Oncology Portfolio After Solid Tumors - BigGo Finance",
+      "published": "2026-12-28T00:55:00+00:00",
+      "sources": [
+        {
+          "name": "BigGo Finance",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE91dExTazFoWS1sMmJHMUI1U1VtcDF3cnZ2ZXR1Mm1yeUZyLTNHNnNOcE1ZelpSZUlWNEN2Y0RJOTVfaGxpYmd1cVk3c1NFUmpUZG85bjRPeG10UEItMW1wSHd4RzJQSW5pX0hXNjJST1MzSi1RVVE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leukaemia",
+          "keyword": "blood cancer",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "82108c3cee7e",
+      "title": "How Sokoto State Is Fighting To Curb The Spread Of HIV/AIDS - LEADERSHIP Newspapers",
+      "published": "2026-12-28T00:24:05+00:00",
+      "sources": [
+        {
+          "name": "LEADERSHIP Newspapers",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQUZ3T1FoN043SnZGUzhJT3Ffb0stSVR6VFpQSUVLMDY4SHAxbEJpdVk3Mkt2S1lBRTJESWdfQklIQS1QNFZGaDVTRERsbzRRa0pBV3FzT1pfM1U0Qkx1cVZtekVFc3c0YnF3N1lRbjlOVDlpOTAxU01abDR2NHRJNEtwZDc3SlVXNUE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "HIV/AIDS",
+          "keyword": "hiv/aids",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "aids",
+          "keyword": "aids",
+          "related_drugs": [
+            {
+              "slug": "tinidazole",
+              "name": "Tinidazole",
+              "url": "/drugs/tinidazole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "28f27eb67285",
+      "title": "Millions of pounds a year spent on pricey gadgets for people with ADHD - Daily Mail",
+      "published": "2026-12-28T00:03:00+00:00",
+      "sources": [
+        {
+          "name": "Daily Mail",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQ2MxNDlDZ0lSR25KV2I1OHFONDdrbjV3R3hQTU4zUDBEM2tZNVQwci1fVVFFWEo3Y2NueTZfWDN3NHd0VHk3SU1ocDUwWHFfdDZ3QzdpWWFDZDd3VFRQYlBWVVREcTlvVWZISzhtTVM1RlMtSVB3TGVGTUlFVG5KSkNhdHBxellVRU5xMzcyR1lJeTFwTG9LekN1NlhmVVBlVUt3czdZby1Nb2M?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            },
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "disopyramide",
+              "name": "Disopyramide",
+              "url": "/drugs/disopyramide/"
+            },
+            {
+              "slug": "flavoxate",
+              "name": "Flavoxate",
+              "url": "/drugs/flavoxate/"
+            },
+            {
+              "slug": "imipramine",
+              "name": "Imipramine",
+              "url": "/drugs/imipramine/"
+            },
+            {
+              "slug": "midodrine",
+              "name": "Midodrine",
+              "url": "/drugs/midodrine/"
+            },
+            {
+              "slug": "nortriptyline",
+              "name": "Nortriptyline",
+              "url": "/drugs/nortriptyline/"
+            },
+            {
+              "slug": "pimozide",
+              "name": "Pimozide",
+              "url": "/drugs/pimozide/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "procyclidine",
+              "name": "Procyclidine",
+              "url": "/drugs/procyclidine/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "thioridazine",
+              "name": "Thioridazine",
+              "url": "/drugs/thioridazine/"
+            },
+            {
+              "slug": "trihexyphenidyl",
+              "name": "Trihexyphenidyl",
+              "url": "/drugs/trihexyphenidyl/"
+            },
+            {
+              "slug": "yohimbine",
+              "name": "Yohimbine",
+              "url": "/drugs/yohimbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e2ab1f821366",
+      "title": "Joao Pedro is back! Chelsea striker fires stunning hat-trick - Gulf News",
+      "published": "2026-12-28T00:02:41+00:00",
+      "sources": [
+        {
+          "name": "Gulf News",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQamQ2WU11bE1yN2RTS3JoMmM1SUZKaWUzMGFDNzZvS0FlVlRkdXVsZnhYUEtsWWpIMWhwU3kwaGJvLTBVVktBa3ZkRWZZZU5KOXZ4VkNkSGpXcFE2RzQ1R0J2a1NkZHFqRkZySl80d0N2TjFBWE16d09nSmUwR3VPQi0tNjlEenVqbDV3RWZGMEdhVHQ5VEZyYjQyZGR6YjVvX0VCRHRDZUczY0XSAb4BQVVfeXFMUHNrVXNPblRkcVVkZTBpdlpkTXFNR2IxRWRJR3FHR2lGbzM1cFlKV3ZMN3V6c2FFeFh0b0Jyb1NzNDVpZFJXOXhyaXpnM1d5SXdMUVhMNmV6ZE5aMHVzS1BnMS03RlJLM2V1R1NoR1pFQ1dkakNVajRteHdpdnh4WThjbEl4TkJJY05jYnJBYkQ1SURrQThuYlBQRmFkWC1IUm5QLWxWbWo3RGVRcG04YV82bWdmVFltalIyX1RqQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "febrile infection-related epilepsy syndrome",
+          "keyword": "FIRES",
+          "related_drugs": [
+            {
+              "slug": "clobazam",
+              "name": "Clobazam",
+              "url": "/drugs/clobazam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1ccc78e5a011",
+      "title": "Mauricio Pochettino keen to keep Marcus Rashford after he fires Man United up table - The 42",
+      "published": "2026-12-27T23:25:00+00:00",
+      "sources": [
+        {
+          "name": "The 42",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBLTm4xWTlkcmwxa2lfNHM0TGRtYU4tZ1RITTB4T0tZekoybjQ1U3Q0Qk0waC01LWd6VTNLLWNZN1ZWSVhEOEJBVlFtaG1sMDdqa2Y0R3VXLWRWaDRKaXBFd1AyRFIySHc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "febrile infection-related epilepsy syndrome",
+          "keyword": "FIRES",
+          "related_drugs": [
+            {
+              "slug": "clobazam",
+              "name": "Clobazam",
+              "url": "/drugs/clobazam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7bf672aa3997",
+      "title": "Celltrion Wins Japan Approval for Blood Cancer Drug Truxima - CEO Insights Asia",
+      "published": "2026-12-27T23:11:44+00:00",
+      "sources": [
+        {
+          "name": "CEO Insights Asia",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUDVNMWNDM210MFhYaEtZS3ZhUS1PYTVDWnpTc2hOdk1XX3VvREluY3I5Y254b0k1NTUtdnN2RTRmcGNweGRHMW9HazA2TnlZdTA5Qlc5QXlyX2pseWNVeGdjNnpMTFFoSzFCVnViQmdDQWRzVllHMFVCN2dCelFablk3VXlvZU05TmNwOVRDMTRVWko2UUFoc2hQYjFiY1o1dzRwMVd0aXFEbGRqRDlNUk1B?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leukaemia",
+          "keyword": "blood cancer",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "f5fb9f1a2df8",
+      "title": "Rashford fires Manchester United out of drop zone, João Pedro hits Chelsea hat-trick - Middle East Online",
+      "published": "2026-12-27T20:34:23+00:00",
+      "sources": [
+        {
+          "name": "Middle East Online",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMWxlcVd1bG5LUm4yTThhcC1tUnhYRlNIWjAyb2JDaG1QTUxwdkdxdWo1MnFVSkdLaG42ZUNBcVM1TnYwOUEzcklQZmVQRTRQUWlIVGFTWTE1QkZxTVpGYmUtZk1zX040dzZGeHhCTHRPTE00X3RGMUFfOWYyUXo5SlFoWklERnN5bC1pNnpKTGhfLUdvS2liLVlPRFlDSk9QcEtfeGlzOEVXUi1UblFaYnRHMHNGNHNTX240?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "febrile infection-related epilepsy syndrome",
+          "keyword": "FIRES",
+          "related_drugs": [
+            {
+              "slug": "clobazam",
+              "name": "Clobazam",
+              "url": "/drugs/clobazam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4f8d5557b316",
+      "title": "Pedro hat-trick fires Chelsea past Coventry - Egyptian Gazette",
+      "published": "2026-12-27T19:57:52+00:00",
+      "sources": [
+        {
+          "name": "Egyptian Gazette",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMGJyOVFyRWNCc1BnVFZLUTVzcnZxTGFsWnhsbHU3VmJ5djlzcWdYYXFnb3VQZ3NkZ280X2tyRm5hYnFCVzFsOVU2WE56cHlGTFZtUVBDZXg2QjVaR016RUplbjkzV1N6c0ZybTQ3SkdlZy1BNUM5Qks1Q3k0NGVMZGRXa2ZLY0k?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "febrile infection-related epilepsy syndrome",
+          "keyword": "FIRES",
+          "related_drugs": [
+            {
+              "slug": "clobazam",
+              "name": "Clobazam",
+              "url": "/drugs/clobazam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "87d1b3ca7e90",
+      "title": "João Pedro hat-trick fires Chelsea past Coventry City - Citi Sports Online",
+      "published": "2026-12-27T19:24:31+00:00",
+      "sources": [
+        {
+          "name": "Citi Sports Online",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeGw2d1daSENCNDZRVDlHWXpkN3h1aVpXY1pJNUJuRi13VjgwWnJSeDJMRFE1MFoyN2NQd1p4azJkNkpHcTRJeVMyOHJ5Zk1uVGhaZU0ycW5VeVp3UW9kU2Vyem9nNXhSTk42X1R3SkZIR2J0MWRHV2Q0bVJJaFREdXZ6TkY4SnBzaVNjLUJRdkdBQ1QtZWc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "febrile infection-related epilepsy syndrome",
+          "keyword": "FIRES",
+          "related_drugs": [
+            {
+              "slug": "clobazam",
+              "name": "Clobazam",
+              "url": "/drugs/clobazam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "20a0ce11f539",
+      "title": "Make every day World AIDS Day - The Manila Times",
+      "published": "2026-12-27T16:02:00+00:00",
+      "sources": [
+        {
+          "name": "The Manila Times",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaWdJNVVXRVhwdFRUN2hQV3JldGdDY1J6aWxiUU1CVUp2bm1DWGRab3lBX05NbmdGSXF6cUN2ZlRaR3BVTndHRWw5QTRib3EwMGRXWWlnVHpEQy1oTHU4SEdFb2w5RXpIcjBvazhNTENWRVgteXFtaUlMV244MHhPOTBVN2J3U01wcFRYbFB6bjlrQVo3TkxV0gGcAUFVX3lxTE9hZUZCQ3VGZGZ4RnZfelpaTi1tQzZvYVJGdktQMDk5clYwT3VDN0hmdUF1WEFkQVBpZ1VqT25KZWVBWDZPeklKVGo2WER0VnpPeWlYSHJ2QTJaMWZMSGN0MldvQTA4V1VtVzdXWXB4Q3UwcHFNaHZaU2hzWWdrcDNjM2hlMWR3VTVhd2hLY2FkME1OMU5obG9jZFBneA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "HIV/AIDS",
+          "keyword": "AIDS",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "aids",
+          "keyword": "aids",
+          "related_drugs": [
+            {
+              "slug": "tinidazole",
+              "name": "Tinidazole",
+              "url": "/drugs/tinidazole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4ed482ab2ad8",
+      "title": "ADHD in the Time of Idi Amin - Psychology Today",
+      "published": "2026-12-27T14:09:51+00:00",
+      "sources": [
+        {
+          "name": "Psychology Today",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQTNVS3dfRDhwUE9PbWN1ekJpZXFOWmlvSk8telltN0tOTGw3MTN2aTRVT215YkFIeUx4aUxmd0lsNTh3WXlvSnVwdW9KYnJQbGJSMzRCaEtRdk5SaHc1cEpqQktXcmpIczlIVURqSjRZNmo0VVpHS2VZTWppS0hZMVRsTnJoVU9nbUVWQnlEVmdyUkI4dk9xVXlvRGc5SHU5YzVJM1lIRWlPWTB1Qzh2Ug?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            },
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "disopyramide",
+              "name": "Disopyramide",
+              "url": "/drugs/disopyramide/"
+            },
+            {
+              "slug": "flavoxate",
+              "name": "Flavoxate",
+              "url": "/drugs/flavoxate/"
+            },
+            {
+              "slug": "imipramine",
+              "name": "Imipramine",
+              "url": "/drugs/imipramine/"
+            },
+            {
+              "slug": "midodrine",
+              "name": "Midodrine",
+              "url": "/drugs/midodrine/"
+            },
+            {
+              "slug": "nortriptyline",
+              "name": "Nortriptyline",
+              "url": "/drugs/nortriptyline/"
+            },
+            {
+              "slug": "pimozide",
+              "name": "Pimozide",
+              "url": "/drugs/pimozide/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "procyclidine",
+              "name": "Procyclidine",
+              "url": "/drugs/procyclidine/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "thioridazine",
+              "name": "Thioridazine",
+              "url": "/drugs/thioridazine/"
+            },
+            {
+              "slug": "trihexyphenidyl",
+              "name": "Trihexyphenidyl",
+              "url": "/drugs/trihexyphenidyl/"
+            },
+            {
+              "slug": "yohimbine",
+              "name": "Yohimbine",
+              "url": "/drugs/yohimbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ff5c605eee28",
+      "title": "Will Kingston Says NHS Paid Over £50 Million to Two Private ADHD Clinics in 10 Months — and Taxpayers Could End Up Paying Twice",
+      "published": "2026-12-27T13:10:57+00:00",
+      "sources": [
+        {
+          "name": "www.mcgoo.com.au",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNNXdGRzlod3hRMmV6T3RWWVRORTFIR0hWWWxHaUJxUW84LVJON3hpRHBoV0E3T2x0Yzl5aDZ6bDlTZ09ESlFwbVh5ellRb2hpWVJnaS1HNldsR1JveTZtUzJMUUVEUHRIRmV2SmRLZGYya0h6SGNDNkNxMlljUFhoRUxOXzlRS2stR3dxRHhtVHE4U0JwX2hwOXNnUDEtRURLLVowSllwcm14RHRBemdhUFZfckcwSHlta0VXajJ6UE85c2ptUnVzNW1xRjJhM2puNVhCSmR2LXRickkxMHk4WGZHVG4?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            },
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "disopyramide",
+              "name": "Disopyramide",
+              "url": "/drugs/disopyramide/"
+            },
+            {
+              "slug": "flavoxate",
+              "name": "Flavoxate",
+              "url": "/drugs/flavoxate/"
+            },
+            {
+              "slug": "imipramine",
+              "name": "Imipramine",
+              "url": "/drugs/imipramine/"
+            },
+            {
+              "slug": "midodrine",
+              "name": "Midodrine",
+              "url": "/drugs/midodrine/"
+            },
+            {
+              "slug": "nortriptyline",
+              "name": "Nortriptyline",
+              "url": "/drugs/nortriptyline/"
+            },
+            {
+              "slug": "pimozide",
+              "name": "Pimozide",
+              "url": "/drugs/pimozide/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "procyclidine",
+              "name": "Procyclidine",
+              "url": "/drugs/procyclidine/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "thioridazine",
+              "name": "Thioridazine",
+              "url": "/drugs/thioridazine/"
+            },
+            {
+              "slug": "trihexyphenidyl",
+              "name": "Trihexyphenidyl",
+              "url": "/drugs/trihexyphenidyl/"
+            },
+            {
+              "slug": "yohimbine",
+              "name": "Yohimbine",
+              "url": "/drugs/yohimbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ff5a309477e5",
+      "title": "Is ADHD a superpower? - The Irish Times",
+      "published": "2026-12-27T09:45:16+00:00",
+      "sources": [
+        {
+          "name": "The Irish Times",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5sOXdMQmtqbFBoWXVvTllqVmpkcGlfN1pnZG9FNG1NakV3amg5NzJ0UlV3dVhCeGhKTXJYeUxhR0dEQlI0eEdUY09sYnVoY3lFbUdkSkJucm5MOFlSSHJxMEV1UmlwN0RieWlQOFVwbmhtVUlZaFYxOWJaUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            },
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "disopyramide",
+              "name": "Disopyramide",
+              "url": "/drugs/disopyramide/"
+            },
+            {
+              "slug": "flavoxate",
+              "name": "Flavoxate",
+              "url": "/drugs/flavoxate/"
+            },
+            {
+              "slug": "imipramine",
+              "name": "Imipramine",
+              "url": "/drugs/imipramine/"
+            },
+            {
+              "slug": "midodrine",
+              "name": "Midodrine",
+              "url": "/drugs/midodrine/"
+            },
+            {
+              "slug": "nortriptyline",
+              "name": "Nortriptyline",
+              "url": "/drugs/nortriptyline/"
+            },
+            {
+              "slug": "pimozide",
+              "name": "Pimozide",
+              "url": "/drugs/pimozide/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "procyclidine",
+              "name": "Procyclidine",
+              "url": "/drugs/procyclidine/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "thioridazine",
+              "name": "Thioridazine",
+              "url": "/drugs/thioridazine/"
+            },
+            {
+              "slug": "trihexyphenidyl",
+              "name": "Trihexyphenidyl",
+              "url": "/drugs/trihexyphenidyl/"
+            },
+            {
+              "slug": "yohimbine",
+              "name": "Yohimbine",
+              "url": "/drugs/yohimbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0eae4b06f11f",
+      "title": "HIV, Aids activist receives human rights award - NewsDay Zimbabwe",
+      "published": "2026-12-27T03:33:23+00:00",
+      "sources": [
+        {
+          "name": "NewsDay Zimbabwe",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSWdQR1M2NW5wTjJ5bjlncWRDN2xqeWo2dWFCYjgzSUprOGNSTE9OZE5XQ2g3T01JSUsteGVTeERjZG5mZ25YNDB6aXNhSVhQd0N6ckpocENNRndQRERpbjZvVmZOM291b2RRaXNsNlBjcm01bHRETTZYRmhTdWhDNw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "HIV/AIDS",
+          "keyword": "AIDS",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "aids",
+          "keyword": "aids",
+          "related_drugs": [
+            {
+              "slug": "tinidazole",
+              "name": "Tinidazole",
+              "url": "/drugs/tinidazole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fb22626bc166",
+      "title": "Tag Away Skin Tag Remover: Worth Buying? [FAXBXr5zqiM]",
+      "published": "2026-12-27T01:12:29+00:00",
+      "sources": [
+        {
+          "name": "NTNU",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUWx3UHN6WHN3ZmxXTWxsSFd2TVV5bmhhVEg3NlVMODQ2aGlzeVRxWVI1NzZDdzFlYzJJaGMtQU5wTDh2T0xUakowVk5wdWxKS2FDOTNDbEY0cFdpelcxQ3NRaXZvd1h2Q0dERnBFUUl6UWtoRW9KVExPR2hZRWV3T1Btang4VEo1Ul85LUg3azZJZ2V1cEZWa01SQVZ2UDNwX1E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fibroepithelial polyp",
+          "keyword": "skin tag",
+          "related_drugs": [
+            {
+              "slug": "budesonide",
+              "name": "Budesonide",
+              "url": "/drugs/budesonide/"
+            },
+            {
+              "slug": "flunisolide",
+              "name": "Flunisolide",
+              "url": "/drugs/flunisolide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "96b08bb25e80",
+      "title": "Jessica McCabe makes 'How to ADHD' with the help of these digital organization tools",
+      "published": "2026-12-27T00:42:19+00:00",
+      "sources": [
+        {
+          "name": "Mashable",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOS1RPQXJYT0pMeWFDY0VvQkZzbjdQaWlBRTdoQnBoeEFDR2RsMWtZRHQyS3M0ZTJYNzBCdUtMN3BjbUdIVjhMSTh2U2tTUG9UcWZaeFhXdU5Xb3FkX3VxaWI3RTN6YUQ4SzhBVUhVRUZrUDdFa1J6WjNzVzNPdWEyQUljNA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            },
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "disopyramide",
+              "name": "Disopyramide",
+              "url": "/drugs/disopyramide/"
+            },
+            {
+              "slug": "flavoxate",
+              "name": "Flavoxate",
+              "url": "/drugs/flavoxate/"
+            },
+            {
+              "slug": "imipramine",
+              "name": "Imipramine",
+              "url": "/drugs/imipramine/"
+            },
+            {
+              "slug": "midodrine",
+              "name": "Midodrine",
+              "url": "/drugs/midodrine/"
+            },
+            {
+              "slug": "nortriptyline",
+              "name": "Nortriptyline",
+              "url": "/drugs/nortriptyline/"
+            },
+            {
+              "slug": "pimozide",
+              "name": "Pimozide",
+              "url": "/drugs/pimozide/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "procyclidine",
+              "name": "Procyclidine",
+              "url": "/drugs/procyclidine/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "thioridazine",
+              "name": "Thioridazine",
+              "url": "/drugs/thioridazine/"
+            },
+            {
+              "slug": "trihexyphenidyl",
+              "name": "Trihexyphenidyl",
+              "url": "/drugs/trihexyphenidyl/"
+            },
+            {
+              "slug": "yohimbine",
+              "name": "Yohimbine",
+              "url": "/drugs/yohimbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "91eb30e5190c",
+      "title": "Lower levels of a placental protein late in pregnancy linked to children’s ADHD diagnosis",
+      "published": "2026-12-26T23:15:21+00:00",
+      "sources": [
+        {
+          "name": "PsyPost",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQc0l5bXZObHR4ZDBfVEMxVlpmbk5RX0d6Qmc4ZW1MWTJ4M1N5SDBQRzY0UkNPRlpVcDA2eV9RcjcxeEM3WFhIWVBDRTVmRXVneGVPdHhMbUpfYU5YVGpFUVBJaDhHeXgzc3l0WTVHLU44OXJWOVk2QTNnbVFNbGRyNFRCMDdNS1BOdEFHQmwxWE5VYmhtaXFqWjI1YVFnT1k2cnBxM3JtamdheFlQSEtxSEl4aw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            },
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "disopyramide",
+              "name": "Disopyramide",
+              "url": "/drugs/disopyramide/"
+            },
+            {
+              "slug": "flavoxate",
+              "name": "Flavoxate",
+              "url": "/drugs/flavoxate/"
+            },
+            {
+              "slug": "imipramine",
+              "name": "Imipramine",
+              "url": "/drugs/imipramine/"
+            },
+            {
+              "slug": "midodrine",
+              "name": "Midodrine",
+              "url": "/drugs/midodrine/"
+            },
+            {
+              "slug": "nortriptyline",
+              "name": "Nortriptyline",
+              "url": "/drugs/nortriptyline/"
+            },
+            {
+              "slug": "pimozide",
+              "name": "Pimozide",
+              "url": "/drugs/pimozide/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "procyclidine",
+              "name": "Procyclidine",
+              "url": "/drugs/procyclidine/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "thioridazine",
+              "name": "Thioridazine",
+              "url": "/drugs/thioridazine/"
+            },
+            {
+              "slug": "trihexyphenidyl",
+              "name": "Trihexyphenidyl",
+              "url": "/drugs/trihexyphenidyl/"
+            },
+            {
+              "slug": "yohimbine",
+              "name": "Yohimbine",
+              "url": "/drugs/yohimbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6d0a000c02c9",
+      "title": "Leland Wart",
+      "published": "2026-12-25T23:18:51+00:00",
+      "sources": [
+        {
+          "name": "FloWrestling",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1PbTRGWm9NaHhtajE3b3JDcWdPYmlOSk1DS3luN3ZNa2tFVURqZld6NE5CdVJ1eUc1bXRtQ0FtV3JuSDk1M21vSkpteG5xV1o1OWhfMkJPbFNEcUV2VkljMXI0dWlRcGJpdUtRS3dBMjZIYl9lY05xNWln?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common wart",
+          "keyword": "wart",
+          "related_drugs": [
+            {
+              "slug": "acyclovir",
+              "name": "Acyclovir",
+              "url": "/drugs/acyclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0e858335a13a",
+      "title": "Makana Eyre: A Christmas Letter And A Family Torn Apart By Leprosy - Honolulu Civil Beat",
+      "published": "2026-12-25T15:05:00+00:00",
+      "sources": [
+        {
+          "name": "Honolulu Civil Beat",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSFBBaVNyT0p5RGRtamNveWFxQkpqbWZSN09fd0ZUS2xDdWZjV3doV0VJc1YwQ0lCWHktbWNmZk43NnZhNFpfSzlxSTBKR3VYSWNvNFRCekhMT1I2dnFERldZVW1hQ2lIZjVOam40NjlrRjl6OGROb29HWUQyWjFsUURENVdiTHc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leprosy",
+          "keyword": "leprosy",
+          "related_drugs": [
+            {
+              "slug": "aprepitant",
+              "name": "Aprepitant",
+              "url": "/drugs/aprepitant/"
+            },
+            {
+              "slug": "bicalutamide",
+              "name": "Bicalutamide",
+              "url": "/drugs/bicalutamide/"
+            },
+            {
+              "slug": "peppermint",
+              "name": "Peppermint",
+              "url": "/drugs/peppermint/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "rifabutin",
+              "name": "Rifabutin",
+              "url": "/drugs/rifabutin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a77dfde61e4f",
+      "title": "Fable Devs Built the RPG \"Warts and All\" for Players Who Break Games",
+      "published": "2026-12-25T13:20:49+00:00",
+      "sources": [
+        {
+          "name": "EGW.News",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSE5BbHRDNGtJcEdLck9xWWU2bHYwT3lpaEdLMGE5Ty1IYmFvTTdkTVJ2RjVlcUhtZTRQaFUxeXZGaTVtMDBPQlVfQlJnY1RCbTcxbXFBZTJYdG9KdzAyb1lXbDRrUTd5Q0xKY3ZNTWRfeU4zQV9ad1pHWjZCY3ZzOGlTNEU2ekxXSGtZNnBPZG0zZWtUbHk3d09QVQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common wart",
+          "keyword": "warts",
+          "related_drugs": [
+            {
+              "slug": "acyclovir",
+              "name": "Acyclovir",
+              "url": "/drugs/acyclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "825470012dfc",
+      "title": "Fable devs know some players \"just want to break s***\" because it's \"inherently funny,\" so they built the RPG \"warts and all\"",
+      "published": "2026-12-24T13:00:00+00:00",
+      "sources": [
+        {
+          "name": "GamesRadar+",
+          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQMjVqdW5lLVBMZFNMVjVhUmpsa1gwb0paeXlCbWdDcFFUdl9hbzBlc2pPTjVVOEFnaEZhTWZMa1VWX2ZrcDROUm5GTHNpNHJydE9hV2w4WlRpWVBYNEhEVnNXT0ViNHE1UWkxcnJMUThTRy16R3VRWl9JMml3OFZxdWo3M1VqM04xY1B3eDBPQm1VYlpxUzNzeU1UZHh0a3hSaTVHY2YwUXhWNjhqTmxyWUZrcHVvZnJmRTdlUGxaQVBMSXZTQ2NBOU5YT0JpNV9SOHNYdnNVR2JIdTVKVW43ZTN3dEpIN0k?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common wart",
+          "keyword": "warts",
+          "related_drugs": [
+            {
+              "slug": "acyclovir",
+              "name": "Acyclovir",
+              "url": "/drugs/acyclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9b084c30752a",
+      "title": "How To Try to Treat a Wart on Your Own - Cleveland Clinic Health Essentials",
+      "published": "2026-12-24T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Cleveland Clinic Health Essentials",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9fWmRrZEx6QTZZS0d6dWlPaGFYcnpadXl3eUZVNDVvUHdUd0FFZjIyZXliV2dRTjhBZFFOVjNiTzB1cFplcVFINEpYSGtfN285Vmg2MDFGYzQtZUFPVm54NkRIMzU3ZENISnc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common wart",
+          "keyword": "wart",
+          "related_drugs": [
+            {
+              "slug": "acyclovir",
+              "name": "Acyclovir",
+              "url": "/drugs/acyclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ca3214c74c02",
+      "title": "JDS Labs Atom DAC 2+ Ditches the Wall Wart and Makes Life Easier for PS5 Gamers",
+      "published": "2026-12-22T08:47:49+00:00",
+      "sources": [
+        {
+          "name": "eCoustics",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1VOGxGMm5Yd0w5dmtpNTdPRUJqXzVzbEtYeUdZUWhfbWJRQkZjU0ZNNGhnejI5eHJjRFNheTJBZnJmM3VCY185alB4WXhwejlseW1oX29ST1hWTmRjdE1kNGFVTjNaNmlma3FBUg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common wart",
+          "keyword": "wart",
+          "related_drugs": [
+            {
+              "slug": "acyclovir",
+              "name": "Acyclovir",
+              "url": "/drugs/acyclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ce031b36f9f3",
+      "title": "The Pleural Impostor: Extraskeletal Ewing Sarcoma Presenting as a Massive Pleural Effusion in a Young Adult",
+      "published": "2026-12-21T16:41:22+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPa3dHaEREVnVHVU1ZM1NYZnl0RmMyRVdJNzdfTUZfN20zeVV0TzRTVklTSkFvZVFDNUJCTmRnVWo1RDFHaWRKX044dTNWY1NCYzBKM2pQeW1fRVJkV3JNTG5vcV8zbVVMWjJzWURVemxHcjU5ZzlKVDdTckVlTXNUN3pLOXcxQmQ3SlBVeFEwekFZVk1zdTBSblktYXRyOGlRaW1FbXRlc21TeW5hcGJXQjl4VkI3bjBWRW9sRFNwTlJLeUlXbmkwWXFQNkRBaERuZkxXWGIwUlpYV0tGTlE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "ewing sarcoma",
+          "keyword": "ewing sarcoma",
+          "related_drugs": [
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "etoposide",
+              "name": "Etoposide",
+              "url": "/drugs/etoposide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7916df0e9326",
+      "title": "Division GAPPS Class AA District 1 Boys Basketball (2026-27) Rankings",
+      "published": "2026-12-21T13:29:35+00:00",
+      "sources": [
+        {
+          "name": "MaxPreps",
+          "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxOekVFRUpPSWNDTmtwc1dPSGhoT3VCUXVqN3pMY0ZzWVF1SVNZdExVZDFnc2V1S1pYU20zQWd0ZF8tQ0pkSXZaRFZqUDdYSF9VS01oRlVLT2sxUjdzT1ZHajNGZ0Y2eWRrNjhZVDhUZWhUUXR3aHJ4ME5aTEdueTBKZ0dWbEF1Y0wzai11VEtZaklkUHdYTnhRNUFQME0tZjRhZVloWUdfVUpYOXkwWWRGbzRGY015YWRXdnBpeVhwYnE0dFBWSzhtTXpCaUdRWTB0NXdhWDFNZUtzS3VpMUJkUjhVUFVndEJVcW5ZelZ5N3NrVmM2cGt0cXNxVG5QX0pTdjNhcE1tYVN6VG9oT2d3S3lRRXVrdEJWQlo5dkZn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "gastric adenocarcinoma and proximal polyposis of the stomach",
+          "keyword": "GAPPS",
+          "related_drugs": [
+            {
+              "slug": "capecitabine",
+              "name": "Capecitabine",
+              "url": "/drugs/capecitabine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "274819c60a2e",
+      "title": "GAPPS Division I-A Girls Volleyball (Fall 2026) Rankings",
+      "published": "2026-12-21T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "MaxPreps",
+          "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQcTJzMlFpVFhWTklVdWJWRi1qT0I1M2dzczdiUnRYVHBwdzF0eDVzd0tMTXdGTUE3dmJWeTh3V1NHQ0MwdkRqVTlteTZ4dE4zeTVKVDBXTzlUNkpTdmFnRFZ2NWlnOHRvcDVGN29tOXFyeXNMSkpKSEF4QVVZOGpOOHUyR2tHR0NvSzdFMmVIM3dUY2wxSWxaczcwNDBOaWlmYUIxblZuWG1jQndRTXBVd1lNelYzcDFmRWozR09aWE8teGdGUERKOGdwVUszcFFELWc2OGpPOXJ2UUhFWlRoSVFQaXlVUkFuVTZ4a2ttbTZwaGUwMFdVeWlVanZxeldCOXk2V0lLOF8?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "gastric adenocarcinoma and proximal polyposis of the stomach",
+          "keyword": "GAPPS",
+          "related_drugs": [
+            {
+              "slug": "capecitabine",
+              "name": "Capecitabine",
+              "url": "/drugs/capecitabine/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "b5eed98731a5",
       "title": "Bee hives for experiments on whether its possible to pick up organic compounds and bring it back to their hive are visible at the Forensic Science Research and Training Laboratory, known informally as a body farm, at George Mason University in Manassas, Vi - The Daily News | Texas' Oldest Newspaper",
@@ -1331,51 +2911,6 @@
         {
           "name": "NewsBreak: Local News & Alerts",
           "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPaWRlWHMwUzZTQ2ltNHNMVW9xNHp2QkQ3bDdBMU5kbzFTVHpZZmIyTnoza1I0UmR5ZUlkbklzcnhLSW5PN2hSdmpWS3V4elhHMlJTWjRjenJFeG93M05MQXI1Y0MwcmxYX0QxV1l4Tl80cVc2STA1d0VheU9UOFNqelVNU1J5cGhiazg3WFBHNXk3eGJXOGpUTVNSenBVUWk0UFNXWGVuMHdtWDlMTU5nX3FabTFnTUIxbW9sbHdEWEd0aU5YUlRobVN6WkY?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "leprosy",
-          "keyword": "leprosy",
-          "related_drugs": [
-            {
-              "slug": "aprepitant",
-              "name": "Aprepitant",
-              "url": "/drugs/aprepitant/"
-            },
-            {
-              "slug": "bicalutamide",
-              "name": "Bicalutamide",
-              "url": "/drugs/bicalutamide/"
-            },
-            {
-              "slug": "peppermint",
-              "name": "Peppermint",
-              "url": "/drugs/peppermint/"
-            },
-            {
-              "slug": "prasugrel",
-              "name": "Prasugrel",
-              "url": "/drugs/prasugrel/"
-            },
-            {
-              "slug": "rifabutin",
-              "name": "Rifabutin",
-              "url": "/drugs/rifabutin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "0e858335a13a",
-      "title": "Makana Eyre: A Christmas Letter And A Family Torn Apart By Leprosy - Honolulu Civil Beat",
-      "published": "2026-12-25T15:05:00+00:00",
-      "sources": [
-        {
-          "name": "Honolulu Civil Beat",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSFBBaVNyT0p5RGRtamNveWFxQkpqbWZSN09fd0ZUS2xDdWZjV3doV0VJc1YwQ0lCWHktbWNmZk43NnZhNFpfSzlxSTBKR3VYSWNvNFRCekhMT1I2dnFERldZVW1hQ2lIZjVOam40NjlrRjl6OGROb29HWUQyWjFsUURENVdiTHc?oc=5"
         }
       ],
       "keywords": [
@@ -10549,37 +12084,6 @@
           "type": "indication",
           "name": "HIV/AIDS",
           "keyword": "AIDS",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "aids",
-          "keyword": "aids",
-          "related_drugs": [
-            {
-              "slug": "tinidazole",
-              "name": "Tinidazole",
-              "url": "/drugs/tinidazole/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "82108c3cee7e",
-      "title": "How Sokoto State Is Fighting To Curb The Spread Of HIV/AIDS - LEADERSHIP Newspapers",
-      "published": "2026-12-23T21:45:03+00:00",
-      "sources": [
-        {
-          "name": "LEADERSHIP Newspapers",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQUZ3T1FoN043SnZGUzhJT3Ffb0stSVR6VFpQSUVLMDY4SHAxbEJpdVk3Mkt2S1lBRTJESWdfQklIQS1QNFZGaDVTRERsbzRRa0pBV3FzT1pfM1U0Qkx1cVZtekVFc3c0YnF3N1lRbjlOVDlpOTAxU01abDR2NHRJNEtwZDc3SlVXNUE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "HIV/AIDS",
-          "keyword": "hiv/aids",
           "related_drugs": []
         },
         {
@@ -24678,116 +26182,6 @@
         {
           "name": "Frontiers",
           "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQYUdvdUV4UmxqLXJiS2t1QUVtdVRwdDZrcWN0UXcyVzRBNmhYeUg0dXJhQjMzZWdmOWZmZDdUR2xtU0NVNEtvb2VpRXdjV1JQR2tubEVHaGc5SkVjN3FGQTRKRkpDbDhSWF9wdDlpQkJ3dl9GTTd1WXZzNFJlS0hMZnd2WWphekVGTk81TWc3cVlKQQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHD",
-          "related_drugs": [
-            {
-              "slug": "baclofen",
-              "name": "Baclofen",
-              "url": "/drugs/baclofen/"
-            },
-            {
-              "slug": "bupropion",
-              "name": "Bupropion",
-              "url": "/drugs/bupropion/"
-            },
-            {
-              "slug": "clomipramine",
-              "name": "Clomipramine",
-              "url": "/drugs/clomipramine/"
-            },
-            {
-              "slug": "clozapine",
-              "name": "Clozapine",
-              "url": "/drugs/clozapine/"
-            },
-            {
-              "slug": "diazepam",
-              "name": "Diazepam",
-              "url": "/drugs/diazepam/"
-            },
-            {
-              "slug": "disopyramide",
-              "name": "Disopyramide",
-              "url": "/drugs/disopyramide/"
-            },
-            {
-              "slug": "flavoxate",
-              "name": "Flavoxate",
-              "url": "/drugs/flavoxate/"
-            },
-            {
-              "slug": "imipramine",
-              "name": "Imipramine",
-              "url": "/drugs/imipramine/"
-            },
-            {
-              "slug": "midodrine",
-              "name": "Midodrine",
-              "url": "/drugs/midodrine/"
-            },
-            {
-              "slug": "nortriptyline",
-              "name": "Nortriptyline",
-              "url": "/drugs/nortriptyline/"
-            },
-            {
-              "slug": "pimozide",
-              "name": "Pimozide",
-              "url": "/drugs/pimozide/"
-            },
-            {
-              "slug": "pramipexole",
-              "name": "Pramipexole",
-              "url": "/drugs/pramipexole/"
-            },
-            {
-              "slug": "procyclidine",
-              "name": "Procyclidine",
-              "url": "/drugs/procyclidine/"
-            },
-            {
-              "slug": "ropinirole",
-              "name": "Ropinirole",
-              "url": "/drugs/ropinirole/"
-            },
-            {
-              "slug": "rotigotine",
-              "name": "Rotigotine",
-              "url": "/drugs/rotigotine/"
-            },
-            {
-              "slug": "thioridazine",
-              "name": "Thioridazine",
-              "url": "/drugs/thioridazine/"
-            },
-            {
-              "slug": "trihexyphenidyl",
-              "name": "Trihexyphenidyl",
-              "url": "/drugs/trihexyphenidyl/"
-            },
-            {
-              "slug": "yohimbine",
-              "name": "Yohimbine",
-              "url": "/drugs/yohimbine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "96b08bb25e80",
-      "title": "Jessica McCabe makes 'How to ADHD' with the help of these digital organization tools",
-      "published": "2026-12-18T20:18:50+00:00",
-      "sources": [
-        {
-          "name": "Mashable",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOS1RPQXJYT0pMeWFDY0VvQkZzbjdQaWlBRTdoQnBoeEFDR2RsMWtZRHQyS3M0ZTJYNzBCdUtMN3BjbUdIVjhMSTh2U2tTUG9UcWZaeFhXdU5Xb3FkX3VxaWI3RTN6YUQ4SzhBVUhVRUZrUDdFa1J6WjNzVzNPdWEyQUljNA?oc=5"
         }
       ],
       "keywords": [
@@ -66902,96 +68296,6 @@
       ]
     },
     {
-      "id": "7bb0b2301992",
-      "title": "Calgarian with Tourette syndrome interrupted by councillor during budget public hearing - Global News",
-      "published": "2026-11-28T02:59:11+00:00",
-      "sources": [
-        {
-          "name": "Global News",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNemNZUng3VTJNeFRZcUhyYzJRaWZvdWlfNHdLRUVwQlVOOUNLMy15Sk9pNFlMXzJVZklLUHYxTjlxNy1lZlNZUU0zZWpzMVRLazE3NS1obGNNbXBWbmg2Q3ZSLWJiY2duNW9aSkM5MEpESm14UFVFTFM3MGt6RG05MVBxOEhxRzVwY1NYWk56dTdrZkRndzF0VzAwZENxbnRBOVcwR0IweGFDMXFrY0JVdWJIbVlsUlVPem1CYk5wdVdidw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "tourette syndrome",
-          "keyword": "tourette syndrome",
-          "related_drugs": [
-            {
-              "slug": "atomoxetine",
-              "name": "Atomoxetine",
-              "url": "/drugs/atomoxetine/"
-            },
-            {
-              "slug": "camphor",
-              "name": "Camphor",
-              "url": "/drugs/camphor/"
-            },
-            {
-              "slug": "clonidine",
-              "name": "Clonidine",
-              "url": "/drugs/clonidine/"
-            },
-            {
-              "slug": "clozapine",
-              "name": "Clozapine",
-              "url": "/drugs/clozapine/"
-            },
-            {
-              "slug": "disopyramide",
-              "name": "Disopyramide",
-              "url": "/drugs/disopyramide/"
-            },
-            {
-              "slug": "fentanyl",
-              "name": "Fentanyl",
-              "url": "/drugs/fentanyl/"
-            },
-            {
-              "slug": "granisetron",
-              "name": "Granisetron",
-              "url": "/drugs/granisetron/"
-            },
-            {
-              "slug": "lacosamide",
-              "name": "Lacosamide",
-              "url": "/drugs/lacosamide/"
-            },
-            {
-              "slug": "methadone",
-              "name": "Methadone",
-              "url": "/drugs/methadone/"
-            },
-            {
-              "slug": "nabilone",
-              "name": "Nabilone",
-              "url": "/drugs/nabilone/"
-            },
-            {
-              "slug": "thioridazine",
-              "name": "Thioridazine",
-              "url": "/drugs/thioridazine/"
-            },
-            {
-              "slug": "tizanidine",
-              "name": "Tizanidine",
-              "url": "/drugs/tizanidine/"
-            },
-            {
-              "slug": "ziprasidone",
-              "name": "Ziprasidone",
-              "url": "/drugs/ziprasidone/"
-            },
-            {
-              "slug": "zonisamide",
-              "name": "Zonisamide",
-              "url": "/drugs/zonisamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "02ef426c06b7",
       "title": "Insomnia Cookies Celebrates National Cookie Day With a New Flavor and It's Only Available for 24 Hours - Parade Magazine",
       "published": "2026-12-04T12:31:12+00:00",
@@ -68381,31 +69685,6 @@
           "name": "heart failure",
           "keyword": "heart failure",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "ce827a2a3ec3",
-      "title": "Machine Learning Model Predicts Sepsis in Intensive Care Stroke Patients",
-      "published": "2026-11-28T04:33:10+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQanhZRXM5Z2cteVM1YlUyblozRElTa2ZpNmJmeTRieWhCb0ZvRkdacktQSEpmYTBxcGZPNzgtMG1iQkZTQ214RzY2anFJaUhrbjVPR3RaQ1k4YjFUcFdidk5rQUNBRW9XVHRUMGRybnJyZy1ibHRRSE1CdF9xQ1RwNGlkQlRRZHBUV3hSbTh4b3duOVJ5dW13aDZDZF9XZw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "stroke",
-          "keyword": "stroke",
-          "related_drugs": [
-            {
-              "slug": "dronedarone",
-              "name": "Dronedarone",
-              "url": "/drugs/dronedarone/"
-            }
-          ]
         }
       ]
     },

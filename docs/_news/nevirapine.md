@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Nevirapine. 3 predicted indications."
 permalink: /news/nevirapine/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-28
 ---
 
 # Nevirapine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Nevirapine?">
-<strong>Nevirapine</strong> currently has <strong>49 news articles</strong>, with 3 predicted indications.
+<strong>Nevirapine</strong> currently has <strong>50 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,47 @@ This page combines the AI-predicted indications for Nevirapine with the latest h
 <p><a href="{{ '/drugs/nevirapine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (49)
+## Related News (50)
+
+### [On World AIDS Day 2026, a Persistent Obstacle Remains in the Fight Against HIV - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxQdmUyVS1HQ2plTk1jdks5TlhOTlFLNXFzLXJQajZHRUJLQjhsQl9yZmZDYXJkN000WWpod2VXZE54d3oxNTYyUmNhYTJfa1lOemdrLUMwV2VoTUtOYlFhMTdJTHltdjN5em9kejVUMVpkQ0hoaW9NeE44TGtEaWJwWkpxdWMxeTNaVUgyX1h3ekdOSGoyR3M1RnBRTWlnRmM1TUcxb0FDWWt6YktIaTVNLVlnTmV1Ymo2RDJxZGQ3aXlFcWItWl9n?oc=5)
+
+2026-12-28 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxQdmUyVS1HQ2plTk1jdks5TlhOTlFLNXFzLXJQajZHRUJLQjhsQl9yZmZDYXJkN000WWpod2VXZE54d3oxNTYyUmNhYTJfa1lOemdrLUMwV2VoTUtOYlFhMTdJTHltdjN5em9kejVUMVpkQ0hoaW9NeE44TGtEaWJwWkpxdWMxeTNaVUgyX1h3ekdOSGoyR3M1RnBRTWlnRmM1TUcxb0FDWWt6YktIaTVNLVlnTmV1Ymo2RDJxZGQ3aXlFcWItWl9n?oc=5)
+
+---
+
+### [How Sokoto State Is Fighting To Curb The Spread Of HIV/AIDS - LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMiigFBVV95cUxNQUZ3T1FoN043SnZGUzhJT3Ffb0stSVR6VFpQSUVLMDY4SHAxbEJpdVk3Mkt2S1lBRTJESWdfQklIQS1QNFZGaDVTRERsbzRRa0pBV3FzT1pfM1U0Qkx1cVZtekVFc3c0YnF3N1lRbjlOVDlpOTAxU01abDR2NHRJNEtwZDc3SlVXNUE?oc=5)
+
+2026-12-28 <span class="news-indication-tag">hiv/aids</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “hiv/aids” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMiigFBVV95cUxNQUZ3T1FoN043SnZGUzhJT3Ffb0stSVR6VFpQSUVLMDY4SHAxbEJpdVk3Mkt2S1lBRTJESWdfQklIQS1QNFZGaDVTRERsbzRRa0pBV3FzT1pfM1U0Qkx1cVZtekVFc3c0YnF3N1lRbjlOVDlpOTAxU01abDR2NHRJNEtwZDc3SlVXNUE?oc=5)
+
+---
+
+### [Make every day World AIDS Day - The Manila Times](https://news.google.com/rss/articles/CBMilwFBVV95cUxPaWdJNVVXRVhwdFRUN2hQV3JldGdDY1J6aWxiUU1CVUp2bm1DWGRab3lBX05NbmdGSXF6cUN2ZlRaR3BVTndHRWw5QTRib3EwMGRXWWlnVHpEQy1oTHU4SEdFb2w5RXpIcjBvazhNTENWRVgteXFtaUlMV244MHhPOTBVN2J3U01wcFRYbFB6bjlrQVo3TkxV0gGcAUFVX3lxTE9hZUZCQ3VGZGZ4RnZfelpaTi1tQzZvYVJGdktQMDk5clYwT3VDN0hmdUF1WEFkQVBpZ1VqT25KZWVBWDZPeklKVGo2WER0VnpPeWlYSHJ2QTJaMWZMSGN0MldvQTA4V1VtVzdXWXB4Q3UwcHFNaHZaU2hzWWdrcDNjM2hlMWR3VTVhd2hLY2FkME1OMU5obG9jZFBneA?oc=5)
+
+2026-12-27 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [The Manila Times](https://news.google.com/rss/articles/CBMilwFBVV95cUxPaWdJNVVXRVhwdFRUN2hQV3JldGdDY1J6aWxiUU1CVUp2bm1DWGRab3lBX05NbmdGSXF6cUN2ZlRaR3BVTndHRWw5QTRib3EwMGRXWWlnVHpEQy1oTHU4SEdFb2w5RXpIcjBvazhNTENWRVgteXFtaUlMV244MHhPOTBVN2J3U01wcFRYbFB6bjlrQVo3TkxV0gGcAUFVX3lxTE9hZUZCQ3VGZGZ4RnZfelpaTi1tQzZvYVJGdktQMDk5clYwT3VDN0hmdUF1WEFkQVBpZ1VqT25KZWVBWDZPeklKVGo2WER0VnpPeWlYSHJ2QTJaMWZMSGN0MldvQTA4V1VtVzdXWXB4Q3UwcHFNaHZaU2hzWWdrcDNjM2hlMWR3VTVhd2hLY2FkME1OMU5obG9jZFBneA?oc=5)
+
+---
+
+### [HIV, Aids activist receives human rights award - NewsDay Zimbabwe](https://news.google.com/rss/articles/CBMigAFBVV95cUxPSWdQR1M2NW5wTjJ5bjlncWRDN2xqeWo2dWFCYjgzSUprOGNSTE9OZE5XQ2g3T01JSUsteGVTeERjZG5mZ25YNDB6aXNhSVhQd0N6ckpocENNRndQRERpbjZvVmZOM291b2RRaXNsNlBjcm01bHRETTZYRmhTdWhDNw?oc=5)
+
+2026-12-27 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [NewsDay Zimbabwe](https://news.google.com/rss/articles/CBMigAFBVV95cUxPSWdQR1M2NW5wTjJ5bjlncWRDN2xqeWo2dWFCYjgzSUprOGNSTE9OZE5XQ2g3T01JSUsteGVTeERjZG5mZ25YNDB6aXNhSVhQd0N6ckpocENNRndQRERpbjZvVmZOM291b2RRaXNsNlBjcm01bHRETTZYRmhTdWhDNw?oc=5)
+
+---
 
 ### [‘The Last Song’: Why Elton John finds his AIDS tribute too painful to perform - Far Out Magazine](https://news.google.com/rss/articles/CBMilAFBVV95cUxQV0FkZFl1TlNPVTg1OFd1Y0RfQThpVFVORzZEWHpGdFIzaHItZjVnMmZzLUFRVUgta21vbmVXR0ZVc1k2Y0k2aWhHR0FJbS1adW9BSXp3VDFuYUFIejFiZ0tVanEtMjZobEhJdGRmYVJsYlVLam51SGlHRUhQbHNzVDhWNVcwcHhxRmJYc1psa1ROcXZs?oc=5)
 
@@ -142,16 +182,6 @@ Source: [Uganda Broadcasting Corporation](https://news.google.com/rss/articles/C
 <span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
 
 Source: [POZ](https://news.google.com/rss/articles/CBMiogFBVV95cUxQQUZmblMycUx5Nl9Ea2JWQWRVdVZpVExRWE5PV1NyNUpNNUVSaS04NDVUOG1rMlJIbUdIbmpvaVRkMzB6QU9GeWxvNTRVQUwwY0RjUHVqNWRMNlVmRUVaa0c0NXJxeVZ3TmgwQ1lFUHBScWhNbUw5aWVleEVPSmo2Q2x2Z2xDTXVUY0RZOW9ocXZCTHh5NEowUmNEY0ZwbXZQLVE?oc=5)
-
----
-
-### [How Sokoto State Is Fighting To Curb The Spread Of HIV/AIDS - LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMiigFBVV95cUxNQUZ3T1FoN043SnZGUzhJT3Ffb0stSVR6VFpQSUVLMDY4SHAxbEJpdVk3Mkt2S1lBRTJESWdfQklIQS1QNFZGaDVTRERsbzRRa0pBV3FzT1pfM1U0Qkx1cVZtekVFc3c0YnF3N1lRbjlOVDlpOTAxU01abDR2NHRJNEtwZDc3SlVXNUE?oc=5)
-
-2026-12-23 <span class="news-indication-tag">hiv/aids</span> <span class="news-indication-tag">aids</span>
-
-<span class="news-basis">Link: “hiv/aids” → original (approved) indication; “aids” → original (approved) indication</span>
-
-Source: [LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMiigFBVV95cUxNQUZ3T1FoN043SnZGUzhJT3Ffb0stSVR6VFpQSUVLMDY4SHAxbEJpdVk3Mkt2S1lBRTJESWdfQklIQS1QNFZGaDVTRERsbzRRa0pBV3FzT1pfM1U0Qkx1cVZtekVFc3c0YnF3N1lRbjlOVDlpOTAxU01abDR2NHRJNEtwZDc3SlVXNUE?oc=5)
 
 ---
 
@@ -522,26 +552,6 @@ Source: [Designboom](https://news.google.com/rss/articles/CBMipwFBVV95cUxPMC14Y0
 <span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
 
 Source: [African Commission on Human and Peoples' Rights](https://news.google.com/rss/articles/CBMijAFBVV95cUxOaU1KajdTdzNlY2xETkZ1c1dvNnhrZFU4dXB5ZUZjX1FjMjR0YllGQm9zLUpSMDlnN0J6aDdmakdxTE5wUjNjVDMyd3pGWU1zVEx0TklQZW1Lc0thLVNUM0oyd3hPU2d2WGs5ZjZIWVNZZTR3Yzl6OEpQVi1GQ19TYnBLSDZJVExmZVJzNQ?oc=5)
-
----
-
-### [What the AIDS Crisis Left Behind - The Atlantic](https://news.google.com/rss/articles/CBMikgFBVV95cUxNbHI2VnZ6b05tUl9QdUFxSlVGVU8wT1NWd19QbFRUMmp0cXdNUFdtMWtJQVNPOWs0cktvUDd0TVhNMk90WWxCTHk1VGo4VEJGTGl6R29QdXdXdGFZaEVyNDREZEljNDc3NVVaNkxQRUhnXzgtRF9ueFpOUVZXUEZMVHJsQk0wTnEyYU1QM0YxM0ZNZw?oc=5)
-
-2026-12-04 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
-
-<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
-
-Source: [The Atlantic](https://news.google.com/rss/articles/CBMikgFBVV95cUxNbHI2VnZ6b05tUl9QdUFxSlVGVU8wT1NWd19QbFRUMmp0cXdNUFdtMWtJQVNPOWs0cktvUDd0TVhNMk90WWxCTHk1VGo4VEJGTGl6R29QdXdXdGFZaEVyNDREZEljNDc3NVVaNkxQRUhnXzgtRF9ueFpOUVZXUEZMVHJsQk0wTnEyYU1QM0YxM0ZNZw?oc=5)
-
----
-
-### [﻿World AIDS Day: AHF raises concerns over rising HIV infection - Head Topics](https://news.google.com/rss/articles/CBMilAFBVV95cUxQY2p4VmEyUDFsYzcwM0EwMEkwc3Y4MDJ1OG42RnZrazRIVmhSdXMyMmVUbWRBWExkYVQzbEZkU1RJVmhYZDZfaFdsRkYyUWxrckVsRnlyNGtDYmhzeHNUU1RaYkdBamhkazB3cTE4SXdKLUtBZngxU2l2dDhwc0hJMWR4Mm40OWE3WGlXYWM1MXdjRkY3?oc=5)
-
-2026-12-02 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
-
-<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
-
-Source: [Head Topics](https://news.google.com/rss/articles/CBMilAFBVV95cUxQY2p4VmEyUDFsYzcwM0EwMEkwc3Y4MDJ1OG42RnZrazRIVmhSdXMyMmVUbWRBWExkYVQzbEZkU1RJVmhYZDZfaFdsRkYyUWxrckVsRnlyNGtDYmhzeHNUU1RaYkdBamhkazB3cTE4SXdKLUtBZngxU2l2dDhwc0hJMWR4Mm40OWE3WGlXYWM1MXdjRkY3?oc=5)
 
 ---
 

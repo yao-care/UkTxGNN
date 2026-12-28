@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "candida (candidiasis) News"
+title: "yeast infection (candidiasis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about candida (candidiasis). 7 articles, 5 related drugs."
+description: "Health news about yeast infection (candidiasis). 8 articles, 5 related drugs."
 permalink: /news/candidiasis/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-28
 ---
 
-# candida (candidiasis) News
+# yeast infection (candidiasis) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about candida (candidiasis)?">
-<strong>candida (candidiasis)</strong> currently has <strong>7 news articles</strong> and 5 related drugs.
+<p class="key-answer" data-question="What news is there about yeast infection (candidiasis)?">
+<strong>yeast infection (candidiasis)</strong> currently has <strong>8 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “candida” and lists the drugs in the UkTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “yeast infection” and lists the drugs in the UkTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -41,7 +41,15 @@ This page brings together the latest health news about “candida” and lists t
 </ul>
 </div>
 
-## Related News (7)
+## Related News (8)
+
+### [H-E-B Updates Product Listing for 1200 mg Miconazole Nitrate Yeast Infection Treatment](https://news.google.com/rss/articles/CBMitAFBVV95cUxPT0Nob3V2UmM3RERsWDk5X25kbS1nZlNQc0c2WUNLU1lUZFZGVlhDT1VJZUdRS3FYQ2lRd18tYjFxVlRvLXFTUWozcE55TjRjY3hjeDZHM1haMDRkRVllQzVwdVBhamptOHlYOTVFVjZPX1l1emNVT3hPU0pBSk9NTTRoaU9laXUyai0yZUZiMWttSmwtNXRtNWxCc1FuaGtSYmlvaWhLV0lpWFNhY2dITTFyN3Y?oc=5)
+
+2026-12-28
+
+Source: [GeneOnline](https://news.google.com/rss/articles/CBMitAFBVV95cUxPT0Nob3V2UmM3RERsWDk5X25kbS1nZlNQc0c2WUNLU1lUZFZGVlhDT1VJZUdRS3FYQ2lRd18tYjFxVlRvLXFTUWozcE55TjRjY3hjeDZHM1haMDRkRVllQzVwdVBhamptOHlYOTVFVjZPX1l1emNVT3hPU0pBSk9NTTRoaU9laXUyai0yZUZiMWttSmwtNXRtNWxCc1FuaGtSYmlvaWhLV0lpWFNhY2dITTFyN3Y?oc=5)
+
+---
 
 ### [Artificial Saliva Reduced Candida Biofilms on Three Polymer Surfaces](https://news.google.com/rss/articles/CBMimAFBVV95cUxOQXg3LWE1YlNNbk5WWWxCcFBfbnMtd3VBZFdZRTFDWnB3Ym1hTEhRQXJWcmxIeHcwTzgtTFFrVWpFVnd4SWhfTElnV05fUjdoYVR5SnZhcFFxRnhWdUZ5OFBvdlM1dlZsQzJXY2NabnJFRXpkMVphdUgtOGs4blk0aGNxWDRqM0FGRlJXV3p6V05WRVlleTZRUQ?oc=5)
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "leukemia (leukaemia) News"
+title: "blood cancer (leukaemia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about leukemia (leukaemia). 38 articles, 3 related drugs."
+description: "Health news about blood cancer (leukaemia). 44 articles, 3 related drugs."
 permalink: /news/leukaemia/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-28
 ---
 
-# leukemia (leukaemia) News
+# blood cancer (leukaemia) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about leukemia (leukaemia)?">
-<strong>leukemia (leukaemia)</strong> currently has <strong>38 news articles</strong> and 3 related drugs.
+<p class="key-answer" data-question="What news is there about blood cancer (leukaemia)?">
+<strong>blood cancer (leukaemia)</strong> currently has <strong>44 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “leukemia” and lists the drugs in the UkTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “blood cancer” and lists the drugs in the UkTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -32,7 +32,55 @@ This page brings together the latest health news about “leukemia” and lists 
 </ul>
 </div>
 
-## Related News (38)
+## Related News (44)
+
+### [Celltrion Receives Japanese Marketing Approval for Blood Cancer Drug Truxima](https://news.google.com/rss/articles/CBMiVkFVX3lxTE80OXVSeS10ZjJ4NjZhbjFGc3B0YkU1VUJHXzU1dEMwUXlfZzU1RGNJekJTbFNwMy01djRaNmk2QUlfRlJfcmU2Z1VHcDc4Q0NHQlRoODh3?oc=5)
+
+2026-12-28
+
+Source: [뉴스1](https://news.google.com/rss/articles/CBMiVkFVX3lxTE80OXVSeS10ZjJ4NjZhbjFGc3B0YkU1VUJHXzU1dEMwUXlfZzU1RGNJekJTbFNwMy01djRaNmk2QUlfRlJfcmU2Z1VHcDc4Q0NHQlRoODh3?oc=5)
+
+---
+
+### [Celltrion adds blood cancer drug in Japan with Truxima approval - Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTFB6MzNvVTgxbFBJeWNwM0w3bGZMQmpRTHVhbmNINFZLMkdBc1puSzBGNk1GMzFBbFluQ3VpbnZfRDQ3WWVKN1E0UElEWTRHNUcxRm5uV2NjYlpxR3FnOWNuTHdZM2tVYnhMRFU3aGZB0gFyQVVfeXFMTlhuSEpEWVhYck9idlJiQ0VsZDlQVnFtM2poMUVJbnY1YllZeVVmMTkyakJENXViMDZVRUREZGVMYWZmOXFSb0hYZmE4SXJXUXR6cm1BOFc1dzBvNDU3ckRvd01IZkhEVjBhQTRjSG90emtB?oc=5)
+
+2026-12-28
+
+Source: [Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTFB6MzNvVTgxbFBJeWNwM0w3bGZMQmpRTHVhbmNINFZLMkdBc1puSzBGNk1GMzFBbFluQ3VpbnZfRDQ3WWVKN1E0UElEWTRHNUcxRm5uV2NjYlpxR3FnOWNuTHdZM2tVYnhMRFU3aGZB0gFyQVVfeXFMTlhuSEpEWVhYck9idlJiQ0VsZDlQVnFtM2poMUVJbnY1YllZeVVmMTkyakJENXViMDZVRUREZGVMYWZmOXFSb0hYZmE4SXJXUXR6cm1BOFc1dzBvNDU3ckRvd01IZkhEVjBhQTRjSG90emtB?oc=5)
+
+---
+
+### [Celltrion wins Japan approval for blood cancer drug Truxima - The Korea Times](https://news.google.com/rss/articles/CBMitwFBVV95cUxNUWNSbXJLRF9jT2dCWElSeTFqU1FEYmtraG1ZcnV6a2JqUDh1MTM2SDlKdXJSdjJfVTc4cWV5ZmtEOVZCeFVmaVRxWGNHcGdMRnM2MEZNNTVPRUwzeGRsSFlPSkRxNXlJLVVBN1FqZ190cEU3Z3pEY1BsQVB4cDZfcG9XLXNGNjZNTHc4NV81VzlWaTRfQ2lfWlZqVVM4R3JQTmtFQXc0eUx0MDNBME1ZU2NNNVBhNFXSAbwBQVVfeXFMT01Ba3hqMGs3TThJZEdJNDVScnZ4cmFOUGRYQ1AzTHM3MHVsNDdVLVhYLWN6N2hHUzFqSzBjc1JhSFM5dlJqcnVGelFnaU5BOHN1U2EycGZydzloT1o3c2pPSjVBOWwta1dsOTZYMjUtN0lZOWd6cE95MXNQWFphdnM4YUVoNW5KcTNVd01UOXRJaUZSaXkta0NLMmphZHhoYlZQTW50b2RNTUFYd29DZlhTM2FVTExMTlpkemo?oc=5)
+
+2026-12-28
+
+Source: [The Korea Times](https://news.google.com/rss/articles/CBMitwFBVV95cUxNUWNSbXJLRF9jT2dCWElSeTFqU1FEYmtraG1ZcnV6a2JqUDh1MTM2SDlKdXJSdjJfVTc4cWV5ZmtEOVZCeFVmaVRxWGNHcGdMRnM2MEZNNTVPRUwzeGRsSFlPSkRxNXlJLVVBN1FqZ190cEU3Z3pEY1BsQVB4cDZfcG9XLXNGNjZNTHc4NV81VzlWaTRfQ2lfWlZqVVM4R3JQTmtFQXc0eUx0MDNBME1ZU2NNNVBhNFXSAbwBQVVfeXFMT01Ba3hqMGs3TThJZEdJNDVScnZ4cmFOUGRYQ1AzTHM3MHVsNDdVLVhYLWN6N2hHUzFqSzBjc1JhSFM5dlJqcnVGelFnaU5BOHN1U2EycGZydzloT1o3c2pPSjVBOWwta1dsOTZYMjUtN0lZOWd6cE95MXNQWFphdnM4YUVoNW5KcTNVd01UOXRJaUZSaXkta0NLMmphZHhoYlZQTW50b2RNTUFYd29DZlhTM2FVTExMTlpkemo?oc=5)
+
+---
+
+### [One More Option for Japanese Blood Cancer Patients... Celltrion Wins Truxima Approval](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBmc05NM1pzQlNtMUJDV2E5TnpVMG5pRm02Z2laSHBKQ0Q2V3VIY012ZUg3VlR4SlpncGlzTThUa1BJVXV3ZE8yZTUwWFF5OWswaGQybWRibDU?oc=5)
+
+2026-12-28
+
+Source: [파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBmc05NM1pzQlNtMUJDV2E5TnpVMG5pRm02Z2laSHBKQ0Q2V3VIY012ZUg3VlR4SlpncGlzTThUa1BJVXV3ZE8yZTUwWFF5OWswaGQybWRibDU?oc=5)
+
+---
+
+### [South Korea's Celltrion Wins Japanese Approval for Blood Cancer Drug Truxima, Completing Oncology Portfolio After Solid Tumors - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE91dExTazFoWS1sMmJHMUI1U1VtcDF3cnZ2ZXR1Mm1yeUZyLTNHNnNOcE1ZelpSZUlWNEN2Y0RJOTVfaGxpYmd1cVk3c1NFUmpUZG85bjRPeG10UEItMW1wSHd4RzJQSW5pX0hXNjJST1MzSi1RVVE?oc=5)
+
+2026-12-28
+
+Source: [BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE91dExTazFoWS1sMmJHMUI1U1VtcDF3cnZ2ZXR1Mm1yeUZyLTNHNnNOcE1ZelpSZUlWNEN2Y0RJOTVfaGxpYmd1cVk3c1NFUmpUZG85bjRPeG10UEItMW1wSHd4RzJQSW5pX0hXNjJST1MzSi1RVVE?oc=5)
+
+---
+
+### [Celltrion Wins Japan Approval for Blood Cancer Drug Truxima - CEO Insights Asia](https://news.google.com/rss/articles/CBMisgFBVV95cUxQUDVNMWNDM210MFhYaEtZS3ZhUS1PYTVDWnpTc2hOdk1XX3VvREluY3I5Y254b0k1NTUtdnN2RTRmcGNweGRHMW9HazA2TnlZdTA5Qlc5QXlyX2pseWNVeGdjNnpMTFFoSzFCVnViQmdDQWRzVllHMFVCN2dCelFablk3VXlvZU05TmNwOVRDMTRVWko2UUFoc2hQYjFiY1o1dzRwMVd0aXFEbGRqRDlNUk1B?oc=5)
+
+2026-12-27
+
+Source: [CEO Insights Asia](https://news.google.com/rss/articles/CBMisgFBVV95cUxQUDVNMWNDM210MFhYaEtZS3ZhUS1PYTVDWnpTc2hOdk1XX3VvREluY3I5Y254b0k1NTUtdnN2RTRmcGNweGRHMW9HazA2TnlZdTA5Qlc5QXlyX2pseWNVeGdjNnpMTFFoSzFCVnViQmdDQWRzVllHMFVCN2dCelFablk3VXlvZU05TmNwOVRDMTRVWko2UUFoc2hQYjFiY1o1dzRwMVd0aXFEbGRqRDlNUk1B?oc=5)
+
+---
 
 ### [Remergify Announces 2027 Platform-Hub Strategy to Accelerate Phase 2 Acute Myeloid Leukemia (AML) Clinical Development](https://news.google.com/rss/articles/CBMimAJBVV95cUxQWmg0R0IxSmZ1XzZEb0hpTUVicm1tWVlSdUM0QUZ4TTA5UVdlSlNTSkF6T2YwS0g4SnVBdDN4T0tpdC1yaTZLVzRxV1dhbmZIUGVYdHo1Q0ZlZHNzSEM1T1RXMmVhdnB6bTJMb05ncnY2REQ4ZHFSQlgzRXpxSGNXNUtJUzctWmFqV2dSdG9YV1ZjLWY0SHlPNUNvbkw4dVhlNU5qRWpDeTNidW5JSWFPWWhzTzZPNk5WZUxGNXI4QTV1Q2tLRHNMbnVFb01yUy01Q3Y2bEdDNDJqMHo0X0VpR0NZOS0zQjdlRTBCaEgzNGhEVExydUFlb1RoTl9GSlRuSUpuSUV4OGpoWkswMUNVSnYzTm01b3R0?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clobazam. 10 predicted indications."
 permalink: /news/clobazam/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-28
 ---
 
 # Clobazam News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about Clobazam?">
-<strong>Clobazam</strong> currently has <strong>30 news articles</strong>, with 10 predicted indications.
+<strong>Clobazam</strong> currently has <strong>39 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,97 @@ This page combines the AI-predicted indications for Clobazam with the latest hea
 <p><a href="{{ '/drugs/clobazam/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (30)
+## Related News (39)
+
+### [Lockheed fires ramjet PrSM Increment 4 from HIMARS - UK Defence Journal](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUTJobW1sQTg1U1o5RlZOM1l6a2ZYMzMyUVRqdDJsTzVHU3R0MXpDZlpoOEt5U1cxc3dPVnhEYlJZbHZEeGRESjhfZDdqaXRqUXJkZzMyWnZHdHF1Z0J2MXl3M2pUY3NEQm9teXRNemlhdnhXMUgwY1hVbUk3T1dQVENPQXFUWjFEaXhZ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Link: “FIRES” → predicted indication “febrile infection-related epilepsy syndrome” (L5)</span>
+
+Source: [UK Defence Journal](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUTJobW1sQTg1U1o5RlZOM1l6a2ZYMzMyUVRqdDJsTzVHU3R0MXpDZlpoOEt5U1cxc3dPVnhEYlJZbHZEeGRESjhfZDdqaXRqUXJkZzMyWnZHdHF1Z0J2MXl3M2pUY3NEQm9teXRNemlhdnhXMUgwY1hVbUk3T1dQVENPQXFUWjFEaXhZ?oc=5)
+
+---
+
+### [Fires at recycling centres caused by lithium ion batteries](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBpcnlUMXB3NGU0QmNIdlc5YXFkX09sTHpSeTdwWlZlUVd0MlJJd0FPaWZNWi1odmFFXzRpYk5LZVlQT1V2Q1NWdkJub0VhdC1jUDU2S1puS21pekltcEE?oc=5)
+
+2026-12-28 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Link: “FIRES” → predicted indication “febrile infection-related epilepsy syndrome” (L5)</span>
+
+Source: [BBC](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBpcnlUMXB3NGU0QmNIdlc5YXFkX09sTHpSeTdwWlZlUVd0MlJJd0FPaWZNWi1odmFFXzRpYk5LZVlQT1V2Q1NWdkJub0VhdC1jUDU2S1puS21pekltcEE?oc=5)
+
+---
+
+### [Russian drones attack Kyiv, setting fires during waves of air raid alerts - The Kyiv Independent](https://news.google.com/rss/articles/CBMiowFBVV95cUxOam8wbnhGVWpWd2FuNkhTdUNJN3V0S3RxQl9JYWZWSjBDX2RSVlRvTnpQcnVVTWhWR3VyN0Z1czdneWNXMWgyZjBVSkNhRDNIekZPTnVsWHJzTGwyODJ6YmFIRmstakhDczZIWmRpVlZQY21KZjJjVl9RSVJ6RmphT193d0xfdE9wTHh2NThzeVVTcHVvUHAtaGxRZklWT0RBZng0?oc=5)
+
+2026-12-28 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Link: “FIRES” → predicted indication “febrile infection-related epilepsy syndrome” (L5)</span>
+
+Source: [The Kyiv Independent](https://news.google.com/rss/articles/CBMiowFBVV95cUxOam8wbnhGVWpWd2FuNkhTdUNJN3V0S3RxQl9JYWZWSjBDX2RSVlRvTnpQcnVVTWhWR3VyN0Z1czdneWNXMWgyZjBVSkNhRDNIekZPTnVsWHJzTGwyODJ6YmFIRmstakhDczZIWmRpVlZQY21KZjJjVl9RSVJ6RmphT193d0xfdE9wTHh2NThzeVVTcHVvUHAtaGxRZklWT0RBZng0?oc=5)
+
+---
+
+### [Hormuz tanker fires: Iran claims 2 - Oil & Gas Middle East](https://news.google.com/rss/articles/CBMiekFVX3lxTE1LU1dJZVBiVXl6S2d2d1RQMDdvVDVvUVhEem5kWWlHTURvYXgwUVZNcVh5NWlGT3o2NEo1VElvWFVBd292N1lhZmQxUzgyZFZPYm1Nc0I1SThyMGJKSjhEMGJOWUpJNkVuc3F6TlNXQks2ZTd3VWw2Wjln?oc=5)
+
+2026-12-28 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Link: “FIRES” → predicted indication “febrile infection-related epilepsy syndrome” (L5)</span>
+
+Source: [Oil & Gas Middle East](https://news.google.com/rss/articles/CBMiekFVX3lxTE1LU1dJZVBiVXl6S2d2d1RQMDdvVDVvUVhEem5kWWlHTURvYXgwUVZNcVh5NWlGT3o2NEo1VElvWFVBd292N1lhZmQxUzgyZFZPYm1Nc0I1SThyMGJKSjhEMGJOWUpJNkVuc3F6TlNXQks2ZTd3VWw2Wjln?oc=5)
+
+---
+
+### [Joao Pedro is back! Chelsea striker fires stunning hat-trick - Gulf News](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQamQ2WU11bE1yN2RTS3JoMmM1SUZKaWUzMGFDNzZvS0FlVlRkdXVsZnhYUEtsWWpIMWhwU3kwaGJvLTBVVktBa3ZkRWZZZU5KOXZ4VkNkSGpXcFE2RzQ1R0J2a1NkZHFqRkZySl80d0N2TjFBWE16d09nSmUwR3VPQi0tNjlEenVqbDV3RWZGMEdhVHQ5VEZyYjQyZGR6YjVvX0VCRHRDZUczY0XSAb4BQVVfeXFMUHNrVXNPblRkcVVkZTBpdlpkTXFNR2IxRWRJR3FHR2lGbzM1cFlKV3ZMN3V6c2FFeFh0b0Jyb1NzNDVpZFJXOXhyaXpnM1d5SXdMUVhMNmV6ZE5aMHVzS1BnMS03RlJLM2V1R1NoR1pFQ1dkakNVajRteHdpdnh4WThjbEl4TkJJY05jYnJBYkQ1SURrQThuYlBQRmFkWC1IUm5QLWxWbWo3RGVRcG04YV82bWdmVFltalIyX1RqQQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Link: “FIRES” → predicted indication “febrile infection-related epilepsy syndrome” (L5)</span>
+
+Source: [Gulf News](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQamQ2WU11bE1yN2RTS3JoMmM1SUZKaWUzMGFDNzZvS0FlVlRkdXVsZnhYUEtsWWpIMWhwU3kwaGJvLTBVVktBa3ZkRWZZZU5KOXZ4VkNkSGpXcFE2RzQ1R0J2a1NkZHFqRkZySl80d0N2TjFBWE16d09nSmUwR3VPQi0tNjlEenVqbDV3RWZGMEdhVHQ5VEZyYjQyZGR6YjVvX0VCRHRDZUczY0XSAb4BQVVfeXFMUHNrVXNPblRkcVVkZTBpdlpkTXFNR2IxRWRJR3FHR2lGbzM1cFlKV3ZMN3V6c2FFeFh0b0Jyb1NzNDVpZFJXOXhyaXpnM1d5SXdMUVhMNmV6ZE5aMHVzS1BnMS03RlJLM2V1R1NoR1pFQ1dkakNVajRteHdpdnh4WThjbEl4TkJJY05jYnJBYkQ1SURrQThuYlBQRmFkWC1IUm5QLWxWbWo3RGVRcG04YV82bWdmVFltalIyX1RqQQ?oc=5)
+
+---
+
+### [Mauricio Pochettino keen to keep Marcus Rashford after he fires Man United up table - The 42](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBLTm4xWTlkcmwxa2lfNHM0TGRtYU4tZ1RITTB4T0tZekoybjQ1U3Q0Qk0waC01LWd6VTNLLWNZN1ZWSVhEOEJBVlFtaG1sMDdqa2Y0R3VXLWRWaDRKaXBFd1AyRFIySHc?oc=5)
+
+2026-12-27 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Link: “FIRES” → predicted indication “febrile infection-related epilepsy syndrome” (L5)</span>
+
+Source: [The 42](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBLTm4xWTlkcmwxa2lfNHM0TGRtYU4tZ1RITTB4T0tZekoybjQ1U3Q0Qk0waC01LWd6VTNLLWNZN1ZWSVhEOEJBVlFtaG1sMDdqa2Y0R3VXLWRWaDRKaXBFd1AyRFIySHc?oc=5)
+
+---
+
+### [Rashford fires Manchester United out of drop zone, João Pedro hits Chelsea hat-trick - Middle East Online](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMWxlcVd1bG5LUm4yTThhcC1tUnhYRlNIWjAyb2JDaG1QTUxwdkdxdWo1MnFVSkdLaG42ZUNBcVM1TnYwOUEzcklQZmVQRTRQUWlIVGFTWTE1QkZxTVpGYmUtZk1zX040dzZGeHhCTHRPTE00X3RGMUFfOWYyUXo5SlFoWklERnN5bC1pNnpKTGhfLUdvS2liLVlPRFlDSk9QcEtfeGlzOEVXUi1UblFaYnRHMHNGNHNTX240?oc=5)
+
+2026-12-27 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Link: “FIRES” → predicted indication “febrile infection-related epilepsy syndrome” (L5)</span>
+
+Source: [Middle East Online](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMWxlcVd1bG5LUm4yTThhcC1tUnhYRlNIWjAyb2JDaG1QTUxwdkdxdWo1MnFVSkdLaG42ZUNBcVM1TnYwOUEzcklQZmVQRTRQUWlIVGFTWTE1QkZxTVpGYmUtZk1zX040dzZGeHhCTHRPTE00X3RGMUFfOWYyUXo5SlFoWklERnN5bC1pNnpKTGhfLUdvS2liLVlPRFlDSk9QcEtfeGlzOEVXUi1UblFaYnRHMHNGNHNTX240?oc=5)
+
+---
+
+### [Pedro hat-trick fires Chelsea past Coventry - Egyptian Gazette](https://news.google.com/rss/articles/CBMihwFBVV95cUxQMGJyOVFyRWNCc1BnVFZLUTVzcnZxTGFsWnhsbHU3VmJ5djlzcWdYYXFnb3VQZ3NkZ280X2tyRm5hYnFCVzFsOVU2WE56cHlGTFZtUVBDZXg2QjVaR016RUplbjkzV1N6c0ZybTQ3SkdlZy1BNUM5Qks1Q3k0NGVMZGRXa2ZLY0k?oc=5)
+
+2026-12-27 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Link: “FIRES” → predicted indication “febrile infection-related epilepsy syndrome” (L5)</span>
+
+Source: [Egyptian Gazette](https://news.google.com/rss/articles/CBMihwFBVV95cUxQMGJyOVFyRWNCc1BnVFZLUTVzcnZxTGFsWnhsbHU3VmJ5djlzcWdYYXFnb3VQZ3NkZ280X2tyRm5hYnFCVzFsOVU2WE56cHlGTFZtUVBDZXg2QjVaR016RUplbjkzV1N6c0ZybTQ3SkdlZy1BNUM5Qks1Q3k0NGVMZGRXa2ZLY0k?oc=5)
+
+---
+
+### [João Pedro hat-trick fires Chelsea past Coventry City - Citi Sports Online](https://news.google.com/rss/articles/CBMilgFBVV95cUxOeGw2d1daSENCNDZRVDlHWXpkN3h1aVpXY1pJNUJuRi13VjgwWnJSeDJMRFE1MFoyN2NQd1p4azJkNkpHcTRJeVMyOHJ5Zk1uVGhaZU0ycW5VeVp3UW9kU2Vyem9nNXhSTk42X1R3SkZIR2J0MWRHV2Q0bVJJaFREdXZ6TkY4SnBzaVNjLUJRdkdBQ1QtZWc?oc=5)
+
+2026-12-27 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Link: “FIRES” → predicted indication “febrile infection-related epilepsy syndrome” (L5)</span>
+
+Source: [Citi Sports Online](https://news.google.com/rss/articles/CBMilgFBVV95cUxOeGw2d1daSENCNDZRVDlHWXpkN3h1aVpXY1pJNUJuRi13VjgwWnJSeDJMRFE1MFoyN2NQd1p4azJkNkpHcTRJeVMyOHJ5Zk1uVGhaZU0ycW5VeVp3UW9kU2Vyem9nNXhSTk42X1R3SkZIR2J0MWRHV2Q0bVJJaFREdXZ6TkY4SnBzaVNjLUJRdkdBQ1QtZWc?oc=5)
+
+---
 
 ### [Two Vessels Hit by Unidentified Projectiles in Strait of Hormuz, Fires Reported - WANA News Agency](https://news.google.com/rss/articles/CBMinwFBVV95cUxPNFU0NTJ3U0RPTjUtVlZ0QS1JQnhBbEp3bHFTQzI1c0IxWUJneEg1M2R0M0wyb1hTd0ROUnU4TXQ2RTJpQmVrWGE0VFBELVQ5VF9TOTlNSWZJem41WWZ3eVpidXVfaXdfOV9GeEhXWERMOUpZUWFleWRISEc5MFJQQUNFaGtYVG9jLVZBcFdLdzZmOVZiZXFRRWpCclJlZFU?oc=5)
 

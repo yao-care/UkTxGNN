@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Posaconazole. 1 predicted indications."
 permalink: /news/posaconazole/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-28
 ---
 
 # Posaconazole News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Posaconazole?">
-<strong>Posaconazole</strong> currently has <strong>7 news articles</strong>, with 1 predicted indications.
+<strong>Posaconazole</strong> currently has <strong>8 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Posaconazole with the latest
 <p><a href="{{ '/drugs/posaconazole/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (8)
+
+### [H-E-B Updates Product Listing for 1200 mg Miconazole Nitrate Yeast Infection Treatment](https://news.google.com/rss/articles/CBMitAFBVV95cUxPT0Nob3V2UmM3RERsWDk5X25kbS1nZlNQc0c2WUNLU1lUZFZGVlhDT1VJZUdRS3FYQ2lRd18tYjFxVlRvLXFTUWozcE55TjRjY3hjeDZHM1haMDRkRVllQzVwdVBhamptOHlYOTVFVjZPX1l1emNVT3hPU0pBSk9NTTRoaU9laXUyai0yZUZiMWttSmwtNXRtNWxCc1FuaGtSYmlvaWhLV0lpWFNhY2dITTFyN3Y?oc=5)
+
+2026-12-28 <span class="news-drug-tag">Miconazole</span> <span class="news-indication-tag">yeast infection</span>
+
+<span class="news-basis">Link: “yeast infection” → original (approved) indication</span>
+
+Source: [GeneOnline](https://news.google.com/rss/articles/CBMitAFBVV95cUxPT0Nob3V2UmM3RERsWDk5X25kbS1nZlNQc0c2WUNLU1lUZFZGVlhDT1VJZUdRS3FYQ2lRd18tYjFxVlRvLXFTUWozcE55TjRjY3hjeDZHM1haMDRkRVllQzVwdVBhamptOHlYOTVFVjZPX1l1emNVT3hPU0pBSk9NTTRoaU9laXUyai0yZUZiMWttSmwtNXRtNWxCc1FuaGtSYmlvaWhLV0lpWFNhY2dITTFyN3Y?oc=5)
+
+---
 
 ### [Artificial Saliva Reduced Candida Biofilms on Three Polymer Surfaces](https://news.google.com/rss/articles/CBMimAFBVV95cUxOQXg3LWE1YlNNbk5WWWxCcFBfbnMtd3VBZFdZRTFDWnB3Ym1hTEhRQXJWcmxIeHcwTzgtTFFrVWpFVnd4SWhfTElnV05fUjdoYVR5SnZhcFFxRnhWdUZ5OFBvdlM1dlZsQzJXY2NabnJFRXpkMVphdUgtOGs4blk0aGNxWDRqM0FGRlJXV3p6V05WRVlleTZRUQ?oc=5)
 
