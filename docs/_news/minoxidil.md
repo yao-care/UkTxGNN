@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Minoxidil. 10 predicted indications."
 permalink: /news/minoxidil/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Minoxidil News
@@ -131,6 +131,16 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMigAJBVV95cUxOOGNrcGpEQT
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9QNmtmc05ocmNwUmdoQnc1NUJnbno1UFZ5VWhJMnlEaWZrTE5fMDhNMWE3bFV6eHUxY2I1d09takE1c3gtcnZiTnp6MkxRTG0wWDBoMk05aVRRSFo2?oc=5)
+
+---
+
+### [We'll check your blood pressure here - Santé publique France](https://news.google.com/rss/articles/CBMixgFBVV95cUxPYkRpRFdCVUduZWI0aVY2N0F4eW5SUnhxUnhLOTluWFBOV05NckhFNFJZQnlaLVZtU21tXzIzRFEyNjdjQTBUczU5THBQMTA5TnI3S1FiZjJZc3hScTFUeVgzNnFHWjl4SVRqeHJzem9nS3lnSGZBWXJzSGVwTUFudk5LQS1RVjdWb05heG52X211R2dZdklfNFF0aG14UVhmYTJnaXhTWHp5NWVDYkV6WnpTV2doWkxDZlVuVHltaEpWQV9sOXc?oc=5)
+
+2026-12-24 <span class="news-indication-tag">blood pressure</span>
+
+<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
+
+Source: [Santé publique France](https://news.google.com/rss/articles/CBMixgFBVV95cUxPYkRpRFdCVUduZWI0aVY2N0F4eW5SUnhxUnhLOTluWFBOV05NckhFNFJZQnlaLVZtU21tXzIzRFEyNjdjQTBUczU5THBQMTA5TnI3S1FiZjJZc3hScTFUeVgzNnFHWjl4SVRqeHJzem9nS3lnSGZBWXJzSGVwTUFudk5LQS1RVjdWb05heG52X211R2dZdklfNFF0aG14UVhmYTJnaXhTWHp5NWVDYkV6WnpTV2doWkxDZlVuVHltaEpWQV9sOXc?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Source: [Pluang](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPM1pVU0I2c0
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [Open Access Government](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPR2hhTTdIVzgxV2JUSHVLYVZDNUsya2dvRVl2NXpEZjhHS3hPOThScGJIX0F6cUZVOHlMMGdycW9tNGRhdDJlU1ZjZXh6c0ZiUllkNHJXU1JHYVgtTzMtaEh0QkNUQVQtbmZfLVpWLVV2R2FUdWp2dWNYOTBSQjVuZDZTUFZGdXZsUkpoNzVURWZRLTJFOTlzUmhJYVdQSGVCLUczSmJGUFYzT0g2S2NtOVY0WmUxb0dBN1VEaVhzRWRaeDN3SVZDbw?oc=5)
-
----
-
-### [Alopecia Medication Market to Reach US$20.49 Billion by 2033 as](https://news.google.com/rss/articles/CBMioAFBVV95cUxOemtlUnRHQUsxRzNSOVVweWNIQUtZV1lLMHdMNk1Vb0FJV0xNUV9MMzk1ekhRcmxmUjZJYVBVR1Jxdl94VWdnTklzQnZzanFHQXlBekVseURUREdUVUcyREV0NjZnX19YSzY0M1VvNks3cWw2N0NGWkVWNWxZeTVOQ1lpWEdjcmEwdGJHSW9BSFd0TGJGMHhTLWxzd3p4U0tN?oc=5)
-
-2026-12-16 <span class="news-indication-tag">alopecia</span>
-
-<span class="news-basis">Link: “alopecia” → original (approved) indication</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMioAFBVV95cUxOemtlUnRHQUsxRzNSOVVweWNIQUtZV1lLMHdMNk1Vb0FJV0xNUV9MMzk1ekhRcmxmUjZJYVBVR1Jxdl94VWdnTklzQnZzanFHQXlBekVseURUREdUVUcyREV0NjZnX19YSzY0M1VvNks3cWw2N0NGWkVWNWxZeTVOQ1lpWEdjcmEwdGJHSW9BSFd0TGJGMHhTLWxzd3p4U0tN?oc=5)
 
 ---
 

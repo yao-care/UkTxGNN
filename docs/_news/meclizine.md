@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Meclizine. 6 predicted indications."
 permalink: /news/meclizine/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Meclizine News
@@ -77,6 +77,16 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTE5VQ0JrTX
 <span class="news-basis">Link: “cold urticaria” → predicted indication “cold urticaria” (L5)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxOa2pTZUVqMlpyRy13emFUelJUaVBOcUc0TFN2cUlHQVcteGhIVDctRnRjVUhUc0JjTzNsS0lMUWVfcDJNNDVGZFdVQ2RLUDMxYTlvaC1CQWtjeHJSVGc4NVViZW9lX0plLWMtWUNsRFdwTHQ4dmdlME9QMHNYZ0lkWTJvYUNwSGNGbERLME5CQjhZZ2d3S2Z3?oc=5)
+
+---
+
+### [10 Foods To Eat for a Sore Throat and What To Avoid](https://news.google.com/rss/articles/CBMihwFBVV95cUxPSzByQUZrdFpSX2Z0RS1XSVpnR1daYVVqZnF0MEFuOUwyYWFqTGhSbXlIQjdyUnZHZUFUVHlLWEFGOVBBLUxWRTNpQndsSFNPbm0weHR6SGhsRVRPSHdtNmRFdWZjYm9leFVUampiZkI2QlB6TW1jQmc3T0dLNFFtOFZlU1Yzbnc?oc=5)
+
+2026-12-24 <span class="news-indication-tag">sore throat</span>
+
+<span class="news-basis">Link: “sore throat” → predicted indication “pharyngitis” (L5)</span>
+
+Source: [Health.com](https://news.google.com/rss/articles/CBMihwFBVV95cUxPSzByQUZrdFpSX2Z0RS1XSVpnR1daYVVqZnF0MEFuOUwyYWFqTGhSbXlIQjdyUnZHZUFUVHlLWEFGOVBBLUxWRTNpQndsSFNPbm0weHR6SGhsRVRPSHdtNmRFdWZjYm9leFVUampiZkI2QlB6TW1jQmc3T0dLNFFtOFZlU1Yzbnc?oc=5)
 
 ---
 
@@ -357,16 +367,6 @@ Source: [Faculty of Health Sciences - McMaster University](https://news.google.c
 <span class="news-basis">Link: “hives” → predicted indication “allergic urticaria” (L5)</span>
 
 Source: [Business Daily](https://news.google.com/rss/articles/CBMiugFBVV95cUxPQ1N5Tkg5eV9wLVBEb0hNQ2hiWm9oQ3ZTdlJuRldQM2kwbVljblhkektWYkIyakwxUXlzX3NBLXBrYTVrcXg3UTkwQnl4QmVZTHBIa2tPMC02bmdCOWwwZTRxZWFzUVhPTE1qY25BR1lNLTZKOTRnV2dwcjJPVjg4MmJkTEI2Smx0bUFnRDVPV0dvU0U2c09ZdnZWMFhtYmNlUHFGQlU1WTBHNUVwSFJMYzBydmxxc3BJcFE?oc=5)
-
----
-
-### [Why a common cold can trigger an asthma flare: A single protein may fuel two kinds of inflammation - Medical Xpress](https://news.google.com/rss/articles/CBMiggFBVV95cUxOM1RsQk43UlhkbGZyLXQ2SHd5a3dSSlJ0OUFsMm1iVVd5OTdfS2M2eUQteHlGRjB0eVo3cTJGRFRKTTl5cldxUGM1dDlQVW5jSkpxeGkxb2xIa05TX1JBQ29CdFIwRkdOZmlqTzFQQmJoSHQ1bGRKLXFsMURLMWo1X253?oc=5)
-
-2026-11-28 <span class="news-indication-tag">asthma</span> <span class="news-indication-tag">common cold</span>
-
-<span class="news-basis">Link: “common cold” → predicted indication “common cold” (L5)</span>
-
-Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiggFBVV95cUxOM1RsQk43UlhkbGZyLXQ2SHd5a3dSSlJ0OUFsMm1iVVd5OTdfS2M2eUQteHlGRjB0eVo3cTJGRFRKTTl5cldxUGM1dDlQVW5jSkpxeGkxb2xIa05TX1JBQ29CdFIwRkdOZmlqTzFQQmJoSHQ1bGRKLXFsMURLMWo1X253?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Posaconazole?">
-<strong>Posaconazole</strong> currently has <strong>8 news articles</strong>, with 1 predicted indications.
+<strong>Posaconazole</strong> currently has <strong>9 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -27,13 +27,13 @@ This page combines the AI-predicted indications for Posaconazole with the latest
 <ul>
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (1)</strong>:<ul>
-<li>pneumocystosis</li>
+<li class="indication-matched">pneumocystosis<span class="indication-tag">📰 pneumocystis pneumonia</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/posaconazole/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (9)
 
 ### [H-E-B Updates Product Listing for 1200 mg Miconazole Nitrate Yeast Infection Treatment](https://news.google.com/rss/articles/CBMitAFBVV95cUxPT0Nob3V2UmM3RERsWDk5X25kbS1nZlNQc0c2WUNLU1lUZFZGVlhDT1VJZUdRS3FYQ2lRd18tYjFxVlRvLXFTUWozcE55TjRjY3hjeDZHM1haMDRkRVllQzVwdVBhamptOHlYOTVFVjZPX1l1emNVT3hPU0pBSk9NTTRoaU9laXUyai0yZUZiMWttSmwtNXRtNWxCc1FuaGtSYmlvaWhLV0lpWFNhY2dITTFyN3Y?oc=5)
 
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Posaconazole with the latest
 <span class="news-basis">Link: “yeast infection” → original (approved) indication</span>
 
 Source: [GeneOnline](https://news.google.com/rss/articles/CBMitAFBVV95cUxPT0Nob3V2UmM3RERsWDk5X25kbS1nZlNQc0c2WUNLU1lUZFZGVlhDT1VJZUdRS3FYQ2lRd18tYjFxVlRvLXFTUWozcE55TjRjY3hjeDZHM1haMDRkRVllQzVwdVBhamptOHlYOTVFVjZPX1l1emNVT3hPU0pBSk9NTTRoaU9laXUyai0yZUZiMWttSmwtNXRtNWxCc1FuaGtSYmlvaWhLV0lpWFNhY2dITTFyN3Y?oc=5)
+
+---
+
+### [Good Syndrome Diagnosed Following Probable Pneumocystis Pneumonia Two Years After Thymectomy During Maintenance Prednisolone Therapy for Pure Red Cell Aplasia: A Case Report](https://news.google.com/rss/articles/CBMitgJBVV95cUxNX0JOY04zaGw0eGZpeWxtcUV2RV9UNTFZazZtdnlGU3doLUIxN3Z5WElXcDN4TVJiS2xrZGg1c0wzSGVkQXV5T0hPUE1Dd2MzdlhRWWFLY1p5VFRNODNEbUpQT1JvcjEyd3ZtWWM4OFJnN3FKWV96VFczSTBCdkJKMExPZ1paX19TN3pGdEFRZmhWUWlIaUhGQjBDdEtZblBfa2JQa0xyaDZEb21jN2pNTzdEOWU4YjRlX09fUWxaal9XUVB1NUtHSDdBQzhqai1kM1QwYXlVRE4xeDRtTnFjVmpyU3VLQ0g5bWVoellJY0dMcV9ZWndIZ0RMa2tVNUt6ZnJxLWJreUJrVTJnR2pFc1hGeFhyRHdHUWlaTV9oUGhqcHdLMFpGYzd2ODhWdnp0NUI0YUJB?oc=5)
+
+2026-12-23 <span class="news-drug-tag">Prednisolone</span> <span class="news-indication-tag">pneumonia</span> <span class="news-indication-tag">pneumocystis pneumonia</span>
+
+<span class="news-basis">Link: “pneumocystis pneumonia” → predicted indication “pneumocystosis” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMitgJBVV95cUxNX0JOY04zaGw0eGZpeWxtcUV2RV9UNTFZazZtdnlGU3doLUIxN3Z5WElXcDN4TVJiS2xrZGg1c0wzSGVkQXV5T0hPUE1Dd2MzdlhRWWFLY1p5VFRNODNEbUpQT1JvcjEyd3ZtWWM4OFJnN3FKWV96VFczSTBCdkJKMExPZ1paX19TN3pGdEFRZmhWUWlIaUhGQjBDdEtZblBfa2JQa0xyaDZEb21jN2pNTzdEOWU4YjRlX09fUWxaal9XUVB1NUtHSDdBQzhqai1kM1QwYXlVRE4xeDRtTnFjVmpyU3VLQ0g5bWVoellJY0dMcV9ZWndIZ0RMa2tVNUt6ZnJxLWJreUJrVTJnR2pFc1hGeFhyRHdHUWlaTV9oUGhqcHdLMFpGYzd2ODhWdnp0NUI0YUJB?oc=5)
 
 ---
 

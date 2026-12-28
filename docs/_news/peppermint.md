@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Peppermint. 10 predicted indications."
 permalink: /news/peppermint/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Peppermint News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Peppermint?">
-<strong>Peppermint</strong> currently has <strong>49 news articles</strong>, with 10 predicted indications.
+<strong>Peppermint</strong> currently has <strong>50 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -28,7 +28,7 @@ This page combines the AI-predicted indications for Peppermint with the latest h
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (10)</strong>:<ul>
 <li>Leprosy</li>
-<li>pneumocystosis</li>
+<li class="indication-matched">pneumocystosis<span class="indication-tag">📰 pneumocystis pneumonia</span></li>
 <li class="indication-matched">coronary artery disease<span class="indication-tag">📰 heart disease</span></li>
 <li>myocardial ischemia</li>
 <li>echinococcus granulosus infectious disease</li>
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Peppermint with the latest h
 <p><a href="{{ '/drugs/peppermint/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (49)
+## Related News (50)
 
 ### [Applications Open for LRI Flagship Grant for Leprosy Research](https://news.google.com/rss/articles/CBMipwFBVV95cUxNNEtCQy1HWkw3NFlLQnNzMmp4UmlYM1I0ZTBhWnowcW5iN1gtWFBJWmFrOFdoRTZBSi1VdXk5VkcwVXM0ZjFfcnRlZzFFclQ0R3BJb2lXS1ljYkhRbE9QZkE3WFZJaUxwTk55cG9BUk5ENHlCQ25DM251ZW1zbG5nMUtfR051XzlWZjRhNzltVHRXVDd1bmlpSm5idkFXTkZabXlDLWRkUdIBrAFBVV95cUxOVl9yQVFxRWx5a3pCanhhT0lreks1bVZhVGMzWXRIVk1zc0RUM2ItVFo0WXF2V0FydEVObVZBNnBIUVVQNW5wdFVxNHdObngza2tmWno1dGlXUVluYlMtRURaQXNlSlE2OVNDNi1hNGUtemV1eG1aTmc2QU9PcXBqTnN5WjVFR21jUEtIejNmZGxBMHA1NHF2NlpMVmtIRTlsYlBmZFY5TEVuZnhJ?oc=5)
 
@@ -121,6 +121,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxNQ
 <span class="news-basis">Link: “angina” → predicted indication “coronary artery disease” (L5)</span>
 
 Source: [KarloBag.eu](https://news.google.com/rss/articles/CBMitwFBVV95cUxNVlZVcXVtSldtZ0lVdENVWFJIWGlFQ2M0RzBGWE53blcwNzNWbF9MMkduRXU3U3ZLSU12Qmd5ajRiMGZYcGEwSkFOMzFmY2dsX285eV9kSU1valYwTjJfcEV5UmJLS0JxX1N3RC1zU2RGWUZZVDV5X0NiX3d4RHFWMC1oU0p1WEhMR1VmY3BBblpoSGg2ajRwR2JDREtwVWQzV21TY3Q4SUVVZ2w2STNwTnRKNFdiZU0?oc=5)
+
+---
+
+### [Good Syndrome Diagnosed Following Probable Pneumocystis Pneumonia Two Years After Thymectomy During Maintenance Prednisolone Therapy for Pure Red Cell Aplasia: A Case Report](https://news.google.com/rss/articles/CBMitgJBVV95cUxNX0JOY04zaGw0eGZpeWxtcUV2RV9UNTFZazZtdnlGU3doLUIxN3Z5WElXcDN4TVJiS2xrZGg1c0wzSGVkQXV5T0hPUE1Dd2MzdlhRWWFLY1p5VFRNODNEbUpQT1JvcjEyd3ZtWWM4OFJnN3FKWV96VFczSTBCdkJKMExPZ1paX19TN3pGdEFRZmhWUWlIaUhGQjBDdEtZblBfa2JQa0xyaDZEb21jN2pNTzdEOWU4YjRlX09fUWxaal9XUVB1NUtHSDdBQzhqai1kM1QwYXlVRE4xeDRtTnFjVmpyU3VLQ0g5bWVoellJY0dMcV9ZWndIZ0RMa2tVNUt6ZnJxLWJreUJrVTJnR2pFc1hGeFhyRHdHUWlaTV9oUGhqcHdLMFpGYzd2ODhWdnp0NUI0YUJB?oc=5)
+
+2026-12-23 <span class="news-drug-tag">Prednisolone</span> <span class="news-indication-tag">pneumonia</span> <span class="news-indication-tag">pneumocystis pneumonia</span>
+
+<span class="news-basis">Link: “pneumocystis pneumonia” → predicted indication “pneumocystosis” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMitgJBVV95cUxNX0JOY04zaGw0eGZpeWxtcUV2RV9UNTFZazZtdnlGU3doLUIxN3Z5WElXcDN4TVJiS2xrZGg1c0wzSGVkQXV5T0hPUE1Dd2MzdlhRWWFLY1p5VFRNODNEbUpQT1JvcjEyd3ZtWWM4OFJnN3FKWV96VFczSTBCdkJKMExPZ1paX19TN3pGdEFRZmhWUWlIaUhGQjBDdEtZblBfa2JQa0xyaDZEb21jN2pNTzdEOWU4YjRlX09fUWxaal9XUVB1NUtHSDdBQzhqai1kM1QwYXlVRE4xeDRtTnFjVmpyU3VLQ0g5bWVoellJY0dMcV9ZWndIZ0RMa2tVNUt6ZnJxLWJreUJrVTJnR2pFc1hGeFhyRHdHUWlaTV9oUGhqcHdLMFpGYzd2ODhWdnp0NUI0YUJB?oc=5)
 
 ---
 

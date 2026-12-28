@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clarithromycin. 5 predicted indications."
 permalink: /news/clarithromycin/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-28
 ---
 
 # Clarithromycin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Clarithromycin?">
-<strong>Clarithromycin</strong> currently has <strong>9 news articles</strong>, with 5 predicted indications.
+<strong>Clarithromycin</strong> currently has <strong>11 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ This page combines the AI-predicted indications for Clarithromycin with the late
 <p><a href="{{ '/drugs/clarithromycin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (11)
 
 ### [Pneumonia: symptoms, causes, treatment and when to get emergency help - Head Topics](https://news.google.com/rss/articles/CBMilgFBVV95cUxQM2tSbnZWVmNJWGFfemYyTi04LXFqS0VZZ3pYM0pBRUo4WmZXQy04QnJtTm5XaVJQWW1IY2J1N2t0VVhma2dzdUMxb0hDZDlnMXROUjVXamlXcWdPNEJCb2docTRnODBUOVdOWGZaVnlqMnVzQ3d2a2NDR05QaGFpT0l6WGJIZi16Y2wwS25oV05GQWJUREE?oc=5)
 
@@ -46,6 +46,26 @@ This page combines the AI-predicted indications for Clarithromycin with the late
 <span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
 
 Source: [Head Topics](https://news.google.com/rss/articles/CBMilgFBVV95cUxQM2tSbnZWVmNJWGFfemYyTi04LXFqS0VZZ3pYM0pBRUo4WmZXQy04QnJtTm5XaVJQWW1IY2J1N2t0VVhma2dzdUMxb0hDZDlnMXROUjVXamlXcWdPNEJCb2docTRnODBUOVdOWGZaVnlqMnVzQ3d2a2NDR05QaGFpT0l6WGJIZi16Y2wwS25oV05GQWJUREE?oc=5)
+
+---
+
+### [Vaccine for People Foundation joins hands with health partners to drive Pneumonia prevention - Bangkok Post](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQVjlzTUE5ZWc4b244elE3ZGw5RzV2Mnh3bmwyZEc5czJ1X2xqVk5FcXZzaHdoNk5RRTlMdzJOclJTWnlNX3lpUFBQRWloT3hUZzVNQkktcEFoeEhVWnozVWFtbzNGX1hpX1ZBNzNLckJTc3hGQldvZU5xRGRHUTBqQlR4bVdFRE9sUV9WUFRzREltS1lBdklBTktpY193OUx5czdDd2IwZGxVcWlJbHhOMzRKUl9VVzhjOVlJV0dBaG1kS0VWdnhsSnhEajhid0s0REYxVk1qYw?oc=5)
+
+2026-12-25 <span class="news-indication-tag">pneumonia</span>
+
+<span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
+
+Source: [Bangkok Post](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQVjlzTUE5ZWc4b244elE3ZGw5RzV2Mnh3bmwyZEc5czJ1X2xqVk5FcXZzaHdoNk5RRTlMdzJOclJTWnlNX3lpUFBQRWloT3hUZzVNQkktcEFoeEhVWnozVWFtbzNGX1hpX1ZBNzNLckJTc3hGQldvZU5xRGRHUTBqQlR4bVdFRE9sUV9WUFRzREltS1lBdklBTktpY193OUx5czdDd2IwZGxVcWlJbHhOMzRKUl9VVzhjOVlJV0dBaG1kS0VWdnhsSnhEajhid0s0REYxVk1qYw?oc=5)
+
+---
+
+### [Good Syndrome Diagnosed Following Probable Pneumocystis Pneumonia Two Years After Thymectomy During Maintenance Prednisolone Therapy for Pure Red Cell Aplasia: A Case Report](https://news.google.com/rss/articles/CBMitgJBVV95cUxNX0JOY04zaGw0eGZpeWxtcUV2RV9UNTFZazZtdnlGU3doLUIxN3Z5WElXcDN4TVJiS2xrZGg1c0wzSGVkQXV5T0hPUE1Dd2MzdlhRWWFLY1p5VFRNODNEbUpQT1JvcjEyd3ZtWWM4OFJnN3FKWV96VFczSTBCdkJKMExPZ1paX19TN3pGdEFRZmhWUWlIaUhGQjBDdEtZblBfa2JQa0xyaDZEb21jN2pNTzdEOWU4YjRlX09fUWxaal9XUVB1NUtHSDdBQzhqai1kM1QwYXlVRE4xeDRtTnFjVmpyU3VLQ0g5bWVoellJY0dMcV9ZWndIZ0RMa2tVNUt6ZnJxLWJreUJrVTJnR2pFc1hGeFhyRHdHUWlaTV9oUGhqcHdLMFpGYzd2ODhWdnp0NUI0YUJB?oc=5)
+
+2026-12-23 <span class="news-drug-tag">Prednisolone</span> <span class="news-indication-tag">pneumonia</span> <span class="news-indication-tag">pneumocystis pneumonia</span>
+
+<span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMitgJBVV95cUxNX0JOY04zaGw0eGZpeWxtcUV2RV9UNTFZazZtdnlGU3doLUIxN3Z5WElXcDN4TVJiS2xrZGg1c0wzSGVkQXV5T0hPUE1Dd2MzdlhRWWFLY1p5VFRNODNEbUpQT1JvcjEyd3ZtWWM4OFJnN3FKWV96VFczSTBCdkJKMExPZ1paX19TN3pGdEFRZmhWUWlIaUhGQjBDdEtZblBfa2JQa0xyaDZEb21jN2pNTzdEOWU4YjRlX09fUWxaal9XUVB1NUtHSDdBQzhqai1kM1QwYXlVRE4xeDRtTnFjVmpyU3VLQ0g5bWVoellJY0dMcV9ZWndIZ0RMa2tVNUt6ZnJxLWJreUJrVTJnR2pFc1hGeFhyRHdHUWlaTV9oUGhqcHdLMFpGYzd2ODhWdnp0NUI0YUJB?oc=5)
 
 ---
 

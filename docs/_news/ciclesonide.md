@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ciclesonide. 5 predicted indications."
 permalink: /news/ciclesonide/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Ciclesonide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Ciclesonide?">
-<strong>Ciclesonide</strong> currently has <strong>23 news articles</strong>, with 5 predicted indications.
+<strong>Ciclesonide</strong> currently has <strong>22 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ This page combines the AI-predicted indications for Ciclesonide with the latest 
 <p><a href="{{ '/drugs/ciclesonide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (23)
+## Related News (22)
 
 ### [Pollen arning for Ireland's asthma and hay fever sufferers](https://news.google.com/rss/articles/CBMilgFBVV95cUxOQkx6emFhalU1dEtUalVablVaeEJibXdmSl9LRzNJVkpRa2NWNFZvVkVtOXdzbWRieEhvUVg5aElXQVNMa3o4U2dBMVZOaEptUmRxaHB4TTZTTU04ckJxVVZpS1VzM1pMamI2dWp0ZVItMVJkZVY5UW1PdXFENjNfeVJ3a1hZRkNubk9qa1lsZlVSdjV3Tmc?oc=5)
 
@@ -256,16 +256,6 @@ Source: [Texas State University](https://news.google.com/rss/articles/CBMijAFBVV
 <span class="news-basis">Link: “asthma” → original (approved) indication</span>
 
 Source: [Kursiv Media](https://news.google.com/rss/articles/CBMisgFBVV95cUxQcDBzS0lNcE9sV2xfTGlBT2ViWUxSTk1mZXV3SWZoaDBfUElzMzVHTHFTc1Y4VEN5YmdDbWU3enV0d2xlRHRBTEVtYmRrczBRSno0LWFsOTRKOFc5ZzFYVXJzcWtxMUFSenhMQmhRMnItWGdfZHpJMkFlb0U1WHRna0hYWHhjUFpuc25hQTVsdkR1ZWFuUktLQTRWQVdyUjFROEQzVl9Yam1hc3lYZ29ZMjBB?oc=5)
-
----
-
-### [Why a common cold can trigger an asthma flare: A single protein may fuel two kinds of inflammation - Medical Xpress](https://news.google.com/rss/articles/CBMiggFBVV95cUxOM1RsQk43UlhkbGZyLXQ2SHd5a3dSSlJ0OUFsMm1iVVd5OTdfS2M2eUQteHlGRjB0eVo3cTJGRFRKTTl5cldxUGM1dDlQVW5jSkpxeGkxb2xIa05TX1JBQ29CdFIwRkdOZmlqTzFQQmJoSHQ1bGRKLXFsMURLMWo1X253?oc=5)
-
-2026-11-28 <span class="news-indication-tag">asthma</span> <span class="news-indication-tag">common cold</span>
-
-<span class="news-basis">Link: “asthma” → original (approved) indication</span>
-
-Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiggFBVV95cUxOM1RsQk43UlhkbGZyLXQ2SHd5a3dSSlJ0OUFsMm1iVVd5OTdfS2M2eUQteHlGRjB0eVo3cTJGRFRKTTl5cldxUGM1dDlQVW5jSkpxeGkxb2xIa05TX1JBQ29CdFIwRkdOZmlqTzFQQmJoSHQ1bGRKLXFsMURLMWo1X253?oc=5)
 
 ---
 

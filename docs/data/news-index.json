@@ -1,7 +1,984 @@
 {
-  "generated": "2026-12-28T07:21:26.328627+00:00",
-  "count": 1847,
+  "generated": "2026-12-28T19:31:07.818330+00:00",
+  "count": 1854,
   "news": [
+    {
+      "id": "ba1c171b25ea",
+      "title": "TriCelX Completes Dosing in Phase 1/2 Knee Osteoarthritis Trial of XytriX - Ortho Spine News",
+      "published": "2026-12-28T16:55:00+00:00",
+      "sources": [
+        {
+          "name": "Ortho Spine News",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORFdiR1FlSDN0WWMzVjVTb0txaUhraWRha0RrZ1U3YXl5bkxKY2ljNmlER3VkR2FMWlgxMWZiYk5PLWh2eVlHN3F0SkZSMDYtbWJsbld6aC1mbXZSOW1ZN2Nvb1lJYmFYVTIyR2Nac1BGVFVZeTdPMV94U2xOeTU2Z01SSnluUU94Y1dndUtCeVlSSF85cWJiblZCMXhzNlJ1QXBScmE1M0wxbHdrTC1tMg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoarthritis",
+          "keyword": "osteoarthritis",
+          "related_drugs": [
+            {
+              "slug": "azathioprine",
+              "name": "Azathioprine",
+              "url": "/drugs/azathioprine/"
+            },
+            {
+              "slug": "capreomycin",
+              "name": "Capreomycin",
+              "url": "/drugs/capreomycin/"
+            },
+            {
+              "slug": "cefpodoxime",
+              "name": "Cefpodoxime",
+              "url": "/drugs/cefpodoxime/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "daptomycin",
+              "name": "Daptomycin",
+              "url": "/drugs/daptomycin/"
+            },
+            {
+              "slug": "mesalazine",
+              "name": "Mesalazine",
+              "url": "/drugs/mesalazine/"
+            },
+            {
+              "slug": "nicorandil",
+              "name": "Nicorandil",
+              "url": "/drugs/nicorandil/"
+            },
+            {
+              "slug": "sulfasalazine",
+              "name": "Sulfasalazine",
+              "url": "/drugs/sulfasalazine/"
+            },
+            {
+              "slug": "tretinoin",
+              "name": "Tretinoin",
+              "url": "/drugs/tretinoin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f9f68f826d87",
+      "title": "Blue Springs Clinic Uses Four-Stage Program for Non-Surgical Knee Osteoarthritis Care",
+      "published": "2026-12-28T15:30:06+00:00",
+      "sources": [
+        {
+          "name": "openPR.com",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNU80c0JvdlNReEpaTmpOU1UzdGNFeUNVUXNMQ1ByZFpYOFdyS05leTBvenhXbmMyVWgxalVuVUgySVdyc2t5MlZ4LWhkZXhNdm1rMjNaaHVYX2JoRzJIbDBsTnhZRFJqNnY1UV9PUTlKZ2wyMVZVYjRLRjZVamNsYXJQM0xqTjB2UThqcHdtY1RYZThNVmh4NWFIUlo?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoarthritis",
+          "keyword": "osteoarthritis",
+          "related_drugs": [
+            {
+              "slug": "azathioprine",
+              "name": "Azathioprine",
+              "url": "/drugs/azathioprine/"
+            },
+            {
+              "slug": "capreomycin",
+              "name": "Capreomycin",
+              "url": "/drugs/capreomycin/"
+            },
+            {
+              "slug": "cefpodoxime",
+              "name": "Cefpodoxime",
+              "url": "/drugs/cefpodoxime/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "daptomycin",
+              "name": "Daptomycin",
+              "url": "/drugs/daptomycin/"
+            },
+            {
+              "slug": "mesalazine",
+              "name": "Mesalazine",
+              "url": "/drugs/mesalazine/"
+            },
+            {
+              "slug": "nicorandil",
+              "name": "Nicorandil",
+              "url": "/drugs/nicorandil/"
+            },
+            {
+              "slug": "sulfasalazine",
+              "name": "Sulfasalazine",
+              "url": "/drugs/sulfasalazine/"
+            },
+            {
+              "slug": "tretinoin",
+              "name": "Tretinoin",
+              "url": "/drugs/tretinoin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b2c9c4858a1a",
+      "title": "Low-dose radiation may ease arthritis pain when other treatments fall short",
+      "published": "2026-12-28T13:56:00+00:00",
+      "sources": [
+        {
+          "name": "WKYC",
+          "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxNSnVFTkFOMWlBQ2dOUnF3WjlScUxEQ1loaFc2NVM0NS1kRmRxTXA2UE1VRE4xQmM5M3lLZnhMTkN3bHg2WlFzZ0F3cFl5cmFWTkNUZUtrQ3RhSVdacVd5bV9nMDBxdkl6X1BXcEVlTVYwSnJFQkgyNkE3dEtwQ0c4V1hDR1haUURjYzNNLTJxZUpEeE5iUmZ3ZkZoS0RzR0xVX2QyVVg0TTVKczl4SnBBOWFvSkNaemszTnROLVU5Y1kwMXlKYmZ2eHVyd0gwNEF2azEtTm1vQndUVHJxREJIdDY2cXJ1eFV2S3hhb05wX2lKZ0JMaG55Vi1iZG5vXzJMZGE4SW5LcFNlTkZQV0N2WFNwYlI0ZVdJdlpnZXBWVDFKT1gxOGFfLWY4TldYRzZPM2xaeHpTYW1OUW9aU3RGeHZDaDg5ZkhT?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoarthritis",
+          "keyword": "arthritis",
+          "related_drugs": [
+            {
+              "slug": "azathioprine",
+              "name": "Azathioprine",
+              "url": "/drugs/azathioprine/"
+            },
+            {
+              "slug": "capreomycin",
+              "name": "Capreomycin",
+              "url": "/drugs/capreomycin/"
+            },
+            {
+              "slug": "cefpodoxime",
+              "name": "Cefpodoxime",
+              "url": "/drugs/cefpodoxime/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "daptomycin",
+              "name": "Daptomycin",
+              "url": "/drugs/daptomycin/"
+            },
+            {
+              "slug": "mesalazine",
+              "name": "Mesalazine",
+              "url": "/drugs/mesalazine/"
+            },
+            {
+              "slug": "nicorandil",
+              "name": "Nicorandil",
+              "url": "/drugs/nicorandil/"
+            },
+            {
+              "slug": "sulfasalazine",
+              "name": "Sulfasalazine",
+              "url": "/drugs/sulfasalazine/"
+            },
+            {
+              "slug": "tretinoin",
+              "name": "Tretinoin",
+              "url": "/drugs/tretinoin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5dc03e52c9c3",
+      "title": "Adia Med of Winter Park Receives Full Board IRB Approval for COPD Study, Completing Its 2026 Clinical Research Plan",
+      "published": "2026-12-28T13:00:00+00:00",
+      "sources": [
+        {
+          "name": "TradingView",
+          "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPN2Q0eER6WVVLeVQ3bzkxbHVSWTZ2MXctaFJQZ21rU1ljQnZHNV84NnFyV3NWSTAtWUxuYk1LNW1maS1yVkh5a3h0aFVnSkdJYk53N0tOeXJXcFhDdHhFOUgzYmVidmNHTmIta1JlYXltek9JcXRTbHhSSkZ1Zk5yWk9PS3NKX3lyTlZvcGNHaDN6UjBOdm5leUxvWTZRTXpoTkdHOHZoaXE1LUVnVHZmQlM3Y0ZRTlo4cTdTeW1IUjBLSkdUangwNkRySDZhdVM4WHFjSWFxNGxJV19lN254UnUwbGRobmJTQVdJZUNkdFVYNlpiY01mdUtRNWdSaGt6T0ozaFlFTVY?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chronic obstructive pulmonary disease",
+          "keyword": "COPD",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "9df94d9460ca",
+      "title": "Titanium Hip Joint Prostheses Market Forecast Higher by 2035 as Aging Demographics and Osteoarthritis Lift Demand",
+      "published": "2026-12-28T10:56:18+00:00",
+      "sources": [
+        {
+          "name": "IndexBox",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNM3hXMFRGeFY5NEtMUmRscWZnaUhadGkzNFFBMGU5RVN5MHJBTkIwYVh0U1RDTC1uRHFwQXI5RFlSdGltT1ZYa2ZIQU1mY290ZHo2aWk4bHNTdDhROGpNN05kM0xnZC1nOUY0OXc4VW15bWVWck1zdFBqN0xNMWxFM08xVDhaSWFCVzNETjR2Smx5eHQ2S0VqTUJXd1pUTkRvQXQwaUdnM1BjejZPRWxIVnFvWDd4QUtfSkRvU0hfVmhHakJMWG9WVUNYVG1vVVYzME54dDhYQ19Sdzg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoarthritis",
+          "keyword": "osteoarthritis",
+          "related_drugs": [
+            {
+              "slug": "azathioprine",
+              "name": "Azathioprine",
+              "url": "/drugs/azathioprine/"
+            },
+            {
+              "slug": "capreomycin",
+              "name": "Capreomycin",
+              "url": "/drugs/capreomycin/"
+            },
+            {
+              "slug": "cefpodoxime",
+              "name": "Cefpodoxime",
+              "url": "/drugs/cefpodoxime/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "daptomycin",
+              "name": "Daptomycin",
+              "url": "/drugs/daptomycin/"
+            },
+            {
+              "slug": "mesalazine",
+              "name": "Mesalazine",
+              "url": "/drugs/mesalazine/"
+            },
+            {
+              "slug": "nicorandil",
+              "name": "Nicorandil",
+              "url": "/drugs/nicorandil/"
+            },
+            {
+              "slug": "sulfasalazine",
+              "name": "Sulfasalazine",
+              "url": "/drugs/sulfasalazine/"
+            },
+            {
+              "slug": "tretinoin",
+              "name": "Tretinoin",
+              "url": "/drugs/tretinoin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "736c48436880",
+      "title": "Dance Links to Mixed Osteoarthritis Outcomes, but Causality Is Unclear",
+      "published": "2026-12-28T08:28:30+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVTJsak9ZSDd6LVhTeVk1a1dNM0JQY2J6eDlIU0pOTkEwVXk3V0FCT2RfT2VEYThVZGU3S0FhcXpacmw1anM1RGlCdGJveExoQmIxVGRBUFdzcTB5a1R4aTZIT3pHd1lsbThOci1mcEFPWHE2RFYwVjNxTldHcFhJT1Y2UTNITWJwRUtzd01sUTFmcWZneVRiVHhR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoarthritis",
+          "keyword": "osteoarthritis",
+          "related_drugs": [
+            {
+              "slug": "azathioprine",
+              "name": "Azathioprine",
+              "url": "/drugs/azathioprine/"
+            },
+            {
+              "slug": "capreomycin",
+              "name": "Capreomycin",
+              "url": "/drugs/capreomycin/"
+            },
+            {
+              "slug": "cefpodoxime",
+              "name": "Cefpodoxime",
+              "url": "/drugs/cefpodoxime/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "daptomycin",
+              "name": "Daptomycin",
+              "url": "/drugs/daptomycin/"
+            },
+            {
+              "slug": "mesalazine",
+              "name": "Mesalazine",
+              "url": "/drugs/mesalazine/"
+            },
+            {
+              "slug": "nicorandil",
+              "name": "Nicorandil",
+              "url": "/drugs/nicorandil/"
+            },
+            {
+              "slug": "sulfasalazine",
+              "name": "Sulfasalazine",
+              "url": "/drugs/sulfasalazine/"
+            },
+            {
+              "slug": "tretinoin",
+              "name": "Tretinoin",
+              "url": "/drugs/tretinoin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8b38af9a401b",
+      "title": "Pseudomyxoma Peritonei Presenting With Ascites and Bacterial Peritonitis: A Diagnostic Challenge",
+      "published": "2026-12-27T10:03:56+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPbjVyMTJ3YUZSdjBHclpVODhsVGlsMUVDVm5BcENQd3BleEQ0LS1uRzdxVDRSeHJfRnVVOVJCdE1tX25pYkxocXJKVTlySU84MmFJSU5kSWxfY25ianJ5cjl6RXU2XzQxalJGOTlUV0p6bk5BekpqQXZBU3otQ0F5TTBpdm5jOGVHdjV2NnV4WV9BcGlhbG9SMVFtTkt3WUlOaEZsb1FES2hoOE1uaHRiclhyODFzbVhRdnZoeDdpRERIVlZUQVM3eHNVU2FnWXM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "peritonitis",
+          "keyword": "peritonitis",
+          "related_drugs": [
+            {
+              "slug": "ethambutol",
+              "name": "Ethambutol",
+              "url": "/drugs/ethambutol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b64652e71fa2",
+      "title": "From Natural Fear to Phobia… Dr. Ferial Abdallah Explains the Causes,...",
+      "published": "2026-12-26T07:01:02+00:00",
+      "sources": [
+        {
+          "name": "aljadeed",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSVRxbWhKMXRwQjRlNUVMbWNadTlCaGY5Z2VZWDNDVXBwaEUyUVhuU1NrSV9tQ0FfWnRFclotMU9PVEdNTGppd2VBM1FadmJPTGFJbGVUNThsTm1zbWpublhIa1F1RnFqOEtweHhiRkxMWjNlZU5ZWTVvSEU0d1drVHlmRHpGeVZzNi02YXlMaFBuMTNGSnBXY0pZcVhjMDNwRmpaV1Ntek81eEEwcnVIa3BoX0EwSURIcGhsTEZXSUs?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "phobic disorder",
+          "keyword": "phobia",
+          "related_drugs": [
+            {
+              "slug": "fluoxetine",
+              "name": "Fluoxetine",
+              "url": "/drugs/fluoxetine/"
+            },
+            {
+              "slug": "isocarboxazid",
+              "name": "Isocarboxazid",
+              "url": "/drugs/isocarboxazid/"
+            },
+            {
+              "slug": "trazodone",
+              "name": "Trazodone",
+              "url": "/drugs/trazodone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3f7767635674",
+      "title": "Vaccine for People Foundation joins hands with health partners to drive Pneumonia prevention - Bangkok Post",
+      "published": "2026-12-25T09:27:00+00:00",
+      "sources": [
+        {
+          "name": "Bangkok Post",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQVjlzTUE5ZWc4b244elE3ZGw5RzV2Mnh3bmwyZEc5czJ1X2xqVk5FcXZzaHdoNk5RRTlMdzJOclJTWnlNX3lpUFBQRWloT3hUZzVNQkktcEFoeEhVWnozVWFtbzNGX1hpX1ZBNzNLckJTc3hGQldvZU5xRGRHUTBqQlR4bVdFRE9sUV9WUFRzREltS1lBdklBTktpY193OUx5czdDd2IwZGxVcWlJbHhOMzRKUl9VVzhjOVlJV0dBaG1kS0VWdnhsSnhEajhid0s0REYxVk1qYw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pneumonia",
+          "keyword": "pneumonia",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "66bd8352f65c",
+      "title": "germ phobia - NewsBreak: Local News & Alerts",
+      "published": "2026-12-24T17:48:05+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE56ejlFR2s3aHZpODVlbUdxRGJKb2Y5a3dxZFViWDcwbFZTam5sYURsVHVCUlhJQktnU2xBQmtQbE52U3ZWak9uMENRS0xfUkhhRDAwOUxxNFBsWG5NRjJXd3pFN3lwMmJzeXFvUTZuUWV1T3ZCWVlRMUxaRHVwazA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "phobic disorder",
+          "keyword": "phobia",
+          "related_drugs": [
+            {
+              "slug": "fluoxetine",
+              "name": "Fluoxetine",
+              "url": "/drugs/fluoxetine/"
+            },
+            {
+              "slug": "isocarboxazid",
+              "name": "Isocarboxazid",
+              "url": "/drugs/isocarboxazid/"
+            },
+            {
+              "slug": "trazodone",
+              "name": "Trazodone",
+              "url": "/drugs/trazodone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b8d7ec7b4877",
+      "title": "Factors Associated With Clinical Response to Janus Kinase (JAK) Inhibitors in Adults With Alopecia Areata: A Retrospective Cohort Study",
+      "published": "2026-12-24T17:21:37+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOOGNrcGpEQTJXU3V0OVRITndNWnhqZFd3UUU5ZE9PeE14aVAyTFo3UlFBRU5IcWNFYkVmdGJwQWoyUkpnNjJ6b2JtcUU1S0oxMHBaY1d0YUIxMXFLRDlWTGI2VURPSDZnZjJwVDBhbG5MWHVseHVqU2lkU2pPZ0hjOEVSdXgzYzhaYnZtczViRUplZElRaU1NcElxMnZNSFVsSTNyOGFfQnBPdkYxTzBwX0JfMXBhZk9jOWtwNWE2ZXprR1F6blRqLVdmeFE0YUtYeUZLWDkyYmk0Y0lEQjdnVEVjX3F2ejl4Y2NzdVFNQS1aMjRDS3B3VENNTjFpOFZ0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "alopecia",
+          "related_drugs": [
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "diazoxide",
+              "name": "Diazoxide",
+              "url": "/drugs/diazoxide/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "moxonidine",
+              "name": "Moxonidine",
+              "url": "/drugs/moxonidine/"
+            },
+            {
+              "slug": "naphazoline",
+              "name": "Naphazoline",
+              "url": "/drugs/naphazoline/"
+            },
+            {
+              "slug": "nicorandil",
+              "name": "Nicorandil",
+              "url": "/drugs/nicorandil/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            },
+            {
+              "slug": "tenoxicam",
+              "name": "Tenoxicam",
+              "url": "/drugs/tenoxicam/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "alopecia areata",
+          "keyword": "alopecia areata",
+          "related_drugs": [
+            {
+              "slug": "flumethasone",
+              "name": "Flumethasone",
+              "url": "/drugs/flumethasone/"
+            },
+            {
+              "slug": "fluocinonide",
+              "name": "Fluocinonide",
+              "url": "/drugs/fluocinonide/"
+            },
+            {
+              "slug": "prednisolone",
+              "name": "Prednisolone",
+              "url": "/drugs/prednisolone/"
+            },
+            {
+              "slug": "prednisone",
+              "name": "Prednisone",
+              "url": "/drugs/prednisone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "51cb1f565955",
+      "title": "Gene therapy shows promise for Phelan-McDermid syndrome",
+      "published": "2026-12-24T12:25:30+00:00",
+      "sources": [
+        {
+          "name": "RegMedNet",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxONDBWeWlZUkl3U1BQZFF3SjVWbzR6YkRHdmFaSDJ5VW5UMVBuc080dGI1QUdheGEwSjQxNjlwVFlXaDlFaGc0Zjd2Rm8zOVFFMjZCemVkSlBIbUY5VUhqalFHbnpVVnk2SGp4M011LVlDT1lEUm1kbHVZMWNiX0lGNDhSdVlzTXQ0Rnc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "phelan-mcdermid syndrome",
+          "keyword": "phelan-mcdermid syndrome",
+          "related_drugs": [
+            {
+              "slug": "aripiprazole",
+              "name": "Aripiprazole",
+              "url": "/drugs/aripiprazole/"
+            },
+            {
+              "slug": "risperidone",
+              "name": "Risperidone",
+              "url": "/drugs/risperidone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "61a6023b4697",
+      "title": "We'll check your blood pressure here - Santé publique France",
+      "published": "2026-12-24T08:23:12+00:00",
+      "sources": [
+        {
+          "name": "Santé publique France",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPYkRpRFdCVUduZWI0aVY2N0F4eW5SUnhxUnhLOTluWFBOV05NckhFNFJZQnlaLVZtU21tXzIzRFEyNjdjQTBUczU5THBQMTA5TnI3S1FiZjJZc3hScTFUeVgzNnFHWjl4SVRqeHJzem9nS3lnSGZBWXJzSGVwTUFudk5LQS1RVjdWb05heG52X211R2dZdklfNFF0aG14UVhmYTJnaXhTWHp5NWVDYkV6WnpTV2doWkxDZlVuVHltaEpWQV9sOXc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "blood pressure",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "90f0f89081a4",
+      "title": "10 Foods To Eat for a Sore Throat and What To Avoid",
+      "published": "2026-12-24T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Health.com",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSzByQUZrdFpSX2Z0RS1XSVpnR1daYVVqZnF0MEFuOUwyYWFqTGhSbXlIQjdyUnZHZUFUVHlLWEFGOVBBLUxWRTNpQndsSFNPbm0weHR6SGhsRVRPSHdtNmRFdWZjYm9leFVUampiZkI2QlB6TW1jQmc3T0dLNFFtOFZlU1Yzbnc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pharyngitis",
+          "keyword": "sore throat",
+          "related_drugs": [
+            {
+              "slug": "cocaine",
+              "name": "Cocaine",
+              "url": "/drugs/cocaine/"
+            },
+            {
+              "slug": "cycloserine",
+              "name": "Cycloserine",
+              "url": "/drugs/cycloserine/"
+            },
+            {
+              "slug": "cysteine",
+              "name": "Cysteine",
+              "url": "/drugs/cysteine/"
+            },
+            {
+              "slug": "hydromorphone",
+              "name": "Hydromorphone",
+              "url": "/drugs/hydromorphone/"
+            },
+            {
+              "slug": "ipratropium",
+              "name": "Ipratropium",
+              "url": "/drugs/ipratropium/"
+            },
+            {
+              "slug": "meclizine",
+              "name": "Meclizine",
+              "url": "/drugs/meclizine/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            },
+            {
+              "slug": "theophylline",
+              "name": "Theophylline",
+              "url": "/drugs/theophylline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "477789685070",
+      "title": "Ildong Pharmaceutical seeks approval for new peptic ulcer drug Curazan, moves toward commercialization",
+      "published": "2026-12-24T01:34:00+00:00",
+      "sources": [
+        {
+          "name": "머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1TSHlQbVpMUjk1cThmMDVJc2JtRjVYZTZuVHYwRW5xMXk1WjhzWExvVFpOOXc5TlhUdENpd0xsOVA1TXNmVGJ6TVJ4clRqVTd6NXVmMlQ2WG1vUl9oUjMtOVo0TnFYYjdUUEJxSEZn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "peptic ulcer disease",
+          "keyword": "ulcer",
+          "related_drugs": [
+            {
+              "slug": "flavoxate",
+              "name": "Flavoxate",
+              "url": "/drugs/flavoxate/"
+            },
+            {
+              "slug": "oxybutynin",
+              "name": "Oxybutynin",
+              "url": "/drugs/oxybutynin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7ad877278ffe",
+      "title": "A Mathematics Clinic turns phobia into fascination - Modern Ghana",
+      "published": "2026-12-23T19:41:00+00:00",
+      "sources": [
+        {
+          "name": "Modern Ghana",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOb3p0dS1wS2hBSTZ6N2hDZVc1Y01JY1FfMWdKSUZqTWtKNVE4SHdVa0xya3pfRS00Z01ZS0tYM054OFFvcm5kQ3hRSlhlLWM3MjhvQjBGaDZrVjRCYmFOSHlMMmZ3d0VHcml0TmJEaXNLNXU4bTVEUTNrNjV3WW9ab3lwS0pTbjEyWFliRjNSZjNFMVgycmYxbW9CdGnSAZsBQVVfeXFMTmZxQXFmMWIxM2RxNWpLZlNwems2cjd3Q1gtYWRSekcwQm45d3pYTUdZUUhvZHNQVEROeE44RFVYVjdHTTkwcEJBbGhmVTRxMDJ6U0JxWElyRXprMEdCYnJORnpURFMyalNaRDlrcjZBT0swM2VBQU8wUXZWYVdWdTJVSXhGMUVNOTRwVDRYN1duYVZGeXpVU0MxWTQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "phobic disorder",
+          "keyword": "phobia",
+          "related_drugs": [
+            {
+              "slug": "fluoxetine",
+              "name": "Fluoxetine",
+              "url": "/drugs/fluoxetine/"
+            },
+            {
+              "slug": "isocarboxazid",
+              "name": "Isocarboxazid",
+              "url": "/drugs/isocarboxazid/"
+            },
+            {
+              "slug": "trazodone",
+              "name": "Trazodone",
+              "url": "/drugs/trazodone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "97893feba928",
+      "title": "Cbd Anxiety Gummies For Dogs — For Peak Performance & Confidence - View V2Mu8iS10",
+      "published": "2026-12-23T18:20:06+00:00",
+      "sources": [
+        {
+          "name": "NTNU",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOS05hZEs3bDVXQi1ZZy12cU1SbHF0ZlhCNXRiaXRCYzhfZExZYVhfVThUOVhkZEV0N1FyT2t4Vll5czZaMjhrQl83VktpcHZoYTZ5bk1ibjd3Qk0zRHA5T0htQWpxejJ2V0UtSFh1NUd5OWRaWndTMGxBbUlPSGd4LUE0UkYzeURsWmtJNWhRLTZLVnJvekxj?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "anxiety",
+          "related_drugs": [
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "lormetazepam",
+              "name": "Lormetazepam",
+              "url": "/drugs/lormetazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3376fe550896",
+      "title": "I was haunted by a phobia so bad I risked heart attack & paralysis rather than face it…now I'm cured after 11 treatments",
+      "published": "2026-12-23T17:09:55+00:00",
+      "sources": [
+        {
+          "name": "www.the-sun.com",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVDliNVptRkRqMXl1ZUV2blBZVC1mS3FUaUdONGZzNzBBb1BUNmZ3NHRWWlpRUXF6ZmlaNjN2R1ViMUY0SVpaNE4xSFJCaHMtejZxLUVlQjB0aUNUMnZQQTFiUTlJY293UVhJbnA4U254T1NBWTFVczRmNGJlWEJNNU42d3o2RDhyY0xv?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "phobic disorder",
+          "keyword": "phobia",
+          "related_drugs": [
+            {
+              "slug": "fluoxetine",
+              "name": "Fluoxetine",
+              "url": "/drugs/fluoxetine/"
+            },
+            {
+              "slug": "isocarboxazid",
+              "name": "Isocarboxazid",
+              "url": "/drugs/isocarboxazid/"
+            },
+            {
+              "slug": "trazodone",
+              "name": "Trazodone",
+              "url": "/drugs/trazodone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2432829974de",
+      "title": "Viatris wins FDA approval for KLADGLO, a twice-daily meloxicam tablet for acute pain - Mugglehead Investment Magazine",
+      "published": "2026-12-23T13:22:07+00:00",
+      "sources": [
+        {
+          "name": "Mugglehead Investment Magazine",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8tY3RQTGNlRWg1LVI0VVV0cTVBUkllQXV3T3NJYXNvMF9ncWV0MzlLQ2twU0hKTlQtcVV5X1A5NkxmQklxbGt6azR2bXR0OFdBcnNyeTBuM0JNY2h1Z05iM25UTWJLeF9EcDZnMXl6aWd4dmxZaFctTTc4YWN1UQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "meloxicam",
+          "name": "Meloxicam",
+          "slug": "meloxicam",
+          "url": "/drugs/meloxicam/"
+        }
+      ]
+    },
+    {
+      "id": "e08138f33aa6",
+      "title": "Good Syndrome Diagnosed Following Probable Pneumocystis Pneumonia Two Years After Thymectomy During Maintenance Prednisolone Therapy for Pure Red Cell Aplasia: A Case Report",
+      "published": "2026-12-23T11:41:36+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxNX0JOY04zaGw0eGZpeWxtcUV2RV9UNTFZazZtdnlGU3doLUIxN3Z5WElXcDN4TVJiS2xrZGg1c0wzSGVkQXV5T0hPUE1Dd2MzdlhRWWFLY1p5VFRNODNEbUpQT1JvcjEyd3ZtWWM4OFJnN3FKWV96VFczSTBCdkJKMExPZ1paX19TN3pGdEFRZmhWUWlIaUhGQjBDdEtZblBfa2JQa0xyaDZEb21jN2pNTzdEOWU4YjRlX09fUWxaal9XUVB1NUtHSDdBQzhqai1kM1QwYXlVRE4xeDRtTnFjVmpyU3VLQ0g5bWVoellJY0dMcV9ZWndIZ0RMa2tVNUt6ZnJxLWJreUJrVTJnR2pFc1hGeFhyRHdHUWlaTV9oUGhqcHdLMFpGYzd2ODhWdnp0NUI0YUJB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "prednisolone",
+          "name": "Prednisolone",
+          "slug": "prednisolone",
+          "url": "/drugs/prednisolone/"
+        },
+        {
+          "type": "indication",
+          "name": "pneumonia",
+          "keyword": "pneumonia",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "pneumocystosis",
+          "keyword": "pneumocystis pneumonia",
+          "related_drugs": [
+            {
+              "slug": "clofazimine",
+              "name": "Clofazimine",
+              "url": "/drugs/clofazimine/"
+            },
+            {
+              "slug": "dapsone",
+              "name": "Dapsone",
+              "url": "/drugs/dapsone/"
+            },
+            {
+              "slug": "itraconazole",
+              "name": "Itraconazole",
+              "url": "/drugs/itraconazole/"
+            },
+            {
+              "slug": "metronidazole",
+              "name": "Metronidazole",
+              "url": "/drugs/metronidazole/"
+            },
+            {
+              "slug": "peppermint",
+              "name": "Peppermint",
+              "url": "/drugs/peppermint/"
+            },
+            {
+              "slug": "posaconazole",
+              "name": "Posaconazole",
+              "url": "/drugs/posaconazole/"
+            },
+            {
+              "slug": "primaquine",
+              "name": "Primaquine",
+              "url": "/drugs/primaquine/"
+            },
+            {
+              "slug": "rifabutin",
+              "name": "Rifabutin",
+              "url": "/drugs/rifabutin/"
+            },
+            {
+              "slug": "sulfadiazine",
+              "name": "Sulfadiazine",
+              "url": "/drugs/sulfadiazine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "582b64b2b2d7",
+      "title": "Jiangsu Kuangshun Photosensitivity New Material Stock Co. Ltd. Class A Market Cap – SZSE:300537",
+      "published": "2026-12-23T09:41:41+00:00",
+      "sources": [
+        {
+          "name": "TradingView",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ST3JwWDU4REZmdU1ISEpOSmpQLVJhWmtpbllId05YZ2ljRlJ1ZU5hYUZ5alFqTFNGaDlOMzVIODRCRTVPQXViRHAtb19sUy1PM29zMzR1bi1kVTkwcGhTdEJwbDNraHRZRUN2QzhUbjdnTWtscURUWkpR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "photosensitivity disease",
+          "keyword": "photosensitivity",
+          "related_drugs": [
+            {
+              "slug": "podofilox",
+              "name": "Podofilox",
+              "url": "/drugs/podofilox/"
+            },
+            {
+              "slug": "podophyllotoxin",
+              "name": "Podophyllotoxin",
+              "url": "/drugs/podophyllotoxin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "31d7d71bc4dd",
+      "title": "How to Survive Overcoming Phobias - NewsBreak: Local News & Alerts",
+      "published": "2026-12-23T08:34:48+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZjNpODU5VjFtVEhTZjU4enNPTDBMc1VfeXl6RGVrSjZ6M25SSy14N0N2cVF1NmZGWDZfdXhsVjNOeWhnUWcxZ0M1eU1abDF6SWNVRGFkNGw1V2huNUVJR3VNUGlhSHBfLUZ6MUMtR093NEc2QkFaNVg5ZHZ2d0Z0d0F3Tk55bmgwQ2I4VmFfUkkwREgycEhnMzhRbUVhNzg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "phobic disorder",
+          "keyword": "phobias",
+          "related_drugs": [
+            {
+              "slug": "fluoxetine",
+              "name": "Fluoxetine",
+              "url": "/drugs/fluoxetine/"
+            },
+            {
+              "slug": "isocarboxazid",
+              "name": "Isocarboxazid",
+              "url": "/drugs/isocarboxazid/"
+            },
+            {
+              "slug": "trazodone",
+              "name": "Trazodone",
+              "url": "/drugs/trazodone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c8ba380c2cd9",
+      "title": "A 10-centimeter neck cyst looked like thyroid disease—but it was producing excess parathyroid hormone - Medical Daily",
+      "published": "2026-12-22T05:52:12+00:00",
+      "sources": [
+        {
+          "name": "Medical Daily",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWU1LUDZydHJRUm5UV1RWdXBOZXFMUDVZSXMydHhQRm95bkhkWGpHaUk1U0pub3J4eDdtemRZU0hnZDJiUVJUUm85QmxGNkFFLWVKNzlsODZxZ0dsUTJYWnVzTkJqaEpnR1BfODdyWXd0eGdoaVpsNXlhN0NWZ1JscDAydkRiSDN6VkdB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "parathyroid hormone",
+          "name": "Parathyroid Hormone",
+          "slug": "parathyroid-hormone",
+          "url": "/drugs/parathyroid-hormone/"
+        }
+      ]
+    },
     {
       "id": "6e3672e191d3",
       "title": "Bhargavee Gnana uses NIH grant to study Thyroid eye disease - New India Abroad",
@@ -4165,36 +5142,6 @@
               "slug": "isocarboxazid",
               "name": "Isocarboxazid",
               "url": "/drugs/isocarboxazid/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "51cb1f565955",
-      "title": "Gene therapy shows promise for Phelan-McDermid syndrome",
-      "published": "2026-12-24T12:25:30+00:00",
-      "sources": [
-        {
-          "name": "RegMedNet",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxONDBWeWlZUkl3U1BQZFF3SjVWbzR6YkRHdmFaSDJ5VW5UMVBuc080dGI1QUdheGEwSjQxNjlwVFlXaDlFaGc0Zjd2Rm8zOVFFMjZCemVkSlBIbUY5VUhqalFHbnpVVnk2SGp4M011LVlDT1lEUm1kbHVZMWNiX0lGNDhSdVlzTXQ0Rnc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "phelan-mcdermid syndrome",
-          "keyword": "phelan-mcdermid syndrome",
-          "related_drugs": [
-            {
-              "slug": "aripiprazole",
-              "name": "Aripiprazole",
-              "url": "/drugs/aripiprazole/"
-            },
-            {
-              "slug": "risperidone",
-              "name": "Risperidone",
-              "url": "/drugs/risperidone/"
             }
           ]
         }
@@ -10559,103 +11506,6 @@
       ]
     },
     {
-      "id": "b8d7ec7b4877",
-      "title": "Factors Associated With Clinical Response to Janus Kinase (JAK) Inhibitors in Adults With Alopecia Areata: A Retrospective Cohort Study",
-      "published": "2026-12-24T17:21:37+00:00",
-      "sources": [
-        {
-          "name": "Cureus",
-          "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOOGNrcGpEQTJXU3V0OVRITndNWnhqZFd3UUU5ZE9PeE14aVAyTFo3UlFBRU5IcWNFYkVmdGJwQWoyUkpnNjJ6b2JtcUU1S0oxMHBaY1d0YUIxMXFLRDlWTGI2VURPSDZnZjJwVDBhbG5MWHVseHVqU2lkU2pPZ0hjOEVSdXgzYzhaYnZtczViRUplZElRaU1NcElxMnZNSFVsSTNyOGFfQnBPdkYxTzBwX0JfMXBhZk9jOWtwNWE2ZXprR1F6blRqLVdmeFE0YUtYeUZLWDkyYmk0Y0lEQjdnVEVjX3F2ejl4Y2NzdVFNQS1aMjRDS3B3VENNTjFpOFZ0?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "alopecia",
-          "keyword": "alopecia",
-          "related_drugs": [
-            {
-              "slug": "bimatoprost",
-              "name": "Bimatoprost",
-              "url": "/drugs/bimatoprost/"
-            },
-            {
-              "slug": "diazoxide",
-              "name": "Diazoxide",
-              "url": "/drugs/diazoxide/"
-            },
-            {
-              "slug": "dorzolamide",
-              "name": "Dorzolamide",
-              "url": "/drugs/dorzolamide/"
-            },
-            {
-              "slug": "moxonidine",
-              "name": "Moxonidine",
-              "url": "/drugs/moxonidine/"
-            },
-            {
-              "slug": "naphazoline",
-              "name": "Naphazoline",
-              "url": "/drugs/naphazoline/"
-            },
-            {
-              "slug": "nicorandil",
-              "name": "Nicorandil",
-              "url": "/drugs/nicorandil/"
-            },
-            {
-              "slug": "olmesartan",
-              "name": "Olmesartan",
-              "url": "/drugs/olmesartan/"
-            },
-            {
-              "slug": "tamsulosin",
-              "name": "Tamsulosin",
-              "url": "/drugs/tamsulosin/"
-            },
-            {
-              "slug": "tenoxicam",
-              "name": "Tenoxicam",
-              "url": "/drugs/tenoxicam/"
-            },
-            {
-              "slug": "terazosin",
-              "name": "Terazosin",
-              "url": "/drugs/terazosin/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "alopecia areata",
-          "keyword": "alopecia areata",
-          "related_drugs": [
-            {
-              "slug": "flumethasone",
-              "name": "Flumethasone",
-              "url": "/drugs/flumethasone/"
-            },
-            {
-              "slug": "fluocinonide",
-              "name": "Fluocinonide",
-              "url": "/drugs/fluocinonide/"
-            },
-            {
-              "slug": "prednisolone",
-              "name": "Prednisolone",
-              "url": "/drugs/prednisolone/"
-            },
-            {
-              "slug": "prednisone",
-              "name": "Prednisone",
-              "url": "/drugs/prednisone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "c7773e5c8d8f",
       "title": "Brain cell map points to obesity drugs with fewer nausea-related side effects - Medical Xpress",
       "published": "2026-12-24T17:00:06+00:00",
@@ -10830,36 +11680,6 @@
               "slug": "tretinoin",
               "name": "Tretinoin",
               "url": "/drugs/tretinoin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2cb55b2b967e",
-      "title": "IlDong Pharmaceutical applies for product approval of new ulcer treatment drug 'CuraZan'… kicks off commercialization",
-      "published": "2026-12-24T01:34:00+00:00",
-      "sources": [
-        {
-          "name": "머니투데이",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1TSHlQbVpMUjk1cThmMDVJc2JtRjVYZTZuVHYwRW5xMXk1WjhzWExvVFpOOXc5TlhUdENpd0xsOVA1TXNmVGJ6TVJ4clRqVTd6NXVmMlQ2WG1vUl9oUjMtOVo0TnFYYjdUUEJxSEZn?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "peptic ulcer disease",
-          "keyword": "ulcer",
-          "related_drugs": [
-            {
-              "slug": "flavoxate",
-              "name": "Flavoxate",
-              "url": "/drugs/flavoxate/"
-            },
-            {
-              "slug": "oxybutynin",
-              "name": "Oxybutynin",
-              "url": "/drugs/oxybutynin/"
             }
           ]
         }
@@ -11043,36 +11863,6 @@
       ]
     },
     {
-      "id": "97893feba928",
-      "title": "Cbd Anxiety Gummies For Dogs — For Peak Performance & Confidence - View V2Mu8iS10",
-      "published": "2026-12-23T18:20:06+00:00",
-      "sources": [
-        {
-          "name": "NTNU",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOS05hZEs3bDVXQi1ZZy12cU1SbHF0ZlhCNXRiaXRCYzhfZExZYVhfVThUOVhkZEV0N1FyT2t4Vll5czZaMjhrQl83VktpcHZoYTZ5bk1ibjd3Qk0zRHA5T0htQWpxejJ2V0UtSFh1NUd5OWRaWndTMGxBbUlPSGd4LUE0UkYzeURsWmtJNWhRLTZLVnJvekxj?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anxiety disorder",
-          "keyword": "anxiety",
-          "related_drugs": [
-            {
-              "slug": "clomipramine",
-              "name": "Clomipramine",
-              "url": "/drugs/clomipramine/"
-            },
-            {
-              "slug": "lormetazepam",
-              "name": "Lormetazepam",
-              "url": "/drugs/lormetazepam/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "4f0275478605",
       "title": "The muscle problem in obesity drug development - Drug Discovery News",
       "published": "2026-12-23T17:59:18+00:00",
@@ -11105,41 +11895,6 @@
         {
           "name": "Ghana News Agency",
           "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObWdFRTJ5Ni03eno2VVdZQmh3TVQzOS12QlFYRkZXdnhSWDItNG1UbXZFTG1XZ2oyZElwMkZYYURhY3JfVThtbm10ZXBEd0xQeHQ5QTFrcUZnLVEyMXJYRTUydHcwcnpBMjlkNXpDMVA0Uno3SW9JdjJ1RGdXOHNCR20wWmI?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "phobic disorder",
-          "keyword": "phobia",
-          "related_drugs": [
-            {
-              "slug": "fluoxetine",
-              "name": "Fluoxetine",
-              "url": "/drugs/fluoxetine/"
-            },
-            {
-              "slug": "isocarboxazid",
-              "name": "Isocarboxazid",
-              "url": "/drugs/isocarboxazid/"
-            },
-            {
-              "slug": "trazodone",
-              "name": "Trazodone",
-              "url": "/drugs/trazodone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "36186c46587f",
-      "title": "I was haunted by phobia so bad I risked death rather than face it…now I'm cured",
-      "published": "2026-12-23T17:09:55+00:00",
-      "sources": [
-        {
-          "name": "www.the-sun.com",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVDliNVptRkRqMXl1ZUV2blBZVC1mS3FUaUdONGZzNzBBb1BUNmZ3NHRWWlpRUXF6ZmlaNjN2R1ViMUY0SVpaNE4xSFJCaHMtejZxLUVlQjB0aUNUMnZQQTFiUTlJY293UVhJbnA4U254T1NBWTFVczRmNGJlWEJNNU42d3o2RDhyY0xv?oc=5"
         }
       ],
       "keywords": [
@@ -11315,26 +12070,6 @@
       ]
     },
     {
-      "id": "2432829974de",
-      "title": "Viatris wins FDA approval for KLADGLO, a twice-daily meloxicam tablet for acute pain - Mugglehead Investment Magazine",
-      "published": "2026-12-23T13:22:07+00:00",
-      "sources": [
-        {
-          "name": "Mugglehead Investment Magazine",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8tY3RQTGNlRWg1LVI0VVV0cTVBUkllQXV3T3NJYXNvMF9ncWV0MzlLQ2twU0hKTlQtcVV5X1A5NkxmQklxbGt6azR2bXR0OFdBcnNyeTBuM0JNY2h1Z05iM25UTWJLeF9EcDZnMXl6aWd4dmxZaFctTTc4YWN1UQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "meloxicam",
-          "name": "Meloxicam",
-          "slug": "meloxicam",
-          "url": "/drugs/meloxicam/"
-        }
-      ]
-    },
-    {
       "id": "cc18dcba8ada",
       "title": "Statins linked to lower glaucoma risk and less treatment escalation - Ophthalmology Times",
       "published": "2026-12-23T11:06:48+00:00",
@@ -11490,71 +12225,6 @@
       ]
     },
     {
-      "id": "582b64b2b2d7",
-      "title": "Jiangsu Kuangshun Photosensitivity New Material Stock Co. Ltd. Class A Market Cap – SZSE:300537",
-      "published": "2026-12-23T09:41:41+00:00",
-      "sources": [
-        {
-          "name": "TradingView",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ST3JwWDU4REZmdU1ISEpOSmpQLVJhWmtpbllId05YZ2ljRlJ1ZU5hYUZ5alFqTFNGaDlOMzVIODRCRTVPQXViRHAtb19sUy1PM29zMzR1bi1kVTkwcGhTdEJwbDNraHRZRUN2QzhUbjdnTWtscURUWkpR?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "photosensitivity disease",
-          "keyword": "photosensitivity",
-          "related_drugs": [
-            {
-              "slug": "podofilox",
-              "name": "Podofilox",
-              "url": "/drugs/podofilox/"
-            },
-            {
-              "slug": "podophyllotoxin",
-              "name": "Podophyllotoxin",
-              "url": "/drugs/podophyllotoxin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "31d7d71bc4dd",
-      "title": "How to Survive Overcoming Phobias - NewsBreak: Local News & Alerts",
-      "published": "2026-12-23T08:34:48+00:00",
-      "sources": [
-        {
-          "name": "NewsBreak: Local News & Alerts",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZjNpODU5VjFtVEhTZjU4enNPTDBMc1VfeXl6RGVrSjZ6M25SSy14N0N2cVF1NmZGWDZfdXhsVjNOeWhnUWcxZ0M1eU1abDF6SWNVRGFkNGw1V2huNUVJR3VNUGlhSHBfLUZ6MUMtR093NEc2QkFaNVg5ZHZ2d0Z0d0F3Tk55bmgwQ2I4VmFfUkkwREgycEhnMzhRbUVhNzg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "phobic disorder",
-          "keyword": "phobias",
-          "related_drugs": [
-            {
-              "slug": "fluoxetine",
-              "name": "Fluoxetine",
-              "url": "/drugs/fluoxetine/"
-            },
-            {
-              "slug": "isocarboxazid",
-              "name": "Isocarboxazid",
-              "url": "/drugs/isocarboxazid/"
-            },
-            {
-              "slug": "trazodone",
-              "name": "Trazodone",
-              "url": "/drugs/trazodone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "c51724c17340",
       "title": "Persistent Ear Itching Reveals Ear Mites in 63-Year-Old Man, Raising Otitis Externa Risk",
       "published": "2026-12-23T01:00:47+00:00",
@@ -11680,26 +12350,6 @@
           "name": "depression",
           "keyword": "depression",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "c8ba380c2cd9",
-      "title": "A 10-centimeter neck cyst looked like thyroid disease—but it was producing excess parathyroid hormone - Medical Daily",
-      "published": "2026-12-22T05:52:12+00:00",
-      "sources": [
-        {
-          "name": "Medical Daily",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWU1LUDZydHJRUm5UV1RWdXBOZXFMUDVZSXMydHhQRm95bkhkWGpHaUk1U0pub3J4eDdtemRZU0hnZDJiUVJUUm85QmxGNkFFLWVKNzlsODZxZ0dsUTJYWnVzTkJqaEpnR1BfODdyWXd0eGdoaVpsNXlhN0NWZ1JscDAydkRiSDN6VkdB?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "parathyroid hormone",
-          "name": "Parathyroid Hormone",
-          "slug": "parathyroid-hormone",
-          "url": "/drugs/parathyroid-hormone/"
         }
       ]
     },
@@ -68230,72 +68880,6 @@
       ]
     },
     {
-      "id": "d361b1106813",
-      "title": "Why a common cold can trigger an asthma flare: A single protein may fuel two kinds of inflammation - Medical Xpress",
-      "published": "2026-11-28T18:40:01+00:00",
-      "sources": [
-        {
-          "name": "Medical Xpress",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOM1RsQk43UlhkbGZyLXQ2SHd5a3dSSlJ0OUFsMm1iVVd5OTdfS2M2eUQteHlGRjB0eVo3cTJGRFRKTTl5cldxUGM1dDlQVW5jSkpxeGkxb2xIa05TX1JBQ29CdFIwRkdOZmlqTzFQQmJoSHQ1bGRKLXFsMURLMWo1X253?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "asthma",
-          "keyword": "asthma",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "common cold",
-          "keyword": "common cold",
-          "related_drugs": [
-            {
-              "slug": "meclizine",
-              "name": "Meclizine",
-              "url": "/drugs/meclizine/"
-            },
-            {
-              "slug": "methadone",
-              "name": "Methadone",
-              "url": "/drugs/methadone/"
-            },
-            {
-              "slug": "salbutamol",
-              "name": "Salbutamol",
-              "url": "/drugs/salbutamol/"
-            },
-            {
-              "slug": "yohimbine",
-              "name": "Yohimbine",
-              "url": "/drugs/yohimbine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ebdbedce0c28",
-      "title": "Pharmacist issues 'call your pharmacist' alert for diltiazem users - Wales Online",
-      "published": "2026-11-28T16:23:38+00:00",
-      "sources": [
-        {
-          "name": "Wales Online",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdGttSjNuOUI4UEVDREtfYWJ1elZYQVZvSDdvSXV0dDRIOG05bDRmb2xkRnBWVXBmVERBNnhxcTI4aEthbkJMdFdXdzZ2ZWRmU3B4NWxiUHlXRkcxLV9aNzFIWm1SVjRRTUxEZEcwd2lyZ0V3b3dhRzF3WXJWOEpIN2M5YVAyMU50MXNfV0pQRDNjZ1HSAZgBQVVfeXFMTnV4emY4dFFTbUNMNjhkSE5kODVnZUJsb3pTbWttdEprM2lDRWxRRkMwek5JdjFRMjdZV3BYXzFtQjlQeldIVzdjeXAxRUhHdWw5WU1vYWt4OUhlTXFxN01SeS12YXU5ZFhJX2Ezb3FJMlduYi1FVWZyTW5PdHFpRlB5djBKMkxMeHFtZzJXWjlNMjRDMXo0bU4?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "diltiazem",
-          "name": "Diltiazem",
-          "slug": "diltiazem",
-          "url": "/drugs/diltiazem/"
-        }
-      ]
-    },
-    {
       "id": "02ef426c06b7",
       "title": "Insomnia Cookies Celebrates National Cookie Day With a New Flavor and It's Only Available for 24 Hours - Parade Magazine",
       "published": "2026-12-04T12:31:12+00:00",
@@ -69666,25 +70250,6 @@
               "url": "/drugs/rifabutin/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "9334ae0164d0",
-      "title": "Christmas appeal backed by Basingstoke mum whose baby had heart failure",
-      "published": "2026-11-28T07:24:40+00:00",
-      "sources": [
-        {
-          "name": "BBC",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9yM1lxZHNZWDJYWkQ1cjVXajVfZlk1NGJFbjRuMVljQlBvM2hpbXlWWTc1bFc5Uy12ZmNXbEhSTU41aGFSXzZrSnNRcFdadkMzX2Y4SDVvbS1lT0Fkamc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "heart failure",
-          "keyword": "heart failure",
-          "related_drugs": []
         }
       ]
     },
@@ -71954,50 +72519,6 @@
       ]
     },
     {
-      "id": "583b456a0135",
-      "title": "Myelodysplastic Syndrome: Marty's Story - BMT InfoNet",
-      "published": "2026-11-28T19:17:59+00:00",
-      "sources": [
-        {
-          "name": "BMT InfoNet",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5waWl4NUN0NXYxekxIYzZxZnJ1ZUtfOTV2emZRTFpQejZ1U2dKR2JDNWVYTWFhdm94dG9zZnJ3aGl0UEx3MDBtdzg2S045Zm1WdUtoWEwyU2dpREZmeTBZN3ZJWjRmeVctR29GaGd0S25RZzV0?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "myelodysplastic syndrome",
-          "keyword": "myelodysplastic syndrome",
-          "related_drugs": [
-            {
-              "slug": "busulfan",
-              "name": "Busulfan",
-              "url": "/drugs/busulfan/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "841eda3291c4",
-      "title": "How AIIMS Achieved India's First Robotic DBS For Parkinson's",
-      "published": "2026-11-28T15:47:11+00:00",
-      "sources": [
-        {
-          "name": "Rediff.com",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQlE2UkhVRmFJSTVYRmp3MVBBZHFSUmI5cm5XdmVwd1hXN2E0TzRWNWJCRWJSVGRQWkxsNXg3N3JjV3J0YS1HeG92ektOWXA4X2djR3Y0S0M1aEtCenJocUE4ZUN0WFdmY3RHM1VINjFadTNQY2h4R1RJcnVDM2V0ZkljMVotdnBnVEY1TG1iR0lCQzU3RHR0SnkxUkkzQXZHNXJBOVU1ZnBIYURC0gGvAUFVX3lxTFBidXRTWGN5bGtlSFVBWEx0ejhEMklQX3VGeFlrVF93emYzTkprc2FtVWFfUWdXdVRKSlh3cDVMQnE2aHhPR2Z3S29MZFZQMHRtdDB1RE9oZ2ZhRS1teXNpT2R2UGRQQTVsaHduNzQ2ZE5sbi01WU43MlFDdTk4OE5qNnZSYmNBTzFoU1lEbHRMODY2UEVjN0d3TkJqdnFoQ1cwZ2lUOEhnQXptTHd1N1E?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "Parkinson's disease",
-          "keyword": "Parkinson's",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
       "id": "79a499fbcbfd",
       "title": "A study of an implant for blood pressure problems after spinal cord injury has enrolled 34 people. - Stock Titan",
       "published": "2026-12-03T06:30:00+00:00",
@@ -73817,51 +74338,6 @@
         {
           "name": "LincsOnline",
           "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPanhQYlQtbTlvZDRJLWFwX1RSQ0lnZXJPNlByWGVGejFfU21pMTVkRkZtbk5JUWRqZVBtOUUtbVBuUmIzSkVmMVhvdUo4NXUzTHh1WlJxTWMyLVFnb185T2dvdFNBclNLYWxxSi04b1F1WlU2aVdudkxOVi14Z3FZM3djYzdhZXJNR0VxeGlJUFhsazA2LVQ2U1pjVmNJMFktc09CM1ZpMXM?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "stroke",
-          "keyword": "stroke",
-          "related_drugs": [
-            {
-              "slug": "dronedarone",
-              "name": "Dronedarone",
-              "url": "/drugs/dronedarone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "e8ae9e2e0685",
-      "title": "Exemestane (Aromasin): Mechanism of Action, Dosage, Clinical Uses, Trials, and Side Effects",
-      "published": "2026-11-28T14:16:27+00:00",
-      "sources": [
-        {
-          "name": "Oncodaily",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5YckYwUElVMFhuZzBIMElHWXRIZnFNRVUzYlBGZXVUSEZ1emhUR0tubEVXVjBxckFVUjItSkE4RDZsUkpQbTM3UW9TdUFPV21ZbC1HTUprRFBMak43YmNUYw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "exemestane",
-          "name": "Exemestane",
-          "slug": "exemestane",
-          "url": "/drugs/exemestane/"
-        }
-      ]
-    },
-    {
-      "id": "6558cca518a2",
-      "title": "Stroke admissions rise 45 per cent in 12 years - Irish Medical Times",
-      "published": "2026-11-28T08:20:49+00:00",
-      "sources": [
-        {
-          "name": "Irish Medical Times",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMzFhekJCZ0YtZ1BTOGx2eU5WQ29jaUxmN05BRDdZZ2FfQmFRaldGUkVqWVV0S0RBRFRlaXBKVXp6U3E4SGNmeWpSOXRnWndxeTlsWmFhMWRmbzcyRFc2Q3ZXcjB5Zk5ad0J6Uk5DSVRVM2V5WmQ1WC1icG5CUzh4UERacHcyNjlDYXc?oc=5"
         }
       ],
       "keywords": [

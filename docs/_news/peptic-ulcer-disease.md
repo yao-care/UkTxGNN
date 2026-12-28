@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about ulcer (peptic ulcer disease). 19 articles, 4 related drugs."
 permalink: /news/peptic-ulcer-disease/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-28
 ---
 
 # ulcer (peptic ulcer disease) News
@@ -42,7 +42,7 @@ This page brings together the latest health news about “ulcer” and lists the
 
 ## Related News (19)
 
-### [IlDong Pharmaceutical applies for product approval of new ulcer treatment drug 'CuraZan'… kicks off commercialization](https://news.google.com/rss/articles/CBMibkFVX3lxTE1TSHlQbVpMUjk1cThmMDVJc2JtRjVYZTZuVHYwRW5xMXk1WjhzWExvVFpOOXc5TlhUdENpd0xsOVA1TXNmVGJ6TVJ4clRqVTd6NXVmMlQ2WG1vUl9oUjMtOVo0TnFYYjdUUEJxSEZn?oc=5)
+### [Ildong Pharmaceutical seeks approval for new peptic ulcer drug Curazan, moves toward commercialization](https://news.google.com/rss/articles/CBMibkFVX3lxTE1TSHlQbVpMUjk1cThmMDVJc2JtRjVYZTZuVHYwRW5xMXk1WjhzWExvVFpOOXc5TlhUdENpd0xsOVA1TXNmVGJ6TVJ4clRqVTd6NXVmMlQ2WG1vUl9oUjMtOVo0TnFYYjdUUEJxSEZn?oc=5)
 
 2026-12-24
 

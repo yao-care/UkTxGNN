@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Nicorandil. 6 predicted indications."
 permalink: /news/nicorandil/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Nicorandil News
@@ -39,6 +39,56 @@ This page combines the AI-predicted indications for Nicorandil with the latest h
 </div>
 
 ## Related News (50)
+
+### [TriCelX Completes Dosing in Phase 1/2 Knee Osteoarthritis Trial of XytriX - Ortho Spine News](https://news.google.com/rss/articles/CBMisAFBVV95cUxORFdiR1FlSDN0WWMzVjVTb0txaUhraWRha0RrZ1U3YXl5bkxKY2ljNmlER3VkR2FMWlgxMWZiYk5PLWh2eVlHN3F0SkZSMDYtbWJsbld6aC1mbXZSOW1ZN2Nvb1lJYmFYVTIyR2Nac1BGVFVZeTdPMV94U2xOeTU2Z01SSnluUU94Y1dndUtCeVlSSF85cWJiblZCMXhzNlJ1QXBScmE1M0wxbHdrTC1tMg?oc=5)
+
+2026-12-28 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [Ortho Spine News](https://news.google.com/rss/articles/CBMisAFBVV95cUxORFdiR1FlSDN0WWMzVjVTb0txaUhraWRha0RrZ1U3YXl5bkxKY2ljNmlER3VkR2FMWlgxMWZiYk5PLWh2eVlHN3F0SkZSMDYtbWJsbld6aC1mbXZSOW1ZN2Nvb1lJYmFYVTIyR2Nac1BGVFVZeTdPMV94U2xOeTU2Z01SSnluUU94Y1dndUtCeVlSSF85cWJiblZCMXhzNlJ1QXBScmE1M0wxbHdrTC1tMg?oc=5)
+
+---
+
+### [Blue Springs Clinic Uses Four-Stage Program for Non-Surgical Knee Osteoarthritis Care](https://news.google.com/rss/articles/CBMinAFBVV95cUxNNU80c0JvdlNReEpaTmpOU1UzdGNFeUNVUXNMQ1ByZFpYOFdyS05leTBvenhXbmMyVWgxalVuVUgySVdyc2t5MlZ4LWhkZXhNdm1rMjNaaHVYX2JoRzJIbDBsTnhZRFJqNnY1UV9PUTlKZ2wyMVZVYjRLRjZVamNsYXJQM0xqTjB2UThqcHdtY1RYZThNVmh4NWFIUlo?oc=5)
+
+2026-12-28 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxNNU80c0JvdlNReEpaTmpOU1UzdGNFeUNVUXNMQ1ByZFpYOFdyS05leTBvenhXbmMyVWgxalVuVUgySVdyc2t5MlZ4LWhkZXhNdm1rMjNaaHVYX2JoRzJIbDBsTnhZRFJqNnY1UV9PUTlKZ2wyMVZVYjRLRjZVamNsYXJQM0xqTjB2UThqcHdtY1RYZThNVmh4NWFIUlo?oc=5)
+
+---
+
+### [Low-dose radiation may ease arthritis pain when other treatments fall short](https://news.google.com/rss/articles/CBMiyAJBVV95cUxNSnVFTkFOMWlBQ2dOUnF3WjlScUxEQ1loaFc2NVM0NS1kRmRxTXA2UE1VRE4xQmM5M3lLZnhMTkN3bHg2WlFzZ0F3cFl5cmFWTkNUZUtrQ3RhSVdacVd5bV9nMDBxdkl6X1BXcEVlTVYwSnJFQkgyNkE3dEtwQ0c4V1hDR1haUURjYzNNLTJxZUpEeE5iUmZ3ZkZoS0RzR0xVX2QyVVg0TTVKczl4SnBBOWFvSkNaemszTnROLVU5Y1kwMXlKYmZ2eHVyd0gwNEF2azEtTm1vQndUVHJxREJIdDY2cXJ1eFV2S3hhb05wX2lKZ0JMaG55Vi1iZG5vXzJMZGE4SW5LcFNlTkZQV0N2WFNwYlI0ZVdJdlpnZXBWVDFKT1gxOGFfLWY4TldYRzZPM2xaeHpTYW1OUW9aU3RGeHZDaDg5ZkhT?oc=5)
+
+2026-12-28 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [WKYC](https://news.google.com/rss/articles/CBMiyAJBVV95cUxNSnVFTkFOMWlBQ2dOUnF3WjlScUxEQ1loaFc2NVM0NS1kRmRxTXA2UE1VRE4xQmM5M3lLZnhMTkN3bHg2WlFzZ0F3cFl5cmFWTkNUZUtrQ3RhSVdacVd5bV9nMDBxdkl6X1BXcEVlTVYwSnJFQkgyNkE3dEtwQ0c4V1hDR1haUURjYzNNLTJxZUpEeE5iUmZ3ZkZoS0RzR0xVX2QyVVg0TTVKczl4SnBBOWFvSkNaemszTnROLVU5Y1kwMXlKYmZ2eHVyd0gwNEF2azEtTm1vQndUVHJxREJIdDY2cXJ1eFV2S3hhb05wX2lKZ0JMaG55Vi1iZG5vXzJMZGE4SW5LcFNlTkZQV0N2WFNwYlI0ZVdJdlpnZXBWVDFKT1gxOGFfLWY4TldYRzZPM2xaeHpTYW1OUW9aU3RGeHZDaDg5ZkhT?oc=5)
+
+---
+
+### [Titanium Hip Joint Prostheses Market Forecast Higher by 2035 as Aging Demographics and Osteoarthritis Lift Demand](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNM3hXMFRGeFY5NEtMUmRscWZnaUhadGkzNFFBMGU5RVN5MHJBTkIwYVh0U1RDTC1uRHFwQXI5RFlSdGltT1ZYa2ZIQU1mY290ZHo2aWk4bHNTdDhROGpNN05kM0xnZC1nOUY0OXc4VW15bWVWck1zdFBqN0xNMWxFM08xVDhaSWFCVzNETjR2Smx5eHQ2S0VqTUJXd1pUTkRvQXQwaUdnM1BjejZPRWxIVnFvWDd4QUtfSkRvU0hfVmhHakJMWG9WVUNYVG1vVVYzME54dDhYQ19Sdzg?oc=5)
+
+2026-12-28 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [IndexBox](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNM3hXMFRGeFY5NEtMUmRscWZnaUhadGkzNFFBMGU5RVN5MHJBTkIwYVh0U1RDTC1uRHFwQXI5RFlSdGltT1ZYa2ZIQU1mY290ZHo2aWk4bHNTdDhROGpNN05kM0xnZC1nOUY0OXc4VW15bWVWck1zdFBqN0xNMWxFM08xVDhaSWFCVzNETjR2Smx5eHQ2S0VqTUJXd1pUTkRvQXQwaUdnM1BjejZPRWxIVnFvWDd4QUtfSkRvU0hfVmhHakJMWG9WVUNYVG1vVVYzME54dDhYQ19Sdzg?oc=5)
+
+---
+
+### [Dance Links to Mixed Osteoarthritis Outcomes, but Causality Is Unclear](https://news.google.com/rss/articles/CBMimgFBVV95cUxOVTJsak9ZSDd6LVhTeVk1a1dNM0JQY2J6eDlIU0pOTkEwVXk3V0FCT2RfT2VEYThVZGU3S0FhcXpacmw1anM1RGlCdGJveExoQmIxVGRBUFdzcTB5a1R4aTZIT3pHd1lsbThOci1mcEFPWHE2RFYwVjNxTldHcFhJT1Y2UTNITWJwRUtzd01sUTFmcWZneVRiVHhR?oc=5)
+
+2026-12-28 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxOVTJsak9ZSDd6LVhTeVk1a1dNM0JQY2J6eDlIU0pOTkEwVXk3V0FCT2RfT2VEYThVZGU3S0FhcXpacmw1anM1RGlCdGJveExoQmIxVGRBUFdzcTB5a1R4aTZIT3pHd1lsbThOci1mcEFPWHE2RFYwVjNxTldHcFhJT1Y2UTNITWJwRUtzd01sUTFmcWZneVRiVHhR?oc=5)
+
+---
 
 ### [Regenerative Therapies for Canine Osteoarthritis](https://news.google.com/rss/articles/CBMikgFBVV95cUxQQTR2WktaZHNTMHYwaks2c2M4V0VUTFdlUEswLTFYTGh5ZUJPX3VWR2Z1dV95dGV2czA3MjJLLTVsMnkzYk9Bc1MtUUowSXFGU3Z2T2hLSVdIMmVTMHN1QmV2OGJwa1BMNXVEbVRhREVGTGN0dm9MQnNLMmZILThjWU1DUklUTnVsbUNraDRCNmEzUQ?oc=5)
 
@@ -487,56 +537,6 @@ Source: [Hindustan Times](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOV
 <span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
 
 Source: [Yahoo News UK](https://news.google.com/rss/articles/CBMif0FVX3lxTE9WZ0h4VEJSN2pKMUVJVGd0ZHJEUFE1cUV3eUZ1RXpYNF9fUGNHYUk2c0tzendZR01PNDNiWEZ4SG40Zm16QVVQbkd1QUlNZ3MydktGQTN2bUYxekE3MXdHSmpNT1haNDAxcnY1Q2VvRG5sMGViamFMeGxjaDZUN0k?oc=5)
-
----
-
-### [Natural compound could fight rheumatoid arthritis at its source: Study finds - Medical Dialogues](https://news.google.com/rss/articles/CBMixwFBVV95cUxOeFJQT1FpT1hRNEZ5MlRJcW1GZ1ROZ3VqU2FkRjRhU3BkSlNoamZ6VGZWQ0JiU3pFY2dnQVBOQVhnVjYwT1lEMEZpa2JaR3ZmMFk1aUVCVjlLUlA3ZjRXVG5iNGp3LVNRSG9GbG8wRDJCSWY0WGRUX1dESmozY3U2R0NFd2pWZTh5TFlkYk10MzNKY0owd1F4ek1TVWhqcUh5NnFIdDgwSGVEQ05xNFU2NXdRN0xra01UU0ZtbTFmaHNUS3ktTmdV0gHMAUFVX3lxTE84UWFqYzFFVFI4bGpLbkR4U2s5Vi1YZXh5cExmSjcwQ29xaERFTVgxSXViQVBtT3UwT1dPbVhSMVE4X21iUk1Fdy1RMTRuQXUyREt0SkFaTlR5aTVmMVF1cy13OG1SaWs3Nk1xd01RaWZHMXkxcUFPWXNDWENaRi1vaWF5cmFaeXl2U2hhaGdtSUNjU3pyRFU1TEk2c0FFNy1yNzhOVktMam9CUUdabVN6M200dm9mUGZGTTZyV1djSGg4THRndHVGR1dKUg?oc=5)
-
-2026-12-19 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMixwFBVV95cUxOeFJQT1FpT1hRNEZ5MlRJcW1GZ1ROZ3VqU2FkRjRhU3BkSlNoamZ6VGZWQ0JiU3pFY2dnQVBOQVhnVjYwT1lEMEZpa2JaR3ZmMFk1aUVCVjlLUlA3ZjRXVG5iNGp3LVNRSG9GbG8wRDJCSWY0WGRUX1dESmozY3U2R0NFd2pWZTh5TFlkYk10MzNKY0owd1F4ek1TVWhqcUh5NnFIdDgwSGVEQ05xNFU2NXdRN0xra01UU0ZtbTFmaHNUS3ktTmdV0gHMAUFVX3lxTE84UWFqYzFFVFI4bGpLbkR4U2s5Vi1YZXh5cExmSjcwQ29xaERFTVgxSXViQVBtT3UwT1dPbVhSMVE4X21iUk1Fdy1RMTRuQXUyREt0SkFaTlR5aTVmMVF1cy13OG1SaWs3Nk1xd01RaWZHMXkxcUFPWXNDWENaRi1vaWF5cmFaeXl2U2hhaGdtSUNjU3pyRFU1TEk2c0FFNy1yNzhOVktMam9CUUdabVN6M200dm9mUGZGTTZyV1djSGg4THRndHVGR1dKUg?oc=5)
-
----
-
-### [Jon Jones Explains Arthritis Behind His 2025 Retirement](https://news.google.com/rss/articles/CBMicEFVX3lxTE00TV9fSWhmYVZCMFg3YVdKOG1IRm9Jb3AxUzlyX2JVSC1WeXNBQk9ua2ZSbHJkTXZ1V3BfX3U4NVgtb0gzaWRHaUNLMHVWbmJ0WTFhYnpybWlOQlJKWFpkVjN4UjFMSU15MEtRaHJVTXI?oc=5)
-
-2026-12-19 <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [www.suaralandak.co.id](https://news.google.com/rss/articles/CBMicEFVX3lxTE00TV9fSWhmYVZCMFg3YVdKOG1IRm9Jb3AxUzlyX2JVSC1WeXNBQk9ua2ZSbHJkTXZ1V3BfX3U4NVgtb0gzaWRHaUNLMHVWbmJ0WTFhYnpybWlOQlJKWFpkVjN4UjFMSU15MEtRaHJVTXI?oc=5)
-
----
-
-### [Jon Jones Reveals Arthritis Pain Forced Him to Walk Away From MMA - MMA Sucka](https://news.google.com/rss/articles/CBMilwFBVV95cUxOSmRwcFRSOFcxVmE0WF9WalJwazZ4dXN3TEZhdktOb052bFpSOGRzQTlreVRJUkwtMjVZaWRTUkx6QWtXZ3hYTk5rRUcxVk9VS2tpZTlXbjJGSlNPQ28tdHJhZlMwMEJFWWZQdXByZU9aQ2dEa0pKcWdZS3N3cTIyaVhUUFpsYjZtY1RkNkZtS2VwRnpIWXBn?oc=5)
-
-2026-12-18 <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [MMA Sucka](https://news.google.com/rss/articles/CBMilwFBVV95cUxOSmRwcFRSOFcxVmE0WF9WalJwazZ4dXN3TEZhdktOb052bFpSOGRzQTlreVRJUkwtMjVZaWRTUkx6QWtXZ3hYTk5rRUcxVk9VS2tpZTlXbjJGSlNPQ28tdHJhZlMwMEJFWWZQdXByZU9aQ2dEa0pKcWdZS3N3cTIyaVhUUFpsYjZtY1RkNkZtS2VwRnpIWXBn?oc=5)
-
----
-
-### [2026 Arthritis Advocacy Award Winners - Arthritis Foundation](https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEJvZkN3dTJPMzlhWHJ1Qy1JZk9hdkJPV2FOVGhaUUVZRnVpU3pORVVqTU5XU1AzMjJRem9jNmRRZmM4RjIxWW80OHc4Sk1LdXY1eW9oek5xSURzVzI1MDR1N0psX2h4b0dtRFUwdUliWmRIekJuVk5qLU43eU9fV2NZWQ?oc=5)
-
-2026-12-18 <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [Arthritis Foundation](https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEJvZkN3dTJPMzlhWHJ1Qy1JZk9hdkJPV2FOVGhaUUVZRnVpU3pORVVqTU5XU1AzMjJRem9jNmRRZmM4RjIxWW80OHc4Sk1LdXY1eW9oek5xSURzVzI1MDR1N0psX2h4b0dtRFUwdUliWmRIekJuVk5qLU43eU9fV2NZWQ?oc=5)
-
----
-
-### [Iranian Interviews Trace Four Dimensions of Life With Rheumatoid Arthritis](https://news.google.com/rss/articles/CBMioAFBVV95cUxPRlgtTFpQUi03UV9qNHFYUkVmb1RPc0hPUDlVaGFQMG5heU1OTXN2NWtCd2hNa3lod01SUUpXMVpmaEpVRHhsZGFkZnR1OXpfMHBfZS1PNWJMOUR0UE5NMVpQSVgyMWhnTFFmN0lpZXMxSnFxYlJWSUJLVkxkR05fT0p3OEVOdktPR2dxTEN0dE5TZmhDRXNNNGhTN2JWYi1O?oc=5)
-
-2026-12-18 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxPRlgtTFpQUi03UV9qNHFYUkVmb1RPc0hPUDlVaGFQMG5heU1OTXN2NWtCd2hNa3lod01SUUpXMVpmaEpVRHhsZGFkZnR1OXpfMHBfZS1PNWJMOUR0UE5NMVpQSVgyMWhnTFFmN0lpZXMxSnFxYlJWSUJLVkxkR05fT0p3OEVOdktPR2dxTEN0dE5TZmhDRXNNNGhTN2JWYi1O?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Theophylline. 6 predicted indications."
 permalink: /news/theophylline/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-28
 ---
 
 # Theophylline News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Theophylline?">
-<strong>Theophylline</strong> currently has <strong>41 news articles</strong>, with 6 predicted indications.
+<strong>Theophylline</strong> currently has <strong>42 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Theophylline with the latest
 <p><a href="{{ '/drugs/theophylline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (41)
+## Related News (42)
+
+### [Adia Med of Winter Park Receives Full Board IRB Approval for COPD Study, Completing Its 2026 Clinical Research Plan](https://news.google.com/rss/articles/CBMiiAJBVV95cUxPN2Q0eER6WVVLeVQ3bzkxbHVSWTZ2MXctaFJQZ21rU1ljQnZHNV84NnFyV3NWSTAtWUxuYk1LNW1maS1yVkh5a3h0aFVnSkdJYk53N0tOeXJXcFhDdHhFOUgzYmVidmNHTmIta1JlYXltek9JcXRTbHhSSkZ1Zk5yWk9PS3NKX3lyTlZvcGNHaDN6UjBOdm5leUxvWTZRTXpoTkdHOHZoaXE1LUVnVHZmQlM3Y0ZRTlo4cTdTeW1IUjBLSkdUangwNkRySDZhdVM4WHFjSWFxNGxJV19lN254UnUwbGRobmJTQVdJZUNkdFVYNlpiY01mdUtRNWdSaGt6T0ozaFlFTVY?oc=5)
+
+2026-12-28 <span class="news-indication-tag">COPD</span>
+
+<span class="news-basis">Link: “COPD” → original (approved) indication</span>
+
+Source: [TradingView](https://news.google.com/rss/articles/CBMiiAJBVV95cUxPN2Q0eER6WVVLeVQ3bzkxbHVSWTZ2MXctaFJQZ21rU1ljQnZHNV84NnFyV3NWSTAtWUxuYk1LNW1maS1yVkh5a3h0aFVnSkdJYk53N0tOeXJXcFhDdHhFOUgzYmVidmNHTmIta1JlYXltek9JcXRTbHhSSkZ1Zk5yWk9PS3NKX3lyTlZvcGNHaDN6UjBOdm5leUxvWTZRTXpoTkdHOHZoaXE1LUVnVHZmQlM3Y0ZRTlo4cTdTeW1IUjBLSkdUangwNkRySDZhdVM4WHFjSWFxNGxJV19lN254UnUwbGRobmJTQVdJZUNkdFVYNlpiY01mdUtRNWdSaGt6T0ozaFlFTVY?oc=5)
+
+---
 
 ### [Pollen arning for Ireland's asthma and hay fever sufferers](https://news.google.com/rss/articles/CBMilgFBVV95cUxOQkx6emFhalU1dEtUalVablVaeEJibXdmSl9LRzNJVkpRa2NWNFZvVkVtOXdzbWRieEhvUVg5aElXQVNMa3o4U2dBMVZOaEptUmRxaHB4TTZTTU04ckJxVVZpS1VzM1pMamI2dWp0ZVItMVJkZVY5UW1PdXFENjNfeVJ3a1hZRkNubk9qa1lsZlVSdjV3Tmc?oc=5)
 
@@ -47,6 +57,16 @@ This page combines the AI-predicted indications for Theophylline with the latest
 <span class="news-basis">Link: “asthma” → original (approved) indication</span>
 
 Source: [rollercoaster.ie](https://news.google.com/rss/articles/CBMilgFBVV95cUxOQkx6emFhalU1dEtUalVablVaeEJibXdmSl9LRzNJVkpRa2NWNFZvVkVtOXdzbWRieEhvUVg5aElXQVNMa3o4U2dBMVZOaEptUmRxaHB4TTZTTU04ckJxVVZpS1VzM1pMamI2dWp0ZVItMVJkZVY5UW1PdXFENjNfeVJ3a1hZRkNubk9qa1lsZlVSdjV3Tmc?oc=5)
+
+---
+
+### [10 Foods To Eat for a Sore Throat and What To Avoid](https://news.google.com/rss/articles/CBMihwFBVV95cUxPSzByQUZrdFpSX2Z0RS1XSVpnR1daYVVqZnF0MEFuOUwyYWFqTGhSbXlIQjdyUnZHZUFUVHlLWEFGOVBBLUxWRTNpQndsSFNPbm0weHR6SGhsRVRPSHdtNmRFdWZjYm9leFVUampiZkI2QlB6TW1jQmc3T0dLNFFtOFZlU1Yzbnc?oc=5)
+
+2026-12-24 <span class="news-indication-tag">sore throat</span>
+
+<span class="news-basis">Link: “sore throat” → predicted indication “pharyngitis” (L5)</span>
+
+Source: [Health.com](https://news.google.com/rss/articles/CBMihwFBVV95cUxPSzByQUZrdFpSX2Z0RS1XSVpnR1daYVVqZnF0MEFuOUwyYWFqTGhSbXlIQjdyUnZHZUFUVHlLWEFGOVBBLUxWRTNpQndsSFNPbm0weHR6SGhsRVRPSHdtNmRFdWZjYm9leFVUampiZkI2QlB6TW1jQmc3T0dLNFFtOFZlU1Yzbnc?oc=5)
 
 ---
 
@@ -437,16 +457,6 @@ Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9BMER
 <span class="news-basis">Link: “asthma” → original (approved) indication</span>
 
 Source: [Kursiv Media](https://news.google.com/rss/articles/CBMisgFBVV95cUxQcDBzS0lNcE9sV2xfTGlBT2ViWUxSTk1mZXV3SWZoaDBfUElzMzVHTHFTc1Y4VEN5YmdDbWU3enV0d2xlRHRBTEVtYmRrczBRSno0LWFsOTRKOFc5ZzFYVXJzcWtxMUFSenhMQmhRMnItWGdfZHpJMkFlb0U1WHRna0hYWHhjUFpuc25hQTVsdkR1ZWFuUktLQTRWQVdyUjFROEQzVl9Yam1hc3lYZ29ZMjBB?oc=5)
-
----
-
-### [Why a common cold can trigger an asthma flare: A single protein may fuel two kinds of inflammation - Medical Xpress](https://news.google.com/rss/articles/CBMiggFBVV95cUxOM1RsQk43UlhkbGZyLXQ2SHd5a3dSSlJ0OUFsMm1iVVd5OTdfS2M2eUQteHlGRjB0eVo3cTJGRFRKTTl5cldxUGM1dDlQVW5jSkpxeGkxb2xIa05TX1JBQ29CdFIwRkdOZmlqTzFQQmJoSHQ1bGRKLXFsMURLMWo1X253?oc=5)
-
-2026-11-28 <span class="news-indication-tag">asthma</span> <span class="news-indication-tag">common cold</span>
-
-<span class="news-basis">Link: “asthma” → original (approved) indication</span>
-
-Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiggFBVV95cUxOM1RsQk43UlhkbGZyLXQ2SHd5a3dSSlJ0OUFsMm1iVVd5OTdfS2M2eUQteHlGRjB0eVo3cTJGRFRKTTl5cldxUGM1dDlQVW5jSkpxeGkxb2xIa05TX1JBQ29CdFIwRkdOZmlqTzFQQmJoSHQ1bGRKLXFsMURLMWo1X253?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "heart failure News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart failure. 18 articles, 1 related drugs."
+description: "Health news about heart failure. 17 articles, 1 related drugs."
 permalink: /news/heart-failure/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # heart failure News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about heart failure?">
-<strong>heart failure</strong> currently has <strong>18 news articles</strong> and 1 related drugs.
+<strong>heart failure</strong> currently has <strong>17 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “heart failure” and l
 </ul>
 </div>
 
-## Related News (18)
+## Related News (17)
 
 ### [Arabic Insomnia Scale Shows Reliability in Jordanian Heart Failure Study](https://news.google.com/rss/articles/CBMingFBVV95cUxQSm1QZ0JUSDZOWk9iSGs3dVBrOUVuUDB3dXpaaGpFQnFvNFZkV1dMT3lWRXpiMVRXak5iaGxLaHpUZzJIcFBDVEh3ODZCdXBVek9STHEyUnA3S0FtXzJKUktueFN6QjFNVkNXbmhWUWpmTDNGNXVOT2U3S1Z3V25GQUhVZUs5eElSWEFkX1VHczdWaDBNX2VQX3hQOWxKUQ?oc=5)
 
@@ -165,14 +165,6 @@ Source: [The Eastleigh Voice](https://news.google.com/rss/articles/CBMivwFBVV95c
 2026-12-01
 
 Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9BMER5aG05c1luMUZHTjl6NnRsNzJVNGVtMjB0SXRyY2dhOXNHR1pVbDhxZzRDQi04MGt5b3lTR3oybHNtSnJxVmpMRHRnU25zcmY2VGpFaHhJMnJaVGFfSEdYT1c3N2NyOFc2RW9mTQ?oc=5)
-
----
-
-### [Christmas appeal backed by Basingstoke mum whose baby had heart failure](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9yM1lxZHNZWDJYWkQ1cjVXajVfZlk1NGJFbjRuMVljQlBvM2hpbXlWWTc1bFc5Uy12ZmNXbEhSTU41aGFSXzZrSnNRcFdadkMzX2Y4SDVvbS1lT0Fkamc?oc=5)
-
-2026-11-28
-
-Source: [BBC](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9yM1lxZHNZWDJYWkQ1cjVXajVfZlk1NGJFbjRuMVljQlBvM2hpbXlWWTc1bFc5Uy12ZmNXbEhSTU41aGFSXzZrSnNRcFdadkMzX2Y4SDVvbS1lT0Fkamc?oc=5)
 
 ---
 
