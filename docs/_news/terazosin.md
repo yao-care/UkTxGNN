@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Terazosin. 10 predicted indications."
 permalink: /news/terazosin/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-28
 ---
 
 # Terazosin News
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Terazosin with the latest he
 <li>hypotrichosis simplex of the scalp</li>
 <li>congenital hypotrichosis milia</li>
 <li>diffuse alopecia areata</li>
-<li class="indication-matched">alopecia<span class="indication-tag">📰 alopecia</span></li>
+<li class="indication-matched">alopecia<span class="indication-tag">📰 hair loss</span></li>
 <li class="indication-matched">migraine disorder<span class="indication-tag">📰 migraine</span></li>
 <li>migraine with brainstem aura</li>
 <li>Raynaud disease</li>
@@ -101,6 +101,16 @@ Source: [재경일보](https://news.google.com/rss/articles/CBMiYkFVX3lxTE8yZTcy
 <span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMigAJBVV95cUxOOGNrcGpEQTJXU3V0OVRITndNWnhqZFd3UUU5ZE9PeE14aVAyTFo3UlFBRU5IcWNFYkVmdGJwQWoyUkpnNjJ6b2JtcUU1S0oxMHBaY1d0YUIxMXFLRDlWTGI2VURPSDZnZjJwVDBhbG5MWHVseHVqU2lkU2pPZ0hjOEVSdXgzYzhaYnZtczViRUplZElRaU1NcElxMnZNSFVsSTNyOGFfQnBPdkYxTzBwX0JfMXBhZk9jOWtwNWE2ZXprR1F6blRqLVdmeFE0YUtYeUZLWDkyYmk0Y0lEQjdnVEVjX3F2ejl4Y2NzdVFNQS1aMjRDS3B3VENNTjFpOFZ0?oc=5)
+
+---
+
+### [Health Talk: Winter Hair Loss May Stem From Events Three Months Earlier](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ZbHVhNV9HTVRSVTVfand5RV9TMUhCWHJ0ZjliUkFsNXFTSTFPV1pILVRQMU12blduLXdHRHBJOXlZQ2Z0V1ZCNXU5NEkyTkNwM1ZSY3BYYlE?oc=5)
+
+2026-12-24 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ZbHVhNV9HTVRSVTVfand5RV9TMUhCWHJ0ZjliUkFsNXFTSTFPV1pILVRQMU12blduLXdHRHBJOXlZQ2Z0V1ZCNXU5NEkyTkNwM1ZSY3BYYlE?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOY05rMl
 <span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
 
 Source: [Onlymyhealth](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPa1loTW13SE5McnpNVXJLZUZzNy1qSEdiOG1jX0lEdVMtWjRiY1c0aTBzR0YySXVnMXF0TkxqbG8xOEVvV1lfU3A1SUpKY1NCalR1RTN5Wm9mRmEzdzd6RXpxMmhLWHJKbmFQdXNXaGh6N2ZTN25tT2pwTFhDWUo1dmRwdms2SzVXTlNqMGkwc3VxbWVVbmNmbXRLUXdkUndubV8zTWJLUmlPQjQ?oc=5)
-
----
-
-### [How Likely Is an Alopecia Areata Relapse? - Cleveland Clinic Health Essentials](https://news.google.com/rss/articles/CBMib0FVX3lxTE5CUXVhUzBST0VRRWVnZlV4RmQwV25LWHRuUzRJVFhUSE16RGpYLTB5Y2RZbVFBYUJmTW1weEpVN3VHTE1mNng2bFoycXN6MzVTSEJYZEJBVENuQjhuNi1BRzZ3VUFpZlFQY253Qy0yYw?oc=5)
-
-2026-12-15 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
-
-<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
-
-Source: [Cleveland Clinic Health Essentials](https://news.google.com/rss/articles/CBMib0FVX3lxTE5CUXVhUzBST0VRRWVnZlV4RmQwV25LWHRuUzRJVFhUSE16RGpYLTB5Y2RZbVFBYUJmTW1weEpVN3VHTE1mNng2bFoycXN6MzVTSEJYZEJBVENuQjhuNi1BRzZ3VUFpZlFQY253Qy0yYw?oc=5)
 
 ---
 

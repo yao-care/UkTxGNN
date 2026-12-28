@@ -290,6 +290,16 @@ Source: [스포츠조선](https://news.google.com/rss/articles/CBMigAFBVV95cUxNU
 
 ---
 
+### [Health Talk: Winter Hair Loss May Stem From Events Three Months Earlier](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ZbHVhNV9HTVRSVTVfand5RV9TMUhCWHJ0ZjliUkFsNXFTSTFPV1pILVRQMU12blduLXdHRHBJOXlZQ2Z0V1ZCNXU5NEkyTkNwM1ZSY3BYYlE?oc=5)
+
+2026-12-24 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ZbHVhNV9HTVRSVTVfand5RV9TMUhCWHJ0ZjliUkFsNXFTSTFPV1pILVRQMU12blduLXdHRHBJOXlZQ2Z0V1ZCNXU5NEkyTkNwM1ZSY3BYYlE?oc=5)
+
+---
+
 ### [Indo-Canadian physician-scientist Dr. Nigil Haroon named to University of Toronto arthritis research chair - The American Bazaar](https://news.google.com/rss/articles/CBMigAJBVV95cUxNZFRXMS1VZW5TQU01cFpoazZ2Wkt3eXZJcW4yLVNrUjVCWlFIMVRiYjZ6R292TlN6Q0VEeGp5RnhCOUx3VEhJR3NZTTVOTWptcEhHSWlmLU8tSGE4QThzbGRrWGRUeXp6WnJSUkhuWGFpOVc4MjAzZ1hzVG0xTDJPWHE3ZG9ubGNqQXFfUURtaVJxcjFETnRVRzJfUnVvN2g3QWc0N0dHQ2FETm1TSG8tYjZNeHhoWEhJSGUxVmo5dnVWdmdianExQXNzd2NacFVnb01pVmJrdWlSY2xrRWV3d1d4bkttdTdWYy1iOFNidVg0dFVBWVFpYWVjWkFDN0d2?oc=5)
 
 2026-12-23 <span class="news-indication-tag">arthritis</span>
@@ -527,16 +537,6 @@ Source: [CNBC TV18](https://news.google.com/rss/articles/CBMi3wFBVV95cUxORUQySlJ
 <span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
 
 Source: [Hindustan Times](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVHVaSF9WbW5YQW85cUt2Q1BYdnBOWjBrWEk1YURiNkhsNmdoTnlwRHRMVF9MU1QwY3hPT2t5NHp1bHlJQmJhTl9JQldGT2N6aklOajlxZlNiZDFBYzNHdjZvOFlYbEV2czIxOU1DZnNLT3E1LUlWMmpnQ3ZLWHlydFNBb0t0YUV5Qm5qSGVUMjc5SjJrTnBDSmt5SDVoOHpjbVM2WFViUnp0ekU2cTFrUWNobHA3RnFiUlVj0gHAAUFVX3lxTE44SzZHNFdRWmk5Q1MzajJrR21tZHNteHdIRUZwcGkzWEhGQkJkY3E1bEQwTGNIbzdaRk5PNjN4bFFLYXg1Q1B3VDJNeHRmYlNtVzNjSkxaWW5fSnZlVHpybXc1aU9OTXhkaWZyaTktSXRFUXkxRGNTQnlCX2k3MlNQWXVXMHhJRm1QREVoYWxkYWN3enlhbFRkYm5aVGNwTDl4UGVjNGUtTWFmUlRHanMxVGNWZGE5N2lUQUZRcG9ZOA?oc=5)
-
----
-
-### [A Widely Used Arthritis Drug Failed Its Biggest Test for Knee Pain Relief - Yahoo News UK](https://news.google.com/rss/articles/CBMif0FVX3lxTE9WZ0h4VEJSN2pKMUVJVGd0ZHJEUFE1cUV3eUZ1RXpYNF9fUGNHYUk2c0tzendZR01PNDNiWEZ4SG40Zm16QVVQbkd1QUlNZ3MydktGQTN2bUYxekE3MXdHSmpNT1haNDAxcnY1Q2VvRG5sMGViamFMeGxjaDZUN0k?oc=5)
-
-2026-12-19 <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [Yahoo News UK](https://news.google.com/rss/articles/CBMif0FVX3lxTE9WZ0h4VEJSN2pKMUVJVGd0ZHJEUFE1cUV3eUZ1RXpYNF9fUGNHYUk2c0tzendZR01PNDNiWEZ4SG40Zm16QVVQbkd1QUlNZ3MydktGQTN2bUYxekE3MXdHSmpNT1haNDAxcnY1Q2VvRG5sMGViamFMeGxjaDZUN0k?oc=5)
 
 ---
 

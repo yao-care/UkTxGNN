@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Granisetron. 10 predicted indications."
 permalink: /news/granisetron/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Granisetron News
@@ -101,6 +101,16 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxOa2pTZU
 <span class="news-basis">Link: “angioedema” → predicted indication “angioedema” (L5)</span>
 
 Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMisAFBVV95cUxOM21jWmxsOVE2TG1HbUpnc2FtU2FJb3puUkVWby1OdjlfaXN3ZW01eTBsTVBCLWxEQk1ydW1xWHlHX3ZCQXBEelJPUUxrUmNBNmU0V05seTQ4QURtbUZKSnhiLXlLZGd0bGx6LTVXczk2WnFBYWpXTWxIRzBaZ0ZvbFZOSzVnMDdRY01wV2QzNXpwOThxeW5OUWVSX0VHQTZDVE1UUjZwd3VTSTBlVFV1QtIBtgFBVV95cUxPd216RXc0RHRLVE5pbWQ2bUlpc2dESHRFTTBCVzRHV0VPb0VENEx4dkFJOWZtTU9FVENpVllaZU9OWTZ5ZVExX29oNm5qNk9vZTAzTWk5NUdISWNqd1ZpWXFfcmRvYXdOVHdIT0E5NmFpaGJDSTNSMHJfQ1ZvaDFfMlhZQXo4M3RrTlMxNWdUQXRGUWxsLUhUT2RYSTZIMjlYWlUwekk5dkIyUFJWQ2JzUHhEdGVHUQ?oc=5)
+
+---
+
+### ["I swear to God, I'm not doing c*caine": Ethan Klein shuts down drug use allegations and addresses his Tourette syndrome](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSEFTenVVdEFYbmROclQ4V3pob204eWJsT1JpS1RuQ2NIeGtNMGZ5cURBVG5nSmxVM2lMd3pfM2NvMHM1M0tubmh5VTFJd21jYVNqRlFSNG9Za0VrSVp2aFJoZ1NxYk5DQ3Z6Vy1QVlNlc05pQnN1YzUyUmNqUkZuNktVbW80UmdDQmlBazhocjZPOGIzQVZjWC1WN2pRYVQ1REM4NVRBY3ZJOFVuQjF5RklxRGprYTdUSGpUVXUweDhZd2RlLThFaTctblFpVEkyTGc?oc=5)
+
+2026-12-24 <span class="news-indication-tag">tourette syndrome</span>
+
+<span class="news-basis">Link: “tourette syndrome” → predicted indication “Tourette syndrome” (L5)</span>
+
+Source: [Sportskeeda](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSEFTenVVdEFYbmROclQ4V3pob204eWJsT1JpS1RuQ2NIeGtNMGZ5cURBVG5nSmxVM2lMd3pfM2NvMHM1M0tubmh5VTFJd21jYVNqRlFSNG9Za0VrSVp2aFJoZ1NxYk5DQ3Z6Vy1QVlNlc05pQnN1YzUyUmNqUkZuNktVbW80UmdDQmlBazhocjZPOGIzQVZjWC1WN2pRYVQ1REM4NVRBY3ZJOFVuQjF5RklxRGprYTdUSGpUVXUweDhZd2RlLThFaTctblFpVEkyTGc?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Source: [arabcanadanews.ca](https://news.google.com/rss/articles/CBMi0gFBVV95cUx
 <span class="news-basis">Link: “tourette syndrome” → predicted indication “Tourette syndrome” (L5)</span>
 
 Source: [CBC](https://news.google.com/rss/articles/CBMiigFBVV95cUxOZ2ZteWVTR0kxd1FwMnNHUWNyemtqUVAxMWtMbkV4SThJUV9fRV9VaXR1ZjVuX0dxQklfeDNiTUpEcDdfd3V0OGw5TC1hdzA5RDNRbmhYeDFvUjZ2QVJ4MndaX1dIcTBZNFFBNDMxYndUOVlGMmQtUHlHLUNITWxpSUxBelQzYVFvSVE?oc=5)
-
----
-
-### [Farkas apologizes to Calgary resident with Tourette syndrome over Friday council mishap - CTV News](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRnJ4ZF9CMGNsUUppQVp2dVd4SlV6U0gyOEFLQU94ckZjWXhqcFd6Z243WUN5ck94MUtHNnQ3aENtVjRFeUFTSm9Jcy11ZWp0UDAySWVoRnpGZ2JjZzIybGNKVWFEQnRrOExwRlRyY0JYZ043TlloeHlkOVFlYU16WVY3amNya3BpR095SndPa29iQ0VKbHgtMEhHeURrMWpPV2F1dVdvdHFVc2QtY09sd1RRX0VXa05lTlpv?oc=5)
-
-2026-11-30 <span class="news-indication-tag">tourette syndrome</span>
-
-<span class="news-basis">Link: “tourette syndrome” → predicted indication “Tourette syndrome” (L5)</span>
-
-Source: [CTV News](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRnJ4ZF9CMGNsUUppQVp2dVd4SlV6U0gyOEFLQU94ckZjWXhqcFd6Z243WUN5ck94MUtHNnQ3aENtVjRFeUFTSm9Jcy11ZWp0UDAySWVoRnpGZ2JjZzIybGNKVWFEQnRrOExwRlRyY0JYZ043TlloeHlkOVFlYU16WVY3amNya3BpR095SndPa29iQ0VKbHgtMEhHeURrMWpPV2F1dVdvdHFVc2QtY09sd1RRX0VXa05lTlpv?oc=5)
 
 ---
 

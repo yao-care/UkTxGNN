@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Camphor. 9 predicted indications."
 permalink: /news/camphor/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-28
 ---
 
 # Camphor News
@@ -50,6 +50,16 @@ This page combines the AI-predicted indications for Camphor with the latest heal
 <span class="news-basis">Link: “Tourette's” → predicted indication “Tourette syndrome” (L5)</span>
 
 Source: [Warrington Guardian](https://news.google.com/rss/articles/CBMingFBVV95cUxOLTk3dGxBVTJ3alFXdjJNVWY4dmxTdmpEbVNXVWhMek52Q0ljVnc3VURpcENpczJUNjA3SjdpbWZGZk5ZLTYxWGdJbzFTbGF0T2ZKa2pnTWlzWnVRWXVtRlE1WDlHVHBUTVdFN1d6SDUzVVRlTk9CLXJnNzNoVlBwZDV1aTdFNThNR2RySWFCLV9WeEZpSW1wSlc4YWxldw?oc=5)
+
+---
+
+### ["I swear to God, I'm not doing c*caine": Ethan Klein shuts down drug use allegations and addresses his Tourette syndrome](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSEFTenVVdEFYbmROclQ4V3pob204eWJsT1JpS1RuQ2NIeGtNMGZ5cURBVG5nSmxVM2lMd3pfM2NvMHM1M0tubmh5VTFJd21jYVNqRlFSNG9Za0VrSVp2aFJoZ1NxYk5DQ3Z6Vy1QVlNlc05pQnN1YzUyUmNqUkZuNktVbW80UmdDQmlBazhocjZPOGIzQVZjWC1WN2pRYVQ1REM4NVRBY3ZJOFVuQjF5RklxRGprYTdUSGpUVXUweDhZd2RlLThFaTctblFpVEkyTGc?oc=5)
+
+2026-12-24 <span class="news-indication-tag">tourette syndrome</span>
+
+<span class="news-basis">Link: “tourette syndrome” → predicted indication “Tourette syndrome” (L5)</span>
+
+Source: [Sportskeeda](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSEFTenVVdEFYbmROclQ4V3pob204eWJsT1JpS1RuQ2NIeGtNMGZ5cURBVG5nSmxVM2lMd3pfM2NvMHM1M0tubmh5VTFJd21jYVNqRlFSNG9Za0VrSVp2aFJoZ1NxYk5DQ3Z6Vy1QVlNlc05pQnN1YzUyUmNqUkZuNktVbW80UmdDQmlBazhocjZPOGIzQVZjWC1WN2pRYVQ1REM4NVRBY3ZJOFVuQjF5RklxRGprYTdUSGpUVXUweDhZd2RlLThFaTctblFpVEkyTGc?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ Source: [Medical Xpress](https://news.google.com/rss/articles/CBMidEFVX3lxTE1haz
 <span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
 
 Source: [MedWatch](https://news.google.com/rss/articles/CBMib0FVX3lxTE5JZ1VPejQxRWJRRzNHT3NHSDZzNXhWc01rWEI2c2V5X09LT0tvd2MxMTdVUG1yZl9GaTRXbTFZWXRMd1RqdTJtSWNubkJaTU9feXJIdDQtSkg4dnludThpelRteW9WVGlBNWF3cklYOA?oc=5)
-
----
-
-### [Ubrogepant reduced menstrual migraine days versus placebo in topline phase 3 results - 2 Minute Medicine](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQW9GUUJQUUxfRTR6Ry14cjV6YXg1cEE3dW1oeWdpOW91UnllUGNHalJRT095d05RaUVhb2ZjQVVUZUpkd0lLZ09uYzlIMExfZUFUcm96SUQ4Z3FMRDNqTjY3bnZFWVJWbHczZENLa0NRUkFUT3BVcllMWHp5THBBeFROV0RCWGhORXV4R1p5RzZYWHRPTFBTTXktUXJNckhzSmc0eXl4NU43cHc1TzJRaGFSQVFKTXp4?oc=5)
-
-2026-12-03 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [2 Minute Medicine](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQW9GUUJQUUxfRTR6Ry14cjV6YXg1cEE3dW1oeWdpOW91UnllUGNHalJRT095d05RaUVhb2ZjQVVUZUpkd0lLZ09uYzlIMExfZUFUcm96SUQ4Z3FMRDNqTjY3bnZFWVJWbHczZENLa0NRUkFUT3BVcllMWHp5THBBeFROV0RCWGhORXV4R1p5RzZYWHRPTFBTTXktUXJNckhzSmc0eXl4NU43cHc1TzJRaGFSQVFKTXp4?oc=5)
 
 ---
 

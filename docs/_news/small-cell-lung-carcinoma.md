@@ -3,9 +3,9 @@ layout: default
 title: "small cell lung cancer (small cell lung carcinoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about small cell lung cancer (small cell lung carcinoma). 32 articles, 2 related drugs."
+description: "Health news about small cell lung cancer (small cell lung carcinoma). 33 articles, 2 related drugs."
 permalink: /news/small-cell-lung-carcinoma/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-28
 ---
 
 # small cell lung cancer (small cell lung carcinoma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about small cell lung cancer (small cell lung carcinoma)?">
-<strong>small cell lung cancer (small cell lung carcinoma)</strong> currently has <strong>32 news articles</strong> and 2 related drugs.
+<strong>small cell lung cancer (small cell lung carcinoma)</strong> currently has <strong>33 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “small cell lung cancer
 </ul>
 </div>
 
-## Related News (32)
+## Related News (33)
+
+### [FDA Rejects Ivonescimab Application for EGFR-Mutant Non-Small Cell Lung Cancer](https://news.google.com/rss/articles/CBMibEFVX3lxTE9rQ2Fyb0wxNWlmcWpPTVVmaHZCZXl2WFFBVTBRQWwyRTZiNmx4aTh3Vko1ZUVUZG1GNFRoQVZmT0dLMjBLWUd3RzF3VFNETDNzWWFRTTQzNktyc0Z1bnlQQm9xU1BTaWRBa21wbw?oc=5)
+
+2026-12-26
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMibEFVX3lxTE9rQ2Fyb0wxNWlmcWpPTVVmaHZCZXl2WFFBVTBRQWwyRTZiNmx4aTh3Vko1ZUVUZG1GNFRoQVZmT0dLMjBLWUd3RzF3VFNETDNzWWFRTTQzNktyc0Z1bnlQQm9xU1BTaWRBa21wbw?oc=5)
+
+---
 
 ### [Nuvation Bio Announces Positive CHMP Opinion for Taletrectinib for Patients with Advanced ROS1-Positive Non-Small Cell Lung Cancer - Investing News Network](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOTWMyMDdWR09yQlI2SzZRMkNtTmh6R0ZzbkJtRnlBbWY3Yk94LVpwN2FSNkNLbGp0LWxqTDliR29acnpYUnhnbzk0b3BTM19rc2xxTnVVTmdwdmpVcFV4N3ZQcFpiazlPYVUxQ1NOWkt3ZFZpVmhKUHphdlZuRXZTS3A4Y25NSU5xeTVHbWI4SkxudUJENnZ6RGdaZm92UTE2NHdxSm9qT3lTajJ0SXpfRk5leFhXOXFFU2lSR2s0WWF1VnpaQ2xfMEdTZk5yQ2xLTVIzSVVmMXhGNDJhSjNPMUNadDdEWEdXZVROcHZn?oc=5)
 

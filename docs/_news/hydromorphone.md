@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Hydromorphone?">
-<strong>Hydromorphone</strong> currently has <strong>27 news articles</strong>, with 6 predicted indications.
+<strong>Hydromorphone</strong> currently has <strong>30 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,27 @@ This page combines the AI-predicted indications for Hydromorphone with the lates
 <p><a href="{{ '/drugs/hydromorphone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (27)
+## Related News (30)
+
+### [Woman with sore throat, cough, and fever at Brower Rd apartment, Lima OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQS0drd1ktQTBpam0tUjlCbnFhbTN5NTNlZGR6eWVaSURDWF9IbW05ZHFqQVpUN3BwT0tWcVVtMF9RVWVyc2Y4VWk1a185M092dXI4ajhyUFNVSFY5RVZ6V0xDY29sVFRFWkUzSVFoVWl5VE1CT1pTN0xaa05waDdJaDJNeUFDRkZaMTJBYmpZU1ZQemRYV0JNM1BIbGdSSTltT3FHUjJFYnljTFhkTGVtb20za0RNTnJuYVZ3TVVEdlc2dUk?oc=5)
+
+2026-12-28 <span class="news-indication-tag">sore throat</span>
+
+<span class="news-basis">Link: “sore throat” → predicted indication “pharyngitis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQS0drd1ktQTBpam0tUjlCbnFhbTN5NTNlZGR6eWVaSURDWF9IbW05ZHFqQVpUN3BwT0tWcVVtMF9RVWVyc2Y4VWk1a185M092dXI4ajhyUFNVSFY5RVZ6V0xDY29sVFRFWkUzSVFoVWl5VE1CT1pTN0xaa05waDdJaDJNeUFDRkZaMTJBYmpZU1ZQemRYV0JNM1BIbGdSSTltT3FHUjJFYnljTFhkTGVtb20za0RNTnJuYVZ3TVVEdlc2dUk?oc=5)
+
+---
+
+### [Sore throat bothering you? 5 kitchen spices that may offer relief](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQV002eU5PSmUyU2ZfU2dLTEp3bklBMG9RSmNid29wRUsyNnNHRzBqaGhGcU10SkdMSjE1UDVXaXIyTF85ei1fVXNQVEVvcG5vVzNzYnZZMEpUZ0RjYlRfMGlPQm84VURjb2pPcXFYYzNLT2R1TGdZNW82TjlrbUEzcjN3bHR3ZzBmeG1uZHoyUExaOEN0Wm1Gb1ZxUVNYTXVscXhEZkZwVVcyZHV5b1JOMEZxRUhEZml6WWNpTnV3aFl6QUh5eXBVM9IByAFBVV95cUxQV002eU5PSmUyU2ZfU2dLTEp3bklBMG9RSmNid29wRUsyNnNHRzBqaGhGcU10SkdMSjE1UDVXaXIyTF85ei1fVXNQVEVvcG5vVzNzYnZZMEpUZ0RjYlRfMGlPQm84VURjb2pPcXFYYzNLT2R1TGdZNW82TjlrbUEzcjN3bHR3ZzBmeG1uZHoyUExaOEN0Wm1Gb1ZxUVNYTXVscXhEZkZwVVcyZHV5b1JOMEZxRUhEZml6WWNpTnV3aFl6QUh5eXBVMw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">sore throat</span>
+
+<span class="news-basis">Link: “sore throat” → predicted indication “pharyngitis” (L5)</span>
+
+Source: [IndulgExpress](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQV002eU5PSmUyU2ZfU2dLTEp3bklBMG9RSmNid29wRUsyNnNHRzBqaGhGcU10SkdMSjE1UDVXaXIyTF85ei1fVXNQVEVvcG5vVzNzYnZZMEpUZ0RjYlRfMGlPQm84VURjb2pPcXFYYzNLT2R1TGdZNW82TjlrbUEzcjN3bHR3ZzBmeG1uZHoyUExaOEN0Wm1Gb1ZxUVNYTXVscXhEZkZwVVcyZHV5b1JOMEZxRUhEZml6WWNpTnV3aFl6QUh5eXBVM9IByAFBVV95cUxQV002eU5PSmUyU2ZfU2dLTEp3bklBMG9RSmNid29wRUsyNnNHRzBqaGhGcU10SkdMSjE1UDVXaXIyTF85ei1fVXNQVEVvcG5vVzNzYnZZMEpUZ0RjYlRfMGlPQm84VURjb2pPcXFYYzNLT2R1TGdZNW82TjlrbUEzcjN3bHR3ZzBmeG1uZHoyUExaOEN0Wm1Gb1ZxUVNYTXVscXhEZkZwVVcyZHV5b1JOMEZxRUhEZml6WWNpTnV3aFl6QUh5eXBVMw?oc=5)
+
+---
 
 ### [Bee hives for experiments on whether its possible to pick up organic compounds and bring it back to their hive are visible at the Forensic Science Research and Training Laboratory, known informally as a body farm, at George Mason University in Manassas, Vi - The Daily News | Texas' Oldest Newspaper](https://news.google.com/rss/articles/CBMijgJBVV95cUxOaDBQT0pCRFVQS2ZLMGZyZmt0RW40bVZJeEpHNzdnQ2ZQdXZNQ1JtcEtRTmJWZE9CT1V0ek9nMGYwbkEzdFduNldNZEp0RTI2WDc4ZHpVTUxuWnVIenZ0cmM4M1QycW43MmNBUE1nOFRDTnItQTJDcjU3WGQwTmZ3cHpTTWMwcDAtZmFDUEJ1LXdrbHVYdG81ZUxialBua1hLOG5jT0Z4d3ZraHVDZDdIUkd2VDNtSDJOUTVkNHNTTklzQklVaWJVTVY1ZUdiQUNsdlpMcF9yeS13Q2dVMG44Ukp1NjVpZ2MzYzBTT3YtcjZ5RjNJVTZVOE11WmpWdUpCdWt1OUdmeWNqM2tzZVE?oc=5)
 
@@ -47,6 +67,16 @@ This page combines the AI-predicted indications for Hydromorphone with the lates
 <span class="news-basis">Link: “hives” → predicted indication “allergic urticaria” (L5)</span>
 
 Source: [The Daily News | Texas' Oldest Newspaper](https://news.google.com/rss/articles/CBMijgJBVV95cUxOaDBQT0pCRFVQS2ZLMGZyZmt0RW40bVZJeEpHNzdnQ2ZQdXZNQ1JtcEtRTmJWZE9CT1V0ek9nMGYwbkEzdFduNldNZEp0RTI2WDc4ZHpVTUxuWnVIenZ0cmM4M1QycW43MmNBUE1nOFRDTnItQTJDcjU3WGQwTmZ3cHpTTWMwcDAtZmFDUEJ1LXdrbHVYdG81ZUxialBua1hLOG5jT0Z4d3ZraHVDZDdIUkd2VDNtSDJOUTVkNHNTTklzQklVaWJVTVY1ZUdiQUNsdlpMcF9yeS13Q2dVMG44Ukp1NjVpZ2MzYzBTT3YtcjZ5RjNJVTZVOE11WmpWdUpCdWt1OUdmeWNqM2tzZVE?oc=5)
+
+---
+
+### [Patient with congestion, sore throat transported to GBMC, Essex MD - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPd0RmZGs5NlpodlhNbmJybG9ORmZSU1JNRjNHdURtcXNPQWl4bTE4cTluNVFYRFhjWWJEU1ZmYXBLaGpEd3lRT05IZXFnbmx3c0ZRbUU1Nko0bV8wYTcyZ0UyaFozV3hvdVBRbGtxSkEteUhJTzNCaTNuVk95UzNZLU9DekppZDRIMVA4NFlMbEk2X2RlMWZUWHJWYjlzd0NIUnM4Ri1HOHlnTjYzdkZ5UjNSUzd2ZzZaZ3c5LTZYcjY4NHc?oc=5)
+
+2026-12-27 <span class="news-indication-tag">sore throat</span>
+
+<span class="news-basis">Link: “sore throat” → predicted indication “pharyngitis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPd0RmZGs5NlpodlhNbmJybG9ORmZSU1JNRjNHdURtcXNPQWl4bTE4cTluNVFYRFhjWWJEU1ZmYXBLaGpEd3lRT05IZXFnbmx3c0ZRbUU1Nko0bV8wYTcyZ0UyaFozV3hvdVBRbGtxSkEteUhJTzNCaTNuVk95UzNZLU9DekppZDRIMVA4NFlMbEk2X2RlMWZUWHJWYjlzd0NIUnM4Ri1HOHlnTjYzdkZ5UjNSUzd2ZzZaZ3c5LTZYcjY4NHc?oc=5)
 
 ---
 

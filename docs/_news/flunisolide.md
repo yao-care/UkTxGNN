@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Flunisolide?">
-<strong>Flunisolide</strong> currently has <strong>24 news articles</strong>, with 9 predicted indications.
+<strong>Flunisolide</strong> currently has <strong>28 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Flunisolide with the latest 
 <p><a href="{{ '/drugs/flunisolide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (24)
+## Related News (28)
 
 ### [Tag Away Skin Tag Remover: Worth Buying? [FAXBXr5zqiM]](https://news.google.com/rss/articles/CBMiogFBVV95cUxQUWx3UHN6WHN3ZmxXTWxsSFd2TVV5bmhhVEg3NlVMODQ2aGlzeVRxWVI1NzZDdzFlYzJJaGMtQU5wTDh2T0xUakowVk5wdWxKS2FDOTNDbEY0cFdpelcxQ3NRaXZvd1h2Q0dERnBFUUl6UWtoRW9KVExPR2hZRWV3T1Btang4VEo1Ul85LUg3azZJZ2V1cEZWa01SQVZ2UDNwX1E?oc=5)
 
@@ -50,6 +50,26 @@ This page combines the AI-predicted indications for Flunisolide with the latest 
 <span class="news-basis">Link: “skin tag” → predicted indication “fibroepithelial polyp” (L5)</span>
 
 Source: [NTNU](https://news.google.com/rss/articles/CBMiogFBVV95cUxQUWx3UHN6WHN3ZmxXTWxsSFd2TVV5bmhhVEg3NlVMODQ2aGlzeVRxWVI1NzZDdzFlYzJJaGMtQU5wTDh2T0xUakowVk5wdWxKS2FDOTNDbEY0cFdpelcxQ3NRaXZvd1h2Q0dERnBFUUl6UWtoRW9KVExPR2hZRWV3T1Btang4VEo1Ul85LUg3azZJZ2V1cEZWa01SQVZ2UDNwX1E?oc=5)
+
+---
+
+### [Bliss Skin Tag Remover Reviews: Honest Customer Feedback [mA7x3VcpgHf]](https://news.google.com/rss/articles/CBMiogFBVV95cUxQak9wRnM3VGFIR01pWklfVlVVbzNya2NhbDlLZHJYNHAzSndGQWNvbHFYam8zVE1YZjc1TTZ4enZVYjcxdG0zTXotenZfOUpTLTB6eTlZQ01wNHMtU1RHVmhmUG8xeTBXbnRZUklBSkVKQnBMOFdBWEdRZWszTmJoRTcwMkQtNHpyRHFjR2VSdGZVRktaOWVWZG5qTUlxMVBxRkE?oc=5)
+
+2026-12-26 <span class="news-indication-tag">skin tag</span>
+
+<span class="news-basis">Link: “skin tag” → predicted indication “fibroepithelial polyp” (L5)</span>
+
+Source: [NTNU](https://news.google.com/rss/articles/CBMiogFBVV95cUxQak9wRnM3VGFIR01pWklfVlVVbzNya2NhbDlLZHJYNHAzSndGQWNvbHFYam8zVE1YZjc1TTZ4enZVYjcxdG0zTXotenZfOUpTLTB6eTlZQ01wNHMtU1RHVmhmUG8xeTBXbnRZUklBSkVKQnBMOFdBWEdRZWszTmJoRTcwMkQtNHpyRHFjR2VSdGZVRktaOWVWZG5qTUlxMVBxRkE?oc=5)
+
+---
+
+### [Best Skin Tag Remover 2026: Top Picks And Reviews [T4Z5uYN2XPn]](https://news.google.com/rss/articles/CBMiogFBVV95cUxOR3NPaXFmam5udndZdGJ6T0p0UkJtNHozQ3E3OEoxTUJpQXQ2MmxoMHV2Q0Vva3puS1dvZWYzWWFmdFFaU2RTc05XU290aDk0ckdNN2ZsTTZ6c25DZ2pOaFFqbWJraHZOOGNIOFpXTUlLSGhTQWVyTklSaTUyOHNsd0lueDZHLUhGU0h5aVRvMzJrMnN4aHdmaFhNVkJpTUY4eVE?oc=5)
+
+2026-12-25 <span class="news-indication-tag">skin tag</span>
+
+<span class="news-basis">Link: “skin tag” → predicted indication “fibroepithelial polyp” (L5)</span>
+
+Source: [NTNU](https://news.google.com/rss/articles/CBMiogFBVV95cUxOR3NPaXFmam5udndZdGJ6T0p0UkJtNHozQ3E3OEoxTUJpQXQ2MmxoMHV2Q0Vva3puS1dvZWYzWWFmdFFaU2RTc05XU290aDk0ckdNN2ZsTTZ6c25DZ2pOaFFqbWJraHZOOGNIOFpXTUlLSGhTQWVyTklSaTUyOHNsd0lueDZHLUhGU0h5aVRvMzJrMnN4aHdmaFhNVkJpTUY4eVE?oc=5)
 
 ---
 
@@ -70,6 +90,26 @@ Source: [rollercoaster.ie](https://news.google.com/rss/articles/CBMilgFBVV95cUxO
 <span class="news-basis">Link: “asthma” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikwFBVV95cUxOVkR6Q1BGTFA2SjhPTzFPYTRNWUxFNURyYkc4UGRob0FIVjNZc1V4UXFFNlplN0JYZi1Pc1VZRnZGOHZCdXZzOVFWY2VxQ0p4Mm91MU1kcHlCWkpTbk1Hc0t4Rk5hcGN6UXVMNlVlcmRjQUU2eGVMYWVnOTRYSXVFSm1PV3d5VGR4U3NaQTJBWjZ3b28?oc=5)
+
+---
+
+### [59-year-old male with infected skin tag on right leg, Gainesville FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNanRkMFVwX0pvc0s0dkRQdEZENHNsbmxBTmpRZ1h1MkFhdFpiVGVfYkJFWjJHRGwxaktSN0l1MkRrVVVKU2NCZ0RHVTI0dUJPWEY1SjR5cEVnRHpvcWZiMG1ESWFnWnppUkZfaVJIaUZJTlRDQ0NadTVjRkpVaFhwbGhkMU5hRzlnbFVWcTNqcFdycFNBbThDcWRzWUZ3VXd3NXZSM1VmOFkzcF9WNUJoazVDNnNvQ1Y1S0VwQ1QtUWlmODYzM0ltdA?oc=5)
+
+2026-12-22 <span class="news-indication-tag">skin tag</span>
+
+<span class="news-basis">Link: “skin tag” → predicted indication “fibroepithelial polyp” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNanRkMFVwX0pvc0s0dkRQdEZENHNsbmxBTmpRZ1h1MkFhdFpiVGVfYkJFWjJHRGwxaktSN0l1MkRrVVVKU2NCZ0RHVTI0dUJPWEY1SjR5cEVnRHpvcWZiMG1ESWFnWnppUkZfaVJIaUZJTlRDQ0NadTVjRkpVaFhwbGhkMU5hRzlnbFVWcTNqcFdycFNBbThDcWRzWUZ3VXd3NXZSM1VmOFkzcF9WNUJoazVDNnNvQ1Y1S0VwQ1QtUWlmODYzM0ltdA?oc=5)
+
+---
+
+### ["Thought it was a skin tag": Nick Ferrari reveals how a routine This Morning visit led to his skin cancer diagnosis](https://news.google.com/rss/articles/CBMigAFBVV95cUxQUXUyS3ZXc2FRSG1veWNKcmMzTlBkbDlkektRNkxZSVY5TmtyckhYNXpuOERhU1V2V2t1WGl5OTZhWGRtclZkMjNLaGM3eDFWbnd1eTdCbkZJTTZkUnRkWGZYT2VzZk9BWE45MXFmMmh5amt4NGlnWUZsVkluZ3NXXw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">skin tag</span>
+
+<span class="news-basis">Link: “skin tag” → predicted indication “fibroepithelial polyp” (L5)</span>
+
+Source: [AOL.co.uk](https://news.google.com/rss/articles/CBMigAFBVV95cUxQUXUyS3ZXc2FRSG1veWNKcmMzTlBkbDlkektRNkxZSVY5TmtyckhYNXpuOERhU1V2V2t1WGl5OTZhWGRtclZkMjNLaGM3eDFWbnd1eTdCbkZJTTZkUnRkWGZYT2VzZk9BWE45MXFmMmh5amt4NGlnWUZsVkluZ3NXXw?oc=5)
 
 ---
 

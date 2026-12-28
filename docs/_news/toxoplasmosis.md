@@ -3,9 +3,9 @@ layout: default
 title: "toxoplasmosis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about toxoplasmosis. 3 articles, 1 related drugs."
+description: "Health news about toxoplasmosis. 4 articles, 1 related drugs."
 permalink: /news/toxoplasmosis/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-28
 ---
 
 # toxoplasmosis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about toxoplasmosis?">
-<strong>toxoplasmosis</strong> currently has <strong>3 news articles</strong> and 1 related drugs.
+<strong>toxoplasmosis</strong> currently has <strong>4 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “toxoplasmosis” and l
 </ul>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Two Toxoplasmosis Cases Show Unusual Deposits Along Retinal Vessels](https://news.google.com/rss/articles/CBMilwFBVV95cUxQVEVaM1c0d051R0FUdENFczBUWEFzYXZtZFhLZTVORXEwanh0dXZWUzY0dkRySWpYeVBzTjU0UVJsSV8xakowV29fcGMtX1pZT2REWjlMRXZsTmdtWnAwTF82eTEwTzgxS1BXWE13MzNvMUZSWmg4eFFzb2JzX1JYM1g4OTNZbTQ2bHEyLVRnM0kwbjl2MHFF?oc=5)
+
+2026-12-28
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxQVEVaM1c0d051R0FUdENFczBUWEFzYXZtZFhLZTVORXEwanh0dXZWUzY0dkRySWpYeVBzTjU0UVJsSV8xakowV29fcGMtX1pZT2REWjlMRXZsTmdtWnAwTF82eTEwTzgxS1BXWE13MzNvMUZSWmg4eFFzb2JzX1JYM1g4OTNZbTQ2bHEyLVRnM0kwbjl2MHFF?oc=5)
+
+---
 
 ### [Review Highlights C3’s Role in Mouse Toxoplasmosis Synapse Loss](https://news.google.com/rss/articles/CBMikAFBVV95cUxNRzlzZndVZnVJam9PdThkYUxfY0JwMlQtWExvOEQ2eHBjNFRlOGRsYVVrcXIzQ3JsRU1rYVdBRnladmY2QlVwZzloeTVjb1U5ckF2Mk82bGxXMkY3ZGZ3N1FYQWt6Yjh6NkIyZXRMWHVzSmZrbkh3WmZ5V2dQQ1BldzhFeE5EYWw2bUp4VzJtTHo?oc=5)
 

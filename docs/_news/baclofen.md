@@ -162,7 +162,7 @@ Source: [PsyPost](https://news.google.com/rss/articles/CBMirwFBVV95cUxQa3dwenEwS
 
 <span class="news-basis">Link: “tobacco addiction” → predicted indication “nicotine dependence” (L5)</span>
 
-Source: [myRepublica](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQb3VBSnVSaXRTdGdLcHZYZnlkUFRmbmNkYWQtNFdzeHNtdC0yWEVoaVlOYm8wTldQam82bHJwLUhfc1UzZE9FT1RnbmExcHlLbVIxeU1rYThqS0NmMVZTOGE1c0hnRVdMRENSYzBNeGozRWlUT0RnM1NUWE5VRGxTNU1LVWJoUXlkRHM4YWEzT1F0azljU2RmLVFNRUlkeWFnRnZ0Z2hlQTN1Xzl4TWJtMHM5S0o1bU5U?oc=5)
+Source: [myRepublica](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQb3VBSnVSaXRTdGdLcHZYZnlkUFRmbmNkYWQtNFdzeHNtdC0yWEVoaVlOYm8wTldQam82bHJwLUhfc1UzZE9FT1RnbmExcHlLbVIxeU1rYThqS0NmMVZTOGE1c0hnRVdMRENSYzBNeGozRWlUT0RnM1NUWE5VRGxTNU1LVWJoUXlkRHM4YWEzT1F0azljU2RmLVFNRUlkeWFnRnZ0Z2hlQTN1Xzl4TWJtMHM5S0o1bU5U?oc=5) · [Hamro Patro](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbTl1QmctZk5DV080VmhBenhNMklXLVRSUzFCV3Bzb1ZWVUJ2Vi01YnVqcVNfYnFGaTM4dHlzYS1RNWFYU1RDU2JxMFUyQXBkcXh6Y1FzbkMxSFhkMjVmdXJzdk9qQUJaZGJXbXJFZ0VFNW1lSTZ3aUNXQ3hNSUxMS1NESEY3cWtVdTVIZUcwYzFIbTUzOFA2cnpzSG15UTFzVXpTU2Q0RTdDMHhzaE5TRmxZd2w5WW9DM0x4UHZSTEZIZw?oc=5)
 
 ---
 
@@ -183,6 +183,16 @@ Source: [Cosmopolitan](https://news.google.com/rss/articles/CBMie0FVX3lxTE1VMEZv
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [Health and Me](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWDJwNVh0ZlZ2d1Q1bHhyT2lTUUx5TUpEbGxWVWpHSmt0WmY4U1VENTM0U3FMVlhGdGVZQ0pFUFJZQ2hLallGUy1wRVBoTkpQUmI0X0NHZVRPdVRzQzByUGo2Mm1PbkhFd0RzdWViUHA1Qk1YU29PSXQ4bXVBVlJKdklwWnpjZklPbXBuS2N1aGt2VnFuMi1UblllYjFQaEZzd18tT3lVMHZtcW5PN0RrS0JRZzVsMTVyUnVXMG5WeTBTQQ?oc=5)
+
+---
+
+### [Nottinghamshire health leaders prepare for ‘new era in the fight against tobacco addiction’ - Newark Advertiser](https://news.google.com/rss/articles/CBMirAFBVV95cUxQWmNpSTh3TnlCVEtadFlrT0xXQ1JEX0xjZGRXNFNGa2FhcFFuQnFwcWh5UU5BQXZyRTVhNlJwc2QwM1ozMkZwMUpJcmFFb0VYWmY2aVRnSG4zZ01mbktfTEpnaFE4UHNhRER4aVpKMW4zR2VXdHpZekcwNlRpQXl5QUNSOVVsWnotS04zUFdoa2ExbExfcTRROGRxYjRzZ0hqYzZuX3E4MnVnTHpB?oc=5)
+
+2026-12-22 <span class="news-indication-tag">tobacco addiction</span>
+
+<span class="news-basis">Link: “tobacco addiction” → predicted indication “nicotine dependence” (L5)</span>
+
+Source: [Newark Advertiser](https://news.google.com/rss/articles/CBMirAFBVV95cUxQWmNpSTh3TnlCVEtadFlrT0xXQ1JEX0xjZGRXNFNGa2FhcFFuQnFwcWh5UU5BQXZyRTVhNlJwc2QwM1ozMkZwMUpJcmFFb0VYWmY2aVRnSG4zZ01mbktfTEpnaFE4UHNhRER4aVpKMW4zR2VXdHpZekcwNlRpQXl5QUNSOVVsWnotS04zUFdoa2ExbExfcTRROGRxYjRzZ0hqYzZuX3E4MnVnTHpB?oc=5)
 
 ---
 
@@ -523,16 +533,6 @@ Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMifEFVX3lxTFB
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMiigFBVV95cUxPanlibV9LSTdkc2lqVHZ5WlFjNlFCMk9nclhsRnQ1dHpKd2JOTDhPalpYOWZRTDJPb1VyTW5LLUtzdEdrT1R3ZlVacXAwd0tKcFZlNmZLdnlJbVQwVzRwX29fdGd6bm52eWpoenhvYTRSVFJmZlFrdEx4QTVISHFEUGw4OGVNS0ltS2c?oc=5)
-
----
-
-### [ADHD signs women overlook for years and what actually helps - Rolling Out](https://news.google.com/rss/articles/CBMigAFBVV95cUxPdGZIM1JzX3dxMGp2VUNsclZ5Wnlodkk4SnpBYWVwdklGSnc5NS1qbUdvY1dxd1BCYmU3anp6Rk0teEdZdW9FbWhXTTdrZGtjQjdza3RqVTE1S3NtSW5hcHJMenVOMjM4bkpJRmZ1bU1VMzl0cHpIQWtDcFN5YXZyVw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [Rolling Out](https://news.google.com/rss/articles/CBMigAFBVV95cUxPdGZIM1JzX3dxMGp2VUNsclZ5Wnlodkk4SnpBYWVwdklGSnc5NS1qbUdvY1dxd1BCYmU3anp6Rk0teEdZdW9FbWhXTTdrZGtjQjdza3RqVTE1S3NtSW5hcHJMenVOMjM4bkpJRmZ1bU1VMzl0cHpIQWtDcFN5YXZyVw?oc=5)
 
 ---
 
