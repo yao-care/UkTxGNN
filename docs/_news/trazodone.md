@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Trazodone. 9 predicted indications."
 permalink: /news/trazodone/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Trazodone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Trazodone?">
-<strong>Trazodone</strong> currently has <strong>26 news articles</strong>, with 9 predicted indications.
+<strong>Trazodone</strong> currently has <strong>25 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Trazodone with the latest he
 <p><a href="{{ '/drugs/trazodone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (26)
+## Related News (25)
 
 ### [From Natural Fear to Phobia… Dr. Ferial Abdallah Explains the Causes,...](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSVRxbWhKMXRwQjRlNUVMbWNadTlCaGY5Z2VZWDNDVXBwaEUyUVhuU1NrSV9tQ0FfWnRFclotMU9PVEdNTGppd2VBM1FadmJPTGFJbGVUNThsTm1zbWpublhIa1F1RnFqOEtweHhiRkxMWjNlZU5ZWTVvSEU0d1drVHlmRHpGeVZzNi02YXlMaFBuMTNGSnBXY0pZcVhjMDNwRmpaV1Ntek81eEEwcnVIa3BoX0EwSURIcGhsTEZXSUs?oc=5)
 
@@ -290,16 +290,6 @@ Source: [BroadwayWorld](https://news.google.com/rss/articles/CBMi-wFBVV95cUxOUTF
 <span class="news-basis">Link: “agoraphobia” → predicted indication “agoraphobia” (L5)</span>
 
 Source: [Cinema Express](https://news.google.com/rss/articles/CBMivAFBVV95cUxOUEd2c1ZxX3R1bjd5czBmNHhFd25LTDJJNmZyTXMxU3AyeWNqSzA2WXJaZEJ2cGxXVTRBRWw5ZWxxOUJSeFZqU3ltYzh3bDhyVGl4bzFPV2VjTnRuNGlMbURwY1d3bjlmSm5tTl9hNi0yT3BLX21LVmZabHVrV0VNeDFYMmNpLW4tamVpRHN2T19LajZ0djBFNG1PWWtvTlQ4VUpkTk5hVkNxZ3JjbWFJTTZnTmVEVUI2R3h4ctIBygFBVV95cUxQeTZkbUVuRnNCZ2pvQk0yM19hUTZqS1Q5R2h0eEVhR0lWRURPLTk3X3BuYXo2ZGJKc283eTJlY0pwRHJKUkR3Vk1IRm5aNTJEemRQaTd3OFpPcmliQnN3N0trb2hwSkJCZUxBNTY0TEl5VU5jaUI4d24zS0NqYmRwMi1pQWR5YmVSNGRLNDNjOGs5S0ZmdnpzR09WMElUakVWUlpFYUdLQXZSQlRneFBCT3pMUzcySVktWDN2M01MUkEzWVpwWkJubEhn?oc=5)
-
----
-
-### [Alien: Isolation 2 goes outside: from claustrophobia to agoraphobia](https://news.google.com/rss/articles/CBMisgFBVV95cUxOUXZOVTRMX0hXal9XRllKY3NUUTBPVVBJQ1RManNacFdDLXRyb2dUc2ZqbldFNm9QYUNsRlRTQ3lRNUtVSnpOdFNsZjdqeUJ2VFBxeTJnNVFLaEMycjJOR1ZwTFVFcVVUUVBYYW9EQmJQSXBnVENaSWk2cWJMX2Q3T0JieGFmdUV1OGo3dnhwYUc4Q3VzaGp0UGh4RFB6TmR4al85UUFCTmFwUlhTcXhfeDdB?oc=5)
-
-2026-11-29 <span class="news-indication-tag">agoraphobia</span>
-
-<span class="news-basis">Link: “agoraphobia” → predicted indication “agoraphobia” (L5)</span>
-
-Source: [GamesHub](https://news.google.com/rss/articles/CBMisgFBVV95cUxOUXZOVTRMX0hXal9XRllKY3NUUTBPVVBJQ1RManNacFdDLXRyb2dUc2ZqbldFNm9QYUNsRlRTQ3lRNUtVSnpOdFNsZjdqeUJ2VFBxeTJnNVFLaEMycjJOR1ZwTFVFcVVUUVBYYW9EQmJQSXBnVENaSWk2cWJMX2Q3T0JieGFmdUV1OGo3dnhwYUc4Q3VzaGp0UGh4RFB6TmR4al85UUFCTmFwUlhTcXhfeDdB?oc=5)
 
 ---
 

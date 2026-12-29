@@ -163,6 +163,16 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxQRXE2bW
 
 ---
 
+### [Spontaneous Gingival Bleeding and Progressive Ecchymoses With Pancytopenia Concerning for Acute Promyelocytic Leukemia: A Case Report](https://news.google.com/rss/articles/CBMigAJBVV95cUxQenJZbkJMSjZ0b0R2QjF0UUIxaUFObWFTbWp2emM3YndLRW1yZmpOckJxaUc3RkZsb204VmJLeGdhclpKZng4d0p5WkdFOHJUWlpzbERkdllzM0JmVGFZQ3hMYktzQk1GWmtTWVZWTTVDYTZaRFlsV1ppVVpmN3VpTmNiNDlwM3Nmc2VpMFhsLVBTYzNJdnJyRlZRRFhLX2tIaEZIRkg4djFNcnBhMUVoZEYtSnk1ODRTRXVqRU1KMlduR1lGMjV0cXNkSzVPVEFsbEZCenpZdTlLNl8yS2JodE1SZ3pQY1ljWWQ2TUJfLXBHaEdUR0hCQklOQmhnSndK?oc=5)
+
+2026-12-26 <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMigAJBVV95cUxQenJZbkJMSjZ0b0R2QjF0UUIxaUFObWFTbWp2emM3YndLRW1yZmpOckJxaUc3RkZsb204VmJLeGdhclpKZng4d0p5WkdFOHJUWlpzbERkdllzM0JmVGFZQ3hMYktzQk1GWmtTWVZWTTVDYTZaRFlsV1ppVVpmN3VpTmNiNDlwM3Nmc2VpMFhsLVBTYzNJdnJyRlZRRFhLX2tIaEZIRkg4djFNcnBhMUVoZEYtSnk1ODRTRXVqRU1KMlduR1lGMjV0cXNkSzVPVEFsbEZCenpZdTlLNl8yS2JodE1SZ3pQY1ljWWQ2TUJfLXBHaEdUR0hCQklOQmhnSndK?oc=5)
+
+---
+
 ### [Regenerative Therapies for Canine Osteoarthritis](https://news.google.com/rss/articles/CBMikgFBVV95cUxQQTR2WktaZHNTMHYwaks2c2M4V0VUTFdlUEswLTFYTGh5ZUJPX3VWR2Z1dV95dGV2czA3MjJLLTVsMnkzYk9Bc1MtUUowSXFGU3Z2T2hLSVdIMmVTMHN1QmV2OGJwa1BMNXVEbVRhREVGTGN0dm9MQnNLMmZILThjWU1DUklUTnVsbUNraDRCNmEzUQ?oc=5)
 
 2026-12-26 <span class="news-indication-tag">osteoarthritis</span>
@@ -530,16 +540,6 @@ Source: [Engineers Ireland](https://news.google.com/rss/articles/CBMinAFBVV95cUx
 <span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
 
 Source: [MMANews.com](https://news.google.com/rss/articles/CBMilgFBVV95cUxOM0JtLW5VdjJRdjcxSmlRMlQtWFZ0MXhIUWJnbnFJMklsbmtqV0prUVlQY3liaEt3b19TRXNVUk5uY2lvakluMlZQZEhkN1dxaWotcXhNRGdwdnlpLXl6RXJPa0hDcjJ6X0o3YlF1TjJBMlZoR3VHbHphUTd1Sk9CUHJFUVY3QVI4aWdyUGc1YnVGX2E3Snc?oc=5)
-
----
-
-### [Jon Jones can’t compete at same level anymore due to arthritis: “I just knew I was done”](https://news.google.com/rss/articles/CBMivgFBVV95cUxOeUZpS1dPdWU5QWk5WEkzc2FQT3dGWkZJcDdWNEdXVlpqNXNtby1Bb3RxSnVyR2VrN0R1dkwxQmpIX0hibWdKZEpHMjJKNHNwRkVfb0NLUzI3RW9KUU1EbFY0c1ZDVUE5ZnY2VmtqeHVlMzdEc0FhWHVXNjRtY1Zlb1IxVk1OQ3lRSnloRG9zRWdJeDZfRkpMR0x2ZWZGbzNWQzJXbTVFeU9CcTkwUVc2SXJLZVFYR1hXSUpmMDh3?oc=5)
-
-2026-12-18 <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [BJPenn.com](https://news.google.com/rss/articles/CBMivgFBVV95cUxOeUZpS1dPdWU5QWk5WEkzc2FQT3dGWkZJcDdWNEdXVlpqNXNtby1Bb3RxSnVyR2VrN0R1dkwxQmpIX0hibWdKZEpHMjJKNHNwRkVfb0NLUzI3RW9KUU1EbFY0c1ZDVUE5ZnY2VmtqeHVlMzdEc0FhWHVXNjRtY1Zlb1IxVk1OQ3lRSnloRG9zRWdJeDZfRkpMR0x2ZWZGbzNWQzJXbTVFeU9CcTkwUVc2SXJLZVFYR1hXSUpmMDh3?oc=5)
 
 ---
 

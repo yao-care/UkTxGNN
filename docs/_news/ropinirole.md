@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ropinirole. 10 predicted indications."
 permalink: /news/ropinirole/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Ropinirole News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Ropinirole with the latest h
 </div>
 
 ## Related News (50)
+
+### [Welfare check for person with bipolar and schizophrenia, Toledo OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxPS2h3Q2xZdm1GTWlyMGNjRWQ4ZEZUYkI2bDZuWW5tbHNqNGFNOHkzYm5fZW9uTWtocFpTNHlHWXBickhxY3N6MXNjTjQ4ZkhwNVlXcGR2WnNtMmJNUm5SNk1WZzV6ME1ud09aMWtUR3ZBSWszaWlCSVRkemtjNkxfWG5Ca3ZhZDhBUVV6MDRYYnowY1NKM0o3QzRMSENpcldjOExUbWFrYWdXcWdNeGsyamFLS21jd1dLdkhvVDI0a0RvVnFwc1Z3?oc=5)
+
+2026-12-29 <span class="news-indication-tag">schizophrenia</span> <span class="news-indication-tag">bipolar</span>
+
+<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxPS2h3Q2xZdm1GTWlyMGNjRWQ4ZEZUYkI2bDZuWW5tbHNqNGFNOHkzYm5fZW9uTWtocFpTNHlHWXBickhxY3N6MXNjTjQ4ZkhwNVlXcGR2WnNtMmJNUm5SNk1WZzV6ME1ud09aMWtUR3ZBSWszaWlCSVRkemtjNkxfWG5Ca3ZhZDhBUVV6MDRYYnowY1NKM0o3QzRMSENpcldjOExUbWFrYWdXcWdNeGsyamFLS21jd1dLdkhvVDI0a0RvVnFwc1Z3?oc=5)
+
+---
 
 ### [Jaipur’s Shivani Modi Maurya Builds Not So Typical, an ADHD Support Community - The Better India](https://news.google.com/rss/articles/CBMixAFBVV95cUxPaFNtQnVmTHdBTS04N1pIUmNhZm0wdWZOazFIczRIdGx3eFJfZU5tQ1I5QllqVUt6ajZwVlFMVlo4djduUE5NQm5FX0JlWmhldFVib1hNUW1tdldRdVMxcFcxdEN6SkJUYjdaU0I0T2hhdmhLVHVNZHFlaUg1VlZ5ZVVtZTZwQXVoLWxmM3BZbzMzMllGOG91UFZrYTV1bFo0WDM2RnhVcDFMSnk4ZkV4SVFNR01OYUdSZHgtZFFQT19aLXFG0gHKAUFVX3lxTFA2RExmV1FpZ3FuQmZpVXF2dkNqd1NyY3BYc2x3cVNvTEFNNDU0NHZOR0dBWTJvX09lRHFCRkU5bTNSRTJOcGtsTHl6VzFEcWhuS0o0MmNLeGlOcXFZbF95ZHJtb1lJLU9JVnhrb19LTjNLcnVNOVpTbG9kZlNrRm9jRjZxNXZmN0lkblNNTUF3Y2VhRU5kOU5WNzg1VGxadU1EdHF0UlBJSmFCb0d1R3RONTA2eHR2REFfaHpVcURWZHpNT0xmUGstWEE?oc=5)
 
@@ -531,16 +541,6 @@ Source: [Pharmacy Magazine](https://news.google.com/rss/articles/CBMitAFBVV95cUx
 <span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
 
 Source: [Chilliwack Progress](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOMWlsczhJdUdVYkQ5VVdsbUtfSzhYNGFhWnpKUHBsVGcwaEM4UWZCRkNiTGNjTlFXdHo3dnFQTzdBaURMcTlfTmJuMmNCVFpZMHp1RXVGUFQ1Wm81QmQzNXdEcDVlbjVoWG1VVkRtUTR1Q0xCR3dPOUEzLV9yZDVmSDVPangtNlZGNUFTUm9rYlByTS1vQkJGakFmMTV1MEg2eHlKV0lQNVdyeXlQR1ZzcXpBQ3Aya3dMZF9OZGdZVVkyOXBHQWxZc2FLZkVQc3Jsem13WURrSQ?oc=5)
-
----
-
-### [Study Finds More Negative Gray Matter Deviations in Schizophrenia Spectrum Disorders](https://news.google.com/rss/articles/CBMirgFBVV95cUxQN0xLUjNlRnozTjRlMlJWNi0xQVp1LWJZQVQwWHhiRDdWaDFxdnEzS01wTWptR2k1TG1LSWlzem9Gdjg4SGlVSndySXF6eFItMzRJS1JGRE9vNnhsOXBzLUwyS05wWWxQVS1yblo2bV9SeXZrOTFVQzRSUWZxUXNVTjhnTllUUk5WYTAyOUo4bGMzUF81di1pTE1QZm1JMWFRRk1PczRha3JjdWFpRmc?oc=5)
-
-2026-12-15 <span class="news-indication-tag">schizophrenia</span>
-
-<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirgFBVV95cUxQN0xLUjNlRnozTjRlMlJWNi0xQVp1LWJZQVQwWHhiRDdWaDFxdnEzS01wTWptR2k1TG1LSWlzem9Gdjg4SGlVSndySXF6eFItMzRJS1JGRE9vNnhsOXBzLUwyS05wWWxQVS1yblo2bV9SeXZrOTFVQzRSUWZxUXNVTjhnTllUUk5WYTAyOUo4bGMzUF81di1pTE1QZm1JMWFRRk1PczRha3JjdWFpRmc?oc=5)
 
 ---
 

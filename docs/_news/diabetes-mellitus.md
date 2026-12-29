@@ -34,6 +34,14 @@ This page brings together the latest health news about “diabetes” and lists 
 
 ## Related News (50)
 
+### [One Diabetes Drug Seems to Also Protect Against Heart Attack And Stroke. Here's Why. - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMib0FVX3lxTE15RlZEal9yUG83YTNzN2ZOSTN3b0w4amktanQxN1lQT3lrYzlHeWxZb0g1ZVZzMXMxY2pVd3VjSF8zZkhVNWp4bWhuNDAwNHhDbk5oTnZEdkpiNkhxaXN6RFFUc0o2QXJza3I0YWFDMA?oc=5)
+
+2026-12-28
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMib0FVX3lxTE15RlZEal9yUG83YTNzN2ZOSTN3b0w4amktanQxN1lQT3lrYzlHeWxZb0g1ZVZzMXMxY2pVd3VjSF8zZkhVNWp4bWhuNDAwNHhDbk5oTnZEdkpiNkhxaXN6RFFUc0o2QXJza3I0YWFDMA?oc=5)
+
+---
+
 ### [Diabetes and Gum Health: How Choosing a Soft or Medium Toothbrush Supports Blood Sugar Management](https://news.google.com/rss/articles/CBMiigFBVV95cUxQY3llTEtlVkZtWW5pWG11NzhNVHZIWWJQN3RDaV84UkM4bnpMRmpteFZqU1hwNV9SU05aeEJ6MnZCbmFjNE45TFpacng5Y0FrSFhKMU5GSGJ6RkU0Ungzb1pCdThBTVNuTTJHUDcyVjVHNkV4bzdqVXBTTk5jZ0J1bVdrUkZuTUNtOHc?oc=5)
 
 2026-12-28
@@ -423,14 +431,6 @@ Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi8AFBVV95cUx
 2026-12-06
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSldESS1jLWhCalJjZl9uOEJqeUNKRGw3dHYxcWFHal9JLTkzWEMzdUI3RkJQY1FrR080QndzTWo5ZWsxcjZoRHlYZ004SFV0R2JORkZnZHVqZTVmVjVySmR5UFlsaEY2WGN2YmRZM0NvZm9rb1lQVEZKQzdGNjV2blRSSGR5N0VGa093eDdFNmwyVDNtU2RSWm5BWFhGelNxYXpSRlFSQlI?oc=5)
-
----
-
-### [Updates on immunotherapy for type 1 diabetes - Mayo Clinic](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZTZYMmRNUHRmS2Z0VmFOTmlCQ1hXN2hQdWxYaFlZTFg4WjFLYkFSZWhZcko0dm0zemV0QjljdHI5MW91TWRZakE1UXJyUGwtM2doQ2sxLTJUcUd6SThENzlPS3hTbENEelhFSnZ2RDhOa001WjNaNFJLbzlIVHQ5VlliWGN0czFKbFJpVjZvaUx0OVVzQ1I3anVFMkkzd2ZRX25rc0E1V08tTElrN2JaV2U0ajhSZVUxU1M2LXY0QkYxZDA?oc=5)
-
-2026-12-06
-
-Source: [Mayo Clinic](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZTZYMmRNUHRmS2Z0VmFOTmlCQ1hXN2hQdWxYaFlZTFg4WjFLYkFSZWhZcko0dm0zemV0QjljdHI5MW91TWRZakE1UXJyUGwtM2doQ2sxLTJUcUd6SThENzlPS3hTbENEelhFSnZ2RDhOa001WjNaNFJLbzlIVHQ5VlliWGN0czFKbFJpVjZvaUx0OVVzQ1I3anVFMkkzd2ZRX25rc0E1V08tTElrN2JaV2U0ajhSZVUxU1M2LXY0QkYxZDA?oc=5)
 
 ---
 

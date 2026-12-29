@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Granisetron. 10 predicted indications."
 permalink: /news/granisetron/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Granisetron News
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Granisetron with the latest 
 <li class="indication-matched">allergic urticaria<span class="indication-tag">📰 hives</span></li>
 <li>nephrogenic syndrome of inappropriate antidiuresis</li>
 <li class="indication-matched">trichotillomania<span class="indication-tag">📰 trichotillomania</span></li>
-<li>bronchitis</li>
+<li class="indication-matched">bronchitis<span class="indication-tag">📰 bronchitis</span></li>
 <li class="indication-matched">cold urticaria<span class="indication-tag">📰 cold urticaria</span></li>
 <li class="indication-matched">conjunctivitis<span class="indication-tag">📰 conjunctivitis</span></li>
 </ul></li>
@@ -43,6 +43,46 @@ This page combines the AI-predicted indications for Granisetron with the latest 
 </div>
 
 ## Related News (50)
+
+### [Galvanize Therapeutics to Expand Chronic Bronchitis Treatment - Respiratory Therapy](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPaWJTZTdHN3ladk80dlBGY1dodm4zYUc0Y2xGWkpObjVfYUhaejNhVmtfVGRlTHFDWERQQ2c2Qi1JamtIME1ESnJPRzRHenB5WG1aelJDNnhRdHZlcnlRR2F2VktZcGZKUWZZYlhSSS1wUUxSa1BfRW1HaUl1MXNMVmZwVzJXX3JPN0d4eVpvN2w1MF9VdG9Jczl6UVkwX3BqNkNPSGNIVDhrM3B3ZDkwRnJobnZ3UzdyR3J4N0ZvMVVfUWpaTTZreFA5NTRtTVhNXzdNc1lIbkRkb3lYUFV1Z1NvRFZvbDQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">chronic bronchitis</span> <span class="news-indication-tag">bronchitis</span>
+
+<span class="news-basis">Link: “bronchitis” → predicted indication “bronchitis” (L5)</span>
+
+Source: [Respiratory Therapy](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPaWJTZTdHN3ladk80dlBGY1dodm4zYUc0Y2xGWkpObjVfYUhaejNhVmtfVGRlTHFDWERQQ2c2Qi1JamtIME1ESnJPRzRHenB5WG1aelJDNnhRdHZlcnlRR2F2VktZcGZKUWZZYlhSSS1wUUxSa1BfRW1HaUl1MXNMVmZwVzJXX3JPN0d4eVpvN2w1MF9VdG9Jczl6UVkwX3BqNkNPSGNIVDhrM3B3ZDkwRnJobnZ3UzdyR3J4N0ZvMVVfUWpaTTZreFA5NTRtTVhNXzdNc1lIbkRkb3lYUFV1Z1NvRFZvbDQ?oc=5)
+
+---
+
+### [Man with asthma and bronchitis has trouble breathing, Union City GA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNUVRwTGFkYVotLS1tNWl4RVJMMXIyQ2pWLWMyRkczclBfVHBSRFlDYVNTRkdIeEJiU3doNklRXzVNaVBIYUZGYnhhTHlRU1QtdGRxTWF3NmlJOVJpTU0xNFNzM19Ra21lbVVYR3Q1Zm9TTkI4ZWdycnI0a1piVjBfOEVIZGxaX25IVkpqdnhDb3FhT1RvNWdveVZFb0tmNjRJMlBadDVVbUptanZIcGEzWnVRbXdxQm5YZEtwYTZVX2c4WlNKV2VVOA?oc=5)
+
+2026-12-28 <span class="news-indication-tag">asthma</span> <span class="news-indication-tag">bronchitis</span>
+
+<span class="news-basis">Link: “bronchitis” → predicted indication “bronchitis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNUVRwTGFkYVotLS1tNWl4RVJMMXIyQ2pWLWMyRkczclBfVHBSRFlDYVNTRkdIeEJiU3doNklRXzVNaVBIYUZGYnhhTHlRU1QtdGRxTWF3NmlJOVJpTU0xNFNzM19Ra21lbVVYR3Q1Zm9TTkI4ZWdycnI0a1piVjBfOEVIZGxaX25IVkpqdnhDb3FhT1RvNWdveVZFb0tmNjRJMlBadDVVbUptanZIcGEzWnVRbXdxQm5YZEtwYTZVX2c4WlNKV2VVOA?oc=5)
+
+---
+
+### [85-year-old woman with weakness and bronchitis symptoms, Gainesville FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxQbGpGNUpVb0FDckFITTZHMnhtanZkQk9jWlFxOEVOSmJ3TjlnOWtOYjJNOTJKd1RIOFhnX2c2NnotRVVfM2FxN1BGbnFLWkRQLURuOTRvWE4zcXZSajFZWXVKRmsydkRmYzNUNndjUzJINTJ4R2N4bkFQZ0NBZHQ0TENCdVRDcjRnMVdUd2s0dkQ2VHJOU0lMbThWS2lHaWQ1eTVySjRPbVI5ZnBjdXctNHZqY3ByT0hFT3R4cW45eV9ybFNzcXM3Y0s2RWQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">bronchitis</span>
+
+<span class="news-basis">Link: “bronchitis” → predicted indication “bronchitis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxQbGpGNUpVb0FDckFITTZHMnhtanZkQk9jWlFxOEVOSmJ3TjlnOWtOYjJNOTJKd1RIOFhnX2c2NnotRVVfM2FxN1BGbnFLWkRQLURuOTRvWE4zcXZSajFZWXVKRmsydkRmYzNUNndjUzJINTJ4R2N4bkFQZ0NBZHQ0TENCdVRDcjRnMVdUd2s0dkQ2VHJOU0lMbThWS2lHaWQ1eTVySjRPbVI5ZnBjdXctNHZqY3ByT0hFT3R4cW45eV9ybFNzcXM3Y0s2RWQ?oc=5)
+
+---
+
+### [Man with bronchitis has breathing difficulty in nursing center, Minoa NY - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi4AFBVV95cUxORHpzTWZ5c0gwdmZqMGhLamFvSk9ScWRXU0ppSUVtT1FvVk11bHNFZzR4akV5LWx4M0huYjY2TTFwSUVVVU9VNjFESlhBLUh6OW9DeDQyM1Nra29IUHE1ZlE2VkxYb2E1M0h4QkZCQmtYcUlKT2xIdzA0LW1vZFJhNTBjcVBtYjFSVVdEOXplSXM5bmlwRVU5RUdBbmFzRkM5QVJlUjNxR2JiQnp2cUIwV1ptSktjdlhmWmFqbEFORDdhYWFPVVdEeVFUYjhPUWFBMnlxYzhTa2JtUGNOWUlsMg?oc=5)
+
+2026-12-27 <span class="news-indication-tag">bronchitis</span>
+
+<span class="news-basis">Link: “bronchitis” → predicted indication “bronchitis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi4AFBVV95cUxORHpzTWZ5c0gwdmZqMGhLamFvSk9ScWRXU0ppSUVtT1FvVk11bHNFZzR4akV5LWx4M0huYjY2TTFwSUVVVU9VNjFESlhBLUh6OW9DeDQyM1Nra29IUHE1ZlE2VkxYb2E1M0h4QkZCQmtYcUlKT2xIdzA0LW1vZFJhNTBjcVBtYjFSVVdEOXplSXM5bmlwRVU5RUdBbmFzRkM5QVJlUjNxR2JiQnp2cUIwV1ptSktjdlhmWmFqbEFORDdhYWFPVVdEeVFUYjhPUWFBMnlxYzhTa2JtUGNOWUlsMg?oc=5)
+
+---
 
 ### [Bee hives for experiments on whether its possible to pick up organic compounds and bring it back to their hive are visible at the Forensic Science Research and Training Laboratory, known informally as a body farm, at George Mason University in Manassas, Vi - The Daily News | Texas' Oldest Newspaper](https://news.google.com/rss/articles/CBMijgJBVV95cUxOaDBQT0pCRFVQS2ZLMGZyZmt0RW40bVZJeEpHNzdnQ2ZQdXZNQ1JtcEtRTmJWZE9CT1V0ek9nMGYwbkEzdFduNldNZEp0RTI2WDc4ZHpVTUxuWnVIenZ0cmM4M1QycW43MmNBUE1nOFRDTnItQTJDcjU3WGQwTmZ3cHpTTWMwcDAtZmFDUEJ1LXdrbHVYdG81ZUxialBua1hLOG5jT0Z4d3ZraHVDZDdIUkd2VDNtSDJOUTVkNHNTTklzQklVaWJVTVY1ZUdiQUNsdlpMcF9yeS13Q2dVMG44Ukp1NjVpZ2MzYzBTT3YtcjZ5RjNJVTZVOE11WmpWdUpCdWt1OUdmeWNqM2tzZVE?oc=5)
 
@@ -501,46 +541,6 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMilwFBVV95cUxOc1k2Tn
 <span class="news-basis">Link: “hives” → predicted indication “allergic urticaria” (L5)</span>
 
 Source: [Business Daily](https://news.google.com/rss/articles/CBMiugFBVV95cUxPQ1N5Tkg5eV9wLVBEb0hNQ2hiWm9oQ3ZTdlJuRldQM2kwbVljblhkektWYkIyakwxUXlzX3NBLXBrYTVrcXg3UTkwQnl4QmVZTHBIa2tPMC02bmdCOWwwZTRxZWFzUVhPTE1qY25BR1lNLTZKOTRnV2dwcjJPVjg4MmJkTEI2Smx0bUFnRDVPV0dvU0U2c09ZdnZWMFhtYmNlUHFGQlU1WTBHNUVwSFJMYzBydmxxc3BJcFE?oc=5)
-
----
-
-### [The Bacterial Conjunctivitis Market Is Projected to Reach $5.61 Billion by 2030](https://news.google.com/rss/articles/CBMinwFBVV95cUxOQUR6bk1Xc2tlRDE3QU02M25BaEgwOVlRSkpSMVVBVGEta0RVdFNiWDMtdnBoem9mV2V0RGtrNlh2aHlKSURFcUd5b1VKS3pSUDNfLVJFUVpzU2I2MC1DRFNWaUhSY2JCZDZzSnJjN202amNzNUlXQ2pERFZCMHNfU214WUlyc0NHRWJneW9VdE9uMVk4dHpuOEpnc2wtMnM?oc=5)
-
-2026-12-02 <span class="news-indication-tag">conjunctivitis</span>
-
-<span class="news-basis">Link: “conjunctivitis” → predicted indication “conjunctivitis” (L5)</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMinwFBVV95cUxOQUR6bk1Xc2tlRDE3QU02M25BaEgwOVlRSkpSMVVBVGEta0RVdFNiWDMtdnBoem9mV2V0RGtrNlh2aHlKSURFcUd5b1VKS3pSUDNfLVJFUVpzU2I2MC1DRFNWaUhSY2JCZDZzSnJjN202amNzNUlXQ2pERFZCMHNfU214WUlyc0NHRWJneW9VdE9uMVk4dHpuOEpnc2wtMnM?oc=5)
-
----
-
-### [Mum's heartbreaking plea as daughter with Tourette's is left isolated at school - The Bolton News](https://news.google.com/rss/articles/CBMinwFBVV95cUxQdTJ1SFZLUWlwWXFYSmR5dnNfa09OMDhWZ05zRE95WjJPenBlaG93NWZ1ay1ydTdYR1hLaDRGazlCT0ZkV0doUWFQM1NJVG5sVkdnbFVWVGJxRnJRQ3FXY2xSbEpzOVoxbllpWTk2X0tlUzBuWXdfeXVhZ1JMbVR1elEzdGk0SWhhYU5LdF9FaFk3UlVaQ3FFcWVyZjRaajg?oc=5)
-
-2026-12-02 <span class="news-indication-tag">Tourette's</span>
-
-<span class="news-basis">Link: “Tourette's” → predicted indication “Tourette syndrome” (L5)</span>
-
-Source: [The Bolton News](https://news.google.com/rss/articles/CBMinwFBVV95cUxQdTJ1SFZLUWlwWXFYSmR5dnNfa09OMDhWZ05zRE95WjJPenBlaG93NWZ1ay1ydTdYR1hLaDRGazlCT0ZkV0doUWFQM1NJVG5sVkdnbFVWVGJxRnJRQ3FXY2xSbEpzOVoxbllpWTk2X0tlUzBuWXdfeXVhZ1JMbVR1elEzdGk0SWhhYU5LdF9FaFk3UlVaQ3FFcWVyZjRaajg?oc=5)
-
----
-
-### [Calgary mayor apologizes to man with Tourette syndrome after interrupting him during budget session](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOd1VOMDV1Y0R1Ti1HSnlSZHhzb2RkcWNGUzlaMUdBc0FpQk5tTHNibVZiSWN6Ni1YUFFBQjVOWHhXX2RyZ29OZEhaLWJGdjJoLXJBejJQcm1YQ042T0JNU1FVaFpqUlhfT0l0TWh0M3FEQnhoUWhUUU92S25oOHBQTm4xRGFyZDlnVjlwcm9YWTZ4UnBqVWVPcTBHZVRBU2x6cVc0WlE1NVdmR2w0OHJ6ejdwWXdhU0xCZUE2WjBsNWNBMFNCRV9ZNkF1RnR6RnVCWGc?oc=5)
-
-2026-12-02 <span class="news-indication-tag">tourette syndrome</span>
-
-<span class="news-basis">Link: “tourette syndrome” → predicted indication “Tourette syndrome” (L5)</span>
-
-Source: [arabcanadanews.ca](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOd1VOMDV1Y0R1Ti1HSnlSZHhzb2RkcWNGUzlaMUdBc0FpQk5tTHNibVZiSWN6Ni1YUFFBQjVOWHhXX2RyZ29OZEhaLWJGdjJoLXJBejJQcm1YQ042T0JNU1FVaFpqUlhfT0l0TWh0M3FEQnhoUWhUUU92S25oOHBQTm4xRGFyZDlnVjlwcm9YWTZ4UnBqVWVPcTBHZVRBU2x6cVc0WlE1NVdmR2w0OHJ6ejdwWXdhU0xCZUE2WjBsNWNBMFNCRV9ZNkF1RnR6RnVCWGc?oc=5)
-
----
-
-### [Calgarian with Tourette syndrome calls for change at city hall after public hearing cut off](https://news.google.com/rss/articles/CBMiigFBVV95cUxOZ2ZteWVTR0kxd1FwMnNHUWNyemtqUVAxMWtMbkV4SThJUV9fRV9VaXR1ZjVuX0dxQklfeDNiTUpEcDdfd3V0OGw5TC1hdzA5RDNRbmhYeDFvUjZ2QVJ4MndaX1dIcTBZNFFBNDMxYndUOVlGMmQtUHlHLUNITWxpSUxBelQzYVFvSVE?oc=5)
-
-2026-12-01 <span class="news-indication-tag">tourette syndrome</span>
-
-<span class="news-basis">Link: “tourette syndrome” → predicted indication “Tourette syndrome” (L5)</span>
-
-Source: [CBC](https://news.google.com/rss/articles/CBMiigFBVV95cUxOZ2ZteWVTR0kxd1FwMnNHUWNyemtqUVAxMWtMbkV4SThJUV9fRV9VaXR1ZjVuX0dxQklfeDNiTUpEcDdfd3V0OGw5TC1hdzA5RDNRbmhYeDFvUjZ2QVJ4MndaX1dIcTBZNFFBNDMxYndUOVlGMmQtUHlHLUNITWxpSUxBelQzYVFvSVE?oc=5)
 
 ---
 

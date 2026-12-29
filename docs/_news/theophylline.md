@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Theophylline. 6 predicted indications."
 permalink: /news/theophylline/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Theophylline News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Theophylline?">
-<strong>Theophylline</strong> currently has <strong>45 news articles</strong>, with 6 predicted indications.
+<strong>Theophylline</strong> currently has <strong>50 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,27 @@ This page combines the AI-predicted indications for Theophylline with the latest
 <p><a href="{{ '/drugs/theophylline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (45)
+## Related News (50)
+
+### [Damian Lillard ‘planning’ to play after NBA panel delayed return to check for blood clots - The New York Times](https://news.google.com/rss/articles/CBMimAFBVV95cUxPR2w1a1dWWjlGSWdSWFRubjV3ckhaLUcteGIwc3lsd0NFSm5yNVlKc2tWVlJ4NHR4dGdNUXNVWHpSUThvNzFSZjlFR09iMXFsQ3pkNGlDbXg0NTRQMDJGS3dTUDRfRmFYT25GbDZGN0N5dExySVY0TVc0SkFJY3FCdEJRLWtNRTByLU9sOE1WT01IdHRMbWRHMA?oc=5)
+
+2026-12-29 <span class="news-indication-tag">blood clots</span>
+
+<span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
+
+Source: [The New York Times](https://news.google.com/rss/articles/CBMimAFBVV95cUxPR2w1a1dWWjlGSWdSWFRubjV3ckhaLUcteGIwc3lsd0NFSm5yNVlKc2tWVlJ4NHR4dGdNUXNVWHpSUThvNzFSZjlFR09iMXFsQ3pkNGlDbXg0NTRQMDJGS3dTUDRfRmFYT25GbDZGN0N5dExySVY0TVc0SkFJY3FCdEJRLWtNRTByLU9sOE1WT01IdHRMbWRHMA?oc=5)
+
+---
+
+### [Galvanize Therapeutics to Expand Chronic Bronchitis Treatment - Respiratory Therapy](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPaWJTZTdHN3ladk80dlBGY1dodm4zYUc0Y2xGWkpObjVfYUhaejNhVmtfVGRlTHFDWERQQ2c2Qi1JamtIME1ESnJPRzRHenB5WG1aelJDNnhRdHZlcnlRR2F2VktZcGZKUWZZYlhSSS1wUUxSa1BfRW1HaUl1MXNMVmZwVzJXX3JPN0d4eVpvN2w1MF9VdG9Jczl6UVkwX3BqNkNPSGNIVDhrM3B3ZDkwRnJobnZ3UzdyR3J4N0ZvMVVfUWpaTTZreFA5NTRtTVhNXzdNc1lIbkRkb3lYUFV1Z1NvRFZvbDQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">chronic bronchitis</span> <span class="news-indication-tag">bronchitis</span>
+
+<span class="news-basis">Link: “chronic bronchitis” → original (approved) indication; “bronchitis” → original (approved) indication</span>
+
+Source: [Respiratory Therapy](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPaWJTZTdHN3ladk80dlBGY1dodm4zYUc0Y2xGWkpObjVfYUhaejNhVmtfVGRlTHFDWERQQ2c2Qi1JamtIME1ESnJPRzRHenB5WG1aelJDNnhRdHZlcnlRR2F2VktZcGZKUWZZYlhSSS1wUUxSa1BfRW1HaUl1MXNMVmZwVzJXX3JPN0d4eVpvN2w1MF9VdG9Jczl6UVkwX3BqNkNPSGNIVDhrM3B3ZDkwRnJobnZ3UzdyR3J4N0ZvMVVfUWpaTTZreFA5NTRtTVhNXzdNc1lIbkRkb3lYUFV1Z1NvRFZvbDQ?oc=5)
+
+---
 
 ### [Woman with sore throat, cough, and fever at Brower Rd apartment, Lima OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQS0drd1ktQTBpam0tUjlCbnFhbTN5NTNlZGR6eWVaSURDWF9IbW05ZHFqQVpUN3BwT0tWcVVtMF9RVWVyc2Y4VWk1a185M092dXI4ajhyUFNVSFY5RVZ6V0xDY29sVFRFWkUzSVFoVWl5VE1CT1pTN0xaa05waDdJaDJNeUFDRkZaMTJBYmpZU1ZQemRYV0JNM1BIbGdSSTltT3FHUjJFYnljTFhkTGVtb20za0RNTnJuYVZ3TVVEdlc2dUk?oc=5)
 
@@ -47,6 +67,16 @@ This page combines the AI-predicted indications for Theophylline with the latest
 <span class="news-basis">Link: “sore throat” → predicted indication “pharyngitis” (L5)</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQS0drd1ktQTBpam0tUjlCbnFhbTN5NTNlZGR6eWVaSURDWF9IbW05ZHFqQVpUN3BwT0tWcVVtMF9RVWVyc2Y4VWk1a185M092dXI4ajhyUFNVSFY5RVZ6V0xDY29sVFRFWkUzSVFoVWl5VE1CT1pTN0xaa05waDdJaDJNeUFDRkZaMTJBYmpZU1ZQemRYV0JNM1BIbGdSSTltT3FHUjJFYnljTFhkTGVtb20za0RNTnJuYVZ3TVVEdlc2dUk?oc=5)
+
+---
+
+### [Man with asthma and bronchitis has trouble breathing, Union City GA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNUVRwTGFkYVotLS1tNWl4RVJMMXIyQ2pWLWMyRkczclBfVHBSRFlDYVNTRkdIeEJiU3doNklRXzVNaVBIYUZGYnhhTHlRU1QtdGRxTWF3NmlJOVJpTU0xNFNzM19Ra21lbVVYR3Q1Zm9TTkI4ZWdycnI0a1piVjBfOEVIZGxaX25IVkpqdnhDb3FhT1RvNWdveVZFb0tmNjRJMlBadDVVbUptanZIcGEzWnVRbXdxQm5YZEtwYTZVX2c4WlNKV2VVOA?oc=5)
+
+2026-12-28 <span class="news-indication-tag">asthma</span> <span class="news-indication-tag">bronchitis</span>
+
+<span class="news-basis">Link: “asthma” → original (approved) indication; “bronchitis” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNUVRwTGFkYVotLS1tNWl4RVJMMXIyQ2pWLWMyRkczclBfVHBSRFlDYVNTRkdIeEJiU3doNklRXzVNaVBIYUZGYnhhTHlRU1QtdGRxTWF3NmlJOVJpTU0xNFNzM19Ra21lbVVYR3Q1Zm9TTkI4ZWdycnI0a1piVjBfOEVIZGxaX25IVkpqdnhDb3FhT1RvNWdveVZFb0tmNjRJMlBadDVVbUptanZIcGEzWnVRbXdxQm5YZEtwYTZVX2c4WlNKV2VVOA?oc=5)
 
 ---
 
@@ -60,6 +90,16 @@ Source: [TradingView](https://news.google.com/rss/articles/CBMiiAJBVV95cUxPN2Q0e
 
 ---
 
+### [Jalen Hurts Out For Season Due To Blood Clots In Lungs | HQ NFL](https://news.google.com/rss/articles/CBMiuwZBVV95cUxPMi1ZMW9raW41Ml83elBHT05LTVpjTjBSLXZsRDVtMDVUdk1NaUNTbm1INk5vR3VrOWtrZlF5akpBTlVYeHh3NC1Ub2thRmV5dUcyNG11bzRZNjZBX0M5VlpVUXhpOUJzWUEtVF8yUjU3ZFRaQmNYOW9nSHFTZFNvOWYzZHRBeVNkN1lucGVpcHpuN3JsTURwdzJDM2s0d1RUd002QUNIZmdlQWFIWlMxT202d3REY05nakJndkl6N0xJSEtiZFBaVzkxYzMxby1pQlhUeEYxUFBlTXVrN25BNUhfR1FIeEFkc3RDSTlXU2pwUFNnenhqdVZjX0hITzV6RWlyc0VydjdMbDdIbEJWT0N4LVFOS3BMa2lCXzdBSmFQYU5MTmg0QmQ3WlNRaFh2T0ozdU1CUmxRbmtFWnlWS2V4dlo1MS1pVEpPaXk2dnVfMzBwX1FJbkFISkpXZF9wRlVDMUUwX2dCbUR1Z2NiUmR6R1lHQklrVjkyZjBHWXBJcGdnbk5BdjI0aUhqeDY4TDRySWJPY1dTZTFJTkxSVFgxWHB0TjcxcmdfRlRCaXd1OGotOW8xaktYTURCdEpUcXdpZjlXZVNjYWNPMmI1ZVB5ZWtmWjNfamlaYmYycF8wQUxFSkxsSEMzN2o3eEZYZy1jcWI2OENzaGpDQVliYnE3RDRHUklmRUtUZm9QXzhqWGozVXBmZkpnZlhObE13X1hTXzFiSzYwelg5Rm9wdW5xcVFOOUx6VzQxOW1hNkk5SUNzdDlZVEZUVjE2TG9Ea3pRM2c2ZlVqUUdBWGxoQXpyWm5tVWJ4aDJWNjJpcHVMcVhZT0xSNVRoTS1kMzU1Ny12NkhwR0xpWHpCMzBScUotdjNOTS12RHYwN0dseFhIcGxJY0pBTS1Da0pjVzJxQVdqRXY2R2FMVW1TQzlOVXozdF92NUlOdE94UWdjZXo1TWFELWZOcVk4cExabmJveFZ3Vm40V21fNGtSTG9WVkl3S0txYXg3UU9iRklkYmcyQlpNV0FIRzZVXy02XzN4RXJjb2s5Y0ZfX291ZjdfUktPTU9xTjljLXVhcTY4UVFIaHFySXk1TmNaVQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">blood clots</span>
+
+<span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
+
+Source: [247Sports](https://news.google.com/rss/articles/CBMiuwZBVV95cUxPMi1ZMW9raW41Ml83elBHT05LTVpjTjBSLXZsRDVtMDVUdk1NaUNTbm1INk5vR3VrOWtrZlF5akpBTlVYeHh3NC1Ub2thRmV5dUcyNG11bzRZNjZBX0M5VlpVUXhpOUJzWUEtVF8yUjU3ZFRaQmNYOW9nSHFTZFNvOWYzZHRBeVNkN1lucGVpcHpuN3JsTURwdzJDM2s0d1RUd002QUNIZmdlQWFIWlMxT202d3REY05nakJndkl6N0xJSEtiZFBaVzkxYzMxby1pQlhUeEYxUFBlTXVrN25BNUhfR1FIeEFkc3RDSTlXU2pwUFNnenhqdVZjX0hITzV6RWlyc0VydjdMbDdIbEJWT0N4LVFOS3BMa2lCXzdBSmFQYU5MTmg0QmQ3WlNRaFh2T0ozdU1CUmxRbmtFWnlWS2V4dlo1MS1pVEpPaXk2dnVfMzBwX1FJbkFISkpXZF9wRlVDMUUwX2dCbUR1Z2NiUmR6R1lHQklrVjkyZjBHWXBJcGdnbk5BdjI0aUhqeDY4TDRySWJPY1dTZTFJTkxSVFgxWHB0TjcxcmdfRlRCaXd1OGotOW8xaktYTURCdEpUcXdpZjlXZVNjYWNPMmI1ZVB5ZWtmWjNfamlaYmYycF8wQUxFSkxsSEMzN2o3eEZYZy1jcWI2OENzaGpDQVliYnE3RDRHUklmRUtUZm9QXzhqWGozVXBmZkpnZlhObE13X1hTXzFiSzYwelg5Rm9wdW5xcVFOOUx6VzQxOW1hNkk5SUNzdDlZVEZUVjE2TG9Ea3pRM2c2ZlVqUUdBWGxoQXpyWm5tVWJ4aDJWNjJpcHVMcVhZT0xSNVRoTS1kMzU1Ny12NkhwR0xpWHpCMzBScUotdjNOTS12RHYwN0dseFhIcGxJY0pBTS1Da0pjVzJxQVdqRXY2R2FMVW1TQzlOVXozdF92NUlOdE94UWdjZXo1TWFELWZOcVk4cExabmJveFZ3Vm40V21fNGtSTG9WVkl3S0txYXg3UU9iRklkYmcyQlpNV0FIRzZVXy02XzN4RXJjb2s5Y0ZfX291ZjdfUktPTU9xTjljLXVhcTY4UVFIaHFySXk1TmNaVQ?oc=5)
+
+---
+
 ### [Sore throat bothering you? 5 kitchen spices that may offer relief](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQV002eU5PSmUyU2ZfU2dLTEp3bklBMG9RSmNid29wRUsyNnNHRzBqaGhGcU10SkdMSjE1UDVXaXIyTF85ei1fVXNQVEVvcG5vVzNzYnZZMEpUZ0RjYlRfMGlPQm84VURjb2pPcXFYYzNLT2R1TGdZNW82TjlrbUEzcjN3bHR3ZzBmeG1uZHoyUExaOEN0Wm1Gb1ZxUVNYTXVscXhEZkZwVVcyZHV5b1JOMEZxRUhEZml6WWNpTnV3aFl6QUh5eXBVM9IByAFBVV95cUxQV002eU5PSmUyU2ZfU2dLTEp3bklBMG9RSmNid29wRUsyNnNHRzBqaGhGcU10SkdMSjE1UDVXaXIyTF85ei1fVXNQVEVvcG5vVzNzYnZZMEpUZ0RjYlRfMGlPQm84VURjb2pPcXFYYzNLT2R1TGdZNW82TjlrbUEzcjN3bHR3ZzBmeG1uZHoyUExaOEN0Wm1Gb1ZxUVNYTXVscXhEZkZwVVcyZHV5b1JOMEZxRUhEZml6WWNpTnV3aFl6QUh5eXBVMw?oc=5)
 
 2026-12-28 <span class="news-indication-tag">sore throat</span>
@@ -67,6 +107,26 @@ Source: [TradingView](https://news.google.com/rss/articles/CBMiiAJBVV95cUxPN2Q0e
 <span class="news-basis">Link: “sore throat” → predicted indication “pharyngitis” (L5)</span>
 
 Source: [IndulgExpress](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQV002eU5PSmUyU2ZfU2dLTEp3bklBMG9RSmNid29wRUsyNnNHRzBqaGhGcU10SkdMSjE1UDVXaXIyTF85ei1fVXNQVEVvcG5vVzNzYnZZMEpUZ0RjYlRfMGlPQm84VURjb2pPcXFYYzNLT2R1TGdZNW82TjlrbUEzcjN3bHR3ZzBmeG1uZHoyUExaOEN0Wm1Gb1ZxUVNYTXVscXhEZkZwVVcyZHV5b1JOMEZxRUhEZml6WWNpTnV3aFl6QUh5eXBVM9IByAFBVV95cUxQV002eU5PSmUyU2ZfU2dLTEp3bklBMG9RSmNid29wRUsyNnNHRzBqaGhGcU10SkdMSjE1UDVXaXIyTF85ei1fVXNQVEVvcG5vVzNzYnZZMEpUZ0RjYlRfMGlPQm84VURjb2pPcXFYYzNLT2R1TGdZNW82TjlrbUEzcjN3bHR3ZzBmeG1uZHoyUExaOEN0Wm1Gb1ZxUVNYTXVscXhEZkZwVVcyZHV5b1JOMEZxRUhEZml6WWNpTnV3aFl6QUh5eXBVMw?oc=5)
+
+---
+
+### [85-year-old woman with weakness and bronchitis symptoms, Gainesville FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxQbGpGNUpVb0FDckFITTZHMnhtanZkQk9jWlFxOEVOSmJ3TjlnOWtOYjJNOTJKd1RIOFhnX2c2NnotRVVfM2FxN1BGbnFLWkRQLURuOTRvWE4zcXZSajFZWXVKRmsydkRmYzNUNndjUzJINTJ4R2N4bkFQZ0NBZHQ0TENCdVRDcjRnMVdUd2s0dkQ2VHJOU0lMbThWS2lHaWQ1eTVySjRPbVI5ZnBjdXctNHZqY3ByT0hFT3R4cW45eV9ybFNzcXM3Y0s2RWQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">bronchitis</span>
+
+<span class="news-basis">Link: “bronchitis” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxQbGpGNUpVb0FDckFITTZHMnhtanZkQk9jWlFxOEVOSmJ3TjlnOWtOYjJNOTJKd1RIOFhnX2c2NnotRVVfM2FxN1BGbnFLWkRQLURuOTRvWE4zcXZSajFZWXVKRmsydkRmYzNUNndjUzJINTJ4R2N4bkFQZ0NBZHQ0TENCdVRDcjRnMVdUd2s0dkQ2VHJOU0lMbThWS2lHaWQ1eTVySjRPbVI5ZnBjdXctNHZqY3ByT0hFT3R4cW45eV9ybFNzcXM3Y0s2RWQ?oc=5)
+
+---
+
+### [Man with bronchitis has breathing difficulty in nursing center, Minoa NY - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi4AFBVV95cUxORHpzTWZ5c0gwdmZqMGhLamFvSk9ScWRXU0ppSUVtT1FvVk11bHNFZzR4akV5LWx4M0huYjY2TTFwSUVVVU9VNjFESlhBLUh6OW9DeDQyM1Nra29IUHE1ZlE2VkxYb2E1M0h4QkZCQmtYcUlKT2xIdzA0LW1vZFJhNTBjcVBtYjFSVVdEOXplSXM5bmlwRVU5RUdBbmFzRkM5QVJlUjNxR2JiQnp2cUIwV1ptSktjdlhmWmFqbEFORDdhYWFPVVdEeVFUYjhPUWFBMnlxYzhTa2JtUGNOWUlsMg?oc=5)
+
+2026-12-27 <span class="news-indication-tag">bronchitis</span>
+
+<span class="news-basis">Link: “bronchitis” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi4AFBVV95cUxORHpzTWZ5c0gwdmZqMGhLamFvSk9ScWRXU0ppSUVtT1FvVk11bHNFZzR4akV5LWx4M0huYjY2TTFwSUVVVU9VNjFESlhBLUh6OW9DeDQyM1Nra29IUHE1ZlE2VkxYb2E1M0h4QkZCQmtYcUlKT2xIdzA0LW1vZFJhNTBjcVBtYjFSVVdEOXplSXM5bmlwRVU5RUdBbmFzRkM5QVJlUjNxR2JiQnp2cUIwV1ptSktjdlhmWmFqbEFORDdhYWFPVVdEeVFUYjhPUWFBMnlxYzhTa2JtUGNOWUlsMg?oc=5)
 
 ---
 
@@ -477,16 +537,6 @@ Source: [Texas State University](https://news.google.com/rss/articles/CBMijAFBVV
 <span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
 
 Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9BMER5aG05c1luMUZHTjl6NnRsNzJVNGVtMjB0SXRyY2dhOXNHR1pVbDhxZzRDQi04MGt5b3lTR3oybHNtSnJxVmpMRHRnU25zcmY2VGpFaHhJMnJaVGFfSEdYT1c3N2NyOFc2RW9mTQ?oc=5)
-
----
-
-### [Scientists discover why colds can trigger severe asthma attacks - Kursiv Media](https://news.google.com/rss/articles/CBMisgFBVV95cUxQcDBzS0lNcE9sV2xfTGlBT2ViWUxSTk1mZXV3SWZoaDBfUElzMzVHTHFTc1Y4VEN5YmdDbWU3enV0d2xlRHRBTEVtYmRrczBRSno0LWFsOTRKOFc5ZzFYVXJzcWtxMUFSenhMQmhRMnItWGdfZHpJMkFlb0U1WHRna0hYWHhjUFpuc25hQTVsdkR1ZWFuUktLQTRWQVdyUjFROEQzVl9Yam1hc3lYZ29ZMjBB?oc=5)
-
-2026-11-30 <span class="news-indication-tag">asthma</span>
-
-<span class="news-basis">Link: “asthma” → original (approved) indication</span>
-
-Source: [Kursiv Media](https://news.google.com/rss/articles/CBMisgFBVV95cUxQcDBzS0lNcE9sV2xfTGlBT2ViWUxSTk1mZXV3SWZoaDBfUElzMzVHTHFTc1Y4VEN5YmdDbWU3enV0d2xlRHRBTEVtYmRrczBRSno0LWFsOTRKOFc5ZzFYVXJzcWtxMUFSenhMQmhRMnItWGdfZHpJMkFlb0U1WHRna0hYWHhjUFpuc25hQTVsdkR1ZWFuUktLQTRWQVdyUjFROEQzVl9Yam1hc3lYZ29ZMjBB?oc=5)
 
 ---
 

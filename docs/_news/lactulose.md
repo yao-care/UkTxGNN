@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lactulose. 8 predicted indications."
 permalink: /news/lactulose/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
 # Lactulose News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Lactulose?">
-<strong>Lactulose</strong> currently has <strong>47 news articles</strong>, with 8 predicted indications.
+<strong>Lactulose</strong> currently has <strong>49 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,27 @@ This page combines the AI-predicted indications for Lactulose with the latest he
 <p><a href="{{ '/drugs/lactulose/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (47)
+## Related News (49)
+
+### [What is bile duct cancer, the illness behind Nora Muchanic's death? Symptoms and why it's found late](https://news.google.com/rss/articles/CBMipwFBVV95cUxPWHpPVUk3RGJYVjFnZTVGOWxCbm9zdGh5VE4waUNSb21oengxaHcyR2hwcXZsNTllRC1HVThVV0hWTXpuVXU1Tk1vZDlZM2ZXMzc4US1fQWxEOWd6QXpZam9zNVItc3VuWHlJZ3p6V1M5ZUotRU9fa2p4ZXNjNUVXYlk2akFfZXNMSlRkX1ZKZTgwOG85VDVXdEdpLVI3bHJMekRlYnpFOA?oc=5)
+
+2026-12-29 <span class="news-indication-tag">bile duct cancer</span>
+
+<span class="news-basis">Link: “bile duct cancer” → predicted indication “bile duct neoplasm” (L5)</span>
+
+Source: [Nacionale](https://news.google.com/rss/articles/CBMipwFBVV95cUxPWHpPVUk3RGJYVjFnZTVGOWxCbm9zdGh5VE4waUNSb21oengxaHcyR2hwcXZsNTllRC1HVThVV0hWTXpuVXU1Tk1vZDlZM2ZXMzc4US1fQWxEOWd6QXpZam9zNVItc3VuWHlJZ3p6V1M5ZUotRU9fa2p4ZXNjNUVXYlk2akFfZXNMSlRkX1ZKZTgwOG85VDVXdEdpLVI3bHJMekRlYnpFOA?oc=5)
+
+---
+
+### [How did Nora Muchanic die? The ex-6abc reporter had bile duct cancer; visitation is January 2](https://news.google.com/rss/articles/CBMinwFBVV95cUxNOFk5WHlpa00yak5oYXlVUkx3YjNzMHlablNqUF9nTnk0UnNLcGZsZlFvRVB5TmFLTnRtMTF1c1dCTzR3TEZZeUdNd0tiSFBybU9mU1I1Sk1xaEo0YjlNZDdNRjdaM1JpV3Z5U0ZMaG5QN01jTDlQNVo5NjhNSWh6emtLZTlfOXNoakZSU3NCRzJJbXpBSXN2Z2hlSEQ5MlE?oc=5)
+
+2026-12-28 <span class="news-indication-tag">bile duct cancer</span>
+
+<span class="news-basis">Link: “bile duct cancer” → predicted indication “bile duct neoplasm” (L5)</span>
+
+Source: [Nacionale](https://news.google.com/rss/articles/CBMinwFBVV95cUxNOFk5WHlpa00yak5oYXlVUkx3YjNzMHlablNqUF9nTnk0UnNLcGZsZlFvRVB5TmFLTnRtMTF1c1dCTzR3TEZZeUdNd0tiSFBybU9mU1I1Sk1xaEo0YjlNZDdNRjdaM1JpV3Z5U0ZMaG5QN01jTDlQNVo5NjhNSWh6emtLZTlfOXNoakZSU3NCRzJJbXpBSXN2Z2hlSEQ5MlE?oc=5)
+
+---
 
 ### [Foods That Cause Kidney Stones: Avoid Spinach, Chocolate & Soda](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVW8tcEZLMEduYmkxenY5R1ZjQ3Q3OGNTMWJXeVh0VGZ3TklNemlGdlJQTFhSQW5VektVSGFkR09mV3lsbW41bW5LMVlHdVBFOGJQVTJJZTQ5bU1EQVhsUjMzN3Y2TDdMcHhLSGJEbEVmWWNnR18ybjA5dDhRLVJmLXY4S0M3eHVEVFJtTnhHMGpVVUdUcHFaREUwWGdFMzV1Q1NYaHF0bXVsZw?oc=5)
 

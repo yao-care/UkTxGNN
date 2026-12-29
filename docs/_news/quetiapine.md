@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Quetiapine. 10 predicted indications."
 permalink: /news/quetiapine/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-29
 ---
 
 # Quetiapine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Quetiapine?">
-<strong>Quetiapine</strong> currently has <strong>7 news articles</strong>, with 10 predicted indications.
+<strong>Quetiapine</strong> currently has <strong>10 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ This page combines the AI-predicted indications for Quetiapine with the latest h
 <p><a href="{{ '/drugs/quetiapine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (10)
+
+### [Welfare check for person with bipolar and schizophrenia, Toledo OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxPS2h3Q2xZdm1GTWlyMGNjRWQ4ZEZUYkI2bDZuWW5tbHNqNGFNOHkzYm5fZW9uTWtocFpTNHlHWXBickhxY3N6MXNjTjQ4ZkhwNVlXcGR2WnNtMmJNUm5SNk1WZzV6ME1ud09aMWtUR3ZBSWszaWlCSVRkemtjNkxfWG5Ca3ZhZDhBUVV6MDRYYnowY1NKM0o3QzRMSENpcldjOExUbWFrYWdXcWdNeGsyamFLS21jd1dLdkhvVDI0a0RvVnFwc1Z3?oc=5)
+
+2026-12-29 <span class="news-indication-tag">schizophrenia</span> <span class="news-indication-tag">bipolar</span>
+
+<span class="news-basis">Link: “bipolar” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxPS2h3Q2xZdm1GTWlyMGNjRWQ4ZEZUYkI2bDZuWW5tbHNqNGFNOHkzYm5fZW9uTWtocFpTNHlHWXBickhxY3N6MXNjTjQ4ZkhwNVlXcGR2WnNtMmJNUm5SNk1WZzV6ME1ud09aMWtUR3ZBSWszaWlCSVRkemtjNkxfWG5Ca3ZhZDhBUVV6MDRYYnowY1NKM0o3QzRMSENpcldjOExUbWFrYWdXcWdNeGsyamFLS21jd1dLdkhvVDI0a0RvVnFwc1Z3?oc=5)
+
+---
+
+### [Critical-care transport requested for teen with bipolar disorder, Concord NC - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPa1hHVFhneXZWZWJoR3JLN2lsQVVmT3dBcVVUMmxRRjlKdV9KZGlMdmZ6NHZGb2hKc1hIMnFYdVRYWmRMV21fNm56Um82TlhoeDdjdlZNSDdudHpCNW9RQWVaZi1hMi1WQVlRaVNra3FuVG5idGVmSUdKTFk3RVprM1dhSVZGUEVWWDhNOFFVVV9TYm9lVy1Ta0xjVFlZRk1yQVdXcFpTSFBBT1ItMVFSU3RQRGFTRWRZNEFIaTJFeGJLaTlyZ2VQWGQ4YVQtR2RnQWdXOA?oc=5)
+
+2026-12-29 <span class="news-indication-tag">bipolar disorder</span>
+
+<span class="news-basis">Link: “bipolar disorder” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPa1hHVFhneXZWZWJoR3JLN2lsQVVmT3dBcVVUMmxRRjlKdV9KZGlMdmZ6NHZGb2hKc1hIMnFYdVRYWmRMV21fNm56Um82TlhoeDdjdlZNSDdudHpCNW9RQWVaZi1hMi1WQVlRaVNra3FuVG5idGVmSUdKTFk3RVprM1dhSVZGUEVWWDhNOFFVVV9TYm9lVy1Ta0xjVFlZRk1yQVdXcFpTSFBBT1ItMVFSU3RQRGFTRWRZNEFIaTJFeGJLaTlyZ2VQWGQ4YVQtR2RnQWdXOA?oc=5)
+
+---
+
+### [Adult with bipolar disorder behaving abnormally near Seattle, Seattle WA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgFBVV95cUxOY1o2YkhTUEFRdHgxazZrMGp0MXV4ZGVQTjZGeEo3RlAtOXBrVWZLaEFKZm5BcVI4NWI5UlRxMVhaTGlLQWNQclByRHpSUENkTUNuS2ZvaDRYVFl5XzlBdEVNeDhyZ0JVRnMxakxRSmpPdXVlTzcwX1VldVU0cVpJWTd5UmFWZENUVEJIMC1HR19TaXl3eEVRaGV3RkdOUUNManI0WGtvZ0Myd3NIMXQ0ajM0U0ZsZHRYU1dkWUtWT05oby0wYmQ3UkRJMHlXQQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">bipolar disorder</span>
+
+<span class="news-basis">Link: “bipolar disorder” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgFBVV95cUxOY1o2YkhTUEFRdHgxazZrMGp0MXV4ZGVQTjZGeEo3RlAtOXBrVWZLaEFKZm5BcVI4NWI5UlRxMVhaTGlLQWNQclByRHpSUENkTUNuS2ZvaDRYVFl5XzlBdEVNeDhyZ0JVRnMxakxRSmpPdXVlTzcwX1VldVU0cVpJWTd5UmFWZENUVEJIMC1HR19TaXl3eEVRaGV3RkdOUUNManI0WGtvZ0Myd3NIMXQ0ajM0U0ZsZHRYU1dkWUtWT05oby0wYmQ3UkRJMHlXQQ?oc=5)
+
+---
 
 ### [The Bipolar Express: DSA Star Chevalier’s Humiliating Debut - Fox News](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBiT3BpaEpNMHR0Ukpnd21CNll5dDJIRDRPR0NOeUJPZU5GSnVHS0dEcXR1MzRUaWdWUlBFUzV6eDhsZ2xDaVFNUHM1OHdsamZrMEJKaEpB?oc=5)
 

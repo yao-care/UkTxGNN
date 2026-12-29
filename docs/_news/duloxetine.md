@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Duloxetine. 10 predicted indications."
 permalink: /news/duloxetine/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-29
 ---
 
 # Duloxetine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Duloxetine?">
-<strong>Duloxetine</strong> currently has <strong>11 news articles</strong>, with 10 predicted indications.
+<strong>Duloxetine</strong> currently has <strong>10 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Duloxetine with the latest h
 <p><a href="{{ '/drugs/duloxetine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (10)
 
 ### [️Crystal❤️overcoming obesity, OCD, agoraphobia 🤝❤️ you are kicking ass keep it up #SpreadTheLove #TooFunnyToScroll - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPZjBwT2lEbmllNWJfTUtEYTN1UEdDUzlCTFBjYUJQMFlDcTBlMG84UG1ROW1lZ2FSV1BQZnRUanhqYWg3dGgtRDg1RkhyMG9GRk02SUVSb3dYRzVCZ2tyNXpJV3hxYnFxbWZWX28xbVdId05LeEpPNVZzejUyU2FlMVBBcFFMYzA1TFVRNS1fZ24ydk90TWlqN1ZmVUtWU0VYMC1sQzg2R2RTOTBsRFRsbjRFUFJSdVB0eC1KQm9KcE1oVDN0eXBZRGRhdGZFNUprSEFFTWFMVmpsa09yNV9DZGxmNXUwMlY3LU4yZWlRTDdidklWOWlRTk9PRQ?oc=5)
 
@@ -141,16 +141,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxNM
 <span class="news-basis">Link: “agoraphobia” → predicted indication “agoraphobia” (L5)</span>
 
 Source: [Cinema Express](https://news.google.com/rss/articles/CBMivAFBVV95cUxOUEd2c1ZxX3R1bjd5czBmNHhFd25LTDJJNmZyTXMxU3AyeWNqSzA2WXJaZEJ2cGxXVTRBRWw5ZWxxOUJSeFZqU3ltYzh3bDhyVGl4bzFPV2VjTnRuNGlMbURwY1d3bjlmSm5tTl9hNi0yT3BLX21LVmZabHVrV0VNeDFYMmNpLW4tamVpRHN2T19LajZ0djBFNG1PWWtvTlQ4VUpkTk5hVkNxZ3JjbWFJTTZnTmVEVUI2R3h4ctIBygFBVV95cUxQeTZkbUVuRnNCZ2pvQk0yM19hUTZqS1Q5R2h0eEVhR0lWRURPLTk3X3BuYXo2ZGJKc283eTJlY0pwRHJKUkR3Vk1IRm5aNTJEemRQaTd3OFpPcmliQnN3N0trb2hwSkJCZUxBNTY0TEl5VU5jaUI4d24zS0NqYmRwMi1pQWR5YmVSNGRLNDNjOGs5S0ZmdnpzR09WMElUakVWUlpFYUdLQXZSQlRneFBCT3pMUzcySVktWDN2M01MUkEzWVpwWkJubEhn?oc=5)
-
----
-
-### [Alien: Isolation 2 goes outside: from claustrophobia to agoraphobia](https://news.google.com/rss/articles/CBMisgFBVV95cUxOUXZOVTRMX0hXal9XRllKY3NUUTBPVVBJQ1RManNacFdDLXRyb2dUc2ZqbldFNm9QYUNsRlRTQ3lRNUtVSnpOdFNsZjdqeUJ2VFBxeTJnNVFLaEMycjJOR1ZwTFVFcVVUUVBYYW9EQmJQSXBnVENaSWk2cWJMX2Q3T0JieGFmdUV1OGo3dnhwYUc4Q3VzaGp0UGh4RFB6TmR4al85UUFCTmFwUlhTcXhfeDdB?oc=5)
-
-2026-11-29 <span class="news-indication-tag">agoraphobia</span>
-
-<span class="news-basis">Link: “agoraphobia” → predicted indication “agoraphobia” (L5)</span>
-
-Source: [GamesHub](https://news.google.com/rss/articles/CBMisgFBVV95cUxOUXZOVTRMX0hXal9XRllKY3NUUTBPVVBJQ1RManNacFdDLXRyb2dUc2ZqbldFNm9QYUNsRlRTQ3lRNUtVSnpOdFNsZjdqeUJ2VFBxeTJnNVFLaEMycjJOR1ZwTFVFcVVUUVBYYW9EQmJQSXBnVENaSWk2cWJMX2Q3T0JieGFmdUV1OGo3dnhwYUc4Q3VzaGp0UGh4RFB6TmR4al85UUFCTmFwUlhTcXhfeDdB?oc=5)
 
 ---
 

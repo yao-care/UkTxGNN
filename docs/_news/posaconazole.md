@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Posaconazole. 1 predicted indications."
 permalink: /news/posaconazole/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Posaconazole News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Posaconazole?">
-<strong>Posaconazole</strong> currently has <strong>9 news articles</strong>, with 1 predicted indications.
+<strong>Posaconazole</strong> currently has <strong>16 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,47 @@ This page combines the AI-predicted indications for Posaconazole with the latest
 <p><a href="{{ '/drugs/posaconazole/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (16)
+
+### [Candida Joan Gentili Obituary (2026) - Hamilton, NJ - Brenna-Cellini Funeral Homes - Hamilton - Legacy | Obituary](https://news.google.com/rss/articles/CBMihAFBVV95cUxOMW1KUDBESktiOG5LOU5PcUU4SnNac1F4RGZPb0JYTkcwZ2xVWHZxT0JQemVzYk1sYV8wOGpIQ1o4Rjlfb0dvTDZZZGJjQURFUm5QNWJSR0FFNGtuX1M5UEVhbXB0eFhjT2lMaHU5QkVEdG0ydTZkQTBnMUZ6S1prckY3VTU?oc=5)
+
+2026-12-28 <span class="news-indication-tag">candida</span>
+
+<span class="news-basis">Link: “candida” → original (approved) indication</span>
+
+Source: [Legacy | Obituary](https://news.google.com/rss/articles/CBMihAFBVV95cUxOMW1KUDBESktiOG5LOU5PcUU4SnNac1F4RGZPb0JYTkcwZ2xVWHZxT0JQemVzYk1sYV8wOGpIQ1o4Rjlfb0dvTDZZZGJjQURFUm5QNWJSR0FFNGtuX1M5UEVhbXB0eFhjT2lMaHU5QkVEdG0ydTZkQTBnMUZ6S1prckY3VTU?oc=5)
+
+---
+
+### [Candida Gilmete Obituary (1936-2026) | Howell, NJ](https://news.google.com/rss/articles/CBMifkFVX3lxTE5raHJsWUpFT3M4TjFhRzJ2UWpWd1ZsLWdUdktiMVlhUmRGOVRXaENESEQwNDVVNEhkUVNReEdiTTRfRXU1SGxNenRoU0JOd1lFbUQwUXZfOFFuTmtuM1diVWF6cW1ad1dDRTNfNG9rSTNKWUMwVFQwNFFFUk5LUQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">candida</span>
+
+<span class="news-basis">Link: “candida” → original (approved) indication</span>
+
+Source: [Echovita](https://news.google.com/rss/articles/CBMifkFVX3lxTE5raHJsWUpFT3M4TjFhRzJ2UWpWd1ZsLWdUdktiMVlhUmRGOVRXaENESEQwNDVVNEhkUVNReEdiTTRfRXU1SGxNenRoU0JOd1lFbUQwUXZfOFFuTmtuM1diVWF6cW1ad1dDRTNfNG9rSTNKWUMwVFQwNFFFUk5LUQ?oc=5)
+
+---
+
+### [Obituary for Candida Gilmete - Riotto Funeral Home & Cremation Company](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5XMi1ObHVxa3NOLU5kN0tVOF9pX1JKa2k0d1daRktxVHI4X095ay1WSDZNaHlKYk5waW02ajE1WmhKU0ozbmtNaW5yTFNxYWFOU0FOTmRHakNTc0RxV0E?oc=5)
+
+2026-12-28 <span class="news-indication-tag">candida</span>
+
+<span class="news-basis">Link: “candida” → original (approved) indication</span>
+
+Source: [Riotto Funeral Home & Cremation Company](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5XMi1ObHVxa3NOLU5kN0tVOF9pX1JKa2k0d1daRktxVHI4X095ay1WSDZNaHlKYk5waW02ajE1WmhKU0ozbmtNaW5yTFNxYWFOU0FOTmRHakNTc0RxV0E?oc=5)
+
+---
+
+### [Short Antifungal Use Tied to Lower Candida Susceptibility](https://news.google.com/rss/articles/CBMiqAFBVV95cUxONHNxNDhVZF9kSWw1enVxMGowczJvelVGc0wtWDRYaFdPSy1HODgtbnlXWHFRYUdESkh6MVJ4ZF9pVDRyXy1qR0RKM2p3MjQyNG5qVFM5cld6enp3Z1BmNE9uQVZCSjh1V05zR3FSSGtSbEVueFl2VDR1T0R3dC0tTnlwX1NLdUNZQVlkNm9jQ0drYWZ6b2xpSVVEQVc2c1JYOUYwWmZvdFk?oc=5)
+
+2026-12-28 <span class="news-indication-tag">candida</span>
+
+<span class="news-basis">Link: “candida” → original (approved) indication</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMiqAFBVV95cUxONHNxNDhVZF9kSWw1enVxMGowczJvelVGc0wtWDRYaFdPSy1HODgtbnlXWHFRYUdESkh6MVJ4ZF9pVDRyXy1qR0RKM2p3MjQyNG5qVFM5cld6enp3Z1BmNE9uQVZCSjh1V05zR3FSSGtSbEVueFl2VDR1T0R3dC0tTnlwX1NLdUNZQVlkNm9jQ0drYWZ6b2xpSVVEQVc2c1JYOUYwWmZvdFk?oc=5)
+
+---
 
 ### [H-E-B Updates Product Listing for 1200 mg Miconazole Nitrate Yeast Infection Treatment](https://news.google.com/rss/articles/CBMitAFBVV95cUxPT0Nob3V2UmM3RERsWDk5X25kbS1nZlNQc0c2WUNLU1lUZFZGVlhDT1VJZUdRS3FYQ2lRd18tYjFxVlRvLXFTUWozcE55TjRjY3hjeDZHM1haMDRkRVllQzVwdVBhamptOHlYOTVFVjZPX1l1emNVT3hPU0pBSk9NTTRoaU9laXUyai0yZUZiMWttSmwtNXRtNWxCc1FuaGtSYmlvaWhLV0lpWFNhY2dITTFyN3Y?oc=5)
 
@@ -45,6 +85,26 @@ Source: [GeneOnline](https://news.google.com/rss/articles/CBMitAFBVV95cUxPT0Nob3
 
 ---
 
+### [Trees Pegognaga IV (2021) by Candida Höfer - For Sale](https://news.google.com/rss/articles/CBMib0FVX3lxTE5KVlJuX0N4X2NLNHNfTTJDWEt5Vmp1bEE2R2REVmJHUEZsZUdYb3lwb3dvTjJlMjFPckhWeXVZa2l4REN4aTVWT1YyRkhOWXVWVjRiaGxIUE1FY0hQcHRPZkVzSmVsZ1YyOGw4RlhESQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">candida</span>
+
+<span class="news-basis">Link: “candida” → original (approved) indication</span>
+
+Source: [Artsy](https://news.google.com/rss/articles/CBMib0FVX3lxTE5KVlJuX0N4X2NLNHNfTTJDWEt5Vmp1bEE2R2REVmJHUEZsZUdYb3lwb3dvTjJlMjFPckhWeXVZa2l4REN4aTVWT1YyRkhOWXVWVjRiaGxIUE1FY0hQcHRPZkVzSmVsZ1YyOGw4RlhESQ?oc=5)
+
+---
+
+### [SHEA Consensus Statement on Preventing Pediatric Candida auris Infections - Infectious Disease Special Edition](https://news.google.com/rss/articles/CBMiywFBVV95cUxOSnlvNzZVaDB1b3Zib1VNVjllTlhVR3Baa2ZSY0VzWkN6Z1JtZXh0LUxsM3pPMlZkLXp1UURWekdzWm41QTBpenVtMnVHZUhkVlEySWFSMy04U0E5d0VhZGtiblBnOXRmSW9say1iZDJJaWVqaDh0Y0ZFOUU5SmFtVWNXeG1nUUF6RWJIRWZZX3dBWFRVVy1GRVE3aUdrR1h4VVg5Y3JERlFqN3hGeXVXTlROQkNvUUZHYjlDRGU2TGVieWRLd2pRVjBHTQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">candida</span>
+
+<span class="news-basis">Link: “candida” → original (approved) indication</span>
+
+Source: [Infectious Disease Special Edition](https://news.google.com/rss/articles/CBMiywFBVV95cUxOSnlvNzZVaDB1b3Zib1VNVjllTlhVR3Baa2ZSY0VzWkN6Z1JtZXh0LUxsM3pPMlZkLXp1UURWekdzWm41QTBpenVtMnVHZUhkVlEySWFSMy04U0E5d0VhZGtiblBnOXRmSW9say1iZDJJaWVqaDh0Y0ZFOUU5SmFtVWNXeG1nUUF6RWJIRWZZX3dBWFRVVy1GRVE3aUdrR1h4VVg5Y3JERlFqN3hGeXVXTlROQkNvUUZHYjlDRGU2TGVieWRLd2pRVjBHTQ?oc=5)
+
+---
+
 ### [Good Syndrome Diagnosed Following Probable Pneumocystis Pneumonia Two Years After Thymectomy During Maintenance Prednisolone Therapy for Pure Red Cell Aplasia: A Case Report](https://news.google.com/rss/articles/CBMitgJBVV95cUxNX0JOY04zaGw0eGZpeWxtcUV2RV9UNTFZazZtdnlGU3doLUIxN3Z5WElXcDN4TVJiS2xrZGg1c0wzSGVkQXV5T0hPUE1Dd2MzdlhRWWFLY1p5VFRNODNEbUpQT1JvcjEyd3ZtWWM4OFJnN3FKWV96VFczSTBCdkJKMExPZ1paX19TN3pGdEFRZmhWUWlIaUhGQjBDdEtZblBfa2JQa0xyaDZEb21jN2pNTzdEOWU4YjRlX09fUWxaal9XUVB1NUtHSDdBQzhqai1kM1QwYXlVRE4xeDRtTnFjVmpyU3VLQ0g5bWVoellJY0dMcV9ZWndIZ0RMa2tVNUt6ZnJxLWJreUJrVTJnR2pFc1hGeFhyRHdHUWlaTV9oUGhqcHdLMFpGYzd2ODhWdnp0NUI0YUJB?oc=5)
 
 2026-12-23 <span class="news-drug-tag">Prednisolone</span> <span class="news-indication-tag">pneumonia</span> <span class="news-indication-tag">pneumocystis pneumonia</span>
@@ -52,6 +112,16 @@ Source: [GeneOnline](https://news.google.com/rss/articles/CBMitAFBVV95cUxPT0Nob3
 <span class="news-basis">Link: “pneumocystis pneumonia” → predicted indication “pneumocystosis” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMitgJBVV95cUxNX0JOY04zaGw0eGZpeWxtcUV2RV9UNTFZazZtdnlGU3doLUIxN3Z5WElXcDN4TVJiS2xrZGg1c0wzSGVkQXV5T0hPUE1Dd2MzdlhRWWFLY1p5VFRNODNEbUpQT1JvcjEyd3ZtWWM4OFJnN3FKWV96VFczSTBCdkJKMExPZ1paX19TN3pGdEFRZmhWUWlIaUhGQjBDdEtZblBfa2JQa0xyaDZEb21jN2pNTzdEOWU4YjRlX09fUWxaal9XUVB1NUtHSDdBQzhqai1kM1QwYXlVRE4xeDRtTnFjVmpyU3VLQ0g5bWVoellJY0dMcV9ZWndIZ0RMa2tVNUt6ZnJxLWJreUJrVTJnR2pFc1hGeFhyRHdHUWlaTV9oUGhqcHdLMFpGYzd2ODhWdnp0NUI0YUJB?oc=5)
+
+---
+
+### [Men with candidiasis contract it from a woman carrier – Akua Oduraa Nuamah](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQa2xfTEdOMjF1VGtKVGhueEs2RTVCTkNPV2QzWm91NmdkVHo4SDhFZDI5SmVVZU9yVDk4dGduVnNLa3lGYlVYVjd4Y3BsdmNkR0oyVjk0cWV3MF92S0VwbTM4Rm9ScnhuMEh2T2ZReVBENVR1c0dFOXlCWnd1WWVuanh2UUNHU3h2UWhRamdZSXBaR2lQQ3ZqNkU5VFRnMkd5Z0dtaV8tMnJJZU9tR0l6dEMzcGxHWHlwVWJFV1dMRHN5MzhGSU1WRElnSlJsZlF6ZW1CakRsZWRmQQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">candidiasis</span>
+
+<span class="news-basis">Link: “candidiasis” → original (approved) indication</span>
+
+Source: [GhanaWeb](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQa2xfTEdOMjF1VGtKVGhueEs2RTVCTkNPV2QzWm91NmdkVHo4SDhFZDI5SmVVZU9yVDk4dGduVnNLa3lGYlVYVjd4Y3BsdmNkR0oyVjk0cWV3MF92S0VwbTM4Rm9ScnhuMEh2T2ZReVBENVR1c0dFOXlCWnd1WWVuanh2UUNHU3h2UWhRamdZSXBaR2lQQ3ZqNkU5VFRnMkd5Z0dtaV8tMnJJZU9tR0l6dEMzcGxHWHlwVWJFV1dMRHN5MzhGSU1WRElnSlJsZlF6ZW1CakRsZWRmQQ?oc=5)
 
 ---
 

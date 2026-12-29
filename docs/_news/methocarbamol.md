@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Methocarbamol. 10 predicted indications."
 permalink: /news/methocarbamol/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-29
 ---
 
 # Methocarbamol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Methocarbamol?">
-<strong>Methocarbamol</strong> currently has <strong>45 news articles</strong>, with 10 predicted indications.
+<strong>Methocarbamol</strong> currently has <strong>44 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Methocarbamol with the lates
 <li>cauda equina syndrome</li>
 <li class="indication-matched">irritable bowel syndrome<span class="indication-tag">📰 irritable bowel syndrome</span></li>
 <li>panuveitis (disease)</li>
-<li class="indication-matched">anaphylaxis<span class="indication-tag">📰 anaphylactic shock</span></li>
+<li class="indication-matched">anaphylaxis<span class="indication-tag">📰 anaphylaxis</span></li>
 <li>iris disease</li>
 <li class="indication-matched">uveitis<span class="indication-tag">📰 uveitis</span></li>
 <li class="indication-matched">ventricular tachycardia<span class="indication-tag">📰 ventricular tachycardia</span></li>
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Methocarbamol with the lates
 <p><a href="{{ '/drugs/methocarbamol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (45)
+## Related News (44)
 
 ### [Person suffers anaphylactic shock near Carver Blvd, Toledo OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZlJsZEJndmkyV2pmbWo1SDBHTDhfUV9RQkhtWWpRVHhvaldrR1F2V0VjTGhtRTFUc2s5bDBMRWRfT3hnMXdzbzVQS2pNSW9oVnFIdHJsSlNHTWc1ay1yVXMydHhNZ2daYmNRY1ZGamxpRlZjWjlraTFfcFp3NWpiaDE1TTFaWWxOamEtQzZQcWpDblZSUlBWSWZFRnc2bUgzYTNra2NJNjFIdktLY0ZqS0pFSmY2dUdpSWJSODB0WGc?oc=5)
 
@@ -481,16 +481,6 @@ Source: [EMJ](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcXpKWmk5Z09FR
 <span class="news-basis">Link: “uveitis” → predicted indication “uveitis” (L5)</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMimgFBVV95cUxPZDNGc01uZjVuNkNPZWhnXy1jekpuTV83djZ5QjJyQmF6MUZmRUNRQ1N2S1kyQTd5OXo2d2FxSkZ4emk0a1FqeWluOGk1SDZVQjlTZnQtbmZibVc1VjhiSHdBa2tHQ3o2Y0JpLXN5SDdGTkpmSEdtMHJIQXRiNWJ5UWVWd3cyc245eG5Tcks4WnBBZ2M5bVlwRmd3?oc=5)
-
----
-
-### [Fatal Anaphylactic Shock After Pizza: The Case of Michelle Valentino - Il Mattino](https://news.google.com/rss/articles/CBMirAFBVV95cUxQUldSeDlQYVVvNFJkV1k4Q0syWUliSHRFbnBMMUI2LXlrMWpSQWp6MV8yRUJmQmtGdHVsOGRBMjZMdDZhV01fRjZZT1d5czFESnRJZjM3TEQtbUxRMHk0a2ZuTW9lSnRkYWRKVE1vN3N6VmxhZXRYOFd5SEdDT083d0RuX0p6d242dXpydW1JcVgyU205Ti00dE9SM19fUnZrSTFWNDBjLWI0bXFP0gGyAUFVX3lxTE5HaVlEVmpSOW01MlozMFpfM19GRGlHMDZESjl4Uk15bVBlWDZ4QThXR0tMQnMyeWt3ckpYeGpLODYwMnh5TGRnV3pRRTJ0cE1PclZILTl3eG1NRnlfdFplUjB5WUMyS09pTkl6Z3ZmRnk4VHk4NVVxU1dPX3FBN1hBbjBCcDV5RjA1elY1d3pzaVhtalpERGRvd2xkSlpHd1BkelowVXlnRHBkUndaZ2NFSmc?oc=5)
-
-2026-11-29 <span class="news-indication-tag">anaphylactic shock</span>
-
-<span class="news-basis">Link: “anaphylactic shock” → predicted indication “anaphylaxis” (L5)</span>
-
-Source: [Il Mattino](https://news.google.com/rss/articles/CBMirAFBVV95cUxQUldSeDlQYVVvNFJkV1k4Q0syWUliSHRFbnBMMUI2LXlrMWpSQWp6MV8yRUJmQmtGdHVsOGRBMjZMdDZhV01fRjZZT1d5czFESnRJZjM3TEQtbUxRMHk0a2ZuTW9lSnRkYWRKVE1vN3N6VmxhZXRYOFd5SEdDT083d0RuX0p6d242dXpydW1JcVgyU205Ti00dE9SM19fUnZrSTFWNDBjLWI0bXFP0gGyAUFVX3lxTE5HaVlEVmpSOW01MlozMFpfM19GRGlHMDZESjl4Uk15bVBlWDZ4QThXR0tMQnMyeWt3ckpYeGpLODYwMnh5TGRnV3pRRTJ0cE1PclZILTl3eG1NRnlfdFplUjB5WUMyS09pTkl6Z3ZmRnk4VHk4NVVxU1dPX3FBN1hBbjBCcDV5RjA1elY1d3pzaVhtalpERGRvd2xkSlpHd1BkelowVXlnRHBkUndaZ2NFSmc?oc=5)
 
 ---
 

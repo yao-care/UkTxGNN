@@ -32,11 +32,43 @@ This page brings together the latest health news about “stroke” and lists th
 
 ## Related News (50)
 
+### [Lab Study Suggests Erythritol May Disrupt Brain Blood Vessel Defenses Against Stroke](https://news.google.com/rss/articles/CBMisAFBVV95cUxQU1BXMlExRU1zS213V0RPUHhsaDc4cFFUZVY4bnhBTzk3Smd2SEtuanJBUVp6VEY0X0RIYklBTGVnbWlXYlJybG5CTjlaRVBhclJDV2MyWTlUOE9pWjVKZmtUaEI2dUNfamdBZTEzSVNHa3JfZGlPTmhFdjdqRy1IX3NRSjRVT09HY3huaEk0YU5EY3YzTERXUXc3T1ZJMG1pMzNET0c5V3VRYzZFWE44MA?oc=5)
+
+2026-12-29
+
+Source: [SSBCrack](https://news.google.com/rss/articles/CBMisAFBVV95cUxQU1BXMlExRU1zS213V0RPUHhsaDc4cFFUZVY4bnhBTzk3Smd2SEtuanJBUVp6VEY0X0RIYklBTGVnbWlXYlJybG5CTjlaRVBhclJDV2MyWTlUOE9pWjVKZmtUaEI2dUNfamdBZTEzSVNHa3JfZGlPTmhFdjdqRy1IX3NRSjRVT09HY3huaEk0YU5EY3YzTERXUXc3T1ZJMG1pMzNET0c5V3VRYzZFWE44MA?oc=5)
+
+---
+
+### [Popular sugar substitute linked to brain cell damage and increased stroke risk - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE5YV2ZYMlQyU3hoYjJQdTNsUE9HWUhaU09RTS1LNEh3ZHNGOVBkVC1NNTJvcENtSDE5ZTZOMXJ4YkJrX2ZpbEJrWUpHcUJZM2dYMC1KT1ZjblRSM0JQSlRNS1JtWFFmd290Q2FDTlYzVQ?oc=5)
+
+2026-12-29
+
+Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE5YV2ZYMlQyU3hoYjJQdTNsUE9HWUhaU09RTS1LNEh3ZHNGOVBkVC1NNTJvcENtSDE5ZTZOMXJ4YkJrX2ZpbEJrWUpHcUJZM2dYMC1KT1ZjblRSM0JQSlRNS1JtWFFmd290Q2FDTlYzVQ?oc=5)
+
+---
+
+### [After a Brainstem Stroke at 27, Beth Murphy Lost More Than 70 Kilograms in Two Years](https://news.google.com/rss/articles/CBMiigFBVV95cUxQMFpiVHhsam9hOEFxSW1Gem4zeTlXelhnZVN0MXdzNFNYX1JsUm5YdFBVa3V1Q1NScmxNeXowUEtLLWNfN0dlU3ZXR0RTUHcybmtVa0dlX0FtYmxlZnBPeGhjcUFrY0pFTmZOV2tQX0M3T0I3dFdIQ2k5XzhhQjNPVUQ1WWotaTJWSnc?oc=5)
+
+2026-12-29
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxQMFpiVHhsam9hOEFxSW1Gem4zeTlXelhnZVN0MXdzNFNYX1JsUm5YdFBVa3V1Q1NScmxNeXowUEtLLWNfN0dlU3ZXR0RTUHcybmtVa0dlX0FtYmxlZnBPeGhjcUFrY0pFTmZOV2tQX0M3T0I3dFdIQ2k5XzhhQjNPVUQ1WWotaTJWSnc?oc=5)
+
+---
+
 ### [The Killers’ Dave Keuning to Undergo Heart Surgery After Surviving Stroke - Rolling Stone](https://news.google.com/rss/articles/CBMirgFBVV95cUxQQkJRZkhYa1lNRVVTaXNtbEhfM3FUVmxoam15aGNtTVZoM3lQTXd3eWtqdlJGTlREbldBMkt3dTVTZXliWG8yeVF4N09zWVFUTWlJSjdCcWh3TUQ0TzR4S1ZGc1dSeHg5WndYc3FUdFVjTnVnbFVPaGU4eTJvYS1JSjB3dWRHUFF4SHUzaVB2T3pzUE5uZG5hU3k1ZFd1Vk16STBqRmc1NHRyWVFIS1E?oc=5)
 
 2026-12-28
 
 Source: [Rolling Stone](https://news.google.com/rss/articles/CBMirgFBVV95cUxQQkJRZkhYa1lNRVVTaXNtbEhfM3FUVmxoam15aGNtTVZoM3lQTXd3eWtqdlJGTlREbldBMkt3dTVTZXliWG8yeVF4N09zWVFUTWlJSjdCcWh3TUQ0TzR4S1ZGc1dSeHg5WndYc3FUdFVjTnVnbFVPaGU4eTJvYS1JSjB3dWRHUFF4SHUzaVB2T3pzUE5uZG5hU3k1ZFd1Vk16STBqRmc1NHRyWVFIS1E?oc=5)
+
+---
+
+### [One Diabetes Drug Seems to Also Protect Against Heart Attack And Stroke. Here's Why. - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMib0FVX3lxTE15RlZEal9yUG83YTNzN2ZOSTN3b0w4amktanQxN1lQT3lrYzlHeWxZb0g1ZVZzMXMxY2pVd3VjSF8zZkhVNWp4bWhuNDAwNHhDbk5oTnZEdkpiNkhxaXN6RFFUc0o2QXJza3I0YWFDMA?oc=5)
+
+2026-12-28
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMib0FVX3lxTE15RlZEal9yUG83YTNzN2ZOSTN3b0w4amktanQxN1lQT3lrYzlHeWxZb0g1ZVZzMXMxY2pVd3VjSF8zZkhVNWp4bWhuNDAwNHhDbk5oTnZEdkpiNkhxaXN6RFFUc0o2QXJza3I0YWFDMA?oc=5)
 
 ---
 
@@ -80,11 +112,29 @@ Source: [NeurologyLive](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTHV
 
 ---
 
+### [Malacañang denied rumors that President Marcos has suffered a stroke and maintained that he remains in good condition. https://tinyurl.com/4txtuknp | via ONE News](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNSXVKa2w3cG5EV1c5VmpyVnBDejJsU2ttRV9lV1lwbDNtTjMyVXJPM1JDVWpWRzZyYmU1UmVfYUg2WDZSa1lVTDNYNEZ3bzFWNjJ5ZHN1ZE0wOElHV0I5RjRnWTIwR0Z2ckw4UzJWQVFrSGtIaXJBZ1puMnpNcXF5RXVlUzg2RXEwa2JYeHpMQ2VCaVg5WWFlRzF4RmxWZ1hFRjAtXzl6dkwtRFhseXVYeTNlMnltSnVIVHVLV2FIRlI0ZkRGaXVTUGNzU1BZS01VdVA2X25mRE5IWGNMMm1yRUlsNmE?oc=5)
+
+2026-12-27
+
+Source: [Facebook](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNSXVKa2w3cG5EV1c5VmpyVnBDejJsU2ttRV9lV1lwbDNtTjMyVXJPM1JDVWpWRzZyYmU1UmVfYUg2WDZSa1lVTDNYNEZ3bzFWNjJ5ZHN1ZE0wOElHV0I5RjRnWTIwR0Z2ckw4UzJWQVFrSGtIaXJBZ1puMnpNcXF5RXVlUzg2RXEwa2JYeHpMQ2VCaVg5WWFlRzF4RmxWZ1hFRjAtXzl6dkwtRFhseXVYeTNlMnltSnVIVHVLV2FIRlI0ZkRGaXVTUGNzU1BZS01VdVA2X25mRE5IWGNMMm1yRUlsNmE?oc=5)
+
+---
+
 ### [India records over 12 lakh new stroke cases annually; winter cold adds to health risks](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTmd2blgxVTBaMEgyYUh0Z3FQVlNaNnRsSHJuNl9ucDRHekJPZTJLV1ZUbUI1S2RVQmp2cVRTaXZ5QnRQOGVINzVBWE1GY3hzMkxOa0NOM1JyZWRfdUZpYlYxU1k3SktUaDEwTGZhbFFHSE5ubzBEclpaN215eTRIYmpmQVZnVGRXWjVkRldteUx0REVDNjFZOFlSR3pUSFRVdUw4bGZtbDYwVjZ3U2Vma3RNcjJXRmNNU08tWEptdkxONGVQSDFlM2ltRG1wVVZncXRR0gHYAUFVX3lxTFBVaFNmeXpVTzRvdWwwbW9rbWg4WWVDc0xRcGdEbHpZTmt0cnVzQkg5YWxIV0xORGNBNTlGMDd5VzNsQW4walFKbkhxV1lDWks0WTJiV0NNeVhoOENmR3RMWXFQbmEtNWpicXVDY2Q5cDhiZ2EwcGMzTGZvR3lGQ3dLemxfeEM4QnlKSU1LVUFWaFpGcFU2SE1WT0dhWUtYYXZ0T216bGZaMjFXM3VlTVhQSzJOQjZNaU9McUpVVloybGE4RVhuVlRHUkh6QVkxUFloLVhqVEhhZQ?oc=5)
 
 2026-12-27
 
 Source: [Firstpost](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTmd2blgxVTBaMEgyYUh0Z3FQVlNaNnRsSHJuNl9ucDRHekJPZTJLV1ZUbUI1S2RVQmp2cVRTaXZ5QnRQOGVINzVBWE1GY3hzMkxOa0NOM1JyZWRfdUZpYlYxU1k3SktUaDEwTGZhbFFHSE5ubzBEclpaN215eTRIYmpmQVZnVGRXWjVkRldteUx0REVDNjFZOFlSR3pUSFRVdUw4bGZtbDYwVjZ3U2Vma3RNcjJXRmNNU08tWEptdkxONGVQSDFlM2ltRG1wVVZncXRR0gHYAUFVX3lxTFBVaFNmeXpVTzRvdWwwbW9rbWg4WWVDc0xRcGdEbHpZTmt0cnVzQkg5YWxIV0xORGNBNTlGMDd5VzNsQW4walFKbkhxV1lDWks0WTJiV0NNeVhoOENmR3RMWXFQbmEtNWpicXVDY2Q5cDhiZ2EwcGMzTGZvR3lGQ3dLemxfeEM4QnlKSU1LVUFWaFpGcFU2SE1WT0dhWUtYYXZ0T216bGZaMjFXM3VlTVhQSzJOQjZNaU9McUpVVloybGE4RVhuVlRHUkh6QVkxUFloLVhqVEhhZQ?oc=5)
+
+---
+
+### [Palace Press Officer Undersecretary Claire Castro on Sunday denied reports that President Ferdinand “Bongbong” Marcos Jr. had suffered a stroke, urging the public to scrutinize the sources of such claims.
+
+READ: https://www.gmanetwork.com/news/topstories/nation/1013841/palace-marcos-had-slight-fever-not-stroke/story](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSEVKYjF4OXZFbTc4N0dDVzMyM3NIR2xENXMzYUlmLURNU3E2NnNhUm8tbUJCYjZ4elM3RldBUUpLTWVOdUs2ZmZjQ011X2UzTlUteW9mN0ZNbEtic2w0bHdlQTBrbDBVa0dsZUdwTDh4XzlnTndrYlE0dzZMXzB6bXNFSm8tc1dHS3FWdVpsdGtpTHpMMFVnMEtxQWladUY3dkp2VnY5TnlWbWxydGtnRm5NZFdKMG1oV1lFSWdxaEg3dnZ2cmljVlRBcUIzQUJmbzlldg?oc=5)
+
+2026-12-27
+
+Source: [Facebook](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSEVKYjF4OXZFbTc4N0dDVzMyM3NIR2xENXMzYUlmLURNU3E2NnNhUm8tbUJCYjZ4elM3RldBUUpLTWVOdUs2ZmZjQ011X2UzTlUteW9mN0ZNbEtic2w0bHdlQTBrbDBVa0dsZUdwTDh4XzlnTndrYlE0dzZMXzB6bXNFSm8tc1dHS3FWdVpsdGtpTHpMMFVnMEtxQWladUY3dkp2VnY5TnlWbWxydGtnRm5NZFdKMG1oV1lFSWdxaEg3dnZ2cmljVlRBcUIzQUJmbzlldg?oc=5)
 
 ---
 
@@ -120,11 +170,27 @@ Source: [Newswav](https://news.google.com/rss/articles/CBMitgFBVV95cUxPX0gtM2l0T
 
 ---
 
+### [Stroke Device Tested in Kolkata Receives European Clearance, CMRI Creates History - Hindusthan Samachar English](https://news.google.com/rss/articles/CBMikwFBVV95cUxOdjVxVU1CQlkwQ2Z6RkMxa3BxczItSTRQQXZaVFhTTXcwbFU0LXZPY0JTanFlSkhwNVZOWDBJUHVBZmUwVWpXbUVKZ2xPRTgzOTNuWWlWVUxSM2phT0tSeXIwWVlNaDVpQVF2YVlwT3VyMFpUbV9WSXk4NFNwYTBSbG0yVm8tS1BUQUVBSDVOcGFuRE0?oc=5)
+
+2026-12-25
+
+Source: [Hindusthan Samachar English](https://news.google.com/rss/articles/CBMikwFBVV95cUxOdjVxVU1CQlkwQ2Z6RkMxa3BxczItSTRQQXZaVFhTTXcwbFU0LXZPY0JTanFlSkhwNVZOWDBJUHVBZmUwVWpXbUVKZ2xPRTgzOTNuWWlWVUxSM2phT0tSeXIwWVlNaDVpQVF2YVlwT3VyMFpUbV9WSXk4NFNwYTBSbG0yVm8tS1BUQUVBSDVOcGFuRE0?oc=5)
+
+---
+
 ### [Many Young M’sians Are at Risk of a Stroke Due to Work Stress & Lack of Sleep, Doctor Warns](https://news.google.com/rss/articles/CBMitwFBVV95cUxNQ1ZCS3dVUlliZVJ4M2pOajdNZngtaG0ySjVVYUx2WE96RHlRX25jQjJfR1VINDZIVlBWMEljVGhLMmxPamJXZGpnMVltelExV1YtU3VkVExjZnF0RVNtbU4xdDl2MVRnY2otSzNpSlhSaC1MZXZhQXQyUnFDQXc5RmhKTFhtT3Y4YW1ENDhHUVJpUkZkYllpajdZZ01MMDYzdk5OVDVabzhLcldjR2lHaHpMa2U4dTA?oc=5)
 
 2026-12-25
 
 Source: [Newswav](https://news.google.com/rss/articles/CBMitwFBVV95cUxNQ1ZCS3dVUlliZVJ4M2pOajdNZngtaG0ySjVVYUx2WE96RHlRX25jQjJfR1VINDZIVlBWMEljVGhLMmxPamJXZGpnMVltelExV1YtU3VkVExjZnF0RVNtbU4xdDl2MVRnY2otSzNpSlhSaC1MZXZhQXQyUnFDQXc5RmhKTFhtT3Y4YW1ENDhHUVJpUkZkYllpajdZZ01MMDYzdk5OVDVabzhLcldjR2lHaHpMa2U4dTA?oc=5)
+
+---
+
+### [71-year-old woman having a stroke on Leffler Hill Rd, Flemington NJ - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMFhaOENwalY5SXZtS1ZjcUdQSGU3UkJFSks0cThhSDZuenF3cHVXU19Hamk3TC1IemIyd0djVER0ZVhYLVZNVmI1YWQtTF9rSE9rcUptQUZNSHlpUDZjZ1o1ZjdGV2d0VkE5NG14aXdrRnRwNVZ4MUZBZU54RU9BQS1WMDdSX184eUhaYmo5bVJkMS14MDJOX0s3QVl5TjYtVUlDNkF1bllVbFhRTjE0Q2NmTlJpMU5sMVFZN3liQjhDZw?oc=5)
+
+2026-12-24
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMFhaOENwalY5SXZtS1ZjcUdQSGU3UkJFSks0cThhSDZuenF3cHVXU19Hamk3TC1IemIyd0djVER0ZVhYLVZNVmI1YWQtTF9rSE9rcUptQUZNSHlpUDZjZ1o1ZjdGV2d0VkE5NG14aXdrRnRwNVZ4MUZBZU54RU9BQS1WMDdSX184eUhaYmo5bVJkMS14MDJOX0s3QVl5TjYtVUlDNkF1bllVbFhRTjE0Q2NmTlJpMU5sMVFZN3liQjhDZw?oc=5)
 
 ---
 
@@ -365,70 +431,6 @@ Source: [Neurology® Journals](https://news.google.com/rss/articles/CBMiakFVX3lx
 2026-12-19
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQXlJVHNkczlFbnJESFdHN0lOYUl2V21JN2Q4bWFEU01pb2FQaDdvVnBucWkyVW5sMjhXNTc5V2ZsOW5VcGVqSk5VUy1vZFF5SHo0T1N4NVAwMUIxMVVrbXpDejBwWFpVSjItSjlTclhKMFJkWUtIQWU2aFE4alpzQ2djYU1pd05nQ3ZiNWxlN0J1V3ZSLW9Da2x0WTBIVlF5bWZ3aWlNUVhncW1lWXgta2E4SGxjZjFlQ1Q2YUtGOURNdw?oc=5)
-
----
-
-### [One-Day Heart Monitoring Found Atrial Fibrillation in 1.4% After Stroke](https://news.google.com/rss/articles/CBMimwFBVV95cUxPNjVjMm9wN1VIeXdaLU9XekZfLW9EY3hDOHlPWFNFMGJZTHZueGgxWTViTXZfWWRwRnlIdW4yOW9TZVo0V0NBQnZXOFBOeGE0ZVRYTzY5enVkRFpCRjRIclVXbW1TSHlRTzRmVm5rMC1nWFRfRDREUjhOaHFnM2Z1SGwzNHBoc0tKdEpucVVlV0VIbDhlMHYzWS1vRQ?oc=5)
-
-2026-12-18
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxPNjVjMm9wN1VIeXdaLU9XekZfLW9EY3hDOHlPWFNFMGJZTHZueGgxWTViTXZfWWRwRnlIdW4yOW9TZVo0V0NBQnZXOFBOeGE0ZVRYTzY5enVkRFpCRjRIclVXbW1TSHlRTzRmVm5rMC1nWFRfRDREUjhOaHFnM2Z1SGwzNHBoc0tKdEpucVVlV0VIbDhlMHYzWS1vRQ?oc=5)
-
----
-
-### [Shanghai doctor rewrites US and European stroke treatment guidelines](https://news.google.com/rss/articles/CBMiWEFVX3lxTE54emtjcXA2WWVnTzJCbTFQZUFzUmRMT1dETk1NMVdvalp4aWRncUE2bTRjcGd5ZnpxbFF5QVhPUE9MMENGM3didUgwWTlYZEVrZ3plMnNpbGQ?oc=5)
-
-2026-12-18
-
-Source: [chinadailyhk](https://news.google.com/rss/articles/CBMiWEFVX3lxTE54emtjcXA2WWVnTzJCbTFQZUFzUmRMT1dETk1NMVdvalp4aWRncUE2bTRjcGd5ZnpxbFF5QVhPUE9MMENGM3didUgwWTlYZEVrZ3plMnNpbGQ?oc=5)
-
----
-
-### [Five Routine Markers Discriminated Incident Stroke in a Chinese Cohort](https://news.google.com/rss/articles/CBMimwFBVV95cUxQS2tsckw4YkRFVVBSS1o0S1NFcWRVTF92ai1KM2RoTHUxczY3V2RmcllvRUxWSjd1TXkxZE9pTFBmMHRyX2p4RlVKOGljNHFvMThocE5LcU04WEtmNzhkdVdIeTQwbmRfNXdpV0FJYkYtdTdzMl9CaEttbzVHWkZ6cVVIQS1oUVkxWkQtVUcydTNnbmxMTVBHV2Jxbw?oc=5)
-
-2026-12-18
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxQS2tsckw4YkRFVVBSS1o0S1NFcWRVTF92ai1KM2RoTHUxczY3V2RmcllvRUxWSjd1TXkxZE9pTFBmMHRyX2p4RlVKOGljNHFvMThocE5LcU04WEtmNzhkdVdIeTQwbmRfNXdpV0FJYkYtdTdzMl9CaEttbzVHWkZ6cVVIQS1oUVkxWkQtVUcydTNnbmxMTVBHV2Jxbw?oc=5)
-
----
-
-### [New Stroke Guideline Urges Hospitals to Launch Code ICH Protocols and Scan Brain Bleed Patients Within 25 Minutes - Medical Daily](https://news.google.com/rss/articles/CBMihAFBVV95cUxONURYeEt1NVplOEQxRnBac1VaV0xwNXN3NHNjYVRXRnlQY3hHNUhGRWM4N3ozUVJ4Z2dTczZMeDBheHZWT25lYjZwTkNBVkxpckZpQlZtVzgxZ0hrOGFsNHdOeDNvZm12Tzk5cXRreDR0b1V4WkVtZ3FvdmJsbVZoNXUwSDE?oc=5)
-
-2026-12-18
-
-Source: [Medical Daily](https://news.google.com/rss/articles/CBMihAFBVV95cUxONURYeEt1NVplOEQxRnBac1VaV0xwNXN3NHNjYVRXRnlQY3hHNUhGRWM4N3ozUVJ4Z2dTczZMeDBheHZWT25lYjZwTkNBVkxpckZpQlZtVzgxZ0hrOGFsNHdOeDNvZm12Tzk5cXRreDR0b1V4WkVtZ3FvdmJsbVZoNXUwSDE?oc=5)
-
----
-
-### [New AHA/ASA Stroke Guidelines Call for Faster Brain Bleed Treatment - Patient Care Online](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQc0h4T3gzSm1relhzRV9mc183VWkyNndWREsxLTlSSjlpdG96Y3JOU25pUHZESWxKaGlUWmdUMy1TS3NIWXpCajhFRWRjRTNxMkZBMDROMUlyVFlEZkFyaTNFcF9RNG9aOGVJVkZnY1dYNVNCemNKM3Uwa2xkYUo1S05hdGpaZXpoOE54bzQ0cmoybmNpMWVrQ3RySGhrcWFiU0ZFQWxOaXdBQQ?oc=5)
-
-2026-12-18
-
-Source: [Patient Care Online](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQc0h4T3gzSm1relhzRV9mc183VWkyNndWREsxLTlSSjlpdG96Y3JOU25pUHZESWxKaGlUWmdUMy1TS3NIWXpCajhFRWRjRTNxMkZBMDROMUlyVFlEZkFyaTNFcF9RNG9aOGVJVkZnY1dYNVNCemNKM3Uwa2xkYUo1S05hdGpaZXpoOE54bzQ0cmoybmNpMWVrQ3RySGhrcWFiU0ZFQWxOaXdBQQ?oc=5)
-
----
-
-### [New stroke guidelines highlight MRI’s role in assessing Alzheimer’s treatment-related bleeds - Radiology Business](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQUGpTc2lPaEVCVGJBYV9vRXFYTmtmU1JlYVVWLW8xTWNUeV9mYmoydXk2ZmJFWlVTYnAyanZUYmdkcDdfR1diVmQ3azYwdlhWT29YUUE2dVV0ZmFWNEZocGVtZkFBQmJyOFNDNFdVWC1VU28xRDNUNEZpTU5zQ0NlS0JTZzdybE9Qc2Z1cTJrcnQzaFlnM21qZjB4OEZ2eXpyMHF5dDFXdHJad3pfRGxFSWt6cV9tazMzSk4xV0xYd1NrRktpdEVjU3hPNXJXdC1LSTVLNnFjS0tfdjR6dFl0Mm1mTDJ0bHJfeWxNREJ3?oc=5)
-
-2026-12-18
-
-Source: [Radiology Business](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQUGpTc2lPaEVCVGJBYV9vRXFYTmtmU1JlYVVWLW8xTWNUeV9mYmoydXk2ZmJFWlVTYnAyanZUYmdkcDdfR1diVmQ3azYwdlhWT29YUUE2dVV0ZmFWNEZocGVtZkFBQmJyOFNDNFdVWC1VU28xRDNUNEZpTU5zQ0NlS0JTZzdybE9Qc2Z1cTJrcnQzaFlnM21qZjB4OEZ2eXpyMHF5dDFXdHJad3pfRGxFSWt6cV9tazMzSk4xV0xYd1NrRktpdEVjU3hPNXJXdC1LSTVLNnFjS0tfdjR6dFl0Mm1mTDJ0bHJfeWxNREJ3?oc=5)
-
----
-
-### [Shingles vaccine may lower rate of heart stroke and disease, here's what new study has to say - Industry Odisha](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNaVE5aU1CV3Q0V3huRnotQm5pZEFpRVloY2dtb1FtY0NDNW5WZmFvM3JPYWo5aGMzNzVaMTB6U1ZZWkppRWJKelhpeThCSFQwWl9fVDRUeVE0ODNTTnJfWEd5NFZzU1k1RnpyOVNrOWVlS2dkcXBmbzBTbUsyZnJ3WlcwWmRybWtDSEJ0ZGJaMkRuVGYwNDFtS29mVGpTU2NldTZnXzBjb2phZHAzUzNsblpZNmptR2NjRFNOcFYwSWpLVGNXZ2J1ag?oc=5)
-
-2026-12-18
-
-Source: [Industry Odisha](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNaVE5aU1CV3Q0V3huRnotQm5pZEFpRVloY2dtb1FtY0NDNW5WZmFvM3JPYWo5aGMzNzVaMTB6U1ZZWkppRWJKelhpeThCSFQwWl9fVDRUeVE0ODNTTnJfWEd5NFZzU1k1RnpyOVNrOWVlS2dkcXBmbzBTbUsyZnJ3WlcwWmRybWtDSEJ0ZGJaMkRuVGYwNDFtS29mVGpTU2NldTZnXzBjb2phZHAzUzNsblpZNmptR2NjRFNOcFYwSWpLVGNXZ2J1ag?oc=5)
-
----
-
-### [Sotagliflozin Lowers Heart Attack and Stroke Risk in Type 2 Diabetes by Preventing Blood Clots](https://news.google.com/rss/articles/CBMixgFBVV95cUxQZW5iNi1rVWRfb28tTkZtVjVYVFkyc0xDcWl5QVZfcERRNHhlY3ZvdUVBbUdRX2VOemxmUGpNaDNLM3I2VTBtOE1OcFNfRnpCVEtIUmRyTmRDQTlFcUd2eDhGSzdkVWozUXV0ZlNlbG9hMURJdFpMTGUzUmhwSXg3YzV1RzhjQzcwUTUtY3dFYV9uWHhRM3VwTDQ0c3FTNEFidmZibXhWZVJVNVZpLUpUd0MzUWdTZ1ZqaUNuSXlJTFlpRVAxb0HSAcsBQVVfeXFMUFpoRWRraEhQRHZmbFhZM1RITnBnUnFBS0RVaHhmOE9vbDJXVEVZUWdobC1hQThmcVRoamdCRU5meFFyTGRTcXZPVGZDbWg1b1hrb0YzSlo3ZVdYQjhkOHlMbDhGdmVNM3hfdmVNdUNNeF9oMmZHWHE1aUU2Z20xRkZKcV9DU0xrQVdEd1pCSFNiU3hGUmExQ0RSM0otTEItVnF5NmkyX2pXNUN3Y3RTWU1CdGVHTmpyXzRYRlFBWDg3SXpPeVJMMjVmdFk?oc=5)
-
-2026-12-17
-
-Source: [Inkorr](https://news.google.com/rss/articles/CBMixgFBVV95cUxQZW5iNi1rVWRfb28tTkZtVjVYVFkyc0xDcWl5QVZfcERRNHhlY3ZvdUVBbUdRX2VOemxmUGpNaDNLM3I2VTBtOE1OcFNfRnpCVEtIUmRyTmRDQTlFcUd2eDhGSzdkVWozUXV0ZlNlbG9hMURJdFpMTGUzUmhwSXg3YzV1RzhjQzcwUTUtY3dFYV9uWHhRM3VwTDQ0c3FTNEFidmZibXhWZVJVNVZpLUpUd0MzUWdTZ1ZqaUNuSXlJTFlpRVAxb0HSAcsBQVVfeXFMUFpoRWRraEhQRHZmbFhZM1RITnBnUnFBS0RVaHhmOE9vbDJXVEVZUWdobC1hQThmcVRoamdCRU5meFFyTGRTcXZPVGZDbWg1b1hrb0YzSlo3ZVdYQjhkOHlMbDhGdmVNM3hfdmVNdUNNeF9oMmZHWHE1aUU2Z20xRkZKcV9DU0xrQVdEd1pCSFNiU3hGUmExQ0RSM0otTEItVnF5NmkyX2pXNUN3Y3RTWU1CdGVHTmpyXzRYRlFBWDg3SXpPeVJMMjVmdFk?oc=5) · [SSBCrack](https://news.google.com/rss/articles/CBMipAFBVV95cUxQOVFvQlgxLTNDaUxsRWtnSzRIbHJXYXhqVUI3SGF0bGRiVDlXVE5TV1NHOU9rZDZMN1Nxajk2YTRGLThCWlBOVE5GdHFyanZ3UThkdTFldDNhZDlzMVZWWW5IaHFnUUJBVWJnaGRKdE5ZclZnNFNzZzVCeGM3R2VwSUMtY3hMdG1uaFpNZDA5LS1ZYzI4dXIxWVhNU0VZREdwMS1NMw?oc=5)
 
 ---
 

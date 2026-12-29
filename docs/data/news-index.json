@@ -1,7 +1,1692 @@
 {
-  "generated": "2026-12-29T07:41:13.545086+00:00",
-  "count": 1912,
+  "generated": "2026-12-29T20:27:51.481100+00:00",
+  "count": 1959,
   "news": [
+    {
+      "id": "e06a2e89a2f0",
+      "title": "Hannah Neeleman’s Ballerina Farm voluntarily recalls 2 products over potential botulism risk",
+      "published": "2026-12-29T19:01:11+00:00",
+      "sources": [
+        {
+          "name": "WTNH.com",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNUdxMTBLa0NLWXJHbDUtUHBsRENJY0RNODlsRlUxV2lIN2pnWDFFTnF1R3VaeTRQRW9pX1F2N2d0MHg5TGlVcTR5R01POXgwTTVqV1hFaHk5dHQ1bkoxbEtPX2hBWjFyT1BaM2F4TDk0dHpldXhMQVlmbFFmRWpyNUZvV0N3a09FbW5EU1ItUlNyWUpwaGNWTUJKT2dRSzdjSGFhOFdsSlRCSDVXMVgyd0RHb3ZRYzNMTGJZeHhOS2NSbHR5QkHSAcsBQVVfeXFMUDhneWlqVGpIV0xmSmZGR0xfdTZBUTBFeC10cnNQMjZKZkhXU3d5bGR3RFNXSHpRbUwtYUFwQ3lETFJOTHFqU0R0MG1tUkM0bHFBdWxiblNqRHRENXlJVWY4ZVlCSURodzJJRDl0cnNYbnFjWDBEVWJWdmVkR1M5dWo1S25IVzI0YTZyWU43ejJiYkR6ZTNRSTBWbC1tdGZYZ0l0bm1ZTVFGMWhCMFJhakxpYUFKWk5VV0k5MTNIYm5OVzZfdkVJbDVWM0E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "toxin-mediated infectious botulism",
+          "keyword": "botulism",
+          "related_drugs": [
+            {
+              "slug": "fidaxomicin",
+              "name": "Fidaxomicin",
+              "url": "/drugs/fidaxomicin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1df2a3990033",
+      "title": "Ballerina Farm Recalls Tomato Relish, Fruit Sauce Over Potential Botulism Risk - NTD News",
+      "published": "2026-12-29T18:48:27+00:00",
+      "sources": [
+        {
+          "name": "NTD News",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPa2djRXViZzU2czJ3SEdxaTl2Wm5tZGF4Y2RERjVRUXdDaFJIWHNBRmRYRVlRaldCeEhmQndQY0VlQVdNM0RNb0JYTFRmN0gtWGJ6VTcyME56WWQyQmhIcm1ObWxwQThzd1FJVHZ4ZTBBWUdJYnRXWXhfeWVDX09KSDh1cF9xTEFfRURnVnhMS1d1RURmSVRsUDhrU21jQ2t1OWcyWlFOaGJBQ0ZfNVRR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "toxin-mediated infectious botulism",
+          "keyword": "botulism",
+          "related_drugs": [
+            {
+              "slug": "fidaxomicin",
+              "name": "Fidaxomicin",
+              "url": "/drugs/fidaxomicin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "400cd37b89bb",
+      "title": "Dry Silver Pomfret Recall: Botulism Risk, Full Refund",
+      "published": "2026-12-29T18:30:00+00:00",
+      "sources": [
+        {
+          "name": "openclassactions.com",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTGxRbS1BY3JoNHB0bzljdURKRGhXMHJteWRHX2NINlIxQVBXWnlheTY1dGRaNkdXVmpEMkpzMTRSNjU1YkFoV2dIWFVtVEhsbmNVNGNoUGItT1ZsVC1jTU1GNm43NmhvX2ZrTjE0akhSakZ0VE8tbWNMdFQzNEZDaUdPSVVaYTR1Tm80?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "toxin-mediated infectious botulism",
+          "keyword": "botulism",
+          "related_drugs": [
+            {
+              "slug": "fidaxomicin",
+              "name": "Fidaxomicin",
+              "url": "/drugs/fidaxomicin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7a417a6ece1c",
+      "title": "Ballerina Farm recall: Relish, sauce pulled over botulism risk",
+      "published": "2026-12-29T18:12:35+00:00",
+      "sources": [
+        {
+          "name": "NewsNation",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRWxwVXpaby1hbEY3OHV0X2hCS2pqTVE1WkZScEtyNzBKeHpWWENYMHhyaGQ2ZDZYXzBRX0hJMkR6UkhQUjNzaThlRlVqQkhaYWtKelFIRFdQYktiN1JwQVlUZHluOFZHMUc1ZTFWTEFMZWsxTEdmSnY4SmJWaVY0YUNhdDNWT3NfRXBMT0NXVExleEtPVkQxWko2Z3FtQjDSAaQBQVVfeXFMTzNYN3FLeVlOY2xPVUk2TC02TVltR2lXNmwtT253ODY2UTREUW92TmtOb2NkX3lvbko2OVNUM0NDQlM2Z0EwcmtvYmFDdm10a2RPdTV1TENvVDhPTnVtaG9TZ3R1RUk5U0JISlZBZi1ISHNjaHdVXzdzdWUxMnNiRWNEWlRmOENROFpjQkxISzQ1eWFMYWdpYWJfc2JpN3JtODVBOTY?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "toxin-mediated infectious botulism",
+          "keyword": "botulism",
+          "related_drugs": [
+            {
+              "slug": "fidaxomicin",
+              "name": "Fidaxomicin",
+              "url": "/drugs/fidaxomicin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "922498e7eef4",
+      "title": "Damian Lillard ‘planning’ to play after NBA panel delayed return to check for blood clots - The New York Times",
+      "published": "2026-12-29T18:12:09+00:00",
+      "sources": [
+        {
+          "name": "The New York Times",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPR2w1a1dWWjlGSWdSWFRubjV3ckhaLUcteGIwc3lsd0NFSm5yNVlKc2tWVlJ4NHR4dGdNUXNVWHpSUThvNzFSZjlFR09iMXFsQ3pkNGlDbXg0NTRQMDJGS3dTUDRfRmFYT25GbDZGN0N5dExySVY0TVc0SkFJY3FCdEJRLWtNRTByLU9sOE1WT01IdHRMbWRHMA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "thrombotic disease",
+          "keyword": "blood clots",
+          "related_drugs": [
+            {
+              "slug": "caffeine",
+              "name": "Caffeine",
+              "url": "/drugs/caffeine/"
+            },
+            {
+              "slug": "theophylline",
+              "name": "Theophylline",
+              "url": "/drugs/theophylline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d6d6abe49880",
+      "title": "Ballerina Farm Recalls Every Jar of 2 Foods Sold in Utah Over Botulism Risk - Men's Journal",
+      "published": "2026-12-29T17:49:47+00:00",
+      "sources": [
+        {
+          "name": "Men's Journal",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbGZYQXJVS0syY2llbWc4NzZ0dE1iYWJucVYtNTkzWVVULWVQUGtjNDZIZzhNWGh2UU5wVEE1TEh2c0lycTZyenFvNlVRSjI5WUVnUlo2cHI0X3V1aHFPWGJVQ3JER3d0a2dUVVE2UmxQbXRkcU5NekJ2c2FhNWdMN0pWbTh2S3o1VnZqS2N4NFZYTkgyV1dUd0REVGNPZmh4OWVXMXU4UUItNUtNNlNJ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "toxin-mediated infectious botulism",
+          "keyword": "botulism",
+          "related_drugs": [
+            {
+              "slug": "fidaxomicin",
+              "name": "Fidaxomicin",
+              "url": "/drugs/fidaxomicin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9d4c9becd8f0",
+      "title": "Ballerina Farm Recalls Two Jarred Food Products Over Botulism Concerns - Quality Assurance & Food Safety",
+      "published": "2026-12-29T17:30:00+00:00",
+      "sources": [
+        {
+          "name": "Quality Assurance & Food Safety",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQUwydmJNb25yYjRkVGZvQVJneEdySEZIRDItaVM4dGpWSjVmV1o3NGZ5ek9CaHF5Wk9jRFRUdndMdGt0VndUMmJvTUI3SUpHOHFheHJPQjFWQ29Ba25lNWxOUkZZLXBVLWltWFBMcjNwNjd1WVhoYVBlTGlSYVdrc3UyYll4VVA0b1dMWTRVVGF6R3hTWFNCckdOVlVUZjdlVWdhRE54RXA2aHM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "toxin-mediated infectious botulism",
+          "keyword": "botulism",
+          "related_drugs": [
+            {
+              "slug": "fidaxomicin",
+              "name": "Fidaxomicin",
+              "url": "/drugs/fidaxomicin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "36c3afd23ef8",
+      "title": "Lab Study Suggests Erythritol May Disrupt Brain Blood Vessel Defenses Against Stroke",
+      "published": "2026-12-29T17:25:20+00:00",
+      "sources": [
+        {
+          "name": "SSBCrack",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQU1BXMlExRU1zS213V0RPUHhsaDc4cFFUZVY4bnhBTzk3Smd2SEtuanJBUVp6VEY0X0RIYklBTGVnbWlXYlJybG5CTjlaRVBhclJDV2MyWTlUOE9pWjVKZmtUaEI2dUNfamdBZTEzSVNHa3JfZGlPTmhFdjdqRy1IX3NRSjRVT09HY3huaEk0YU5EY3YzTERXUXc3T1ZJMG1pMzNET0c5V3VRYzZFWE44MA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "stroke",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9e9b771abeec",
+      "title": "Ballerina Farm recalls two products over potential botulism risk - TownLift Park City",
+      "published": "2026-12-29T17:14:04+00:00",
+      "sources": [
+        {
+          "name": "TownLift Park City",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNV09ETW9KVlA2Nmd0cGpYSGFuVFFFb2hKV0M2WG5SRkFlM1hZbHdlQ0hUZDJGSjRtU0lJZUpmZVFEM2VOSjlzeWVzZk9OWnRUTHlDNWJmZmxZNFVkWHVMcERPNE04cmRaT0NMX2d4R0ZwWEptVVlMcGtCc0RJaGxCUDdIcGNKR2Uyc3hzeWRuNUt4LU5Kek9FRXJ2eEhlTG9GODM4azZjc1o2Zw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "toxin-mediated infectious botulism",
+          "keyword": "botulism",
+          "related_drugs": [
+            {
+              "slug": "fidaxomicin",
+              "name": "Fidaxomicin",
+              "url": "/drugs/fidaxomicin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "31c94a4f7d9b",
+      "title": "FDA report links nationwide fish recall to botulism risk",
+      "published": "2026-12-29T16:30:54+00:00",
+      "sources": [
+        {
+          "name": "cedarnews.net",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQS2dzRDZsOEpJeU9HTWRLd1o5ZzhqalA1S2JKT00xc210TVNhT2tKdEd5SzhGV3NPN0xuNEtxMEctVEZLN1JXQTdrRHNXa21POVZrdTg0eTlBQkN1eWR4UXVtbmJzSHlRZldnYUNCTjhRTzBjM1NMbUg5b1NXb2puU3pJNUZPSWxXdzRobWxtQkctZw?oc=5"
+        },
+        {
+          "name": "Houston Chronicle",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaFZVU29Bck8xLTNsY3ZnS1dsRkNFc3BUcEF1WnViWHBDU2VpRFYyZWtFM3JXOEhXRWRZSThuZG85WkZlMnNkQlhaQmFCVFJJTmR4WW8ycmpCYk9yZTZHWkVHamhJWWNmSVpKNV9hWWpKWEZqMkUwQy1WSE1OdWp4NTFfaGNyRXVocnVmV0J0eDZyTmtkVE9kSzkwTWRUVVNWLWE2dWV5LXVxb2s?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "toxin-mediated infectious botulism",
+          "keyword": "botulism",
+          "related_drugs": [
+            {
+              "slug": "fidaxomicin",
+              "name": "Fidaxomicin",
+              "url": "/drugs/fidaxomicin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "65963a797921",
+      "title": "Popular sugar substitute linked to brain cell damage and increased stroke risk - Science Daily",
+      "published": "2026-12-29T16:28:44+00:00",
+      "sources": [
+        {
+          "name": "Science Daily",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5YV2ZYMlQyU3hoYjJQdTNsUE9HWUhaU09RTS1LNEh3ZHNGOVBkVC1NNTJvcENtSDE5ZTZOMXJ4YkJrX2ZpbEJrWUpHcUJZM2dYMC1KT1ZjblRSM0JQSlRNS1JtWFFmd290Q2FDTlYzVQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "stroke",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "52a49a030c13",
+      "title": "Welfare check for person with bipolar and schizophrenia, Toledo OH - NewsBreak: Local News & Alerts",
+      "published": "2026-12-29T15:40:14+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPS2h3Q2xZdm1GTWlyMGNjRWQ4ZEZUYkI2bDZuWW5tbHNqNGFNOHkzYm5fZW9uTWtocFpTNHlHWXBickhxY3N6MXNjTjQ4ZkhwNVlXcGR2WnNtMmJNUm5SNk1WZzV6ME1ud09aMWtUR3ZBSWszaWlCSVRkemtjNkxfWG5Ca3ZhZDhBUVV6MDRYYnowY1NKM0o3QzRMSENpcldjOExUbWFrYWdXcWdNeGsyamFLS21jd1dLdkhvVDI0a0RvVnFwc1Z3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "schizophrenia",
+          "related_drugs": [
+            {
+              "slug": "orphenadrine",
+              "name": "Orphenadrine",
+              "url": "/drugs/orphenadrine/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "selegiline",
+              "name": "Selegiline",
+              "url": "/drugs/selegiline/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "bipolar disorder",
+          "keyword": "bipolar",
+          "related_drugs": [
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "thioridazine",
+              "name": "Thioridazine",
+              "url": "/drugs/thioridazine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b64aa3f3ec5a",
+      "title": "Trump's Hunt for Dirt on Ilhan Omar Goes Off the Rails as Feds Hound Woman With a Brain Aneurysm, Then Come Back for More - Atlanta Black Star",
+      "published": "2026-12-29T14:39:21+00:00",
+      "sources": [
+        {
+          "name": "Atlanta Black Star",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSEMxUnBhTHhUNmRkTFRPV2RldEp3aTZlcWtaOXZwT3p5aUxHbHBpdS1aQVVwX1UzWjBQMnFnOUNpLXc2QkctaFR0SUZfTGFFVVYtMENqc0p4T2ZKWjhvZHFadVVQWlRqRjlPel9Jek1OYVdlMFcxdFN0dWVYQ3FjRG1XTUd2a2tlZmdVaGJmZEpkNlRMNEx4S1NR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "brain aneurysm",
+          "keyword": "brain aneurysm",
+          "related_drugs": [
+            {
+              "slug": "cyclosporine",
+              "name": "Cyclosporine",
+              "url": "/drugs/cyclosporine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "38bce5ece95f",
+      "title": "Critical-care transport requested for teen with bipolar disorder, Concord NC - NewsBreak: Local News & Alerts",
+      "published": "2026-12-29T14:11:11+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPa1hHVFhneXZWZWJoR3JLN2lsQVVmT3dBcVVUMmxRRjlKdV9KZGlMdmZ6NHZGb2hKc1hIMnFYdVRYWmRMV21fNm56Um82TlhoeDdjdlZNSDdudHpCNW9RQWVaZi1hMi1WQVlRaVNra3FuVG5idGVmSUdKTFk3RVprM1dhSVZGUEVWWDhNOFFVVV9TYm9lVy1Ta0xjVFlZRk1yQVdXcFpTSFBBT1ItMVFSU3RQRGFTRWRZNEFIaTJFeGJLaTlyZ2VQWGQ4YVQtR2RnQWdXOA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "bipolar disorder",
+          "keyword": "bipolar disorder",
+          "related_drugs": [
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "thioridazine",
+              "name": "Thioridazine",
+              "url": "/drugs/thioridazine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8dee9fb1b1fc",
+      "title": "Transport of elderly woman with possible bowel obstruction, Oconomowoc WI - NewsBreak: Local News & Alerts",
+      "published": "2026-12-29T04:04:49+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNb2UzOUxFbHB5X0ZsYVRTQm1uZUlWNEVXQlJKN1Eydm5wN21LV2FQM3ZlX2RaYnlab09fcmRPQkNINkM5X2FxYTlBYzdhbENCYWdneG9tX2tGV0NOVW92QkRUYkpDNkRsb0ZUNHJJcEd0WjFZUWdHOFQxR2paZ2ItelV0a1BaNTR3ODdWMkExOURWbHliUVBnN2R1TDc4VFZlWUtzOFVIbDRfVFNKUUJDbk9kWU5kdm1LdzNlMkJ0MVk0eFJNY0lDYTRn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intestinal obstruction",
+          "keyword": "bowel obstruction",
+          "related_drugs": [
+            {
+              "slug": "acetazolamide",
+              "name": "Acetazolamide",
+              "url": "/drugs/acetazolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "205135fc4790",
+      "title": "After a Brainstem Stroke at 27, Beth Murphy Lost More Than 70 Kilograms in Two Years",
+      "published": "2026-12-29T02:00:00+00:00",
+      "sources": [
+        {
+          "name": "헬스조선",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMFpiVHhsam9hOEFxSW1Gem4zeTlXelhnZVN0MXdzNFNYX1JsUm5YdFBVa3V1Q1NScmxNeXowUEtLLWNfN0dlU3ZXR0RTUHcybmtVa0dlX0FtYmxlZnBPeGhjcUFrY0pFTmZOV2tQX0M3T0I3dFdIQ2k5XzhhQjNPVUQ1WWotaTJWSnc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "stroke",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "brain stem infarction",
+          "keyword": "brainstem stroke",
+          "related_drugs": [
+            {
+              "slug": "amlodipine",
+              "name": "Amlodipine",
+              "url": "/drugs/amlodipine/"
+            },
+            {
+              "slug": "atorvastatin",
+              "name": "Atorvastatin",
+              "url": "/drugs/atorvastatin/"
+            },
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            },
+            {
+              "slug": "ramipril",
+              "name": "Ramipril",
+              "url": "/drugs/ramipril/"
+            },
+            {
+              "slug": "simvastatin",
+              "name": "Simvastatin",
+              "url": "/drugs/simvastatin/"
+            },
+            {
+              "slug": "telmisartan",
+              "name": "Telmisartan",
+              "url": "/drugs/telmisartan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "37c3ea5c491a",
+      "title": "What is bile duct cancer, the illness behind Nora Muchanic's death? Symptoms and why it's found late",
+      "published": "2026-12-29T00:40:00+00:00",
+      "sources": [
+        {
+          "name": "Nacionale",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWHpPVUk3RGJYVjFnZTVGOWxCbm9zdGh5VE4waUNSb21oengxaHcyR2hwcXZsNTllRC1HVThVV0hWTXpuVXU1Tk1vZDlZM2ZXMzc4US1fQWxEOWd6QXpZam9zNVItc3VuWHlJZ3p6V1M5ZUotRU9fa2p4ZXNjNUVXYlk2akFfZXNMSlRkX1ZKZTgwOG85VDVXdEdpLVI3bHJMekRlYnpFOA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "bile duct neoplasm",
+          "keyword": "bile duct cancer",
+          "related_drugs": [
+            {
+              "slug": "lactulose",
+              "name": "Lactulose",
+              "url": "/drugs/lactulose/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8f97fd8f5bc5",
+      "title": "Candida Joan Gentili Obituary (2026) - Hamilton, NJ - Brenna-Cellini Funeral Homes - Hamilton - Legacy | Obituary",
+      "published": "2026-12-28T22:41:10+00:00",
+      "sources": [
+        {
+          "name": "Legacy | Obituary",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOMW1KUDBESktiOG5LOU5PcUU4SnNac1F4RGZPb0JYTkcwZ2xVWHZxT0JQemVzYk1sYV8wOGpIQ1o4Rjlfb0dvTDZZZGJjQURFUm5QNWJSR0FFNGtuX1M5UEVhbXB0eFhjT2lMaHU5QkVEdG0ydTZkQTBnMUZ6S1prckY3VTU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "candidiasis",
+          "keyword": "candida",
+          "related_drugs": [
+            {
+              "slug": "maraviroc",
+              "name": "Maraviroc",
+              "url": "/drugs/maraviroc/"
+            },
+            {
+              "slug": "rifaximin",
+              "name": "Rifaximin",
+              "url": "/drugs/rifaximin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d7eb05f30611",
+      "title": "Woman vomiting with possible bowel obstruction in Atlanta, Atlanta GA - NewsBreak: Local News & Alerts",
+      "published": "2026-12-28T22:15:21+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNUlyWE1uMTFiZlNHMnF4dVBnTG02VzlZblFLa19ETGVoS2dEbHpMbUdaeXV1V1pueHY4WTl4N1BsSDZqVVJqM1BUaF84bmVZZGJ5dHV2bjB6b3l0azZkbFJkQkNRRGtLcnNmc2NNa1pQTnljeXktYldyUk13eDVYR091Q0JVRVo1ZDh0NEtqeFBVZW8tUzNRZkRGTUE4UThTa0plV1RqWV9RaV9DcndSbVV2MHZmak5rT25kajlSVVVPSFYtMzZfbjhjVQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intestinal obstruction",
+          "keyword": "bowel obstruction",
+          "related_drugs": [
+            {
+              "slug": "acetazolamide",
+              "name": "Acetazolamide",
+              "url": "/drugs/acetazolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "20bd95f08a6c",
+      "title": "Galvanize Therapeutics to Expand Chronic Bronchitis Treatment - Respiratory Therapy",
+      "published": "2026-12-28T20:23:11+00:00",
+      "sources": [
+        {
+          "name": "Respiratory Therapy",
+          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPaWJTZTdHN3ladk80dlBGY1dodm4zYUc0Y2xGWkpObjVfYUhaejNhVmtfVGRlTHFDWERQQ2c2Qi1JamtIME1ESnJPRzRHenB5WG1aelJDNnhRdHZlcnlRR2F2VktZcGZKUWZZYlhSSS1wUUxSa1BfRW1HaUl1MXNMVmZwVzJXX3JPN0d4eVpvN2w1MF9VdG9Jczl6UVkwX3BqNkNPSGNIVDhrM3B3ZDkwRnJobnZ3UzdyR3J4N0ZvMVVfUWpaTTZreFA5NTRtTVhNXzdNc1lIbkRkb3lYUFV1Z1NvRFZvbDQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chronic obstructive pulmonary disease",
+          "keyword": "chronic bronchitis",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "bronchitis",
+          "keyword": "bronchitis",
+          "related_drugs": [
+            {
+              "slug": "budesonide",
+              "name": "Budesonide",
+              "url": "/drugs/budesonide/"
+            },
+            {
+              "slug": "ciclesonide",
+              "name": "Ciclesonide",
+              "url": "/drugs/ciclesonide/"
+            },
+            {
+              "slug": "cinchocaine",
+              "name": "Cinchocaine",
+              "url": "/drugs/cinchocaine/"
+            },
+            {
+              "slug": "flunisolide",
+              "name": "Flunisolide",
+              "url": "/drugs/flunisolide/"
+            },
+            {
+              "slug": "granisetron",
+              "name": "Granisetron",
+              "url": "/drugs/granisetron/"
+            },
+            {
+              "slug": "montelukast",
+              "name": "Montelukast",
+              "url": "/drugs/montelukast/"
+            },
+            {
+              "slug": "omalizumab",
+              "name": "Omalizumab",
+              "url": "/drugs/omalizumab/"
+            },
+            {
+              "slug": "prilocaine",
+              "name": "Prilocaine",
+              "url": "/drugs/prilocaine/"
+            },
+            {
+              "slug": "zafirlukast",
+              "name": "Zafirlukast",
+              "url": "/drugs/zafirlukast/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fdcaea80b54c",
+      "title": "How did Nora Muchanic die? The ex-6abc reporter had bile duct cancer; visitation is January 2",
+      "published": "2026-12-28T19:59:08+00:00",
+      "sources": [
+        {
+          "name": "Nacionale",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOFk5WHlpa00yak5oYXlVUkx3YjNzMHlablNqUF9nTnk0UnNLcGZsZlFvRVB5TmFLTnRtMTF1c1dCTzR3TEZZeUdNd0tiSFBybU9mU1I1Sk1xaEo0YjlNZDdNRjdaM1JpV3Z5U0ZMaG5QN01jTDlQNVo5NjhNSWh6emtLZTlfOXNoakZSU3NCRzJJbXpBSXN2Z2hlSEQ5MlE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "bile duct neoplasm",
+          "keyword": "bile duct cancer",
+          "related_drugs": [
+            {
+              "slug": "lactulose",
+              "name": "Lactulose",
+              "url": "/drugs/lactulose/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7f1fcb54a6b2",
+      "title": "78-year-old female with bowel obstruction symptoms, Oconomowoc WI - NewsBreak: Local News & Alerts",
+      "published": "2026-12-28T19:21:49+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaU1Vb0MwUktSZTQ2Mll2VDRYMnphTElodWEzaXNCTm5NUUMycTlrNjFpemZKSG8zczdQa0RpM0ZneWNhRlZKbWNGbFhZY1VmcDJ5NHZBNk9LZDctQkJveHR2V0YwU1B6V0I3dlRjSzJBOXlnTzMtQ1RUTXFxcld4X00zd0hlcUU0eWRXSTZXM0VRUlZHZGlBSlZ0QWJ6NlhxLXplZXhkQ3ZvQW9ObTJWa2t6d2dqVHJ0R3JsZ2VlUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intestinal obstruction",
+          "keyword": "bowel obstruction",
+          "related_drugs": [
+            {
+              "slug": "acetazolamide",
+              "name": "Acetazolamide",
+              "url": "/drugs/acetazolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2363cd8dbef9",
+      "title": "Adult with bipolar disorder behaving abnormally near Seattle, Seattle WA - NewsBreak: Local News & Alerts",
+      "published": "2026-12-28T19:19:26+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOY1o2YkhTUEFRdHgxazZrMGp0MXV4ZGVQTjZGeEo3RlAtOXBrVWZLaEFKZm5BcVI4NWI5UlRxMVhaTGlLQWNQclByRHpSUENkTUNuS2ZvaDRYVFl5XzlBdEVNeDhyZ0JVRnMxakxRSmpPdXVlTzcwX1VldVU0cVpJWTd5UmFWZENUVEJIMC1HR19TaXl3eEVRaGV3RkdOUUNManI0WGtvZ0Myd3NIMXQ0ajM0U0ZsZHRYU1dkWUtWT05oby0wYmQ3UkRJMHlXQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "bipolar disorder",
+          "keyword": "bipolar disorder",
+          "related_drugs": [
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "thioridazine",
+              "name": "Thioridazine",
+              "url": "/drugs/thioridazine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b4a7a9de654f",
+      "title": "Anderson man charged with neglect after infant suffers skull fracture, brain bleed",
+      "published": "2026-12-28T19:16:00+00:00",
+      "sources": [
+        {
+          "name": "WRTV",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdHZFc0RIOVBTUkZFNDF2MHhHY1JQLW9GS3RpUXVvUEM2LW8zNHJwajJPTnJkVzk1ZFQxS2FJWklWWUNJaW1mV0M1YU5qQ3g2dzYyTWRTYTFxVWZOUmtiZFNleDVpVUY0TGVSRWliRWFpSFJpNERTMWxYVGE4Y01Fd0lKcTBIRnFlMmRLRWJQYi1jZzdGNVRPQk9qN1ZSUVRpQ2xKZDgtb2ZHZk5LbmljeThXeTA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intracerebral hemorrhage",
+          "keyword": "brain bleed",
+          "related_drugs": [
+            {
+              "slug": "amlodipine",
+              "name": "Amlodipine",
+              "url": "/drugs/amlodipine/"
+            },
+            {
+              "slug": "ramipril",
+              "name": "Ramipril",
+              "url": "/drugs/ramipril/"
+            },
+            {
+              "slug": "telmisartan",
+              "name": "Telmisartan",
+              "url": "/drugs/telmisartan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e1112bc8b211",
+      "title": "Candida Gilmete Obituary (1936-2026) | Howell, NJ",
+      "published": "2026-12-28T18:14:54+00:00",
+      "sources": [
+        {
+          "name": "Echovita",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5raHJsWUpFT3M4TjFhRzJ2UWpWd1ZsLWdUdktiMVlhUmRGOVRXaENESEQwNDVVNEhkUVNReEdiTTRfRXU1SGxNenRoU0JOd1lFbUQwUXZfOFFuTmtuM1diVWF6cW1ad1dDRTNfNG9rSTNKWUMwVFQwNFFFUk5LUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "candidiasis",
+          "keyword": "candida",
+          "related_drugs": [
+            {
+              "slug": "maraviroc",
+              "name": "Maraviroc",
+              "url": "/drugs/maraviroc/"
+            },
+            {
+              "slug": "rifaximin",
+              "name": "Rifaximin",
+              "url": "/drugs/rifaximin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d85fb6b88cde",
+      "title": "One Diabetes Drug Seems to Also Protect Against Heart Attack And Stroke. Here's Why. - NewsBreak: Local News & Alerts",
+      "published": "2026-12-28T16:53:13+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE15RlZEal9yUG83YTNzN2ZOSTN3b0w4amktanQxN1lQT3lrYzlHeWxZb0g1ZVZzMXMxY2pVd3VjSF8zZkhVNWp4bWhuNDAwNHhDbk5oTnZEdkpiNkhxaXN6RFFUc0o2QXJza3I0YWFDMA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "stroke",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c2c9515f118c",
+      "title": "Man with asthma and bronchitis has trouble breathing, Union City GA - NewsBreak: Local News & Alerts",
+      "published": "2026-12-28T16:38:22+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNUVRwTGFkYVotLS1tNWl4RVJMMXIyQ2pWLWMyRkczclBfVHBSRFlDYVNTRkdIeEJiU3doNklRXzVNaVBIYUZGYnhhTHlRU1QtdGRxTWF3NmlJOVJpTU0xNFNzM19Ra21lbVVYR3Q1Zm9TTkI4ZWdycnI0a1piVjBfOEVIZGxaX25IVkpqdnhDb3FhT1RvNWdveVZFb0tmNjRJMlBadDVVbUptanZIcGEzWnVRbXdxQm5YZEtwYTZVX2c4WlNKV2VVOA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "asthma",
+          "keyword": "asthma",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "bronchitis",
+          "keyword": "bronchitis",
+          "related_drugs": [
+            {
+              "slug": "budesonide",
+              "name": "Budesonide",
+              "url": "/drugs/budesonide/"
+            },
+            {
+              "slug": "ciclesonide",
+              "name": "Ciclesonide",
+              "url": "/drugs/ciclesonide/"
+            },
+            {
+              "slug": "cinchocaine",
+              "name": "Cinchocaine",
+              "url": "/drugs/cinchocaine/"
+            },
+            {
+              "slug": "flunisolide",
+              "name": "Flunisolide",
+              "url": "/drugs/flunisolide/"
+            },
+            {
+              "slug": "granisetron",
+              "name": "Granisetron",
+              "url": "/drugs/granisetron/"
+            },
+            {
+              "slug": "montelukast",
+              "name": "Montelukast",
+              "url": "/drugs/montelukast/"
+            },
+            {
+              "slug": "omalizumab",
+              "name": "Omalizumab",
+              "url": "/drugs/omalizumab/"
+            },
+            {
+              "slug": "prilocaine",
+              "name": "Prilocaine",
+              "url": "/drugs/prilocaine/"
+            },
+            {
+              "slug": "zafirlukast",
+              "name": "Zafirlukast",
+              "url": "/drugs/zafirlukast/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dd1fbb3e9379",
+      "title": "Obituary for Candida Gilmete - Riotto Funeral Home & Cremation Company",
+      "published": "2026-12-28T15:09:33+00:00",
+      "sources": [
+        {
+          "name": "Riotto Funeral Home & Cremation Company",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5XMi1ObHVxa3NOLU5kN0tVOF9pX1JKa2k0d1daRktxVHI4X095ay1WSDZNaHlKYk5waW02ajE1WmhKU0ozbmtNaW5yTFNxYWFOU0FOTmRHakNTc0RxV0E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "candidiasis",
+          "keyword": "candida",
+          "related_drugs": [
+            {
+              "slug": "maraviroc",
+              "name": "Maraviroc",
+              "url": "/drugs/maraviroc/"
+            },
+            {
+              "slug": "rifaximin",
+              "name": "Rifaximin",
+              "url": "/drugs/rifaximin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "243107639282",
+      "title": "Short Antifungal Use Tied to Lower Candida Susceptibility",
+      "published": "2026-12-28T12:14:05+00:00",
+      "sources": [
+        {
+          "name": "Medscape",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONHNxNDhVZF9kSWw1enVxMGowczJvelVGc0wtWDRYaFdPSy1HODgtbnlXWHFRYUdESkh6MVJ4ZF9pVDRyXy1qR0RKM2p3MjQyNG5qVFM5cld6enp3Z1BmNE9uQVZCSjh1V05zR3FSSGtSbEVueFl2VDR1T0R3dC0tTnlwX1NLdUNZQVlkNm9jQ0drYWZ6b2xpSVVEQVc2c1JYOUYwWmZvdFk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "candidiasis",
+          "keyword": "candida",
+          "related_drugs": [
+            {
+              "slug": "maraviroc",
+              "name": "Maraviroc",
+              "url": "/drugs/maraviroc/"
+            },
+            {
+              "slug": "rifaximin",
+              "name": "Rifaximin",
+              "url": "/drugs/rifaximin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ed4c72dee547",
+      "title": "Jalen Hurts Out For Season Due To Blood Clots In Lungs | HQ NFL",
+      "published": "2026-12-28T07:11:37+00:00",
+      "sources": [
+        {
+          "name": "247Sports",
+          "link": "https://news.google.com/rss/articles/CBMiuwZBVV95cUxPMi1ZMW9raW41Ml83elBHT05LTVpjTjBSLXZsRDVtMDVUdk1NaUNTbm1INk5vR3VrOWtrZlF5akpBTlVYeHh3NC1Ub2thRmV5dUcyNG11bzRZNjZBX0M5VlpVUXhpOUJzWUEtVF8yUjU3ZFRaQmNYOW9nSHFTZFNvOWYzZHRBeVNkN1lucGVpcHpuN3JsTURwdzJDM2s0d1RUd002QUNIZmdlQWFIWlMxT202d3REY05nakJndkl6N0xJSEtiZFBaVzkxYzMxby1pQlhUeEYxUFBlTXVrN25BNUhfR1FIeEFkc3RDSTlXU2pwUFNnenhqdVZjX0hITzV6RWlyc0VydjdMbDdIbEJWT0N4LVFOS3BMa2lCXzdBSmFQYU5MTmg0QmQ3WlNRaFh2T0ozdU1CUmxRbmtFWnlWS2V4dlo1MS1pVEpPaXk2dnVfMzBwX1FJbkFISkpXZF9wRlVDMUUwX2dCbUR1Z2NiUmR6R1lHQklrVjkyZjBHWXBJcGdnbk5BdjI0aUhqeDY4TDRySWJPY1dTZTFJTkxSVFgxWHB0TjcxcmdfRlRCaXd1OGotOW8xaktYTURCdEpUcXdpZjlXZVNjYWNPMmI1ZVB5ZWtmWjNfamlaYmYycF8wQUxFSkxsSEMzN2o3eEZYZy1jcWI2OENzaGpDQVliYnE3RDRHUklmRUtUZm9QXzhqWGozVXBmZkpnZlhObE13X1hTXzFiSzYwelg5Rm9wdW5xcVFOOUx6VzQxOW1hNkk5SUNzdDlZVEZUVjE2TG9Ea3pRM2c2ZlVqUUdBWGxoQXpyWm5tVWJ4aDJWNjJpcHVMcVhZT0xSNVRoTS1kMzU1Ny12NkhwR0xpWHpCMzBScUotdjNOTS12RHYwN0dseFhIcGxJY0pBTS1Da0pjVzJxQVdqRXY2R2FMVW1TQzlOVXozdF92NUlOdE94UWdjZXo1TWFELWZOcVk4cExabmJveFZ3Vm40V21fNGtSTG9WVkl3S0txYXg3UU9iRklkYmcyQlpNV0FIRzZVXy02XzN4RXJjb2s5Y0ZfX291ZjdfUktPTU9xTjljLXVhcTY4UVFIaHFySXk1TmNaVQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "thrombotic disease",
+          "keyword": "blood clots",
+          "related_drugs": [
+            {
+              "slug": "caffeine",
+              "name": "Caffeine",
+              "url": "/drugs/caffeine/"
+            },
+            {
+              "slug": "theophylline",
+              "name": "Theophylline",
+              "url": "/drugs/theophylline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cf731dc23fc8",
+      "title": "85-year-old woman with weakness and bronchitis symptoms, Gainesville FL - NewsBreak: Local News & Alerts",
+      "published": "2026-12-28T02:07:09+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQbGpGNUpVb0FDckFITTZHMnhtanZkQk9jWlFxOEVOSmJ3TjlnOWtOYjJNOTJKd1RIOFhnX2c2NnotRVVfM2FxN1BGbnFLWkRQLURuOTRvWE4zcXZSajFZWXVKRmsydkRmYzNUNndjUzJINTJ4R2N4bkFQZ0NBZHQ0TENCdVRDcjRnMVdUd2s0dkQ2VHJOU0lMbThWS2lHaWQ1eTVySjRPbVI5ZnBjdXctNHZqY3ByT0hFT3R4cW45eV9ybFNzcXM3Y0s2RWQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "bronchitis",
+          "keyword": "bronchitis",
+          "related_drugs": [
+            {
+              "slug": "budesonide",
+              "name": "Budesonide",
+              "url": "/drugs/budesonide/"
+            },
+            {
+              "slug": "ciclesonide",
+              "name": "Ciclesonide",
+              "url": "/drugs/ciclesonide/"
+            },
+            {
+              "slug": "cinchocaine",
+              "name": "Cinchocaine",
+              "url": "/drugs/cinchocaine/"
+            },
+            {
+              "slug": "flunisolide",
+              "name": "Flunisolide",
+              "url": "/drugs/flunisolide/"
+            },
+            {
+              "slug": "granisetron",
+              "name": "Granisetron",
+              "url": "/drugs/granisetron/"
+            },
+            {
+              "slug": "montelukast",
+              "name": "Montelukast",
+              "url": "/drugs/montelukast/"
+            },
+            {
+              "slug": "omalizumab",
+              "name": "Omalizumab",
+              "url": "/drugs/omalizumab/"
+            },
+            {
+              "slug": "prilocaine",
+              "name": "Prilocaine",
+              "url": "/drugs/prilocaine/"
+            },
+            {
+              "slug": "zafirlukast",
+              "name": "Zafirlukast",
+              "url": "/drugs/zafirlukast/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "29906e562591",
+      "title": "Malacañang denied rumors that President Marcos has suffered a stroke and maintained that he remains in good condition. https://tinyurl.com/4txtuknp | via ONE News",
+      "published": "2026-12-27T23:29:19+00:00",
+      "sources": [
+        {
+          "name": "Facebook",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNSXVKa2w3cG5EV1c5VmpyVnBDejJsU2ttRV9lV1lwbDNtTjMyVXJPM1JDVWpWRzZyYmU1UmVfYUg2WDZSa1lVTDNYNEZ3bzFWNjJ5ZHN1ZE0wOElHV0I5RjRnWTIwR0Z2ckw4UzJWQVFrSGtIaXJBZ1puMnpNcXF5RXVlUzg2RXEwa2JYeHpMQ2VCaVg5WWFlRzF4RmxWZ1hFRjAtXzl6dkwtRFhseXVYeTNlMnltSnVIVHVLV2FIRlI0ZkRGaXVTUGNzU1BZS01VdVA2X25mRE5IWGNMMm1yRUlsNmE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "stroke",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e1ec3326daf3",
+      "title": "Priest is fighting for his life after suffering a brain haemorrhage days after meeting the Pope - Daily Mail",
+      "published": "2026-12-27T20:35:39+00:00",
+      "sources": [
+        {
+          "name": "Daily Mail",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaGJDM292SzBWNHNSeThUNWUteWhweHpZTFY1dHJCdmdmeW05OG4waF9wNG5obW91TldkcDJHN3d2UHgySzFxR0RwSDVUaUhUeGJjeXZEc3M3Y1g1dm5FbGJrM2tpOU1GX0Q4Ry1WblBodUdfbFFKb3FBWVU1XzVxMzdHZ0JqSGtiZFVFUEVwRWRWVUFYQ2F1Vi1FMWF1WXdZcjRQOThYZFBvdTZESW5ra0V0amx5NjF0clM0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intracerebral hemorrhage",
+          "keyword": "brain haemorrhage",
+          "related_drugs": [
+            {
+              "slug": "amlodipine",
+              "name": "Amlodipine",
+              "url": "/drugs/amlodipine/"
+            },
+            {
+              "slug": "ramipril",
+              "name": "Ramipril",
+              "url": "/drugs/ramipril/"
+            },
+            {
+              "slug": "telmisartan",
+              "name": "Telmisartan",
+              "url": "/drugs/telmisartan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c47924f9c355",
+      "title": "A 61-Year-Old Man Swallowed Grilled Shiitake Mushrooms He Could Not Chew, Was Sent Home as Constipated, and Had a Blocked Bowel - NewsBreak: Local News & Alerts",
+      "published": "2026-12-27T16:59:01+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOTFFBbC1idVdwNlZrU1VoSHVvZzdMZ1lCTDNuMmc4b2FWaWhsdno4ZUlabGd5OU9mcDdfS3ZTQ1JXc1Q3ZEIzemhGNjhtVktPU3BmR0VBQUwyZ0NMZ3lmZGlvSi1wd2NpSDdhVHZxS2xzbzk5RmRlcjlCbVFycTdWWEFQam9Kc1d0Z1pOUEVkMUpRalFuQlJ3LU5fYlZGeFNRNnVRaHIwY0RFLWpabHQwTVNtaDl5MlFDU3ZqMzZuQTZjbk5POFZIMGkxamhtWkhyclZkV2k3eTdUNXNOUFgwblBDeTE1NS1Bei04Q3RhR2RKcy1KX3BpWHBNNnQtR19LSTl6QWxRY2pjXzNGVzNra3ZRa2NhcFJzcGNN?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intestinal obstruction",
+          "keyword": "blocked bowel",
+          "related_drugs": [
+            {
+              "slug": "acetazolamide",
+              "name": "Acetazolamide",
+              "url": "/drugs/acetazolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9ae1c758b6aa",
+      "title": "Man with bronchitis has breathing difficulty in nursing center, Minoa NY - NewsBreak: Local News & Alerts",
+      "published": "2026-12-27T16:21:30+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxORHpzTWZ5c0gwdmZqMGhLamFvSk9ScWRXU0ppSUVtT1FvVk11bHNFZzR4akV5LWx4M0huYjY2TTFwSUVVVU9VNjFESlhBLUh6OW9DeDQyM1Nra29IUHE1ZlE2VkxYb2E1M0h4QkZCQmtYcUlKT2xIdzA0LW1vZFJhNTBjcVBtYjFSVVdEOXplSXM5bmlwRVU5RUdBbmFzRkM5QVJlUjNxR2JiQnp2cUIwV1ptSktjdlhmWmFqbEFORDdhYWFPVVdEeVFUYjhPUWFBMnlxYzhTa2JtUGNOWUlsMg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "bronchitis",
+          "keyword": "bronchitis",
+          "related_drugs": [
+            {
+              "slug": "budesonide",
+              "name": "Budesonide",
+              "url": "/drugs/budesonide/"
+            },
+            {
+              "slug": "ciclesonide",
+              "name": "Ciclesonide",
+              "url": "/drugs/ciclesonide/"
+            },
+            {
+              "slug": "cinchocaine",
+              "name": "Cinchocaine",
+              "url": "/drugs/cinchocaine/"
+            },
+            {
+              "slug": "flunisolide",
+              "name": "Flunisolide",
+              "url": "/drugs/flunisolide/"
+            },
+            {
+              "slug": "granisetron",
+              "name": "Granisetron",
+              "url": "/drugs/granisetron/"
+            },
+            {
+              "slug": "montelukast",
+              "name": "Montelukast",
+              "url": "/drugs/montelukast/"
+            },
+            {
+              "slug": "omalizumab",
+              "name": "Omalizumab",
+              "url": "/drugs/omalizumab/"
+            },
+            {
+              "slug": "prilocaine",
+              "name": "Prilocaine",
+              "url": "/drugs/prilocaine/"
+            },
+            {
+              "slug": "zafirlukast",
+              "name": "Zafirlukast",
+              "url": "/drugs/zafirlukast/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "af7397a53966",
+      "title": "84-year-old with suspected brain bleed in Rockdale County, Conyers GA - NewsBreak: Local News & Alerts",
+      "published": "2026-12-27T10:30:18+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSjFTS1l0eHNfNmF5LWYxWjFlakxMQzBQOUFOOXlHazVkdzR5V1pIMVlCLThtcm1OY2Ixc2diRWphWTFlWkp4OG5xSlpDMUR5cVljRllJRFhMYmJnU3l0WGk1NG1qUktacFNMcFpoUGlHaEZlVnQ2R19PN3pGWEtCc3ZaZ0tsMnVmLXNBaUtPZFNwbDdRVUdBYWx6ZmlYcjF6RWRzNFNHWF9JV3lUVXI0c3ZYMm90TWpXQzM5OFo4dVJja1E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intracerebral hemorrhage",
+          "keyword": "brain bleed",
+          "related_drugs": [
+            {
+              "slug": "amlodipine",
+              "name": "Amlodipine",
+              "url": "/drugs/amlodipine/"
+            },
+            {
+              "slug": "ramipril",
+              "name": "Ramipril",
+              "url": "/drugs/ramipril/"
+            },
+            {
+              "slug": "telmisartan",
+              "name": "Telmisartan",
+              "url": "/drugs/telmisartan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "487a7639c89b",
+      "title": "Palace Press Officer Undersecretary Claire Castro on Sunday denied reports that President Ferdinand “Bongbong” Marcos Jr. had suffered a stroke, urging the public to scrutinize the sources of such claims.\n\nREAD: https://www.gmanetwork.com/news/topstories/nation/1013841/palace-marcos-had-slight-fever-not-stroke/story",
+      "published": "2026-12-27T07:50:20+00:00",
+      "sources": [
+        {
+          "name": "Facebook",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSEVKYjF4OXZFbTc4N0dDVzMyM3NIR2xENXMzYUlmLURNU3E2NnNhUm8tbUJCYjZ4elM3RldBUUpLTWVOdUs2ZmZjQ011X2UzTlUteW9mN0ZNbEtic2w0bHdlQTBrbDBVa0dsZUdwTDh4XzlnTndrYlE0dzZMXzB6bXNFSm8tc1dHS3FWdVpsdGtpTHpMMFVnMEtxQWladUY3dkp2VnY5TnlWbWxydGtnRm5NZFdKMG1oV1lFSWdxaEg3dnZ2cmljVlRBcUIzQUJmbzlldg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "stroke",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e300f7c6c4e4",
+      "title": "Straining on the Toilet Raises Brain Bleed Risk 37.6 Times for an Hour - Seoul Economic Daily",
+      "published": "2026-12-27T04:46:34+00:00",
+      "sources": [
+        {
+          "name": "Seoul Economic Daily",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaDh3LWQyLWtmYzIwQjYteDFqUmRfVWdranBwZWlSTWpCclVkRVEzZ0lUYkxJYi02UXItU1ZaTU9jU0VnLS1IZXZ2SkwwazJwU0V1am41REZIQzE1Y0hQWXBhZGN5bFJYa1hOa2xMNFpFQkM2WjZXa1hrdEp1bUtYM292cW9OY0U3Y2pBQ0dCdFVnVU5ZczNFNmpEUFM3Wm1n?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intracerebral hemorrhage",
+          "keyword": "brain bleed",
+          "related_drugs": [
+            {
+              "slug": "amlodipine",
+              "name": "Amlodipine",
+              "url": "/drugs/amlodipine/"
+            },
+            {
+              "slug": "ramipril",
+              "name": "Ramipril",
+              "url": "/drugs/ramipril/"
+            },
+            {
+              "slug": "telmisartan",
+              "name": "Telmisartan",
+              "url": "/drugs/telmisartan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5a7b540e6c9d",
+      "title": "Chandkheda Man Suffers Brain Haemorrhage in Cow Attack",
+      "published": "2026-12-27T04:10:38+00:00",
+      "sources": [
+        {
+          "name": "DeshGujarat",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdUVyVnpWaXhQOVV5T212SXlpQW82SllyVmdzX1p6VUZWQnNWYzIwQ2wyQkw0ZF8ydFZrZHlVRDlPeXBDLTI2UkJWRXl0VG5iWjhoTVJlMDhoaE9RTnV1ejQwMFAxRmwwWnlyQWp5NlZJQVdhY0R5SHBkMXNOeDJlUVVuVzNRT2tZT1IxY0VvUHhoMHN6?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intracerebral hemorrhage",
+          "keyword": "brain haemorrhage",
+          "related_drugs": [
+            {
+              "slug": "amlodipine",
+              "name": "Amlodipine",
+              "url": "/drugs/amlodipine/"
+            },
+            {
+              "slug": "ramipril",
+              "name": "Ramipril",
+              "url": "/drugs/ramipril/"
+            },
+            {
+              "slug": "telmisartan",
+              "name": "Telmisartan",
+              "url": "/drugs/telmisartan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f221f32286cf",
+      "title": "Ahmedabad: Chandkheda man suffers brain haemorrhage after being attacked by stray cow - The Times of India",
+      "published": "2026-12-26T22:51:00+00:00",
+      "sources": [
+        {
+          "name": "The Times of India",
+          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPMVJJVGhRUjZLeEVGX3JMN3hOXy1XbFdQRHRQVFhNQXpSUFNybHNsY0dxMEd3LXo5WTlWbDN4WkI5UTJzVjZJYWJTYTNUdUd1M28wa2JJUGZqRGdicWRXaWNNcXBsX0didmluOGY5R3ZDeVd2aW9QQVhlMl84TUdvWEIzQ0tvTDhyWFlCenF6SE9ZdlZnN0F1eThXSkhzMjdTZlJWZ1lvZy00TXl2M2JaWnZSdEtTbGF2bEszTUZqc0RuUXk4alNhOTZVZVN6VnpDUXZyZzlVZnhTWFlpUG1BR0tsSlh4YXpVYUtEczA1dm54SGPSAfgBQVVfeXFMTzlNMndXdE9NUkRKOFNlcEVpM014SUZtMkYycHFJeW1CZTgwTU9DcElsQ1dUdVY1UFhzNkd1NHRmbjRrdVdGY1ZfekhEMDFHeEg2YUdGc3RLM05hZ0hWaFlibi1YV0FhX2FIdG5kRW5qWGZmUmZrSHN3aHh5Y0QxU0sxOVRKUGZ3YlUwTjVoWDFJbE51T2NTMEp6T1kydkpiQVNyU2VlOHFmdUtmTS1fSGM0VTdicWtXWVd1SW56ekFWVVVTMVpZc0NBU2lPS2R6M3IzU0ZwM1dtcGlhblozTDNIZHZsc0owVTlybFd1bWRQb1dLM0J6Qlc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intracerebral hemorrhage",
+          "keyword": "brain haemorrhage",
+          "related_drugs": [
+            {
+              "slug": "amlodipine",
+              "name": "Amlodipine",
+              "url": "/drugs/amlodipine/"
+            },
+            {
+              "slug": "ramipril",
+              "name": "Ramipril",
+              "url": "/drugs/ramipril/"
+            },
+            {
+              "slug": "telmisartan",
+              "name": "Telmisartan",
+              "url": "/drugs/telmisartan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a9e86fa8efc1",
+      "title": "Elderly woman requests hospital transport after brain bleed fall, Sandwich IL - NewsBreak: Local News & Alerts",
+      "published": "2026-12-26T20:09:42+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSl9VWWdTd2RoMFVpbmVzS1hDQmNXRVdVb2lGU3BpalVBNVpSR1lnV2R0Uzd6dGxyQjE1X1VWbTRrSkhTS2VIeDM1QjJ0eEw0Wk9tRUpXM1I3T3RJT3JUZWVzaXpKa0x5eGt1WEUzZHZldE9IcmxQeEU5aUVKRFRBdjdYcjVoaFZZZjdjald2Slo0ZWxDMEw0aWp2ajY0Z2s3M2RaMVlOa1lpWkVWLVpLNzF2cEpOVmFEdmNjaENNb2NRSjRtUnRod1Y5RXBFcU02NlZR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intracerebral hemorrhage",
+          "keyword": "brain bleed",
+          "related_drugs": [
+            {
+              "slug": "amlodipine",
+              "name": "Amlodipine",
+              "url": "/drugs/amlodipine/"
+            },
+            {
+              "slug": "ramipril",
+              "name": "Ramipril",
+              "url": "/drugs/ramipril/"
+            },
+            {
+              "slug": "telmisartan",
+              "name": "Telmisartan",
+              "url": "/drugs/telmisartan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5b76d61b5db4",
+      "title": "Patient with small bowel obstruction transferred to hospital, Raeford NC - NewsBreak: Local News & Alerts",
+      "published": "2026-12-26T19:44:22+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQUU8zVEdsRUxQZFN3LTJ4QlBsNHBINl9UelYxeXBMMmRNU1Rma2k2a2dwbUpxcFk1cHJMTGJybWJSSzdfVV8wb0tuaXJMVm4tQ3FqY3VYOUJpWHF0cDVSc2Y4bXU3UHV1M3dNNEF1WkgwRDVxRnY1eVFqV0lieWpOb2JZd0g5clZFT3l1WVY4UVRIelcwVlNWR3c3Ull1RzFYeWw5ZG1yREVGdjlkR0o2eWpCNmZ2djQ1MTFTY3JUNXVrbXMyRFRvOGFKR2psSDg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intestinal obstruction",
+          "keyword": "bowel obstruction",
+          "related_drugs": [
+            {
+              "slug": "acetazolamide",
+              "name": "Acetazolamide",
+              "url": "/drugs/acetazolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "40e9c4f1a978",
+      "title": "Spontaneous Gingival Bleeding and Progressive Ecchymoses With Pancytopenia Concerning for Acute Promyelocytic Leukemia: A Case Report",
+      "published": "2026-12-26T15:43:56+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQenJZbkJMSjZ0b0R2QjF0UUIxaUFObWFTbWp2emM3YndLRW1yZmpOckJxaUc3RkZsb204VmJLeGdhclpKZng4d0p5WkdFOHJUWlpzbERkdllzM0JmVGFZQ3hMYktzQk1GWmtTWVZWTTVDYTZaRFlsV1ppVVpmN3VpTmNiNDlwM3Nmc2VpMFhsLVBTYzNJdnJyRlZRRFhLX2tIaEZIRkg4djFNcnBhMUVoZEYtSnk1ODRTRXVqRU1KMlduR1lGMjV0cXNkSzVPVEFsbEZCenpZdTlLNl8yS2JodE1SZ3pQY1ljWWQ2TUJfLXBHaEdUR0hCQklOQmhnSndK?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leukaemia",
+          "keyword": "leukemia",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "4a238a87a3da",
+      "title": "Seventy-year-old woman treated for small bowel obstruction, Orem UT - NewsBreak: Local News & Alerts",
+      "published": "2026-12-26T11:00:23+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWTN3OEg3blFHR1NOSDdRWEhCeC1lSE5scGtBUXFZN2ZqLVFaVkM1SGxFNERLVUxadGwwYzZvM1kzOTE2SjNWY2QxOU9vYUtzMEdHdU43T21pTVQzTWhLbkxKMFR0bmcySXBwV3JlVXhOcjdSZWpscHUteU1uaVl3c2FmZ2ZPdlBXVDBjVFdPODZZbE5DVFJnR3RnY1ZlYzdGdDd4RnNGcUhDZ3VZWUEtZE00NFZlemlPejFweXNmdFVQdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intestinal obstruction",
+          "keyword": "bowel obstruction",
+          "related_drugs": [
+            {
+              "slug": "acetazolamide",
+              "name": "Acetazolamide",
+              "url": "/drugs/acetazolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1bb439615395",
+      "title": "Trees Pegognaga IV (2021) by Candida Höfer - For Sale",
+      "published": "2026-12-26T10:05:12+00:00",
+      "sources": [
+        {
+          "name": "Artsy",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5KVlJuX0N4X2NLNHNfTTJDWEt5Vmp1bEE2R2REVmJHUEZsZUdYb3lwb3dvTjJlMjFPckhWeXVZa2l4REN4aTVWT1YyRkhOWXVWVjRiaGxIUE1FY0hQcHRPZkVzSmVsZ1YyOGw4RlhESQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "candidiasis",
+          "keyword": "candida",
+          "related_drugs": [
+            {
+              "slug": "maraviroc",
+              "name": "Maraviroc",
+              "url": "/drugs/maraviroc/"
+            },
+            {
+              "slug": "rifaximin",
+              "name": "Rifaximin",
+              "url": "/drugs/rifaximin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "de76e5faf3c8",
+      "title": "Eliquis Brain Bleed Caused Husband’s Death, Lawsuit Says - Top Class Actions",
+      "published": "2026-12-26T04:21:45+00:00",
+      "sources": [
+        {
+          "name": "Top Class Actions",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVUsyM19TTUxuNFFEN2hjMWpfUkdwMjBkWFU4X29LdDJpV0pRTl9jU29SamxaSkFieDNQMlFxYzhMNHdYekZMNlVfaFJLNlNDTXc4Q3Y1WV9kM25FTjZoMXFvcTc0R0hoWkRMZlBCcVduSnMwV2l1Z3pTekU3MTRmLUpCa1FrT2YtSjFadE5yZ3RvZ093R1FpeFNZT0hBVnR6TE1xdGc1ZWp3dDc3LTFUTS1lOWdBcWc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intracerebral hemorrhage",
+          "keyword": "brain bleed",
+          "related_drugs": [
+            {
+              "slug": "amlodipine",
+              "name": "Amlodipine",
+              "url": "/drugs/amlodipine/"
+            },
+            {
+              "slug": "ramipril",
+              "name": "Ramipril",
+              "url": "/drugs/ramipril/"
+            },
+            {
+              "slug": "telmisartan",
+              "name": "Telmisartan",
+              "url": "/drugs/telmisartan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "267447f90c87",
+      "title": "Woman with possible bowel obstruction and urinary retention, Gainesville FL - NewsBreak: Local News & Alerts",
+      "published": "2026-12-25T14:52:45+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORVdvakc0Rjk4Zm9PXzNmZ3F2UG56VFVWeXBmLURCVUM2YnhVV0l3Wmxha1JxXzVTSVp1QmpVeG5ERHB6ZHBfYXpxZzA2R3NqRktzQmFSSnZySEk0YVBFQ20yV3ppLUp4UUlzbXZMclFKZlJUQUdvcHBGUmlKTVZURnB3M092WWJVaWxFVXJIeXIyODN2SVh0TmlmaE5ldWpiR1ZONHNZY21KQTloMXhOdGtiU29pQzBtZUN5UmQzcGozTHVocEpncjZpM1JzYkh6X3c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intestinal obstruction",
+          "keyword": "bowel obstruction",
+          "related_drugs": [
+            {
+              "slug": "acetazolamide",
+              "name": "Acetazolamide",
+              "url": "/drugs/acetazolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "096c22e1e17e",
+      "title": "Stroke Device Tested in Kolkata Receives European Clearance, CMRI Creates History - Hindusthan Samachar English",
+      "published": "2026-12-25T13:26:02+00:00",
+      "sources": [
+        {
+          "name": "Hindusthan Samachar English",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdjVxVU1CQlkwQ2Z6RkMxa3BxczItSTRQQXZaVFhTTXcwbFU0LXZPY0JTanFlSkhwNVZOWDBJUHVBZmUwVWpXbUVKZ2xPRTgzOTNuWWlWVUxSM2phT0tSeXIwWVlNaDVpQVF2YVlwT3VyMFpUbV9WSXk4NFNwYTBSbG0yVm8tS1BUQUVBSDVOcGFuRE0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "stroke",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "20d88a625164",
+      "title": "71-year-old woman having a stroke on Leffler Hill Rd, Flemington NJ - NewsBreak: Local News & Alerts",
+      "published": "2026-12-24T15:06:39+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMFhaOENwalY5SXZtS1ZjcUdQSGU3UkJFSks0cThhSDZuenF3cHVXU19Hamk3TC1IemIyd0djVER0ZVhYLVZNVmI1YWQtTF9rSE9rcUptQUZNSHlpUDZjZ1o1ZjdGV2d0VkE5NG14aXdrRnRwNVZ4MUZBZU54RU9BQS1WMDdSX184eUhaYmo5bVJkMS14MDJOX0s3QVl5TjYtVUlDNkF1bllVbFhRTjE0Q2NmTlJpMU5sMVFZN3liQjhDZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "stroke",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b01b96fa0555",
+      "title": "88-year-old transported for small bowel obstruction, Petoskey MI - NewsBreak: Local News & Alerts",
+      "published": "2026-12-23T23:32:48+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQalRiTXNkMHo4VDQ0RWNVbTg5N09GWm9LMzY5NGlpZi1zZUZLeEFxVjZPaTBTNTdnZDNwcWtBMEM0UURobTJLc0UyNUdIR2pwdlEyQ1Z4c0FmTXRJRF9jd3A0SnY1aTNSUkFRaWVoelJzVUtadkZISUl3OTQxU0t1cFBMdFRkYkF0MmduN0xjOElUVnA0N3pmMFNvNEd4emhJTlhJMi1MZm40S2lxUGc5d0NlRkRlVGY3dnZ1ZmVB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intestinal obstruction",
+          "keyword": "bowel obstruction",
+          "related_drugs": [
+            {
+              "slug": "acetazolamide",
+              "name": "Acetazolamide",
+              "url": "/drugs/acetazolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bec250f4026d",
+      "title": "SHEA Consensus Statement on Preventing Pediatric Candida auris Infections - Infectious Disease Special Edition",
+      "published": "2026-12-23T23:01:34+00:00",
+      "sources": [
+        {
+          "name": "Infectious Disease Special Edition",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSnlvNzZVaDB1b3Zib1VNVjllTlhVR3Baa2ZSY0VzWkN6Z1JtZXh0LUxsM3pPMlZkLXp1UURWekdzWm41QTBpenVtMnVHZUhkVlEySWFSMy04U0E5d0VhZGtiblBnOXRmSW9say1iZDJJaWVqaDh0Y0ZFOUU5SmFtVWNXeG1nUUF6RWJIRWZZX3dBWFRVVy1GRVE3aUdrR1h4VVg5Y3JERlFqN3hGeXVXTlROQkNvUUZHYjlDRGU2TGVieWRLd2pRVjBHTQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "candidiasis",
+          "keyword": "candida",
+          "related_drugs": [
+            {
+              "slug": "maraviroc",
+              "name": "Maraviroc",
+              "url": "/drugs/maraviroc/"
+            },
+            {
+              "slug": "rifaximin",
+              "name": "Rifaximin",
+              "url": "/drugs/rifaximin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a8408b33665f",
+      "title": "Men with candidiasis contract it from a woman carrier – Akua Oduraa Nuamah",
+      "published": "2026-12-23T10:39:54+00:00",
+      "sources": [
+        {
+          "name": "GhanaWeb",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQa2xfTEdOMjF1VGtKVGhueEs2RTVCTkNPV2QzWm91NmdkVHo4SDhFZDI5SmVVZU9yVDk4dGduVnNLa3lGYlVYVjd4Y3BsdmNkR0oyVjk0cWV3MF92S0VwbTM4Rm9ScnhuMEh2T2ZReVBENVR1c0dFOXlCWnd1WWVuanh2UUNHU3h2UWhRamdZSXBaR2lQQ3ZqNkU5VFRnMkd5Z0dtaV8tMnJJZU9tR0l6dEMzcGxHWHlwVWJFV1dMRHN5MzhGSU1WRElnSlJsZlF6ZW1CakRsZWRmQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "candidiasis",
+          "keyword": "candidiasis",
+          "related_drugs": [
+            {
+              "slug": "maraviroc",
+              "name": "Maraviroc",
+              "url": "/drugs/maraviroc/"
+            },
+            {
+              "slug": "rifaximin",
+              "name": "Rifaximin",
+              "url": "/drugs/rifaximin/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "ba37d9016925",
       "title": "Responding to Loneliness in Cardiovascular Disease",
@@ -6112,41 +7797,6 @@
               "slug": "sulfapyridine",
               "name": "Sulfapyridine",
               "url": "/drugs/sulfapyridine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "e300f7c6c4e4",
-      "title": "Straining on the Toilet Raises Brain Bleed Risk 37.6 Times for an Hour - Seoul Economic Daily",
-      "published": "2026-12-27T04:46:34+00:00",
-      "sources": [
-        {
-          "name": "Seoul Economic Daily",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaDh3LWQyLWtmYzIwQjYteDFqUmRfVWdranBwZWlSTWpCclVkRVEzZ0lUYkxJYi02UXItU1ZaTU9jU0VnLS1IZXZ2SkwwazJwU0V1am41REZIQzE1Y0hQWXBhZGN5bFJYa1hOa2xMNFpFQkM2WjZXa1hrdEp1bUtYM292cW9OY0U3Y2pBQ0dCdFVnVU5ZczNFNmpEUFM3Wm1n?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "intracerebral hemorrhage",
-          "keyword": "brain bleed",
-          "related_drugs": [
-            {
-              "slug": "amlodipine",
-              "name": "Amlodipine",
-              "url": "/drugs/amlodipine/"
-            },
-            {
-              "slug": "ramipril",
-              "name": "Ramipril",
-              "url": "/drugs/ramipril/"
-            },
-            {
-              "slug": "telmisartan",
-              "name": "Telmisartan",
-              "url": "/drugs/telmisartan/"
             }
           ]
         }
@@ -71271,121 +72921,6 @@
       ]
     },
     {
-      "id": "a191c2d38e25",
-      "title": "Fatal Anaphylactic Shock After Pizza: The Case of Michelle Valentino - Il Mattino",
-      "published": "2026-11-29T17:56:17+00:00",
-      "sources": [
-        {
-          "name": "Il Mattino",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUldSeDlQYVVvNFJkV1k4Q0syWUliSHRFbnBMMUI2LXlrMWpSQWp6MV8yRUJmQmtGdHVsOGRBMjZMdDZhV01fRjZZT1d5czFESnRJZjM3TEQtbUxRMHk0a2ZuTW9lSnRkYWRKVE1vN3N6VmxhZXRYOFd5SEdDT083d0RuX0p6d242dXpydW1JcVgyU205Ti00dE9SM19fUnZrSTFWNDBjLWI0bXFP0gGyAUFVX3lxTE5HaVlEVmpSOW01MlozMFpfM19GRGlHMDZESjl4Uk15bVBlWDZ4QThXR0tMQnMyeWt3ckpYeGpLODYwMnh5TGRnV3pRRTJ0cE1PclZILTl3eG1NRnlfdFplUjB5WUMyS09pTkl6Z3ZmRnk4VHk4NVVxU1dPX3FBN1hBbjBCcDV5RjA1elY1d3pzaVhtalpERGRvd2xkSlpHd1BkelowVXlnRHBkUndaZ2NFSmc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anaphylaxis",
-          "keyword": "anaphylactic shock",
-          "related_drugs": [
-            {
-              "slug": "cocaine",
-              "name": "Cocaine",
-              "url": "/drugs/cocaine/"
-            },
-            {
-              "slug": "ipratropium",
-              "name": "Ipratropium",
-              "url": "/drugs/ipratropium/"
-            },
-            {
-              "slug": "methocarbamol",
-              "name": "Methocarbamol",
-              "url": "/drugs/methocarbamol/"
-            },
-            {
-              "slug": "salbutamol",
-              "name": "Salbutamol",
-              "url": "/drugs/salbutamol/"
-            },
-            {
-              "slug": "sulthiame",
-              "name": "Sulthiame",
-              "url": "/drugs/sulthiame/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "d45c32d18de8",
-      "title": "Alien: Isolation 2 goes outside: from claustrophobia to agoraphobia",
-      "published": "2026-11-29T16:09:07+00:00",
-      "sources": [
-        {
-          "name": "GamesHub",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUXZOVTRMX0hXal9XRllKY3NUUTBPVVBJQ1RManNacFdDLXRyb2dUc2ZqbldFNm9QYUNsRlRTQ3lRNUtVSnpOdFNsZjdqeUJ2VFBxeTJnNVFLaEMycjJOR1ZwTFVFcVVUUVBYYW9EQmJQSXBnVENaSWk2cWJMX2Q3T0JieGFmdUV1OGo3dnhwYUc4Q3VzaGp0UGh4RFB6TmR4al85UUFCTmFwUlhTcXhfeDdB?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "agoraphobia",
-          "keyword": "agoraphobia",
-          "related_drugs": [
-            {
-              "slug": "agomelatine",
-              "name": "Agomelatine",
-              "url": "/drugs/agomelatine/"
-            },
-            {
-              "slug": "clomipramine",
-              "name": "Clomipramine",
-              "url": "/drugs/clomipramine/"
-            },
-            {
-              "slug": "duloxetine",
-              "name": "Duloxetine",
-              "url": "/drugs/duloxetine/"
-            },
-            {
-              "slug": "isocarboxazid",
-              "name": "Isocarboxazid",
-              "url": "/drugs/isocarboxazid/"
-            },
-            {
-              "slug": "mianserin",
-              "name": "Mianserin",
-              "url": "/drugs/mianserin/"
-            },
-            {
-              "slug": "moclobemide",
-              "name": "Moclobemide",
-              "url": "/drugs/moclobemide/"
-            },
-            {
-              "slug": "olanzapine",
-              "name": "Olanzapine",
-              "url": "/drugs/olanzapine/"
-            },
-            {
-              "slug": "pimozide",
-              "name": "Pimozide",
-              "url": "/drugs/pimozide/"
-            },
-            {
-              "slug": "reboxetine",
-              "name": "Reboxetine",
-              "url": "/drugs/reboxetine/"
-            },
-            {
-              "slug": "trazodone",
-              "name": "Trazodone",
-              "url": "/drugs/trazodone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "02ef426c06b7",
       "title": "Insomnia Cookies Celebrates National Cookie Day With a New Flavor and It's Only Available for 24 Hours - Parade Magazine",
       "published": "2026-12-04T12:31:12+00:00",
@@ -72710,50 +74245,6 @@
               "slug": "telmisartan",
               "name": "Telmisartan",
               "url": "/drugs/telmisartan/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "6848552c8c8a",
-      "title": "Darlington teen with blood cancer raises £8,000 after -5C mountain challenge - Darlington & Stockton Times",
-      "published": "2026-11-29T16:00:00+00:00",
-      "sources": [
-        {
-          "name": "Darlington & Stockton Times",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZVB4OW9ma3B2bXFBRUxXaU5KQXBPcXNzWkEtODMyWVRuY2VlVUMzVlRsQ3Qzc3A2cU1DRmRTM1hPZk1BWERfazhlYU9fSEdhMFY1SFhKOTd5Z3FCd3RZdHo3YWJpWnY1RXdkeFQzcnF2azlkQ21ZeHVMRV80dUJpcE9SbDZ3YlBjLWhMcXlyLU1nVjI2TWZIaTZLUmNfU241Wk1GbmtmeXZMQ0xyZGl5Si1ZQ0ZXa2s?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "leukaemia",
-          "keyword": "blood cancer",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "6a7635c99fd4",
-      "title": "Invasive Pasteurella multocida Infection: A Case Report of Endocarditis and C1-C2 Atlantoaxial Osteomyelitis Presenting Following a Cat Bite",
-      "published": "2026-11-29T09:10:14+00:00",
-      "sources": [
-        {
-          "name": "Cureus",
-          "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQc3NiNjd1bnpiT2hrWmZOcTcwMmtBa0RHTHNKTl9rOHdIeHR5SDR5eHFXVmVUczIxSURMYmFsVDZ4SUhxTElhM1RMZFV1SUh0ZWl2di1OTDE5VWc1OHQxamE0TWdSWDFHRU9zS3BZVFpUd3QtU3NrWkt2dTdhamwzRkp0VlRIWXdPa09IeWIxenFBcW9HVEdSWVlfelM2V0RCZm9TcTVBMGJmNVNWS0xZN3RaTUl5a1Rob0NXMmhzRDVaYmpwRi1fVGpWaE51UmdXbUlyRTZPcVVEUWppeFdoSndsc2kza3YwY0NrTlZLdjVSZnRicXN4bUVxOTF5SUE3MXF4RS02blh4dw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "endocarditis",
-          "keyword": "endocarditis",
-          "related_drugs": [
-            {
-              "slug": "rifabutin",
-              "name": "Rifabutin",
-              "url": "/drugs/rifabutin/"
             }
           ]
         }
