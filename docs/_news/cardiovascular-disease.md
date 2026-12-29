@@ -3,9 +3,9 @@ layout: default
 title: "cardiovascular disease News"
 parent: Health News
 nav_exclude: true
-description: "Health news about cardiovascular disease. 4 articles, 2 related drugs."
+description: "Health news about cardiovascular disease. 5 articles, 2 related drugs."
 permalink: /news/cardiovascular-disease/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-29
 ---
 
 # cardiovascular disease News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about cardiovascular disease?">
-<strong>cardiovascular disease</strong> currently has <strong>4 news articles</strong> and 2 related drugs.
+<strong>cardiovascular disease</strong> currently has <strong>5 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “cardiovascular disease
 </ul>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [Responding to Loneliness in Cardiovascular Disease](https://news.google.com/rss/articles/CBMimgFBVV95cUxQbnprSXZKSEVReGxrZS1rTzJ4SkdfVzl1Rk96Y0NCME1KM1VCR1R5YmNUc1BrcWtLVUZDS18yOXhDUXpyMFBDUnBkTzRfLXdKSXZ1eXozd2gzRFpVRC1pSS1WaXdCQkdrVGVMTUVhYjNyM0NRX195bjdHVnotdG8xNDBEck5lSTVkTno1LUdmcFN1XzFYRW1UTjR3?oc=5)
+
+2026-12-29
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMimgFBVV95cUxQbnprSXZKSEVReGxrZS1rTzJ4SkdfVzl1Rk96Y0NCME1KM1VCR1R5YmNUc1BrcWtLVUZDS18yOXhDUXpyMFBDUnBkTzRfLXdKSXZ1eXozd2gzRFpVRC1pSS1WaXdCQkdrVGVMTUVhYjNyM0NRX195bjdHVnotdG8xNDBEck5lSTVkTno1LUdmcFN1XzFYRW1UTjR3?oc=5)
+
+---
 
 ### [C18:0 sphingomyelin is a potential mediator of pneumonia towards cardiovascular disease](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5hb1NjcV9TMmJ6S08xMjRrRlZlUFN5NlRualZGWXJhMUtNLUhDZERfRnRCOVY0N19vWXdiRDlaNVo1SkxyRER6SDFEQm9ESnlXbk1uQlQxSHd6cUUwRV9n?oc=5)
 

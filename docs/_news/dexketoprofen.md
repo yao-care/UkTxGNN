@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dexketoprofen. 10 predicted indications."
 permalink: /news/dexketoprofen/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-29
 ---
 
 # Dexketoprofen News
@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Dexketoprofen with the lates
 
 ## Related News (50)
 
+### [Cerebral Inflammation Presenting as a Change in Headache Pattern in a Patient With Migraine: A Case Report](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOU0hRSnRWNmRNX2RkN3N3WmNtSjlaS0xFQlF2cDQwQjU3NXpDX2dfaDlKUXhjVUo3dFc2QmRvREdXTlNQV2ZXUkZhcjVIc0lSdWc2X0lCb1lERzBJbDhxUEh3RjNHWjVpdWpLX3pXSmJ4dU1sVzhZY04tNkdKQ1RpNVpUUHVLc25Ic3J2b2Y3UElUTk1qd0F5aVpuRTZmbXFQWTloY2RZV1FsUmRNTkwyTVNhV25tdmFNVDdNOFRCTGRDWU9uMzBQNWVVZ3l4SldtaGJ3QUhDTXRaSUd2?oc=5)
+
+2026-12-28 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOU0hRSnRWNmRNX2RkN3N3WmNtSjlaS0xFQlF2cDQwQjU3NXpDX2dfaDlKUXhjVUo3dFc2QmRvREdXTlNQV2ZXUkZhcjVIc0lSdWc2X0lCb1lERzBJbDhxUEh3RjNHWjVpdWpLX3pXSmJ4dU1sVzhZY04tNkdKQ1RpNVpUUHVLc25Ic3J2b2Y3UElUTk1qd0F5aVpuRTZmbXFQWTloY2RZV1FsUmRNTkwyTVNhV25tdmFNVDdNOFRCTGRDWU9uMzBQNWVVZ3l4SldtaGJ3QUhDTXRaSUd2?oc=5)
+
+---
+
 ### [Disease Activity and Treatment Discontinuation According to Biologic Class in Rheumatoid Arthritis: A Cross-Sectional Study From a Moroccan Tertiary Center](https://news.google.com/rss/articles/CBMingJBVV95cUxOeVpaUE8yQS0zeW83UEFqNl9wWVBwbVhvT1dwczUxclN3TTgwSUZyQWJ1VDBqdS1CTzc1a0FLdHpERWRNMWNFNmhKczlxeVNSaG15aE5TaXJTVHY3dEYwNGJQSEw0bU5ZUWM4Wm9nT0NrVXlCVkFld3Nvcjk4X0ZNVkxLaDBiRm9NWlBDM2hyRWtxQnpTcDY3NDVkZkduM0VkMm1HQ0hvc3BHUVVlbXFDVDhuSWdSYTBhV180VllHRnhBUVdvVmthWUMzeXR1d3UzcHBLUE1lM0pobUc3M0ViYWN3WUh5YXV2V3lNTnMxMlpqOWdjdnhKV3BjQWNnbW1QcnBBZlYwVmdnekk5SkFIaGVneGowNDN2UV9CN1Zn?oc=5)
 
 2026-12-25 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span>
@@ -51,6 +61,16 @@ This page combines the AI-predicted indications for Dexketoprofen with the lates
 <span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMingJBVV95cUxOeVpaUE8yQS0zeW83UEFqNl9wWVBwbVhvT1dwczUxclN3TTgwSUZyQWJ1VDBqdS1CTzc1a0FLdHpERWRNMWNFNmhKczlxeVNSaG15aE5TaXJTVHY3dEYwNGJQSEw0bU5ZUWM4Wm9nT0NrVXlCVkFld3Nvcjk4X0ZNVkxLaDBiRm9NWlBDM2hyRWtxQnpTcDY3NDVkZkduM0VkMm1HQ0hvc3BHUVVlbXFDVDhuSWdSYTBhV180VllHRnhBUVdvVmthWUMzeXR1d3UzcHBLUE1lM0pobUc3M0ViYWN3WUh5YXV2V3lNTnMxMlpqOWdjdnhKV3BjQWNnbW1QcnBBZlYwVmdnekk5SkFIaGVneGowNDN2UV9CN1Zn?oc=5)
+
+---
+
+### [Exploring Diet Manipulation for Migraine Relief](https://news.google.com/rss/articles/CBMimAFBVV95cUxNaV84QmtpeUw3bVdYa0IwaXRHTGZrb3NfbElBR0g0UXNUS2FyVHBDcDhjWkFMR2FQUEQ0X3pwRUtKNTc4aEFoeTJwQmM4WVAzTGY1UnJUaGJtVUl0SDVYOGg3RnAwNUl6QXNvWEQxeU9idGJMbmd4MFFFTVhRc0w4c0xjWGowdzFveUVsOXBCTWJpSExnMmRINQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMimAFBVV95cUxNaV84QmtpeUw3bVdYa0IwaXRHTGZrb3NfbElBR0g0UXNUS2FyVHBDcDhjWkFMR2FQUEQ0X3pwRUtKNTc4aEFoeTJwQmM4WVAzTGY1UnJUaGJtVUl0SDVYOGg3RnAwNUl6QXNvWEQxeU9idGJMbmd4MFFFTVhRc0w4c0xjWGowdzFveUVsOXBCTWJpSExnMmRINQ?oc=5)
 
 ---
 
@@ -523,26 +543,6 @@ Source: [파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWEFVX3lxTF
 <span class="news-basis">Link: “fibromyalgia” → predicted indication “fibromyalgia” (L5)</span>
 
 Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMikwFBVV95cUxOamVSb21LTlpLNUJkNloyc0pTSEVpbU9WMnYwb2hiVXpOcTZOZW5yWHA0RmJldS1mdmZTSjJxUmcyNjdkNm1jSEdhTzBqMTE3MDV5OFoxMVBFZnl1YW1sdVBiR0dVR0swaU5pS29Dc3dWdDFVVXVJRmx2eDZNUHZwU1c5V3p3YUxaNmFQZFMxM1lDVjg?oc=5)
-
----
-
-### [Fibromyalgia, Nonrestorative Sleep, and Persistent Clinical Myths](https://news.google.com/rss/articles/CBMikwFBVV95cUxPSWNacURmMkxmV0M5Rmt2MVJ4dXJkVDBXc0dfancwVDd1Sm5YR2J0TmtMZmN5YkEyV2FtY21NdWM2UVNwdEpSTlplbmRydWhZM0l4bmlmc1JuQ0ZNTEd5eG0zVENsc2JEOWx4LTFoWHBiaDU4R29vcGNpNmxNU1ZHbU9JSy1aNnRJaFZFMS14emhjWkU?oc=5)
-
-2026-12-09 <span class="news-indication-tag">fibromyalgia</span>
-
-<span class="news-basis">Link: “fibromyalgia” → predicted indication “fibromyalgia” (L5)</span>
-
-Source: [AJMC](https://news.google.com/rss/articles/CBMikwFBVV95cUxPSWNacURmMkxmV0M5Rmt2MVJ4dXJkVDBXc0dfancwVDd1Sm5YR2J0TmtMZmN5YkEyV2FtY21NdWM2UVNwdEpSTlplbmRydWhZM0l4bmlmc1JuQ0ZNTEd5eG0zVENsc2JEOWx4LTFoWHBiaDU4R29vcGNpNmxNU1ZHbU9JSy1aNnRJaFZFMS14emhjWkU?oc=5)
-
----
-
-### [Migraine: Contributing Factors; Healing Factors - TrialSite News](https://news.google.com/rss/articles/CBMijwFBVV95cUxPdnNlV3V4MVdQSG9wbnFtWUFrOURRRmlTUmM2X29Ga2lVcm1lc1I4QTZ4cGEyZlZycUlPVFZST1FVOWJDekZ4WVVYblI2X2ZvTk5xajRFdzlEa1c3czh0QnY0ekZHdnBDVFZNSjB1cmE5OWpsNEs1Vi1yZ0wtVzNyMUNTSVNoaUQtQjdtNWotSQ?oc=5)
-
-2026-12-09 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [TrialSite News](https://news.google.com/rss/articles/CBMijwFBVV95cUxPdnNlV3V4MVdQSG9wbnFtWUFrOURRRmlTUmM2X29Ga2lVcm1lc1I4QTZ4cGEyZlZycUlPVFZST1FVOWJDekZ4WVVYblI2X2ZvTk5xajRFdzlEa1c3czh0QnY0ekZHdnBDVFZNSjB1cmE5OWpsNEs1Vi1yZ0wtVzNyMUNTSVNoaUQtQjdtNWotSQ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lacosamide. 10 predicted indications."
 permalink: /news/lacosamide/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Lacosamide News
@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Lacosamide with the latest h
 
 ## Related News (50)
 
+### [Cerebral Inflammation Presenting as a Change in Headache Pattern in a Patient With Migraine: A Case Report](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOU0hRSnRWNmRNX2RkN3N3WmNtSjlaS0xFQlF2cDQwQjU3NXpDX2dfaDlKUXhjVUo3dFc2QmRvREdXTlNQV2ZXUkZhcjVIc0lSdWc2X0lCb1lERzBJbDhxUEh3RjNHWjVpdWpLX3pXSmJ4dU1sVzhZY04tNkdKQ1RpNVpUUHVLc25Ic3J2b2Y3UElUTk1qd0F5aVpuRTZmbXFQWTloY2RZV1FsUmRNTkwyTVNhV25tdmFNVDdNOFRCTGRDWU9uMzBQNWVVZ3l4SldtaGJ3QUhDTXRaSUd2?oc=5)
+
+2026-12-28 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOU0hRSnRWNmRNX2RkN3N3WmNtSjlaS0xFQlF2cDQwQjU3NXpDX2dfaDlKUXhjVUo3dFc2QmRvREdXTlNQV2ZXUkZhcjVIc0lSdWc2X0lCb1lERzBJbDhxUEh3RjNHWjVpdWpLX3pXSmJ4dU1sVzhZY04tNkdKQ1RpNVpUUHVLc25Ic3J2b2Y3UElUTk1qd0F5aVpuRTZmbXFQWTloY2RZV1FsUmRNTkwyTVNhV25tdmFNVDdNOFRCTGRDWU9uMzBQNWVVZ3l4SldtaGJ3QUhDTXRaSUd2?oc=5)
+
+---
+
 ### [Culcheth mum launches petition for tics and Tourette's national NHS care pathway - Warrington Guardian](https://news.google.com/rss/articles/CBMingFBVV95cUxOLTk3dGxBVTJ3alFXdjJNVWY4dmxTdmpEbVNXVWhMek52Q0ljVnc3VURpcENpczJUNjA3SjdpbWZGZk5ZLTYxWGdJbzFTbGF0T2ZKa2pnTWlzWnVRWXVtRlE1WDlHVHBUTVdFN1d6SDUzVVRlTk9CLXJnNzNoVlBwZDV1aTdFNThNR2RySWFCLV9WeEZpSW1wSlc4YWxldw?oc=5)
 
 2026-12-26 <span class="news-indication-tag">Tourette's</span>
@@ -51,6 +61,16 @@ This page combines the AI-predicted indications for Lacosamide with the latest h
 <span class="news-basis">Link: “Tourette's” → predicted indication “Tourette syndrome” (L5)</span>
 
 Source: [Warrington Guardian](https://news.google.com/rss/articles/CBMingFBVV95cUxOLTk3dGxBVTJ3alFXdjJNVWY4dmxTdmpEbVNXVWhMek52Q0ljVnc3VURpcENpczJUNjA3SjdpbWZGZk5ZLTYxWGdJbzFTbGF0T2ZKa2pnTWlzWnVRWXVtRlE1WDlHVHBUTVdFN1d6SDUzVVRlTk9CLXJnNzNoVlBwZDV1aTdFNThNR2RySWFCLV9WeEZpSW1wSlc4YWxldw?oc=5)
+
+---
+
+### [Exploring Diet Manipulation for Migraine Relief](https://news.google.com/rss/articles/CBMimAFBVV95cUxNaV84QmtpeUw3bVdYa0IwaXRHTGZrb3NfbElBR0g0UXNUS2FyVHBDcDhjWkFMR2FQUEQ0X3pwRUtKNTc4aEFoeTJwQmM4WVAzTGY1UnJUaGJtVUl0SDVYOGg3RnAwNUl6QXNvWEQxeU9idGJMbmd4MFFFTVhRc0w4c0xjWGowdzFveUVsOXBCTWJpSExnMmRINQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMimAFBVV95cUxNaV84QmtpeUw3bVdYa0IwaXRHTGZrb3NfbElBR0g0UXNUS2FyVHBDcDhjWkFMR2FQUEQ0X3pwRUtKNTc4aEFoeTJwQmM4WVAzTGY1UnJUaGJtVUl0SDVYOGg3RnAwNUl6QXNvWEQxeU9idGJMbmd4MFFFTVhRc0w4c0xjWGowdzFveUVsOXBCTWJpSExnMmRINQ?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ Source: [MedWatch](https://news.google.com/rss/articles/CBMib0FVX3lxTE5JZ1VPejQx
 <span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
 
 Source: [2 Minute Medicine](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQW9GUUJQUUxfRTR6Ry14cjV6YXg1cEE3dW1oeWdpOW91UnllUGNHalJRT095d05RaUVhb2ZjQVVUZUpkd0lLZ09uYzlIMExfZUFUcm96SUQ4Z3FMRDNqTjY3bnZFWVJWbHczZENLa0NRUkFUT3BVcllMWHp5THBBeFROV0RCWGhORXV4R1p5RzZYWHRPTFBTTXktUXJNckhzSmc0eXl4NU43cHc1TzJRaGFSQVFKTXp4?oc=5)
-
----
-
-### [Mum's heartbreaking plea as daughter with Tourette's is left isolated at school - The Bolton News](https://news.google.com/rss/articles/CBMinwFBVV95cUxQdTJ1SFZLUWlwWXFYSmR5dnNfa09OMDhWZ05zRE95WjJPenBlaG93NWZ1ay1ydTdYR1hLaDRGazlCT0ZkV0doUWFQM1NJVG5sVkdnbFVWVGJxRnJRQ3FXY2xSbEpzOVoxbllpWTk2X0tlUzBuWXdfeXVhZ1JMbVR1elEzdGk0SWhhYU5LdF9FaFk3UlVaQ3FFcWVyZjRaajg?oc=5)
-
-2026-12-02 <span class="news-indication-tag">Tourette's</span>
-
-<span class="news-basis">Link: “Tourette's” → predicted indication “Tourette syndrome” (L5)</span>
-
-Source: [The Bolton News](https://news.google.com/rss/articles/CBMinwFBVV95cUxQdTJ1SFZLUWlwWXFYSmR5dnNfa09OMDhWZ05zRE95WjJPenBlaG93NWZ1ay1ydTdYR1hLaDRGazlCT0ZkV0doUWFQM1NJVG5sVkdnbFVWVGJxRnJRQ3FXY2xSbEpzOVoxbllpWTk2X0tlUzBuWXdfeXVhZ1JMbVR1elEzdGk0SWhhYU5LdF9FaFk3UlVaQ3FFcWVyZjRaajg?oc=5)
-
----
-
-### [Calgary mayor apologizes to man with Tourette syndrome after interrupting him during budget session](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOd1VOMDV1Y0R1Ti1HSnlSZHhzb2RkcWNGUzlaMUdBc0FpQk5tTHNibVZiSWN6Ni1YUFFBQjVOWHhXX2RyZ29OZEhaLWJGdjJoLXJBejJQcm1YQ042T0JNU1FVaFpqUlhfT0l0TWh0M3FEQnhoUWhUUU92S25oOHBQTm4xRGFyZDlnVjlwcm9YWTZ4UnBqVWVPcTBHZVRBU2x6cVc0WlE1NVdmR2w0OHJ6ejdwWXdhU0xCZUE2WjBsNWNBMFNCRV9ZNkF1RnR6RnVCWGc?oc=5)
-
-2026-12-02 <span class="news-indication-tag">tourette syndrome</span>
-
-<span class="news-basis">Link: “tourette syndrome” → predicted indication “Tourette syndrome” (L5)</span>
-
-Source: [arabcanadanews.ca](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOd1VOMDV1Y0R1Ti1HSnlSZHhzb2RkcWNGUzlaMUdBc0FpQk5tTHNibVZiSWN6Ni1YUFFBQjVOWHhXX2RyZ29OZEhaLWJGdjJoLXJBejJQcm1YQ042T0JNU1FVaFpqUlhfT0l0TWh0M3FEQnhoUWhUUU92S25oOHBQTm4xRGFyZDlnVjlwcm9YWTZ4UnBqVWVPcTBHZVRBU2x6cVc0WlE1NVdmR2w0OHJ6ejdwWXdhU0xCZUE2WjBsNWNBMFNCRV9ZNkF1RnR6RnVCWGc?oc=5)
 
 ---
 

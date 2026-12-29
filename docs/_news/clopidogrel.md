@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clopidogrel. 7 predicted indications."
 permalink: /news/clopidogrel/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Clopidogrel News
@@ -81,6 +81,16 @@ Source: [IndexBox](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNM3hXMFRG
 
 ---
 
+### [Cerebral Inflammation Presenting as a Change in Headache Pattern in a Patient With Migraine: A Case Report](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOU0hRSnRWNmRNX2RkN3N3WmNtSjlaS0xFQlF2cDQwQjU3NXpDX2dfaDlKUXhjVUo3dFc2QmRvREdXTlNQV2ZXUkZhcjVIc0lSdWc2X0lCb1lERzBJbDhxUEh3RjNHWjVpdWpLX3pXSmJ4dU1sVzhZY04tNkdKQ1RpNVpUUHVLc25Ic3J2b2Y3UElUTk1qd0F5aVpuRTZmbXFQWTloY2RZV1FsUmRNTkwyTVNhV25tdmFNVDdNOFRCTGRDWU9uMzBQNWVVZ3l4SldtaGJ3QUhDTXRaSUd2?oc=5)
+
+2026-12-28 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOU0hRSnRWNmRNX2RkN3N3WmNtSjlaS0xFQlF2cDQwQjU3NXpDX2dfaDlKUXhjVUo3dFc2QmRvREdXTlNQV2ZXUkZhcjVIc0lSdWc2X0lCb1lERzBJbDhxUEh3RjNHWjVpdWpLX3pXSmJ4dU1sVzhZY04tNkdKQ1RpNVpUUHVLc25Ic3J2b2Y3UElUTk1qd0F5aVpuRTZmbXFQWTloY2RZV1FsUmRNTkwyTVNhV25tdmFNVDdNOFRCTGRDWU9uMzBQNWVVZ3l4SldtaGJ3QUhDTXRaSUd2?oc=5)
+
+---
+
 ### [Dance Links to Mixed Osteoarthritis Outcomes, but Causality Is Unclear](https://news.google.com/rss/articles/CBMimgFBVV95cUxOVTJsak9ZSDd6LVhTeVk1a1dNM0JQY2J6eDlIU0pOTkEwVXk3V0FCT2RfT2VEYThVZGU3S0FhcXpacmw1anM1RGlCdGJveExoQmIxVGRBUFdzcTB5a1R4aTZIT3pHd1lsbThOci1mcEFPWHE2RFYwVjNxTldHcFhJT1Y2UTNITWJwRUtzd01sUTFmcWZneVRiVHhR?oc=5)
 
 2026-12-28 <span class="news-indication-tag">osteoarthritis</span>
@@ -148,6 +158,16 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMingFBVV95cUxPQUlvU2
 <span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
 
 Source: [Times Now](https://news.google.com/rss/articles/CBMilAFBVV95cUxQaGRYQzBUcjdCaWZuMlNPby1HaVBQUV8zZlIxUVRNcU0zVUl3ejY1RVFrOENITENGaFdYUFVQSlQyTnY4QUI3aFZhbi1aQVM3WWlQMWZGMjJIYVNWRTN2a0NnTlB0dDQtbmJXU0lFYjNGeTBjRVFKdDlrcWZGWElWTkZwMnV0WDFZZWxCQVhub05nanBq0gGaAUFVX3lxTE93YzZRNTV1T1Jsd0NkTWQzSFpkal9nUExzSnFTZzRBNGRuTVlVOVJtNGt3NXlqVlZfeW8zZXJTbEhHN3ZwcHRtMkppTWlFbWVJNWwyeXhMZ2tPQlFQMm5vMnNmREMzX2tINFJyTTNaMjZpRnpuaXZOeThscE1PUmIxUW90M05peXVaVkJLX1cwd1pIT2Qta3cyOUE?oc=5)
+
+---
+
+### [Exploring Diet Manipulation for Migraine Relief](https://news.google.com/rss/articles/CBMimAFBVV95cUxNaV84QmtpeUw3bVdYa0IwaXRHTGZrb3NfbElBR0g0UXNUS2FyVHBDcDhjWkFMR2FQUEQ0X3pwRUtKNTc4aEFoeTJwQmM4WVAzTGY1UnJUaGJtVUl0SDVYOGg3RnAwNUl6QXNvWEQxeU9idGJMbmd4MFFFTVhRc0w4c0xjWGowdzFveUVsOXBCTWJpSExnMmRINQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMimAFBVV95cUxNaV84QmtpeUw3bVdYa0IwaXRHTGZrb3NfbElBR0g0UXNUS2FyVHBDcDhjWkFMR2FQUEQ0X3pwRUtKNTc4aEFoeTJwQmM4WVAzTGY1UnJUaGJtVUl0SDVYOGg3RnAwNUl6QXNvWEQxeU9idGJMbmd4MFFFTVhRc0w4c0xjWGowdzFveUVsOXBCTWJpSExnMmRINQ?oc=5)
 
 ---
 
@@ -520,26 +540,6 @@ Source: [Arthritis Foundation](https://news.google.com/rss/articles/CBMigwFBVV95
 <span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5); “arthritis” → predicted indication “osteoarthritis” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxPRlgtTFpQUi03UV9qNHFYUkVmb1RPc0hPUDlVaGFQMG5heU1OTXN2NWtCd2hNa3lod01SUUpXMVpmaEpVRHhsZGFkZnR1OXpfMHBfZS1PNWJMOUR0UE5NMVpQSVgyMWhnTFFmN0lpZXMxSnFxYlJWSUJLVkxkR05fT0p3OEVOdktPR2dxTEN0dE5TZmhDRXNNNGhTN2JWYi1O?oc=5)
-
----
-
-### [TCD: Lab-grown cartilage to help advance arthritis therapies - Engineers Ireland](https://news.google.com/rss/articles/CBMinAFBVV95cUxNb0lrdjRYMWdaVzRNaXVNRnY1d1U0ZUxaVkdZM25vVFBCS2dDeE1PbVk0emNlcjNtc1RMbGFnOG1ac2dVNGZTXzBfVGlkWjRUbm14SUFNbllZRXNVeU15Q25PbWx4Z1FaSWtoZkhPc1B1elNHakkyMlBHbjQ3VzJqOXprSmlBUEx0WG13Z1FKNTBIOV9XOE0wdDJmamw?oc=5)
-
-2026-12-18 <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [Engineers Ireland](https://news.google.com/rss/articles/CBMinAFBVV95cUxNb0lrdjRYMWdaVzRNaXVNRnY1d1U0ZUxaVkdZM25vVFBCS2dDeE1PbVk0emNlcjNtc1RMbGFnOG1ac2dVNGZTXzBfVGlkWjRUbm14SUFNbllZRXNVeU15Q25PbWx4Z1FaSWtoZkhPc1B1elNHakkyMlBHbjQ3VzJqOXprSmlBUEx0WG13Z1FKNTBIOV9XOE0wdDJmamw?oc=5)
-
----
-
-### [Jon Jones Says Arthritis Took Away His "Beautiful Gift Of Being A Really Awesome Fighter"](https://news.google.com/rss/articles/CBMilgFBVV95cUxOM0JtLW5VdjJRdjcxSmlRMlQtWFZ0MXhIUWJnbnFJMklsbmtqV0prUVlQY3liaEt3b19TRXNVUk5uY2lvakluMlZQZEhkN1dxaWotcXhNRGdwdnlpLXl6RXJPa0hDcjJ6X0o3YlF1TjJBMlZoR3VHbHphUTd1Sk9CUHJFUVY3QVI4aWdyUGc1YnVGX2E3Snc?oc=5)
-
-2026-12-18 <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [MMANews.com](https://news.google.com/rss/articles/CBMilgFBVV95cUxOM0JtLW5VdjJRdjcxSmlRMlQtWFZ0MXhIUWJnbnFJMklsbmtqV0prUVlQY3liaEt3b19TRXNVUk5uY2lvakluMlZQZEhkN1dxaWotcXhNRGdwdnlpLXl6RXJPa0hDcjJ6X0o3YlF1TjJBMlZoR3VHbHphUTd1Sk9CUHJFUVY3QVI4aWdyUGc1YnVGX2E3Snc?oc=5)
 
 ---
 

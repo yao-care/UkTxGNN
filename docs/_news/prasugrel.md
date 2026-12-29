@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Prasugrel. 9 predicted indications."
 permalink: /news/prasugrel/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
 # Prasugrel News
@@ -32,7 +32,7 @@ This page combines the AI-predicted indications for Prasugrel with the latest he
 <li>migraine with brainstem aura</li>
 <li>kyphoscoliotic heart disease</li>
 <li class="indication-matched">rheumatoid arthritis<span class="indication-tag">📰 rheumatoid arthritis</span></li>
-<li class="indication-matched">homozygous familial hypercholesterolemia<span class="indication-tag">📰 homozygous familial hypercholesterolemia</span></li>
+<li>homozygous familial hypercholesterolemia</li>
 <li>hypoalphalipoproteinemia</li>
 <li>brachydactyly-syndactyly syndrome</li>
 <li class="indication-matched">leprosy<span class="indication-tag">📰 leprosy</span></li>
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Prasugrel with the latest he
 </div>
 
 ## Related News (50)
+
+### [Cerebral Inflammation Presenting as a Change in Headache Pattern in a Patient With Migraine: A Case Report](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOU0hRSnRWNmRNX2RkN3N3WmNtSjlaS0xFQlF2cDQwQjU3NXpDX2dfaDlKUXhjVUo3dFc2QmRvREdXTlNQV2ZXUkZhcjVIc0lSdWc2X0lCb1lERzBJbDhxUEh3RjNHWjVpdWpLX3pXSmJ4dU1sVzhZY04tNkdKQ1RpNVpUUHVLc25Ic3J2b2Y3UElUTk1qd0F5aVpuRTZmbXFQWTloY2RZV1FsUmRNTkwyTVNhV25tdmFNVDdNOFRCTGRDWU9uMzBQNWVVZ3l4SldtaGJ3QUhDTXRaSUd2?oc=5)
+
+2026-12-28 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOU0hRSnRWNmRNX2RkN3N3WmNtSjlaS0xFQlF2cDQwQjU3NXpDX2dfaDlKUXhjVUo3dFc2QmRvREdXTlNQV2ZXUkZhcjVIc0lSdWc2X0lCb1lERzBJbDhxUEh3RjNHWjVpdWpLX3pXSmJ4dU1sVzhZY04tNkdKQ1RpNVpUUHVLc25Ic3J2b2Y3UElUTk1qd0F5aVpuRTZmbXFQWTloY2RZV1FsUmRNTkwyTVNhV25tdmFNVDdNOFRCTGRDWU9uMzBQNWVVZ3l4SldtaGJ3QUhDTXRaSUd2?oc=5)
+
+---
 
 ### [Applications Open for LRI Flagship Grant for Leprosy Research](https://news.google.com/rss/articles/CBMipwFBVV95cUxNNEtCQy1HWkw3NFlLQnNzMmp4UmlYM1I0ZTBhWnowcW5iN1gtWFBJWmFrOFdoRTZBSi1VdXk5VkcwVXM0ZjFfcnRlZzFFclQ0R3BJb2lXS1ljYkhRbE9QZkE3WFZJaUxwTk55cG9BUk5ENHlCQ25DM251ZW1zbG5nMUtfR051XzlWZjRhNzltVHRXVDd1bmlpSm5idkFXTkZabXlDLWRkUdIBrAFBVV95cUxOVl9yQVFxRWx5a3pCanhhT0lreks1bVZhVGMzWXRIVk1zc0RUM2ItVFo0WXF2V0FydEVObVZBNnBIUVVQNW5wdFVxNHdObngza2tmWno1dGlXUVluYlMtRURaQXNlSlE2OVNDNi1hNGUtemV1eG1aTmc2QU9PcXBqTnN5WjVFR21jUEtIejNmZGxBMHA1NHF2NlpMVmtIRTlsYlBmZFY5TEVuZnhJ?oc=5)
 
@@ -90,6 +100,16 @@ Source: [Honolulu Civil Beat](https://news.google.com/rss/articles/CBMihwFBVV95c
 <span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMingJBVV95cUxOeVpaUE8yQS0zeW83UEFqNl9wWVBwbVhvT1dwczUxclN3TTgwSUZyQWJ1VDBqdS1CTzc1a0FLdHpERWRNMWNFNmhKczlxeVNSaG15aE5TaXJTVHY3dEYwNGJQSEw0bU5ZUWM4Wm9nT0NrVXlCVkFld3Nvcjk4X0ZNVkxLaDBiRm9NWlBDM2hyRWtxQnpTcDY3NDVkZkduM0VkMm1HQ0hvc3BHUVVlbXFDVDhuSWdSYTBhV180VllHRnhBUVdvVmthWUMzeXR1d3UzcHBLUE1lM0pobUc3M0ViYWN3WUh5YXV2V3lNTnMxMlpqOWdjdnhKV3BjQWNnbW1QcnBBZlYwVmdnekk5SkFIaGVneGowNDN2UV9CN1Zn?oc=5)
+
+---
+
+### [Exploring Diet Manipulation for Migraine Relief](https://news.google.com/rss/articles/CBMimAFBVV95cUxNaV84QmtpeUw3bVdYa0IwaXRHTGZrb3NfbElBR0g0UXNUS2FyVHBDcDhjWkFMR2FQUEQ0X3pwRUtKNTc4aEFoeTJwQmM4WVAzTGY1UnJUaGJtVUl0SDVYOGg3RnAwNUl6QXNvWEQxeU9idGJMbmd4MFFFTVhRc0w4c0xjWGowdzFveUVsOXBCTWJpSExnMmRINQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMimAFBVV95cUxNaV84QmtpeUw3bVdYa0IwaXRHTGZrb3NfbElBR0g0UXNUS2FyVHBDcDhjWkFMR2FQUEQ0X3pwRUtKNTc4aEFoeTJwQmM4WVAzTGY1UnJUaGJtVUl0SDVYOGg3RnAwNUl6QXNvWEQxeU9idGJMbmd4MFFFTVhRc0w4c0xjWGowdzFveUVsOXBCTWJpSExnMmRINQ?oc=5)
 
 ---
 
@@ -520,26 +540,6 @@ Source: [Wisevoter](https://news.google.com/rss/articles/CBMijgFBVV95cUxOYzY0ZmN
 <span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
 
 Source: [سانا](https://news.google.com/rss/articles/CBMiSkFVX3lxTFA2emtma25pam1POVRKQ1dGdlJQMGhTaXJTaGRlMW9WbDJ1MmZXX214cHc2Z0M5eFBSakc2VjRfd2lKUnRNV1d4cERB?oc=5)
-
----
-
-### [“Revenue From Samsung Electronics Makes Up 44% of Rainbow Robotics’ Total”... HanAll Biopharma’s Treatment-Resistant Rheumatoid Arthritis Trial Succeeds [Stocktopia]](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBwVmxmT1R2ejJBMWR1ZGNMUVZ3UHk0R2VhUG80bzhmV0tyeDZFZlFmRHo3N2xpempKb1NXTEhtajBRalFlY2hhcjNBV0dBNXQzeXptTWYteEM?oc=5)
-
-2026-12-10 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBwVmxmT1R2ejJBMWR1ZGNMUVZ3UHk0R2VhUG80bzhmV0tyeDZFZlFmRHo3N2xpempKb1NXTEhtajBRalFlY2hhcjNBV0dBNXQzeXptTWYteEM?oc=5)
-
----
-
-### [Homozygous Familial Hypercholesterolemia Market Size,](https://news.google.com/rss/articles/CBMikgFBVV95cUxOLXY3QzY3NHhtSURLaVpqckhKZUp0UDFqVFRmQ3o3MFBWdzg0SUdKZHJWZnR3ZUxxckRVRkRJZVJINERLSk9FMHhyRG16b3gtRHdSbVNha3I5aHFWRzd3Vy1VOTRGMjJhWXBMNkZ0Y0xzUndiLVoxYUh2VWQtUzBGSUI2bXlUUWJRTjVYR1M2RjRydw?oc=5)
-
-2026-12-09 <span class="news-indication-tag">homozygous familial hypercholesterolemia</span>
-
-<span class="news-basis">Link: “homozygous familial hypercholesterolemia” → predicted indication “homozygous familial hypercholesterolemia” (L5)</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMikgFBVV95cUxOLXY3QzY3NHhtSURLaVpqckhKZUp0UDFqVFRmQ3o3MFBWdzg0SUdKZHJWZnR3ZUxxckRVRkRJZVJINERLSk9FMHhyRG16b3gtRHdSbVNha3I5aHFWRzd3Vy1VOTRGMjJhWXBMNkZ0Y0xzUndiLVoxYUh2VWQtUzBGSUI2bXlUUWJRTjVYR1M2RjRydw?oc=5)
 
 ---
 

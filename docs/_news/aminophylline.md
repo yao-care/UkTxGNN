@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Aminophylline. 9 predicted indications."
 permalink: /news/aminophylline/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-29
 ---
 
 # Aminophylline News
@@ -42,6 +42,26 @@ This page combines the AI-predicted indications for Aminophylline with the lates
 </div>
 
 ## Related News (50)
+
+### [Cerebral Inflammation Presenting as a Change in Headache Pattern in a Patient With Migraine: A Case Report](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOU0hRSnRWNmRNX2RkN3N3WmNtSjlaS0xFQlF2cDQwQjU3NXpDX2dfaDlKUXhjVUo3dFc2QmRvREdXTlNQV2ZXUkZhcjVIc0lSdWc2X0lCb1lERzBJbDhxUEh3RjNHWjVpdWpLX3pXSmJ4dU1sVzhZY04tNkdKQ1RpNVpUUHVLc25Ic3J2b2Y3UElUTk1qd0F5aVpuRTZmbXFQWTloY2RZV1FsUmRNTkwyTVNhV25tdmFNVDdNOFRCTGRDWU9uMzBQNWVVZ3l4SldtaGJ3QUhDTXRaSUd2?oc=5)
+
+2026-12-28 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L4)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOU0hRSnRWNmRNX2RkN3N3WmNtSjlaS0xFQlF2cDQwQjU3NXpDX2dfaDlKUXhjVUo3dFc2QmRvREdXTlNQV2ZXUkZhcjVIc0lSdWc2X0lCb1lERzBJbDhxUEh3RjNHWjVpdWpLX3pXSmJ4dU1sVzhZY04tNkdKQ1RpNVpUUHVLc25Ic3J2b2Y3UElUTk1qd0F5aVpuRTZmbXFQWTloY2RZV1FsUmRNTkwyTVNhV25tdmFNVDdNOFRCTGRDWU9uMzBQNWVVZ3l4SldtaGJ3QUhDTXRaSUd2?oc=5)
+
+---
+
+### [Exploring Diet Manipulation for Migraine Relief](https://news.google.com/rss/articles/CBMimAFBVV95cUxNaV84QmtpeUw3bVdYa0IwaXRHTGZrb3NfbElBR0g0UXNUS2FyVHBDcDhjWkFMR2FQUEQ0X3pwRUtKNTc4aEFoeTJwQmM4WVAzTGY1UnJUaGJtVUl0SDVYOGg3RnAwNUl6QXNvWEQxeU9idGJMbmd4MFFFTVhRc0w4c0xjWGowdzFveUVsOXBCTWJpSExnMmRINQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L4)</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMimAFBVV95cUxNaV84QmtpeUw3bVdYa0IwaXRHTGZrb3NfbElBR0g0UXNUS2FyVHBDcDhjWkFMR2FQUEQ0X3pwRUtKNTc4aEFoeTJwQmM4WVAzTGY1UnJUaGJtVUl0SDVYOGg3RnAwNUl6QXNvWEQxeU9idGJMbmd4MFFFTVhRc0w4c0xjWGowdzFveUVsOXBCTWJpSExnMmRINQ?oc=5)
+
+---
 
 ### [Pooled Case Reports Map 54 Hyperthyroidism-Associated Brain Clots](https://news.google.com/rss/articles/CBMilAFBVV95cUxNanFCck5LT0h2RWdfUjlhdnRva3ltQ3hsb09MczIwcUJLTENzb3VKS1dLZUdfQnpvcm9aZ0oxREp3Z3VCSnRWV0c4aDdIWjlQRXNULTBVY0pBQlhHWElnMThXbkc1UXJhVGdOVklTWDBiYURrVXNHX0lKQzVoWHVvZVIwNXhQVEVjdEdpZmNFb2RyOHhl?oc=5)
 
@@ -520,26 +540,6 @@ Source: [qz.com](https://news.google.com/rss/articles/CBMidEFVX3lxTE5LNmhPV0trQz
 <span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L4)</span>
 
 Source: [Medical Xpress](https://news.google.com/rss/articles/CBMidEFVX3lxTE1hazE3d3B6RXVYQmxXSGc3UVNsUlN0ZFk3V3JwVWRwZzVLQzFTZ01kQWtXTXNkUHVMRmJnbEZaRGJnVzNWLUNVaWVEQzBOOF9Gem96bFNUWTBZcWh0YzZhd0J4dkREYUNqVTZRSDlBZnE5UnU4?oc=5)
-
----
-
-### [Lundbeck moves migraine drug bocunebart into Phase 3](https://news.google.com/rss/articles/CBMib0FVX3lxTE5JZ1VPejQxRWJRRzNHT3NHSDZzNXhWc01rWEI2c2V5X09LT0tvd2MxMTdVUG1yZl9GaTRXbTFZWXRMd1RqdTJtSWNubkJaTU9feXJIdDQtSkg4dnludThpelRteW9WVGlBNWF3cklYOA?oc=5)
-
-2026-12-03 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L4)</span>
-
-Source: [MedWatch](https://news.google.com/rss/articles/CBMib0FVX3lxTE5JZ1VPejQxRWJRRzNHT3NHSDZzNXhWc01rWEI2c2V5X09LT0tvd2MxMTdVUG1yZl9GaTRXbTFZWXRMd1RqdTJtSWNubkJaTU9feXJIdDQtSkg4dnludThpelRteW9WVGlBNWF3cklYOA?oc=5)
-
----
-
-### [Ubrogepant reduced menstrual migraine days versus placebo in topline phase 3 results - 2 Minute Medicine](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQW9GUUJQUUxfRTR6Ry14cjV6YXg1cEE3dW1oeWdpOW91UnllUGNHalJRT095d05RaUVhb2ZjQVVUZUpkd0lLZ09uYzlIMExfZUFUcm96SUQ4Z3FMRDNqTjY3bnZFWVJWbHczZENLa0NRUkFUT3BVcllMWHp5THBBeFROV0RCWGhORXV4R1p5RzZYWHRPTFBTTXktUXJNckhzSmc0eXl4NU43cHc1TzJRaGFSQVFKTXp4?oc=5)
-
-2026-12-03 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L4)</span>
-
-Source: [2 Minute Medicine](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQW9GUUJQUUxfRTR6Ry14cjV6YXg1cEE3dW1oeWdpOW91UnllUGNHalJRT095d05RaUVhb2ZjQVVUZUpkd0lLZ09uYzlIMExfZUFUcm96SUQ4Z3FMRDNqTjY3bnZFWVJWbHczZENLa0NRUkFUT3BVcllMWHp5THBBeFROV0RCWGhORXV4R1p5RzZYWHRPTFBTTXktUXJNckhzSmc0eXl4NU43cHc1TzJRaGFSQVFKTXp4?oc=5)
 
 ---
 

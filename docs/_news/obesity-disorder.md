@@ -3,9 +3,9 @@ layout: default
 title: "obesity (obesity disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about obesity (obesity disorder). 31 articles, 3 related drugs."
+description: "Health news about obesity (obesity disorder). 32 articles, 3 related drugs."
 permalink: /news/obesity-disorder/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-29
 ---
 
 # obesity (obesity disorder) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about obesity (obesity disorder)?">
-<strong>obesity (obesity disorder)</strong> currently has <strong>31 news articles</strong> and 3 related drugs.
+<strong>obesity (obesity disorder)</strong> currently has <strong>32 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,15 @@ This page brings together the latest health news about “obesity” and lists t
 </ul>
 </div>
 
-## Related News (31)
+## Related News (32)
+
+### [Heart Failure Links Were Strongest With Obesity in UK Biobank Study](https://news.google.com/rss/articles/CBMilwFBVV95cUxQY29oWEphZHViU2twb0p0M2k1SlhJVnQtT2tPY1R2S01tOHJPWlliZjhZTWoyaTdHOFJBNEt2WTNjZXltb2VtankxeHJMbkllaVRHN2QzdElIbXZWQ1N0VDIwLW1NMzJKNHB4UFQ2QTFTTDcyNjNDRVNadXR2aTlhOGtMY2RaRy0tUEFfS3lCOHhuQXE5OFhB?oc=5)
+
+2026-12-28
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxQY29oWEphZHViU2twb0p0M2k1SlhJVnQtT2tPY1R2S01tOHJPWlliZjhZTWoyaTdHOFJBNEt2WTNjZXltb2VtankxeHJMbkllaVRHN2QzdElIbXZWQ1N0VDIwLW1NMzJKNHB4UFQ2QTFTTDcyNjNDRVNadXR2aTlhOGtMY2RaRy0tUEFfS3lCOHhuQXE5OFhB?oc=5)
+
+---
 
 ### [Higher ultraprocessed food intake associated with cardiovascular events, cancer, obesity/overweight, and mortality in meta-analysis of 8.8 million adults. - 2 Minute Medicine](https://news.google.com/rss/articles/CBMikAJBVV95cUxPdFJKaEVqLUxxemstQklJeEVfM25HMEJsVWpLNk1tYXJlMW9RdjE2WDE1NlNWSE1mcXlDYjFvZW9xMmxTVnVTQUsyejZ2b1BpNjdEbmxYY1RJbHZsb0p1STY3Z1lWWU1FTWpMdXFDc2tCM1djazhPM2E3TXZTT09kM29pM0xKVHM4cU5RaGRBVlp3SkMyZVN4LUJteXFYMmRKdWVOSnFSdlhsRzgzUE9xcFVXS0hpeWZheDlyZG13NHZpa0J3YXRDamJWd1VjNi00QW1LSzlpLXVadi1fSDdvQkc2bUhPVzFFelZxQU8yanNMSTNiUzNaUEUxbGlDZjRPQlNIYmR5S3ljZ005bXUweA?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ampicillin. 9 predicted indications."
 permalink: /news/ampicillin/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-29
 ---
 
 # Ampicillin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about Ampicillin?">
-<strong>Ampicillin</strong> currently has <strong>21 news articles</strong>, with 9 predicted indications.
+<strong>Ampicillin</strong> currently has <strong>22 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Ampicillin with the latest h
 <p><a href="{{ '/drugs/ampicillin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (21)
+## Related News (22)
+
+### [How to Catch Early-Onset Gingivitis in Cats](https://news.google.com/rss/articles/CBMihgFBVV95cUxPWlFVMERpN3M1TFA2bV9VSVkwcmpOWTN0SkpSMl9xaE9BNUw3SXFWaGtFaWhKSUUwOUtaYTZ3M1VTODVoYWM1NU8zSnJxX3ZEV2RWelZKNi1CM296M1VXY1BSN3Z6RjBVRnpWUHVVblNKYzctZDZxdEROODdoQ2ktaFUtX1NoQQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">gingivitis</span>
+
+<span class="news-basis">Link: “gingivitis” → predicted indication “gingivitis” (L5)</span>
+
+Source: [AOL.co.uk](https://news.google.com/rss/articles/CBMihgFBVV95cUxPWlFVMERpN3M1TFA2bV9VSVkwcmpOWTN0SkpSMl9xaE9BNUw3SXFWaGtFaWhKSUUwOUtaYTZ3M1VTODVoYWM1NU8zSnJxX3ZEV2RWelZKNi1CM296M1VXY1BSN3Z6RjBVRnpWUHVVblNKYzctZDZxdEROODdoQ2ktaFUtX1NoQQ?oc=5)
+
+---
 
 ### [How to Catch Early-Onset Gingivitis in Cats](https://news.google.com/rss/articles/CBMigwFBVV95cUxQdi0tWHBFVUJ0VFItV1YxOHVMVERnM25mVXJaWTdsc2t2dmYzRE1iMU9BZWxGQ2hiTGVXcUlPWUpCNXlhY2lzM2JhNXZWMnVlMV8yUGlTQ1dHWjY1ZEFkdkNVTm5POHdfb2NJZnJRUW5qV2luVmlwdHVIdVEyTW5JbUlyWQ?oc=5)
 

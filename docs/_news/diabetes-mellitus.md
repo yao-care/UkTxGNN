@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about diabetes (diabetes mellitus). 50 articles, 3 related drugs."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
 # diabetes (diabetes mellitus) News
@@ -33,6 +33,14 @@ This page brings together the latest health news about “diabetes” and lists 
 </div>
 
 ## Related News (50)
+
+### [Diabetes and Gum Health: How Choosing a Soft or Medium Toothbrush Supports Blood Sugar Management](https://news.google.com/rss/articles/CBMiigFBVV95cUxQY3llTEtlVkZtWW5pWG11NzhNVHZIWWJQN3RDaV84UkM4bnpMRmpteFZqU1hwNV9SU05aeEJ6MnZCbmFjNE45TFpacng5Y0FrSFhKMU5GSGJ6RkU0Ungzb1pCdThBTVNuTTJHUDcyVjVHNkV4bzdqVXBTTk5jZ0J1bVdrUkZuTUNtOHc?oc=5)
+
+2026-12-28
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxQY3llTEtlVkZtWW5pWG11NzhNVHZIWWJQN3RDaV84UkM4bnpMRmpteFZqU1hwNV9SU05aeEJ6MnZCbmFjNE45TFpacng5Y0FrSFhKMU5GSGJ6RkU0Ungzb1pCdThBTVNuTTJHUDcyVjVHNkV4bzdqVXBTTk5jZ0J1bVdrUkZuTUNtOHc?oc=5)
+
+---
 
 ### [Celiac Disease Screening in Type 1 Diabetes: When to Test - Diabetes In Control](https://news.google.com/rss/articles/CBMigAFBVV95cUxPSlpYX2FuUGZyQ2R3QnZQXzVKZDFTb3hsT3oxR0ppejctN0Q5RHo0d0NaQmtLWDlGM1hrZDAtZ2FsZmNrLVgybjZhX1VtVHNnOGZ5MkZxY0tvMFg5NVB6akpmTUNaR3lQUHhqTTc0RXZxVW14dFRLMmdWNU9yS2JFVg?oc=5)
 
@@ -423,14 +431,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPS
 2026-12-06
 
 Source: [Mayo Clinic](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZTZYMmRNUHRmS2Z0VmFOTmlCQ1hXN2hQdWxYaFlZTFg4WjFLYkFSZWhZcko0dm0zemV0QjljdHI5MW91TWRZakE1UXJyUGwtM2doQ2sxLTJUcUd6SThENzlPS3hTbENEelhFSnZ2RDhOa001WjNaNFJLbzlIVHQ5VlliWGN0czFKbFJpVjZvaUx0OVVzQ1I3anVFMkkzd2ZRX25rc0E1V08tTElrN2JaV2U0ajhSZVUxU1M2LXY0QkYxZDA?oc=5)
-
----
-
-### [A 35-year-old man discovered he had diabetes complications from a symptom many people overlook.](https://news.google.com/rss/articles/CBMirwFBVV95cUxPZ3ZMTUZrektjSnlxZlRuUTllTUhFcDJVOTY2TUgxUlNjaGJGazNKOWNOTjNmNGVESUxib1RNMUt2U0V0cTN1YkJXSnQ5X2thc0dyNVFpRk9yTTVaUDJheVpoandReks3ZXlzRGdHVkRCOGNMajBWRDY3SlVobUNQLTVKQTF1Z2YxOXlVNFM4Rm5veWR0dlk2OU9ELWRCNEs3SndRS3hDYW1QdFJIeEYw?oc=5)
-
-2026-12-06
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMirwFBVV95cUxPZ3ZMTUZrektjSnlxZlRuUTllTUhFcDJVOTY2TUgxUlNjaGJGazNKOWNOTjNmNGVESUxib1RNMUt2U0V0cTN1YkJXSnQ5X2thc0dyNVFpRk9yTTVaUDJheVpoandReks3ZXlzRGdHVkRCOGNMajBWRDY3SlVobUNQLTVKQTF1Z2YxOXlVNFM4Rm5veWR0dlk2OU9ELWRCNEs3SndRS3hDYW1QdFJIeEYw?oc=5)
 
 ---
 

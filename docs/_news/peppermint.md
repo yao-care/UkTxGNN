@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Peppermint. 10 predicted indications."
 permalink: /news/peppermint/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Peppermint News
@@ -43,6 +43,66 @@ This page combines the AI-predicted indications for Peppermint with the latest h
 </div>
 
 ## Related News (50)
+
+### [Responding to Loneliness in Cardiovascular Disease](https://news.google.com/rss/articles/CBMimgFBVV95cUxQbnprSXZKSEVReGxrZS1rTzJ4SkdfVzl1Rk96Y0NCME1KM1VCR1R5YmNUc1BrcWtLVUZDS18yOXhDUXpyMFBDUnBkTzRfLXdKSXZ1eXozd2gzRFpVRC1pSS1WaXdCQkdrVGVMTUVhYjNyM0NRX195bjdHVnotdG8xNDBEck5lSTVkTno1LUdmcFN1XzFYRW1UTjR3?oc=5)
+
+2026-12-29 <span class="news-indication-tag">cardiovascular disease</span>
+
+<span class="news-basis">Link: “cardiovascular disease” → predicted indication “cardiovascular disease” (L5)</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMimgFBVV95cUxQbnprSXZKSEVReGxrZS1rTzJ4SkdfVzl1Rk96Y0NCME1KM1VCR1R5YmNUc1BrcWtLVUZDS18yOXhDUXpyMFBDUnBkTzRfLXdKSXZ1eXozd2gzRFpVRC1pSS1WaXdCQkdrVGVMTUVhYjNyM0NRX195bjdHVnotdG8xNDBEck5lSTVkTno1LUdmcFN1XzFYRW1UTjR3?oc=5)
+
+---
+
+### [The Standard of Care in Heart Disease Prediction May Downplay Risk Among Breast Cancer Survivors - Cancer Health](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPLVhGNXFGQlVyT2tTMlZrandHRDlKVlJfOTJlc0s1Y1EwYUJXejYxcTNzbUVHVEdhTUdZcEVfeE1WWmdXMjRfSEg0dWVlLWxfS2ZpWHdFT1RzM000UnlvX0lRZFIxQVZSTmJqNWxhMktFUlRKREczM1lQblFMZi1HZ2tlYm1lUlBBcEc3ZW5zU0dmdm1wV21OVWlnSXk5SmQ0YUxsU1h3T3pzbkFrZHkzZGpGNXM1TnpNLUNDcExNYlY?oc=5)
+
+2026-12-29 <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “coronary artery disease” (L5)</span>
+
+Source: [Cancer Health](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPLVhGNXFGQlVyT2tTMlZrandHRDlKVlJfOTJlc0s1Y1EwYUJXejYxcTNzbUVHVEdhTUdZcEVfeE1WWmdXMjRfSEg0dWVlLWxfS2ZpWHdFT1RzM000UnlvX0lRZFIxQVZSTmJqNWxhMktFUlRKREczM1lQblFMZi1HZ2tlYm1lUlBBcEc3ZW5zU0dmdm1wV21OVWlnSXk5SmQ0YUxsU1h3T3pzbkFrZHkzZGpGNXM1TnpNLUNDcExNYlY?oc=5)
+
+---
+
+### [This Quick Scan Could Help Spot Heart Disease Risk Before Symptoms Start](https://news.google.com/rss/articles/CBMingFBVV95cUxPQTN5RUZkNHQ2aENiYm9SVlQtY3ZsampNZnRzWVFoQ20zU3BqTzBhbjFQRXVURDQxcHFWckR0SzhtbzFKR2hWWE9fVXZSLU5aeHNOYUpqa0M5SjdZRTdSUFd2N1hrbkJ3WUxRbVcwOG81N1c4WU9zTjRxYlZYMHNXOEotLVlRelBuOW5RUUFxdU9rZnNrdThvOWV0MjBCZw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “coronary artery disease” (L5)</span>
+
+Source: [Prevention](https://news.google.com/rss/articles/CBMingFBVV95cUxPQTN5RUZkNHQ2aENiYm9SVlQtY3ZsampNZnRzWVFoQ20zU3BqTzBhbjFQRXVURDQxcHFWckR0SzhtbzFKR2hWWE9fVXZSLU5aeHNOYUpqa0M5SjdZRTdSUFd2N1hrbkJ3WUxRbVcwOG81N1c4WU9zTjRxYlZYMHNXOEotLVlRelBuOW5RUUFxdU9rZnNrdThvOWV0MjBCZw?oc=5)
+
+---
+
+### [Heart disease begins in childhood: US updated prevention guidelines - ForumDaily New York](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcWV3RVZSUUNjTEZoYlM2NmhiNkNCX2tISHhXMFZXM0VRRFB3blVPWE52V3VZMDdxWG1MY09KeEFTZWJMQ1VDazV0bUJRdVJGc2tEbWt4RUQ2U0NlWTBoUW9LSHVMSWNEN0NtaTJOcGtVTFctOXViUWluYS1KQnRlcDFTMHdkMTRTRlpQQnVLQnNUa1hUYkJXWnY4TU5TZ205TWo1cUxoUDY?oc=5)
+
+2026-12-28 <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “coronary artery disease” (L5)</span>
+
+Source: [ForumDaily New York](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcWV3RVZSUUNjTEZoYlM2NmhiNkNCX2tISHhXMFZXM0VRRFB3blVPWE52V3VZMDdxWG1MY09KeEFTZWJMQ1VDazV0bUJRdVJGc2tEbWt4RUQ2U0NlWTBoUW9LSHVMSWNEN0NtaTJOcGtVTFctOXViUWluYS1KQnRlcDFTMHdkMTRTRlpQQnVLQnNUa1hUYkJXWnY4TU5TZ205TWo1cUxoUDY?oc=5)
+
+---
+
+### [Exercise and its relationship to heart disease and overall health - New Jersey Hills Media Group](https://news.google.com/rss/articles/CBMijgJBVV95cUxOY3dRZGlVWGVfSGN2VnQzbXkzZXBPbnd5am9qbXQtOTMzRjl6dVQtZXBVeW9wMXY0SjNCLWNQV0JEeXV0ZjFoWF9pNmR0X01SalE5SEVUeU9maTg3U0FLV0xVNFFTQlJodFc3UGhaT2FIMmpCYVpZMlRoREVad2UteWhIT0twVzZGekNEcXdhdGk0QmZ2dW1Vd0VVZlFzZTZFX3ZORzJOTEFGVVQ3ajU3UFotZVVPcTNueEtZbzI5ckhBMnpsWkMzanlTR1h1bHNwX0hESkxTeTdYRXhmS3RfSGFCNk8yVlhmck5weThGeEhMcEttRXoyWjFobTNyS2lEd1FlYjQweE9HcGNJYWc?oc=5)
+
+2026-12-28 <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “coronary artery disease” (L5)</span>
+
+Source: [New Jersey Hills Media Group](https://news.google.com/rss/articles/CBMijgJBVV95cUxOY3dRZGlVWGVfSGN2VnQzbXkzZXBPbnd5am9qbXQtOTMzRjl6dVQtZXBVeW9wMXY0SjNCLWNQV0JEeXV0ZjFoWF9pNmR0X01SalE5SEVUeU9maTg3U0FLV0xVNFFTQlJodFc3UGhaT2FIMmpCYVpZMlRoREVad2UteWhIT0twVzZGekNEcXdhdGk0QmZ2dW1Vd0VVZlFzZTZFX3ZORzJOTEFGVVQ3ajU3UFotZVVPcTNueEtZbzI5ckhBMnpsWkMzanlTR1h1bHNwX0hESkxTeTdYRXhmS3RfSGFCNk8yVlhmck5weThGeEhMcEttRXoyWjFobTNyS2lEd1FlYjQweE9HcGNJYWc?oc=5)
+
+---
+
+### [Clint Eastwood's Longevity Diet Includes a Daily Snack Linked to Lower Heart Disease and Cancer Risk - Men's Journal](https://news.google.com/rss/articles/CBMizwFBVV95cUxQUlM5UXl2RUs0OVJkYlRBQUdkd08yN2dya3ZZUmVYcFJ0RDhWTTJwLVlSSUcwUWpmelRHcEZfbTVDMWI5aThDSmJwQ3RiRWM5UUNoQ3dCNEcxZFJOOWFTNURUOGI2RzREejF4cmctZ3lpYTR5VXdyR1dEWloteXBQNFhpbHhFdTJReFdkc1Z3dkk3aWFfM2hRcmRYc09DQWFzZEtjTXFhNE9VRFZGS1dNdF9TZ2x5bzk2Q2RiNGlfV09NSk0tUGU0d1hsX1RmbEU?oc=5)
+
+2026-12-28 <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “coronary artery disease” (L5)</span>
+
+Source: [Men's Journal](https://news.google.com/rss/articles/CBMizwFBVV95cUxQUlM5UXl2RUs0OVJkYlRBQUdkd08yN2dya3ZZUmVYcFJ0RDhWTTJwLVlSSUcwUWpmelRHcEZfbTVDMWI5aThDSmJwQ3RiRWM5UUNoQ3dCNEcxZFJOOWFTNURUOGI2RzREejF4cmctZ3lpYTR5VXdyR1dEWloteXBQNFhpbHhFdTJReFdkc1Z3dkk3aWFfM2hRcmRYc09DQWFzZEtjTXFhNE9VRFZGS1dNdF9TZ2x5bzk2Q2RiNGlfV09NSk0tUGU0d1hsX1RmbEU?oc=5)
+
+---
 
 ### [Applications Open for LRI Flagship Grant for Leprosy Research](https://news.google.com/rss/articles/CBMipwFBVV95cUxNNEtCQy1HWkw3NFlLQnNzMmp4UmlYM1I0ZTBhWnowcW5iN1gtWFBJWmFrOFdoRTZBSi1VdXk5VkcwVXM0ZjFfcnRlZzFFclQ0R3BJb2lXS1ljYkhRbE9QZkE3WFZJaUxwTk55cG9BUk5ENHlCQ25DM251ZW1zbG5nMUtfR051XzlWZjRhNzltVHRXVDd1bmlpSm5idkFXTkZabXlDLWRkUdIBrAFBVV95cUxOVl9yQVFxRWx5a3pCanhhT0lreks1bVZhVGMzWXRIVk1zc0RUM2ItVFo0WXF2V0FydEVObVZBNnBIUVVQNW5wdFVxNHdObngza2tmWno1dGlXUVluYlMtRURaQXNlSlE2OVNDNi1hNGUtemV1eG1aTmc2QU9PcXBqTnN5WjVFR21jUEtIejNmZGxBMHA1NHF2NlpMVmtIRTlsYlBmZFY5TEVuZnhJ?oc=5)
 
@@ -481,66 +541,6 @@ Source: [cwibc.co.id](https://news.google.com/rss/articles/CBMiakFVX3lxTE5oTG80d
 <span class="news-basis">Link: “heart disease” → predicted indication “coronary artery disease” (L5)</span>
 
 Source: [联合早报](https://news.google.com/rss/articles/CBMitgFBVV95cUxOZV9qSGV0MVh6cVpNR05tSmVULTV4R216dXk5V3NSbXJfMGhJejhRQjJkeW1VdTQxWTRYWXNRbGJHeHRtbjFPak41YkhjWFlxbDhjQkphY3ZzRWN2V1oyNWEtZlhuLWJ3R2U5QzU5Zl9PTXNKci1sMl9hQ0IxMlotcVl3cUJMWUhna0stOTFvYm5JYVhXdmVvMjFwTTlEb3dMWnhLdE96WjhmbXVXelY0LWYwbnYxQQ?oc=5)
-
----
-
-### [Chemicals in everyday foods linked to high blood pressure, diabetes and heart disease, study finds](https://news.google.com/rss/articles/CBMiigFBVV95cUxOejNtUm80QVFwU0ZQaFRuVnJyeXI1N3dOeG9HOUhsb1V0c2ZFQUplWVJYZU9jUlFmX3RQZlRZN0dkanpBUXl0MjljWkN0QktVd2tIQUhkOUFiTkFINmlKN2g2akUtZDlHNWU2VjJ2UlQyU1k5eTJzeU9PaURxNmctSFZZNmhJMGNiV2c?oc=5)
-
-2026-12-08 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">high blood pressure</span> <span class="news-indication-tag">heart disease</span>
-
-<span class="news-basis">Link: “heart disease” → predicted indication “coronary artery disease” (L5)</span>
-
-Source: [AOL.co.uk](https://news.google.com/rss/articles/CBMiigFBVV95cUxOejNtUm80QVFwU0ZQaFRuVnJyeXI1N3dOeG9HOUhsb1V0c2ZFQUplWVJYZU9jUlFmX3RQZlRZN0dkanpBUXl0MjljWkN0QktVd2tIQUhkOUFiTkFINmlKN2g2akUtZDlHNWU2VjJ2UlQyU1k5eTJzeU9PaURxNmctSFZZNmhJMGNiV2c?oc=5)
-
----
-
-### [Vegetarian Diet Does Not Guarantee Protection From Diabetes or Heart Disease, Study Finds](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOU3E5LVA3bTdnS2VtUDdZWVg5cGdMX3RWN3hYelFXN29tQVMzV2xaTnc1Q3g5LTA3c1BsLUhYMjdnM0I5NnRIc01ycWtfdTk0WmliMVQ3bTh0cjZ0UXRNTFFVX0J1WS1Telc5SHRadXFaZzJ6anBSRWxzMTltNjhvS2FiSlQyV3I0bTUzV3pkckUxMVg0Rk16VkYxVmFiR0RKNlZRRjI1cWxfd3dYWkNFSm02RDViYlI5YlQzbUhjZVQ?oc=5)
-
-2026-12-05 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">heart disease</span>
-
-<span class="news-basis">Link: “heart disease” → predicted indication “coronary artery disease” (L5)</span>
-
-Source: [Onlymyhealth](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOU3E5LVA3bTdnS2VtUDdZWVg5cGdMX3RWN3hYelFXN29tQVMzV2xaTnc1Q3g5LTA3c1BsLUhYMjdnM0I5NnRIc01ycWtfdTk0WmliMVQ3bTh0cjZ0UXRNTFFVX0J1WS1Telc5SHRadXFaZzJ6anBSRWxzMTltNjhvS2FiSlQyV3I0bTUzV3pkckUxMVg0Rk16VkYxVmFiR0RKNlZRRjI1cWxfd3dYWkNFSm02RDViYlI5YlQzbUhjZVQ?oc=5)
-
----
-
-### [Vegetarian diets offer no clear advantage against diabetes, hypertension or heart disease, study finds - The South First](https://news.google.com/rss/articles/CBMizwFBVV95cUxNeEVOOUlMRnlDcExRR3ZYaGdKcXQwSHFwWEc2blVqZDFOb210VFdjVlNqNkRId3owUFdfM0s1ZGJmVHhkd0Y1R1d1VWs1Z3JFd2VrVktsYlhyLUpsOUZRbnY0ektaUEpnTFBsS0hlNzFBM3A5OFF2TUdWSF91NGtwa1J6eWpueXkxd0FLMzhSSXJKOHpadHV1UjA4N09ZZ3QybjRSNnpzdXFnbUJtcHlLMm5FQ1k0QkRSYVd3NXZoTWZUbmt1Z1loWTh0SVBwbG8?oc=5)
-
-2026-12-05 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">heart disease</span>
-
-<span class="news-basis">Link: “heart disease” → predicted indication “coronary artery disease” (L5)</span>
-
-Source: [The South First](https://news.google.com/rss/articles/CBMizwFBVV95cUxNeEVOOUlMRnlDcExRR3ZYaGdKcXQwSHFwWEc2blVqZDFOb210VFdjVlNqNkRId3owUFdfM0s1ZGJmVHhkd0Y1R1d1VWs1Z3JFd2VrVktsYlhyLUpsOUZRbnY0ektaUEpnTFBsS0hlNzFBM3A5OFF2TUdWSF91NGtwa1J6eWpueXkxd0FLMzhSSXJKOHpadHV1UjA4N09ZZ3QybjRSNnpzdXFnbUJtcHlLMm5FQ1k0QkRSYVd3NXZoTWZUbmt1Z1loWTh0SVBwbG8?oc=5)
-
----
-
-### [The painless red patches that lasted for two years turned out to be leprosy.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNVJ1U1N3SEtoV1h2OGZ4RkdDQV8wQlpvWlVXcm1XblJiLTdvbG1Kb0Zxeng0VGRjWlNpZi1ROVNYYnNYbnJ0YlpyYmJRcUplTXlGTU5XQXNqWHZDVnEzeml6TVZ5Q3B4OFpiY2JfM0lyOHE1RG1qQmRZcEFXckJNMmI4MTFYVkxNekFV?oc=5)
-
-2026-12-03 <span class="news-indication-tag">leprosy</span>
-
-<span class="news-basis">Link: “leprosy” → predicted indication “Leprosy” (L5)</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNVJ1U1N3SEtoV1h2OGZ4RkdDQV8wQlpvWlVXcm1XblJiLTdvbG1Kb0Zxeng0VGRjWlNpZi1ROVNYYnNYbnJ0YlpyYmJRcUplTXlGTU5XQXNqWHZDVnEzeml6TVZ5Q3B4OFpiY2JfM0lyOHE1RG1qQmRZcEFXckJNMmI4MTFYVkxNekFV?oc=5)
-
----
-
-### [About 1,600 years ago, a man was buried in an oak boat in Germany. DNA from his tooth showed leprosy - Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMi2wFBVV95cUxObG5xZmtaOF9tWU5qLVJVRlc4SFFfUEZ3X09SckpZUHNMR0pTXzRjS1RqaDZCMGpoX1F5VUpoRVJsQW5vYldOcjNQVFpHQUJtLW9GdFdqeXRuY1JCdmpkb01TNUNXTDhHSlFtbnVPcHFDc29qbDRDSjNmbXlaWks5YmlKY2Q2OExNZ2VOMDNHY3dxRWd3QlpmbjFJUk9QNmZOZjJ4clhEZ0hmWVF4NWkxQnZDb1RWSzV1NjFkRHIwUkJzSVJDbjRWUVlUVVc5WkExRjF0MDVBTURGNU0?oc=5)
-
-2026-12-02 <span class="news-indication-tag">leprosy</span>
-
-<span class="news-basis">Link: “leprosy” → predicted indication “Leprosy” (L5)</span>
-
-Source: [Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMi2wFBVV95cUxObG5xZmtaOF9tWU5qLVJVRlc4SFFfUEZ3X09SckpZUHNMR0pTXzRjS1RqaDZCMGpoX1F5VUpoRVJsQW5vYldOcjNQVFpHQUJtLW9GdFdqeXRuY1JCdmpkb01TNUNXTDhHSlFtbnVPcHFDc29qbDRDSjNmbXlaWks5YmlKY2Q2OExNZ2VOMDNHY3dxRWd3QlpmbjFJUk9QNmZOZjJ4clhEZ0hmWVF4NWkxQnZDb1RWSzV1NjFkRHIwUkJzSVJDbjRWUVlUVVc5WkExRjF0MDVBTURGNU0?oc=5)
-
----
-
-### [Leprosy cases rise across Lumbini Province - The Kathmandu Post](https://news.google.com/rss/articles/CBMimAFBVV95cUxQQVlkeFFUZVBZY0VER0lTRHlkM2RGZFJFWmVLd0dMRFg4NEFyLWZpLVFrS1JVYkZYbW53cFRpcndlREdkUk1LUWE0X01uaXpiYWdSTnpTUUMzYU0wbDR4bi1kMjYtSEtydWI2NTFvd3JQZDctUGFJcVNxblNHaktQZ29XeF9WeU02Ml96OXVJWkhxYW1xUlNndw?oc=5)
-
-2026-12-02 <span class="news-indication-tag">leprosy</span>
-
-<span class="news-basis">Link: “leprosy” → predicted indication “Leprosy” (L5)</span>
-
-Source: [The Kathmandu Post](https://news.google.com/rss/articles/CBMimAFBVV95cUxQQVlkeFFUZVBZY0VER0lTRHlkM2RGZFJFWmVLd0dMRFg4NEFyLWZpLVFrS1JVYkZYbW53cFRpcndlREdkUk1LUWE0X01uaXpiYWdSTnpTUUMzYU0wbDR4bi1kMjYtSEtydWI2NTFvd3JQZDctUGFJcVNxblNHaktQZ29XeF9WeU02Ml96OXVJWkhxYW1xUlNndw?oc=5)
 
 ---
 

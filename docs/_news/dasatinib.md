@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dasatinib. 9 predicted indications."
 permalink: /news/dasatinib/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Dasatinib News
@@ -100,6 +100,16 @@ Source: [BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE91dEx
 <span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
 
 Source: [CEO Insights Asia](https://news.google.com/rss/articles/CBMisgFBVV95cUxQUDVNMWNDM210MFhYaEtZS3ZhUS1PYTVDWnpTc2hOdk1XX3VvREluY3I5Y254b0k1NTUtdnN2RTRmcGNweGRHMW9HazA2TnlZdTA5Qlc5QXlyX2pseWNVeGdjNnpMTFFoSzFCVnViQmdDQWRzVllHMFVCN2dCelFablk3VXlvZU05TmNwOVRDMTRVWko2UUFoc2hQYjFiY1o1dzRwMVd0aXFEbGRqRDlNUk1B?oc=5)
+
+---
+
+### [Thinking his gout had relapsed, the man was shocked to discover he had leukemia.](https://news.google.com/rss/articles/CBMinwFBVV95cUxQRXE2bWlWVGFrMWdwWmRNUEFRYkJyeWh0anlXZlFlOUdNMkJwamx4ZUtlNVFHMGRzamE4ZHB5N0Jtbi1nSGVlWlhfb21OVGQ2TzRfczBqbTV1X1QxeVV0MjZPOFhONTVnZEJMRWJKY0lXa1dzWHVOQ0lkYm5XcS1xZUREZjVZVWI2M3g3VlZMMnFWOHdhWVJrQTlGOVdZWDg?oc=5)
+
+2026-12-27 <span class="news-indication-tag">leukemia</span> <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxQRXE2bWlWVGFrMWdwWmRNUEFRYkJyeWh0anlXZlFlOUdNMkJwamx4ZUtlNVFHMGRzamE4ZHB5N0Jtbi1nSGVlWlhfb21OVGQ2TzRfczBqbTV1X1QxeVV0MjZPOFhONTVnZEJMRWJKY0lXa1dzWHVOQ0lkYm5XcS1xZUREZjVZVWI2M3g3VlZMMnFWOHdhWVJrQTlGOVdZWDg?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ Source: [OncLive](https://news.google.com/rss/articles/CBMitwFBVV95cUxNZFpRRWRiY
 <span class="news-basis">Link: “leukemia” → original (approved) indication</span>
 
 Source: [Dealroom](https://news.google.com/rss/articles/CBMiowFBVV95cUxPUlV0R3hYTE9yV3BLY2RaMm92Z1QtbmE1aUtFZWd5Qkp2TGZwWDNLRG5Wa1M5dmM1ZXVIZ09zRzliUE9JejV0M1lyU3lQaUNrUTV1RHhBcUZPX0x5NUYyOVZsT0w2OE5pNURWUHQyYmFNZHFucXhJRGpOUHFkMzdicWY5LVhNdEdmM3FxZkFWZHYzNExDMFg3RV9LVmx0MVFOVG00?oc=5)
-
----
-
-### [50-Year-Old's “Menopause Symptoms” Turned Out To Be Aggressive Blood Cancer: Which Signs May Overlap? - Health and Me](https://news.google.com/rss/articles/CBMi7wFBVV95cUxQU05SVFBwYy1UMm5HdXEtLVdKRVJyZkFPT0hGSlctVVYyNFVIbkp5RUZiUGpQS1dVU2ZYdHk4aFJSalpiVVNpazgtcXo5NHpHSWJLSllEaV9Ld3hLWkFMd3lrcFNxWGd0UzRnTkc5TnZYcE9Ra2ludi1RZ0VwUXUyNUwyQnQ5dndmSzJIVk5KRTE1OEJCLW9DdjBRTGF6UkN6TGFEWHd2TmFjWkVwLW5JX25Pdk1oaldZaWl2dFp5aGZGblZGS2U3OWVJc1FIZzRWNVNIblR4TXZiR2ZDVmoyTm1rQjhZd1lxSXNObTJtYw?oc=5)
-
-2026-12-01 <span class="news-indication-tag">blood cancer</span>
-
-<span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
-
-Source: [Health and Me](https://news.google.com/rss/articles/CBMi7wFBVV95cUxQU05SVFBwYy1UMm5HdXEtLVdKRVJyZkFPT0hGSlctVVYyNFVIbkp5RUZiUGpQS1dVU2ZYdHk4aFJSalpiVVNpazgtcXo5NHpHSWJLSllEaV9Ld3hLWkFMd3lrcFNxWGd0UzRnTkc5TnZYcE9Ra2ludi1RZ0VwUXUyNUwyQnQ5dndmSzJIVk5KRTE1OEJCLW9DdjBRTGF6UkN6TGFEWHd2TmFjWkVwLW5JX25Pdk1oaldZaWl2dFp5aGZGblZGS2U3OWVJc1FIZzRWNVNIblR4TXZiR2ZDVmoyTm1rQjhZd1lxSXNObTJtYw?oc=5)
 
 ---
 

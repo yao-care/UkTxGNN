@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Acarbose. 9 predicted indications."
 permalink: /news/acarbose/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
 # Acarbose News
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Acarbose with the latest hea
 </div>
 
 ## Related News (50)
+
+### [Diabetes and Gum Health: How Choosing a Soft or Medium Toothbrush Supports Blood Sugar Management](https://news.google.com/rss/articles/CBMiigFBVV95cUxQY3llTEtlVkZtWW5pWG11NzhNVHZIWWJQN3RDaV84UkM4bnpMRmpteFZqU1hwNV9SU05aeEJ6MnZCbmFjNE45TFpacng5Y0FrSFhKMU5GSGJ6RkU0Ungzb1pCdThBTVNuTTJHUDcyVjVHNkV4bzdqVXBTTk5jZ0J1bVdrUkZuTUNtOHc?oc=5)
+
+2026-12-28 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxQY3llTEtlVkZtWW5pWG11NzhNVHZIWWJQN3RDaV84UkM4bnpMRmpteFZqU1hwNV9SU05aeEJ6MnZCbmFjNE45TFpacng5Y0FrSFhKMU5GSGJ6RkU0Ungzb1pCdThBTVNuTTJHUDcyVjVHNkV4bzdqVXBTTk5jZ0J1bVdrUkZuTUNtOHc?oc=5)
+
+---
 
 ### [Celiac Disease Screening in Type 1 Diabetes: When to Test - Diabetes In Control](https://news.google.com/rss/articles/CBMigAFBVV95cUxPSlpYX2FuUGZyQ2R3QnZQXzVKZDFTb3hsT3oxR0ppejctN0Q5RHo0d0NaQmtLWDlGM1hrZDAtZ2FsZmNrLVgybjZhX1VtVHNnOGZ5MkZxY0tvMFg5NVB6akpmTUNaR3lQUHhqTTc0RXZxVW14dFRLMmdWNU9yS2JFVg?oc=5)
 
@@ -530,16 +540,6 @@ Source: [AOL.co.uk](https://news.google.com/rss/articles/CBMiigFBVV95cUxOejNtUm8
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [KOIN.com](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSWRMdkluelctV1hIQVZ6NlEyN1NsNXU5ODVvNF9hZ2daY1pPMmdTZGtWWTJsX1ozT1ljUmRXcDR0RE1BTzhSRUcwSGs5S25weWVTaUppYmxzOHlMcTRnZnNJSWlJTXVlWEFCWHZoYm8xYWhsWkRYTmVQbjJ4R0RFNGwxcG1aMGxRT3dIN0JEb0oxRFBvTWNoS0pzNHFRQWdwNnR1NGVxMmtrQVVkbFY5UXF2ZWxuVl9y0gG-AUFVX3lxTE96OWRZTUUtVXdhUGM4ZFFsWmdiQVNueTlXZ3NEMUtqXzQ4b1RCU01tSF9PcVpUcWd3bVVRWllHOS1KeGFlS0Fac1BlTnc0VnpldVRQT3ZnUWFkdW12RUJ2X1FENXdPbGJjWUcwNzZ4cnhEZFlFN3lNREJQOHlNaENDZnctMG1CWF9NM2ZWNGhzWjdGRnlzOVVyel96cUp4SWV5NHpvdFdaWTdKMzRWa3VPNWswYW9XdkhCeGw4ZUE?oc=5)
-
----
-
-### [A man with diabetes and a stomach ulcer was mobilized the day after the medical commission – the court recognized the fitness conclusion as illegal - Судово-юридична газета](https://news.google.com/rss/articles/CBMijwJBVV95cUxPX09vcFd4a0N4RC01V2NKSDFwc2I4Qjk0WDhNYkJtYXo3N3JMZ3hQQXdKX3lRaXRNdUpoRVY2emlwdEJzQjdScEpScEtZbldfRnBCSzJzQ1FOUFBWendtSV9XaDRVN3pNWXBsS2tfZkJ5SXlVU2RWUnZxUjVOWmdjNjkySkNuRHZONXV4MzFkeVBsV1JNZGpHYjNTRE5WWFRmSWpRN3Q4N2dkZzctZUc2SWlmNENiSWlBdWFBcHlYRzY5ZEdYaXA1RlZoeHByRDlIZW5GMmcwSHdGdHluZFRPeGNCVFdTcVpUd2pjTk1xWlQwaVhWQ1YxdFY3V1hCTXRJQk9QR1pJMlQ2ZU9TbUY0?oc=5)
-
-2026-12-07 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">stomach ulcer</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Судово-юридична газета](https://news.google.com/rss/articles/CBMijwJBVV95cUxPX09vcFd4a0N4RC01V2NKSDFwc2I4Qjk0WDhNYkJtYXo3N3JMZ3hQQXdKX3lRaXRNdUpoRVY2emlwdEJzQjdScEpScEtZbldfRnBCSzJzQ1FOUFBWendtSV9XaDRVN3pNWXBsS2tfZkJ5SXlVU2RWUnZxUjVOWmdjNjkySkNuRHZONXV4MzFkeVBsV1JNZGpHYjNTRE5WWFRmSWpRN3Q4N2dkZzctZUc2SWlmNENiSWlBdWFBcHlYRzY5ZEdYaXA1RlZoeHByRDlIZW5GMmcwSHdGdHluZFRPeGNCVFdTcVpUd2pjTk1xWlQwaVhWQ1YxdFY3V1hCTXRJQk9QR1pJMlQ2ZU9TbUY0?oc=5)
 
 ---
 

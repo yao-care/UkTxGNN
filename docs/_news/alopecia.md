@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about hair loss (alopecia). 50 articles, 12 related drugs."
 permalink: /news/alopecia/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # hair loss (alopecia) News
@@ -48,6 +48,46 @@ This page brings together the latest health news about “hair loss” and lists
 </div>
 
 ## Related News (50)
+
+### [Lizzo opens up about hair transplant after struggling with traction alopecia](https://news.google.com/rss/articles/CBMie0FVX3lxTE5RZmp5LThRN09EWlVaUFowZDE0Zm5ZR3pmM21nUWdLZU9HM0F2YW9ZSDJnVWZIRllMRzVLOTg3WkluOU1EN1o4YVFPNWlCY00ydUlIaC1RZGRjTm5zN1ZiY3BZZFBWRnlsOVY3S0ttZ1h6SzhPV0ZvaVN2bw?oc=5)
+
+2026-12-29
+
+Source: [TheGrio](https://news.google.com/rss/articles/CBMie0FVX3lxTE5RZmp5LThRN09EWlVaUFowZDE0Zm5ZR3pmM21nUWdLZU9HM0F2YW9ZSDJnVWZIRllMRzVLOTg3WkluOU1EN1o4YVFPNWlCY00ydUlIaC1RZGRjTm5zN1ZiY3BZZFBWRnlsOVY3S0ttZ1h6SzhPV0ZvaVN2bw?oc=5)
+
+---
+
+### [Mikayla Nogueira Breaks Down in Tears While Opening Up About Being ‘Insecure’ About Her Hair Loss](https://news.google.com/rss/articles/CBMid0FVX3lxTE1zWWFCSXh3Y0NJYUQ4cUVkMlNpNjd6c2ZMS0RZY0RhRXEwQnh0ejE2SnRVOHBXVlZkdzlsN2xWN1hSdVZYaVBEQ2tHNHdmRklwMFQxMDNTZGtQLUFQNU9yeGJrSmlBLXJrYTRXXzNyU3lqSTZUdVRn?oc=5)
+
+2026-12-28
+
+Source: [People.com](https://news.google.com/rss/articles/CBMid0FVX3lxTE1zWWFCSXh3Y0NJYUQ4cUVkMlNpNjd6c2ZMS0RZY0RhRXEwQnh0ejE2SnRVOHBXVlZkdzlsN2xWN1hSdVZYaVBEQ2tHNHdmRklwMFQxMDNTZGtQLUFQNU9yeGJrSmlBLXJrYTRXXzNyU3lqSTZUdVRn?oc=5) · [AOL.co.uk](https://news.google.com/rss/articles/CBMihwFBVV95cUxPUThZNHZIeGxCQWluMC1kZzNxNEd6ZF9VeDk4bTc3d2JicHM3Ulp4a2dZcGZncDJlX3BkVU11M1F6MzJVdS1OdWtnbExOMWdHeVJ1UzU2VXFqYkFfS2xDd3J4WlJKVzNIMnltYlBaV3dXc1MxeXZndExqVGNqb2ZSUDJQc2hFQWM?oc=5)
+
+---
+
+### [‘Hair Loss Is A Medical Concern, Not Just A Cosmetic Issue’ – Expert - LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMijwFBVV95cUxQSHYxS3VtNXNnV3ctQWZ1MTg2X1B6SHBBNllXSmozZDVOZkcyMXVkdGpNeVpfMmhCUnk0M1F4TFo0cmg0WVM1MUt0YTB2VEViQ0ktVWVWa3FNZTdmUmJoM3RHRUpQRTVJei03OEgzNFFJSVhBLUMyQmNNY3VlZi1FNHRIRmtUSTRxV2lrOXgyOA?oc=5)
+
+2026-12-28
+
+Source: [LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMijwFBVV95cUxQSHYxS3VtNXNnV3ctQWZ1MTg2X1B6SHBBNllXSmozZDVOZkcyMXVkdGpNeVpfMmhCUnk0M1F4TFo0cmg0WVM1MUt0YTB2VEViQ0ktVWVWa3FNZTdmUmJoM3RHRUpQRTVJei03OEgzNFFJSVhBLUMyQmNNY3VlZi1FNHRIRmtUSTRxV2lrOXgyOA?oc=5)
+
+---
+
+### [This viral wellness trend targets hair loss, aging skin, and inflammation in 10 minutes a day](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQWWRJT2ZsWGtVbmZNWnRLRFNWVXFGN0wxem16YUJFQmNxM0VmcHlRZmh3SXBHQ2F4NnE5dzJabDVuNjV5VVZ5X0p4bU0xWFowemNYTEZwaEtGODROU3BqZlI3N0pxRFJHOGEwREVDWFpERWRFMVhIcjR2eFZRaEtSR0xSX3doclhkZkh5YXZmeEx1NVRRMkozNnVFSlJjNGxrYzFfRFNRaGJ5dzdaclp3Rl94YzdHR0Z0S25ka2hDblZ3N1M0cXF0V3o4NEZvRGRW?oc=5)
+
+2026-12-28
+
+Source: [AOL.com](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQWWRJT2ZsWGtVbmZNWnRLRFNWVXFGN0wxem16YUJFQmNxM0VmcHlRZmh3SXBHQ2F4NnE5dzJabDVuNjV5VVZ5X0p4bU0xWFowemNYTEZwaEtGODROU3BqZlI3N0pxRFJHOGEwREVDWFpERWRFMVhIcjR2eFZRaEtSR0xSX3doclhkZkh5YXZmeEx1NVRRMkozNnVFSlJjNGxrYzFfRFNRaGJ5dzdaclp3Rl94YzdHR0Z0S25ka2hDblZ3N1M0cXF0V3o4NEZvRGRW?oc=5)
+
+---
+
+### [The Hair Loss Prescription Worth Mentioning Before a PSA Test](https://news.google.com/rss/articles/CBMijgFBVV95cUxOTTBZLWU4aXRfU3BfUG8ycGx1ZVdhSV82QnQ3dWhPbWVYSmNOZjYwV2pvRFVKMVl0b093SzY3b1k4RnB5eldXaWZFWFdEX3d1RHE0aktJTVhsQjU0UjVtbUdYRmNkcmtrYXlibjU3WnplMmtBMUFOQkZYLTJFVEhVZkZLb21uVjRYMWp0cnVR?oc=5)
+
+2026-12-28
+
+Source: [AOL.co.uk](https://news.google.com/rss/articles/CBMijgFBVV95cUxOTTBZLWU4aXRfU3BfUG8ycGx1ZVdhSV82QnQ3dWhPbWVYSmNOZjYwV2pvRFVKMVl0b093SzY3b1k4RnB5eldXaWZFWFdEX3d1RHE0aktJTVhsQjU0UjVtbUdYRmNkcmtrYXlibjU3WnplMmtBMUFOQkZYLTJFVEhVZkZLb21uVjRYMWp0cnVR?oc=5)
+
+---
 
 ### [Lizzo Undergoes Hair Transplant To Address Traction Alopecia](https://news.google.com/rss/articles/CBMidkFVX3lxTE5lekx6TFlHd1h1Y3Jsa3ZDT3BQQkdmNEJyWWxaam5qMU8zUGpwcklZVl9oZEl6R1R2T3FXeWFhUTdYcUlkS1QwNklKUkxoRnZwZTBkOURfSEh4b1pBUlF6bHpnYlFDTU52ckJmbkNNZldjQjhVRUE?oc=5)
 
@@ -406,46 +446,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxNL
 2026-12-13
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUE5JNjlkVXJfN19VSGZjdVhuUV9YeFRhRUdTbktkN01CczBpWUhwOGl0YnM1UEJLQ2NXajNON3JKMlFjLWRvbjhJeExlTEJuSWVRZVdJdmpqTUhBc0hEY2F6clRqRll6UmZpT09VNF9vX18wWnVvbmJBZ1pSTUI0TnN2YnFiTmEyLXB0WHI3WVFrRUU4TE9KdXRTQWo5TEFMV2tJWnFtVjl3aDduYkRqUUpLenJ4ekg3?oc=5)
-
----
-
-### [Thea Hail denies faking alopecia, says she has lost about 40 percent of her hair](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1vTkx3TDNmc1ZBclNJTTBUd19MeWQ4d3EtUEtVYURia1lQbEpUSktwWWtoQXhuTEVCVDdsY0E3WHVyVWI2THJhb29uYnVqNFE?oc=5)
-
-2026-12-13
-
-Source: [懂球帝](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1vTkx3TDNmc1ZBclNJTTBUd19MeWQ4d3EtUEtVYURia1lQbEpUSktwWWtoQXhuTEVCVDdsY0E3WHVyVWI2THJhb29uYnVqNFE?oc=5)
-
----
-
-### [NXT Star Thea Hail Fires Back At Claims She Faked Alopecia](https://news.google.com/rss/articles/CBMigAFBVV95cUxQNXR2dkl6OEhMZjF6cVd4UmJVazZyNzIxYjNOV3Q1VS1uRW82NUJNT3UxU3NfMUJqa000OGVZSG1QT2VBVWlTZnNPNE9jTlFQZ2ZIZmZtX25TYlEzdjJRbTREWXJySjdUSm5GLXB3NjZwWjREM1pIdk5vRHdqckl2ZQ?oc=5)
-
-2026-12-13
-
-Source: [SEScoops](https://news.google.com/rss/articles/CBMigAFBVV95cUxQNXR2dkl6OEhMZjF6cVd4UmJVazZyNzIxYjNOV3Q1VS1uRW82NUJNT3UxU3NfMUJqa000OGVZSG1QT2VBVWlTZnNPNE9jTlFQZ2ZIZmZtX25TYlEzdjJRbTREWXJySjdUSm5GLXB3NjZwWjREM1pIdk5vRHdqckl2ZQ?oc=5)
-
----
-
-### [Why Did WWE Star Thea Hail Shave Her Head? Her Battle With Alopecia Explained](https://news.google.com/rss/articles/CBMic0FVX3lxTE9hLTh1bHhaU3VKMEItNlNQb2M2MjhBOUdfTzJJU21aQUpwM3ZvWHluenJXRzYxQU9sbDRuSHRfTmpyMloxNXlLVXpZRmVKY3JXNlBXQlBuOTBtdk9xT1hiRW4yTHo0U2FUUTVFT3VqTjlOaDA?oc=5)
-
-2026-12-12
-
-Source: [AOL.com](https://news.google.com/rss/articles/CBMic0FVX3lxTE9hLTh1bHhaU3VKMEItNlNQb2M2MjhBOUdfTzJJU21aQUpwM3ZvWHluenJXRzYxQU9sbDRuSHRfTmpyMloxNXlLVXpZRmVKY3JXNlBXQlBuOTBtdk9xT1hiRW4yTHo0U2FUUTVFT3VqTjlOaDA?oc=5)
-
----
-
-### [This $5 Billion Company Wants Its Anti-Baldness Pill To Be The ‘GLP-1 Of Hair’](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYzBaT1EyYmN1VlU2Qk55Zy1PSm94ZUNyMWJLSFlQNlI5bjktMEQtdElTV2hQQ0tqZTRscU15LVZ6ZUx2YmpXTko4VUZVVmc0dUx4bk56Y0t5bkRhT1ZKU1V2NmRjZHhpZ0RkMEl2YXQ2OFV5OEpkX19udjQ0LVJUNXRJZlliaGZKYmxZYzJqczJNYXVOVTRnblRWTGI1RWtueXdha0hfcU0?oc=5)
-
-2026-12-11
-
-Source: [RamaOnHealthcare](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYzBaT1EyYmN1VlU2Qk55Zy1PSm94ZUNyMWJLSFlQNlI5bjktMEQtdElTV2hQQ0tqZTRscU15LVZ6ZUx2YmpXTko4VUZVVmc0dUx4bk56Y0t5bkRhT1ZKU1V2NmRjZHhpZ0RkMEl2YXQ2OFV5OEpkX19udjQ0LVJUNXRJZlliaGZKYmxZYzJqczJNYXVOVTRnblRWTGI1RWtueXdha0hfcU0?oc=5)
-
----
-
-### [Does creatine cause hair loss? Experts break down the biggest creatine myths - Yahoo Health](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTjU2c1pNSGFmajBlSUNHYnZNLWdHOTBZd0tWNzQyT1ZGT3o3SnpBWUl1dWJxQktqUDQtbEFnM2NtZEJWcnNkakhKU2VFSHNNcnRtWDhnR3V1dUh3WHExRG5YZ1RQdXFtVmRkdnQ1NDBHdFFlYjRxdUcxcHoyMzBVS29tdTN4T3ExWnU0Z21DRW1vQk1SMllMOWd3RnNmTm01LUpPOE5Zdm55clpwR1F4eUZSY0NZVXo5?oc=5)
-
-2026-12-11
-
-Source: [Yahoo Health](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTjU2c1pNSGFmajBlSUNHYnZNLWdHOTBZd0tWNzQyT1ZGT3o3SnpBWUl1dWJxQktqUDQtbEFnM2NtZEJWcnNkakhKU2VFSHNNcnRtWDhnR3V1dUh3WHExRG5YZ1RQdXFtVmRkdnQ1NDBHdFFlYjRxdUcxcHoyMzBVS29tdTN4T3ExWnU0Z21DRW1vQk1SMllMOWd3RnNmTm01LUpPOE5Zdm55clpwR1F4eUZSY0NZVXo5?oc=5)
 
 ---
 

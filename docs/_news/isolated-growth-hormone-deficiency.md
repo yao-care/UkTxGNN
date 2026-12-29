@@ -3,9 +3,9 @@ layout: default
 title: "growth hormone deficiency (isolated growth hormone deficiency) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about growth hormone deficiency (isolated growth hormone deficiency). 3 articles, 1 related drugs."
+description: "Health news about growth hormone deficiency (isolated growth hormone deficiency). 4 articles, 1 related drugs."
 permalink: /news/isolated-growth-hormone-deficiency/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-29
 ---
 
 # growth hormone deficiency (isolated growth hormone deficiency) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about growth hormone deficiency (isolated growth hormone deficiency)?">
-<strong>growth hormone deficiency (isolated growth hormone deficiency)</strong> currently has <strong>3 news articles</strong> and 1 related drugs.
+<strong>growth hormone deficiency (isolated growth hormone deficiency)</strong> currently has <strong>4 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “growth hormone deficie
 </ul>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Teijin Pharma wins Japan approval for once-weekly growth hormone deficiency treatment SKYTROFA - Indian Pharma Post](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQRXBiMldHYWgxUGV0WGE3amNENlAzNkU2dEJzU3pwa1JWZ2l0YlBUR2xIck5XeHNfVEw2Uk5pQ21ac2JRUGpoVHY4eUMtbElDZ0FCQXB2REFJcFBUSmdqbks3eFB1VDBDM3VyUnc5cHZXS2FXZl91X1BBelU2X2FWVmMyNzIwREJqcm5uWThHUWZvLXZwRk4wakZEYjFIZVdDTzZNMC0xclpSR3pMTE96WVhNOVFoc1lCRHJLTmRDNGNzd24wbGxqUW5OZDlNcmVYc3Y2T21hckpkTjhD0gHjAUFVX3lxTE96anZzdzdoT090b0pWdHd6MEtYV1lCamhyeE1GTE5ZUU5mUEpkcU9LZEJoWDVkeVJLM3JQN3JTbDY1eWtpdU5DbXRXWmh5cVdYUW5FVktYaVhjSE9pLXdwZWtxOVk1MmNzZGdGbVdERjZoUmpIYXMySXR1NGZBb3Yyb1NVb095NEY5dHJaX21VRGRvSE9PeWpRZEk0WVp1R3B3dW1SR2F0bDBKaERRMGJTU1ZDWVU2eElVWEx3cVQ4NTRHRHltNWNEbkpzSVkyTXNsNGFjSVVhaUR1S2t1TGstcTVr?oc=5)
+
+2026-12-26
+
+Source: [Indian Pharma Post](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQRXBiMldHYWgxUGV0WGE3amNENlAzNkU2dEJzU3pwa1JWZ2l0YlBUR2xIck5XeHNfVEw2Uk5pQ21ac2JRUGpoVHY4eUMtbElDZ0FCQXB2REFJcFBUSmdqbks3eFB1VDBDM3VyUnc5cHZXS2FXZl91X1BBelU2X2FWVmMyNzIwREJqcm5uWThHUWZvLXZwRk4wakZEYjFIZVdDTzZNMC0xclpSR3pMTE96WVhNOVFoc1lCRHJLTmRDNGNzd24wbGxqUW5OZDlNcmVYc3Y2T21hckpkTjhD0gHjAUFVX3lxTE96anZzdzdoT090b0pWdHd6MEtYV1lCamhyeE1GTE5ZUU5mUEpkcU9LZEJoWDVkeVJLM3JQN3JTbDY1eWtpdU5DbXRXWmh5cVdYUW5FVktYaVhjSE9pLXdwZWtxOVk1MmNzZGdGbVdERjZoUmpIYXMySXR1NGZBb3Yyb1NVb095NEY5dHJaX21VRGRvSE9PeWpRZEk0WVp1R3B3dW1SR2F0bDBKaERRMGJTU1ZDWVU2eElVWEx3cVQ4NTRHRHltNWNEbkpzSVkyTXNsNGFjSVVhaUR1S2t1TGstcTVr?oc=5)
+
+---
 
 ### [Forecast and Industry Outlook for the Pediatric Growth Hormone Deficiency Market Through 2030](https://news.google.com/rss/articles/CBMinwFBVV95cUxNdXd5THp6dENXOFkxdEYyWFRFckNtMUNyZDE2N19xZF8wMkJvdTF4Y1dkVkcyZUV1ZFFSNWFybkdXREU4QzdEV01uQ0hseGllNFJiT0lVa0R6aGo4cFB5QUpNcWJFbW42cERWOVVNQm1GTFROUkpGQXAzZkJsa1N4UWRScWJEcEJHYjVBSGNlazFWWG0xdkRqTDFqMVlxeHM?oc=5)
 

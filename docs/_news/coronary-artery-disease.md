@@ -3,9 +3,9 @@ layout: default
 title: "heart disease (coronary artery disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart disease (coronary artery disease). 32 articles, 2 related drugs."
+description: "Health news about heart disease (coronary artery disease). 37 articles, 2 related drugs."
 permalink: /news/coronary-artery-disease/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-29
 ---
 
 # heart disease (coronary artery disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about heart disease (coronary artery disease)?">
-<strong>heart disease (coronary artery disease)</strong> currently has <strong>32 news articles</strong> and 2 related drugs.
+<strong>heart disease (coronary artery disease)</strong> currently has <strong>37 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,47 @@ This page brings together the latest health news about “heart disease” and l
 </ul>
 </div>
 
-## Related News (32)
+## Related News (37)
+
+### [The Standard of Care in Heart Disease Prediction May Downplay Risk Among Breast Cancer Survivors - Cancer Health](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPLVhGNXFGQlVyT2tTMlZrandHRDlKVlJfOTJlc0s1Y1EwYUJXejYxcTNzbUVHVEdhTUdZcEVfeE1WWmdXMjRfSEg0dWVlLWxfS2ZpWHdFT1RzM000UnlvX0lRZFIxQVZSTmJqNWxhMktFUlRKREczM1lQblFMZi1HZ2tlYm1lUlBBcEc3ZW5zU0dmdm1wV21OVWlnSXk5SmQ0YUxsU1h3T3pzbkFrZHkzZGpGNXM1TnpNLUNDcExNYlY?oc=5)
+
+2026-12-29
+
+Source: [Cancer Health](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPLVhGNXFGQlVyT2tTMlZrandHRDlKVlJfOTJlc0s1Y1EwYUJXejYxcTNzbUVHVEdhTUdZcEVfeE1WWmdXMjRfSEg0dWVlLWxfS2ZpWHdFT1RzM000UnlvX0lRZFIxQVZSTmJqNWxhMktFUlRKREczM1lQblFMZi1HZ2tlYm1lUlBBcEc3ZW5zU0dmdm1wV21OVWlnSXk5SmQ0YUxsU1h3T3pzbkFrZHkzZGpGNXM1TnpNLUNDcExNYlY?oc=5)
+
+---
+
+### [This Quick Scan Could Help Spot Heart Disease Risk Before Symptoms Start](https://news.google.com/rss/articles/CBMingFBVV95cUxPQTN5RUZkNHQ2aENiYm9SVlQtY3ZsampNZnRzWVFoQ20zU3BqTzBhbjFQRXVURDQxcHFWckR0SzhtbzFKR2hWWE9fVXZSLU5aeHNOYUpqa0M5SjdZRTdSUFd2N1hrbkJ3WUxRbVcwOG81N1c4WU9zTjRxYlZYMHNXOEotLVlRelBuOW5RUUFxdU9rZnNrdThvOWV0MjBCZw?oc=5)
+
+2026-12-28
+
+Source: [Prevention](https://news.google.com/rss/articles/CBMingFBVV95cUxPQTN5RUZkNHQ2aENiYm9SVlQtY3ZsampNZnRzWVFoQ20zU3BqTzBhbjFQRXVURDQxcHFWckR0SzhtbzFKR2hWWE9fVXZSLU5aeHNOYUpqa0M5SjdZRTdSUFd2N1hrbkJ3WUxRbVcwOG81N1c4WU9zTjRxYlZYMHNXOEotLVlRelBuOW5RUUFxdU9rZnNrdThvOWV0MjBCZw?oc=5)
+
+---
+
+### [Heart disease begins in childhood: US updated prevention guidelines - ForumDaily New York](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcWV3RVZSUUNjTEZoYlM2NmhiNkNCX2tISHhXMFZXM0VRRFB3blVPWE52V3VZMDdxWG1MY09KeEFTZWJMQ1VDazV0bUJRdVJGc2tEbWt4RUQ2U0NlWTBoUW9LSHVMSWNEN0NtaTJOcGtVTFctOXViUWluYS1KQnRlcDFTMHdkMTRTRlpQQnVLQnNUa1hUYkJXWnY4TU5TZ205TWo1cUxoUDY?oc=5)
+
+2026-12-28
+
+Source: [ForumDaily New York](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcWV3RVZSUUNjTEZoYlM2NmhiNkNCX2tISHhXMFZXM0VRRFB3blVPWE52V3VZMDdxWG1MY09KeEFTZWJMQ1VDazV0bUJRdVJGc2tEbWt4RUQ2U0NlWTBoUW9LSHVMSWNEN0NtaTJOcGtVTFctOXViUWluYS1KQnRlcDFTMHdkMTRTRlpQQnVLQnNUa1hUYkJXWnY4TU5TZ205TWo1cUxoUDY?oc=5)
+
+---
+
+### [Exercise and its relationship to heart disease and overall health - New Jersey Hills Media Group](https://news.google.com/rss/articles/CBMijgJBVV95cUxOY3dRZGlVWGVfSGN2VnQzbXkzZXBPbnd5am9qbXQtOTMzRjl6dVQtZXBVeW9wMXY0SjNCLWNQV0JEeXV0ZjFoWF9pNmR0X01SalE5SEVUeU9maTg3U0FLV0xVNFFTQlJodFc3UGhaT2FIMmpCYVpZMlRoREVad2UteWhIT0twVzZGekNEcXdhdGk0QmZ2dW1Vd0VVZlFzZTZFX3ZORzJOTEFGVVQ3ajU3UFotZVVPcTNueEtZbzI5ckhBMnpsWkMzanlTR1h1bHNwX0hESkxTeTdYRXhmS3RfSGFCNk8yVlhmck5weThGeEhMcEttRXoyWjFobTNyS2lEd1FlYjQweE9HcGNJYWc?oc=5)
+
+2026-12-28
+
+Source: [New Jersey Hills Media Group](https://news.google.com/rss/articles/CBMijgJBVV95cUxOY3dRZGlVWGVfSGN2VnQzbXkzZXBPbnd5am9qbXQtOTMzRjl6dVQtZXBVeW9wMXY0SjNCLWNQV0JEeXV0ZjFoWF9pNmR0X01SalE5SEVUeU9maTg3U0FLV0xVNFFTQlJodFc3UGhaT2FIMmpCYVpZMlRoREVad2UteWhIT0twVzZGekNEcXdhdGk0QmZ2dW1Vd0VVZlFzZTZFX3ZORzJOTEFGVVQ3ajU3UFotZVVPcTNueEtZbzI5ckhBMnpsWkMzanlTR1h1bHNwX0hESkxTeTdYRXhmS3RfSGFCNk8yVlhmck5weThGeEhMcEttRXoyWjFobTNyS2lEd1FlYjQweE9HcGNJYWc?oc=5)
+
+---
+
+### [Clint Eastwood's Longevity Diet Includes a Daily Snack Linked to Lower Heart Disease and Cancer Risk - Men's Journal](https://news.google.com/rss/articles/CBMizwFBVV95cUxQUlM5UXl2RUs0OVJkYlRBQUdkd08yN2dya3ZZUmVYcFJ0RDhWTTJwLVlSSUcwUWpmelRHcEZfbTVDMWI5aThDSmJwQ3RiRWM5UUNoQ3dCNEcxZFJOOWFTNURUOGI2RzREejF4cmctZ3lpYTR5VXdyR1dEWloteXBQNFhpbHhFdTJReFdkc1Z3dkk3aWFfM2hRcmRYc09DQWFzZEtjTXFhNE9VRFZGS1dNdF9TZ2x5bzk2Q2RiNGlfV09NSk0tUGU0d1hsX1RmbEU?oc=5)
+
+2026-12-28
+
+Source: [Men's Journal](https://news.google.com/rss/articles/CBMizwFBVV95cUxQUlM5UXl2RUs0OVJkYlRBQUdkd08yN2dya3ZZUmVYcFJ0RDhWTTJwLVlSSUcwUWpmelRHcEZfbTVDMWI5aThDSmJwQ3RiRWM5UUNoQ3dCNEcxZFJOOWFTNURUOGI2RzREejF4cmctZ3lpYTR5VXdyR1dEWloteXBQNFhpbHhFdTJReFdkc1Z3dkk3aWFfM2hRcmRYc09DQWFzZEtjTXFhNE9VRFZGS1dNdF9TZ2x5bzk2Q2RiNGlfV09NSk0tUGU0d1hsX1RmbEU?oc=5)
+
+---
 
 ### [Top 10 Diseases Killing the Most Australians: Dementia Now Causes One in 10 Deaths as Heart Disease Falls - International Business Times Australia](https://news.google.com/rss/articles/CBMihAFBVV95cUxNblJPb2J4RjdGRHJDMWNWTE9WakpFV05XVDItZjBka3Z2MExkQ1NVY2Q3bFJUTkd0VF9OelJvS2d3TjhCbW42SlItQ2V1aDZoOGZQcXlBd1JXSTktc0pINi0zVTZFWWpQLUZFOXVwZ1Y4czBvUUZkdVNWd0hpV0FEaE5sQWs?oc=5)
 

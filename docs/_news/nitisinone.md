@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Nitisinone. 10 predicted indications."
 permalink: /news/nitisinone/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-29
 ---
 
 # Nitisinone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about Nitisinone?">
-<strong>Nitisinone</strong> currently has <strong>8 news articles</strong>, with 10 predicted indications.
+<strong>Nitisinone</strong> currently has <strong>9 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Nitisinone with the latest h
 <p><a href="{{ '/drugs/nitisinone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (9)
+
+### [Cameron's Story: Thriving with Galactosemia - Children's Hospital of Philadelphia](https://news.google.com/rss/articles/CBMiekFVX3lxTE9mdjBCT0ttYjBXekZPYnItZHQxb2ZrVnRHVnR6MVNFVi1TTE9PRVBBam9fSGV1SzlTNXVqaWFzTXB1YVI0VjZqeVd1VUExd1hoUThyUF9hNEdZTFZlU3lOU0M2Umx1eVJIRXVOVHJqUWRucGhVWERkZ2Vn?oc=5)
+
+2026-12-28 <span class="news-indication-tag">galactosemia</span>
+
+<span class="news-basis">Link: “galactosemia” → predicted indication “galactosemia” (L5)</span>
+
+Source: [Children's Hospital of Philadelphia](https://news.google.com/rss/articles/CBMiekFVX3lxTE9mdjBCT0ttYjBXekZPYnItZHQxb2ZrVnRHVnR6MVNFVi1TTE9PRVBBam9fSGV1SzlTNXVqaWFzTXB1YVI0VjZqeVd1VUExd1hoUThyUF9hNEdZTFZlU3lOU0M2Umx1eVJIRXVOVHJqUWRucGhVWERkZ2Vn?oc=5)
+
+---
 
 ### [Three Routine Blood Markers May Help Distinguish Childhood Liver Glycogen Storage Disease Subtypes - Clinical Lab Products](https://news.google.com/rss/articles/CBMivgFBVV95cUxNNHViTHNjQW1Hd3JKZ25lbkE5NzVDVGM2cjA0WjNvc0tIQkt0R0xNeXVHcTBYQzFUVWE3Mk8wdXpyaHp5M1lvU2tidHlJUjFaWV9aQ3UycUNySGdpVW8yakNBOFBad09IUUNUTlVhVlJ1aVQ0LUd0bnhhRldURm1hQjBMZzVyUWRjWEt6cFVUU3BXc3NvbUY4c0o5YlNRUEprRU5SRXk1Mlp0RUJUbWlweHh3ZHBkU0hQX1FlNTV3?oc=5)
 

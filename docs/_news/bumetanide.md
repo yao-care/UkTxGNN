@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Bumetanide. 1 predicted indications."
 permalink: /news/bumetanide/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Bumetanide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Bumetanide?">
-<strong>Bumetanide</strong> currently has <strong>21 news articles</strong>, with 1 predicted indications.
+<strong>Bumetanide</strong> currently has <strong>24 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,27 @@ This page combines the AI-predicted indications for Bumetanide with the latest h
 <p><a href="{{ '/drugs/bumetanide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (21)
+## Related News (24)
+
+### [Heart Failure Links Were Strongest With Obesity in UK Biobank Study](https://news.google.com/rss/articles/CBMilwFBVV95cUxQY29oWEphZHViU2twb0p0M2k1SlhJVnQtT2tPY1R2S01tOHJPWlliZjhZTWoyaTdHOFJBNEt2WTNjZXltb2VtankxeHJMbkllaVRHN2QzdElIbXZWQ1N0VDIwLW1NMzJKNHB4UFQ2QTFTTDcyNjNDRVNadXR2aTlhOGtMY2RaRy0tUEFfS3lCOHhuQXE5OFhB?oc=5)
+
+2026-12-28 <span class="news-indication-tag">heart failure</span> <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “heart failure” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxQY29oWEphZHViU2twb0p0M2k1SlhJVnQtT2tPY1R2S01tOHJPWlliZjhZTWoyaTdHOFJBNEt2WTNjZXltb2VtankxeHJMbkllaVRHN2QzdElIbXZWQ1N0VDIwLW1NMzJKNHB4UFQ2QTFTTDcyNjNDRVNadXR2aTlhOGtMY2RaRy0tUEFfS3lCOHhuQXE5OFhB?oc=5)
+
+---
+
+### [Woman Discovers She Has Stage 4 Heart Failure at 36 Weeks Pregnant: ‘If I Had a C-Section, I Might Die - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi9gFBVV95cUxON01wUk5GUlZQd1dmN05QdTUyS2FkRUFQVGdiU0Y5UExFR2lJNFgyaEVDUS1GaWdVMkdDRlpRNzZzSU0ySEI3Sllhc3NDLXhJNWNwS0VEMDhxUjJCVmJXTVVmUmctbmgxQlg0WUxBckZfVlRVMjRib3c0NjB2T3Y2UlFyMXNPTm5SMndiWm14X1VoV2R3WlVGN1ByVjhWbF9fMmpHOU9HVGVvb3R2R19OcmN2Q3lreHNNQ3FOUnlBN2oyclBmWk9WY3FNUzVad0tjSzVpN255d3l6R2haMl8zWTl5M2lSWlNKczhFYm5WSzlOanlMcGc?oc=5)
+
+2026-12-28 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi9gFBVV95cUxON01wUk5GUlZQd1dmN05QdTUyS2FkRUFQVGdiU0Y5UExFR2lJNFgyaEVDUS1GaWdVMkdDRlpRNzZzSU0ySEI3Sllhc3NDLXhJNWNwS0VEMDhxUjJCVmJXTVVmUmctbmgxQlg0WUxBckZfVlRVMjRib3c0NjB2T3Y2UlFyMXNPTm5SMndiWm14X1VoV2R3WlVGN1ByVjhWbF9fMmpHOU9HVGVvb3R2R19OcmN2Q3lreHNNQ3FOUnlBN2oyclBmWk9WY3FNUzVad0tjSzVpN255d3l6R2haMl8zWTl5M2lSWlNKczhFYm5WSzlOanlMcGc?oc=5)
+
+---
 
 ### [Arabic Insomnia Scale Shows Reliability in Jordanian Heart Failure Study](https://news.google.com/rss/articles/CBMingFBVV95cUxQSm1QZ0JUSDZOWk9iSGs3dVBrOUVuUDB3dXpaaGpFQnFvNFZkV1dMT3lWRXpiMVRXak5iaGxLaHpUZzJIcFBDVEh3ODZCdXBVek9STHEyUnA3S0FtXzJKUktueFN6QjFNVkNXbmhWUWpmTDNGNXVOT2U3S1Z3V25GQUhVZUs5eElSWEFkX1VHczdWaDBNX2VQX3hQOWxKUQ?oc=5)
 
@@ -52,6 +72,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxQS
 <span class="news-basis">Link: “heart failure” → original (approved) indication</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitwFBVV95cUxPSjFrU1gteHRScDJIeC1BSmR3RFhmOE1jTkh6TmExcU1QYjUxSm9wQm5XLVpyd012RjdpNmRrbVNRaU9Pc3NlZGhFeHFCakduYjFURWE4R1pidlV1eEpXRzdYdXAwN3dYNVF3VGFRODN6RnpzRkVoT1BjVVpSMlA5cFhDMGVqbEtWSzNaNDFYZnMtZlRkc2RwRkh6dWhYX1l6RWViWWFvS2htcnRGS3Z3dTdDQkxURmc?oc=5)
+
+---
+
+### [A 21-Year-Old Man Who Drank 4 Cans of Energy Drink a Day for About 2 Years Landed in Intensive Care With Severe Heart Failure - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMikAVBVV95cUxOcXpEMkNPTjJJR2xpWTd3elBxbXdwaDAzUTczWnNNVjBHRmVpYkdTSG9PVm1xOUprRnJ6X0hqdTU0TkpiQnNTQThCRXQwOFN2N1N2aDlGR2VTTEttTUZ3dU4yWmtDUjZ5ZTRQUUdYdnYycmEyeWVaQ3FUTkJEeW80WFYwY0ttTkVDZ2xFUjRJd0FNVVNVYkNaSTEzQ0x6YjB0SGJfcHNnVXliNUxKWGNua19Qa01PUHhBV2wwTHdYR3QzendzQUVYLWJDMDhTVG9DUVRtajBFYlU0Q3YwWFpfU2wzQ3NIZnFPOEpObTY0QU9Lb2M2LXlHYWljbDRkeDUxZFFUVUFtMUhaWUYtV1RJYzJCZl9wdElZQlU4a2pmT09mSk1yWmJuemt1QloxSE5yV08tZDlhbUJ6RTAwUzJMdDRYSUZwQy1DN19RYnhpcUVaMXJaU2ZhQlhsLS1TZjQybGtZYjN4N1JVeG5wN0hULTRuZjBXSVhmcDJPZW1HZzdsenY1d25fWEhEeE1EYzlSZkZXUXRzQ0ZiMmkxZGRtYmlacDZNQ0tBd2RULVlRa2Vlb1ZBX0lzT3Bfell4NU9jZnRKZlVaV3VrT09PUHA1aC1kalhfWFktMEUzOE13OExYZzlZMVVXaHl1cGtVYXU3OUdpaDJ6SXZncXZuSG1oeUxmdlQ2RFlrMTBjY05yQTdwS05yM28tQ1NESkRtNGlHUHIxUnkwaUNSaWl0QVZOS3haWjByZmMwaXRzeGJya2FJUDlRUTlSOUt1d0JIaG0zTlEzOGhCcnlfWGwtZnJHVEtvWU9yTXhzc2tVWmhsRlo4SExvTzZWVzVOM2ZHczB1dEtsOHFLVVk4TFJMQXM3TA?oc=5)
+
+2026-12-22 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMikAVBVV95cUxOcXpEMkNPTjJJR2xpWTd3elBxbXdwaDAzUTczWnNNVjBHRmVpYkdTSG9PVm1xOUprRnJ6X0hqdTU0TkpiQnNTQThCRXQwOFN2N1N2aDlGR2VTTEttTUZ3dU4yWmtDUjZ5ZTRQUUdYdnYycmEyeWVaQ3FUTkJEeW80WFYwY0ttTkVDZ2xFUjRJd0FNVVNVYkNaSTEzQ0x6YjB0SGJfcHNnVXliNUxKWGNua19Qa01PUHhBV2wwTHdYR3QzendzQUVYLWJDMDhTVG9DUVRtajBFYlU0Q3YwWFpfU2wzQ3NIZnFPOEpObTY0QU9Lb2M2LXlHYWljbDRkeDUxZFFUVUFtMUhaWUYtV1RJYzJCZl9wdElZQlU4a2pmT09mSk1yWmJuemt1QloxSE5yV08tZDlhbUJ6RTAwUzJMdDRYSUZwQy1DN19RYnhpcUVaMXJaU2ZhQlhsLS1TZjQybGtZYjN4N1JVeG5wN0hULTRuZjBXSVhmcDJPZW1HZzdsenY1d25fWEhEeE1EYzlSZkZXUXRzQ0ZiMmkxZGRtYmlacDZNQ0tBd2RULVlRa2Vlb1ZBX0lzT3Bfell4NU9jZnRKZlVaV3VrT09PUHA1aC1kalhfWFktMEUzOE13OExYZzlZMVVXaHl1cGtVYXU3OUdpaDJ6SXZncXZuSG1oeUxmdlQ2RFlrMTBjY05yQTdwS05yM28tQ1NESkRtNGlHUHIxUnkwaUNSaWl0QVZOS3haWjByZmMwaXRzeGJya2FJUDlRUTlSOUt1d0JIaG0zTlEzOGhCcnlfWGwtZnJHVEtvWU9yTXhzc2tVWmhsRlo4SExvTzZWVzVOM2ZHczB1dEtsOHFLVVk4TFJMQXM3TA?oc=5)
 
 ---
 

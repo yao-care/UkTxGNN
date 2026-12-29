@@ -156,12 +156,12 @@
     {
       "url": "/news/allopurinol/",
       "title": "Allopurinol News",
-      "count": 21
+      "count": 29
     },
     {
       "url": "/news/gout/",
       "title": "gout News",
-      "count": 21
+      "count": 29
     }
   ],
   "/drugs/alprostadil/": [
@@ -192,12 +192,12 @@
     {
       "url": "/news/amifampridine/",
       "title": "Amifampridine News",
-      "count": 34
+      "count": 38
     },
     {
       "url": "/news/glaucoma/",
       "title": "glaucoma News",
-      "count": 34
+      "count": 38
     }
   ],
   "/drugs/amikacin/": [
@@ -236,7 +236,7 @@
     {
       "url": "/news/migraine-disorder/",
       "title": "migraine (migraine disorder) News",
-      "count": 40
+      "count": 42
     },
     {
       "url": "/news/hyperthyroidism/",
@@ -258,12 +258,12 @@
     {
       "url": "/news/amiodarone/",
       "title": "Amiodarone News",
-      "count": 35
+      "count": 43
     },
     {
       "url": "/news/gout/",
       "title": "gout News",
-      "count": 21
+      "count": 29
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -326,12 +326,12 @@
     {
       "url": "/news/ampicillin/",
       "title": "Ampicillin News",
-      "count": 21
+      "count": 22
     },
     {
       "url": "/news/gingivitis/",
       "title": "gum disease (gingivitis) News",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/chronic-rhinosinusitis/",
@@ -387,12 +387,12 @@
     {
       "url": "/news/apixaban/",
       "title": "Apixaban News",
-      "count": 40
+      "count": 42
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "migraine (migraine disorder) News",
-      "count": 40
+      "count": 42
     }
   ],
   "/drugs/aprepitant/": [
@@ -649,12 +649,12 @@
     {
       "url": "/news/benzbromarone/",
       "title": "Benzbromarone News",
-      "count": 21
+      "count": 29
     },
     {
       "url": "/news/gout/",
       "title": "gout News",
-      "count": 21
+      "count": 29
     }
   ],
   "/drugs/bicalutamide/": [
@@ -681,19 +681,19 @@
       "count": 50
     },
     {
-      "url": "/news/hypertension/",
-      "title": "blood pressure (hypertension) News",
-      "count": 50
-    },
-    {
       "url": "/news/alopecia/",
       "title": "hair loss (alopecia) News",
       "count": 50
     },
     {
+      "url": "/news/hypertension/",
+      "title": "blood pressure (hypertension) News",
+      "count": 50
+    },
+    {
       "url": "/news/glaucoma/",
       "title": "glaucoma News",
-      "count": 34
+      "count": 38
     },
     {
       "url": "/news/open-angle-glaucoma/",
@@ -717,12 +717,12 @@
     {
       "url": "/news/bosentan/",
       "title": "Bosentan News",
-      "count": 34
+      "count": 42
     },
     {
       "url": "/news/gout/",
       "title": "gout News",
-      "count": 21
+      "count": 29
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -768,12 +768,12 @@
     {
       "url": "/news/bumetanide/",
       "title": "Bumetanide News",
-      "count": 21
+      "count": 24
     },
     {
       "url": "/news/heart-failure/",
       "title": "heart failure News",
-      "count": 17
+      "count": 20
     },
     {
       "url": "/news/acute-pulmonary-heart-disease/",
@@ -826,12 +826,12 @@
     {
       "url": "/news/cabergoline/",
       "title": "Cabergoline News",
-      "count": 34
+      "count": 38
     },
     {
       "url": "/news/glaucoma/",
       "title": "glaucoma News",
-      "count": 34
+      "count": 38
     }
   ],
   "/drugs/caffeine/": [
@@ -884,7 +884,7 @@
     {
       "url": "/news/migraine-disorder/",
       "title": "migraine (migraine disorder) News",
-      "count": 40
+      "count": 42
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -928,7 +928,7 @@
     {
       "url": "/news/gout/",
       "title": "gout News",
-      "count": 21
+      "count": 29
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -974,12 +974,12 @@
     {
       "url": "/news/carbocisteine/",
       "title": "Carbocisteine News",
-      "count": 21
+      "count": 29
     },
     {
       "url": "/news/gout/",
       "title": "gout News",
-      "count": 21
+      "count": 29
     }
   ],
   "/drugs/cefpodoxime/": [
@@ -1250,12 +1250,12 @@
     {
       "url": "/news/migraine-disorder/",
       "title": "migraine (migraine disorder) News",
-      "count": 40
+      "count": 42
     },
     {
       "url": "/news/obesity-disorder/",
       "title": "obesity (obesity disorder) News",
-      "count": 31
+      "count": 32
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -1282,7 +1282,7 @@
     {
       "url": "/news/migraine-disorder/",
       "title": "migraine (migraine disorder) News",
-      "count": 40
+      "count": 42
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -1382,12 +1382,12 @@
     {
       "url": "/news/colchicine/",
       "title": "Colchicine News",
-      "count": 22
+      "count": 30
     },
     {
       "url": "/news/gout/",
       "title": "gout News",
-      "count": 21
+      "count": 29
     },
     {
       "url": "/news/plasmodium-falciparum-malaria/",
@@ -1508,12 +1508,12 @@
     {
       "url": "/news/dapoxetine/",
       "title": "Dapoxetine News",
-      "count": 40
+      "count": 42
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "migraine (migraine disorder) News",
-      "count": 40
+      "count": 42
     }
   ],
   "/drugs/dapsone/": [
@@ -1557,7 +1557,7 @@
     {
       "url": "/news/gout/",
       "title": "gout News",
-      "count": 21
+      "count": 29
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -1591,7 +1591,7 @@
     {
       "url": "/news/leukaemia/",
       "title": "blood cancer (leukaemia) News",
-      "count": 44
+      "count": 45
     },
     {
       "url": "/news/myeloid-leukemia/",
@@ -1698,7 +1698,7 @@
     {
       "url": "/news/migraine-disorder/",
       "title": "migraine (migraine disorder) News",
-      "count": 40
+      "count": 42
     },
     {
       "url": "/news/fibromyalgia/",
@@ -1766,7 +1766,7 @@
     {
       "url": "/news/dienogest/",
       "title": "Dienogest News",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/primary-ovarian-failure/",
@@ -1776,7 +1776,7 @@
     {
       "url": "/news/isolated-growth-hormone-deficiency/",
       "title": "growth hormone deficiency (isolated growth hormone deficiency) News",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/blepharophimosis-epicanthus-inversus-ptosis/",
@@ -2148,12 +2148,12 @@
     {
       "url": "/news/ethanol/",
       "title": "Ethanol News",
-      "count": 40
+      "count": 42
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "migraine (migraine disorder) News",
-      "count": 40
+      "count": 42
     }
   ],
   "/drugs/ethosuximide/": [
@@ -2196,12 +2196,12 @@
     {
       "url": "/news/etoricoxib/",
       "title": "Etoricoxib News",
-      "count": 45
+      "count": 47
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "migraine (migraine disorder) News",
-      "count": 40
+      "count": 42
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -2242,12 +2242,12 @@
     {
       "url": "/news/exemestane/",
       "title": "Exemestane News",
-      "count": 40
+      "count": 42
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "migraine (migraine disorder) News",
-      "count": 40
+      "count": 42
     }
   ],
   "/drugs/ezetimibe/": [
@@ -2546,12 +2546,12 @@
     {
       "url": "/news/fluticasone/",
       "title": "Fluticasone News",
-      "count": 41
+      "count": 43
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "migraine (migraine disorder) News",
-      "count": 40
+      "count": 42
     },
     {
       "url": "/news/prinzmetal-angina/",
@@ -3045,7 +3045,7 @@
     {
       "url": "/news/migraine-disorder/",
       "title": "migraine (migraine disorder) News",
-      "count": 40
+      "count": 42
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -3173,12 +3173,12 @@
     {
       "url": "/news/levocarnitine/",
       "title": "Levocarnitine News",
-      "count": 49
+      "count": 50
     },
     {
       "url": "/news/gout/",
       "title": "gout News",
-      "count": 21
+      "count": 29
     },
     {
       "url": "/news/diabetic-nephropathy/",
@@ -3248,12 +3248,12 @@
     {
       "url": "/news/lofexidine/",
       "title": "Lofexidine News",
-      "count": 40
+      "count": 42
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "migraine (migraine disorder) News",
-      "count": 40
+      "count": 42
     }
   ],
   "/drugs/loperamide/": [
@@ -3328,12 +3328,12 @@
     {
       "url": "/news/mazindol/",
       "title": "Mazindol News",
-      "count": 31
+      "count": 32
     },
     {
       "url": "/news/obesity-disorder/",
       "title": "obesity (obesity disorder) News",
-      "count": 31
+      "count": 32
     }
   ],
   "/drugs/mecasermin/": [
@@ -3396,12 +3396,12 @@
     {
       "url": "/news/memantine/",
       "title": "Memantine News",
-      "count": 45
+      "count": 47
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "migraine (migraine disorder) News",
-      "count": 40
+      "count": 42
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -3625,12 +3625,12 @@
     {
       "url": "/news/mexiletine/",
       "title": "Mexiletine News",
-      "count": 45
+      "count": 47
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "migraine (migraine disorder) News",
-      "count": 40
+      "count": 42
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -3691,13 +3691,13 @@
       "count": 50
     },
     {
-      "url": "/news/hypertension/",
-      "title": "blood pressure (hypertension) News",
+      "url": "/news/alopecia/",
+      "title": "hair loss (alopecia) News",
       "count": 50
     },
     {
-      "url": "/news/alopecia/",
-      "title": "hair loss (alopecia) News",
+      "url": "/news/hypertension/",
+      "title": "blood pressure (hypertension) News",
       "count": 50
     },
     {
@@ -3780,7 +3780,7 @@
     {
       "url": "/news/migraine-disorder/",
       "title": "migraine (migraine disorder) News",
-      "count": 40
+      "count": 42
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -3833,12 +3833,12 @@
     {
       "url": "/news/nefazodone/",
       "title": "Nefazodone News",
-      "count": 40
+      "count": 42
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "migraine (migraine disorder) News",
-      "count": 40
+      "count": 42
     }
   ],
   "/drugs/nepafenac/": [
@@ -3908,12 +3908,12 @@
     {
       "url": "/news/nilotinib/",
       "title": "Nilotinib News",
-      "count": 44
+      "count": 45
     },
     {
       "url": "/news/leukaemia/",
       "title": "blood cancer (leukaemia) News",
-      "count": 44
+      "count": 45
     }
   ],
   "/drugs/nimodipine/": [
@@ -3944,16 +3944,16 @@
     {
       "url": "/news/nitisinone/",
       "title": "Nitisinone News",
-      "count": 8
-    },
-    {
-      "url": "/news/glycogen-storage-disease/",
-      "title": "glycogen storage disease News",
-      "count": 4
+      "count": 9
     },
     {
       "url": "/news/galactosemia/",
       "title": "galactosemia News",
+      "count": 5
+    },
+    {
+      "url": "/news/glycogen-storage-disease/",
+      "title": "glycogen storage disease News",
       "count": 4
     }
   ],
@@ -3966,7 +3966,7 @@
     {
       "url": "/news/gout/",
       "title": "gout News",
-      "count": 21
+      "count": 29
     },
     {
       "url": "/news/diabetic-nephropathy/",
@@ -4073,7 +4073,7 @@
     {
       "url": "/news/migraine-disorder/",
       "title": "migraine (migraine disorder) News",
-      "count": 40
+      "count": 42
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -4114,12 +4114,12 @@
     {
       "url": "/news/orlistat/",
       "title": "Orlistat News",
-      "count": 31
+      "count": 32
     },
     {
       "url": "/news/obesity-disorder/",
       "title": "obesity (obesity disorder) News",
-      "count": 31
+      "count": 32
     }
   ],
   "/drugs/orphenadrine/": [
@@ -4286,7 +4286,7 @@
     {
       "url": "/news/coronary-artery-disease/",
       "title": "heart disease (coronary artery disease) News",
-      "count": 32
+      "count": 37
     },
     {
       "url": "/news/leprosy/",
@@ -4296,7 +4296,7 @@
     {
       "url": "/news/cardiovascular-disease/",
       "title": "cardiovascular disease News",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/pneumocystosis/",
@@ -4313,7 +4313,7 @@
     {
       "url": "/news/migraine-disorder/",
       "title": "migraine (migraine disorder) News",
-      "count": 40
+      "count": 42
     },
     {
       "url": "/news/schizophrenia/",
@@ -4651,7 +4651,7 @@
     {
       "url": "/news/migraine-disorder/",
       "title": "migraine (migraine disorder) News",
-      "count": 40
+      "count": 42
     },
     {
       "url": "/news/leprosy/",
@@ -4712,7 +4712,7 @@
     {
       "url": "/news/migraine-disorder/",
       "title": "migraine (migraine disorder) News",
-      "count": 40
+      "count": 42
     },
     {
       "url": "/news/fibromyalgia/",
@@ -4739,7 +4739,7 @@
     {
       "url": "/news/migraine-disorder/",
       "title": "migraine (migraine disorder) News",
-      "count": 40
+      "count": 42
     },
     {
       "url": "/news/neuralgia/",
@@ -5116,12 +5116,12 @@
     {
       "url": "/news/rivaroxaban/",
       "title": "Rivaroxaban News",
-      "count": 34
+      "count": 42
     },
     {
       "url": "/news/gout/",
       "title": "gout News",
-      "count": 21
+      "count": 29
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -5133,12 +5133,12 @@
     {
       "url": "/news/rivastigmine/",
       "title": "Rivastigmine News",
-      "count": 34
+      "count": 38
     },
     {
       "url": "/news/glaucoma/",
       "title": "glaucoma News",
-      "count": 34
+      "count": 38
     }
   ],
   "/drugs/ropinirole/": [
@@ -5167,12 +5167,12 @@
     {
       "url": "/news/ropivacaine/",
       "title": "Ropivacaine News",
-      "count": 40
+      "count": 42
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "migraine (migraine disorder) News",
-      "count": 40
+      "count": 42
     }
   ],
   "/drugs/rotigotine/": [
@@ -5460,12 +5460,12 @@
     {
       "url": "/news/tapentadol/",
       "title": "Tapentadol News",
-      "count": 40
+      "count": 42
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "migraine (migraine disorder) News",
-      "count": 40
+      "count": 42
     }
   ],
   "/drugs/tazarotene/": [
@@ -5574,7 +5574,7 @@
     {
       "url": "/news/migraine-disorder/",
       "title": "migraine (migraine disorder) News",
-      "count": 40
+      "count": 42
     }
   ],
   "/drugs/teriparatide/": [
@@ -5744,7 +5744,7 @@
     {
       "url": "/news/migraine-disorder/",
       "title": "migraine (migraine disorder) News",
-      "count": 40
+      "count": 42
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -5841,7 +5841,7 @@
     {
       "url": "/news/glaucoma/",
       "title": "glaucoma News",
-      "count": 34
+      "count": 38
     },
     {
       "url": "/news/idiopathic-spontaneous-coronary-artery-dissection/",
@@ -5907,7 +5907,7 @@
     {
       "url": "/news/leukaemia/",
       "title": "blood cancer (leukaemia) News",
-      "count": 44
+      "count": 45
     },
     {
       "url": "/news/juvenile-idiopathic-arthritis/",
@@ -5994,12 +5994,12 @@
     {
       "url": "/news/urofollitropin/",
       "title": "Urofollitropin News",
-      "count": 46
+      "count": 48
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "migraine (migraine disorder) News",
-      "count": 40
+      "count": 42
     },
     {
       "url": "/news/restless-legs-syndrome/",
@@ -6101,7 +6101,7 @@
     {
       "url": "/news/migraine-disorder/",
       "title": "migraine (migraine disorder) News",
-      "count": 40
+      "count": 42
     },
     {
       "url": "/news/common-cold/",

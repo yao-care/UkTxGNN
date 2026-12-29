@@ -3,9 +3,9 @@ layout: default
 title: "galactosemia News"
 parent: Health News
 nav_exclude: true
-description: "Health news about galactosemia. 4 articles, 1 related drugs."
+description: "Health news about galactosemia. 5 articles, 1 related drugs."
 permalink: /news/galactosemia/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-29
 ---
 
 # galactosemia News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about galactosemia?">
-<strong>galactosemia</strong> currently has <strong>4 news articles</strong> and 1 related drugs.
+<strong>galactosemia</strong> currently has <strong>5 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “galactosemia” and li
 </ul>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [Cameron's Story: Thriving with Galactosemia - Children's Hospital of Philadelphia](https://news.google.com/rss/articles/CBMiekFVX3lxTE9mdjBCT0ttYjBXekZPYnItZHQxb2ZrVnRHVnR6MVNFVi1TTE9PRVBBam9fSGV1SzlTNXVqaWFzTXB1YVI0VjZqeVd1VUExd1hoUThyUF9hNEdZTFZlU3lOU0M2Umx1eVJIRXVOVHJqUWRucGhVWERkZ2Vn?oc=5)
+
+2026-12-28
+
+Source: [Children's Hospital of Philadelphia](https://news.google.com/rss/articles/CBMiekFVX3lxTE9mdjBCT0ttYjBXekZPYnItZHQxb2ZrVnRHVnR6MVNFVi1TTE9PRVBBam9fSGV1SzlTNXVqaWFzTXB1YVI0VjZqeVd1VUExd1hoUThyUF9hNEdZTFZlU3lOU0M2Umx1eVJIRXVOVHJqUWRucGhVWERkZ2Vn?oc=5)
+
+---
 
 ### [Children with galactosemia lose access to govorestat after FDA rejection](https://news.google.com/rss/articles/CBMimAFBVV95cUxNbjRfLVV6YVN0UVdaU0xEaDFaWThQYkp1SWI4VDVXTjdYUGtIX1R5N1VWM2JHY2RyQzdhMW1vTXRPRW1XdGt3Z19aRUtaOVMyVmVLOGt4TEtYbzZ5S180RnRpalVFQ3A3UVFsTkJWb2NBaEREeG0xWWNmcDhkZG0zeEFwZzBhVXhfS1FCT2RuZ3FvLXJoRENOZA?oc=5)
 
