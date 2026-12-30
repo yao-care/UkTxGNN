@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Capreomycin. 9 predicted indications."
 permalink: /news/capreomycin/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Capreomycin News
@@ -150,6 +150,16 @@ Source: [Laodong.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxOM0JOQW
 <span class="news-basis">Link: “MenB” → predicted indication “meningococcal infection” (L5)</span>
 
 Source: [North Edinburgh News](https://news.google.com/rss/articles/CBMiXkFVX3lxTE12cmhsd0NXWDVKR2IyRzZKcEVmMy1yMW93YTlEUGxVMVdvbzM3WmI3UDV0bHVFYkFkSllxdlN3Q2s4Y2ZuTVIxRGlTX3Q5UXBPamh6Mk14ZURUemJnWUE?oc=5)
+
+---
+
+### [Continuous Local Antibiotic Perfusion for Mycobacterium abscessus Complex Patellar Osteomyelitis and Septic Arthritis: A Case Report](https://news.google.com/rss/articles/CBMi_wFBVV95cUxORTdSLTJsTHdwT3FOdDdSN0pCb3d1RlhKcV9QNWFDbTd6bFJ6N0RPejZ3dW5YUlllbldfZldWNGpNcFRjc1Y4bjlJQzFnUGVNdVlwTGtzVmQ4NmpvdHNMWDBNQ203bTQ3dkNlRm5vbmhOZFlsZjdKOHFqMnNXMEdERU9YNHVjcFN6V2xNUW00X1QyUmZtRjFwSUlGUHhJbk5qQ2ZwT0t1X1MxYXplZmhPNTdiSl9QMnNFVmlUOFEzUmFaM2tKU2dycnZYREFVRGF1dERBZHJLdzREZW1KaE5wMlpXNnh1VkRMNW02dzh6c0JRUHd1aEFmOUM1X2R2dTQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">septic arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi_wFBVV95cUxORTdSLTJsTHdwT3FOdDdSN0pCb3d1RlhKcV9QNWFDbTd6bFJ6N0RPejZ3dW5YUlllbldfZldWNGpNcFRjc1Y4bjlJQzFnUGVNdVlwTGtzVmQ4NmpvdHNMWDBNQ203bTQ3dkNlRm5vbmhOZFlsZjdKOHFqMnNXMEdERU9YNHVjcFN6V2xNUW00X1QyUmZtRjFwSUlGUHhJbk5qQ2ZwT0t1X1MxYXplZmhPNTdiSl9QMnNFVmlUOFEzUmFaM2tKU2dycnZYREFVRGF1dERBZHJLdzREZW1KaE5wMlpXNnh1VkRMNW02dzh6c0JRUHd1aEFmOUM1X2R2dTQ?oc=5)
 
 ---
 
@@ -363,6 +373,16 @@ Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxNd2FL
 
 ---
 
+### [What is primary sclerosing cholangitis, the liver disease Russell Hoult had?](https://news.google.com/rss/articles/CBMipwFBVV95cUxNYzJvZE01NUtTeG5laFkxeTRKLS1ZT0lKU0FpRnZQV3ZteEY2dzVKUTNCUUF5cXZ2Q0ZDbXdUM3ZWbnZuSUsyXzN1ODBsOWxNcUg1S3ZJenVTXzk0OTdIb2pTbFNScjc1R1dST1NRMTVxQmtCMnNaMXdRU2FMNnJKLTdEbmw2Yi1ZWXNZVUdGUHZlZDNyWHBhQk9PWGNMX3JOeU9Ld2ZxWQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">sclerosing cholangitis</span>
+
+<span class="news-basis">Link: “sclerosing cholangitis” → predicted indication “sclerosing cholangitis” (L5)</span>
+
+Source: [Nacionale](https://news.google.com/rss/articles/CBMipwFBVV95cUxNYzJvZE01NUtTeG5laFkxeTRKLS1ZT0lKU0FpRnZQV3ZteEY2dzVKUTNCUUF5cXZ2Q0ZDbXdUM3ZWbnZuSUsyXzN1ODBsOWxNcUg1S3ZJenVTXzk0OTdIb2pTbFNScjc1R1dST1NRMTVxQmtCMnNaMXdRU2FMNnJKLTdEbmw2Yi1ZWXNZVUdGUHZlZDNyWHBhQk9PWGNMX3JOeU9Ld2ZxWQ?oc=5)
+
+---
+
 ### [Cold season gout: 7 care tips to help reduce pain and control uric acid](https://news.google.com/rss/articles/CBMivwFBVV95cUxOMkJpRElaVGRFT0VxTTZhSTZhZV9CVjRvRjhwYkFLRVVzci00N3JvTmNhcWFSaV80Qy1JMV9xQUFpalFUYW40d2FmdFBhTG5oSmpLTEVtd050S0UxdFRGVDZrVm1JVUw4T1JFNXJZQ1JjTEdXZ0dndzU2ajBhSlNyQVhOM0FLQUc1RjUyZ05wOHRYXzNvSU0xZHhOMnp0bWFJZmZnWU1qQWpvMnJQZjIybjhOejRJQzFHc1laYlY1MA?oc=5)
 
 2026-12-23 <span class="news-indication-tag">gout</span>
@@ -520,26 +540,6 @@ Source: [Kent County Council](https://news.google.com/rss/articles/CBMiqAFBVV95c
 <span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxOdEx1WDZ5bjZndTE5ZDE4VlJaTEVjSFZzVkc4eThyQzBVQm5XVjI2LVVtUHNFYUkzalpvM3lVQ2M4bzBhWHZ2OGlKbFRzUWpXb1dNQm1fUVROd1d1NkxXQ2pfNEt5OUpRX01fNDA5QXlZQmZFSmVsd29Ualp3dlkzZDV5b0RWaDdzbHJ6ZU5VYmZManQ3QTdpRw?oc=5)
-
----
-
-### [Gout Spreads to Koreans in Their 20s and 30s - Seoul Economic Daily](https://news.google.com/rss/articles/CBMijwFBVV95cUxNS0NFOUZ5aU9lRnJldThDMG1IQ0NJMDVsMmhCcDgtYkxuLVRjU2xWVjBNLXlaTDFLLW02ektjOGM5OXJVeUh1bVVLZTdfSHdJUXBpd2t6ano0Y25mZ093OUFBelcwbDQtZ1llZDg2TGczWHN2OG1nOXJFcWRha2dEZzk0dzJnUlhNY1FVYjUwOA?oc=5)
-
-2026-12-22 <span class="news-indication-tag">gout</span>
-
-<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
-
-Source: [Seoul Economic Daily](https://news.google.com/rss/articles/CBMijwFBVV95cUxNS0NFOUZ5aU9lRnJldThDMG1IQ0NJMDVsMmhCcDgtYkxuLVRjU2xWVjBNLXlaTDFLLW02ektjOGM5OXJVeUh1bVVLZTdfSHdJUXBpd2t6ano0Y25mZ093OUFBelcwbDQtZ1llZDg2TGczWHN2OG1nOXJFcWRha2dEZzk0dzJnUlhNY1FVYjUwOA?oc=5)
-
----
-
-### [GSK Says Bexsero Receives EU Approval For MenB Booster](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNS3pzcGE4dlZPbHhnREp1dmJXS0p5eGp4cFpGVzBqT0ZSRUJJd18teXRiVktJM1BCTEd5cGRiTHY5UHZUQUQ1Nzhpclc3Z1M1aEJYQWdpZE16aUtHWHNMdFc5TWpNbXZJZ3hOTmpxOGpGU0YzT3FuSlhvVDV5YTRyWlFDckpnU1ZOZzNNand0NGJqdTIzbWRzVjZvRFlyckkzYTk1Qm9uSVJaQnI4NFBTX3cyX1hzZ0hGQTZLV1RubDY?oc=5)
-
-2026-12-22 <span class="news-indication-tag">MenB</span>
-
-<span class="news-basis">Link: “MenB” → predicted indication “meningococcal infection” (L5)</span>
-
-Source: [TradingView](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNS3pzcGE4dlZPbHhnREp1dmJXS0p5eGp4cFpGVzBqT0ZSRUJJd18teXRiVktJM1BCTEd5cGRiTHY5UHZUQUQ1Nzhpclc3Z1M1aEJYQWdpZE16aUtHWHNMdFc5TWpNbXZJZ3hOTmpxOGpGU0YzT3FuSlhvVDV5YTRyWlFDckpnU1ZOZzNNand0NGJqdTIzbWRzVjZvRFlyckkzYTk1Qm9uSVJaQnI4NFBTX3cyX1hzZ0hGQTZLV1RubDY?oc=5)
 
 ---
 

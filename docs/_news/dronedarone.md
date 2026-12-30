@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dronedarone. 9 predicted indications."
 permalink: /news/dronedarone/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Dronedarone News
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Dronedarone with the latest 
 </div>
 
 ## Related News (50)
+
+### [Severe cold, severe cold, be wary of the risk of stroke, respiratory failure](https://news.google.com/rss/articles/CBMinAFBVV95cUxPb29QOW1VNXdRRFNLWTBrS09VNUtzRXNiX3JEM3FkSHN5OFI1anhIWkNfLVQ4bzhMZnpYNnY0Qzk4V3FjVW03aXhJRVZRWXNYbEEyWHpPcDZDMVF4RFpqRk92NkxOV1Noc05CelNqWFNzX1o3WUtfSGpZYy1fSUJyVUU4M0xudEJNaV9wdTlHSXNBUVEwbC1reHk3Rm4?oc=5)
+
+2026-12-30 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">respiratory failure</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
+
+Source: [Laodong.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxPb29QOW1VNXdRRFNLWTBrS09VNUtzRXNiX3JEM3FkSHN5OFI1anhIWkNfLVQ4bzhMZnpYNnY0Qzk4V3FjVW03aXhJRVZRWXNYbEEyWHpPcDZDMVF4RFpqRk92NkxOV1Noc05CelNqWFNzX1o3WUtfSGpZYy1fSUJyVUU4M0xudEJNaV9wdTlHSXNBUVEwbC1reHk3Rm4?oc=5)
+
+---
 
 ### [Lab Study Suggests Erythritol May Disrupt Brain Blood Vessel Defenses Against Stroke](https://news.google.com/rss/articles/CBMisAFBVV95cUxQU1BXMlExRU1zS213V0RPUHhsaDc4cFFUZVY4bnhBTzk3Smd2SEtuanJBUVp6VEY0X0RIYklBTGVnbWlXYlJybG5CTjlaRVBhclJDV2MyWTlUOE9pWjVKZmtUaEI2dUNfamdBZTEzSVNHa3JfZGlPTmhFdjdqRy1IX3NRSjRVT09HY3huaEk0YU5EY3YzTERXUXc3T1ZJMG1pMzNET0c5V3VRYzZFWE44MA?oc=5)
 
@@ -532,16 +542,6 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxOdTRwd2
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
 
 Source: [Neurology® Journals](https://news.google.com/rss/articles/CBMiakFVX3lxTE41ZUhnMjFlSWszTDBTMkJIZTNaUnA4VkVlU1RDNS1IUGt5LTlFdlhIWXgtSmhKTDNXbFpuTXZmYm4zTnNBcmRnSlF1ckhITG9Cb2VFdFVZdXZYeWF1blpuQkFBc1pCS3A3bFE?oc=5)
-
----
-
-### [Why do some people develop an irregular heartbeat 40 years too early? - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE1KWm1WWWM2cW1LRXpiZ3Q0VkROVmlHVEwxOXhkRjZSak0ya3IxSnlFcVlBN1paN3g1YXJ0d0RJdGdta0JQM2ZIT0dCVEZxWDdiR2VNWndTdEtFdkc2eXhKV3hXV1dTWjFxSmhTNHY0TQ?oc=5)
-
-2026-12-20 <span class="news-indication-tag">irregular heartbeat</span>
-
-<span class="news-basis">Link: “irregular heartbeat” → original (approved) indication</span>
-
-Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE1KWm1WWWM2cW1LRXpiZ3Q0VkROVmlHVEwxOXhkRjZSak0ya3IxSnlFcVlBN1paN3g1YXJ0d0RJdGdta0JQM2ZIT0dCVEZxWDdiR2VNWndTdEtFdkc2eXhKV3hXV1dTWjFxSmhTNHY0TQ?oc=5)
 
 ---
 

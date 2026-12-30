@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Rifabutin. 10 predicted indications."
 permalink: /news/rifabutin/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Rifabutin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about Rifabutin?">
-<strong>Rifabutin</strong> currently has <strong>26 news articles</strong>, with 10 predicted indications.
+<strong>Rifabutin</strong> currently has <strong>27 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Rifabutin with the latest he
 <p><a href="{{ '/drugs/rifabutin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (26)
+## Related News (27)
 
 ### [Applications Open for LRI Flagship Grant for Leprosy Research](https://news.google.com/rss/articles/CBMipwFBVV95cUxNNEtCQy1HWkw3NFlLQnNzMmp4UmlYM1I0ZTBhWnowcW5iN1gtWFBJWmFrOFdoRTZBSi1VdXk5VkcwVXM0ZjFfcnRlZzFFclQ0R3BJb2lXS1ljYkhRbE9QZkE3WFZJaUxwTk55cG9BUk5ENHlCQ25DM251ZW1zbG5nMUtfR051XzlWZjRhNzltVHRXVDd1bmlpSm5idkFXTkZabXlDLWRkUdIBrAFBVV95cUxOVl9yQVFxRWx5a3pCanhhT0lreks1bVZhVGMzWXRIVk1zc0RUM2ItVFo0WXF2V0FydEVObVZBNnBIUVVQNW5wdFVxNHdObngza2tmWno1dGlXUVluYlMtRURaQXNlSlE2OVNDNi1hNGUtemV1eG1aTmc2QU9PcXBqTnN5WjVFR21jUEtIejNmZGxBMHA1NHF2NlpMVmtIRTlsYlBmZFY5TEVuZnhJ?oc=5)
 
@@ -81,6 +81,16 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
 
 Source: [Honolulu Civil Beat](https://news.google.com/rss/articles/CBMihwFBVV95cUxNSFBBaVNyT0p5RGRtamNveWFxQkpqbWZSN09fd0ZUS2xDdWZjV3doV0VJc1YwQ0lCWHktbWNmZk43NnZhNFpfSzlxSTBKR3VYSWNvNFRCekhMT1I2dnFERldZVW1hQ2lIZjVOam40NjlrRjl6OGROb29HWUQyWjFsUURENVdiTHc?oc=5)
+
+---
+
+### [What is primary sclerosing cholangitis, the liver disease Russell Hoult had?](https://news.google.com/rss/articles/CBMipwFBVV95cUxNYzJvZE01NUtTeG5laFkxeTRKLS1ZT0lKU0FpRnZQV3ZteEY2dzVKUTNCUUF5cXZ2Q0ZDbXdUM3ZWbnZuSUsyXzN1ODBsOWxNcUg1S3ZJenVTXzk0OTdIb2pTbFNScjc1R1dST1NRMTVxQmtCMnNaMXdRU2FMNnJKLTdEbmw2Yi1ZWXNZVUdGUHZlZDNyWHBhQk9PWGNMX3JOeU9Ld2ZxWQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">sclerosing cholangitis</span>
+
+<span class="news-basis">Link: “sclerosing cholangitis” → predicted indication “sclerosing cholangitis” (L5)</span>
+
+Source: [Nacionale](https://news.google.com/rss/articles/CBMipwFBVV95cUxNYzJvZE01NUtTeG5laFkxeTRKLS1ZT0lKU0FpRnZQV3ZteEY2dzVKUTNCUUF5cXZ2Q0ZDbXdUM3ZWbnZuSUsyXzN1ODBsOWxNcUg1S3ZJenVTXzk0OTdIb2pTbFNScjc1R1dST1NRMTVxQmtCMnNaMXdRU2FMNnJKLTdEbmw2Yi1ZWXNZVUdGUHZlZDNyWHBhQk9PWGNMX3JOeU9Ld2ZxWQ?oc=5)
 
 ---
 

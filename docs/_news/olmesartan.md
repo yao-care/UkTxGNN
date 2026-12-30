@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Olmesartan. 10 predicted indications."
 permalink: /news/olmesartan/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Olmesartan News
@@ -101,6 +101,16 @@ Source: [AOL.co.uk](https://news.google.com/rss/articles/CBMijgFBVV95cUxOTTBZLWU
 <span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L4)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOU0hRSnRWNmRNX2RkN3N3WmNtSjlaS0xFQlF2cDQwQjU3NXpDX2dfaDlKUXhjVUo3dFc2QmRvREdXTlNQV2ZXUkZhcjVIc0lSdWc2X0lCb1lERzBJbDhxUEh3RjNHWjVpdWpLX3pXSmJ4dU1sVzhZY04tNkdKQ1RpNVpUUHVLc25Ic3J2b2Y3UElUTk1qd0F5aVpuRTZmbXFQWTloY2RZV1FsUmRNTkwyTVNhV25tdmFNVDdNOFRCTGRDWU9uMzBQNWVVZ3l4SldtaGJ3QUhDTXRaSUd2?oc=5)
+
+---
+
+### [The free K-beauty way to stop hair loss - Vogue Australia](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQmFPcHVzQ3BfNGIyZ09GTlhqWDlXNjBjNENJYWdkRmRQUGw5dzY1UF9uV09sWExEVmtZVVFrcEctbHMtVmF2Rl9TSFVNeXFqNXJLSWdEb2t3QkF2Z3piUU8xRi1mOHBkZ0Vrak1ZSjVQQldOSGROb0ZjYVE3bGRIbHRBX2tQN1RxOTBsUnRmWGg2ZjdWajN1NDg4enRfRlJCaHZNd3hDWnc3WWI0VEt6a2NjcHcwNVpnRDNn0gHAAUFVX3lxTE5IT05TZjNENlNSV0tMVXU0VHh4RUV3TjNmaFo5OHRMdnZjUVI1SXhCWjBRRFdGSmdDWjBwdVljX0FjNWhRdFdMdkVIN3dTM1FDY1NJbS1lYlhhenFVUFNTbTdLOEVrZEYydURVZUtJRzhrTXFmTE1kREoyNFlUY3owalI5T0k5RGRZdWFjdF9oQ2M0eGtkbUZxVS1YU29WTVo0NXc4QTI0THVoVkJvdnFwT2dKTTVzLVIxMXVnVDItaw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L4)</span>
+
+Source: [Vogue Australia](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQmFPcHVzQ3BfNGIyZ09GTlhqWDlXNjBjNENJYWdkRmRQUGw5dzY1UF9uV09sWExEVmtZVVFrcEctbHMtVmF2Rl9TSFVNeXFqNXJLSWdEb2t3QkF2Z3piUU8xRi1mOHBkZ0Vrak1ZSjVQQldOSGROb0ZjYVE3bGRIbHRBX2tQN1RxOTBsUnRmWGg2ZjdWajN1NDg4enRfRlJCaHZNd3hDWnc3WWI0VEt6a2NjcHcwNVpnRDNn0gHAAUFVX3lxTE5IT05TZjNENlNSV0tMVXU0VHh4RUV3TjNmaFo5OHRMdnZjUVI1SXhCWjBRRFdGSmdDWjBwdVljX0FjNWhRdFdMdkVIN3dTM1FDY1NJbS1lYlhhenFVUFNTbTdLOEVrZEYydURVZUtJRzhrTXFmTE1kREoyNFlUY3owalI5T0k5RGRZdWFjdF9oQ2M0eGtkbUZxVS1YU29WTVo0NXc4QTI0THVoVkJvdnFwT2dKTTVzLVIxMXVnVDItaw?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxQd
 <span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L4)</span>
 
 Source: [Yahoo Health](https://news.google.com/rss/articles/CBMikgFBVV95cUxOYVplVU8zVW1BMkFiU21QUFBIc05rLWJzS1NzR2lCOFBKQU1DMmpuVklBVmJtZ0pPNHg0QVBFYWhFQmdBVDloTlA5bHRUT1dOeFdrZmUwSVBvbVN2VW41dENiSVREMnloTWtFYXdrcTY1cWZRemVsZURoM2w5eWtPQW1SSUxvc2hETjRiXzVmU2xvQQ?oc=5)
-
----
-
-### [Alaunos Therapeutics gets UBS Buy rating on big pulmonary hypertension opportunity - Yahoo Finance](https://news.google.com/rss/articles/CBMimgFBVV95cUxOY0FYSHpoY0hYMmRMdG5YYW54TjZkMVNYLXhHQmF1eFdQUzNLM3FhUVZJWlYxOHJ1M041V0c5VDg4RXI3dGNJUXlRVHZ3ZTdia0FYZ2Y0NEdPaElfMG1tUVpDOEk3bTd6clJjS09NT2NLWlBIS3doSXFQdlpvanZPM2ttQzFVcFBJUWdxYzlYdmhPV015Q0g4R093?oc=5)
-
-2026-12-16 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
-
-<span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L4)</span>
-
-Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMimgFBVV95cUxOY0FYSHpoY0hYMmRMdG5YYW54TjZkMVNYLXhHQmF1eFdQUzNLM3FhUVZJWlYxOHJ1M041V0c5VDg4RXI3dGNJUXlRVHZ3ZTdia0FYZ2Y0NEdPaElfMG1tUVpDOEk3bTd6clJjS09NT2NLWlBIS3doSXFQdlpvanZPM2ttQzFVcFBJUWdxYzlYdmhPV015Q0g4R093?oc=5) · [Proactive financial news](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNbEs4bFktNGpxMGFac3E3aHpLVE1seHdteGVzWGVIZGlwd0JOTkF6eDBya0F6aTlqYll1RGtBNWtXSENRVzdteEdXMmtfX25fVjFuWGllRmFvLTRfSFdpQkdVZ295Wk4yVXBoS3ZQSjBqbm8xelRQNHdDYjhXQlV5RlJ2VHhNY09FaVZoSTZjbjRLNm16a0RrTlhvLU9uaGJEdEs4VUxWZE9NUlZNS1ZsbVgyajlHQzRQd1JKWEF1N0l1Z0k0UkFvN05fNzkzZDdlbHhhdmJVTm1pSms3Yms1VkViWl9kTlND?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cocaine. 10 predicted indications."
 permalink: /news/cocaine/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Cocaine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about Cocaine?">
-<strong>Cocaine</strong> currently has <strong>49 news articles</strong>, with 10 predicted indications.
+<strong>Cocaine</strong> currently has <strong>50 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ This page combines the AI-predicted indications for Cocaine with the latest heal
 <li>papillary conjunctivitis</li>
 <li class="indication-matched">rhinitis<span class="indication-tag">📰 rhinitis</span></li>
 <li class="indication-matched">irritable bowel syndrome<span class="indication-tag">📰 irritable bowel syndrome</span></li>
-<li class="indication-matched">anaphylaxis<span class="indication-tag">📰 anaphylaxis</span></li>
+<li class="indication-matched">anaphylaxis<span class="indication-tag">📰 anaphylactic reaction</span></li>
 <li class="indication-matched">neurocirculatory asthenia<span class="indication-tag">📰 soldier's heart</span></li>
 <li>atopic conjunctivitis</li>
 <li>food-dependent exercise-induced anaphylaxis</li>
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Cocaine with the latest heal
 <p><a href="{{ '/drugs/cocaine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (49)
+## Related News (50)
 
 ### [Woman with sore throat, cough, and fever at Brower Rd apartment, Lima OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQS0drd1ktQTBpam0tUjlCbnFhbTN5NTNlZGR6eWVaSURDWF9IbW05ZHFqQVpUN3BwT0tWcVVtMF9RVWVyc2Y4VWk1a185M092dXI4ajhyUFNVSFY5RVZ6V0xDY29sVFRFWkUzSVFoVWl5VE1CT1pTN0xaa05waDdJaDJNeUFDRkZaMTJBYmpZU1ZQemRYV0JNM1BIbGdSSTltT3FHUjJFYnljTFhkTGVtb20za0RNTnJuYVZ3TVVEdlc2dUk?oc=5)
 
@@ -64,6 +64,16 @@ Source: [IndulgExpress](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQV00
 
 ---
 
+### [Person experiencing severe allergic reaction in Vista, Vista CA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYkR6ZTMtNVliMmJoa2tfejVzbnM2YzdoYzVDYnFzamZXNFJ2ZEVReVdBWDY3b1VuYlBDbGo3Uzg4bF93N05aWW9sOEtkTm15QmwwMi1oYUJHREdyMHcxQmJVZGdFdjhqa2lXMjVmb2hiXy12UFE1UVlJQmtzVmdCbERLXzQzel9PcGRfdktGUzc2LWRYUnlaNDhkMFB1WjZnLTBiN3hIRGxoT2hYdmpaR0JYT3dKMm1CalR3TnN0VkJzUQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">severe allergic reaction</span>
+
+<span class="news-basis">Link: “severe allergic reaction” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYkR6ZTMtNVliMmJoa2tfejVzbnM2YzdoYzVDYnFzamZXNFJ2ZEVReVdBWDY3b1VuYlBDbGo3Uzg4bF93N05aWW9sOEtkTm15QmwwMi1oYUJHREdyMHcxQmJVZGdFdjhqa2lXMjVmb2hiXy12UFE1UVlJQmtzVmdCbERLXzQzel9PcGRfdktGUzc2LWRYUnlaNDhkMFB1WjZnLTBiN3hIRGxoT2hYdmpaR0JYT3dKMm1CalR3TnN0VkJzUQ?oc=5)
+
+---
+
 ### [Patient with congestion, sore throat transported to GBMC, Essex MD - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPd0RmZGs5NlpodlhNbmJybG9ORmZSU1JNRjNHdURtcXNPQWl4bTE4cTluNVFYRFhjWWJEU1ZmYXBLaGpEd3lRT05IZXFnbmx3c0ZRbUU1Nko0bV8wYTcyZ0UyaFozV3hvdVBRbGtxSkEteUhJTzNCaTNuVk95UzNZLU9DekppZDRIMVA4NFlMbEk2X2RlMWZUWHJWYjlzd0NIUnM4Ri1HOHlnTjYzdkZ5UjNSUzd2ZzZaZ3c5LTZYcjY4NHc?oc=5)
 
 2026-12-27 <span class="news-indication-tag">sore throat</span>
@@ -74,6 +84,16 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 
 ---
 
+### [Person experiencing severe allergic reaction at South Collier Blvd, Marco Island FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQTExQclVqT0pveUk3WlhtQVBvdk91Yzl4bkhkYVBJOGZvQ3REMDdGc0pIVmFWbUNGWjExc0Q4LXd6b0I2OGx1QUw4blRTWFFVSTR6cDNLMGtZNjFSa3JDWm9lWWtxQTZJOGJORHZybGNoeW5NelVuZzdUZE10b3hNbEV3NGZZQkJLSmtQR0dydUNLTk54NXZjRmdwWVZicWZNZ3NJaGJXMEJRM0pSMl8xZ0RwWTVQdVlJa28tb3FLN05rLU1WU0JOY041ZGlNQnoyZ3owd0dxclZ0LWtfVk5B?oc=5)
+
+2026-12-26 <span class="news-indication-tag">severe allergic reaction</span>
+
+<span class="news-basis">Link: “severe allergic reaction” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQTExQclVqT0pveUk3WlhtQVBvdk91Yzl4bkhkYVBJOGZvQ3REMDdGc0pIVmFWbUNGWjExc0Q4LXd6b0I2OGx1QUw4blRTWFFVSTR6cDNLMGtZNjFSa3JDWm9lWWtxQTZJOGJORHZybGNoeW5NelVuZzdUZE10b3hNbEV3NGZZQkJLSmtQR0dydUNLTk54NXZjRmdwWVZicWZNZ3NJaGJXMEJRM0pSMl8xZ0RwWTVQdVlJa28tb3FLN05rLU1WU0JOY041ZGlNQnoyZ3owd0dxclZ0LWtfVk5B?oc=5)
+
+---
+
 ### [Person suffers anaphylactic shock near Carver Blvd, Toledo OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZlJsZEJndmkyV2pmbWo1SDBHTDhfUV9RQkhtWWpRVHhvaldrR1F2V0VjTGhtRTFUc2s5bDBMRWRfT3hnMXdzbzVQS2pNSW9oVnFIdHJsSlNHTWc1ay1yVXMydHhNZ2daYmNRY1ZGamxpRlZjWjlraTFfcFp3NWpiaDE1TTFaWWxOamEtQzZQcWpDblZSUlBWSWZFRnc2bUgzYTNra2NJNjFIdktLY0ZqS0pFSmY2dUdpSWJSODB0WGc?oc=5)
 
 2026-12-26 <span class="news-indication-tag">anaphylactic shock</span>
@@ -81,6 +101,16 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “anaphylactic shock” → predicted indication “anaphylaxis” (L5)</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZlJsZEJndmkyV2pmbWo1SDBHTDhfUV9RQkhtWWpRVHhvaldrR1F2V0VjTGhtRTFUc2s5bDBMRWRfT3hnMXdzbzVQS2pNSW9oVnFIdHJsSlNHTWc1ay1yVXMydHhNZ2daYmNRY1ZGamxpRlZjWjlraTFfcFp3NWpiaDE1TTFaWWxOamEtQzZQcWpDblZSUlBWSWZFRnc2bUgzYTNra2NJNjFIdktLY0ZqS0pFSmY2dUdpSWJSODB0WGc?oc=5) · [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVHhNN2R5VmVjaVhIeGVxdXQwSjB2eHBzdU5RUlVocXlCbXJFdXFXb0ZKNE9WTlVJckttbDlFU05oLVBRODVuQ3VtbFJjcEM4LVAyWGhjV01VVnR3MEgyTm5KNFRsREQxZmZhU2d2RVhNZnFoc0RYN3FGb3hUUmxJY3BRM3BSbU1DdVFybmZ2S1VkX19wZVdhWDY0MlRMd2pJaHhRM2czeHV0R1VlWlRCOW9VS0RsZjRPZTE2S2ZPMnY?oc=5)
+
+---
+
+### [Man suffers severe allergic reaction after eating eggs, Delaware OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiyAFBVV95cUxObU0zOHR2djMyMEZYd1VUUENzM2ZKTmM5cmtXTXF5MnFyRmtYMDBOZ3JGVDRlSFRHM3NaWFpWT0xRallNTTRqQUVFeGdXalZjU19XRHVLdFRWWEFBSmNRZ2RsLXNhNHZyRHhGWVFWaHRycUZRWWZyNkNvakswY01FTVBxLUVJd0ptZ1ZKeXEzelVqUkpGX3BOZDZlazB4dHhpR0RIRUhGOHRUS1Q4eFZrM2hWaVNMVkxYZndRTlcyaHRnVEhlYVYwOQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">severe allergic reaction</span>
+
+<span class="news-basis">Link: “severe allergic reaction” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiyAFBVV95cUxObU0zOHR2djMyMEZYd1VUUENzM2ZKTmM5cmtXTXF5MnFyRmtYMDBOZ3JGVDRlSFRHM3NaWFpWT0xRallNTTRqQUVFeGdXalZjU19XRHVLdFRWWEFBSmNRZ2RsLXNhNHZyRHhGWVFWaHRycUZRWWZyNkNvakswY01FTVBxLUVJd0ptZ1ZKeXEzelVqUkpGX3BOZDZlazB4dHhpR0RIRUhGOHRUS1Q4eFZrM2hWaVNMVkxYZndRTlcyaHRnVEhlYVYwOQ?oc=5)
 
 ---
 
@@ -121,6 +151,16 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxOa2pTZU
 <span class="news-basis">Link: “anaphylaxis” → predicted indication “anaphylaxis” (L5)</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxQUUdMWHlZVmRiQXNBNGk5eVRYdlBjYWZweURIb0FqWEJQd1gza3NtaTNPVzY5XzBkVTJUcllmcXBYT2ZGWWE0YzZaTW44WUdJazd3NTd1UGlKV0lEQWdRb2wyX2Y4Rk1VcFRBZFpwcWhqYzBPVTNDNzFxcUZwRDdqM19PR0ZCUVB4eDJZTkgzdjF6UEg5RXZLYXVSZUNjNk4xcUZBblltWFVKc1A5SG5WeE1rdVQ3TVFoRjNhREd3ajl3a3lKTHd0QjFB?oc=5)
+
+---
+
+### [Sebastian suffers a severe allergic reaction. Marianne vows to finalize the divorce. - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPUk4xMm1rdWNlQW4wQTFuZzY3RW9xRjNRUkRuQ3AtRjlJQnJ6Z0RBZVpzdmNqNW1kOGk2VnprVnRZT0pWQWp0WF9vSmNKSVVHcUpIWjN1bVRORjhiZG5VeHoxcHF6R2dnWWN5RzYwSHJ3RmdiNzBnLWVvSlV3SGJQd08zVmFTLVVVVDRTbm5ZWDJ5d3IyXzQ1MGJRbWlGd0xmNkYtaXZ4UnNuZ183YUhYQVZfU2RDTTM4Q1BrN2tDSkNSQ3M2LWxaMDh0cW45YXM4dTJRbkFTcEtXWkVIcFBNdDF6TC1maV9EdXg5Ng?oc=5)
+
+2026-12-24 <span class="news-indication-tag">severe allergic reaction</span>
+
+<span class="news-basis">Link: “severe allergic reaction” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPUk4xMm1rdWNlQW4wQTFuZzY3RW9xRjNRUkRuQ3AtRjlJQnJ6Z0RBZVpzdmNqNW1kOGk2VnprVnRZT0pWQWp0WF9vSmNKSVVHcUpIWjN1bVRORjhiZG5VeHoxcHF6R2dnWWN5RzYwSHJ3RmdiNzBnLWVvSlV3SGJQd08zVmFTLVVVVDRTbm5ZWDJ5d3IyXzQ1MGJRbWlGd0xmNkYtaXZ4UnNuZ183YUhYQVZfU2RDTTM4Q1BrN2tDSkNSQ3M2LWxaMDh0cW45YXM4dTJRbkFTcEtXWkVIcFBNdDF6TC1maV9EdXg5Ng?oc=5)
 
 ---
 
@@ -181,6 +221,16 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “anaphylaxis” → predicted indication “anaphylaxis” (L5)</span>
 
 Source: [Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE9MVzZwRWliM2drZmtFY214ckVLT1ZMU3E2S3YyV1pZdkItOWlUNndHUUZLVUNpdkVvYUxJQzRQc3FUbmN5d3hONUNNbzdqSUdxVFJaN3hkT2FzNHgyTjJ0ZFowYVQ1N09NUWExU1Vn0gFyQVVfeXFMTy1nc0pLQmZkN0M2WmR4YUliYndLNnVMYnFGSjdRT2dPV3pZdjlZMDExbF9IVmY4MXBRVmUxOThYaklNOHYxaFNWVm5IUEJlY2dtdjJOTGJrQTRNbzc1cER6RldtWE5OWTNuVmJidDJFZ3l3?oc=5)
+
+---
+
+### [Annie has a severe allergic reaction. Chloe realizes she shares Arthur's rare allergy. - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMigwJBVV95cUxQS3lpZENvMmVROGpQUW96SnJKcDBjZnZOd01ORGxPY1lSZFZuZzVoXzhDbGh0Q21XN0pvUWNrOEtITkxOaGVkQ3Nfb3ZRVnNiWkZfaWpFOHpEeFlBcHduYzBVbjhLUmNqYXFVWXd2MEhwOTZlZUhOOWZ4UWVFaFp2R0dpeXZGZlNuUUg3X1hLNUh2c1U3TGsyS2hfUHFybEZpYmNkbUhILVNqWnRDZHZkS04xVHZKQ1MtWkQzTEVKOTctazV6UTJoTHhyZGcxUzV2UnNkTlRWWFItSTkzaXJKdkxjNWM3eEFZOEVVV3JnaU9vREVBZC1vNHROaWRiajJvaUhB?oc=5)
+
+2026-12-23 <span class="news-indication-tag">severe allergic reaction</span>
+
+<span class="news-basis">Link: “severe allergic reaction” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMigwJBVV95cUxQS3lpZENvMmVROGpQUW96SnJKcDBjZnZOd01ORGxPY1lSZFZuZzVoXzhDbGh0Q21XN0pvUWNrOEtITkxOaGVkQ3Nfb3ZRVnNiWkZfaWpFOHpEeFlBcHduYzBVbjhLUmNqYXFVWXd2MEhwOTZlZUhOOWZ4UWVFaFp2R0dpeXZGZlNuUUg3X1hLNUh2c1U3TGsyS2hfUHFybEZpYmNkbUhILVNqWnRDZHZkS04xVHZKQ1MtWkQzTEVKOTctazV6UTJoTHhyZGcxUzV2UnNkTlRWWFItSTkzaXJKdkxjNWM3eEFZOEVVV3JnaU9vREVBZC1vNHROaWRiajJvaUhB?oc=5)
 
 ---
 
@@ -491,46 +541,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOU
 <span class="news-basis">Link: “sore throat” → predicted indication “pharyngitis” (L5)</span>
 
 Source: [Health and Me](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNZGxDYmpYUzRGb0dQY3RMUmZEZnlpWFl1ckdsaDFMT1ctcHNJNl9qWmVjcEdjY0k5UVhQeThhRURGREQyZGwyVnlORmNsUkFveEZnWk1wNlNmRlV6dEN5Uk0tMWptWmdGdWF1VC1NSkNzZzFIZjJ3QW0zZHZ2RDV5dFRObi1DekdCQlRRM2t4R2NoNFBSeUxSV3dDck9JX1RHMC1IajN5U3dlZ2hrUjgySVcyN0pXOW5UTERnZURxNkFWX1c0bElLMlBIdW9weVBUbjZ5eHdsOXY2dFhlTmJIN3VzampqTnJJUzFv?oc=5)
-
----
-
-### [Allergy Drug Pipeline 2026: Top 5 FDA, Clinical Trial Updates in Anaphylaxis, HAE](https://news.google.com/rss/articles/CBMijwFBVV95cUxQMkJYRDJuVjhLaGQ0aFpUMkNKVHBfUHFvYmF0UkN3QUkwTkFvSm1BSXlwWC1YZndpZm9EWU9mT0h6UjFPa1g4eUJhaGRobHJ4bFR4MDdvLS1HT2hBNEhXRTNfWHR3ZVNTSEcxVktSYjZBWV8yRkliOVJuU2NfMTF2WmlrVHU5VVoyaXVuSDJWcw?oc=5)
-
-2026-12-05 <span class="news-indication-tag">anaphylaxis</span>
-
-<span class="news-basis">Link: “anaphylaxis” → predicted indication “anaphylaxis” (L5)</span>
-
-Source: [HCPLive](https://news.google.com/rss/articles/CBMijwFBVV95cUxQMkJYRDJuVjhLaGQ0aFpUMkNKVHBfUHFvYmF0UkN3QUkwTkFvSm1BSXlwWC1YZndpZm9EWU9mT0h6UjFPa1g4eUJhaGRobHJ4bFR4MDdvLS1HT2hBNEhXRTNfWHR3ZVNTSEcxVktSYjZBWV8yRkliOVJuU2NfMTF2WmlrVHU5VVoyaXVuSDJWcw?oc=5)
-
----
-
-### [Health Talk: Dual Use of Cigarettes and E-Cigarettes Linked to Higher Rhinitis Risk](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1keXdTRjRCVlJ2cldLTEd2VnlBRHZLWm5zQV9fZXVMbWdFbjFId0x6bFc1SHZZeFhLdGhET3dWd2ZZa095bkJxRXExSzM0c04ycUtXQk9jR18?oc=5)
-
-2026-12-03 <span class="news-indication-tag">rhinitis</span>
-
-<span class="news-basis">Link: “rhinitis” → predicted indication “rhinitis” (L5)</span>
-
-Source: [파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1keXdTRjRCVlJ2cldLTEd2VnlBRHZLWm5zQV9fZXVMbWdFbjFId0x6bFc1SHZZeFhLdGhET3dWd2ZZa095bkJxRXExSzM0c04ycUtXQk9jR18?oc=5)
-
----
-
-### [UEG Week 2026: Highlights in Irritable Bowel Syndrome Research](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcXpKWmk5Z09FR2lmMnJNS3IzY2s5UlZsLXRUV2c2V0JJRkotU3g2cmxhUmRwNmdsYWYxVnJFMTFHNXJ1Q1Y5SFM0UVJlcGo1MTU3WURpX3NvLUJ2RnJPb1NTQlVEMjNGeklaNXdWcjJfZldHV2dZMEhiOS1OSUIzcm0xRE15OGg1Ql9QSS1rQXA1X29MdHVPanltZjF0UEpTNHdyZEl2dkp5d3hfT25GdW93Q2J3RUhJYXByWGtoZTZQWWJqbHRTNw?oc=5)
-
-2026-12-01 <span class="news-indication-tag">irritable bowel syndrome</span>
-
-<span class="news-basis">Link: “irritable bowel syndrome” → predicted indication “irritable bowel syndrome” (L5)</span>
-
-Source: [EMJ](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcXpKWmk5Z09FR2lmMnJNS3IzY2s5UlZsLXRUV2c2V0JJRkotU3g2cmxhUmRwNmdsYWYxVnJFMTFHNXJ1Q1Y5SFM0UVJlcGo1MTU3WURpX3NvLUJ2RnJPb1NTQlVEMjNGeklaNXdWcjJfZldHV2dZMEhiOS1OSUIzcm0xRE15OGg1Ql9QSS1rQXA1X29MdHVPanltZjF0UEpTNHdyZEl2dkp5d3hfT25GdW93Q2J3RUhJYXByWGtoZTZQWWJqbHRTNw?oc=5)
-
----
-
-### [Analysis of the Allergic Rhinitis Market Highlights Industry Growth and Potential Opportunities](https://news.google.com/rss/articles/CBMinAFBVV95cUxQUFBsOTVpYTFERWJwc3ZOOTBmeHBSZmxucno2NXNiaGNfQlBIdmp3TnpDV3pFWWJyQmt3Uy1lYmQtOXhDcVlySVhTc3NabVFLRlZuN2N3S2xCc0FYWkl5TW5pS25WUmZRN0JxN1hYZjhWcnJhSFo4S0lMcGg2ZWZLTXRBMVQtMkVSOHFucFpQVUhSTm9ZMl9GLTRTVjA?oc=5)
-
-2026-12-01 <span class="news-indication-tag">allergic rhinitis</span> <span class="news-indication-tag">rhinitis</span>
-
-<span class="news-basis">Link: “rhinitis” → predicted indication “rhinitis” (L5)</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxQUFBsOTVpYTFERWJwc3ZOOTBmeHBSZmxucno2NXNiaGNfQlBIdmp3TnpDV3pFWWJyQmt3Uy1lYmQtOXhDcVlySVhTc3NabVFLRlZuN2N3S2xCc0FYWkl5TW5pS25WUmZRN0JxN1hYZjhWcnJhSFo4S0lMcGg2ZWZLTXRBMVQtMkVSOHFucFpQVUhSTm9ZMl9GLTRTVjA?oc=5)
 
 ---
 

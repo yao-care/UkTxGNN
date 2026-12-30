@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ropinirole. 10 predicted indications."
 permalink: /news/ropinirole/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Ropinirole News
@@ -44,6 +44,36 @@ This page combines the AI-predicted indications for Ropinirole with the latest h
 
 ## Related News (50)
 
+### [Newron Secures EUR 5.5 Million in Third Funding Tranche for Schizophrenia Drug - citybuzz -](https://news.google.com/rss/articles/CBMiswFBVV95cUxOS3QwNGlOQmRXWFhTdV9laHBJZ05ORXBwaHBlRC1pWlozdDJDUkFGbXNRWWY5QW9KN0hYMDdIM29Kd25ZTUdKNUIyeHRtWUNzd1RlQVZ4ZnRKZFlhTzZacVk0bVR3WnpVU0hVQm9ueVM0RDFDblp5a2VZZk5PN0NFbmZCLXhLZVhLZTZXR0U1Xy1GZVozbXNiekw2V3h4eU9CeTBXZFNOUGdyTjJrcEpmQkU0VQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [citybuzz -](https://news.google.com/rss/articles/CBMiswFBVV95cUxOS3QwNGlOQmRXWFhTdV9laHBJZ05ORXBwaHBlRC1pWlozdDJDUkFGbXNRWWY5QW9KN0hYMDdIM29Kd25ZTUdKNUIyeHRtWUNzd1RlQVZ4ZnRKZFlhTzZacVk0bVR3WnpVU0hVQm9ueVM0RDFDblp5a2VZZk5PN0NFbmZCLXhLZVhLZTZXR0U1Xy1GZVozbXNiekw2V3h4eU9CeTBXZFNOUGdyTjJrcEpmQkU0VQ?oc=5)
+
+---
+
+### [Anosognosia and AI chatbots: a danger in schizophrenia](https://news.google.com/rss/articles/CBMijwFBVV95cUxNVHY5clhSdXRCRW5TNG1XTTJEcW9FQ0pNQWIwMkZhWEl5U2kwcTdKMklXUGREcHhBMjVybl8yUk9HNWtPRGlGVHRVRVp5U0pyMWxwbHVmdnNTUW5iUTBLTzZMYTBqVWdsVlFmNkVSNmx2Rm1KUC0yRThzNElzd0I1cW45QTFsel9YcGE0andGOA?oc=5)
+
+2026-12-29 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [KevinMD.com](https://news.google.com/rss/articles/CBMijwFBVV95cUxNVHY5clhSdXRCRW5TNG1XTTJEcW9FQ0pNQWIwMkZhWEl5U2kwcTdKMklXUGREcHhBMjVybl8yUk9HNWtPRGlGVHRVRVp5U0pyMWxwbHVmdnNTUW5iUTBLTzZMYTBqVWdsVlFmNkVSNmx2Rm1KUC0yRThzNElzd0I1cW45QTFsel9YcGE0andGOA?oc=5)
+
+---
+
+### [Shannon Brown’s Father Speaks Out After Ex-Lakers Star’s Wife Makes Plea Over Schizophrenia](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNM2ZTVWFsdDVPSElsLUh0bkhmTmhFdVVtQmxNckdLdF9XNmUtLXpUZ0ljVGFnS0hwNWplSTcycjlpY3pMR1hIUFdjbUx3X1JRbUZ4UmpXbmZYUlQ0amFwYjVFVHhUUmZsZ1R6bksySE4yVVhpODZ0Zmh0a2xJamMzV09iYzhlQjFUWG04czdWdDN1ZlJtX3pnemNfT0FjdG9lbDRDYTNaZXM1RUJFT0J0TEVjTlBSWnVLbmdfSWZRLXJSSjdLVnBBN19tdE1tY1BwdzRJVUo2YUZ6d2xmYlJSbm1KMkFMbjJhaWx4U0VZSF9MYVRtczJn?oc=5)
+
+2026-12-29 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [EssentiallySports](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNM2ZTVWFsdDVPSElsLUh0bkhmTmhFdVVtQmxNckdLdF9XNmUtLXpUZ0ljVGFnS0hwNWplSTcycjlpY3pMR1hIUFdjbUx3X1JRbUZ4UmpXbmZYUlQ0amFwYjVFVHhUUmZsZ1R6bksySE4yVVhpODZ0Zmh0a2xJamMzV09iYzhlQjFUWG04czdWdDN1ZlJtX3pnemNfT0FjdG9lbDRDYTNaZXM1RUJFT0J0TEVjTlBSWnVLbmdfSWZRLXJSSjdLVnBBN19tdE1tY1BwdzRJVUo2YUZ6d2xmYlJSbm1KMkFMbjJhaWx4U0VZSF9MYVRtczJn?oc=5)
+
+---
+
 ### [Welfare check for person with bipolar and schizophrenia, Toledo OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxPS2h3Q2xZdm1GTWlyMGNjRWQ4ZEZUYkI2bDZuWW5tbHNqNGFNOHkzYm5fZW9uTWtocFpTNHlHWXBickhxY3N6MXNjTjQ4ZkhwNVlXcGR2WnNtMmJNUm5SNk1WZzV6ME1ud09aMWtUR3ZBSWszaWlCSVRkemtjNkxfWG5Ca3ZhZDhBUVV6MDRYYnowY1NKM0o3QzRMSENpcldjOExUbWFrYWdXcWdNeGsyamFLS21jd1dLdkhvVDI0a0RvVnFwc1Z3?oc=5)
 
 2026-12-29 <span class="news-indication-tag">schizophrenia</span> <span class="news-indication-tag">bipolar</span>
@@ -51,6 +81,26 @@ This page combines the AI-predicted indications for Ropinirole with the latest h
 <span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxPS2h3Q2xZdm1GTWlyMGNjRWQ4ZEZUYkI2bDZuWW5tbHNqNGFNOHkzYm5fZW9uTWtocFpTNHlHWXBickhxY3N6MXNjTjQ4ZkhwNVlXcGR2WnNtMmJNUm5SNk1WZzV6ME1ud09aMWtUR3ZBSWszaWlCSVRkemtjNkxfWG5Ca3ZhZDhBUVV6MDRYYnowY1NKM0o3QzRMSENpcldjOExUbWFrYWdXcWdNeGsyamFLS21jd1dLdkhvVDI0a0RvVnFwc1Z3?oc=5)
+
+---
+
+### [Person with schizophrenia having mental episode at group home, Toledo OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxPeWphQVhMVzJEMW9DNk5KY2lMZmFUZFNVNk5WQXUwLWlnbXhhVlNfV252WGs3MU5JcXcwTjJLdGpOX3BzNURQTXpIeG9xdDVOY0hxUGV5Rm5tcC1va1N6QlVmVEQtZ3FpWFBJU3B1X3Zod2J4YllvRGNsZXBUY1hQS0tza0RZTlY2MDBSaVQzOW1Eby11WmNMZXJTZ0VBaTNuSjBuSTdnd19mZFpMaEFxN0VaRGJNamw2bDBTZWFkbU93Z0pRNFhHclExVHBmbWs?oc=5)
+
+2026-12-29 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxPeWphQVhMVzJEMW9DNk5KY2lMZmFUZFNVNk5WQXUwLWlnbXhhVlNfV252WGs3MU5JcXcwTjJLdGpOX3BzNURQTXpIeG9xdDVOY0hxUGV5Rm5tcC1va1N6QlVmVEQtZ3FpWFBJU3B1X3Zod2J4YllvRGNsZXBUY1hQS0tza0RZTlY2MDBSaVQzOW1Eby11WmNMZXJTZ0VBaTNuSjBuSTdnd19mZFpMaEFxN0VaRGJNamw2bDBTZWFkbU93Z0pRNFhHclExVHBmbWs?oc=5)
+
+---
+
+### [Schizophrenia Biomarker Project Testing Agent to Enhance Cognition - Psychiatry Online](https://news.google.com/rss/articles/CBMidEFVX3lxTE8yXzF2cU4zbldSLV92UnRtbi15ak5rdWk1bmEzTWJpTnI0QlVtR292MmtoZkpYbWVaRWNIUVMteDk0YU1XWnFiT3ZnOUN5dUlGTHdsNjZxaWlpT1VKVlRCVE54aEFFeEJ4Z0xSbjQzT2lZb3p6?oc=5)
+
+2026-12-29 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [Psychiatry Online](https://news.google.com/rss/articles/CBMidEFVX3lxTE8yXzF2cU4zbldSLV92UnRtbi15ak5rdWk1bmEzTWJpTnI0QlVtR292MmtoZkpYbWVaRWNIUVMteDk0YU1XWnFiT3ZnOUN5dUlGTHdsNjZxaWlpT1VKVlRCVE54aEFFeEJ4Z0xSbjQzT2lZb3p6?oc=5)
 
 ---
 
@@ -491,56 +541,6 @@ Source: [Voice of Healthcare](https://news.google.com/rss/articles/CBMijgFBVV95c
 <span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxNSkVKLXFMdTZ2UE5tbUlwR204YTlicGd5SzVjU1ppXzNkS25IbnVFWi1pRFNtTk1nWi11SmJVbVlhQ3laWk56YkhKNjBJUGp4ZEhOdnFrU0VRempfeVlaQ2xHRVFTSVNqSDRsWWZqb0F3RDc2VlFYeDJtNVYxUV9vQmpFbWVtZDlXZ05pc0dBaWRQUUltT3ZuVw?oc=5)
-
----
-
-### [Woman with schizophrenia runs south on Tucson Road, Scottsdale AZ - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixAFBVV95cUxPY1czUUVrNjE2OS1TdjIta0Z3VVhVejNUX0RxVGVpVWE2Wnk4WXhJR1E2OHhIRC14T2l4SXc4SmctQmhaa2xoUTVMUEo2eFhjRlNzaDdCT1JzaUFYNnU5UXBiWjRFZ2hveHdvQVhpVEhvUU5ETmJ6VHBYeDFRMFM1dG5UMWk0VWRrbWRsUFdzV3FJNk5FVDU5S3JZdjlfdUU0VWN3eXJjdlpHY05PdFV0clFjdjN0M2xBWG9QZzV0RmhYVm5z?oc=5)
-
-2026-12-16 <span class="news-indication-tag">schizophrenia</span>
-
-<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixAFBVV95cUxPY1czUUVrNjE2OS1TdjIta0Z3VVhVejNUX0RxVGVpVWE2Wnk4WXhJR1E2OHhIRC14T2l4SXc4SmctQmhaa2xoUTVMUEo2eFhjRlNzaDdCT1JzaUFYNnU5UXBiWjRFZ2hveHdvQVhpVEhvUU5ETmJ6VHBYeDFRMFM1dG5UMWk0VWRrbWRsUFdzV3FJNk5FVDU5S3JZdjlfdUU0VWN3eXJjdlpHY05PdFV0clFjdjN0M2xBWG9QZzV0RmhYVm5z?oc=5)
-
----
-
-### [Nidra™ Therapy Gains Additional Clinical Recognition for Treatment of Restless Legs Syndrome - PR Newswire](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNaTdPSkZDaTF6eTVZazkyQjAzUzVycktJTHdoUV9VNXhJbUxsekM0QTVrdlAxUGNPeWp4QkRWYzFydEV0VHczNDlDYzdlVjVrczV2QTFrMUdmN290R1JnNG5La3NHY1BlWkF6eDNQQkNCelUzQzVvaVM2NmdHZVQyOGtBN1NEOXdJeXpTcmpCYUx5WUhpX0pjTFBmMS10RVdDYlBYeG1wV3daSDdTUHlnZHFSMy13RDRVcmh1U0pHaE1VMW9udzkwRzhkREZ1OVhZZE5OSmwwdnlPQVBhQzJsNg?oc=5)
-
-2026-12-16 <span class="news-indication-tag">restless legs syndrome</span>
-
-<span class="news-basis">Link: “restless legs syndrome” → original (approved) indication</span>
-
-Source: [PR Newswire](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNaTdPSkZDaTF6eTVZazkyQjAzUzVycktJTHdoUV9VNXhJbUxsekM0QTVrdlAxUGNPeWp4QkRWYzFydEV0VHczNDlDYzdlVjVrczV2QTFrMUdmN290R1JnNG5La3NHY1BlWkF6eDNQQkNCelUzQzVvaVM2NmdHZVQyOGtBN1NEOXdJeXpTcmpCYUx5WUhpX0pjTFBmMS10RVdDYlBYeG1wV3daSDdTUHlnZHFSMy13RDRVcmh1U0pHaE1VMW9udzkwRzhkREZ1OVhZZE5OSmwwdnlPQVBhQzJsNg?oc=5) · [The Missoulian](https://news.google.com/rss/articles/CBMipgFBVV95cUxNR3h2TUY0Q0NrUFhycVhLdV9POThTNmJsVHNGam81S2VNVE81ZnU2SnFYSnhqWF84RjRLMjZzaXFUdWg2VWN3Vm5sbTYzbnhQSmZERjgtM3cxVUFobURjTFhvaV94eFowaHNSTDdoWC13TkdTVS1SOFhOc3k2RFozMFVidEdIQnRPR21kV1dNUUJaRWV4SUNOMFRBWnlpYldWT29UOHR3?oc=5)
-
----
-
-### [Nidra™ Therapy Gains Additional Clinical Recognition for Treatment of Restless Legs Syndrome - Financial Times](https://news.google.com/rss/articles/CBMimAFBVV95cUxPTlJnZUV1dFUtNEJTZnFocE5BS01hbzNjeFptcHlTel9meTBxSV9hcWNieG1kbUlVNGJGX3h5bG5FQUJ6Q2tQbjN5WVZrNERVXy1xUEh2V00tNkFsOTNBOFdqeGVlU3M4RldmSEZ3ajliMjZGOVluMzhVZWkwSHd0d3JWRkNVR2NqYjkydkl3bkpyMDhXbmlyRg?oc=5)
-
-2026-12-16 <span class="news-indication-tag">restless legs syndrome</span>
-
-<span class="news-basis">Link: “restless legs syndrome” → original (approved) indication</span>
-
-Source: [Financial Times](https://news.google.com/rss/articles/CBMimAFBVV95cUxPTlJnZUV1dFUtNEJTZnFocE5BS01hbzNjeFptcHlTel9meTBxSV9hcWNieG1kbUlVNGJGX3h5bG5FQUJ6Q2tQbjN5WVZrNERVXy1xUEh2V00tNkFsOTNBOFdqeGVlU3M4RldmSEZ3ajliMjZGOVluMzhVZWkwSHd0d3JWRkNVR2NqYjkydkl3bkpyMDhXbmlyRg?oc=5)
-
----
-
-### [Research roundup 2 – December: restless legs, ADHD, TB and tramadol - Pharmacy Magazine](https://news.google.com/rss/articles/CBMitAFBVV95cUxPZ3RxT1VfakQ4d3J1Ry1qRXl3dy0tckFQdmpfLWlvc2lZMGQtWUJ1ak5la3V4LWhzODlfNU04NXU2RDV3SHJaTEEtVVJQMy1aLVhTU1RNQ0FtZWFNUHlGb2VEY1RCaDlheDlTQ2J5V1BGcDlQcFpQN3Q0VjZOWU8wdkZKY0pDSkI2MHFvWmd1UFNVdVVRMnlEYVRTQTRkN3IzVldSRnlfQU1mcE1Bc0dWWVE1VWQ?oc=5)
-
-2026-12-16 <span class="news-drug-tag">Tramadol</span> <span class="news-indication-tag">restless legs</span> <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “restless legs” → original (approved) indication; “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
-
-Source: [Pharmacy Magazine](https://news.google.com/rss/articles/CBMitAFBVV95cUxPZ3RxT1VfakQ4d3J1Ry1qRXl3dy0tckFQdmpfLWlvc2lZMGQtWUJ1ak5la3V4LWhzODlfNU04NXU2RDV3SHJaTEEtVVJQMy1aLVhTU1RNQ0FtZWFNUHlGb2VEY1RCaDlheDlTQ2J5V1BGcDlQcFpQN3Q0VjZOWU8wdkZKY0pDSkI2MHFvWmd1UFNVdVVRMnlEYVRTQTRkN3IzVldSRnlfQU1mcE1Bc0dWWVE1VWQ?oc=5)
-
----
-
-### [Surrey killer diagnosed with schizophrenia - Chilliwack Progress](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOMWlsczhJdUdVYkQ5VVdsbUtfSzhYNGFhWnpKUHBsVGcwaEM4UWZCRkNiTGNjTlFXdHo3dnFQTzdBaURMcTlfTmJuMmNCVFpZMHp1RXVGUFQ1Wm81QmQzNXdEcDVlbjVoWG1VVkRtUTR1Q0xCR3dPOUEzLV9yZDVmSDVPangtNlZGNUFTUm9rYlByTS1vQkJGakFmMTV1MEg2eHlKV0lQNVdyeXlQR1ZzcXpBQ3Aya3dMZF9OZGdZVVkyOXBHQWxZc2FLZkVQc3Jsem13WURrSQ?oc=5)
-
-2026-12-15 <span class="news-indication-tag">schizophrenia</span>
-
-<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
-
-Source: [Chilliwack Progress](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOMWlsczhJdUdVYkQ5VVdsbUtfSzhYNGFhWnpKUHBsVGcwaEM4UWZCRkNiTGNjTlFXdHo3dnFQTzdBaURMcTlfTmJuMmNCVFpZMHp1RXVGUFQ1Wm81QmQzNXdEcDVlbjVoWG1VVkRtUTR1Q0xCR3dPOUEzLV9yZDVmSDVPangtNlZGNUFTUm9rYlByTS1vQkJGakFmMTV1MEg2eHlKV0lQNVdyeXlQR1ZzcXpBQ3Aya3dMZF9OZGdZVVkyOXBHQWxZc2FLZkVQc3Jsem13WURrSQ?oc=5)
 
 ---
 

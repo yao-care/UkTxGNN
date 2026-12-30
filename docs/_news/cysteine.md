@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cysteine. 7 predicted indications."
 permalink: /news/cysteine/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # Cysteine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Cysteine?">
-<strong>Cysteine</strong> currently has <strong>38 news articles</strong>, with 7 predicted indications.
+<strong>Cysteine</strong> currently has <strong>39 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ This page combines the AI-predicted indications for Cysteine with the latest hea
 <p><a href="{{ '/drugs/cysteine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (38)
+## Related News (39)
 
 ### [Woman with sore throat, cough, and fever at Brower Rd apartment, Lima OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQS0drd1ktQTBpam0tUjlCbnFhbTN5NTNlZGR6eWVaSURDWF9IbW05ZHFqQVpUN3BwT0tWcVVtMF9RVWVyc2Y4VWk1a185M092dXI4ajhyUFNVSFY5RVZ6V0xDY29sVFRFWkUzSVFoVWl5VE1CT1pTN0xaa05waDdJaDJNeUFDRkZaMTJBYmpZU1ZQemRYV0JNM1BIbGdSSTltT3FHUjJFYnljTFhkTGVtb20za0RNTnJuYVZ3TVVEdlc2dUk?oc=5)
 
@@ -68,6 +68,16 @@ Source: [IndulgExpress](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQV00
 <span class="news-basis">Link: “sore throat” → predicted indication “pharyngitis” (L5)</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPd0RmZGs5NlpodlhNbmJybG9ORmZSU1JNRjNHdURtcXNPQWl4bTE4cTluNVFYRFhjWWJEU1ZmYXBLaGpEd3lRT05IZXFnbmx3c0ZRbUU1Nko0bV8wYTcyZ0UyaFozV3hvdVBRbGtxSkEteUhJTzNCaTNuVk95UzNZLU9DekppZDRIMVA4NFlMbEk2X2RlMWZUWHJWYjlzd0NIUnM4Ri1HOHlnTjYzdkZ5UjNSUzd2ZzZaZ3c5LTZYcjY4NHc?oc=5)
+
+---
+
+### [Seborrhoeic Dermatitis Linked to Higher Odds of Rosacea and Dry Eye](https://news.google.com/rss/articles/CBMisgFBVV95cUxQekMwOHVHaDktMUdNLUFXYXZJb1F4bzl2WjBiQk1MSHRsQU1RZTBFUGRSVTB3eENzRERIZGpRRHlETmp6SlhQdjZCLUtWbTNkdEdRc2RSdTJpcE9Xa19vUmthTTFDcUVUdXI4UzRWbV9nWlE3bDZ4X2RRS3VXNEY2aEl2RFVmNE14bVFVXzVRUm1ucDc3Slp2eWxPNnJyMVJPVm1wQkFOOURodEdrTzU3c3VB?oc=5)
+
+2026-12-26 <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">dry eye</span> <span class="news-indication-tag">seborrhoeic dermatitis</span>
+
+<span class="news-basis">Link: “dry eye” → predicted indication “dry eye syndrome” (L5)</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMisgFBVV95cUxQekMwOHVHaDktMUdNLUFXYXZJb1F4bzl2WjBiQk1MSHRsQU1RZTBFUGRSVTB3eENzRERIZGpRRHlETmp6SlhQdjZCLUtWbTNkdEdRc2RSdTJpcE9Xa19vUmthTTFDcUVUdXI4UzRWbV9nWlE3bDZ4X2RRS3VXNEY2aEl2RFVmNE14bVFVXzVRUm1ucDc3Slp2eWxPNnJyMVJPVm1wQkFOOURodEdrTzU3c3VB?oc=5)
 
 ---
 

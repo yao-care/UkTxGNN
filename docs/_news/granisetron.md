@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Granisetron. 10 predicted indications."
 permalink: /news/granisetron/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Granisetron News
@@ -111,6 +111,16 @@ Source: [The Lufkin Daily News](https://news.google.com/rss/articles/CBMilAJBVV9
 <span class="news-basis">Link: “hives” → predicted indication “allergic urticaria” (L5)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTE5VQ0JrTXoxQmxSNXFzSHh1MzdrQWhvU1BiblF0aVI4UXRQTVFwYjY4bnpmSmgzSzZIQjhsUjZ3MmN0VUdFM0hjUnV2SUxaSzV6dFh6eHB3UnVZcmYxU19aSGhYcmR1NHdYa3ZpVmRneklWUW9uaER3cl9aQVhNZ00?oc=5)
+
+---
+
+### [Drinking water infused with rattlepod leaves to treat hives, a young boy suffers from acute liver failure.](https://news.google.com/rss/articles/CBMihgFBVV95cUxNS1RKaFpmOG5IdUF6b3huRVMtbHRkaU9WQVBKRDEzUVpFaWttOWxsR2RZeHEwRjgwN2kxclhrQnA1akpMUVhiN2ZycHVXUjVyWC1FbjgwalEwX2xhMzBkQjEyREd5NWpZTURPMS1sNXFMcHZHYkdnLXp1a2ZmMmN4VHROQllMQQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">hives</span>
+
+<span class="news-basis">Link: “hives” → predicted indication “allergic urticaria” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMihgFBVV95cUxNS1RKaFpmOG5IdUF6b3huRVMtbHRkaU9WQVBKRDEzUVpFaWttOWxsR2RZeHEwRjgwN2kxclhrQnA1akpMUVhiN2ZycHVXUjVyWC1FbjgwalEwX2xhMzBkQjEyREd5NWpZTURPMS1sNXFMcHZHYkdnLXp1a2ZmMmN4VHROQllMQQ?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOd25EOU9hU2
 <span class="news-basis">Link: “angioedema” → predicted indication “angioedema” (L5)</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMilwFBVV95cUxOc1k2TnlUY0VRVlg4d1lDZHh1dVgwSFlDQUJ4OHBOQnUwWEtVbVF4NWJqRWJFM1JsMTJ2ZWFoMjRXNVdRZmE3RlgwN0NJOE1CVWtub0NiUTdwVjRTcHRqUnRmdmFsS1hDbmRraU12cU8zX3lwR3U5Wmt2dDBHSDFFZ1JHYkNPUEQ5ZklXRU5UVG9uRTVtWVdZ?oc=5)
-
----
-
-### [How less than Sh200,000 grew into a multi-million shilling honey, hives business - Business Daily](https://news.google.com/rss/articles/CBMiugFBVV95cUxPQ1N5Tkg5eV9wLVBEb0hNQ2hiWm9oQ3ZTdlJuRldQM2kwbVljblhkektWYkIyakwxUXlzX3NBLXBrYTVrcXg3UTkwQnl4QmVZTHBIa2tPMC02bmdCOWwwZTRxZWFzUVhPTE1qY25BR1lNLTZKOTRnV2dwcjJPVjg4MmJkTEI2Smx0bUFnRDVPV0dvU0U2c09ZdnZWMFhtYmNlUHFGQlU1WTBHNUVwSFJMYzBydmxxc3BJcFE?oc=5)
-
-2026-12-02 <span class="news-indication-tag">hives</span>
-
-<span class="news-basis">Link: “hives” → predicted indication “allergic urticaria” (L5)</span>
-
-Source: [Business Daily](https://news.google.com/rss/articles/CBMiugFBVV95cUxPQ1N5Tkg5eV9wLVBEb0hNQ2hiWm9oQ3ZTdlJuRldQM2kwbVljblhkektWYkIyakwxUXlzX3NBLXBrYTVrcXg3UTkwQnl4QmVZTHBIa2tPMC02bmdCOWwwZTRxZWFzUVhPTE1qY25BR1lNLTZKOTRnV2dwcjJPVjg4MmJkTEI2Smx0bUFnRDVPV0dvU0U2c09ZdnZWMFhtYmNlUHFGQlU1WTBHNUVwSFJMYzBydmxxc3BJcFE?oc=5)
 
 ---
 

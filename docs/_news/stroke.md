@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about stroke. 50 articles, 1 related drugs."
 permalink: /news/stroke/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # stroke News
@@ -31,6 +31,14 @@ This page brings together the latest health news about “stroke” and lists th
 </div>
 
 ## Related News (50)
+
+### [Severe cold, severe cold, be wary of the risk of stroke, respiratory failure](https://news.google.com/rss/articles/CBMinAFBVV95cUxPb29QOW1VNXdRRFNLWTBrS09VNUtzRXNiX3JEM3FkSHN5OFI1anhIWkNfLVQ4bzhMZnpYNnY0Qzk4V3FjVW03aXhJRVZRWXNYbEEyWHpPcDZDMVF4RFpqRk92NkxOV1Noc05CelNqWFNzX1o3WUtfSGpZYy1fSUJyVUU4M0xudEJNaV9wdTlHSXNBUVEwbC1reHk3Rm4?oc=5)
+
+2026-12-30
+
+Source: [Laodong.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxPb29QOW1VNXdRRFNLWTBrS09VNUtzRXNiX3JEM3FkSHN5OFI1anhIWkNfLVQ4bzhMZnpYNnY0Qzk4V3FjVW03aXhJRVZRWXNYbEEyWHpPcDZDMVF4RFpqRk92NkxOV1Noc05CelNqWFNzX1o3WUtfSGpZYy1fSUJyVUU4M0xudEJNaV9wdTlHSXNBUVEwbC1reHk3Rm4?oc=5)
+
+---
 
 ### [Lab Study Suggests Erythritol May Disrupt Brain Blood Vessel Defenses Against Stroke](https://news.google.com/rss/articles/CBMisAFBVV95cUxQU1BXMlExRU1zS213V0RPUHhsaDc4cFFUZVY4bnhBTzk3Smd2SEtuanJBUVp6VEY0X0RIYklBTGVnbWlXYlJybG5CTjlaRVBhclJDV2MyWTlUOE9pWjVKZmtUaEI2dUNfamdBZTEzSVNHa3JfZGlPTmhFdjdqRy1IX3NRSjRVT09HY3huaEk0YU5EY3YzTERXUXc3T1ZJMG1pMzNET0c5V3VRYzZFWE44MA?oc=5)
 
@@ -423,14 +431,6 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxOdTRwd2
 2026-12-20
 
 Source: [Neurology® Journals](https://news.google.com/rss/articles/CBMiakFVX3lxTE41ZUhnMjFlSWszTDBTMkJIZTNaUnA4VkVlU1RDNS1IUGt5LTlFdlhIWXgtSmhKTDNXbFpuTXZmYm4zTnNBcmRnSlF1ckhITG9Cb2VFdFVZdXZYeWF1blpuQkFBc1pCS3A3bFE?oc=5)
-
----
-
-### [Stroke and angina patient near Handy Road in Kalkaska, Howell MI - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQXlJVHNkczlFbnJESFdHN0lOYUl2V21JN2Q4bWFEU01pb2FQaDdvVnBucWkyVW5sMjhXNTc5V2ZsOW5VcGVqSk5VUy1vZFF5SHo0T1N4NVAwMUIxMVVrbXpDejBwWFpVSjItSjlTclhKMFJkWUtIQWU2aFE4alpzQ2djYU1pd05nQ3ZiNWxlN0J1V3ZSLW9Da2x0WTBIVlF5bWZ3aWlNUVhncW1lWXgta2E4SGxjZjFlQ1Q2YUtGOURNdw?oc=5)
-
-2026-12-19
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQXlJVHNkczlFbnJESFdHN0lOYUl2V21JN2Q4bWFEU01pb2FQaDdvVnBucWkyVW5sMjhXNTc5V2ZsOW5VcGVqSk5VUy1vZFF5SHo0T1N4NVAwMUIxMVVrbXpDejBwWFpVSjItSjlTclhKMFJkWUtIQWU2aFE4alpzQ2djYU1pd05nQ3ZiNWxlN0J1V3ZSLW9Da2x0WTBIVlF5bWZ3aWlNUVhncW1lWXgta2E4SGxjZjFlQ1Q2YUtGOURNdw?oc=5)
 
 ---
 

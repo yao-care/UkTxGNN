@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about asthma. 23 articles, 3 related drugs."
 permalink: /news/asthma/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # asthma News
@@ -55,6 +55,14 @@ Source: [rollercoaster.ie](https://news.google.com/rss/articles/CBMilgFBVV95cUxO
 2026-12-24
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikwFBVV95cUxOVkR6Q1BGTFA2SjhPTzFPYTRNWUxFNURyYkc4UGRob0FIVjNZc1V4UXFFNlplN0JYZi1Pc1VZRnZGOHZCdXZzOVFWY2VxQ0p4Mm91MU1kcHlCWkpTbk1Hc0t4Rk5hcGN6UXVMNlVlcmRjQUU2eGVMYWVnOTRYSXVFSm1PV3d5VGR4U3NaQTJBWjZ3b28?oc=5)
+
+---
+
+### [Tobacco smoke residue can penetrate children’s skin and increase asthma risk](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5jcXVNYVE3YjUzZlNWd1J6Qldud3otRGRVUkg4RV9rNDJxSmRmQmRLdXhwVFlsNElLc0xHSkhWNzhObmdwNnNxVW5tNnc1MHdYaWkw?oc=5)
+
+2026-12-23
+
+Source: [سانا](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5jcXVNYVE3YjUzZlNWd1J6Qldud3otRGRVUkg4RV9rNDJxSmRmQmRLdXhwVFlsNElLc0xHSkhWNzhObmdwNnNxVW5tNnc1MHdYaWkw?oc=5)
 
 ---
 
@@ -207,14 +215,6 @@ Source: [Medscape](https://news.google.com/rss/articles/CBMinAFBVV95cUxOQlh2UEEx
 2026-12-01
 
 Source: [Texas State University](https://news.google.com/rss/articles/CBMijAFBVV95cUxPcHpPck1qNmx1Q1ZYT1EtS0ZuY1dhR3Fydm8tS0hqWFZ5ZUJqbmJTYURjQmJBVGRZcklSRWUwZk1YaEFCY0tuMzVCaTdDcXdMSm9uc0RtZ0k0TVREZ1RodGw3QUVZU2Nybk01bnA5amRvSEt4T05rNm9SRi12QVZIWFFaNm1DVEFHMHJJbA?oc=5)
-
----
-
-### [Scientists discover why colds can trigger severe asthma attacks - Kursiv Media](https://news.google.com/rss/articles/CBMisgFBVV95cUxQcDBzS0lNcE9sV2xfTGlBT2ViWUxSTk1mZXV3SWZoaDBfUElzMzVHTHFTc1Y4VEN5YmdDbWU3enV0d2xlRHRBTEVtYmRrczBRSno0LWFsOTRKOFc5ZzFYVXJzcWtxMUFSenhMQmhRMnItWGdfZHpJMkFlb0U1WHRna0hYWHhjUFpuc25hQTVsdkR1ZWFuUktLQTRWQVdyUjFROEQzVl9Yam1hc3lYZ29ZMjBB?oc=5)
-
-2026-11-30
-
-Source: [Kursiv Media](https://news.google.com/rss/articles/CBMisgFBVV95cUxQcDBzS0lNcE9sV2xfTGlBT2ViWUxSTk1mZXV3SWZoaDBfUElzMzVHTHFTc1Y4VEN5YmdDbWU3enV0d2xlRHRBTEVtYmRrczBRSno0LWFsOTRKOFc5ZzFYVXJzcWtxMUFSenhMQmhRMnItWGdfZHpJMkFlb0U1WHRna0hYWHhjUFpuc25hQTVsdkR1ZWFuUktLQTRWQVdyUjFROEQzVl9Yam1hc3lYZ29ZMjBB?oc=5)
 
 ---
 

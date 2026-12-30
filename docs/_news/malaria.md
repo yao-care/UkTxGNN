@@ -3,9 +3,9 @@ layout: default
 title: "malaria News"
 parent: Health News
 nav_exclude: true
-description: "Health news about malaria. 48 articles, 1 related drugs."
+description: "Health news about malaria. 49 articles, 1 related drugs."
 permalink: /news/malaria/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-30
 ---
 
 # malaria News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about malaria?">
-<strong>malaria</strong> currently has <strong>48 news articles</strong> and 1 related drugs.
+<strong>malaria</strong> currently has <strong>49 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “malaria” and lists t
 </ul>
 </div>
 
-## Related News (48)
+## Related News (49)
+
+### [Returning from Angola after four years, the young man contracted severe malaria, with parasite levels reaching nearly 100,000/mm³ of blood.](https://news.google.com/rss/articles/CBMivgFBVV95cUxNU243YXA5OUEtZVowR0piMlVjcGJMVS1zMWpBVDdHVmdwOTVRNmN1MFFTRERITjN3OFBLTFAyWnpPM0pTcEJHSjZWYk12SlZmUnl1T3VONnVlV29Lc2tYbEE2MU94RHlPbkpONlRZcDc4ZU4yMFlteXduczdldGRjZTE1QzJidThhY0F1ZG8zSHdaRnNFRzZFUEZBekxKa3VRMGxEenY3LWtqNzJSX1BvZm4xMURtakk1Z0lYb3BR?oc=5)
+
+2026-12-29
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMivgFBVV95cUxNU243YXA5OUEtZVowR0piMlVjcGJMVS1zMWpBVDdHVmdwOTVRNmN1MFFTRERITjN3OFBLTFAyWnpPM0pTcEJHSjZWYk12SlZmUnl1T3VONnVlV29Lc2tYbEE2MU94RHlPbkpONlRZcDc4ZU4yMFlteXduczdldGRjZTE1QzJidThhY0F1ZG8zSHdaRnNFRzZFUEZBekxKa3VRMGxEenY3LWtqNzJSX1BvZm4xMURtakk1Z0lYb3BR?oc=5)
+
+---
 
 ### [Ogun community pharmacies conduct over 3,100 digital malaria tests, record 690 cases - Vanguard News](https://news.google.com/rss/articles/CBMirgFBVV95cUxNY2EwSk1DUmpTXzVrNk54R1pvdXNyZks4RG5DcVQ2ZkJsWjRMc2pTdWVpMGdJM3BaUXNvVXFXZFVNSlpnOGJkWDk0czlXUjk0WEN1VEpRVUVNRkpPb1NqdVliMlZaNVJxa3F5R3VDdkRXcWhNYTJ4Nm9SemMyZkVvNmVjdTYyaHNoX0xiM2N3M1g4ZmUwYVNaSnJDV00wSXZ1YXd5ODRGd2NWMEozcEHSAbMBQVVfeXFMT1B6dzVDWS1URzd5WlMtVHROWWp0alRtNWVJQVlxM1JXRzFEUzJvTFFRbE5zVE5UR19wYzVPMGU3bVNnOC1naFJreFRUX3I4ZTJscUgzN3ZkYU91Y2xKd0NDZGhXM01LYkRwNEVfekQ5VmNuVUwtcUtneE9xSFpLWHNuQlMtRGRzZWtNQ2lQOEkta1JnZWoxVzBFZ0ZweVNhWUhtTy1xcDhmQ0hyRnFES08wY0U?oc=5)
 

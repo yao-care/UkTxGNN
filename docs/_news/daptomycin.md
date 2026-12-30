@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Daptomycin. 9 predicted indications."
 permalink: /news/daptomycin/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Daptomycin News
@@ -140,6 +140,16 @@ Source: [Ipswich West Moreton Today](https://news.google.com/rss/articles/CBMimw
 <span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
 
 Source: [Laodong.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxOM0JOQW9MVFJBaFBSbHVVLVNqbVJTMHVIbUg4c0RwNFQ3OUpLVDMtQVFWVFQ3cGk1d1BOdm5WaG40NVJXcnVNUFk5V09oaU04dWxsSjRhOWxmOTV4aVF6WnVoR2RjZVg2ZWhuVm5lOW9fYXBvTHpUeVBqRlFsRjgxT2JGaEFjMENkUnBvQXl5TFJRTTQ?oc=5)
+
+---
+
+### [Continuous Local Antibiotic Perfusion for Mycobacterium abscessus Complex Patellar Osteomyelitis and Septic Arthritis: A Case Report](https://news.google.com/rss/articles/CBMi_wFBVV95cUxORTdSLTJsTHdwT3FOdDdSN0pCb3d1RlhKcV9QNWFDbTd6bFJ6N0RPejZ3dW5YUlllbldfZldWNGpNcFRjc1Y4bjlJQzFnUGVNdVlwTGtzVmQ4NmpvdHNMWDBNQ203bTQ3dkNlRm5vbmhOZFlsZjdKOHFqMnNXMEdERU9YNHVjcFN6V2xNUW00X1QyUmZtRjFwSUlGUHhJbk5qQ2ZwT0t1X1MxYXplZmhPNTdiSl9QMnNFVmlUOFEzUmFaM2tKU2dycnZYREFVRGF1dERBZHJLdzREZW1KaE5wMlpXNnh1VkRMNW02dzh6c0JRUHd1aEFmOUM1X2R2dTQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">septic arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi_wFBVV95cUxORTdSLTJsTHdwT3FOdDdSN0pCb3d1RlhKcV9QNWFDbTd6bFJ6N0RPejZ3dW5YUlllbldfZldWNGpNcFRjc1Y4bjlJQzFnUGVNdVlwTGtzVmQ4NmpvdHNMWDBNQ203bTQ3dkNlRm5vbmhOZFlsZjdKOHFqMnNXMEdERU9YNHVjcFN6V2xNUW00X1QyUmZtRjFwSUlGUHhJbk5qQ2ZwT0t1X1MxYXplZmhPNTdiSl9QMnNFVmlUOFEzUmFaM2tKU2dycnZYREFVRGF1dERBZHJLdzREZW1KaE5wMlpXNnh1VkRMNW02dzh6c0JRUHd1aEFmOUM1X2R2dTQ?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ Source: [www.suaralandak.co.id](https://news.google.com/rss/articles/CBMicEFVX3l
 <span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
 
 Source: [MMA Sucka](https://news.google.com/rss/articles/CBMilwFBVV95cUxOSmRwcFRSOFcxVmE0WF9WalJwazZ4dXN3TEZhdktOb052bFpSOGRzQTlreVRJUkwtMjVZaWRTUkx6QWtXZ3hYTk5rRUcxVk9VS2tpZTlXbjJGSlNPQ28tdHJhZlMwMEJFWWZQdXByZU9aQ2dEa0pKcWdZS3N3cTIyaVhUUFpsYjZtY1RkNkZtS2VwRnpIWXBn?oc=5)
-
----
-
-### [2026 Arthritis Advocacy Award Winners - Arthritis Foundation](https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEJvZkN3dTJPMzlhWHJ1Qy1JZk9hdkJPV2FOVGhaUUVZRnVpU3pORVVqTU5XU1AzMjJRem9jNmRRZmM4RjIxWW80OHc4Sk1LdXY1eW9oek5xSURzVzI1MDR1N0psX2h4b0dtRFUwdUliWmRIekJuVk5qLU43eU9fV2NZWQ?oc=5)
-
-2026-12-18 <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [Arthritis Foundation](https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEJvZkN3dTJPMzlhWHJ1Qy1JZk9hdkJPV2FOVGhaUUVZRnVpU3pORVVqTU5XU1AzMjJRem9jNmRRZmM4RjIxWW80OHc4Sk1LdXY1eW9oek5xSURzVzI1MDR1N0psX2h4b0dtRFUwdUliWmRIekJuVk5qLU43eU9fV2NZWQ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clofazimine. 3 predicted indications."
 permalink: /news/clofazimine/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # Clofazimine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Clofazimine?">
-<strong>Clofazimine</strong> currently has <strong>49 news articles</strong>, with 3 predicted indications.
+<strong>Clofazimine</strong> currently has <strong>50 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ This page combines the AI-predicted indications for Clofazimine with the latest 
 <p><a href="{{ '/drugs/clofazimine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (49)
+## Related News (50)
+
+### [Returning from Angola after four years, the young man contracted severe malaria, with parasite levels reaching nearly 100,000/mm³ of blood.](https://news.google.com/rss/articles/CBMivgFBVV95cUxNU243YXA5OUEtZVowR0piMlVjcGJMVS1zMWpBVDdHVmdwOTVRNmN1MFFTRERITjN3OFBLTFAyWnpPM0pTcEJHSjZWYk12SlZmUnl1T3VONnVlV29Lc2tYbEE2MU94RHlPbkpONlRZcDc4ZU4yMFlteXduczdldGRjZTE1QzJidThhY0F1ZG8zSHdaRnNFRzZFUEZBekxKa3VRMGxEenY3LWtqNzJSX1BvZm4xMURtakk1Z0lYb3BR?oc=5)
+
+2026-12-29 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Link: “malaria” → predicted indication “malaria” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMivgFBVV95cUxNU243YXA5OUEtZVowR0piMlVjcGJMVS1zMWpBVDdHVmdwOTVRNmN1MFFTRERITjN3OFBLTFAyWnpPM0pTcEJHSjZWYk12SlZmUnl1T3VONnVlV29Lc2tYbEE2MU94RHlPbkpONlRZcDc4ZU4yMFlteXduczdldGRjZTE1QzJidThhY0F1ZG8zSHdaRnNFRzZFUEZBekxKa3VRMGxEenY3LWtqNzJSX1BvZm4xMURtakk1Z0lYb3BR?oc=5)
+
+---
 
 ### [Good Syndrome Diagnosed Following Probable Pneumocystis Pneumonia Two Years After Thymectomy During Maintenance Prednisolone Therapy for Pure Red Cell Aplasia: A Case Report](https://news.google.com/rss/articles/CBMitgJBVV95cUxNX0JOY04zaGw0eGZpeWxtcUV2RV9UNTFZazZtdnlGU3doLUIxN3Z5WElXcDN4TVJiS2xrZGg1c0wzSGVkQXV5T0hPUE1Dd2MzdlhRWWFLY1p5VFRNODNEbUpQT1JvcjEyd3ZtWWM4OFJnN3FKWV96VFczSTBCdkJKMExPZ1paX19TN3pGdEFRZmhWUWlIaUhGQjBDdEtZblBfa2JQa0xyaDZEb21jN2pNTzdEOWU4YjRlX09fUWxaal9XUVB1NUtHSDdBQzhqai1kM1QwYXlVRE4xeDRtTnFjVmpyU3VLQ0g5bWVoellJY0dMcV9ZWndIZ0RMa2tVNUt6ZnJxLWJreUJrVTJnR2pFc1hGeFhyRHdHUWlaTV9oUGhqcHdLMFpGYzd2ODhWdnp0NUI0YUJB?oc=5)
 

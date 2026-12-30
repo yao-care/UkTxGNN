@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Isocarboxazid. 7 predicted indications."
 permalink: /news/isocarboxazid/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # Isocarboxazid News
@@ -41,6 +41,16 @@ This page combines the AI-predicted indications for Isocarboxazid with the lates
 
 ## Related News (50)
 
+### [Cam Ward FAILED by Tennessee Titans TALENT ISSUE Despite Struggles & Robert Saleh SHELL SHOCK Hits](https://news.google.com/rss/articles/CBMitgJBVV95cUxQaU5FOFFZMTVSQ3p0Z0o4SVhpMWd1dzlpX0hXNkwzbzRHb09UTlNVdDZUVUFPNVNaOXJJYkhmV09FMmNEYXptNnJ4MjJ6cjFJQTk5cjRpRURkdWhzOEEzdV9wc1BEbXM2QWRZckxHeGtxOG5hNkZKNkFYVnVva2d4ekVpdkdIZ2JlLVJ1QjI1V1pTcGtoTERmSmVMN0NqaEh6eGJ3NXZlUEVPUm1feUhRakJ5RWphUDZ4RzZNT09Jb1VPeHFPeWlfYWVtZVV0ZkxHQ21IMDdZbTJXTnFlcjhMTkN1cHBveGFBQkFhY0cxOG11TjJQdnkzVkU5bEpHd29kZndTYU9RWGNxZ2hrcEhhWjUzTVJ3V0JkUWVidlFSWGF6QU9KakF3NnkzclZvS1JjOUplZVF3?oc=5)
+
+2026-12-28 <span class="news-indication-tag">shell shock</span>
+
+<span class="news-basis">Link: “shell shock” → predicted indication “post-traumatic stress disorder” (L5)</span>
+
+Source: [13newsnow.com](https://news.google.com/rss/articles/CBMitgJBVV95cUxQaU5FOFFZMTVSQ3p0Z0o4SVhpMWd1dzlpX0hXNkwzbzRHb09UTlNVdDZUVUFPNVNaOXJJYkhmV09FMmNEYXptNnJ4MjJ6cjFJQTk5cjRpRURkdWhzOEEzdV9wc1BEbXM2QWRZckxHeGtxOG5hNkZKNkFYVnVva2d4ekVpdkdIZ2JlLVJ1QjI1V1pTcGtoTERmSmVMN0NqaEh6eGJ3NXZlUEVPUm1feUhRakJ5RWphUDZ4RzZNT09Jb1VPeHFPeWlfYWVtZVV0ZkxHQ21IMDdZbTJXTnFlcjhMTkN1cHBveGFBQkFhY0cxOG11TjJQdnkzVkU5bEpHd29kZndTYU9RWGNxZ2hrcEhhWjUzTVJ3V0JkUWVidlFSWGF6QU9KakF3NnkzclZvS1JjOUplZVF3?oc=5)
+
+---
+
 ### [The P/PTSD Perspective: 5 Takeaways, KOC Tough Times, and Price as Thielen - Yahoo Sports](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSDdSbXZyQkNGWWZ1Q2JINUh4bVQ4V3l3Xzc2UmVYZDdSWEhoV09uT0Z1emtTNmNNdDhVWHRJRzlrY1BHQ3RpMEVRdGxLZDhleVJWeEFvQnI2cGVDMmtDMEZPeXR6TFBGSUI5MHlONjIzTVppRVlZVXJJQko5NE5BRGZiakh2aWdmVFlB?oc=5)
 
 2026-12-26 <span class="news-indication-tag">PTSD</span>
@@ -68,6 +78,16 @@ Source: [aljadeed](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSVRxbWhK
 <span class="news-basis">Link: “PTSD” → predicted indication “post-traumatic stress disorder” (L5)</span>
 
 Source: [John O'Groat Journal](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNGFMR2wzb3k2SlFRNjlzajJ2cExhaHhiV19pblJsTG9Eelk2THJhSGpKcDUzV1NTTkoycFh5ejhkSXdwVnk4NVZhNUpfSG80U2pXOTZtX09HNzY4SjJsMy1HV2JFX1JKSlU0T24tVWFpV3BaNzhrdnlvS0lMOTRfZ283V3k1TGQ4YjhjaHgxZmpyNDEtTUNya0JVX1Q0S3pDSXh5QU9LbWs?oc=5)
+
+---
+
+### [Treating combat fatigue (shell shock) during World War I](https://news.google.com/rss/articles/CBMingFBVV95cUxQV1piTFJfcjNpRXljN2JSc0ZxLWNpNS1pUjhTZUVadE5UMWt3ZV9LUnJoN3NxeVU5eElmNDFPQWRzNEpmMXlTSy1oMGRadW5XUTdqQjRKMXdMZFNNRGxCVGhya3lQeUZzeXpJRGNkcDhOMnBWalJmVklxc2NRWmx1LUpuWWk2S3MtbDhoVzlUUkV5Ql82Zm4xeWtzZW1mUQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">shell shock</span>
+
+<span class="news-basis">Link: “shell shock” → predicted indication “post-traumatic stress disorder” (L5)</span>
+
+Source: [Britannica](https://news.google.com/rss/articles/CBMingFBVV95cUxQV1piTFJfcjNpRXljN2JSc0ZxLWNpNS1pUjhTZUVadE5UMWt3ZV9LUnJoN3NxeVU5eElmNDFPQWRzNEpmMXlTSy1oMGRadW5XUTdqQjRKMXdMZFNNRGxCVGhya3lQeUZzeXpJRGNkcDhOMnBWalJmVklxc2NRWmx1LUpuWWk2S3MtbDhoVzlUUkV5Ql82Zm4xeWtzZW1mUQ?oc=5)
 
 ---
 
@@ -258,16 +278,6 @@ Source: [Thick Accent](https://news.google.com/rss/articles/CBMivAFBVV95cUxOZGFh
 <span class="news-basis">Link: “phobia” → predicted indication “phobic disorder” (L5)</span>
 
 Source: [TechPana](https://news.google.com/rss/articles/CBMiyAJBVV95cUxQSHRvc0tnRzFxa25NcUhISWpxQmVKMllpOUpLSXJiaGxQMjN0VDJXaFhOQXZVcGh5Q3hVdGprUF9Pa2lQWTZ4OHlwby1yVTRSb0J5WVBISjNMcUFBZjhmS051RHo4eDU5RlBYSzJndkdxbUYzZmdRWG15VWNqaV9mTHRIZ1ZxeFg1NlBJdTYyTll3ZlZZQlYxUm9qSmdxWGh5VXFod09kb0FwZFdFWEJiLUVKRmRjbVVyMERwOWJkbTJBR0dEYzRWaTd3cGNmV2ljLW03U0dreGRUS0llNkhwOE1pV21HVzdhR0hOakUxZERoUmlHS1VRM2c2bjQxbXZjNjd0dGJRZDhpYThDdGRBWFB4WHlHYUNnT2k4c2Q0Zjk0aXU3aWVPdFZHbTlMS1hnajZhZjJac2ZGVUgzZlBuVEUzRUhwMUJr?oc=5)
-
----
-
-### [Treating combat fatigue (shell shock) during World War I](https://news.google.com/rss/articles/CBMingFBVV95cUxQV1piTFJfcjNpRXljN2JSc0ZxLWNpNS1pUjhTZUVadE5UMWt3ZV9LUnJoN3NxeVU5eElmNDFPQWRzNEpmMXlTSy1oMGRadW5XUTdqQjRKMXdMZFNNRGxCVGhya3lQeUZzeXpJRGNkcDhOMnBWalJmVklxc2NRWmx1LUpuWWk2S3MtbDhoVzlUUkV5Ql82Zm4xeWtzZW1mUQ?oc=5)
-
-2026-12-21 <span class="news-indication-tag">shell shock</span>
-
-<span class="news-basis">Link: “shell shock” → predicted indication “post-traumatic stress disorder” (L5)</span>
-
-Source: [Britannica](https://news.google.com/rss/articles/CBMingFBVV95cUxQV1piTFJfcjNpRXljN2JSc0ZxLWNpNS1pUjhTZUVadE5UMWt3ZV9LUnJoN3NxeVU5eElmNDFPQWRzNEpmMXlTSy1oMGRadW5XUTdqQjRKMXdMZFNNRGxCVGhya3lQeUZzeXpJRGNkcDhOMnBWalJmVklxc2NRWmx1LUpuWWk2S3MtbDhoVzlUUkV5Ql82Zm4xeWtzZW1mUQ?oc=5)
 
 ---
 
@@ -528,16 +538,6 @@ Source: [ScreenAnarchy](https://news.google.com/rss/articles/CBMingFBVV95cUxNeHJ
 <span class="news-basis">Link: “neurosis” → predicted indication “neurotic disorder” (L5)</span>
 
 Source: [Sonic Perspectives](https://news.google.com/rss/articles/CBMixAFBVV95cUxQZUZMem40MnpTbUt6bFdiX0ZROFU2V3FtOGNpMTBkNUtvYWRHMm1SUDBTTXY5Uk5BQ1pXSDM0dlk3ekozLVM4Nmw3NURqaWVYSXBRLWNzSnEwNFFYc0FpN1drSThpNUgtSzhESE0tZHd4QlBQdXFkQzNCVmUyeDRfZnhheEVCM2Q1ZWY1MUVaU21NOTZtV29RM2RoYVl3aVlqMHp5dnBCN01IZXRFVnhoX1RISDFDQlJnV0pFc1FfZnVuWTU5?oc=5)
-
----
-
-### [Neurosis announce Red Rocks show with Godspeed You! Black Emperor](https://news.google.com/rss/articles/CBMijwFBVV95cUxNa1o3eGRlSzNHNXMtWjlLSk1HbWcxUVN1UW9EZW1qRERwUWJxUTBPMS03b0ViVWdaWkotcWxZY3R1NExTNUU4aTNhTDVOWVY1c0V2WHRXbklxNHkwSmNJclNENm5fZVM3QlhESXEtTEdHSWtLTFRuMUxkSmZtdlR0OU5BZmwyTnJmQ0xvSk1RTQ?oc=5)
-
-2026-12-10 <span class="news-indication-tag">neurosis</span>
-
-<span class="news-basis">Link: “neurosis” → predicted indication “neurotic disorder” (L5)</span>
-
-Source: [NextMosh](https://news.google.com/rss/articles/CBMijwFBVV95cUxNa1o3eGRlSzNHNXMtWjlLSk1HbWcxUVN1UW9EZW1qRERwUWJxUTBPMS03b0ViVWdaWkotcWxZY3R1NExTNUU4aTNhTDVOWVY1c0V2WHRXbklxNHkwSmNJclNENm5fZVM3QlhESXEtTEdHSWtLTFRuMUxkSmZtdlR0OU5BZmwyTnJmQ0xvSk1RTQ?oc=5)
 
 ---
 

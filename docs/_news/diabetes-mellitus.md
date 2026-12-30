@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "diabetes (diabetes mellitus) News"
+title: "blood sugar (diabetes mellitus) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about diabetes (diabetes mellitus). 50 articles, 3 related drugs."
+description: "Health news about blood sugar (diabetes mellitus). 50 articles, 3 related drugs."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
-# diabetes (diabetes mellitus) News
+# blood sugar (diabetes mellitus) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about diabetes (diabetes mellitus)?">
-<strong>diabetes (diabetes mellitus)</strong> currently has <strong>50 news articles</strong> and 3 related drugs.
+<p class="key-answer" data-question="What news is there about blood sugar (diabetes mellitus)?">
+<strong>blood sugar (diabetes mellitus)</strong> currently has <strong>50 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “diabetes” and lists the drugs in the UkTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “blood sugar” and lists the drugs in the UkTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -33,6 +33,14 @@ This page brings together the latest health news about “diabetes” and lists 
 </div>
 
 ## Related News (50)
+
+### [Renew Integrative Health Explains How Insulin Resistance Can Hide Behind Normal Blood Sugar](https://news.google.com/rss/articles/CBMixgFBVV95cUxPV2NURUN4WEZRYnZJbEJ6eGlOYXVPUnM2a3U5aUpsN0lQTHZWTFVBLWYzMkg2SExZT1o0eEJTM2VxVFA2Y3VuQVJYbldBSGpnRDBFM08ydUMzQ0ZpcG9RNkVwaHJzLUpzcFV0Nm1DekFzWFI4V1RjUzFfN25GMnlKcUZKUXFSSDVtdGptd3EtRmJMSWlhWGpzUWUtVnlrYl9MV2lSYWNMUlViY2xuWXdrbnZkOFRIbnBpNFNWdjZxWGQ3SkZXR1E?oc=5)
+
+2026-12-29
+
+Source: [PRLog](https://news.google.com/rss/articles/CBMixgFBVV95cUxPV2NURUN4WEZRYnZJbEJ6eGlOYXVPUnM2a3U5aUpsN0lQTHZWTFVBLWYzMkg2SExZT1o0eEJTM2VxVFA2Y3VuQVJYbldBSGpnRDBFM08ydUMzQ0ZpcG9RNkVwaHJzLUpzcFV0Nm1DekFzWFI4V1RjUzFfN25GMnlKcUZKUXFSSDVtdGptd3EtRmJMSWlhWGpzUWUtVnlrYl9MV2lSYWNMUlViY2xuWXdrbnZkOFRIbnBpNFNWdjZxWGQ3SkZXR1E?oc=5)
+
+---
 
 ### [One Diabetes Drug Seems to Also Protect Against Heart Attack And Stroke. Here's Why. - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMib0FVX3lxTE15RlZEal9yUG83YTNzN2ZOSTN3b0w4amktanQxN1lQT3lrYzlHeWxZb0g1ZVZzMXMxY2pVd3VjSF8zZkhVNWp4bWhuNDAwNHhDbk5oTnZEdkpiNkhxaXN6RFFUc0o2QXJza3I0YWFDMA?oc=5)
 
@@ -423,14 +431,6 @@ Source: [Судово-юридична газета](https://news.google.com/rss
 2026-12-07
 
 Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQSW1lTnRldHRadmpXdm9UcXV1clNHRUhzTGtoeTY2bDJMendrSUotakZPcEFDRklVM0lDWEdQYVJhd2M2SHZqSS1QZkJpa2YtTDhsaWdzdW5Jcm5KaVBtQU9qMHBtVG1SMDIwR2cyTEpjS2RmVVNRVFF4NUtpMnRqTFp1SF9zOUF3WVZGdjVybEFyT1ZEUElWZlptTVBlVTFSS0Vpcm45LXU1bkU1QjJOWm9tTF9tNTh5NWxXRmhfWXd5cmJ0ZkhDOWVOMDZTVWhWd05MUk9BV1JRaVFHcl9taDJxLUtXTWg5bDBjZWFSaHjSAfYBQVVfeXFMTlp2dWQzZnJIUFVNbFVJdEd2Skw0cTlxYnRuZDVvQmRyd1k3ZV9aRkd4QXV3M0tVanpzeVFoaFV0aF9ldW1NWkdLMUl1QXZTZzdXQXpCb0FfUkxmVUFuZlhRSFlRSElTOERFQVNjMTdlN3RCRXhIQlozaG03VWZWeEJWTHRVUjJYa2lCYjY1a3BDandJNDJwSDU5Y1Z4M2lQQXhaaTVFN0tURmhhcmFxMnl2bVotZGgzRmJVZFVWTUVXbzBBZFlXRFBTSWtBejZlX21NWHVXVktVQUg3Q3hsNGtRSUhtNmxjaUJrSUcxcDR4UXpRX3hn?oc=5)
-
----
-
-### [Recorded Charcot foot rare in primary care diabetes, Spanish database study finds](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSldESS1jLWhCalJjZl9uOEJqeUNKRGw3dHYxcWFHal9JLTkzWEMzdUI3RkJQY1FrR080QndzTWo5ZWsxcjZoRHlYZ004SFV0R2JORkZnZHVqZTVmVjVySmR5UFlsaEY2WGN2YmRZM0NvZm9rb1lQVEZKQzdGNjV2blRSSGR5N0VGa093eDdFNmwyVDNtU2RSWm5BWFhGelNxYXpSRlFSQlI?oc=5)
-
-2026-12-06
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSldESS1jLWhCalJjZl9uOEJqeUNKRGw3dHYxcWFHal9JLTkzWEMzdUI3RkJQY1FrR080QndzTWo5ZWsxcjZoRHlYZ004SFV0R2JORkZnZHVqZTVmVjVySmR5UFlsaEY2WGN2YmRZM0NvZm9rb1lQVEZKQzdGNjV2blRSSGR5N0VGa093eDdFNmwyVDNtU2RSWm5BWFhGelNxYXpSRlFSQlI?oc=5)
 
 ---
 

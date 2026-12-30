@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Phenytoin. 3 predicted indications."
 permalink: /news/phenytoin/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-30
 ---
 
 # Phenytoin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about Phenytoin?">
-<strong>Phenytoin</strong> currently has <strong>12 news articles</strong>, with 3 predicted indications.
+<strong>Phenytoin</strong> currently has <strong>13 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ This page combines the AI-predicted indications for Phenytoin with the latest he
 <p><a href="{{ '/drugs/phenytoin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (12)
+## Related News (13)
+
+### [Phenytoin Induced Stevens Johnson Syndrome Causes Severe, Painful Blistering - Top Class Actions](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPLVo0QmZOVzl5NUpzYXhOWkJ0c0xIQ1NFVWExaG5xZ183eUd2WUw1cUtfTnp5MktDUTBRcWdkemlXU0NKZl9lcndpRlZnOEhobkFkT0RzRjFYN19oTDNaNU8zbTRxQkctTzFQWUNXNHNWWEdSSFM2N1hLYmN2Y0JSZVNJTnhYMjE3V2twSkNnSEpiOXpZNnFORXdnVTlzdmZMclBsSkQyODVsWlJLYjRoa19NV2xwMWhNLVVxME5YNFJ5ODc5dFpEZTdYd1l3OVIzNGRr?oc=5)
+
+2026-12-26 <span class="news-drug-tag">Phenytoin</span>
+
+<span class="news-basis">Link: “phenytoin” → the news mentions this drug</span>
+
+Source: [Top Class Actions](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPLVo0QmZOVzl5NUpzYXhOWkJ0c0xIQ1NFVWExaG5xZ183eUd2WUw1cUtfTnp5MktDUTBRcWdkemlXU0NKZl9lcndpRlZnOEhobkFkT0RzRjFYN19oTDNaNU8zbTRxQkctTzFQWUNXNHNWWEdSSFM2N1hLYmN2Y0JSZVNJTnhYMjE3V2twSkNnSEpiOXpZNnFORXdnVTlzdmZMclBsSkQyODVsWlJLYjRoa19NV2xwMWhNLVVxME5YNFJ5ODc5dFpEZTdYd1l3OVIzNGRr?oc=5)
+
+---
 
 ### [TachoSil-Assisted Vascular Transposition in Microvascular Decompression for Trigeminal Neuralgia Associated With Vertebrobasilar Dolichoectasia: A Retrospective Case Series](https://news.google.com/rss/articles/CBMitAJBVV95cUxNYVdGdGItdTZMcUFmSDFoblVnLXhSaVZfckl1TkNnZ2hyS084cG44UExwbVljNXhSa0JtT1pidkw4dE5tZi1kSm51SWgwSjhqei15NlRra1h6cVM5MFhXQ2kzdVZLUHRfS1gzNmhNUi16aHdiZTdmaGdVaFJMZExsYVRxVmZPWFVnYndwbHF5ODFfN1BLdDNGY0kyRE8zSE1xUnZWZjFBdGxadzlodjctd2J0Wm9LTGpobENLeUpGUkFUMGMzR3NDVnVBSEZlM216MGtwMVVuaEotVTBYOE9fZjFxallpcGh0enNrMDFJcGdqaGJkbTBGSURfQi1CUXRtSDlsLU16VjZsbG9qUW1WY1NiMDdocUY5TWdQZFF4UVlKaWFkOWFSNnJqTGRiUkg5c3dRMA?oc=5)
 

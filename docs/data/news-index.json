@@ -1,7 +1,1353 @@
 {
-  "generated": "2026-12-29T20:27:51.481100+00:00",
-  "count": 1959,
+  "generated": "2026-12-30T07:09:23.838501+00:00",
+  "count": 1981,
   "news": [
+    {
+      "id": "e53d731495d3",
+      "title": "Severe cold, severe cold, be wary of the risk of stroke, respiratory failure",
+      "published": "2026-12-30T05:00:00+00:00",
+      "sources": [
+        {
+          "name": "Laodong.vn",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPb29QOW1VNXdRRFNLWTBrS09VNUtzRXNiX3JEM3FkSHN5OFI1anhIWkNfLVQ4bzhMZnpYNnY0Qzk4V3FjVW03aXhJRVZRWXNYbEEyWHpPcDZDMVF4RFpqRk92NkxOV1Noc05CelNqWFNzX1o3WUtfSGpZYy1fSUJyVUU4M0xudEJNaV9wdTlHSXNBUVEwbC1reHk3Rm4?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "stroke",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "respiratory failure",
+          "keyword": "respiratory failure",
+          "related_drugs": [
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "98a9a5cae3dd",
+      "title": "MERS-CoV is easily mistaken for seasonal influenza; be aware of the risk of severe complications.",
+      "published": "2026-12-30T03:47:59+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOEhRLWktb0NTNTdZSlhWMG9tdi1kOHphVFA4UmhvNmRNLXBMWUw3RGJ3cUF4cV9iWjlFcmozTjd1WmtZXzZlTGVmZDcxTV9iZzVnUzZYWGR3bmdkamxGQ0Fhc09mRDEyLTBwLWpNajB0bVpQem5hNnY3ZmRRd1loSElJZWs1WElWSG5pQUFFclFUZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "influenza",
+          "keyword": "influenza",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "ce94fa7ff285",
+      "title": "Newron Secures EUR 5.5 Million in Third Funding Tranche for Schizophrenia Drug - citybuzz -",
+      "published": "2026-12-30T02:15:48+00:00",
+      "sources": [
+        {
+          "name": "citybuzz -",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOS3QwNGlOQmRXWFhTdV9laHBJZ05ORXBwaHBlRC1pWlozdDJDUkFGbXNRWWY5QW9KN0hYMDdIM29Kd25ZTUdKNUIyeHRtWUNzd1RlQVZ4ZnRKZFlhTzZacVk0bVR3WnpVU0hVQm9ueVM0RDFDblp5a2VZZk5PN0NFbmZCLXhLZVhLZTZXR0U1Xy1GZVozbXNiekw2V3h4eU9CeTBXZFNOUGdyTjJrcEpmQkU0VQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "schizophrenia",
+          "related_drugs": [
+            {
+              "slug": "orphenadrine",
+              "name": "Orphenadrine",
+              "url": "/drugs/orphenadrine/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "selegiline",
+              "name": "Selegiline",
+              "url": "/drugs/selegiline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aae0a3f6d69a",
+      "title": "Renew Integrative Health Explains How Insulin Resistance Can Hide Behind Normal Blood Sugar",
+      "published": "2026-12-29T22:47:28+00:00",
+      "sources": [
+        {
+          "name": "PRLog",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPV2NURUN4WEZRYnZJbEJ6eGlOYXVPUnM2a3U5aUpsN0lQTHZWTFVBLWYzMkg2SExZT1o0eEJTM2VxVFA2Y3VuQVJYbldBSGpnRDBFM08ydUMzQ0ZpcG9RNkVwaHJzLUpzcFV0Nm1DekFzWFI4V1RjUzFfN25GMnlKcUZKUXFSSDVtdGptd3EtRmJMSWlhWGpzUWUtVnlrYl9MV2lSYWNMUlViY2xuWXdrbnZkOFRIbnBpNFNWdjZxWGQ3SkZXR1E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "blood sugar",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "b9e3778d087c",
+      "title": "Anosognosia and AI chatbots: a danger in schizophrenia",
+      "published": "2026-12-29T19:04:16+00:00",
+      "sources": [
+        {
+          "name": "KevinMD.com",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVHY5clhSdXRCRW5TNG1XTTJEcW9FQ0pNQWIwMkZhWEl5U2kwcTdKMklXUGREcHhBMjVybl8yUk9HNWtPRGlGVHRVRVp5U0pyMWxwbHVmdnNTUW5iUTBLTzZMYTBqVWdsVlFmNkVSNmx2Rm1KUC0yRThzNElzd0I1cW45QTFsel9YcGE0andGOA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "schizophrenia",
+          "related_drugs": [
+            {
+              "slug": "orphenadrine",
+              "name": "Orphenadrine",
+              "url": "/drugs/orphenadrine/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "selegiline",
+              "name": "Selegiline",
+              "url": "/drugs/selegiline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fa93a820a808",
+      "title": "Shannon Brown’s Father Speaks Out After Ex-Lakers Star’s Wife Makes Plea Over Schizophrenia",
+      "published": "2026-12-29T17:22:00+00:00",
+      "sources": [
+        {
+          "name": "EssentiallySports",
+          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNM2ZTVWFsdDVPSElsLUh0bkhmTmhFdVVtQmxNckdLdF9XNmUtLXpUZ0ljVGFnS0hwNWplSTcycjlpY3pMR1hIUFdjbUx3X1JRbUZ4UmpXbmZYUlQ0amFwYjVFVHhUUmZsZ1R6bksySE4yVVhpODZ0Zmh0a2xJamMzV09iYzhlQjFUWG04czdWdDN1ZlJtX3pnemNfT0FjdG9lbDRDYTNaZXM1RUJFT0J0TEVjTlBSWnVLbmdfSWZRLXJSSjdLVnBBN19tdE1tY1BwdzRJVUo2YUZ6d2xmYlJSbm1KMkFMbjJhaWx4U0VZSF9MYVRtczJn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "schizophrenia",
+          "related_drugs": [
+            {
+              "slug": "orphenadrine",
+              "name": "Orphenadrine",
+              "url": "/drugs/orphenadrine/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "selegiline",
+              "name": "Selegiline",
+              "url": "/drugs/selegiline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "52a49a030c13",
+      "title": "Welfare check for person with bipolar and schizophrenia, Toledo OH - NewsBreak: Local News & Alerts",
+      "published": "2026-12-29T15:40:14+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPS2h3Q2xZdm1GTWlyMGNjRWQ4ZEZUYkI2bDZuWW5tbHNqNGFNOHkzYm5fZW9uTWtocFpTNHlHWXBickhxY3N6MXNjTjQ4ZkhwNVlXcGR2WnNtMmJNUm5SNk1WZzV6ME1ud09aMWtUR3ZBSWszaWlCSVRkemtjNkxfWG5Ca3ZhZDhBUVV6MDRYYnowY1NKM0o3QzRMSENpcldjOExUbWFrYWdXcWdNeGsyamFLS21jd1dLdkhvVDI0a0RvVnFwc1Z3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "schizophrenia",
+          "related_drugs": [
+            {
+              "slug": "orphenadrine",
+              "name": "Orphenadrine",
+              "url": "/drugs/orphenadrine/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "selegiline",
+              "name": "Selegiline",
+              "url": "/drugs/selegiline/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "bipolar disorder",
+          "keyword": "bipolar",
+          "related_drugs": [
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "thioridazine",
+              "name": "Thioridazine",
+              "url": "/drugs/thioridazine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5e2d03ce5198",
+      "title": "Returning from Angola after four years, the young man contracted severe malaria, with parasite levels reaching nearly 100,000/mm³ of blood.",
+      "published": "2026-12-29T15:28:57+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNU243YXA5OUEtZVowR0piMlVjcGJMVS1zMWpBVDdHVmdwOTVRNmN1MFFTRERITjN3OFBLTFAyWnpPM0pTcEJHSjZWYk12SlZmUnl1T3VONnVlV29Lc2tYbEE2MU94RHlPbkpONlRZcDc4ZU4yMFlteXduczdldGRjZTE1QzJidThhY0F1ZG8zSHdaRnNFRzZFUEZBekxKa3VRMGxEenY3LWtqNzJSX1BvZm4xMURtakk1Z0lYb3BR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "malaria",
+          "keyword": "malaria",
+          "related_drugs": [
+            {
+              "slug": "clofazimine",
+              "name": "Clofazimine",
+              "url": "/drugs/clofazimine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ce2448227301",
+      "title": "Person with schizophrenia having mental episode at group home, Toledo OH - NewsBreak: Local News & Alerts",
+      "published": "2026-12-29T14:56:45+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPeWphQVhMVzJEMW9DNk5KY2lMZmFUZFNVNk5WQXUwLWlnbXhhVlNfV252WGs3MU5JcXcwTjJLdGpOX3BzNURQTXpIeG9xdDVOY0hxUGV5Rm5tcC1va1N6QlVmVEQtZ3FpWFBJU3B1X3Zod2J4YllvRGNsZXBUY1hQS0tza0RZTlY2MDBSaVQzOW1Eby11WmNMZXJTZ0VBaTNuSjBuSTdnd19mZFpMaEFxN0VaRGJNamw2bDBTZWFkbU93Z0pRNFhHclExVHBmbWs?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "schizophrenia",
+          "related_drugs": [
+            {
+              "slug": "orphenadrine",
+              "name": "Orphenadrine",
+              "url": "/drugs/orphenadrine/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "selegiline",
+              "name": "Selegiline",
+              "url": "/drugs/selegiline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "344fb744e669",
+      "title": "Schizophrenia Biomarker Project Testing Agent to Enhance Cognition - Psychiatry Online",
+      "published": "2026-12-29T12:31:15+00:00",
+      "sources": [
+        {
+          "name": "Psychiatry Online",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8yXzF2cU4zbldSLV92UnRtbi15ak5rdWk1bmEzTWJpTnI0QlVtR292MmtoZkpYbWVaRWNIUVMteDk0YU1XWnFiT3ZnOUN5dUlGTHdsNjZxaWlpT1VKVlRCVE54aEFFeEJ4Z0xSbjQzT2lZb3p6?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "schizophrenia",
+          "related_drugs": [
+            {
+              "slug": "orphenadrine",
+              "name": "Orphenadrine",
+              "url": "/drugs/orphenadrine/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "selegiline",
+              "name": "Selegiline",
+              "url": "/drugs/selegiline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "13ed33f1023f",
+      "title": "Cam Ward FAILED by Tennessee Titans TALENT ISSUE Despite Struggles & Robert Saleh SHELL SHOCK Hits",
+      "published": "2026-12-28T22:47:00+00:00",
+      "sources": [
+        {
+          "name": "13newsnow.com",
+          "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQaU5FOFFZMTVSQ3p0Z0o4SVhpMWd1dzlpX0hXNkwzbzRHb09UTlNVdDZUVUFPNVNaOXJJYkhmV09FMmNEYXptNnJ4MjJ6cjFJQTk5cjRpRURkdWhzOEEzdV9wc1BEbXM2QWRZckxHeGtxOG5hNkZKNkFYVnVva2d4ekVpdkdIZ2JlLVJ1QjI1V1pTcGtoTERmSmVMN0NqaEh6eGJ3NXZlUEVPUm1feUhRakJ5RWphUDZ4RzZNT09Jb1VPeHFPeWlfYWVtZVV0ZkxHQ21IMDdZbTJXTnFlcjhMTkN1cHBveGFBQkFhY0cxOG11TjJQdnkzVkU5bEpHd29kZndTYU9RWGNxZ2hrcEhhWjUzTVJ3V0JkUWVidlFSWGF6QU9KakF3NnkzclZvS1JjOUplZVF3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "post-traumatic stress disorder",
+          "keyword": "shell shock",
+          "related_drugs": [
+            {
+              "slug": "isocarboxazid",
+              "name": "Isocarboxazid",
+              "url": "/drugs/isocarboxazid/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cb83b36ce00d",
+      "title": "The bacteria on playground plants may hold clues to childhood allergies",
+      "published": "2026-12-28T22:40:00+00:00",
+      "sources": [
+        {
+          "name": "News-Medical",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUndmS0dVYmJSajBxLTBncEc4YkNYZXlvdGdSTUl3UXZRa0EyWlp1MVMzc3lzYkJKVkQ0aGwtT3RLOFk5WnotaFgzOGJucUo3dC1wclB5aUJmR2NUdUZwbXZzWElyRENTXzdyTm9KTDVMd2RraDF6OUVSSHZJOFNIZEhMSXFZcEk2X3NZQi1JQkFfaDRiRUloNjBiR3UxSVRUQ0pCUE1tcURlbC1Dc2hQZlYtS3NDdjAyVV9N?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "allergic rhinitis",
+          "keyword": "allergies",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "bd4cc88f2012",
+      "title": "Person experiencing severe allergic reaction in Vista, Vista CA - NewsBreak: Local News & Alerts",
+      "published": "2026-12-28T02:54:17+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYkR6ZTMtNVliMmJoa2tfejVzbnM2YzdoYzVDYnFzamZXNFJ2ZEVReVdBWDY3b1VuYlBDbGo3Uzg4bF93N05aWW9sOEtkTm15QmwwMi1oYUJHREdyMHcxQmJVZGdFdjhqa2lXMjVmb2hiXy12UFE1UVlJQmtzVmdCbERLXzQzel9PcGRfdktGUzc2LWRYUnlaNDhkMFB1WjZnLTBiN3hIRGxoT2hYdmpaR0JYT3dKMm1CalR3TnN0VkJzUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anaphylaxis",
+          "keyword": "severe allergic reaction",
+          "related_drugs": [
+            {
+              "slug": "cocaine",
+              "name": "Cocaine",
+              "url": "/drugs/cocaine/"
+            },
+            {
+              "slug": "ipratropium",
+              "name": "Ipratropium",
+              "url": "/drugs/ipratropium/"
+            },
+            {
+              "slug": "methocarbamol",
+              "name": "Methocarbamol",
+              "url": "/drugs/methocarbamol/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            },
+            {
+              "slug": "sulthiame",
+              "name": "Sulthiame",
+              "url": "/drugs/sulthiame/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "af429c95974d",
+      "title": "The free K-beauty way to stop hair loss - Vogue Australia",
+      "published": "2026-12-28T01:44:08+00:00",
+      "sources": [
+        {
+          "name": "Vogue Australia",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQmFPcHVzQ3BfNGIyZ09GTlhqWDlXNjBjNENJYWdkRmRQUGw5dzY1UF9uV09sWExEVmtZVVFrcEctbHMtVmF2Rl9TSFVNeXFqNXJLSWdEb2t3QkF2Z3piUU8xRi1mOHBkZ0Vrak1ZSjVQQldOSGROb0ZjYVE3bGRIbHRBX2tQN1RxOTBsUnRmWGg2ZjdWajN1NDg4enRfRlJCaHZNd3hDWnc3WWI0VEt6a2NjcHcwNVpnRDNn0gHAAUFVX3lxTE5IT05TZjNENlNSV0tMVXU0VHh4RUV3TjNmaFo5OHRMdnZjUVI1SXhCWjBRRFdGSmdDWjBwdVljX0FjNWhRdFdMdkVIN3dTM1FDY1NJbS1lYlhhenFVUFNTbTdLOEVrZEYydURVZUtJRzhrTXFmTE1kREoyNFlUY3owalI5T0k5RGRZdWFjdF9oQ2M0eGtkbUZxVS1YU29WTVo0NXc4QTI0THVoVkJvdnFwT2dKTTVzLVIxMXVnVDItaw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "hair loss",
+          "related_drugs": [
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "diazoxide",
+              "name": "Diazoxide",
+              "url": "/drugs/diazoxide/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "moxonidine",
+              "name": "Moxonidine",
+              "url": "/drugs/moxonidine/"
+            },
+            {
+              "slug": "naphazoline",
+              "name": "Naphazoline",
+              "url": "/drugs/naphazoline/"
+            },
+            {
+              "slug": "nicorandil",
+              "name": "Nicorandil",
+              "url": "/drugs/nicorandil/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            },
+            {
+              "slug": "tenoxicam",
+              "name": "Tenoxicam",
+              "url": "/drugs/tenoxicam/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fb22626bc166",
+      "title": "Tag Away Skin Tag Remover: Worth Buying? [FAXBXr5zqiM]",
+      "published": "2026-12-27T01:12:29+00:00",
+      "sources": [
+        {
+          "name": "NTNU",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUWx3UHN6WHN3ZmxXTWxsSFd2TVV5bmhhVEg3NlVMODQ2aGlzeVRxWVI1NzZDdzFlYzJJaGMtQU5wTDh2T0xUakowVk5wdWxKS2FDOTNDbEY0cFdpelcxQ3NRaXZvd1h2Q0dERnBFUUl6UWtoRW9KVExPR2hZRWV3T1Btang4VEo1Ul85LUg3azZJZ2V1cEZWa01SQVZ2UDNwX1E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fibroepithelial polyp",
+          "keyword": "skin tag",
+          "related_drugs": [
+            {
+              "slug": "budesonide",
+              "name": "Budesonide",
+              "url": "/drugs/budesonide/"
+            },
+            {
+              "slug": "flunisolide",
+              "name": "Flunisolide",
+              "url": "/drugs/flunisolide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b137651ee143",
+      "title": "Person experiencing severe allergic reaction at South Collier Blvd, Marco Island FL - NewsBreak: Local News & Alerts",
+      "published": "2026-12-26T18:41:05+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQTExQclVqT0pveUk3WlhtQVBvdk91Yzl4bkhkYVBJOGZvQ3REMDdGc0pIVmFWbUNGWjExc0Q4LXd6b0I2OGx1QUw4blRTWFFVSTR6cDNLMGtZNjFSa3JDWm9lWWtxQTZJOGJORHZybGNoeW5NelVuZzdUZE10b3hNbEV3NGZZQkJLSmtQR0dydUNLTk54NXZjRmdwWVZicWZNZ3NJaGJXMEJRM0pSMl8xZ0RwWTVQdVlJa28tb3FLN05rLU1WU0JOY041ZGlNQnoyZ3owd0dxclZ0LWtfVk5B?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anaphylaxis",
+          "keyword": "severe allergic reaction",
+          "related_drugs": [
+            {
+              "slug": "cocaine",
+              "name": "Cocaine",
+              "url": "/drugs/cocaine/"
+            },
+            {
+              "slug": "ipratropium",
+              "name": "Ipratropium",
+              "url": "/drugs/ipratropium/"
+            },
+            {
+              "slug": "methocarbamol",
+              "name": "Methocarbamol",
+              "url": "/drugs/methocarbamol/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            },
+            {
+              "slug": "sulthiame",
+              "name": "Sulthiame",
+              "url": "/drugs/sulthiame/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7dcbaf634919",
+      "title": "Seborrhoeic Dermatitis Linked to Higher Odds of Rosacea and Dry Eye",
+      "published": "2026-12-26T14:14:49+00:00",
+      "sources": [
+        {
+          "name": "EMJ",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQekMwOHVHaDktMUdNLUFXYXZJb1F4bzl2WjBiQk1MSHRsQU1RZTBFUGRSVTB3eENzRERIZGpRRHlETmp6SlhQdjZCLUtWbTNkdEdRc2RSdTJpcE9Xa19vUmthTTFDcUVUdXI4UzRWbV9nWlE3bDZ4X2RRS3VXNEY2aEl2RFVmNE14bVFVXzVRUm1ucDc3Slp2eWxPNnJyMVJPVm1wQkFOOURodEdrTzU3c3VB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eczema",
+          "keyword": "dermatitis",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "dry eye syndrome",
+          "keyword": "dry eye",
+          "related_drugs": [
+            {
+              "slug": "cysteine",
+              "name": "Cysteine",
+              "url": "/drugs/cysteine/"
+            },
+            {
+              "slug": "phenol",
+              "name": "Phenol",
+              "url": "/drugs/phenol/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "seborrheic dermatitis",
+          "keyword": "seborrhoeic dermatitis",
+          "related_drugs": [
+            {
+              "slug": "oxymetholone",
+              "name": "Oxymetholone",
+              "url": "/drugs/oxymetholone/"
+            },
+            {
+              "slug": "pimecrolimus",
+              "name": "Pimecrolimus",
+              "url": "/drugs/pimecrolimus/"
+            },
+            {
+              "slug": "rimexolone",
+              "name": "Rimexolone",
+              "url": "/drugs/rimexolone/"
+            },
+            {
+              "slug": "tacrolimus",
+              "name": "Tacrolimus",
+              "url": "/drugs/tacrolimus/"
+            },
+            {
+              "slug": "tazarotene",
+              "name": "Tazarotene",
+              "url": "/drugs/tazarotene/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "924ead2c8dda",
+      "title": "Bliss Skin Tag Remover Reviews: Honest Customer Feedback [mA7x3VcpgHf]",
+      "published": "2026-12-26T12:14:54+00:00",
+      "sources": [
+        {
+          "name": "NTNU",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQak9wRnM3VGFIR01pWklfVlVVbzNya2NhbDlLZHJYNHAzSndGQWNvbHFYam8zVE1YZjc1TTZ4enZVYjcxdG0zTXotenZfOUpTLTB6eTlZQ01wNHMtU1RHVmhmUG8xeTBXbnRZUklBSkVKQnBMOFdBWEdRZWszTmJoRTcwMkQtNHpyRHFjR2VSdGZVRktaOWVWZG5qTUlxMVBxRkE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fibroepithelial polyp",
+          "keyword": "skin tag",
+          "related_drugs": [
+            {
+              "slug": "budesonide",
+              "name": "Budesonide",
+              "url": "/drugs/budesonide/"
+            },
+            {
+              "slug": "flunisolide",
+              "name": "Flunisolide",
+              "url": "/drugs/flunisolide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2d39df52cd3c",
+      "title": "Continuous Local Antibiotic Perfusion for Mycobacterium abscessus Complex Patellar Osteomyelitis and Septic Arthritis: A Case Report",
+      "published": "2026-12-26T11:43:56+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxORTdSLTJsTHdwT3FOdDdSN0pCb3d1RlhKcV9QNWFDbTd6bFJ6N0RPejZ3dW5YUlllbldfZldWNGpNcFRjc1Y4bjlJQzFnUGVNdVlwTGtzVmQ4NmpvdHNMWDBNQ203bTQ3dkNlRm5vbmhOZFlsZjdKOHFqMnNXMEdERU9YNHVjcFN6V2xNUW00X1QyUmZtRjFwSUlGUHhJbk5qQ2ZwT0t1X1MxYXplZmhPNTdiSl9QMnNFVmlUOFEzUmFaM2tKU2dycnZYREFVRGF1dERBZHJLdzREZW1KaE5wMlpXNnh1VkRMNW02dzh6c0JRUHd1aEFmOUM1X2R2dTQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoarthritis",
+          "keyword": "arthritis",
+          "related_drugs": [
+            {
+              "slug": "azathioprine",
+              "name": "Azathioprine",
+              "url": "/drugs/azathioprine/"
+            },
+            {
+              "slug": "capreomycin",
+              "name": "Capreomycin",
+              "url": "/drugs/capreomycin/"
+            },
+            {
+              "slug": "cefpodoxime",
+              "name": "Cefpodoxime",
+              "url": "/drugs/cefpodoxime/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "daptomycin",
+              "name": "Daptomycin",
+              "url": "/drugs/daptomycin/"
+            },
+            {
+              "slug": "mesalazine",
+              "name": "Mesalazine",
+              "url": "/drugs/mesalazine/"
+            },
+            {
+              "slug": "nicorandil",
+              "name": "Nicorandil",
+              "url": "/drugs/nicorandil/"
+            },
+            {
+              "slug": "sulfasalazine",
+              "name": "Sulfasalazine",
+              "url": "/drugs/sulfasalazine/"
+            },
+            {
+              "slug": "tretinoin",
+              "name": "Tretinoin",
+              "url": "/drugs/tretinoin/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "bacterial arthritis",
+          "keyword": "septic arthritis",
+          "related_drugs": [
+            {
+              "slug": "ampicillin",
+              "name": "Ampicillin",
+              "url": "/drugs/ampicillin/"
+            },
+            {
+              "slug": "meropenem",
+              "name": "Meropenem",
+              "url": "/drugs/meropenem/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c78bada560e3",
+      "title": "Global Warming Raises Infection Risks, With Cryptosporidiosis, Legionellosis and Salmonellosis Most Affected",
+      "published": "2026-12-26T11:00:00+00:00",
+      "sources": [
+        {
+          "name": "헬스조선",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdWZmZWFtZmZMOWRoV2x5NThQMGlkSnVIcjFkM3o5TUhUbFBQR1FRdEk3WW1rc0JKRlpiSS0xNWY0QTNrWms4X0RrXzN4aTFFaXN4S1ZXSUtHSnZHQlVaQ2wtWFZYUU1lRTJjM3JBSm1zeVJaeGpacllnWEZHc0I3RjVrSnJHRm5EYnc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "salmonellosis",
+          "keyword": "salmonellosis",
+          "related_drugs": [
+            {
+              "slug": "amikacin",
+              "name": "Amikacin",
+              "url": "/drugs/amikacin/"
+            },
+            {
+              "slug": "vancomycin",
+              "name": "Vancomycin",
+              "url": "/drugs/vancomycin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5a2fc7737a17",
+      "title": "Innovation Unveiled: Skin Tag Remover Success Stories From Shark Tank [zNyKPpk2Gnl]",
+      "published": "2026-12-26T08:30:42+00:00",
+      "sources": [
+        {
+          "name": "NTNU",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNDhwdGRFek80QTN2S2tLaUlkblBvVGotTzByUG9jUTdBb01FaV9UbVhwd1Z1a3lPc05YYkJNLV95X1E2XzFGWjJsb0VDTlpMMWswTEdnOGRELUxZYkx5ZlpOcWhDS0U1UzZCYkp6bXdIbFU3Mjc1OG90NVdWejVtX09TR28yenVydU80SDEzX0VlWTdEN2IyaHBJUTNvb0hDUGc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fibroepithelial polyp",
+          "keyword": "skin tag",
+          "related_drugs": [
+            {
+              "slug": "budesonide",
+              "name": "Budesonide",
+              "url": "/drugs/budesonide/"
+            },
+            {
+              "slug": "flunisolide",
+              "name": "Flunisolide",
+              "url": "/drugs/flunisolide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "30649d36b463",
+      "title": "Drinking water infused with rattlepod leaves to treat hives, a young boy suffers from acute liver failure.",
+      "published": "2026-12-26T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNS1RKaFpmOG5IdUF6b3huRVMtbHRkaU9WQVBKRDEzUVpFaWttOWxsR2RZeHEwRjgwN2kxclhrQnA1akpMUVhiN2ZycHVXUjVyWC1FbjgwalEwX2xhMzBkQjEyREd5NWpZTURPMS1sNXFMcHZHYkdnLXp1a2ZmMmN4VHROQllMQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "allergic urticaria",
+          "keyword": "hives",
+          "related_drugs": [
+            {
+              "slug": "alfuzosin",
+              "name": "Alfuzosin",
+              "url": "/drugs/alfuzosin/"
+            },
+            {
+              "slug": "codeine",
+              "name": "Codeine",
+              "url": "/drugs/codeine/"
+            },
+            {
+              "slug": "cyclizine",
+              "name": "Cyclizine",
+              "url": "/drugs/cyclizine/"
+            },
+            {
+              "slug": "degarelix",
+              "name": "Degarelix",
+              "url": "/drugs/degarelix/"
+            },
+            {
+              "slug": "dihydrocodeine",
+              "name": "Dihydrocodeine",
+              "url": "/drugs/dihydrocodeine/"
+            },
+            {
+              "slug": "dimenhydrinate",
+              "name": "Dimenhydrinate",
+              "url": "/drugs/dimenhydrinate/"
+            },
+            {
+              "slug": "epinastine",
+              "name": "Epinastine",
+              "url": "/drugs/epinastine/"
+            },
+            {
+              "slug": "granisetron",
+              "name": "Granisetron",
+              "url": "/drugs/granisetron/"
+            },
+            {
+              "slug": "hydromorphone",
+              "name": "Hydromorphone",
+              "url": "/drugs/hydromorphone/"
+            },
+            {
+              "slug": "meclizine",
+              "name": "Meclizine",
+              "url": "/drugs/meclizine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e8b2c933e297",
+      "title": "Phenytoin Induced Stevens Johnson Syndrome Causes Severe, Painful Blistering - Top Class Actions",
+      "published": "2026-12-26T01:17:06+00:00",
+      "sources": [
+        {
+          "name": "Top Class Actions",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPLVo0QmZOVzl5NUpzYXhOWkJ0c0xIQ1NFVWExaG5xZ183eUd2WUw1cUtfTnp5MktDUTBRcWdkemlXU0NKZl9lcndpRlZnOEhobkFkT0RzRjFYN19oTDNaNU8zbTRxQkctTzFQWUNXNHNWWEdSSFM2N1hLYmN2Y0JSZVNJTnhYMjE3V2twSkNnSEpiOXpZNnFORXdnVTlzdmZMclBsSkQyODVsWlJLYjRoa19NV2xwMWhNLVVxME5YNFJ5ODc5dFpEZTdYd1l3OVIzNGRr?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "phenytoin",
+          "name": "Phenytoin",
+          "slug": "phenytoin",
+          "url": "/drugs/phenytoin/"
+        }
+      ]
+    },
+    {
+      "id": "97b9e5d6a3ca",
+      "title": "Man suffers severe allergic reaction after eating eggs, Delaware OH - NewsBreak: Local News & Alerts",
+      "published": "2026-12-25T19:42:32+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObU0zOHR2djMyMEZYd1VUUENzM2ZKTmM5cmtXTXF5MnFyRmtYMDBOZ3JGVDRlSFRHM3NaWFpWT0xRallNTTRqQUVFeGdXalZjU19XRHVLdFRWWEFBSmNRZ2RsLXNhNHZyRHhGWVFWaHRycUZRWWZyNkNvakswY01FTVBxLUVJd0ptZ1ZKeXEzelVqUkpGX3BOZDZlazB4dHhpR0RIRUhGOHRUS1Q4eFZrM2hWaVNMVkxYZndRTlcyaHRnVEhlYVYwOQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anaphylaxis",
+          "keyword": "severe allergic reaction",
+          "related_drugs": [
+            {
+              "slug": "cocaine",
+              "name": "Cocaine",
+              "url": "/drugs/cocaine/"
+            },
+            {
+              "slug": "ipratropium",
+              "name": "Ipratropium",
+              "url": "/drugs/ipratropium/"
+            },
+            {
+              "slug": "methocarbamol",
+              "name": "Methocarbamol",
+              "url": "/drugs/methocarbamol/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            },
+            {
+              "slug": "sulthiame",
+              "name": "Sulthiame",
+              "url": "/drugs/sulthiame/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7258d4ee32d3",
+      "title": "Best Skin Tag Remover 2026: Top Picks And Reviews [T4Z5uYN2XPn]",
+      "published": "2026-12-25T18:49:21+00:00",
+      "sources": [
+        {
+          "name": "NTNU",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOR3NPaXFmam5udndZdGJ6T0p0UkJtNHozQ3E3OEoxTUJpQXQ2MmxoMHV2Q0Vva3puS1dvZWYzWWFmdFFaU2RTc05XU290aDk0ckdNN2ZsTTZ6c25DZ2pOaFFqbWJraHZOOGNIOFpXTUlLSGhTQWVyTklSaTUyOHNsd0lueDZHLUhGU0h5aVRvMzJrMnN4aHdmaFhNVkJpTUY4eVE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fibroepithelial polyp",
+          "keyword": "skin tag",
+          "related_drugs": [
+            {
+              "slug": "budesonide",
+              "name": "Budesonide",
+              "url": "/drugs/budesonide/"
+            },
+            {
+              "slug": "flunisolide",
+              "name": "Flunisolide",
+              "url": "/drugs/flunisolide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cd2f2fd56571",
+      "title": "Treating combat fatigue (shell shock) during World War I",
+      "published": "2026-12-25T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Britannica",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQV1piTFJfcjNpRXljN2JSc0ZxLWNpNS1pUjhTZUVadE5UMWt3ZV9LUnJoN3NxeVU5eElmNDFPQWRzNEpmMXlTSy1oMGRadW5XUTdqQjRKMXdMZFNNRGxCVGhya3lQeUZzeXpJRGNkcDhOMnBWalJmVklxc2NRWmx1LUpuWWk2S3MtbDhoVzlUUkV5Ql82Zm4xeWtzZW1mUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "post-traumatic stress disorder",
+          "keyword": "shell shock",
+          "related_drugs": [
+            {
+              "slug": "isocarboxazid",
+              "name": "Isocarboxazid",
+              "url": "/drugs/isocarboxazid/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "53e4ef4dd78a",
+      "title": "Sebastian suffers a severe allergic reaction. Marianne vows to finalize the divorce. - NewsBreak: Local News & Alerts",
+      "published": "2026-12-24T20:14:26+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPUk4xMm1rdWNlQW4wQTFuZzY3RW9xRjNRUkRuQ3AtRjlJQnJ6Z0RBZVpzdmNqNW1kOGk2VnprVnRZT0pWQWp0WF9vSmNKSVVHcUpIWjN1bVRORjhiZG5VeHoxcHF6R2dnWWN5RzYwSHJ3RmdiNzBnLWVvSlV3SGJQd08zVmFTLVVVVDRTbm5ZWDJ5d3IyXzQ1MGJRbWlGd0xmNkYtaXZ4UnNuZ183YUhYQVZfU2RDTTM4Q1BrN2tDSkNSQ3M2LWxaMDh0cW45YXM4dTJRbkFTcEtXWkVIcFBNdDF6TC1maV9EdXg5Ng?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anaphylaxis",
+          "keyword": "severe allergic reaction",
+          "related_drugs": [
+            {
+              "slug": "cocaine",
+              "name": "Cocaine",
+              "url": "/drugs/cocaine/"
+            },
+            {
+              "slug": "ipratropium",
+              "name": "Ipratropium",
+              "url": "/drugs/ipratropium/"
+            },
+            {
+              "slug": "methocarbamol",
+              "name": "Methocarbamol",
+              "url": "/drugs/methocarbamol/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            },
+            {
+              "slug": "sulthiame",
+              "name": "Sulthiame",
+              "url": "/drugs/sulthiame/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "30165ee39dd1",
+      "title": "Daddy sleeplessness - NewsBreak: Local News & Alerts",
+      "published": "2026-12-24T19:42:39+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNOGhraWRtdGlVRl9GbkJEWEFEQzlHdTFfNVJlT19TRWloOUlqdDgydmlRWE1NN0dKTHdJaVd5N3dSNHlmQlFSUHJXM19rdncwNkZ4eTU3czZ4bmxkblZnY3NSa3NPb2dNb3dRSExyS1pzeDBaeGp3eTQ5aWRIU0FTUzktaUlZeGhEekRv?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sleep disorder, initiating and maintaining sleep",
+          "keyword": "sleeplessness",
+          "related_drugs": [
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "071ef29bb460",
+      "title": "Top 5 pediatric atopic dermatitis videos of 2026: Diagnosis, topicals, and escalation - Contemporary Pediatrics",
+      "published": "2026-12-24T15:38:47+00:00",
+      "sources": [
+        {
+          "name": "Contemporary Pediatrics",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOEwzNHFJcndjTjVIdEhrTUR3S0o4MjYxWHNENzR2MDlCUVNLV3YtZGxQZFhNU1BvbWgzVWlkM0xqbVotX3Bsd2JYVk50djUtU1Y1M29GNGFleFptVUdzZnlfNEJxNGtOOVlxU25na1dldXZPUEVJNjVESVdyZ3NVWEs4MHc0eXAzQ3ByYkltUDlYRVl4RU40?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eczema",
+          "keyword": "atopic dermatitis",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "dermatitis",
+          "keyword": "dermatitis",
+          "related_drugs": [
+            {
+              "slug": "hyaluronidase",
+              "name": "Hyaluronidase",
+              "url": "/drugs/hyaluronidase/"
+            },
+            {
+              "slug": "l-glutamine",
+              "name": "L-Glutamine",
+              "url": "/drugs/l-glutamine/"
+            },
+            {
+              "slug": "omalizumab",
+              "name": "Omalizumab",
+              "url": "/drugs/omalizumab/"
+            },
+            {
+              "slug": "rimexolone",
+              "name": "Rimexolone",
+              "url": "/drugs/rimexolone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6af6d54b7837",
+      "title": "What is primary sclerosing cholangitis, the liver disease Russell Hoult had?",
+      "published": "2026-12-24T00:10:00+00:00",
+      "sources": [
+        {
+          "name": "Nacionale",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNYzJvZE01NUtTeG5laFkxeTRKLS1ZT0lKU0FpRnZQV3ZteEY2dzVKUTNCUUF5cXZ2Q0ZDbXdUM3ZWbnZuSUsyXzN1ODBsOWxNcUg1S3ZJenVTXzk0OTdIb2pTbFNScjc1R1dST1NRMTVxQmtCMnNaMXdRU2FMNnJKLTdEbmw2Yi1ZWXNZVUdGUHZlZDNyWHBhQk9PWGNMX3JOeU9Ld2ZxWQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sclerosing cholangitis",
+          "keyword": "sclerosing cholangitis",
+          "related_drugs": [
+            {
+              "slug": "capreomycin",
+              "name": "Capreomycin",
+              "url": "/drugs/capreomycin/"
+            },
+            {
+              "slug": "gemfibrozil",
+              "name": "Gemfibrozil",
+              "url": "/drugs/gemfibrozil/"
+            },
+            {
+              "slug": "levocarnitine",
+              "name": "Levocarnitine",
+              "url": "/drugs/levocarnitine/"
+            },
+            {
+              "slug": "nitrofurantoin",
+              "name": "Nitrofurantoin",
+              "url": "/drugs/nitrofurantoin/"
+            },
+            {
+              "slug": "phenylalanine",
+              "name": "Phenylalanine",
+              "url": "/drugs/phenylalanine/"
+            },
+            {
+              "slug": "phenylbutazone",
+              "name": "Phenylbutazone",
+              "url": "/drugs/phenylbutazone/"
+            },
+            {
+              "slug": "piperacillin",
+              "name": "Piperacillin",
+              "url": "/drugs/piperacillin/"
+            },
+            {
+              "slug": "rifabutin",
+              "name": "Rifabutin",
+              "url": "/drugs/rifabutin/"
+            },
+            {
+              "slug": "selenium",
+              "name": "Selenium",
+              "url": "/drugs/selenium/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0eced90683f9",
+      "title": "In World War I, the phrase “shell shock” described what we now call post traumatic stress disorder (PTSD)—a mix of psychological and physical effects #OddlySatisfying #ThePawfectMoment - NewsBreak: Local News & Alerts",
+      "published": "2026-12-23T21:48:40+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxQOGRZVEx1SnVvT0J2dTVkRnpyY1JjWXYtTGE1bzNIenhhN0lQQjd6NUMwNkxtc2JEN3ZFbVgxWWdTVzNRNWctU3ZzeXQyZzlFX1J6S29PMDY1SG5YVnZncW9mXzRyV0pzcVdfaHNxbFJhTkE1TDVBeHdCOFBFSk52Y0JXSzcxR0xwcDdyOTJtWG4yOHFnTF9sLVE2dlRWdzFmOWdZYUFjYnlnNjNwVm1SeDZBUDYtRzhJZmNyekYtTC12U1hER2NfbG5rMlgyN1pqS1NPQ2hqbkZuV2xIcy1NRzBTRlJ3aUlkZnA2bzhIVTE5dzNGMVFfRGVha01iX2dBUWhXSlEtY2RVZms1ZVRqVC1sNzdydWxHZmdjZXVrTUt3Z2tqMXJnNnREYU9RYXpIMFVRVEdmNnZLVkY0THIxZzhRbjhzbVhfdTI2djFfX2UydXlwZlhtSmJjbw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "post-traumatic stress disorder",
+          "keyword": "PTSD",
+          "related_drugs": [
+            {
+              "slug": "isocarboxazid",
+              "name": "Isocarboxazid",
+              "url": "/drugs/isocarboxazid/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5d3dc0da13bb",
+      "title": "Annie has a severe allergic reaction. Chloe realizes she shares Arthur's rare allergy. - NewsBreak: Local News & Alerts",
+      "published": "2026-12-23T18:53:58+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQS3lpZENvMmVROGpQUW96SnJKcDBjZnZOd01ORGxPY1lSZFZuZzVoXzhDbGh0Q21XN0pvUWNrOEtITkxOaGVkQ3Nfb3ZRVnNiWkZfaWpFOHpEeFlBcHduYzBVbjhLUmNqYXFVWXd2MEhwOTZlZUhOOWZ4UWVFaFp2R0dpeXZGZlNuUUg3X1hLNUh2c1U3TGsyS2hfUHFybEZpYmNkbUhILVNqWnRDZHZkS04xVHZKQ1MtWkQzTEVKOTctazV6UTJoTHhyZGcxUzV2UnNkTlRWWFItSTkzaXJKdkxjNWM3eEFZOEVVV3JnaU9vREVBZC1vNHROaWRiajJvaUhB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anaphylaxis",
+          "keyword": "severe allergic reaction",
+          "related_drugs": [
+            {
+              "slug": "cocaine",
+              "name": "Cocaine",
+              "url": "/drugs/cocaine/"
+            },
+            {
+              "slug": "ipratropium",
+              "name": "Ipratropium",
+              "url": "/drugs/ipratropium/"
+            },
+            {
+              "slug": "methocarbamol",
+              "name": "Methocarbamol",
+              "url": "/drugs/methocarbamol/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            },
+            {
+              "slug": "sulthiame",
+              "name": "Sulthiame",
+              "url": "/drugs/sulthiame/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "74c1a5fa8997",
+      "title": "Tobacco smoke residue can penetrate children’s skin and increase asthma risk",
+      "published": "2026-12-23T14:11:21+00:00",
+      "sources": [
+        {
+          "name": "سانا",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5jcXVNYVE3YjUzZlNWd1J6Qldud3otRGRVUkg4RV9rNDJxSmRmQmRLdXhwVFlsNElLc0xHSkhWNzhObmdwNnNxVW5tNnc1MHdYaWkw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "asthma",
+          "keyword": "asthma",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "af0d356db2fa",
+      "title": "Alcohol and tobacco addiction taking hold among schoolchildren",
+      "published": "2026-12-23T12:54:24+00:00",
+      "sources": [
+        {
+          "name": "myRepublica",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQb3VBSnVSaXRTdGdLcHZYZnlkUFRmbmNkYWQtNFdzeHNtdC0yWEVoaVlOYm8wTldQam82bHJwLUhfc1UzZE9FT1RnbmExcHlLbVIxeU1rYThqS0NmMVZTOGE1c0hnRVdMRENSYzBNeGozRWlUT0RnM1NUWE5VRGxTNU1LVWJoUXlkRHM4YWEzT1F0azljU2RmLVFNRUlkeWFnRnZ0Z2hlQTN1Xzl4TWJtMHM5S0o1bU5U?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "nicotine dependence",
+          "keyword": "tobacco addiction",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "e06a2e89a2f0",
       "title": "Hannah Neeleman’s Ballerina Farm voluntarily recalls 2 products over potential botulism risk",
@@ -281,68 +1627,6 @@
               "slug": "dronedarone",
               "name": "Dronedarone",
               "url": "/drugs/dronedarone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "52a49a030c13",
-      "title": "Welfare check for person with bipolar and schizophrenia, Toledo OH - NewsBreak: Local News & Alerts",
-      "published": "2026-12-29T15:40:14+00:00",
-      "sources": [
-        {
-          "name": "NewsBreak: Local News & Alerts",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPS2h3Q2xZdm1GTWlyMGNjRWQ4ZEZUYkI2bDZuWW5tbHNqNGFNOHkzYm5fZW9uTWtocFpTNHlHWXBickhxY3N6MXNjTjQ4ZkhwNVlXcGR2WnNtMmJNUm5SNk1WZzV6ME1ud09aMWtUR3ZBSWszaWlCSVRkemtjNkxfWG5Ca3ZhZDhBUVV6MDRYYnowY1NKM0o3QzRMSENpcldjOExUbWFrYWdXcWdNeGsyamFLS21jd1dLdkhvVDI0a0RvVnFwc1Z3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "schizophrenia",
-          "keyword": "schizophrenia",
-          "related_drugs": [
-            {
-              "slug": "orphenadrine",
-              "name": "Orphenadrine",
-              "url": "/drugs/orphenadrine/"
-            },
-            {
-              "slug": "pramipexole",
-              "name": "Pramipexole",
-              "url": "/drugs/pramipexole/"
-            },
-            {
-              "slug": "ropinirole",
-              "name": "Ropinirole",
-              "url": "/drugs/ropinirole/"
-            },
-            {
-              "slug": "rotigotine",
-              "name": "Rotigotine",
-              "url": "/drugs/rotigotine/"
-            },
-            {
-              "slug": "selegiline",
-              "name": "Selegiline",
-              "url": "/drugs/selegiline/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "bipolar disorder",
-          "keyword": "bipolar",
-          "related_drugs": [
-            {
-              "slug": "clozapine",
-              "name": "Clozapine",
-              "url": "/drugs/clozapine/"
-            },
-            {
-              "slug": "thioridazine",
-              "name": "Thioridazine",
-              "url": "/drugs/thioridazine/"
             }
           ]
         }
@@ -3940,36 +5224,6 @@
       ]
     },
     {
-      "id": "fb22626bc166",
-      "title": "Tag Away Skin Tag Remover: Worth Buying? [FAXBXr5zqiM]",
-      "published": "2026-12-27T01:12:29+00:00",
-      "sources": [
-        {
-          "name": "NTNU",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUWx3UHN6WHN3ZmxXTWxsSFd2TVV5bmhhVEg3NlVMODQ2aGlzeVRxWVI1NzZDdzFlYzJJaGMtQU5wTDh2T0xUakowVk5wdWxKS2FDOTNDbEY0cFdpelcxQ3NRaXZvd1h2Q0dERnBFUUl6UWtoRW9KVExPR2hZRWV3T1Btang4VEo1Ul85LUg3azZJZ2V1cEZWa01SQVZ2UDNwX1E?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "fibroepithelial polyp",
-          "keyword": "skin tag",
-          "related_drugs": [
-            {
-              "slug": "budesonide",
-              "name": "Budesonide",
-              "url": "/drugs/budesonide/"
-            },
-            {
-              "slug": "flunisolide",
-              "name": "Flunisolide",
-              "url": "/drugs/flunisolide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "5a9e5621d249",
       "title": "FDA Rejects Ivonescimab Application for EGFR-Mutant Non-Small Cell Lung Cancer",
       "published": "2026-12-26T17:28:32+00:00",
@@ -3994,36 +5248,6 @@
               "slug": "mercaptopurine",
               "name": "Mercaptopurine",
               "url": "/drugs/mercaptopurine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "924ead2c8dda",
-      "title": "Bliss Skin Tag Remover Reviews: Honest Customer Feedback [mA7x3VcpgHf]",
-      "published": "2026-12-26T12:14:54+00:00",
-      "sources": [
-        {
-          "name": "NTNU",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQak9wRnM3VGFIR01pWklfVlVVbzNya2NhbDlLZHJYNHAzSndGQWNvbHFYam8zVE1YZjc1TTZ4enZVYjcxdG0zTXotenZfOUpTLTB6eTlZQ01wNHMtU1RHVmhmUG8xeTBXbnRZUklBSkVKQnBMOFdBWEdRZWszTmJoRTcwMkQtNHpyRHFjR2VSdGZVRktaOWVWZG5qTUlxMVBxRkE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "fibroepithelial polyp",
-          "keyword": "skin tag",
-          "related_drugs": [
-            {
-              "slug": "budesonide",
-              "name": "Budesonide",
-              "url": "/drugs/budesonide/"
-            },
-            {
-              "slug": "flunisolide",
-              "name": "Flunisolide",
-              "url": "/drugs/flunisolide/"
             }
           ]
         }
@@ -4120,36 +5344,6 @@
       ]
     },
     {
-      "id": "7258d4ee32d3",
-      "title": "Best Skin Tag Remover 2026: Top Picks And Reviews [T4Z5uYN2XPn]",
-      "published": "2026-12-25T18:49:21+00:00",
-      "sources": [
-        {
-          "name": "NTNU",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOR3NPaXFmam5udndZdGJ6T0p0UkJtNHozQ3E3OEoxTUJpQXQ2MmxoMHV2Q0Vva3puS1dvZWYzWWFmdFFaU2RTc05XU290aDk0ckdNN2ZsTTZ6c25DZ2pOaFFqbWJraHZOOGNIOFpXTUlLSGhTQWVyTklSaTUyOHNsd0lueDZHLUhGU0h5aVRvMzJrMnN4aHdmaFhNVkJpTUY4eVE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "fibroepithelial polyp",
-          "keyword": "skin tag",
-          "related_drugs": [
-            {
-              "slug": "budesonide",
-              "name": "Budesonide",
-              "url": "/drugs/budesonide/"
-            },
-            {
-              "slug": "flunisolide",
-              "name": "Flunisolide",
-              "url": "/drugs/flunisolide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "2f74c575eb11",
       "title": "Ethan Klein Denies Cocaine Use On Livestream; Says Sniffing Is A Tourette’s Tic",
       "published": "2026-12-25T18:08:52+00:00",
@@ -4185,31 +5379,6 @@
           "name": "hypertension",
           "keyword": "high blood pressure",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "30165ee39dd1",
-      "title": "Daddy sleeplessness - NewsBreak: Local News & Alerts",
-      "published": "2026-12-24T19:42:39+00:00",
-      "sources": [
-        {
-          "name": "NewsBreak: Local News & Alerts",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNOGhraWRtdGlVRl9GbkJEWEFEQzlHdTFfNVJlT19TRWloOUlqdDgydmlRWE1NN0dKTHdJaVd5N3dSNHlmQlFSUHJXM19rdncwNkZ4eTU3czZ4bmxkblZnY3NSa3NPb2dNb3dRSExyS1pzeDBaeGp3eTQ5aWRIU0FTUzktaUlZeGhEekRv?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "sleep disorder, initiating and maintaining sleep",
-          "keyword": "sleeplessness",
-          "related_drugs": [
-            {
-              "slug": "diazepam",
-              "name": "Diazepam",
-              "url": "/drugs/diazepam/"
-            }
-          ]
         }
       ]
     },
@@ -4388,35 +5557,6 @@
               "slug": "terazosin",
               "name": "Terazosin",
               "url": "/drugs/terazosin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "af0d356db2fa",
-      "title": "Alcohol and tobacco addiction taking hold among schoolchildren",
-      "published": "2026-12-23T12:54:24+00:00",
-      "sources": [
-        {
-          "name": "myRepublica",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQb3VBSnVSaXRTdGdLcHZYZnlkUFRmbmNkYWQtNFdzeHNtdC0yWEVoaVlOYm8wTldQam82bHJwLUhfc1UzZE9FT1RnbmExcHlLbVIxeU1rYThqS0NmMVZTOGE1c0hnRVdMRENSYzBNeGozRWlUT0RnM1NUWE5VRGxTNU1LVWJoUXlkRHM4YWEzT1F0azljU2RmLVFNRUlkeWFnRnZ0Z2hlQTN1Xzl4TWJtMHM5S0o1bU5U?oc=5"
-        },
-        {
-          "name": "Hamro Patro",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbTl1QmctZk5DV080VmhBenhNMklXLVRSUzFCV3Bzb1ZWVUJ2Vi01YnVqcVNfYnFGaTM4dHlzYS1RNWFYU1RDU2JxMFUyQXBkcXh6Y1FzbkMxSFhkMjVmdXJzdk9qQUJaZGJXbXJFZ0VFNW1lSTZ3aUNXQ3hNSUxMS1NESEY3cWtVdTVIZUcwYzFIbTUzOFA2cnpzSG15UTFzVXpTU2Q0RTdDMHhzaE5TRmxZd2w5WW9DM0x4UHZSTEZIZw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "nicotine dependence",
-          "keyword": "tobacco addiction",
-          "related_drugs": [
-            {
-              "slug": "baclofen",
-              "name": "Baclofen",
-              "url": "/drugs/baclofen/"
             }
           ]
         }
@@ -9567,31 +10707,6 @@
         {
           "name": "Entertainment Weekly",
           "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9qSk5oQmxIT09kMk1PeG1kYzBaNEs0WlhkQmQ2TlJocnEyOVZ2TXBISkJkUDZkVnRDRlRfZnRzQWNWOFotcnlvS01jc1RKOVRpZV9QZ1VxT0FZWW52X09pZlBCbmJxSHpiZWxYR1JucjJxY1Jha1E?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "post-traumatic stress disorder",
-          "keyword": "PTSD",
-          "related_drugs": [
-            {
-              "slug": "isocarboxazid",
-              "name": "Isocarboxazid",
-              "url": "/drugs/isocarboxazid/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "0eced90683f9",
-      "title": "In World War I, the phrase “shell shock” described what we now call post traumatic stress disorder (PTSD)—a mix of psychological and physical effects #OddlySatisfying #ThePawfectMoment - NewsBreak: Local News & Alerts",
-      "published": "2026-12-23T21:48:40+00:00",
-      "sources": [
-        {
-          "name": "NewsBreak: Local News & Alerts",
-          "link": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxQOGRZVEx1SnVvT0J2dTVkRnpyY1JjWXYtTGE1bzNIenhhN0lQQjd6NUMwNkxtc2JEN3ZFbVgxWWdTVzNRNWctU3ZzeXQyZzlFX1J6S29PMDY1SG5YVnZncW9mXzRyV0pzcVdfaHNxbFJhTkE1TDVBeHdCOFBFSk52Y0JXSzcxR0xwcDdyOTJtWG4yOHFnTF9sLVE2dlRWdzFmOWdZYUFjYnlnNjNwVm1SeDZBUDYtRzhJZmNyekYtTC12U1hER2NfbG5rMlgyN1pqS1NPQ2hqbkZuV2xIcy1NRzBTRlJ3aUlkZnA2bzhIVTE5dzNGMVFfRGVha01iX2dBUWhXSlEtY2RVZms1ZVRqVC1sNzdydWxHZmdjZXVrTUt3Z2tqMXJnNnREYU9RYXpIMFVRVEdmNnZLVkY0THIxZzhRbjhzbVhfdTI2djFfX2UydXlwZlhtSmJjbw?oc=5"
         }
       ],
       "keywords": [
@@ -19237,31 +20352,6 @@
               "slug": "sulthiame",
               "name": "Sulthiame",
               "url": "/drugs/sulthiame/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "cd2f2fd56571",
-      "title": "Treating combat fatigue (shell shock) during World War I",
-      "published": "2026-12-21T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "Britannica",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQV1piTFJfcjNpRXljN2JSc0ZxLWNpNS1pUjhTZUVadE5UMWt3ZV9LUnJoN3NxeVU5eElmNDFPQWRzNEpmMXlTSy1oMGRadW5XUTdqQjRKMXdMZFNNRGxCVGhya3lQeUZzeXpJRGNkcDhOMnBWalJmVklxc2NRWmx1LUpuWWk2S3MtbDhoVzlUUkV5Ql82Zm4xeWtzZW1mUQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "post-traumatic stress disorder",
-          "keyword": "shell shock",
-          "related_drugs": [
-            {
-              "slug": "isocarboxazid",
-              "name": "Isocarboxazid",
-              "url": "/drugs/isocarboxazid/"
             }
           ]
         }
@@ -70223,25 +71313,6 @@
       ]
     },
     {
-      "id": "f23e00fa6d9c",
-      "title": "Korea expands insurance support for rare diseases and severe diabetes",
-      "published": "2026-11-30T03:00:00+00:00",
-      "sources": [
-        {
-          "name": "Chosunbiz",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNM3JKUDlGbjZmTUNwZVRVSTNtV1FacDZDY1c5T01Cd29UMjRnN0lLMzBubDdqekRVSDJGYzVtQ0FCSlRDc0k2YjN5SjRNbmpWYmN2ZUdOX0JGT0pPV09lVkxvMHRlQXF6TUI3MFVuanpNY1BQdFlZMWsyOEZBRURxZ9IBlAFBVV95cUxQN0pkMURodVk0a01oOXRNWVRtWVAzX0pRMkc5NDVFaHdqMC1vLW9qS0VsbjRDbXAxaVU1enMtWkRkSlRTYk1KUkJ5Q1hYcWpXRmFDWmc1QzRrZjJwb0NnU3NFejlIaDVIOGthU04xZTB4eGFnd2hJcEJuSlRUMzlPUFoxXzVReGZWcHVrMzZnaVMycndl?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "diabetes",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
       "id": "a4c8b3c1fa0c",
       "title": "Elon Musk’s father Errol hospitalized in Rome after suspected mini-stroke",
       "published": "2026-12-05T14:43:33+00:00",
@@ -72873,50 +73944,6 @@
           "name": "Amlodipine",
           "slug": "amlodipine",
           "url": "/drugs/amlodipine/"
-        }
-      ]
-    },
-    {
-      "id": "0eb2b92c3c0e",
-      "title": "Scientists discover why colds can trigger severe asthma attacks - Kursiv Media",
-      "published": "2026-11-30T06:38:49+00:00",
-      "sources": [
-        {
-          "name": "Kursiv Media",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcDBzS0lNcE9sV2xfTGlBT2ViWUxSTk1mZXV3SWZoaDBfUElzMzVHTHFTc1Y4VEN5YmdDbWU3enV0d2xlRHRBTEVtYmRrczBRSno0LWFsOTRKOFc5ZzFYVXJzcWtxMUFSenhMQmhRMnItWGdfZHpJMkFlb0U1WHRna0hYWHhjUFpuc25hQTVsdkR1ZWFuUktLQTRWQVdyUjFROEQzVl9Yam1hc3lYZ29ZMjBB?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "asthma",
-          "keyword": "asthma",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "e637ef1d2ab4",
-      "title": "Weekly Recap: Turner syndrome Sogroya approval and 44.8m-share buyback",
-      "published": "2026-11-30T05:00:00+00:00",
-      "sources": [
-        {
-          "name": "TradingView",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPTnF2WE5KUk9qNDFINWR1R2xIeU5fTlpfVE05YV8zZm9zdm16YlpFZllxNEROM3NRU0E0NU9jN2pCZFZWMnlva3dRTFc3NXowaXdOUUhESHBRWlF4aVE4TDdfVjhabTFTUGtNYkprRDl4TDhLRHNJWHZlcEY2dUU3b0dudnp6VDJiX2lBOWtON0JSRDE5WF9hY1VEMkZ2MmJ2VXpZV2xOeDBPaWZkRFgtcUx6cmxYVFZHbzFSVFhpMnFVOEJWN3MtOGdpUQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "monosomy x",
-          "keyword": "Turner syndrome",
-          "related_drugs": [
-            {
-              "slug": "mecasermin",
-              "name": "Mecasermin",
-              "url": "/drugs/mecasermin/"
-            }
-          ]
         }
       ]
     },
@@ -78322,31 +79349,6 @@
               "slug": "tretinoin",
               "name": "Tretinoin",
               "url": "/drugs/tretinoin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "e2feb8c31682",
-      "title": "‘Make your wishes known,’ says daughter of two-time stroke survivor ahead of £20,000 fundraiser",
-      "published": "2026-11-30T05:00:00+00:00",
-      "sources": [
-        {
-          "name": "LincsOnline",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPanhQYlQtbTlvZDRJLWFwX1RSQ0lnZXJPNlByWGVGejFfU21pMTVkRkZtbk5JUWRqZVBtOUUtbVBuUmIzSkVmMVhvdUo4NXUzTHh1WlJxTWMyLVFnb185T2dvdFNBclNLYWxxSi04b1F1WlU2aVdudkxOVi14Z3FZM3djYzdhZXJNR0VxeGlJUFhsazA2LVQ2U1pjVmNJMFktc09CM1ZpMXM?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "stroke",
-          "keyword": "stroke",
-          "related_drugs": [
-            {
-              "slug": "dronedarone",
-              "name": "Dronedarone",
-              "url": "/drugs/dronedarone/"
             }
           ]
         }

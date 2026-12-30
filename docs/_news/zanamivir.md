@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Zanamivir. 2 predicted indications."
 permalink: /news/zanamivir/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # Zanamivir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Zanamivir?">
-<strong>Zanamivir</strong> currently has <strong>7 news articles</strong>, with 2 predicted indications.
+<strong>Zanamivir</strong> currently has <strong>8 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ This page combines the AI-predicted indications for Zanamivir with the latest he
 <p><a href="{{ '/drugs/zanamivir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (8)
+
+### [MERS-CoV is easily mistaken for seasonal influenza; be aware of the risk of severe complications.](https://news.google.com/rss/articles/CBMikgFBVV95cUxPOEhRLWktb0NTNTdZSlhWMG9tdi1kOHphVFA4UmhvNmRNLXBMWUw3RGJ3cUF4cV9iWjlFcmozTjd1WmtZXzZlTGVmZDcxTV9iZzVnUzZYWGR3bmdkamxGQ0Fhc09mRDEyLTBwLWpNajB0bVpQem5hNnY3ZmRRd1loSElJZWs1WElWSG5pQUFFclFUZw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">influenza</span>
+
+<span class="news-basis">Link: “influenza” → original (approved) indication</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxPOEhRLWktb0NTNTdZSlhWMG9tdi1kOHphVFA4UmhvNmRNLXBMWUw3RGJ3cUF4cV9iWjlFcmozTjd1WmtZXzZlTGVmZDcxTV9iZzVnUzZYWGR3bmdkamxGQ0Fhc09mRDEyLTBwLWpNajB0bVpQem5hNnY3ZmRRd1loSElJZWs1WElWSG5pQUFFclFUZw?oc=5)
+
+---
 
 ### [MERS-CoV is easily mistaken for influenza; what signs should you be especially vigilant about?](https://news.google.com/rss/articles/CBMijwFBVV95cUxOMmNYcTNDSTQ2UGh0RkVaZzRrV0dzSjFaSU00NGNRaHkxS3FlcFEydkxERG4yR2dmc1hxUUNhbC1XY2UzbTZVWExrWWZveWF0anhHR3prYTNJMDZ4WGpkLU9uVjZ5cHlHQ3JkOXBnQ2FrVWgySjZPS1VTMHFjay1ZLWd4by15NGlIT0JHVzRkcw?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Codeine. 3 predicted indications."
 permalink: /news/codeine/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-30
 ---
 
 # Codeine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Codeine?">
-<strong>Codeine</strong> currently has <strong>19 news articles</strong>, with 3 predicted indications.
+<strong>Codeine</strong> currently has <strong>20 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ This page combines the AI-predicted indications for Codeine with the latest heal
 <p><a href="{{ '/drugs/codeine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (19)
+## Related News (20)
 
 ### [Bee hives for experiments on whether its possible to pick up organic compounds and bring it back to their hive are visible at the Forensic Science Research and Training Laboratory, known informally as a body farm, at George Mason University in Manassas, Vi - The Daily News | Texas' Oldest Newspaper](https://news.google.com/rss/articles/CBMijgJBVV95cUxOaDBQT0pCRFVQS2ZLMGZyZmt0RW40bVZJeEpHNzdnQ2ZQdXZNQ1JtcEtRTmJWZE9CT1V0ek9nMGYwbkEzdFduNldNZEp0RTI2WDc4ZHpVTUxuWnVIenZ0cmM4M1QycW43MmNBUE1nOFRDTnItQTJDcjU3WGQwTmZ3cHpTTWMwcDAtZmFDUEJ1LXdrbHVYdG81ZUxialBua1hLOG5jT0Z4d3ZraHVDZDdIUkd2VDNtSDJOUTVkNHNTTklzQklVaWJVTVY1ZUdiQUNsdlpMcF9yeS13Q2dVMG44Ukp1NjVpZ2MzYzBTT3YtcjZ5RjNJVTZVOE11WmpWdUpCdWt1OUdmeWNqM2tzZVE?oc=5)
 
@@ -64,6 +64,16 @@ Source: [The Lufkin Daily News](https://news.google.com/rss/articles/CBMilAJBVV9
 <span class="news-basis">Link: “hives” → predicted indication “allergic urticaria” (L5)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTE5VQ0JrTXoxQmxSNXFzSHh1MzdrQWhvU1BiblF0aVI4UXRQTVFwYjY4bnpmSmgzSzZIQjhsUjZ3MmN0VUdFM0hjUnV2SUxaSzV6dFh6eHB3UnVZcmYxU19aSGhYcmR1NHdYa3ZpVmRneklWUW9uaER3cl9aQVhNZ00?oc=5)
+
+---
+
+### [Drinking water infused with rattlepod leaves to treat hives, a young boy suffers from acute liver failure.](https://news.google.com/rss/articles/CBMihgFBVV95cUxNS1RKaFpmOG5IdUF6b3huRVMtbHRkaU9WQVBKRDEzUVpFaWttOWxsR2RZeHEwRjgwN2kxclhrQnA1akpMUVhiN2ZycHVXUjVyWC1FbjgwalEwX2xhMzBkQjEyREd5NWpZTURPMS1sNXFMcHZHYkdnLXp1a2ZmMmN4VHROQllMQQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">hives</span>
+
+<span class="news-basis">Link: “hives” → predicted indication “allergic urticaria” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMihgFBVV95cUxNS1RKaFpmOG5IdUF6b3huRVMtbHRkaU9WQVBKRDEzUVpFaWttOWxsR2RZeHEwRjgwN2kxclhrQnA1akpMUVhiN2ZycHVXUjVyWC1FbjgwalEwX2xhMzBkQjEyREd5NWpZTURPMS1sNXFMcHZHYkdnLXp1a2ZmMmN4VHROQllMQQ?oc=5)
 
 ---
 

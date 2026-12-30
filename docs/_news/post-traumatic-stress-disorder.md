@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "PTSD (post-traumatic stress disorder) News"
+title: "shell shock (post-traumatic stress disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about PTSD (post-traumatic stress disorder). 26 articles, 1 related drugs."
+description: "Health news about shell shock (post-traumatic stress disorder). 27 articles, 1 related drugs."
 permalink: /news/post-traumatic-stress-disorder/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-30
 ---
 
-# PTSD (post-traumatic stress disorder) News
+# shell shock (post-traumatic stress disorder) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about PTSD (post-traumatic stress disorder)?">
-<strong>PTSD (post-traumatic stress disorder)</strong> currently has <strong>26 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about shell shock (post-traumatic stress disorder)?">
+<strong>shell shock (post-traumatic stress disorder)</strong> currently has <strong>27 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “PTSD” and lists the drugs in the UkTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “shell shock” and lists the drugs in the UkTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “PTSD” and lists the 
 </ul>
 </div>
 
-## Related News (26)
+## Related News (27)
+
+### [Cam Ward FAILED by Tennessee Titans TALENT ISSUE Despite Struggles & Robert Saleh SHELL SHOCK Hits](https://news.google.com/rss/articles/CBMitgJBVV95cUxQaU5FOFFZMTVSQ3p0Z0o4SVhpMWd1dzlpX0hXNkwzbzRHb09UTlNVdDZUVUFPNVNaOXJJYkhmV09FMmNEYXptNnJ4MjJ6cjFJQTk5cjRpRURkdWhzOEEzdV9wc1BEbXM2QWRZckxHeGtxOG5hNkZKNkFYVnVva2d4ekVpdkdIZ2JlLVJ1QjI1V1pTcGtoTERmSmVMN0NqaEh6eGJ3NXZlUEVPUm1feUhRakJ5RWphUDZ4RzZNT09Jb1VPeHFPeWlfYWVtZVV0ZkxHQ21IMDdZbTJXTnFlcjhMTkN1cHBveGFBQkFhY0cxOG11TjJQdnkzVkU5bEpHd29kZndTYU9RWGNxZ2hrcEhhWjUzTVJ3V0JkUWVidlFSWGF6QU9KakF3NnkzclZvS1JjOUplZVF3?oc=5)
+
+2026-12-28
+
+Source: [13newsnow.com](https://news.google.com/rss/articles/CBMitgJBVV95cUxQaU5FOFFZMTVSQ3p0Z0o4SVhpMWd1dzlpX0hXNkwzbzRHb09UTlNVdDZUVUFPNVNaOXJJYkhmV09FMmNEYXptNnJ4MjJ6cjFJQTk5cjRpRURkdWhzOEEzdV9wc1BEbXM2QWRZckxHeGtxOG5hNkZKNkFYVnVva2d4ekVpdkdIZ2JlLVJ1QjI1V1pTcGtoTERmSmVMN0NqaEh6eGJ3NXZlUEVPUm1feUhRakJ5RWphUDZ4RzZNT09Jb1VPeHFPeWlfYWVtZVV0ZkxHQ21IMDdZbTJXTnFlcjhMTkN1cHBveGFBQkFhY0cxOG11TjJQdnkzVkU5bEpHd29kZndTYU9RWGNxZ2hrcEhhWjUzTVJ3V0JkUWVidlFSWGF6QU9KakF3NnkzclZvS1JjOUplZVF3?oc=5)
+
+---
 
 ### [The P/PTSD Perspective: 5 Takeaways, KOC Tough Times, and Price as Thielen - Yahoo Sports](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSDdSbXZyQkNGWWZ1Q2JINUh4bVQ4V3l3Xzc2UmVYZDdSWEhoV09uT0Z1emtTNmNNdDhVWHRJRzlrY1BHQ3RpMEVRdGxLZDhleVJWeEFvQnI2cGVDMmtDMEZPeXR6TFBGSUI5MHlONjIzTVppRVlZVXJJQko5NE5BRGZiakh2aWdmVFlB?oc=5)
 
@@ -45,6 +53,14 @@ Source: [Yahoo Sports](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSDdS
 2026-12-25
 
 Source: [John O'Groat Journal](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNGFMR2wzb3k2SlFRNjlzajJ2cExhaHhiV19pblJsTG9Eelk2THJhSGpKcDUzV1NTTkoycFh5ejhkSXdwVnk4NVZhNUpfSG80U2pXOTZtX09HNzY4SjJsMy1HV2JFX1JKSlU0T24tVWFpV3BaNzhrdnlvS0lMOTRfZ283V3k1TGQ4YjhjaHgxZmpyNDEtTUNya0JVX1Q0S3pDSXh5QU9LbWs?oc=5)
+
+---
+
+### [Treating combat fatigue (shell shock) during World War I](https://news.google.com/rss/articles/CBMingFBVV95cUxQV1piTFJfcjNpRXljN2JSc0ZxLWNpNS1pUjhTZUVadE5UMWt3ZV9LUnJoN3NxeVU5eElmNDFPQWRzNEpmMXlTSy1oMGRadW5XUTdqQjRKMXdMZFNNRGxCVGhya3lQeUZzeXpJRGNkcDhOMnBWalJmVklxc2NRWmx1LUpuWWk2S3MtbDhoVzlUUkV5Ql82Zm4xeWtzZW1mUQ?oc=5)
+
+2026-12-25
+
+Source: [Britannica](https://news.google.com/rss/articles/CBMingFBVV95cUxQV1piTFJfcjNpRXljN2JSc0ZxLWNpNS1pUjhTZUVadE5UMWt3ZV9LUnJoN3NxeVU5eElmNDFPQWRzNEpmMXlTSy1oMGRadW5XUTdqQjRKMXdMZFNNRGxCVGhya3lQeUZzeXpJRGNkcDhOMnBWalJmVklxc2NRWmx1LUpuWWk2S3MtbDhoVzlUUkV5Ql82Zm4xeWtzZW1mUQ?oc=5)
 
 ---
 
@@ -117,14 +133,6 @@ Source: [HR Law Canada](https://news.google.com/rss/articles/CBMiogFBVV95cUxNT3l
 2026-12-23
 
 Source: [The Jerusalem Post](https://news.google.com/rss/articles/CBMifEFVX3lxTE9lQlJqeXhMZGMzZVhKMTFUSV8wUmNFWmloUFFFNUFodEtxMDU1QmFBTVFLTnlZclJVQWoxbThSeWE1V0RxLVJiU2VaeEM1Snhtd1FhN1Z0cDJhV3l3Y1ZLRjZwRm1fQXI3Y2hzOGJ2Z2c4OERlb0RBRU90U0k?oc=5)
-
----
-
-### [Treating combat fatigue (shell shock) during World War I](https://news.google.com/rss/articles/CBMingFBVV95cUxQV1piTFJfcjNpRXljN2JSc0ZxLWNpNS1pUjhTZUVadE5UMWt3ZV9LUnJoN3NxeVU5eElmNDFPQWRzNEpmMXlTSy1oMGRadW5XUTdqQjRKMXdMZFNNRGxCVGhya3lQeUZzeXpJRGNkcDhOMnBWalJmVklxc2NRWmx1LUpuWWk2S3MtbDhoVzlUUkV5Ql82Zm4xeWtzZW1mUQ?oc=5)
-
-2026-12-21
-
-Source: [Britannica](https://news.google.com/rss/articles/CBMingFBVV95cUxQV1piTFJfcjNpRXljN2JSc0ZxLWNpNS1pUjhTZUVadE5UMWt3ZV9LUnJoN3NxeVU5eElmNDFPQWRzNEpmMXlTSy1oMGRadW5XUTdqQjRKMXdMZFNNRGxCVGhya3lQeUZzeXpJRGNkcDhOMnBWalJmVklxc2NRWmx1LUpuWWk2S3MtbDhoVzlUUkV5Ql82Zm4xeWtzZW1mUQ?oc=5)
 
 ---
 

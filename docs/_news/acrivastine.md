@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Acrivastine. 1 predicted indications."
 permalink: /news/acrivastine/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # Acrivastine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Acrivastine?">
-<strong>Acrivastine</strong> currently has <strong>15 news articles</strong>, with 1 predicted indications.
+<strong>Acrivastine</strong> currently has <strong>16 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Acrivastine with the latest 
 <p><a href="{{ '/drugs/acrivastine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (15)
+## Related News (16)
+
+### [The bacteria on playground plants may hold clues to childhood allergies](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUndmS0dVYmJSajBxLTBncEc4YkNYZXlvdGdSTUl3UXZRa0EyWlp1MVMzc3lzYkJKVkQ0aGwtT3RLOFk5WnotaFgzOGJucUo3dC1wclB5aUJmR2NUdUZwbXZzWElyRENTXzdyTm9KTDVMd2RraDF6OUVSSHZJOFNIZEhMSXFZcEk2X3NZQi1JQkFfaDRiRUloNjBiR3UxSVRUQ0pCUE1tcURlbC1Dc2hQZlYtS3NDdjAyVV9N?oc=5)
+
+2026-12-28 <span class="news-indication-tag">allergies</span>
+
+<span class="news-basis">Link: “allergies” → original (approved) indication</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUndmS0dVYmJSajBxLTBncEc4YkNYZXlvdGdSTUl3UXZRa0EyWlp1MVMzc3lzYkJKVkQ0aGwtT3RLOFk5WnotaFgzOGJucUo3dC1wclB5aUJmR2NUdUZwbXZzWElyRENTXzdyTm9KTDVMd2RraDF6OUVSSHZJOFNIZEhMSXFZcEk2X3NZQi1JQkFfaDRiRUloNjBiR3UxSVRUQ0pCUE1tcURlbC1Dc2hQZlYtS3NDdjAyVV9N?oc=5)
+
+---
 
 ### [Taking Drugs For Allergies, Motion Sickness? Study Flags Irregular Heartbeat, Stroke Risk - Health and Me](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWHZobnZ4YjYzaGE3S09Zek50ejJJQTdQV1E2VmI2R0lwOVpQUVQ4eDJ1MDYta3pnZEw2NXRqS3NQQ0t1TjYxMGZqdy1zakFnTlNGNWF4dUxDanBoZ3lJT1ZYVWlIb0N2R2NaeENMd3plc1RQb1EzTklrZ2wybTFFTDIzRmJ5MmZyLVc1UWJONWVlQ2ROM1A5VldnQ1FsSTUxY21ZeklyYXF1b0dZd1hQRHowTWJWWElmb09LUHdyX3BacE1uN3pIY1ZJVFlFczVmQkdtMnlKWUpmYWZR?oc=5)
 

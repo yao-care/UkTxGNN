@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Meclizine. 6 predicted indications."
 permalink: /news/meclizine/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # Meclizine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Meclizine?">
-<strong>Meclizine</strong> currently has <strong>36 news articles</strong>, with 6 predicted indications.
+<strong>Meclizine</strong> currently has <strong>37 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page combines the AI-predicted indications for Meclizine with the latest he
 <p><a href="{{ '/drugs/meclizine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (36)
+## Related News (37)
 
 ### [Woman with sore throat, cough, and fever at Brower Rd apartment, Lima OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQS0drd1ktQTBpam0tUjlCbnFhbTN5NTNlZGR6eWVaSURDWF9IbW05ZHFqQVpUN3BwT0tWcVVtMF9RVWVyc2Y4VWk1a185M092dXI4ajhyUFNVSFY5RVZ6V0xDY29sVFRFWkUzSVFoVWl5VE1CT1pTN0xaa05waDdJaDJNeUFDRkZaMTJBYmpZU1ZQemRYV0JNM1BIbGdSSTltT3FHUjJFYnljTFhkTGVtb20za0RNTnJuYVZ3TVVEdlc2dUk?oc=5)
 
@@ -97,6 +97,16 @@ Source: [The Lufkin Daily News](https://news.google.com/rss/articles/CBMilAJBVV9
 <span class="news-basis">Link: “hives” → predicted indication “allergic urticaria” (L5)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTE5VQ0JrTXoxQmxSNXFzSHh1MzdrQWhvU1BiblF0aVI4UXRQTVFwYjY4bnpmSmgzSzZIQjhsUjZ3MmN0VUdFM0hjUnV2SUxaSzV6dFh6eHB3UnVZcmYxU19aSGhYcmR1NHdYa3ZpVmRneklWUW9uaER3cl9aQVhNZ00?oc=5)
+
+---
+
+### [Drinking water infused with rattlepod leaves to treat hives, a young boy suffers from acute liver failure.](https://news.google.com/rss/articles/CBMihgFBVV95cUxNS1RKaFpmOG5IdUF6b3huRVMtbHRkaU9WQVBKRDEzUVpFaWttOWxsR2RZeHEwRjgwN2kxclhrQnA1akpMUVhiN2ZycHVXUjVyWC1FbjgwalEwX2xhMzBkQjEyREd5NWpZTURPMS1sNXFMcHZHYkdnLXp1a2ZmMmN4VHROQllMQQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">hives</span>
+
+<span class="news-basis">Link: “hives” → predicted indication “allergic urticaria” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMihgFBVV95cUxNS1RKaFpmOG5IdUF6b3huRVMtbHRkaU9WQVBKRDEzUVpFaWttOWxsR2RZeHEwRjgwN2kxclhrQnA1akpMUVhiN2ZycHVXUjVyWC1FbjgwalEwX2xhMzBkQjEyREd5NWpZTURPMS1sNXFMcHZHYkdnLXp1a2ZmMmN4VHROQllMQQ?oc=5)
 
 ---
 
