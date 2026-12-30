@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dasatinib. 9 predicted indications."
 permalink: /news/dasatinib/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Dasatinib News
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Dasatinib with the latest he
 </div>
 
 ## Related News (50)
+
+### [Lifileucel Shows 50% Response Rate in Refractory UPS and Liposarcoma - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimAFBVV95cUxOaEctdTNTNzJFcGdDSE9VWVgtMXlEMzQ5SnBCMXhnbVBwUjZlRWtwY1pMV2Z6SElvMTNaWEc4SERkMUpZWE41SUZ5ajNwZUFDTlpjNVVxNUM4ck9Pem1rdXNHZGFhV3hFMV9IamUxMzlfSEhGM3h2cWJsbUl4V0VJQnM2TmNQLUhQWGVJcGR1cXU2TUpyVW9vMg?oc=5)
+
+2026-12-28 <span class="news-indication-tag">liposarcoma</span>
+
+<span class="news-basis">Link: “liposarcoma” → predicted indication “liposarcoma” (L5)</span>
+
+Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimAFBVV95cUxOaEctdTNTNzJFcGdDSE9VWVgtMXlEMzQ5SnBCMXhnbVBwUjZlRWtwY1pMV2Z6SElvMTNaWEc4SERkMUpZWE41SUZ5ajNwZUFDTlpjNVVxNUM4ck9Pem1rdXNHZGFhV3hFMV9IamUxMzlfSEhGM3h2cWJsbUl4V0VJQnM2TmNQLUhQWGVJcGR1cXU2TUpyVW9vMg?oc=5)
+
+---
 
 ### [Celltrion Receives Japanese Marketing Approval for Blood Cancer Drug Truxima](https://news.google.com/rss/articles/CBMiVkFVX3lxTE80OXVSeS10ZjJ4NjZhbjFGc3B0YkU1VUJHXzU1dEMwUXlfZzU1RGNJekJTbFNwMy01djRaNmk2QUlfRlJfcmU2Z1VHcDc4Q0NHQlRoODh3?oc=5)
 
@@ -250,16 +260,6 @@ Source: [Demócrata](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOa2NyZU
 <span class="news-basis">Link: “ewing sarcoma” → predicted indication “Ewing sarcoma” (L2)</span>
 
 Source: [Fred Hutchinson Cancer Center](https://news.google.com/rss/articles/CBMifEFVX3lxTE5aY25xNjFFZHJiYW5Cemw1ZnluQmZwdk5xb3lPOU9QakxSbWxJMTNrcTNxWHlQZW40MnF2NDZIX0M4Vmt1NUliQ3ZYdEgySXkzLWI2T3djRS1ZWkd3dHlfQlJlbWV6WE5JbW9HaXd5cnlndEhmZTFISU1yOTA?oc=5)
-
----
-
-### [Lifileucel Shows 50% Response Rate in Refractory UPS and Liposarcoma - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimAFBVV95cUxOaEctdTNTNzJFcGdDSE9VWVgtMXlEMzQ5SnBCMXhnbVBwUjZlRWtwY1pMV2Z6SElvMTNaWEc4SERkMUpZWE41SUZ5ajNwZUFDTlpjNVVxNUM4ck9Pem1rdXNHZGFhV3hFMV9IamUxMzlfSEhGM3h2cWJsbUl4V0VJQnM2TmNQLUhQWGVJcGR1cXU2TUpyVW9vMg?oc=5)
-
-2026-12-16 <span class="news-indication-tag">liposarcoma</span>
-
-<span class="news-basis">Link: “liposarcoma” → predicted indication “liposarcoma” (L5)</span>
-
-Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimAFBVV95cUxOaEctdTNTNzJFcGdDSE9VWVgtMXlEMzQ5SnBCMXhnbVBwUjZlRWtwY1pMV2Z6SElvMTNaWEc4SERkMUpZWE41SUZ5ajNwZUFDTlpjNVVxNUM4ck9Pem1rdXNHZGFhV3hFMV9IamUxMzlfSEhGM3h2cWJsbUl4V0VJQnM2TmNQLUhQWGVJcGR1cXU2TUpyVW9vMg?oc=5)
 
 ---
 

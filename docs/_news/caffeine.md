@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Caffeine. 8 predicted indications."
 permalink: /news/caffeine/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Caffeine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about Caffeine?">
-<strong>Caffeine</strong> currently has <strong>21 news articles</strong>, with 8 predicted indications.
+<strong>Caffeine</strong> currently has <strong>22 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ This page combines the AI-predicted indications for Caffeine with the latest hea
 <p><a href="{{ '/drugs/caffeine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (21)
+## Related News (22)
 
 ### [Damian Lillard ‘planning’ to play after NBA panel delayed return to check for blood clots - The New York Times](https://news.google.com/rss/articles/CBMimAFBVV95cUxPR2w1a1dWWjlGSWdSWFRubjV3ckhaLUcteGIwc3lsd0NFSm5yNVlKc2tWVlJ4NHR4dGdNUXNVWHpSUThvNzFSZjlFR09iMXFsQ3pkNGlDbXg0NTRQMDJGS3dTUDRfRmFYT25GbDZGN0N5dExySVY0TVc0SkFJY3FCdEJRLWtNRTByLU9sOE1WT01IdHRMbWRHMA?oc=5)
 
@@ -59,6 +59,16 @@ Source: [The New York Times](https://news.google.com/rss/articles/CBMimAFBVV95cU
 <span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
 
 Source: [247Sports](https://news.google.com/rss/articles/CBMiuwZBVV95cUxPMi1ZMW9raW41Ml83elBHT05LTVpjTjBSLXZsRDVtMDVUdk1NaUNTbm1INk5vR3VrOWtrZlF5akpBTlVYeHh3NC1Ub2thRmV5dUcyNG11bzRZNjZBX0M5VlpVUXhpOUJzWUEtVF8yUjU3ZFRaQmNYOW9nSHFTZFNvOWYzZHRBeVNkN1lucGVpcHpuN3JsTURwdzJDM2s0d1RUd002QUNIZmdlQWFIWlMxT202d3REY05nakJndkl6N0xJSEtiZFBaVzkxYzMxby1pQlhUeEYxUFBlTXVrN25BNUhfR1FIeEFkc3RDSTlXU2pwUFNnenhqdVZjX0hITzV6RWlyc0VydjdMbDdIbEJWT0N4LVFOS3BMa2lCXzdBSmFQYU5MTmg0QmQ3WlNRaFh2T0ozdU1CUmxRbmtFWnlWS2V4dlo1MS1pVEpPaXk2dnVfMzBwX1FJbkFISkpXZF9wRlVDMUUwX2dCbUR1Z2NiUmR6R1lHQklrVjkyZjBHWXBJcGdnbk5BdjI0aUhqeDY4TDRySWJPY1dTZTFJTkxSVFgxWHB0TjcxcmdfRlRCaXd1OGotOW8xaktYTURCdEpUcXdpZjlXZVNjYWNPMmI1ZVB5ZWtmWjNfamlaYmYycF8wQUxFSkxsSEMzN2o3eEZYZy1jcWI2OENzaGpDQVliYnE3RDRHUklmRUtUZm9QXzhqWGozVXBmZkpnZlhObE13X1hTXzFiSzYwelg5Rm9wdW5xcVFOOUx6VzQxOW1hNkk5SUNzdDlZVEZUVjE2TG9Ea3pRM2c2ZlVqUUdBWGxoQXpyWm5tVWJ4aDJWNjJpcHVMcVhZT0xSNVRoTS1kMzU1Ny12NkhwR0xpWHpCMzBScUotdjNOTS12RHYwN0dseFhIcGxJY0pBTS1Da0pjVzJxQVdqRXY2R2FMVW1TQzlOVXozdF92NUlOdE94UWdjZXo1TWFELWZOcVk4cExabmJveFZ3Vm40V21fNGtSTG9WVkl3S0txYXg3UU9iRklkYmcyQlpNV0FIRzZVXy02XzN4RXJjb2s5Y0ZfX291ZjdfUktPTU9xTjljLXVhcTY4UVFIaHFySXk1TmNaVQ?oc=5)
+
+---
+
+### [Smaller surgery helps MU Health Care doctors treat back, nerve pain with fewer side effect](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZWtMSFhMaXRHV0NGV0xsTzhQSzZqcW01TXhfaHlpUW9DZWg5YjRWTm1raVRXNmNiQVBTei1TQWt4TXotbnlzLTRDd2c0a2p2TVIzNUxjaExIRGdUOGZGVVVMa1NQZUtfVWFnU0xjVnVNbU56c2NtNS1iSld0dE05dVZZSldXdnBZZUdxSXBmMXBld1VXN1JNVmtkV014Vk9JbTFMMWV3SzBpdmdYMUY0cjBFRXdQcGYwM2NuWlZCR0daaXVDUndaa0lxRU01UGREVEZOTw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">nerve pain</span>
+
+<span class="news-basis">Link: “nerve pain” → predicted indication “neuralgia” (L5)</span>
+
+Source: [KRCG](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZWtMSFhMaXRHV0NGV0xsTzhQSzZqcW01TXhfaHlpUW9DZWg5YjRWTm1raVRXNmNiQVBTei1TQWt4TXotbnlzLTRDd2c0a2p2TVIzNUxjaExIRGdUOGZGVVVMa1NQZUtfVWFnU0xjVnVNbU56c2NtNS1iSld0dE05dVZZSldXdnBZZUdxSXBmMXBld1VXN1JNVmtkV014Vk9JbTFMMWV3SzBpdmdYMUY0cjBFRXdQcGYwM2NuWlZCR0daaXVDUndaa0lxRU01UGREVEZOTw?oc=5)
 
 ---
 

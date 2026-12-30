@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Bromfenac. 10 predicted indications."
 permalink: /news/bromfenac/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # Bromfenac News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Bromfenac?">
-<strong>Bromfenac</strong> currently has <strong>21 news articles</strong>, with 10 predicted indications.
+<strong>Bromfenac</strong> currently has <strong>20 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ This page combines the AI-predicted indications for Bromfenac with the latest he
 <li>von Hippel anomaly</li>
 <li>mcpherson robertson cammarano syndrome</li>
 <li>vulvar inverted follicular keratosis</li>
-<li class="indication-matched">lagophthalmos<span class="indication-tag">📰 lagophthalmos</span></li>
+<li>lagophthalmos</li>
 <li>microblepharon-ablephara syndrome</li>
 <li>seborrheic keratosis</li>
 <li>conjunctival degeneration</li>
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Bromfenac with the latest he
 <p><a href="{{ '/drugs/bromfenac/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (21)
+## Related News (20)
 
 ### [Bhargavee Gnana uses NIH grant to study Thyroid eye disease - New India Abroad](https://news.google.com/rss/articles/CBMitAFBVV95cUxOcGY1bFY5SW5RMUNtSTktaTV2cXRNck9nZ010b3Jmbi1KUFNaVlJ4eEdpd1Y4Sk5SRDRkZTYzTnVKRnZvOHRBcEZ4M1FfZlZON2pzQVdkNDRKMWhDODNyQnBxT25JaWFfTjhXZGc3VEt5Vk8tN0d3U2FLT0c5MmNLcXV6RzJLWUxjZlJZSEl0TUpUUFYydkNQV1VHQWc5Y2xMMWp5Z0U3Zjd3aVhSV21Gek1iRFg?oc=5)
 
@@ -241,16 +241,6 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMingFBVV95cUxQa1Zydk
 <span class="news-basis">Link: “eye disease” → predicted indication “eye disease” (L1)</span>
 
 Source: [PR Newswire](https://news.google.com/rss/articles/CBMinwJBVV95cUxPVzFSNk5Zc0xvWWJrYlFUYmFpUWxGVGNnMlFHOWg4bVU4TVg0WXdyS0o3VkxxV1o0dWRIRjI0NDNKMGFWYWNuYXhKZDBwcDdCaUl1TlFOaGZPcWk4bVgyZ3BtSnZFZlI0Ukk1dGhSRXUydHpZY0lBM1VIb2Nab2Q0elRLeW13dEtRZnJZZV9jYmhIWnBOVm8zang3REJkQXB5bGwzRU1PeWFaSWtVaDNGTTF2UjJNYWdnYWRKU3F1YzkxaTV4S3ZxaVFDSnBBMFJNTUY4Y0JSSGd6R21xWWdWWFB0NGQ0SjhqT1A2d054QllNV3FpTGp2eHhxTFdGN2V2Qi0wVnhUUkxueWFzMms4MF9ldWMyUVpoQm0yZFRRUQ?oc=5)
-
----
-
-### [Dynamic muscle stimulation for incomplete blinking and lagophthalmos in younger patients - Optometry Times](https://news.google.com/rss/articles/CBMitwFBVV95cUxPNG9pWmppSVc3eE1ISHhZMzB4RzdhLWFHYWJobEliWk5lZTh4dVFxT1NzUmhTeng4NmQ2WWRDd0I0XzZiMXpmc3FJWlRjMl9MU2tqRjBoOXRyUlpXaF94c0NUaDMzQlNibG1IYmdxZ2IyaUVnUzdNdjh6aHdqYkJaVlFVMWRrN0xYdEZhQTFuNzhpTGZlMzRZMWJRaUhyRHpNTEJMY0RKQ0pjVUpaeXcyTDN3RV9MWVE?oc=5)
-
-2026-11-30 <span class="news-indication-tag">lagophthalmos</span>
-
-<span class="news-basis">Link: “lagophthalmos” → predicted indication “lagophthalmos” (L5)</span>
-
-Source: [Optometry Times](https://news.google.com/rss/articles/CBMitwFBVV95cUxPNG9pWmppSVc3eE1ISHhZMzB4RzdhLWFHYWJobEliWk5lZTh4dVFxT1NzUmhTeng4NmQ2WWRDd0I0XzZiMXpmc3FJWlRjMl9MU2tqRjBoOXRyUlpXaF94c0NUaDMzQlNibG1IYmdxZ2IyaUVnUzdNdjh6aHdqYkJaVlFVMWRrN0xYdEZhQTFuNzhpTGZlMzRZMWJRaUhyRHpNTEJMY0RKQ0pjVUpaeXcyTDN3RV9MWVE?oc=5)
 
 ---
 

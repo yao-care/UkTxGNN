@@ -43,6 +43,26 @@ This page combines the AI-predicted indications for Capreomycin with the latest 
 
 ## Related News (50)
 
+### [Microbial and Immunological Signatures in Synovial Fluid: Next-Generation Sequencing Perspectives in Osteoarthritis](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOU3o4eDVnZF9RWGQtSkt2MXRBeW00WFF3ZGJJdWpNVXBYUHhqWkJ2ZF84blZGY05JUGw0dkV2LWY2WGFjaWo3QjNMX2tKMEs4b3cxOHY2Uk9iRFpMZjlrZ1FaWmxwaFBpaExsUEx6SnFiX0JIUUdRZ0tQYzJuQk45N3JZMFhuUDhMT2dYX1VyeWxXa0xfeE9STnJQeWlHRWozZlgyN2ZvRVRsYWtVaHNoN1d2QVhvdncxYzlDclZWVWpoRmU5ZmRHLTRmbDJhNlE5cWlUdkE5ZmlhNHlCMTFRb04xck9ObWFF?oc=5)
+
+2026-12-30 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOU3o4eDVnZF9RWGQtSkt2MXRBeW00WFF3ZGJJdWpNVXBYUHhqWkJ2ZF84blZGY05JUGw0dkV2LWY2WGFjaWo3QjNMX2tKMEs4b3cxOHY2Uk9iRFpMZjlrZ1FaWmxwaFBpaExsUEx6SnFiX0JIUUdRZ0tQYzJuQk45N3JZMFhuUDhMT2dYX1VyeWxXa0xfeE9STnJQeWlHRWozZlgyN2ZvRVRsYWtVaHNoN1d2QVhvdncxYzlDclZWVWpoRmU5ZmRHLTRmbDJhNlE5cWlUdkE5ZmlhNHlCMTFRb04xck9ObWFF?oc=5)
+
+---
+
+### [SAA Reduced Arthritis Signs in Mice and Enhanced CXCR4 Signaling in Cultured T Cells](https://news.google.com/rss/articles/CBMirgFBVV95cUxOUkYyVjJETU05QzdaRnRMQzVXanltSm9hdU1CVVJrTWtOSmRBNGpHcGhwQm5MdXJHVWFXc0N3U3VWekVaamhBRGVWRnlCaUl5encwSVdFblEwTmg5R1lnWWVQZ0xuVzF4SXkzVGdFYXlwVzZBa0luNmNTZVRsdXpzcU85R0N3NDJIOHNxV0dCRlQ1WEx4bGNRb0ZOeDZFZ3M4eUpHMWNnUTdYcDZjdnc?oc=5)
+
+2026-12-30 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirgFBVV95cUxOUkYyVjJETU05QzdaRnRMQzVXanltSm9hdU1CVVJrTWtOSmRBNGpHcGhwQm5MdXJHVWFXc0N3U3VWekVaamhBRGVWRnlCaUl5encwSVdFblEwTmg5R1lnWWVQZ0xuVzF4SXkzVGdFYXlwVzZBa0luNmNTZVRsdXpzcU85R0N3NDJIOHNxV0dCRlQ1WEx4bGNRb0ZOeDZFZ3M4eUpHMWNnUTdYcDZjdnc?oc=5)
+
+---
+
 ### [Rinehart, Hird, Gout Gout: The 2026 sport dramas that broke the internet - CODE Sports](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPUFdSRTNQN3FaRHAtZ1VZUWp1bWZVX1I1Q1RfLVlvQnFPV0s2d085b1FqUE1MOGNSbFYteWd0cjduTmFaUDhRVE9NZGRSOWlQVEZjRDhHb041UnJJdEpYaXZuZDVhc1VMQ0xtdklnNGVqMWlnMkxEaGdQRlJNOUE4R25SWktfSnEzRzVtb3h0cmdMc09ZaWdMNkMtUVo0NlZ0Rmk1djJxRmVKNWI2UmJnM3VBXzZ6QTBmVGFOdXoybUNWTnRzaTlRUHVNU25PdkhRZFg3aTVWd2MwcHNMd2hCbXlZbFN1VUN6MWdsS0pTSW4?oc=5)
 
 2026-12-28 <span class="news-indication-tag">gout</span>
@@ -173,6 +193,16 @@ Source: [London Daily News](https://news.google.com/rss/articles/CBMilAFBVV95cUx
 
 ---
 
+### [Doctors Reveal How to Tell If Your Stiff, Painful Fingers Are Hinting at More Than Just Arthritis](https://news.google.com/rss/articles/CBMid0FVX3lxTE94YnVJVTlHNDA1emg0QkhqMEJqZHBSdXQybUVvRW12NEptaHdCeU8tV1dnaFRzQUFELUV1a2dRR3dZRVp6Q0lTdWR6RkluS2hNbzQyU2JVc0EzTnlaaTlhQ3RTUm1wUU8zb1ZTaS1pM1NJOW11ZE1j?oc=5)
+
+2026-12-26 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [Prevention](https://news.google.com/rss/articles/CBMid0FVX3lxTE94YnVJVTlHNDA1emg0QkhqMEJqZHBSdXQybUVvRW12NEptaHdCeU8tV1dnaFRzQUFELUV1a2dRR3dZRVp6Q0lTdWR6RkluS2hNbzQyU2JVc0EzTnlaaTlhQ3RTUm1wUU8zb1ZTaS1pM1NJOW11ZE1j?oc=5)
+
+---
+
 ### [Man transported for gout pain and swelling, Gainesville FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcm1YWUxpa0xNTi1oejZyZXB1ajlyU2tFUm5jUURIZUEwMktHYlgyd0VkY0t0bFhveUp5M2J1V1ZVVlBPU1dTODEtWnIyMmNIdm5fUVkxOHRWQlptcDdVV3Nib25KWnd2V0FnRnNNTXA1aThlWnRVVXhFOFluT2VhWTV2YUdJY1p6LV95N2VIWmxRMDJZVzdSY2d5U0pBbVJ3SFF4OGhZTEptQjR4U2dIZDdHZzVNTVp3dm0w?oc=5)
 
 2026-12-26 <span class="news-indication-tag">gout</span>
@@ -180,6 +210,16 @@ Source: [London Daily News](https://news.google.com/rss/articles/CBMilAFBVV95cUx
 <span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcm1YWUxpa0xNTi1oejZyZXB1ajlyU2tFUm5jUURIZUEwMktHYlgyd0VkY0t0bFhveUp5M2J1V1ZVVlBPU1dTODEtWnIyMmNIdm5fUVkxOHRWQlptcDdVV3Nib25KWnd2V0FnRnNNTXA1aThlWnRVVXhFOFluT2VhWTV2YUdJY1p6LV95N2VIWmxRMDJZVzdSY2d5U0pBbVJ3SFF4OGhZTEptQjR4U2dIZDdHZzVNTVp3dm0w?oc=5)
+
+---
+
+### [Regenerative Therapies for Canine Osteoarthritis](https://news.google.com/rss/articles/CBMiswFBVV95cUxQOFZkWVQ4cHhFTWxpUFozVlUtTmRFY1RNZWtyOFE2blZoUFNWbEVHUHJNQ3d2aktWQ0Jrd3lFUmxQU2ozcklSckNaVWUyTXozZU5sSm1LbXRyT3NLMk8yeWs0Q1Z3YnBZcVJ6N0JvbHk4SEFGLVNRSWpVZVlETVBEdkhLdzZHZW81N21QTXVpblJtWmM2SmRLT2FIakVBa3p2aW5KRDNvM0ZyOHY3OEh5RUxLaw?oc=5)
+
+2026-12-26 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [Yahoo](https://news.google.com/rss/articles/CBMiswFBVV95cUxQOFZkWVQ4cHhFTWxpUFozVlUtTmRFY1RNZWtyOFE2blZoUFNWbEVHUHJNQ3d2aktWQ0Jrd3lFUmxQU2ozcklSckNaVWUyTXozZU5sSm1LbXRyT3NLMk8yeWs0Q1Z3YnBZcVJ6N0JvbHk4SEFGLVNRSWpVZVlETVBEdkhLdzZHZW81N21QTXVpblJtWmM2SmRLT2FIakVBa3p2aW5KRDNvM0ZyOHY3OEh5RUxLaw?oc=5)
 
 ---
 
@@ -500,46 +540,6 @@ Source: [IndexBox](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQWHZYRS1D
 <span class="news-basis">Link: “sclerosing cholangitis” → predicted indication “sclerosing cholangitis” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZ2FuRW1RMVJmbGphTEtLa2g5MnVkRU1VOW9BYmhOem0yTERqR1lIOWlKZE4tOVV0UXdHcUczOEc5VDdRdkVXeGRwaFoySkVwVWNpZFlHMFFXYXpsMVhGWmR2c29mTEhYXzFFMFR3WE5memx1Y09jWHFlWFdIcWJLRXItbnlkaXBoVzl3ZDJVX210YVpLR0k2UzBSUkg1OXZsQUQ1ekQxbHlkbktWNzllZS00M09iUklQU3Eyc3lRaG1Ta2tlUW5LRkhpUWRucE15?oc=5)
-
----
-
-### [Inflammatory Arthritis Tied to Higher Risk for Venous Thromboembolism Across Subtypes](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdm1JSUFsQ3hNOWU0dnRaRFdISTctSmNic2Z1Zkx5WnpHSkljX2M5VjFwaUtaWEI1am5nUFl2YUdJRWUxVVJzenM0dGJEOGwtMXZza3AzUExfR1E5WXEwRmZFMVV0aGlPU20yQS1KV1J1eExVZzliTWU1dFRpb3pCOHVsOXFUUGJ5T2VvMkZtZGtfZTdRU3FrZkdzcmRhejBTOGZCN2ZsNVVNaTg?oc=5)
-
-2026-12-22 <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdm1JSUFsQ3hNOWU0dnRaRFdISTctSmNic2Z1Zkx5WnpHSkljX2M5VjFwaUtaWEI1am5nUFl2YUdJRWUxVVJzenM0dGJEOGwtMXZza3AzUExfR1E5WXEwRmZFMVV0aGlPU20yQS1KV1J1eExVZzliTWU1dFRpb3pCOHVsOXFUUGJ5T2VvMkZtZGtfZTdRU3FrZkdzcmRhejBTOGZCN2ZsNVVNaTg?oc=5)
-
----
-
-### [Deadline for young people in Wales to get MenB vaccine is extended - Shropshire Star](https://news.google.com/rss/articles/CBMiogFBVV95cUxPMF9zX1Vva1BJTWlvSUtJTks4ZS1INV9jYUREQWpkMVBWTWhSN214WDdZUzcwd0JGNnVsUXpPTFlMTHUtdlY4WmY5NHkzS0h5ZlV0amdZSDRiUmJVbnZWb3BNOFFJMGdEWkNyNS1ncDNfRXAyR1FMM1B6Yk9RTHJjWndYR0VaS1ZSM1FKZEJBUkh2eHZrbDJyc25Wa2RLZHBDV3c?oc=5)
-
-2026-12-22 <span class="news-indication-tag">MenB</span>
-
-<span class="news-basis">Link: “MenB” → predicted indication “meningococcal infection” (L5)</span>
-
-Source: [Shropshire Star](https://news.google.com/rss/articles/CBMiogFBVV95cUxPMF9zX1Vva1BJTWlvSUtJTks4ZS1INV9jYUREQWpkMVBWTWhSN214WDdZUzcwd0JGNnVsUXpPTFlMTHUtdlY4WmY5NHkzS0h5ZlV0amdZSDRiUmJVbnZWb3BNOFFJMGdEWkNyNS1ncDNfRXAyR1FMM1B6Yk9RTHJjWndYR0VaS1ZSM1FKZEJBUkh2eHZrbDJyc25Wa2RLZHBDV3c?oc=5)
-
----
-
-### [MenB vaccine extension offers more young people chance to get protected - Kent County Council](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPXzJWcTVvMUd0cXkycmpQaDdDaksyMW5SRWg4RTJhQXkzYjd1Y2h3cThMQWZHNDhnbEFqZi1UUHgwNjZyV3lHT2FqX0ZINklWeC13TEZUTjJ4eXA5VjZYWEtDNVV6bjVsTnVrNzJ4M1gycWx1VUUtZDFkV2kxbG1teUdJOG9aRjF0c0QyN09TTVR2SWw0SXh4Rm5uXzVvb2xRS0ZpempCZk8?oc=5)
-
-2026-12-22 <span class="news-indication-tag">MenB</span>
-
-<span class="news-basis">Link: “MenB” → predicted indication “meningococcal infection” (L5)</span>
-
-Source: [Kent County Council](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPXzJWcTVvMUd0cXkycmpQaDdDaksyMW5SRWg4RTJhQXkzYjd1Y2h3cThMQWZHNDhnbEFqZi1UUHgwNjZyV3lHT2FqX0ZINklWeC13TEZUTjJ4eXA5VjZYWEtDNVV6bjVsTnVrNzJ4M1gycWx1VUUtZDFkV2kxbG1teUdJOG9aRjF0c0QyN09TTVR2SWw0SXh4Rm5uXzVvb2xRS0ZpempCZk8?oc=5)
-
----
-
-### [Chronic Refractory Gout Market Outlook 2036: Growth Trends,](https://news.google.com/rss/articles/CBMimAFBVV95cUxOdEx1WDZ5bjZndTE5ZDE4VlJaTEVjSFZzVkc4eThyQzBVQm5XVjI2LVVtUHNFYUkzalpvM3lVQ2M4bzBhWHZ2OGlKbFRzUWpXb1dNQm1fUVROd1d1NkxXQ2pfNEt5OUpRX01fNDA5QXlZQmZFSmVsd29Ualp3dlkzZDV5b0RWaDdzbHJ6ZU5VYmZManQ3QTdpRw?oc=5)
-
-2026-12-22 <span class="news-indication-tag">gout</span>
-
-<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxOdEx1WDZ5bjZndTE5ZDE4VlJaTEVjSFZzVkc4eThyQzBVQm5XVjI2LVVtUHNFYUkzalpvM3lVQ2M4bzBhWHZ2OGlKbFRzUWpXb1dNQm1fUVROd1d1NkxXQ2pfNEt5OUpRX01fNDA5QXlZQmZFSmVsd29Ualp3dlkzZDV5b0RWaDdzbHJ6ZU5VYmZManQ3QTdpRw?oc=5)
 
 ---
 

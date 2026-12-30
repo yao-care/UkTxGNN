@@ -44,6 +44,86 @@ This page combines the AI-predicted indications for Minoxidil with the latest he
 
 ## Related News (50)
 
+### [Dialysis patient with dizziness and low blood pressure, Sacramento CA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxQZ2s1RklTamVWbnd5a3lIekpxVzBTX09UM0xlZjhmUThwbWpvdmhqZnEwX2R3cTkyb2F6a0RxTHEwSEswWU1RbmJmVkFlTzd4SG9WYjdWTkxKQ3EyUkt0Y1hRUFN2dlVCQkNUNll5OEFxNVJLRy0yWl9Gajk1RFA3RVBVWmV1OWlUZHozZjcwZnBrLXkxMDFyMmZYT1RibjBaQTBVdVQ5MGtWU0ZlY0JxSXNkOUV6eGRJWXNMSDlYc180cktKR2xzSXJn?oc=5)
+
+2026-12-30 <span class="news-indication-tag">blood pressure</span> <span class="news-indication-tag">low blood pressure</span>
+
+<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxQZ2s1RklTamVWbnd5a3lIekpxVzBTX09UM0xlZjhmUThwbWpvdmhqZnEwX2R3cTkyb2F6a0RxTHEwSEswWU1RbmJmVkFlTzd4SG9WYjdWTkxKQ3EyUkt0Y1hRUFN2dlVCQkNUNll5OEFxNVJLRy0yWl9Gajk1RFA3RVBVWmV1OWlUZHozZjcwZnBrLXkxMDFyMmZYT1RibjBaQTBVdVQ5MGtWU0ZlY0JxSXNkOUV6eGRJWXNMSDlYc180cktKR2xzSXJn?oc=5) · [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZkRtdF9nZGtrQ0xReXI5cW5xRURkYzJTTFpWcTBRRkhUSFRFeFBkZXhQVjA4elpwdmN5Mmx0NUw5ZDc2YVdiSWZJcjlNazdEa0lrSFpxQTc0djlTMVczQzUyaWtzN1NZWF9kQ09jRm9BaWl6UERFWXoyVy1RNzl0OXRmcFdjbW8wSVE1N3ozanpqZVMtTnVBeEVVejhPRGtGSnZtR2Q4SHlKdkJkYnRjLVcyZFVMMG9fR2psU1NfQ3BYeWJTQU5aZWY3ZWJ3Sk1KR0tJOGFBZVk?oc=5)
+
+---
+
+### [How low should your blood pressure go? Researchers make the case for going lower - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9Nc3JyYmJubTM1LVVVYXlER1hhS0RLaTNRU0ppdEJQeHhkblEta1pNTjd4OVdQUkQ3ZnY0M0tyeDdVLXB6X3FkZHp4WXUzTXlvOGY1SDNqQlRtZzI5cU9pQUszMm42QzMtLURhY1Utcw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">blood pressure</span>
+
+<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
+
+Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9Nc3JyYmJubTM1LVVVYXlER1hhS0RLaTNRU0ppdEJQeHhkblEta1pNTjd4OVdQUkQ3ZnY0M0tyeDdVLXB6X3FkZHp4WXUzTXlvOGY1SDNqQlRtZzI5cU9pQUszMm42QzMtLURhY1Utcw?oc=5)
+
+---
+
+### [Woman with low blood pressure welfare check at home, Waldorf MD - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivAFBVV95cUxQVjRjbXZxOUhOU010N05LTlExbkxDTkVhUC1qd2Z0S2hfY2c1WmJlcV9KWXh3WFJlSkt2LXp3RkJUc1I1emVJOHNITjVFMlNINUhkQ2hIMEw3RktNTjQ3YnRsQWdHZGhkRzZBYlJ0WENMQlQ1b2Q5UmhBNGxQcm04RVhjQ2hVUXV4ZlJPTC1iT08wSFZwMWZhZWp0bmFFTERWTW1Bcldjc3hZX19aR3dHdS1mdzkwOWViZktGQg?oc=5)
+
+2026-12-30 <span class="news-indication-tag">blood pressure</span> <span class="news-indication-tag">low blood pressure</span>
+
+<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivAFBVV95cUxQVjRjbXZxOUhOU010N05LTlExbkxDTkVhUC1qd2Z0S2hfY2c1WmJlcV9KWXh3WFJlSkt2LXp3RkJUc1I1emVJOHNITjVFMlNINUhkQ2hIMEw3RktNTjQ3YnRsQWdHZGhkRzZBYlJ0WENMQlQ1b2Q5UmhBNGxQcm04RVhjQ2hVUXV4ZlJPTC1iT08wSFZwMWZhZWp0bmFFTERWTW1Bcldjc3hZX19aR3dHdS1mdzkwOWViZktGQg?oc=5)
+
+---
+
+### [61-year-old woman treated for low blood pressure in Shelton, Shelton CT - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxPNFEwWVNfdzZ0cGZfOVRFckdPVl9oNk40TG11MEN4ckxwNThJXzVINmRmTzNwbWVkcE5JWDRWZ2F1eXJSRTd0c1JZSk5MXzF2eXd0ZXFYUlpuRU5wMWhXU211dkRLaUlsZ0dJZGE3T3hHLUNjTndGYmdESXFNM1hXRDVzNjk0a2RfRzhpNDRqcEozdjR0Y2Z5U0twaUJLcV9tODdscGkzNkNSWFN5dzllVW9yQlhQdm5OZVBhVDR4Q3UtaVBJdUI5MEx0WV8?oc=5)
+
+2026-12-29 <span class="news-indication-tag">blood pressure</span> <span class="news-indication-tag">low blood pressure</span>
+
+<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxPNFEwWVNfdzZ0cGZfOVRFckdPVl9oNk40TG11MEN4ckxwNThJXzVINmRmTzNwbWVkcE5JWDRWZ2F1eXJSRTd0c1JZSk5MXzF2eXd0ZXFYUlpuRU5wMWhXU211dkRLaUlsZ0dJZGE3T3hHLUNjTndGYmdESXFNM1hXRDVzNjk0a2RfRzhpNDRqcEozdjR0Y2Z5U0twaUJLcV9tODdscGkzNkNSWFN5dzllVW9yQlhQdm5OZVBhVDR4Q3UtaVBJdUI5MEx0WV8?oc=5)
+
+---
+
+### [73-year-old woman with low blood pressure at clinic, Lima OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivgFBVV95cUxQZ1Q1Mi1CaDZ2aWtaT0tnNmtTZlgwZ1RPNW1IV2JNUHBLSFUzd25ZZzgteXIyc05tNlFpdjZtd3lZVjJXRC12b1B0RTBWY2s1T2VlVF9jZk9UOS1pckRQMXpIYklLQmNONW11b056U3dHaERFUWw3SXJ3OGxEUnVzMy1SdUNZZ0pOSmN6OWcyWWZmQnRLd3Y5R0FLVzJCTEw1c3F3clgzYVEyYjBaNFNFem4zaHotbDUyUURfZGNn?oc=5)
+
+2026-12-29 <span class="news-indication-tag">blood pressure</span> <span class="news-indication-tag">low blood pressure</span>
+
+<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivgFBVV95cUxQZ1Q1Mi1CaDZ2aWtaT0tnNmtTZlgwZ1RPNW1IV2JNUHBLSFUzd25ZZzgteXIyc05tNlFpdjZtd3lZVjJXRC12b1B0RTBWY2s1T2VlVF9jZk9UOS1pckRQMXpIYklLQmNONW11b056U3dHaERFUWw3SXJ3OGxEUnVzMy1SdUNZZ0pOSmN6OWcyWWZmQnRLd3Y5R0FLVzJCTEw1c3F3clgzYVEyYjBaNFNFem4zaHotbDUyUURfZGNn?oc=5) · [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxPWGdZTkhxSFVBWk1tNXVWWjhYdEJ1MVM3Y21BajUzbmxGbkt2UDQwMmd2dzhXVzZicHRuczZLeGhFak5BNHJyT2kyMTA0TEZfRGl5SFN2NHJ5eUZaUlB3cVlHX2xMcTBDeTAwWkh5aldXZHgtZkRsOEVLZE5ZV0x2RW1QYTdXR1VudEdtMmx4c0ptQlc5SlFVallZR3lzcnZqUWVNUlpfY1VGT0RLeGJzaVlZQnAwcUczaWhPcHU0OTdwQ09YN3Y4QmZGcGU?oc=5)
+
+---
+
+### [Elderly woman with low blood pressure near Riverside, Hartford CT - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivwFBVV95cUxPc0tON1dTX3NzQ3U2MEhxQWhWZzlZM09uWDN2TkJYdFUzRy1yZ2M4YVhIX0xqVUNCTlE5UVRoX0toQjJOVE5rNWVYNnlhSWE3LUpYQjRPd1NueTRYSW10R082Y1JXXzItdHQxUm5tMXJ2ck9PLVZRNkZrOGphX1AteUxQNnMxTXZrTGN0VnVIU1ZkSEtwYVNKZmZEcS1WMy1tdHF2bENhMlhNdkY0Rl9nM0NjdlI0Mks0aFlRaExCbw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">blood pressure</span> <span class="news-indication-tag">low blood pressure</span>
+
+<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivwFBVV95cUxPc0tON1dTX3NzQ3U2MEhxQWhWZzlZM09uWDN2TkJYdFUzRy1yZ2M4YVhIX0xqVUNCTlE5UVRoX0toQjJOVE5rNWVYNnlhSWE3LUpYQjRPd1NueTRYSW10R082Y1JXXzItdHQxUm5tMXJ2ck9PLVZRNkZrOGphX1AteUxQNnMxTXZrTGN0VnVIU1ZkSEtwYVNKZmZEcS1WMy1tdHF2bENhMlhNdkY0Rl9nM0NjdlI0Mks0aFlRaExCbw?oc=5)
+
+---
+
+### [Low Blood Pressure: When It's a Problem and When It's You - YouTube](https://news.google.com/rss/articles/CBMiO0FVX3lxTE5pWExIcVhNZllTQ0tBc2EtTFl4OG85aWtBUWZQX1oxeDRCTHhKbzY0T2ozVC1jUXFIQ1pF?oc=5)
+
+2026-12-29 <span class="news-indication-tag">blood pressure</span> <span class="news-indication-tag">low blood pressure</span>
+
+<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
+
+Source: [Howl.Link](https://news.google.com/rss/articles/CBMiO0FVX3lxTE5pWExIcVhNZllTQ0tBc2EtTFl4OG85aWtBUWZQX1oxeDRCTHhKbzY0T2ozVC1jUXFIQ1pF?oc=5)
+
+---
+
+### [Older man treated for low blood pressure and weakness, Columbia SC - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxOcU53R012MHpYWC1vMV9weVFRalA0Um5CZlBtYThNckpXT1lpZlZIM2NYc2dTTmdkZ3E1UW1RSUxvWjQtOEI0ektFWm5mWkJCNkhsRTFnTVM5ZmE4M0NQT3h6bk9lQU9aUjFVLTdkQVFNRDN5a0RpU21lbHNsM1RVeEM2QTBZdm1YaVlod3pkR1ZLUWtSaGk0YjZTNUZkY1NzTEtPbmtHanBXc2stUDBQV0FCN0NraFlSdGFsVE5BZzljeEt4SGlZ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">blood pressure</span> <span class="news-indication-tag">low blood pressure</span>
+
+<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxOcU53R012MHpYWC1vMV9weVFRalA0Um5CZlBtYThNckpXT1lpZlZIM2NYc2dTTmdkZ3E1UW1RSUxvWjQtOEI0ektFWm5mWkJCNkhsRTFnTVM5ZmE4M0NQT3h6bk9lQU9aUjFVLTdkQVFNRDN5a0RpU21lbHNsM1RVeEM2QTBZdm1YaVlod3pkR1ZLUWtSaGk0YjZTNUZkY1NzTEtPbmtHanBXc2stUDBQV0FCN0NraFlSdGFsVE5BZzljeEt4SGlZ?oc=5)
+
+---
+
 ### [Lizzo opens up about hair transplant after struggling with traction alopecia](https://news.google.com/rss/articles/CBMie0FVX3lxTE5RZmp5LThRN09EWlVaUFowZDE0Zm5ZR3pmM21nUWdLZU9HM0F2YW9ZSDJnVWZIRllMRzVLOTg3WkluOU1EN1o4YVFPNWlCY00ydUlIaC1RZGRjTm5zN1ZiY3BZZFBWRnlsOVY3S0ttZ1h6SzhPV0ZvaVN2bw?oc=5)
 
 2026-12-29 <span class="news-indication-tag">alopecia</span>
@@ -461,86 +541,6 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “alopecia” → original (approved) indication</span>
 
 Source: [Medscape](https://news.google.com/rss/articles/CBMikgFBVV95cUxNYTVxWC1QSjhGLXlnckJjRFMtMzYzYmFlakMzSDFNZjNsWGhBS2pNV2E5NjM3TEVFRm9tNjFLamxMNHhBd1o3TG0wQnF0Z2lyOEZGUnZUMjlGX3VnWnpvYmlkUGFxZi16OVJMMTduMHlXaFItcWQwMjJMNFhmc1M4cVlnYkwyRlBaZEkxRjc2bzZFUQ?oc=5)
-
----
-
-### [Natural Food Colorings Linked to 39% Higher Hypertension Risk, Including Paprika Extract and Beta-Carotene](https://news.google.com/rss/articles/CBMiigFBVV95cUxQemlaUE5hb0pvZzlEWHd0U2tNMVg3Yl8yb0ZKQTNDbGNHODlqdTlTSkZQWDlUWUdqa1RPRk9tRlZOdzF1WXVoTEJ4bTBNRWQ4dm9IZGJ3enZLM2JvdWZ4Mkt6U0NGUGtGUkg2STNCbmlXcE1WQWJPbEpFcnlvUW4wcEEwRC1WWXAyRGc?oc=5)
-
-2026-12-18 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxQemlaUE5hb0pvZzlEWHd0U2tNMVg3Yl8yb0ZKQTNDbGNHODlqdTlTSkZQWDlUWUdqa1RPRk9tRlZOdzF1WXVoTEJ4bTBNRWQ4dm9IZGJ3enZLM2JvdWZ4Mkt6U0NGUGtGUkg2STNCbmlXcE1WQWJPbEpFcnlvUW4wcEEwRC1WWXAyRGc?oc=5)
-
----
-
-### [Man with bleeding after pulling out catheter has low blood pressure, West Columbia SC - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPUzJIOFlFS0hjVVU2V295WVQ3cV9IZmF3b2RpNDNuQktVbG5KczZXSEh4b1R5M2tybXdiRHZOY2pJR29nQUVKODV1eUVJMTljRnRHVHZXeW8yRUZSbWJWX2d5cjRDbjIydllrdUFCbFE4WlVPRGQ4ZGtFRDdGdGJ3RjZ5Mkt5eGwtUUVnVm9IMHdidmVuY1dSZ1NuVEpZMHA3cUlpd3FiaEV0ZVY0OXNxOG00eWgwZkl2NmdNTWdHYTNMYi1nLVR0TGoyV2VEZFZ3ZDFzd3g3QkR3RnJmbHViVg?oc=5)
-
-2026-12-18 <span class="news-indication-tag">blood pressure</span> <span class="news-indication-tag">low blood pressure</span>
-
-<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPUzJIOFlFS0hjVVU2V295WVQ3cV9IZmF3b2RpNDNuQktVbG5KczZXSEh4b1R5M2tybXdiRHZOY2pJR29nQUVKODV1eUVJMTljRnRHVHZXeW8yRUZSbWJWX2d5cjRDbjIydllrdUFCbFE4WlVPRGQ4ZGtFRDdGdGJ3RjZ5Mkt5eGwtUUVnVm9IMHdidmVuY1dSZ1NuVEpZMHA3cUlpd3FiaEV0ZVY0OXNxOG00eWgwZkl2NmdNTWdHYTNMYi1nLVR0TGoyV2VEZFZ3ZDFzd3g3QkR3RnJmbHViVg?oc=5)
-
----
-
-### [Itchiness, dandruff, and hair loss: 8 signs you aren't washing your hair enough](https://news.google.com/rss/articles/CBMingFBVV95cUxQb0J1VzJORDUtZlVLVi1VUjl2SlpFQXRCWFpsWXN3ZlJrcmpCYURuTTNMV0FQM3N3MHUxSVBGQTZsdTJsbjlQaGpLVWM3QzFfbVpxZHVPbU5oRUpXamRyZnI1emNNbU5xYlZGTTNkSlM1N3lsM0I5WFBBR1ZHdTNjeVgxc2ZROXR6ZExTdlJYVlVVQVc4OE9oU2p5TUlFdw?oc=5)
-
-2026-12-17 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → original (approved) indication</span>
-
-Source: [www.unian.info](https://news.google.com/rss/articles/CBMingFBVV95cUxQb0J1VzJORDUtZlVLVi1VUjl2SlpFQXRCWFpsWXN3ZlJrcmpCYURuTTNMV0FQM3N3MHUxSVBGQTZsdTJsbjlQaGpLVWM3QzFfbVpxZHVPbU5oRUpXamRyZnI1emNNbU5xYlZGTTNkSlM1N3lsM0I5WFBBR1ZHdTNjeVgxc2ZROXR6ZExTdlJYVlVVQVc4OE9oU2p5TUlFdw?oc=5)
-
----
-
-### [Once Used For High BP, Experimental Pill Delivers More Than 80% Hair Growth In Men With Pattern Hair Loss - Health and Me](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNR0M5ODhCQ3NoQXc1R0xqSFlzei1OUHpjYVc2ckdENU0taE1NNmtFZ2YwQ1FVUTVORFNwc2xPMlY5MGdsU3cyVUc3RktGbUNWeVZsMGR2QTB1Y3NmS3NrcnJLaXUtaDRtTkdoVnFKWFI5SU9zZUVLeVFlUklsZEJGNkZMWk9kSmItX01NUmo0Z0dvTVZzUnlwWXhLOFd5bXdUZmw4bU4xbkhicEpoZGdSdTRKSzQ2bU83WnNvMVo1MlY3bXg0TVhPRk13RVdpZjRUUHVJZWhtM3ZDWmxyR2F0dnRtbVlCaGhlR0ZCYkxQczNSQ0U?oc=5)
-
-2026-12-17 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → original (approved) indication</span>
-
-Source: [Health and Me](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNR0M5ODhCQ3NoQXc1R0xqSFlzei1OUHpjYVc2ckdENU0taE1NNmtFZ2YwQ1FVUTVORFNwc2xPMlY5MGdsU3cyVUc3RktGbUNWeVZsMGR2QTB1Y3NmS3NrcnJLaXUtaDRtTkdoVnFKWFI5SU9zZUVLeVFlUklsZEJGNkZMWk9kSmItX01NUmo0Z0dvTVZzUnlwWXhLOFd5bXdUZmw4bU4xbkhicEpoZGdSdTRKSzQ2bU83WnNvMVo1MlY3bXg0TVhPRk13RVdpZjRUUHVJZWhtM3ZDWmxyR2F0dnRtbVlCaGhlR0ZCYkxQczNSQ0U?oc=5)
-
----
-
-### [Top 5 Alopecia Content of 2026 - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4xZGM5d0RVdWtab2RyR1NfQWN0d0g2N2FhNUJCRWdmYlpFNXNCUm50eXFxLVJtS19SUWhuR3luU3VVRmk5RlRQTlNnVEIwdC1scFhsSENDZUFFRVBPYzdBT016VnJLTEU?oc=5)
-
-2026-12-17 <span class="news-indication-tag">alopecia</span>
-
-<span class="news-basis">Link: “alopecia” → original (approved) indication</span>
-
-Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4xZGM5d0RVdWtab2RyR1NfQWN0d0g2N2FhNUJCRWdmYlpFNXNCUm50eXFxLVJtS19SUWhuR3luU3VVRmk5RlRQTlNnVEIwdC1scFhsSENDZUFFRVBPYzdBT016VnJLTEU?oc=5)
-
----
-
-### [Hair loss at age 24](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1DMWVmNko1YkVPZjhaTHV2N3lYOG9oUkJuY0ZXbFFMZ1djeFlENmdsam9mcE5WSW94MWctTVpKSzJjWE0wSXY3YXNLUUZJT085RF9nbEJ3?oc=5)
-
-2026-12-17 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → original (approved) indication</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1DMWVmNko1YkVPZjhaTHV2N3lYOG9oUkJuY0ZXbFFMZ1djeFlENmdsam9mcE5WSW94MWctTVpKSzJjWE0wSXY3YXNLUUZJT085RF9nbEJ3?oc=5)
-
----
-
-### [Pulmonary Hypertension Review Finds Immune Effects Depend on Context](https://news.google.com/rss/articles/CBMimAFBVV95cUxQdlp6ekZZby0yZlBnR2VPMTdUTHZpZ1UwblRzUkxCb0NGOXhSVkxTV2x4WTVsbnVMczkwYkhlVVoxdTdNQnkyQi1VeXlUcjRhRU5UR1NUUzJDcjVOOUt0ZnlTRW9Yb3lRVHVveXJLbFl5YzB2M0dVOGJLX19MSm9UUzFkVDkwa3RyWlNsNldnd09QRHpYdFJFMg?oc=5)
-
-2026-12-17 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxQdlp6ekZZby0yZlBnR2VPMTdUTHZpZ1UwblRzUkxCb0NGOXhSVkxTV2x4WTVsbnVMczkwYkhlVVoxdTdNQnkyQi1VeXlUcjRhRU5UR1NUUzJDcjVOOUt0ZnlTRW9Yb3lRVHVveXJLbFl5YzB2M0dVOGJLX19MSm9UUzFkVDkwa3RyWlNsNldnd09QRHpYdFJFMg?oc=5)
-
----
-
-### [Digital Stroke Education Improved Literacy; Blood Pressure Gains Varied](https://news.google.com/rss/articles/CBMimwFBVV95cUxQU0x2ZF8tY1VJcGl3OXllN1FUSkh2cXdHekJGcDRqcWJ5YV90R0dtaTBMZEd6dmRPY3QtVWptZlYxVjRodWhBUXNVV3hxSU44OUtlYVFtSTBVaDhjX0VlbDI3ZGlxazZXZFBBQlFBNER5SHdvV2tJUm1GdjZiYnNnMlM0dVhZZGtFZ3JUZURlTzdJZERCN0tiaXVUOA?oc=5)
-
-2026-12-17 <span class="news-indication-tag">blood pressure</span> <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxQU0x2ZF8tY1VJcGl3OXllN1FUSkh2cXdHekJGcDRqcWJ5YV90R0dtaTBMZEd6dmRPY3QtVWptZlYxVjRodWhBUXNVV3hxSU44OUtlYVFtSTBVaDhjX0VlbDI3ZGlxazZXZFBBQlFBNER5SHdvV2tJUm1GdjZiYnNnMlM0dVhZZGtFZ3JUZURlTzdJZERCN0tiaXVUOA?oc=5)
 
 ---
 

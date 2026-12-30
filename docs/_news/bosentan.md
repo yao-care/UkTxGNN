@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Bosentan. 8 predicted indications."
 permalink: /news/bosentan/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Bosentan News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about Bosentan?">
-<strong>Bosentan</strong> currently has <strong>42 news articles</strong>, with 8 predicted indications.
+<strong>Bosentan</strong> currently has <strong>41 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ This page combines the AI-predicted indications for Bosentan with the latest hea
 <p><a href="{{ '/drugs/bosentan/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (42)
+## Related News (41)
 
 ### [Rinehart, Hird, Gout Gout: The 2026 sport dramas that broke the internet - CODE Sports](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPUFdSRTNQN3FaRHAtZ1VZUWp1bWZVX1I1Q1RfLVlvQnFPV0s2d085b1FqUE1MOGNSbFYteWd0cjduTmFaUDhRVE9NZGRSOWlQVEZjRDhHb041UnJJdEpYaXZuZDVhc1VMQ0xtdklnNGVqMWlnMkxEaGdQRlJNOUE4R25SWktfSnEzRzVtb3h0cmdMc09ZaWdMNkMtUVo0NlZ0Rmk1djJxRmVKNWI2UmJnM3VBXzZ6QTBmVGFOdXoybUNWTnRzaTlRUHVNU25PdkhRZFg3aTVWd2MwcHNMd2hCbXlZbFN1VUN6MWdsS0pTSW4?oc=5)
 
@@ -449,16 +449,6 @@ Source: [John A. Burns School of Medicine](https://news.google.com/rss/articles/
 <span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
 
 Source: [Yahoo News Australia](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNREV0dkdQNzl3TzNydFlJSVh3cmo0REpQbnEyaGtlbHZfeGN3UUNENTdYMDYtZUJMUHpoeHh4MWZTUm5DVFFEeklBdHhYMmM3ZW1lV2wwdHRaMEZGM21uN19NQUQxQi14NThySUhRLTJQUS0zUm4tS1VKVmtDS3YtS1NPLWVNT01hcWlfVmlEdkg0eTZxX0hDb3p0a2FhbHQtLXppZ1g5NHVMR2tmdXdJbnpFYk1PZHQwQzl2TVIxeG5VQzVNQ1hpSkczLXRmclFBMEtuM3ZNMkxrM1U?oc=5)
-
----
-
-### [Ultraprocessed foods associated with increased risk for rheumatoid arthritis](https://news.google.com/rss/articles/CBMixAFBVV95cUxQTV9DRlJ1UE1ncGVoZUo5ZTdfVk03eFFUVkhmMFRUN0ZnZWR2ejFTclZDREFRWFJQZFduZS1veUFzWFpBSVd3eThZNTZWWHBKT2Jyc1daNFZMYkZpbFdPclN6aDgycjBaVWVQSGprQWE1cVc3WUR3MjRvNTI0TzdGTDdTc0JTeDlWUGg0VUpCVWQ1SGJQaWhMbHhnMlppbzNGZlhuckRQeHd6clVNMkJaa0NtaEhxV3kxdmRmdzMxbUZZR3Js?oc=5)
-
-2026-11-30 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [Healio](https://news.google.com/rss/articles/CBMixAFBVV95cUxQTV9DRlJ1UE1ncGVoZUo5ZTdfVk03eFFUVkhmMFRUN0ZnZWR2ejFTclZDREFRWFJQZFduZS1veUFzWFpBSVd3eThZNTZWWHBKT2Jyc1daNFZMYkZpbFdPclN6aDgycjBaVWVQSGprQWE1cVc3WUR3MjRvNTI0TzdGTDdTc0JTeDlWUGg0VUpCVWQ1SGJQaWhMbHhnMlppbzNGZlhuckRQeHd6clVNMkJaa0NtaEhxV3kxdmRmdzMxbUZZR3Js?oc=5)
 
 ---
 

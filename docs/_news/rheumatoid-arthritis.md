@@ -3,9 +3,9 @@ layout: default
 title: "rheumatoid arthritis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about rheumatoid arthritis. 12 articles, 27 related drugs."
+description: "Health news about rheumatoid arthritis. 11 articles, 27 related drugs."
 permalink: /news/rheumatoid-arthritis/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-30
 ---
 
 # rheumatoid arthritis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about rheumatoid arthritis?">
-<strong>rheumatoid arthritis</strong> currently has <strong>12 news articles</strong> and 27 related drugs.
+<strong>rheumatoid arthritis</strong> currently has <strong>11 news articles</strong> and 27 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -61,7 +61,7 @@ This page brings together the latest health news about “rheumatoid arthritis�
 </ul>
 </div>
 
-## Related News (12)
+## Related News (11)
 
 ### [Disease Activity and Treatment Discontinuation According to Biologic Class in Rheumatoid Arthritis: A Cross-Sectional Study From a Moroccan Tertiary Center](https://news.google.com/rss/articles/CBMingJBVV95cUxOeVpaUE8yQS0zeW83UEFqNl9wWVBwbVhvT1dwczUxclN3TTgwSUZyQWJ1VDBqdS1CTzc1a0FLdHpERWRNMWNFNmhKczlxeVNSaG15aE5TaXJTVHY3dEYwNGJQSEw0bU5ZUWM4Wm9nT0NrVXlCVkFld3Nvcjk4X0ZNVkxLaDBiRm9NWlBDM2hyRWtxQnpTcDY3NDVkZkduM0VkMm1HQ0hvc3BHUVVlbXFDVDhuSWdSYTBhV180VllHRnhBUVdvVmthWUMzeXR1d3UzcHBLUE1lM0pobUc3M0ViYWN3WUh5YXV2V3lNTnMxMlpqOWdjdnhKV3BjQWNnbW1QcnBBZlYwVmdnekk5SkFIaGVneGowNDN2UV9CN1Zn?oc=5)
 
@@ -148,14 +148,6 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMilwFBVV95cUxOeWdhbE
 2026-12-10
 
 Source: [파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBwVmxmT1R2ejJBMWR1ZGNMUVZ3UHk0R2VhUG80bzhmV0tyeDZFZlFmRHo3N2xpempKb1NXTEhtajBRalFlY2hhcjNBV0dBNXQzeXptTWYteEM?oc=5)
-
----
-
-### [Ultraprocessed foods associated with increased risk for rheumatoid arthritis](https://news.google.com/rss/articles/CBMixAFBVV95cUxQTV9DRlJ1UE1ncGVoZUo5ZTdfVk03eFFUVkhmMFRUN0ZnZWR2ejFTclZDREFRWFJQZFduZS1veUFzWFpBSVd3eThZNTZWWHBKT2Jyc1daNFZMYkZpbFdPclN6aDgycjBaVWVQSGprQWE1cVc3WUR3MjRvNTI0TzdGTDdTc0JTeDlWUGg0VUpCVWQ1SGJQaWhMbHhnMlppbzNGZlhuckRQeHd6clVNMkJaa0NtaEhxV3kxdmRmdzMxbUZZR3Js?oc=5)
-
-2026-11-30
-
-Source: [Healio](https://news.google.com/rss/articles/CBMixAFBVV95cUxQTV9DRlJ1UE1ncGVoZUo5ZTdfVk03eFFUVkhmMFRUN0ZnZWR2ejFTclZDREFRWFJQZFduZS1veUFzWFpBSVd3eThZNTZWWHBKT2Jyc1daNFZMYkZpbFdPclN6aDgycjBaVWVQSGprQWE1cVc3WUR3MjRvNTI0TzdGTDdTc0JTeDlWUGg0VUpCVWQ1SGJQaWhMbHhnMlppbzNGZlhuckRQeHd6clVNMkJaa0NtaEhxV3kxdmRmdzMxbUZZR3Js?oc=5)
 
 ---
 

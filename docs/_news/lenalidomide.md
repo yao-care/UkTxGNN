@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lenalidomide. 4 predicted indications."
 permalink: /news/lenalidomide/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-30
 ---
 
 # Lenalidomide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about Lenalidomide?">
-<strong>Lenalidomide</strong> currently has <strong>10 news articles</strong>, with 4 predicted indications.
+<strong>Lenalidomide</strong> currently has <strong>9 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Lenalidomide with the latest
 <ul>
 <li><strong>Evidence level</strong>: L2</li>
 <li><strong>Predicted indications (4)</strong>:<ul>
-<li class="indication-matched">myeloid leukemia<span class="indication-tag">📰 myeloid leukaemia</span></li>
+<li class="indication-matched">myeloid leukemia<span class="indication-tag">📰 myeloid leukemia</span></li>
 <li>refractory cytopenia of childhood</li>
 <li>aregenerative anemia</li>
 <li>severe congenital hypochromic anemia with ringed sideroblasts</li>
@@ -36,7 +36,7 @@ This page combines the AI-predicted indications for Lenalidomide with the latest
 <p><a href="{{ '/drugs/lenalidomide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (9)
 
 ### [Remergify Announces 2027 Platform-Hub Strategy to Accelerate Phase 2 Acute Myeloid Leukemia (AML) Clinical Development](https://news.google.com/rss/articles/CBMimAJBVV95cUxQWmg0R0IxSmZ1XzZEb0hpTUVicm1tWVlSdUM0QUZ4TTA5UVdlSlNTSkF6T2YwS0g4SnVBdDN4T0tpdC1yaTZLVzRxV1dhbmZIUGVYdHo1Q0ZlZHNzSEM1T1RXMmVhdnB6bTJMb05ncnY2REQ4ZHFSQlgzRXpxSGNXNUtJUzctWmFqV2dSdG9YV1ZjLWY0SHlPNUNvbkw4dVhlNU5qRWpDeTNidW5JSWFPWWhzTzZPNk5WZUxGNXI4QTV1Q2tLRHNMbnVFb01yUy01Q3Y2bEdDNDJqMHo0X0VpR0NZOS0zQjdlRTBCaEgzNGhEVExydUFlb1RoTl9GSlRuSUpuSUV4OGpoWkswMUNVSnYzTm01b3R0?oc=5)
 
@@ -125,16 +125,6 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9xdTZ5anRYOF
 <span class="news-basis">Link: “myeloid leukemia” → predicted indication “myeloid leukemia” (L2)</span>
 
 Source: [The Manila Times](https://news.google.com/rss/articles/CBMigANBVV95cUxQQkx4VndsT29uYzByU0pTMXlxR2ROY0NzcThhaFMwU216NVFuZnFhYVhiTEJaNl9idHdVY0RKWFRJN2tzRjZfUG1jYWQ4dHA4bTJwa0pFeVJsWFZhYzUtQjJTYU9tRU1jeGtTQUFtN0R1N3lYWVBPaEtFZzdXVjNoLWJsLWZMRlp0bkFnUHZZY2o0OGtZWHpCUm10UDNQR2VWR0Nud1J5X0tKelF1WjVIbzV3dkV0ZDk0bGIxdFFRNG1EOXFCclFlNWhLX2JJMmlmbkZ0OUlTM2hzY3diVlU0UDBMM2JHLU5ESEpwemlmNTBaQzFDeHM5czZBWndQSzQ2WkdRbVg1WkJUTkZMajFnNk5Da2hvdElSQ0U4MG1yY09nYU1iOExfcGE2UlZXTFlLODlEUXZrbEMyWFAyZmo3RG55QU5iaEc4V0VENF9EQVhic09Jd3otWmwyNFZNckM0MVZrc2ZleGVsNERobHJpNEwwaHdUel9TMXg0N3RSd0LSAYYDQVVfeXFMUHNuY05PMFJYS0prTHk2SXV6dkJNUlpCd1gwUjF0bFFTQTdsLWJIVmE5a0JuZXNuS1NwVGdFY0lSUy01VS1iaTBxRERDNzJDck5Eb2VBcHc2aXVRSWpYVmpsVFBzckJOMHFLN1hEcXF3UDFGNk1mR1lDMUhtNU9fSklDS0F1R1FPSzdkM3JhUmhkZEliS1A1MTFJZTlVbFpUeHVjQzZDUFZZTGxwNUl6Z0dJaVZFMDZIRTM0T0ZWWk96eG1ic2V1eWh3OUlqMTViMXZMLU9QRlJiQ3htR09waE44WFdJcm9sam54STItcHBMZkFUV2RxbXM4QzhnMVhkMDJrellNal9qbk1NZktuVjNDbWNYYlJlb3lVQVZFdUZmTDl0WEh0endaZVprdThac0lMV0Q0R2pJNXNpQVozbE00M2JNTXlyTHN2dV8tSlM0cWxGT0R4cFlBd2pTWFB2NWh2RHY5ZEdsdGxfaVBpVFlXd3dRb2FjNllfMEM3bmRxVnlHaldn?oc=5)
-
----
-
-### [Optimising Frontline Tyrosine Kinase Inhibitor Selection in Chronic Myeloid Leukaemia in Chronic Phase: An Expert Panel Consensus Using Patient Profile-Based Voting Methodology](https://news.google.com/rss/articles/CBMiugJBVV95cUxPbzA5a1FFalBjZkt6anE3RlFCeXNGZ0g4Y2doRU1CaFdyaHgtMHhKUk5JOUFadHd6UU05RmtEakhyb1JqNTAybFlJYWFmYmsxSmNEQXFYY2xKVTU4azdrM1c3VlZoWWJXTnJMbk1oSG9vOEEwYzlCbVlBd1RfckNrQ2lObmhmLWFqLUQzT19LSGZZTE5kQi1OVlp5Sl9reF9ITnNXLWNyYmx4V0oxVUNFZVRsQXV0b3p5REVBbE8yV2FWd3Z3Mk1VZTFqSGtFc2puS3NiZzU5VkJqN1lMdWF6ODhJUTNiSFo5RTd0RGtrMHFOSnlTa2IyZXpqZG10YXo4amVIQ043ZVNHSEdRaTdVemN6MndKYTY4d1h5aDZOUm1NbVQtQkxMMkFqbTBuLURRcmwxZE5jZnhmdw?oc=5)
-
-2026-11-30 <span class="news-drug-tag">Tyrosine</span> <span class="news-indication-tag">leukaemia</span> <span class="news-indication-tag">myeloid leukaemia</span>
-
-<span class="news-basis">Link: “myeloid leukaemia” → predicted indication “myeloid leukemia” (L2)</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMiugJBVV95cUxPbzA5a1FFalBjZkt6anE3RlFCeXNGZ0g4Y2doRU1CaFdyaHgtMHhKUk5JOUFadHd6UU05RmtEakhyb1JqNTAybFlJYWFmYmsxSmNEQXFYY2xKVTU4azdrM1c3VlZoWWJXTnJMbk1oSG9vOEEwYzlCbVlBd1RfckNrQ2lObmhmLWFqLUQzT19LSGZZTE5kQi1OVlp5Sl9reF9ITnNXLWNyYmx4V0oxVUNFZVRsQXV0b3p5REVBbE8yV2FWd3Z3Mk1VZTFqSGtFc2puS3NiZzU5VkJqN1lMdWF6ODhJUTNiSFo5RTd0RGtrMHFOSnlTa2IyZXpqZG10YXo4amVIQ043ZVNHSEdRaTdVemN6MndKYTY4d1h5aDZOUm1NbVQtQkxMMkFqbTBuLURRcmwxZE5jZnhmdw?oc=5)
 
 ---
 

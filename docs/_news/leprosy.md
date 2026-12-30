@@ -3,9 +3,9 @@ layout: default
 title: "leprosy News"
 parent: Health News
 nav_exclude: true
-description: "Health news about leprosy. 13 articles, 7 related drugs."
+description: "Health news about leprosy. 17 articles, 7 related drugs."
 permalink: /news/leprosy/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-30
 ---
 
 # leprosy News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about leprosy?">
-<strong>leprosy</strong> currently has <strong>13 news articles</strong> and 7 related drugs.
+<strong>leprosy</strong> currently has <strong>17 news articles</strong> and 7 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,39 @@ This page brings together the latest health news about “leprosy” and lists t
 </ul>
 </div>
 
-## Related News (13)
+## Related News (17)
+
+### [Kpandai DCE supports chiefs, assembly members, leprosy patients and police with rice, cash and a cow](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWXp6aGZJZnFQd3FsS1BXNVh0cU1qS2VqZHpWQm9ldFBMcGxTaG1iWm8wQjNZel81eTQxRkxvR0RINjl4eDctYlNMM1hpZlFoY1hNSWZFc1lIMjB0bWl0U1BvRGZpdEhZYzA1VWhFU29DZEw5Rm5PTGFzeWFWZEpOTFhKQ3haNm0yLXJDcUxGX1lnelVYc0lzeXVLMldySlptZFJCYS04OGdrbHo0OUxWSTluTjcwNDg1NWRwZVVRMzI5Ykk?oc=5)
+
+2026-12-30
+
+Source: [Adomonline.com](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWXp6aGZJZnFQd3FsS1BXNVh0cU1qS2VqZHpWQm9ldFBMcGxTaG1iWm8wQjNZel81eTQxRkxvR0RINjl4eDctYlNMM1hpZlFoY1hNSWZFc1lIMjB0bWl0U1BvRGZpdEhZYzA1VWhFU29DZEw5Rm5PTGFzeWFWZEpOTFhKQ3haNm0yLXJDcUxGX1lnelVYc0lzeXVLMldySlptZFJCYS04OGdrbHo0OUxWSTluTjcwNDg1NWRwZVVRMzI5Ykk?oc=5)
+
+---
+
+### [Leprosy cases in J&K jump 62% in two years - Daily Excelsior](https://news.google.com/rss/articles/CBMifEFVX3lxTE1ONnZRNGtPMDRYak1VRkYyR2NldTNHbXo2Y3hVMF95Y1FrU0UxaHBBc1JBWjA5LXhoSVpiMTlHYU1OeTc1WGZpYTVtSGhxdjJnMlM2ZlpiZ2R2SzBqWGpSVW9SVDV2MEFlQUo2VElmY1VLa0R1QlNxVXdkdkXSAYABQVVfeXFMT1VJYnRRRC1TbTg5bUQydmdpU1JXajVuUDZ5cW9DWFFYT3dkLTRDOXR2S214em9zV0NZUmVDZmpsMzd3MXV3dEctRjR1NHFEeVlpajg2Q3RENktRdG9XUkptcnMxTmtWWmN3QmpqeFVUSXNOeFJGaUllVVVaakFjdU8?oc=5)
+
+2026-12-29
+
+Source: [Daily Excelsior](https://news.google.com/rss/articles/CBMifEFVX3lxTE1ONnZRNGtPMDRYak1VRkYyR2NldTNHbXo2Y3hVMF95Y1FrU0UxaHBBc1JBWjA5LXhoSVpiMTlHYU1OeTc1WGZpYTVtSGhxdjJnMlM2ZlpiZ2R2SzBqWGpSVW9SVDV2MEFlQUo2VElmY1VLa0R1QlNxVXdkdkXSAYABQVVfeXFMT1VJYnRRRC1TbTg5bUQydmdpU1JXajVuUDZ5cW9DWFFYT3dkLTRDOXR2S214em9zV0NZUmVDZmpsMzd3MXV3dEctRjR1NHFEeVlpajg2Q3RENktRdG9XUkptcnMxTmtWWmN3QmpqeFVUSXNOeFJGaUllVVVaakFjdU8?oc=5)
+
+---
+
+### [Jammu Kashmir Reports 290 Leprosy Cases in Three Years, One Among Children - Kashmir Life](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQay04UFo2N2tBM3pzXy16Q0pUcXJKbnIzLUJwSTFCT3JWVHkwc1JxX2VuRTBiMFJKTU5HVUpYVUJ5TExhN3R2RXEtaVJIcEFFLW5NYUdDVDdWX1ZIQjlJQ196ekZrWEV6U2tDdTlMZFk1YmpjYTl2YmwwbjZYdEw1Z3VzdmF6Y1ZkSUExM3BlRmJiQWJ4OU9CS3FBOEdNWVZsaUtJTXhmbHI?oc=5)
+
+2026-12-29
+
+Source: [Kashmir Life](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQay04UFo2N2tBM3pzXy16Q0pUcXJKbnIzLUJwSTFCT3JWVHkwc1JxX2VuRTBiMFJKTU5HVUpYVUJ5TExhN3R2RXEtaVJIcEFFLW5NYUdDVDdWX1ZIQjlJQ196ekZrWEV6U2tDdTlMZFk1YmpjYTl2YmwwbjZYdEw1Z3VzdmF6Y1ZkSUExM3BlRmJiQWJ4OU9CS3FBOEdNWVZsaUtJTXhmbHI?oc=5)
+
+---
+
+### [Bagerhat remains leprosy hotspot as detection, rehabilitation efforts face hurdles - Dhaka Tribune](https://news.google.com/rss/articles/CBMioAFBVV95cUxPSEt6WkxSbVBEX0s4WGNYYkREQmRHblNRV2ltT3hYOHdJcnJIVlc5STJYRGwxNjZDbmZpTWpMSThsdTdtamNic1BFOWNfSENvSzRJN0RLamNkQS1NRkw3UzlkYjNBSWxsNmF4WEE0cmNKX19WSGh6OHNWVm42cXJnRHdBc1VYdkRXb0RnQTd1d3lPb2w2Mm5BNE9UQXVXYTlR0gGmAUFVX3lxTE94eVRNOGU5SExPWmd1OTMxNlR0X0tyS1gwZThQTWF5R1BqV2RFamU2UVdoeE5xNlQyRVB4cUR3aFlSS0NzcWZuSW5SNlhzUFNETTNGSUs4Wm5DRUYtR21KMXF4OVdzVDZIeFZCNlhBbDRPbENNWGV6YnBNTkgxTWwxVm95NGNLSUpYWm9Hd3F1Y093Mjh5YXluM01xOV94VG9qYTVhZWc?oc=5)
+
+2026-12-29
+
+Source: [Dhaka Tribune](https://news.google.com/rss/articles/CBMioAFBVV95cUxPSEt6WkxSbVBEX0s4WGNYYkREQmRHblNRV2ltT3hYOHdJcnJIVlc5STJYRGwxNjZDbmZpTWpMSThsdTdtamNic1BFOWNfSENvSzRJN0RLamNkQS1NRkw3UzlkYjNBSWxsNmF4WEE0cmNKX19WSGh6OHNWVm42cXJnRHdBc1VYdkRXb0RnQTd1d3lPb2w2Mm5BNE9UQXVXYTlR0gGmAUFVX3lxTE94eVRNOGU5SExPWmd1OTMxNlR0X0tyS1gwZThQTWF5R1BqV2RFamU2UVdoeE5xNlQyRVB4cUR3aFlSS0NzcWZuSW5SNlhzUFNETTNGSUs4Wm5DRUYtR21KMXF4OVdzVDZIeFZCNlhBbDRPbENNWGV6YnBNTkgxTWwxVm95NGNLSUpYWm9Hd3F1Y093Mjh5YXluM01xOV94VG9qYTVhZWc?oc=5)
+
+---
 
 ### [Applications Open for LRI Flagship Grant for Leprosy Research](https://news.google.com/rss/articles/CBMipwFBVV95cUxNNEtCQy1HWkw3NFlLQnNzMmp4UmlYM1I0ZTBhWnowcW5iN1gtWFBJWmFrOFdoRTZBSi1VdXk5VkcwVXM0ZjFfcnRlZzFFclQ0R3BJb2lXS1ljYkhRbE9QZkE3WFZJaUxwTk55cG9BUk5ENHlCQ25DM251ZW1zbG5nMUtfR051XzlWZjRhNzltVHRXVDd1bmlpSm5idkFXTkZabXlDLWRkUdIBrAFBVV95cUxOVl9yQVFxRWx5a3pCanhhT0lreks1bVZhVGMzWXRIVk1zc0RUM2ItVFo0WXF2V0FydEVObVZBNnBIUVVQNW5wdFVxNHdObngza2tmWno1dGlXUVluYlMtRURaQXNlSlE2OVNDNi1hNGUtemV1eG1aTmc2QU9PcXBqTnN5WjVFR21jUEtIejNmZGxBMHA1NHF2NlpMVmtIRTlsYlBmZFY5TEVuZnhJ?oc=5)
 

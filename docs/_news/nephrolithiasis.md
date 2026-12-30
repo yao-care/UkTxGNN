@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "kidney stones (nephrolithiasis) News"
+title: "kidney stone (nephrolithiasis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about kidney stones (nephrolithiasis). 36 articles, 1 related drugs."
+description: "Health news about kidney stone (nephrolithiasis). 48 articles, 1 related drugs."
 permalink: /news/nephrolithiasis/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-30
 ---
 
-# kidney stones (nephrolithiasis) News
+# kidney stone (nephrolithiasis) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about kidney stones (nephrolithiasis)?">
-<strong>kidney stones (nephrolithiasis)</strong> currently has <strong>36 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about kidney stone (nephrolithiasis)?">
+<strong>kidney stone (nephrolithiasis)</strong> currently has <strong>48 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “kidney stones” and lists the drugs in the UkTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “kidney stone” and lists the drugs in the UkTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,103 @@ This page brings together the latest health news about “kidney stones” and l
 </ul>
 </div>
 
-## Related News (36)
+## Related News (48)
+
+### [A urologist’s mid-flight kidney stone warning - Starts at 60](https://news.google.com/rss/articles/CBMihAFBVV95cUxNU0kwQ2dtWnhwYkcwRTVYaEh1aHdZdnhSbDVjcGVKek1rc2JYVVZtMHItZVBMc1FRTFd0a1Iwc1ZSX2NLNFdoNHEteWtobkEwbDRKYUM0SlZYc2otTmlVdHJEc3BmRm1FUkwtX0oxRTJCbm9WX3l1QmsxY0luaXU3NTRteXY?oc=5)
+
+2026-12-30
+
+Source: [Starts at 60](https://news.google.com/rss/articles/CBMihAFBVV95cUxNU0kwQ2dtWnhwYkcwRTVYaEh1aHdZdnhSbDVjcGVKek1rc2JYVVZtMHItZVBMc1FRTFd0a1Iwc1ZSX2NLNFdoNHEteWtobkEwbDRKYUM0SlZYc2otTmlVdHJEc3BmRm1FUkwtX0oxRTJCbm9WX3l1QmsxY0luaXU3NTRteXY?oc=5)
+
+---
+
+### [Can Low Water Intake Cause Kidney Stones in Winter? | Jeevan Utsah News](https://news.google.com/rss/articles/CBMiigFBVV95cUxQa3FPbDBBZGdmY2o0Y0xxZzZaejU5YXdTdnlXT2hSbHNpalpkUlVkcFJ3WWdFWUhXN3F2Rm8wMzJhZXhOR21qcjVnbzlUODFINnU0eU1BeUdvWnBKWlhiUzF0YlpMZFZfNE8yN1dIRzUxZ1RXUDN4a00yTzV1VC0wRHQ2RFRFOXF0U0E?oc=5)
+
+2026-12-30
+
+Source: [jeevanutsahnews.in](https://news.google.com/rss/articles/CBMiigFBVV95cUxQa3FPbDBBZGdmY2o0Y0xxZzZaejU5YXdTdnlXT2hSbHNpalpkUlVkcFJ3WWdFWUhXN3F2Rm8wMzJhZXhOR21qcjVnbzlUODFINnU0eU1BeUdvWnBKWlhiUzF0YlpMZFZfNE8yN1dIRzUxZ1RXUDN4a00yTzV1VC0wRHQ2RFRFOXF0U0E?oc=5)
+
+---
+
+### [Female patient with kidney stones near Cemetery St, Pittston PA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivAFBVV95cUxQX2t6RERyUjhzRnBSWUlXRkpCS3JNYldsUkk2M3ZIV1BNY2w4aTZXX1F2TElqZV9FbGtMa21LNmlHTkw2Nkx2M0RBd29NZjY4dmJ6bzZjWnJQTVNnN2pkODVEaVFDdlBXaEpZZW9RUWctY2o5SVRKbjV6ZHhpMXVsTGhYei11V3VTck5mMXFhNWtzOS1ZOEdHbVJReElhN2hXWjMxTnJOa0R6Sk5nbEdOX3dwR2RuZklGRmhObw?oc=5)
+
+2026-12-30
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivAFBVV95cUxQX2t6RERyUjhzRnBSWUlXRkpCS3JNYldsUkk2M3ZIV1BNY2w4aTZXX1F2TElqZV9FbGtMa21LNmlHTkw2Nkx2M0RBd29NZjY4dmJ6bzZjWnJQTVNnN2pkODVEaVFDdlBXaEpZZW9RUWctY2o5SVRKbjV6ZHhpMXVsTGhYei11V3VTck5mMXFhNWtzOS1ZOEdHbVJReElhN2hXWjMxTnJOa0R6Sk5nbEdOX3dwR2RuZklGRmhObw?oc=5)
+
+---
+
+### [Man with kidney stone pain calls 911 in La Mesa, La Mesa CA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivAFBVV95cUxQSERuZm5zUkczVVYzeTlPTkdsTW1HTW16ZTZGWURCR3BaWHhBMFVSR1pnangyd2VCSUNJVjA2bEpUX3JLY3dDWWo5Nlh1WnE1UFVsNlF2Tm15alpYTUNObDhPak1xaWozMmN6TmdtVXBnN2FpcG5Pcml6YTdZU0VaYUhfZ18wT1F0ZWZXa3YwaTlheWhjLVN1cDhTMlZxbEUtWXIwRzh3TmpNaXBSUUlqb2FfUmk5ZjM3OU1EWg?oc=5)
+
+2026-12-30
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivAFBVV95cUxQSERuZm5zUkczVVYzeTlPTkdsTW1HTW16ZTZGWURCR3BaWHhBMFVSR1pnangyd2VCSUNJVjA2bEpUX3JLY3dDWWo5Nlh1WnE1UFVsNlF2Tm15alpYTUNObDhPak1xaWozMmN6TmdtVXBnN2FpcG5Pcml6YTdZU0VaYUhfZ18wT1F0ZWZXa3YwaTlheWhjLVN1cDhTMlZxbEUtWXIwRzh3TmpNaXBSUUlqb2FfUmk5ZjM3OU1EWg?oc=5)
+
+---
+
+### [Green Tea Drinkers Reported Fewer Kidney Stones in a Study of 127,220 Adults, With the Clearest Trend in Men - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMigwJBVV95cUxNVzJmNW1UbWNvOExMazQ4LTFiSnFZNmJjVEJ3QnVrQXZseElMN0tLQ2lBb001cXVhQmpoUUphQ3UyUi1CeGF6SzEyQS0yYUFUUThUaUFlNkktdDl2aUg2dHZ4a0ZTQXRPVktYSkotamg3Wi1RMXkwWWJLY3lsMkNVN3dkcUNLdy16SFpOcFhMNlo4SnI5YzBtM3JPclVsM0lJQTVWdnZvbEpSZ2s1czg5WXlvVmFkZVZNYUNnRVRqcWp6WVl4X2pzTFprV1JYdkFBZnJVXzdXcy1HNGRRVWpVaDk0S21Yc0lqbXZ6NkZfdHByOEYwZFNTdzc3Q2FfWGRJYTdr?oc=5)
+
+2026-12-29
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMigwJBVV95cUxNVzJmNW1UbWNvOExMazQ4LTFiSnFZNmJjVEJ3QnVrQXZseElMN0tLQ2lBb001cXVhQmpoUUphQ3UyUi1CeGF6SzEyQS0yYUFUUThUaUFlNkktdDl2aUg2dHZ4a0ZTQXRPVktYSkotamg3Wi1RMXkwWWJLY3lsMkNVN3dkcUNLdy16SFpOcFhMNlo4SnI5YzBtM3JPclVsM0lJQTVWdnZvbEpSZ2s1czg5WXlvVmFkZVZNYUNnRVRqcWp6WVl4X2pzTFprV1JYdkFBZnJVXzdXcy1HNGRRVWpVaDk0S21Yc0lqbXZ6NkZfdHByOEYwZFNTdzc3Q2FfWGRJYTdr?oc=5)
+
+---
+
+### [Woman with suspected kidney stone near Guy Street, Jeannette PA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivwFBVV95cUxON1U5dDlnV2FvV3NtQWEyaEpFUVRNOU5FRFU3QWVGMXFDMFhtdnRNVV83MUV3Sjd1QVZ5TVZjRXVjTDZ1aHpZYy1TTi1NYjllWTRnQ0tPU0xMU1VqMmpFUkdJZERSNnhBSC1MQmRTOUFxU0NtRTZ6VDAzZVJCaXhYZTlwMXp4bUVuMGJwalBHdGlxYzY0bnRXdFRwMW9CWjFUZWRZUk9VcFl6NDBSel9TQjJEb2I4akRPOTJScVpCRQ?oc=5)
+
+2026-12-28
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivwFBVV95cUxON1U5dDlnV2FvV3NtQWEyaEpFUVRNOU5FRFU3QWVGMXFDMFhtdnRNVV83MUV3Sjd1QVZ5TVZjRXVjTDZ1aHpZYy1TTi1NYjllWTRnQ0tPU0xMU1VqMmpFUkdJZERSNnhBSC1MQmRTOUFxU0NtRTZ6VDAzZVJCaXhYZTlwMXp4bUVuMGJwalBHdGlxYzY0bnRXdFRwMW9CWjFUZWRZUk9VcFl6NDBSel9TQjJEb2I4akRPOTJScVpCRQ?oc=5)
+
+---
+
+### [Can Winter Increase Your Risk Of Kidney Stones? 7 Things To Know](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNUGFvclNpa2lmU2JWdjZObVVuZlYwSjFDMTU2d1B1WWpxZmJVOXpSbllMOG10U241SVZITEZiX1hIQ1k2YUx1OVRBaDB1YXZaa185YWt2cGE0YWNsdnFjbVBZOXlQWlpMVnRVY1NJb3BNX0REQW41RnFpdWFOdno3V255U2F0ZUFrWGJ6RmtsUGFQLVJGZC1oRzJ2dnhWdmM4VWkxMFFSX2F2RFd0X21YX3FWSnFySzZEVXZtejJkWkxfanE0c09iUC1XZXVVQms5ckhaMkw2TDIwQdIB3wFBVV95cUxQUGJLVHpXVnBYS2x5cDFXb01HVmUyXzVXRmtLTkZTczVzQWdhcjQzRGhqVjhWMk15NFIzQmZLaS01a2NRUWl3NXNZbGlZc0lXWGlzdlhFVUdxNXBycnl6UWc1UlRVUXp1UE5rZjhsMTlHMXR6NXg0SEkzbjRKRUU4OGVURm1SeWpXX1BYaE9xNXdLcHV3bVo4MlBEU0h3dzU5OG56aDVFOE5sMXlBOXpJNTltNUhGa0tNVXduQ0tQcWZQSTdRLTRpR0JlTWJYOGpKeHplZ0d6cFJfZ0gxcnNN?oc=5)
+
+2026-12-28
+
+Source: [News18](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNUGFvclNpa2lmU2JWdjZObVVuZlYwSjFDMTU2d1B1WWpxZmJVOXpSbllMOG10U241SVZITEZiX1hIQ1k2YUx1OVRBaDB1YXZaa185YWt2cGE0YWNsdnFjbVBZOXlQWlpMVnRVY1NJb3BNX0REQW41RnFpdWFOdno3V255U2F0ZUFrWGJ6RmtsUGFQLVJGZC1oRzJ2dnhWdmM4VWkxMFFSX2F2RFd0X21YX3FWSnFySzZEVXZtejJkWkxfanE0c09iUC1XZXVVQms5ckhaMkw2TDIwQdIB3wFBVV95cUxQUGJLVHpXVnBYS2x5cDFXb01HVmUyXzVXRmtLTkZTczVzQWdhcjQzRGhqVjhWMk15NFIzQmZLaS01a2NRUWl3NXNZbGlZc0lXWGlzdlhFVUdxNXBycnl6UWc1UlRVUXp1UE5rZjhsMTlHMXR6NXg0SEkzbjRKRUU4OGVURm1SeWpXX1BYaE9xNXdLcHV3bVo4MlBEU0h3dzU5OG56aDVFOE5sMXlBOXpJNTltNUhGa0tNVXduQ0tQcWZQSTdRLTRpR0JlTWJYOGpKeHplZ0d6cFJfZ0gxcnNN?oc=5)
+
+---
+
+### [Urologist explains how eating certain seeds affects the risk of kidney stones, shares other habits to avoid | Health - Hindustan Times](https://news.google.com/rss/articles/CBMihgJBVV95cUxOZGtpbG5jaTdKZktyT2xTWGtfT1JFUlJVbndBcjVxS0RQc2ozdE9IaHVZN0ZuTjh6WTlyZFhqc1A3YkdKUUFBcFAwY1hyMUdDUWhMZ2xwcGlWSjJQNml5YUd0eG1zSEhpQnZUUTB6MlpwS1c3VlJ6US1DM2piSkx5bWVKY25zYm13ODVpNWo2bE9kazV3VXBQbTJjcU13Um5zaTM0TG1RNjVTaG9qSjBNeGJLUHU4NUpaZGFIZ2tvdDZGR2pha0s1andwb1paOGdVbERYTTdFM0RoUGpZM3NMRG9SOHJQWV9COHNudWRMbVBCWXhjNkxpZ3pKQlhySHpPVG9QM2NR0gGLAkFVX3lxTE5rOWY2QVdEdEFyaGNDYVdkNWhXNC1qblB5T2RYSDc3RUdxRzlwcElqS3p1RTlEd2Z0LURmdjAwVWc5NDY0dXhYOWdoWU8zWldtTmRYbFNyQVhEQ09xblNSYkViY3J3NzNsY3dKcUxGeW1MMVIxR051STY2RG11VmF2R2NaRmhUZVRkOEZqVVZsNm5QREN6Y280Z0l0LUx2UlJhQWhTemZTc1BPMVdFdGplaXlWcnAtUTkwejJLZFJSa25IaHlja1ppaWdVcllvUElCNU9RNV9pa3dKSlJxTXcxc21sNmFfeEFmb2R0ZWZkS1JjMms2ZGQ3dG1ucjE5dUtJenhDaDdPaDhLWQ?oc=5)
+
+2026-12-28
+
+Source: [Hindustan Times](https://news.google.com/rss/articles/CBMihgJBVV95cUxOZGtpbG5jaTdKZktyT2xTWGtfT1JFUlJVbndBcjVxS0RQc2ozdE9IaHVZN0ZuTjh6WTlyZFhqc1A3YkdKUUFBcFAwY1hyMUdDUWhMZ2xwcGlWSjJQNml5YUd0eG1zSEhpQnZUUTB6MlpwS1c3VlJ6US1DM2piSkx5bWVKY25zYm13ODVpNWo2bE9kazV3VXBQbTJjcU13Um5zaTM0TG1RNjVTaG9qSjBNeGJLUHU4NUpaZGFIZ2tvdDZGR2pha0s1andwb1paOGdVbERYTTdFM0RoUGpZM3NMRG9SOHJQWV9COHNudWRMbVBCWXhjNkxpZ3pKQlhySHpPVG9QM2NR0gGLAkFVX3lxTE5rOWY2QVdEdEFyaGNDYVdkNWhXNC1qblB5T2RYSDc3RUdxRzlwcElqS3p1RTlEd2Z0LURmdjAwVWc5NDY0dXhYOWdoWU8zWldtTmRYbFNyQVhEQ09xblNSYkViY3J3NzNsY3dKcUxGeW1MMVIxR051STY2RG11VmF2R2NaRmhUZVRkOEZqVVZsNm5QREN6Y280Z0l0LUx2UlJhQWhTemZTc1BPMVdFdGplaXlWcnAtUTkwejJLZFJSa25IaHlja1ppaWdVcllvUElCNU9RNV9pa3dKSlJxTXcxc21sNmFfeEFmb2R0ZWZkS1JjMms2ZGQ3dG1ucjE5dUtJenhDaDdPaDhLWQ?oc=5)
+
+---
+
+### [I Thought It Was Kidney Stones. It Was Stage 4 Kidney Failure. - Texas Metro News](https://news.google.com/rss/articles/CBMikgFBVV95cUxQQjE2MHl4M1loNTdrVWtGYUdEd0V5X3ZZS0M2aHB5U3pHZy1YbkdoM0xFRzRVb21xLV9PeHdGQjYwTG1zdUJSQ1owVmc3Z1Ezd0J2WDJZbnNuSm1feFVWQnFYWWNRbVNyZjVpVExkaFplYk9yVDRXcVFhbVQya3pkMkQ5bS1fdHVGd1BfeFBJM1VKZw?oc=5)
+
+2026-12-28
+
+Source: [Texas Metro News](https://news.google.com/rss/articles/CBMikgFBVV95cUxQQjE2MHl4M1loNTdrVWtGYUdEd0V5X3ZZS0M2aHB5U3pHZy1YbkdoM0xFRzRVb21xLV9PeHdGQjYwTG1zdUJSQ1owVmc3Z1Ezd0J2WDJZbnNuSm1feFVWQnFYWWNRbVNyZjVpVExkaFplYk9yVDRXcVFhbVQya3pkMkQ5bS1fdHVGd1BfeFBJM1VKZw?oc=5)
+
+---
+
+### [Low water intake in winter can affect urinary health, trigger kidney stones: Doctors - DT Next](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNV1QzbjhnMkhaODUtREwwVWFLcGpHU3dPcE5MVWdpVUN1enlQWjZza0VpYllxdl9zYVVvLThiejIzdklLcDBCS2xmTUFhNzhWcXBZV21WZ1Z3QUVCV0tadktJSWhxd3V4aFgzOGlGRGhBS0tLczYtNi1BSkU0NHhWaHYzcU4xZjlkYkQ3eGc1ZzdNeldOd0ZzcklNUDlSQ0hvQ25GbTZoeUxWb25Ta2FRdThPY2JYNVgxV0dTLVJ1a3ZSd9IBzwFBVV95cUxPWnF0VzBWTjNUYTVKdkxYakVOelgtb3hPS25oZ0MyTloxSW1vY293Z09nWU40TnNhZXQxbUpiS1RoQ2NZdnU3akh0aTczN2J4NlV6U3Y5OEhDQkctYXdJTUwzSF9hMlN6YnlKQk9XdnNFeXBXR3RFcS1qQjg0MWdxQjZNMDR6QlpTQmQ0Y2hSY3dmaWZVSUZrWXV5VkNVMDJLejh3OVBIRE16TjdacFRlY1p5YTYzNVdRRW0zOWRQbHdIQXJaQmFPUUsyUmlGVUE?oc=5)
+
+2026-12-28
+
+Source: [DT Next](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNV1QzbjhnMkhaODUtREwwVWFLcGpHU3dPcE5MVWdpVUN1enlQWjZza0VpYllxdl9zYVVvLThiejIzdklLcDBCS2xmTUFhNzhWcXBZV21WZ1Z3QUVCV0tadktJSWhxd3V4aFgzOGlGRGhBS0tLczYtNi1BSkU0NHhWaHYzcU4xZjlkYkQ3eGc1ZzdNeldOd0ZzcklNUDlSQ0hvQ25GbTZoeUxWb25Ta2FRdThPY2JYNVgxV0dTLVJ1a3ZSd9IBzwFBVV95cUxPWnF0VzBWTjNUYTVKdkxYakVOelgtb3hPS25oZ0MyTloxSW1vY293Z09nWU40TnNhZXQxbUpiS1RoQ2NZdnU3akh0aTczN2J4NlV6U3Y5OEhDQkctYXdJTUwzSF9hMlN6YnlKQk9XdnNFeXBXR3RFcS1qQjg0MWdxQjZNMDR6QlpTQmQ0Y2hSY3dmaWZVSUZrWXV5VkNVMDJLejh3OVBIRE16TjdacFRlY1p5YTYzNVdRRW0zOWRQbHdIQXJaQmFPUUsyUmlGVUE?oc=5)
+
+---
+
+### [“How a giant kidney stone finally healed years of birth trauma”](https://news.google.com/rss/articles/CBMiekFVX3lxTE1ucXp4ajVUOXNsMnBkU1I4SXM4aDVZRHB3VVhHclhUWV9uaHFpbjlULVI1dHRQd3VvNlVMOFEtZVFvbk85dURZU0VwS3h2NUtSN0dLSC1fc2w5RjZCXzJLWkxLTGRSSm1Bc2RtWkE4RHh2MlRBMkUxYUN3?oc=5)
+
+2026-12-28
+
+Source: [Stylist](https://news.google.com/rss/articles/CBMiekFVX3lxTE1ucXp4ajVUOXNsMnBkU1I4SXM4aDVZRHB3VVhHclhUWV9uaHFpbjlULVI1dHRQd3VvNlVMOFEtZVFvbk85dURZU0VwS3h2NUtSN0dLSC1fc2w5RjZCXzJLWkxLTGRSSm1Bc2RtWkE4RHh2MlRBMkUxYUN3?oc=5)
+
+---
+
+### [Winter dehydration may raise kidney stone risk, warn doctors - ET HealthWorld](https://news.google.com/rss/articles/CBMixgFBVV95cUxQZm9uejhfaXpURkRKSzJCRzJYaWJqSUR0aWJXdlhfbG91Sl9SRWhQcjhLRzNlU1R3ZTR3c1RDSkJpcmdnS01sbi10Yklsb1pmLTR5amJab3JDSDVXcjRJVWVmQ1ljM3d4WDVPUWtEdkJTVW5kMjZ1Z0s1cXJuOUJrWEw2a25Jc0VGTEZrS0g2czZjU3MydWc5c2tNRE81cXNuZ2oyTEVKLWFpeGJPV05qV01kRmRTc3FZcF9ISVBPeUpGSUYwYlHSAcsBQVVfeXFMUGJhb3VTOWpqUTR5YzdIZExkUHNKQWY5eUlxSUk4eVpraEZkak1tY3RMUTFHSVBZM2gwMnd5YzA3VS1HZTNkcXZkd29FYmFpaUNOSmJydGVkYTM0aHdYRUllbmxPVGVHVVFqVEYwSWVCNjVFdjUyR0d0RkVCNmZZVUZCeTFDYUVHOFJZZXBKN0t1d2hvMTY4VGszeUVZSWxWSURGSThfUFZaOHU0MkQ4d3loZXo0cEQyU2pOSk9uWFliNU9VeDZDN1cwVDg?oc=5)
+
+2026-12-28
+
+Source: [ET HealthWorld](https://news.google.com/rss/articles/CBMixgFBVV95cUxQZm9uejhfaXpURkRKSzJCRzJYaWJqSUR0aWJXdlhfbG91Sl9SRWhQcjhLRzNlU1R3ZTR3c1RDSkJpcmdnS01sbi10Yklsb1pmLTR5amJab3JDSDVXcjRJVWVmQ1ljM3d4WDVPUWtEdkJTVW5kMjZ1Z0s1cXJuOUJrWEw2a25Jc0VGTEZrS0g2czZjU3MydWc5c2tNRE81cXNuZ2oyTEVKLWFpeGJPV05qV01kRmRTc3FZcF9ISVBPeUpGSUYwYlHSAcsBQVVfeXFMUGJhb3VTOWpqUTR5YzdIZExkUHNKQWY5eUlxSUk4eVpraEZkak1tY3RMUTFHSVBZM2gwMnd5YzA3VS1HZTNkcXZkd29FYmFpaUNOSmJydGVkYTM0aHdYRUllbmxPVGVHVVFqVEYwSWVCNjVFdjUyR0d0RkVCNmZZVUZCeTFDYUVHOFJZZXBKN0t1d2hvMTY4VGszeUVZSWxWSURGSThfUFZaOHU0MkQ4d3loZXo0cEQyU2pOSk9uWFliNU9VeDZDN1cwVDg?oc=5)
+
+---
 
 ### [Foods That Cause Kidney Stones: Avoid Spinach, Chocolate & Soda](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVW8tcEZLMEduYmkxenY5R1ZjQ3Q3OGNTMWJXeVh0VGZ3TklNemlGdlJQTFhSQW5VektVSGFkR09mV3lsbW41bW5LMVlHdVBFOGJQVTJJZTQ5bU1EQVhsUjMzN3Y2TDdMcHhLSGJEbEVmWWNnR18ybjA5dDhRLVJmLXY4S0M3eHVEVFJtTnhHMGpVVUdUcHFaREUwWGdFMzV1Q1NYaHF0bXVsZw?oc=5)
 

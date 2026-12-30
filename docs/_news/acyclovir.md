@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Acyclovir. 10 predicted indications."
 permalink: /news/acyclovir/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # Acyclovir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Acyclovir?">
-<strong>Acyclovir</strong> currently has <strong>46 news articles</strong>, with 10 predicted indications.
+<strong>Acyclovir</strong> currently has <strong>50 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,77 @@ This page combines the AI-predicted indications for Acyclovir with the latest he
 <p><a href="{{ '/drugs/acyclovir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (46)
+## Related News (50)
+
+### [How can Anna Lisa avoid draining her savings from a forced early retirement due to long COVID? - Financial Post](https://news.google.com/rss/articles/CBMiogFBVV95cUxNX0hucHM1eG1TbnN3dVZDVlpOdFVuOVJ5eWJxaVBmUnVRaFUwVEd2VlFzcXQwczZNMm84OTd3R2ZINGJnZmlKS1hQZS10dzh4YU9KQVV1OHA3T1hOLUVuR0NhTzVyR2cxZG9iTlVrX1hEMjlmeG9XUlR6enRwZndHeDhaWHBSY2RIYWoxdllzWnd3bnl4OVBEMlZWUHhzX1FhWmc?oc=5)
+
+2026-12-30 <span class="news-indication-tag">long covid</span>
+
+<span class="news-basis">Link: “long covid” → predicted indication “sequela of COVID-19” (L5)</span>
+
+Source: [Financial Post](https://news.google.com/rss/articles/CBMiogFBVV95cUxNX0hucHM1eG1TbnN3dVZDVlpOdFVuOVJ5eWJxaVBmUnVRaFUwVEd2VlFzcXQwczZNMm84OTd3R2ZINGJnZmlKS1hQZS10dzh4YU9KQVV1OHA3T1hOLUVuR0NhTzVyR2cxZG9iTlVrX1hEMjlmeG9XUlR6enRwZndHeDhaWHBSY2RIYWoxdllzWnd3bnl4OVBEMlZWUHhzX1FhWmc?oc=5)
+
+---
+
+### [Study Names Ketamine as a Potential Treatment for Long COVID](https://news.google.com/rss/articles/CBMidEFVX3lxTE1NMnpyUWFicnJ3Vmhnazk4VEFsVE4yTkZKTU5WckFNay1HempNOGdYQ2NTbTN4alZTS2R4dzZnc2R5T0dia2cxOXZyN3hXV3dVb21rWnJTN0M2VVBZWG5ScGJnM2REN2Z2ZloyZm5tREhucmVw?oc=5)
+
+2026-12-29 <span class="news-drug-tag">Ketamine</span> <span class="news-indication-tag">long covid</span>
+
+<span class="news-basis">Link: “long covid” → predicted indication “sequela of COVID-19” (L5)</span>
+
+Source: [EDMTunes](https://news.google.com/rss/articles/CBMidEFVX3lxTE1NMnpyUWFicnJ3Vmhnazk4VEFsVE4yTkZKTU5WckFNay1HempNOGdYQ2NTbTN4alZTS2R4dzZnc2R5T0dia2cxOXZyN3hXV3dVb21rWnJTN0M2VVBZWG5ScGJnM2REN2Z2ZloyZm5tREhucmVw?oc=5)
+
+---
+
+### [Adults with long COVID reported less brain fog after ketamine injections in a pilot trial - 2 Minute Medicine](https://news.google.com/rss/articles/CBMivwFBVV95cUxQcHM1dlEzTURiSmM4Q1NUeDJCSDc0QnFfc2lXZnQwQ0FhUXQ3RlduaDBvSGVxZ002T3RvSV9GQmNqa2M4Y3RESlp5VE9UUkhwSHVXMHotVzZTTmlRLTBTYkFDVTZjVUtpWk5YWTJuam8yd1ZLUUpUQUpJSUlyZ1NaSy11bnhtSnNPLTBsR3lJY0k4SmszNnBuMk9rUll5NkVnZGJwcFpQQzNZV2dGSmJvZ0ZZWlVXRGx4MFRMQnlOZw?oc=5)
+
+2026-12-29 <span class="news-drug-tag">Ketamine</span> <span class="news-indication-tag">long covid</span>
+
+<span class="news-basis">Link: “long covid” → predicted indication “sequela of COVID-19” (L5)</span>
+
+Source: [2 Minute Medicine](https://news.google.com/rss/articles/CBMivwFBVV95cUxQcHM1dlEzTURiSmM4Q1NUeDJCSDc0QnFfc2lXZnQwQ0FhUXQ3RlduaDBvSGVxZ002T3RvSV9GQmNqa2M4Y3RESlp5VE9UUkhwSHVXMHotVzZTTmlRLTBTYkFDVTZjVUtpWk5YWTJuam8yd1ZLUUpUQUpJSUlyZ1NaSy11bnhtSnNPLTBsR3lJY0k4SmszNnBuMk9rUll5NkVnZGJwcFpQQzNZV2dGSmJvZ0ZZWlVXRGx4MFRMQnlOZw?oc=5) · [2 Minute Medicine](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTFNMVU92TmFGbVMxUnZLbXR6ZDl6ajVHdnV6RnFGRllnYThDaHJTOF9EUHBMRkdJMDJCNjFnTzBEcWhPcUFQMXZYYW9QbFYyV0dfaVN0WFZfZnRXVUI5YnBHSnltb0ZMVUxsNnpYUFQ3aW9ibDMySFNlX29EWXBrdGNQSVdmSnVfekNoSW5oQTdTM2RhNTQ3VU9yNlAyNUpScHhGMHZoQ0RQblRKNkpjLWk5Y0NLdFJrdngzMU1xdE05Zw?oc=5)
+
+---
+
+### [A Popular 1990s Party Drug May Have a Surprising New Use in Treating Long COVID Symptoms](https://news.google.com/rss/articles/CBMigwFBVV95cUxPRElYeFJEb0RHNXlwUEVqZnZKZTM5WjNBZDJ0T3F0MG1hMGx0WThab0tXY1dWeUhqeGtBSFRSQkVhOTJhNkxVTFp5dG1YWi1EOUtpdWpwOFMzby1zWEhodm1id3JSVlhWQkxXeWIyZmtabEpXZHNhZWhlWkNCbXpxc0x3aw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">long covid</span>
+
+<span class="news-basis">Link: “long covid” → predicted indication “sequela of COVID-19” (L5)</span>
+
+Source: [Yahoo](https://news.google.com/rss/articles/CBMigwFBVV95cUxPRElYeFJEb0RHNXlwUEVqZnZKZTM5WjNBZDJ0T3F0MG1hMGx0WThab0tXY1dWeUhqeGtBSFRSQkVhOTJhNkxVTFp5dG1YWi1EOUtpdWpwOFMzby1zWEhodm1id3JSVlhWQkxXeWIyZmtabEpXZHNhZWhlWkNCbXpxc0x3aw?oc=5)
+
+---
+
+### [Defining long COVID and its prevalence today - Managed Healthcare Executive](https://news.google.com/rss/articles/CBMilwFBVV95cUxQN2RiS1kwQm9idk05X21QdVVRcDhHV09fUVZoTEticFMzMmE2WDhEY09vVW5uc2RJbmtYWjlzWENiMWVJWnM3SFRYejd1LWtDZ09qRG5TOGJUVjBwRUtYVXhvcVJaU19maHpWRWYtazgwVDdNWGlFbjJRbGRvRnF4WWRDV1NhWUQ3MTh3S25KR3J0V0FMT1Nn?oc=5)
+
+2026-12-29 <span class="news-indication-tag">long covid</span>
+
+<span class="news-basis">Link: “long covid” → predicted indication “sequela of COVID-19” (L5)</span>
+
+Source: [Managed Healthcare Executive](https://news.google.com/rss/articles/CBMilwFBVV95cUxQN2RiS1kwQm9idk05X21QdVVRcDhHV09fUVZoTEticFMzMmE2WDhEY09vVW5uc2RJbmtYWjlzWENiMWVJWnM3SFRYejd1LWtDZ09qRG5TOGJUVjBwRUtYVXhvcVJaU19maHpWRWYtazgwVDdNWGlFbjJRbGRvRnF4WWRDV1NhWUQ3MTh3S25KR3J0V0FMT1Nn?oc=5)
+
+---
+
+### [Could a popular 1990s party drug help treat long COVID? What researchers are exploring](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRVlVSEQ5UjNSdk1RQXA0NFc1NmRqa0xHbWpLN3VLX0ZpN2RQZHRoM3N0cUdTTDQ5elpvcHliaU9zNjlPT0VoMENtTndTMXh2YnppZDhCQWlBckhSNlpoaHVHRWdRYVdiel82SjVIQ0RfeXNwOVJRMld3ejUzSXZBU3ZBRktOTGIwQm5mV19qdzNBMk4tZ0hyVzdtSThlQzVxSDVmWGNIZmg0d0hkcVNxY1lkZDlaMmJrcjE2bktwdGRpR1hTVHhjQdIB3AFBVV95cUxQUkJiOGRlMjRsQ3ROVHZoZURlVEsxaUk4b0owMlBuOFZsN1BIVW04SmtaM1Zod0RzZ0FHQkwzZUxpY2Nsc201djdESHdnMFlNREp3TnN1VUthdVFKaGxjSFExZ2ZBSnNDYl9odDRKclNRM2FTWnpGVXhjTVRxNVFwVktpc3lDNU55NFlGdnR5OVA5emdLSmdTLTdmT0xqWEVLZERxZzZ2bFpSVXVOMkJwMFJpdTg0Q1NjTUt2ZXBRem85bDRqT19jeHhNaDFhWkw1OUsyeTR6cDJKVFJV?oc=5)
+
+2026-12-29 <span class="news-indication-tag">long covid</span>
+
+<span class="news-basis">Link: “long covid” → predicted indication “sequela of COVID-19” (L5)</span>
+
+Source: [Cleveland.com](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRVlVSEQ5UjNSdk1RQXA0NFc1NmRqa0xHbWpLN3VLX0ZpN2RQZHRoM3N0cUdTTDQ5elpvcHliaU9zNjlPT0VoMENtTndTMXh2YnppZDhCQWlBckhSNlpoaHVHRWdRYVdiel82SjVIQ0RfeXNwOVJRMld3ejUzSXZBU3ZBRktOTGIwQm5mV19qdzNBMk4tZ0hyVzdtSThlQzVxSDVmWGNIZmg0d0hkcVNxY1lkZDlaMmJrcjE2bktwdGRpR1hTVHhjQdIB3AFBVV95cUxQUkJiOGRlMjRsQ3ROVHZoZURlVEsxaUk4b0owMlBuOFZsN1BIVW04SmtaM1Zod0RzZ0FHQkwzZUxpY2Nsc201djdESHdnMFlNREp3TnN1VUthdVFKaGxjSFExZ2ZBSnNDYl9odDRKclNRM2FTWnpGVXhjTVRxNVFwVktpc3lDNU55NFlGdnR5OVA5emdLSmdTLTdmT0xqWEVLZERxZzZ2bFpSVXVOMkJwMFJpdTg0Q1NjTUt2ZXBRem85bDRqT19jeHhNaDFhWkw1OUsyeTR6cDJKVFJV?oc=5)
+
+---
+
+### [New study looks at GLP-1s as possible long COVID treatment - Modern Ghana](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1XYjB3UkY2bnYtSFYtUndqWVhrMTNXdV9QWVFJZ0NqMWtSdWhBVGM0cnh5WlAwSkpDSllFR3lRN3ZEMUVfd1BMcmxFQl9VSTh0NFl0aDY5dmZPbjhmcFpv?oc=5)
+
+2026-12-29 <span class="news-indication-tag">long covid</span>
+
+<span class="news-basis">Link: “long covid” → predicted indication “sequela of COVID-19” (L5)</span>
+
+Source: [Modern Ghana](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1XYjB3UkY2bnYtSFYtUndqWVhrMTNXdV9QWVFJZ0NqMWtSdWhBVGM0cnh5WlAwSkpDSllFR3lRN3ZEMUVfd1BMcmxFQl9VSTh0NFl0aDY5dmZPbjhmcFpv?oc=5)
+
+---
 
 ### [Leland Wart](https://news.google.com/rss/articles/CBMiekFVX3lxTE1PbTRGWm9NaHhtajE3b3JDcWdPYmlOSk1DS3luN3ZNa2tFVURqZld6NE5CdVJ1eUc1bXRtQ0FtV3JuSDk1M21vSkpteG5xV1o1OWhfMkJPbFNEcUV2VkljMXI0dWlRcGJpdUtRS3dBMjZIYl9lY05xNWln?oc=5)
 
@@ -471,36 +541,6 @@ Source: [TradingView](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOdWNZL
 <span class="news-basis">Link: “long covid” → predicted indication “sequela of COVID-19” (L5)</span>
 
 Source: [Business Wire](https://news.google.com/rss/articles/CBMikwJBVV95cUxNVEhpcXJ3SElQbERwRFBJTkMyLWJxb0d0b1NMdEtKaWhPUS1Sa1JORUVpTWFLbURmUzI1T1BlZW4xQlB4RjZtdHQ5WkpkS3B4Wk9MNTFXeldueFBaaXkyd0twTFIxZXplYVFXbmpLUGlEalBTSTE2T1Y5bUphcHRUd0s4dTZGZHNLRGZDeVI2azAtUmdOZHpfbjBoSjR6SEtZNTFGT2pGYWtRWXVQV1FURVJUVnQtMXAxX2xyR21SbUVDRzJUYUo3Wjgtb09GVGc4enFXZ3JFN0pYVGROT09aMk1OTzlTdnNQRmxRVVZFRHE0VUYxNlFCMVNfcVQxdGtWRDltZ1QxV3ZoZS1mdlFtYXV3aw?oc=5)
-
----
-
-### [Join BioVie's Live Investor Webinar: Advancing a First-in-Class Therapeutic Across Parkinson's Disease, Long COVID, and Alzheimer's Disease - Rutland Herald](https://news.google.com/rss/articles/CBMingJBVV95cUxOYWMxcGhxSmM0Y1BORjVVUmMyZ253Sk4zTTVTMkRlUWQ3WVBPcTR4WjAwaWxKSlNGdlJybFNOalMza2VXZ2pFYnVoYncyNjRFQWRkQWE4XzN6aGN0b1cycE45c24tVTdiNU13bWsyZzJwUWgyQy1CNm9sZFFwUGhRREhZeFdNU3RONm5LR19MemFGYkFLbE5SRVVpaGU5U2NBUk9Fa1NLOG0wcUxWbXA1cE1vSS1TckxlMFJ5VmVKZXRKbkpkMFl6aW1SQV9EQ3ZMSDB4eFE5ZTNfSG9vd2ZhbllfSFM1WnA0YTBGQ2lpUHREcnozeUNkd3U0Z0FicDBZbmNvdUxQZm5JMHZjcVluZWRCR0FwS0tYMXA2QnNR?oc=5)
-
-2026-12-02 <span class="news-indication-tag">parkinson's disease</span> <span class="news-indication-tag">long covid</span>
-
-<span class="news-basis">Link: “long covid” → predicted indication “sequela of COVID-19” (L5)</span>
-
-Source: [Rutland Herald](https://news.google.com/rss/articles/CBMingJBVV95cUxOYWMxcGhxSmM0Y1BORjVVUmMyZ253Sk4zTTVTMkRlUWQ3WVBPcTR4WjAwaWxKSlNGdlJybFNOalMza2VXZ2pFYnVoYncyNjRFQWRkQWE4XzN6aGN0b1cycE45c24tVTdiNU13bWsyZzJwUWgyQy1CNm9sZFFwUGhRREhZeFdNU3RONm5LR19MemFGYkFLbE5SRVVpaGU5U2NBUk9Fa1NLOG0wcUxWbXA1cE1vSS1TckxlMFJ5VmVKZXRKbkpkMFl6aW1SQV9EQ3ZMSDB4eFE5ZTNfSG9vd2ZhbllfSFM1WnA0YTBGQ2lpUHREcnozeUNkd3U0Z0FicDBZbmNvdUxQZm5JMHZjcVluZWRCR0FwS0tYMXA2QnNR?oc=5)
-
----
-
-### [Long COVID and depression or anxiety tied to brain changes](https://news.google.com/rss/articles/CBMilgFBVV95cUxNMnFUNnF0OXNuSDZVSndCT0xWajM0V25ZSWRtTEZUX3U3YW1uekxrTUp1WV95cm5SR2hMM1IxbGN2c09SM3hrOEVKQ0R4Z1lzTmswTnZPb0p3VGRreEVzWlpnb3dHZVYxOXdkUHI2eHRGa0Q4b2I5NkJmV3Z0TzZqelV6Sm53YTc3aEdFZHFUcVpURG5EcGc?oc=5)
-
-2026-12-01 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">long covid</span>
-
-<span class="news-basis">Link: “long covid” → predicted indication “sequela of COVID-19” (L5)</span>
-
-Source: [CIDRAP](https://news.google.com/rss/articles/CBMilgFBVV95cUxNMnFUNnF0OXNuSDZVSndCT0xWajM0V25ZSWRtTEZUX3U3YW1uekxrTUp1WV95cm5SR2hMM1IxbGN2c09SM3hrOEVKQ0R4Z1lzTmswTnZPb0p3VGRreEVzWlpnb3dHZVYxOXdkUHI2eHRGa0Q4b2I5NkJmV3Z0TzZqelV6Sm53YTc3aEdFZHFUcVpURG5EcGc?oc=5)
-
----
-
-### [Congress’ latest 2027 budget drafts mention Long COVID and ME, but with limited explicit funding - The Sick Times](https://news.google.com/rss/articles/CBMiywFBVV95cUxPZW1lVTFkMF85c3JralJFMWZVLWFtLURfeFEwVk5HV1F2TEtCOHZyT2sxbE1SRjV2RmU3UjhJTWxyZDdpeWhaNXZPM0dzQkNwY29DaFFfRElBcnNIS2xFOTM5ZFZkSHlmME1pMjdWQTlfSFZxR2xaYlFDTkotWXNDSHJlRnNsZDhmX2NBLXVxMnVabk92VWtGcWxxOXBQS1NJZWVYdUxUTVNYMVlqREs1T2ktSUpFSmVQTmc3cU5fV3p1Q1VMak5rc3FMYw?oc=5)
-
-2026-12-01 <span class="news-indication-tag">long covid</span>
-
-<span class="news-basis">Link: “long covid” → predicted indication “sequela of COVID-19” (L5)</span>
-
-Source: [The Sick Times](https://news.google.com/rss/articles/CBMiywFBVV95cUxPZW1lVTFkMF85c3JralJFMWZVLWFtLURfeFEwVk5HV1F2TEtCOHZyT2sxbE1SRjV2RmU3UjhJTWxyZDdpeWhaNXZPM0dzQkNwY29DaFFfRElBcnNIS2xFOTM5ZFZkSHlmME1pMjdWQTlfSFZxR2xaYlFDTkotWXNDSHJlRnNsZDhmX2NBLXVxMnVabk92VWtGcWxxOXBQS1NJZWVYdUxUTVNYMVlqREs1T2ktSUpFSmVQTmc3cU5fV3p1Q1VMak5rc3FMYw?oc=5)
 
 ---
 

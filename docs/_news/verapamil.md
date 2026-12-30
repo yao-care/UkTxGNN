@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Verapamil. 6 predicted indications."
 permalink: /news/verapamil/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # Verapamil News
@@ -39,6 +39,86 @@ This page combines the AI-predicted indications for Verapamil with the latest he
 </div>
 
 ## Related News (50)
+
+### [Dialysis patient with dizziness and low blood pressure, Sacramento CA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxQZ2s1RklTamVWbnd5a3lIekpxVzBTX09UM0xlZjhmUThwbWpvdmhqZnEwX2R3cTkyb2F6a0RxTHEwSEswWU1RbmJmVkFlTzd4SG9WYjdWTkxKQ3EyUkt0Y1hRUFN2dlVCQkNUNll5OEFxNVJLRy0yWl9Gajk1RFA3RVBVWmV1OWlUZHozZjcwZnBrLXkxMDFyMmZYT1RibjBaQTBVdVQ5MGtWU0ZlY0JxSXNkOUV6eGRJWXNMSDlYc180cktKR2xzSXJn?oc=5)
+
+2026-12-30 <span class="news-indication-tag">blood pressure</span> <span class="news-indication-tag">low blood pressure</span>
+
+<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxQZ2s1RklTamVWbnd5a3lIekpxVzBTX09UM0xlZjhmUThwbWpvdmhqZnEwX2R3cTkyb2F6a0RxTHEwSEswWU1RbmJmVkFlTzd4SG9WYjdWTkxKQ3EyUkt0Y1hRUFN2dlVCQkNUNll5OEFxNVJLRy0yWl9Gajk1RFA3RVBVWmV1OWlUZHozZjcwZnBrLXkxMDFyMmZYT1RibjBaQTBVdVQ5MGtWU0ZlY0JxSXNkOUV6eGRJWXNMSDlYc180cktKR2xzSXJn?oc=5) · [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZkRtdF9nZGtrQ0xReXI5cW5xRURkYzJTTFpWcTBRRkhUSFRFeFBkZXhQVjA4elpwdmN5Mmx0NUw5ZDc2YVdiSWZJcjlNazdEa0lrSFpxQTc0djlTMVczQzUyaWtzN1NZWF9kQ09jRm9BaWl6UERFWXoyVy1RNzl0OXRmcFdjbW8wSVE1N3ozanpqZVMtTnVBeEVVejhPRGtGSnZtR2Q4SHlKdkJkYnRjLVcyZFVMMG9fR2psU1NfQ3BYeWJTQU5aZWY3ZWJ3Sk1KR0tJOGFBZVk?oc=5)
+
+---
+
+### [How low should your blood pressure go? Researchers make the case for going lower - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9Nc3JyYmJubTM1LVVVYXlER1hhS0RLaTNRU0ppdEJQeHhkblEta1pNTjd4OVdQUkQ3ZnY0M0tyeDdVLXB6X3FkZHp4WXUzTXlvOGY1SDNqQlRtZzI5cU9pQUszMm42QzMtLURhY1Utcw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">blood pressure</span>
+
+<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
+
+Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9Nc3JyYmJubTM1LVVVYXlER1hhS0RLaTNRU0ppdEJQeHhkblEta1pNTjd4OVdQUkQ3ZnY0M0tyeDdVLXB6X3FkZHp4WXUzTXlvOGY1SDNqQlRtZzI5cU9pQUszMm42QzMtLURhY1Utcw?oc=5)
+
+---
+
+### [Woman with low blood pressure welfare check at home, Waldorf MD - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivAFBVV95cUxQVjRjbXZxOUhOU010N05LTlExbkxDTkVhUC1qd2Z0S2hfY2c1WmJlcV9KWXh3WFJlSkt2LXp3RkJUc1I1emVJOHNITjVFMlNINUhkQ2hIMEw3RktNTjQ3YnRsQWdHZGhkRzZBYlJ0WENMQlQ1b2Q5UmhBNGxQcm04RVhjQ2hVUXV4ZlJPTC1iT08wSFZwMWZhZWp0bmFFTERWTW1Bcldjc3hZX19aR3dHdS1mdzkwOWViZktGQg?oc=5)
+
+2026-12-30 <span class="news-indication-tag">blood pressure</span> <span class="news-indication-tag">low blood pressure</span>
+
+<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivAFBVV95cUxQVjRjbXZxOUhOU010N05LTlExbkxDTkVhUC1qd2Z0S2hfY2c1WmJlcV9KWXh3WFJlSkt2LXp3RkJUc1I1emVJOHNITjVFMlNINUhkQ2hIMEw3RktNTjQ3YnRsQWdHZGhkRzZBYlJ0WENMQlQ1b2Q5UmhBNGxQcm04RVhjQ2hVUXV4ZlJPTC1iT08wSFZwMWZhZWp0bmFFTERWTW1Bcldjc3hZX19aR3dHdS1mdzkwOWViZktGQg?oc=5)
+
+---
+
+### [61-year-old woman treated for low blood pressure in Shelton, Shelton CT - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxPNFEwWVNfdzZ0cGZfOVRFckdPVl9oNk40TG11MEN4ckxwNThJXzVINmRmTzNwbWVkcE5JWDRWZ2F1eXJSRTd0c1JZSk5MXzF2eXd0ZXFYUlpuRU5wMWhXU211dkRLaUlsZ0dJZGE3T3hHLUNjTndGYmdESXFNM1hXRDVzNjk0a2RfRzhpNDRqcEozdjR0Y2Z5U0twaUJLcV9tODdscGkzNkNSWFN5dzllVW9yQlhQdm5OZVBhVDR4Q3UtaVBJdUI5MEx0WV8?oc=5)
+
+2026-12-29 <span class="news-indication-tag">blood pressure</span> <span class="news-indication-tag">low blood pressure</span>
+
+<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxPNFEwWVNfdzZ0cGZfOVRFckdPVl9oNk40TG11MEN4ckxwNThJXzVINmRmTzNwbWVkcE5JWDRWZ2F1eXJSRTd0c1JZSk5MXzF2eXd0ZXFYUlpuRU5wMWhXU211dkRLaUlsZ0dJZGE3T3hHLUNjTndGYmdESXFNM1hXRDVzNjk0a2RfRzhpNDRqcEozdjR0Y2Z5U0twaUJLcV9tODdscGkzNkNSWFN5dzllVW9yQlhQdm5OZVBhVDR4Q3UtaVBJdUI5MEx0WV8?oc=5)
+
+---
+
+### [73-year-old woman with low blood pressure at clinic, Lima OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivgFBVV95cUxQZ1Q1Mi1CaDZ2aWtaT0tnNmtTZlgwZ1RPNW1IV2JNUHBLSFUzd25ZZzgteXIyc05tNlFpdjZtd3lZVjJXRC12b1B0RTBWY2s1T2VlVF9jZk9UOS1pckRQMXpIYklLQmNONW11b056U3dHaERFUWw3SXJ3OGxEUnVzMy1SdUNZZ0pOSmN6OWcyWWZmQnRLd3Y5R0FLVzJCTEw1c3F3clgzYVEyYjBaNFNFem4zaHotbDUyUURfZGNn?oc=5)
+
+2026-12-29 <span class="news-indication-tag">blood pressure</span> <span class="news-indication-tag">low blood pressure</span>
+
+<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivgFBVV95cUxQZ1Q1Mi1CaDZ2aWtaT0tnNmtTZlgwZ1RPNW1IV2JNUHBLSFUzd25ZZzgteXIyc05tNlFpdjZtd3lZVjJXRC12b1B0RTBWY2s1T2VlVF9jZk9UOS1pckRQMXpIYklLQmNONW11b056U3dHaERFUWw3SXJ3OGxEUnVzMy1SdUNZZ0pOSmN6OWcyWWZmQnRLd3Y5R0FLVzJCTEw1c3F3clgzYVEyYjBaNFNFem4zaHotbDUyUURfZGNn?oc=5) · [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxPWGdZTkhxSFVBWk1tNXVWWjhYdEJ1MVM3Y21BajUzbmxGbkt2UDQwMmd2dzhXVzZicHRuczZLeGhFak5BNHJyT2kyMTA0TEZfRGl5SFN2NHJ5eUZaUlB3cVlHX2xMcTBDeTAwWkh5aldXZHgtZkRsOEVLZE5ZV0x2RW1QYTdXR1VudEdtMmx4c0ptQlc5SlFVallZR3lzcnZqUWVNUlpfY1VGT0RLeGJzaVlZQnAwcUczaWhPcHU0OTdwQ09YN3Y4QmZGcGU?oc=5)
+
+---
+
+### [Elderly woman with low blood pressure near Riverside, Hartford CT - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivwFBVV95cUxPc0tON1dTX3NzQ3U2MEhxQWhWZzlZM09uWDN2TkJYdFUzRy1yZ2M4YVhIX0xqVUNCTlE5UVRoX0toQjJOVE5rNWVYNnlhSWE3LUpYQjRPd1NueTRYSW10R082Y1JXXzItdHQxUm5tMXJ2ck9PLVZRNkZrOGphX1AteUxQNnMxTXZrTGN0VnVIU1ZkSEtwYVNKZmZEcS1WMy1tdHF2bENhMlhNdkY0Rl9nM0NjdlI0Mks0aFlRaExCbw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">blood pressure</span> <span class="news-indication-tag">low blood pressure</span>
+
+<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivwFBVV95cUxPc0tON1dTX3NzQ3U2MEhxQWhWZzlZM09uWDN2TkJYdFUzRy1yZ2M4YVhIX0xqVUNCTlE5UVRoX0toQjJOVE5rNWVYNnlhSWE3LUpYQjRPd1NueTRYSW10R082Y1JXXzItdHQxUm5tMXJ2ck9PLVZRNkZrOGphX1AteUxQNnMxTXZrTGN0VnVIU1ZkSEtwYVNKZmZEcS1WMy1tdHF2bENhMlhNdkY0Rl9nM0NjdlI0Mks0aFlRaExCbw?oc=5)
+
+---
+
+### [Low Blood Pressure: When It's a Problem and When It's You - YouTube](https://news.google.com/rss/articles/CBMiO0FVX3lxTE5pWExIcVhNZllTQ0tBc2EtTFl4OG85aWtBUWZQX1oxeDRCTHhKbzY0T2ozVC1jUXFIQ1pF?oc=5)
+
+2026-12-29 <span class="news-indication-tag">blood pressure</span> <span class="news-indication-tag">low blood pressure</span>
+
+<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
+
+Source: [Howl.Link](https://news.google.com/rss/articles/CBMiO0FVX3lxTE5pWExIcVhNZllTQ0tBc2EtTFl4OG85aWtBUWZQX1oxeDRCTHhKbzY0T2ozVC1jUXFIQ1pF?oc=5)
+
+---
+
+### [Older man treated for low blood pressure and weakness, Columbia SC - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxOcU53R012MHpYWC1vMV9weVFRalA0Um5CZlBtYThNckpXT1lpZlZIM2NYc2dTTmdkZ3E1UW1RSUxvWjQtOEI0ektFWm5mWkJCNkhsRTFnTVM5ZmE4M0NQT3h6bk9lQU9aUjFVLTdkQVFNRDN5a0RpU21lbHNsM1RVeEM2QTBZdm1YaVlod3pkR1ZLUWtSaGk0YjZTNUZkY1NzTEtPbmtHanBXc2stUDBQV0FCN0NraFlSdGFsVE5BZzljeEt4SGlZ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">blood pressure</span> <span class="news-indication-tag">low blood pressure</span>
+
+<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxOcU53R012MHpYWC1vMV9weVFRalA0Um5CZlBtYThNckpXT1lpZlZIM2NYc2dTTmdkZ3E1UW1RSUxvWjQtOEI0ektFWm5mWkJCNkhsRTFnTVM5ZmE4M0NQT3h6bk9lQU9aUjFVLTdkQVFNRDN5a0RpU21lbHNsM1RVeEM2QTBZdm1YaVlod3pkR1ZLUWtSaGk0YjZTNUZkY1NzTEtPbmtHanBXc2stUDBQV0FCN0NraFlSdGFsVE5BZzljeEt4SGlZ?oc=5)
+
+---
 
 ### [Taking Drugs For Allergies, Motion Sickness? Study Flags Irregular Heartbeat, Stroke Risk - Health and Me](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWHZobnZ4YjYzaGE3S09Zek50ejJJQTdQV1E2VmI2R0lwOVpQUVQ4eDJ1MDYta3pnZEw2NXRqS3NQQ0t1TjYxMGZqdy1zakFnTlNGNWF4dUxDanBoZ3lJT1ZYVWlIb0N2R2NaeENMd3plc1RQb1EzTklrZ2wybTFFTDIzRmJ5MmZyLVc1UWJONWVlQ2ROM1A5VldnQ1FsSTUxY21ZeklyYXF1b0dZd1hQRHowTWJWWElmb09LUHdyX3BacE1uN3pIY1ZJVFlFczVmQkdtMnlKWUpmYWZR?oc=5)
 
@@ -457,86 +537,6 @@ Source: [懂球帝](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1LMXBvM09
 <span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxPYlp6YWdvbXBucW1TcjhIWFBGbWlUc1Q0NWFMRWZSVnBvcmtXZFN6UFFzNUl5S3pDMW04N3g4Tmczbzk1OUhIT1phcHVTVloxTzNMZE9MY1NhR3c5VV96VHRxV1JFU3lUZGg0T2R1LUZnVlhsME5lYWJPU0F0djI1Zlhtb0NDZkw2VFM4akJQTnNFeEZOTjBwNnlDYl9iRGhLbHBYVUZpTmFpWExpWkhOVjB3WG1FTERINm1KcTBVaks1SzFVQ2lmUEFmNA?oc=5)
-
----
-
-### [Food Colouring, Additives Linked To High Risk Of Heart Disease, High Blood Pressure, Others - Channels Television](https://news.google.com/rss/articles/CBMixgFBVV95cUxOa2xVaThIcXFVVUhoZF9qM1JZNTdjcHFWT04wVTBXWEpmQnkwRmwxWWFfNGg4b185NnFrc1daOGMzUnpDTml0dXBCamZReUNaRnVhRjFoR1lmSGc4YmpmbE1wMHhhdHI2SkpsQW9jeFpUQWVvNDdIUEdFSExpS1lIQ1FobFRCbndHRVQzU3c2S3labEF1MWNVakY5NF9mUUlkTXg1dEcyQS1Hc1dKUVpTSTRBNUdMQmJ5Y2U4UzRpWUNuVVROc2c?oc=5)
-
-2026-12-08 <span class="news-indication-tag">high blood pressure</span> <span class="news-indication-tag">heart disease</span>
-
-<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
-
-Source: [Channels Television](https://news.google.com/rss/articles/CBMixgFBVV95cUxOa2xVaThIcXFVVUhoZF9qM1JZNTdjcHFWT04wVTBXWEpmQnkwRmwxWWFfNGg4b185NnFrc1daOGMzUnpDTml0dXBCamZReUNaRnVhRjFoR1lmSGc4YmpmbE1wMHhhdHI2SkpsQW9jeFpUQWVvNDdIUEdFSExpS1lIQ1FobFRCbndHRVQzU3c2S3labEF1MWNVakY5NF9mUUlkTXg1dEcyQS1Hc1dKUVpTSTRBNUdMQmJ5Y2U4UzRpWUNuVVROc2c?oc=5)
-
----
-
-### [Eye Treatments Tied to Hypertension; IABP Recall; Beach Boy's Heart Condition - MedPage Today](https://news.google.com/rss/articles/CBMickFVX3lxTE56Q3NTaVFfQU1DQVZ0TjROMndMMmFPbVd3RlFjMktabkNIU3hPcnVRcTRseGM2RTZuQmdndnJGc2c2Tl9IUURaejJjRGRZUDAycnFBeUZNYkFQUW9WMVlBTHRKX2JsXzUwOVdHWTlmVDZUUQ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [MedPage Today](https://news.google.com/rss/articles/CBMickFVX3lxTE56Q3NTaVFfQU1DQVZ0TjROMndMMmFPbVd3RlFjMktabkNIU3hPcnVRcTRseGM2RTZuQmdndnJGc2c2Tl9IUURaejJjRGRZUDAycnFBeUZNYkFQUW9WMVlBTHRKX2JsXzUwOVdHWTlmVDZUUQ?oc=5)
-
----
-
-### [Food Packaging Contaminants Tied to Hypertension, Diabetes and Cardiovascular Disease - News and Statistics](https://news.google.com/rss/articles/CBMixgFBVV95cUxQckp0VHhIa19PSUZjVExfY3ZvdC1Kd3FSWVZiZXNqczFYY2hXZ0xtblhUZnB4WlBGQllINS0tOGlNZGwyN2lXQ2xWZGdxVUpjd05IV2xCUEdJaFFxdDV6bFVOSlhrNkhnWTl0VTRIMEdhUzZWcHZMSmRJeXRDRVlzVjNxTVY2VnNuSkRoQUlLdHNELTNKei1ucGhueldjNWpvOWx2UGI0SFVIVWp1c2xOM3V4NHZmVmZ6N0NaOWgxdl9LcUtyelE?oc=5)
-
-2026-12-08 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">cardiovascular disease</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [IndexBox](https://news.google.com/rss/articles/CBMixgFBVV95cUxQckp0VHhIa19PSUZjVExfY3ZvdC1Kd3FSWVZiZXNqczFYY2hXZ0xtblhUZnB4WlBGQllINS0tOGlNZGwyN2lXQ2xWZGdxVUpjd05IV2xCUEdJaFFxdDV6bFVOSlhrNkhnWTl0VTRIMEdhUzZWcHZMSmRJeXRDRVlzVjNxTVY2VnNuSkRoQUlLdHNELTNKei1ucGhueldjNWpvOWx2UGI0SFVIVWp1c2xOM3V4NHZmVmZ6N0NaOWgxdl9LcUtyelE?oc=5)
-
----
-
-### [Study Links Food Chemicals to Hypertension and Heart Disease](https://news.google.com/rss/articles/CBMiakFVX3lxTE5oTG80dEhEbWc4LVRNQ0xXQnppSUVoNVRWUXdBWm1QSDlvWVF5T293TmtycmRmUVFPTjZROGZxZW5VZ2dYQTJjQnlabEVFa0t0STVVb3N5bVA2VjRMSTgtOWlXTmUzRWdybUE?oc=5)
-
-2026-12-08 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">heart disease</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [cwibc.co.id](https://news.google.com/rss/articles/CBMiakFVX3lxTE5oTG80dEhEbWc4LVRNQ0xXQnppSUVoNVRWUXdBWm1QSDlvWVF5T293TmtycmRmUVFPTjZROGZxZW5VZ2dYQTJjQnlabEVFa0t0STVVb3N5bVA2VjRMSTgtOWlXTmUzRWdybUE?oc=5)
-
----
-
-### [Common chemicals in food may raise risk of hypertension and heart disease: Studies](https://news.google.com/rss/articles/CBMitgFBVV95cUxOZV9qSGV0MVh6cVpNR05tSmVULTV4R216dXk5V3NSbXJfMGhJejhRQjJkeW1VdTQxWTRYWXNRbGJHeHRtbjFPak41YkhjWFlxbDhjQkphY3ZzRWN2V1oyNWEtZlhuLWJ3R2U5QzU5Zl9PTXNKci1sMl9hQ0IxMlotcVl3cUJMWUhna0stOTFvYm5JYVhXdmVvMjFwTTlEb3dMWnhLdE96WjhmbXVXelY0LWYwbnYxQQ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">heart disease</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [联合早报](https://news.google.com/rss/articles/CBMitgFBVV95cUxOZV9qSGV0MVh6cVpNR05tSmVULTV4R216dXk5V3NSbXJfMGhJejhRQjJkeW1VdTQxWTRYWXNRbGJHeHRtbjFPak41YkhjWFlxbDhjQkphY3ZzRWN2V1oyNWEtZlhuLWJ3R2U5QzU5Zl9PTXNKci1sMl9hQ0IxMlotcVl3cUJMWUhna0stOTFvYm5JYVhXdmVvMjFwTTlEb3dMWnhLdE96WjhmbXVXelY0LWYwbnYxQQ?oc=5)
-
----
-
-### [Chemicals in everyday foods linked to high blood pressure, diabetes and heart disease, study finds](https://news.google.com/rss/articles/CBMiigFBVV95cUxOejNtUm80QVFwU0ZQaFRuVnJyeXI1N3dOeG9HOUhsb1V0c2ZFQUplWVJYZU9jUlFmX3RQZlRZN0dkanpBUXl0MjljWkN0QktVd2tIQUhkOUFiTkFINmlKN2g2akUtZDlHNWU2VjJ2UlQyU1k5eTJzeU9PaURxNmctSFZZNmhJMGNiV2c?oc=5)
-
-2026-12-08 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">high blood pressure</span> <span class="news-indication-tag">heart disease</span>
-
-<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
-
-Source: [AOL.co.uk](https://news.google.com/rss/articles/CBMiigFBVV95cUxOejNtUm80QVFwU0ZQaFRuVnJyeXI1N3dOeG9HOUhsb1V0c2ZFQUplWVJYZU9jUlFmX3RQZlRZN0dkanpBUXl0MjljWkN0QktVd2tIQUhkOUFiTkFINmlKN2g2akUtZDlHNWU2VjJ2UlQyU1k5eTJzeU9PaURxNmctSFZZNmhJMGNiV2c?oc=5)
-
----
-
-### [Over 154,000 People Living With Hypertension in Bono Region, Says Cardiologist - Modern Ghana](https://news.google.com/rss/articles/CBMilgFBVV95cUxPekI3NEtDanhERE5GWXIweVJwN3V1VDdpNUEzTDlraVdGUzJhWTJ5cDg2UHp6dDFCaUlmRTVLdENVXzUtYUNtRkpwZERKdGdhajhQM3N5ajV2YVZoYVlaN1FpcWFyWEdCRkp2cGJTLVRzQVV6bGxJNFM0UDhKZUdZRy1URTdCQnpkZWJsNzFDbzh6UURZVWfSAZYBQVVfeXFMT3pCNzRLQ2p4RERORllyMHlScDd1dVQ3aTVBM0w5a2lXRlMyYVkyeXA4NlB6enQxQmlJZkU1S3RDVV81LWFDbUZKcGRESnRnYWo4UDNzeWo1dmFWaGFZWjdRaXFhclhHQkZKdnBiUy1Uc0FVemxsSTRTNFA4SmVHWUctVEU3QkJ6ZGVibDcxQ284elFEWVVn?oc=5)
-
-2026-12-05 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Modern Ghana](https://news.google.com/rss/articles/CBMilgFBVV95cUxPekI3NEtDanhERE5GWXIweVJwN3V1VDdpNUEzTDlraVdGUzJhWTJ5cDg2UHp6dDFCaUlmRTVLdENVXzUtYUNtRkpwZERKdGdhajhQM3N5ajV2YVZoYVlaN1FpcWFyWEdCRkp2cGJTLVRzQVV6bGxJNFM0UDhKZUdZRy1URTdCQnpkZWJsNzFDbzh6UURZVWfSAZYBQVVfeXFMT3pCNzRLQ2p4RERORllyMHlScDd1dVQ3aTVBM0w5a2lXRlMyYVkyeXA4NlB6enQxQmlJZkU1S3RDVV81LWFDbUZKcGRESnRnYWo4UDNzeWo1dmFWaGFZWjdRaXFhclhHQkZKdnBiUy1Uc0FVemxsSTRTNFA4SmVHWUctVEU3QkJ6ZGVibDcxQ284elFEWVVn?oc=5)
-
----
-
-### [Women with high blood pressure during pregnancy are twice as likely to have a heart attack or stroke in later life - Queen Mary University of London](https://news.google.com/rss/articles/CBMimwJBVV95cUxPazZtNVA3Q3NmaEJDUVAwQkhsRnN6Vm1mRkdRUHJqb21lX2tHaEYyWmJIV2tPemZYTy01djF2VkkwbEpPekNoZlNrTi1oUHdrZzl2bFZKZmowU1NqU1pKMlhzQTgwd20zZGZQTHc2Vm9ISFdYRDl2T0pmcVd2VVlQVF9IWF80dU1JZGh0T2ZVMWowZkNCbGdxNlBlMGZ6YlNXSEp3em9KNHZGdl9MYTZaOW9KU3hkbklaSlpHdmozaHk3WEhrNHlYY285YjZXTXJaVTlOMkFzSHVaRXN6WnNXZklLelR0d0JMRkNVMnQzVmpFYkoycTdtLW5CVU9fMlhwNkRCTkp5a1pIQnhXel8tTGFEbmpBMllWYm80?oc=5)
-
-2026-12-05 <span class="news-indication-tag">high blood pressure</span> <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
-
-Source: [Queen Mary University of London](https://news.google.com/rss/articles/CBMimwJBVV95cUxPazZtNVA3Q3NmaEJDUVAwQkhsRnN6Vm1mRkdRUHJqb21lX2tHaEYyWmJIV2tPemZYTy01djF2VkkwbEpPekNoZlNrTi1oUHdrZzl2bFZKZmowU1NqU1pKMlhzQTgwd20zZGZQTHc2Vm9ISFdYRDl2T0pmcVd2VVlQVF9IWF80dU1JZGh0T2ZVMWowZkNCbGdxNlBlMGZ6YlNXSEp3em9KNHZGdl9MYTZaOW9KU3hkbklaSlpHdmozaHk3WEhrNHlYY285YjZXTXJaVTlOMkFzSHVaRXN6WnNXZklLelR0d0JMRkNVMnQzVmpFYkoycTdtLW5CVU9fMlhwNkRCTkp5a1pIQnhXel8tTGFEbmpBMllWYm80?oc=5)
 
 ---
 

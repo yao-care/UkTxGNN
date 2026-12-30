@@ -3,9 +3,9 @@ layout: default
 title: "kidney disease (impaired renal function disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about kidney disease (impaired renal function disease). 36 articles, 1 related drugs."
+description: "Health news about kidney disease (impaired renal function disease). 39 articles, 1 related drugs."
 permalink: /news/impaired-renal-function-disease/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-30
 ---
 
 # kidney disease (impaired renal function disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about kidney disease (impaired renal function disease)?">
-<strong>kidney disease (impaired renal function disease)</strong> currently has <strong>36 news articles</strong> and 1 related drugs.
+<strong>kidney disease (impaired renal function disease)</strong> currently has <strong>39 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,31 @@ This page brings together the latest health news about “kidney disease” and 
 </ul>
 </div>
 
-## Related News (36)
+## Related News (39)
+
+### [Houston Zoo lioness Mattie euthanized after battle with kidney disease - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivwFBVV95cUxOa3U2NllqbmE2TzhuSTQxVVVWcFhiRG5vQzByYTR3M041T0cwMVIwV005ZjNRTk9fbXYwZXVZUU9CZXpjaWhjbExiNXRDOXhZNkhxUDJ3S3poZ1NNRFNDMkdxcFV0Uy16cTlqWER0YjlSNHRRXzMzSUxGSlY0dHFGRGp5ZlQ5c1VWOVY0Wl9JcGhhak1rN19WUm9BdXlRVU9Pa3BBcldacWFDdzlTOHdIUlcxTTN2VzRycktmSzgwTQ?oc=5)
+
+2026-12-30
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivwFBVV95cUxOa3U2NllqbmE2TzhuSTQxVVVWcFhiRG5vQzByYTR3M041T0cwMVIwV005ZjNRTk9fbXYwZXVZUU9CZXpjaWhjbExiNXRDOXhZNkhxUDJ3S3poZ1NNRFNDMkdxcFV0Uy16cTlqWER0YjlSNHRRXzMzSUxGSlY0dHFGRGp5ZlQ5c1VWOVY0Wl9JcGhhak1rN19WUm9BdXlRVU9Pa3BBcldacWFDdzlTOHdIUlcxTTN2VzRycktmSzgwTQ?oc=5)
+
+---
+
+### [Kidney Disease Warning When GFR Falls Below 60](https://news.google.com/rss/articles/CBMijAFBVV95cUxQUDl6WXRjbGNmZnF3WElTQnFhczhZN2ZSa0hmVnZrOHVBcjVTU3FRNUkydEZfOTB0M1h0eVhabHZHcFlfamI5ckEwTmcyajdjS0NwUUFJLVZVSEtkVkNRNlUzbjZkWkp0U2dQeFFDaURETDl2WmQ5a0ljdEgxblRyUlBmV2FJNnRVbFgwQw?oc=5)
+
+2026-12-30
+
+Source: [조선일보](https://news.google.com/rss/articles/CBMijAFBVV95cUxQUDl6WXRjbGNmZnF3WElTQnFhczhZN2ZSa0hmVnZrOHVBcjVTU3FRNUkydEZfOTB0M1h0eVhabHZHcFlfamI5ckEwTmcyajdjS0NwUUFJLVZVSEtkVkNRNlUzbjZkWkp0U2dQeFFDaURETDl2WmQ5a0ljdEgxblRyUlBmV2FJNnRVbFgwQw?oc=5)
+
+---
+
+### [Critically discuss the efficacy of national health programs in addressing the silent epidemic of Chronic Kidney Disease in rural India. How can primary healthcare delivery be restructured for early risk mitigation? – GKToday - GK Today](https://news.google.com/rss/articles/CBMi2gJBVV95cUxOTmItY09za3JwcW9wQ250NmZMOGV5Mm5oZi1ONFNPWC1lS0lSZ1Q3OTd0X3ZkbUdQdFJmVy1aN3lYMmtQNHk3VVJ4N3Jic2RBVGlkam55QTRUOWh0ZUVaR3hHUGc3ekRwdzdzanhfc0FBc3ZPWkpGRkFEQU5WSUhIYkVkS2x5YWVJMHNRcEwtNVhDVHpYOU9fcW1GQ19aMEtwOWxZNnF4cGFfX1lQcmtNSmNGb1ZERkNIZ0tVZ3AxbnkyQlZjUGhSc2tlRG1OWlViVEg3SUwzMUxyYzBwVTB2aVFVb0ZGRDJacEJxb0t5NGxrV2dGZy10SWxKWkdxQ2dYUE5yVjl6cUdxN2xiNDJxU0ZDZUp6empLaVdrSmdYbmsxZE9qTnNzVU01NTY5MElEdUx2QktLRnFoTkpJSkZ4RTRhOHFOMG9lNVRjOG1jVmhBUDB4SFc1VU1n?oc=5)
+
+2026-12-30
+
+Source: [GK Today](https://news.google.com/rss/articles/CBMi2gJBVV95cUxOTmItY09za3JwcW9wQ250NmZMOGV5Mm5oZi1ONFNPWC1lS0lSZ1Q3OTd0X3ZkbUdQdFJmVy1aN3lYMmtQNHk3VVJ4N3Jic2RBVGlkam55QTRUOWh0ZUVaR3hHUGc3ekRwdzdzanhfc0FBc3ZPWkpGRkFEQU5WSUhIYkVkS2x5YWVJMHNRcEwtNVhDVHpYOU9fcW1GQ19aMEtwOWxZNnF4cGFfX1lQcmtNSmNGb1ZERkNIZ0tVZ3AxbnkyQlZjUGhSc2tlRG1OWlViVEg3SUwzMUxyYzBwVTB2aVFVb0ZGRDJacEJxb0t5NGxrV2dGZy10SWxKWkdxQ2dYUE5yVjl6cUdxN2xiNDJxU0ZDZUp6empLaVdrSmdYbmsxZE9qTnNzVU01NTY5MElEdUx2QktLRnFoTkpJSkZ4RTRhOHFOMG9lNVRjOG1jVmhBUDB4SFc1VU1n?oc=5)
+
+---
 
 ### [Urinary epidermal growth factor as a prognostic biomarker for chronic kidney disease progression: a systematic review and meta-analysis](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNVkJ2b0h0T3F1UDdERzUtak1KYnhfVE4xZERfWHVYMkY0VE1mSDgwZ0pNaHdiRFJYV1dVWmg2azA5RkgtaHlPTmtkWHZNek5TZTE3YkxnM29QX3RFTzRjdFE5UFptV2pJVXVVNnFMaTNyZFdueWg4SzFiMlVBS2FoWkZqQWFDVFd5VnY2N2JHZlJWWDFxT0JRZjBnVFdNUTl4ZldVNlVUOUc1bDlneFljVHR4am5KekZrazd3ZjVicVktT19URExQMXg5LU5uZ3kwTktROXNLcE1SWEczVGJ5S3VULTJVYlFrS2pBVWNvYWU?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Reboxetine. 7 predicted indications."
 permalink: /news/reboxetine/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Reboxetine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about Reboxetine?">
-<strong>Reboxetine</strong> currently has <strong>42 news articles</strong>, with 7 predicted indications.
+<strong>Reboxetine</strong> currently has <strong>41 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ This page combines the AI-predicted indications for Reboxetine with the latest h
 <p><a href="{{ '/drugs/reboxetine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (42)
+## Related News (41)
 
 ### [Genetic risk for depression consistently linked to heart and metabolic disease - Medical Xpress](https://news.google.com/rss/articles/CBMijgFBVV95cUxPTC0zd0ExUldvRlNLNkgtbU1CUGdqeVYxa2czMEhWdmJXOGo4ZEVRNDF6YmFWOGNDZXRycDZ5ejZmbzNaTFVyaU13M2NyY3cydFJrelI4dTM4SXZJSnUxVDVWX3hCbVdESjdnWERRaFp3a1p5bzRrTFV4aUpOSTI5SUNxbkFaOEJXNmtFTjV3?oc=5)
 
@@ -448,16 +448,6 @@ Source: [7NEWS](https://news.google.com/rss/articles/CBMiywFBVV95cUxPeXk2aW13UDF
 <span class="news-basis">Link: “depression” → original (approved) indication</span>
 
 Source: [Mirage News](https://news.google.com/rss/articles/CBMigwFBVV95cUxQM0hsdk1fbEtRMjlYM1VsV3BJa1dDN1N0S1hzZVVyQ1ljenNpX3M2RFkxZWpudjRNTnc0amU0R1hRVTUzbzNkQnlwaURYdXFqT0I3M0VVdGdLWnJiLTNyU25pdTVGZHRERzBzRm1HVTU4R01xb1I3dUtPWXhGT1RSNVhYaw?oc=5)
-
----
-
-### [Multi-Ancestry GWAS Finds Distinct Variants Contribute to Adolescent-Onset Depression](https://news.google.com/rss/articles/CBMilwFBVV95cUxOcm01TmtmMm5RTlBGazhHakZ0ckNwS0VpUFgyRkZsanF0MnYwRUpoQ1V1N2g0bE1fYXRkVVhteXNsWXBvUjVVWERjZ090eEM5Zi1HOEtyZnZBaTJxbzdTRmFqV3hIXzVxQ18tU3NxX01rUDZqNHRvbkNVOVB1elFPSVlpTlBZVnVOc3JlQkp5WUl3Y2JEdUxJ?oc=5)
-
-2026-11-30 <span class="news-indication-tag">depression</span>
-
-<span class="news-basis">Link: “depression” → original (approved) indication</span>
-
-Source: [GenomeWeb](https://news.google.com/rss/articles/CBMilwFBVV95cUxOcm01TmtmMm5RTlBGazhHakZ0ckNwS0VpUFgyRkZsanF0MnYwRUpoQ1V1N2g0bE1fYXRkVVhteXNsWXBvUjVVWERjZ090eEM5Zi1HOEtyZnZBaTJxbzdTRmFqV3hIXzVxQ18tU3NxX01rUDZqNHRvbkNVOVB1elFPSVlpTlBZVnVOc3JlQkp5WUl3Y2JEdUxJ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Amlodipine. 9 predicted indications."
 permalink: /news/amlodipine/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Amlodipine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about Amlodipine?">
-<strong>Amlodipine</strong> currently has <strong>40 news articles</strong>, with 9 predicted indications.
+<strong>Amlodipine</strong> currently has <strong>38 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,13 +35,13 @@ This page combines the AI-predicted indications for Amlodipine with the latest h
 <li>Braddock syndrome</li>
 <li>MRI defined brain infarct</li>
 <li>ABri amyloidosis</li>
-<li class="indication-matched">intracerebral hemorrhage<span class="indication-tag">📰 brain bleed</span></li>
+<li class="indication-matched">intracerebral hemorrhage<span class="indication-tag">📰 intracerebral hemorrhage</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/amlodipine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (40)
+## Related News (38)
 
 ### [After a Brainstem Stroke at 27, Beth Murphy Lost More Than 70 Kilograms in Two Years](https://news.google.com/rss/articles/CBMiigFBVV95cUxQMFpiVHhsam9hOEFxSW1Gem4zeTlXelhnZVN0MXdzNFNYX1JsUm5YdFBVa3V1Q1NScmxNeXowUEtLLWNfN0dlU3ZXR0RTUHcybmtVa0dlX0FtYmxlZnBPeGhjcUFrY0pFTmZOV2tQX0M3T0I3dFdIQ2k5XzhhQjNPVUQ1WWotaTJWSnc?oc=5)
 
@@ -434,26 +434,6 @@ Source: [Irish Mirror](https://news.google.com/rss/articles/CBMiogFBVV95cUxNSmlp
 <span class="news-basis">Link: “amlodipine” → the news mentions this drug</span>
 
 Source: [Harvard Health](https://news.google.com/rss/articles/CBMimgFBVV95cUxNcVVvbWc0SHdDOU02RmROTjRoTjNMcnRQb2xjM1BKV1BDYWpaQW1rZjNZMUxRLWZJR2dSM3NscktsbHVrT0ppYW96Y08tVFB3RHRnUE9neDVKdFZIbXk2YUxiblc5ckx4YlpFWmdyWTVSZl9IUXdycmpmZnRmQmdMdVZ6eE9vdWZmLXppVmxnaG5FTFBuejR5U2F3?oc=5)
-
----
-
-### [Pharmacist's 'sock test' warning for anyone taking amlodipine - and when to dial 999 - The Mirror](https://news.google.com/rss/articles/CBMiigFBVV95cUxOQmRrODAzU1VLS1Q1OUpJbVhzNUJnTVp0Sm11SjRmaWJBTl9fUnctNjJHaXB4ZkJNbVY2UVV0azJOZmdvb1NyNnBFNDVLaGV5U3hsSXlaNlN1bTRPQVBzTUI2RGg5VGNXZzAzYW5odHRra1VaWV9tN0NSTk5kaTY3Si1ISEk0ZUR4ZlHSAY8BQVVfeXFMUHZZRF9zXzRtMFBkT3pQWWJPckN4R0JnY0pyQ3p5Znc3WlNoS2laY01iaS1nVlRXem1QaGh1Um9RQXN2ejlpRUdwX2NSVU9RLUFCRzZsR2xyRGpxZTFwRkNjRExOemxiY2Npc1JnQTAyUjZHUWdESl9xVDFJWlhjdUwzR3RKVTAyRjhRZXNLdjQ?oc=5)
-
-2026-11-30 <span class="news-drug-tag">Amlodipine</span>
-
-<span class="news-basis">Link: “amlodipine” → the news mentions this drug</span>
-
-Source: [The Mirror](https://news.google.com/rss/articles/CBMiigFBVV95cUxOQmRrODAzU1VLS1Q1OUpJbVhzNUJnTVp0Sm11SjRmaWJBTl9fUnctNjJHaXB4ZkJNbVY2UVV0azJOZmdvb1NyNnBFNDVLaGV5U3hsSXlaNlN1bTRPQVBzTUI2RGg5VGNXZzAzYW5odHRra1VaWV9tN0NSTk5kaTY3Si1ISEk0ZUR4ZlHSAY8BQVVfeXFMUHZZRF9zXzRtMFBkT3pQWWJPckN4R0JnY0pyQ3p5Znc3WlNoS2laY01iaS1nVlRXem1QaGh1Um9RQXN2ejlpRUdwX2NSVU9RLUFCRzZsR2xyRGpxZTFwRkNjRExOemxiY2Npc1JnQTAyUjZHUWdESl9xVDFJWlhjdUwzR3RKVTAyRjhRZXNLdjQ?oc=5)
-
----
-
-### [Daily Compression Stocking Duration Linked to Reduced Clot Risk After Brain Bleed](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNGNfRzZQQ0ZfR0JzdEdKa1BYV0N5RUVwUFMxRkxTWk5lVXhIcEFtdTM1VlRLUFdqVURsS0E1QzduWWlCaHRCb0h6dW9iTGUtSlY3OE1MTDQ3a1ZKc1ZpcVlsSmxIbmRYOXNvRERLdy1YTld5b1k4NlkxeGtMa2RxX0pCT0RyUjN0ZjBZRVBRdGpkVFlLR3lHRVA2cE5hbXZvMEtYY3JzLWtoZw?oc=5)
-
-2026-11-30 <span class="news-indication-tag">brain bleed</span>
-
-<span class="news-basis">Link: “brain bleed” → predicted indication “intracerebral hemorrhage” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNGNfRzZQQ0ZfR0JzdEdKa1BYV0N5RUVwUFMxRkxTWk5lVXhIcEFtdTM1VlRLUFdqVURsS0E1QzduWWlCaHRCb0h6dW9iTGUtSlY3OE1MTDQ3a1ZKc1ZpcVlsSmxIbmRYOXNvRERLdy1YTld5b1k4NlkxeGtMa2RxX0pCT0RyUjN0ZjBZRVBRdGpkVFlLR3lHRVA2cE5hbXZvMEtYY3JzLWtoZw?oc=5)
 
 ---
 

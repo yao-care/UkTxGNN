@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fenoterol. 8 predicted indications."
 permalink: /news/fenoterol/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-30
 ---
 
 # Fenoterol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about Fenoterol?">
-<strong>Fenoterol</strong> currently has <strong>6 news articles</strong>, with 8 predicted indications.
+<strong>Fenoterol</strong> currently has <strong>5 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ This page combines the AI-predicted indications for Fenoterol with the latest he
 <p><a href="{{ '/drugs/fenoterol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (5)
 
 ### [What Does Alterity's FDA Alignment Mean for Its Multiple System Atrophy Program (ASX:ATH)?](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaWduVlRUalhlWmpQckdGeURJMW50ZVJKU0FSWEFTdzRfNmhMb2lCbnd6eTRfS0tWS1hhSFJuc1JRdk0wVGpkbVNsb1NBc0U0b3J4WFpMbVZMLUo4NkJJVnRBSlJma0IyVmJseUpvdHRlaGN6T3RYOG5meEtPWGY5OUpWRHdtckVQWHg3TlFlOTg1RmNldkFvMDBfNEw2aS1BVXA2cllaTmFqLTlrQWpsbnEycmpadDNHdE5DSjQzNUxYQQ?oc=5)
 
@@ -89,16 +89,6 @@ Source: [Kalkine](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMUgwT21CV
 <span class="news-basis">Link: “multiple system atrophy” → predicted indication “multiple system atrophy” (L5)</span>
 
 Source: [Kalkine](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVjBPcGFCdHRybmpVWUd4dUJCdnNrblAwNE9QblEyWDhrUDJYd2pDem9HY0k4SENTcndwM1czdV9DOFpYTVlOQURCemZnbE8tUm9CemRpU3BhMDdkaDhVVlBfSGExbExvMUVuMC1BbHc4a29ybV9PTGp0cG5FSlk1RmVQYW05eC15dG15dzk1OEd4Y3Zuc1h4Z1A5eEV0c29QMmNiMWlsSEdYRXJONDlYU2JKYzVzVTRocUx6Wjl3SXdSS2p5VGVzbkJuRS1YTHE4ZXlibXF4MTZIQQ?oc=5)
-
----
-
-### [Tiziana (TLSA) Reports Early Nasal Foralumab Data in Multiple System Atrophy Study](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPam95a3dJd2Zta1F6b21meUE4SGhpaVliU1RKZ1pSWWZpQ0dEVUdEQVhrVzVZRzFhRGd1d1hYYzFoRDd0Uk9OMnBiYXp6MjhqOW5sd1RXVkhpS0YwakhuaVQtNklyWW12WHhyNS1CSzVXYXptSHVld1RHOHlibkJXYVF2amRON3BLVXZKTFhGYTROWnVVeGxJeWlPUkFhU091X0xwanE1STdLNmoxTjZMTjNpVktiT3JkWFRr?oc=5)
-
-2026-11-30 <span class="news-indication-tag">multiple system atrophy</span>
-
-<span class="news-basis">Link: “multiple system atrophy” → predicted indication “multiple system atrophy” (L5)</span>
-
-Source: [GuruFocus](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPam95a3dJd2Zta1F6b21meUE4SGhpaVliU1RKZ1pSWWZpQ0dEVUdEQVhrVzVZRzFhRGd1d1hYYzFoRDd0Uk9OMnBiYXp6MjhqOW5sd1RXVkhpS0YwakhuaVQtNklyWW12WHhyNS1CSzVXYXptSHVld1RHOHlibkJXYVF2amRON3BLVXZKTFhGYTROWnVVeGxJeWlPUkFhU091X0xwanE1STdLNmoxTjZMTjNpVktiT3JkWFRr?oc=5)
 
 ---
 

@@ -53,6 +53,16 @@ Source: [PRLog](https://news.google.com/rss/articles/CBMixgFBVV95cUxPV2NURUN4WEZ
 
 ---
 
+### [Study: Infertile men at higher risk of cancer, diabetes, heart problems - TheCable Lifestyle](https://news.google.com/rss/articles/CBMioAFBVV95cUxPQ1Rhd2pqdkJ3bVhzT0dqYnN6cVphM09NY254Y3BpUzVkZ1RvQXc2cjRtN181c05sWWVFak8yNTc3MllHaFZzbGlXcnJGS2dCNi1yR1FYMVM2R3FtQ18tSl9ReElrUERReEpyeDd5NWJaaHhic3ZJQ0ljUlIxc3dHY0pJTGo3N3B5eWtmMnlhNW93OTFXZHA4ODNRcENUWmtK?oc=5)
+
+2026-12-28 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [TheCable Lifestyle](https://news.google.com/rss/articles/CBMioAFBVV95cUxPQ1Rhd2pqdkJ3bVhzT0dqYnN6cVphM09NY254Y3BpUzVkZ1RvQXc2cjRtN181c05sWWVFak8yNTc3MllHaFZzbGlXcnJGS2dCNi1yR1FYMVM2R3FtQ18tSl9ReElrUERReEpyeDd5NWJaaHhic3ZJQ0ljUlIxc3dHY0pJTGo3N3B5eWtmMnlhNW93OTFXZHA4ODNRcENUWmtK?oc=5)
+
+---
+
 ### [One Diabetes Drug Seems to Also Protect Against Heart Attack And Stroke. Here's Why. - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMib0FVX3lxTE15RlZEal9yUG83YTNzN2ZOSTN3b0w4amktanQxN1lQT3lrYzlHeWxZb0g1ZVZzMXMxY2pVd3VjSF8zZkhVNWp4bWhuNDAwNHhDbk5oTnZEdkpiNkhxaXN6RFFUc0o2QXJza3I0YWFDMA?oc=5)
 
 2026-12-28 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">stroke</span>
@@ -530,16 +540,6 @@ Source: [News-Medical](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOS1JH
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [Diabetes In Control](https://news.google.com/rss/articles/CBMijAFBVV95cUxNRkNneTlsTDBja0JsaW5jN25Pb040OVBlSzY1TzI5bjhyU2NqV1lLQmRrU0JyM1FaYm44a05ZOGN3TktvcGEwU0xxZFJ1SmhvN291Uk5nLWFGR0hDaTZsT0I0YnhKclNOMnRxekVRVDFIcG1Iak1fN3JTa0lNaG9td2RPbks5NlBkdXVIMQ?oc=5)
-
----
-
-### [Food Packaging Contaminants Tied to Hypertension, Diabetes and Cardiovascular Disease - News and Statistics](https://news.google.com/rss/articles/CBMixgFBVV95cUxQckp0VHhIa19PSUZjVExfY3ZvdC1Kd3FSWVZiZXNqczFYY2hXZ0xtblhUZnB4WlBGQllINS0tOGlNZGwyN2lXQ2xWZGdxVUpjd05IV2xCUEdJaFFxdDV6bFVOSlhrNkhnWTl0VTRIMEdhUzZWcHZMSmRJeXRDRVlzVjNxTVY2VnNuSkRoQUlLdHNELTNKei1ucGhueldjNWpvOWx2UGI0SFVIVWp1c2xOM3V4NHZmVmZ6N0NaOWgxdl9LcUtyelE?oc=5)
-
-2026-12-08 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">cardiovascular disease</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [IndexBox](https://news.google.com/rss/articles/CBMixgFBVV95cUxQckp0VHhIa19PSUZjVExfY3ZvdC1Kd3FSWVZiZXNqczFYY2hXZ0xtblhUZnB4WlBGQllINS0tOGlNZGwyN2lXQ2xWZGdxVUpjd05IV2xCUEdJaFFxdDV6bFVOSlhrNkhnWTl0VTRIMEdhUzZWcHZMSmRJeXRDRVlzVjNxTVY2VnNuSkRoQUlLdHNELTNKei1ucGhueldjNWpvOWx2UGI0SFVIVWp1c2xOM3V4NHZmVmZ6N0NaOWgxdl9LcUtyelE?oc=5)
 
 ---
 
