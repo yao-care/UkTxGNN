@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tretinoin. 9 predicted indications."
 permalink: /news/tretinoin/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Tretinoin News
@@ -60,6 +60,16 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOU3o4eDVnZF
 <span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirgFBVV95cUxOUkYyVjJETU05QzdaRnRMQzVXanltSm9hdU1CVVJrTWtOSmRBNGpHcGhwQm5MdXJHVWFXc0N3U3VWekVaamhBRGVWRnlCaUl5encwSVdFblEwTmg5R1lnWWVQZ0xuVzF4SXkzVGdFYXlwVzZBa0luNmNTZVRsdXpzcU85R0N3NDJIOHNxV0dCRlQ1WEx4bGNRb0ZOeDZFZ3M4eUpHMWNnUTdYcDZjdnc?oc=5)
+
+---
+
+### [Bulging Eyes Led Doctors to a Woman's Blood Cancer, and She Died Days After Improving - Medical Daily](https://news.google.com/rss/articles/CBMihgFBVV95cUxPNGJWVmFmcE8xOWpmUFM2Um9zbUV0aXU3UGtqSHZaUmlDMVBHaHZCTzFGeEZkYXVLMS0xdEQyZGFOZVdyZTA5MkpYTWdxcTJtWHBzRXR5TVFnZHZ2SjRsRTFkY2oyNEdZSWVVeEZCdDdoV2dPcUs4SmdYc2hOcnpIcVN2S1h5UQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMihgFBVV95cUxPNGJWVmFmcE8xOWpmUFM2Um9zbUV0aXU3UGtqSHZaUmlDMVBHaHZCTzFGeEZkYXVLMS0xdEQyZGFOZVdyZTA5MkpYTWdxcTJtWHBzRXR5TVFnZHZ2SjRsRTFkY2oyNEdZSWVVeEZCdDdoV2dPcUs4SmdYc2hOcnpIcVN2S1h5UQ?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ Source: [Yahoo News UK](https://news.google.com/rss/articles/CBMif0FVX3lxTE9WZ0h
 <span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
 
 Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMixwFBVV95cUxOeFJQT1FpT1hRNEZ5MlRJcW1GZ1ROZ3VqU2FkRjRhU3BkSlNoamZ6VGZWQ0JiU3pFY2dnQVBOQVhnVjYwT1lEMEZpa2JaR3ZmMFk1aUVCVjlLUlA3ZjRXVG5iNGp3LVNRSG9GbG8wRDJCSWY0WGRUX1dESmozY3U2R0NFd2pWZTh5TFlkYk10MzNKY0owd1F4ek1TVWhqcUh5NnFIdDgwSGVEQ05xNFU2NXdRN0xra01UU0ZtbTFmaHNUS3ktTmdV0gHMAUFVX3lxTE84UWFqYzFFVFI4bGpLbkR4U2s5Vi1YZXh5cExmSjcwQ29xaERFTVgxSXViQVBtT3UwT1dPbVhSMVE4X21iUk1Fdy1RMTRuQXUyREt0SkFaTlR5aTVmMVF1cy13OG1SaWs3Nk1xd01RaWZHMXkxcUFPWXNDWENaRi1vaWF5cmFaeXl2U2hhaGdtSUNjU3pyRFU1TEk2c0FFNy1yNzhOVktMam9CUUdabVN6M200dm9mUGZGTTZyV1djSGg4THRndHVGR1dKUg?oc=5)
-
----
-
-### [Jon Jones Explains Arthritis Behind His 2025 Retirement](https://news.google.com/rss/articles/CBMicEFVX3lxTE00TV9fSWhmYVZCMFg3YVdKOG1IRm9Jb3AxUzlyX2JVSC1WeXNBQk9ua2ZSbHJkTXZ1V3BfX3U4NVgtb0gzaWRHaUNLMHVWbmJ0WTFhYnpybWlOQlJKWFpkVjN4UjFMSU15MEtRaHJVTXI?oc=5)
-
-2026-12-19 <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [www.suaralandak.co.id](https://news.google.com/rss/articles/CBMicEFVX3lxTE00TV9fSWhmYVZCMFg3YVdKOG1IRm9Jb3AxUzlyX2JVSC1WeXNBQk9ua2ZSbHJkTXZ1V3BfX3U4NVgtb0gzaWRHaUNLMHVWbmJ0WTFhYnpybWlOQlJKWFpkVjN4UjFMSU15MEtRaHJVTXI?oc=5)
 
 ---
 

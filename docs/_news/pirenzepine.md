@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Pirenzepine. 2 predicted indications."
 permalink: /news/pirenzepine/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-31
 ---
 
 # Pirenzepine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Pirenzepine?">
-<strong>Pirenzepine</strong> currently has <strong>21 news articles</strong>, with 2 predicted indications.
+<strong>Pirenzepine</strong> currently has <strong>20 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Pirenzepine with the latest 
 <p><a href="{{ '/drugs/pirenzepine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (21)
+## Related News (20)
 
 ### [Ildong Pharmaceutical seeks approval for new peptic ulcer drug Curazan, moves toward commercialization](https://news.google.com/rss/articles/CBMibkFVX3lxTE1TSHlQbVpMUjk1cThmMDVJc2JtRjVYZTZuVHYwRW5xMXk1WjhzWExvVFpOOXc5TlhUdENpd0xsOVA1TXNmVGJ6TVJ4clRqVTd6NXVmMlQ2WG1vUl9oUjMtOVo0TnFYYjdUUEJxSEZn?oc=5)
 
@@ -233,16 +233,6 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMiowFBVV95cUxNTjhaSU
 <span class="news-basis">Link: “ulcer” → original (approved) indication</span>
 
 Source: [EIN Presswire](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNSWkyU2dGN2k5RXJsRDJPMHRpenVabTJzZzIyaWdxa09pT29mMXpIOG1Ud3NGNFdNSHMyMmxaaW5hUWZUQzBHOFFyNEVPZVYxd21sbjZvZ3pzOVkxUlFRNEg4MzlSSktjU0QtamhBZlNpYUxuVnMwVHdPU1ppTFFKajh2TW5xbnpnRU9IQ1poclFSTzY1bkJKOGpoWVRQeXFrVHo5czdqTmZtaklHbmRxMXNONnhQVU5WSG13ZFFLMHNkOThDNlFaOTFNbFBIbWZEemVVMTlGazZvX195V2Jiak1keGVJeGlmdXlr?oc=5)
-
----
-
-### [UEG Week 2026: Highlights in Irritable Bowel Syndrome Research](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcXpKWmk5Z09FR2lmMnJNS3IzY2s5UlZsLXRUV2c2V0JJRkotU3g2cmxhUmRwNmdsYWYxVnJFMTFHNXJ1Q1Y5SFM0UVJlcGo1MTU3WURpX3NvLUJ2RnJPb1NTQlVEMjNGeklaNXdWcjJfZldHV2dZMEhiOS1OSUIzcm0xRE15OGg1Ql9QSS1rQXA1X29MdHVPanltZjF0UEpTNHdyZEl2dkp5d3hfT25GdW93Q2J3RUhJYXByWGtoZTZQWWJqbHRTNw?oc=5)
-
-2026-12-01 <span class="news-indication-tag">irritable bowel syndrome</span>
-
-<span class="news-basis">Link: “irritable bowel syndrome” → predicted indication “irritable bowel syndrome” (L5)</span>
-
-Source: [EMJ](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcXpKWmk5Z09FR2lmMnJNS3IzY2s5UlZsLXRUV2c2V0JJRkotU3g2cmxhUmRwNmdsYWYxVnJFMTFHNXJ1Q1Y5SFM0UVJlcGo1MTU3WURpX3NvLUJ2RnJPb1NTQlVEMjNGeklaNXdWcjJfZldHV2dZMEhiOS1OSUIzcm0xRE15OGg1Ql9QSS1rQXA1X29MdHVPanltZjF0UEpTNHdyZEl2dkp5d3hfT25GdW93Q2J3RUhJYXByWGtoZTZQWWJqbHRTNw?oc=5)
 
 ---
 

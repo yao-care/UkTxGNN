@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Hyaluronidase. 10 predicted indications."
 permalink: /news/hyaluronidase/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Hyaluronidase News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Hyaluronidase?">
-<strong>Hyaluronidase</strong> currently has <strong>45 news articles</strong>, with 10 predicted indications.
+<strong>Hyaluronidase</strong> currently has <strong>44 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Hyaluronidase with the lates
 <p><a href="{{ '/drugs/hyaluronidase/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (45)
+## Related News (44)
 
 ### [Top 5 pediatric atopic dermatitis videos of 2026: Diagnosis, topicals, and escalation - Contemporary Pediatrics](https://news.google.com/rss/articles/CBMilwFBVV95cUxOOEwzNHFJcndjTjVIdEhrTUR3S0o4MjYxWHNENzR2MDlCUVNLV3YtZGxQZFhNU1BvbWgzVWlkM0xqbVotX3Bsd2JYVk50djUtU1Y1M29GNGFleFptVUdzZnlfNEJxNGtOOVlxU25na1dldXZPUEVJNjVESVdyZ3NVWEs4MHc0eXAzQ3ByYkltUDlYRVl4RU40?oc=5)
 
@@ -481,16 +481,6 @@ Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMixwFBVV95cUx
 <span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L5)</span>
 
 Source: [Patient Care Online](https://news.google.com/rss/articles/CBMirAFBVV95cUxOYUV4eGhPT3ROVExPbjF5OW1rM1hTWDNvVDg4VWdMTm51THQ1VTdab194c0trb2NPRzN0RGJNcy1JbWZvbzEyenROZ2ZoWVV0bnBDOXhMallKQXRkSDR3R1N5bkZfeWJCdlYzc1J3enVua0VPajFwOHc4N1h5N2h0bzZVSk5rMUNZWTEyaWViOG5hd3lfcXFHNjJJYVBlblNVVHl4WVVvZVBCVG1L?oc=5)
-
----
-
-### [Considerations for Systemic Therapy in Adolescent Atopic Dermatitis](https://news.google.com/rss/articles/CBMinwFBVV95cUxQT1N5bS1Bb2EtbGl1UlhIc19jMEdiLU14VzVvMGtoU3BMNDVQX1VIQ3hUV2Z2V1N6YjJxN3p0dk9TQ3BuNF90bW9WVjllN1AxdDY5YnpneWR6Ny1EZUlja21IamFoTlBCRlpzY2VXazlPLWlTeC1uME1tS3dBQXV5dDJDXzhRSm1NWkRrb1JoN2EydWJGWWFyeEpKa0didmc?oc=5)
-
-2026-12-01 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
-
-<span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L5)</span>
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMinwFBVV95cUxQT1N5bS1Bb2EtbGl1UlhIc19jMEdiLU14VzVvMGtoU3BMNDVQX1VIQ3hUV2Z2V1N6YjJxN3p0dk9TQ3BuNF90bW9WVjllN1AxdDY5YnpneWR6Ny1EZUlja21IamFoTlBCRlpzY2VXazlPLWlTeC1uME1tS3dBQXV5dDJDXzhRSm1NWkRrb1JoN2EydWJGWWFyeEpKa0didmc?oc=5)
 
 ---
 

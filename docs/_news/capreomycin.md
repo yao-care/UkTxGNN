@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Capreomycin. 9 predicted indications."
 permalink: /news/capreomycin/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Capreomycin News
@@ -29,7 +29,7 @@ This page combines the AI-predicted indications for Capreomycin with the latest 
 <li><strong>Predicted indications (9)</strong>:<ul>
 <li class="indication-matched">gout<span class="indication-tag">📰 gout</span></li>
 <li class="indication-matched">rheumatoid arthritis<span class="indication-tag">📰 rheumatoid arthritis</span></li>
-<li class="indication-matched">osteoarthritis<span class="indication-tag">📰 arthritis</span></li>
+<li class="indication-matched">osteoarthritis<span class="indication-tag">📰 osteoarthritis</span></li>
 <li class="indication-matched">sclerosing cholangitis<span class="indication-tag">📰 sclerosing cholangitis</span></li>
 <li>brachydactyly-syndactyly syndrome</li>
 <li>colobomatous microphthalmia-rhizomelic dysplasia syndrome</li>
@@ -60,6 +60,36 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOU3o4eDVnZF
 <span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirgFBVV95cUxOUkYyVjJETU05QzdaRnRMQzVXanltSm9hdU1CVVJrTWtOSmRBNGpHcGhwQm5MdXJHVWFXc0N3U3VWekVaamhBRGVWRnlCaUl5encwSVdFblEwTmg5R1lnWWVQZ0xuVzF4SXkzVGdFYXlwVzZBa0luNmNTZVRsdXpzcU85R0N3NDJIOHNxV0dCRlQ1WEx4bGNRb0ZOeDZFZ3M4eUpHMWNnUTdYcDZjdnc?oc=5)
+
+---
+
+### [‘The difference between saving a life and not’: A plea to get your MenB vaccine](https://news.google.com/rss/articles/CBMiWkFVX3lxTE44NVFOd0lDVDNQd3d4MFlWQ25FVVVnMmlmN3l1enV0TzU3dmRNNU9TcTRVTW1YcUdqcDMtWmJHQnRWOG5ZVWU0dTJIbDVHeHRndXYtOWU0a2RvUQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">MenB</span>
+
+<span class="news-basis">Link: “MenB” → predicted indication “meningococcal infection” (L5)</span>
+
+Source: [epigram.org.uk](https://news.google.com/rss/articles/CBMiWkFVX3lxTE44NVFOd0lDVDNQd3d4MFlWQ25FVVVnMmlmN3l1enV0TzU3dmRNNU9TcTRVTW1YcUdqcDMtWmJHQnRWOG5ZVWU0dTJIbDVHeHRndXYtOWU0a2RvUQ?oc=5)
+
+---
+
+### [MenB vac service: PGD addendum published - Community Pharmacy England](https://news.google.com/rss/articles/CBMid0FVX3lxTE1PSjItMEQ0YzltSlQ5bGZ1VGRKRU9nQVdUNlZJTFloSW5xYnR3MkpTazZjMVlWVl9zMkp4UnFhM1U5NURSU2Q0bW5fc0laWEtDWUJVajJkVlc0MFQycHhhNkFYQlZVNGxZenpyR1BCRExpb2xkVXEw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">MenB</span>
+
+<span class="news-basis">Link: “MenB” → predicted indication “meningococcal infection” (L5)</span>
+
+Source: [Community Pharmacy England](https://news.google.com/rss/articles/CBMid0FVX3lxTE1PSjItMEQ0YzltSlQ5bGZ1VGRKRU9nQVdUNlZJTFloSW5xYnR3MkpTazZjMVlWVl9zMkp4UnFhM1U5NURSU2Q0bW5fc0laWEtDWUJVajJkVlc0MFQycHhhNkFYQlZVNGxZenpyR1BCRExpb2xkVXEw?oc=5)
+
+---
+
+### [NHS extends free MenB meningitis jab deadline for young people in England - Birmingham Live](https://news.google.com/rss/articles/CBMimAFBVV95cUxNcE0ya2ZocXNIcnhwb2JsT2lkNlBlUzNILUk4TGs0X2xfQUI3ckJndTlMVlJaaGdGYVBzVWRzcnNaVmtjWm55ZkNUcUhrOUZPVTM4aU9yc1pibVZKdUR2eU9weXR5X1JxMlpfd0h6eXNmSGZocUh3S3d2WkMzV0FWNVNhZFloREU0dXJsZFFBTEtJc3oxT0hIag?oc=5)
+
+2026-12-29 <span class="news-indication-tag">MenB</span>
+
+<span class="news-basis">Link: “MenB” → predicted indication “meningococcal infection” (L5)</span>
+
+Source: [Birmingham Live](https://news.google.com/rss/articles/CBMimAFBVV95cUxNcE0ya2ZocXNIcnhwb2JsT2lkNlBlUzNILUk4TGs0X2xfQUI3ckJndTlMVlJaaGdGYVBzVWRzcnNaVmtjWm55ZkNUcUhrOUZPVTM4aU9yc1pibVZKdUR2eU9weXR5X1JxMlpfd0h6eXNmSGZocUh3S3d2WkMzV0FWNVNhZFloREU0dXJsZFFBTEtJc3oxT0hIag?oc=5)
 
 ---
 
@@ -120,6 +150,16 @@ Source: [IndexBox](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNM3hXMFRG
 <span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxOVTJsak9ZSDd6LVhTeVk1a1dNM0JQY2J6eDlIU0pOTkEwVXk3V0FCT2RfT2VEYThVZGU3S0FhcXpacmw1anM1RGlCdGJveExoQmIxVGRBUFdzcTB5a1R4aTZIT3pHd1lsbThOci1mcEFPWHE2RFYwVjNxTldHcFhJT1Y2UTNITWJwRUtzd01sUTFmcWZneVRiVHhR?oc=5)
+
+---
+
+### [Parents Urge UK Students Not to Miss MenB Vaccine Deadline - Dosya Haber](https://news.google.com/rss/articles/CBMiowFBVV95cUxNc1l3LXZHTzlwWFVKMVZCRUw3QU1zOEE2NUhsSEhIQW93MGZYT2lQdVpDZnhIaUJCakRyYU03cXFYRHZ4dEVZOE1rUTl2Ny1PWUk1QkMxMTU1RFBwSlUxQWN1eEtGQWZvWXlNRjB6VjRVd1JJQ1ZUQWZjMWlTa0JmYlEzVjBrZUJmdEVPTzZDbkJoczFEWThHMnBzVU1SSGVWb2pJ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">MenB</span>
+
+<span class="news-basis">Link: “MenB” → predicted indication “meningococcal infection” (L5)</span>
+
+Source: [Dosya Haber](https://news.google.com/rss/articles/CBMiowFBVV95cUxNc1l3LXZHTzlwWFVKMVZCRUw3QU1zOEE2NUhsSEhIQW93MGZYT2lQdVpDZnhIaUJCakRyYU03cXFYRHZ4dEVZOE1rUTl2Ny1PWUk1QkMxMTU1RFBwSlUxQWN1eEtGQWZvWXlNRjB6VjRVd1JJQ1ZUQWZjMWlTa0JmYlEzVjBrZUJmdEVPTzZDbkJoczFEWThHMnBzVU1SSGVWb2pJ?oc=5)
 
 ---
 
@@ -500,46 +540,6 @@ Source: [Gulf Breeze News](https://news.google.com/rss/articles/CBMimgFBVV95cUxQ
 <span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
 
 Source: [Periskopi](https://news.google.com/rss/articles/CBMibkFVX3lxTFBqR1JQRGRZZUh3UV9FRVBsaVNZXzZnelhsUnlfRXFQT1I5dzBMaTFGeVR6R1YwLUQ4Y2dhYl9POUlBS3F4cjd5MDlKdXoyTTZZbjFCWnNXdXMxWnYyaXU3SWJXWlNsRTZTSDNic2N3?oc=5)
-
----
-
-### [NHS confirms change to MenB vaccine with new February rule introduced - Birmingham Live](https://news.google.com/rss/articles/CBMimAFBVV95cUxNbWJuUWlOYW5rNnFEQVpWZkp3RWtsX21tWHpoNThGNmJGN29rblBBQ1lmTHUzTnlzM1RCckZnWGw2UHU5TTNEdnRURUk2WDlXVHVtUTgzWnNJeEQzcWgtRGVkcDBPWU9FUEc5RjJqNkRpWEExYlk4ODBGa1paVFRkT1o0WGlUUDNTamtQdm14Y3F5VVRBMDB4btIBngFBVV95cUxPSGRpTDhvdWNhcGFfX3ZHdS15TGtxb1hLTWRfSEpFTFlYMm1JTlpGbWowVVZNX1haS2NWdTJfb0t2WDVrLVpVaTdSN1dqWlRMWDFiUDdpMnhzWTJ3c1ZiVjJSVDhvRTh5MV9pSUVPVWJNekNXZUZMRG1PakZXVFNnQW1DaWJ3dW9fenBrMGJvbHllckFPMkM2NmprX3lnZw?oc=5)
-
-2026-12-23 <span class="news-indication-tag">MenB</span>
-
-<span class="news-basis">Link: “MenB” → predicted indication “meningococcal infection” (L5)</span>
-
-Source: [Birmingham Live](https://news.google.com/rss/articles/CBMimAFBVV95cUxNbWJuUWlOYW5rNnFEQVpWZkp3RWtsX21tWHpoNThGNmJGN29rblBBQ1lmTHUzTnlzM1RCckZnWGw2UHU5TTNEdnRURUk2WDlXVHVtUTgzWnNJeEQzcWgtRGVkcDBPWU9FUEc5RjJqNkRpWEExYlk4ODBGa1paVFRkT1o0WGlUUDNTamtQdm14Y3F5VVRBMDB4btIBngFBVV95cUxPSGRpTDhvdWNhcGFfX3ZHdS15TGtxb1hLTWRfSEpFTFlYMm1JTlpGbWowVVZNX1haS2NWdTJfb0t2WDVrLVpVaTdSN1dqWlRMWDFiUDdpMnhzWTJ3c1ZiVjJSVDhvRTh5MV9pSUVPVWJNekNXZUZMRG1PakZXVFNnQW1DaWJ3dW9fenBrMGJvbHllckFPMkM2NmprX3lnZw?oc=5)
-
----
-
-### [More time for young people to get protected against MenB as thousands still not vaccinated | ITV News Meridian](https://news.google.com/rss/articles/CBMiowFBVV95cUxNYS0zNlk0cmdvZF9rSGhZZDlMdHpYMW1CZldEMmp1UjZYSmhnWXFCRE9JWmFZRTgyd05uaDRnYWNFUzVQRF9IWHNqTVl3VXVBeE9SRGdwS0JMaUEzYnQ0dzAyZzdvcWNNWllxNHF6QzJWcFhNUGF4RzlTMnJSQlc1YUtPREVOWWM0dFJVSUNrdFQ5c05oemlJckN4cEFIMC1SNUw4?oc=5)
-
-2026-12-23 <span class="news-indication-tag">MenB</span>
-
-<span class="news-basis">Link: “MenB” → predicted indication “meningococcal infection” (L5)</span>
-
-Source: [ITVX](https://news.google.com/rss/articles/CBMiowFBVV95cUxNYS0zNlk0cmdvZF9rSGhZZDlMdHpYMW1CZldEMmp1UjZYSmhnWXFCRE9JWmFZRTgyd05uaDRnYWNFUzVQRF9IWHNqTVl3VXVBeE9SRGdwS0JMaUEzYnQ0dzAyZzdvcWNNWllxNHF6QzJWcFhNUGF4RzlTMnJSQlc1YUtPREVOWWM0dFJVSUNrdFQ5c05oemlJckN4cEFIMC1SNUw4?oc=5)
-
----
-
-### [Synovial Fluid Collection Tube Market Demand Rises on Arthritis Diagnostics, Forecast Points Higher by 2035](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQWHZYRS1DaTJMVy1STHhkZVRWaklEWE1JY2R5NzJkTEJ1d0ZGZXJDX3lHdUczY1RIWXJmSGI3RnBoczFmanlsZ3FMYU1BeG1MQ181bEtETy1lN3l0cUlSV3FQSVhzZGhsc091RnNOZUFXOXJRMVRjaFl3azkwdjIwU05XMVZ6cUc3dDNOcnV0eGZnZEZOVzhFMEQ5R2xocmlwcUM2aEhNcnphZGxnY2pmeENpcDlEUzJpREFqWndMd0VZMXBYRk1JVjYzMENCd1RuU2c?oc=5)
-
-2026-12-23 <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [IndexBox](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQWHZYRS1DaTJMVy1STHhkZVRWaklEWE1JY2R5NzJkTEJ1d0ZGZXJDX3lHdUczY1RIWXJmSGI3RnBoczFmanlsZ3FMYU1BeG1MQ181bEtETy1lN3l0cUlSV3FQSVhzZGhsc091RnNOZUFXOXJRMVRjaFl3azkwdjIwU05XMVZ6cUc3dDNOcnV0eGZnZEZOVzhFMEQ5R2xocmlwcUM2aEhNcnphZGxnY2pmeENpcDlEUzJpREFqWndMd0VZMXBYRk1JVjYzMENCd1RuU2c?oc=5)
-
----
-
-### [Oral Vancomycin Therapy in Adults With Primary Sclerosing Cholangitis: A Single-Center Experience](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZ2FuRW1RMVJmbGphTEtLa2g5MnVkRU1VOW9BYmhOem0yTERqR1lIOWlKZE4tOVV0UXdHcUczOEc5VDdRdkVXeGRwaFoySkVwVWNpZFlHMFFXYXpsMVhGWmR2c29mTEhYXzFFMFR3WE5memx1Y09jWHFlWFdIcWJLRXItbnlkaXBoVzl3ZDJVX210YVpLR0k2UzBSUkg1OXZsQUQ1ekQxbHlkbktWNzllZS00M09iUklQU3Eyc3lRaG1Ta2tlUW5LRkhpUWRucE15?oc=5)
-
-2026-12-22 <span class="news-drug-tag">Vancomycin</span> <span class="news-indication-tag">sclerosing cholangitis</span>
-
-<span class="news-basis">Link: “sclerosing cholangitis” → predicted indication “sclerosing cholangitis” (L5)</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZ2FuRW1RMVJmbGphTEtLa2g5MnVkRU1VOW9BYmhOem0yTERqR1lIOWlKZE4tOVV0UXdHcUczOEc5VDdRdkVXeGRwaFoySkVwVWNpZFlHMFFXYXpsMVhGWmR2c29mTEhYXzFFMFR3WE5memx1Y09jWHFlWFdIcWJLRXItbnlkaXBoVzl3ZDJVX210YVpLR0k2UzBSUkg1OXZsQUQ1ekQxbHlkbktWNzllZS00M09iUklQU3Eyc3lRaG1Ta2tlUW5LRkhpUWRucE15?oc=5)
 
 ---
 

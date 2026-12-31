@@ -3,9 +3,9 @@ layout: default
 title: "AIHA (autoimmune hemolytic anemia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about AIHA (autoimmune hemolytic anemia). 7 articles, 1 related drugs."
+description: "Health news about AIHA (autoimmune hemolytic anemia). 8 articles, 1 related drugs."
 permalink: /news/autoimmune-hemolytic-anemia/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-31
 ---
 
 # AIHA (autoimmune hemolytic anemia) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about AIHA (autoimmune hemolytic anemia)?">
-<strong>AIHA (autoimmune hemolytic anemia)</strong> currently has <strong>7 news articles</strong> and 1 related drugs.
+<strong>AIHA (autoimmune hemolytic anemia)</strong> currently has <strong>8 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “AIHA” and lists the 
 </ul>
 </div>
 
-## Related News (7)
+## Related News (8)
+
+### [HUTCHMED secures US FDA orphan drug status for AIHA treatment](https://news.google.com/rss/articles/CBMitAFBVV95cUxNSGN0NXJQT2t1Z0hPTUJUbTJZM2FqNUZjVHVUM0JMSGFUZjRwTlZJcm10U1hwdTVyMm40QjBNTndzWm5HaldONVRISTNlSURVRzNmdlpMUFhvVTl0U3FEZ2gtUFJiZkFJYkhXSnlPOTAwLUVEMXJncmN1M0Q3S2JOMzBEbXM1QnFvcnh4cEoteklUNWpRZjlhY2lGN3hVcl9fdlJ6VTcycms5Z2RJOVUwU3NLcTQ?oc=5)
+
+2026-12-30
+
+Source: [scanx.trade](https://news.google.com/rss/articles/CBMitAFBVV95cUxNSGN0NXJQT2t1Z0hPTUJUbTJZM2FqNUZjVHVUM0JMSGFUZjRwTlZJcm10U1hwdTVyMm40QjBNTndzWm5HaldONVRISTNlSURVRzNmdlpMUFhvVTl0U3FEZ2gtUFJiZkFJYkhXSnlPOTAwLUVEMXJncmN1M0Q3S2JOMzBEbXM1QnFvcnh4cEoteklUNWpRZjlhY2lGN3hVcl9fdlJ6VTcycms5Z2RJOVUwU3NLcTQ?oc=5)
+
+---
 
 ### [AI-Ready Hospitality Data Framework by AIHA - Hospitality Net](https://news.google.com/rss/articles/CBMikAFBVV95cUxPMjFQVVpNVTFENmQ5anBpamktNVkyUTFiV0dCVkZyR3NtbWozRlFuUkM0RWthM1RKN2Q3OUwwZTBFSFdVMVgySGNudEhHbjRzYzRsM1lJRHpFMXFWQ3ZXTi1IWE1BYkVuWU96ai1ERE9VSW4xT0RRZWpTeDMxX0FDOFBxa052S1pFR1liOHpwYnA?oc=5)
 

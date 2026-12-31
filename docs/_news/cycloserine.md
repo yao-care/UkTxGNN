@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cycloserine. 7 predicted indications."
 permalink: /news/cycloserine/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-31
 ---
 
 # Cycloserine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Cycloserine?">
-<strong>Cycloserine</strong> currently has <strong>15 news articles</strong>, with 7 predicted indications.
+<strong>Cycloserine</strong> currently has <strong>14 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ This page combines the AI-predicted indications for Cycloserine with the latest 
 <p><a href="{{ '/drugs/cycloserine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (15)
+## Related News (14)
 
 ### [Woman with sore throat, cough, and fever at Brower Rd apartment, Lima OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQS0drd1ktQTBpam0tUjlCbnFhbTN5NTNlZGR6eWVaSURDWF9IbW05ZHFqQVpUN3BwT0tWcVVtMF9RVWVyc2Y4VWk1a185M092dXI4ajhyUFNVSFY5RVZ6V0xDY29sVFRFWkUzSVFoVWl5VE1CT1pTN0xaa05waDdJaDJNeUFDRkZaMTJBYmpZU1ZQemRYV0JNM1BIbGdSSTltT3FHUjJFYnljTFhkTGVtb20za0RNTnJuYVZ3TVVEdlc2dUk?oc=5)
 
@@ -178,16 +178,6 @@ Source: [Health and Me](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNZGx
 <span class="news-basis">Link: “conjunctivitis” → predicted indication “conjunctivitis” (L5)</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMinwFBVV95cUxOQUR6bk1Xc2tlRDE3QU02M25BaEgwOVlRSkpSMVVBVGEta0RVdFNiWDMtdnBoem9mV2V0RGtrNlh2aHlKSURFcUd5b1VKS3pSUDNfLVJFUVpzU2I2MC1DRFNWaUhSY2JCZDZzSnJjN202amNzNUlXQ2pERFZCMHNfU214WUlyc0NHRWJneW9VdE9uMVk4dHpuOEpnc2wtMnM?oc=5)
-
----
-
-### [UEG Week 2026: Highlights in Irritable Bowel Syndrome Research](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcXpKWmk5Z09FR2lmMnJNS3IzY2s5UlZsLXRUV2c2V0JJRkotU3g2cmxhUmRwNmdsYWYxVnJFMTFHNXJ1Q1Y5SFM0UVJlcGo1MTU3WURpX3NvLUJ2RnJPb1NTQlVEMjNGeklaNXdWcjJfZldHV2dZMEhiOS1OSUIzcm0xRE15OGg1Ql9QSS1rQXA1X29MdHVPanltZjF0UEpTNHdyZEl2dkp5d3hfT25GdW93Q2J3RUhJYXByWGtoZTZQWWJqbHRTNw?oc=5)
-
-2026-12-01 <span class="news-indication-tag">irritable bowel syndrome</span>
-
-<span class="news-basis">Link: “irritable bowel syndrome” → predicted indication “irritable bowel syndrome” (L5)</span>
-
-Source: [EMJ](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcXpKWmk5Z09FR2lmMnJNS3IzY2s5UlZsLXRUV2c2V0JJRkotU3g2cmxhUmRwNmdsYWYxVnJFMTFHNXJ1Q1Y5SFM0UVJlcGo1MTU3WURpX3NvLUJ2RnJPb1NTQlVEMjNGeklaNXdWcjJfZldHV2dZMEhiOS1OSUIzcm0xRE15OGg1Ql9QSS1rQXA1X29MdHVPanltZjF0UEpTNHdyZEl2dkp5d3hfT25GdW93Q2J3RUhJYXByWGtoZTZQWWJqbHRTNw?oc=5)
 
 ---
 

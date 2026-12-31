@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Methocarbamol. 10 predicted indications."
 permalink: /news/methocarbamol/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Methocarbamol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Methocarbamol?">
-<strong>Methocarbamol</strong> currently has <strong>49 news articles</strong>, with 10 predicted indications.
+<strong>Methocarbamol</strong> currently has <strong>47 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Methocarbamol with the lates
 <p><a href="{{ '/drugs/methocarbamol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (49)
+## Related News (47)
 
 ### [Person experiencing severe allergic reaction in Vista, Vista CA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYkR6ZTMtNVliMmJoa2tfejVzbnM2YzdoYzVDYnFzamZXNFJ2ZEVReVdBWDY3b1VuYlBDbGo3Uzg4bF93N05aWW9sOEtkTm15QmwwMi1oYUJHREdyMHcxQmJVZGdFdjhqa2lXMjVmb2hiXy12UFE1UVlJQmtzVmdCbERLXzQzel9PcGRfdktGUzc2LWRYUnlaNDhkMFB1WjZnLTBiN3hIRGxoT2hYdmpaR0JYT3dKMm1CalR3TnN0VkJzUQ?oc=5)
 
@@ -511,26 +511,6 @@ Source: [Ophthalmology Times](https://news.google.com/rss/articles/CBMiogFBVV95c
 <span class="news-basis">Link: “conjunctivitis” → predicted indication “conjunctivitis” (L5)</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMinwFBVV95cUxOQUR6bk1Xc2tlRDE3QU02M25BaEgwOVlRSkpSMVVBVGEta0RVdFNiWDMtdnBoem9mV2V0RGtrNlh2aHlKSURFcUd5b1VKS3pSUDNfLVJFUVpzU2I2MC1DRFNWaUhSY2JCZDZzSnJjN202amNzNUlXQ2pERFZCMHNfU214WUlyc0NHRWJneW9VdE9uMVk4dHpuOEpnc2wtMnM?oc=5)
-
----
-
-### [UEG Week 2026: Highlights in Irritable Bowel Syndrome Research](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcXpKWmk5Z09FR2lmMnJNS3IzY2s5UlZsLXRUV2c2V0JJRkotU3g2cmxhUmRwNmdsYWYxVnJFMTFHNXJ1Q1Y5SFM0UVJlcGo1MTU3WURpX3NvLUJ2RnJPb1NTQlVEMjNGeklaNXdWcjJfZldHV2dZMEhiOS1OSUIzcm0xRE15OGg1Ql9QSS1rQXA1X29MdHVPanltZjF0UEpTNHdyZEl2dkp5d3hfT25GdW93Q2J3RUhJYXByWGtoZTZQWWJqbHRTNw?oc=5)
-
-2026-12-01 <span class="news-indication-tag">irritable bowel syndrome</span>
-
-<span class="news-basis">Link: “irritable bowel syndrome” → predicted indication “irritable bowel syndrome” (L5)</span>
-
-Source: [EMJ](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcXpKWmk5Z09FR2lmMnJNS3IzY2s5UlZsLXRUV2c2V0JJRkotU3g2cmxhUmRwNmdsYWYxVnJFMTFHNXJ1Q1Y5SFM0UVJlcGo1MTU3WURpX3NvLUJ2RnJPb1NTQlVEMjNGeklaNXdWcjJfZldHV2dZMEhiOS1OSUIzcm0xRE15OGg1Ql9QSS1rQXA1X29MdHVPanltZjF0UEpTNHdyZEl2dkp5d3hfT25GdW93Q2J3RUhJYXByWGtoZTZQWWJqbHRTNw?oc=5)
-
----
-
-### [Growth in the Anterior Uveitis Market Driven by Increasing Applications and Rising Demand](https://news.google.com/rss/articles/CBMimgFBVV95cUxPZDNGc01uZjVuNkNPZWhnXy1jekpuTV83djZ5QjJyQmF6MUZmRUNRQ1N2S1kyQTd5OXo2d2FxSkZ4emk0a1FqeWluOGk1SDZVQjlTZnQtbmZibVc1VjhiSHdBa2tHQ3o2Y0JpLXN5SDdGTkpmSEdtMHJIQXRiNWJ5UWVWd3cyc245eG5Tcks4WnBBZ2M5bVlwRmd3?oc=5)
-
-2026-12-01 <span class="news-indication-tag">uveitis</span>
-
-<span class="news-basis">Link: “uveitis” → predicted indication “uveitis” (L5)</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMimgFBVV95cUxPZDNGc01uZjVuNkNPZWhnXy1jekpuTV83djZ5QjJyQmF6MUZmRUNRQ1N2S1kyQTd5OXo2d2FxSkZ4emk0a1FqeWluOGk1SDZVQjlTZnQtbmZibVc1VjhiSHdBa2tHQ3o2Y0JpLXN5SDdGTkpmSEdtMHJIQXRiNWJ5UWVWd3cyc245eG5Tcks4WnBBZ2M5bVlwRmd3?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Sulthiame. 10 predicted indications."
 permalink: /news/sulthiame/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Sulthiame News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Sulthiame?">
-<strong>Sulthiame</strong> currently has <strong>38 news articles</strong>, with 10 predicted indications.
+<strong>Sulthiame</strong> currently has <strong>37 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Sulthiame with the latest he
 <p><a href="{{ '/drugs/sulthiame/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (38)
+## Related News (37)
 
 ### [Person experiencing severe allergic reaction in Vista, Vista CA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYkR6ZTMtNVliMmJoa2tfejVzbnM2YzdoYzVDYnFzamZXNFJ2ZEVReVdBWDY3b1VuYlBDbGo3Uzg4bF93N05aWW9sOEtkTm15QmwwMi1oYUJHREdyMHcxQmJVZGdFdjhqa2lXMjVmb2hiXy12UFE1UVlJQmtzVmdCbERLXzQzel9PcGRfdktGUzc2LWRYUnlaNDhkMFB1WjZnLTBiN3hIRGxoT2hYdmpaR0JYT3dKMm1CalR3TnN0VkJzUQ?oc=5)
 
@@ -411,16 +411,6 @@ Source: [Bluefield Daily Telegraph](https://news.google.com/rss/articles/CBMigwJ
 <span class="news-basis">Link: “anaphylaxis” → predicted indication “anaphylaxis” (L5)</span>
 
 Source: [HCPLive](https://news.google.com/rss/articles/CBMijwFBVV95cUxQMkJYRDJuVjhLaGQ0aFpUMkNKVHBfUHFvYmF0UkN3QUkwTkFvSm1BSXlwWC1YZndpZm9EWU9mT0h6UjFPa1g4eUJhaGRobHJ4bFR4MDdvLS1HT2hBNEhXRTNfWHR3ZVNTSEcxVktSYjZBWV8yRkliOVJuU2NfMTF2WmlrVHU5VVoyaXVuSDJWcw?oc=5)
-
----
-
-### [UEG Week 2026: Highlights in Irritable Bowel Syndrome Research](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcXpKWmk5Z09FR2lmMnJNS3IzY2s5UlZsLXRUV2c2V0JJRkotU3g2cmxhUmRwNmdsYWYxVnJFMTFHNXJ1Q1Y5SFM0UVJlcGo1MTU3WURpX3NvLUJ2RnJPb1NTQlVEMjNGeklaNXdWcjJfZldHV2dZMEhiOS1OSUIzcm0xRE15OGg1Ql9QSS1rQXA1X29MdHVPanltZjF0UEpTNHdyZEl2dkp5d3hfT25GdW93Q2J3RUhJYXByWGtoZTZQWWJqbHRTNw?oc=5)
-
-2026-12-01 <span class="news-indication-tag">irritable bowel syndrome</span>
-
-<span class="news-basis">Link: “irritable bowel syndrome” → predicted indication “irritable bowel syndrome” (L5)</span>
-
-Source: [EMJ](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcXpKWmk5Z09FR2lmMnJNS3IzY2s5UlZsLXRUV2c2V0JJRkotU3g2cmxhUmRwNmdsYWYxVnJFMTFHNXJ1Q1Y5SFM0UVJlcGo1MTU3WURpX3NvLUJ2RnJPb1NTQlVEMjNGeklaNXdWcjJfZldHV2dZMEhiOS1OSUIzcm0xRE15OGg1Ql9QSS1rQXA1X29MdHVPanltZjF0UEpTNHdyZEl2dkp5d3hfT25GdW93Q2J3RUhJYXByWGtoZTZQWWJqbHRTNw?oc=5)
 
 ---
 

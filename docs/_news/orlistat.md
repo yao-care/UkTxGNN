@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Orlistat. 1 predicted indications."
 permalink: /news/orlistat/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # Orlistat News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about Orlistat?">
-<strong>Orlistat</strong> currently has <strong>32 news articles</strong>, with 1 predicted indications.
+<strong>Orlistat</strong> currently has <strong>31 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Orlistat with the latest hea
 <p><a href="{{ '/drugs/orlistat/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (32)
+## Related News (31)
 
 ### [Heart Failure Links Were Strongest With Obesity in UK Biobank Study](https://news.google.com/rss/articles/CBMilwFBVV95cUxQY29oWEphZHViU2twb0p0M2k1SlhJVnQtT2tPY1R2S01tOHJPWlliZjhZTWoyaTdHOFJBNEt2WTNjZXltb2VtankxeHJMbkllaVRHN2QzdElIbXZWQ1N0VDIwLW1NMzJKNHB4UFQ2QTFTTDcyNjNDRVNadXR2aTlhOGtMY2RaRy0tUEFfS3lCOHhuQXE5OFhB?oc=5)
 
@@ -342,16 +342,6 @@ Source: [MedPage Today](https://news.google.com/rss/articles/CBMiekFVX3lxTFBYTVp
 <span class="news-basis">Link: “obesity” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMivwFBVV95cUxOZG1RYXpZSi1CVnJJTVY2ZEtybkpHc3RtTjNWa0VfZU9YMFMwaFg3M0NzaFFPS3hjdTBEQ0ZpM2t2Q19EOWFuVkN6V3FNS0VOcG5PUVpuVXpCaXBOd19FeFc0NFdtWm00UER0dlpwclVVaVc4UWNiX1VhRE5PdzM4UkVCVnhGNElkZm1hcFVlRE9RY0VHLTd3U2E3Z3JiMnhoS1NVQ1Z6Tmx1VVRHQW9EQUhaMmswUkNNOHo5X1hyRQ?oc=5)
-
----
-
-### [Sogroya Label Expands; New Diabetic Ketoacidosis Algorithm; Brain Stim for Obesity? - MedPage Today](https://news.google.com/rss/articles/CBMiekFVX3lxTE9HMlY0SnRwcXk3TDBuMlc3S0l6cTVFaldfckIybDRPdTU1emdaNVVsOTBKYlloWWFCT05WT002dTJfQ3A1VzhoRkRvaVo1eGNpRTJPVDc4RWZ1QlNaUzNfQjlJRGl6U01Ec1lyRW95RnlsSGI0M2hrMTR3?oc=5)
-
-2026-12-01 <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → original (approved) indication</span>
-
-Source: [MedPage Today](https://news.google.com/rss/articles/CBMiekFVX3lxTE9HMlY0SnRwcXk3TDBuMlc3S0l6cTVFaldfckIybDRPdTU1emdaNVVsOTBKYlloWWFCT05WT002dTJfQ3A1VzhoRkRvaVo1eGNpRTJPVDc4RWZ1QlNaUzNfQjlJRGl6U01Ec1lyRW95RnlsSGI0M2hrMTR3?oc=5)
 
 ---
 

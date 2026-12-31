@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Pyrazinamide?">
-<strong>Pyrazinamide</strong> currently has <strong>10 news articles</strong>, with 10 predicted indications.
+<strong>Pyrazinamide</strong> currently has <strong>11 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Pyrazinamide with the latest
 <p><a href="{{ '/drugs/pyrazinamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (11)
 
 ### [Facial paralysis due to complications from middle ear infection.](https://news.google.com/rss/articles/CBMib0FVX3lxTFBJS3dSTmNoMXd6NFE4aTRfNnFPc2RwUldvVU9TVGhQMWo0SlRBV3VIY2NTQUs4SGxBLU5sLUFZZHpOcXFrSXdHd0k5em1KOFEtc0o5WUI1M0RxbXM4V056TkFrU2wwaVZDdjMyM09jTQ?oc=5)
 
@@ -51,6 +51,16 @@ This page combines the AI-predicted indications for Pyrazinamide with the latest
 <span class="news-basis">Link: “middle ear infection” → predicted indication “infectious otitis media” (L5)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMib0FVX3lxTFBJS3dSTmNoMXd6NFE4aTRfNnFPc2RwUldvVU9TVGhQMWo0SlRBV3VIY2NTQUs4SGxBLU5sLUFZZHpOcXFrSXdHd0k5em1KOFEtc0o5WUI1M0RxbXM4V056TkFrU2wwaVZDdjMyM09jTQ?oc=5)
+
+---
+
+### [Unusual Presentation of Acute Lyme Disease: Itchy Ear and Parotitis in a Six-Year-Old Girl](https://news.google.com/rss/articles/CBMixwFBVV95cUxNZTRHdnFzR1NSYXZaWlZRdVVCN0NaLUpXR2ZCZUFKOFA0WWhWWm1zN3ZKSlh3dy1XVklrZjJMcFZ3S25MbnpUb1R0Z0ZEakhnUXBsVU5SdHdDaTRJT19jU0FWY0FCdF9WTDNqWEs5VGtYejUyNHZZempKZXU3OTlSQnd5VjBpQnBKV2NXcW01TkVGTV82UUlDbURFTWhDQWpRVU5zeDN0c2lsWEhQejJaUnJIVnVkVEVKaU9EcDlOUm5PQ1o3b3VJ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">lyme disease</span>
+
+<span class="news-basis">Link: “lyme disease” → predicted indication “Lyme disease” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMixwFBVV95cUxNZTRHdnFzR1NSYXZaWlZRdVVCN0NaLUpXR2ZCZUFKOFA0WWhWWm1zN3ZKSlh3dy1XVklrZjJMcFZ3S25MbnpUb1R0Z0ZEakhnUXBsVU5SdHdDaTRJT19jU0FWY0FCdF9WTDNqWEs5VGtYejUyNHZZempKZXU3OTlSQnd5VjBpQnBKV2NXcW01TkVGTV82UUlDbURFTWhDQWpRVU5zeDN0c2lsWEhQejJaUnJIVnVkVEVKaU9EcDlOUm5PQ1o3b3VJ?oc=5)
 
 ---
 

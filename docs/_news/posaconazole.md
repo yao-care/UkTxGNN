@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Posaconazole. 1 predicted indications."
 permalink: /news/posaconazole/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # Posaconazole News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about Posaconazole?">
-<strong>Posaconazole</strong> currently has <strong>16 news articles</strong>, with 1 predicted indications.
+<strong>Posaconazole</strong> currently has <strong>17 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Posaconazole with the latest
 <p><a href="{{ '/drugs/posaconazole/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (16)
+## Related News (17)
+
+### [A man's blood cultures turned negative, but Candida had still invaded his aorta and opened a fatal passage into his lung - Medical Daily](https://news.google.com/rss/articles/CBMilAFBVV95cUxNRVVvbGxhUEFwNzhSb0U4eUpTaVY2R3Y4WUl5c0t0QnhXZTdCVW14dkdncEU1cFFkbXBrcHVhRFZCd2o2LTJRVV9HN3dkYVRvUER6YzdlWVU2RlhRYmx2RTFOUHcwaEtMNUxUSHVDWE1VZkQ3Wng1Ny1mdThDamJxV3Rlc2V4YTVtemxNMkl4TzB5WFA1?oc=5)
+
+2026-12-30 <span class="news-indication-tag">candida</span>
+
+<span class="news-basis">Link: “candida” → original (approved) indication</span>
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMilAFBVV95cUxNRVVvbGxhUEFwNzhSb0U4eUpTaVY2R3Y4WUl5c0t0QnhXZTdCVW14dkdncEU1cFFkbXBrcHVhRFZCd2o2LTJRVV9HN3dkYVRvUER6YzdlWVU2RlhRYmx2RTFOUHcwaEtMNUxUSHVDWE1VZkQ3Wng1Ny1mdThDamJxV3Rlc2V4YTVtemxNMkl4TzB5WFA1?oc=5)
+
+---
 
 ### [Candida Joan Gentili Obituary (2026) - Hamilton, NJ - Brenna-Cellini Funeral Homes - Hamilton - Legacy | Obituary](https://news.google.com/rss/articles/CBMihAFBVV95cUxOMW1KUDBESktiOG5LOU5PcUU4SnNac1F4RGZPb0JYTkcwZ2xVWHZxT0JQemVzYk1sYV8wOGpIQ1o4Rjlfb0dvTDZZZGJjQURFUm5QNWJSR0FFNGtuX1M5UEVhbXB0eFhjT2lMaHU5QkVEdG0ydTZkQTBnMUZ6S1prckY3VTU?oc=5)
 

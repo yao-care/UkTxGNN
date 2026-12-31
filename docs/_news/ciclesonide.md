@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Ciclesonide?">
-<strong>Ciclesonide</strong> currently has <strong>27 news articles</strong>, with 5 predicted indications.
+<strong>Ciclesonide</strong> currently has <strong>26 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ This page combines the AI-predicted indications for Ciclesonide with the latest 
 <p><a href="{{ '/drugs/ciclesonide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (27)
+## Related News (26)
 
 ### [Using Network Meta-Analyses in Allergy, Asthma, & Immunology Practice - Physicians Weekly](https://news.google.com/rss/articles/CBMipgFBVV95cUxQUmtzZkZKVnRxSXBhTlN6bDA3MmZ0LU5jX0U1YVhNcWNLX2MxNlhQV1RQWFZXSGVHekxobmx3blZVbUNqT2hza3JEZ2pGMlo4RFJmZzFDTEgzLUVGNmRTNmN1QTVXbEFUVGgxS3dBLTA1Q2Z6SFpUcmRmTmNqUnRQbjZJUnJIbmsyYkdLNUF3b0VnN1pCRFlWV25HVlVuLXlKdm1CR1FR?oc=5)
 
@@ -296,16 +296,6 @@ Source: [Britannica](https://news.google.com/rss/articles/CBMimwFBVV95cUxQRk9jYl
 <span class="news-basis">Link: “asthma” → original (approved) indication</span>
 
 Source: [Medscape](https://news.google.com/rss/articles/CBMinAFBVV95cUxOQlh2UEExT3RqT0FnNEo3YmFva1BpSEdMdktOQkRLTTZhR0FSNUJnVE14ZWVqdDlKenBLYzJrMUJMQ3c4cDEyUGhIcWtTdzc1dEJ5NHlTTFNlVFdWV2ZXVXRwTnlHdmd6NGtxb3J3ME9LcG93U3p5MkFTR0ZraGd4dGZLZDVMNFd5RDE4S2tPQW94dU1BWTByTG4yS3E?oc=5)
-
----
-
-### [Five questions answered about asthma by a TXST respiratory therapist : Newsroom - Texas State University](https://news.google.com/rss/articles/CBMijAFBVV95cUxPcHpPck1qNmx1Q1ZYT1EtS0ZuY1dhR3Fydm8tS0hqWFZ5ZUJqbmJTYURjQmJBVGRZcklSRWUwZk1YaEFCY0tuMzVCaTdDcXdMSm9uc0RtZ0k0TVREZ1RodGw3QUVZU2Nybk01bnA5amRvSEt4T05rNm9SRi12QVZIWFFaNm1DVEFHMHJJbA?oc=5)
-
-2026-12-01 <span class="news-indication-tag">asthma</span>
-
-<span class="news-basis">Link: “asthma” → original (approved) indication</span>
-
-Source: [Texas State University](https://news.google.com/rss/articles/CBMijAFBVV95cUxPcHpPck1qNmx1Q1ZYT1EtS0ZuY1dhR3Fydm8tS0hqWFZ5ZUJqbmJTYURjQmJBVGRZcklSRWUwZk1YaEFCY0tuMzVCaTdDcXdMSm9uc0RtZ0k0TVREZ1RodGw3QUVZU2Nybk01bnA5amRvSEt4T05rNm9SRi12QVZIWFFaNm1DVEFHMHJJbA?oc=5)
 
 ---
 

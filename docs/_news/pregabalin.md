@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Pregabalin. 6 predicted indications."
 permalink: /news/pregabalin/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # Pregabalin News
@@ -39,6 +39,16 @@ This page combines the AI-predicted indications for Pregabalin with the latest h
 </div>
 
 ## Related News (50)
+
+### [Fireworks bring celebration — and anxiety for veterans with PTSD](https://news.google.com/rss/articles/CBMinAFBVV95cUxPeHI0U3FDYUpIT1FjYV9KYldYQUJGV2NjaWR3a19lQmxscDlQY0VNLXhVUEROYVMwUWU2MmdGYVd1Z1NPa2hHUUhnM0tDLXJUR2VjZVlhUW16eDR4dHNxc3d3Z28yYlNmNkxXeGVxVmJuVW1nbHRYZlpkX0lyUDlXbURVSDdnRkdKNzVvczdJWXl1VDF0d1JLZXYwd0Y?oc=5)
+
+2026-12-31 <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">PTSD</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [KESQ](https://news.google.com/rss/articles/CBMinAFBVV95cUxPeHI0U3FDYUpIT1FjYV9KYldYQUJGV2NjaWR3a19lQmxscDlQY0VNLXhVUEROYVMwUWU2MmdGYVd1Z1NPa2hHUUhnM0tDLXJUR2VjZVlhUW16eDR4dHNxc3d3Z28yYlNmNkxXeGVxVmJuVW1nbHRYZlpkX0lyUDlXbURVSDdnRkdKNzVvczdJWXl1VDF0d1JLZXYwd0Y?oc=5)
+
+---
 
 ### [Cerebral Inflammation Presenting as a Change in Headache Pattern in a Patient With Migraine: A Case Report](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOU0hRSnRWNmRNX2RkN3N3WmNtSjlaS0xFQlF2cDQwQjU3NXpDX2dfaDlKUXhjVUo3dFc2QmRvREdXTlNQV2ZXUkZhcjVIc0lSdWc2X0lCb1lERzBJbDhxUEh3RjNHWjVpdWpLX3pXSmJ4dU1sVzhZY04tNkdKQ1RpNVpUUHVLc25Ic3J2b2Y3UElUTk1qd0F5aVpuRTZmbXFQWTloY2RZV1FsUmRNTkwyTVNhV25tdmFNVDdNOFRCTGRDWU9uMzBQNWVVZ3l4SldtaGJ3QUhDTXRaSUd2?oc=5)
 
@@ -529,16 +539,6 @@ Source: [MDLinx](https://news.google.com/rss/articles/CBMivgFBVV95cUxPNHBTbWN5Zz
 <span class="news-basis">Link: “anxiety” → original (approved) indication</span>
 
 Source: [Mayo Clinic News Network](https://news.google.com/rss/articles/CBMixgFBVV95cUxQZVdLYzdxdXR6NHFmWkJhMjlvUFdtWE9QQUI0VENXSkxwdGFtUi11WXFCZHJDTnBPNFpHQ3J5a3doMkNoUlBfa0UwTmNja25GYnV1MWhiMjc0dWFLT01zSGFwWEI5bjVnZUJzclNUVndvZTRCNGh3SUlBUzdsZnpfUmhRZnBsYzQ5TVFkVDJLV1FiY0NQNEJWNzNxODVyLU5HUGRZZVZPREVLUGl6ZlJpd09jNEI1NTNlZmY1TGZ6a3BtakJoX2c?oc=5) · [Medical Xpress](https://news.google.com/rss/articles/CBMigAFBVV95cUxQa0MtOFNLQ1IzV3pHc1BFU1dweERZR2ZlRmFBZ2xBcnJpMzFiTDl3ajVLcHBuYXBndGNjVWZXSjdEbVRXUll0X0JtRndpRnItaF9YNEtuU2w5YlJrcWlBalE0RFp4dmRmUWFoel9QOUtVbTR0QUdpRHdCajZESWd2SA?oc=5)
-
----
-
-### [Mum given months to live after sore throat was dismissed as anxiety - Discover SWNS](https://news.google.com/rss/articles/CBMipAFBVV95cUxPM3NINGs4RVFMOV9jSjlKZmtTUV9aR1pmaFc3bEhkTEloRTljSDlGdFo4c3o0Z19KYVJTWkl3VTJDb2EzcUs4bWZfZTBiai1NZUlxY2thOUYzUlBiSnVadEhMWW9mc1h1YnByV04yR2gzc29JaHpmMnBmalF1NV9fODFlamJacXBlM3B1NWJKMS1KeDNqTzkyUURqS2FQcTdud2l5LQ?oc=5)
-
-2026-12-16 <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">sore throat</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [Discover SWNS](https://news.google.com/rss/articles/CBMipAFBVV95cUxPM3NINGs4RVFMOV9jSjlKZmtTUV9aR1pmaFc3bEhkTEloRTljSDlGdFo4c3o0Z19KYVJTWkl3VTJDb2EzcUs4bWZfZTBiai1NZUlxY2thOUYzUlBiSnVadEhMWW9mc1h1YnByV04yR2gzc29JaHpmMnBmalF1NV9fODFlamJacXBlM3B1NWJKMS1KeDNqTzkyUURqS2FQcTdud2l5LQ?oc=5)
 
 ---
 

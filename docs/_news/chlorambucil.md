@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Chlorambucil. 5 predicted indications."
 permalink: /news/chlorambucil/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-31
 ---
 
 # Chlorambucil News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Chlorambucil?">
-<strong>Chlorambucil</strong> currently has <strong>33 news articles</strong>, with 5 predicted indications.
+<strong>Chlorambucil</strong> currently has <strong>32 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ This page combines the AI-predicted indications for Chlorambucil with the latest
 <p><a href="{{ '/drugs/chlorambucil/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (33)
+## Related News (32)
 
 ### [FDA Rejects Ivonescimab Application for EGFR-Mutant Non-Small Cell Lung Cancer](https://news.google.com/rss/articles/CBMibEFVX3lxTE9rQ2Fyb0wxNWlmcWpPTVVmaHZCZXl2WFFBVTBRQWwyRTZiNmx4aTh3Vko1ZUVUZG1GNFRoQVZmT0dLMjBLWUd3RzF3VFNETDNzWWFRTTQzNktyc0Z1bnlQQm9xU1BTaWRBa21wbw?oc=5)
 
@@ -356,16 +356,6 @@ Source: [The ASCO Post](https://news.google.com/rss/articles/CBMitwFBVV95cUxNSHB
 <span class="news-basis">Link: “SCLC” → predicted indication “small cell lung carcinoma” (L5)</span>
 
 Source: [NAVLIN DAILY](https://news.google.com/rss/articles/CBMitgFBVV95cUxObXRjT3VaVUswNzVjWFJvd09pRHRLZ25sMFhGaktkRUFjQk01MElrQVZ3UHRIdHJMS1F1NEtuWEw4MTlkaWdSWXFWM3VfclVPdk9uOWlhdzBrczJfelVZNjFQcG9LTWl6blR6TnBuTDY2cE9VVWRqbzlIUWl3OFBoWTZTb1VwajJLam9yUkhRVENaSjJuWVVjNVhMUDhMNXF3blpYRGRLZXdSWS01UWd3eEVCSktRQQ?oc=5)
-
----
-
-### [Misty Shields Marks First Small Cell SMASHERS Day to Unite the SCLC Community](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBWZ0kzNWJoTmpWS1BWMjdqUE5FRWt2MDVXZmZ6MnpCZHJYdE1fMDNkVDNBbnFJWTFsYmZjLUdOWTBGRVJVd1FQVXVLRnQwbURqTVlVLUI3LUx0c1cteXc?oc=5)
-
-2026-12-01 <span class="news-indication-tag">SCLC</span>
-
-<span class="news-basis">Link: “SCLC” → predicted indication “small cell lung carcinoma” (L5)</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBWZ0kzNWJoTmpWS1BWMjdqUE5FRWt2MDVXZmZ6MnpCZHJYdE1fMDNkVDNBbnFJWTFsYmZjLUdOWTBGRVJVd1FQVXVLRnQwbURqTVlVLUI3LUx0c1cteXc?oc=5)
 
 ---
 

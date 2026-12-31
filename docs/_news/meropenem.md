@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Meropenem. 7 predicted indications."
 permalink: /news/meropenem/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Meropenem News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Meropenem?">
-<strong>Meropenem</strong> currently has <strong>22 news articles</strong>, with 7 predicted indications.
+<strong>Meropenem</strong> currently has <strong>23 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Meropenem with the latest he
 <p><a href="{{ '/drugs/meropenem/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (22)
+## Related News (23)
+
+### [Unusual Presentation of Acute Lyme Disease: Itchy Ear and Parotitis in a Six-Year-Old Girl](https://news.google.com/rss/articles/CBMixwFBVV95cUxNZTRHdnFzR1NSYXZaWlZRdVVCN0NaLUpXR2ZCZUFKOFA0WWhWWm1zN3ZKSlh3dy1XVklrZjJMcFZ3S25MbnpUb1R0Z0ZEakhnUXBsVU5SdHdDaTRJT19jU0FWY0FCdF9WTDNqWEs5VGtYejUyNHZZempKZXU3OTlSQnd5VjBpQnBKV2NXcW01TkVGTV82UUlDbURFTWhDQWpRVU5zeDN0c2lsWEhQejJaUnJIVnVkVEVKaU9EcDlOUm5PQ1o3b3VJ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">lyme disease</span>
+
+<span class="news-basis">Link: “lyme disease” → predicted indication “Lyme disease” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMixwFBVV95cUxNZTRHdnFzR1NSYXZaWlZRdVVCN0NaLUpXR2ZCZUFKOFA0WWhWWm1zN3ZKSlh3dy1XVklrZjJMcFZ3S25MbnpUb1R0Z0ZEakhnUXBsVU5SdHdDaTRJT19jU0FWY0FCdF9WTDNqWEs5VGtYejUyNHZZempKZXU3OTlSQnd5VjBpQnBKV2NXcW01TkVGTV82UUlDbURFTWhDQWpRVU5zeDN0c2lsWEhQejJaUnJIVnVkVEVKaU9EcDlOUm5PQ1o3b3VJ?oc=5)
+
+---
 
 ### [75-year-old woman with laryngitis near St. Paul Apartments, Cincinnati OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxPeGM3UEktQkRFQ3I1aWhMMnBhbGxVcmo0QW5SeVA0SnQtN2kyMVJfMktnaEtBRWl3VjVvRGJYSlZ6Ql9LMVZJNG1wOUtFQ3JiNWpXYzM2dE5pM21kZkMxNEU4LW9YbEVEdkVLc0owLVJkTXJ3RUNDM3RQNVdHTE1EZk5lc0I3V1ZPQmRQdm9ibGZ4dDZrcVJzR0tBcDRJQ2NSRlhfNWpYWThxT0c0Q21JbHphd1hXbjVOQkV6Y0l3RUw5TVRoWFBDVWZOYUs5TFE?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Sulfapyridine. 10 predicted indications."
 permalink: /news/sulfapyridine/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Sulfapyridine News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Sulfapyridine with the lates
 </div>
 
 ## Related News (50)
+
+### [HUTCHMED secures US FDA orphan drug status for AIHA treatment](https://news.google.com/rss/articles/CBMitAFBVV95cUxNSGN0NXJQT2t1Z0hPTUJUbTJZM2FqNUZjVHVUM0JMSGFUZjRwTlZJcm10U1hwdTVyMm40QjBNTndzWm5HaldONVRISTNlSURVRzNmdlpMUFhvVTl0U3FEZ2gtUFJiZkFJYkhXSnlPOTAwLUVEMXJncmN1M0Q3S2JOMzBEbXM1QnFvcnh4cEoteklUNWpRZjlhY2lGN3hVcl9fdlJ6VTcycms5Z2RJOVUwU3NLcTQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">AIHA</span>
+
+<span class="news-basis">Link: “AIHA” → predicted indication “autoimmune hemolytic anemia” (L5)</span>
+
+Source: [scanx.trade](https://news.google.com/rss/articles/CBMitAFBVV95cUxNSGN0NXJQT2t1Z0hPTUJUbTJZM2FqNUZjVHVUM0JMSGFUZjRwTlZJcm10U1hwdTVyMm40QjBNTndzWm5HaldONVRISTNlSURVRzNmdlpMUFhvVTl0U3FEZ2gtUFJiZkFJYkhXSnlPOTAwLUVEMXJncmN1M0Q3S2JOMzBEbXM1QnFvcnh4cEoteklUNWpRZjlhY2lGN3hVcl9fdlJ6VTcycms5Z2RJOVUwU3NLcTQ?oc=5)
+
+---
 
 ### [Seborrhoeic Dermatitis Linked to Higher Odds of Rosacea and Dry Eye](https://news.google.com/rss/articles/CBMisgFBVV95cUxQekMwOHVHaDktMUdNLUFXYXZJb1F4bzl2WjBiQk1MSHRsQU1RZTBFUGRSVTB3eENzRERIZGpRRHlETmp6SlhQdjZCLUtWbTNkdEdRc2RSdTJpcE9Xa19vUmthTTFDcUVUdXI4UzRWbV9nWlE3bDZ4X2RRS3VXNEY2aEl2RFVmNE14bVFVXzVRUm1ucDc3Slp2eWxPNnJyMVJPVm1wQkFOOURodEdrTzU3c3VB?oc=5)
 
@@ -531,16 +541,6 @@ Source: [Dermatology Times](https://news.google.com/rss/articles/CBMingFBVV95cUx
 <span class="news-basis">Link: “hereditary angioedema” → predicted indication “hereditary angioedema” (L5)</span>
 
 Source: [EIN Presswire](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPVGVINUxzTDN6Z1V3UVdkX0RyYmhQbzRPTTlNMlRnVzN4VEVpM2tYUUxpRlhXR0lYVTd0VFBjY0ZQbkwwcDVEZVRLdWE3bE8xR2tKckNfU1ZvRy1FZzhfYjFNS1cyaXp0RDBjU1pQend0RTFhOTZIOGJBUkkydktaUUtkVkRGTC1uODFQYUxxWC10NWFMb1pVeHA4dmdlc1daekNCSm11SWhBMVkxZnlfYm9OYlpidzY1RGtQdnYwYURqeVlsVUVfS3VnOUJXWW5wSVk0RW9iMGNDZnlDZGd1ZHhHbw?oc=5)
-
----
-
-### [Child Still Itching Despite Medication... Consider ‘This Condition’ Instead of Atopic Dermatitis](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1tb2hwRjlhN1JWWld0NzloMm50TklycE0tRXBsTGFQbFc0aWNaUGhjZnRPLWVwbUhBSk5EMU9CZ1BzZmN2RFFkYzlTcw?oc=5)
-
-2026-12-11 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
-
-<span class="news-basis">Link: “atopic dermatitis” → original (approved) indication; “dermatitis” → original (approved) indication</span>
-
-Source: [매일경제](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1tb2hwRjlhN1JWWld0NzloMm50TklycE0tRXBsTGFQbFc0aWNaUGhjZnRPLWVwbUhBSk5EMU9CZ1BzZmN2RFFkYzlTcw?oc=5)
 
 ---
 

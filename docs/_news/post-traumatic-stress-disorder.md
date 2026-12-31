@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "shell shock (post-traumatic stress disorder) News"
+title: "PTSD (post-traumatic stress disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about shell shock (post-traumatic stress disorder). 27 articles, 1 related drugs."
+description: "Health news about PTSD (post-traumatic stress disorder). 35 articles, 1 related drugs."
 permalink: /news/post-traumatic-stress-disorder/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
-# shell shock (post-traumatic stress disorder) News
+# PTSD (post-traumatic stress disorder) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about shell shock (post-traumatic stress disorder)?">
-<strong>shell shock (post-traumatic stress disorder)</strong> currently has <strong>27 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about PTSD (post-traumatic stress disorder)?">
+<strong>PTSD (post-traumatic stress disorder)</strong> currently has <strong>35 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “shell shock” and lists the drugs in the UkTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “PTSD” and lists the drugs in the UkTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,71 @@ This page brings together the latest health news about “shell shock” and lis
 </ul>
 </div>
 
-## Related News (27)
+## Related News (35)
+
+### [Fireworks bring celebration — and anxiety for veterans with PTSD](https://news.google.com/rss/articles/CBMinAFBVV95cUxPeHI0U3FDYUpIT1FjYV9KYldYQUJGV2NjaWR3a19lQmxscDlQY0VNLXhVUEROYVMwUWU2MmdGYVd1Z1NPa2hHUUhnM0tDLXJUR2VjZVlhUW16eDR4dHNxc3d3Z28yYlNmNkxXeGVxVmJuVW1nbHRYZlpkX0lyUDlXbURVSDdnRkdKNzVvczdJWXl1VDF0d1JLZXYwd0Y?oc=5)
+
+2026-12-31
+
+Source: [KESQ](https://news.google.com/rss/articles/CBMinAFBVV95cUxPeHI0U3FDYUpIT1FjYV9KYldYQUJGV2NjaWR3a19lQmxscDlQY0VNLXhVUEROYVMwUWU2MmdGYVd1Z1NPa2hHUUhnM0tDLXJUR2VjZVlhUW16eDR4dHNxc3d3Z28yYlNmNkxXeGVxVmJuVW1nbHRYZlpkX0lyUDlXbURVSDdnRkdKNzVvczdJWXl1VDF0d1JLZXYwd0Y?oc=5)
+
+---
+
+### [CPT for PTSD Linked to Greater Gains in Residential ED Care - Physicians Weekly](https://news.google.com/rss/articles/CBMingFBVV95cUxOMWt2azBOVVA5WlloVWVWWXVfMm50MENUd1h2X0UxU0hGX2dJUTBKRmRuN3ZhakVscXhQN0ZYaHctdXlvZDUySmg2Z3RkWEVDWWNiU244aEgtc1l2SmxDRWkyY0oycEFQR09XZG9ITkY1Z2s4cnc5S1FwUlM0Wk1qMFJFNFZFUl8yVzJVeGRSZkJzY1p5T3dTVUVFY1NRZw?oc=5)
+
+2026-12-31
+
+Source: [Physicians Weekly](https://news.google.com/rss/articles/CBMingFBVV95cUxOMWt2azBOVVA5WlloVWVWWXVfMm50MENUd1h2X0UxU0hGX2dJUTBKRmRuN3ZhakVscXhQN0ZYaHctdXlvZDUySmg2Z3RkWEVDWWNiU244aEgtc1l2SmxDRWkyY0oycEFQR09XZG9ITkY1Z2s4cnc5S1FwUlM0Wk1qMFJFNFZFUl8yVzJVeGRSZkJzY1p5T3dTVUVFY1NRZw?oc=5)
+
+---
+
+### [Gordon Ryan Contemplating Psychedelic Treatment To Heal His Stomach 'PTSD' So He Can go Back To Competing In Jiu Jitsu](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPSGxybXpYcUQwdXpZM1NzZGd0cGZNeTdnaWgzazJpYzBKQzRScnZ3VWRzTGMtX2NCZjFmY292OVNfRUFabDhIRWpmRU54d01MemVWMk5KeFlLS21YY3FyaDQ3RE9xdERRRUNveVd1ektOcS1sRXlmMXBjVVMtd1dPSFhtc0FNRm45UWI2ZVQ4a0xGQ2RHSDJOQkN2N09KcWlXMm1XUWFDNjRoZU1fV2hjejZxYjF0LURILVhNblBuM0plcXZYaUlNWnV2M1VPY2Ryc2E2MjBoOXQyN1dBOTRncjQ5UQ?oc=5)
+
+2026-12-31
+
+Source: [BJJDOC](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPSGxybXpYcUQwdXpZM1NzZGd0cGZNeTdnaWgzazJpYzBKQzRScnZ3VWRzTGMtX2NCZjFmY292OVNfRUFabDhIRWpmRU54d01MemVWMk5KeFlLS21YY3FyaDQ3RE9xdERRRUNveVd1ektOcS1sRXlmMXBjVVMtd1dPSFhtc0FNRm45UWI2ZVQ4a0xGQ2RHSDJOQkN2N09KcWlXMm1XUWFDNjRoZU1fV2hjejZxYjF0LURILVhNblBuM0plcXZYaUlNWnV2M1VPY2Ryc2E2MjBoOXQyN1dBOTRncjQ5UQ?oc=5)
+
+---
+
+### [Veterans, PTSD, and pets: How to deal with fireworks on NYE](https://news.google.com/rss/articles/CBMiigFBVV95cUxOQkVJODMtSmpDNlg2TU9zVTZfOHBuRzhKNWRLVmZ1azBVb2c1aUdHUGZzQ1RkVjJSN3pjeFVOS21meTByanZmUGNoUGRCbjNPVHNrRmVVbmR3bEc2Z3BJR1JLWW1WSW92ZjFkX2Q0NmdqU0FWQ3A0XzliNlBhMlI5a253a1M4dnpJc2c?oc=5)
+
+2026-12-31
+
+Source: [Yahoo](https://news.google.com/rss/articles/CBMiigFBVV95cUxOQkVJODMtSmpDNlg2TU9zVTZfOHBuRzhKNWRLVmZ1azBVb2c1aUdHUGZzQ1RkVjJSN3pjeFVOS21meTByanZmUGNoUGRCbjNPVHNrRmVVbmR3bEc2Z3BJR1JLWW1WSW92ZjFkX2Q0NmdqU0FWQ3A0XzliNlBhMlI5a253a1M4dnpJc2c?oc=5)
+
+---
+
+### [Scars of War: Veterans and PTSD at New Year - Soldiers' Angels](https://news.google.com/rss/articles/CBMiekFVX3lxTFBjd1pmWm9QMzI2SHJQN1c4WU9LUWl2SlEzbDFwUU5JQ3NXQVNJOFNIbFA5UDc5a1pTREpyTUVGMEdNWlYwT0tQYjdUdDJoSkU0bjNjSVJaMnctSlJqbUVtWkNfMDlsaWp1UE1FbmVTUjQyckhvOGVGclJ3?oc=5)
+
+2026-12-31
+
+Source: [Soldiers' Angels](https://news.google.com/rss/articles/CBMiekFVX3lxTFBjd1pmWm9QMzI2SHJQN1c4WU9LUWl2SlEzbDFwUU5JQ3NXQVNJOFNIbFA5UDc5a1pTREpyTUVGMEdNWlYwT0tQYjdUdDJoSkU0bjNjSVJaMnctSlJqbUVtWkNfMDlsaWp1UE1FbmVTUjQyckhvOGVGclJ3?oc=5)
+
+---
+
+### [State-funded study claims the countryside causes economic woes, PTSD for minorities - Blaze Media](https://news.google.com/rss/articles/CBMivAFBVV95cUxNYUViRjN1WS1OSUphQ1Y2VjVvNHZpQ20tTF9RQ2ZxUFR1bVZFeGJvS2VTZ3pTOGhQTm9aOF9BS0ZkaWRKTjZBbkVXbUFHY2REQmRiSU92UGhnc0JuRS1jbFJWbW50OVZYeDQzS3lkUFI2RkZBdEdDakVPVWRyMHMyWVNSSHFqWi1mSXJRa0RhZVQwV05Mbnh2bTdZMjhrX2tNWlVfaF9GR3B5eV9qRlJWaDlhVENrUTJJYS1sbA?oc=5)
+
+2026-12-31
+
+Source: [Blaze Media](https://news.google.com/rss/articles/CBMivAFBVV95cUxNYUViRjN1WS1OSUphQ1Y2VjVvNHZpQ20tTF9RQ2ZxUFR1bVZFeGJvS2VTZ3pTOGhQTm9aOF9BS0ZkaWRKTjZBbkVXbUFHY2REQmRiSU92UGhnc0JuRS1jbFJWbW50OVZYeDQzS3lkUFI2RkZBdEdDakVPVWRyMHMyWVNSSHFqWi1mSXJRa0RhZVQwV05Mbnh2bTdZMjhrX2tNWlVfaF9GR3B5eV9qRlJWaDlhVENrUTJJYS1sbA?oc=5)
+
+---
+
+### [Major genetic study uncovers shocking link between migraines and PTSD - The News International](https://news.google.com/rss/articles/CBMisAFBVV95cUxObDhFVi1sSnhVWEE2cy1mamY0N0s2LUotV29KeTVaWkhmY19yc04wYmVtMVZLM203ZmF0Z0YtT0c0RUdVeDNlYkNfUzJWMlFTdl9TbXVWRy1mZGdIek0wVDBralZ1ck1oUTFoSDVHSkNCcW5fVjlRbm5wSUc2b3paUm0ySVB2MUw1MDd0YkpMRV9HRzgweWZCM21EMWJKYWJlZ3lmTE5zS24yRTFzNVBCYtIBrAFBVV95cUxQZTZ0bmpaR0x4NzJzeDNfbzcxQzhqVERQUnktWmU5UWh1TUNjMmo1dkhwejZZRW92bTBnT3I1NGpxdENKbWNUNGZsWExvUWlXLXJTdjd0MHhWTGZpS2dhMVlZak9SV2ZneFowWDVwc0tTNVBWMms2cTktV0h5WUU0OHVRcko4dWxhekNjeE9OcmE0Vk9XN05wRHRQclVnYUhSbUF4U0JMZWhVQnR6?oc=5)
+
+2026-12-31
+
+Source: [The News International](https://news.google.com/rss/articles/CBMisAFBVV95cUxObDhFVi1sSnhVWEE2cy1mamY0N0s2LUotV29KeTVaWkhmY19yc04wYmVtMVZLM203ZmF0Z0YtT0c0RUdVeDNlYkNfUzJWMlFTdl9TbXVWRy1mZGdIek0wVDBralZ1ck1oUTFoSDVHSkNCcW5fVjlRbm5wSUc2b3paUm0ySVB2MUw1MDd0YkpMRV9HRzgweWZCM21EMWJKYWJlZ3lmTE5zS24yRTFzNVBCYtIBrAFBVV95cUxQZTZ0bmpaR0x4NzJzeDNfbzcxQzhqVERQUnktWmU5UWh1TUNjMmo1dkhwejZZRW92bTBnT3I1NGpxdENKbWNUNGZsWExvUWlXLXJTdjd0MHhWTGZpS2dhMVlZak9SV2ZneFowWDVwc0tTNVBWMms2cTktV0h5WUU0OHVRcko4dWxhekNjeE9OcmE0Vk9XN05wRHRQclVnYUhSbUF4U0JMZWhVQnR6?oc=5)
+
+---
+
+### [New Police Laws Take Effect Jan. 1: PTSD Coverage, Shock Glove Ban, and Interview Rules](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1sTndOYVV1VVpSYlMtME1kTFZ4eWhYZF9BVlNUa1YtdTJ5RWZMN0tJNmpwNFVha0hvRVZ0Z1Z4VEJSTU9NNVlRMzNEUkFEeVZvWlFRZjNDMVp1WnVCUXc?oc=5)
+
+2026-12-31
+
+Source: [LawOfficer.com](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1sTndOYVV1VVpSYlMtME1kTFZ4eWhYZF9BVlNUa1YtdTJ5RWZMN0tJNmpwNFVha0hvRVZ0Z1Z4VEJSTU9NNVlRMzNEUkFEeVZvWlFRZjNDMVp1WnVCUXc?oc=5)
+
+---
 
 ### [Cam Ward FAILED by Tennessee Titans TALENT ISSUE Despite Struggles & Robert Saleh SHELL SHOCK Hits](https://news.google.com/rss/articles/CBMitgJBVV95cUxQaU5FOFFZMTVSQ3p0Z0o4SVhpMWd1dzlpX0hXNkwzbzRHb09UTlNVdDZUVUFPNVNaOXJJYkhmV09FMmNEYXptNnJ4MjJ6cjFJQTk5cjRpRURkdWhzOEEzdV9wc1BEbXM2QWRZckxHeGtxOG5hNkZKNkFYVnVva2d4ekVpdkdIZ2JlLVJ1QjI1V1pTcGtoTERmSmVMN0NqaEh6eGJ3NXZlUEVPUm1feUhRakJ5RWphUDZ4RzZNT09Jb1VPeHFPeWlfYWVtZVV0ZkxHQ21IMDdZbTJXTnFlcjhMTkN1cHBveGFBQkFhY0cxOG11TjJQdnkzVkU5bEpHd29kZndTYU9RWGNxZ2hrcEhhWjUzTVJ3V0JkUWVidlFSWGF6QU9KakF3NnkzclZvS1JjOUplZVF3?oc=5)
 

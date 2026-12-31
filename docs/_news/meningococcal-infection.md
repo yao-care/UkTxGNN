@@ -3,7 +3,7 @@ layout: default
 title: "MenB (meningococcal infection) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about MenB (meningococcal infection). 38 articles, 4 related drugs."
+description: "Health news about MenB (meningococcal infection). 39 articles, 4 related drugs."
 permalink: /news/meningococcal-infection/
 last_modified_at: 2026-12-31
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about MenB (meningococcal infection)?">
-<strong>MenB (meningococcal infection)</strong> currently has <strong>38 news articles</strong> and 4 related drugs.
+<strong>MenB (meningococcal infection)</strong> currently has <strong>39 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,39 @@ This page brings together the latest health news about “MenB” and lists the 
 </ul>
 </div>
 
-## Related News (38)
+## Related News (39)
+
+### [‘The difference between saving a life and not’: A plea to get your MenB vaccine](https://news.google.com/rss/articles/CBMiWkFVX3lxTE44NVFOd0lDVDNQd3d4MFlWQ25FVVVnMmlmN3l1enV0TzU3dmRNNU9TcTRVTW1YcUdqcDMtWmJHQnRWOG5ZVWU0dTJIbDVHeHRndXYtOWU0a2RvUQ?oc=5)
+
+2026-12-29
+
+Source: [epigram.org.uk](https://news.google.com/rss/articles/CBMiWkFVX3lxTE44NVFOd0lDVDNQd3d4MFlWQ25FVVVnMmlmN3l1enV0TzU3dmRNNU9TcTRVTW1YcUdqcDMtWmJHQnRWOG5ZVWU0dTJIbDVHeHRndXYtOWU0a2RvUQ?oc=5)
+
+---
+
+### [MenB vac service: PGD addendum published - Community Pharmacy England](https://news.google.com/rss/articles/CBMid0FVX3lxTE1PSjItMEQ0YzltSlQ5bGZ1VGRKRU9nQVdUNlZJTFloSW5xYnR3MkpTazZjMVlWVl9zMkp4UnFhM1U5NURSU2Q0bW5fc0laWEtDWUJVajJkVlc0MFQycHhhNkFYQlZVNGxZenpyR1BCRExpb2xkVXEw?oc=5)
+
+2026-12-29
+
+Source: [Community Pharmacy England](https://news.google.com/rss/articles/CBMid0FVX3lxTE1PSjItMEQ0YzltSlQ5bGZ1VGRKRU9nQVdUNlZJTFloSW5xYnR3MkpTazZjMVlWVl9zMkp4UnFhM1U5NURSU2Q0bW5fc0laWEtDWUJVajJkVlc0MFQycHhhNkFYQlZVNGxZenpyR1BCRExpb2xkVXEw?oc=5)
+
+---
+
+### [NHS extends free MenB meningitis jab deadline for young people in England - Birmingham Live](https://news.google.com/rss/articles/CBMimAFBVV95cUxNcE0ya2ZocXNIcnhwb2JsT2lkNlBlUzNILUk4TGs0X2xfQUI3ckJndTlMVlJaaGdGYVBzVWRzcnNaVmtjWm55ZkNUcUhrOUZPVTM4aU9yc1pibVZKdUR2eU9weXR5X1JxMlpfd0h6eXNmSGZocUh3S3d2WkMzV0FWNVNhZFloREU0dXJsZFFBTEtJc3oxT0hIag?oc=5)
+
+2026-12-29
+
+Source: [Birmingham Live](https://news.google.com/rss/articles/CBMimAFBVV95cUxNcE0ya2ZocXNIcnhwb2JsT2lkNlBlUzNILUk4TGs0X2xfQUI3ckJndTlMVlJaaGdGYVBzVWRzcnNaVmtjWm55ZkNUcUhrOUZPVTM4aU9yc1pibVZKdUR2eU9weXR5X1JxMlpfd0h6eXNmSGZocUh3S3d2WkMzV0FWNVNhZFloREU0dXJsZFFBTEtJc3oxT0hIag?oc=5)
+
+---
+
+### [Parents Urge UK Students Not to Miss MenB Vaccine Deadline - Dosya Haber](https://news.google.com/rss/articles/CBMiowFBVV95cUxNc1l3LXZHTzlwWFVKMVZCRUw3QU1zOEE2NUhsSEhIQW93MGZYT2lQdVpDZnhIaUJCakRyYU03cXFYRHZ4dEVZOE1rUTl2Ny1PWUk1QkMxMTU1RFBwSlUxQWN1eEtGQWZvWXlNRjB6VjRVd1JJQ1ZUQWZjMWlTa0JmYlEzVjBrZUJmdEVPTzZDbkJoczFEWThHMnBzVU1SSGVWb2pJ?oc=5)
+
+2026-12-28
+
+Source: [Dosya Haber](https://news.google.com/rss/articles/CBMiowFBVV95cUxNc1l3LXZHTzlwWFVKMVZCRUw3QU1zOEE2NUhsSEhIQW93MGZYT2lQdVpDZnhIaUJCakRyYU03cXFYRHZ4dEVZOE1rUTl2Ny1PWUk1QkMxMTU1RFBwSlUxQWN1eEtGQWZvWXlNRjB6VjRVd1JJQ1ZUQWZjMWlTa0JmYlEzVjBrZUJmdEVPTzZDbkJoczFEWThHMnBzVU1SSGVWb2pJ?oc=5)
+
+---
 
 ### [Extra time to get MenB vaccine – The NEN - North Edinburgh News](https://news.google.com/rss/articles/CBMiXkFVX3lxTE12cmhsd0NXWDVKR2IyRzZKcEVmMy1yMW93YTlEUGxVMVdvbzM3WmI3UDV0bHVFYkFkSllxdlN3Q2s4Y2ZuTVIxRGlTX3Q5UXBPamh6Mk14ZURUemJnWUE?oc=5)
 
@@ -127,14 +159,6 @@ Source: [Love Ballymena](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQ0
 2026-12-20
 
 Source: [Tenby Observer](https://news.google.com/rss/articles/CBMiggFBVV95cUxQamtvTzFsSm9VQUpKNUYzazc1MGlWYkVEOFlTa3ZsX1U4bGFOQ1pVNVlmcC12V3JEckEyaVc4R1F0WWNDM3BrVzE4ci1QdktDSXlZVTFBX3drQnZ0UkVVbWZDOF90Qk5YOS15NVdhT290ZjBoUFMwV2JlZ01nN2ZPVjZ3?oc=5)
-
----
-
-### [NHS extends free MenB meningitis jab deadline for young people in England - Birmingham Live](https://news.google.com/rss/articles/CBMimAFBVV95cUxNcE0ya2ZocXNIcnhwb2JsT2lkNlBlUzNILUk4TGs0X2xfQUI3ckJndTlMVlJaaGdGYVBzVWRzcnNaVmtjWm55ZkNUcUhrOUZPVTM4aU9yc1pibVZKdUR2eU9weXR5X1JxMlpfd0h6eXNmSGZocUh3S3d2WkMzV0FWNVNhZFloREU0dXJsZFFBTEtJc3oxT0hIag?oc=5)
-
-2026-12-19
-
-Source: [Birmingham Live](https://news.google.com/rss/articles/CBMimAFBVV95cUxNcE0ya2ZocXNIcnhwb2JsT2lkNlBlUzNILUk4TGs0X2xfQUI3ckJndTlMVlJaaGdGYVBzVWRzcnNaVmtjWm55ZkNUcUhrOUZPVTM4aU9yc1pibVZKdUR2eU9weXR5X1JxMlpfd0h6eXNmSGZocUh3S3d2WkMzV0FWNVNhZFloREU0dXJsZFFBTEtJc3oxT0hIag?oc=5)
 
 ---
 
@@ -319,22 +343,6 @@ Source: [News Anyway](https://news.google.com/rss/articles/CBMiogFBVV95cUxNQXN0d
 2026-12-02
 
 Source: [Tempo.co English](https://news.google.com/rss/articles/CBMimgFBVV95cUxOcWVfTDlHZlRUMTZybl9DcWV3bHJsNFNLR3pldXVqdEoza2FLRFB3ajlBSzM0MWZTY2pwcFJ5U05jbUdsdUJjSnVUZmlpLU91elpPYjVSejhsbDVJaWh6LUgwaHFFOXhkM3JpN3M1dWF4RmJhbXpfY0tNNkNNZHgwNl9tZU1BSjhUblRFcmZwRGpaM3RpekI3X1dR?oc=5)
-
----
-
-### [UKHSA Confirms Four MenB Cases in South East London](https://news.google.com/rss/articles/CBMiYEFVX3lxTFA1TlYzenVhOUsycVNndklUZjVydnZuakVZQW5YWjVWajVoempnWG9DRHJtX0FOc2pnZFRReGJBYTlTeVh0MVIzOVFZYTN0UTBsbHJOS2hneVNKendGRVBmWA?oc=5)
-
-2026-12-01
-
-Source: [Demokratis.co.id](https://news.google.com/rss/articles/CBMiYEFVX3lxTFA1TlYzenVhOUsycVNndklUZjVydnZuakVZQW5YWjVWajVoempnWG9DRHJtX0FOc2pnZFRReGJBYTlTeVh0MVIzOVFZYTN0UTBsbHJOS2hneVNKendGRVBmWA?oc=5)
-
----
-
-### [UKHSA Confirms MenB Meningitis Cluster in Southeast London](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ZNFQ1Uzc4QVhETWpvckRpNXFzYmFRSmxSNUgxalc5c1lJYTNGMllsV19NaC1KOVo3QVU1V1ZTRmVybHJURXVEc3JKakpHNThfM05ORzNMblhTSkV3QnJkTEh3VDh0SEVF?oc=5)
-
-2026-12-01
-
-Source: [cwibc.co.id](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ZNFQ1Uzc4QVhETWpvckRpNXFzYmFRSmxSNUgxalc5c1lJYTNGMllsV19NaC1KOVo3QVU1V1ZTRmVybHJURXVEc3JKakpHNThfM05ORzNMblhTSkV3QnJkTEh3VDh0SEVF?oc=5)
 
 ---
 

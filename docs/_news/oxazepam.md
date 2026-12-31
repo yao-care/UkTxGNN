@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Oxazepam. 1 predicted indications."
 permalink: /news/oxazepam/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-31
 ---
 
 # Oxazepam News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Oxazepam?">
-<strong>Oxazepam</strong> currently has <strong>47 news articles</strong>, with 1 predicted indications.
+<strong>Oxazepam</strong> currently has <strong>48 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Oxazepam with the latest hea
 <p><a href="{{ '/drugs/oxazepam/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (47)
+## Related News (48)
+
+### [Fireworks bring celebration — and anxiety for veterans with PTSD](https://news.google.com/rss/articles/CBMinAFBVV95cUxPeHI0U3FDYUpIT1FjYV9KYldYQUJGV2NjaWR3a19lQmxscDlQY0VNLXhVUEROYVMwUWU2MmdGYVd1Z1NPa2hHUUhnM0tDLXJUR2VjZVlhUW16eDR4dHNxc3d3Z28yYlNmNkxXeGVxVmJuVW1nbHRYZlpkX0lyUDlXbURVSDdnRkdKNzVvczdJWXl1VDF0d1JLZXYwd0Y?oc=5)
+
+2026-12-31 <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">PTSD</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [KESQ](https://news.google.com/rss/articles/CBMinAFBVV95cUxPeHI0U3FDYUpIT1FjYV9KYldYQUJGV2NjaWR3a19lQmxscDlQY0VNLXhVUEROYVMwUWU2MmdGYVd1Z1NPa2hHUUhnM0tDLXJUR2VjZVlhUW16eDR4dHNxc3d3Z28yYlNmNkxXeGVxVmJuVW1nbHRYZlpkX0lyUDlXbURVSDdnRkdKNzVvczdJWXl1VDF0d1JLZXYwd0Y?oc=5)
+
+---
 
 ### [‘We don’t have to be perfect’: Mum with health anxiety behind gym wear brand loved by pop star - Kent Online](https://news.google.com/rss/articles/CBMirgFBVV95cUxORDdEOEtyWjJpdlZzd1hyXzRGZVZqUzkwaThSbUF5RktraDFBYXNkZ2lLdm1yOG1TY3Q4SmswemVtVlVSOXdvUUVNQVBEN0VBRDVTb3hRUDJaMVlKcVJoM0ZZb3JCd3hFclRvRFRobVNqUzdJR1BHNTdnRHEyODJlSzFVSVRYUHU0NndRUWFXbTcyUVVfNm9RUllWT3NydWthLWcwdHpxZGFUazIyNmc?oc=5)
 

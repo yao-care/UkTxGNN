@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about long covid (sequela of covid-19). 41 articles, 2 related drugs."
 permalink: /news/sequela-of-covid-19/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # long covid (sequela of covid-19) News
@@ -32,6 +32,14 @@ This page brings together the latest health news about “long covid” and list
 </div>
 
 ## Related News (41)
+
+### [Could ketamine ease long COVID symptoms? Texas researchers see promise - San Antonio Express](https://news.google.com/rss/articles/CBMirgFBVV95cUxOdHNWOE9PM2dNN3dlMWx1bEYzYmJ5TVFKcXhiLURxelJMR19iZ3lnOEUtUWdISXJqTFlEcmh0N2pENEhaaXItWjJqbHl0SC12R2dGRFRuaDNFck4wOFg4M2JpTElNT2NzU21IQTd1RnVWeWZJaXdhUThZNFdadThUOEV4VzJUeGFlQXhlUThnY08zZ05oRUx4N0hoQS0zUVdVTjVwSWRFeE1zT1lMVFE?oc=5)
+
+2026-12-31
+
+Source: [San Antonio Express-News](https://news.google.com/rss/articles/CBMirgFBVV95cUxOdHNWOE9PM2dNN3dlMWx1bEYzYmJ5TVFKcXhiLURxelJMR19iZ3lnOEUtUWdISXJqTFlEcmh0N2pENEhaaXItWjJqbHl0SC12R2dGRFRuaDNFck4wOFg4M2JpTElNT2NzU21IQTd1RnVWeWZJaXdhUThZNFdadThUOEV4VzJUeGFlQXhlUThnY08zZ05oRUx4N0hoQS0zUVdVTjVwSWRFeE1zT1lMVFE?oc=5)
+
+---
 
 ### [How can Anna Lisa avoid draining her savings from a forced early retirement due to long COVID? - Financial Post](https://news.google.com/rss/articles/CBMiogFBVV95cUxNX0hucHM1eG1TbnN3dVZDVlpOdFVuOVJ5eWJxaVBmUnVRaFUwVEd2VlFzcXQwczZNMm84OTd3R2ZINGJnZmlKS1hQZS10dzh4YU9KQVV1OHA3T1hOLUVuR0NhTzVyR2cxZG9iTlVrX1hEMjlmeG9XUlR6enRwZndHeDhaWHBSY2RIYWoxdllzWnd3bnl4OVBEMlZWUHhzX1FhWmc?oc=5)
 
@@ -350,14 +358,6 @@ Source: [Rutland Herald](https://news.google.com/rss/articles/CBMingJBVV95cUxOYW
 2026-12-01
 
 Source: [CIDRAP](https://news.google.com/rss/articles/CBMilgFBVV95cUxNMnFUNnF0OXNuSDZVSndCT0xWajM0V25ZSWRtTEZUX3U3YW1uekxrTUp1WV95cm5SR2hMM1IxbGN2c09SM3hrOEVKQ0R4Z1lzTmswTnZPb0p3VGRreEVzWlpnb3dHZVYxOXdkUHI2eHRGa0Q4b2I5NkJmV3Z0TzZqelV6Sm53YTc3aEdFZHFUcVpURG5EcGc?oc=5)
-
----
-
-### [Congress’ latest 2027 budget drafts mention Long COVID and ME, but with limited explicit funding - The Sick Times](https://news.google.com/rss/articles/CBMiywFBVV95cUxPZW1lVTFkMF85c3JralJFMWZVLWFtLURfeFEwVk5HV1F2TEtCOHZyT2sxbE1SRjV2RmU3UjhJTWxyZDdpeWhaNXZPM0dzQkNwY29DaFFfRElBcnNIS2xFOTM5ZFZkSHlmME1pMjdWQTlfSFZxR2xaYlFDTkotWXNDSHJlRnNsZDhmX2NBLXVxMnVabk92VWtGcWxxOXBQS1NJZWVYdUxUTVNYMVlqREs1T2ktSUpFSmVQTmc3cU5fV3p1Q1VMak5rc3FMYw?oc=5)
-
-2026-12-01
-
-Source: [The Sick Times](https://news.google.com/rss/articles/CBMiywFBVV95cUxPZW1lVTFkMF85c3JralJFMWZVLWFtLURfeFEwVk5HV1F2TEtCOHZyT2sxbE1SRjV2RmU3UjhJTWxyZDdpeWhaNXZPM0dzQkNwY29DaFFfRElBcnNIS2xFOTM5ZFZkSHlmME1pMjdWQTlfSFZxR2xaYlFDTkotWXNDSHJlRnNsZDhmX2NBLXVxMnVabk92VWtGcWxxOXBQS1NJZWVYdUxUTVNYMVlqREs1T2ktSUpFSmVQTmc3cU5fV3p1Q1VMak5rc3FMYw?oc=5)
 
 ---
 

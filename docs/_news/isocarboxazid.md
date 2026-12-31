@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Isocarboxazid. 7 predicted indications."
 permalink: /news/isocarboxazid/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Isocarboxazid News
@@ -30,9 +30,9 @@ This page combines the AI-predicted indications for Isocarboxazid with the lates
 <li>benign paroxysmal torticollis of infancy</li>
 <li class="indication-matched">agoraphobia<span class="indication-tag">📰 agoraphobia</span></li>
 <li>obsessive-compulsive disorder</li>
-<li class="indication-matched">neurotic disorder<span class="indication-tag">📰 neurosis</span></li>
-<li class="indication-matched">phobic disorder<span class="indication-tag">📰 phobia</span></li>
-<li class="indication-matched">post-traumatic stress disorder<span class="indication-tag">📰 PTSD</span></li>
+<li>neurotic disorder</li>
+<li class="indication-matched">phobic disorder<span class="indication-tag">📰 phobias</span></li>
+<li class="indication-matched">post-traumatic stress disorder<span class="indication-tag">📰 post-traumatic stress disorder</span></li>
 <li>schizotypal personality disorder</li>
 </ul></li>
 </ul>
@@ -40,6 +40,86 @@ This page combines the AI-predicted indications for Isocarboxazid with the lates
 </div>
 
 ## Related News (50)
+
+### [Fireworks bring celebration — and anxiety for veterans with PTSD](https://news.google.com/rss/articles/CBMinAFBVV95cUxPeHI0U3FDYUpIT1FjYV9KYldYQUJGV2NjaWR3a19lQmxscDlQY0VNLXhVUEROYVMwUWU2MmdGYVd1Z1NPa2hHUUhnM0tDLXJUR2VjZVlhUW16eDR4dHNxc3d3Z28yYlNmNkxXeGVxVmJuVW1nbHRYZlpkX0lyUDlXbURVSDdnRkdKNzVvczdJWXl1VDF0d1JLZXYwd0Y?oc=5)
+
+2026-12-31 <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">PTSD</span>
+
+<span class="news-basis">Link: “PTSD” → predicted indication “post-traumatic stress disorder” (L5)</span>
+
+Source: [KESQ](https://news.google.com/rss/articles/CBMinAFBVV95cUxPeHI0U3FDYUpIT1FjYV9KYldYQUJGV2NjaWR3a19lQmxscDlQY0VNLXhVUEROYVMwUWU2MmdGYVd1Z1NPa2hHUUhnM0tDLXJUR2VjZVlhUW16eDR4dHNxc3d3Z28yYlNmNkxXeGVxVmJuVW1nbHRYZlpkX0lyUDlXbURVSDdnRkdKNzVvczdJWXl1VDF0d1JLZXYwd0Y?oc=5)
+
+---
+
+### [CPT for PTSD Linked to Greater Gains in Residential ED Care - Physicians Weekly](https://news.google.com/rss/articles/CBMingFBVV95cUxOMWt2azBOVVA5WlloVWVWWXVfMm50MENUd1h2X0UxU0hGX2dJUTBKRmRuN3ZhakVscXhQN0ZYaHctdXlvZDUySmg2Z3RkWEVDWWNiU244aEgtc1l2SmxDRWkyY0oycEFQR09XZG9ITkY1Z2s4cnc5S1FwUlM0Wk1qMFJFNFZFUl8yVzJVeGRSZkJzY1p5T3dTVUVFY1NRZw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">PTSD</span>
+
+<span class="news-basis">Link: “PTSD” → predicted indication “post-traumatic stress disorder” (L5)</span>
+
+Source: [Physicians Weekly](https://news.google.com/rss/articles/CBMingFBVV95cUxOMWt2azBOVVA5WlloVWVWWXVfMm50MENUd1h2X0UxU0hGX2dJUTBKRmRuN3ZhakVscXhQN0ZYaHctdXlvZDUySmg2Z3RkWEVDWWNiU244aEgtc1l2SmxDRWkyY0oycEFQR09XZG9ITkY1Z2s4cnc5S1FwUlM0Wk1qMFJFNFZFUl8yVzJVeGRSZkJzY1p5T3dTVUVFY1NRZw?oc=5)
+
+---
+
+### [Gordon Ryan Contemplating Psychedelic Treatment To Heal His Stomach 'PTSD' So He Can go Back To Competing In Jiu Jitsu](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPSGxybXpYcUQwdXpZM1NzZGd0cGZNeTdnaWgzazJpYzBKQzRScnZ3VWRzTGMtX2NCZjFmY292OVNfRUFabDhIRWpmRU54d01MemVWMk5KeFlLS21YY3FyaDQ3RE9xdERRRUNveVd1ektOcS1sRXlmMXBjVVMtd1dPSFhtc0FNRm45UWI2ZVQ4a0xGQ2RHSDJOQkN2N09KcWlXMm1XUWFDNjRoZU1fV2hjejZxYjF0LURILVhNblBuM0plcXZYaUlNWnV2M1VPY2Ryc2E2MjBoOXQyN1dBOTRncjQ5UQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">PTSD</span>
+
+<span class="news-basis">Link: “PTSD” → predicted indication “post-traumatic stress disorder” (L5)</span>
+
+Source: [BJJDOC](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPSGxybXpYcUQwdXpZM1NzZGd0cGZNeTdnaWgzazJpYzBKQzRScnZ3VWRzTGMtX2NCZjFmY292OVNfRUFabDhIRWpmRU54d01MemVWMk5KeFlLS21YY3FyaDQ3RE9xdERRRUNveVd1ektOcS1sRXlmMXBjVVMtd1dPSFhtc0FNRm45UWI2ZVQ4a0xGQ2RHSDJOQkN2N09KcWlXMm1XUWFDNjRoZU1fV2hjejZxYjF0LURILVhNblBuM0plcXZYaUlNWnV2M1VPY2Ryc2E2MjBoOXQyN1dBOTRncjQ5UQ?oc=5)
+
+---
+
+### [Veterans, PTSD, and pets: How to deal with fireworks on NYE](https://news.google.com/rss/articles/CBMiigFBVV95cUxOQkVJODMtSmpDNlg2TU9zVTZfOHBuRzhKNWRLVmZ1azBVb2c1aUdHUGZzQ1RkVjJSN3pjeFVOS21meTByanZmUGNoUGRCbjNPVHNrRmVVbmR3bEc2Z3BJR1JLWW1WSW92ZjFkX2Q0NmdqU0FWQ3A0XzliNlBhMlI5a253a1M4dnpJc2c?oc=5)
+
+2026-12-31 <span class="news-indication-tag">PTSD</span>
+
+<span class="news-basis">Link: “PTSD” → predicted indication “post-traumatic stress disorder” (L5)</span>
+
+Source: [Yahoo](https://news.google.com/rss/articles/CBMiigFBVV95cUxOQkVJODMtSmpDNlg2TU9zVTZfOHBuRzhKNWRLVmZ1azBVb2c1aUdHUGZzQ1RkVjJSN3pjeFVOS21meTByanZmUGNoUGRCbjNPVHNrRmVVbmR3bEc2Z3BJR1JLWW1WSW92ZjFkX2Q0NmdqU0FWQ3A0XzliNlBhMlI5a253a1M4dnpJc2c?oc=5)
+
+---
+
+### [Scars of War: Veterans and PTSD at New Year - Soldiers' Angels](https://news.google.com/rss/articles/CBMiekFVX3lxTFBjd1pmWm9QMzI2SHJQN1c4WU9LUWl2SlEzbDFwUU5JQ3NXQVNJOFNIbFA5UDc5a1pTREpyTUVGMEdNWlYwT0tQYjdUdDJoSkU0bjNjSVJaMnctSlJqbUVtWkNfMDlsaWp1UE1FbmVTUjQyckhvOGVGclJ3?oc=5)
+
+2026-12-31 <span class="news-indication-tag">PTSD</span>
+
+<span class="news-basis">Link: “PTSD” → predicted indication “post-traumatic stress disorder” (L5)</span>
+
+Source: [Soldiers' Angels](https://news.google.com/rss/articles/CBMiekFVX3lxTFBjd1pmWm9QMzI2SHJQN1c4WU9LUWl2SlEzbDFwUU5JQ3NXQVNJOFNIbFA5UDc5a1pTREpyTUVGMEdNWlYwT0tQYjdUdDJoSkU0bjNjSVJaMnctSlJqbUVtWkNfMDlsaWp1UE1FbmVTUjQyckhvOGVGclJ3?oc=5)
+
+---
+
+### [State-funded study claims the countryside causes economic woes, PTSD for minorities - Blaze Media](https://news.google.com/rss/articles/CBMivAFBVV95cUxNYUViRjN1WS1OSUphQ1Y2VjVvNHZpQ20tTF9RQ2ZxUFR1bVZFeGJvS2VTZ3pTOGhQTm9aOF9BS0ZkaWRKTjZBbkVXbUFHY2REQmRiSU92UGhnc0JuRS1jbFJWbW50OVZYeDQzS3lkUFI2RkZBdEdDakVPVWRyMHMyWVNSSHFqWi1mSXJRa0RhZVQwV05Mbnh2bTdZMjhrX2tNWlVfaF9GR3B5eV9qRlJWaDlhVENrUTJJYS1sbA?oc=5)
+
+2026-12-31 <span class="news-indication-tag">PTSD</span>
+
+<span class="news-basis">Link: “PTSD” → predicted indication “post-traumatic stress disorder” (L5)</span>
+
+Source: [Blaze Media](https://news.google.com/rss/articles/CBMivAFBVV95cUxNYUViRjN1WS1OSUphQ1Y2VjVvNHZpQ20tTF9RQ2ZxUFR1bVZFeGJvS2VTZ3pTOGhQTm9aOF9BS0ZkaWRKTjZBbkVXbUFHY2REQmRiSU92UGhnc0JuRS1jbFJWbW50OVZYeDQzS3lkUFI2RkZBdEdDakVPVWRyMHMyWVNSSHFqWi1mSXJRa0RhZVQwV05Mbnh2bTdZMjhrX2tNWlVfaF9GR3B5eV9qRlJWaDlhVENrUTJJYS1sbA?oc=5)
+
+---
+
+### [Major genetic study uncovers shocking link between migraines and PTSD - The News International](https://news.google.com/rss/articles/CBMisAFBVV95cUxObDhFVi1sSnhVWEE2cy1mamY0N0s2LUotV29KeTVaWkhmY19yc04wYmVtMVZLM203ZmF0Z0YtT0c0RUdVeDNlYkNfUzJWMlFTdl9TbXVWRy1mZGdIek0wVDBralZ1ck1oUTFoSDVHSkNCcW5fVjlRbm5wSUc2b3paUm0ySVB2MUw1MDd0YkpMRV9HRzgweWZCM21EMWJKYWJlZ3lmTE5zS24yRTFzNVBCYtIBrAFBVV95cUxQZTZ0bmpaR0x4NzJzeDNfbzcxQzhqVERQUnktWmU5UWh1TUNjMmo1dkhwejZZRW92bTBnT3I1NGpxdENKbWNUNGZsWExvUWlXLXJTdjd0MHhWTGZpS2dhMVlZak9SV2ZneFowWDVwc0tTNVBWMms2cTktV0h5WUU0OHVRcko4dWxhekNjeE9OcmE0Vk9XN05wRHRQclVnYUhSbUF4U0JMZWhVQnR6?oc=5)
+
+2026-12-31 <span class="news-indication-tag">PTSD</span>
+
+<span class="news-basis">Link: “PTSD” → predicted indication “post-traumatic stress disorder” (L5)</span>
+
+Source: [The News International](https://news.google.com/rss/articles/CBMisAFBVV95cUxObDhFVi1sSnhVWEE2cy1mamY0N0s2LUotV29KeTVaWkhmY19yc04wYmVtMVZLM203ZmF0Z0YtT0c0RUdVeDNlYkNfUzJWMlFTdl9TbXVWRy1mZGdIek0wVDBralZ1ck1oUTFoSDVHSkNCcW5fVjlRbm5wSUc2b3paUm0ySVB2MUw1MDd0YkpMRV9HRzgweWZCM21EMWJKYWJlZ3lmTE5zS24yRTFzNVBCYtIBrAFBVV95cUxQZTZ0bmpaR0x4NzJzeDNfbzcxQzhqVERQUnktWmU5UWh1TUNjMmo1dkhwejZZRW92bTBnT3I1NGpxdENKbWNUNGZsWExvUWlXLXJTdjd0MHhWTGZpS2dhMVlZak9SV2ZneFowWDVwc0tTNVBWMms2cTktV0h5WUU0OHVRcko4dWxhekNjeE9OcmE0Vk9XN05wRHRQclVnYUhSbUF4U0JMZWhVQnR6?oc=5)
+
+---
+
+### [New Police Laws Take Effect Jan. 1: PTSD Coverage, Shock Glove Ban, and Interview Rules](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1sTndOYVV1VVpSYlMtME1kTFZ4eWhYZF9BVlNUa1YtdTJ5RWZMN0tJNmpwNFVha0hvRVZ0Z1Z4VEJSTU9NNVlRMzNEUkFEeVZvWlFRZjNDMVp1WnVCUXc?oc=5)
+
+2026-12-31 <span class="news-indication-tag">PTSD</span>
+
+<span class="news-basis">Link: “PTSD” → predicted indication “post-traumatic stress disorder” (L5)</span>
+
+Source: [LawOfficer.com](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1sTndOYVV1VVpSYlMtME1kTFZ4eWhYZF9BVlNUa1YtdTJ5RWZMN0tJNmpwNFVha0hvRVZ0Z1Z4VEJSTU9NNVlRMzNEUkFEeVZvWlFRZjNDMVp1WnVCUXc?oc=5)
+
+---
 
 ### [Cam Ward FAILED by Tennessee Titans TALENT ISSUE Despite Struggles & Robert Saleh SHELL SHOCK Hits](https://news.google.com/rss/articles/CBMitgJBVV95cUxQaU5FOFFZMTVSQ3p0Z0o4SVhpMWd1dzlpX0hXNkwzbzRHb09UTlNVdDZUVUFPNVNaOXJJYkhmV09FMmNEYXptNnJ4MjJ6cjFJQTk5cjRpRURkdWhzOEEzdV9wc1BEbXM2QWRZckxHeGtxOG5hNkZKNkFYVnVva2d4ekVpdkdIZ2JlLVJ1QjI1V1pTcGtoTERmSmVMN0NqaEh6eGJ3NXZlUEVPUm1feUhRakJ5RWphUDZ4RzZNT09Jb1VPeHFPeWlfYWVtZVV0ZkxHQ21IMDdZbTJXTnFlcjhMTkN1cHBveGFBQkFhY0cxOG11TjJQdnkzVkU5bEpHd29kZndTYU9RWGNxZ2hrcEhhWjUzTVJ3V0JkUWVidlFSWGF6QU9KakF3NnkzclZvS1JjOUplZVF3?oc=5)
 
@@ -458,86 +538,6 @@ Source: [The Economic Times](https://news.google.com/rss/articles/CBMi7gFBVV95cU
 <span class="news-basis">Link: “phobias” → predicted indication “phobic disorder” (L5)</span>
 
 Source: [HuffPost UK](https://news.google.com/rss/articles/CBMitgFBVV95cUxPUHlXN0VwR3Z5bzh4X0ZDS0xCNVpGZGEtSy1zdHNIWDBvTlBDTG9MVHlINDlMd1hNdmdfVkNqemptVGhOUWl2WmNPdXBjQjNGb2NEYmJFekdHSXd6VFlNVjhMamczekkwOFJ0VGRJQzM4OXg5djNNWG5LN2MzajB2aWNNZDN4STBqODQ4R29tWHMtU2tHSjdieGttWDQ1RHp0QUtQekJTUjA3VXFza2lqby1TcHNDQQ?oc=5)
-
----
-
-### [Whoever masters AI phobia will succeed Trump - The Straits Times](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOGlyWUJiYnBUVGxWOGc0dDVsRzdyMk5hMVRTbHJYNmFNRFdsWTJZN1prMnUwYlVLVFZwQmdTM0N2ZThrRlpWM21ZZWRUbk5XNHY3VTVjWmtHX3VMZWFtdU1zczRhT3Vhay1uZW9BOXEzVW5JX1FkQWh3M25TZDNaX1VQUURtNnVB?oc=5)
-
-2026-12-16 <span class="news-indication-tag">phobia</span>
-
-<span class="news-basis">Link: “phobia” → predicted indication “phobic disorder” (L5)</span>
-
-Source: [The Straits Times](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOGlyWUJiYnBUVGxWOGc0dDVsRzdyMk5hMVRTbHJYNmFNRFdsWTJZN1prMnUwYlVLVFZwQmdTM0N2ZThrRlpWM21ZZWRUbk5XNHY3VTVjWmtHX3VMZWFtdU1zczRhT3Vhay1uZW9BOXEzVW5JX1FkQWh3M25TZDNaX1VQUURtNnVB?oc=5)
-
----
-
-### [Study finds brain differences in autistic children with specific phobia, a common form of anxiety | Newswise](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQblk0aFlkaVVaTFBCSkRKRjhOSG1OTDVnRzE3U2MtY3FESXJ3QnVlLW9hOXlaU1I5OEFWU2t4UGtiblFqM3ZQYzAybmRETjRGRmFQTUxxYUhERjd6cUotTEU1ekJ3SDFkTXZSellRTVFVbE1FaWRXazRnZVlTZHFpRjhkYm82RmUwYjFqV3VPVERGUk9rY3ZZSUd0ZzVrazVaemZzWEU4WHNxeHZhZUpKM3Q5QjFJREMtMVN5Mkw1TnhTaDBIOVpuQ0RWUDVsWENTdWRYTG9xV0RfT3JZZ25lZlR4TdIB4wFBVV95cUxQblk0aFlkaVVaTFBCSkRKRjhOSG1OTDVnRzE3U2MtY3FESXJ3QnVlLW9hOXlaU1I5OEFWU2t4UGtiblFqM3ZQYzAybmRETjRGRmFQTUxxYUhERjd6cUotTEU1ekJ3SDFkTXZSellRTVFVbE1FaWRXazRnZVlTZHFpRjhkYm82RmUwYjFqV3VPVERGUk9rY3ZZSUd0ZzVrazVaemZzWEU4WHNxeHZhZUpKM3Q5QjFJREMtMVN5Mkw1TnhTaDBIOVpuQ0RWUDVsWENTdWRYTG9xV0RfT3JZZ25lZlR4TQ?oc=5)
-
-2026-12-15 <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">phobia</span>
-
-<span class="news-basis">Link: “phobia” → predicted indication “phobic disorder” (L5)</span>
-
-Source: [Newswise](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQblk0aFlkaVVaTFBCSkRKRjhOSG1OTDVnRzE3U2MtY3FESXJ3QnVlLW9hOXlaU1I5OEFWU2t4UGtiblFqM3ZQYzAybmRETjRGRmFQTUxxYUhERjd6cUotTEU1ekJ3SDFkTXZSellRTVFVbE1FaWRXazRnZVlTZHFpRjhkYm82RmUwYjFqV3VPVERGUk9rY3ZZSUd0ZzVrazVaemZzWEU4WHNxeHZhZUpKM3Q5QjFJREMtMVN5Mkw1TnhTaDBIOVpuQ0RWUDVsWENTdWRYTG9xV0RfT3JZZ25lZlR4TdIB4wFBVV95cUxQblk0aFlkaVVaTFBCSkRKRjhOSG1OTDVnRzE3U2MtY3FESXJ3QnVlLW9hOXlaU1I5OEFWU2t4UGtiblFqM3ZQYzAybmRETjRGRmFQTUxxYUhERjd6cUotTEU1ekJ3SDFkTXZSellRTVFVbE1FaWRXazRnZVlTZHFpRjhkYm82RmUwYjFqV3VPVERGUk9rY3ZZSUd0ZzVrazVaemZzWEU4WHNxeHZhZUpKM3Q5QjFJREMtMVN5Mkw1TnhTaDBIOVpuQ0RWUDVsWENTdWRYTG9xV0RfT3JZZ25lZlR4TQ?oc=5)
-
----
-
-### [Study finds brain differences in autistic children with specific phobia, a common form of anxiety - UC Davis Health](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUWFlYk1YS3dIUXZoQ2Y0Xy1qVDVqa2JITkdNbDQtSm16eHZMTldnNVprOXZ6aXJRb09NejNKWWhibVd3RnJnZTZsV01CR29VcDlicGkzLUZ4b29RaFRPZlRvQ29MOWpQQUNVOGVadU8wUWViVk1SOWUzcVdiZkdhNjI4eXphTGl0NURVd1dpZ1Q0bHR4NjRvY2JSQlBCQkxMZGxPbzB6S0UyOGR1WHNIdnFWaUxPZnRNMjdsdEd0MzRQbGktTFhMdXVRNUtoWXdIWGtRWnhtN3BQck1SMW1n?oc=5)
-
-2026-12-15 <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">phobia</span>
-
-<span class="news-basis">Link: “phobia” → predicted indication “phobic disorder” (L5)</span>
-
-Source: [UC Davis Health](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUWFlYk1YS3dIUXZoQ2Y0Xy1qVDVqa2JITkdNbDQtSm16eHZMTldnNVprOXZ6aXJRb09NejNKWWhibVd3RnJnZTZsV01CR29VcDlicGkzLUZ4b29RaFRPZlRvQ29MOWpQQUNVOGVadU8wUWViVk1SOWUzcVdiZkdhNjI4eXphTGl0NURVd1dpZ1Q0bHR4NjRvY2JSQlBCQkxMZGxPbzB6S0UyOGR1WHNIdnFWaUxPZnRNMjdsdEd0MzRQbGktTFhMdXVRNUtoWXdIWGtRWnhtN3BQck1SMW1n?oc=5)
-
----
-
-### [Why Did FDA Reject MDMA for PTSD? - Psychiatric Times](https://news.google.com/rss/articles/CBMifEFVX3lxTE9JMmhtYzdWUncyM0Q0OTA5bm4xUDBpcjljcUc0U1Mxb01QVWxCZWlNaWVSODY1em53STlZalktYk9XU1dDVTNVVlhwSGJ1cnNONEZiMnlTVUx2MmpldGtZNjlZandMRkxYaTR4NGo0UmdGWm50ZHRTaTRtdzc?oc=5)
-
-2026-12-14 <span class="news-indication-tag">PTSD</span>
-
-<span class="news-basis">Link: “PTSD” → predicted indication “post-traumatic stress disorder” (L5)</span>
-
-Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMifEFVX3lxTE9JMmhtYzdWUncyM0Q0OTA5bm4xUDBpcjljcUc0U1Mxb01QVWxCZWlNaWVSODY1em53STlZalktYk9XU1dDVTNVVlhwSGJ1cnNONEZiMnlTVUx2MmpldGtZNjlZandMRkxYaTR4NGo0UmdGWm50ZHRTaTRtdzc?oc=5)
-
----
-
-### [Agoraphobia Market Size, Share & Forecast 2036](https://news.google.com/rss/articles/CBMiXEFVX3lxTE96N244VmF6UVg5U1U2aVRTS296YnVkLXd3amxBYlNUM2ZkZnZ1ZURabzk5bDQ3cnptakxGUWZhb2ktRXFlQ3BhcWRCU3lwS3A0ZGhEQVdybTdyTVh3?oc=5)
-
-2026-12-13 <span class="news-indication-tag">agoraphobia</span>
-
-<span class="news-basis">Link: “agoraphobia” → predicted indication “agoraphobia” (L5)</span>
-
-Source: [Fact.MR](https://news.google.com/rss/articles/CBMiXEFVX3lxTE96N244VmF6UVg5U1U2aVRTS296YnVkLXd3amxBYlNUM2ZkZnZ1ZURabzk5bDQ3cnptakxGUWZhb2ktRXFlQ3BhcWRCU3lwS3A0ZGhEQVdybTdyTVh3?oc=5)
-
----
-
-### [Concert Review: Neurosis - Spectrum Culture](https://news.google.com/rss/articles/CBMicEFVX3lxTE0yTC1SdE1jVzNmODQyb2ZOcVlKT2p4VUhMSENnY1RZVmpIbFdxN0JYMHhzaURZa0lWaFBzUEpjY0NwNmt5LUZ6dFNqVjVsdnhCazNmMzJkTnp4T1BmNmRRbG5RTjRqbWZ3akRtLU9CYTA?oc=5)
-
-2026-12-12 <span class="news-indication-tag">neurosis</span>
-
-<span class="news-basis">Link: “neurosis” → predicted indication “neurotic disorder” (L5)</span>
-
-Source: [Spectrum Culture](https://news.google.com/rss/articles/CBMicEFVX3lxTE0yTC1SdE1jVzNmODQyb2ZOcVlKT2p4VUhMSENnY1RZVmpIbFdxN0JYMHhzaURZa0lWaFBzUEpjY0NwNmt5LUZ6dFNqVjVsdnhCazNmMzJkTnp4T1BmNmRRbG5RTjRqbWZ3akRtLU9CYTA?oc=5)
-
----
-
-### [IN THE MOUTH Review: Quirky, Surreal Portrait Of Agoraphobia](https://news.google.com/rss/articles/CBMingFBVV95cUxNeHJzbVdCT1p0eDZtbU9HWDlwdVQxWUFpeTluMzZUc0NKcnJoT2Y2T2dtcl9fUmFpaVplNmRjenFobWc3X1psNkZEWXRNSkNvazBid2tHLVBzNXdvYXNGeDF3THVFQmJDM0QtR09aQjVMTjBhcGN3dmNTZ3gtVWMtNUhsTENybjJRWHFaN0Q4ZHo5aVJiUF9hT29MV1ZTd9IBowFBVV95cUxPVVFpNURvejdPU3FpSmVwYm10aXZZclZkRlRLS2tKbFhiOFgwNkpOMEF0MWdOam5CU3RqUlFTRVpyMFdKY0p5eHlVM2k4VFJveFVYLTN4MHJkX1ZPbnpQNnVFbDlJRzRZVFdQcnBHMXVYc0xzVkdoOG9Ga0RfQzA2XzRKaFUwRXFIZ2xnaEFxakNySVN4NnowZW5Xb200RHBQLWNR?oc=5)
-
-2026-12-11 <span class="news-indication-tag">agoraphobia</span>
-
-<span class="news-basis">Link: “agoraphobia” → predicted indication “agoraphobia” (L5)</span>
-
-Source: [ScreenAnarchy](https://news.google.com/rss/articles/CBMingFBVV95cUxNeHJzbVdCT1p0eDZtbU9HWDlwdVQxWUFpeTluMzZUc0NKcnJoT2Y2T2dtcl9fUmFpaVplNmRjenFobWc3X1psNkZEWXRNSkNvazBid2tHLVBzNXdvYXNGeDF3THVFQmJDM0QtR09aQjVMTjBhcGN3dmNTZ3gtVWMtNUhsTENybjJRWHFaN0Q4ZHo5aVJiUF9hT29MV1ZTd9IBowFBVV95cUxPVVFpNURvejdPU3FpSmVwYm10aXZZclZkRlRLS2tKbFhiOFgwNkpOMEF0MWdOam5CU3RqUlFTRVpyMFdKY0p5eHlVM2k4VFJveFVYLTN4MHJkX1ZPbnpQNnVFbDlJRzRZVFdQcnBHMXVYc0xzVkdoOG9Ga0RfQzA2XzRKaFUwRXFIZ2xnaEFxakNySVN4NnowZW5Xb200RHBQLWNR?oc=5)
-
----
-
-### [NEUROSIS To Play Red Rocks Amphitheatre In 2027 With GODSPEED YOU! BLACK EMPEROR & LANKUM - Sonic Perspectives](https://news.google.com/rss/articles/CBMixAFBVV95cUxQZUZMem40MnpTbUt6bFdiX0ZROFU2V3FtOGNpMTBkNUtvYWRHMm1SUDBTTXY5Uk5BQ1pXSDM0dlk3ekozLVM4Nmw3NURqaWVYSXBRLWNzSnEwNFFYc0FpN1drSThpNUgtSzhESE0tZHd4QlBQdXFkQzNCVmUyeDRfZnhheEVCM2Q1ZWY1MUVaU21NOTZtV29RM2RoYVl3aVlqMHp5dnBCN01IZXRFVnhoX1RISDFDQlJnV0pFc1FfZnVuWTU5?oc=5)
-
-2026-12-10 <span class="news-indication-tag">neurosis</span>
-
-<span class="news-basis">Link: “neurosis” → predicted indication “neurotic disorder” (L5)</span>
-
-Source: [Sonic Perspectives](https://news.google.com/rss/articles/CBMixAFBVV95cUxQZUZMem40MnpTbUt6bFdiX0ZROFU2V3FtOGNpMTBkNUtvYWRHMm1SUDBTTXY5Uk5BQ1pXSDM0dlk3ekozLVM4Nmw3NURqaWVYSXBRLWNzSnEwNFFYc0FpN1drSThpNUgtSzhESE0tZHd4QlBQdXFkQzNCVmUyeDRfZnhheEVCM2Q1ZWY1MUVaU21NOTZtV29RM2RoYVl3aVlqMHp5dnBCN01IZXRFVnhoX1RISDFDQlJnV0pFc1FfZnVuWTU5?oc=5)
 
 ---
 

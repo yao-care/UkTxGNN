@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Amlodipine?">
-<strong>Amlodipine</strong> currently has <strong>37 news articles</strong>, with 9 predicted indications.
+<strong>Amlodipine</strong> currently has <strong>36 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Amlodipine with the latest h
 <p><a href="{{ '/drugs/amlodipine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (37)
+## Related News (36)
 
 ### [After a Brainstem Stroke at 27, Beth Murphy Lost More Than 70 Kilograms in Two Years](https://news.google.com/rss/articles/CBMiigFBVV95cUxQMFpiVHhsam9hOEFxSW1Gem4zeTlXelhnZVN0MXdzNFNYX1JsUm5YdFBVa3V1Q1NScmxNeXowUEtLLWNfN0dlU3ZXR0RTUHcybmtVa0dlX0FtYmxlZnBPeGhjcUFrY0pFTmZOV2tQX0M3T0I3dFdIQ2k5XzhhQjNPVUQ1WWotaTJWSnc?oc=5)
 
@@ -414,16 +414,6 @@ Source: [Moneycontrol.com](https://news.google.com/rss/articles/CBMipAJBVV95cUxN
 <span class="news-basis">Link: “intracerebral hemorrhage” → predicted indication “intracerebral hemorrhage” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOc1FMLWRZa3dRQjk4c3prVUJFMThBYlpadW9GZkVoY2g3TTY5RGN5NVQzRER1NXFYdU5YVFFxdEJ3cmNKUHVWMU54RDBzZDFpQUptaTYxejJadHgxc2Q2MmVtRTdEUUJCT29RenlsU3U5R01pMU5EY01CbWdJYXBBQzJTNVZNdldJbzkxZmJ3UDItZ0VyWlZISHNjVUJMdzRsWHdrTnAzd0FqczRHT0Q3NGVOaGwzMElFT0QtajZITjNZdEZ2RHlZNXlZSnF0YVo0cG4tRTlDM3pxeXRiZXJITA?oc=5)
-
----
-
-### [Pharmacist 'needs urgent help' warning for anyone taking amlodipine if you notice one symptom - Irish Mirror](https://news.google.com/rss/articles/CBMiogFBVV95cUxNSmlpcGxvWTFPVEJlaklCWEY1RVhuN0N3eURJdF9xV3dyVXJWM0JXZ1o0R0c2QzNKVzJaVVZjWFdwYjAyXzRsMEVQMGUtUzU4MDBZMWVUMGNjVURRcmpCOTlOTkhwZFhIVk9uOV9IbnFyMEMyUmhpRnlSZXBieWdZa2dYcTA0OFRVZVQ2VzUzSjdyWFU1Z2R2RXFWTWV1d2Z2SlHSAacBQVVfeXFMUDhweGFaZldNY2lfTmtETHlnNnZocHR5Wk9BTlR2aHdQMk9HQWxnYnZ6R2NiSm01SEtsb3FVZkpkQWFteVN2dk5BeDFIOS0yYkJBc19SNXd1dTNXdko0Y3djZFhocjZvWm1BNlVzemE2a0RaSm5mV2hVNEVBTjZPQXBBTHdkcXNQNkxJNUxjRXk2clZORVJiVGx2N25IVmRZVEI1Yk1iVnc?oc=5)
-
-2026-12-01 <span class="news-drug-tag">Amlodipine</span>
-
-<span class="news-basis">Link: “amlodipine” → the news mentions this drug</span>
-
-Source: [Irish Mirror](https://news.google.com/rss/articles/CBMiogFBVV95cUxNSmlpcGxvWTFPVEJlaklCWEY1RVhuN0N3eURJdF9xV3dyVXJWM0JXZ1o0R0c2QzNKVzJaVVZjWFdwYjAyXzRsMEVQMGUtUzU4MDBZMWVUMGNjVURRcmpCOTlOTkhwZFhIVk9uOV9IbnFyMEMyUmhpRnlSZXBieWdZa2dYcTA0OFRVZVQ2VzUzSjdyWFU1Z2R2RXFWTWV1d2Z2SlHSAacBQVVfeXFMUDhweGFaZldNY2lfTmtETHlnNnZocHR5Wk9BTlR2aHdQMk9HQWxnYnZ6R2NiSm01SEtsb3FVZkpkQWFteVN2dk5BeDFIOS0yYkJBc19SNXd1dTNXdko0Y3djZFhocjZvWm1BNlVzemE2a0RaSm5mV2hVNEVBTjZPQXBBTHdkcXNQNkxJNUxjRXk2clZORVJiVGx2N25IVmRZVEI1Yk1iVnc?oc=5)
 
 ---
 

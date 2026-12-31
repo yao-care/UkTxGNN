@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Abacavir. 3 predicted indications."
 permalink: /news/abacavir/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-31
 ---
 
 # Abacavir News
@@ -37,6 +37,66 @@ This page combines the AI-predicted indications for Abacavir with the latest hea
 
 ## Related News (50)
 
+### [Elton John: Against HIV/Aids](https://news.google.com/rss/articles/CBMic0FVX3lxTE5NekNhbjN4YkNuM0lXT0VBa3lXYno4U2Z2eTdQbnBlcllQSmtJV1ZFQjVLbE40SGFRVE1kamE1OUNiS21OSElCWTBrSHB6WV9MRGRZQ3o5LUVSd2JnVmhNSXhqUW1Bc1U3blN3azN5emw1ZU0?oc=5)
+
+2026-12-31 <span class="news-indication-tag">hiv/aids</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “hiv/aids” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [IOL](https://news.google.com/rss/articles/CBMic0FVX3lxTE5NekNhbjN4YkNuM0lXT0VBa3lXYno4U2Z2eTdQbnBlcllQSmtJV1ZFQjVLbE40SGFRVE1kamE1OUNiS21OSElCWTBrSHB6WV9MRGRZQ3o5LUVSd2JnVmhNSXhqUW1Bc1U3blN3azN5emw1ZU0?oc=5)
+
+---
+
+### [How the world's longest-running AIDS study went from heartbreaking to hopeful | The Hawk Eye - Burlington, Iowa - Daily Gate City](https://news.google.com/rss/articles/CBMikAJBVV95cUxOejFLT09kOUlaa2U2d080ZjRFX1FMbnpNVmRGWTRrSlAtd0FOam1zQUpmaS1HOGV5RG5YZW9SVG42N1lUUnFPdkZIbFZnZE90Rk52VTF4QWVEWnNVVlYzcnp4anVoR2FrcTVIY3d6dmRzVTB4SGROcjVNaThqSTVJTjFvS3JwZjRVRUpxN21nRl9CRmo5TlVLalA3YnprTUl3Zi1FclotQlBibV9pWmhIV25ueW1nLWQ1dEZxLWxZU1luMkdOZnB5azc3Y2ZzM09EOUxQeVVORWM4cXBIRkp0TWFJLWxqd1JKazBlMnE1c1BNT280MWFILW1BRVd0ZTNSWE5EamwyU1FFSHdzNnp3Zg?oc=5)
+
+2026-12-31 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [Daily Gate City](https://news.google.com/rss/articles/CBMikAJBVV95cUxOejFLT09kOUlaa2U2d080ZjRFX1FMbnpNVmRGWTRrSlAtd0FOam1zQUpmaS1HOGV5RG5YZW9SVG42N1lUUnFPdkZIbFZnZE90Rk52VTF4QWVEWnNVVlYzcnp4anVoR2FrcTVIY3d6dmRzVTB4SGROcjVNaThqSTVJTjFvS3JwZjRVRUpxN21nRl9CRmo5TlVLalA3YnprTUl3Zi1FclotQlBibV9pWmhIV25ueW1nLWQ1dEZxLWxZU1luMkdOZnB5azc3Y2ZzM09EOUxQeVVORWM4cXBIRkp0TWFJLWxqd1JKazBlMnE1c1BNT280MWFILW1BRVd0ZTNSWE5EamwyU1FFSHdzNnp3Zg?oc=5)
+
+---
+
+### [Kenya’s race to end AIDS is leaving women and girls at risk - Talk Africa](https://news.google.com/rss/articles/CBMikgFBVV95cUxNUHkwblA5c01HbEN1LXozamluN200WnFNb1JTRkRicUR2U3VYRUtoQW9xcHBsS3duQzQ4Z2VrZU5lek1GNVRXelZQWEY0MDBPZFFCOFNYZlN0azc0Y2R5QXBhb3ctSkg3V0dpeGNYOUJmMW1KNmRCdTNmRC1WSWpVR1FMaHowVjV2S3JGZ2x3blMwdw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [Talk Africa](https://news.google.com/rss/articles/CBMikgFBVV95cUxNUHkwblA5c01HbEN1LXozamluN200WnFNb1JTRkRicUR2U3VYRUtoQW9xcHBsS3duQzQ4Z2VrZU5lek1GNVRXelZQWEY0MDBPZFFCOFNYZlN0azc0Y2R5QXBhb3ctSkg3V0dpeGNYOUJmMW1KNmRCdTNmRC1WSWpVR1FMaHowVjV2S3JGZ2x3blMwdw?oc=5)
+
+---
+
+### [First Lady Calls For Equitable Access To HIV/AIDS Treatment - LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMiigFBVV95cUxOOVBwcEZQZjNtaHhYcXBkVkZxdWhLa0N0TjktdzNwblpfTXFELUdWR1NKaGVBMkpNRVppUnBEcW9qWmtzVUZfc1pDWFphOHJ0aHJJTjlJcFF1WXE5RThCZ2lPbFJ4cHNOTi1xVHJiaXQ0ck1fYkZvOEZKUkZRdmFlWVplNExrdjhOc3c?oc=5)
+
+2026-12-31 <span class="news-indication-tag">hiv/aids</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “hiv/aids” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMiigFBVV95cUxOOVBwcEZQZjNtaHhYcXBkVkZxdWhLa0N0TjktdzNwblpfTXFELUdWR1NKaGVBMkpNRVppUnBEcW9qWmtzVUZfc1pDWFphOHJ0aHJJTjlJcFF1WXE5RThCZ2lPbFJ4cHNOTi1xVHJiaXQ0ck1fYkZvOEZKUkZRdmFlWVplNExrdjhOc3c?oc=5)
+
+---
+
+### [World AIDS Day: Sustaining Nigeria’s HIV Response Beyond Donor Funding - LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMilgFBVV95cUxOMDNoWlctbnlKdDRCQWoxTnNLNWZJRnFQTTU5MVhkMUdHSEdHQURYaGZRZTk0QVNtMDJ5V1k3dlZoTzFER1RDRWlFRWVoZUhtYUxiSTdPTGxfSy1tcWNXNWV3UTVIc1piZnJhUGRMUmd1NThFRWV6cS1zeUhtVHVuQ3YwUTR0SThEcU5JeFpIQUkwR3NXRUE?oc=5)
+
+2026-12-31 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMilgFBVV95cUxOMDNoWlctbnlKdDRCQWoxTnNLNWZJRnFQTTU5MVhkMUdHSEdHQURYaGZRZTk0QVNtMDJ5V1k3dlZoTzFER1RDRWlFRWVoZUhtYUxiSTdPTGxfSy1tcWNXNWV3UTVIc1piZnJhUGRMUmd1NThFRWV6cS1zeUhtVHVuQ3YwUTR0SThEcU5JeFpIQUkwR3NXRUE?oc=5)
+
+---
+
+### [How Sokoto State Is Fighting To Curb The Spread Of HIV/AIDS - LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMiigFBVV95cUxNQUZ3T1FoN043SnZGUzhJT3Ffb0stSVR6VFpQSUVLMDY4SHAxbEJpdVk3Mkt2S1lBRTJESWdfQklIQS1QNFZGaDVTRERsbzRRa0pBV3FzT1pfM1U0Qkx1cVZtekVFc3c0YnF3N1lRbjlOVDlpOTAxU01abDR2NHRJNEtwZDc3SlVXNUE?oc=5)
+
+2026-12-31 <span class="news-indication-tag">hiv/aids</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “hiv/aids” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMiigFBVV95cUxNQUZ3T1FoN043SnZGUzhJT3Ffb0stSVR6VFpQSUVLMDY4SHAxbEJpdVk3Mkt2S1lBRTJESWdfQklIQS1QNFZGaDVTRERsbzRRa0pBV3FzT1pfM1U0Qkx1cVZtekVFc3c0YnF3N1lRbjlOVDlpOTAxU01abDR2NHRJNEtwZDc3SlVXNUE?oc=5)
+
+---
+
 ### [On World AIDS Day 2026, a Persistent Obstacle Remains in the Fight Against HIV - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxQdmUyVS1HQ2plTk1jdks5TlhOTlFLNXFzLXJQajZHRUJLQjhsQl9yZmZDYXJkN000WWpod2VXZE54d3oxNTYyUmNhYTJfa1lOemdrLUMwV2VoTUtOYlFhMTdJTHltdjN5em9kejVUMVpkQ0hoaW9NeE44TGtEaWJwWkpxdWMxeTNaVUgyX1h3ekdOSGoyR3M1RnBRTWlnRmM1TUcxb0FDWWt6YktIaTVNLVlnTmV1Ymo2RDJxZGQ3aXlFcWItWl9n?oc=5)
 
 2026-12-28 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
@@ -44,16 +104,6 @@ This page combines the AI-predicted indications for Abacavir with the latest hea
 <span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxQdmUyVS1HQ2plTk1jdks5TlhOTlFLNXFzLXJQajZHRUJLQjhsQl9yZmZDYXJkN000WWpod2VXZE54d3oxNTYyUmNhYTJfa1lOemdrLUMwV2VoTUtOYlFhMTdJTHltdjN5em9kejVUMVpkQ0hoaW9NeE44TGtEaWJwWkpxdWMxeTNaVUgyX1h3ekdOSGoyR3M1RnBRTWlnRmM1TUcxb0FDWWt6YktIaTVNLVlnTmV1Ymo2RDJxZGQ3aXlFcWItWl9n?oc=5)
-
----
-
-### [How Sokoto State Is Fighting To Curb The Spread Of HIV/AIDS - LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMiigFBVV95cUxNQUZ3T1FoN043SnZGUzhJT3Ffb0stSVR6VFpQSUVLMDY4SHAxbEJpdVk3Mkt2S1lBRTJESWdfQklIQS1QNFZGaDVTRERsbzRRa0pBV3FzT1pfM1U0Qkx1cVZtekVFc3c0YnF3N1lRbjlOVDlpOTAxU01abDR2NHRJNEtwZDc3SlVXNUE?oc=5)
-
-2026-12-28 <span class="news-indication-tag">hiv/aids</span> <span class="news-indication-tag">aids</span>
-
-<span class="news-basis">Link: “hiv/aids” → original (approved) indication; “aids” → original (approved) indication</span>
-
-Source: [LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMiigFBVV95cUxNQUZ3T1FoN043SnZGUzhJT3Ffb0stSVR6VFpQSUVLMDY4SHAxbEJpdVk3Mkt2S1lBRTJESWdfQklIQS1QNFZGaDVTRERsbzRRa0pBV3FzT1pfM1U0Qkx1cVZtekVFc3c0YnF3N1lRbjlOVDlpOTAxU01abDR2NHRJNEtwZDc3SlVXNUE?oc=5)
 
 ---
 
@@ -152,16 +202,6 @@ Source: [SNKRDUNK](https://news.google.com/rss/articles/CBMiogFBVV95cUxOa1hObE9U
 <span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
 
 Source: [Rogue Valley Times](https://news.google.com/rss/articles/CBMipwFBVV95cUxNai02ZER5akl2NjBONEtkZm8zUnRQcEVySjdEUG1oeENuRWtjc1Rrc21WQVBKRmNrMUpPdF90S3c5UGlPLWxmQnRmU19QUzl6N0N6bGlxMFYyTmR3SlVhRWYxTVUtSnJ1Z181YjhFX2FtcnZPaUxMekNpbUVDM3hfTDJkNUk3cGgyUG9DUmNjekZvUkpFajZkQXVLaE9yay1UaG5oRzltMA?oc=5)
-
----
-
-### [World AIDS Day: Sustaining Nigeria’s HIV Response Beyond Donor Funding - LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMilgFBVV95cUxOMDNoWlctbnlKdDRCQWoxTnNLNWZJRnFQTTU5MVhkMUdHSEdHQURYaGZRZTk0QVNtMDJ5V1k3dlZoTzFER1RDRWlFRWVoZUhtYUxiSTdPTGxfSy1tcWNXNWV3UTVIc1piZnJhUGRMUmd1NThFRWV6cS1zeUhtVHVuQ3YwUTR0SThEcU5JeFpIQUkwR3NXRUE?oc=5)
-
-2026-12-24 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
-
-<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
-
-Source: [LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMilgFBVV95cUxOMDNoWlctbnlKdDRCQWoxTnNLNWZJRnFQTTU5MVhkMUdHSEdHQURYaGZRZTk0QVNtMDJ5V1k3dlZoTzFER1RDRWlFRWVoZUhtYUxiSTdPTGxfSy1tcWNXNWV3UTVIc1piZnJhUGRMUmd1NThFRWV6cS1zeUhtVHVuQ3YwUTR0SThEcU5JeFpIQUkwR3NXRUE?oc=5)
 
 ---
 
@@ -512,46 +552,6 @@ Source: [William Fry](https://news.google.com/rss/articles/CBMiigFBVV95cUxQcDg1V
 <span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
 
 Source: [attitude.co.uk](https://news.google.com/rss/articles/CBMijgFBVV95cUxNUlJBcW00b1VlbUp2OEhxWXVoMi10eWtxRVNHUWw0SzV5cTRKT2dlaFJqY0phMW1wVHJsMUlMakhPaVJrYjZNWEpYZFFaTzFHY1p2S0F0OGxDdWlBa1BodmtSRnAzSjZncmtYTnI4LUhqWG1tRUNWZ0VLR0h0V21vVW1YR2VfUlNNX1NNcnBB?oc=5)
-
----
-
-### [HIV/AIDS: Treatment has greatly improved, but ‘the burden is still on the person because of stigma’ - France 24](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZmJUaEs0T2FxdUg4S3ZiZUlDWnZWdEZYVFlBWlJyelU0bDFfWDloMXlneXNfUjIwU2wwV1V4ZHlUQUs0X3Jka2NkdkxMRDBPdVJ6MGRRRDVlTWRIQ0dZS2ZWTG04N3V3bnpJc0ROQ2wxYlRxWlNGdjc0UURGdWpXMVEzc3FzanNueEpOVG0tZGI4bWMyYXYyc21yMDdiNG41aHFuZGVnRklOOV90U0xiYlVWYzV0UkdXeGowZkprZ2k?oc=5)
-
-2026-12-04 <span class="news-indication-tag">hiv/aids</span> <span class="news-indication-tag">aids</span>
-
-<span class="news-basis">Link: “hiv/aids” → original (approved) indication; “aids” → original (approved) indication</span>
-
-Source: [France 24](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZmJUaEs0T2FxdUg4S3ZiZUlDWnZWdEZYVFlBWlJyelU0bDFfWDloMXlneXNfUjIwU2wwV1V4ZHlUQUs0X3Jka2NkdkxMRDBPdVJ6MGRRRDVlTWRIQ0dZS2ZWTG04N3V3bnpJc0ROQ2wxYlRxWlNGdjc0UURGdWpXMVEzc3FzanNueEpOVG0tZGI4bWMyYXYyc21yMDdiNG41aHFuZGVnRklOOV90U0xiYlVWYzV0UkdXeGowZkprZ2k?oc=5)
-
----
-
-### [Brighton vigil remembers pioneering gay referee who died of Aids - The Argus](https://news.google.com/rss/articles/CBMinwFBVV95cUxOTlZXb2lpVUVrVkR0N1JnUk82X2NKZVV1S0F5UUZPaHR0VUVhb1NmWUlWVDAxY3RxcFhLanZUWFVxU0lNZ3RCWGVRajdranVSM2dld0YtRHozZm5CRllhTnlVaEhlRC15aHB5SXBQcVlXd0Z1akxMakEtdmZqUlZiVWg4RXRnNk1Hbl9kZUp1am1JVmZrQzc5aW40R0pkZTQ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
-
-<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
-
-Source: [The Argus](https://news.google.com/rss/articles/CBMinwFBVV95cUxOTlZXb2lpVUVrVkR0N1JnUk82X2NKZVV1S0F5UUZPaHR0VUVhb1NmWUlWVDAxY3RxcFhLanZUWFVxU0lNZ3RCWGVRajdranVSM2dld0YtRHozZm5CRllhTnlVaEhlRC15aHB5SXBQcVlXd0Z1akxMakEtdmZqUlZiVWg4RXRnNk1Hbl9kZUp1am1JVmZrQzc5aW40R0pkZTQ?oc=5)
-
----
-
-### [jenny holzer turns times square billboards into public memorial for world AIDS day](https://news.google.com/rss/articles/CBMipwFBVV95cUxPMC14Y0QwYlBGclhQclVYRUFSczRDNjhGa1N3YUlWYm9OeGtSOWdKREZncTZBSGZpNHFBalRkVjF4MExWN1hIUXF1TGN2Sk5WcmVRNzZuLVcxWkF2b2RodGliOTFab1R0SUFmZG1NSnlwYVVCSWZxSk9fLTJiblk3U3ZGX3FVT190TlBuLU03eUMzaUx0RW5NM1UtLVRXMWFzdzVleHFvQQ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
-
-<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
-
-Source: [Designboom](https://news.google.com/rss/articles/CBMipwFBVV95cUxPMC14Y0QwYlBGclhQclVYRUFSczRDNjhGa1N3YUlWYm9OeGtSOWdKREZncTZBSGZpNHFBalRkVjF4MExWN1hIUXF1TGN2Sk5WcmVRNzZuLVcxWkF2b2RodGliOTFab1R0SUFmZG1NSnlwYVVCSWZxSk9fLTJiblk3U3ZGX3FVT190TlBuLU03eUMzaUx0RW5NM1UtLVRXMWFzdzVleHFvQQ?oc=5)
-
----
-
-### [ACHPR Press Statement on World AIDS Day 2026 - Ending AIDS Starts With Access: Advancing Dignity, Equality and Human Rights in Africa - African Commission on Human and Peoples' Rights](https://news.google.com/rss/articles/CBMijAFBVV95cUxOaU1KajdTdzNlY2xETkZ1c1dvNnhrZFU4dXB5ZUZjX1FjMjR0YllGQm9zLUpSMDlnN0J6aDdmakdxTE5wUjNjVDMyd3pGWU1zVEx0TklQZW1Lc0thLVNUM0oyd3hPU2d2WGs5ZjZIWVNZZTR3Yzl6OEpQVi1GQ19TYnBLSDZJVExmZVJzNQ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
-
-<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
-
-Source: [African Commission on Human and Peoples' Rights](https://news.google.com/rss/articles/CBMijAFBVV95cUxOaU1KajdTdzNlY2xETkZ1c1dvNnhrZFU4dXB5ZUZjX1FjMjR0YllGQm9zLUpSMDlnN0J6aDdmakdxTE5wUjNjVDMyd3pGWU1zVEx0TklQZW1Lc0thLVNUM0oyd3hPU2d2WGs5ZjZIWVNZZTR3Yzl6OEpQVi1GQ19TYnBLSDZJVExmZVJzNQ?oc=5)
 
 ---
 

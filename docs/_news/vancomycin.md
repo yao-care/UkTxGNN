@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Vancomycin. 10 predicted indications."
 permalink: /news/vancomycin/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Vancomycin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Vancomycin?">
-<strong>Vancomycin</strong> currently has <strong>8 news articles</strong>, with 10 predicted indications.
+<strong>Vancomycin</strong> currently has <strong>7 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Vancomycin with the latest h
 <p><a href="{{ '/drugs/vancomycin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (7)
 
 ### [Global Warming Raises Infection Risks, With Cryptosporidiosis, Legionellosis and Salmonellosis Most Affected](https://news.google.com/rss/articles/CBMiigFBVV95cUxQdWZmZWFtZmZMOWRoV2x5NThQMGlkSnVIcjFkM3o5TUhUbFBQR1FRdEk3WW1rc0JKRlpiSS0xNWY0QTNrWms4X0RrXzN4aTFFaXN4S1ZXSUtHSnZHQlVaQ2wtWFZYUU1lRTJjM3JBSm1zeVJaeGpacllnWEZHc0I3RjVrSnJHRm5EYnc?oc=5)
 
@@ -111,16 +111,6 @@ Source: [Gympie Today](https://news.google.com/rss/articles/CBMilgFBVV95cUxQSE5x
 <span class="news-basis">Link: “typhoid” → predicted indication “typhoid fever” (L5)</span>
 
 Source: [Britannica](https://news.google.com/rss/articles/CBMiswFBVV95cUxQZk45MmJ0YmszYjVTTDl6MEp2aHgteDd6Z3J6YmphWHJlNGlVQWxKSGNNM2lFNnpWU1lrUXA1eG9xSThnVHdOWFBkNUpEc2twS2hvVlBtUngtSGNIZU5kcUl6R3NGZkt5TndtRkNJbk91bVpqYXY0eVc3M3ZUWlhoc3ViUlpCOTRERURNZXdjQmhPdGpKczNRaC1jZEZqRzZNSXdRSVB0SWt2TEZ4Q0N1a19GUQ?oc=5)
-
----
-
-### [Avenacy Announces Launch of Vancomycin Hydrochloride for Injection in the U.S. Market - Business Wire](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPaC0wQUduQXRDbkpyRGRVbnlkdWt0M3B2blRDSlFrX0Y0ZGlVYlJwMnNRU2NlaTV1MnZpT2FaMVFtdFVnQzU4ZnhQenFQYlc2Tm01WE9BOFVHZnJXTGczTTA2dzQybGo0bUltbkw4UHRVTWpZS1ZYdHUweGMySTJmTXR0YmswQ0J0UmJlUFZ5UmdmWlJhNkdkeko3V2hRa1JmNWhVZzZPTEVDa2ZfSVI1R21yamxEQUc0ckc2R2FOT1ZNU3pqQXZRdWJqRlhfQnQzMy1NUEdzN0tndw?oc=5)
-
-2026-12-01 <span class="news-drug-tag">Vancomycin</span>
-
-<span class="news-basis">Link: “vancomycin” → the news mentions this drug</span>
-
-Source: [Business Wire](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPaC0wQUduQXRDbkpyRGRVbnlkdWt0M3B2blRDSlFrX0Y0ZGlVYlJwMnNRU2NlaTV1MnZpT2FaMVFtdFVnQzU4ZnhQenFQYlc2Tm01WE9BOFVHZnJXTGczTTA2dzQybGo0bUltbkw4UHRVTWpZS1ZYdHUweGMySTJmTXR0YmswQ0J0UmJlUFZ5UmdmWlJhNkdkeko3V2hRa1JmNWhVZzZPTEVDa2ZfSVI1R21yamxEQUc0ckc2R2FOT1ZNU3pqQXZRdWJqRlhfQnQzMy1NUEdzN0tndw?oc=5)
 
 ---
 

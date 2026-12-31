@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dasatinib. 9 predicted indications."
 permalink: /news/dasatinib/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Dasatinib News
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Dasatinib with the latest he
 </div>
 
 ## Related News (50)
+
+### [Bulging Eyes Led Doctors to a Woman's Blood Cancer, and She Died Days After Improving - Medical Daily](https://news.google.com/rss/articles/CBMihgFBVV95cUxPNGJWVmFmcE8xOWpmUFM2Um9zbUV0aXU3UGtqSHZaUmlDMVBHaHZCTzFGeEZkYXVLMS0xdEQyZGFOZVdyZTA5MkpYTWdxcTJtWHBzRXR5TVFnZHZ2SjRsRTFkY2oyNEdZSWVVeEZCdDdoV2dPcUs4SmdYc2hOcnpIcVN2S1h5UQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMihgFBVV95cUxPNGJWVmFmcE8xOWpmUFM2Um9zbUV0aXU3UGtqSHZaUmlDMVBHaHZCTzFGeEZkYXVLMS0xdEQyZGFOZVdyZTA5MkpYTWdxcTJtWHBzRXR5TVFnZHZ2SjRsRTFkY2oyNEdZSWVVeEZCdDdoV2dPcUs4SmdYc2hOcnpIcVN2S1h5UQ?oc=5)
+
+---
 
 ### [Lifileucel Shows 50% Response Rate in Refractory UPS and Liposarcoma - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimAFBVV95cUxOaEctdTNTNzJFcGdDSE9VWVgtMXlEMzQ5SnBCMXhnbVBwUjZlRWtwY1pMV2Z6SElvMTNaWEc4SERkMUpZWE41SUZ5ajNwZUFDTlpjNVVxNUM4ck9Pem1rdXNHZGFhV3hFMV9IamUxMzlfSEhGM3h2cWJsbUl4V0VJQnM2TmNQLUhQWGVJcGR1cXU2TUpyVW9vMg?oc=5)
 
@@ -530,16 +540,6 @@ Source: [Korea Biomedical Review](https://news.google.com/rss/articles/CBMickFVX
 <span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxNN3dRTVpiY25QeE4yRUM1VjY0aUJFWVQ0anptVkhZRjl6LThZT0lPcnFnWFY0Mk5sZkdveklnckRadGVlSVRBRUtBM0kwbENxQ2RldTgtdEozb0I3QWh0MjJIMk04T1BDMTZwZFg1aS00Zkk0dnpieDZCc3JtLWhBLURGSTFWMUtHZXFOY0R0bkZtSEt4Ri1wQw?oc=5)
-
----
-
-### [Pushing the Boundaries of AML and CLL Options Command the Top ASH Abstracts in Leukemia](https://news.google.com/rss/articles/CBMitwFBVV95cUxNZFpRRWRiYUlkUXpHNzgxYXhvbndWWGg2TTB0RmlSa3ZkZ1liQ3o1UEhWUVpxX2wxQlBBQVdRTmNaME5DQmk4Tm5ncjlYcExIbThnMWxZZTd4Y2wzdFlzTU5sZjlDS0VHenZUd0lpTGxfYlJkeDlpLWJIY003RF9KWDJyMm9UMW1GN1YwaXZ3dmhmd2pKbUFXVF9ySGYwUnlUUkN6YnZfNkxEbGNXa0dOcTRHSTM4NFU?oc=5)
-
-2026-12-02 <span class="news-indication-tag">leukemia</span>
-
-<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
-
-Source: [OncLive](https://news.google.com/rss/articles/CBMitwFBVV95cUxNZFpRRWRiYUlkUXpHNzgxYXhvbndWWGg2TTB0RmlSa3ZkZ1liQ3o1UEhWUVpxX2wxQlBBQVdRTmNaME5DQmk4Tm5ncjlYcExIbThnMWxZZTd4Y2wzdFlzTU5sZjlDS0VHenZUd0lpTGxfYlJkeDlpLWJIY003RF9KWDJyMm9UMW1GN1YwaXZ3dmhmd2pKbUFXVF9ySGYwUnlUUkN6YnZfNkxEbGNXa0dOcTRHSTM4NFU?oc=5)
 
 ---
 

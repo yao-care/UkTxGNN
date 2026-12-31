@@ -3,7 +3,7 @@ layout: default
 title: "allergies (allergic rhinitis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about allergies (allergic rhinitis). 15 articles, 2 related drugs."
+description: "Health news about allergies (allergic rhinitis). 14 articles, 2 related drugs."
 permalink: /news/allergic-rhinitis/
 last_modified_at: 2026-12-31
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about allergies (allergic rhinitis)?">
-<strong>allergies (allergic rhinitis)</strong> currently has <strong>15 news articles</strong> and 2 related drugs.
+<strong>allergies (allergic rhinitis)</strong> currently has <strong>14 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page brings together the latest health news about “allergies” and lists
 </ul>
 </div>
 
-## Related News (15)
+## Related News (14)
 
 ### [Pediatrician teaches how to distinguish between colds and allergies during seasonal changes - The Standard (HK)](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOQjQxTVN6SG1GMHNPVVZJVGZXODNWd1lfbzlHeHZEVlQtMnBQSkR6UFQ2TW9RTjRrUThnRG1XYndnbVVVNFNpTVM5YUR0aGJneGlzY1lSNzlaeW5mbU0xMXFqamlfdENfSXM4aVR1S05rVFFLS29ibWdlbWZsdnZWSnBlek1hMWVJZHlWRlAtS1hwTGFzSlp6cW0ycElhVUk1ejZKQnBGRE43aWtEVllSWTQwb0hmbXVJZW10UHNZQ1ZSX0MzQ1RLR21FU3IweUhfMVhNUElXeE9KQkUxSHRR?oc=5)
 
@@ -142,14 +142,6 @@ Source: [Reality Blurb](https://news.google.com/rss/articles/CBMivgFBVV95cUxQTFJ
 2026-12-02
 
 Source: [New York Post](https://news.google.com/rss/articles/CBMivwFBVV95cUxNY3IzM292THA3anZfTHVFcVY4c2Q0TnBWMHFaTmJzNE1MMEdMTF9ISHc3ck9teWpFLUhyTTBkanVqNzc2N3llOEh3U01Hazd3VF9mcHdLdnk5UFpkM1hoT3djNExsYlRLQTJfMkNKcDBfTUN6QXM2SkFwTl85TG9ESzFMT3M3ZG9hbTZqWEFZYWZkN2ZmRzVub0NNLWg3bU45LVB2bmNrZ1QtRFN3SzNhWlBQM3JSbXMycDlzNU9MYw?oc=5)
-
----
-
-### [Analysis of the Allergic Rhinitis Market Highlights Industry Growth and Potential Opportunities](https://news.google.com/rss/articles/CBMinAFBVV95cUxQUFBsOTVpYTFERWJwc3ZOOTBmeHBSZmxucno2NXNiaGNfQlBIdmp3TnpDV3pFWWJyQmt3Uy1lYmQtOXhDcVlySVhTc3NabVFLRlZuN2N3S2xCc0FYWkl5TW5pS25WUmZRN0JxN1hYZjhWcnJhSFo4S0lMcGg2ZWZLTXRBMVQtMkVSOHFucFpQVUhSTm9ZMl9GLTRTVjA?oc=5)
-
-2026-12-01
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxQUFBsOTVpYTFERWJwc3ZOOTBmeHBSZmxucno2NXNiaGNfQlBIdmp3TnpDV3pFWWJyQmt3Uy1lYmQtOXhDcVlySVhTc3NabVFLRlZuN2N3S2xCc0FYWkl5TW5pS25WUmZRN0JxN1hYZjhWcnJhSFo4S0lMcGg2ZWZLTXRBMVQtMkVSOHFucFpQVUhSTm9ZMl9GLTRTVjA?oc=5)
 
 ---
 

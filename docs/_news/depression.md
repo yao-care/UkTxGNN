@@ -3,7 +3,7 @@ layout: default
 title: "depression News"
 parent: Health News
 nav_exclude: true
-description: "Health news about depression. 28 articles, 3 related drugs."
+description: "Health news about depression. 27 articles, 3 related drugs."
 permalink: /news/depression/
 last_modified_at: 2026-12-31
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about depression?">
-<strong>depression</strong> currently has <strong>28 news articles</strong> and 3 related drugs.
+<strong>depression</strong> currently has <strong>27 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ This page brings together the latest health news about “depression” and list
 </ul>
 </div>
 
-## Related News (28)
+## Related News (27)
 
 ### [Genetic risk for depression consistently linked to heart and metabolic disease - Medical Xpress](https://news.google.com/rss/articles/CBMijgFBVV95cUxPTC0zd0ExUldvRlNLNkgtbU1CUGdqeVYxa2czMEhWdmJXOGo4ZEVRNDF6YmFWOGNDZXRycDZ5ejZmbzNaTFVyaU13M2NyY3cydFJrelI4dTM4SXZJSnUxVDVWX3hCbVdESjdnWERRaFp3a1p5bzRrTFV4aUpOSTI5SUNxbkFaOEJXNmtFTjV3?oc=5)
 
@@ -247,14 +247,6 @@ Source: [Pain Medicine News](https://news.google.com/rss/articles/CBMiywFBVV95cU
 2026-12-01
 
 Source: [CIDRAP](https://news.google.com/rss/articles/CBMilgFBVV95cUxNMnFUNnF0OXNuSDZVSndCT0xWajM0V25ZSWRtTEZUX3U3YW1uekxrTUp1WV95cm5SR2hMM1IxbGN2c09SM3hrOEVKQ0R4Z1lzTmswTnZPb0p3VGRreEVzWlpnb3dHZVYxOXdkUHI2eHRGa0Q4b2I5NkJmV3Z0TzZqelV6Sm53YTc3aEdFZHFUcVpURG5EcGc?oc=5)
-
----
-
-### [DNA research reveals teenage depression has its own unique genetic profile different to adults](https://news.google.com/rss/articles/CBMiywFBVV95cUxPeXk2aW13UDFENVI0U28wc0xqM1d0Z2V1Q09pbFBWUVVtY2VsVm4zbm9Vb0hoZXFaRDBzY3Z1Y3NjNjZyMHp0azgtS0tqeHROSVVqcGU2dWstbl9nWWJKbHdWaFh6NzMtbnR1bGpBWWt5cTd4NU5VR19Oa0JTNmxxaFE2d2xWN1lya096Q21FVE42MmJxYWwtVU9ZMmlYWDhiODZpWkVVY0VtTDNXY0dMUGN5OVZkb1hSRlpZZkNWU0gxcDcyREhseFkyQdIB0AFBVV95cUxQbDBlOEw2R3BPOWlKLThwd2xPSkhIX1FVcS1JV0liVTBRX3hLR1hyd05ZYmhWbGthM3ppWk9ZY2hBb1RybUxsZExaYVYwU09WQUNiVThqUXNaVGpxS2NZbG45Mm1WUzMwNkF5aFZIR1VuQng5WHlhZW9zLUZHc054d2R2RGo2eEdlc3dzand1cEEwYkllUGlqOVB0NV80ZTAwMVJOQ2F1WHkxcFdKN3NrT3Fzbzl1c2p0RkdXNU9KUW4yZFpNZmNJNXJHLWZ0Wmtt?oc=5)
-
-2026-12-01
-
-Source: [7NEWS](https://news.google.com/rss/articles/CBMiywFBVV95cUxPeXk2aW13UDFENVI0U28wc0xqM1d0Z2V1Q09pbFBWUVVtY2VsVm4zbm9Vb0hoZXFaRDBzY3Z1Y3NjNjZyMHp0azgtS0tqeHROSVVqcGU2dWstbl9nWWJKbHdWaFh6NzMtbnR1bGpBWWt5cTd4NU5VR19Oa0JTNmxxaFE2d2xWN1lya096Q21FVE42MmJxYWwtVU9ZMmlYWDhiODZpWkVVY0VtTDNXY0dMUGN5OVZkb1hSRlpZZkNWU0gxcDcyREhseFkyQdIB0AFBVV95cUxQbDBlOEw2R3BPOWlKLThwd2xPSkhIX1FVcS1JV0liVTBRX3hLR1hyd05ZYmhWbGthM3ppWk9ZY2hBb1RybUxsZExaYVYwU09WQUNiVThqUXNaVGpxS2NZbG45Mm1WUzMwNkF5aFZIR1VuQng5WHlhZW9zLUZHc054d2R2RGo2eEdlc3dzand1cEEwYkllUGlqOVB0NV80ZTAwMVJOQ2F1WHkxcFdKN3NrT3Fzbzl1c2p0RkdXNU9KUW4yZFpNZmNJNXJHLWZ0Wmtt?oc=5)
 
 ---
 

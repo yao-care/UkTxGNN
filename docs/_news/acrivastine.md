@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Acrivastine?">
-<strong>Acrivastine</strong> currently has <strong>17 news articles</strong>, with 1 predicted indications.
+<strong>Acrivastine</strong> currently has <strong>16 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Acrivastine with the latest 
 <p><a href="{{ '/drugs/acrivastine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (17)
+## Related News (16)
 
 ### [Pediatrician teaches how to distinguish between colds and allergies during seasonal changes - The Standard (HK)](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOQjQxTVN6SG1GMHNPVVZJVGZXODNWd1lfbzlHeHZEVlQtMnBQSkR6UFQ2TW9RTjRrUThnRG1XYndnbVVVNFNpTVM5YUR0aGJneGlzY1lSNzlaeW5mbU0xMXFqamlfdENfSXM4aVR1S05rVFFLS29ibWdlbWZsdnZWSnBlek1hMWVJZHlWRlAtS1hwTGFzSlp6cW0ycElhVUk1ejZKQnBGRE43aWtEVllSWTQwb0hmbXVJZW10UHNZQ1ZSX0MzQ1RLR21FU3IweUhfMVhNUElXeE9KQkUxSHRR?oc=5)
 
@@ -192,16 +192,6 @@ Source: [파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWEFVX3lxTE
 <span class="news-basis">Link: “allergies” → original (approved) indication</span>
 
 Source: [New York Post](https://news.google.com/rss/articles/CBMivwFBVV95cUxNY3IzM292THA3anZfTHVFcVY4c2Q0TnBWMHFaTmJzNE1MMEdMTF9ISHc3ck9teWpFLUhyTTBkanVqNzc2N3llOEh3U01Hazd3VF9mcHdLdnk5UFpkM1hoT3djNExsYlRLQTJfMkNKcDBfTUN6QXM2SkFwTl85TG9ESzFMT3M3ZG9hbTZqWEFZYWZkN2ZmRzVub0NNLWg3bU45LVB2bmNrZ1QtRFN3SzNhWlBQM3JSbXMycDlzNU9MYw?oc=5)
-
----
-
-### [Analysis of the Allergic Rhinitis Market Highlights Industry Growth and Potential Opportunities](https://news.google.com/rss/articles/CBMinAFBVV95cUxQUFBsOTVpYTFERWJwc3ZOOTBmeHBSZmxucno2NXNiaGNfQlBIdmp3TnpDV3pFWWJyQmt3Uy1lYmQtOXhDcVlySVhTc3NabVFLRlZuN2N3S2xCc0FYWkl5TW5pS25WUmZRN0JxN1hYZjhWcnJhSFo4S0lMcGg2ZWZLTXRBMVQtMkVSOHFucFpQVUhSTm9ZMl9GLTRTVjA?oc=5)
-
-2026-12-01 <span class="news-indication-tag">allergic rhinitis</span> <span class="news-indication-tag">rhinitis</span>
-
-<span class="news-basis">Link: “allergic rhinitis” → original (approved) indication; “rhinitis” → original (approved) indication</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxQUFBsOTVpYTFERWJwc3ZOOTBmeHBSZmxucno2NXNiaGNfQlBIdmp3TnpDV3pFWWJyQmt3Uy1lYmQtOXhDcVlySVhTc3NabVFLRlZuN2N3S2xCc0FYWkl5TW5pS25WUmZRN0JxN1hYZjhWcnJhSFo4S0lMcGg2ZWZLTXRBMVQtMkVSOHFucFpQVUhSTm9ZMl9GLTRTVjA?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clobazam. 10 predicted indications."
 permalink: /news/clobazam/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-31
 ---
 
 # Clobazam News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Clobazam?">
-<strong>Clobazam</strong> currently has <strong>39 news articles</strong>, with 10 predicted indications.
+<strong>Clobazam</strong> currently has <strong>49 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,107 @@ This page combines the AI-predicted indications for Clobazam with the latest hea
 <p><a href="{{ '/drugs/clobazam/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (39)
+## Related News (49)
+
+### [IRGC Reports Explosions, Fires Aboard Four Tankers in Strait of Hormuz - WANA News Agency](https://news.google.com/rss/articles/CBMikwFBVV95cUxNNnc3MklkSmhoc2hsM0h6VTduSEZWLUhCNTlXbThkc015Vmh2bFM1WmVRYlJsZEVJdUY2bV92MzRaOFhvclVkOW1BSjVxSlJtVkJBVk0yR3FqamZQbVNtdlFLMFVNZzN6ZGY0Q1ZOVjU1akNSWFBsc2lOa28zaHNidUdqWWtTbmpLSVcySUJqR2gxbTg?oc=5)
+
+2026-12-31 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Link: “FIRES” → predicted indication “febrile infection-related epilepsy syndrome” (L5)</span>
+
+Source: [WANA News Agency](https://news.google.com/rss/articles/CBMikwFBVV95cUxNNnc3MklkSmhoc2hsM0h6VTduSEZWLUhCNTlXbThkc015Vmh2bFM1WmVRYlJsZEVJdUY2bV92MzRaOFhvclVkOW1BSjVxSlJtVkJBVk0yR3FqamZQbVNtdlFLMFVNZzN6ZGY0Q1ZOVjU1akNSWFBsc2lOa28zaHNidUdqWWtTbmpLSVcySUJqR2gxbTg?oc=5)
+
+---
+
+### [Slow TV isn’t all fake fires and birdsong – try migrating moose or non-stop Jude Law - The Telegraph](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBQZHRGeEFvOW1fZUVBeTQ1QTFaZXd4dV9melh4TkQ0OFFLZVEwblBMZ2FoUXVrejlERU5uRXN0eWZJV2FNOGJ2N2c0Z21pRmJqazctekdjV2NhQnM?oc=5)
+
+2026-12-31 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Link: “FIRES” → predicted indication “febrile infection-related epilepsy syndrome” (L5)</span>
+
+Source: [The Telegraph](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBQZHRGeEFvOW1fZUVBeTQ1QTFaZXd4dV9melh4TkQ0OFFLZVEwblBMZ2FoUXVrejlERU5uRXN0eWZJV2FNOGJ2N2c0Z21pRmJqazctekdjV2NhQnM?oc=5)
+
+---
+
+### [Update: Police investigating deliberate fires at derelict cottage - West Bridgford Wire](https://news.google.com/rss/articles/CBMimwFBVV95cUxOUnNXSHJJYkJxendyOTg4bTRNaDhIaVc2aG1VZWFXWWpZZnJiUFpsazN3U2E0M00wSDdKVzAzaEZRd1ZxTWU3RWVhQmtrTTZCUmNlNUtfSFo0MmdtNDVOS3BFclgyRHhDOFVBam90TmVQSWRLejRjRy10ak1hUGVqWEpSaXM2ZkZUdUFBMlZGb0E3OVk1VDlUdmR1RQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Link: “FIRES” → predicted indication “febrile infection-related epilepsy syndrome” (L5)</span>
+
+Source: [West Bridgford Wire](https://news.google.com/rss/articles/CBMimwFBVV95cUxOUnNXSHJJYkJxendyOTg4bTRNaDhIaVc2aG1VZWFXWWpZZnJiUFpsazN3U2E0M00wSDdKVzAzaEZRd1ZxTWU3RWVhQmtrTTZCUmNlNUtfSFo0MmdtNDVOS3BFclgyRHhDOFVBam90TmVQSWRLejRjRy10ak1hUGVqWEpSaXM2ZkZUdUFBMlZGb0E3OVk1VDlUdmR1RQ?oc=5)
+
+---
+
+### [New Year’s Eve among UK’s riskiest days for house fires, new research finds - ATV Today](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBMVk5sR0xIanhZYWZxRlJFakxLOFY5UUEwZmY4QTBzT1M5dEhwdDJMVzRCYmd1Y1VHa2w4RUJKX0tNWk5ieVNZX1NubG1XYTUwLWVjSDln?oc=5)
+
+2026-12-31 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Link: “FIRES” → predicted indication “febrile infection-related epilepsy syndrome” (L5)</span>
+
+Source: [ATV Today](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBMVk5sR0xIanhZYWZxRlJFakxLOFY5UUEwZmY4QTBzT1M5dEhwdDJMVzRCYmd1Y1VHa2w4RUJKX0tNWk5ieVNZX1NubG1XYTUwLWVjSDln?oc=5)
+
+---
+
+### [Warning after several fires involving household appliances - The Scarborough News](https://news.google.com/rss/articles/CBMiswFBVV95cUxORWNSelA3UXgxcmRnVkI5ZUgwQ0dMb0pIUWFQZVQtYkxjTUhDV0dLUWtENkNXLUR5ZkFZc2hXYTFUN2lOTVhkMHRtTUctMnlnMWFzRFkxQVB2a254azI0MUlaT2JoZWN1dmxhSHN3Z1F6SmdVWWFScUdxVFlzOHVScWxldzBPOEVUalJjR2htbmRVMmVhdkFFSzJTcGRWSzZVTVhPblFoYmFyMmpQVWExWmpxSQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Link: “FIRES” → predicted indication “febrile infection-related epilepsy syndrome” (L5)</span>
+
+Source: [The Scarborough News](https://news.google.com/rss/articles/CBMiswFBVV95cUxORWNSelA3UXgxcmRnVkI5ZUgwQ0dMb0pIUWFQZVQtYkxjTUhDV0dLUWtENkNXLUR5ZkFZc2hXYTFUN2lOTVhkMHRtTUctMnlnMWFzRFkxQVB2a254azI0MUlaT2JoZWN1dmxhSHN3Z1F6SmdVWWFScUdxVFlzOHVScWxldzBPOEVUalJjR2htbmRVMmVhdkFFSzJTcGRWSzZVTVhPblFoYmFyMmpQVWExWmpxSQ?oc=5)
+
+---
+
+### [Iran reports fires on seven oil tankers in Strait of Hormuz - UkrMedia News](https://news.google.com/rss/articles/CBMib0FVX3lxTE9sMWR1ZmpPcklMWDItTUY1dUVoMHhYTXBORUc1SHhWa2xOX1hJT0dQTjdNc3JnVGdHLU1Sc2hkeWlKQXJYaVFjUVkxQmJrNXJ5SElUTlVISlhSRFdzbThzVWhFLXIxWDJZNEhVTnpnRQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Link: “FIRES” → predicted indication “febrile infection-related epilepsy syndrome” (L5)</span>
+
+Source: [UkrMedia News](https://news.google.com/rss/articles/CBMib0FVX3lxTE9sMWR1ZmpPcklMWDItTUY1dUVoMHhYTXBORUc1SHhWa2xOX1hJT0dQTjdNc3JnVGdHLU1Sc2hkeWlKQXJYaVFjUVkxQmJrNXJ5SElUTlVISlhSRFdzbThzVWhFLXIxWDJZNEhVTnpnRQ?oc=5)
+
+---
+
+### [Oil prices extend gains to over 5% as Iran reports 7 tanker fires in Strait of Hormuz - Anadolu Ajansı](https://news.google.com/rss/articles/CBMivgFBVV95cUxNcExEWkNrRTBBRE4xVnZzQlo4VU9fNHNoQXJHaEo3eW5rUlNoVUVIY1h3VTZUYWNEeFdOVmM4QklYZ0stbjB4eFFGOHhXcDA2aTZxaENDSHN5bVc2TzY1VEdITlBqdFY5T1hmdmtVTndSaF8xcjBxUzhFZ1E1akd2eW1UVjNWd2tNUmphenNZNEQtdzhRbDBJeDRORzQxT2JxUmU2ZHRHSTVpa3huZ0trWmpIcXN3NjlvWEppaWZn?oc=5)
+
+2026-12-31 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Link: “FIRES” → predicted indication “febrile infection-related epilepsy syndrome” (L5)</span>
+
+Source: [Anadolu Ajansı](https://news.google.com/rss/articles/CBMivgFBVV95cUxNcExEWkNrRTBBRE4xVnZzQlo4VU9fNHNoQXJHaEo3eW5rUlNoVUVIY1h3VTZUYWNEeFdOVmM4QklYZ0stbjB4eFFGOHhXcDA2aTZxaENDSHN5bVc2TzY1VEdITlBqdFY5T1hmdmtVTndSaF8xcjBxUzhFZ1E1akd2eW1UVjNWd2tNUmphenNZNEQtdzhRbDBJeDRORzQxT2JxUmU2ZHRHSTVpa3huZ0trWmpIcXN3NjlvWEppaWZn?oc=5)
+
+---
+
+### [Shafaq News..Iranian Army: Hormuz tanker fires reach 13 over two nights - شفق نيوز](https://news.google.com/rss/articles/CBMijgFBVV95cUxPMHRHem50NlNhV2luVEQ0Unhkd2g1TmdHc0hHdGJHVUU4UmxQRWdDZkR2aUNzZ1ZKU1U0MVNEX1dJQXhiZklDWEk3eHZPbHlHdDhUQlRfRVR1Q2YxaGg3a0lCVk9Lb2tXTWRlcUhrU21HaF9qZzFfM1I1TGt1TnhyS2NvU25pSExxb3pTN2NB?oc=5)
+
+2026-12-31 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Link: “FIRES” → predicted indication “febrile infection-related epilepsy syndrome” (L5)</span>
+
+Source: [شفق نيوز](https://news.google.com/rss/articles/CBMijgFBVV95cUxPMHRHem50NlNhV2luVEQ0Unhkd2g1TmdHc0hHdGJHVUU4UmxQRWdDZkR2aUNzZ1ZKU1U0MVNEX1dJQXhiZklDWEk3eHZPbHlHdDhUQlRfRVR1Q2YxaGg3a0lCVk9Lb2tXTWRlcUhrU21HaF9qZzFfM1I1TGt1TnhyS2NvU25pSExxb3pTN2NB?oc=5)
+
+---
+
+### [Floods, fires and record heat mark a year of extremes from Africa to Europe](https://news.google.com/rss/articles/CBMivgFBVV95cUxOcC1GajNBOXFIOVpkOWJGbG9ldXZZX0Y2dGhoTXYtd2NNc3E2Q3BfaTJGdGliTjktd2pwUzNWU18zSzhkdFR1eUtZdVcyNjhfbDR2cGdPLTFzWlZCT1ZZUEZxcHpWQ05JZm9pdTA0b3hqVUVZbXRqRnBoN2lTU054WnJkTmk2Z3pFS0ZrOVRkZVNfa0dnVmQzQks4SHpxYU03S1l3NXJnVlpPTENUMmVKTkFFai1uREpsZnFiUVRR?oc=5)
+
+2026-12-31 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Link: “FIRES” → predicted indication “febrile infection-related epilepsy syndrome” (L5)</span>
+
+Source: [RFI](https://news.google.com/rss/articles/CBMivgFBVV95cUxOcC1GajNBOXFIOVpkOWJGbG9ldXZZX0Y2dGhoTXYtd2NNc3E2Q3BfaTJGdGliTjktd2pwUzNWU18zSzhkdFR1eUtZdVcyNjhfbDR2cGdPLTFzWlZCT1ZZUEZxcHpWQ05JZm9pdTA0b3hqVUVZbXRqRnBoN2lTU054WnJkTmk2Z3pFS0ZrOVRkZVNfa0dnVmQzQks4SHpxYU03S1l3NXJnVlpPTENUMmVKTkFFai1uREpsZnFiUVRR?oc=5)
+
+---
+
+### [Countryside fires in Wales surge to seven-year high](https://news.google.com/rss/articles/CBMigwFBVV95cUxQNENxT1VJdDBSMUFOaTl1UDFVbW1ydGlzcWYxWThvOXNsa05Bc0xqQ0NGMVA1UnVYZDZYbEJJTE9SQ0RYMVZkMU55WWljcWpuUFJNdEd5X3BnZDNrZElwdGJqMXhnZGtlNWpKU3Uyb3ZrTEVER3QycDNXLW5rY1duenFCVQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Link: “FIRES” → predicted indication “febrile infection-related epilepsy syndrome” (L5)</span>
+
+Source: [Nation.Cymru](https://news.google.com/rss/articles/CBMigwFBVV95cUxQNENxT1VJdDBSMUFOaTl1UDFVbW1ydGlzcWYxWThvOXNsa05Bc0xqQ0NGMVA1UnVYZDZYbEJJTE9SQ0RYMVZkMU55WWljcWpuUFJNdEd5X3BnZDNrZElwdGJqMXhnZGtlNWpKU3Uyb3ZrTEVER3QycDNXLW5rY1duenFCVQ?oc=5)
+
+---
 
 ### [Lockheed fires ramjet PrSM Increment 4 from HIMARS - UK Defence Journal](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUTJobW1sQTg1U1o5RlZOM1l6a2ZYMzMyUVRqdDJsTzVHU3R0MXpDZlpoOEt5U1cxc3dPVnhEYlJZbHZEeGRESjhfZDdqaXRqUXJkZzMyWnZHdHF1Z0J2MXl3M2pUY3NEQm9teXRNemlhdnhXMUgwY1hVbUk3T1dQVENPQXFUWjFEaXhZ?oc=5)
 

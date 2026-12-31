@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Ethambutol?">
-<strong>Ethambutol</strong> currently has <strong>48 news articles</strong>, with 5 predicted indications.
+<strong>Ethambutol</strong> currently has <strong>49 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -29,7 +29,7 @@ This page combines the AI-predicted indications for Ethambutol with the latest h
 <li><strong>Predicted indications (5)</strong>:<ul>
 <li class="indication-matched">epiglottitis<span class="indication-tag">📰 epiglottitis</span></li>
 <li class="indication-matched">laryngitis<span class="indication-tag">📰 laryngitis</span></li>
-<li class="indication-matched">meningococcal infection<span class="indication-tag">📰 MenB</span></li>
+<li class="indication-matched">meningococcal infection<span class="indication-tag">📰 meningococcal disease</span></li>
 <li class="indication-matched">peritonitis<span class="indication-tag">📰 peritonitis</span></li>
 <li class="indication-matched">infectious otitis media<span class="indication-tag">📰 middle ear infection</span></li>
 </ul></li>
@@ -37,7 +37,7 @@ This page combines the AI-predicted indications for Ethambutol with the latest h
 <p><a href="{{ '/drugs/ethambutol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (48)
+## Related News (49)
 
 ### [Facial paralysis due to complications from middle ear infection.](https://news.google.com/rss/articles/CBMib0FVX3lxTFBJS3dSTmNoMXd6NFE4aTRfNnFPc2RwUldvVU9TVGhQMWo0SlRBV3VIY2NTQUs4SGxBLU5sLUFZZHpOcXFrSXdHd0k5em1KOFEtc0o5WUI1M0RxbXM4V056TkFrU2wwaVZDdjMyM09jTQ?oc=5)
 
@@ -49,6 +49,36 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMib0FVX3lxTFBJS3dSTm
 
 ---
 
+### [‘The difference between saving a life and not’: A plea to get your MenB vaccine](https://news.google.com/rss/articles/CBMiWkFVX3lxTE44NVFOd0lDVDNQd3d4MFlWQ25FVVVnMmlmN3l1enV0TzU3dmRNNU9TcTRVTW1YcUdqcDMtWmJHQnRWOG5ZVWU0dTJIbDVHeHRndXYtOWU0a2RvUQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">MenB</span>
+
+<span class="news-basis">Link: “MenB” → predicted indication “meningococcal infection” (L5)</span>
+
+Source: [epigram.org.uk](https://news.google.com/rss/articles/CBMiWkFVX3lxTE44NVFOd0lDVDNQd3d4MFlWQ25FVVVnMmlmN3l1enV0TzU3dmRNNU9TcTRVTW1YcUdqcDMtWmJHQnRWOG5ZVWU0dTJIbDVHeHRndXYtOWU0a2RvUQ?oc=5)
+
+---
+
+### [MenB vac service: PGD addendum published - Community Pharmacy England](https://news.google.com/rss/articles/CBMid0FVX3lxTE1PSjItMEQ0YzltSlQ5bGZ1VGRKRU9nQVdUNlZJTFloSW5xYnR3MkpTazZjMVlWVl9zMkp4UnFhM1U5NURSU2Q0bW5fc0laWEtDWUJVajJkVlc0MFQycHhhNkFYQlZVNGxZenpyR1BCRExpb2xkVXEw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">MenB</span>
+
+<span class="news-basis">Link: “MenB” → predicted indication “meningococcal infection” (L5)</span>
+
+Source: [Community Pharmacy England](https://news.google.com/rss/articles/CBMid0FVX3lxTE1PSjItMEQ0YzltSlQ5bGZ1VGRKRU9nQVdUNlZJTFloSW5xYnR3MkpTazZjMVlWVl9zMkp4UnFhM1U5NURSU2Q0bW5fc0laWEtDWUJVajJkVlc0MFQycHhhNkFYQlZVNGxZenpyR1BCRExpb2xkVXEw?oc=5)
+
+---
+
+### [NHS extends free MenB meningitis jab deadline for young people in England - Birmingham Live](https://news.google.com/rss/articles/CBMimAFBVV95cUxNcE0ya2ZocXNIcnhwb2JsT2lkNlBlUzNILUk4TGs0X2xfQUI3ckJndTlMVlJaaGdGYVBzVWRzcnNaVmtjWm55ZkNUcUhrOUZPVTM4aU9yc1pibVZKdUR2eU9weXR5X1JxMlpfd0h6eXNmSGZocUh3S3d2WkMzV0FWNVNhZFloREU0dXJsZFFBTEtJc3oxT0hIag?oc=5)
+
+2026-12-29 <span class="news-indication-tag">MenB</span>
+
+<span class="news-basis">Link: “MenB” → predicted indication “meningococcal infection” (L5)</span>
+
+Source: [Birmingham Live](https://news.google.com/rss/articles/CBMimAFBVV95cUxNcE0ya2ZocXNIcnhwb2JsT2lkNlBlUzNILUk4TGs0X2xfQUI3ckJndTlMVlJaaGdGYVBzVWRzcnNaVmtjWm55ZkNUcUhrOUZPVTM4aU9yc1pibVZKdUR2eU9weXR5X1JxMlpfd0h6eXNmSGZocUh3S3d2WkMzV0FWNVNhZFloREU0dXJsZFFBTEtJc3oxT0hIag?oc=5)
+
+---
+
 ### [75-year-old woman with laryngitis near St. Paul Apartments, Cincinnati OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxPeGM3UEktQkRFQ3I1aWhMMnBhbGxVcmo0QW5SeVA0SnQtN2kyMVJfMktnaEtBRWl3VjVvRGJYSlZ6Ql9LMVZJNG1wOUtFQ3JiNWpXYzM2dE5pM21kZkMxNEU4LW9YbEVEdkVLc0owLVJkTXJ3RUNDM3RQNVdHTE1EZk5lc0I3V1ZPQmRQdm9ibGZ4dDZrcVJzR0tBcDRJQ2NSRlhfNWpYWThxT0c0Q21JbHphd1hXbjVOQkV6Y0l3RUw5TVRoWFBDVWZOYUs5TFE?oc=5)
 
 2026-12-28 <span class="news-indication-tag">laryngitis</span>
@@ -56,6 +86,16 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMib0FVX3lxTFBJS3dSTm
 <span class="news-basis">Link: “laryngitis” → predicted indication “laryngitis” (L5)</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxPeGM3UEktQkRFQ3I1aWhMMnBhbGxVcmo0QW5SeVA0SnQtN2kyMVJfMktnaEtBRWl3VjVvRGJYSlZ6Ql9LMVZJNG1wOUtFQ3JiNWpXYzM2dE5pM21kZkMxNEU4LW9YbEVEdkVLc0owLVJkTXJ3RUNDM3RQNVdHTE1EZk5lc0I3V1ZPQmRQdm9ibGZ4dDZrcVJzR0tBcDRJQ2NSRlhfNWpYWThxT0c0Q21JbHphd1hXbjVOQkV6Y0l3RUw5TVRoWFBDVWZOYUs5TFE?oc=5)
+
+---
+
+### [Parents Urge UK Students Not to Miss MenB Vaccine Deadline - Dosya Haber](https://news.google.com/rss/articles/CBMiowFBVV95cUxNc1l3LXZHTzlwWFVKMVZCRUw3QU1zOEE2NUhsSEhIQW93MGZYT2lQdVpDZnhIaUJCakRyYU03cXFYRHZ4dEVZOE1rUTl2Ny1PWUk1QkMxMTU1RFBwSlUxQWN1eEtGQWZvWXlNRjB6VjRVd1JJQ1ZUQWZjMWlTa0JmYlEzVjBrZUJmdEVPTzZDbkJoczFEWThHMnBzVU1SSGVWb2pJ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">MenB</span>
+
+<span class="news-basis">Link: “MenB” → predicted indication “meningococcal infection” (L5)</span>
+
+Source: [Dosya Haber](https://news.google.com/rss/articles/CBMiowFBVV95cUxNc1l3LXZHTzlwWFVKMVZCRUw3QU1zOEE2NUhsSEhIQW93MGZYT2lQdVpDZnhIaUJCakRyYU03cXFYRHZ4dEVZOE1rUTl2Ny1PWUk1QkMxMTU1RFBwSlUxQWN1eEtGQWZvWXlNRjB6VjRVd1JJQ1ZUQWZjMWlTa0JmYlEzVjBrZUJmdEVPTzZDbkJoczFEWThHMnBzVU1SSGVWb2pJ?oc=5)
 
 ---
 
@@ -196,16 +236,6 @@ Source: [Love Ballymena](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQ0
 <span class="news-basis">Link: “MenB” → predicted indication “meningococcal infection” (L5)</span>
 
 Source: [Tenby Observer](https://news.google.com/rss/articles/CBMiggFBVV95cUxQamtvTzFsSm9VQUpKNUYzazc1MGlWYkVEOFlTa3ZsX1U4bGFOQ1pVNVlmcC12V3JEckEyaVc4R1F0WWNDM3BrVzE4ci1QdktDSXlZVTFBX3drQnZ0UkVVbWZDOF90Qk5YOS15NVdhT290ZjBoUFMwV2JlZ01nN2ZPVjZ3?oc=5)
-
----
-
-### [NHS extends free MenB meningitis jab deadline for young people in England - Birmingham Live](https://news.google.com/rss/articles/CBMimAFBVV95cUxNcE0ya2ZocXNIcnhwb2JsT2lkNlBlUzNILUk4TGs0X2xfQUI3ckJndTlMVlJaaGdGYVBzVWRzcnNaVmtjWm55ZkNUcUhrOUZPVTM4aU9yc1pibVZKdUR2eU9weXR5X1JxMlpfd0h6eXNmSGZocUh3S3d2WkMzV0FWNVNhZFloREU0dXJsZFFBTEtJc3oxT0hIag?oc=5)
-
-2026-12-19 <span class="news-indication-tag">MenB</span>
-
-<span class="news-basis">Link: “MenB” → predicted indication “meningococcal infection” (L5)</span>
-
-Source: [Birmingham Live](https://news.google.com/rss/articles/CBMimAFBVV95cUxNcE0ya2ZocXNIcnhwb2JsT2lkNlBlUzNILUk4TGs0X2xfQUI3ckJndTlMVlJaaGdGYVBzVWRzcnNaVmtjWm55ZkNUcUhrOUZPVTM4aU9yc1pibVZKdUR2eU9weXR5X1JxMlpfd0h6eXNmSGZocUh3S3d2WkMzV0FWNVNhZFloREU0dXJsZFFBTEtJc3oxT0hIag?oc=5)
 
 ---
 
@@ -496,26 +526,6 @@ Source: [News Anyway](https://news.google.com/rss/articles/CBMiogFBVV95cUxNQXN0d
 <span class="news-basis">Link: “meningococcal disease” → predicted indication “meningococcal infection” (L5)</span>
 
 Source: [Tempo.co English](https://news.google.com/rss/articles/CBMimgFBVV95cUxOcWVfTDlHZlRUMTZybl9DcWV3bHJsNFNLR3pldXVqdEoza2FLRFB3ajlBSzM0MWZTY2pwcFJ5U05jbUdsdUJjSnVUZmlpLU91elpPYjVSejhsbDVJaWh6LUgwaHFFOXhkM3JpN3M1dWF4RmJhbXpfY0tNNkNNZHgwNl9tZU1BSjhUblRFcmZwRGpaM3RpekI3X1dR?oc=5)
-
----
-
-### [UKHSA Confirms Four MenB Cases in South East London](https://news.google.com/rss/articles/CBMiYEFVX3lxTFA1TlYzenVhOUsycVNndklUZjVydnZuakVZQW5YWjVWajVoempnWG9DRHJtX0FOc2pnZFRReGJBYTlTeVh0MVIzOVFZYTN0UTBsbHJOS2hneVNKendGRVBmWA?oc=5)
-
-2026-12-01 <span class="news-indication-tag">MenB</span>
-
-<span class="news-basis">Link: “MenB” → predicted indication “meningococcal infection” (L5)</span>
-
-Source: [Demokratis.co.id](https://news.google.com/rss/articles/CBMiYEFVX3lxTFA1TlYzenVhOUsycVNndklUZjVydnZuakVZQW5YWjVWajVoempnWG9DRHJtX0FOc2pnZFRReGJBYTlTeVh0MVIzOVFZYTN0UTBsbHJOS2hneVNKendGRVBmWA?oc=5)
-
----
-
-### [UKHSA Confirms MenB Meningitis Cluster in Southeast London](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ZNFQ1Uzc4QVhETWpvckRpNXFzYmFRSmxSNUgxalc5c1lJYTNGMllsV19NaC1KOVo3QVU1V1ZTRmVybHJURXVEc3JKakpHNThfM05ORzNMblhTSkV3QnJkTEh3VDh0SEVF?oc=5)
-
-2026-12-01 <span class="news-indication-tag">MenB</span>
-
-<span class="news-basis">Link: “MenB” → predicted indication “meningococcal infection” (L5)</span>
-
-Source: [cwibc.co.id](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ZNFQ1Uzc4QVhETWpvckRpNXFzYmFRSmxSNUgxalc5c1lJYTNGMllsV19NaC1KOVo3QVU1V1ZTRmVybHJURXVEc3JKakpHNThfM05ORzNMblhTSkV3QnJkTEh3VDh0SEVF?oc=5)
 
 ---
 

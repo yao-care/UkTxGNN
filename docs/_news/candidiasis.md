@@ -3,9 +3,9 @@ layout: default
 title: "candida (candidiasis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about candida (candidiasis). 15 articles, 5 related drugs."
+description: "Health news about candida (candidiasis). 16 articles, 5 related drugs."
 permalink: /news/candidiasis/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # candida (candidiasis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about candida (candidiasis)?">
-<strong>candida (candidiasis)</strong> currently has <strong>15 news articles</strong> and 5 related drugs.
+<strong>candida (candidiasis)</strong> currently has <strong>16 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,15 @@ This page brings together the latest health news about “candida” and lists t
 </ul>
 </div>
 
-## Related News (15)
+## Related News (16)
+
+### [A man's blood cultures turned negative, but Candida had still invaded his aorta and opened a fatal passage into his lung - Medical Daily](https://news.google.com/rss/articles/CBMilAFBVV95cUxNRVVvbGxhUEFwNzhSb0U4eUpTaVY2R3Y4WUl5c0t0QnhXZTdCVW14dkdncEU1cFFkbXBrcHVhRFZCd2o2LTJRVV9HN3dkYVRvUER6YzdlWVU2RlhRYmx2RTFOUHcwaEtMNUxUSHVDWE1VZkQ3Wng1Ny1mdThDamJxV3Rlc2V4YTVtemxNMkl4TzB5WFA1?oc=5)
+
+2026-12-30
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMilAFBVV95cUxNRVVvbGxhUEFwNzhSb0U4eUpTaVY2R3Y4WUl5c0t0QnhXZTdCVW14dkdncEU1cFFkbXBrcHVhRFZCd2o2LTJRVV9HN3dkYVRvUER6YzdlWVU2RlhRYmx2RTFOUHcwaEtMNUxUSHVDWE1VZkQ3Wng1Ny1mdThDamJxV3Rlc2V4YTVtemxNMkl4TzB5WFA1?oc=5)
+
+---
 
 ### [Candida Joan Gentili Obituary (2026) - Hamilton, NJ - Brenna-Cellini Funeral Homes - Hamilton - Legacy | Obituary](https://news.google.com/rss/articles/CBMihAFBVV95cUxOMW1KUDBESktiOG5LOU5PcUU4SnNac1F4RGZPb0JYTkcwZ2xVWHZxT0JQemVzYk1sYV8wOGpIQ1o4Rjlfb0dvTDZZZGJjQURFUm5QNWJSR0FFNGtuX1M5UEVhbXB0eFhjT2lMaHU5QkVEdG0ydTZkQTBnMUZ6S1prckY3VTU?oc=5)
 

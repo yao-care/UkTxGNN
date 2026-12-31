@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Acyclovir. 10 predicted indications."
 permalink: /news/acyclovir/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Acyclovir News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Acyclovir with the latest he
 </div>
 
 ## Related News (50)
+
+### [Could ketamine ease long COVID symptoms? Texas researchers see promise - San Antonio Express](https://news.google.com/rss/articles/CBMirgFBVV95cUxOdHNWOE9PM2dNN3dlMWx1bEYzYmJ5TVFKcXhiLURxelJMR19iZ3lnOEUtUWdISXJqTFlEcmh0N2pENEhaaXItWjJqbHl0SC12R2dGRFRuaDNFck4wOFg4M2JpTElNT2NzU21IQTd1RnVWeWZJaXdhUThZNFdadThUOEV4VzJUeGFlQXhlUThnY08zZ05oRUx4N0hoQS0zUVdVTjVwSWRFeE1zT1lMVFE?oc=5)
+
+2026-12-31 <span class="news-drug-tag">Ketamine</span> <span class="news-indication-tag">long covid</span>
+
+<span class="news-basis">Link: “long covid” → predicted indication “sequela of COVID-19” (L5)</span>
+
+Source: [San Antonio Express-News](https://news.google.com/rss/articles/CBMirgFBVV95cUxOdHNWOE9PM2dNN3dlMWx1bEYzYmJ5TVFKcXhiLURxelJMR19iZ3lnOEUtUWdISXJqTFlEcmh0N2pENEhaaXItWjJqbHl0SC12R2dGRFRuaDNFck4wOFg4M2JpTElNT2NzU21IQTd1RnVWeWZJaXdhUThZNFdadThUOEV4VzJUeGFlQXhlUThnY08zZ05oRUx4N0hoQS0zUVdVTjVwSWRFeE1zT1lMVFE?oc=5)
+
+---
 
 ### [How can Anna Lisa avoid draining her savings from a forced early retirement due to long COVID? - Financial Post](https://news.google.com/rss/articles/CBMiogFBVV95cUxNX0hucHM1eG1TbnN3dVZDVlpOdFVuOVJ5eWJxaVBmUnVRaFUwVEd2VlFzcXQwczZNMm84OTd3R2ZINGJnZmlKS1hQZS10dzh4YU9KQVV1OHA3T1hOLUVuR0NhTzVyR2cxZG9iTlVrX1hEMjlmeG9XUlR6enRwZndHeDhaWHBSY2RIYWoxdllzWnd3bnl4OVBEMlZWUHhzX1FhWmc?oc=5)
 
@@ -531,16 +541,6 @@ Source: [University of California, Berkeley](https://news.google.com/rss/article
 <span class="news-basis">Link: “long covid” → predicted indication “sequela of COVID-19” (L5)</span>
 
 Source: [TradingView](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOdWNZLWM0TXVYdXRtamdQOXVqdnpJdnZNRXRvYlJWaHU4V3dVRGdlOWQwWVdSdzdrTUNrX3lXTDdJY2dYNFI1aEJxa2RmSlo0S1AxMi1DTGZ5cGxFT2RDX3ZZU3czS2RhSUpDYkpBU0NJYmotb1hjeUdHZU5PLUNJeEJQMlhKNmpGdU1YRXFaSnRkNXZiRk95dGJ5VDFFOUozeUMtYk9WX3lMbXIyUU9WMkxCQWU2bFB5TnB2c0FwSGw0LVlaZ295eHBEQnhDWEJna2hYZzc4MVYwQlBGUHo5Z2ZVR1VqekRNUGc?oc=5)
-
----
-
-### [Chronicle Bio and RTHM Announce Strategic Partnership to Advance Precision Medicine for Long COVID and Complex Chronic Illnesses - Business Wire](https://news.google.com/rss/articles/CBMikwJBVV95cUxNVEhpcXJ3SElQbERwRFBJTkMyLWJxb0d0b1NMdEtKaWhPUS1Sa1JORUVpTWFLbURmUzI1T1BlZW4xQlB4RjZtdHQ5WkpkS3B4Wk9MNTFXeldueFBaaXkyd0twTFIxZXplYVFXbmpLUGlEalBTSTE2T1Y5bUphcHRUd0s4dTZGZHNLRGZDeVI2azAtUmdOZHpfbjBoSjR6SEtZNTFGT2pGYWtRWXVQV1FURVJUVnQtMXAxX2xyR21SbUVDRzJUYUo3Wjgtb09GVGc4enFXZ3JFN0pYVGROT09aMk1OTzlTdnNQRmxRVVZFRHE0VUYxNlFCMVNfcVQxdGtWRDltZ1QxV3ZoZS1mdlFtYXV3aw?oc=5)
-
-2026-12-02 <span class="news-indication-tag">long covid</span>
-
-<span class="news-basis">Link: “long covid” → predicted indication “sequela of COVID-19” (L5)</span>
-
-Source: [Business Wire](https://news.google.com/rss/articles/CBMikwJBVV95cUxNVEhpcXJ3SElQbERwRFBJTkMyLWJxb0d0b1NMdEtKaWhPUS1Sa1JORUVpTWFLbURmUzI1T1BlZW4xQlB4RjZtdHQ5WkpkS3B4Wk9MNTFXeldueFBaaXkyd0twTFIxZXplYVFXbmpLUGlEalBTSTE2T1Y5bUphcHRUd0s4dTZGZHNLRGZDeVI2azAtUmdOZHpfbjBoSjR6SEtZNTFGT2pGYWtRWXVQV1FURVJUVnQtMXAxX2xyR21SbUVDRzJUYUo3Wjgtb09GVGc4enFXZ3JFN0pYVGROT09aMk1OTzlTdnNQRmxRVVZFRHE0VUYxNlFCMVNfcVQxdGtWRDltZ1QxV3ZoZS1mdlFtYXV3aw?oc=5)
 
 ---
 
