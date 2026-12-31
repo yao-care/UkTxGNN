@@ -3,9 +3,9 @@ layout: default
 title: "Tourette's (tourette syndrome) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about Tourette's (tourette syndrome). 11 articles, 15 related drugs."
+description: "Health news about Tourette's (tourette syndrome). 9 articles, 15 related drugs."
 permalink: /news/tourette-syndrome/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-31
 ---
 
 # Tourette's (tourette syndrome) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Tourette's (tourette syndrome)?">
-<strong>Tourette's (tourette syndrome)</strong> currently has <strong>11 news articles</strong> and 15 related drugs.
+<strong>Tourette's (tourette syndrome)</strong> currently has <strong>9 news articles</strong> and 15 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -51,7 +51,7 @@ This page brings together the latest health news about “Tourette's” and list
 </ul>
 </div>
 
-## Related News (11)
+## Related News (9)
 
 ### [Culcheth mum launches petition for tics and Tourette's national NHS care pathway - Warrington Guardian](https://news.google.com/rss/articles/CBMingFBVV95cUxOLTk3dGxBVTJ3alFXdjJNVWY4dmxTdmpEbVNXVWhMek52Q0ljVnc3VURpcENpczJUNjA3SjdpbWZGZk5ZLTYxWGdJbzFTbGF0T2ZKa2pnTWlzWnVRWXVtRlE1WDlHVHBUTVdFN1d6SDUzVVRlTk9CLXJnNzNoVlBwZDV1aTdFNThNR2RySWFCLV9WeEZpSW1wSlc4YWxldw?oc=5)
 
@@ -122,22 +122,6 @@ Source: [The Bolton News](https://news.google.com/rss/articles/CBMinwFBVV95cUxQd
 2026-12-02
 
 Source: [arabcanadanews.ca](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOd1VOMDV1Y0R1Ti1HSnlSZHhzb2RkcWNGUzlaMUdBc0FpQk5tTHNibVZiSWN6Ni1YUFFBQjVOWHhXX2RyZ29OZEhaLWJGdjJoLXJBejJQcm1YQ042T0JNU1FVaFpqUlhfT0l0TWh0M3FEQnhoUWhUUU92S25oOHBQTm4xRGFyZDlnVjlwcm9YWTZ4UnBqVWVPcTBHZVRBU2x6cVc0WlE1NVdmR2w0OHJ6ejdwWXdhU0xCZUE2WjBsNWNBMFNCRV9ZNkF1RnR6RnVCWGc?oc=5)
-
----
-
-### [Calgarian with Tourette syndrome calls for change at city hall after public hearing cut off](https://news.google.com/rss/articles/CBMiigFBVV95cUxOZ2ZteWVTR0kxd1FwMnNHUWNyemtqUVAxMWtMbkV4SThJUV9fRV9VaXR1ZjVuX0dxQklfeDNiTUpEcDdfd3V0OGw5TC1hdzA5RDNRbmhYeDFvUjZ2QVJ4MndaX1dIcTBZNFFBNDMxYndUOVlGMmQtUHlHLUNITWxpSUxBelQzYVFvSVE?oc=5)
-
-2026-12-01
-
-Source: [CBC](https://news.google.com/rss/articles/CBMiigFBVV95cUxOZ2ZteWVTR0kxd1FwMnNHUWNyemtqUVAxMWtMbkV4SThJUV9fRV9VaXR1ZjVuX0dxQklfeDNiTUpEcDdfd3V0OGw5TC1hdzA5RDNRbmhYeDFvUjZ2QVJ4MndaX1dIcTBZNFFBNDMxYndUOVlGMmQtUHlHLUNITWxpSUxBelQzYVFvSVE?oc=5)
-
----
-
-### [Farkas apologizes to Calgary resident with Tourette syndrome over Friday council mishap - CTV News](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRnJ4ZF9CMGNsUUppQVp2dVd4SlV6U0gyOEFLQU94ckZjWXhqcFd6Z243WUN5ck94MUtHNnQ3aENtVjRFeUFTSm9Jcy11ZWp0UDAySWVoRnpGZ2JjZzIybGNKVWFEQnRrOExwRlRyY0JYZ043TlloeHlkOVFlYU16WVY3amNya3BpR095SndPa29iQ0VKbHgtMEhHeURrMWpPV2F1dVdvdHFVc2QtY09sd1RRX0VXa05lTlpv?oc=5)
-
-2026-11-30
-
-Source: [CTV News](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRnJ4ZF9CMGNsUUppQVp2dVd4SlV6U0gyOEFLQU94ckZjWXhqcFd6Z243WUN5ck94MUtHNnQ3aENtVjRFeUFTSm9Jcy11ZWp0UDAySWVoRnpGZ2JjZzIybGNKVWFEQnRrOExwRlRyY0JYZ043TlloeHlkOVFlYU16WVY3amNya3BpR095SndPa29iQ0VKbHgtMEhHeURrMWpPV2F1dVdvdHFVc2QtY09sd1RRX0VXa05lTlpv?oc=5)
 
 ---
 

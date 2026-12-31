@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Famciclovir. 9 predicted indications."
 permalink: /news/famciclovir/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Famciclovir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Famciclovir?">
-<strong>Famciclovir</strong> currently has <strong>44 news articles</strong>, with 9 predicted indications.
+<strong>Famciclovir</strong> currently has <strong>49 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Famciclovir with the latest 
 <p><a href="{{ '/drugs/famciclovir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (44)
+## Related News (49)
 
 ### [How can Anna Lisa avoid draining her savings from a forced early retirement due to long COVID? - Financial Post](https://news.google.com/rss/articles/CBMiogFBVV95cUxNX0hucHM1eG1TbnN3dVZDVlpOdFVuOVJ5eWJxaVBmUnVRaFUwVEd2VlFzcXQwczZNMm84OTd3R2ZINGJnZmlKS1hQZS10dzh4YU9KQVV1OHA3T1hOLUVuR0NhTzVyR2cxZG9iTlVrX1hEMjlmeG9XUlR6enRwZndHeDhaWHBSY2RIYWoxdllzWnd3bnl4OVBEMlZWUHhzX1FhWmc?oc=5)
 
@@ -53,6 +53,16 @@ Source: [Financial Post](https://news.google.com/rss/articles/CBMiogFBVV95cUxNX0
 
 ---
 
+### [EDITORIAL: Vaccine needed to control chickenpox cases](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOaC1Ed1duVExSQmNXdVp4WGhKWVBlM0ZDVU4xNFppS3pMeE1FTGRhWWYxZUgwU2VPUTRDNGZKMWllWHVWVEhIQnpfbGpmckhpN2s2ejFYNnU1bWxHS2hlblUySGlMbWhlYW9YcWN4bkFjWkdhd3VIeXZJMXFmSnRUaXJxMUQ0aVE1V0FOZlNQSXl1WkVCZUJXUG50XzI1NWJoMFZIZE1RbEp2YnNDY2NpWTZmTVFZT0xCd1ZkR1NoSFdfQzZNaUd4RHZDTU5LOHFGYV9vZmhKZVFnem54VFlPQnZkTzNKazJkSkhr?oc=5)
+
+2026-12-30 <span class="news-indication-tag">chickenpox</span>
+
+<span class="news-basis">Link: “chickenpox” → predicted indication “chickenpox” (L5)</span>
+
+Source: [yoursun.com](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOaC1Ed1duVExSQmNXdVp4WGhKWVBlM0ZDVU4xNFppS3pMeE1FTGRhWWYxZUgwU2VPUTRDNGZKMWllWHVWVEhIQnpfbGpmckhpN2s2ejFYNnU1bWxHS2hlblUySGlMbWhlYW9YcWN4bkFjWkdhd3VIeXZJMXFmSnRUaXJxMUQ0aVE1V0FOZlNQSXl1WkVCZUJXUG50XzI1NWJoMFZIZE1RbEp2YnNDY2NpWTZmTVFZT0xCd1ZkR1NoSFdfQzZNaUd4RHZDTU5LOHFGYV9vZmhKZVFnem54VFlPQnZkTzNKazJkSkhr?oc=5)
+
+---
+
 ### [Study Names Ketamine as a Potential Treatment for Long COVID](https://news.google.com/rss/articles/CBMidEFVX3lxTE1NMnpyUWFicnJ3Vmhnazk4VEFsVE4yTkZKTU5WckFNay1HempNOGdYQ2NTbTN4alZTS2R4dzZnc2R5T0dia2cxOXZyN3hXV3dVb21rWnJTN0M2VVBZWG5ScGJnM2REN2Z2ZloyZm5tREhucmVw?oc=5)
 
 2026-12-29 <span class="news-drug-tag">Ketamine</span> <span class="news-indication-tag">long covid</span>
@@ -60,6 +70,16 @@ Source: [Financial Post](https://news.google.com/rss/articles/CBMiogFBVV95cUxNX0
 <span class="news-basis">Link: “long covid” → predicted indication “sequela of COVID-19” (L5)</span>
 
 Source: [EDMTunes](https://news.google.com/rss/articles/CBMidEFVX3lxTE1NMnpyUWFicnJ3Vmhnazk4VEFsVE4yTkZKTU5WckFNay1HempNOGdYQ2NTbTN4alZTS2R4dzZnc2R5T0dia2cxOXZyN3hXV3dVb21rWnJTN0M2VVBZWG5ScGJnM2REN2Z2ZloyZm5tREhucmVw?oc=5)
+
+---
+
+### [Chickenpox cases rise as Florida pushes to end vaccine requirements](https://news.google.com/rss/articles/CBMi8gFBVV95cUxOS0xZUUIyN1YzaFRzREVybWtBOTR2VFY0ZExhRExmc2d2S0IxQXk4Y2VIUzlFTHhYd0VuNmE3RnZCZHRlVlJoaXgyTXl4NUhFNkZGX2NIOUlJcXZ5cS1qWmxIMmhfZXRmMFhhakQxdFhCTF9yeUVTSEJpVUFYYkttT0ZyMEtUUDg2Rms3b2V2VzZiYlBIMFhVWU0ySVgwVlZ4SzJXXzV1NGFDN0tQdDcyc3lvaGdYa3QxajVCdlBsRWFsVGE1QUVHTWtGYmFlWDJHNUppcjlrNktvbUhaWmtVRFlzUWsxMDY0STlyV0QtZ1lJdw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">chickenpox</span>
+
+<span class="news-basis">Link: “chickenpox” → predicted indication “chickenpox” (L5)</span>
+
+Source: [chronicleonline.com](https://news.google.com/rss/articles/CBMi8gFBVV95cUxOS0xZUUIyN1YzaFRzREVybWtBOTR2VFY0ZExhRExmc2d2S0IxQXk4Y2VIUzlFTHhYd0VuNmE3RnZCZHRlVlJoaXgyTXl4NUhFNkZGX2NIOUlJcXZ5cS1qWmxIMmhfZXRmMFhhakQxdFhCTF9yeUVTSEJpVUFYYkttT0ZyMEtUUDg2Rms3b2V2VzZiYlBIMFhVWU0ySVgwVlZ4SzJXXzV1NGFDN0tQdDcyc3lvaGdYa3QxajVCdlBsRWFsVGE1QUVHTWtGYmFlWDJHNUppcjlrNktvbUhaWmtVRFlzUWsxMDY0STlyV0QtZ1lJdw?oc=5)
 
 ---
 
@@ -110,6 +130,36 @@ Source: [Cleveland.com](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRVl
 <span class="news-basis">Link: “long covid” → predicted indication “sequela of COVID-19” (L5)</span>
 
 Source: [Modern Ghana](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1XYjB3UkY2bnYtSFYtUndqWVhrMTNXdV9QWVFJZ0NqMWtSdWhBVGM0cnh5WlAwSkpDSllFR3lRN3ZEMUVfd1BMcmxFQl9VSTh0NFl0aDY5dmZPbjhmcFpv?oc=5)
+
+---
+
+### [Florida Chickenpox Cases Rise 14% as State Moves to Repeal School Vaccine Mandate](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5LaEZ5N0Jvd2tWeWhqNDhWY1hfcUpDbDBGTS1MNzRtTV9kbGxPWTQxSENtcVNFc1FaUFZyeVdDR2w1X2ZyVUJJU1k2NzlTdGNKVGtsMEd3?oc=5)
+
+2026-12-27 <span class="news-indication-tag">chickenpox</span>
+
+<span class="news-basis">Link: “chickenpox” → predicted indication “chickenpox” (L5)</span>
+
+Source: [FlaglerLive](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5LaEZ5N0Jvd2tWeWhqNDhWY1hfcUpDbDBGTS1MNzRtTV9kbGxPWTQxSENtcVNFc1FaUFZyeVdDR2w1X2ZyVUJJU1k2NzlTdGNKVGtsMEd3?oc=5)
+
+---
+
+### [Flu, RSV, COVID-19, chickenpox cases up amid holiday travel](https://news.google.com/rss/articles/CBMiogFBVV95cUxNU1V2cldsZFprd1dDSW91Q3BRNE9MaWwtWUNCOFFMRjdUX3BFWGd1R3N0bkprdDBnWG9JZWlRLW5zekhxYWN4d1UxU20wQTdja2hCb1J4Rl8tOHYzM2kwV1gzWkVrTklabDRxUFlJa21lMnpxV3o0Q3B1aXJTNGtNaXhiRmhTMENsNlVmVmN3S2dCTm5Xal9oRXROTVF3cU1hWmfSAacBQVVfeXFMTm5HYmpfemZrVUVyY3BPdlo0Zkt2czJFb0IxeGg1ZHUzZWpFVUJSSkVEdGZDQllKbG5JaGM2anNyZjVPTlhmRGlvRTVDVWs2c0hfRllTZkdVSGZyTThmVGlsdnNjcVM4QklGdmo0LWQ2SlNWZndRRUV1NHc0dEp6ZkNzUXN6T3p6Q2ZSRDYxel9rNElUbkFMT2lQMGdBZEVkTC10Tm4tNG8?oc=5)
+
+2026-12-24 <span class="news-indication-tag">chickenpox</span>
+
+<span class="news-basis">Link: “chickenpox” → predicted indication “chickenpox” (L5)</span>
+
+Source: [WFLA](https://news.google.com/rss/articles/CBMiogFBVV95cUxNU1V2cldsZFprd1dDSW91Q3BRNE9MaWwtWUNCOFFMRjdUX3BFWGd1R3N0bkprdDBnWG9JZWlRLW5zekhxYWN4d1UxU20wQTdja2hCb1J4Rl8tOHYzM2kwV1gzWkVrTklabDRxUFlJa21lMnpxV3o0Q3B1aXJTNGtNaXhiRmhTMENsNlVmVmN3S2dCTm5Xal9oRXROTVF3cU1hWmfSAacBQVVfeXFMTm5HYmpfemZrVUVyY3BPdlo0Zkt2czJFb0IxeGg1ZHUzZWpFVUJSSkVEdGZDQllKbG5JaGM2anNyZjVPTlhmRGlvRTVDVWs2c0hfRllTZkdVSGZyTThmVGlsdnNjcVM4QklGdmo0LWQ2SlNWZndRRUV1NHc0dEp6ZkNzUXN6T3p6Q2ZSRDYxel9rNElUbkFMT2lQMGdBZEVkTC10Tm4tNG8?oc=5)
+
+---
+
+### [Potential chickenpox exposure at Willett Urgent Care in Paris - Brantford Expositor](https://news.google.com/rss/articles/CBMiowFBVV95cUxNdnA4Q05mU0hVZkM1UnBLaG13eGZRak9CVzVHSnBfbHdiYk9mVkJIaWo3Vm5oTC05NnJXZzVhMFZ4TTJKR2FjRktrN2dXR2dKR2p5NUI4QkhaX3BnanZrMXdCWDhYcEpiTmRXMGM3V3R1a3JqX2t3VEYwc0NPSlUyLXhFR3FFTzVOZWdWcTF1WDhkZzVMa01PQV8tdlpOQXNtcE9Z?oc=5)
+
+2026-12-24 <span class="news-indication-tag">chickenpox</span>
+
+<span class="news-basis">Link: “chickenpox” → predicted indication “chickenpox” (L5)</span>
+
+Source: [Brantford Expositor](https://news.google.com/rss/articles/CBMiowFBVV95cUxNdnA4Q05mU0hVZkM1UnBLaG13eGZRak9CVzVHSnBfbHdiYk9mVkJIaWo3Vm5oTC05NnJXZzVhMFZ4TTJKR2FjRktrN2dXR2dKR2p5NUI4QkhaX3BnanZrMXdCWDhYcEpiTmRXMGM3V3R1a3JqX2t3VEYwc0NPSlUyLXhFR3FFTzVOZWdWcTF1WDhkZzVMa01PQV8tdlpOQXNtcE9Z?oc=5)
 
 ---
 

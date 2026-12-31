@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ethambutol. 5 predicted indications."
 permalink: /news/ethambutol/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Ethambutol News
@@ -29,15 +29,25 @@ This page combines the AI-predicted indications for Ethambutol with the latest h
 <li><strong>Predicted indications (5)</strong>:<ul>
 <li class="indication-matched">epiglottitis<span class="indication-tag">📰 epiglottitis</span></li>
 <li class="indication-matched">laryngitis<span class="indication-tag">📰 laryngitis</span></li>
-<li class="indication-matched">meningococcal infection<span class="indication-tag">📰 meningococcal disease</span></li>
+<li class="indication-matched">meningococcal infection<span class="indication-tag">📰 MenB</span></li>
 <li class="indication-matched">peritonitis<span class="indication-tag">📰 peritonitis</span></li>
-<li>infectious otitis media</li>
+<li class="indication-matched">infectious otitis media<span class="indication-tag">📰 middle ear infection</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/ethambutol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
 ## Related News (48)
+
+### [Facial paralysis due to complications from middle ear infection.](https://news.google.com/rss/articles/CBMib0FVX3lxTFBJS3dSTmNoMXd6NFE4aTRfNnFPc2RwUldvVU9TVGhQMWo0SlRBV3VIY2NTQUs4SGxBLU5sLUFZZHpOcXFrSXdHd0k5em1KOFEtc0o5WUI1M0RxbXM4V056TkFrU2wwaVZDdjMyM09jTQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">middle ear infection</span>
+
+<span class="news-basis">Link: “middle ear infection” → predicted indication “infectious otitis media” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMib0FVX3lxTFBJS3dSTmNoMXd6NFE4aTRfNnFPc2RwUldvVU9TVGhQMWo0SlRBV3VIY2NTQUs4SGxBLU5sLUFZZHpOcXFrSXdHd0k5em1KOFEtc0o5WUI1M0RxbXM4V056TkFrU2wwaVZDdjMyM09jTQ?oc=5)
+
+---
 
 ### [75-year-old woman with laryngitis near St. Paul Apartments, Cincinnati OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxPeGM3UEktQkRFQ3I1aWhMMnBhbGxVcmo0QW5SeVA0SnQtN2kyMVJfMktnaEtBRWl3VjVvRGJYSlZ6Ql9LMVZJNG1wOUtFQ3JiNWpXYzM2dE5pM21kZkMxNEU4LW9YbEVEdkVLc0owLVJkTXJ3RUNDM3RQNVdHTE1EZk5lc0I3V1ZPQmRQdm9ibGZ4dDZrcVJzR0tBcDRJQ2NSRlhfNWpYWThxT0c0Q21JbHphd1hXbjVOQkV6Y0l3RUw5TVRoWFBDVWZOYUs5TFE?oc=5)
 
@@ -506,16 +516,6 @@ Source: [Demokratis.co.id](https://news.google.com/rss/articles/CBMiYEFVX3lxTFA1
 <span class="news-basis">Link: “MenB” → predicted indication “meningococcal infection” (L5)</span>
 
 Source: [cwibc.co.id](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ZNFQ1Uzc4QVhETWpvckRpNXFzYmFRSmxSNUgxalc5c1lJYTNGMllsV19NaC1KOVo3QVU1V1ZTRmVybHJURXVEc3JKakpHNThfM05ORzNMblhTSkV3QnJkTEh3VDh0SEVF?oc=5)
-
----
-
-### [Washington County meningococcal disease cases rise](https://news.google.com/rss/articles/CBMiigFBVV95cUxPVW0wZjZTY3ZIOU9IazQ4aGduZjVJVkhxYkxIZ0k3OUlCbVVtaDA0M3Y4WWtxSlhxc3VjVUo4N05TblVQM29xcEtXaUhRSnhvSXRXOGJJaVNwUjU4UkhGUXpuYjdnTFJxMC1jNE5URC1UWFVwWnIxZjdQWUotRXREYUhRaW5yOVlBbkHSAZ4BQVVfeXFMTTN1cUJseHItTWhjMkpTbHIwOGlNeGRTYk12bFNlcFZycHgxaVk2UTNTVWV0Q05mWjhhOHZyMUpfMjFSOU13c2NNSUQtV0F0Z04xZzc3UUtwOUY4Qjc2RnN6TVFWZTVzYWxraXB4YnlENHRUQURIZDJqZE4weW4wRnlkZ1ZsZGVHZnJ2YlQ3UGI1NFZNUXU1cGgyVW9RY2c?oc=5)
-
-2026-11-30 <span class="news-indication-tag">meningococcal disease</span>
-
-<span class="news-basis">Link: “meningococcal disease” → predicted indication “meningococcal infection” (L5)</span>
-
-Source: [WABI](https://news.google.com/rss/articles/CBMiigFBVV95cUxPVW0wZjZTY3ZIOU9IazQ4aGduZjVJVkhxYkxIZ0k3OUlCbVVtaDA0M3Y4WWtxSlhxc3VjVUo4N05TblVQM29xcEtXaUhRSnhvSXRXOGJJaVNwUjU4UkhGUXpuYjdnTFJxMC1jNE5URC1UWFVwWnIxZjdQWUotRXREYUhRaW5yOVlBbkHSAZ4BQVVfeXFMTTN1cUJseHItTWhjMkpTbHIwOGlNeGRTYk12bFNlcFZycHgxaVk2UTNTVWV0Q05mWjhhOHZyMUpfMjFSOU13c2NNSUQtV0F0Z04xZzc3UUtwOUY4Qjc2RnN6TVFWZTVzYWxraXB4YnlENHRUQURIZDJqZE4weW4wRnlkZ1ZsZGVHZnJ2YlQ3UGI1NFZNUXU1cGgyVW9RY2c?oc=5)
 
 ---
 

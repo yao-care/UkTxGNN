@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dronedarone. 9 predicted indications."
 permalink: /news/dronedarone/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Dronedarone News
@@ -29,7 +29,7 @@ This page combines the AI-predicted indications for Dronedarone with the latest 
 <li><strong>Predicted indications (9)</strong>:<ul>
 <li>stroke disorder</li>
 <li>ABri amyloidosis</li>
-<li>cerebrovascular disorder</li>
+<li class="indication-matched">cerebrovascular disorder<span class="indication-tag">📰 cerebrovascular disease</span></li>
 <li class="indication-matched">brain stem infarction<span class="indication-tag">📰 brainstem stroke</span></li>
 <li>sick sinus syndrome 2, autosomal dominant</li>
 <li>duodenal obstruction</li>
@@ -42,6 +42,26 @@ This page combines the AI-predicted indications for Dronedarone with the latest 
 </div>
 
 ## Related News (50)
+
+### [NeurologyLive® Year in Review 2026: Stroke & Cerebrovascular Disease](https://news.google.com/rss/articles/CBMinAFBVV95cUxNSkZfYTl3S016MEhJRUo0bXEya3lVb1RNV1BPMmlCNVI2TmFZaElLLW5VUnQ3WmNPa0d6YW9RWmlFNzVwQWRoOFRCUUxSU2ZiaDNxdzJBRlU0d29Cd1BuTXVFTVZBeWtqT0JmZEVoYmpKY2cxNGlrTDliRmMwUVhIZE5XMEN3SFQzRnRVY0EyZHhHVW5iSWdwRmpTVlI?oc=5)
+
+2026-12-30 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">cerebrovascular disease</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4); “cerebrovascular disease” → predicted indication “cerebrovascular disorder” (L5)</span>
+
+Source: [NeurologyLive](https://news.google.com/rss/articles/CBMinAFBVV95cUxNSkZfYTl3S016MEhJRUo0bXEya3lVb1RNV1BPMmlCNVI2TmFZaElLLW5VUnQ3WmNPa0d6YW9RWmlFNzVwQWRoOFRCUUxSU2ZiaDNxdzJBRlU0d29Cd1BuTXVFTVZBeWtqT0JmZEVoYmpKY2cxNGlrTDliRmMwUVhIZE5XMEN3SFQzRnRVY0EyZHhHVW5iSWdwRmpTVlI?oc=5)
+
+---
+
+### [Review Finds Distinct ERP Signals Across Stroke-Related Cognitive Impairments](https://news.google.com/rss/articles/CBMipAFBVV95cUxNY0w1R3lwOXN2NFpmNW1YYVBHRERZX2dhYllfVnNxX3B4bU9pQ1hqMWR5RUgtUXRzVktYel8xVkRuUXFSd1AwRmYyX2I0Q3V6M1Nfa3ZSNThUcC1WeGRwTXF3ZC1BVEVxZC0teVFQMWNhYXhuLU9aU2ZOeG9HQTBsMlA4X1FlbkE5NzlKX3JHN2tzNGpJZzBoV2V1enNYVzNBNDR6UA?oc=5)
+
+2026-12-30 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxNY0w1R3lwOXN2NFpmNW1YYVBHRERZX2dhYllfVnNxX3B4bU9pQ1hqMWR5RUgtUXRzVktYel8xVkRuUXFSd1AwRmYyX2I0Q3V6M1Nfa3ZSNThUcC1WeGRwTXF3ZC1BVEVxZC0teVFQMWNhYXhuLU9aU2ZOeG9HQTBsMlA4X1FlbkE5NzlKX3JHN2tzNGpJZzBoV2V1enNYVzNBNDR6UA?oc=5)
+
+---
 
 ### [Severe cold, severe cold, be wary of the risk of stroke, respiratory failure](https://news.google.com/rss/articles/CBMinAFBVV95cUxPb29QOW1VNXdRRFNLWTBrS09VNUtzRXNiX3JEM3FkSHN5OFI1anhIWkNfLVQ4bzhMZnpYNnY0Qzk4V3FjVW03aXhJRVZRWXNYbEEyWHpPcDZDMVF4RFpqRk92NkxOV1Noc05CelNqWFNzX1o3WUtfSGpZYy1fSUJyVUU4M0xudEJNaV9wdTlHSXNBUVEwbC1reHk3Rm4?oc=5)
 
@@ -160,6 +180,16 @@ Source: [Discover SWNS](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRk1
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
 
 Source: [NeurologyLive](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTHVDZDBqRE1GUTJ0R0p4Tkk4Q3RJeEtuN2YzSV92ZTVUTnZVNUxQaF9IenBNckxaT1R0OXZOLXRZM3JPT0VsWXFWMjU1SUxVVVFhVEFHUlNPX2wyMEhtRzBzZjQwWDFDbTRyNUFWVzR5ZXdyM0xvVVlCcFo4V09pOHhNRExpSGlvVUdWczRWb21NRzFqUlVYcTktYU1SZXBDYUFCWEVaWlJDcUU?oc=5) · [HCP Live](https://news.google.com/rss/articles/CBMiowFBVV95cUxOdkFZU3VuNjZlX2cyd0o0dXdQYVdORWtjd21DaFNZMTE5bXVyN00zSm1zQ2NuQnFFN1Z1WUhHRzBrNFkxZ1d5c3drVGhaeko3WXU2cGl0YTBieXlDWDNkcjc1cmdQNDlGdXBBX1JPZDY4SXFjQXpXUG16dTZRRG0xbHJEZnVIRGhIc1FaVkVUaGJWbGFNX0FHamlkM2ZBNEN3T1Z3?oc=5)
+
+---
+
+### [Brain Cooling in Stroke: Promising, but Is It Ready?](https://news.google.com/rss/articles/CBMikwFBVV95cUxNOHprUk04SGNLS09PZEs0WXBNVkh2cHRRZWJUQWFUNlBlYmRiZWtpX3JqdV9rLXFoZTZkTktwREJJYmpkRDBsUldMaEgwandmQkk4VHlodlpFOXlTUFBMeVVqcmdKQ3RWdnpHczlxWDZVQWlXVG9ibHNtZHJVMkhiNU9TS0NpaXBYa2VTQk5KWnNIaEU?oc=5)
+
+2026-12-28 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMikwFBVV95cUxNOHprUk04SGNLS09PZEs0WXBNVkh2cHRRZWJUQWFUNlBlYmRiZWtpX3JqdV9rLXFoZTZkTktwREJJYmpkRDBsUldMaEgwandmQkk4VHlodlpFOXlTUFBMeVVqcmdKQ3RWdnpHczlxWDZVQWlXVG9ibHNtZHJVMkhiNU9TS0NpaXBYa2VTQk5KWnNIaEU?oc=5)
 
 ---
 
@@ -512,36 +542,6 @@ Source: [springermedicine.com](https://news.google.com/rss/articles/CBMi2AFBVV95
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE40OGtheXZ3QndKemNQZXMtX2tmVjMyX0VvZklrNV93ZVRyNloxd29lUktKaGRqeHJGRTg5dDZuaWVENlZoLWhpNFFzOHV0QXVjTTk5VnprWEFXeHpHNFdv?oc=5)
-
----
-
-### [Basilar Artery Displacement Associated With Hemorrhage in Selected Stroke Cases](https://news.google.com/rss/articles/CBMipwFBVV95cUxOZllKV2RnWWxkaXJXVXZ2M0ZsU0RkeldlVlA2dGN2bWo3Ymx3ckEwOGxQSzhDc05tcDZ2OXRvVG9LOWFicXd3VzhxdW8yN05ibm9OTFlNOXZMaE9WYTBmN3hoa2NXdXFhNUxPeHR3SS1LcEdPQy1iQWU2bEZ6eXdqQk1lS2ppLW9SRW94aE4wWW1ZV0hNbG0zN1NnbVY0QmxkWHc4cWlMaw?oc=5)
-
-2026-12-22 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipwFBVV95cUxOZllKV2RnWWxkaXJXVXZ2M0ZsU0RkeldlVlA2dGN2bWo3Ymx3ckEwOGxQSzhDc05tcDZ2OXRvVG9LOWFicXd3VzhxdW8yN05ibm9OTFlNOXZMaE9WYTBmN3hoa2NXdXFhNUxPeHR3SS1LcEdPQy1iQWU2bEZ6eXdqQk1lS2ppLW9SRW94aE4wWW1ZV0hNbG0zN1NnbVY0QmxkWHc4cWlMaw?oc=5)
-
----
-
-### [Winter, blood pressure and lifestyle: Why stroke risk demands attention now](https://news.google.com/rss/articles/CBMikwFBVV95cUxPYllNVzBaVXJERFRrYnJwUWlXWlZNUVNHSWduMm1HTEthU2pBZk0tcUltYmVhcjJ6TDQ4bWN4UGs5VHh2cWp0dndobWVuVlZlc1ljR0VsdnFuYkdjRkF3VDJRYkpQWW8xQUhxMmJDX2tfenV4bHAyZTJFQjh6WFltWHp4YUE0MHJwNVYwdmhPX1FqLWfSAZcBQVVfeXFMTXlPc1IzcEpqQ0Rmajd6b0JnOVZ4cjl6bi1Kc2F4bHdQakp0eVB0SUFIWFoxRmx1RVhud2lJT1k5RExGWWhxbnJmWHJ2czZ5MnFYNFZEM1BzRmxOOFNzSWtQQ2JZMjlnUUFSOVdBbnhDMEVEcmpxSXUyNS1XLVI0VlBBcjBCZHFKdEE4QXFCbWJMZW1DUWpJcw?oc=5)
-
-2026-12-22 <span class="news-indication-tag">blood pressure</span> <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
-
-Source: [Healthshots](https://news.google.com/rss/articles/CBMikwFBVV95cUxPYllNVzBaVXJERFRrYnJwUWlXWlZNUVNHSWduMm1HTEthU2pBZk0tcUltYmVhcjJ6TDQ4bWN4UGs5VHh2cWp0dndobWVuVlZlc1ljR0VsdnFuYkdjRkF3VDJRYkpQWW8xQUhxMmJDX2tfenV4bHAyZTJFQjh6WFltWHp4YUE0MHJwNVYwdmhPX1FqLWfSAZcBQVVfeXFMTXlPc1IzcEpqQ0Rmajd6b0JnOVZ4cjl6bi1Kc2F4bHdQakp0eVB0SUFIWFoxRmx1RVhud2lJT1k5RExGWWhxbnJmWHJ2czZ5MnFYNFZEM1BzRmxOOFNzSWtQQ2JZMjlnUUFSOVdBbnhDMEVEcmpxSXUyNS1XLVI0VlBBcjBCZHFKdEE4QXFCbWJMZW1DUWpJcw?oc=5)
-
----
-
-### [From Golden Globes Week to New Delhi: Singaporean Stroke Survivor Terence Ang’s Global Showcases and Aphasia Exhibition - Knoxville News Sentinel](https://news.google.com/rss/articles/CBMi_wFBVV95cUxNTU9WSXRGTDk0QWk1ZC1NQVVuYl9GZXgzQl9GWk9PYnhzR2xqcHpQcE54OUVEbkxaQWRDdXdIb2cwMzdUX1ZLSko1eGMwenA0VXBMdGFaZVhOZ0s3VWg3SmRLV1VDWDI0R1BVUzRnemRadFpDTUIydTI0UzhHNUZnM3lnWDJnU1hQZnFqU1pTV1NrQTBXQl8tR1lwZVpuNlJZSk8wek8wY0ZmN2JWZ0hhT3ljSUV6VTFva3BPQU5YWHJJVkg5SmNBOEJOaWg1Umw2MDktc0lPc1RmMlI4QTRDNVllSHlsbWV1NTRCRWstdEJlbVJNLVNYZnBCYTMzc2M?oc=5)
-
-2026-12-21 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
-
-Source: [Knoxville News Sentinel](https://news.google.com/rss/articles/CBMi_wFBVV95cUxNTU9WSXRGTDk0QWk1ZC1NQVVuYl9GZXgzQl9GWk9PYnhzR2xqcHpQcE54OUVEbkxaQWRDdXdIb2cwMzdUX1ZLSko1eGMwenA0VXBMdGFaZVhOZ0s3VWg3SmRLV1VDWDI0R1BVUzRnemRadFpDTUIydTI0UzhHNUZnM3lnWDJnU1hQZnFqU1pTV1NrQTBXQl8tR1lwZVpuNlJZSk8wek8wY0ZmN2JWZ0hhT3ljSUV6VTFva3BPQU5YWHJJVkg5SmNBOEJOaWg1Umw2MDktc0lPc1RmMlI4QTRDNVllSHlsbWV1NTRCRWstdEJlbVJNLVNYZnBCYTMzc2M?oc=5) · [PRLog](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNaVlGZ0diOGRBX1dNZ1NyejV2R29VSHRoUDRIZzFnZ18xZkdYNGpDMHV0Rks4OWNQUUJmc1laMlRIYmRTWlZYemUwUXZCZW9ESTJkXzEwMTJNTkJYTVotRm50Y3V5QS1MRVc4WFpzODVqQ2JOa1o2VjM0R2tIRGJadlZySG5TZG9HeFhJV1pROHhoZ3RGWnhCWjhPaHJCQTRkZ1hmb1VWWWdUNGd3YWZ0WFFOelVha3FPWTZsTXBHcmFZc0cxTkx6a0dOSEkwRm9QVnhJZHBJV0xzUlpmTDJJd3FwMWNaOGRXYU4xUWFRdGxPdkFnMUdJQVlB?oc=5)
 
 ---
 

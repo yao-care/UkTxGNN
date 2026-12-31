@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Granisetron. 10 predicted indications."
 permalink: /news/granisetron/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Granisetron News
@@ -154,6 +154,26 @@ Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMisAFBVV95cUx
 
 ---
 
+### [Scottish schoolboy with rare cold urticaria allergy has never met Santa - Coventry Telegraph](https://news.google.com/rss/articles/CBMiogFBVV95cUxQOFV2R0dQS0hhdFhUQ0VvNHhzNm5tNERMUmpOTXZQeVpUcndYckZvWXQzWEJMYkhGTEpBYkhZZFlIRUxCc3ZnNEpDMnJSdk1SOFZQNGtaUkJyOVhXNlBxUkNoeExHTktBMzdmcVNXQWVtTlE4RVVCR1N5eVMxNF92VjVjWGhGZ1E0SGhFYWN3dWlNa01FbG90Tjg3WEZUUTBzZXfSAacBQVVfeXFMTkhycnQtNVVFdGFXUVhBY3RJY1dYNUlSaDV6cXA5cURmSF8tWnl6TkdXMEIxWU80c09jZGFRa0Z4c2Y3cGlicldwZnVGX2VoQWdBNDRWTFdTVy1UdFVnUElkelVfajQ5aWpQcEpkc0JXRnhPYzVKTDZfaUh5X3dpc1RMbFhFcFh0cDRBUTN1SFJ1UG91dmhNUWtjYjF5REF5VE1CdVY3ckE?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cold urticaria</span>
+
+<span class="news-basis">Link: “cold urticaria” → predicted indication “cold urticaria” (L5)</span>
+
+Source: [Coventry Telegraph](https://news.google.com/rss/articles/CBMiogFBVV95cUxQOFV2R0dQS0hhdFhUQ0VvNHhzNm5tNERMUmpOTXZQeVpUcndYckZvWXQzWEJMYkhGTEpBYkhZZFlIRUxCc3ZnNEpDMnJSdk1SOFZQNGtaUkJyOVhXNlBxUkNoeExHTktBMzdmcVNXQWVtTlE4RVVCR1N5eVMxNF92VjVjWGhGZ1E0SGhFYWN3dWlNa01FbG90Tjg3WEZUUTBzZXfSAacBQVVfeXFMTkhycnQtNVVFdGFXUVhBY3RJY1dYNUlSaDV6cXA5cURmSF8tWnl6TkdXMEIxWU80c09jZGFRa0Z4c2Y3cGlicldwZnVGX2VoQWdBNDRWTFdTVy1UdFVnUElkelVfajQ5aWpQcEpkc0JXRnhPYzVKTDZfaUh5X3dpc1RMbFhFcFh0cDRBUTN1SFJ1UG91dmhNUWtjYjF5REF5VE1CdVY3ckE?oc=5)
+
+---
+
+### [Edinburgh boy has never met Santa due to rare life-threatening cold allergy - Edinburgh Live](https://news.google.com/rss/articles/CBMilAFBVV95cUxOV0p5YU04cXFOLVFSM3hKM1Bfa19nM0ktUV9pcy1QY1k3TXhDNU4ybTZOTzE4SXFQUTVGcVUwSDZBNWpXdUVhQ05BZmUyeWJIWG1IdWozRFJaWHRnZmJTbjdDYm9ZN2dob1FtaWRBRlFNUnQ0bVZmR1FSZFQ3N3ljMHI4NnBfN2ZvMGVTOUNwWTlpNlVI?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cold allergy</span>
+
+<span class="news-basis">Link: “cold allergy” → predicted indication “cold urticaria” (L5)</span>
+
+Source: [Edinburgh Live](https://news.google.com/rss/articles/CBMilAFBVV95cUxOV0p5YU04cXFOLVFSM3hKM1Bfa19nM0ktUV9pcy1QY1k3TXhDNU4ybTZOTzE4SXFQUTVGcVUwSDZBNWpXdUVhQ05BZmUyeWJIWG1IdWozRFJaWHRnZmJTbjdDYm9ZN2dob1FtaWRBRlFNUnQ0bVZmR1FSZFQ3N3ljMHI4NnBfN2ZvMGVTOUNwWTlpNlVI?oc=5)
+
+---
+
 ### ["I swear to God, I'm not doing c*caine": Ethan Klein shuts down drug use allegations and addresses his Tourette syndrome](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSEFTenVVdEFYbmROclQ4V3pob204eWJsT1JpS1RuQ2NIeGtNMGZ5cURBVG5nSmxVM2lMd3pfM2NvMHM1M0tubmh5VTFJd21jYVNqRlFSNG9Za0VrSVp2aFJoZ1NxYk5DQ3Z6Vy1QVlNlc05pQnN1YzUyUmNqUkZuNktVbW80UmdDQmlBazhocjZPOGIzQVZjWC1WN2pRYVQ1REM4NVRBY3ZJOFVuQjF5RklxRGprYTdUSGpUVXUweDhZd2RlLThFaTctblFpVEkyTGc?oc=5)
 
 2026-12-24 <span class="news-indication-tag">tourette syndrome</span>
@@ -161,6 +181,16 @@ Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMisAFBVV95cUx
 <span class="news-basis">Link: “tourette syndrome” → predicted indication “Tourette syndrome” (L5)</span>
 
 Source: [Sportskeeda](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSEFTenVVdEFYbmROclQ4V3pob204eWJsT1JpS1RuQ2NIeGtNMGZ5cURBVG5nSmxVM2lMd3pfM2NvMHM1M0tubmh5VTFJd21jYVNqRlFSNG9Za0VrSVp2aFJoZ1NxYk5DQ3Z6Vy1QVlNlc05pQnN1YzUyUmNqUkZuNktVbW80UmdDQmlBazhocjZPOGIzQVZjWC1WN2pRYVQ1REM4NVRBY3ZJOFVuQjF5RklxRGprYTdUSGpUVXUweDhZd2RlLThFaTctblFpVEkyTGc?oc=5)
+
+---
+
+### [Heartbreak as boy with rare cold urticaria has never been able to meet Santa - Irish Mirror](https://news.google.com/rss/articles/CBMijwFBVV95cUxQR3lJODFOTmMyZWtpdW9RczdpV0pSS2JHa2gwNzFWQk5ZX0I5cUdqZG4wV1RLVWZNMjZSeXl6TEpVVWs2cl9XT1BkYVFzSDdodFdhN0IxLXdFQlBHY3FKd0pYajM1eHNGdzRZTGFyNDRGaGx6aF9TdzFxbFgtaHRJVWx0d2VQQmdKMW5NajFVONIBlAFBVV95cUxOSGJTRm16a09fdVBwOUtKbGNFNHZ1d0pmWEhnY2E1cmt0N2tQaGZxSHdhWkJFekdtUVFINzZJdDF2S1BpeGdxLUVtV0llb3B0Q3VteERnMGlleGJydHdIVGVHVVNHbTJzcURIcENuOUR5X2l4M1lGczQ2RWdqaTg5NmFFeTFWa25Fc1pBZXlWLWMwckY4?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cold urticaria</span>
+
+<span class="news-basis">Link: “cold urticaria” → predicted indication “cold urticaria” (L5)</span>
+
+Source: [Irish Mirror](https://news.google.com/rss/articles/CBMijwFBVV95cUxQR3lJODFOTmMyZWtpdW9RczdpV0pSS2JHa2gwNzFWQk5ZX0I5cUdqZG4wV1RLVWZNMjZSeXl6TEpVVWs2cl9XT1BkYVFzSDdodFdhN0IxLXdFQlBHY3FKd0pYajM1eHNGdzRZTGFyNDRGaGx6aF9TdzFxbFgtaHRJVWx0d2VQQmdKMW5NajFVONIBlAFBVV95cUxOSGJTRm16a09fdVBwOUtKbGNFNHZ1d0pmWEhnY2E1cmt0N2tQaGZxSHdhWkJFekdtUVFINzZJdDF2S1BpeGdxLUVtV0llb3B0Q3VteERnMGlleGJydHdIVGVHVVNHbTJzcURIcENuOUR5X2l4M1lGczQ2RWdqaTg5NmFFeTFWa25Fc1pBZXlWLWMwckY4?oc=5)
 
 ---
 
@@ -511,36 +541,6 @@ Source: [Tech Times](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOU01kTG
 <span class="news-basis">Link: “hives” → predicted indication “allergic urticaria” (L5)</span>
 
 Source: [PR Newswire](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOa3VKN2RTSTh6anRPOGpVY3MtbjNFWGtQdmZTR3pBUnR5ZTItN0tad1BXN0FuSmJxbnZGcWk5LS1zbWVfajlNQ1JkVUgxOVhIdU1PaTBaVkdZcDR4Qng3MXpCVDBwcmtmWDZ2UzF1OXktQldlclNMb0g4QkozNDhXV3BsZzdzY0RJWkpNV1p1V1A5a2tabUpQQUtQbWNxTm9BekdBb2J0OU9PX1FBNGowVUt6TlZsV0Fqdk1JYTFSSUtSUQ?oc=5)
-
----
-
-### [New chronic hives guidelines recommend fewer unnecessary tests, less reliance on steroids, and new advanced therapies - Faculty of Health Sciences - McMaster University](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNaDEtLXlYTDdvWU9hYVJINFpycTRTSVRsTFh0cThtSHo5eVFJVXBtb1dDcnhDVHJwal9hV1U1bnJSYTZ1M0lTcGpQUXdsUjl6b3lLeW1hb2JBVHpuSGZLUkJIa1MzTjREdXpTMGxQSzZ3ZmpUU2JoZHlDeXQ5QzNhbEFLc21ZMk9NQ1dQakNQZ1BHNDJ6ZVpRc1lHcUxPdDl6anY3clpCd3l4Und5eGNCY2hJQnpMRHMwQkFfaDBBOTQ1NTJ6X3lkdzc5OUM2OUNKMFRIUlBHWXM3cGtacE93?oc=5)
-
-2026-12-03 <span class="news-indication-tag">hives</span>
-
-<span class="news-basis">Link: “hives” → predicted indication “allergic urticaria” (L5)</span>
-
-Source: [Faculty of Health Sciences - McMaster University](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNaDEtLXlYTDdvWU9hYVJINFpycTRTSVRsTFh0cThtSHo5eVFJVXBtb1dDcnhDVHJwal9hV1U1bnJSYTZ1M0lTcGpQUXdsUjl6b3lLeW1hb2JBVHpuSGZLUkJIa1MzTjREdXpTMGxQSzZ3ZmpUU2JoZHlDeXQ5QzNhbEFLc21ZMk9NQ1dQakNQZ1BHNDJ6ZVpRc1lHcUxPdDl6anY3clpCd3l4Und5eGNCY2hJQnpMRHMwQkFfaDBBOTQ1NTJ6X3lkdzc5OUM2OUNKMFRIUlBHWXM3cGtacE93?oc=5)
-
----
-
-### [Neuraxial Anesthesia for Vaginal Hysterectomy in a Patient With Angioedema of Uncertain Mechanism: A Case Report](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOd25EOU9hU2FnU1E1Z0dWMV95R2daSWg0MGQteDhhZHJEY3FRdy1lRDRzcloyZzV1MGVXX0RlcHRTZzBNdkRHYVNjYVVvVERLY3F5NWRyR3Z3LWhfeE1XMDBhVTdTWS1QTDM5RS1FOGJGM0NHY3h1MDRrN1NLOTkzLXRmMEZlQlZ4cFJoVm1BelVmeDhaSl9xNkM4RFIwNzdGdlFTZGhLZGxyUmUzNlFfaXU2ODAxSThzZVR1eEc0RmFKQVNnNm1UNUVnNHRCNlJrUHNBT0V3RFlrZWZLNG04dFNVUWo?oc=5)
-
-2026-12-03 <span class="news-indication-tag">angioedema</span>
-
-<span class="news-basis">Link: “angioedema” → predicted indication “angioedema” (L5)</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOd25EOU9hU2FnU1E1Z0dWMV95R2daSWg0MGQteDhhZHJEY3FRdy1lRDRzcloyZzV1MGVXX0RlcHRTZzBNdkRHYVNjYVVvVERLY3F5NWRyR3Z3LWhfeE1XMDBhVTdTWS1QTDM5RS1FOGJGM0NHY3h1MDRrN1NLOTkzLXRmMEZlQlZ4cFJoVm1BelVmeDhaSl9xNkM4RFIwNzdGdlFTZGhLZGxyUmUzNlFfaXU2ODAxSThzZVR1eEc0RmFKQVNnNm1UNUVnNHRCNlJrUHNBT0V3RFlrZWZLNG04dFNVUWo?oc=5)
-
----
-
-### [Hereditary Angioedema (HAE) Market to Reach US$9.7 Billion](https://news.google.com/rss/articles/CBMilwFBVV95cUxOc1k2TnlUY0VRVlg4d1lDZHh1dVgwSFlDQUJ4OHBOQnUwWEtVbVF4NWJqRWJFM1JsMTJ2ZWFoMjRXNVdRZmE3RlgwN0NJOE1CVWtub0NiUTdwVjRTcHRqUnRmdmFsS1hDbmRraU12cU8zX3lwR3U5Wmt2dDBHSDFFZ1JHYkNPUEQ5ZklXRU5UVG9uRTVtWVdZ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">angioedema</span> <span class="news-indication-tag">hereditary angioedema</span>
-
-<span class="news-basis">Link: “angioedema” → predicted indication “angioedema” (L5)</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMilwFBVV95cUxOc1k2TnlUY0VRVlg4d1lDZHh1dVgwSFlDQUJ4OHBOQnUwWEtVbVF4NWJqRWJFM1JsMTJ2ZWFoMjRXNVdRZmE3RlgwN0NJOE1CVWtub0NiUTdwVjRTcHRqUnRmdmFsS1hDbmRraU12cU8zX3lwR3U5Wmt2dDBHSDFFZ1JHYkNPUEQ5ZklXRU5UVG9uRTVtWVdZ?oc=5)
 
 ---
 

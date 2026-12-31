@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Flunisolide. 9 predicted indications."
 permalink: /news/flunisolide/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Flunisolide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Flunisolide?">
-<strong>Flunisolide</strong> currently has <strong>33 news articles</strong>, with 9 predicted indications.
+<strong>Flunisolide</strong> currently has <strong>34 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Flunisolide with the latest 
 <p><a href="{{ '/drugs/flunisolide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (33)
+## Related News (34)
+
+### [Using Network Meta-Analyses in Allergy, Asthma, & Immunology Practice - Physicians Weekly](https://news.google.com/rss/articles/CBMipgFBVV95cUxQUmtzZkZKVnRxSXBhTlN6bDA3MmZ0LU5jX0U1YVhNcWNLX2MxNlhQV1RQWFZXSGVHekxobmx3blZVbUNqT2hza3JEZ2pGMlo4RFJmZzFDTEgzLUVGNmRTNmN1QTVXbEFUVGgxS3dBLTA1Q2Z6SFpUcmRmTmNqUnRQbjZJUnJIbmsyYkdLNUF3b0VnN1pCRFlWV25HVlVuLXlKdm1CR1FR?oc=5)
+
+2026-12-30 <span class="news-indication-tag">asthma</span>
+
+<span class="news-basis">Link: “asthma” → original (approved) indication</span>
+
+Source: [Physicians Weekly](https://news.google.com/rss/articles/CBMipgFBVV95cUxQUmtzZkZKVnRxSXBhTlN6bDA3MmZ0LU5jX0U1YVhNcWNLX2MxNlhQV1RQWFZXSGVHekxobmx3blZVbUNqT2hza3JEZ2pGMlo4RFJmZzFDTEgzLUVGNmRTNmN1QTVXbEFUVGgxS3dBLTA1Q2Z6SFpUcmRmTmNqUnRQbjZJUnJIbmsyYkdLNUF3b0VnN1pCRFlWV25HVlVuLXlKdm1CR1FR?oc=5)
+
+---
 
 ### [Galvanize Therapeutics to Expand Chronic Bronchitis Treatment - Respiratory Therapy](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPaWJTZTdHN3ladk80dlBGY1dodm4zYUc0Y2xGWkpObjVfYUhaejNhVmtfVGRlTHFDWERQQ2c2Qi1JamtIME1ESnJPRzRHenB5WG1aelJDNnhRdHZlcnlRR2F2VktZcGZKUWZZYlhSSS1wUUxSa1BfRW1HaUl1MXNMVmZwVzJXX3JPN0d4eVpvN2w1MF9VdG9Jczl6UVkwX3BqNkNPSGNIVDhrM3B3ZDkwRnJobnZ3UzdyR3J4N0ZvMVVfUWpaTTZreFA5NTRtTVhNXzdNc1lIbkRkb3lYUFV1Z1NvRFZvbDQ?oc=5)
 

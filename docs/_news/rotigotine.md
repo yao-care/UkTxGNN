@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Rotigotine. 10 predicted indications."
 permalink: /news/rotigotine/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Rotigotine News
@@ -151,6 +151,16 @@ Source: [Psychology Today](https://news.google.com/rss/articles/CBMisAFBVV95cUxQ
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [www.mcgoo.com.au](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNNXdGRzlod3hRMmV6T3RWWVRORTFIR0hWWWxHaUJxUW84LVJON3hpRHBoV0E3T2x0Yzl5aDZ6bDlTZ09ESlFwbVh5ellRb2hpWVJnaS1HNldsR1JveTZtUzJMUUVEUHRIRmV2SmRLZGYya0h6SGNDNkNxMlljUFhoRUxOXzlRS2stR3dxRHhtVHE4U0JwX2hwOXNnUDEtRURLLVowSllwcm14RHRBemdhUFZfckcwSHlta0VXajJ6UE85c2ptUnVzNW1xRjJhM2puNVhCSmR2LXRickkxMHk4WGZHVG4?oc=5)
+
+---
+
+### [Parkinson's warning as common hospital role linked to deadly disease](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZEZvZFVGQXFvSnJOOERad202UmFvZnZmaUNuZ09TWGtpNzA2RjJ1RXVMZ1AybExFMThHa1lIelhlTjI1WGIzS1Q0QU5rb0lkdTY1dENraWQ0YUkxRG40QXNZNnctSzI1VGRoOW03OHEzLWtiXzliSzNXQnh5OVFOX3RQWS1STWhNTzlB?oc=5)
+
+2026-12-27 <span class="news-indication-tag">Parkinson's</span>
+
+<span class="news-basis">Link: “Parkinson's” → original (approved) indication</span>
+
+Source: [AOL.com](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZEZvZFVGQXFvSnJOOERad202UmFvZnZmaUNuZ09TWGtpNzA2RjJ1RXVMZ1AybExFMThHa1lIelhlTjI1WGIzS1Q0QU5rb0lkdTY1dENraWQ0YUkxRG40QXNZNnctSzI1VGRoOW03OHEzLWtiXzliSzNXQnh5OVFOX3RQWS1STWhNTzlB?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Source: [Nacionale](https://news.google.com/rss/articles/CBMipgFBVV95cUxPbGVOMEl
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [The Good Men Project](https://news.google.com/rss/articles/CBMirgFBVV95cUxPTmJVUUIwZDhpSWlJSW5VRU9KT0JpLUo1WmI4djNVWXh6MU03VlZtY0tRLUJuYm9EMTNIQ1B2TV9BQnZpMlZxMXlLX0ZINHhZS1BXY1ZRMC1RRWJfMzdUT1pKczlnX3RYbDRtamtVVnRGbnFhdW4zSVNBMWZYQXdnU1lpeGdtR3VVXzFfaVJHRUZkMmNWdkZBQ0s0N25oTTVGOGVsWDItZGNRVkVNbEE?oc=5)
-
----
-
-### [Driver ‘experiencing psychosis’ flips speeding SUV multiple times through park in dramatic rollover crash](https://news.google.com/rss/articles/CBMitwFBVV95cUxOMnliMWdKY055UmpXNXZ0YjVUSlhyY3pYTTNGRGJNSTJJYjd2aS16UmVVa0FtdVV1ZUZqd1pmRngxeXhjRmVBOEJROGYtano3NlhKNWhLRGc2bHRuMEctbnhkNjFFSHJLY2RJT3g3VU5PZzhYbmtqSS1xM09JZ0hHc0xZNkRWSnNJR2NmaG1nbUdlQ21sOUxFUkZ5d19MX0Y0TU9wNEdjYTVmcE5FOVVuWGRzSGJhODA?oc=5)
-
-2026-12-16 <span class="news-indication-tag">psychosis</span>
-
-<span class="news-basis">Link: “psychosis” → predicted indication “schizophrenia” (L5)</span>
-
-Source: [Newswav](https://news.google.com/rss/articles/CBMitwFBVV95cUxOMnliMWdKY055UmpXNXZ0YjVUSlhyY3pYTTNGRGJNSTJJYjd2aS16UmVVa0FtdVV1ZUZqd1pmRngxeXhjRmVBOEJROGYtano3NlhKNWhLRGc2bHRuMEctbnhkNjFFSHJLY2RJT3g3VU5PZzhYbmtqSS1xM09JZ0hHc0xZNkRWSnNJR2NmaG1nbUdlQ21sOUxFUkZ5d19MX0Y0TU9wNEdjYTVmcE5FOVVuWGRzSGJhODA?oc=5)
 
 ---
 

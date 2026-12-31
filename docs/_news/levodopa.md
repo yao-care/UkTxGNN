@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Levodopa. 1 predicted indications."
 permalink: /news/levodopa/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Levodopa News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Levodopa?">
-<strong>Levodopa</strong> currently has <strong>13 news articles</strong>, with 1 predicted indications.
+<strong>Levodopa</strong> currently has <strong>14 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Levodopa with the latest hea
 <p><a href="{{ '/drugs/levodopa/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (13)
+## Related News (14)
 
 ### [Top 10 Parkinson’s disease stories of 2026 - Parkinson's News Today](https://news.google.com/rss/articles/CBMiggFBVV95cUxNXzVMdWI1NjF1WjVNcFZuVGV1WldEdHJPX0JodmUweFRiYTNIcTNKOFhhUjJzbEdZT09rdWdyMkVUMGwwX1A5XzRwZUNYdmFIRmxaM1V4MmJxZ0N3d19ob0hGNkJ4MUdCWHhnV0xxUmd2ZVBhTEs0anppZzd0aVJpSFNn?oc=5)
 
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Levodopa with the latest hea
 <span class="news-basis">Link: “Parkinson's” → original (approved) indication</span>
 
 Source: [Parkinson's News Today](https://news.google.com/rss/articles/CBMiggFBVV95cUxNXzVMdWI1NjF1WjVNcFZuVGV1WldEdHJPX0JodmUweFRiYTNIcTNKOFhhUjJzbEdZT09rdWdyMkVUMGwwX1A5XzRwZUNYdmFIRmxaM1V4MmJxZ0N3d19ob0hGNkJ4MUdCWHhnV0xxUmd2ZVBhTEs0anppZzd0aVJpSFNn?oc=5)
+
+---
+
+### [Parkinson's warning as common hospital role linked to deadly disease](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZEZvZFVGQXFvSnJOOERad202UmFvZnZmaUNuZ09TWGtpNzA2RjJ1RXVMZ1AybExFMThHa1lIelhlTjI1WGIzS1Q0QU5rb0lkdTY1dENraWQ0YUkxRG40QXNZNnctSzI1VGRoOW03OHEzLWtiXzliSzNXQnh5OVFOX3RQWS1STWhNTzlB?oc=5)
+
+2026-12-27 <span class="news-indication-tag">Parkinson's</span>
+
+<span class="news-basis">Link: “Parkinson's” → original (approved) indication</span>
+
+Source: [AOL.com](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZEZvZFVGQXFvSnJOOERad202UmFvZnZmaUNuZ09TWGtpNzA2RjJ1RXVMZ1AybExFMThHa1lIelhlTjI1WGIzS1Q0QU5rb0lkdTY1dENraWQ0YUkxRG40QXNZNnctSzI1VGRoOW03OHEzLWtiXzliSzNXQnh5OVFOX3RQWS1STWhNTzlB?oc=5)
 
 ---
 

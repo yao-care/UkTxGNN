@@ -3,9 +3,9 @@ layout: default
 title: "glaucoma News"
 parent: Health News
 nav_exclude: true
-description: "Health news about glaucoma. 38 articles, 5 related drugs."
+description: "Health news about glaucoma. 37 articles, 5 related drugs."
 permalink: /news/glaucoma/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # glaucoma News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about glaucoma?">
-<strong>glaucoma</strong> currently has <strong>38 news articles</strong> and 5 related drugs.
+<strong>glaucoma</strong> currently has <strong>37 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page brings together the latest health news about “glaucoma” and lists 
 </ul>
 </div>
 
-## Related News (38)
+## Related News (37)
 
 ### [ACCES glaucoma team wins Allied Health Team of the Year - Insight News](https://news.google.com/rss/articles/CBMikAFBVV95cUxNa0NabmJ2WGlWM08zakhpM0VQU3dYdklaU1Z1NE13YVM1S3ZKOEJ5RndSTHRSTnB0X0dUVnBjZFF0RkpDMTJfUDhlWWtmUEtrUjdYZFYyVUtWV05EckVja2JwVERIdy1kQURNM3AwcnpNRzVTQUNxc0tPU0tONUFubVlSR2NfcjdGUXZyN2hGZ2k?oc=5)
 
@@ -336,14 +336,6 @@ Source: [The University of Maryland, Baltimore](https://news.google.com/rss/arti
 2026-12-04
 
 Source: [Ophthalmology Advisor](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWElHQ3BqRlczOEFBV3BROFpES0s1bmtfUGxlMjJGQTVmelNMQ01CRmIydVBMNHpaTkhwOFdkTmJPMG44MzBzb3dtamNLcGVBU1h5Z2E5c1A1MlZCRlc3RUc4SW94cW9XVVhNVkI1SW01MVhOV21pTW04Z2xLTHIwb0RSZ0s3VWdib01KckdhQ0JsN2dnbVVUQUhoOWdyVmR5R3VXUlR3SWRiUXM?oc=5)
-
----
-
-### [Glaucoma, Steroid Use Increase Pediatric Ocular Hypertension Risk - Optometry Advisor](https://news.google.com/rss/articles/CBMipgFBVV95cUxPN1VSbDVTX0kxczV4cjJ3Um55Ymd4NXM3QVh3YnRvbVNKcHlBdVhUZTE2OGpOVG9hVThuSXNHRHJOQXNONkc0QlUwOEV6TzhvcVdTQ2Q1RXpuRDFiUjVSRXpWMVZGWU9EdHplSXdnUG1SX1lxQ3Y4RnlaRWZHLXJvTFdvNHFIUUZOaDlDd1NjTGVFLVk2aXNhUDBxUzk0cDlxbWw2bHFn?oc=5)
-
-2026-12-01
-
-Source: [Optometry Advisor](https://news.google.com/rss/articles/CBMipgFBVV95cUxPN1VSbDVTX0kxczV4cjJ3Um55Ymd4NXM3QVh3YnRvbVNKcHlBdVhUZTE2OGpOVG9hVThuSXNHRHJOQXNONkc0QlUwOEV6TzhvcVdTQ2Q1RXpuRDFiUjVSRXpWMVZGWU9EdHplSXdnUG1SX1lxQ3Y4RnlaRWZHLXJvTFdvNHFIUUZOaDlDd1NjTGVFLVk2aXNhUDBxUzk0cDlxbWw2bHFn?oc=5)
 
 ---
 

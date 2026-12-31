@@ -3,9 +3,9 @@ layout: default
 title: "blood clots (thrombotic disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about blood clots (thrombotic disease). 9 articles, 2 related drugs."
+description: "Health news about blood clots (thrombotic disease). 8 articles, 2 related drugs."
 permalink: /news/thrombotic-disease/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # blood clots (thrombotic disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about blood clots (thrombotic disease)?">
-<strong>blood clots (thrombotic disease)</strong> currently has <strong>9 news articles</strong> and 2 related drugs.
+<strong>blood clots (thrombotic disease)</strong> currently has <strong>8 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page brings together the latest health news about “blood clots” and lis
 </ul>
 </div>
 
-## Related News (9)
+## Related News (8)
 
 ### [Damian Lillard ‘planning’ to play after NBA panel delayed return to check for blood clots - The New York Times](https://news.google.com/rss/articles/CBMimAFBVV95cUxPR2w1a1dWWjlGSWdSWFRubjV3ckhaLUcteGIwc3lsd0NFSm5yNVlKc2tWVlJ4NHR4dGdNUXNVWHpSUThvNzFSZjlFR09iMXFsQ3pkNGlDbXg0NTRQMDJGS3dTUDRfRmFYT25GbDZGN0N5dExySVY0TVc0SkFJY3FCdEJRLWtNRTByLU9sOE1WT01IdHRMbWRHMA?oc=5)
 
@@ -94,14 +94,6 @@ Source: [Health.com](https://news.google.com/rss/articles/CBMickFVX3lxTE41TGpiM2
 2026-12-16
 
 Source: [ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMilgFBVV95cUxNTTlNNlhoNDNFMUwtZDhrR1ZVWHByRDU4TXZ6cUFlbnlxVUxRbFdmWTdrdmdNVzl2bmkxV0JCY2FSUHNRd2FSdThQRktpaUxNc2NkYjNieGdIRmZFblhhbks0clZJaGFjd3hCNGtsc1N3dy1nU2YtUXNmcW1jTkhTY0RfcjhHblB2MElhekhoa255cXg2RFHSAZsBQVVfeXFMUHdZSWNmRHhfeEpNek55eDFrdzY1MnJMcC1PWjcxVmg4R3dLbDdhTTlDcWgyenl0ZnJhYkdnX2xuRzYyNkJBX3A5a3FyN2QyY1BXZFhhWGZWMkNGcG9mTU9HMWp6dnUxLXBNaXZsaW11VzNBTnppQUFkVURMRXpETnpQSzFQX09xUDZ0cEJBbHQ1OE5iUmRqQkh3N2c?oc=5)
-
----
-
-### [A hormone that warns of heart failure may also fuel life-threatening blood clots - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9BMER5aG05c1luMUZHTjl6NnRsNzJVNGVtMjB0SXRyY2dhOXNHR1pVbDhxZzRDQi04MGt5b3lTR3oybHNtSnJxVmpMRHRnU25zcmY2VGpFaHhJMnJaVGFfSEdYT1c3N2NyOFc2RW9mTQ?oc=5)
-
-2026-12-01
-
-Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9BMER5aG05c1luMUZHTjl6NnRsNzJVNGVtMjB0SXRyY2dhOXNHR1pVbDhxZzRDQi04MGt5b3lTR3oybHNtSnJxVmpMRHRnU25zcmY2VGpFaHhJMnJaVGFfSEdYT1c3N2NyOFc2RW9mTQ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dorzolamide. 7 predicted indications."
 permalink: /news/dorzolamide/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Dorzolamide News
@@ -31,7 +31,7 @@ This page combines the AI-predicted indications for Dorzolamide with the latest 
 <li>congenital hypotrichosis milia</li>
 <li class="indication-matched">alopecia<span class="indication-tag">📰 hair loss</span></li>
 <li>diffuse alopecia areata</li>
-<li>congestive heart failure</li>
+<li class="indication-matched">congestive heart failure<span class="indication-tag">📰 congestive heart failure</span></li>
 <li class="indication-matched">acute pulmonary heart disease<span class="indication-tag">📰 pulmonary embolism</span></li>
 <li class="indication-matched">respiratory failure<span class="indication-tag">📰 respiratory failure</span></li>
 </ul></li>
@@ -40,6 +40,16 @@ This page combines the AI-predicted indications for Dorzolamide with the latest 
 </div>
 
 ## Related News (50)
+
+### [Person with congestive heart failure symptoms at courthouse, Atlanta GA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgFBVV95cUxNWTJOWU5pSEl1dmdwelRhTENmbVdRdVhkU1ZSZnh1a0xLWm0zcDc5WWY5UW96a0o4Tl8zSE9CcmIwYUtIQ0JPRFNUcjl2ZmRhNHh3ak0yWVliaWVmTXVTM1BWWmZGUFRCNDA1M0lsUXBTQVRfaFBKbGliblFMdmNhOUFMTXloQUJCb3ZwV0J3VlNWVjhDSkpOTFpOSHVmRVNWSGlKazRuYW9nYlVpT3AyVTlUYUViMWhxbS1weXZYOVBtTnJ3US1XVDVFNG03Zw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">heart failure</span> <span class="news-indication-tag">congestive heart failure</span>
+
+<span class="news-basis">Link: “congestive heart failure” → predicted indication “congestive heart failure” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgFBVV95cUxNWTJOWU5pSEl1dmdwelRhTENmbVdRdVhkU1ZSZnh1a0xLWm0zcDc5WWY5UW96a0o4Tl8zSE9CcmIwYUtIQ0JPRFNUcjl2ZmRhNHh3ak0yWVliaWVmTXVTM1BWWmZGUFRCNDA1M0lsUXBTQVRfaFBKbGliblFMdmNhOUFMTXloQUJCb3ZwV0J3VlNWVjhDSkpOTFpOSHVmRVNWSGlKazRuYW9nYlVpT3AyVTlUYUViMWhxbS1weXZYOVBtTnJ3US1XVDVFNG03Zw?oc=5)
+
+---
 
 ### [Severe cold, severe cold, be wary of the risk of stroke, respiratory failure](https://news.google.com/rss/articles/CBMinAFBVV95cUxPb29QOW1VNXdRRFNLWTBrS09VNUtzRXNiX3JEM3FkSHN5OFI1anhIWkNfLVQ4bzhMZnpYNnY0Qzk4V3FjVW03aXhJRVZRWXNYbEEyWHpPcDZDMVF4RFpqRk92NkxOV1Noc05CelNqWFNzX1o3WUtfSGpZYy1fSUJyVUU4M0xudEJNaV9wdTlHSXNBUVEwbC1reHk3Rm4?oc=5)
 
@@ -528,16 +538,6 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMilgFBVV95cUxPVUE5S2
 <span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOY05rMl9fMms4ZVZIdG5Nbk9WRVBkTkRDelB6X3FDT3I1NElwQUFKd1drWnZZUTN2YXZkNmVUekZqY09ZQ0lwTkdQX3ZvZjJBLWhSMFRYLTQ5SnpYM3VhQkNmYU9lSUdUeFNCSldDWkkzN2Vmd3R3ZmkwcWhnX2ZmU1FCeERMeVZxWHA5OE5FNkJiOF9XQ3BnTHJWQzV6MmxMMlVtaFI2SU5hMmh0V1lnZTVFYkFXdjJZ?oc=5)
-
----
-
-### [Sleeping in a Tight Bun: Can It Cause Hair Loss? A Dermatologist Explains](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPa1loTW13SE5McnpNVXJLZUZzNy1qSEdiOG1jX0lEdVMtWjRiY1c0aTBzR0YySXVnMXF0TkxqbG8xOEVvV1lfU3A1SUpKY1NCalR1RTN5Wm9mRmEzdzd6RXpxMmhLWHJKbmFQdXNXaGh6N2ZTN25tT2pwTFhDWUo1dmRwdms2SzVXTlNqMGkwc3VxbWVVbmNmbXRLUXdkUndubV8zTWJLUmlPQjQ?oc=5)
-
-2026-12-15 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [Onlymyhealth](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPa1loTW13SE5McnpNVXJLZUZzNy1qSEdiOG1jX0lEdVMtWjRiY1c0aTBzR0YySXVnMXF0TkxqbG8xOEVvV1lfU3A1SUpKY1NCalR1RTN5Wm9mRmEzdzd6RXpxMmhLWHJKbmFQdXNXaGh6N2ZTN25tT2pwTFhDWUo1dmRwdms2SzVXTlNqMGkwc3VxbWVVbmNmbXRLUXdkUndubV8zTWJLUmlPQjQ?oc=5)
 
 ---
 

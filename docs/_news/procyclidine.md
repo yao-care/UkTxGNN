@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Procyclidine. 10 predicted indications."
 permalink: /news/procyclidine/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Procyclidine News
@@ -91,6 +91,16 @@ Source: [Psychology Today](https://news.google.com/rss/articles/CBMisAFBVV95cUxQ
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [www.mcgoo.com.au](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNNXdGRzlod3hRMmV6T3RWWVRORTFIR0hWWWxHaUJxUW84LVJON3hpRHBoV0E3T2x0Yzl5aDZ6bDlTZ09ESlFwbVh5ellRb2hpWVJnaS1HNldsR1JveTZtUzJMUUVEUHRIRmV2SmRLZGYya0h6SGNDNkNxMlljUFhoRUxOXzlRS2stR3dxRHhtVHE4U0JwX2hwOXNnUDEtRURLLVowSllwcm14RHRBemdhUFZfckcwSHlta0VXajJ6UE85c2ptUnVzNW1xRjJhM2puNVhCSmR2LXRickkxMHk4WGZHVG4?oc=5)
+
+---
+
+### [Parkinson's warning as common hospital role linked to deadly disease](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZEZvZFVGQXFvSnJOOERad202UmFvZnZmaUNuZ09TWGtpNzA2RjJ1RXVMZ1AybExFMThHa1lIelhlTjI1WGIzS1Q0QU5rb0lkdTY1dENraWQ0YUkxRG40QXNZNnctSzI1VGRoOW03OHEzLWtiXzliSzNXQnh5OVFOX3RQWS1STWhNTzlB?oc=5)
+
+2026-12-27 <span class="news-indication-tag">Parkinson's</span>
+
+<span class="news-basis">Link: “Parkinson's” → original (approved) indication</span>
+
+Source: [AOL.com](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZEZvZFVGQXFvSnJOOERad202UmFvZnZmaUNuZ09TWGtpNzA2RjJ1RXVMZ1AybExFMThHa1lIelhlTjI1WGIzS1Q0QU5rb0lkdTY1dENraWQ0YUkxRG40QXNZNnctSzI1VGRoOW03OHEzLWtiXzliSzNXQnh5OVFOX3RQWS1STWhNTzlB?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Source: [CBS News](https://news.google.com/rss/articles/CBMilwFBVV95cUxPR3k1bzBx
 <span class="news-basis">Link: “myelitis” → predicted indication “myelitis” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi-wFBVV95cUxNUS1DcXJHdlNoWFJIR054NWpUM3RSUXBMZXQ3ZTNRQ3V3SmtteUdGWjgzRHdaN1ByWkwtazBlNThkd3BsQnljTWlZdnRNQkFjdTktd2RJVGNTRTBaMFBQV0pVYXBmaVdnSDdIU3EzclNjbk1FektOMjdNazFaOW9uanRhbFowdlhPblZacUpmdDdoenV1dDFkZzJzaUxOMXJOQjB2Q1Ryd2VRR2hfYjVGUkFZZkt1VXd0TWZJRWZIajFGdkd2bVAweUVSOEVsSVUtSks0ZGotaHJQVmo0bzB4UENkQmdpUGJUUTVDZHJ6WGlBT3VJcVR1VWpzTQ?oc=5)
-
----
-
-### [Coroner highlights concerns for people with suspected ADHD after Wigan man’s death - Wigan Today](https://news.google.com/rss/articles/CBMihwFBVV95cUxPaDRPR2V4Rlp4a1RYLTQ0Y25Za2Z3LVNGVmtSRmYwWG0yVk9FRVhRSks2YnltblJHSVNFN2ltTzYyMTFHa1ViYVlRMHo1cHduc2Z6NVlIeXhjMU9kMzc4YUlzOUxGSkY4djQ5OHBZWkZHZHhhSkRLWkJyaXpMdTN0dXE0YmpkbWc?oc=5)
-
-2026-12-13 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [Wigan Today](https://news.google.com/rss/articles/CBMihwFBVV95cUxPaDRPR2V4Rlp4a1RYLTQ0Y25Za2Z3LVNGVmtSRmYwWG0yVk9FRVhRSks2YnltblJHSVNFN2ltTzYyMTFHa1ViYVlRMHo1cHduc2Z6NVlIeXhjMU9kMzc4YUlzOUxGSkY4djQ5OHBZWkZHZHhhSkRLWkJyaXpMdTN0dXE0YmpkbWc?oc=5)
 
 ---
 

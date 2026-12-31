@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Degarelix. 10 predicted indications."
 permalink: /news/degarelix/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Degarelix News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Degarelix?">
-<strong>Degarelix</strong> currently has <strong>35 news articles</strong>, with 10 predicted indications.
+<strong>Degarelix</strong> currently has <strong>38 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Degarelix with the latest he
 <p><a href="{{ '/drugs/degarelix/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (35)
+## Related News (38)
 
 ### [Bee hives for experiments on whether its possible to pick up organic compounds and bring it back to their hive are visible at the Forensic Science Research and Training Laboratory, known informally as a body farm, at George Mason University in Manassas, Vi - The Daily News | Texas' Oldest Newspaper](https://news.google.com/rss/articles/CBMijgJBVV95cUxOaDBQT0pCRFVQS2ZLMGZyZmt0RW40bVZJeEpHNzdnQ2ZQdXZNQ1JtcEtRTmJWZE9CT1V0ek9nMGYwbkEzdFduNldNZEp0RTI2WDc4ZHpVTUxuWnVIenZ0cmM4M1QycW43MmNBUE1nOFRDTnItQTJDcjU3WGQwTmZ3cHpTTWMwcDAtZmFDUEJ1LXdrbHVYdG81ZUxialBua1hLOG5jT0Z4d3ZraHVDZDdIUkd2VDNtSDJOUTVkNHNTTklzQklVaWJVTVY1ZUdiQUNsdlpMcF9yeS13Q2dVMG44Ukp1NjVpZ2MzYzBTT3YtcjZ5RjNJVTZVOE11WmpWdUpCdWt1OUdmeWNqM2tzZVE?oc=5)
 
@@ -91,6 +91,36 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMihgFBVV95cUxNS1RKaF
 <span class="news-basis">Link: “cold urticaria” → predicted indication “cold urticaria” (L5)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxOa2pTZUVqMlpyRy13emFUelJUaVBOcUc0TFN2cUlHQVcteGhIVDctRnRjVUhUc0JjTzNsS0lMUWVfcDJNNDVGZFdVQ2RLUDMxYTlvaC1CQWtjeHJSVGc4NVViZW9lX0plLWMtWUNsRFdwTHQ4dmdlME9QMHNYZ0lkWTJvYUNwSGNGbERLME5CQjhZZ2d3S2Z3?oc=5)
+
+---
+
+### [Scottish schoolboy with rare cold urticaria allergy has never met Santa - Coventry Telegraph](https://news.google.com/rss/articles/CBMiogFBVV95cUxQOFV2R0dQS0hhdFhUQ0VvNHhzNm5tNERMUmpOTXZQeVpUcndYckZvWXQzWEJMYkhGTEpBYkhZZFlIRUxCc3ZnNEpDMnJSdk1SOFZQNGtaUkJyOVhXNlBxUkNoeExHTktBMzdmcVNXQWVtTlE4RVVCR1N5eVMxNF92VjVjWGhGZ1E0SGhFYWN3dWlNa01FbG90Tjg3WEZUUTBzZXfSAacBQVVfeXFMTkhycnQtNVVFdGFXUVhBY3RJY1dYNUlSaDV6cXA5cURmSF8tWnl6TkdXMEIxWU80c09jZGFRa0Z4c2Y3cGlicldwZnVGX2VoQWdBNDRWTFdTVy1UdFVnUElkelVfajQ5aWpQcEpkc0JXRnhPYzVKTDZfaUh5X3dpc1RMbFhFcFh0cDRBUTN1SFJ1UG91dmhNUWtjYjF5REF5VE1CdVY3ckE?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cold urticaria</span>
+
+<span class="news-basis">Link: “cold urticaria” → predicted indication “cold urticaria” (L5)</span>
+
+Source: [Coventry Telegraph](https://news.google.com/rss/articles/CBMiogFBVV95cUxQOFV2R0dQS0hhdFhUQ0VvNHhzNm5tNERMUmpOTXZQeVpUcndYckZvWXQzWEJMYkhGTEpBYkhZZFlIRUxCc3ZnNEpDMnJSdk1SOFZQNGtaUkJyOVhXNlBxUkNoeExHTktBMzdmcVNXQWVtTlE4RVVCR1N5eVMxNF92VjVjWGhGZ1E0SGhFYWN3dWlNa01FbG90Tjg3WEZUUTBzZXfSAacBQVVfeXFMTkhycnQtNVVFdGFXUVhBY3RJY1dYNUlSaDV6cXA5cURmSF8tWnl6TkdXMEIxWU80c09jZGFRa0Z4c2Y3cGlicldwZnVGX2VoQWdBNDRWTFdTVy1UdFVnUElkelVfajQ5aWpQcEpkc0JXRnhPYzVKTDZfaUh5X3dpc1RMbFhFcFh0cDRBUTN1SFJ1UG91dmhNUWtjYjF5REF5VE1CdVY3ckE?oc=5)
+
+---
+
+### [Edinburgh boy has never met Santa due to rare life-threatening cold allergy - Edinburgh Live](https://news.google.com/rss/articles/CBMilAFBVV95cUxOV0p5YU04cXFOLVFSM3hKM1Bfa19nM0ktUV9pcy1QY1k3TXhDNU4ybTZOTzE4SXFQUTVGcVUwSDZBNWpXdUVhQ05BZmUyeWJIWG1IdWozRFJaWHRnZmJTbjdDYm9ZN2dob1FtaWRBRlFNUnQ0bVZmR1FSZFQ3N3ljMHI4NnBfN2ZvMGVTOUNwWTlpNlVI?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cold allergy</span>
+
+<span class="news-basis">Link: “cold allergy” → predicted indication “cold urticaria” (L5)</span>
+
+Source: [Edinburgh Live](https://news.google.com/rss/articles/CBMilAFBVV95cUxOV0p5YU04cXFOLVFSM3hKM1Bfa19nM0ktUV9pcy1QY1k3TXhDNU4ybTZOTzE4SXFQUTVGcVUwSDZBNWpXdUVhQ05BZmUyeWJIWG1IdWozRFJaWHRnZmJTbjdDYm9ZN2dob1FtaWRBRlFNUnQ0bVZmR1FSZFQ3N3ljMHI4NnBfN2ZvMGVTOUNwWTlpNlVI?oc=5)
+
+---
+
+### [Heartbreak as boy with rare cold urticaria has never been able to meet Santa - Irish Mirror](https://news.google.com/rss/articles/CBMijwFBVV95cUxQR3lJODFOTmMyZWtpdW9RczdpV0pSS2JHa2gwNzFWQk5ZX0I5cUdqZG4wV1RLVWZNMjZSeXl6TEpVVWs2cl9XT1BkYVFzSDdodFdhN0IxLXdFQlBHY3FKd0pYajM1eHNGdzRZTGFyNDRGaGx6aF9TdzFxbFgtaHRJVWx0d2VQQmdKMW5NajFVONIBlAFBVV95cUxOSGJTRm16a09fdVBwOUtKbGNFNHZ1d0pmWEhnY2E1cmt0N2tQaGZxSHdhWkJFekdtUVFINzZJdDF2S1BpeGdxLUVtV0llb3B0Q3VteERnMGlleGJydHdIVGVHVVNHbTJzcURIcENuOUR5X2l4M1lGczQ2RWdqaTg5NmFFeTFWa25Fc1pBZXlWLWMwckY4?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cold urticaria</span>
+
+<span class="news-basis">Link: “cold urticaria” → predicted indication “cold urticaria” (L5)</span>
+
+Source: [Irish Mirror](https://news.google.com/rss/articles/CBMijwFBVV95cUxQR3lJODFOTmMyZWtpdW9RczdpV0pSS2JHa2gwNzFWQk5ZX0I5cUdqZG4wV1RLVWZNMjZSeXl6TEpVVWs2cl9XT1BkYVFzSDdodFdhN0IxLXdFQlBHY3FKd0pYajM1eHNGdzRZTGFyNDRGaGx6aF9TdzFxbFgtaHRJVWx0d2VQQmdKMW5NajFVONIBlAFBVV95cUxOSGJTRm16a09fdVBwOUtKbGNFNHZ1d0pmWEhnY2E1cmt0N2tQaGZxSHdhWkJFekdtUVFINzZJdDF2S1BpeGdxLUVtV0llb3B0Q3VteERnMGlleGJydHdIVGVHVVNHbTJzcURIcENuOUR5X2l4M1lGczQ2RWdqaTg5NmFFeTFWa25Fc1pBZXlWLWMwckY4?oc=5)
 
 ---
 

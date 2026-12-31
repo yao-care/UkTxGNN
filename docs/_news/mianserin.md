@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Mianserin. 4 predicted indications."
 permalink: /news/mianserin/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Mianserin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Mianserin?">
-<strong>Mianserin</strong> currently has <strong>41 news articles</strong>, with 4 predicted indications.
+<strong>Mianserin</strong> currently has <strong>40 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ This page combines the AI-predicted indications for Mianserin with the latest he
 <p><a href="{{ '/drugs/mianserin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (41)
+## Related News (40)
 
 ### [Genetic risk for depression consistently linked to heart and metabolic disease - Medical Xpress](https://news.google.com/rss/articles/CBMijgFBVV95cUxPTC0zd0ExUldvRlNLNkgtbU1CUGdqeVYxa2czMEhWdmJXOGo4ZEVRNDF6YmFWOGNDZXRycDZ5ejZmbzNaTFVyaU13M2NyY3cydFJrelI4dTM4SXZJSnUxVDVWX3hCbVdESjdnWERRaFp3a1p5bzRrTFV4aUpOSTI5SUNxbkFaOEJXNmtFTjV3?oc=5)
 
@@ -435,16 +435,6 @@ Source: [CIDRAP](https://news.google.com/rss/articles/CBMilgFBVV95cUxNMnFUNnF0OX
 <span class="news-basis">Link: “depression” → original (approved) indication</span>
 
 Source: [7NEWS](https://news.google.com/rss/articles/CBMiywFBVV95cUxPeXk2aW13UDFENVI0U28wc0xqM1d0Z2V1Q09pbFBWUVVtY2VsVm4zbm9Vb0hoZXFaRDBzY3Z1Y3NjNjZyMHp0azgtS0tqeHROSVVqcGU2dWstbl9nWWJKbHdWaFh6NzMtbnR1bGpBWWt5cTd4NU5VR19Oa0JTNmxxaFE2d2xWN1lya096Q21FVE42MmJxYWwtVU9ZMmlYWDhiODZpWkVVY0VtTDNXY0dMUGN5OVZkb1hSRlpZZkNWU0gxcDcyREhseFkyQdIB0AFBVV95cUxQbDBlOEw2R3BPOWlKLThwd2xPSkhIX1FVcS1JV0liVTBRX3hLR1hyd05ZYmhWbGthM3ppWk9ZY2hBb1RybUxsZExaYVYwU09WQUNiVThqUXNaVGpxS2NZbG45Mm1WUzMwNkF5aFZIR1VuQng5WHlhZW9zLUZHc054d2R2RGo2eEdlc3dzand1cEEwYkllUGlqOVB0NV80ZTAwMVJOQ2F1WHkxcFdKN3NrT3Fzbzl1c2p0RkdXNU9KUW4yZFpNZmNJNXJHLWZ0Wmtt?oc=5)
-
----
-
-### [New Genetic Clues Into Teenage Depression - Mirage News](https://news.google.com/rss/articles/CBMigwFBVV95cUxQM0hsdk1fbEtRMjlYM1VsV3BJa1dDN1N0S1hzZVVyQ1ljenNpX3M2RFkxZWpudjRNTnc0amU0R1hRVTUzbzNkQnlwaURYdXFqT0I3M0VVdGdLWnJiLTNyU25pdTVGZHRERzBzRm1HVTU4R01xb1I3dUtPWXhGT1RSNVhYaw?oc=5)
-
-2026-11-30 <span class="news-indication-tag">depression</span>
-
-<span class="news-basis">Link: “depression” → original (approved) indication</span>
-
-Source: [Mirage News](https://news.google.com/rss/articles/CBMigwFBVV95cUxQM0hsdk1fbEtRMjlYM1VsV3BJa1dDN1N0S1hzZVVyQ1ljenNpX3M2RFkxZWpudjRNTnc0amU0R1hRVTUzbzNkQnlwaURYdXFqT0I3M0VVdGdLWnJiLTNyU25pdTVGZHRERzBzRm1HVTU4R01xb1I3dUtPWXhGT1RSNVhYaw?oc=5)
 
 ---
 

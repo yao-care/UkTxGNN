@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cysteine. 7 predicted indications."
 permalink: /news/cysteine/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Cysteine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Cysteine?">
-<strong>Cysteine</strong> currently has <strong>39 news articles</strong>, with 7 predicted indications.
+<strong>Cysteine</strong> currently has <strong>38 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ This page combines the AI-predicted indications for Cysteine with the latest hea
 <p><a href="{{ '/drugs/cysteine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (39)
+## Related News (38)
 
 ### [Woman with sore throat, cough, and fever at Brower Rd apartment, Lima OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQS0drd1ktQTBpam0tUjlCbnFhbTN5NTNlZGR6eWVaSURDWF9IbW05ZHFqQVpUN3BwT0tWcVVtMF9RVWVyc2Y4VWk1a185M092dXI4ajhyUFNVSFY5RVZ6V0xDY29sVFRFWkUzSVFoVWl5VE1CT1pTN0xaa05waDdJaDJNeUFDRkZaMTJBYmpZU1ZQemRYV0JNM1BIbGdSSTltT3FHUjJFYnljTFhkTGVtb20za0RNTnJuYVZ3TVVEdlc2dUk?oc=5)
 
@@ -418,16 +418,6 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMingFBVV95cUxQa1Zydk
 <span class="news-basis">Link: “dry eye” → predicted indication “dry eye syndrome” (L5)</span>
 
 Source: [PR Newswire](https://news.google.com/rss/articles/CBMinwJBVV95cUxPVzFSNk5Zc0xvWWJrYlFUYmFpUWxGVGNnMlFHOWg4bVU4TVg0WXdyS0o3VkxxV1o0dWRIRjI0NDNKMGFWYWNuYXhKZDBwcDdCaUl1TlFOaGZPcWk4bVgyZ3BtSnZFZlI0Ukk1dGhSRXUydHpZY0lBM1VIb2Nab2Q0elRLeW13dEtRZnJZZV9jYmhIWnBOVm8zang3REJkQXB5bGwzRU1PeWFaSWtVaDNGTTF2UjJNYWdnYWRKU3F1YzkxaTV4S3ZxaVFDSnBBMFJNTUY4Y0JSSGd6R21xWWdWWFB0NGQ0SjhqT1A2d054QllNV3FpTGp2eHhxTFdGN2V2Qi0wVnhUUkxueWFzMms4MF9ldWMyUVpoQm0yZFRRUQ?oc=5)
-
----
-
-### [When Could the Revised Dry Eye Trial Begin for Cambium Bio Ltd (ASX:CMB)?](https://news.google.com/rss/articles/CBMirAFBVV95cUxObmlRTl9ieUs4cEE2MkFBTUtzTlloRGhjOU9kcmtZd1VYaEhpT3l4ZXZhaWtrTUhkb1RDVmtXTnNZQWlzckdPQ0lCWFpYRjZzMkJBeXNfSzNfdG1tWjNHVkZlUEZ6Rm9Hd05PcHUyam5rU2xoa3gweWhmaE13V0tEdzB5VmRXNmNQQnpWeGJZX3RFZEtDU1FITVNpZDdKcUwxNUtnaF9VMm5hNm53?oc=5)
-
-2026-12-01 <span class="news-indication-tag">dry eye</span>
-
-<span class="news-basis">Link: “dry eye” → predicted indication “dry eye syndrome” (L5)</span>
-
-Source: [Kalkine](https://news.google.com/rss/articles/CBMirAFBVV95cUxObmlRTl9ieUs4cEE2MkFBTUtzTlloRGhjOU9kcmtZd1VYaEhpT3l4ZXZhaWtrTUhkb1RDVmtXTnNZQWlzckdPQ0lCWFpYRjZzMkJBeXNfSzNfdG1tWjNHVkZlUEZ6Rm9Hd05PcHUyam5rU2xoa3gweWhmaE13V0tEdzB5VmRXNmNQQnpWeGJZX3RFZEtDU1FITVNpZDdKcUwxNUtnaF9VMm5hNm53?oc=5)
 
 ---
 

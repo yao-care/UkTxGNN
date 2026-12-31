@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lactulose. 8 predicted indications."
 permalink: /news/lactulose/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Lactulose News
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Lactulose with the latest he
 <li>acute urate nephropathy</li>
 <li class="indication-matched">nephrolithiasis<span class="indication-tag">📰 kidney stones</span></li>
 <li>obstructive jaundice</li>
-<li class="indication-matched">bile duct disease<span class="indication-tag">📰 bile duct disease</span></li>
+<li>bile duct disease</li>
 <li>biliary tract disease</li>
 <li>hyperphosphatemia (disease)</li>
 <li>exercise-induced malignant hyperthermia</li>
@@ -41,6 +41,16 @@ This page combines the AI-predicted indications for Lactulose with the latest he
 </div>
 
 ## Related News (50)
+
+### [Fat distribution linked to immunotherapy for bile duct cancer — News-Medical](https://news.google.com/rss/articles/CBMisAFBVV95cUxOUnQ4Y1dkZ1J2QVNKY3g3b0tySkNVbHNBM1B2UWgxckdOTmhSdlF0MklkRGcyZGs2TDVaUThWY3ZGNnEwbnFHMXU1VW5RVlNtbC1HN0ZPMlJNS3N4V3NtSXBjUENIWWowZmItM2prUWtGRzJBZm13YmpJZHFwS1dpTjdPOTVQZDBlaXNuazYyemdUbGlwU1E4bHJYaTVxd21iLVRqbk9pVEUzOHpsaVlLbA?oc=5)
+
+2026-12-31 <span class="news-indication-tag">bile duct cancer</span>
+
+<span class="news-basis">Link: “bile duct cancer” → predicted indication “bile duct neoplasm” (L5)</span>
+
+Source: [UA.NEWS](https://news.google.com/rss/articles/CBMisAFBVV95cUxOUnQ4Y1dkZ1J2QVNKY3g3b0tySkNVbHNBM1B2UWgxckdOTmhSdlF0MklkRGcyZGs2TDVaUThWY3ZGNnEwbnFHMXU1VW5RVlNtbC1HN0ZPMlJNS3N4V3NtSXBjUENIWWowZmItM2prUWtGRzJBZm13YmpJZHFwS1dpTjdPOTVQZDBlaXNuazYyemdUbGlwU1E4bHJYaTVxd21iLVRqbk9pVEUzOHpsaVlLbA?oc=5)
+
+---
 
 ### [A urologist’s mid-flight kidney stone warning - Starts at 60](https://news.google.com/rss/articles/CBMihAFBVV95cUxNU0kwQ2dtWnhwYkcwRTVYaEh1aHdZdnhSbDVjcGVKek1rc2JYVVZtMHItZVBMc1FRTFd0a1Iwc1ZSX2NLNFdoNHEteWtobkEwbDRKYUM0SlZYc2otTmlVdHJEc3BmRm1FUkwtX0oxRTJCbm9WX3l1QmsxY0luaXU3NTRteXY?oc=5)
 
@@ -79,6 +89,26 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “kidney stone” → predicted indication “nephrolithiasis” (L5)</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivAFBVV95cUxQSERuZm5zUkczVVYzeTlPTkdsTW1HTW16ZTZGWURCR3BaWHhBMFVSR1pnangyd2VCSUNJVjA2bEpUX3JLY3dDWWo5Nlh1WnE1UFVsNlF2Tm15alpYTUNObDhPak1xaWozMmN6TmdtVXBnN2FpcG5Pcml6YTdZU0VaYUhfZ18wT1F0ZWZXa3YwaTlheWhjLVN1cDhTMlZxbEUtWXIwRzh3TmpNaXBSUUlqb2FfUmk5ZjM3OU1EWg?oc=5)
+
+---
+
+### [Programmed cell death protein 1 inhibitor combination therapy as first-line treatment for unresectable or metastatic combined hepatocellular-cholangiocarcinoma - Baishideng Publishing Group](https://news.google.com/rss/articles/CBMiakFVX3lxTE55d2s4VWJNRFRKZEZJdUsyMG1kUnJnYjg5LUdhbXZnaFZCT2pIMld1LTV0Qi1QTGpjMjVoQ29VVW9aUWxDeWJRcW9sMGg5WHhtUU95Q2FOczZuVVBjUnNkQUYwNzhIUkdkeHc?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cholangiocarcinoma</span>
+
+<span class="news-basis">Link: “cholangiocarcinoma” → predicted indication “bile duct neoplasm” (L5)</span>
+
+Source: [Baishideng Publishing Group](https://news.google.com/rss/articles/CBMiakFVX3lxTE55d2s4VWJNRFRKZEZJdUsyMG1kUnJnYjg5LUdhbXZnaFZCT2pIMld1LTV0Qi1QTGpjMjVoQ29VVW9aUWxDeWJRcW9sMGg5WHhtUU95Q2FOczZuVVBjUnNkQUYwNzhIUkdkeHc?oc=5)
+
+---
+
+### [Tumor Dose and Yttrium-90 Distribution Track Cholangiocarcinoma Outcomes](https://news.google.com/rss/articles/CBMingFBVV95cUxQbzZLNVVyX1RsZDE4NC14ZlBQWmloLTRldk5vTk9mRUYwbFFjdzB1dUxRUGs2V0wtOW44Szg3OWJPVkVyS0tGajhkVFk2RE1rc0tyUDVURFlGZ01ialotcW5QZXVMNlNBbVFpN0JjSDhVQUVfWkZaU25iYmpOX2tyZ0c2TGxkNFhwMmRKUGJrWG1Mb2RwSVJVTFVEQmpDZw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cholangiocarcinoma</span>
+
+<span class="news-basis">Link: “cholangiocarcinoma” → predicted indication “bile duct neoplasm” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxQbzZLNVVyX1RsZDE4NC14ZlBQWmloLTRldk5vTk9mRUYwbFFjdzB1dUxRUGs2V0wtOW44Szg3OWJPVkVyS0tGajhkVFk2RE1rc0tyUDVURFlGZ01ialotcW5QZXVMNlNBbVFpN0JjSDhVQUVfWkZaU25iYmpOX2tyZ0c2TGxkNFhwMmRKUGJrWG1Mb2RwSVJVTFVEQmpDZw?oc=5)
 
 ---
 
@@ -509,36 +539,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiigFBVV95cUxQY
 <span class="news-basis">Link: “kidney stones” → predicted indication “nephrolithiasis” (L5)</span>
 
 Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiggFBVV95cUxPeDZrNVpFRW5LR1NzOXhtTy13OWFMak5jVlM3ZEQ3WHZWN1hxczFZTUVLUFVhUnQtUkROcENZRmk5U2I2X1l6c1ktZXBWaWJGQ0p0QjVjal9QVGxwdUhudkNWSXpBMEZ5ZkZTdmZjT3JNdHhMNVFWNFJTMHZXYWI1R0h3?oc=5)
-
----
-
-### [New medicine for rare progressive bile duct disease recommended for authorisation - European Medicines Agency (EMA)](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOV2FGdzVvWkE4MlM5dFRqSmFnMmI0SHBtWElySmo0aFE4RHZyZ29TMHhCaUUwcXJZYXZqcGdfQ0d0bm94V2Q5a0lRMGhXUmZPa0ZnREpJd2ItWVZ6U0VvcjZLZWx2YU80dktjQncwbTExSUVKU0ZvTkI0eG5wbzQ0THBYbVdxVENWcGZjYjNicWhUVTk0U1RhZmlDR0tfYkhDd1Q2TDUxTGZqdWs?oc=5)
-
-2026-12-11 <span class="news-indication-tag">bile duct disease</span>
-
-<span class="news-basis">Link: “bile duct disease” → predicted indication “bile duct disease” (L4)</span>
-
-Source: [European Medicines Agency (EMA)](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOV2FGdzVvWkE4MlM5dFRqSmFnMmI0SHBtWElySmo0aFE4RHZyZ29TMHhCaUUwcXJZYXZqcGdfQ0d0bm94V2Q5a0lRMGhXUmZPa0ZnREpJd2ItWVZ6U0VvcjZLZWx2YU80dktjQncwbTExSUVKU0ZvTkI0eG5wbzQ0THBYbVdxVENWcGZjYjNicWhUVTk0U1RhZmlDR0tfYkhDd1Q2TDUxTGZqdWs?oc=5)
-
----
-
-### [KKU Joins Forces with Udon Thani Network to Upgrade Liver Fluke-Free Fermented Fish Production, Aiming to Cut Bile Duct Cancer Risk and Build Sustainable Community Well-Being - มหาวิทยาลัยขอนแก่น (KKU)](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5nczloNHJ6WXJ6bVRsQ0QxVXBqYXI3czR0ejlRTGMyTG9IdWRGRHpvYU5MZUV2MnJwZEJndUVwMXNpVm5Hb1lj?oc=5)
-
-2026-12-11 <span class="news-indication-tag">bile duct cancer</span> <span class="news-indication-tag">liver fluke</span>
-
-<span class="news-basis">Link: “bile duct cancer” → predicted indication “bile duct neoplasm” (L5)</span>
-
-Source: [มหาวิทยาลัยขอนแก่น (KKU)](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5nczloNHJ6WXJ6bVRsQ0QxVXBqYXI3czR0ejlRTGMyTG9IdWRGRHpvYU5MZUV2MnJwZEJndUVwMXNpVm5Hb1lj?oc=5)
-
----
-
-### [Hyderabad doctors remove 272 kidney stones from Meghalaya man - Hub News](https://news.google.com/rss/articles/CBMijAFBVV95cUxOZTdDZGRzdF9IblZmYXpuRk9fWWxkcmdwZWI4QTN3M3FPd1dTRE5nU19sV3Z3dzFVVnhaRTRBSFlXM2JsbHBzazFPOWZJTTd3TVdqLVc2eGYzelRfUW9pNFg0TzdKeTRfX254RE5meHhtOEVDX1ZONnlhYjVBa2ZfdUgzZ25oNEo3RDYzdA?oc=5)
-
-2026-12-03 <span class="news-indication-tag">kidney stones</span>
-
-<span class="news-basis">Link: “kidney stones” → predicted indication “nephrolithiasis” (L5)</span>
-
-Source: [Hub News](https://news.google.com/rss/articles/CBMijAFBVV95cUxOZTdDZGRzdF9IblZmYXpuRk9fWWxkcmdwZWI4QTN3M3FPd1dTRE5nU19sV3Z3dzFVVnhaRTRBSFlXM2JsbHBzazFPOWZJTTd3TVdqLVc2eGYzelRfUW9pNFg0TzdKeTRfX254RE5meHhtOEVDX1ZONnlhYjVBa2ZfdUgzZ25oNEo3RDYzdA?oc=5)
 
 ---
 

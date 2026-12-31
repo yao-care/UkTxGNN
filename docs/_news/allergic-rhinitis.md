@@ -3,9 +3,9 @@ layout: default
 title: "allergies (allergic rhinitis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about allergies (allergic rhinitis). 14 articles, 2 related drugs."
+description: "Health news about allergies (allergic rhinitis). 15 articles, 2 related drugs."
 permalink: /news/allergic-rhinitis/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # allergies (allergic rhinitis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about allergies (allergic rhinitis)?">
-<strong>allergies (allergic rhinitis)</strong> currently has <strong>14 news articles</strong> and 2 related drugs.
+<strong>allergies (allergic rhinitis)</strong> currently has <strong>15 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “allergies” and lists
 </ul>
 </div>
 
-## Related News (14)
+## Related News (15)
+
+### [Pediatrician teaches how to distinguish between colds and allergies during seasonal changes - The Standard (HK)](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOQjQxTVN6SG1GMHNPVVZJVGZXODNWd1lfbzlHeHZEVlQtMnBQSkR6UFQ2TW9RTjRrUThnRG1XYndnbVVVNFNpTVM5YUR0aGJneGlzY1lSNzlaeW5mbU0xMXFqamlfdENfSXM4aVR1S05rVFFLS29ibWdlbWZsdnZWSnBlek1hMWVJZHlWRlAtS1hwTGFzSlp6cW0ycElhVUk1ejZKQnBGRE43aWtEVllSWTQwb0hmbXVJZW10UHNZQ1ZSX0MzQ1RLR21FU3IweUhfMVhNUElXeE9KQkUxSHRR?oc=5)
+
+2026-12-31
+
+Source: [The Standard (HK)](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOQjQxTVN6SG1GMHNPVVZJVGZXODNWd1lfbzlHeHZEVlQtMnBQSkR6UFQ2TW9RTjRrUThnRG1XYndnbVVVNFNpTVM5YUR0aGJneGlzY1lSNzlaeW5mbU0xMXFqamlfdENfSXM4aVR1S05rVFFLS29ibWdlbWZsdnZWSnBlek1hMWVJZHlWRlAtS1hwTGFzSlp6cW0ycElhVUk1ejZKQnBGRE43aWtEVllSWTQwb0hmbXVJZW10UHNZQ1ZSX0MzQ1RLR21FU3IweUhfMVhNUElXeE9KQkUxSHRR?oc=5)
+
+---
 
 ### [The bacteria on playground plants may hold clues to childhood allergies](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUndmS0dVYmJSajBxLTBncEc4YkNYZXlvdGdSTUl3UXZRa0EyWlp1MVMzc3lzYkJKVkQ0aGwtT3RLOFk5WnotaFgzOGJucUo3dC1wclB5aUJmR2NUdUZwbXZzWElyRENTXzdyTm9KTDVMd2RraDF6OUVSSHZJOFNIZEhMSXFZcEk2X3NZQi1JQkFfaDRiRUloNjBiR3UxSVRUQ0pCUE1tcURlbC1Dc2hQZlYtS3NDdjAyVV9N?oc=5)
 

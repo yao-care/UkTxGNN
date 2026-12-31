@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Carbamazepine. 3 predicted indications."
 permalink: /news/carbamazepine/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # Carbamazepine News
@@ -64,6 +64,16 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “bipolar disorder” → original (approved) indication</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgFBVV95cUxOY1o2YkhTUEFRdHgxazZrMGp0MXV4ZGVQTjZGeEo3RlAtOXBrVWZLaEFKZm5BcVI4NWI5UlRxMVhaTGlLQWNQclByRHpSUENkTUNuS2ZvaDRYVFl5XzlBdEVNeDhyZ0JVRnMxakxRSmpPdXVlTzcwX1VldVU0cVpJWTd5UmFWZENUVEJIMC1HR19TaXl3eEVRaGV3RkdOUUNManI0WGtvZ0Myd3NIMXQ0ajM0U0ZsZHRYU1dkWUtWT05oby0wYmQ3UkRJMHlXQQ?oc=5)
+
+---
+
+### [Coping with FEBRILE SEIZURES | Woman's Weekly - womens-interest](https://news.google.com/rss/articles/CBMilAFBVV95cUxNVG5GdHlSbTJTRFNGMndMYmdFVEdnWGVFWXpJckVCMzUxNF91ZG5rTnpwS01qeUY3NVVHbzdZTF9oTi1VUXBLSUFMVk16MWdUOGp0WTZualRIbVVBUlNMZks1M0wyUFFNNkZGYnJ4Z1c3TDB4bXZnUG9xYUNuS2VrU1dFNEpyUUNPZUdYdUdwc1lJaDg0?oc=5)
+
+2026-12-25 <span class="news-indication-tag">seizures</span>
+
+<span class="news-basis">Link: “seizures” → original (approved) indication</span>
+
+Source: [Magzter](https://news.google.com/rss/articles/CBMilAFBVV95cUxNVG5GdHlSbTJTRFNGMndMYmdFVEdnWGVFWXpJckVCMzUxNF91ZG5rTnpwS01qeUY3NVVHbzdZTF9oTi1VUXBLSUFMVk16MWdUOGp0WTZualRIbVVBUlNMZks1M0wyUFFNNkZGYnJ4Z1c3TDB4bXZnUG9xYUNuS2VrU1dFNEpyUUNPZUdYdUdwc1lJaDg0?oc=5)
 
 ---
 
@@ -144,16 +154,6 @@ Source: [PR Newswire](https://news.google.com/rss/articles/CBMiwAFBVV95cUxONXd6T
 <span class="news-basis">Link: “fits” → original (approved) indication</span>
 
 Source: [Comité Asesor de Vacunas de la AEP](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNMTc1SUdMMGo0cUdTOHpxOXVXVzFrTUpwZVZ5SmxNSHJIQzV3U0J4SXJONnprM21GWWZtX3hyb0tEeVlTem8yUmdCUTFnX1BmOGNpLWhLdFNCNHFFcXNJWWtfN0VacjduUFVuckZRMWZyck5HUWNVR2FKUXQ4RE1yX0duZ2VzdnFSVEdsTEs1QlN2VERxN21Sa2JQNUozZDNxeGlSY3ppQ3BmRlZYTlB1dEF2RXhudkc5S2hJeV9XLXRQTkNxSzIwVmZPV2hOdkR2V1pQLVg1X2FOYlNHS2l4Z2FDYmhHZXc?oc=5)
-
----
-
-### [Bipolar Disorder Market to Reach US$ 6.39 Billion by 2033 at 2.7% CAGR | Persistence Market Research](https://news.google.com/rss/articles/CBMioAFBVV95cUxOcy1CZmFKaWd3ZV9oblBwWVkxLURyRVBSUTJnVEdzTnRWWm1zTDdDVG1vNnlobTBaNWRwcWNKWnNYTV9wRGd3VlRsazcweUtNS3VUNE45MjRKeDZHS1laZzNFZmo1cmtHN25yR291c01xZzQ4MlJ4ekgzQUE0dkJ5ZVFVcDl5WEhxR3dxRVRDc2ExRnVjU0lxVldQS1BzczBD?oc=5)
-
-2026-12-01 <span class="news-indication-tag">bipolar disorder</span>
-
-<span class="news-basis">Link: “bipolar disorder” → original (approved) indication</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMioAFBVV95cUxOcy1CZmFKaWd3ZV9oblBwWVkxLURyRVBSUTJnVEdzTnRWWm1zTDdDVG1vNnlobTBaNWRwcWNKWnNYTV9wRGd3VlRsazcweUtNS3VUNE45MjRKeDZHS1laZzNFZmo1cmtHN25yR291c01xZzQ4MlJ4ekgzQUE0dkJ5ZVFVcDl5WEhxR3dxRVRDc2ExRnVjU0lxVldQS1BzczBD?oc=5)
 
 ---
 

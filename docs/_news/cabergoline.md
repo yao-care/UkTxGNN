@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cabergoline. 4 predicted indications."
 permalink: /news/cabergoline/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # Cabergoline News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about Cabergoline?">
-<strong>Cabergoline</strong> currently has <strong>38 news articles</strong>, with 4 predicted indications.
+<strong>Cabergoline</strong> currently has <strong>37 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ This page combines the AI-predicted indications for Cabergoline with the latest 
 <p><a href="{{ '/drugs/cabergoline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (38)
+## Related News (37)
 
 ### [ACCES glaucoma team wins Allied Health Team of the Year - Insight News](https://news.google.com/rss/articles/CBMikAFBVV95cUxNa0NabmJ2WGlWM08zakhpM0VQU3dYdklaU1Z1NE13YVM1S3ZKOEJ5RndSTHRSTnB0X0dUVnBjZFF0RkpDMTJfUDhlWWtmUEtrUjdYZFYyVUtWV05EckVja2JwVERIdy1kQURNM3AwcnpNRzVTQUNxc0tPU0tONUFubVlSR2NfcjdGUXZyN2hGZ2k?oc=5)
 
@@ -405,16 +405,6 @@ Source: [The University of Maryland, Baltimore](https://news.google.com/rss/arti
 <span class="news-basis">Link: “glaucoma” → predicted indication “glaucoma” (L5)</span>
 
 Source: [Ophthalmology Advisor](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWElHQ3BqRlczOEFBV3BROFpES0s1bmtfUGxlMjJGQTVmelNMQ01CRmIydVBMNHpaTkhwOFdkTmJPMG44MzBzb3dtamNLcGVBU1h5Z2E5c1A1MlZCRlc3RUc4SW94cW9XVVhNVkI1SW01MVhOV21pTW04Z2xLTHIwb0RSZ0s3VWdib01KckdhQ0JsN2dnbVVUQUhoOWdyVmR5R3VXUlR3SWRiUXM?oc=5)
-
----
-
-### [Glaucoma, Steroid Use Increase Pediatric Ocular Hypertension Risk - Optometry Advisor](https://news.google.com/rss/articles/CBMipgFBVV95cUxPN1VSbDVTX0kxczV4cjJ3Um55Ymd4NXM3QVh3YnRvbVNKcHlBdVhUZTE2OGpOVG9hVThuSXNHRHJOQXNONkc0QlUwOEV6TzhvcVdTQ2Q1RXpuRDFiUjVSRXpWMVZGWU9EdHplSXdnUG1SX1lxQ3Y4RnlaRWZHLXJvTFdvNHFIUUZOaDlDd1NjTGVFLVk2aXNhUDBxUzk0cDlxbWw2bHFn?oc=5)
-
-2026-12-01 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">glaucoma</span>
-
-<span class="news-basis">Link: “glaucoma” → predicted indication “glaucoma” (L5)</span>
-
-Source: [Optometry Advisor](https://news.google.com/rss/articles/CBMipgFBVV95cUxPN1VSbDVTX0kxczV4cjJ3Um55Ymd4NXM3QVh3YnRvbVNKcHlBdVhUZTE2OGpOVG9hVThuSXNHRHJOQXNONkc0QlUwOEV6TzhvcVdTQ2Q1RXpuRDFiUjVSRXpWMVZGWU9EdHplSXdnUG1SX1lxQ3Y4RnlaRWZHLXJvTFdvNHFIUUZOaDlDd1NjTGVFLVk2aXNhUDBxUzk0cDlxbWw2bHFn?oc=5)
 
 ---
 

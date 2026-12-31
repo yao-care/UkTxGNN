@@ -1,7 +1,848 @@
 {
-  "generated": "2026-12-30T19:55:15.425905+00:00",
-  "count": 2015,
+  "generated": "2026-12-31T07:15:38.367540+00:00",
+  "count": 2028,
   "news": [
+    {
+      "id": "a11db2c39df7",
+      "title": "Fat distribution linked to immunotherapy for bile duct cancer — News-Medical",
+      "published": "2026-12-31T06:36:36+00:00",
+      "sources": [
+        {
+          "name": "UA.NEWS",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUnQ4Y1dkZ1J2QVNKY3g3b0tySkNVbHNBM1B2UWgxckdOTmhSdlF0MklkRGcyZGs2TDVaUThWY3ZGNnEwbnFHMXU1VW5RVlNtbC1HN0ZPMlJNS3N4V3NtSXBjUENIWWowZmItM2prUWtGRzJBZm13YmpJZHFwS1dpTjdPOTVQZDBlaXNuazYyemdUbGlwU1E4bHJYaTVxd21iLVRqbk9pVEUzOHpsaVlLbA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "bile duct neoplasm",
+          "keyword": "bile duct cancer",
+          "related_drugs": [
+            {
+              "slug": "lactulose",
+              "name": "Lactulose",
+              "url": "/drugs/lactulose/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "73df7613aaf1",
+      "title": "Study Links Right Atrial Strain With Heart Failure in Dogs",
+      "published": "2026-12-31T05:57:10+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaGFiVHJrR2Jfd0hhWVlUeWNqZDBodjkxbDdTaWozeW83X2V0YlU5dUQyTFhZcGNtMi12bllNai10bXJVOEVzYjRJbWY1UDVXU201ZElMOVMyN1NwNTdjOWt4Rjdpa3l1dXhyTHRLZ3JtRXlodXFBcDNCTnpMSXIxbkpTd0NEMTlHLWtr?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart failure",
+          "keyword": "heart failure",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "7d8bed8e649e",
+      "title": "Facial paralysis due to complications from middle ear infection.",
+      "published": "2026-12-31T05:14:55+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBJS3dSTmNoMXd6NFE4aTRfNnFPc2RwUldvVU9TVGhQMWo0SlRBV3VIY2NTQUs4SGxBLU5sLUFZZHpOcXFrSXdHd0k5em1KOFEtc0o5WUI1M0RxbXM4V056TkFrU2wwaVZDdjMyM09jTQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "infectious otitis media",
+          "keyword": "middle ear infection",
+          "related_drugs": [
+            {
+              "slug": "ethambutol",
+              "name": "Ethambutol",
+              "url": "/drugs/ethambutol/"
+            },
+            {
+              "slug": "pyrazinamide",
+              "name": "Pyrazinamide",
+              "url": "/drugs/pyrazinamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3126169b0b39",
+      "title": "Pediatrician teaches how to distinguish between colds and allergies during seasonal changes - The Standard (HK)",
+      "published": "2026-12-31T04:00:57+00:00",
+      "sources": [
+        {
+          "name": "The Standard (HK)",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOQjQxTVN6SG1GMHNPVVZJVGZXODNWd1lfbzlHeHZEVlQtMnBQSkR6UFQ2TW9RTjRrUThnRG1XYndnbVVVNFNpTVM5YUR0aGJneGlzY1lSNzlaeW5mbU0xMXFqamlfdENfSXM4aVR1S05rVFFLS29ibWdlbWZsdnZWSnBlek1hMWVJZHlWRlAtS1hwTGFzSlp6cW0ycElhVUk1ejZKQnBGRE43aWtEVllSWTQwb0hmbXVJZW10UHNZQ1ZSX0MzQ1RLR21FU3IweUhfMVhNUElXeE9KQkUxSHRR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "allergic rhinitis",
+          "keyword": "allergies",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "6c520b082ae6",
+      "title": "Olathe child dies after apparent severe reaction to common cold virus",
+      "published": "2026-12-31T03:53:00+00:00",
+      "sources": [
+        {
+          "name": "FOX4KC.com",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNk9oX2l1R0NqRGZHTTBMV1RnU01hdlhiWEI3N0h3QUZmTVBCbnM2cTV5QUJZcEpzVVRmRmhGM2M0NUxFTXVHdFRXYUJFOGs0TzcxZTZoQ0hXSXZsdlk3VnctaUpOcnVvdDJ3aW1ZMk9nSjhrWG5nRGhWdkdlMUwxTHJudE1NM2Ffd2xDTGc3VFo5SFJfTGlEOW5B0gGfAUFVX3lxTE9QMnlIXzRJUkt0c3hJeER4dlZpTlFZZDRfLVFJTldZTTd0SVZMM3RFY2J1SHpxcHQ3T2JsSTJ0TzNBUmN0YmcwMThKZkZCeENqRUNPODJKTGJBZjRJUU45Vmg5alVRejFEZVRFdC1TdklGT2lBdlViZ3pqVzZRRVhDMG9PN3ZLZzNWMUVuSG1XXzFCLUQ5eS04bGlSSVM3cw?oc=5"
+        },
+        {
+          "name": "FOX4KC.com",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVWFfYlZheGd5bVNrWE9JeTJMbzV1UDg5OTFjSlU2VUdfdmdwMW8yRU9Ib0NZUF9fdWhqb0drVXMtNU1JOGwwSDJSS0Q3bG5kRDE5bENMcXhXUjZrTnE4b2NyWVV2YzQ3cFd5ZTVJLWFJdkFUY2ZuTlh3Q3ViZnB3aUZEZlZkd0JxNDRPLTNIOVVoVm9ZeTFUY28ydVhqZHMwTmFlM1F4MA?oc=5"
+        },
+        {
+          "name": "Yahoo",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZjV1Tk9takFIUzhWdFNYa1F0bi02ekdVUmJ3b0NoXzJscnJMU3V2UmhDOV9sQTFBMk16QnlZMUFwMHh5YzRkeWdzRXV2YVBCbTRjbXdILVlqeERFTUtWOHhYNFlWUzA1T0ctNGpoay1qbFpsME9VSm15ai0yYXp6bFlSdGdWUUxfZUE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "common cold",
+          "related_drugs": [
+            {
+              "slug": "meclizine",
+              "name": "Meclizine",
+              "url": "/drugs/meclizine/"
+            },
+            {
+              "slug": "methadone",
+              "name": "Methadone",
+              "url": "/drugs/methadone/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            },
+            {
+              "slug": "yohimbine",
+              "name": "Yohimbine",
+              "url": "/drugs/yohimbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6607ee4d9ae9",
+      "title": "Person with congestive heart failure symptoms at courthouse, Atlanta GA - NewsBreak: Local News & Alerts",
+      "published": "2026-12-30T21:45:17+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNWTJOWU5pSEl1dmdwelRhTENmbVdRdVhkU1ZSZnh1a0xLWm0zcDc5WWY5UW96a0o4Tl8zSE9CcmIwYUtIQ0JPRFNUcjl2ZmRhNHh3ak0yWVliaWVmTXVTM1BWWmZGUFRCNDA1M0lsUXBTQVRfaFBKbGliblFMdmNhOUFMTXloQUJCb3ZwV0J3VlNWVjhDSkpOTFpOSHVmRVNWSGlKazRuYW9nYlVpT3AyVTlUYUViMWhxbS1weXZYOVBtTnJ3US1XVDVFNG03Zw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart failure",
+          "keyword": "heart failure",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "congestive heart failure",
+          "keyword": "congestive heart failure",
+          "related_drugs": [
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "inositol",
+              "name": "Inositol",
+              "url": "/drugs/inositol/"
+            },
+            {
+              "slug": "levocarnitine",
+              "name": "Levocarnitine",
+              "url": "/drugs/levocarnitine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5d928d5dc961",
+      "title": "Nearly 1 in 4 young US adults believe antibiotics needed to treat common cold",
+      "published": "2026-12-30T21:06:00+00:00",
+      "sources": [
+        {
+          "name": "CIDRAP",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaDhfRnI5U2ZNbEZpZDdkNUxfcEhoWHRVVkppUGpUMFVUbDAxdThOMmhQOTlHeTZpdmtOVEV0MkVzNGp1NjBackIwcDlyVUNMaWVxWDl5WnNtUnBUX0kyWTljZFpjWWFVdzVwQVZDa2QyMDJxbER5NFZDWEpIWldsU0pfbFNoWklrbUNZR3JySlJ4LWNZS0VRTVJuWUtHV3l6M3V3WldQcDU2UEhJd1VOc3d1aElTcDBrZkNqNmVn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "common cold",
+          "related_drugs": [
+            {
+              "slug": "meclizine",
+              "name": "Meclizine",
+              "url": "/drugs/meclizine/"
+            },
+            {
+              "slug": "methadone",
+              "name": "Methadone",
+              "url": "/drugs/methadone/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            },
+            {
+              "slug": "yohimbine",
+              "name": "Yohimbine",
+              "url": "/drugs/yohimbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "63d70cc56f48",
+      "title": "NeurologyLive® Year in Review 2026: Stroke & Cerebrovascular Disease",
+      "published": "2026-12-30T12:20:40+00:00",
+      "sources": [
+        {
+          "name": "NeurologyLive",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSkZfYTl3S016MEhJRUo0bXEya3lVb1RNV1BPMmlCNVI2TmFZaElLLW5VUnQ3WmNPa0d6YW9RWmlFNzVwQWRoOFRCUUxSU2ZiaDNxdzJBRlU0d29Cd1BuTXVFTVZBeWtqT0JmZEVoYmpKY2cxNGlrTDliRmMwUVhIZE5XMEN3SFQzRnRVY0EyZHhHVW5iSWdwRmpTVlI?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "stroke",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "cerebrovascular disorder",
+          "keyword": "cerebrovascular disease",
+          "related_drugs": [
+            {
+              "slug": "aliskiren",
+              "name": "Aliskiren",
+              "url": "/drugs/aliskiren/"
+            },
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dc7d4ef614bd",
+      "title": "Review Finds Distinct ERP Signals Across Stroke-Related Cognitive Impairments",
+      "published": "2026-12-30T11:07:31+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNY0w1R3lwOXN2NFpmNW1YYVBHRERZX2dhYllfVnNxX3B4bU9pQ1hqMWR5RUgtUXRzVktYel8xVkRuUXFSd1AwRmYyX2I0Q3V6M1Nfa3ZSNThUcC1WeGRwTXF3ZC1BVEVxZC0teVFQMWNhYXhuLU9aU2ZOeG9HQTBsMlA4X1FlbkE5NzlKX3JHN2tzNGpJZzBoV2V1enNYVzNBNDR6UA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "stroke",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2a012f367006",
+      "title": "Using Network Meta-Analyses in Allergy, Asthma, & Immunology Practice - Physicians Weekly",
+      "published": "2026-12-30T07:50:00+00:00",
+      "sources": [
+        {
+          "name": "Physicians Weekly",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUmtzZkZKVnRxSXBhTlN6bDA3MmZ0LU5jX0U1YVhNcWNLX2MxNlhQV1RQWFZXSGVHekxobmx3blZVbUNqT2hza3JEZ2pGMlo4RFJmZzFDTEgzLUVGNmRTNmN1QTVXbEFUVGgxS3dBLTA1Q2Z6SFpUcmRmTmNqUnRQbjZJUnJIbmsyYkdLNUF3b0VnN1pCRFlWV25HVlVuLXlKdm1CR1FR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "asthma",
+          "keyword": "asthma",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "1c6a9801fd54",
+      "title": "EDITORIAL: Vaccine needed to control chickenpox cases",
+      "published": "2026-12-30T05:00:00+00:00",
+      "sources": [
+        {
+          "name": "yoursun.com",
+          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOaC1Ed1duVExSQmNXdVp4WGhKWVBlM0ZDVU4xNFppS3pMeE1FTGRhWWYxZUgwU2VPUTRDNGZKMWllWHVWVEhIQnpfbGpmckhpN2s2ejFYNnU1bWxHS2hlblUySGlMbWhlYW9YcWN4bkFjWkdhd3VIeXZJMXFmSnRUaXJxMUQ0aVE1V0FOZlNQSXl1WkVCZUJXUG50XzI1NWJoMFZIZE1RbEp2YnNDY2NpWTZmTVFZT0xCd1ZkR1NoSFdfQzZNaUd4RHZDTU5LOHFGYV9vZmhKZVFnem54VFlPQnZkTzNKazJkSkhr?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chickenpox",
+          "keyword": "chickenpox",
+          "related_drugs": [
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b2ee5a643e13",
+      "title": "Programmed cell death protein 1 inhibitor combination therapy as first-line treatment for unresectable or metastatic combined hepatocellular-cholangiocarcinoma - Baishideng Publishing Group",
+      "published": "2026-12-30T00:09:23+00:00",
+      "sources": [
+        {
+          "name": "Baishideng Publishing Group",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE55d2s4VWJNRFRKZEZJdUsyMG1kUnJnYjg5LUdhbXZnaFZCT2pIMld1LTV0Qi1QTGpjMjVoQ29VVW9aUWxDeWJRcW9sMGg5WHhtUU95Q2FOczZuVVBjUnNkQUYwNzhIUkdkeHc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "bile duct neoplasm",
+          "keyword": "cholangiocarcinoma",
+          "related_drugs": [
+            {
+              "slug": "lactulose",
+              "name": "Lactulose",
+              "url": "/drugs/lactulose/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "079e5935b0a7",
+      "title": "Tumor Dose and Yttrium-90 Distribution Track Cholangiocarcinoma Outcomes",
+      "published": "2026-12-30T00:04:57+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbzZLNVVyX1RsZDE4NC14ZlBQWmloLTRldk5vTk9mRUYwbFFjdzB1dUxRUGs2V0wtOW44Szg3OWJPVkVyS0tGajhkVFk2RE1rc0tyUDVURFlGZ01ialotcW5QZXVMNlNBbVFpN0JjSDhVQUVfWkZaU25iYmpOX2tyZ0c2TGxkNFhwMmRKUGJrWG1Mb2RwSVJVTFVEQmpDZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "bile duct neoplasm",
+          "keyword": "cholangiocarcinoma",
+          "related_drugs": [
+            {
+              "slug": "lactulose",
+              "name": "Lactulose",
+              "url": "/drugs/lactulose/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "68ab75ae2dee",
+      "title": "Elderly woman with heart failure has shortness of breath, Steubenville OH - NewsBreak: Local News & Alerts",
+      "published": "2026-12-29T23:41:29+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPNTlWdFl0SE44N2x2MVdsSDl5NzRTSkRTaVZLZFd1Wk9rbFREd1BtZ3UwOC0zNEdPdGpMdUw3ZjJpOUxnODF4bGtMTDVncV8wdGF6cHNlaEhycmJhc3FUODhkX2Z3QmhKSHdwUEppZTl4elB5VzNlWC11bmw5b2c0WU5sSk9CLXdmMVBES3JPelR1cEFkN05xRTM5RWJLaHFtZm82d2sxNl9DUFpaaHF5c2xBVnlGNEFwUW9oaDRVSXU4T2dFc3NGb2RNcHlPQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart failure",
+          "keyword": "heart failure",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "92dfd53e9e73",
+      "title": "Chickenpox cases rise as Florida pushes to end vaccine requirements",
+      "published": "2026-12-29T17:50:07+00:00",
+      "sources": [
+        {
+          "name": "chronicleonline.com",
+          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOS0xZUUIyN1YzaFRzREVybWtBOTR2VFY0ZExhRExmc2d2S0IxQXk4Y2VIUzlFTHhYd0VuNmE3RnZCZHRlVlJoaXgyTXl4NUhFNkZGX2NIOUlJcXZ5cS1qWmxIMmhfZXRmMFhhakQxdFhCTF9yeUVTSEJpVUFYYkttT0ZyMEtUUDg2Rms3b2V2VzZiYlBIMFhVWU0ySVgwVlZ4SzJXXzV1NGFDN0tQdDcyc3lvaGdYa3QxajVCdlBsRWFsVGE1QUVHTWtGYmFlWDJHNUppcjlrNktvbUhaWmtVRFlzUWsxMDY0STlyV0QtZ1lJdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chickenpox",
+          "keyword": "chickenpox",
+          "related_drugs": [
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "66861ddaeb58",
+      "title": "86-year-old man with chest pain and heart failure, King NC - NewsBreak: Local News & Alerts",
+      "published": "2026-12-29T14:58:55+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUDdndmN3Mzdjb2xKbGp6OXI3bU9qeC10ZHJGSjgydlpIWENSSFlyS2E1SUhxQnVSaGE2d0h3M2pPbld1eGdFOVBiamlsR2xkMDhnZUNNR1JKYXF6RkFYZHhmU1JQMGF3U2ZsUDdfNUpOM3phZUI3RlJsMEN3d293SGwwZHVvMzRnQkpPV2lfWTIxMDdxVVZYTFBJSC1pbUFfQ0hWbmRjVjF2Qk5mc3NwT0p2Skt0dUY0RzBqbg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart failure",
+          "keyword": "heart failure",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "a96d6bef7d58",
+      "title": "Middle-aged man breathing slowly after heart failure at home, Southington CT - NewsBreak: Local News & Alerts",
+      "published": "2026-12-29T07:47:49+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPRl9JVmhtZ0ZIWXRqRXVzWWo4SkR3bUdEUk5FQmtERDI5MUxhSnJxZDUyRGF2ZzlnTE51aFcwbVlpRzlaS2Z2WXFLUS1KdEtvNzRTNnRCTlAtUnpzaEc0UWNyRGNBRFBTSUdXNmxBMnVGeGhsZEZrNV9yVjV3bVFaRWxVbWpydHhJeUNEYlpwbHJZVGRCZVdReDVDTUx1MDYxZDhobkg5WlVyRWtxWGFEN3FQUXJxWmVxeEpENHJBakhZNlQ5alFhbTlTd05IUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart failure",
+          "keyword": "heart failure",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "37c3ea5c491a",
+      "title": "What is bile duct cancer, the illness behind Nora Muchanic's death? Symptoms and why it's found late",
+      "published": "2026-12-29T00:40:00+00:00",
+      "sources": [
+        {
+          "name": "Nacionale",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWHpPVUk3RGJYVjFnZTVGOWxCbm9zdGh5VE4waUNSb21oengxaHcyR2hwcXZsNTllRC1HVThVV0hWTXpuVXU1Tk1vZDlZM2ZXMzc4US1fQWxEOWd6QXpZam9zNVItc3VuWHlJZ3p6V1M5ZUotRU9fa2p4ZXNjNUVXYlk2akFfZXNMSlRkX1ZKZTgwOG85VDVXdEdpLVI3bHJMekRlYnpFOA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "bile duct neoplasm",
+          "keyword": "bile duct cancer",
+          "related_drugs": [
+            {
+              "slug": "lactulose",
+              "name": "Lactulose",
+              "url": "/drugs/lactulose/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aa901c4b75a6",
+      "title": "Patient with heart failure and anemia ready for transfer, Gainesville FL - NewsBreak: Local News & Alerts",
+      "published": "2026-12-28T20:54:11+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNMngzckw2SkZZdTRLeFlBWElZVDNIXzJKcG5BZERNS2RRaFVzQlZieVI3YTBldGd4bzdMZXNZNUt5dF9LNUhFSVhscnBWMktpQnhtQmdxTUtNSldFNE9seERHTi1yVHh1OHd1ZFF3MDBCcHVJbk1ZTzFhQkFZc2cwRHUwbnhOZW5mRHhNTGVSN0llNmx4aTNTLXhKUHQtR2xvQ3lrRGpVcEJqbVlYenlVQ09VU2xrMFZKd2FJbjBSOWR4RC1rTVZDSldOR09Cdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart failure",
+          "keyword": "heart failure",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "fc73d2c2621f",
+      "title": "Brain Cooling in Stroke: Promising, but Is It Ready?",
+      "published": "2026-12-28T07:44:00+00:00",
+      "sources": [
+        {
+          "name": "Medscape",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNOHprUk04SGNLS09PZEs0WXBNVkh2cHRRZWJUQWFUNlBlYmRiZWtpX3JqdV9rLXFoZTZkTktwREJJYmpkRDBsUldMaEgwandmQkk4VHlodlpFOXlTUFBMeVVqcmdKQ3RWdnpHczlxWDZVQWlXVG9ibHNtZHJVMkhiNU9TS0NpaXBYa2VTQk5KWnNIaEU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "stroke",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "82a2a1d19b13",
+      "title": "Florida Chickenpox Cases Rise 14% as State Moves to Repeal School Vaccine Mandate",
+      "published": "2026-12-27T18:52:33+00:00",
+      "sources": [
+        {
+          "name": "FlaglerLive",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5LaEZ5N0Jvd2tWeWhqNDhWY1hfcUpDbDBGTS1MNzRtTV9kbGxPWTQxSENtcVNFc1FaUFZyeVdDR2w1X2ZyVUJJU1k2NzlTdGNKVGtsMEd3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chickenpox",
+          "keyword": "chickenpox",
+          "related_drugs": [
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c7480ab97ed6",
+      "title": "Parkinson's warning as common hospital role linked to deadly disease",
+      "published": "2026-12-27T11:01:00+00:00",
+      "sources": [
+        {
+          "name": "AOL.com",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZEZvZFVGQXFvSnJOOERad202UmFvZnZmaUNuZ09TWGtpNzA2RjJ1RXVMZ1AybExFMThHa1lIelhlTjI1WGIzS1Q0QU5rb0lkdTY1dENraWQ0YUkxRG40QXNZNnctSzI1VGRoOW03OHEzLWtiXzliSzNXQnh5OVFOX3RQWS1STWhNTzlB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "Parkinson's disease",
+          "keyword": "Parkinson's",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "2244320d6845",
+      "title": "Clinical Case Presentation Showing That Coital Cephalgia Warrants Additional Attention and May Suggest an Intracranial Process Such as a Cerebral Aneurysm",
+      "published": "2026-12-26T23:13:56+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxNUGMtNmdHeWdESWRHOGZrSFYxTnA5aVE4RG5WQmRlQzJwTEtDOEloSUFRc2EzOFd3U0lZa3RSUHVJUmY1TnYzTnVSX1NzWkxRNDRyb0E5eEs0X1E3MzNEdl9FTldjc3ZrSzlYQTNKT01JRXpfR3A1ajBIbHFqdVQ4UmE1Q2RSUkVzcEN4ZEptR2J3cDg0NmxuZy1qRWJta2piRWlLQzUxVVZHT2lQNGJxSl8xcVFsUFFvaWlvU2ZwQTA0UFZncFdTeE94R0lpaE4xU3hTR3p0TzRUS2ZvMVgwc1c0TkN0NUgtejRPcHBVcjB1Y0ZKczBXalh4b0o3U3cwYnhFSnJpZ09GRFRDQUI4YmZNNk5BTlJaZmxFUTln?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "brain aneurysm",
+          "keyword": "cerebral aneurysm",
+          "related_drugs": [
+            {
+              "slug": "cyclosporine",
+              "name": "Cyclosporine",
+              "url": "/drugs/cyclosporine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3371de18c935",
+      "title": "Highly Pathogenic Avian Influenza Detected in Five South Dakota Counties; State Health Department Issues Medical Advisory - Northeast Radio SD",
+      "published": "2026-12-26T11:51:40+00:00",
+      "sources": [
+        {
+          "name": "Northeast Radio SD",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOYUxLOUtCQTU2ekV4NE1wRHBYS0d0QVJ3VnNEdEZRTGNiSktmdm9KdzRrdndqcS10UjJhVXIyNEU0VDRkWEVESnhVaExlYi1xakZZeml3RGlaeVA5U0RPR01Qc3lyUU1hd3FzUFhIai1VTTVUck83TDFqZnprQ0VPcWdDaUpmdWRlSGRIU0Myd2cwTkVWeE80enVXYnNjQ29fRllLTWp2NDNIdC1pMjczR3JnRHVISVJodzlFemp0YVlLZVRmd3RfYUp4M2U3aVFYNXIw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "influenza",
+          "keyword": "influenza",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "d3adfcc223a9",
+      "title": "Coping with FEBRILE SEIZURES | Woman's Weekly - womens-interest",
+      "published": "2026-12-25T13:05:21+00:00",
+      "sources": [
+        {
+          "name": "Magzter",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVG5GdHlSbTJTRFNGMndMYmdFVEdnWGVFWXpJckVCMzUxNF91ZG5rTnpwS01qeUY3NVVHbzdZTF9oTi1VUXBLSUFMVk16MWdUOGp0WTZualRIbVVBUlNMZks1M0wyUFFNNkZGYnJ4Z1c3TDB4bXZnUG9xYUNuS2VrU1dFNEpyUUNPZUdYdUdwc1lJaDg0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "epilepsy",
+          "keyword": "seizures",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "b7df19b908d6",
+      "title": "Flu, RSV, COVID-19, chickenpox cases up amid holiday travel",
+      "published": "2026-12-24T22:52:25+00:00",
+      "sources": [
+        {
+          "name": "WFLA",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNU1V2cldsZFprd1dDSW91Q3BRNE9MaWwtWUNCOFFMRjdUX3BFWGd1R3N0bkprdDBnWG9JZWlRLW5zekhxYWN4d1UxU20wQTdja2hCb1J4Rl8tOHYzM2kwV1gzWkVrTklabDRxUFlJa21lMnpxV3o0Q3B1aXJTNGtNaXhiRmhTMENsNlVmVmN3S2dCTm5Xal9oRXROTVF3cU1hWmfSAacBQVVfeXFMTm5HYmpfemZrVUVyY3BPdlo0Zkt2czJFb0IxeGg1ZHUzZWpFVUJSSkVEdGZDQllKbG5JaGM2anNyZjVPTlhmRGlvRTVDVWs2c0hfRllTZkdVSGZyTThmVGlsdnNjcVM4QklGdmo0LWQ2SlNWZndRRUV1NHc0dEp6ZkNzUXN6T3p6Q2ZSRDYxel9rNElUbkFMT2lQMGdBZEVkTC10Tm4tNG8?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chickenpox",
+          "keyword": "chickenpox",
+          "related_drugs": [
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ffb3991a372f",
+      "title": "Potential chickenpox exposure at Willett Urgent Care in Paris - Brantford Expositor",
+      "published": "2026-12-24T21:29:05+00:00",
+      "sources": [
+        {
+          "name": "Brantford Expositor",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdnA4Q05mU0hVZkM1UnBLaG13eGZRak9CVzVHSnBfbHdiYk9mVkJIaWo3Vm5oTC05NnJXZzVhMFZ4TTJKR2FjRktrN2dXR2dKR2p5NUI4QkhaX3BnanZrMXdCWDhYcEpiTmRXMGM3V3R1a3JqX2t3VEYwc0NPSlUyLXhFR3FFTzVOZWdWcTF1WDhkZzVMa01PQV8tdlpOQXNtcE9Z?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chickenpox",
+          "keyword": "chickenpox",
+          "related_drugs": [
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e8e12b4a07e9",
+      "title": "Scottish schoolboy with rare cold urticaria allergy has never met Santa - Coventry Telegraph",
+      "published": "2026-12-24T09:05:28+00:00",
+      "sources": [
+        {
+          "name": "Coventry Telegraph",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQOFV2R0dQS0hhdFhUQ0VvNHhzNm5tNERMUmpOTXZQeVpUcndYckZvWXQzWEJMYkhGTEpBYkhZZFlIRUxCc3ZnNEpDMnJSdk1SOFZQNGtaUkJyOVhXNlBxUkNoeExHTktBMzdmcVNXQWVtTlE4RVVCR1N5eVMxNF92VjVjWGhGZ1E0SGhFYWN3dWlNa01FbG90Tjg3WEZUUTBzZXfSAacBQVVfeXFMTkhycnQtNVVFdGFXUVhBY3RJY1dYNUlSaDV6cXA5cURmSF8tWnl6TkdXMEIxWU80c09jZGFRa0Z4c2Y3cGlicldwZnVGX2VoQWdBNDRWTFdTVy1UdFVnUElkelVfajQ5aWpQcEpkc0JXRnhPYzVKTDZfaUh5X3dpc1RMbFhFcFh0cDRBUTN1SFJ1UG91dmhNUWtjYjF5REF5VE1CdVY3ckE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cold urticaria",
+          "keyword": "cold urticaria",
+          "related_drugs": [
+            {
+              "slug": "cyclizine",
+              "name": "Cyclizine",
+              "url": "/drugs/cyclizine/"
+            },
+            {
+              "slug": "degarelix",
+              "name": "Degarelix",
+              "url": "/drugs/degarelix/"
+            },
+            {
+              "slug": "dihydrocodeine",
+              "name": "Dihydrocodeine",
+              "url": "/drugs/dihydrocodeine/"
+            },
+            {
+              "slug": "dimenhydrinate",
+              "name": "Dimenhydrinate",
+              "url": "/drugs/dimenhydrinate/"
+            },
+            {
+              "slug": "granisetron",
+              "name": "Granisetron",
+              "url": "/drugs/granisetron/"
+            },
+            {
+              "slug": "meclizine",
+              "name": "Meclizine",
+              "url": "/drugs/meclizine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c6f4ec0cdac5",
+      "title": "Edinburgh boy has never met Santa due to rare life-threatening cold allergy - Edinburgh Live",
+      "published": "2026-12-24T08:17:00+00:00",
+      "sources": [
+        {
+          "name": "Edinburgh Live",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOV0p5YU04cXFOLVFSM3hKM1Bfa19nM0ktUV9pcy1QY1k3TXhDNU4ybTZOTzE4SXFQUTVGcVUwSDZBNWpXdUVhQ05BZmUyeWJIWG1IdWozRFJaWHRnZmJTbjdDYm9ZN2dob1FtaWRBRlFNUnQ0bVZmR1FSZFQ3N3ljMHI4NnBfN2ZvMGVTOUNwWTlpNlVI?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cold urticaria",
+          "keyword": "cold allergy",
+          "related_drugs": [
+            {
+              "slug": "cyclizine",
+              "name": "Cyclizine",
+              "url": "/drugs/cyclizine/"
+            },
+            {
+              "slug": "degarelix",
+              "name": "Degarelix",
+              "url": "/drugs/degarelix/"
+            },
+            {
+              "slug": "dihydrocodeine",
+              "name": "Dihydrocodeine",
+              "url": "/drugs/dihydrocodeine/"
+            },
+            {
+              "slug": "dimenhydrinate",
+              "name": "Dimenhydrinate",
+              "url": "/drugs/dimenhydrinate/"
+            },
+            {
+              "slug": "granisetron",
+              "name": "Granisetron",
+              "url": "/drugs/granisetron/"
+            },
+            {
+              "slug": "meclizine",
+              "name": "Meclizine",
+              "url": "/drugs/meclizine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a7c728429260",
+      "title": "Heartbreak as boy with rare cold urticaria has never been able to meet Santa - Irish Mirror",
+      "published": "2026-12-24T07:33:57+00:00",
+      "sources": [
+        {
+          "name": "Irish Mirror",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQR3lJODFOTmMyZWtpdW9RczdpV0pSS2JHa2gwNzFWQk5ZX0I5cUdqZG4wV1RLVWZNMjZSeXl6TEpVVWs2cl9XT1BkYVFzSDdodFdhN0IxLXdFQlBHY3FKd0pYajM1eHNGdzRZTGFyNDRGaGx6aF9TdzFxbFgtaHRJVWx0d2VQQmdKMW5NajFVONIBlAFBVV95cUxOSGJTRm16a09fdVBwOUtKbGNFNHZ1d0pmWEhnY2E1cmt0N2tQaGZxSHdhWkJFekdtUVFINzZJdDF2S1BpeGdxLUVtV0llb3B0Q3VteERnMGlleGJydHdIVGVHVVNHbTJzcURIcENuOUR5X2l4M1lGczQ2RWdqaTg5NmFFeTFWa25Fc1pBZXlWLWMwckY4?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cold urticaria",
+          "keyword": "cold urticaria",
+          "related_drugs": [
+            {
+              "slug": "cyclizine",
+              "name": "Cyclizine",
+              "url": "/drugs/cyclizine/"
+            },
+            {
+              "slug": "degarelix",
+              "name": "Degarelix",
+              "url": "/drugs/degarelix/"
+            },
+            {
+              "slug": "dihydrocodeine",
+              "name": "Dihydrocodeine",
+              "url": "/drugs/dihydrocodeine/"
+            },
+            {
+              "slug": "dimenhydrinate",
+              "name": "Dimenhydrinate",
+              "url": "/drugs/dimenhydrinate/"
+            },
+            {
+              "slug": "granisetron",
+              "name": "Granisetron",
+              "url": "/drugs/granisetron/"
+            },
+            {
+              "slug": "meclizine",
+              "name": "Meclizine",
+              "url": "/drugs/meclizine/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "4cf4df2ccbf0",
       "title": "Houston Zoo lioness Mattie euthanized after battle with kidney disease - NewsBreak: Local News & Alerts",
@@ -3653,31 +4494,6 @@
               "slug": "telmisartan",
               "name": "Telmisartan",
               "url": "/drugs/telmisartan/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "37c3ea5c491a",
-      "title": "What is bile duct cancer, the illness behind Nora Muchanic's death? Symptoms and why it's found late",
-      "published": "2026-12-29T00:40:00+00:00",
-      "sources": [
-        {
-          "name": "Nacionale",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWHpPVUk3RGJYVjFnZTVGOWxCbm9zdGh5VE4waUNSb21oengxaHcyR2hwcXZsNTllRC1HVThVV0hWTXpuVXU1Tk1vZDlZM2ZXMzc4US1fQWxEOWd6QXpZam9zNVItc3VuWHlJZ3p6V1M5ZUotRU9fa2p4ZXNjNUVXYlk2akFfZXNMSlRkX1ZKZTgwOG85VDVXdEdpLVI3bHJMekRlYnpFOA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "bile duct neoplasm",
-          "keyword": "bile duct cancer",
-          "related_drugs": [
-            {
-              "slug": "lactulose",
-              "name": "Lactulose",
-              "url": "/drugs/lactulose/"
             }
           ]
         }
@@ -68561,167 +69377,6 @@
       ]
     },
     {
-      "id": "37c3bb90064a",
-      "title": "When Could the Revised Dry Eye Trial Begin for Cambium Bio Ltd (ASX:CMB)?",
-      "published": "2026-12-01T02:54:00+00:00",
-      "sources": [
-        {
-          "name": "Kalkine",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObmlRTl9ieUs4cEE2MkFBTUtzTlloRGhjOU9kcmtZd1VYaEhpT3l4ZXZhaWtrTUhkb1RDVmtXTnNZQWlzckdPQ0lCWFpYRjZzMkJBeXNfSzNfdG1tWjNHVkZlUEZ6Rm9Hd05PcHUyam5rU2xoa3gweWhmaE13V0tEdzB5VmRXNmNQQnpWeGJZX3RFZEtDU1FITVNpZDdKcUwxNUtnaF9VMm5hNm53?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "dry eye syndrome",
-          "keyword": "dry eye",
-          "related_drugs": [
-            {
-              "slug": "cysteine",
-              "name": "Cysteine",
-              "url": "/drugs/cysteine/"
-            },
-            {
-              "slug": "phenol",
-              "name": "Phenol",
-              "url": "/drugs/phenol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a77307173526",
-      "title": "New Genetic Clues Into Teenage Depression - Mirage News",
-      "published": "2026-11-30T23:59:00+00:00",
-      "sources": [
-        {
-          "name": "Mirage News",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQM0hsdk1fbEtRMjlYM1VsV3BJa1dDN1N0S1hzZVVyQ1ljenNpX3M2RFkxZWpudjRNTnc0amU0R1hRVTUzbzNkQnlwaURYdXFqT0I3M0VVdGdLWnJiLTNyU25pdTVGZHRERzBzRm1HVTU4R01xb1I3dUtPWXhGT1RSNVhYaw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "depression",
-          "keyword": "depression",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "1231d25e2aab",
-      "title": "Higher CTI Associated With Incident Diabetic Kidney Disease in Longitudinal Study",
-      "published": "2026-11-30T22:29:31+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYzlIQmprbTlVMlYtQ0YwWEtiOEJlRWlnOHZyMTdOc0ZaMG5KYklzU1J6VnNTRVI4bjE1YTRYMkpyMWM3MmtaLTRlZ1FhazdGcWhlNEFVdTJOMjBaWktFMmlhUncwZjBvUWRPZWRhVFMzSGMxSkVJRVc3dGgzTHpBUWZHUVY5aVUtRUJGSm9wWUNieFVRVzgwNVZuTXhJb3U3Z2pFUnAtLTk0Zw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "impaired renal function disease",
-          "keyword": "kidney disease",
-          "related_drugs": [
-            {
-              "slug": "dihydrotachysterol",
-              "name": "Dihydrotachysterol",
-              "url": "/drugs/dihydrotachysterol/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "diabetic nephropathy",
-          "keyword": "diabetic kidney disease",
-          "related_drugs": [
-            {
-              "slug": "levocarnitine",
-              "name": "Levocarnitine",
-              "url": "/drugs/levocarnitine/"
-            },
-            {
-              "slug": "nitrofurantoin",
-              "name": "Nitrofurantoin",
-              "url": "/drugs/nitrofurantoin/"
-            },
-            {
-              "slug": "piperacillin",
-              "name": "Piperacillin",
-              "url": "/drugs/piperacillin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ef8795d7b067",
-      "title": "Protein Shields Cartilage From Arthritis Damage",
-      "published": "2026-11-30T21:10:00+00:00",
-      "sources": [
-        {
-          "name": "Wisevoter",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVEVQYWxnaVpKNkZvbHFQc3ZNNkZTRHhOZnBiRlBHT1NBOTRjODFxUjFmeWhSLXA5MFJTdExWa29ZRS03XzNSWURfU0FxaktiRzNabVpyQ3FYSzU5NUNDZ3VjVG9zUnNQZTUyVXk1RDJ0M3Y4RWdBWENhU3NVZk03djk3M3VxQ0dkVWR2NQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "osteoarthritis",
-          "keyword": "arthritis",
-          "related_drugs": [
-            {
-              "slug": "azathioprine",
-              "name": "Azathioprine",
-              "url": "/drugs/azathioprine/"
-            },
-            {
-              "slug": "capreomycin",
-              "name": "Capreomycin",
-              "url": "/drugs/capreomycin/"
-            },
-            {
-              "slug": "cefpodoxime",
-              "name": "Cefpodoxime",
-              "url": "/drugs/cefpodoxime/"
-            },
-            {
-              "slug": "clopidogrel",
-              "name": "Clopidogrel",
-              "url": "/drugs/clopidogrel/"
-            },
-            {
-              "slug": "daptomycin",
-              "name": "Daptomycin",
-              "url": "/drugs/daptomycin/"
-            },
-            {
-              "slug": "mesalazine",
-              "name": "Mesalazine",
-              "url": "/drugs/mesalazine/"
-            },
-            {
-              "slug": "nicorandil",
-              "name": "Nicorandil",
-              "url": "/drugs/nicorandil/"
-            },
-            {
-              "slug": "sulfasalazine",
-              "name": "Sulfasalazine",
-              "url": "/drugs/sulfasalazine/"
-            },
-            {
-              "slug": "tretinoin",
-              "name": "Tretinoin",
-              "url": "/drugs/tretinoin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "0933097cc7fa",
       "title": "A Pediatric Case Series of Favism-Induced Methemoglobinemia and Acute Hemolysis Highlighting Emergency Department Recognition and Management Challenges",
       "published": "2026-12-06T12:20:50+00:00",
@@ -70429,31 +71084,6 @@
       ]
     },
     {
-      "id": "16d9c6fcbfbd",
-      "title": "Ascentage Pharma Granted Orphan Drug Designations from U.S. FDA and European Commission for Lisaftoclax in Myelodysplastic Syndrome - Yahoo Finance",
-      "published": "2026-11-30T23:30:00+00:00",
-      "sources": [
-        {
-          "name": "Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbVJEMXBzc1NidXBvczM2ZVE0M05MeER4X3EtTzBGUy00Z3hfU0NSTEdTVl82bWhCTWI5RjhYR2dqVk1DekdMV2FqbENMV1VteWxFdzBIcmJ2b0w1ay11dEhCWEk0dnRTRGpnUEpkOG5rdzdTU2NoVmYtZnpLMVZCUGRaekZlTzBDZUNqaks3bU1XRkhsSHhERjJKZG1DUQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "myelodysplastic syndrome",
-          "keyword": "myelodysplastic syndrome",
-          "related_drugs": [
-            {
-              "slug": "busulfan",
-              "name": "Busulfan",
-              "url": "/drugs/busulfan/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "24b41c2b82c2",
       "title": "Potential needle-free vaccine for typhoid fever - Gympie Today",
       "published": "2026-12-05T18:15:17+00:00",
@@ -71312,46 +71942,6 @@
               "slug": "methocarbamol",
               "name": "Methocarbamol",
               "url": "/drugs/methocarbamol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "6c3e8c8c44b6",
-      "title": "What happened to the dentist who died of meningitis after a swimmer's ear diagnosis? - Attack of the Fanboy",
-      "published": "2026-12-01T00:15:00+00:00",
-      "sources": [
-        {
-          "name": "Attack of the Fanboy",
-          "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOVFFyellfUnA3R1ZKZmxlSEE1TFpfSkR3TlJWR0h3SmFLa0xmN04zaTB4bXhaOERxOUY1eDYwRHNYSDlzM21NNURZelBYZm1XRzR0TzRRYnpJUjVmeVNOdTllLXI2U2NRZ0xiemFDVmNmNXNGRncwcG1iMGlvcjJKZXJyeU00M1pHUjZocGVXYk9ObGhHLW1GSUZBTnlRNDlrdk9renYwLTdsaFJtcEsyVldqVDh5YTQwMDg3LUJRdDhPZVRFRDdtbWpJSTlOWTNpdTJnaEFuMUpmWlZzMl80MUYzdk43b05CenlTRDgxV1BNUnVhTnhrc2tkRG8?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "otitis externa",
-          "keyword": "swimmer's ear",
-          "related_drugs": [
-            {
-              "slug": "bacitracin",
-              "name": "Bacitracin",
-              "url": "/drugs/bacitracin/"
-            },
-            {
-              "slug": "doxycycline",
-              "name": "Doxycycline",
-              "url": "/drugs/doxycycline/"
-            },
-            {
-              "slug": "oxytetracycline",
-              "name": "Oxytetracycline",
-              "url": "/drugs/oxytetracycline/"
-            },
-            {
-              "slug": "tobramycin",
-              "name": "Tobramycin",
-              "url": "/drugs/tobramycin/"
             }
           ]
         }
@@ -72588,31 +73178,6 @@
               "slug": "tinidazole",
               "name": "Tinidazole",
               "url": "/drugs/tinidazole/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "68efd4d49207",
-      "title": "Stroke Survivor Terence Ang Calls for Aphasia Mental Health Recognition",
-      "published": "2026-12-01T00:52:16+00:00",
-      "sources": [
-        {
-          "name": "Delawareonline.com",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQUlqeXd0NnFodzBsd3Zqc2pwUWp5WjlKSFNBbHktRDl6dDJJajF6UWdDVnlmdldMbkJTVjFoT05ISkJmdXZsdU8xZjJNcU1HUi12VVhlNFlmRXBfb216UkUwNHVvb1JVOV9TcEUtTXNEcFV4WHhXWFpTS1pESE0xVy13ZF8zZEZzTFlRYTJxa2oyUGlsYlcxbUs1NnM4Zl9jd1BuNzh3aFVfbzZKbUpXZlJzX25aYWNKUWhtMWZ5anNkbW9KX3dIWk9R?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "stroke",
-          "keyword": "stroke",
-          "related_drugs": [
-            {
-              "slug": "dronedarone",
-              "name": "Dronedarone",
-              "url": "/drugs/dronedarone/"
             }
           ]
         }
@@ -75030,206 +75595,6 @@
           "name": "asthma",
           "keyword": "asthma",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "b17a44cf2cb6",
-      "title": "Amlodipine: Uses, benefits, side effects - Harvard Health",
-      "published": "2026-12-01T05:00:00+00:00",
-      "sources": [
-        {
-          "name": "Harvard Health",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcVVvbWc0SHdDOU02RmROTjRoTjNMcnRQb2xjM1BKV1BDYWpaQW1rZjNZMUxRLWZJR2dSM3NscktsbHVrT0ppYW96Y08tVFB3RHRnUE9neDVKdFZIbXk2YUxiblc5ckx4YlpFWmdyWTVSZl9IUXdycmpmZnRmQmdMdVZ6eE9vdWZmLXppVmxnaG5FTFBuejR5U2F3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "amlodipine",
-          "name": "Amlodipine",
-          "slug": "amlodipine",
-          "url": "/drugs/amlodipine/"
-        }
-      ]
-    },
-    {
-      "id": "46c3acfa4088",
-      "title": "Calgarian with Tourette syndrome calls for change at city hall after public hearing cut off",
-      "published": "2026-12-01T02:09:00+00:00",
-      "sources": [
-        {
-          "name": "CBC",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZ2ZteWVTR0kxd1FwMnNHUWNyemtqUVAxMWtMbkV4SThJUV9fRV9VaXR1ZjVuX0dxQklfeDNiTUpEcDdfd3V0OGw5TC1hdzA5RDNRbmhYeDFvUjZ2QVJ4MndaX1dIcTBZNFFBNDMxYndUOVlGMmQtUHlHLUNITWxpSUxBelQzYVFvSVE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "tourette syndrome",
-          "keyword": "tourette syndrome",
-          "related_drugs": [
-            {
-              "slug": "atomoxetine",
-              "name": "Atomoxetine",
-              "url": "/drugs/atomoxetine/"
-            },
-            {
-              "slug": "camphor",
-              "name": "Camphor",
-              "url": "/drugs/camphor/"
-            },
-            {
-              "slug": "clonidine",
-              "name": "Clonidine",
-              "url": "/drugs/clonidine/"
-            },
-            {
-              "slug": "clozapine",
-              "name": "Clozapine",
-              "url": "/drugs/clozapine/"
-            },
-            {
-              "slug": "disopyramide",
-              "name": "Disopyramide",
-              "url": "/drugs/disopyramide/"
-            },
-            {
-              "slug": "fentanyl",
-              "name": "Fentanyl",
-              "url": "/drugs/fentanyl/"
-            },
-            {
-              "slug": "granisetron",
-              "name": "Granisetron",
-              "url": "/drugs/granisetron/"
-            },
-            {
-              "slug": "lacosamide",
-              "name": "Lacosamide",
-              "url": "/drugs/lacosamide/"
-            },
-            {
-              "slug": "methadone",
-              "name": "Methadone",
-              "url": "/drugs/methadone/"
-            },
-            {
-              "slug": "nabilone",
-              "name": "Nabilone",
-              "url": "/drugs/nabilone/"
-            },
-            {
-              "slug": "thioridazine",
-              "name": "Thioridazine",
-              "url": "/drugs/thioridazine/"
-            },
-            {
-              "slug": "tizanidine",
-              "name": "Tizanidine",
-              "url": "/drugs/tizanidine/"
-            },
-            {
-              "slug": "ziprasidone",
-              "name": "Ziprasidone",
-              "url": "/drugs/ziprasidone/"
-            },
-            {
-              "slug": "zonisamide",
-              "name": "Zonisamide",
-              "url": "/drugs/zonisamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "3bc5490c68e3",
-      "title": "Farkas apologizes to Calgary resident with Tourette syndrome over Friday council mishap - CTV News",
-      "published": "2026-11-30T21:44:27+00:00",
-      "sources": [
-        {
-          "name": "CTV News",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRnJ4ZF9CMGNsUUppQVp2dVd4SlV6U0gyOEFLQU94ckZjWXhqcFd6Z243WUN5ck94MUtHNnQ3aENtVjRFeUFTSm9Jcy11ZWp0UDAySWVoRnpGZ2JjZzIybGNKVWFEQnRrOExwRlRyY0JYZ043TlloeHlkOVFlYU16WVY3amNya3BpR095SndPa29iQ0VKbHgtMEhHeURrMWpPV2F1dVdvdHFVc2QtY09sd1RRX0VXa05lTlpv?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "tourette syndrome",
-          "keyword": "tourette syndrome",
-          "related_drugs": [
-            {
-              "slug": "atomoxetine",
-              "name": "Atomoxetine",
-              "url": "/drugs/atomoxetine/"
-            },
-            {
-              "slug": "camphor",
-              "name": "Camphor",
-              "url": "/drugs/camphor/"
-            },
-            {
-              "slug": "clonidine",
-              "name": "Clonidine",
-              "url": "/drugs/clonidine/"
-            },
-            {
-              "slug": "clozapine",
-              "name": "Clozapine",
-              "url": "/drugs/clozapine/"
-            },
-            {
-              "slug": "disopyramide",
-              "name": "Disopyramide",
-              "url": "/drugs/disopyramide/"
-            },
-            {
-              "slug": "fentanyl",
-              "name": "Fentanyl",
-              "url": "/drugs/fentanyl/"
-            },
-            {
-              "slug": "granisetron",
-              "name": "Granisetron",
-              "url": "/drugs/granisetron/"
-            },
-            {
-              "slug": "lacosamide",
-              "name": "Lacosamide",
-              "url": "/drugs/lacosamide/"
-            },
-            {
-              "slug": "methadone",
-              "name": "Methadone",
-              "url": "/drugs/methadone/"
-            },
-            {
-              "slug": "nabilone",
-              "name": "Nabilone",
-              "url": "/drugs/nabilone/"
-            },
-            {
-              "slug": "thioridazine",
-              "name": "Thioridazine",
-              "url": "/drugs/thioridazine/"
-            },
-            {
-              "slug": "tizanidine",
-              "name": "Tizanidine",
-              "url": "/drugs/tizanidine/"
-            },
-            {
-              "slug": "ziprasidone",
-              "name": "Ziprasidone",
-              "url": "/drugs/ziprasidone/"
-            },
-            {
-              "slug": "zonisamide",
-              "name": "Zonisamide",
-              "url": "/drugs/zonisamide/"
-            }
-          ]
         }
       ]
     },
@@ -78636,96 +79001,6 @@
       ]
     },
     {
-      "id": "4521d1a455ef",
-      "title": "Bipolar Disorder Market to Reach US$ 6.39 Billion by 2033 at 2.7% CAGR | Persistence Market Research",
-      "published": "2026-12-01T05:09:34+00:00",
-      "sources": [
-        {
-          "name": "openPR.com",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcy1CZmFKaWd3ZV9oblBwWVkxLURyRVBSUTJnVEdzTnRWWm1zTDdDVG1vNnlobTBaNWRwcWNKWnNYTV9wRGd3VlRsazcweUtNS3VUNE45MjRKeDZHS1laZzNFZmo1cmtHN25yR291c01xZzQ4MlJ4ekgzQUE0dkJ5ZVFVcDl5WEhxR3dxRVRDc2ExRnVjU0lxVldQS1BzczBD?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "bipolar disorder",
-          "keyword": "bipolar disorder",
-          "related_drugs": [
-            {
-              "slug": "clozapine",
-              "name": "Clozapine",
-              "url": "/drugs/clozapine/"
-            },
-            {
-              "slug": "thioridazine",
-              "name": "Thioridazine",
-              "url": "/drugs/thioridazine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "7fbb0eced877",
-      "title": "AAPG Earns Orphan Drug Status for Lisaftoclax in Myelodysplastic Syndrome",
-      "published": "2026-12-01T00:36:19+00:00",
-      "sources": [
-        {
-          "name": "GuruFocus",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNak14c3daT1N0Ti1XMW1BN0hBOUdIeTlFT19DQWN1dWNnYnNvcmQ0LVh2QV94X2dxN1lhOS1XejR6X2MxYkcxeDhDeG9aNWtZdGhWT2FtS1FRamduX21JYXIxdWpyaHl0d1lVaGhrRWpkajJ3bzdram9qT0ljQ1ZKNFJCaFlpLXF3SERVSFBqNm9oakJQOFY4VzdId3dTQ0JZR3NVQkhPY3NuT0VsbUl6YWxR?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "myelodysplastic syndrome",
-          "keyword": "myelodysplastic syndrome",
-          "related_drugs": [
-            {
-              "slug": "busulfan",
-              "name": "Busulfan",
-              "url": "/drugs/busulfan/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "c0b28ee86d67",
-      "title": "Washington County meningococcal disease cases rise",
-      "published": "2026-11-30T23:01:00+00:00",
-      "sources": [
-        {
-          "name": "WABI",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVW0wZjZTY3ZIOU9IazQ4aGduZjVJVkhxYkxIZ0k3OUlCbVVtaDA0M3Y4WWtxSlhxc3VjVUo4N05TblVQM29xcEtXaUhRSnhvSXRXOGJJaVNwUjU4UkhGUXpuYjdnTFJxMC1jNE5URC1UWFVwWnIxZjdQWUotRXREYUhRaW5yOVlBbkHSAZ4BQVVfeXFMTTN1cUJseHItTWhjMkpTbHIwOGlNeGRTYk12bFNlcFZycHgxaVk2UTNTVWV0Q05mWjhhOHZyMUpfMjFSOU13c2NNSUQtV0F0Z04xZzc3UUtwOUY4Qjc2RnN6TVFWZTVzYWxraXB4YnlENHRUQURIZDJqZE4weW4wRnlkZ1ZsZGVHZnJ2YlQ3UGI1NFZNUXU1cGgyVW9RY2c?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "meningococcal infection",
-          "keyword": "meningococcal disease",
-          "related_drugs": [
-            {
-              "slug": "capreomycin",
-              "name": "Capreomycin",
-              "url": "/drugs/capreomycin/"
-            },
-            {
-              "slug": "ethambutol",
-              "name": "Ethambutol",
-              "url": "/drugs/ethambutol/"
-            },
-            {
-              "slug": "xylitol",
-              "name": "Xylitol",
-              "url": "/drugs/xylitol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "79a499fbcbfd",
       "title": "A study of an implant for blood pressure problems after spinal cord injury has enrolled 34 people. - Stock Titan",
       "published": "2026-12-03T06:30:00+00:00",
@@ -80152,102 +80427,6 @@
               "slug": "tretinoin",
               "name": "Tretinoin",
               "url": "/drugs/tretinoin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "d02613aa6ac6",
-      "title": "Unexplained Bleeding Around Both Kidneys Pushed Up a Healthy 25-Year-Old's Blood Pressure - Medical Daily",
-      "published": "2026-12-01T05:27:34+00:00",
-      "sources": [
-        {
-          "name": "Medical Daily",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNzBxVVFCZzI0dmhKNHBOcnhwMGllb1VYdkZvM2tZWS0zYlZkQTBwWmc4VS1COHpDc3RhRWxKZllSU1VSRGgzS2lJTGhYRWNGdE1xT2UzV0tVTVBBSHBXeHItVzhCU0c0UjlxVjQ5RV9fQ2dvTk5oYm4zbklJS0hLQlI0dnRIWGNMeWhDUllB?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hypertension",
-          "keyword": "blood pressure",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "f377157ee919",
-      "title": "Glaucoma, Steroid Use Increase Pediatric Ocular Hypertension Risk - Optometry Advisor",
-      "published": "2026-12-01T05:00:00+00:00",
-      "sources": [
-        {
-          "name": "Optometry Advisor",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPN1VSbDVTX0kxczV4cjJ3Um55Ymd4NXM3QVh3YnRvbVNKcHlBdVhUZTE2OGpOVG9hVThuSXNHRHJOQXNONkc0QlUwOEV6TzhvcVdTQ2Q1RXpuRDFiUjVSRXpWMVZGWU9EdHplSXdnUG1SX1lxQ3Y4RnlaRWZHLXJvTFdvNHFIUUZOaDlDd1NjTGVFLVk2aXNhUDBxUzk0cDlxbWw2bHFn?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hypertension",
-          "keyword": "hypertension",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "glaucoma",
-          "keyword": "glaucoma",
-          "related_drugs": [
-            {
-              "slug": "amifampridine",
-              "name": "Amifampridine",
-              "url": "/drugs/amifampridine/"
-            },
-            {
-              "slug": "cabergoline",
-              "name": "Cabergoline",
-              "url": "/drugs/cabergoline/"
-            },
-            {
-              "slug": "rivastigmine",
-              "name": "Rivastigmine",
-              "url": "/drugs/rivastigmine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "efb24f90c50a",
-      "title": "A hormone that warns of heart failure may also fuel life-threatening blood clots - Science Daily",
-      "published": "2026-12-01T02:53:53+00:00",
-      "sources": [
-        {
-          "name": "Science Daily",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9BMER5aG05c1luMUZHTjl6NnRsNzJVNGVtMjB0SXRyY2dhOXNHR1pVbDhxZzRDQi04MGt5b3lTR3oybHNtSnJxVmpMRHRnU25zcmY2VGpFaHhJMnJaVGFfSEdYT1c3N2NyOFc2RW9mTQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "heart failure",
-          "keyword": "heart failure",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "thrombotic disease",
-          "keyword": "blood clots",
-          "related_drugs": [
-            {
-              "slug": "caffeine",
-              "name": "Caffeine",
-              "url": "/drugs/caffeine/"
-            },
-            {
-              "slug": "theophylline",
-              "name": "Theophylline",
-              "url": "/drugs/theophylline/"
             }
           ]
         }

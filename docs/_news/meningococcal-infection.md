@@ -3,9 +3,9 @@ layout: default
 title: "MenB (meningococcal infection) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about MenB (meningococcal infection). 39 articles, 4 related drugs."
+description: "Health news about MenB (meningococcal infection). 38 articles, 4 related drugs."
 permalink: /news/meningococcal-infection/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # MenB (meningococcal infection) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about MenB (meningococcal infection)?">
-<strong>MenB (meningococcal infection)</strong> currently has <strong>39 news articles</strong> and 4 related drugs.
+<strong>MenB (meningococcal infection)</strong> currently has <strong>38 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ This page brings together the latest health news about “MenB” and lists the 
 </ul>
 </div>
 
-## Related News (39)
+## Related News (38)
 
 ### [Extra time to get MenB vaccine – The NEN - North Edinburgh News](https://news.google.com/rss/articles/CBMiXkFVX3lxTE12cmhsd0NXWDVKR2IyRzZKcEVmMy1yMW93YTlEUGxVMVdvbzM3WmI3UDV0bHVFYkFkSllxdlN3Q2s4Y2ZuTVIxRGlTX3Q5UXBPamh6Mk14ZURUemJnWUE?oc=5)
 
@@ -335,14 +335,6 @@ Source: [Demokratis.co.id](https://news.google.com/rss/articles/CBMiYEFVX3lxTFA1
 2026-12-01
 
 Source: [cwibc.co.id](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ZNFQ1Uzc4QVhETWpvckRpNXFzYmFRSmxSNUgxalc5c1lJYTNGMllsV19NaC1KOVo3QVU1V1ZTRmVybHJURXVEc3JKakpHNThfM05ORzNMblhTSkV3QnJkTEh3VDh0SEVF?oc=5)
-
----
-
-### [Washington County meningococcal disease cases rise](https://news.google.com/rss/articles/CBMiigFBVV95cUxPVW0wZjZTY3ZIOU9IazQ4aGduZjVJVkhxYkxIZ0k3OUlCbVVtaDA0M3Y4WWtxSlhxc3VjVUo4N05TblVQM29xcEtXaUhRSnhvSXRXOGJJaVNwUjU4UkhGUXpuYjdnTFJxMC1jNE5URC1UWFVwWnIxZjdQWUotRXREYUhRaW5yOVlBbkHSAZ4BQVVfeXFMTTN1cUJseHItTWhjMkpTbHIwOGlNeGRTYk12bFNlcFZycHgxaVk2UTNTVWV0Q05mWjhhOHZyMUpfMjFSOU13c2NNSUQtV0F0Z04xZzc3UUtwOUY4Qjc2RnN6TVFWZTVzYWxraXB4YnlENHRUQURIZDJqZE4weW4wRnlkZ1ZsZGVHZnJ2YlQ3UGI1NFZNUXU1cGgyVW9RY2c?oc=5)
-
-2026-11-30
-
-Source: [WABI](https://news.google.com/rss/articles/CBMiigFBVV95cUxPVW0wZjZTY3ZIOU9IazQ4aGduZjVJVkhxYkxIZ0k3OUlCbVVtaDA0M3Y4WWtxSlhxc3VjVUo4N05TblVQM29xcEtXaUhRSnhvSXRXOGJJaVNwUjU4UkhGUXpuYjdnTFJxMC1jNE5URC1UWFVwWnIxZjdQWUotRXREYUhRaW5yOVlBbkHSAZ4BQVVfeXFMTTN1cUJseHItTWhjMkpTbHIwOGlNeGRTYk12bFNlcFZycHgxaVk2UTNTVWV0Q05mWjhhOHZyMUpfMjFSOU13c2NNSUQtV0F0Z04xZzc3UUtwOUY4Qjc2RnN6TVFWZTVzYWxraXB4YnlENHRUQURIZDJqZE4weW4wRnlkZ1ZsZGVHZnJ2YlQ3UGI1NFZNUXU1cGgyVW9RY2c?oc=5)
 
 ---
 

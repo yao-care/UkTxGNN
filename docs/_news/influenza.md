@@ -3,9 +3,9 @@ layout: default
 title: "seasonal flu (influenza) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about seasonal flu (influenza). 8 articles, 1 related drugs."
+description: "Health news about seasonal flu (influenza). 9 articles, 1 related drugs."
 permalink: /news/influenza/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # seasonal flu (influenza) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about seasonal flu (influenza)?">
-<strong>seasonal flu (influenza)</strong> currently has <strong>8 news articles</strong> and 1 related drugs.
+<strong>seasonal flu (influenza)</strong> currently has <strong>9 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “seasonal flu” and li
 </ul>
 </div>
 
-## Related News (8)
+## Related News (9)
 
 ### [MERS-CoV is easily mistaken for seasonal influenza; be aware of the risk of severe complications.](https://news.google.com/rss/articles/CBMikgFBVV95cUxPOEhRLWktb0NTNTdZSlhWMG9tdi1kOHphVFA4UmhvNmRNLXBMWUw3RGJ3cUF4cV9iWjlFcmozTjd1WmtZXzZlTGVmZDcxTV9iZzVnUzZYWGR3bmdkamxGQ0Fhc09mRDEyLTBwLWpNajB0bVpQem5hNnY3ZmRRd1loSElJZWs1WElWSG5pQUFFclFUZw?oc=5)
 
@@ -45,6 +45,14 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxPOEhRLW
 2026-12-28
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxOMmNYcTNDSTQ2UGh0RkVaZzRrV0dzSjFaSU00NGNRaHkxS3FlcFEydkxERG4yR2dmc1hxUUNhbC1XY2UzbTZVWExrWWZveWF0anhHR3prYTNJMDZ4WGpkLU9uVjZ5cHlHQ3JkOXBnQ2FrVWgySjZPS1VTMHFjay1ZLWd4by15NGlIT0JHVzRkcw?oc=5)
+
+---
+
+### [Highly Pathogenic Avian Influenza Detected in Five South Dakota Counties; State Health Department Issues Medical Advisory - Northeast Radio SD](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOYUxLOUtCQTU2ekV4NE1wRHBYS0d0QVJ3VnNEdEZRTGNiSktmdm9KdzRrdndqcS10UjJhVXIyNEU0VDRkWEVESnhVaExlYi1xakZZeml3RGlaeVA5U0RPR01Qc3lyUU1hd3FzUFhIai1VTTVUck83TDFqZnprQ0VPcWdDaUpmdWRlSGRIU0Myd2cwTkVWeE80enVXYnNjQ29fRllLTWp2NDNIdC1pMjczR3JnRHVISVJodzlFemp0YVlLZVRmd3RfYUp4M2U3aVFYNXIw?oc=5)
+
+2026-12-26
+
+Source: [Northeast Radio SD](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOYUxLOUtCQTU2ekV4NE1wRHBYS0d0QVJ3VnNEdEZRTGNiSktmdm9KdzRrdndqcS10UjJhVXIyNEU0VDRkWEVESnhVaExlYi1xakZZeml3RGlaeVA5U0RPR01Qc3lyUU1hd3FzUFhIai1VTTVUck83TDFqZnprQ0VPcWdDaUpmdWRlSGRIU0Myd2cwTkVWeE80enVXYnNjQ29fRllLTWp2NDNIdC1pMjczR3JnRHVISVJodzlFemp0YVlLZVRmd3RfYUp4M2U3aVFYNXIw?oc=5)
 
 ---
 

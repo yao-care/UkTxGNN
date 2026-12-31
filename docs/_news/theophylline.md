@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Theophylline. 6 predicted indications."
 permalink: /news/theophylline/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Theophylline News
@@ -39,6 +39,16 @@ This page combines the AI-predicted indications for Theophylline with the latest
 </div>
 
 ## Related News (50)
+
+### [Using Network Meta-Analyses in Allergy, Asthma, & Immunology Practice - Physicians Weekly](https://news.google.com/rss/articles/CBMipgFBVV95cUxQUmtzZkZKVnRxSXBhTlN6bDA3MmZ0LU5jX0U1YVhNcWNLX2MxNlhQV1RQWFZXSGVHekxobmx3blZVbUNqT2hza3JEZ2pGMlo4RFJmZzFDTEgzLUVGNmRTNmN1QTVXbEFUVGgxS3dBLTA1Q2Z6SFpUcmRmTmNqUnRQbjZJUnJIbmsyYkdLNUF3b0VnN1pCRFlWV25HVlVuLXlKdm1CR1FR?oc=5)
+
+2026-12-30 <span class="news-indication-tag">asthma</span>
+
+<span class="news-basis">Link: “asthma” → original (approved) indication</span>
+
+Source: [Physicians Weekly](https://news.google.com/rss/articles/CBMipgFBVV95cUxQUmtzZkZKVnRxSXBhTlN6bDA3MmZ0LU5jX0U1YVhNcWNLX2MxNlhQV1RQWFZXSGVHekxobmx3blZVbUNqT2hza3JEZ2pGMlo4RFJmZzFDTEgzLUVGNmRTNmN1QTVXbEFUVGgxS3dBLTA1Q2Z6SFpUcmRmTmNqUnRQbjZJUnJIbmsyYkdLNUF3b0VnN1pCRFlWV25HVlVuLXlKdm1CR1FR?oc=5)
+
+---
 
 ### [Damian Lillard ‘planning’ to play after NBA panel delayed return to check for blood clots - The New York Times](https://news.google.com/rss/articles/CBMimAFBVV95cUxPR2w1a1dWWjlGSWdSWFRubjV3ckhaLUcteGIwc3lsd0NFSm5yNVlKc2tWVlJ4NHR4dGdNUXNVWHpSUThvNzFSZjlFR09iMXFsQ3pkNGlDbXg0NTRQMDJGS3dTUDRfRmFYT25GbDZGN0N5dExySVY0TVc0SkFJY3FCdEJRLWtNRTByLU9sOE1WT01IdHRMbWRHMA?oc=5)
 
@@ -527,16 +537,6 @@ Source: [Health and Me](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNZGx
 <span class="news-basis">Link: “croup” → predicted indication “laryngotracheitis” (L5)</span>
 
 Source: [ABC27](https://news.google.com/rss/articles/CBMif0FVX3lxTE5pODJQRXRIc0R1S194WXplSDFwN2NaZ3d4ejlqdmlVT0NPQTVaeTllalZuNm9MbTFBNDFFT3E0anhselBKVVVKN3pJVVIxY2s5cnFRRllHOGNJT1JZazgxOGRDQjZqaC1xMlFLTThFZmtqX2RfRHZwNzcxbjA2YjTSAYQBQVVfeXFMUGZhakkzN0JsS0NCZVRQa0k3V3FDV1E0NDlHbFhuMUlxaU4yVDMyYkx3UGVUS0VKZ1BJMV81RGhRS2UxLUlzb1dhSnZjMVJORXE0VERhc0FNYVh2dG9kQzJFQWhVMU5qT0ktb2ZTM0NEb0VTZ3ZNYnlhb2lpWEQ4Q0dIUkNv?oc=5)
-
----
-
-### [Five questions answered about asthma by a TXST respiratory therapist : Newsroom - Texas State University](https://news.google.com/rss/articles/CBMijAFBVV95cUxPcHpPck1qNmx1Q1ZYT1EtS0ZuY1dhR3Fydm8tS0hqWFZ5ZUJqbmJTYURjQmJBVGRZcklSRWUwZk1YaEFCY0tuMzVCaTdDcXdMSm9uc0RtZ0k0TVREZ1RodGw3QUVZU2Nybk01bnA5amRvSEt4T05rNm9SRi12QVZIWFFaNm1DVEFHMHJJbA?oc=5)
-
-2026-12-01 <span class="news-indication-tag">asthma</span>
-
-<span class="news-basis">Link: “asthma” → original (approved) indication</span>
-
-Source: [Texas State University](https://news.google.com/rss/articles/CBMijAFBVV95cUxPcHpPck1qNmx1Q1ZYT1EtS0ZuY1dhR3Fydm8tS0hqWFZ5ZUJqbmJTYURjQmJBVGRZcklSRWUwZk1YaEFCY0tuMzVCaTdDcXdMSm9uc0RtZ0k0TVREZ1RodGw3QUVZU2Nybk01bnA5amRvSEt4T05rNm9SRi12QVZIWFFaNm1DVEFHMHJJbA?oc=5)
 
 ---
 

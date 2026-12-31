@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Salbutamol. 8 predicted indications."
 permalink: /news/salbutamol/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Salbutamol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Salbutamol?">
-<strong>Salbutamol</strong> currently has <strong>47 news articles</strong>, with 8 predicted indications.
+<strong>Salbutamol</strong> currently has <strong>49 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,27 @@ This page combines the AI-predicted indications for Salbutamol with the latest h
 <p><a href="{{ '/drugs/salbutamol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (47)
+## Related News (49)
+
+### [Olathe child dies after apparent severe reaction to common cold virus](https://news.google.com/rss/articles/CBMimgFBVV95cUxQNk9oX2l1R0NqRGZHTTBMV1RnU01hdlhiWEI3N0h3QUZmTVBCbnM2cTV5QUJZcEpzVVRmRmhGM2M0NUxFTXVHdFRXYUJFOGs0TzcxZTZoQ0hXSXZsdlk3VnctaUpOcnVvdDJ3aW1ZMk9nSjhrWG5nRGhWdkdlMUwxTHJudE1NM2Ffd2xDTGc3VFo5SFJfTGlEOW5B0gGfAUFVX3lxTE9QMnlIXzRJUkt0c3hJeER4dlZpTlFZZDRfLVFJTldZTTd0SVZMM3RFY2J1SHpxcHQ3T2JsSTJ0TzNBUmN0YmcwMThKZkZCeENqRUNPODJKTGJBZjRJUU45Vmg5alVRejFEZVRFdC1TdklGT2lBdlViZ3pqVzZRRVhDMG9PN3ZLZzNWMUVuSG1XXzFCLUQ5eS04bGlSSVM3cw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">common cold</span>
+
+<span class="news-basis">Link: “common cold” → predicted indication “common cold” (L5)</span>
+
+Source: [FOX4KC.com](https://news.google.com/rss/articles/CBMimgFBVV95cUxQNk9oX2l1R0NqRGZHTTBMV1RnU01hdlhiWEI3N0h3QUZmTVBCbnM2cTV5QUJZcEpzVVRmRmhGM2M0NUxFTXVHdFRXYUJFOGs0TzcxZTZoQ0hXSXZsdlk3VnctaUpOcnVvdDJ3aW1ZMk9nSjhrWG5nRGhWdkdlMUwxTHJudE1NM2Ffd2xDTGc3VFo5SFJfTGlEOW5B0gGfAUFVX3lxTE9QMnlIXzRJUkt0c3hJeER4dlZpTlFZZDRfLVFJTldZTTd0SVZMM3RFY2J1SHpxcHQ3T2JsSTJ0TzNBUmN0YmcwMThKZkZCeENqRUNPODJKTGJBZjRJUU45Vmg5alVRejFEZVRFdC1TdklGT2lBdlViZ3pqVzZRRVhDMG9PN3ZLZzNWMUVuSG1XXzFCLUQ5eS04bGlSSVM3cw?oc=5) · [FOX4KC.com](https://news.google.com/rss/articles/CBMipwFBVV95cUxQVWFfYlZheGd5bVNrWE9JeTJMbzV1UDg5OTFjSlU2VUdfdmdwMW8yRU9Ib0NZUF9fdWhqb0drVXMtNU1JOGwwSDJSS0Q3bG5kRDE5bENMcXhXUjZrTnE4b2NyWVV2YzQ3cFd5ZTVJLWFJdkFUY2ZuTlh3Q3ViZnB3aUZEZlZkd0JxNDRPLTNIOVVoVm9ZeTFUY28ydVhqZHMwTmFlM1F4MA?oc=5) · [Yahoo](https://news.google.com/rss/articles/CBMiigFBVV95cUxOZjV1Tk9takFIUzhWdFNYa1F0bi02ekdVUmJ3b0NoXzJscnJMU3V2UmhDOV9sQTFBMk16QnlZMUFwMHh5YzRkeWdzRXV2YVBCbTRjbXdILVlqeERFTUtWOHhYNFlWUzA1T0ctNGpoay1qbFpsME9VSm15ai0yYXp6bFlSdGdWUUxfZUE?oc=5)
+
+---
+
+### [Nearly 1 in 4 young US adults believe antibiotics needed to treat common cold](https://news.google.com/rss/articles/CBMivgFBVV95cUxPaDhfRnI5U2ZNbEZpZDdkNUxfcEhoWHRVVkppUGpUMFVUbDAxdThOMmhQOTlHeTZpdmtOVEV0MkVzNGp1NjBackIwcDlyVUNMaWVxWDl5WnNtUnBUX0kyWTljZFpjWWFVdzVwQVZDa2QyMDJxbER5NFZDWEpIWldsU0pfbFNoWklrbUNZR3JySlJ4LWNZS0VRTVJuWUtHV3l6M3V3WldQcDU2UEhJd1VOc3d1aElTcDBrZkNqNmVn?oc=5)
+
+2026-12-30 <span class="news-indication-tag">common cold</span>
+
+<span class="news-basis">Link: “common cold” → predicted indication “common cold” (L5)</span>
+
+Source: [CIDRAP](https://news.google.com/rss/articles/CBMivgFBVV95cUxPaDhfRnI5U2ZNbEZpZDdkNUxfcEhoWHRVVkppUGpUMFVUbDAxdThOMmhQOTlHeTZpdmtOVEV0MkVzNGp1NjBackIwcDlyVUNMaWVxWDl5WnNtUnBUX0kyWTljZFpjWWFVdzVwQVZDa2QyMDJxbER5NFZDWEpIWldsU0pfbFNoWklrbUNZR3JySlJ4LWNZS0VRTVJuWUtHV3l6M3V3WldQcDU2UEhJd1VOc3d1aElTcDBrZkNqNmVn?oc=5)
+
+---
 
 ### [Woman with sore throat, cough, and fever at Brower Rd apartment, Lima OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQS0drd1ktQTBpam0tUjlCbnFhbTN5NTNlZGR6eWVaSURDWF9IbW05ZHFqQVpUN3BwT0tWcVVtMF9RVWVyc2Y4VWk1a185M092dXI4ajhyUFNVSFY5RVZ6V0xDY29sVFRFWkUzSVFoVWl5VE1CT1pTN0xaa05waDdJaDJNeUFDRkZaMTJBYmpZU1ZQemRYV0JNM1BIbGdSSTltT3FHUjJFYnljTFhkTGVtb20za0RNTnJuYVZ3TVVEdlc2dUk?oc=5)
 

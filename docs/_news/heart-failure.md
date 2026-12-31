@@ -3,9 +3,9 @@ layout: default
 title: "heart failure News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart failure. 20 articles, 1 related drugs."
+description: "Health news about heart failure. 25 articles, 1 related drugs."
 permalink: /news/heart-failure/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # heart failure News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about heart failure?">
-<strong>heart failure</strong> currently has <strong>20 news articles</strong> and 1 related drugs.
+<strong>heart failure</strong> currently has <strong>25 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,55 @@ This page brings together the latest health news about “heart failure” and l
 </ul>
 </div>
 
-## Related News (20)
+## Related News (25)
+
+### [Study Links Right Atrial Strain With Heart Failure in Dogs](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaGFiVHJrR2Jfd0hhWVlUeWNqZDBodjkxbDdTaWozeW83X2V0YlU5dUQyTFhZcGNtMi12bllNai10bXJVOEVzYjRJbWY1UDVXU201ZElMOVMyN1NwNTdjOWt4Rjdpa3l1dXhyTHRLZ3JtRXlodXFBcDNCTnpMSXIxbkpTd0NEMTlHLWtr?oc=5)
+
+2026-12-31
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaGFiVHJrR2Jfd0hhWVlUeWNqZDBodjkxbDdTaWozeW83X2V0YlU5dUQyTFhZcGNtMi12bllNai10bXJVOEVzYjRJbWY1UDVXU201ZElMOVMyN1NwNTdjOWt4Rjdpa3l1dXhyTHRLZ3JtRXlodXFBcDNCTnpMSXIxbkpTd0NEMTlHLWtr?oc=5)
+
+---
+
+### [Person with congestive heart failure symptoms at courthouse, Atlanta GA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgFBVV95cUxNWTJOWU5pSEl1dmdwelRhTENmbVdRdVhkU1ZSZnh1a0xLWm0zcDc5WWY5UW96a0o4Tl8zSE9CcmIwYUtIQ0JPRFNUcjl2ZmRhNHh3ak0yWVliaWVmTXVTM1BWWmZGUFRCNDA1M0lsUXBTQVRfaFBKbGliblFMdmNhOUFMTXloQUJCb3ZwV0J3VlNWVjhDSkpOTFpOSHVmRVNWSGlKazRuYW9nYlVpT3AyVTlUYUViMWhxbS1weXZYOVBtTnJ3US1XVDVFNG03Zw?oc=5)
+
+2026-12-30
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgFBVV95cUxNWTJOWU5pSEl1dmdwelRhTENmbVdRdVhkU1ZSZnh1a0xLWm0zcDc5WWY5UW96a0o4Tl8zSE9CcmIwYUtIQ0JPRFNUcjl2ZmRhNHh3ak0yWVliaWVmTXVTM1BWWmZGUFRCNDA1M0lsUXBTQVRfaFBKbGliblFMdmNhOUFMTXloQUJCb3ZwV0J3VlNWVjhDSkpOTFpOSHVmRVNWSGlKazRuYW9nYlVpT3AyVTlUYUViMWhxbS1weXZYOVBtTnJ3US1XVDVFNG03Zw?oc=5)
+
+---
+
+### [Elderly woman with heart failure has shortness of breath, Steubenville OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgFBVV95cUxPNTlWdFl0SE44N2x2MVdsSDl5NzRTSkRTaVZLZFd1Wk9rbFREd1BtZ3UwOC0zNEdPdGpMdUw3ZjJpOUxnODF4bGtMTDVncV8wdGF6cHNlaEhycmJhc3FUODhkX2Z3QmhKSHdwUEppZTl4elB5VzNlWC11bmw5b2c0WU5sSk9CLXdmMVBES3JPelR1cEFkN05xRTM5RWJLaHFtZm82d2sxNl9DUFpaaHF5c2xBVnlGNEFwUW9oaDRVSXU4T2dFc3NGb2RNcHlPQQ?oc=5)
+
+2026-12-29
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgFBVV95cUxPNTlWdFl0SE44N2x2MVdsSDl5NzRTSkRTaVZLZFd1Wk9rbFREd1BtZ3UwOC0zNEdPdGpMdUw3ZjJpOUxnODF4bGtMTDVncV8wdGF6cHNlaEhycmJhc3FUODhkX2Z3QmhKSHdwUEppZTl4elB5VzNlWC11bmw5b2c0WU5sSk9CLXdmMVBES3JPelR1cEFkN05xRTM5RWJLaHFtZm82d2sxNl9DUFpaaHF5c2xBVnlGNEFwUW9oaDRVSXU4T2dFc3NGb2RNcHlPQQ?oc=5)
+
+---
+
+### [86-year-old man with chest pain and heart failure, King NC - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivAFBVV95cUxNUDdndmN3Mzdjb2xKbGp6OXI3bU9qeC10ZHJGSjgydlpIWENSSFlyS2E1SUhxQnVSaGE2d0h3M2pPbld1eGdFOVBiamlsR2xkMDhnZUNNR1JKYXF6RkFYZHhmU1JQMGF3U2ZsUDdfNUpOM3phZUI3RlJsMEN3d293SGwwZHVvMzRnQkpPV2lfWTIxMDdxVVZYTFBJSC1pbUFfQ0hWbmRjVjF2Qk5mc3NwT0p2Skt0dUY0RzBqbg?oc=5)
+
+2026-12-29
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivAFBVV95cUxNUDdndmN3Mzdjb2xKbGp6OXI3bU9qeC10ZHJGSjgydlpIWENSSFlyS2E1SUhxQnVSaGE2d0h3M2pPbld1eGdFOVBiamlsR2xkMDhnZUNNR1JKYXF6RkFYZHhmU1JQMGF3U2ZsUDdfNUpOM3phZUI3RlJsMEN3d293SGwwZHVvMzRnQkpPV2lfWTIxMDdxVVZYTFBJSC1pbUFfQ0hWbmRjVjF2Qk5mc3NwT0p2Skt0dUY0RzBqbg?oc=5)
+
+---
+
+### [Middle-aged man breathing slowly after heart failure at home, Southington CT - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgFBVV95cUxPRl9JVmhtZ0ZIWXRqRXVzWWo4SkR3bUdEUk5FQmtERDI5MUxhSnJxZDUyRGF2ZzlnTE51aFcwbVlpRzlaS2Z2WXFLUS1KdEtvNzRTNnRCTlAtUnpzaEc0UWNyRGNBRFBTSUdXNmxBMnVGeGhsZEZrNV9yVjV3bVFaRWxVbWpydHhJeUNEYlpwbHJZVGRCZVdReDVDTUx1MDYxZDhobkg5WlVyRWtxWGFEN3FQUXJxWmVxeEpENHJBakhZNlQ5alFhbTlTd05IUQ?oc=5)
+
+2026-12-29
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgFBVV95cUxPRl9JVmhtZ0ZIWXRqRXVzWWo4SkR3bUdEUk5FQmtERDI5MUxhSnJxZDUyRGF2ZzlnTE51aFcwbVlpRzlaS2Z2WXFLUS1KdEtvNzRTNnRCTlAtUnpzaEc0UWNyRGNBRFBTSUdXNmxBMnVGeGhsZEZrNV9yVjV3bVFaRWxVbWpydHhJeUNEYlpwbHJZVGRCZVdReDVDTUx1MDYxZDhobkg5WlVyRWtxWGFEN3FQUXJxWmVxeEpENHJBakhZNlQ5alFhbTlTd05IUQ?oc=5)
+
+---
+
+### [Patient with heart failure and anemia ready for transfer, Gainesville FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgFBVV95cUxNMngzckw2SkZZdTRLeFlBWElZVDNIXzJKcG5BZERNS2RRaFVzQlZieVI3YTBldGd4bzdMZXNZNUt5dF9LNUhFSVhscnBWMktpQnhtQmdxTUtNSldFNE9seERHTi1yVHh1OHd1ZFF3MDBCcHVJbk1ZTzFhQkFZc2cwRHUwbnhOZW5mRHhNTGVSN0llNmx4aTNTLXhKUHQtR2xvQ3lrRGpVcEJqbVlYenlVQ09VU2xrMFZKd2FJbjBSOWR4RC1rTVZDSldOR09Cdw?oc=5)
+
+2026-12-28
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgFBVV95cUxNMngzckw2SkZZdTRLeFlBWElZVDNIXzJKcG5BZERNS2RRaFVzQlZieVI3YTBldGd4bzdMZXNZNUt5dF9LNUhFSVhscnBWMktpQnhtQmdxTUtNSldFNE9seERHTi1yVHh1OHd1ZFF3MDBCcHVJbk1ZTzFhQkFZc2cwRHUwbnhOZW5mRHhNTGVSN0llNmx4aTNTLXhKUHQtR2xvQ3lrRGpVcEJqbVlYenlVQ09VU2xrMFZKd2FJbjBSOWR4RC1rTVZDSldOR09Cdw?oc=5)
+
+---
 
 ### [Heart Failure Links Were Strongest With Obesity in UK Biobank Study](https://news.google.com/rss/articles/CBMilwFBVV95cUxQY29oWEphZHViU2twb0p0M2k1SlhJVnQtT2tPY1R2S01tOHJPWlliZjhZTWoyaTdHOFJBNEt2WTNjZXltb2VtankxeHJMbkllaVRHN2QzdElIbXZWQ1N0VDIwLW1NMzJKNHB4UFQ2QTFTTDcyNjNDRVNadXR2aTlhOGtMY2RaRy0tUEFfS3lCOHhuQXE5OFhB?oc=5)
 
@@ -181,14 +229,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxNc
 2026-12-05
 
 Source: [The Eastleigh Voice](https://news.google.com/rss/articles/CBMivwFBVV95cUxORjk1TmtwdzhjUGRwVWtfa1NCYXFKajFadnNoaXJ3Sm9JNlJtSWVxcm80OVB2ZlFoVmRoQU9SQ1R4TE5MZ3RuQUhjRjZjTk50UHFvV0Y1a0VEVmlXSEFlcVNrdnppNFlfYmRTTmdHcGx2M3JfcmpQZWlsRGpvSjZFSmFiSWNTa0N1X2o4VUhFNFlxVXB4cUxEaGpXaFRUZ2xJSURUNWtQeHFmeWwxTkFsV3pReFczVW5XU2tLVmdmUQ?oc=5)
-
----
-
-### [A hormone that warns of heart failure may also fuel life-threatening blood clots - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9BMER5aG05c1luMUZHTjl6NnRsNzJVNGVtMjB0SXRyY2dhOXNHR1pVbDhxZzRDQi04MGt5b3lTR3oybHNtSnJxVmpMRHRnU25zcmY2VGpFaHhJMnJaVGFfSEdYT1c3N2NyOFc2RW9mTQ?oc=5)
-
-2026-12-01
-
-Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9BMER5aG05c1luMUZHTjl6NnRsNzJVNGVtMjB0SXRyY2dhOXNHR1pVbDhxZzRDQi04MGt5b3lTR3oybHNtSnJxVmpMRHRnU25zcmY2VGpFaHhJMnJaVGFfSEdYT1c3N2NyOFc2RW9mTQ?oc=5)
 
 ---
 

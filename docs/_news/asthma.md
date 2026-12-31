@@ -3,9 +3,9 @@ layout: default
 title: "asthma News"
 parent: Health News
 nav_exclude: true
-description: "Health news about asthma. 23 articles, 3 related drugs."
+description: "Health news about asthma. 24 articles, 3 related drugs."
 permalink: /news/asthma/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # asthma News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about asthma?">
-<strong>asthma</strong> currently has <strong>23 news articles</strong> and 3 related drugs.
+<strong>asthma</strong> currently has <strong>24 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ This page brings together the latest health news about “asthma” and lists th
 </ul>
 </div>
 
-## Related News (23)
+## Related News (24)
+
+### [Using Network Meta-Analyses in Allergy, Asthma, & Immunology Practice - Physicians Weekly](https://news.google.com/rss/articles/CBMipgFBVV95cUxQUmtzZkZKVnRxSXBhTlN6bDA3MmZ0LU5jX0U1YVhNcWNLX2MxNlhQV1RQWFZXSGVHekxobmx3blZVbUNqT2hza3JEZ2pGMlo4RFJmZzFDTEgzLUVGNmRTNmN1QTVXbEFUVGgxS3dBLTA1Q2Z6SFpUcmRmTmNqUnRQbjZJUnJIbmsyYkdLNUF3b0VnN1pCRFlWV25HVlVuLXlKdm1CR1FR?oc=5)
+
+2026-12-30
+
+Source: [Physicians Weekly](https://news.google.com/rss/articles/CBMipgFBVV95cUxQUmtzZkZKVnRxSXBhTlN6bDA3MmZ0LU5jX0U1YVhNcWNLX2MxNlhQV1RQWFZXSGVHekxobmx3blZVbUNqT2hza3JEZ2pGMlo4RFJmZzFDTEgzLUVGNmRTNmN1QTVXbEFUVGgxS3dBLTA1Q2Z6SFpUcmRmTmNqUnRQbjZJUnJIbmsyYkdLNUF3b0VnN1pCRFlWV25HVlVuLXlKdm1CR1FR?oc=5)
+
+---
 
 ### [Man with asthma and bronchitis has trouble breathing, Union City GA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNUVRwTGFkYVotLS1tNWl4RVJMMXIyQ2pWLWMyRkczclBfVHBSRFlDYVNTRkdIeEJiU3doNklRXzVNaVBIYUZGYnhhTHlRU1QtdGRxTWF3NmlJOVJpTU0xNFNzM19Ra21lbVVYR3Q1Zm9TTkI4ZWdycnI0a1piVjBfOEVIZGxaX25IVkpqdnhDb3FhT1RvNWdveVZFb0tmNjRJMlBadDVVbUptanZIcGEzWnVRbXdxQm5YZEtwYTZVX2c4WlNKV2VVOA?oc=5)
 

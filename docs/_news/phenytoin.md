@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Phenytoin. 3 predicted indications."
 permalink: /news/phenytoin/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Phenytoin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Phenytoin?">
-<strong>Phenytoin</strong> currently has <strong>13 news articles</strong>, with 3 predicted indications.
+<strong>Phenytoin</strong> currently has <strong>14 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ This page combines the AI-predicted indications for Phenytoin with the latest he
 <p><a href="{{ '/drugs/phenytoin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (13)
+## Related News (14)
 
 ### [Phenytoin Induced Stevens Johnson Syndrome Causes Severe, Painful Blistering - Top Class Actions](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPLVo0QmZOVzl5NUpzYXhOWkJ0c0xIQ1NFVWExaG5xZ183eUd2WUw1cUtfTnp5MktDUTBRcWdkemlXU0NKZl9lcndpRlZnOEhobkFkT0RzRjFYN19oTDNaNU8zbTRxQkctTzFQWUNXNHNWWEdSSFM2N1hLYmN2Y0JSZVNJTnhYMjE3V2twSkNnSEpiOXpZNnFORXdnVTlzdmZMclBsSkQyODVsWlJLYjRoa19NV2xwMWhNLVVxME5YNFJ5ODc5dFpEZTdYd1l3OVIzNGRr?oc=5)
 
@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Phenytoin with the latest he
 <span class="news-basis">Link: “phenytoin” → the news mentions this drug</span>
 
 Source: [Top Class Actions](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPLVo0QmZOVzl5NUpzYXhOWkJ0c0xIQ1NFVWExaG5xZ183eUd2WUw1cUtfTnp5MktDUTBRcWdkemlXU0NKZl9lcndpRlZnOEhobkFkT0RzRjFYN19oTDNaNU8zbTRxQkctTzFQWUNXNHNWWEdSSFM2N1hLYmN2Y0JSZVNJTnhYMjE3V2twSkNnSEpiOXpZNnFORXdnVTlzdmZMclBsSkQyODVsWlJLYjRoa19NV2xwMWhNLVVxME5YNFJ5ODc5dFpEZTdYd1l3OVIzNGRr?oc=5)
+
+---
+
+### [Coping with FEBRILE SEIZURES | Woman's Weekly - womens-interest](https://news.google.com/rss/articles/CBMilAFBVV95cUxNVG5GdHlSbTJTRFNGMndMYmdFVEdnWGVFWXpJckVCMzUxNF91ZG5rTnpwS01qeUY3NVVHbzdZTF9oTi1VUXBLSUFMVk16MWdUOGp0WTZualRIbVVBUlNMZks1M0wyUFFNNkZGYnJ4Z1c3TDB4bXZnUG9xYUNuS2VrU1dFNEpyUUNPZUdYdUdwc1lJaDg0?oc=5)
+
+2026-12-25 <span class="news-indication-tag">seizures</span>
+
+<span class="news-basis">Link: “seizures” → original (approved) indication</span>
+
+Source: [Magzter](https://news.google.com/rss/articles/CBMilAFBVV95cUxNVG5GdHlSbTJTRFNGMndMYmdFVEdnWGVFWXpJckVCMzUxNF91ZG5rTnpwS01qeUY3NVVHbzdZTF9oTi1VUXBLSUFMVk16MWdUOGp0WTZualRIbVVBUlNMZks1M0wyUFFNNkZGYnJ4Z1c3TDB4bXZnUG9xYUNuS2VrU1dFNEpyUUNPZUdYdUdwc1lJaDg0?oc=5)
 
 ---
 
