@@ -3,9 +3,9 @@ layout: default
 title: "neuroblastoma News"
 parent: Health News
 nav_exclude: true
-description: "Health news about neuroblastoma. 9 articles, 1 related drugs."
+description: "Health news about neuroblastoma. 12 articles, 1 related drugs."
 permalink: /news/neuroblastoma/
-last_modified_at: 2026-12-21
+last_modified_at: 2027-01-01
 ---
 
 # neuroblastoma News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about neuroblastoma?">
-<strong>neuroblastoma</strong> currently has <strong>9 news articles</strong> and 1 related drugs.
+<strong>neuroblastoma</strong> currently has <strong>12 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,31 @@ This page brings together the latest health news about “neuroblastoma” and l
 </ul>
 </div>
 
-## Related News (9)
+## Related News (12)
+
+### [Residual Disease Testing May Refine Neuroblastoma Prognosis](https://news.google.com/rss/articles/CBMiowFBVV95cUxOUUFIdHN6d2xtNERnNm1zSkpQOTJ2aU8wQUM0ZFAxYjBKZkRqMXNaMllyZi1aczNGZlQyaHFMS1pUV2N6YTVtenpHUHlrb21TX1hTNDFuWTVGaGg5M1pmQkJrR0tOU3psbkoxUmZ1ZkJYZ3NXUXBTU1pkQ2h6YnNYbXQxbWRLa1YxUGJGdTdWVGxldkpfYm9XZENJQVhMQk5Zdnhz?oc=5)
+
+2026-12-31
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMiowFBVV95cUxOUUFIdHN6d2xtNERnNm1zSkpQOTJ2aU8wQUM0ZFAxYjBKZkRqMXNaMllyZi1aczNGZlQyaHFMS1pUV2N6YTVtenpHUHlrb21TX1hTNDFuWTVGaGg5M1pmQkJrR0tOU3psbkoxUmZ1ZkJYZ3NXUXBTU1pkQ2h6YnNYbXQxbWRLa1YxUGJGdTdWVGxldkpfYm9XZENJQVhMQk5Zdnhz?oc=5)
+
+---
+
+### [Most Selected Infants Avoided Treatment During Neuroblastoma Surveillance](https://news.google.com/rss/articles/CBMinwFBVV95cUxOeWdvQ2R5V2R4TFV0ZjNzbFI1OWhOa1hna1BDLVBQbGVNdndISUUwdURTZG52eW0zb3hHU0hmMGVFTVhkdU5HX19zcHppWXJyUGFzNHV1LU5oeE5ZSkU4VVVWWVJ6MWNTS0lrOTMzOFQ0aUtPODVSY3VtWTRCWHNKQndjNFBwRlVDaGlkbmdwVHFPa3VQTEZ6dmp4QW14ZE0?oc=5)
+
+2026-12-31
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxOeWdvQ2R5V2R4TFV0ZjNzbFI1OWhOa1hna1BDLVBQbGVNdndISUUwdURTZG52eW0zb3hHU0hmMGVFTVhkdU5HX19zcHppWXJyUGFzNHV1LU5oeE5ZSkU4VVVWWVJ6MWNTS0lrOTMzOFQ0aUtPODVSY3VtWTRCWHNKQndjNFBwRlVDaGlkbmdwVHFPa3VQTEZ6dmp4QW14ZE0?oc=5)
+
+---
+
+### [Cyprus mother asks health minister to let son with neuroblastoma go to Barcelona - Cyprus Inform](https://news.google.com/rss/articles/CBMitwFBVV95cUxPeWtiUFF0anNDR3d0dVdlMjgxRThHSW81WlNKSDAzY3VoM3ExSHh1akMxSy1BcmV6Zm5NN09KSlZlLUNZaThkV3FCajNqNmhZX1RPRnFjNmJIVTd6RzBXc29zb05jRmdxdkF4X3djLXNNMVU3aUJ0NTNnMFVNNTRGcjNQbExnQk9ncmMyNHNMeFJWYVhzWlBWYTdhLVdVYnh0SUIwdHlQdEl3ODFESUhtWlpsUFZmWW8?oc=5)
+
+2026-12-30
+
+Source: [Cyprus Inform](https://news.google.com/rss/articles/CBMitwFBVV95cUxPeWtiUFF0anNDR3d0dVdlMjgxRThHSW81WlNKSDAzY3VoM3ExSHh1akMxSy1BcmV6Zm5NN09KSlZlLUNZaThkV3FCajNqNmhZX1RPRnFjNmJIVTd6RzBXc29zb05jRmdxdkF4X3djLXNNMVU3aUJ0NTNnMFVNNTRGcjNQbExnQk9ncmMyNHNMeFJWYVhzWlBWYTdhLVdVYnh0SUIwdHlQdEl3ODFESUhtWlpsUFZmWW8?oc=5)
+
+---
 
 ### [Neuroblastoma Gene Signature Tracks Risk in Single-Cell Analysis](https://news.google.com/rss/articles/CBMikwFBVV95cUxObHhQclg0Nm5XYTZZMHVtUjNVS1gtZUFEVkVBTUlvMnF4ejZJTkRSUEtjYlQxMUJ6SGFUWUtSRUhJdGVHVmNkaWptV1lGeHE5YTVwQWFmN2RkbDhhV0JiOXd3Snh5M1ZEcXRqSnp5TEJHMGcxRGxNYU9TMU94MEloRV9aYnRidmFJMGdhUTJSdWtmajg?oc=5)
 

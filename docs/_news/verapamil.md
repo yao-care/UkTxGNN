@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Verapamil. 6 predicted indications."
 permalink: /news/verapamil/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # Verapamil News
@@ -127,6 +127,16 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “irregular heartbeat” → original (approved) indication</span>
 
 Source: [Health and Me](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWHZobnZ4YjYzaGE3S09Zek50ejJJQTdQV1E2VmI2R0lwOVpQUVQ4eDJ1MDYta3pnZEw2NXRqS3NQQ0t1TjYxMGZqdy1zakFnTlNGNWF4dUxDanBoZ3lJT1ZYVWlIb0N2R2NaeENMd3plc1RQb1EzTklrZ2wybTFFTDIzRmJ5MmZyLVc1UWJONWVlQ2ROM1A5VldnQ1FsSTUxY21ZeklyYXF1b0dZd1hQRHowTWJWWElmb09LUHdyX3BacE1uN3pIY1ZJVFlFczVmQkdtMnlKWUpmYWZR?oc=5)
+
+---
+
+### [A 63-Year-Old Man Took Large Doses of Iodine Supplements and Developed an Overactive Thyroid and an Irregular Heartbeat - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMikwJBVV95cUxNZFRBRkFKanZ6VGdnN0FkTzZEMDc3MzlLN1MxVlduaGRkX2FUSFdvejlWUWJOclZQajBYQ0p6cjdGRDlZTk9HRVJtUTdnTHhZZUU4alRadk1JSTVMblkxR1ExdUV0SkxBOVNNbFpiTVdzWmZNN1VyVTlVTDE4SkljaEo4VUItb1EzSnE0MThFOGZVRjJkUnUxLUl6ejVMWEtIOWhaQTFKa3RmQWdlLVQ3MHZjdGdvVjJTWi1MM0ExNFlYNC1FLXlFUFNaWExQcjFqVkJFejhNZENuYi1oU0RHV3lnVXhwNzFhU3RqZXNXR09ORXNVaS1pWVRUS2lfcWJzdGl5ZVNxYnBibVNPY1ZmZmJnWQ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">irregular heartbeat</span> <span class="news-indication-tag">overactive thyroid</span>
+
+<span class="news-basis">Link: “irregular heartbeat” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMikwJBVV95cUxNZFRBRkFKanZ6VGdnN0FkTzZEMDc3MzlLN1MxVlduaGRkX2FUSFdvejlWUWJOclZQajBYQ0p6cjdGRDlZTk9HRVJtUTdnTHhZZUU4alRadk1JSTVMblkxR1ExdUV0SkxBOVNNbFpiTVdzWmZNN1VyVTlVTDE4SkljaEo4VUItb1EzSnE0MThFOGZVRjJkUnUxLUl6ejVMWEtIOWhaQTFKa3RmQWdlLVQ3MHZjdGdvVjJTWi1MM0ExNFlYNC1FLXlFUFNaWExQcjFqVkJFejhNZENuYi1oU0RHV3lnVXhwNzFhU3RqZXNXR09ORXNVaS1pWVRUS2lfcWJzdGl5ZVNxYnBibVNPY1ZmZmJnWQ?oc=5)
 
 ---
 
@@ -527,16 +537,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilAFBVV95cUxON
 <span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
 
 Source: [懂球帝](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1LMXBvM09BSWRFSkxFM3pvQzl1QUx5MW9Bd2E0Z0NsV3BsamNiQi1BMXdrZFZEem54QmVRNmlmclNoMVg3dlMwT003VXZOb2s?oc=5)
-
----
-
-### [Woman with slow heart rate and low blood pressure at Newburgh, Newburgh NY - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxPYlp6YWdvbXBucW1TcjhIWFBGbWlUc1Q0NWFMRWZSVnBvcmtXZFN6UFFzNUl5S3pDMW04N3g4Tmczbzk1OUhIT1phcHVTVloxTzNMZE9MY1NhR3c5VV96VHRxV1JFU3lUZGg0T2R1LUZnVlhsME5lYWJPU0F0djI1Zlhtb0NDZkw2VFM4akJQTnNFeEZOTjBwNnlDYl9iRGhLbHBYVUZpTmFpWExpWkhOVjB3WG1FTERINm1KcTBVaks1SzFVQ2lmUEFmNA?oc=5)
-
-2026-12-11 <span class="news-indication-tag">blood pressure</span> <span class="news-indication-tag">low blood pressure</span>
-
-<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxPYlp6YWdvbXBucW1TcjhIWFBGbWlUc1Q0NWFMRWZSVnBvcmtXZFN6UFFzNUl5S3pDMW04N3g4Tmczbzk1OUhIT1phcHVTVloxTzNMZE9MY1NhR3c5VV96VHRxV1JFU3lUZGg0T2R1LUZnVlhsME5lYWJPU0F0djI1Zlhtb0NDZkw2VFM4akJQTnNFeEZOTjBwNnlDYl9iRGhLbHBYVUZpTmFpWExpWkhOVjB3WG1FTERINm1KcTBVaks1SzFVQ2lmUEFmNA?oc=5)
 
 ---
 

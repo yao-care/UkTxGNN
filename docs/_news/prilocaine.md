@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Prilocaine. 10 predicted indications."
 permalink: /news/prilocaine/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # Prilocaine News
@@ -43,6 +43,36 @@ This page combines the AI-predicted indications for Prilocaine with the latest h
 </div>
 
 ## Related News (50)
+
+### [Elderly man with widespread and nerve pain at Clinton care home, Clinton IA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxQeGhzT0d4LUhJWWhtQUNnenZGYTFuZlpyZUlGTkU0OGFvMVdXa3Y3UFlBaEVKWEFyamJudHBBVFQtZnFCdlU5MXVIaWc4UU5pWjVpa3J1YUFJRkU1VHppT1dFMW5mVEVPVGR5NnVnRENncHVickJleHpEY1UwVEZMT0VnLWduSU4zRkFBOVRQXzh6QmNYQUtiVVVMdVdJVzVla3ljUXBISEJvLUxFWGZPS0VxSVdZalRIYnFWVTBXSUJMNUJnaWlMa3ppTmY?oc=5)
+
+2026-12-31 <span class="news-indication-tag">nerve pain</span>
+
+<span class="news-basis">Link: “nerve pain” → predicted indication “neuralgia” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxQeGhzT0d4LUhJWWhtQUNnenZGYTFuZlpyZUlGTkU0OGFvMVdXa3Y3UFlBaEVKWEFyamJudHBBVFQtZnFCdlU5MXVIaWc4UU5pWjVpa3J1YUFJRkU1VHppT1dFMW5mVEVPVGR5NnVnRENncHVickJleHpEY1UwVEZMT0VnLWduSU4zRkFBOVRQXzh6QmNYQUtiVVVMdVdJVzVla3ljUXBISEJvLUxFWGZPS0VxSVdZalRIYnFWVTBXSUJMNUJnaWlMa3ppTmY?oc=5)
+
+---
+
+### [PET Study Links Lower SV2A Binding to Drug-Refractory Classical Trigeminal Neuralgia](https://news.google.com/rss/articles/CBMirgFBVV95cUxNcDFjVks0c1ZNRERlclQ1VXRHMXJXUXN1d2R1dnN5azIxOWxQc3NoODhsR0NGSUtPX01SQW9mbnlzbmJHZXBiVnlEVVo4eTRvXzdFR21wTWMyZEcyYkNXRHVoemE2TUt4NmE4VU8xYnlsTzZvSGtNUlpTVmJMR0NDM0Z1TjBBYS1vQldDcWZiVUNzVF9xWmdySEx0RHNQMGhpYmpSTjhZTmE2ZGtkeVE?oc=5)
+
+2026-12-30 <span class="news-indication-tag">neuralgia</span> <span class="news-indication-tag">trigeminal neuralgia</span>
+
+<span class="news-basis">Link: “neuralgia” → predicted indication “neuralgia” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirgFBVV95cUxNcDFjVks0c1ZNRERlclQ1VXRHMXJXUXN1d2R1dnN5azIxOWxQc3NoODhsR0NGSUtPX01SQW9mbnlzbmJHZXBiVnlEVVo4eTRvXzdFR21wTWMyZEcyYkNXRHVoemE2TUt4NmE4VU8xYnlsTzZvSGtNUlpTVmJMR0NDM0Z1TjBBYS1vQldDcWZiVUNzVF9xWmdySEx0RHNQMGhpYmpSTjhZTmE2ZGtkeVE?oc=5)
+
+---
+
+### [Refractory Postherpetic Neuralgia in an Immunocompromised Patient With Immune Thrombocytopenia: Treatment Response to Sequential Intravenous Neuromodulation and Dorsal Root Ganglion Intervention](https://news.google.com/rss/articles/CBMi0gJBVV95cUxQSXpvVXBRc2RmbndlZ3JoR1pJU1hGbVBBbXRDTUNCUjVOYVpra0k1allVaUxDdGl4bF9Vb185MnkwX2wyTFRlb0RsYUNKMzVUSE5vTDk0amI2Y0N2UXZ2QlhIbWpVaDRPWklUSUZRUWlOenI5SmNYUzdIWUJKbnJVWEtRMU9YSGJGaVdPUFVhVUFUdTUwdFhiNkcwMkpRcWo2ZkpTSGJrSlRSNzlFMlBxMzVrUS1YZ1A2a0dzRjMxRHVqUGRqUEF6alB2TnIxbVNDOW1sSHR1U2FFdDNCX1h4U2ZVdEdQVHUtZjEtWkotR29OOV9BR0Z0NHVSLU81ZUZuc3ZnLV9GbERJRXFKOXVzVkFEQUFuaU5UdEVSUTNELWNMM2h4U0NJZFY3cWtGWFlaeHBnc1dUTFFFOUUxRkV2Y3kybmQ1c3UxaFhZYUlEVlNuUQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">neuralgia</span>
+
+<span class="news-basis">Link: “neuralgia” → predicted indication “neuralgia” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi0gJBVV95cUxQSXpvVXBRc2RmbndlZ3JoR1pJU1hGbVBBbXRDTUNCUjVOYVpra0k1allVaUxDdGl4bF9Vb185MnkwX2wyTFRlb0RsYUNKMzVUSE5vTDk0amI2Y0N2UXZ2QlhIbWpVaDRPWklUSUZRUWlOenI5SmNYUzdIWUJKbnJVWEtRMU9YSGJGaVdPUFVhVUFUdTUwdFhiNkcwMkpRcWo2ZkpTSGJrSlRSNzlFMlBxMzVrUS1YZ1A2a0dzRjMxRHVqUGRqUEF6alB2TnIxbVNDOW1sSHR1U2FFdDNCX1h4U2ZVdEdQVHUtZjEtWkotR29OOV9BR0Z0NHVSLU81ZUZuc3ZnLV9GbERJRXFKOXVzVkFEQUFuaU5UdEVSUTNELWNMM2h4U0NJZFY3cWtGWFlaeHBnc1dUTFFFOUUxRkV2Y3kybmQ1c3UxaFhZYUlEVlNuUQ?oc=5)
+
+---
 
 ### [Galvanize Therapeutics to Expand Chronic Bronchitis Treatment - Respiratory Therapy](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPaWJTZTdHN3ladk80dlBGY1dodm4zYUc0Y2xGWkpObjVfYUhaejNhVmtfVGRlTHFDWERQQ2c2Qi1JamtIME1ESnJPRzRHenB5WG1aelJDNnhRdHZlcnlRR2F2VktZcGZKUWZZYlhSSS1wUUxSa1BfRW1HaUl1MXNMVmZwVzJXX3JPN0d4eVpvN2w1MF9VdG9Jczl6UVkwX3BqNkNPSGNIVDhrM3B3ZDkwRnJobnZ3UzdyR3J4N0ZvMVVfUWpaTTZreFA5NTRtTVhNXzdNc1lIbkRkb3lYUFV1Z1NvRFZvbDQ?oc=5)
 
@@ -511,36 +541,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOU
 <span class="news-basis">Link: “nerve pain” → predicted indication “neuralgia” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxNMHhuaWdZdG15N19aZXFteG4zcFhzcTlXUXk5UG1YQnJmVVBzdUFxUHBDTEtjMUliN09XTC1SZUFiMVQ3MHlLdkJFNWd2VEFINW44SVZydTlSbHVsVkxrNVV2NEktNmowM084MnhjaDBqNjZwQ2lFNzI0dkoweE1BRTVybEY4dUhrUDFqczEyVnFucDZIUEp4TzZZU2duamM?oc=5)
-
----
-
-### [Zavegepant Safety Appears Similar Across Dosing Frequencies in Migraine Trial Analysis](https://news.google.com/rss/articles/CBMisAFBVV95cUxQdlJzdnFDbmdLdGhsS0YzWjgwR05UWWhQMkR6cFZhU0xBaDFrTV83a1AzOHk3TGJpTXhCVzlSeUp5dWpReS0waDdHdVNudkhpZ1lJMmRqaHFtQ014R2hwSnpMRS0zOTdfODM1UDl4OVZwc3hjbnpmMVE5dWFhU1FlRThYbGJqSEFNUVZpV1o1eFBsLTNtck5rNnN1bEo3R0JIc0U4SGo5U2gtanZEQzB1TA?oc=5)
-
-2026-12-06 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMisAFBVV95cUxQdlJzdnFDbmdLdGhsS0YzWjgwR05UWWhQMkR6cFZhU0xBaDFrTV83a1AzOHk3TGJpTXhCVzlSeUp5dWpReS0waDdHdVNudkhpZ1lJMmRqaHFtQ014R2hwSnpMRS0zOTdfODM1UDl4OVZwc3hjbnpmMVE5dWFhU1FlRThYbGJqSEFNUVZpV1o1eFBsLTNtck5rNnN1bEo3R0JIc0U4SGo5U2gtanZEQzB1TA?oc=5)
-
----
-
-### [App-Based Biofeedback Reduces Migraine Days, Norwegian Trial Finds - News and Statistics](https://news.google.com/rss/articles/CBMinwFBVV95cUxQcTIySWtNdTAtemhwYTJrZ1pqWnFTcjR5emxmcmRBZU9GM1NDVVo1V1paQ2NPU0xsMzRlMGNuQjd1UHNWVXJCQ1JBWDR4YU9SbTVqZXdVUGdyMWpIRVRlclI3NWY3SHZXUUM3cGJDbnkzZ0pGc2tkZUprVTdKMXNaV3hUN01uRVppRTMzZHJlaE42SW9aaE1maWhoejdDVjQ?oc=5)
-
-2026-12-05 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [IndexBox](https://news.google.com/rss/articles/CBMinwFBVV95cUxQcTIySWtNdTAtemhwYTJrZ1pqWnFTcjR5emxmcmRBZU9GM1NDVVo1V1paQ2NPU0xsMzRlMGNuQjd1UHNWVXJCQ1JBWDR4YU9SbTVqZXdVUGdyMWpIRVRlclI3NWY3SHZXUUM3cGJDbnkzZ0pGc2tkZUprVTdKMXNaV3hUN01uRVppRTMzZHJlaE42SW9aaE1maWhoejdDVjQ?oc=5)
-
----
-
-### [Dr Abir Lal Nath Announces Free Botox Treatment for Migraine, Facial Spasm Patients at AGMC - Northeast Today](https://news.google.com/rss/articles/CBMixgFBVV95cUxOR1VvemRQaGxfNlBKWE9Mem8wcENwb0xUYzF6Q205OENrT3NoeXpGbUh0QmtLU1dMckZ2Y19ZeHRvNERERHJMekdmQXpCZS0wZGNobzNGRU9tZVZwV1I5bHVYcWJwUmRYVWdENHllUzlSdkpRaG5WU0pSUHg4SnlrdDNNMTJ6YzdZZjlBQWZxX0VUbkQwQmVtdGFNeFlYVzB5TG5HZXlMMXgtaUFCYjZ0VE5ISU5aY3pzaU5HS1Y1MVlKclBrenc?oc=5)
-
-2026-12-05 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [Northeast Today](https://news.google.com/rss/articles/CBMixgFBVV95cUxOR1VvemRQaGxfNlBKWE9Mem8wcENwb0xUYzF6Q205OENrT3NoeXpGbUh0QmtLU1dMckZ2Y19ZeHRvNERERHJMekdmQXpCZS0wZGNobzNGRU9tZVZwV1I5bHVYcWJwUmRYVWdENHllUzlSdkpRaG5WU0pSUHg4SnlrdDNNMTJ6YzdZZjlBQWZxX0VUbkQwQmVtdGFNeFlYVzB5TG5HZXlMMXgtaUFCYjZ0VE5ISU5aY3pzaU5HS1Y1MVlKclBrenc?oc=5)
 
 ---
 

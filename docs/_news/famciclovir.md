@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Famciclovir. 9 predicted indications."
 permalink: /news/famciclovir/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Famciclovir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Famciclovir?">
-<strong>Famciclovir</strong> currently has <strong>49 news articles</strong>, with 9 predicted indications.
+<strong>Famciclovir</strong> currently has <strong>47 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Famciclovir with the latest 
 <p><a href="{{ '/drugs/famciclovir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (49)
+## Related News (47)
 
 ### [Could ketamine ease long COVID symptoms? Texas researchers see promise - San Antonio Express](https://news.google.com/rss/articles/CBMirgFBVV95cUxOdHNWOE9PM2dNN3dlMWx1bEYzYmJ5TVFKcXhiLURxelJMR19iZ3lnOEUtUWdISXJqTFlEcmh0N2pENEhaaXItWjJqbHl0SC12R2dGRFRuaDNFck4wOFg4M2JpTElNT2NzU21IQTd1RnVWeWZJaXdhUThZNFdadThUOEV4VzJUeGFlQXhlUThnY08zZ05oRUx4N0hoQS0zUVdVTjVwSWRFeE1zT1lMVFE?oc=5)
 
@@ -510,26 +510,6 @@ Source: [Business Wire](https://news.google.com/rss/articles/CBMikwJBVV95cUxNVEh
 <span class="news-basis">Link: “malignant pleural mesothelioma” → predicted indication “malignant pleural mesothelioma” (L5)</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxPVklraHJ3ZXlVcll0djVyZ0VoRkluVkRNUUkxNWUxV0QtQzFnY0ZsXzlqcTJ1T2VfTTRmdFNZSTJhelVWdFpOOFlwSnRkTjR2ZXhiUG5BaEE3aUlOaUlPRXd2LUtDbHNYNkJleGNzclBMZDFXU2J5OVVkUEpPZmhpSGZNWF9TVENZdGJSejVpZGxqeWpMT3R1Zg?oc=5)
-
----
-
-### [Join BioVie's Live Investor Webinar: Advancing a First-in-Class Therapeutic Across Parkinson's Disease, Long COVID, and Alzheimer's Disease - Rutland Herald](https://news.google.com/rss/articles/CBMingJBVV95cUxOYWMxcGhxSmM0Y1BORjVVUmMyZ253Sk4zTTVTMkRlUWQ3WVBPcTR4WjAwaWxKSlNGdlJybFNOalMza2VXZ2pFYnVoYncyNjRFQWRkQWE4XzN6aGN0b1cycE45c24tVTdiNU13bWsyZzJwUWgyQy1CNm9sZFFwUGhRREhZeFdNU3RONm5LR19MemFGYkFLbE5SRVVpaGU5U2NBUk9Fa1NLOG0wcUxWbXA1cE1vSS1TckxlMFJ5VmVKZXRKbkpkMFl6aW1SQV9EQ3ZMSDB4eFE5ZTNfSG9vd2ZhbllfSFM1WnA0YTBGQ2lpUHREcnozeUNkd3U0Z0FicDBZbmNvdUxQZm5JMHZjcVluZWRCR0FwS0tYMXA2QnNR?oc=5)
-
-2026-12-02 <span class="news-indication-tag">parkinson's disease</span> <span class="news-indication-tag">long covid</span>
-
-<span class="news-basis">Link: “long covid” → predicted indication “sequela of COVID-19” (L5)</span>
-
-Source: [Rutland Herald](https://news.google.com/rss/articles/CBMingJBVV95cUxOYWMxcGhxSmM0Y1BORjVVUmMyZ253Sk4zTTVTMkRlUWQ3WVBPcTR4WjAwaWxKSlNGdlJybFNOalMza2VXZ2pFYnVoYncyNjRFQWRkQWE4XzN6aGN0b1cycE45c24tVTdiNU13bWsyZzJwUWgyQy1CNm9sZFFwUGhRREhZeFdNU3RONm5LR19MemFGYkFLbE5SRVVpaGU5U2NBUk9Fa1NLOG0wcUxWbXA1cE1vSS1TckxlMFJ5VmVKZXRKbkpkMFl6aW1SQV9EQ3ZMSDB4eFE5ZTNfSG9vd2ZhbllfSFM1WnA0YTBGQ2lpUHREcnozeUNkd3U0Z0FicDBZbmNvdUxQZm5JMHZjcVluZWRCR0FwS0tYMXA2QnNR?oc=5)
-
----
-
-### [Long COVID and depression or anxiety tied to brain changes](https://news.google.com/rss/articles/CBMilgFBVV95cUxNMnFUNnF0OXNuSDZVSndCT0xWajM0V25ZSWRtTEZUX3U3YW1uekxrTUp1WV95cm5SR2hMM1IxbGN2c09SM3hrOEVKQ0R4Z1lzTmswTnZPb0p3VGRreEVzWlpnb3dHZVYxOXdkUHI2eHRGa0Q4b2I5NkJmV3Z0TzZqelV6Sm53YTc3aEdFZHFUcVpURG5EcGc?oc=5)
-
-2026-12-01 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">long covid</span>
-
-<span class="news-basis">Link: “long covid” → predicted indication “sequela of COVID-19” (L5)</span>
-
-Source: [CIDRAP](https://news.google.com/rss/articles/CBMilgFBVV95cUxNMnFUNnF0OXNuSDZVSndCT0xWajM0V25ZSWRtTEZUX3U3YW1uekxrTUp1WV95cm5SR2hMM1IxbGN2c09SM3hrOEVKQ0R4Z1lzTmswTnZPb0p3VGRreEVzWlpnb3dHZVYxOXdkUHI2eHRGa0Q4b2I5NkJmV3Z0TzZqelV6Sm53YTc3aEdFZHFUcVpURG5EcGc?oc=5)
 
 ---
 

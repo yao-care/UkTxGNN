@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Biotin. 2 predicted indications."
 permalink: /news/biotin/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Biotin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Biotin?">
-<strong>Biotin</strong> currently has <strong>13 news articles</strong>, with 2 predicted indications.
+<strong>Biotin</strong> currently has <strong>12 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Biotin with the latest healt
 <p><a href="{{ '/drugs/biotin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (13)
+## Related News (12)
 
 ### [Acharya Balkrishna shares simple home remedy for indigestion: Ajwain and dry ginger powder with honey - The Statesman](https://news.google.com/rss/articles/CBMi9AFBVV95cUxObXlhTEhRTDdLRkJ1bTd5TmlidTAzNFBfMlAwYUlrandpNWwzOXBCOXJvY3VzRTRCMGlmczhNbzE4WGUxNHdPUHd6RjNrMHk2aTJrZXpsR0k3OGpPUmh0NERiZmp1UzJjYW1SNkZPcXdhV1lyeVZpNWRYMVRza2JEWnNWc0wzaGF1Q05NbFlSQW1QVEJpSzdIeVc1Tm1hRGRHcHFXckVvUmd2TU1RYkpMUWpfR2N5Y3hYVlVIQk16WWhDcFVpLU9feGZ2MEVWZ1BYaXF5NnVFSk1jM2lJN0h5MWhHLU1McUFQWUYtN1RLdVhjd3Vn0gH6AUFVX3lxTE1rRnpHUXRNU194UmJSTERMajZwUGhacjhrMjlfYzNFTUVMbk5NYkVyX0ptZEVoSTZFakt3anZ3Zk4zMHFBWFRfS1VDTkdMNXN0TE5UZUFybjlwVUdoS2tPdXVKMUtNSnBHcXdvMUtDSngzOXF1WW9sRGVHbUNnWm5qTWg3LVZLaXVGS0EzTWRKcGVPcHgwQVBSWjk2ZUNncXpSdi0zYlFlV3FYd050cm9JSmZtcFFoWWdVSWhFM1Iwd1c5aWJtZzFxU0xNQk1FOTJkdEFkQWNRc3JndGtkYkhvUE5Da2szdXplZXpueVk0TUpicEUyOTFtaEE?oc=5)
 
@@ -153,16 +153,6 @@ Source: [Trend Hunter](https://news.google.com/rss/articles/CBMitAFBVV95cUxQakk1
 <span class="news-basis">Link: “biotin” → the news mentions this drug</span>
 
 Source: [Trend Hunter](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQQl9NazFLZ0g1U1l1b0YxVmtzV2xfVGVJdDRVSHg1a0YteDd1eVBfUkUzZ0pWa2hTU1k4aEJGZlpFTGlod2VlM3RtWVlxT0s5cW1DTWt4NTZfUE4xZkNmUmMwY0xzWGhEZHdpdlU1Z2JCS3l1SEdvNjVBRmgtczhiZENHblY1Qnp3OHNYMHp2dmg5ZHdiSExLeThmSXR5TEUxbF9zV04wb3Z1bkVETjRUMGtmTHVTTHdaWTBpUXVOZ0l6NFlGbGxwSXBxWFR3UGtHMlE?oc=5)
-
----
-
-### [Health Talk: Persimmon-Related Obstruction Can Be Mistaken for Indigestion](https://news.google.com/rss/articles/CBMiWEFVX3lxTE56WVBlYzFsVW5tYkVtNngwa0VnRjNvcjhidEpIOG5rYmF6ZGlVYnRlQi1kTGViX280ekZQbnFMTnJsUjdXV3RPeWo0dlBUZHNBVU5iQ2ZLWjU?oc=5)
-
-2026-12-01 <span class="news-indication-tag">indigestion</span>
-
-<span class="news-basis">Link: “indigestion” → predicted indication “dyspepsia” (L5)</span>
-
-Source: [파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWEFVX3lxTE56WVBlYzFsVW5tYkVtNngwa0VnRjNvcjhidEpIOG5rYmF6ZGlVYnRlQi1kTGViX280ekZQbnFMTnJsUjdXV3RPeWo0dlBUZHNBVU5iQ2ZLWjU?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Penciclovir. 1 predicted indications."
 permalink: /news/penciclovir/
-last_modified_at: 2026-12-19
+last_modified_at: 2027-01-01
 ---
 
 # Penciclovir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Penciclovir?">
-<strong>Penciclovir</strong> currently has <strong>5 news articles</strong>, with 1 predicted indications.
+<strong>Penciclovir</strong> currently has <strong>4 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Penciclovir with the latest 
 <p><a href="{{ '/drugs/penciclovir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (4)
 
 ### [HBV and Liver Fluke Coinfection Linked to Higher Liver Cancer Odds](https://news.google.com/rss/articles/CBMilgFBVV95cUxQLXFyQ3pKUFM0VmxScHhzUldlNVdVNTFFOVVOV1BNbjVZeVc5anl1T2NxNGV5cHBaamdnR3drSnBST0doUF9VdVpLcnA2MWZGOExNSGxzSWJVZ2llbXNvcjFTZXZBcF81NkVhQU5vd2U0eUZGUHlBTVR3QnQtYW9VQjRSRGhtZ0tCaWx0ZzRJUHJQS0VoLXc?oc=5)
 
@@ -72,16 +72,6 @@ Source: [MyDramaList News](https://news.google.com/rss/articles/CBMitwFBVV95cUxP
 <span class="news-basis">Link: “liver fluke” → predicted indication “fascioliasis” (L5)</span>
 
 Source: [มหาวิทยาลัยขอนแก่น (KKU)](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5nczloNHJ6WXJ6bVRsQ0QxVXBqYXI3czR0ejlRTGMyTG9IdWRGRHpvYU5MZUV2MnJwZEJndUVwMXNpVm5Hb1lj?oc=5)
-
----
-
-### [Dietary taurine reduces liver fluke fibrosis in mice by suppressing NLRP3](https://news.google.com/rss/articles/CBMinwFBVV95cUxNcFZ0VndJMkxHTU1qVXl2MFE1ZnN5ZFBfMXUtQzlfSDRjRlFqNlJ0dDZNaDBZY0w1WGpFWGJaX2dpaWFVNkpwQVhmQUxIdzJLcGQwQmFvNnNfY3dRWmk0dDJFVk5tNFNLaG9Yejh2NnFrZU5ORkRZeEluZVAxc09QdmpDSlVIYXZlZ2pnTkc0VjJHLUlITnVJNW1Qa2xPMUk?oc=5)
-
-2026-12-02 <span class="news-indication-tag">liver fluke</span>
-
-<span class="news-basis">Link: “liver fluke” → predicted indication “fascioliasis” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxNcFZ0VndJMkxHTU1qVXl2MFE1ZnN5ZFBfMXUtQzlfSDRjRlFqNlJ0dDZNaDBZY0w1WGpFWGJaX2dpaWFVNkpwQVhmQUxIdzJLcGQwQmFvNnNfY3dRWmk0dDJFVk5tNFNLaG9Yejh2NnFrZU5ORkRZeEluZVAxc09QdmpDSlVIYXZlZ2pnTkc0VjJHLUlITnVJNW1Qa2xPMUk?oc=5)
 
 ---
 

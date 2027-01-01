@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Teriparatide. 9 predicted indications."
 permalink: /news/teriparatide/
-last_modified_at: 2026-12-18
+last_modified_at: 2027-01-01
 ---
 
 # Teriparatide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Teriparatide?">
-<strong>Teriparatide</strong> currently has <strong>8 news articles</strong>, with 9 predicted indications.
+<strong>Teriparatide</strong> currently has <strong>9 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Teriparatide with the latest
 <p><a href="{{ '/drugs/teriparatide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (9)
+
+### [Wnt1 limited early bone loss but later harmed mouse joints](https://news.google.com/rss/articles/CBMizwFBVV95cUxNZ3RUb1FfZzV5VjA4MWpMcU5hOHRwQTZPY2pVdk9NUk9DS3FYWnBGRXNZTEJWR3pQZTUwU3ZIa3RQaTJJc29PbWlVVjJzWnVoZnFUd1ZpWDFtVl9YUWVPb1NUcWZleDdHWXBhVUMtVzhXR05qM0lXWlpFdnkzeGNDc0p5cDNlS1hDdEFoODNGVmthaXlLWFlrTkxrR0xiMWRkdFpZRnZYdy1sbk5ZNU1PS3lrcHNLZzJfLVhXeHc3b3JLa1YySmNsSTZEVm1Mazg?oc=5)
+
+2026-12-30 <span class="news-indication-tag">bone loss</span>
+
+<span class="news-basis">Link: “bone loss” → original (approved) indication</span>
+
+Source: [UA.NEWS](https://news.google.com/rss/articles/CBMizwFBVV95cUxNZ3RUb1FfZzV5VjA4MWpMcU5hOHRwQTZPY2pVdk9NUk9DS3FYWnBGRXNZTEJWR3pQZTUwU3ZIa3RQaTJJc29PbWlVVjJzWnVoZnFUd1ZpWDFtVl9YUWVPb1NUcWZleDdHWXBhVUMtVzhXR05qM0lXWlpFdnkzeGNDc0p5cDNlS1hDdEFoODNGVmthaXlLWFlrTkxrR0xiMWRkdFpZRnZYdy1sbk5ZNU1PS3lrcHNLZzJfLVhXeHc3b3JLa1YySmNsSTZEVm1Mazg?oc=5)
+
+---
 
 ### [Osteoporosis Drugs Market Growth Factors: Increasing](https://news.google.com/rss/articles/CBMikAFBVV95cUxPTGF0U01PWEsweWVGWm04cVlaUmdrLTRNb3ppamVHa2l4MWo4TS00Y0p3TlBJTGU1T3hOU0xTY0Zyc01JS184ZGVfbmtjd0VCS2x4YktyMHVrU05HaTFjNklsb2ZEelMtcGZDTnVXb2dJdWVhcVgxTHhZZFdHM3BWRTVGVWp5QWVMY1dRNHNOMjY?oc=5)
 

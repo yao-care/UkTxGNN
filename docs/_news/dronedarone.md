@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dronedarone. 9 predicted indications."
 permalink: /news/dronedarone/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Dronedarone News
@@ -200,6 +200,16 @@ Source: [Medscape](https://news.google.com/rss/articles/CBMikwFBVV95cUxNOHprUk04
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
 
 Source: [Facebook](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNSXVKa2w3cG5EV1c5VmpyVnBDejJsU2ttRV9lV1lwbDNtTjMyVXJPM1JDVWpWRzZyYmU1UmVfYUg2WDZSa1lVTDNYNEZ3bzFWNjJ5ZHN1ZE0wOElHV0I5RjRnWTIwR0Z2ckw4UzJWQVFrSGtIaXJBZ1puMnpNcXF5RXVlUzg2RXEwa2JYeHpMQ2VCaVg5WWFlRzF4RmxWZ1hFRjAtXzl6dkwtRFhseXVYeTNlMnltSnVIVHVLV2FIRlI0ZkRGaXVTUGNzU1BZS01VdVA2X25mRE5IWGNMMm1yRUlsNmE?oc=5)
+
+---
+
+### [A 63-Year-Old Man Took Large Doses of Iodine Supplements and Developed an Overactive Thyroid and an Irregular Heartbeat - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMikwJBVV95cUxNZFRBRkFKanZ6VGdnN0FkTzZEMDc3MzlLN1MxVlduaGRkX2FUSFdvejlWUWJOclZQajBYQ0p6cjdGRDlZTk9HRVJtUTdnTHhZZUU4alRadk1JSTVMblkxR1ExdUV0SkxBOVNNbFpiTVdzWmZNN1VyVTlVTDE4SkljaEo4VUItb1EzSnE0MThFOGZVRjJkUnUxLUl6ejVMWEtIOWhaQTFKa3RmQWdlLVQ3MHZjdGdvVjJTWi1MM0ExNFlYNC1FLXlFUFNaWExQcjFqVkJFejhNZENuYi1oU0RHV3lnVXhwNzFhU3RqZXNXR09ORXNVaS1pWVRUS2lfcWJzdGl5ZVNxYnBibVNPY1ZmZmJnWQ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">irregular heartbeat</span> <span class="news-indication-tag">overactive thyroid</span>
+
+<span class="news-basis">Link: “irregular heartbeat” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMikwJBVV95cUxNZFRBRkFKanZ6VGdnN0FkTzZEMDc3MzlLN1MxVlduaGRkX2FUSFdvejlWUWJOclZQajBYQ0p6cjdGRDlZTk9HRVJtUTdnTHhZZUU4alRadk1JSTVMblkxR1ExdUV0SkxBOVNNbFpiTVdzWmZNN1VyVTlVTDE4SkljaEo4VUItb1EzSnE0MThFOGZVRjJkUnUxLUl6ejVMWEtIOWhaQTFKa3RmQWdlLVQ3MHZjdGdvVjJTWi1MM0ExNFlYNC1FLXlFUFNaWExQcjFqVkJFejhNZENuYi1oU0RHV3lnVXhwNzFhU3RqZXNXR09ORXNVaS1pWVRUS2lfcWJzdGl5ZVNxYnBibVNPY1ZmZmJnWQ?oc=5)
 
 ---
 
@@ -532,16 +542,6 @@ Source: [Instagram](https://news.google.com/rss/articles/CBMiUkFVX3lxTE54VU92bDZ
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
 
 Source: [springermedicine.com](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNNXAyeXVFRDRoUGd2S0o3VGNWalNfRGgxVUtBaVM0Q0VWYmVqQkxwbGEzeXBxUUdmUEw1ZmxYMVc3SWJGUzU5LWJwelE5SVUxZDZmSk03a0xqVE5raTg2UDB6VUh4cjRjRFBZQUxaaFV5Y0NMeG5rX3JrTUgzUHVCQTJreUMxSVEzNWc5YU0zQTVWR3d0YWp0OVBXTDdWbWE4TEw0b0dRakp6LUZfQkJOb2tzdXBkcV9lVl92SExUdzdvakpVRzRfV1I5dTN0ZWdPRUZabDR2dzA?oc=5)
-
----
-
-### [Myo19-dependent mitochondrial fragments transfer from microglia promotes neuronal death in ischemic stroke](https://news.google.com/rss/articles/CBMiX0FVX3lxTE40OGtheXZ3QndKemNQZXMtX2tmVjMyX0VvZklrNV93ZVRyNloxd29lUktKaGRqeHJGRTg5dDZuaWVENlZoLWhpNFFzOHV0QXVjTTk5VnprWEFXeHpHNFdv?oc=5)
-
-2026-12-22 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE40OGtheXZ3QndKemNQZXMtX2tmVjMyX0VvZklrNV93ZVRyNloxd29lUktKaGRqeHJGRTg5dDZuaWVENlZoLWhpNFFzOHV0QXVjTTk5VnprWEFXeHpHNFdv?oc=5)
 
 ---
 

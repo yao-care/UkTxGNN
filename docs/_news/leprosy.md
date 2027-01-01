@@ -3,9 +3,9 @@ layout: default
 title: "leprosy News"
 parent: Health News
 nav_exclude: true
-description: "Health news about leprosy. 17 articles, 7 related drugs."
+description: "Health news about leprosy. 16 articles, 7 related drugs."
 permalink: /news/leprosy/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # leprosy News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about leprosy?">
-<strong>leprosy</strong> currently has <strong>17 news articles</strong> and 7 related drugs.
+<strong>leprosy</strong> currently has <strong>16 news articles</strong> and 7 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page brings together the latest health news about “leprosy” and lists t
 </ul>
 </div>
 
-## Related News (17)
+## Related News (16)
 
 ### [Kpandai DCE supports chiefs, assembly members, leprosy patients and police with rice, cash and a cow](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWXp6aGZJZnFQd3FsS1BXNVh0cU1qS2VqZHpWQm9ldFBMcGxTaG1iWm8wQjNZel81eTQxRkxvR0RINjl4eDctYlNMM1hpZlFoY1hNSWZFc1lIMjB0bWl0U1BvRGZpdEhZYzA1VWhFU29DZEw5Rm5PTGFzeWFWZEpOTFhKQ3haNm0yLXJDcUxGX1lnelVYc0lzeXVLMldySlptZFJCYS04OGdrbHo0OUxWSTluTjcwNDg1NWRwZVVRMzI5Ykk?oc=5)
 
@@ -169,14 +169,6 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNVJ1U1
 2026-12-02
 
 Source: [Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMi2wFBVV95cUxObG5xZmtaOF9tWU5qLVJVRlc4SFFfUEZ3X09SckpZUHNMR0pTXzRjS1RqaDZCMGpoX1F5VUpoRVJsQW5vYldOcjNQVFpHQUJtLW9GdFdqeXRuY1JCdmpkb01TNUNXTDhHSlFtbnVPcHFDc29qbDRDSjNmbXlaWks5YmlKY2Q2OExNZ2VOMDNHY3dxRWd3QlpmbjFJUk9QNmZOZjJ4clhEZ0hmWVF4NWkxQnZDb1RWSzV1NjFkRHIwUkJzSVJDbjRWUVlUVVc5WkExRjF0MDVBTURGNU0?oc=5)
-
----
-
-### [Leprosy cases rise across Lumbini Province - The Kathmandu Post](https://news.google.com/rss/articles/CBMimAFBVV95cUxQQVlkeFFUZVBZY0VER0lTRHlkM2RGZFJFWmVLd0dMRFg4NEFyLWZpLVFrS1JVYkZYbW53cFRpcndlREdkUk1LUWE0X01uaXpiYWdSTnpTUUMzYU0wbDR4bi1kMjYtSEtydWI2NTFvd3JQZDctUGFJcVNxblNHaktQZ29XeF9WeU02Ml96OXVJWkhxYW1xUlNndw?oc=5)
-
-2026-12-02
-
-Source: [The Kathmandu Post](https://news.google.com/rss/articles/CBMimAFBVV95cUxQQVlkeFFUZVBZY0VER0lTRHlkM2RGZFJFWmVLd0dMRFg4NEFyLWZpLVFrS1JVYkZYbW53cFRpcndlREdkUk1LUWE0X01uaXpiYWdSTnpTUUMzYU0wbDR4bi1kMjYtSEtydWI2NTFvd3JQZDctUGFJcVNxblNHaktQZ29XeF9WeU02Ml96OXVJWkhxYW1xUlNndw?oc=5)
 
 ---
 

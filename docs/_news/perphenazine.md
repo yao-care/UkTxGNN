@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Perphenazine. 9 predicted indications."
 permalink: /news/perphenazine/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Perphenazine News
@@ -50,6 +50,16 @@ This page combines the AI-predicted indications for Perphenazine with the latest
 <span class="news-basis">Link: “anxiety” → original (approved) indication</span>
 
 Source: [KESQ](https://news.google.com/rss/articles/CBMinAFBVV95cUxPeHI0U3FDYUpIT1FjYV9KYldYQUJGV2NjaWR3a19lQmxscDlQY0VNLXhVUEROYVMwUWU2MmdGYVd1Z1NPa2hHUUhnM0tDLXJUR2VjZVlhUW16eDR4dHNxc3d3Z28yYlNmNkxXeGVxVmJuVW1nbHRYZlpkX0lyUDlXbURVSDdnRkdKNzVvczdJWXl1VDF0d1JLZXYwd0Y?oc=5)
+
+---
+
+### [Kayla Arus Joins Feeling Good, Offering Online Anxiety Therapy in New York and Connecticut - The Detroit News](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTVJaV3pkQkVPeV9KYTVJc3ZtalVvdFc2d0E0cV9ET2liYno4N3BCLVBDQzVxRE9GWW1yQ2NYTUV6UFVvUnV0R0RKQUlHT0ZOaUI3QVE2OUNnLXFXdGwzS2lXZzFPNkNLb0JyV0gzVUVCV09rY2tXQ3ZjZTVEaEk3MmVJamFTWmpfNnNEeExmbkRIam5sQ2xqYThLYVVmSmpZYlZsaXdhSmRjQUtmWVFqU2NWa280X3RjRjFzV3dXTVlCdklUajVCOWthVjBSY0dSYzVNY05YaS1DX0hGU0E?oc=5)
+
+2026-12-30 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [The Detroit News](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTVJaV3pkQkVPeV9KYTVJc3ZtalVvdFc2d0E0cV9ET2liYno4N3BCLVBDQzVxRE9GWW1yQ2NYTUV6UFVvUnV0R0RKQUlHT0ZOaUI3QVE2OUNnLXFXdGwzS2lXZzFPNkNLb0JyV0gzVUVCV09rY2tXQ3ZjZTVEaEk3MmVJamFTWmpfNnNEeExmbkRIam5sQ2xqYThLYVVmSmpZYlZsaXdhSmRjQUtmWVFqU2NWa280X3RjRjFzV3dXTVlCdklUajVCOWthVjBSY0dSYzVNY05YaS1DX0hGU0E?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxNSkVKLX
 <span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixAFBVV95cUxPY1czUUVrNjE2OS1TdjIta0Z3VVhVejNUX0RxVGVpVWE2Wnk4WXhJR1E2OHhIRC14T2l4SXc4SmctQmhaa2xoUTVMUEo2eFhjRlNzaDdCT1JzaUFYNnU5UXBiWjRFZ2hveHdvQVhpVEhvUU5ETmJ6VHBYeDFRMFM1dG5UMWk0VWRrbWRsUFdzV3FJNk5FVDU5S3JZdjlfdUU0VWN3eXJjdlpHY05PdFV0clFjdjN0M2xBWG9QZzV0RmhYVm5z?oc=5)
-
----
-
-### [Surrey killer diagnosed with schizophrenia - Chilliwack Progress](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOMWlsczhJdUdVYkQ5VVdsbUtfSzhYNGFhWnpKUHBsVGcwaEM4UWZCRkNiTGNjTlFXdHo3dnFQTzdBaURMcTlfTmJuMmNCVFpZMHp1RXVGUFQ1Wm81QmQzNXdEcDVlbjVoWG1VVkRtUTR1Q0xCR3dPOUEzLV9yZDVmSDVPangtNlZGNUFTUm9rYlByTS1vQkJGakFmMTV1MEg2eHlKV0lQNVdyeXlQR1ZzcXpBQ3Aya3dMZF9OZGdZVVkyOXBHQWxZc2FLZkVQc3Jsem13WURrSQ?oc=5)
-
-2026-12-15 <span class="news-indication-tag">schizophrenia</span>
-
-<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
-
-Source: [Chilliwack Progress](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOMWlsczhJdUdVYkQ5VVdsbUtfSzhYNGFhWnpKUHBsVGcwaEM4UWZCRkNiTGNjTlFXdHo3dnFQTzdBaURMcTlfTmJuMmNCVFpZMHp1RXVGUFQ1Wm81QmQzNXdEcDVlbjVoWG1VVkRtUTR1Q0xCR3dPOUEzLV9yZDVmSDVPangtNlZGNUFTUm9rYlByTS1vQkJGakFmMTV1MEg2eHlKV0lQNVdyeXlQR1ZzcXpBQ3Aya3dMZF9OZGdZVVkyOXBHQWxZc2FLZkVQc3Jsem13WURrSQ?oc=5)
 
 ---
 

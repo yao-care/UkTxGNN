@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Denosumab. 2 predicted indications."
 permalink: /news/denosumab/
-last_modified_at: 2026-12-23
+last_modified_at: 2027-01-01
 ---
 
 # Denosumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Denosumab?">
-<strong>Denosumab</strong> currently has <strong>24 news articles</strong>, with 2 predicted indications.
+<strong>Denosumab</strong> currently has <strong>25 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ This page combines the AI-predicted indications for Denosumab with the latest he
 <p><a href="{{ '/drugs/denosumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (24)
+## Related News (25)
+
+### [Wnt1 limited early bone loss but later harmed mouse joints](https://news.google.com/rss/articles/CBMizwFBVV95cUxNZ3RUb1FfZzV5VjA4MWpMcU5hOHRwQTZPY2pVdk9NUk9DS3FYWnBGRXNZTEJWR3pQZTUwU3ZIa3RQaTJJc29PbWlVVjJzWnVoZnFUd1ZpWDFtVl9YUWVPb1NUcWZleDdHWXBhVUMtVzhXR05qM0lXWlpFdnkzeGNDc0p5cDNlS1hDdEFoODNGVmthaXlLWFlrTkxrR0xiMWRkdFpZRnZYdy1sbk5ZNU1PS3lrcHNLZzJfLVhXeHc3b3JLa1YySmNsSTZEVm1Mazg?oc=5)
+
+2026-12-30 <span class="news-indication-tag">bone loss</span>
+
+<span class="news-basis">Link: “bone loss” → original (approved) indication</span>
+
+Source: [UA.NEWS](https://news.google.com/rss/articles/CBMizwFBVV95cUxNZ3RUb1FfZzV5VjA4MWpMcU5hOHRwQTZPY2pVdk9NUk9DS3FYWnBGRXNZTEJWR3pQZTUwU3ZIa3RQaTJJc29PbWlVVjJzWnVoZnFUd1ZpWDFtVl9YUWVPb1NUcWZleDdHWXBhVUMtVzhXR05qM0lXWlpFdnkzeGNDc0p5cDNlS1hDdEFoODNGVmthaXlLWFlrTkxrR0xiMWRkdFpZRnZYdy1sbk5ZNU1PS3lrcHNLZzJfLVhXeHc3b3JLa1YySmNsSTZEVm1Mazg?oc=5)
+
+---
 
 ### [Diabetic Retinopathy Drugs in Development 2026: Pipeline](https://news.google.com/rss/articles/CBMilgFBVV95cUxQUUNGcmdnQ2Q3Nk5vVXdZNWtKaURSQ3AzbDRzaEFVS0o3OHRtcmw4anBjNnRqcU1uY0FnYTdkUkV6cHE4UHh5XzF0QU44dTZIa0NxN3N1WVY0NTRaMC0zMExsMnU4LTB3S05YSm9ZMl8zWGdPNjJuRUR6bklST2tFQVNtVUVtZkt2WkxzMDktRDlmUlRJUFE?oc=5)
 

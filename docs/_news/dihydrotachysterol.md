@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dihydrotachysterol. 6 predicted indications."
 permalink: /news/dihydrotachysterol/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Dihydrotachysterol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Dihydrotachysterol?">
-<strong>Dihydrotachysterol</strong> currently has <strong>39 news articles</strong>, with 6 predicted indications.
+<strong>Dihydrotachysterol</strong> currently has <strong>38 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page combines the AI-predicted indications for Dihydrotachysterol with the 
 <p><a href="{{ '/drugs/dihydrotachysterol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (39)
+## Related News (38)
 
 ### [Houston Zoo lioness Mattie euthanized after battle with kidney disease - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivwFBVV95cUxOa3U2NllqbmE2TzhuSTQxVVVWcFhiRG5vQzByYTR3M041T0cwMVIwV005ZjNRTk9fbXYwZXVZUU9CZXpjaWhjbExiNXRDOXhZNkhxUDJ3S3poZ1NNRFNDMkdxcFV0Uy16cTlqWER0YjlSNHRRXzMzSUxGSlY0dHFGRGp5ZlQ5c1VWOVY0Wl9JcGhhak1rN19WUm9BdXlRVU9Pa3BBcldacWFDdzlTOHdIUlcxTTN2VzRycktmSzgwTQ?oc=5)
 
@@ -417,16 +417,6 @@ Source: [NewsGhana](https://news.google.com/rss/articles/CBMibkFVX3lxTE1GR0g0VDh
 <span class="news-basis">Link: “kidney disease” → predicted indication “impaired renal function disease” (L5)</span>
 
 Source: [3News](https://news.google.com/rss/articles/CBMikAFBVV95cUxPdlRFNmtLVEhhVDJkUTUwWGlNeDVaX00tZElpNE5vODczR0ZKZGRoSUtRRldZdmEwV2Vyb0tHd2FOOFhDYnZveTRfZXNMQ08xWDMzYjRuYzZFMVZsX1NJSWJRcGFyQUlIZkdFdDBtVFNtN3c5blNhVnVvYWp3cEhkX3BpSkd5QnB2YXAwdTh2NGY?oc=5)
-
----
-
-### [Improving chronic kidney disease outcomes in Australian general practice: Gaps, barriers and enablers - Royal Australian College of General Practitioners (RACGP)](https://news.google.com/rss/articles/CBMimwFBVV95cUxOX1JoZ25FaEpodVNlVkdPYUlhMWRvWDdGRTVWUE0xRG9WSEVCNlZsS19CU3NrQ3EtVFE5RE1neFV1Wm00aGttY1JnSkdsR1h1eUc0R3NfdVI4RFVGcV9mMXpsV2l1SGNoMklCb09wQ25PZk5Mb1ltZUlha2hpU1VuSVNTcjkxU3EzdUFrU004WU9fQ2J2dlRPOFdybw?oc=5)
-
-2026-12-01 <span class="news-indication-tag">kidney disease</span>
-
-<span class="news-basis">Link: “kidney disease” → predicted indication “impaired renal function disease” (L5)</span>
-
-Source: [Royal Australian College of General Practitioners (RACGP)](https://news.google.com/rss/articles/CBMimwFBVV95cUxOX1JoZ25FaEpodVNlVkdPYUlhMWRvWDdGRTVWUE0xRG9WSEVCNlZsS19CU3NrQ3EtVFE5RE1neFV1Wm00aGttY1JnSkdsR1h1eUc0R3NfdVI4RFVGcV9mMXpsV2l1SGNoMklCb09wQ25PZk5Mb1ltZUlha2hpU1VuSVNTcjkxU3EzdUFrU004WU9fQ2J2dlRPOFdybw?oc=5)
 
 ---
 

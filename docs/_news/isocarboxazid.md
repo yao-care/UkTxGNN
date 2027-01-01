@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Isocarboxazid. 7 predicted indications."
 permalink: /news/isocarboxazid/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Isocarboxazid News
@@ -30,8 +30,8 @@ This page combines the AI-predicted indications for Isocarboxazid with the lates
 <li>benign paroxysmal torticollis of infancy</li>
 <li class="indication-matched">agoraphobia<span class="indication-tag">📰 agoraphobia</span></li>
 <li>obsessive-compulsive disorder</li>
-<li>neurotic disorder</li>
-<li class="indication-matched">phobic disorder<span class="indication-tag">📰 phobias</span></li>
+<li class="indication-matched">neurotic disorder<span class="indication-tag">📰 neurosis</span></li>
+<li class="indication-matched">phobic disorder<span class="indication-tag">📰 phobia</span></li>
 <li class="indication-matched">post-traumatic stress disorder<span class="indication-tag">📰 post-traumatic stress disorder</span></li>
 <li>schizotypal personality disorder</li>
 </ul></li>
@@ -118,6 +118,26 @@ Source: [The News International](https://news.google.com/rss/articles/CBMisAFBVV
 <span class="news-basis">Link: “PTSD” → predicted indication “post-traumatic stress disorder” (L5)</span>
 
 Source: [LawOfficer.com](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1sTndOYVV1VVpSYlMtME1kTFZ4eWhYZF9BVlNUa1YtdTJ5RWZMN0tJNmpwNFVha0hvRVZ0Z1Z4VEJSTU9NNVlRMzNEUkFEeVZvWlFRZjNDMVp1WnVCUXc?oc=5)
+
+---
+
+### [The Saddest Day 2026 Review Part 1 – Converge and Neurosis - Ghost Cult Magazine](https://news.google.com/rss/articles/CBMimwFBVV95cUxPMDh6bHp5TkYwanVHNjdPaFB3b1hwdGVKSTRqZ1NnQ1pmNGpxZ1hVdkI3MGJRX1duemZVdnllaWRQUEl0emZYaU5kYk9hOWNPaG5ROXRqXzJ1cEdQZ0VsZU9VdlRRV3IwT0JIWXZnR1hieWNWaERKX2ZwSWFtbFVyUVMxUlNPN0dpZjQ0Q0Q3d2RkNTNHNHE1eVdoZw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">neurosis</span>
+
+<span class="news-basis">Link: “neurosis” → predicted indication “neurotic disorder” (L5)</span>
+
+Source: [Ghost Cult Magazine](https://news.google.com/rss/articles/CBMimwFBVV95cUxPMDh6bHp5TkYwanVHNjdPaFB3b1hwdGVKSTRqZ1NnQ1pmNGpxZ1hVdkI3MGJRX1duemZVdnllaWRQUEl0emZYaU5kYk9hOWNPaG5ROXRqXzJ1cEdQZ0VsZU9VdlRRV3IwT0JIWXZnR1hieWNWaERKX2ZwSWFtbFVyUVMxUlNPN0dpZjQ0Q0Q3d2RkNTNHNHE1eVdoZw?oc=5)
+
+---
+
+### [Concert Review: Neurosis - Spectrum Culture](https://news.google.com/rss/articles/CBMicEFVX3lxTE0yTC1SdE1jVzNmODQyb2ZOcVlKT2p4VUhMSENnY1RZVmpIbFdxN0JYMHhzaURZa0lWaFBzUEpjY0NwNmt5LUZ6dFNqVjVsdnhCazNmMzJkTnp4T1BmNmRRbG5RTjRqbWZ3akRtLU9CYTA?oc=5)
+
+2026-12-30 <span class="news-indication-tag">neurosis</span>
+
+<span class="news-basis">Link: “neurosis” → predicted indication “neurotic disorder” (L5)</span>
+
+Source: [Spectrum Culture](https://news.google.com/rss/articles/CBMicEFVX3lxTE0yTC1SdE1jVzNmODQyb2ZOcVlKT2p4VUhMSENnY1RZVmpIbFdxN0JYMHhzaURZa0lWaFBzUEpjY0NwNmt5LUZ6dFNqVjVsdnhCazNmMzJkTnp4T1BmNmRRbG5RTjRqbWZ3akRtLU9CYTA?oc=5)
 
 ---
 
@@ -518,26 +538,6 @@ Source: [The Times of India](https://news.google.com/rss/articles/CBMihANBVV95cU
 <span class="news-basis">Link: “phobia” → predicted indication “phobic disorder” (L5)</span>
 
 Source: [The Times of India](https://news.google.com/rss/articles/CBMi8gFBVV95cUxNUXZSRHNXaUJQY0tpMkxVMTlDcFZ6OUpkQnhOc0xQR216LURvTFE5UHhwQTJFVmJsZXZBN2dTdl9ENWRxSnI4SzNmc1hXeEtSSUZvRF9zZzJWVEQtbWs4cGtsWTVaT3FSV2F2OTI3b3RDbEQ0U3hoa2VUUmxyMFozUWk2a05iZmpNUGhVeURNaDZYa2FHbEtPb2R1R3VCZVQxNFducTNORm0xdXNuTXcwVlJTZlNQXzFvbjB0N1lha25LdGZ5RDhQRzZDYV9IcUVOMUNHcHhFd1FvTk5JbzlPX29RZ3F2eDVMVzJXM29QZDVqQQ?oc=5)
-
----
-
-### [‘Psycho-political child’ suffering from ‘Modi phobia’: Giriraj Singh targets Rahul Gandhi - The Economic Times](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOVU1GTVRGZnFUNU1fTUVSNnFjSVlLTUpPQlh3dnRaX2dteHpjVTRjdllkQXllRHpuZUJVZGtZNGRkb2tBQUF0ckZPbThtNkZ2VWJHYk9EeGZvNzZOQWNobTJxbE5pRng3Mzg1bzNqVUs4ZmlrRHpiY0NFZ25rUUV3NHY5TG5HTzFJd1BHSlQ5VXNSanlqX1RfeGtxU1pPd0tvcFdpUnZmSTZua2dOOTBTcGE2VVJ0MkVXTmxSVUJXdkRGMmVaLTlrMXlNUE1vZTk4aFFjU19Zb25BSzlGOFNYcWpRMTFBTUEyQ2ExR3l3?oc=5)
-
-2026-12-17 <span class="news-indication-tag">phobia</span>
-
-<span class="news-basis">Link: “phobia” → predicted indication “phobic disorder” (L5)</span>
-
-Source: [The Economic Times](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOVU1GTVRGZnFUNU1fTUVSNnFjSVlLTUpPQlh3dnRaX2dteHpjVTRjdllkQXllRHpuZUJVZGtZNGRkb2tBQUF0ckZPbThtNkZ2VWJHYk9EeGZvNzZOQWNobTJxbE5pRng3Mzg1bzNqVUs4ZmlrRHpiY0NFZ25rUUV3NHY5TG5HTzFJd1BHSlQ5VXNSanlqX1RfeGtxU1pPd0tvcFdpUnZmSTZua2dOOTBTcGE2VVJ0MkVXTmxSVUJXdkRGMmVaLTlrMXlNUE1vZTk4aFFjU19Zb25BSzlGOFNYcWpRMTFBTUEyQ2ExR3l3?oc=5)
-
----
-
-### [Autistic Kids With Specific Phobias May Have 3 Brain Differences - HuffPost UK](https://news.google.com/rss/articles/CBMitgFBVV95cUxPUHlXN0VwR3Z5bzh4X0ZDS0xCNVpGZGEtSy1zdHNIWDBvTlBDTG9MVHlINDlMd1hNdmdfVkNqemptVGhOUWl2WmNPdXBjQjNGb2NEYmJFekdHSXd6VFlNVjhMamczekkwOFJ0VGRJQzM4OXg5djNNWG5LN2MzajB2aWNNZDN4STBqODQ4R29tWHMtU2tHSjdieGttWDQ1RHp0QUtQekJTUjA3VXFza2lqby1TcHNDQQ?oc=5)
-
-2026-12-16 <span class="news-indication-tag">phobias</span>
-
-<span class="news-basis">Link: “phobias” → predicted indication “phobic disorder” (L5)</span>
-
-Source: [HuffPost UK](https://news.google.com/rss/articles/CBMitgFBVV95cUxPUHlXN0VwR3Z5bzh4X0ZDS0xCNVpGZGEtSy1zdHNIWDBvTlBDTG9MVHlINDlMd1hNdmdfVkNqemptVGhOUWl2WmNPdXBjQjNGb2NEYmJFekdHSXd6VFlNVjhMamczekkwOFJ0VGRJQzM4OXg5djNNWG5LN2MzajB2aWNNZDN4STBqODQ4R29tWHMtU2tHSjdieGttWDQ1RHp0QUtQekJTUjA3VXFza2lqby1TcHNDQQ?oc=5)
 
 ---
 

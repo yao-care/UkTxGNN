@@ -3,9 +3,9 @@ layout: default
 title: "seizures (epilepsy) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about seizures (epilepsy). 4 articles, 7 related drugs."
+description: "Health news about seizures (epilepsy). 5 articles, 7 related drugs."
 permalink: /news/epilepsy/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # seizures (epilepsy) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about seizures (epilepsy)?">
-<strong>seizures (epilepsy)</strong> currently has <strong>4 news articles</strong> and 7 related drugs.
+<strong>seizures (epilepsy)</strong> currently has <strong>5 news articles</strong> and 7 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,15 @@ This page brings together the latest health news about “seizures” and lists 
 </ul>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [Meta-Analysis Finds CBD Nearly Doubles Likelihood of Cutting Seizures by at Least Half in Two Forms of Epilepsy - The Marijuana Herald](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQNFhfcFZtbUktY1JIZnFkVDRQOW5ocHQ3cnNPVWNaOEhxZ0N3UFBqcXNleDRSdFhqd1JlV2FaQ0xKNTlVOVBYQ1FMMERHTjFMX1p1c3MwdkFpMDBfYVRNdzNPajgtdDNsZS1ibnlEYmxLZFJFaUZpNzBJRlpCMm55Q2k1MXREVlNWbHVaSnA4c2stcWRpdFYzSEhlRmFZZXJNYmNPM05QV2twQWw5UDl4a2V1bU9xLXVsY0JYLTZvREh3RV9mWksyQ1Y1dFpNZlhKclFKRXk0UzRhdzNOYXBHSWxfSjdLUQ?oc=5)
+
+2026-12-31
+
+Source: [The Marijuana Herald](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQNFhfcFZtbUktY1JIZnFkVDRQOW5ocHQ3cnNPVWNaOEhxZ0N3UFBqcXNleDRSdFhqd1JlV2FaQ0xKNTlVOVBYQ1FMMERHTjFMX1p1c3MwdkFpMDBfYVRNdzNPajgtdDNsZS1ibnlEYmxLZFJFaUZpNzBJRlpCMm55Q2k1MXREVlNWbHVaSnA4c2stcWRpdFYzSEhlRmFZZXJNYmNPM05QV2twQWw5UDl4a2V1bU9xLXVsY0JYLTZvREh3RV9mWksyQ1Y1dFpNZlhKclFKRXk0UzRhdzNOYXBHSWxfSjdLUQ?oc=5)
+
+---
 
 ### [Coping with FEBRILE SEIZURES | Woman's Weekly - womens-interest](https://news.google.com/rss/articles/CBMilAFBVV95cUxNVG5GdHlSbTJTRFNGMndMYmdFVEdnWGVFWXpJckVCMzUxNF91ZG5rTnpwS01qeUY3NVVHbzdZTF9oTi1VUXBLSUFMVk16MWdUOGp0WTZualRIbVVBUlNMZks1M0wyUFFNNkZGYnJ4Z1c3TDB4bXZnUG9xYUNuS2VrU1dFNEpyUUNPZUdYdUdwc1lJaDg0?oc=5)
 

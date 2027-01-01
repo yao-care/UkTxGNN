@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about irregular heartbeat (atrial fibrillation). 7 articles, 2 related drugs."
 permalink: /news/atrial-fibrillation/
-last_modified_at: 2026-12-28
+last_modified_at: 2027-01-01
 ---
 
 # irregular heartbeat (atrial fibrillation) News
@@ -38,6 +38,14 @@ This page brings together the latest health news about “irregular heartbeat”
 2026-12-28
 
 Source: [Health and Me](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWHZobnZ4YjYzaGE3S09Zek50ejJJQTdQV1E2VmI2R0lwOVpQUVQ4eDJ1MDYta3pnZEw2NXRqS3NQQ0t1TjYxMGZqdy1zakFnTlNGNWF4dUxDanBoZ3lJT1ZYVWlIb0N2R2NaeENMd3plc1RQb1EzTklrZ2wybTFFTDIzRmJ5MmZyLVc1UWJONWVlQ2ROM1A5VldnQ1FsSTUxY21ZeklyYXF1b0dZd1hQRHowTWJWWElmb09LUHdyX3BacE1uN3pIY1ZJVFlFczVmQkdtMnlKWUpmYWZR?oc=5)
+
+---
+
+### [A 63-Year-Old Man Took Large Doses of Iodine Supplements and Developed an Overactive Thyroid and an Irregular Heartbeat - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMikwJBVV95cUxNZFRBRkFKanZ6VGdnN0FkTzZEMDc3MzlLN1MxVlduaGRkX2FUSFdvejlWUWJOclZQajBYQ0p6cjdGRDlZTk9HRVJtUTdnTHhZZUU4alRadk1JSTVMblkxR1ExdUV0SkxBOVNNbFpiTVdzWmZNN1VyVTlVTDE4SkljaEo4VUItb1EzSnE0MThFOGZVRjJkUnUxLUl6ejVMWEtIOWhaQTFKa3RmQWdlLVQ3MHZjdGdvVjJTWi1MM0ExNFlYNC1FLXlFUFNaWExQcjFqVkJFejhNZENuYi1oU0RHV3lnVXhwNzFhU3RqZXNXR09ORXNVaS1pWVRUS2lfcWJzdGl5ZVNxYnBibVNPY1ZmZmJnWQ?oc=5)
+
+2026-12-27
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMikwJBVV95cUxNZFRBRkFKanZ6VGdnN0FkTzZEMDc3MzlLN1MxVlduaGRkX2FUSFdvejlWUWJOclZQajBYQ0p6cjdGRDlZTk9HRVJtUTdnTHhZZUU4alRadk1JSTVMblkxR1ExdUV0SkxBOVNNbFpiTVdzWmZNN1VyVTlVTDE4SkljaEo4VUItb1EzSnE0MThFOGZVRjJkUnUxLUl6ejVMWEtIOWhaQTFKa3RmQWdlLVQ3MHZjdGdvVjJTWi1MM0ExNFlYNC1FLXlFUFNaWExQcjFqVkJFejhNZENuYi1oU0RHV3lnVXhwNzFhU3RqZXNXR09ORXNVaS1pWVRUS2lfcWJzdGl5ZVNxYnBibVNPY1ZmZmJnWQ?oc=5)
 
 ---
 
@@ -78,14 +86,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirAFBVV95cUxQW
 2026-12-15
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiowFBVV95cUxQcG1GSG1OcGc3azVWT3RVZTFSNEw3SUhMUENuNmY0TXlIWk5pWjI2TWxod3daeXJad09JSXJlUzctNGY1ZWhaNkx5RGNHRXJTN1MxZkxkU05pbU9qUTZOWHcybVJYa3NneHE1ZW5BWVRTa0JUM1dubW1hNzFMblNJRzZ1YmhjSDNXWWk0WEtucjU1dl96Q2pmSWpUWEZWTG0xUWxz?oc=5)
-
----
-
-### [Machine Learning Model Internally Validated for Postoperative Atrial Fibrillation After Valve Surgery](https://news.google.com/rss/articles/CBMixAFBVV95cUxPTm9haVpBdlFqbzBTUVczMXBfLTZuS045UmhrY1FUazByWVB6WlZaNHpicU5JNHA1WHA4dUdvM2EyMGptbWNkZnVGaVZlYUUyWm5KdFZzYkpodWxWS1BocW5mOGhXUnFRR2lDZXBJRVRxRG5IaEFIVXFfVTd2TXpabWpIZlR6dElzcE5ydzVrcTVKVkJzTGl3UHBtUTE0UFNCdW9PbUs0MGNsWmNYSUZyM0xEdmlad2FlUHBDbFNzeGk3WXJj?oc=5)
-
-2026-12-02
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMixAFBVV95cUxPTm9haVpBdlFqbzBTUVczMXBfLTZuS045UmhrY1FUazByWVB6WlZaNHpicU5JNHA1WHA4dUdvM2EyMGptbWNkZnVGaVZlYUUyWm5KdFZzYkpodWxWS1BocW5mOGhXUnFRR2lDZXBJRVRxRG5IaEFIVXFfVTd2TXpabWpIZlR6dElzcE5ydzVrcTVKVkJzTGl3UHBtUTE0UFNCdW9PbUs0MGNsWmNYSUZyM0xEdmlad2FlUHBDbFNzeGk3WXJj?oc=5)
 
 ---
 

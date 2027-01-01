@@ -3,9 +3,9 @@ layout: default
 title: "bile duct cancer (bile duct neoplasm) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about bile duct cancer (bile duct neoplasm). 15 articles, 1 related drugs."
+description: "Health news about bile duct cancer (bile duct neoplasm). 14 articles, 1 related drugs."
 permalink: /news/bile-duct-neoplasm/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # bile duct cancer (bile duct neoplasm) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about bile duct cancer (bile duct neoplasm)?">
-<strong>bile duct cancer (bile duct neoplasm)</strong> currently has <strong>15 news articles</strong> and 1 related drugs.
+<strong>bile duct cancer (bile duct neoplasm)</strong> currently has <strong>14 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “bile duct cancer” an
 </ul>
 </div>
 
-## Related News (15)
+## Related News (14)
 
 ### [Fat distribution linked to immunotherapy for bile duct cancer — News-Medical](https://news.google.com/rss/articles/CBMisAFBVV95cUxOUnQ4Y1dkZ1J2QVNKY3g3b0tySkNVbHNBM1B2UWgxckdOTmhSdlF0MklkRGcyZGs2TDVaUThWY3ZGNnEwbnFHMXU1VW5RVlNtbC1HN0ZPMlJNS3N4V3NtSXBjUENIWWowZmItM2prUWtGRzJBZm13YmpJZHFwS1dpTjdPOTVQZDBlaXNuazYyemdUbGlwU1E4bHJYaTVxd21iLVRqbk9pVEUzOHpsaVlLbA?oc=5)
 
@@ -141,14 +141,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiigFBVV95cUxQY
 2026-12-11
 
 Source: [มหาวิทยาลัยขอนแก่น (KKU)](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5nczloNHJ6WXJ6bVRsQ0QxVXBqYXI3czR0ejlRTGMyTG9IdWRGRHpvYU5MZUV2MnJwZEJndUVwMXNpVm5Hb1lj?oc=5)
-
----
-
-### [Editorial Synthesizes 19 Studies on Intrahepatic Cholangiocarcinoma Subtypes, Biomarkers, and Therapies](https://news.google.com/rss/articles/CBMixAFBVV95cUxQR2RZYzd0UUlNX1BEMlFKeV82aHlDbDIzeG04ekp6Q3VVelR3QXFaaG1DVkhsSVhlYkU5OXJkYlZFVTBOcWpNdlExOWZ4R0xlVU1uZUJSQkpDNnNnQkRVVVdqekx3LS1FWUJjNnZ1ell2TVdWTk9Bb21JZ3VDMGRSdVZzdXFwdWxZOTJmQzhaOWljejdUN3daT2hrY2FyYWZxdFRDVWV2QjdHNmxpdGFJbVdrOUI0X2ZPZWJIV3Q5REFUQUl5?oc=5)
-
-2026-12-02
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMixAFBVV95cUxQR2RZYzd0UUlNX1BEMlFKeV82aHlDbDIzeG04ekp6Q3VVelR3QXFaaG1DVkhsSVhlYkU5OXJkYlZFVTBOcWpNdlExOWZ4R0xlVU1uZUJSQkpDNnNnQkRVVVdqekx3LS1FWUJjNnZ1ell2TVdWTk9Bb21JZ3VDMGRSdVZzdXFwdWxZOTJmQzhaOWljejdUN3daT2hrY2FyYWZxdFRDVWV2QjdHNmxpdGFJbVdrOUI0X2ZPZWJIV3Q5REFUQUl5?oc=5)
 
 ---
 

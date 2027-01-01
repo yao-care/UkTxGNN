@@ -3,9 +3,9 @@ layout: default
 title: "indigestion (dyspepsia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about indigestion (dyspepsia). 11 articles, 1 related drugs."
+description: "Health news about indigestion (dyspepsia). 10 articles, 1 related drugs."
 permalink: /news/dyspepsia/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # indigestion (dyspepsia) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about indigestion (dyspepsia)?">
-<strong>indigestion (dyspepsia)</strong> currently has <strong>11 news articles</strong> and 1 related drugs.
+<strong>indigestion (dyspepsia)</strong> currently has <strong>10 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “indigestion” and lis
 </ul>
 </div>
 
-## Related News (11)
+## Related News (10)
 
 ### [Acharya Balkrishna shares simple home remedy for indigestion: Ajwain and dry ginger powder with honey - The Statesman](https://news.google.com/rss/articles/CBMi9AFBVV95cUxObXlhTEhRTDdLRkJ1bTd5TmlidTAzNFBfMlAwYUlrandpNWwzOXBCOXJvY3VzRTRCMGlmczhNbzE4WGUxNHdPUHd6RjNrMHk2aTJrZXpsR0k3OGpPUmh0NERiZmp1UzJjYW1SNkZPcXdhV1lyeVZpNWRYMVRza2JEWnNWc0wzaGF1Q05NbFlSQW1QVEJpSzdIeVc1Tm1hRGRHcHFXckVvUmd2TU1RYkpMUWpfR2N5Y3hYVlVIQk16WWhDcFVpLU9feGZ2MEVWZ1BYaXF5NnVFSk1jM2lJN0h5MWhHLU1McUFQWUYtN1RLdVhjd3Vn0gH6AUFVX3lxTE1rRnpHUXRNU194UmJSTERMajZwUGhacjhrMjlfYzNFTUVMbk5NYkVyX0ptZEVoSTZFakt3anZ3Zk4zMHFBWFRfS1VDTkdMNXN0TE5UZUFybjlwVUdoS2tPdXVKMUtNSnBHcXdvMUtDSngzOXF1WW9sRGVHbUNnWm5qTWg3LVZLaXVGS0EzTWRKcGVPcHgwQVBSWjk2ZUNncXpSdi0zYlFlV3FYd050cm9JSmZtcFFoWWdVSWhFM1Iwd1c5aWJtZzFxU0xNQk1FOTJkdEFkQWNRc3JndGtkYkhvUE5Da2szdXplZXpueVk0TUpicEUyOTFtaEE?oc=5)
 
@@ -109,14 +109,6 @@ Source: [Demócrata](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNX01JYW
 2026-12-07
 
 Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxPNkpSeTgwV0NaWFpwWXczWXRzQ0pFLTJ4ckVfTzNBRDdwZUZHT1N3QUVEN1RLNThFTHRXRTU0ZVE4b0FFNTE4bjU2ZENoVjdiVmdMWGI1dWUyLVY2QjR3d3JXZW1fa1dFUkNfU3Noc3VIR2tjeHBLVktqLXFzRmJsUDFjRnFjRHJmSmc?oc=5)
-
----
-
-### [Health Talk: Persimmon-Related Obstruction Can Be Mistaken for Indigestion](https://news.google.com/rss/articles/CBMiWEFVX3lxTE56WVBlYzFsVW5tYkVtNngwa0VnRjNvcjhidEpIOG5rYmF6ZGlVYnRlQi1kTGViX280ekZQbnFMTnJsUjdXV3RPeWo0dlBUZHNBVU5iQ2ZLWjU?oc=5)
-
-2026-12-01
-
-Source: [파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWEFVX3lxTE56WVBlYzFsVW5tYkVtNngwa0VnRjNvcjhidEpIOG5rYmF6ZGlVYnRlQi1kTGViX280ekZQbnFMTnJsUjdXV3RPeWo0dlBUZHNBVU5iQ2ZLWjU?oc=5)
 
 ---
 

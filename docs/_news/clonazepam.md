@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clonazepam. 3 predicted indications."
 permalink: /news/clonazepam/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Clonazepam News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Clonazepam?">
-<strong>Clonazepam</strong> currently has <strong>10 news articles</strong>, with 3 predicted indications.
+<strong>Clonazepam</strong> currently has <strong>11 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ This page combines the AI-predicted indications for Clonazepam with the latest h
 <p><a href="{{ '/drugs/clonazepam/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (11)
+
+### [Meta-Analysis Finds CBD Nearly Doubles Likelihood of Cutting Seizures by at Least Half in Two Forms of Epilepsy - The Marijuana Herald](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQNFhfcFZtbUktY1JIZnFkVDRQOW5ocHQ3cnNPVWNaOEhxZ0N3UFBqcXNleDRSdFhqd1JlV2FaQ0xKNTlVOVBYQ1FMMERHTjFMX1p1c3MwdkFpMDBfYVRNdzNPajgtdDNsZS1ibnlEYmxLZFJFaUZpNzBJRlpCMm55Q2k1MXREVlNWbHVaSnA4c2stcWRpdFYzSEhlRmFZZXJNYmNPM05QV2twQWw5UDl4a2V1bU9xLXVsY0JYLTZvREh3RV9mWksyQ1Y1dFpNZlhKclFKRXk0UzRhdzNOYXBHSWxfSjdLUQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">epilepsy</span>
+
+<span class="news-basis">Link: “epilepsy” → original (approved) indication</span>
+
+Source: [The Marijuana Herald](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQNFhfcFZtbUktY1JIZnFkVDRQOW5ocHQ3cnNPVWNaOEhxZ0N3UFBqcXNleDRSdFhqd1JlV2FaQ0xKNTlVOVBYQ1FMMERHTjFMX1p1c3MwdkFpMDBfYVRNdzNPajgtdDNsZS1ibnlEYmxLZFJFaUZpNzBJRlpCMm55Q2k1MXREVlNWbHVaSnA4c2stcWRpdFYzSEhlRmFZZXJNYmNPM05QV2twQWw5UDl4a2V1bU9xLXVsY0JYLTZvREh3RV9mWksyQ1Y1dFpNZlhKclFKRXk0UzRhdzNOYXBHSWxfSjdLUQ?oc=5)
+
+---
 
 ### [Coping with FEBRILE SEIZURES | Woman's Weekly - womens-interest](https://news.google.com/rss/articles/CBMilAFBVV95cUxNVG5GdHlSbTJTRFNGMndMYmdFVEdnWGVFWXpJckVCMzUxNF91ZG5rTnpwS01qeUY3NVVHbzdZTF9oTi1VUXBLSUFMVk16MWdUOGp0WTZualRIbVVBUlNMZks1M0wyUFFNNkZGYnJ4Z1c3TDB4bXZnUG9xYUNuS2VrU1dFNEpyUUNPZUdYdUdwc1lJaDg0?oc=5)
 

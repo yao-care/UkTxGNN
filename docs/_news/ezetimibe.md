@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ezetimibe. 1 predicted indications."
 permalink: /news/ezetimibe/
-last_modified_at: 2026-12-26
+last_modified_at: 2027-01-01
 ---
 
 # Ezetimibe News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Ezetimibe?">
-<strong>Ezetimibe</strong> currently has <strong>8 news articles</strong>, with 1 predicted indications.
+<strong>Ezetimibe</strong> currently has <strong>7 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Ezetimibe with the latest he
 <p><a href="{{ '/drugs/ezetimibe/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (7)
 
 ### [Rare LDLR Variants Found in One Woman With Severe Familial Cholesterol Disorder](https://news.google.com/rss/articles/CBMipwFBVV95cUxPczV0ZXpsWDdyY3N0NjFZczZYekpyTmJIbEgxWXF2Ym5SOGtJcmZlemFiX0JQVjFjZlBwNm5faXdqYTJ6T19pNWNrWFk2QXRRX29yZE5HbmFHeUI4Umh4UU0teFlTc05fN2JSWUhKZ05qUEd2Z05rOFRNZ2ZGZm9sQWNBWEk4V3dRRy1wRHFaYmJJOXE5bTNlTS11WkE3c29vZGhzQ1pNVQ?oc=5)
 
@@ -104,16 +104,6 @@ Our Ask A Doctor columnist explains: https://wapo.st/4xnztQg](https://news.googl
 <span class="news-basis">Link: “cholesterol” → original (approved) indication</span>
 
 Source: [Facebook](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNY1M2UWZMbWdtZWV3V2xQekZ1RjdYcFV1eTZSb1V2YU9FWF9JLTZJVWFJbmtiWDhQV0RVVHJocGJEcUc0UUNac1lmb0ZUWm1MRFVMX2hxc0dUVHNiVEhNdXFVUVVMUDZJd1FqdEpKSlFZa2NJUnVhVWkxUkIycHhGWVBtUVFNNE50ekZDMlB4ZTdvZHI0WnRxcGpUQU1KbDZHT0RYTDNZS250ZHROS2NLaUZFZi15SDdnb3UxLWlhY1BDQmoyWDIzZg?oc=5)
-
----
-
-### [Evolocumab Reduces Myocardial Infarction Risk Compared With Ezetimibe: Study - Medical Dialogues](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVU1lTlNWZ280aW04RkRPUTFfbVBFQVE3dEhVQnhJWkM2Y2Q5c1NtNGpuRmk4VmM0OGVXenZuN3ZlZmY3elJvdV9iXzBXcEpPTllLUU9abElyWlJzbm9mUldNdGViVzJ1eVRQeTJTeDdmMHFIb3ZIRmRTby1jMDNILUhFTmM1ODV0X0tqUFp4TzhzaGdlNHBLNEF2X2ZvR1VKVGVObU9XZTlEOTlpODNKNWNQN3FRam9BWXFRVURyZFROWnFNdzI2UE9YcVRPV0st0gHQAUFVX3lxTE5VTWVOU1ZnbzRpbThGRE9RMV9tUEVBUTd0SFVCeElaQzZjZDlzU200am5GaThWYzQ4ZVd6dm43dmVmZjd6Um91X2JfMFdwSk9OWUtRT1psSXJaUnNub2ZSV010ZWJXMnV5VFB5MlN4N2YwcUhvdkhGZFNvLWMwM0gtSEVOYzU4NXRfS2pQWnhPOHNoZ2U0cEs0QXZfZm9HVUpUZU5tT1dlOUQ5OWk4M0o1Y1A3cVFqb0FZcVFVRHJkVE5acU13MjZQT1hxVE9XSy0?oc=5)
-
-2026-12-02 <span class="news-drug-tag">Ezetimibe</span>
-
-<span class="news-basis">Link: “ezetimibe” → the news mentions this drug</span>
-
-Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVU1lTlNWZ280aW04RkRPUTFfbVBFQVE3dEhVQnhJWkM2Y2Q5c1NtNGpuRmk4VmM0OGVXenZuN3ZlZmY3elJvdV9iXzBXcEpPTllLUU9abElyWlJzbm9mUldNdGViVzJ1eVRQeTJTeDdmMHFIb3ZIRmRTby1jMDNILUhFTmM1ODV0X0tqUFp4TzhzaGdlNHBLNEF2X2ZvR1VKVGVObU9XZTlEOTlpODNKNWNQN3FRam9BWXFRVURyZFROWnFNdzI2UE9YcVRPV0st0gHQAUFVX3lxTE5VTWVOU1ZnbzRpbThGRE9RMV9tUEVBUTd0SFVCeElaQzZjZDlzU200am5GaThWYzQ4ZVd6dm43dmVmZjd6Um91X2JfMFdwSk9OWUtRT1psSXJaUnNub2ZSV010ZWJXMnV5VFB5MlN4N2YwcUhvdkhGZFNvLWMwM0gtSEVOYzU4NXRfS2pQWnhPOHNoZ2U0cEs0QXZfZm9HVUpUZU5tT1dlOUQ5OWk4M0o1Y1A3cVFqb0FZcVFVRHJkVE5acU13MjZQT1hxVE9XSy0?oc=5)
 
 ---
 

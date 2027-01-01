@@ -3,9 +3,9 @@ layout: default
 title: "MenB (meningococcal infection) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about MenB (meningococcal infection). 39 articles, 4 related drugs."
+description: "Health news about MenB (meningococcal infection). 38 articles, 4 related drugs."
 permalink: /news/meningococcal-infection/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # MenB (meningococcal infection) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about MenB (meningococcal infection)?">
-<strong>MenB (meningococcal infection)</strong> currently has <strong>39 news articles</strong> and 4 related drugs.
+<strong>MenB (meningococcal infection)</strong> currently has <strong>38 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ This page brings together the latest health news about “MenB” and lists the 
 </ul>
 </div>
 
-## Related News (39)
+## Related News (38)
 
 ### [‘The difference between saving a life and not’: A plea to get your MenB vaccine](https://news.google.com/rss/articles/CBMiWkFVX3lxTE44NVFOd0lDVDNQd3d4MFlWQ25FVVVnMmlmN3l1enV0TzU3dmRNNU9TcTRVTW1YcUdqcDMtWmJHQnRWOG5ZVWU0dTJIbDVHeHRndXYtOWU0a2RvUQ?oc=5)
 
@@ -335,14 +335,6 @@ Source: [Guelph News](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNlhDS
 2026-12-02
 
 Source: [News Anyway](https://news.google.com/rss/articles/CBMiogFBVV95cUxNQXN0d1U0TzV3dHdyUGVXVDJxcEdqbTBKVXpBekdBM3NET19Dbm5jcG1OUjB6b3NqR29ZZWpIcEVXb2dMNWhSbk1CZFFLRUlnMTIxMU9TcmdwVk9oLWVJWHh0UVdKT2c1c0FFRVRkcTRjVWxuTDdiT0stMmlTQm9WcjluUExSa3ZOZ3dNOVUzc0JSY2ZGOTg4NlR0RzM1VHNxZ0E?oc=5)
-
----
-
-### [UK Detects Meningococcal Disease Outbreak in Southeast London - Tempo.co English](https://news.google.com/rss/articles/CBMimgFBVV95cUxOcWVfTDlHZlRUMTZybl9DcWV3bHJsNFNLR3pldXVqdEoza2FLRFB3ajlBSzM0MWZTY2pwcFJ5U05jbUdsdUJjSnVUZmlpLU91elpPYjVSejhsbDVJaWh6LUgwaHFFOXhkM3JpN3M1dWF4RmJhbXpfY0tNNkNNZHgwNl9tZU1BSjhUblRFcmZwRGpaM3RpekI3X1dR?oc=5)
-
-2026-12-02
-
-Source: [Tempo.co English](https://news.google.com/rss/articles/CBMimgFBVV95cUxOcWVfTDlHZlRUMTZybl9DcWV3bHJsNFNLR3pldXVqdEoza2FLRFB3ajlBSzM0MWZTY2pwcFJ5U05jbUdsdUJjSnVUZmlpLU91elpPYjVSejhsbDVJaWh6LUgwaHFFOXhkM3JpN3M1dWF4RmJhbXpfY0tNNkNNZHgwNl9tZU1BSjhUblRFcmZwRGpaM3RpekI3X1dR?oc=5)
 
 ---
 

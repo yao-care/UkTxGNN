@@ -3,9 +3,9 @@ layout: default
 title: "blood cancer (leukaemia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about blood cancer (leukaemia). 44 articles, 3 related drugs."
+description: "Health news about blood cancer (leukaemia). 43 articles, 3 related drugs."
 permalink: /news/leukaemia/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # blood cancer (leukaemia) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about blood cancer (leukaemia)?">
-<strong>blood cancer (leukaemia)</strong> currently has <strong>44 news articles</strong> and 3 related drugs.
+<strong>blood cancer (leukaemia)</strong> currently has <strong>43 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ This page brings together the latest health news about “blood cancer” and li
 </ul>
 </div>
 
-## Related News (44)
+## Related News (43)
 
 ### [Bulging Eyes Led Doctors to a Woman's Blood Cancer, and She Died Days After Improving - Medical Daily](https://news.google.com/rss/articles/CBMihgFBVV95cUxPNGJWVmFmcE8xOWpmUFM2Um9zbUV0aXU3UGtqSHZaUmlDMVBHaHZCTzFGeEZkYXVLMS0xdEQyZGFOZVdyZTA5MkpYTWdxcTJtWHBzRXR5TVFnZHZ2SjRsRTFkY2oyNEdZSWVVeEZCdDdoV2dPcUs4SmdYc2hOcnpIcVN2S1h5UQ?oc=5)
 
@@ -375,14 +375,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxNN
 2026-12-02
 
 Source: [OncLive](https://news.google.com/rss/articles/CBMitwFBVV95cUxNZFpRRWRiYUlkUXpHNzgxYXhvbndWWGg2TTB0RmlSa3ZkZ1liQ3o1UEhWUVpxX2wxQlBBQVdRTmNaME5DQmk4Tm5ncjlYcExIbThnMWxZZTd4Y2wzdFlzTU5sZjlDS0VHenZUd0lpTGxfYlJkeDlpLWJIY003RF9KWDJyMm9UMW1GN1YwaXZ3dmhmd2pKbUFXVF9ySGYwUnlUUkN6YnZfNkxEbGNXa0dOcTRHSTM4NFU?oc=5)
-
----
-
-### [Bimini Biotech lands €1.9M grant to push leukemia drug toward trials](https://news.google.com/rss/articles/CBMiowFBVV95cUxPUlV0R3hYTE9yV3BLY2RaMm92Z1QtbmE1aUtFZWd5Qkp2TGZwWDNLRG5Wa1M5dmM1ZXVIZ09zRzliUE9JejV0M1lyU3lQaUNrUTV1RHhBcUZPX0x5NUYyOVZsT0w2OE5pNURWUHQyYmFNZHFucXhJRGpOUHFkMzdicWY5LVhNdEdmM3FxZkFWZHYzNExDMFg3RV9LVmx0MVFOVG00?oc=5)
-
-2026-12-02
-
-Source: [Dealroom](https://news.google.com/rss/articles/CBMiowFBVV95cUxPUlV0R3hYTE9yV3BLY2RaMm92Z1QtbmE1aUtFZWd5Qkp2TGZwWDNLRG5Wa1M5dmM1ZXVIZ09zRzliUE9JejV0M1lyU3lQaUNrUTV1RHhBcUZPX0x5NUYyOVZsT0w2OE5pNURWUHQyYmFNZHFucXhJRGpOUHFkMzdicWY5LVhNdEdmM3FxZkFWZHYzNExDMFg3RV9LVmx0MVFOVG00?oc=5)
 
 ---
 

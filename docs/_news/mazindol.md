@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Mazindol. 7 predicted indications."
 permalink: /news/mazindol/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Mazindol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Mazindol?">
-<strong>Mazindol</strong> currently has <strong>31 news articles</strong>, with 7 predicted indications.
+<strong>Mazindol</strong> currently has <strong>36 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,67 @@ This page combines the AI-predicted indications for Mazindol with the latest hea
 <p><a href="{{ '/drugs/mazindol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (31)
+## Related News (36)
+
+### [More than 1,000 under-fives with obesity treated in English hospitals in 2026 - The Guardian](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNS3VWVFdoa0JfcDRPdFEwaU41NUdjdFkyemtwRjJfSmVzS1lJZUJ4WkdaeTFuSTJFcjE4bGFxNkF4MkNqeW9ycEtHQXdaV05naFFtRU9WeHU4T2NabjFxY0FLVEk1NTYyeVp4Uk9rSnVTQlFrVEF4WjE5cDdrMkZZXzV6dmZRaUhhMElXSWlpVEp1dnZfMXNXaXJsdTRsTDNDd3NzN2x6bklkeWJUTndzckpHWVp0OWczUHFNVFUtRlNyZw?oc=5)
+
+2027-01-01 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [The Guardian](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNS3VWVFdoa0JfcDRPdFEwaU41NUdjdFkyemtwRjJfSmVzS1lJZUJ4WkdaeTFuSTJFcjE4bGFxNkF4MkNqeW9ycEtHQXdaV05naFFtRU9WeHU4T2NabjFxY0FLVEk1NTYyeVp4Uk9rSnVTQlFrVEF4WjE5cDdrMkZZXzV6dmZRaUhhMElXSWlpVEp1dnZfMXNXaXJsdTRsTDNDd3NzN2x6bklkeWJUTndzckpHWVp0OWczUHFNVFUtRlNyZw?oc=5)
+
+---
+
+### [Why inaction is no longer an option when it comes to obesity amongst toddlers - Yorkshire Post](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQM1lPV2k3ekR5SEFlQWJNS0xkOWlUVk12NkpBZHJoSHhFMFRlcGp4bjlGQ19JbHBRZkh3ajBBUlM2d0pKelJMcUo4UEstWjNQY2xTak9sYk56NFk5SGM3Rk5HU1k5N1JJODFrSERHTWJZN2MxSjNhV0ZVdWp0cGd3a2o0bEhUY0NHakllTkZURzJQWThhU2xDWFlJcnJnNko4LWw2eGtwQ2Z4U3FieEZJNUd4aFhNTW8xN0tjOVRWZ1RYZkRsd2E5WUU0d0JhN2k5aW9McUVBbGo?oc=5)
+
+2027-01-01 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [Yorkshire Post](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQM1lPV2k3ekR5SEFlQWJNS0xkOWlUVk12NkpBZHJoSHhFMFRlcGp4bjlGQ19JbHBRZkh3ajBBUlM2d0pKelJMcUo4UEstWjNQY2xTak9sYk56NFk5SGM3Rk5HU1k5N1JJODFrSERHTWJZN2MxSjNhV0ZVdWp0cGd3a2o0bEhUY0NHakllTkZURzJQWThhU2xDWFlJcnJnNko4LWw2eGtwQ2Z4U3FieEZJNUd4aFhNTW8xN0tjOVRWZ1RYZkRsd2E5WUU0d0JhN2k5aW9McUVBbGo?oc=5)
+
+---
+
+### [Counterfeit Obesity Drugs Target New Year Diet Resolutions](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNd193VVhZaWJ3TjJLQVlBOFBHZjZJdVppZWdqQWFzTzdDa0pWTTJ6R3Y3MUo4RW5IMDZKX1BlRGdxVjh3OXUwYUJvMzVWQjJFRC11Q1hpVFBDLTI2WVpDVFY0eW5RaUw2M0ZIWFRKOFFlaWRqNFFXRzN5SF95QVRoMEZNWmk4TENr?oc=5)
+
+2027-01-01 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [조선일보](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNd193VVhZaWJ3TjJLQVlBOFBHZjZJdVppZWdqQWFzTzdDa0pWTTJ6R3Y3MUo4RW5IMDZKX1BlRGdxVjh3OXUwYUJvMzVWQjJFRC11Q1hpVFBDLTI2WVpDVFY0eW5RaUw2M0ZIWFRKOFFlaWRqNFFXRzN5SF95QVRoMEZNWmk4TENr?oc=5)
+
+---
+
+### [Obesity in toddlers is on the rise](https://news.google.com/rss/articles/CBMimgFBVV95cUxQU0Z4UkJ0cmRtR0VNdnh4YllUamM5WV9iNUpWUVptTVdweFVueUhyZVZyVkdwdnlRQV9rMlVwMk1CTXpfcm54MjdkNkpEc0ZMZ1o0b0JESmduQWVEZWtfTEVudkxPbGNHVDFsQ1NJMTRZYVgzQ1BGeWNtSElHYWFLQ2RkYnFhTkdKUGxkQmw4Vk9UU0xZVVZKOTBR?oc=5)
+
+2027-01-01 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [Magzter](https://news.google.com/rss/articles/CBMimgFBVV95cUxQU0Z4UkJ0cmRtR0VNdnh4YllUamM5WV9iNUpWUVptTVdweFVueUhyZVZyVkdwdnlRQV9rMlVwMk1CTXpfcm54MjdkNkpEc0ZMZ1o0b0JESmduQWVEZWtfTEVudkxPbGNHVDFsQ1NJMTRZYVgzQ1BGeWNtSElHYWFLQ2RkYnFhTkdKUGxkQmw4Vk9UU0xZVVZKOTBR?oc=5)
+
+---
+
+### [Does Eli Lilly (LLY) New Obesity Savings Push Change The Growth Story? - Yahoo Finance](https://news.google.com/rss/articles/CBMikAFBVV95cUxPVjVma0dtM3ZyTHlRaV9zamF0Y29hOTliMklPVTVCVmg0bFZhY1pxdGpVZXVfSGxZbmJ4M2s0VlBRN2pEMURRcFozQlY1TUw0TDFCYTYwV0hsX2V4RXZLdnBCZ0o3SmcwcnZxOFhUQ1BSc1dBeUI1YmtQRE8wTFJaLWpSRGJ3RXJTek1qaVZmNWE?oc=5)
+
+2027-01-01 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMikAFBVV95cUxPVjVma0dtM3ZyTHlRaV9zamF0Y29hOTliMklPVTVCVmg0bFZhY1pxdGpVZXVfSGxZbmJ4M2s0VlBRN2pEMURRcFozQlY1TUw0TDFCYTYwV0hsX2V4RXZLdnBCZ0o3SmcwcnZxOFhUQ1BSc1dBeUI1YmtQRE8wTFJaLWpSRGJ3RXJTek1qaVZmNWE?oc=5)
+
+---
+
+### [Effects of semaglutide on anthropometrics, cardiometabolic risk factors, and quality of life in women with overweight or obesity by menopausal status: an exploratory analysis from the STEP and STEP UP trials - The Lancet](https://news.google.com/rss/articles/CBMikAFBVV95cUxQTlVTSXhJSjh3OE5Zb2pPYlh2MjJxWFhpalZlejlTelMyLVVFTC1KQ3NYT0VRX1NUbGxyUFQ3R2lzdU1GLTV3dzJqNDBfZHFaNDJTWlZOeXlHZmhqajVUNUg1UGROMDFzYU1LOEFzWWg0VjFLdlpjYm5FeEY1NDRIcW5yNUJXdzNFeVp6YzZCUE4?oc=5)
+
+2027-01-01 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [The Lancet](https://news.google.com/rss/articles/CBMikAFBVV95cUxQTlVTSXhJSjh3OE5Zb2pPYlh2MjJxWFhpalZlejlTelMyLVVFTC1KQ3NYT0VRX1NUbGxyUFQ3R2lzdU1GLTV3dzJqNDBfZHFaNDJTWlZOeXlHZmhqajVUNUg1UGROMDFzYU1LOEFzWWg0VjFLdlpjYm5FeEY1NDRIcW5yNUJXdzNFeVp6YzZCUE4?oc=5)
+
+---
 
 ### [Heart Failure Links Were Strongest With Obesity in UK Biobank Study](https://news.google.com/rss/articles/CBMilwFBVV95cUxQY29oWEphZHViU2twb0p0M2k1SlhJVnQtT2tPY1R2S01tOHJPWlliZjhZTWoyaTdHOFJBNEt2WTNjZXltb2VtankxeHJMbkllaVRHN2QzdElIbXZWQ1N0VDIwLW1NMzJKNHB4UFQ2QTFTTDcyNjNDRVNadXR2aTlhOGtMY2RaRy0tUEFfS3lCOHhuQXE5OFhB?oc=5)
 
@@ -338,16 +398,6 @@ Source: [Medscape](https://news.google.com/rss/articles/CBMinAFBVV95cUxOQlh2UEEx
 <span class="news-basis">Link: “obesity” → original (approved) indication</span>
 
 Source: [MedPage Today](https://news.google.com/rss/articles/CBMiekFVX3lxTFBYTVpQUEpXNTFnVjdONVNvRHdwLTZiT0NXaVRaaU9HQWZxS0JBa1hGMFM4dVdKNTF3cmk5QlRWdUVLZnFzMVNGWDBVNm9FdDdqV0trcW5QakhndmdpX0lNcVhBaHJreWN3SmNvdXB4U1JLb3B2NEhJQmR3?oc=5)
-
----
-
-### [Review Examines How Exercise Training May Influence Molecular and Endocrine Mechanisms in Obesity](https://news.google.com/rss/articles/CBMivwFBVV95cUxOZG1RYXpZSi1CVnJJTVY2ZEtybkpHc3RtTjNWa0VfZU9YMFMwaFg3M0NzaFFPS3hjdTBEQ0ZpM2t2Q19EOWFuVkN6V3FNS0VOcG5PUVpuVXpCaXBOd19FeFc0NFdtWm00UER0dlpwclVVaVc4UWNiX1VhRE5PdzM4UkVCVnhGNElkZm1hcFVlRE9RY0VHLTd3U2E3Z3JiMnhoS1NVQ1Z6Tmx1VVRHQW9EQUhaMmswUkNNOHo5X1hyRQ?oc=5)
-
-2026-12-02 <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMivwFBVV95cUxOZG1RYXpZSi1CVnJJTVY2ZEtybkpHc3RtTjNWa0VfZU9YMFMwaFg3M0NzaFFPS3hjdTBEQ0ZpM2t2Q19EOWFuVkN6V3FNS0VOcG5PUVpuVXpCaXBOd19FeFc0NFdtWm00UER0dlpwclVVaVc4UWNiX1VhRE5PdzM4UkVCVnhGNElkZm1hcFVlRE9RY0VHLTd3U2E3Z3JiMnhoS1NVQ1Z6Tmx1VVRHQW9EQUhaMmswUkNNOHo5X1hyRQ?oc=5)
 
 ---
 

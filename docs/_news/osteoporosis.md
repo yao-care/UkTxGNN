@@ -3,9 +3,9 @@ layout: default
 title: "bone loss (osteoporosis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about bone loss (osteoporosis). 8 articles, 3 related drugs."
+description: "Health news about bone loss (osteoporosis). 9 articles, 3 related drugs."
 permalink: /news/osteoporosis/
-last_modified_at: 2026-12-18
+last_modified_at: 2027-01-01
 ---
 
 # bone loss (osteoporosis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about bone loss (osteoporosis)?">
-<strong>bone loss (osteoporosis)</strong> currently has <strong>8 news articles</strong> and 3 related drugs.
+<strong>bone loss (osteoporosis)</strong> currently has <strong>9 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ This page brings together the latest health news about “bone loss” and lists
 </ul>
 </div>
 
-## Related News (8)
+## Related News (9)
+
+### [Wnt1 limited early bone loss but later harmed mouse joints](https://news.google.com/rss/articles/CBMizwFBVV95cUxNZ3RUb1FfZzV5VjA4MWpMcU5hOHRwQTZPY2pVdk9NUk9DS3FYWnBGRXNZTEJWR3pQZTUwU3ZIa3RQaTJJc29PbWlVVjJzWnVoZnFUd1ZpWDFtVl9YUWVPb1NUcWZleDdHWXBhVUMtVzhXR05qM0lXWlpFdnkzeGNDc0p5cDNlS1hDdEFoODNGVmthaXlLWFlrTkxrR0xiMWRkdFpZRnZYdy1sbk5ZNU1PS3lrcHNLZzJfLVhXeHc3b3JLa1YySmNsSTZEVm1Mazg?oc=5)
+
+2026-12-30
+
+Source: [UA.NEWS](https://news.google.com/rss/articles/CBMizwFBVV95cUxNZ3RUb1FfZzV5VjA4MWpMcU5hOHRwQTZPY2pVdk9NUk9DS3FYWnBGRXNZTEJWR3pQZTUwU3ZIa3RQaTJJc29PbWlVVjJzWnVoZnFUd1ZpWDFtVl9YUWVPb1NUcWZleDdHWXBhVUMtVzhXR05qM0lXWlpFdnkzeGNDc0p5cDNlS1hDdEFoODNGVmthaXlLWFlrTkxrR0xiMWRkdFpZRnZYdy1sbk5ZNU1PS3lrcHNLZzJfLVhXeHc3b3JLa1YySmNsSTZEVm1Mazg?oc=5)
+
+---
 
 ### [Osteoporosis Drugs Market Growth Factors: Increasing](https://news.google.com/rss/articles/CBMikAFBVV95cUxPTGF0U01PWEsweWVGWm04cVlaUmdrLTRNb3ppamVHa2l4MWo4TS00Y0p3TlBJTGU1T3hOU0xTY0Zyc01JS184ZGVfbmtjd0VCS2x4YktyMHVrU05HaTFjNklsb2ZEelMtcGZDTnVXb2dJdWVhcVgxTHhZZFdHM3BWRTVGVWp5QWVMY1dRNHNOMjY?oc=5)
 

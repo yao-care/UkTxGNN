@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Nilotinib. 1 predicted indications."
 permalink: /news/nilotinib/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Nilotinib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Nilotinib?">
-<strong>Nilotinib</strong> currently has <strong>44 news articles</strong>, with 1 predicted indications.
+<strong>Nilotinib</strong> currently has <strong>43 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Nilotinib with the latest he
 <p><a href="{{ '/drugs/nilotinib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (44)
+## Related News (43)
 
 ### [Bulging Eyes Led Doctors to a Woman's Blood Cancer, and She Died Days After Improving - Medical Daily](https://news.google.com/rss/articles/CBMihgFBVV95cUxPNGJWVmFmcE8xOWpmUFM2Um9zbUV0aXU3UGtqSHZaUmlDMVBHaHZCTzFGeEZkYXVLMS0xdEQyZGFOZVdyZTA5MkpYTWdxcTJtWHBzRXR5TVFnZHZ2SjRsRTFkY2oyNEdZSWVVeEZCdDdoV2dPcUs4SmdYc2hOcnpIcVN2S1h5UQ?oc=5)
 
@@ -462,16 +462,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxNN
 <span class="news-basis">Link: “leukemia” → original (approved) indication</span>
 
 Source: [OncLive](https://news.google.com/rss/articles/CBMitwFBVV95cUxNZFpRRWRiYUlkUXpHNzgxYXhvbndWWGg2TTB0RmlSa3ZkZ1liQ3o1UEhWUVpxX2wxQlBBQVdRTmNaME5DQmk4Tm5ncjlYcExIbThnMWxZZTd4Y2wzdFlzTU5sZjlDS0VHenZUd0lpTGxfYlJkeDlpLWJIY003RF9KWDJyMm9UMW1GN1YwaXZ3dmhmd2pKbUFXVF9ySGYwUnlUUkN6YnZfNkxEbGNXa0dOcTRHSTM4NFU?oc=5)
-
----
-
-### [Bimini Biotech lands €1.9M grant to push leukemia drug toward trials](https://news.google.com/rss/articles/CBMiowFBVV95cUxPUlV0R3hYTE9yV3BLY2RaMm92Z1QtbmE1aUtFZWd5Qkp2TGZwWDNLRG5Wa1M5dmM1ZXVIZ09zRzliUE9JejV0M1lyU3lQaUNrUTV1RHhBcUZPX0x5NUYyOVZsT0w2OE5pNURWUHQyYmFNZHFucXhJRGpOUHFkMzdicWY5LVhNdEdmM3FxZkFWZHYzNExDMFg3RV9LVmx0MVFOVG00?oc=5)
-
-2026-12-02 <span class="news-indication-tag">leukemia</span>
-
-<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
-
-Source: [Dealroom](https://news.google.com/rss/articles/CBMiowFBVV95cUxPUlV0R3hYTE9yV3BLY2RaMm92Z1QtbmE1aUtFZWd5Qkp2TGZwWDNLRG5Wa1M5dmM1ZXVIZ09zRzliUE9JejV0M1lyU3lQaUNrUTV1RHhBcUZPX0x5NUYyOVZsT0w2OE5pNURWUHQyYmFNZHFucXhJRGpOUHFkMzdicWY5LVhNdEdmM3FxZkFWZHYzNExDMFg3RV9LVmx0MVFOVG00?oc=5)
 
 ---
 

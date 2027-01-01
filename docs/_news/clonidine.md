@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clonidine. 10 predicted indications."
 permalink: /news/clonidine/
-last_modified_at: 2026-12-29
+last_modified_at: 2027-01-01
 ---
 
 # Clonidine News
@@ -43,6 +43,66 @@ This page combines the AI-predicted indications for Clonidine with the latest he
 </div>
 
 ## Related News (50)
+
+### [More than 1,000 under-fives with obesity treated in English hospitals in 2026 - The Guardian](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNS3VWVFdoa0JfcDRPdFEwaU41NUdjdFkyemtwRjJfSmVzS1lJZUJ4WkdaeTFuSTJFcjE4bGFxNkF4MkNqeW9ycEtHQXdaV05naFFtRU9WeHU4T2NabjFxY0FLVEk1NTYyeVp4Uk9rSnVTQlFrVEF4WjE5cDdrMkZZXzV6dmZRaUhhMElXSWlpVEp1dnZfMXNXaXJsdTRsTDNDd3NzN2x6bklkeWJUTndzckpHWVp0OWczUHFNVFUtRlNyZw?oc=5)
+
+2027-01-01 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
+
+Source: [The Guardian](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNS3VWVFdoa0JfcDRPdFEwaU41NUdjdFkyemtwRjJfSmVzS1lJZUJ4WkdaeTFuSTJFcjE4bGFxNkF4MkNqeW9ycEtHQXdaV05naFFtRU9WeHU4T2NabjFxY0FLVEk1NTYyeVp4Uk9rSnVTQlFrVEF4WjE5cDdrMkZZXzV6dmZRaUhhMElXSWlpVEp1dnZfMXNXaXJsdTRsTDNDd3NzN2x6bklkeWJUTndzckpHWVp0OWczUHFNVFUtRlNyZw?oc=5)
+
+---
+
+### [Why inaction is no longer an option when it comes to obesity amongst toddlers - Yorkshire Post](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQM1lPV2k3ekR5SEFlQWJNS0xkOWlUVk12NkpBZHJoSHhFMFRlcGp4bjlGQ19JbHBRZkh3ajBBUlM2d0pKelJMcUo4UEstWjNQY2xTak9sYk56NFk5SGM3Rk5HU1k5N1JJODFrSERHTWJZN2MxSjNhV0ZVdWp0cGd3a2o0bEhUY0NHakllTkZURzJQWThhU2xDWFlJcnJnNko4LWw2eGtwQ2Z4U3FieEZJNUd4aFhNTW8xN0tjOVRWZ1RYZkRsd2E5WUU0d0JhN2k5aW9McUVBbGo?oc=5)
+
+2027-01-01 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
+
+Source: [Yorkshire Post](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQM1lPV2k3ekR5SEFlQWJNS0xkOWlUVk12NkpBZHJoSHhFMFRlcGp4bjlGQ19JbHBRZkh3ajBBUlM2d0pKelJMcUo4UEstWjNQY2xTak9sYk56NFk5SGM3Rk5HU1k5N1JJODFrSERHTWJZN2MxSjNhV0ZVdWp0cGd3a2o0bEhUY0NHakllTkZURzJQWThhU2xDWFlJcnJnNko4LWw2eGtwQ2Z4U3FieEZJNUd4aFhNTW8xN0tjOVRWZ1RYZkRsd2E5WUU0d0JhN2k5aW9McUVBbGo?oc=5)
+
+---
+
+### [Counterfeit Obesity Drugs Target New Year Diet Resolutions](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNd193VVhZaWJ3TjJLQVlBOFBHZjZJdVppZWdqQWFzTzdDa0pWTTJ6R3Y3MUo4RW5IMDZKX1BlRGdxVjh3OXUwYUJvMzVWQjJFRC11Q1hpVFBDLTI2WVpDVFY0eW5RaUw2M0ZIWFRKOFFlaWRqNFFXRzN5SF95QVRoMEZNWmk4TENr?oc=5)
+
+2027-01-01 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
+
+Source: [조선일보](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNd193VVhZaWJ3TjJLQVlBOFBHZjZJdVppZWdqQWFzTzdDa0pWTTJ6R3Y3MUo4RW5IMDZKX1BlRGdxVjh3OXUwYUJvMzVWQjJFRC11Q1hpVFBDLTI2WVpDVFY0eW5RaUw2M0ZIWFRKOFFlaWRqNFFXRzN5SF95QVRoMEZNWmk4TENr?oc=5)
+
+---
+
+### [Obesity in toddlers is on the rise](https://news.google.com/rss/articles/CBMimgFBVV95cUxQU0Z4UkJ0cmRtR0VNdnh4YllUamM5WV9iNUpWUVptTVdweFVueUhyZVZyVkdwdnlRQV9rMlVwMk1CTXpfcm54MjdkNkpEc0ZMZ1o0b0JESmduQWVEZWtfTEVudkxPbGNHVDFsQ1NJMTRZYVgzQ1BGeWNtSElHYWFLQ2RkYnFhTkdKUGxkQmw4Vk9UU0xZVVZKOTBR?oc=5)
+
+2027-01-01 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
+
+Source: [Magzter](https://news.google.com/rss/articles/CBMimgFBVV95cUxQU0Z4UkJ0cmRtR0VNdnh4YllUamM5WV9iNUpWUVptTVdweFVueUhyZVZyVkdwdnlRQV9rMlVwMk1CTXpfcm54MjdkNkpEc0ZMZ1o0b0JESmduQWVEZWtfTEVudkxPbGNHVDFsQ1NJMTRZYVgzQ1BGeWNtSElHYWFLQ2RkYnFhTkdKUGxkQmw4Vk9UU0xZVVZKOTBR?oc=5)
+
+---
+
+### [Does Eli Lilly (LLY) New Obesity Savings Push Change The Growth Story? - Yahoo Finance](https://news.google.com/rss/articles/CBMikAFBVV95cUxPVjVma0dtM3ZyTHlRaV9zamF0Y29hOTliMklPVTVCVmg0bFZhY1pxdGpVZXVfSGxZbmJ4M2s0VlBRN2pEMURRcFozQlY1TUw0TDFCYTYwV0hsX2V4RXZLdnBCZ0o3SmcwcnZxOFhUQ1BSc1dBeUI1YmtQRE8wTFJaLWpSRGJ3RXJTek1qaVZmNWE?oc=5)
+
+2027-01-01 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
+
+Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMikAFBVV95cUxPVjVma0dtM3ZyTHlRaV9zamF0Y29hOTliMklPVTVCVmg0bFZhY1pxdGpVZXVfSGxZbmJ4M2s0VlBRN2pEMURRcFozQlY1TUw0TDFCYTYwV0hsX2V4RXZLdnBCZ0o3SmcwcnZxOFhUQ1BSc1dBeUI1YmtQRE8wTFJaLWpSRGJ3RXJTek1qaVZmNWE?oc=5)
+
+---
+
+### [Effects of semaglutide on anthropometrics, cardiometabolic risk factors, and quality of life in women with overweight or obesity by menopausal status: an exploratory analysis from the STEP and STEP UP trials - The Lancet](https://news.google.com/rss/articles/CBMikAFBVV95cUxQTlVTSXhJSjh3OE5Zb2pPYlh2MjJxWFhpalZlejlTelMyLVVFTC1KQ3NYT0VRX1NUbGxyUFQ3R2lzdU1GLTV3dzJqNDBfZHFaNDJTWlZOeXlHZmhqajVUNUg1UGROMDFzYU1LOEFzWWg0VjFLdlpjYm5FeEY1NDRIcW5yNUJXdzNFeVp6YzZCUE4?oc=5)
+
+2027-01-01 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
+
+Source: [The Lancet](https://news.google.com/rss/articles/CBMikAFBVV95cUxQTlVTSXhJSjh3OE5Zb2pPYlh2MjJxWFhpalZlejlTelMyLVVFTC1KQ3NYT0VRX1NUbGxyUFQ3R2lzdU1GLTV3dzJqNDBfZHFaNDJTWlZOeXlHZmhqajVUNUg1UGROMDFzYU1LOEFzWWg0VjFLdlpjYm5FeEY1NDRIcW5yNUJXdzNFeVp6YzZCUE4?oc=5)
+
+---
 
 ### [Heart Failure Links Were Strongest With Obesity in UK Biobank Study](https://news.google.com/rss/articles/CBMilwFBVV95cUxQY29oWEphZHViU2twb0p0M2k1SlhJVnQtT2tPY1R2S01tOHJPWlliZjhZTWoyaTdHOFJBNEt2WTNjZXltb2VtankxeHJMbkllaVRHN2QzdElIbXZWQ1N0VDIwLW1NMzJKNHB4UFQ2QTFTTDcyNjNDRVNadXR2aTlhOGtMY2RaRy0tUEFfS3lCOHhuQXE5OFhB?oc=5)
 
@@ -481,66 +541,6 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
 
 Source: [Euronext Markets: Real-time Stock Market Data | live](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQM2NCT0JOSEp4dWs4Ukg3NXdSWFdqWDFKQWY5cmdneE0xU3d5am02eTR6TnhRQTdTcTRJVGgtOHBwZHY1RC1rcEFTbUlqaHlwVlV1WVJYWXYxQzZBNEtzMmotY1lmVzJ6NHVlbUJhWFRzNUdKc29fUi1KVi1sdDAxQ0p6WHBfWk9yN0ZvbERvX0liVDJsYVl3U3ViOGwzSmlHZnN5ZkpnQktzYUt3R2hFRDNvRHQ3QlFt?oc=5)
-
----
-
-### [AstraZeneca nears deal to buy obesity drugmaker Rhythm for $10 billion, FT reports](https://news.google.com/rss/articles/CBMipAFBVV95cUxQTG1TSGN0Vk9rSEtNNl9Md2tqWDk5aDVUR01zVFA2VTNGSVg2UUhSTXpZSnhSWXVGUjI1S0F1cm1KWk9pRDBveHNqTU5iYmZ4ZFpFMDZBdXFZWGxVemc1RnJYdjFqdjM2VFdkNDc3MzJEeG1Jd00xZFVoSkk5aHlXOWhhbEtJeG5JbkVGUTFyMnI4azZSczJpRzJVREtIdmU2dV8yTdIBqgFBVV95cUxOUFp2S1M0aUVPMHhyVUZiS1QtX0JxWU1VTGtiSlFwQ050YXBDTllxN09TaVdkUzVfU1g2OUJyOGY3R0wxcU1lRzFhakZ1WkdGenlJa0ZHZzNJUnFYT3NGN0Ntd1pFakFiWURIeHRyMlRicURHZG9KWXRJQ0xkazQ2QzNCZ19BSHZDUDhhdERPY0VpbXRqNmNKX05xTDlpdVlwWjg2aGVydjN2dw?oc=5)
-
-2026-12-13 <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
-
-Source: [CNBC](https://news.google.com/rss/articles/CBMipAFBVV95cUxQTG1TSGN0Vk9rSEtNNl9Md2tqWDk5aDVUR01zVFA2VTNGSVg2UUhSTXpZSnhSWXVGUjI1S0F1cm1KWk9pRDBveHNqTU5iYmZ4ZFpFMDZBdXFZWGxVemc1RnJYdjFqdjM2VFdkNDc3MzJEeG1Jd00xZFVoSkk5aHlXOWhhbEtJeG5JbkVGUTFyMnI4azZSczJpRzJVREtIdmU2dV8yTdIBqgFBVV95cUxOUFp2S1M0aUVPMHhyVUZiS1QtX0JxWU1VTGtiSlFwQ050YXBDTllxN09TaVdkUzVfU1g2OUJyOGY3R0wxcU1lRzFhakZ1WkdGenlJa0ZHZzNJUnFYT3NGN0Ntd1pFakFiWURIeHRyMlRicURHZG9KWXRJQ0xkazQ2QzNCZ19BSHZDUDhhdERPY0VpbXRqNmNKX05xTDlpdVlwWjg2aGVydjN2dw?oc=5) · [TradingView](https://news.google.com/rss/articles/CBMi5AFBVV95cUxORTZkLTVVQ2hDQW5Lcm1ZRGZPZmxRcWVzTzR6UTdkM0VwenFfVHhnNHdWZDRWbF9mTnFXNFhMSmpPZlp5ZTc2QWh4NklJSWpGdTZMdFpab0dIUmc0LUFvOFVLbXlmWnphUVYtLVJheFFIeUFyNkJiMEhsNm83MlVaZC1Wajc1anVTS280SkdpZHVDSU9zYzJuM093NW5LUnVrb2I3Si1ST3RlV3FudUFXbFl5RTlaYnkweG5KZDhOWGhCVEF3UmkyLU5RX1plSUZZNkVtR3pYMUtnM3VxVkdaUFpjWEQ?oc=5)
-
----
-
-### [The crippling migraine bills hitting women hardest - The Daily Telegraph](https://news.google.com/rss/articles/CBMingJBVV95cUxPZUZUMUM4YWc0SXdETFlueExtdDlQd2FJdHVYTGRMRTMtTGpsOEtVQkpkVUN5QTZqa2R1ZHVmZ3Q5eHpaaGQtWUFFejFDY3MzOFVvYVZqOUtYNmd4RTlwTWtyY3pKc0F2bFozYl9idnU5UDJKcFZSUUYyRTJKcU5ZUUNlTFBkVVR3SmVsbTZ0WS1EWHh0cV9WTlRKenZKeUNQOE5BckhHOWtnT2JiZ0xBUjZlMmUwbW13OGs5YUVsX0VKdHNFVDA0VVR2ZmhTSmkydk1fN2NjcEpKLXJHTWplVlFUbFFpRUpTZTc3R0h4WFh2dUNMZGFjbnhnNU1sXzJwMzh4TmxKUl9vMWlZbW1zc2pyRDE0QmxKRDdVMmhB?oc=5)
-
-2026-12-13 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [The Daily Telegraph](https://news.google.com/rss/articles/CBMingJBVV95cUxPZUZUMUM4YWc0SXdETFlueExtdDlQd2FJdHVYTGRMRTMtTGpsOEtVQkpkVUN5QTZqa2R1ZHVmZ3Q5eHpaaGQtWUFFejFDY3MzOFVvYVZqOUtYNmd4RTlwTWtyY3pKc0F2bFozYl9idnU5UDJKcFZSUUYyRTJKcU5ZUUNlTFBkVVR3SmVsbTZ0WS1EWHh0cV9WTlRKenZKeUNQOE5BckhHOWtnT2JiZ0xBUjZlMmUwbW13OGs5YUVsX0VKdHNFVDA0VVR2ZmhTSmkydk1fN2NjcEpKLXJHTWplVlFUbFFpRUpTZTc3R0h4WFh2dUNMZGFjbnhnNU1sXzJwMzh4TmxKUl9vMWlZbW1zc2pyRDE0QmxKRDdVMmhB?oc=5)
-
----
-
-### [Self-Guided Migraine App Yields Milder Pain, Higher Quality Of Life, Clinical Trial Finds](https://news.google.com/rss/articles/CBMiZEFVX3lxTE80UlFPRUU2LUlldXZEcUloR3BMNm9sV21jc1kyR1h0QzdkZzFlaFZxc21ieXNmbFVXVG96RXdMelFaNXF4dVNBRF9ad01Lcm9HTDR2cXR4d0YwRmV3YksxeTJndmc?oc=5)
-
-2026-12-12 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [StudyFinds](https://news.google.com/rss/articles/CBMiZEFVX3lxTE80UlFPRUU2LUlldXZEcUloR3BMNm9sV21jc1kyR1h0QzdkZzFlaFZxc21ieXNmbFVXVG96RXdMelFaNXF4dVNBRF9ad01Lcm9HTDR2cXR4d0YwRmV3YksxeTJndmc?oc=5)
-
----
-
-### [Cost-utility analysis of adding a digital intervention to health behavior counseling to prevent childhood obesity](https://news.google.com/rss/articles/CBMiX0FVX3lxTE80a0drbkR4TGlEUy1GQXNGOUlTdVY1T0FPSmZRcUk2a1J2dEVhWlRqOENRZS1MbV93YV9RdVE5RlZVME1IQjRBcEdhTGNRYnJlRHlTdUdGaUZEUDY4NEU4?oc=5)
-
-2026-12-12 <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE80a0drbkR4TGlEUy1GQXNGOUlTdVY1T0FPSmZRcUk2a1J2dEVhWlRqOENRZS1MbV93YV9RdVE5RlZVME1IQjRBcEdhTGNRYnJlRHlTdUdGaUZEUDY4NEU4?oc=5)
-
----
-
-### [Born by C-section – bound for obesity?](https://news.google.com/rss/articles/CBMieEFVX3lxTFA2blZVa2l6S3JOOW43M2hmYnRPc3dPN2VFRDVjSUpzSXoyYjZZZGhoNV80WkpvbXNoZVNvYzBXRHpYUXB1amYyNHJacE9LMDd1N3hONVpPVm9WWUh5dWpWQzRMUFpudjhMbHMwWmJVdVZDUEFCR3FHMg?oc=5)
-
-2026-12-12 <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
-
-Source: [healthcare-in-europe.com](https://news.google.com/rss/articles/CBMieEFVX3lxTFA2blZVa2l6S3JOOW43M2hmYnRPc3dPN2VFRDVjSUpzSXoyYjZZZGhoNV80WkpvbXNoZVNvYzBXRHpYUXB1amYyNHJacE9LMDd1N3hONVpPVm9WWUh5dWpWQzRMUFpudjhMbHMwWmJVdVZDUEFCR3FHMg?oc=5)
-
----
-
-### ['I feel so alone'- Bolton girl, 13, with Tourette's speaks out - The Bolton News](https://news.google.com/rss/articles/CBMinwFBVV95cUxNVkNLU1RQVUV3Q3FCVDhFSWIxSWZSZ01EdVZScU9QbjJiVUczYnlvV3prakNfTWYyd0RSVFJuR0FRT1hjOVlIVGNCbWgxNVM1d201eFpkNUlyb0dfREtoRUJEV0gxVGdJME1XUjY0NlJjNzk3SExKa3E5Vk9RaEhfcmlDMkM5WU16akhJekxJLWdQYlBkdmdZaGtNb044UEU?oc=5)
-
-2026-12-12 <span class="news-indication-tag">Tourette's</span>
-
-<span class="news-basis">Link: “Tourette's” → predicted indication “Tourette syndrome” (L5)</span>
-
-Source: [The Bolton News](https://news.google.com/rss/articles/CBMinwFBVV95cUxNVkNLU1RQVUV3Q3FCVDhFSWIxSWZSZ01EdVZScU9QbjJiVUczYnlvV3prakNfTWYyd0RSVFJuR0FRT1hjOVlIVGNCbWgxNVM1d201eFpkNUlyb0dfREtoRUJEV0gxVGdJME1XUjY0NlJjNzk3SExKa3E5Vk9RaEhfcmlDMkM5WU16akhJekxJLWdQYlBkdmdZaGtNb044UEU?oc=5)
 
 ---
 
