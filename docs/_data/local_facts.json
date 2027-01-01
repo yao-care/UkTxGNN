@@ -21,11 +21,11 @@
   "items_current": 11091
  },
  "reviews": {
-  "records": 2569,
+  "records": 2573,
   "pages": 688,
   "public_pages_with_records": 588,
   "by_action": {
-   "correct": 1055,
+   "correct": 1059,
    "mechanism": 546,
    "section": 968
   }
