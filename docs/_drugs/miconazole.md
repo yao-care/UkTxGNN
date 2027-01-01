@@ -8,7 +8,7 @@ indication_count: 1
 last_modified_at: 2026-11-20
 monitor_inn: "Miconazole"
 predicted_indications: ["acne (disease)"]
-description: "Miconazole: predicted new indication 痤瘡 (acne (disease)) (evidence level L4). In the UK: 29 NHSBSA BNF presentation codes"
+description: "Miconazole: predicted new indication acne (disease) (evidence level L4). In the UK: 29 NHSBSA BNF presentation codes"
 ---
 
 # Miconazole
@@ -33,8 +33,14 @@ Evidence Level: **L4** | Predicted Indications: **1**
 
 </div>
 
-## Miconazole: 痤瘡 (acne (disease))
+## Miconazole: acne (disease)
 {: .text-alpha }
+
+<!-- review:begin uk-lang-20270101-miconazole-2 -->
+
+> **Review correction (2027-01-01)**: Originally stated: "## Miconazole: 痤瘡 (acne (disease))" Corrected: the text contained wording in another language, introduced when the report was generated. Only the wording was changed; the facts, the model prediction, the evidence level and the decision are unchanged. Source: [本站語言設定 UkTxGNN/docs/_config.yml 的 lang（頁面正文一律用這個語言）](https://github.com/yao-care/UkTxGNN/blob/main/docs/_config.yml); [正文語言判定程式（母 repo yao-care/txgnn 的 .claude/report_lang.py，2027-01-01 起由各站 gate 執行）](https://github.com/yao-care/txgnn).
+
+<!-- review:end uk-lang-20270101-miconazole-2 -->
 
 ## One-Sentence Summary
 
@@ -45,12 +51,18 @@ Miconazole is an imidazole antifungal that blocks fungal ergosterol synthesis. T
 | Item | Content |
 |------|------|
 | Original Indication | Not recorded in the local data |
-| Predicted New Indication | 痤瘡 (acne (disease)) |
+| Predicted New Indication | acne (disease) |
 | TxGNN Prediction Score | 0.9954 |
 | Evidence Level | L4 |
 | UK Market Status | Listed in the NHSBSA BNF prescribing code list (29 presentation codes) – MHRA licence status is not included in this data |
 | Number of BNF Presentation Codes | 29 |
 | Recommended Decision | Hold |
+
+<!-- review:begin uk-lang-20270101-miconazole-3 -->
+
+> **Review correction (2027-01-01)**: Originally stated: "Predicted New Indication / 痤瘡 (acne (disease))" Corrected: the text contained wording in another language, introduced when the report was generated. Only the wording was changed; the facts, the model prediction, the evidence level and the decision are unchanged. Source: [本站語言設定 UkTxGNN/docs/_config.yml 的 lang（頁面正文一律用這個語言）](https://github.com/yao-care/UkTxGNN/blob/main/docs/_config.yml); [正文語言判定程式（母 repo yao-care/txgnn 的 .claude/report_lang.py，2027-01-01 起由各站 gate 執行）](https://github.com/yao-care/txgnn).
+
+<!-- review:end uk-lang-20270101-miconazole-3 -->
 
 ## Why is This Prediction Reasonable?
 
@@ -170,6 +182,9 @@ Below is the review log for this page: statements checked against the official d
 | 2026-11-24 | Removed: "One valid single-ingredient licence is recorded, and the drug is marketed in the UK" | Corrected (revised 2026-11-24; earlier version kept in the record) | [NHSBSA BNF code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-classification) |
 | 2026-11-19 | "Detailed mechanism of action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Oravig (miconazole) prescribing information, Galt Pharmaceuticals, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=dc2427ff-e566-4b48-b289-9e51c011250a) |
 | 2026-12-25 | NHS BNF prescribing code facts for the UK (counted over 29 presentation code(s)) | Added a sourced section | [NHSBSA — BNF prescribing code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-snomed-mapping) |
+| 2027-01-01 | 痤瘡 (acne (disease)) (evidence level L4). In the UK: 29 NHSBSA BNF presentation codes" | Corrected | [本站語言設定 UkTxGNN/docs/_config.yml 的 lang（頁面正文一律用這個語言）](https://github.com/yao-care/UkTxGNN/blob/main/docs/_config.yml); [正文語言判定程式（母 repo yao-care/txgnn 的 .claude/report_lang.py，2027-01-01 起由各站 gate 執行）](https://github.com/yao-care/txgnn) |
+| 2027-01-01 | ## Miconazole: 痤瘡 (acne (disease)) | Corrected | [本站語言設定 UkTxGNN/docs/_config.yml 的 lang（頁面正文一律用這個語言）](https://github.com/yao-care/UkTxGNN/blob/main/docs/_config.yml); [正文語言判定程式（母 repo yao-care/txgnn 的 .claude/report_lang.py，2027-01-01 起由各站 gate 執行）](https://github.com/yao-care/txgnn) |
+| 2027-01-01 | Predicted New Indication / 痤瘡 (acne (disease)) | Corrected | [本站語言設定 UkTxGNN/docs/_config.yml 的 lang（頁面正文一律用這個語言）](https://github.com/yao-care/UkTxGNN/blob/main/docs/_config.yml); [正文語言判定程式（母 repo yao-care/txgnn 的 .claude/report_lang.py，2027-01-01 起由各站 gate 執行）](https://github.com/yao-care/txgnn) |
 
 <!-- review:end log -->
 

@@ -33,8 +33,14 @@ Evidence Level: **L5** | Predicted Indications: **4**
 
 </div>
 
-## Erythromycin: Macrolide antibiotic (50S ribosomal subunit inhibitor) → 點狀上皮角膜結膜炎 (punctate epithelial keratoconjunctivitis)
+## Erythromycin: Macrolide antibiotic (50S ribosomal subunit inhibitor) → punctate epithelial keratoconjunctivitis
 {: .text-alpha }
+
+<!-- review:begin uk-lang-20270101-erythromycin-1 -->
+
+> **Review correction (2027-01-01)**: Originally stated: "## Erythromycin: Macrolide antibiotic (50S ribosomal subunit inhibitor) → 點狀上皮角膜結膜炎 (punctate epithelial keratoconjunctivitis)" Corrected: the text contained wording in another language, introduced when the report was generated. Only the wording was changed; the facts, the model prediction, the evidence level and the decision are unchanged. Source: [本站語言設定 UkTxGNN/docs/_config.yml 的 lang（頁面正文一律用這個語言）](https://github.com/yao-care/UkTxGNN/blob/main/docs/_config.yml); [正文語言判定程式（母 repo yao-care/txgnn 的 .claude/report_lang.py，2027-01-01 起由各站 gate 執行）](https://github.com/yao-care/txgnn).
+
+<!-- review:end uk-lang-20270101-erythromycin-1 -->
 
 ## One-Sentence Summary
 
@@ -172,6 +178,7 @@ Below is the review log for this page: statements checked against the official d
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Ery-Tab (erythromycin) prescribing information, Arbor Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=fda44eb6-7901-4b80-ba0b-216f6cacf3fd) |
 | 2026-12-25 | NHS BNF prescribing code facts for the UK (counted over 31 presentation code(s)) | Added a sourced section | [NHSBSA — BNF prescribing code information](https://www.nhsbsa.nhs.uk/prescription-data/understanding-our-data/bnf-snomed-mapping) |
 | 2026-12-25 | Registered trials in the United Kingdom: 2 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+| 2027-01-01 | ## Erythromycin: Macrolide antibiotic (50S ribosomal subunit inhibitor) → 點狀上皮角膜結膜炎 (punctate epithelial keratoconjunctivitis) | Corrected | [本站語言設定 UkTxGNN/docs/_config.yml 的 lang（頁面正文一律用這個語言）](https://github.com/yao-care/UkTxGNN/blob/main/docs/_config.yml); [正文語言判定程式（母 repo yao-care/txgnn 的 .claude/report_lang.py，2027-01-01 起由各站 gate 執行）](https://github.com/yao-care/txgnn) |
 
 <!-- review:end log -->
 
