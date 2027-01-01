@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about Nilotinib?">
-<strong>Nilotinib</strong> currently has <strong>43 news articles</strong>, with 1 predicted indications.
+<strong>Nilotinib</strong> currently has <strong>41 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Nilotinib with the latest he
 <p><a href="{{ '/drugs/nilotinib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (43)
+## Related News (41)
 
 ### [Bulging Eyes Led Doctors to a Woman's Blood Cancer, and She Died Days After Improving - Medical Daily](https://news.google.com/rss/articles/CBMihgFBVV95cUxPNGJWVmFmcE8xOWpmUFM2Um9zbUV0aXU3UGtqSHZaUmlDMVBHaHZCTzFGeEZkYXVLMS0xdEQyZGFOZVdyZTA5MkpYTWdxcTJtWHBzRXR5TVFnZHZ2SjRsRTFkY2oyNEdZSWVVeEZCdDdoV2dPcUs4SmdYc2hOcnpIcVN2S1h5UQ?oc=5)
 
@@ -442,26 +442,6 @@ Source: [The Manila Times](https://news.google.com/rss/articles/CBMigANBVV95cUxQ
 <span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
 
 Source: [Korea Biomedical Review](https://news.google.com/rss/articles/CBMickFVX3lxTE92WUFTcGVUWmROaFhERW4yaDNxMG1HZW1iYkd1enByOTdraVhNQ2JTdkFaZl9RNGZGOFpHZVFiWU5RTE1NVVhuWUM2YzJ3cXYyVlhJV3VFbHhwUUJ4OTlvMGxveFJyRmt6S2tmWTl3SHVsUdIBckFVX3lxTE92WUFTcGVUWmROaFhERW4yaDNxMG1HZW1iYkd1enByOTdraVhNQ2JTdkFaZl9RNGZGOFpHZVFiWU5RTE1NVVhuWUM2YzJ3cXYyVlhJV3VFbHhwUUJ4OTlvMGxveFJyRmt6S2tmWTl3SHVsUQ?oc=5)
-
----
-
-### [Blood Cancer United Previews Clinical Trials and Grants for ASH 2026](https://news.google.com/rss/articles/CBMimAFBVV95cUxNN3dRTVpiY25QeE4yRUM1VjY0aUJFWVQ0anptVkhZRjl6LThZT0lPcnFnWFY0Mk5sZkdveklnckRadGVlSVRBRUtBM0kwbENxQ2RldTgtdEozb0I3QWh0MjJIMk04T1BDMTZwZFg1aS00Zkk0dnpieDZCc3JtLWhBLURGSTFWMUtHZXFOY0R0bkZtSEt4Ri1wQw?oc=5)
-
-2026-12-02 <span class="news-indication-tag">blood cancer</span>
-
-<span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxNN3dRTVpiY25QeE4yRUM1VjY0aUJFWVQ0anptVkhZRjl6LThZT0lPcnFnWFY0Mk5sZkdveklnckRadGVlSVRBRUtBM0kwbENxQ2RldTgtdEozb0I3QWh0MjJIMk04T1BDMTZwZFg1aS00Zkk0dnpieDZCc3JtLWhBLURGSTFWMUtHZXFOY0R0bkZtSEt4Ri1wQw?oc=5)
-
----
-
-### [Pushing the Boundaries of AML and CLL Options Command the Top ASH Abstracts in Leukemia](https://news.google.com/rss/articles/CBMitwFBVV95cUxNZFpRRWRiYUlkUXpHNzgxYXhvbndWWGg2TTB0RmlSa3ZkZ1liQ3o1UEhWUVpxX2wxQlBBQVdRTmNaME5DQmk4Tm5ncjlYcExIbThnMWxZZTd4Y2wzdFlzTU5sZjlDS0VHenZUd0lpTGxfYlJkeDlpLWJIY003RF9KWDJyMm9UMW1GN1YwaXZ3dmhmd2pKbUFXVF9ySGYwUnlUUkN6YnZfNkxEbGNXa0dOcTRHSTM4NFU?oc=5)
-
-2026-12-02 <span class="news-indication-tag">leukemia</span>
-
-<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
-
-Source: [OncLive](https://news.google.com/rss/articles/CBMitwFBVV95cUxNZFpRRWRiYUlkUXpHNzgxYXhvbndWWGg2TTB0RmlSa3ZkZ1liQ3o1UEhWUVpxX2wxQlBBQVdRTmNaME5DQmk4Tm5ncjlYcExIbThnMWxZZTd4Y2wzdFlzTU5sZjlDS0VHenZUd0lpTGxfYlJkeDlpLWJIY003RF9KWDJyMm9UMW1GN1YwaXZ3dmhmd2pKbUFXVF9ySGYwUnlUUkN6YnZfNkxEbGNXa0dOcTRHSTM4NFU?oc=5)
 
 ---
 

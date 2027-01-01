@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lamivudine. 5 predicted indications."
 permalink: /news/lamivudine/
-last_modified_at: 2026-12-27
+last_modified_at: 2027-01-01
 ---
 
 # Lamivudine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Lamivudine?">
-<strong>Lamivudine</strong> currently has <strong>3 news articles</strong>, with 5 predicted indications.
+<strong>Lamivudine</strong> currently has <strong>4 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Lamivudine with the latest h
 <p><a href="{{ '/drugs/lamivudine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Hepatitis B and C in India - GK Today](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5PcGZqNURjYVkzcG02T0RGZE5vYVZ1blg5UXRkMS1FaFg5Z1R1Q3RqTERnV0lsXzZLTlFCMlgzdlVUaC1NSDNZaU5Va2NkQ2pXbE1rVE5ieldIVXFXMFZR?oc=5)
+
+2026-12-31 <span class="news-indication-tag">hepatitis b</span>
+
+<span class="news-basis">Link: “hepatitis b” → original (approved) indication</span>
+
+Source: [GK Today](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5PcGZqNURjYVkzcG02T0RGZE5vYVZ1blg5UXRkMS1FaFg5Z1R1Q3RqTERnV0lsXzZLTlFCMlgzdlVUaC1NSDNZaU5Va2NkQ2pXbE1rVE5ieldIVXFXMFZR?oc=5)
+
+---
 
 ### [Parents be wary of Hepatitis B virus (HBV) in children](https://news.google.com/rss/articles/CBMijAFBVV95cUxQbVE5Yk9sXzl0X3NwYUpSaWVlTEVkdEZpc0JfS05xZTAzZFlsZHI2SENscDdyZVIzM2docHRRakZCYWtoZDY1YUN0R1RRZ1hGdzhmc01RYlJnN1JaTGlIODJVUC1XNTBUZ1hIc0hOa19LMGNrWnBEelR3Q2NITEw3cEUyTWF6cmx4OTRnTA?oc=5)
 

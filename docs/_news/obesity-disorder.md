@@ -3,7 +3,7 @@ layout: default
 title: "obesity (obesity disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about obesity (obesity disorder). 36 articles, 3 related drugs."
+description: "Health news about obesity (obesity disorder). 37 articles, 3 related drugs."
 permalink: /news/obesity-disorder/
 last_modified_at: 2027-01-01
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about obesity (obesity disorder)?">
-<strong>obesity (obesity disorder)</strong> currently has <strong>36 news articles</strong> and 3 related drugs.
+<strong>obesity (obesity disorder)</strong> currently has <strong>37 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ This page brings together the latest health news about “obesity” and lists t
 </ul>
 </div>
 
-## Related News (36)
+## Related News (37)
 
 ### [More than 1,000 under-fives with obesity treated in English hospitals in 2026 - The Guardian](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNS3VWVFdoa0JfcDRPdFEwaU41NUdjdFkyemtwRjJfSmVzS1lJZUJ4WkdaeTFuSTJFcjE4bGFxNkF4MkNqeW9ycEtHQXdaV05naFFtRU9WeHU4T2NabjFxY0FLVEk1NTYyeVp4Uk9rSnVTQlFrVEF4WjE5cDdrMkZZXzV6dmZRaUhhMElXSWlpVEp1dnZfMXNXaXJsdTRsTDNDd3NzN2x6bklkeWJUTndzckpHWVp0OWczUHFNVFUtRlNyZw?oc=5)
 
@@ -86,6 +86,14 @@ Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMikAFBVV95cUxPVjV
 2027-01-01
 
 Source: [The Lancet](https://news.google.com/rss/articles/CBMikAFBVV95cUxQTlVTSXhJSjh3OE5Zb2pPYlh2MjJxWFhpalZlejlTelMyLVVFTC1KQ3NYT0VRX1NUbGxyUFQ3R2lzdU1GLTV3dzJqNDBfZHFaNDJTWlZOeXlHZmhqajVUNUg1UGROMDFzYU1LOEFzWWg0VjFLdlpjYm5FeEY1NDRIcW5yNUJXdzNFeVp6YzZCUE4?oc=5)
+
+---
+
+### [Japan’s year-end approvals: drugs for obesity, Sjögren’s, more - BioWorld News](https://news.google.com/rss/articles/CBMinwFBVV95cUxNRW9OMFFob0RpRG5ZRDFuX1FjZVpmM3pJSkdzOGFtemJYNWZPeW1COEFmUWlNYnhCN3VDdWFvLWtZYnV6NUVESUVTMDRrUlhkOWQ2QmJYUjdnWHEtc3BkVGtMZU1JdlR3M2hiSFNuOVJWY3lidEY2RThubDdBZ1JTclVCLVJjLUY2MHlERzNoS0dUOERwNW84MURUc3AtOUk?oc=5)
+
+2026-12-29
+
+Source: [BioWorld News](https://news.google.com/rss/articles/CBMinwFBVV95cUxNRW9OMFFob0RpRG5ZRDFuX1FjZVpmM3pJSkdzOGFtemJYNWZPeW1COEFmUWlNYnhCN3VDdWFvLWtZYnV6NUVESUVTMDRrUlhkOWQ2QmJYUjdnWHEtc3BkVGtMZU1JdlR3M2hiSFNuOVJWY3lidEY2RThubDdBZ1JTclVCLVJjLUY2MHlERzNoS0dUOERwNW84MURUc3AtOUk?oc=5)
 
 ---
 

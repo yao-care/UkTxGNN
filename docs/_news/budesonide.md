@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Budesonide. 10 predicted indications."
 permalink: /news/budesonide/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # Budesonide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Budesonide?">
-<strong>Budesonide</strong> currently has <strong>12 news articles</strong>, with 10 predicted indications.
+<strong>Budesonide</strong> currently has <strong>11 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Budesonide with the latest h
 <p><a href="{{ '/drugs/budesonide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (12)
+## Related News (11)
 
 ### [Galvanize Therapeutics to Expand Chronic Bronchitis Treatment - Respiratory Therapy](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPaWJTZTdHN3ladk80dlBGY1dodm4zYUc0Y2xGWkpObjVfYUhaejNhVmtfVGRlTHFDWERQQ2c2Qi1JamtIME1ESnJPRzRHenB5WG1aelJDNnhRdHZlcnlRR2F2VktZcGZKUWZZYlhSSS1wUUxSa1BfRW1HaUl1MXNMVmZwVzJXX3JPN0d4eVpvN2w1MF9VdG9Jczl6UVkwX3BqNkNPSGNIVDhrM3B3ZDkwRnJobnZ3UzdyR3J4N0ZvMVVfUWpaTTZreFA5NTRtTVhNXzdNc1lIbkRkb3lYUFV1Z1NvRFZvbDQ?oc=5)
 
@@ -151,16 +151,6 @@ Source: [AOL.co.uk](https://news.google.com/rss/articles/CBMigAFBVV95cUxQUXUyS3Z
 <span class="news-basis">Link: “skin tag” → predicted indication “fibroepithelial polyp” (L5)</span>
 
 Source: [Soap Central](https://news.google.com/rss/articles/CBMizAFBVV95cUxNM1I1T0NUSVhzYzY3UjBFQ1BaaWoxdUlQSHVKUUFmTWNYM0NGenFIdGJOeGxOUW1HYUZaWGtRQnZpTndwT0JETk4xNGY1WUEyRUtuOGVwbXNVcjJ1c05saVFRTS0xeldGankzazFNNzJBc0F4R0ktYWRuT3R6MFpUbGMwOG1KVnBVZ0ZSWWpVUGhWYUxYNENhYVAzSzlSbWFkMzZGYmZCNWU3TmJ5VENzc2ZiRHp0UGF5T3lGNUgza3A1aVpGTHplemFrU2k?oc=5)
-
----
-
-### [A medical research support minigame incorporated into 'Borderlands 3' successfully identified bacteria associated with inflammatory bowel disease.](https://news.google.com/rss/articles/CBMiggFBVV95cUxPUkptSjFjU29yblJMSGlCal9TaWFFbE81X3d2WFkzWVViWHg3SVNEa3NERlFFbFNac1c0WHF0OGxna1JiY01yTERvWld6RXE5UXRPSlhFYTlXNXNjcWZoMVJQNmdpOEVGZDJJb3RzX2xuRjZQRjJRR1Z1VGF5cmxoV19n?oc=5)
-
-2026-12-02 <span class="news-indication-tag">inflammatory bowel disease</span>
-
-<span class="news-basis">Link: “inflammatory bowel disease” → original (approved) indication</span>
-
-Source: [GIGAZINE](https://news.google.com/rss/articles/CBMiggFBVV95cUxPUkptSjFjU29yblJMSGlCal9TaWFFbE81X3d2WFkzWVViWHg3SVNEa3NERlFFbFNac1c0WHF0OGxna1JiY01yTERvWld6RXE5UXRPSlhFYTlXNXNjcWZoMVJQNmdpOEVGZDJJb3RzX2xuRjZQRjJRR1Z1VGF5cmxoV19n?oc=5)
 
 ---
 

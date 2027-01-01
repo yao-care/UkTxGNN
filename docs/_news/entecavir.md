@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Entecavir. 9 predicted indications."
 permalink: /news/entecavir/
-last_modified_at: 2026-12-27
+last_modified_at: 2027-01-01
 ---
 
 # Entecavir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Entecavir?">
-<strong>Entecavir</strong> currently has <strong>17 news articles</strong>, with 9 predicted indications.
+<strong>Entecavir</strong> currently has <strong>19 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ This page combines the AI-predicted indications for Entecavir with the latest he
 <p><a href="{{ '/drugs/entecavir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (17)
+## Related News (19)
+
+### [Third new-generation drug approved for hepatitis C treatment in B.C. - Vancouver Sun](https://news.google.com/rss/articles/CBMipwFBVV95cUxNZ3Y1ZGxPUUViSzVHOHlEbGRPMS1VbTdLVUZyc09JZW05R0ZYWDJaelpwQ09Kb3lwYTRvb2w0YTVqV3VQVzVITHBiZ25XYjZBaHppRV90amFJa250MVdSc0I3Zk9JelkwZVRQVEVoZXlRQkVqRWFobDJMNXZYbzRCaU5wYWRSVHlNdmpUbXpVajJSaTdFOUhCSi1QMTNFSU1ZWld2WUJKZw?oc=5)
+
+2027-01-01 <span class="news-indication-tag">hepatitis c</span> <span class="news-indication-tag">hepatitis C</span>
+
+<span class="news-basis">Link: “hepatitis C” → predicted indication “hepatitis C virus infection” (L5)</span>
+
+Source: [Vancouver Sun](https://news.google.com/rss/articles/CBMipwFBVV95cUxNZ3Y1ZGxPUUViSzVHOHlEbGRPMS1VbTdLVUZyc09JZW05R0ZYWDJaelpwQ09Kb3lwYTRvb2w0YTVqV3VQVzVITHBiZ25XYjZBaHppRV90amFJa250MVdSc0I3Zk9JelkwZVRQVEVoZXlRQkVqRWFobDJMNXZYbzRCaU5wYWRSVHlNdmpUbXpVajJSaTdFOUhCSi1QMTNFSU1ZWld2WUJKZw?oc=5)
+
+---
+
+### [ANTH joins hepatitis C drive in Bhara Kahu - | Associated Press Of Pakistan](https://news.google.com/rss/articles/CBMigAFBVV95cUxNMjRSdFQ1d2Rkand1RkdoN29mMll4TU1zeEk5WVFuN2htYlhSN3NfdENnLTR4YVAzVDNvMm5kMlJsZTNrMGNETFZOamFuSjdrckZKcE41eWswa29MbWp6V3FHMFdHX1lpMThJeHdjQS1aekwxTy1ScVAwQjN0LVVRVg?oc=5)
+
+2026-12-31 <span class="news-indication-tag">hepatitis c</span> <span class="news-indication-tag">hepatitis C</span>
+
+<span class="news-basis">Link: “hepatitis C” → predicted indication “hepatitis C virus infection” (L5)</span>
+
+Source: [| Associated Press Of Pakistan](https://news.google.com/rss/articles/CBMigAFBVV95cUxNMjRSdFQ1d2Rkand1RkdoN29mMll4TU1zeEk5WVFuN2htYlhSN3NfdENnLTR4YVAzVDNvMm5kMlJsZTNrMGNETFZOamFuSjdrckZKcE41eWswa29MbWp6V3FHMFdHX1lpMThJeHdjQS1aekwxTy1ScVAwQjN0LVVRVg?oc=5)
+
+---
 
 ### [Free hepatitis C screening camp held - | Associated Press Of Pakistan](https://news.google.com/rss/articles/CBMie0FVX3lxTE05ZnRNQ0xEVC1pMFRJV0Rhb0RMc2RXa0FpbGV2aEtjaGZaRmlXcDlxNF9fZG5FV1FYRnRMSk9mdFhhdUdhMGs3NHk0NmVXcndRcFJjUkF5amJZSS1kSVRVZk1Da3dVWFk2LXhpQWUzaEZwb2lJVUF2ZjRNdw?oc=5)
 

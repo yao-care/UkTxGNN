@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Levocarnitine. 10 predicted indications."
 permalink: /news/levocarnitine/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Levocarnitine News
@@ -43,6 +43,36 @@ This page combines the AI-predicted indications for Levocarnitine with the lates
 </div>
 
 ## Related News (50)
+
+### [10 Best Rising Athletes to Watch in 2027: AJ Dybantsa, Fernando Mendoza, Gout Gout and Tennis' Next Big Star - International Business Times Australia](https://news.google.com/rss/articles/CBMibEFVX3lxTFB4OEV0eDlOTWJBY1hQUWZVejNCVDNYckxoTUNEb3dncmpreHNfTURYSC1ZQ1M4LUF2ZnYwbURKM3Z0Q0NvUjdzUUhhT1Z6SVNjYVpLZk5RS2hWWHdFcjhFRU90SjJDckZKMHVCcw?oc=5)
+
+2027-01-01 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
+
+Source: [International Business Times Australia](https://news.google.com/rss/articles/CBMibEFVX3lxTFB4OEV0eDlOTWJBY1hQUWZVejNCVDNYckxoTUNEb3dncmpreHNfTURYSC1ZQ1M4LUF2ZnYwbURKM3Z0Q0NvUjdzUUhhT1Z6SVNjYVpLZk5RS2hWWHdFcjhFRU90SjJDckZKMHVCcw?oc=5)
+
+---
+
+### [Man with severe gout pain and swelling treated at hospital, Sacramento CA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxPa0ptV0U2RTFFcUsydVE5NGM0VWw1WmZwbGxsbE5JWmtEbVllSVpoM2JFZVgxa09OaXY2ck8wam1RQTliaG9IR1RpVk1QSWI4aFZxZ0UzcVBVdTRRUHIwS3hTUWVBTldQWm1BckVidzFJOFFSU2U0NE9YdWFPZTlrQzYzNVRHYURQWW9hN0tWVzNFYWpzOVp3NGF0QWJEeE9UckNMOVdLOHptYzE0SG05MjlCVllRVG5BcnVuQUxzQVZtYkhjZjlIYi02RkNpcGs?oc=5)
+
+2027-01-01 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxPa0ptV0U2RTFFcUsydVE5NGM0VWw1WmZwbGxsbE5JWmtEbVllSVpoM2JFZVgxa09OaXY2ck8wam1RQTliaG9IR1RpVk1QSWI4aFZxZ0UzcVBVdTRRUHIwS3hTUWVBTldQWm1BckVidzFJOFFSU2U0NE9YdWFPZTlrQzYzNVRHYURQWW9hN0tWVzNFYWpzOVp3NGF0QWJEeE9UckNMOVdLOHptYzE0SG05MjlCVllRVG5BcnVuQUxzQVZtYkhjZjlIYi02RkNpcGs?oc=5)
+
+---
+
+### [A gout-fighting enzyme that cleans up its own toxic byproduct](https://news.google.com/rss/articles/CBMiXEFVX3lxTFA5dEdPZUE4OGRTaXB3enBsdEs5QUxMaC1CdjJlN3Y3X1ZqRjdoS29vY2FFSVFka044UmtLa1VyMmt2MHJnLXVLRFVZYmZvdWlObXRUdW94blgwYjRo?oc=5)
+
+2026-12-31 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTFA5dEdPZUE4OGRTaXB3enBsdEs5QUxMaC1CdjJlN3Y3X1ZqRjdoS29vY2FFSVFka044UmtLa1VyMmt2MHJnLXVLRFVZYmZvdWlObXRUdW94blgwYjRo?oc=5)
+
+---
 
 ### [Person with congestive heart failure symptoms at courthouse, Atlanta GA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgFBVV95cUxNWTJOWU5pSEl1dmdwelRhTENmbVdRdVhkU1ZSZnh1a0xLWm0zcDc5WWY5UW96a0o4Tl8zSE9CcmIwYUtIQ0JPRFNUcjl2ZmRhNHh3ak0yWVliaWVmTXVTM1BWWmZGUFRCNDA1M0lsUXBTQVRfaFBKbGliblFMdmNhOUFMTXloQUJCb3ZwV0J3VlNWVjhDSkpOTFpOSHVmRVNWSGlKazRuYW9nYlVpT3AyVTlUYUViMWhxbS1weXZYOVBtTnJ3US1XVDVFNG03Zw?oc=5)
 
@@ -511,36 +541,6 @@ Source: [Laodong.vn](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZGFjWX
 <span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
 
 Source: [GuruFocus](https://news.google.com/rss/articles/CBMivwFBVV95cUxORVBoc3FuSm1ONjN0RjI0T1pPX3YwUXdTUDBUaGoyUlRDSjFvUE5XUkM2Q0YxVjRzUzF0Y0VPNzZEc3g4QThubkE5SnJBWGx2TDNvLWlkalVTd0Y0MzR2ZGVFMlJfbXI5cE5SbTZxNlNBMVU0RzlfWlhvSXByYm9uMXRnSm1RYklsZ1lJSkZybVJQMHVIc2F0dW9RWlFSam9zQm5feHgxbmVuN09SNU5URkcwLV9YblpWMnlrUkNKMA?oc=5)
-
----
-
-### [Monte Rosa Therapeutics (GLUE) Jumps 17% as GEMINI-1 Gout Trial Enrolls First Patients](https://news.google.com/rss/articles/CBMivgFBVV95cUxOWDliLTBpbWhoN3V1WTg0UnBNY0NMcEZzSFJOS3FMZ1haYnRxNTFDcWRDZzY5UklxY1ROSzZzTDdyTzNUWlVkR1pCdGJBSGhQRlpkckh3UU1GRDMwOE9ISkxQeVRMalY2NHIta2N5MDRTcDl2T000UkZweW5JNWVDQUl2eEpYU183eUtCbGc3dmJJSGhodF9FbXFLaVV6WU5rVjV3UFo3SExZUno2cVlXS0FSbmVmR2gtT09jNFln?oc=5)
-
-2026-12-10 <span class="news-indication-tag">gout</span>
-
-<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
-
-Source: [GuruFocus](https://news.google.com/rss/articles/CBMivgFBVV95cUxOWDliLTBpbWhoN3V1WTg0UnBNY0NMcEZzSFJOS3FMZ1haYnRxNTFDcWRDZzY5UklxY1ROSzZzTDdyTzNUWlVkR1pCdGJBSGhQRlpkckh3UU1GRDMwOE9ISkxQeVRMalY2NHIta2N5MDRTcDl2T000UkZweW5JNWVDQUl2eEpYU183eUtCbGc3dmJJSGhodF9FbXFLaVV6WU5rVjV3UFo3SExZUno2cVlXS0FSbmVmR2gtT09jNFln?oc=5)
-
----
-
-### [Allopurinol Dose Escalation Safe Despite Mild Liver Enzyme Elevation in Gout: Study - Medical Dialogues](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPeFBsVmlnS2ZrRUNaX1A0Z3BWNnp5UEE4U1M3UWtHd3gyRkdacXplX0VXZ2h3Tk11VlhoTEtZMlA3YnFBaVcteU0xcktfWkxVY0FQNTFSUkRiMW1RbWRCSjZGZVNIYUhrSnpaYkIzU3o0TnpRRDE2QXgzN0E5alR2QmNHajdlZWNBLVBtcTA4TjJuRXBGc2dRTjdGTDFQcVUtYTA1N19Fd3hBZnFjdi1CT3ZFejhGOVNyRkw1T2hlWnV6dHFmczVrTWE3R252aW5F0gHWAUFVX3lxTE5MN1ZhYnMwVzhGei1Xb0JMSGtPaVI4VEJ2RGY3ZE5SZXJ4bHdQSmloYlgxOWd3eENwYkd5Z004SkZIdm04bjRndDlRd0Z3LUFPNkROZU1FYUp1MUNXVlpKSzI4RU50SkMxMkVoWUdVdXZ2LWdKb3RYRGZSLVJIWWpfT19MbjNzeEFPRjdvSDJ1MGpjWnpEZlZwSHFzWHNFbmI5azgtZ1dpN3RfdXJxSVJiUWMwT3NRbWNkbG1adlZNb0I0NmZnNEVEUWlkdnlkLUxxZWpqNlE?oc=5)
-
-2026-12-10 <span class="news-drug-tag">Allopurinol</span> <span class="news-indication-tag">gout</span>
-
-<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
-
-Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPeFBsVmlnS2ZrRUNaX1A0Z3BWNnp5UEE4U1M3UWtHd3gyRkdacXplX0VXZ2h3Tk11VlhoTEtZMlA3YnFBaVcteU0xcktfWkxVY0FQNTFSUkRiMW1RbWRCSjZGZVNIYUhrSnpaYkIzU3o0TnpRRDE2QXgzN0E5alR2QmNHajdlZWNBLVBtcTA4TjJuRXBGc2dRTjdGTDFQcVUtYTA1N19Fd3hBZnFjdi1CT3ZFejhGOVNyRkw1T2hlWnV6dHFmczVrTWE3R252aW5F0gHWAUFVX3lxTE5MN1ZhYnMwVzhGei1Xb0JMSGtPaVI4VEJ2RGY3ZE5SZXJ4bHdQSmloYlgxOWd3eENwYkd5Z004SkZIdm04bjRndDlRd0Z3LUFPNkROZU1FYUp1MUNXVlpKSzI4RU50SkMxMkVoWUdVdXZ2LWdKb3RYRGZSLVJIWWpfT19MbjNzeEFPRjdvSDJ1MGpjWnpEZlZwSHFzWHNFbmI5azgtZ1dpN3RfdXJxSVJiUWMwT3NRbWNkbG1adlZNb0I0NmZnNEVEUWlkdnlkLUxxZWpqNlE?oc=5)
-
----
-
-### [“Revenue From Samsung Electronics Makes Up 44% of Rainbow Robotics’ Total”... HanAll Biopharma’s Treatment-Resistant Rheumatoid Arthritis Trial Succeeds [Stocktopia]](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBwVmxmT1R2ejJBMWR1ZGNMUVZ3UHk0R2VhUG80bzhmV0tyeDZFZlFmRHo3N2xpempKb1NXTEhtajBRalFlY2hhcjNBV0dBNXQzeXptTWYteEM?oc=5)
-
-2026-12-10 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBwVmxmT1R2ejJBMWR1ZGNMUVZ3UHk0R2VhUG80bzhmV0tyeDZFZlFmRHo3N2xpempKb1NXTEhtajBRalFlY2hhcjNBV0dBNXQzeXptTWYteEM?oc=5)
 
 ---
 

@@ -43,6 +43,26 @@ This page combines the AI-predicted indications for Capreomycin with the latest 
 
 ## Related News (50)
 
+### [10 Best Rising Athletes to Watch in 2027: AJ Dybantsa, Fernando Mendoza, Gout Gout and Tennis' Next Big Star - International Business Times Australia](https://news.google.com/rss/articles/CBMibEFVX3lxTFB4OEV0eDlOTWJBY1hQUWZVejNCVDNYckxoTUNEb3dncmpreHNfTURYSC1ZQ1M4LUF2ZnYwbURKM3Z0Q0NvUjdzUUhhT1Z6SVNjYVpLZk5RS2hWWHdFcjhFRU90SjJDckZKMHVCcw?oc=5)
+
+2027-01-01 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
+
+Source: [International Business Times Australia](https://news.google.com/rss/articles/CBMibEFVX3lxTFB4OEV0eDlOTWJBY1hQUWZVejNCVDNYckxoTUNEb3dncmpreHNfTURYSC1ZQ1M4LUF2ZnYwbURKM3Z0Q0NvUjdzUUhhT1Z6SVNjYVpLZk5RS2hWWHdFcjhFRU90SjJDckZKMHVCcw?oc=5)
+
+---
+
+### [Man with severe gout pain and swelling treated at hospital, Sacramento CA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxPa0ptV0U2RTFFcUsydVE5NGM0VWw1WmZwbGxsbE5JWmtEbVllSVpoM2JFZVgxa09OaXY2ck8wam1RQTliaG9IR1RpVk1QSWI4aFZxZ0UzcVBVdTRRUHIwS3hTUWVBTldQWm1BckVidzFJOFFSU2U0NE9YdWFPZTlrQzYzNVRHYURQWW9hN0tWVzNFYWpzOVp3NGF0QWJEeE9UckNMOVdLOHptYzE0SG05MjlCVllRVG5BcnVuQUxzQVZtYkhjZjlIYi02RkNpcGs?oc=5)
+
+2027-01-01 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxPa0ptV0U2RTFFcUsydVE5NGM0VWw1WmZwbGxsbE5JWmtEbVllSVpoM2JFZVgxa09OaXY2ck8wam1RQTliaG9IR1RpVk1QSWI4aFZxZ0UzcVBVdTRRUHIwS3hTUWVBTldQWm1BckVidzFJOFFSU2U0NE9YdWFPZTlrQzYzNVRHYURQWW9hN0tWVzNFYWpzOVp3NGF0QWJEeE9UckNMOVdLOHptYzE0SG05MjlCVllRVG5BcnVuQUxzQVZtYkhjZjlIYi02RkNpcGs?oc=5)
+
+---
+
 ### [Genetic Mapping Flags a Synovial Fibroblast Candidate in Knee Osteoarthritis](https://news.google.com/rss/articles/CBMiowFBVV95cUxON0E2UjFvakd1dmxiMnc0RF9NMmc1elhkdFI3ZVRuc1BGVmpiWWNYRzhKbU16cWtSWlI3S1hUMmJoVHV2ZW1mdU41emtvQTF2T0RFSDJYdWM5QVhOVUo5bmxlR3cxbU55VWg4R2t2aWxsbjN5bXEybjI1ek1TSDloRURpdng0UmI2RHAxeEN0XzYzcUlfeUk1a1dMOUkwSzlJQTQw?oc=5)
 
 2026-12-31 <span class="news-indication-tag">osteoarthritis</span>
@@ -50,6 +70,26 @@ This page combines the AI-predicted indications for Capreomycin with the latest 
 <span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiowFBVV95cUxON0E2UjFvakd1dmxiMnc0RF9NMmc1elhkdFI3ZVRuc1BGVmpiWWNYRzhKbU16cWtSWlI3S1hUMmJoVHV2ZW1mdU41emtvQTF2T0RFSDJYdWM5QVhOVUo5bmxlR3cxbU55VWg4R2t2aWxsbjN5bXEybjI1ek1TSDloRURpdng0UmI2RHAxeEN0XzYzcUlfeUk1a1dMOUkwSzlJQTQw?oc=5)
+
+---
+
+### [Luteolin Improved Inflammation and Mitochondrial Measures in Gouty Arthritis Rats](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaUw1RTBySDZ1OEtkLXZoZi1NTWVyNUhVczNNOTNJZzUtcFp1QV9zYTdlUjhUUFJkcnZ6WjBqdU1GY3pzOUhWOWZ0MElWNmdoSnBIR0FtMUlfRUZDRERtZENxUXhZT2JXamlxSFJTY0RHbGRIR3hFQnIybnA1R3gzaWhUOEc1VkVYdUt2OXUwTE10am9ONUsyUUhFZlFzd0pyaXdPVS1MYlhtdw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaUw1RTBySDZ1OEtkLXZoZi1NTWVyNUhVczNNOTNJZzUtcFp1QV9zYTdlUjhUUFJkcnZ6WjBqdU1GY3pzOUhWOWZ0MElWNmdoSnBIR0FtMUlfRUZDRERtZENxUXhZT2JXamlxSFJTY0RHbGRIR3hFQnIybnA1R3gzaWhUOEc1VkVYdUt2OXUwTE10am9ONUsyUUhFZlFzd0pyaXdPVS1MYlhtdw?oc=5)
+
+---
+
+### [A gout-fighting enzyme that cleans up its own toxic byproduct](https://news.google.com/rss/articles/CBMiXEFVX3lxTFA5dEdPZUE4OGRTaXB3enBsdEs5QUxMaC1CdjJlN3Y3X1ZqRjdoS29vY2FFSVFka044UmtLa1VyMmt2MHJnLXVLRFVZYmZvdWlObXRUdW94blgwYjRo?oc=5)
+
+2026-12-31 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTFA5dEdPZUE4OGRTaXB3enBsdEs5QUxMaC1CdjJlN3Y3X1ZqRjdoS29vY2FFSVFka044UmtLa1VyMmt2MHJnLXVLRFVZYmZvdWlObXRUdW94blgwYjRo?oc=5)
 
 ---
 
@@ -500,46 +540,6 @@ Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxNd2FL
 <span class="news-basis">Link: “sclerosing cholangitis” → predicted indication “sclerosing cholangitis” (L5)</span>
 
 Source: [Nacionale](https://news.google.com/rss/articles/CBMipwFBVV95cUxNYzJvZE01NUtTeG5laFkxeTRKLS1ZT0lKU0FpRnZQV3ZteEY2dzVKUTNCUUF5cXZ2Q0ZDbXdUM3ZWbnZuSUsyXzN1ODBsOWxNcUg1S3ZJenVTXzk0OTdIb2pTbFNScjc1R1dST1NRMTVxQmtCMnNaMXdRU2FMNnJKLTdEbmw2Yi1ZWXNZVUdGUHZlZDNyWHBhQk9PWGNMX3JOeU9Ld2ZxWQ?oc=5)
-
----
-
-### [Cold season gout: 7 care tips to help reduce pain and control uric acid](https://news.google.com/rss/articles/CBMivwFBVV95cUxOMkJpRElaVGRFT0VxTTZhSTZhZV9CVjRvRjhwYkFLRVVzci00N3JvTmNhcWFSaV80Qy1JMV9xQUFpalFUYW40d2FmdFBhTG5oSmpLTEVtd050S0UxdFRGVDZrVm1JVUw4T1JFNXJZQ1JjTEdXZ0dndzU2ajBhSlNyQVhOM0FLQUc1RjUyZ05wOHRYXzNvSU0xZHhOMnp0bWFJZmZnWU1qQWpvMnJQZjIybjhOejRJQzFHc1laYlY1MA?oc=5)
-
-2026-12-23 <span class="news-indication-tag">gout</span>
-
-<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
-
-Source: [Laodong.vn](https://news.google.com/rss/articles/CBMivwFBVV95cUxOMkJpRElaVGRFT0VxTTZhSTZhZV9CVjRvRjhwYkFLRVVzci00N3JvTmNhcWFSaV80Qy1JMV9xQUFpalFUYW40d2FmdFBhTG5oSmpLTEVtd050S0UxdFRGVDZrVm1JVUw4T1JFNXJZQ1JjTEdXZ0dndzU2ajBhSlNyQVhOM0FLQUc1RjUyZ05wOHRYXzNvSU0xZHhOMnp0bWFJZmZnWU1qQWpvMnJQZjIybjhOejRJQzFHc1laYlY1MA?oc=5)
-
----
-
-### [MenB vaccine deadline extended for young people in Wales](https://news.google.com/rss/articles/CBMijwFBVV95cUxNdnlUdk02WVVWOU42a2g1ZDB1eU9SbWRJamlYcnZ3ZElEekpoSVBvZTUxT2NaVjdwYll5ZzdnV3VxeHZPX20tRmRKaTAzTzdjTGIxeUxzeXluOWhDZkFMY01WbGxkSkpkSTI3dGhNMVlQaEZMVmVFRG0wdUtYMUtYZURMMHVxemllNE5SLTJNYw?oc=5)
-
-2026-12-23 <span class="news-indication-tag">MenB</span>
-
-<span class="news-basis">Link: “MenB” → predicted indication “meningococcal infection” (L5)</span>
-
-Source: [Cwmbranlife](https://news.google.com/rss/articles/CBMijwFBVV95cUxNdnlUdk02WVVWOU42a2g1ZDB1eU9SbWRJamlYcnZ3ZElEekpoSVBvZTUxT2NaVjdwYll5ZzdnV3VxeHZPX20tRmRKaTAzTzdjTGIxeUxzeXluOWhDZkFMY01WbGxkSkpkSTI3dGhNMVlQaEZMVmVFRG0wdUtYMUtYZURMMHVxemllNE5SLTJNYw?oc=5)
-
----
-
-### [Indo-Canadian physician-scientist Dr. Nigil Haroon named to University of Toronto arthritis research chair - The American Bazaar](https://news.google.com/rss/articles/CBMigAJBVV95cUxNZFRXMS1VZW5TQU01cFpoazZ2Wkt3eXZJcW4yLVNrUjVCWlFIMVRiYjZ6R292TlN6Q0VEeGp5RnhCOUx3VEhJR3NZTTVOTWptcEhHSWlmLU8tSGE4QThzbGRrWGRUeXp6WnJSUkhuWGFpOVc4MjAzZ1hzVG0xTDJPWHE3ZG9ubGNqQXFfUURtaVJxcjFETnRVRzJfUnVvN2g3QWc0N0dHQ2FETm1TSG8tYjZNeHhoWEhJSGUxVmo5dnVWdmdianExQXNzd2NacFVnb01pVmJrdWlSY2xrRWV3d1d4bkttdTdWYy1iOFNidVg0dFVBWVFpYWVjWkFDN0d2?oc=5)
-
-2026-12-23 <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [The American Bazaar](https://news.google.com/rss/articles/CBMigAJBVV95cUxNZFRXMS1VZW5TQU01cFpoazZ2Wkt3eXZJcW4yLVNrUjVCWlFIMVRiYjZ6R292TlN6Q0VEeGp5RnhCOUx3VEhJR3NZTTVOTWptcEhHSWlmLU8tSGE4QThzbGRrWGRUeXp6WnJSUkhuWGFpOVc4MjAzZ1hzVG0xTDJPWHE3ZG9ubGNqQXFfUURtaVJxcjFETnRVRzJfUnVvN2g3QWc0N0dHQ2FETm1TSG8tYjZNeHhoWEhJSGUxVmo5dnVWdmdianExQXNzd2NacFVnb01pVmJrdWlSY2xrRWV3d1d4bkttdTdWYy1iOFNidVg0dFVBWVFpYWVjWkFDN0d2?oc=5)
-
----
-
-### [Exercise May Be the Best First-Line Treatment for Osteoarthritis, Experts Say](https://news.google.com/rss/articles/CBMipgFBVV95cUxNYkpQVFZ1S1hWY0VjZVRaVm95cTdsSEZEUE9JUjZuUjV1eHZmcU9kSVhPWXdmcWdKRG5Dcm5EaVBUM0dfa3dvTE9hSURvNTJmaTVacGp5V210OG9rOG1UY3diWGJQVC1MNEZ6b05jRkFsV0lpWkoyeGdYdWNUajRkMHpMaV80VlRubTc2emIyYkpvUEtTSzN6SEIyQ21fV25aLXVFUmV3?oc=5)
-
-2026-12-23 <span class="news-indication-tag">osteoarthritis</span>
-
-<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [SSBCrack](https://news.google.com/rss/articles/CBMipgFBVV95cUxNYkpQVFZ1S1hWY0VjZVRaVm95cTdsSEZEUE9JUjZuUjV1eHZmcU9kSVhPWXdmcWdKRG5Dcm5EaVBUM0dfa3dvTE9hSURvNTJmaTVacGp5V210OG9rOG1UY3diWGJQVC1MNEZ6b05jRkFsV0lpWkoyeGdYdWNUajRkMHpMaV80VlRubTc2emIyYkpvUEtTSzN6SEIyQ21fV25aLXVFUmV3?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Bumetanide. 1 predicted indications."
 permalink: /news/bumetanide/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Bumetanide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Bumetanide?">
-<strong>Bumetanide</strong> currently has <strong>29 news articles</strong>, with 1 predicted indications.
+<strong>Bumetanide</strong> currently has <strong>31 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Bumetanide with the latest h
 <p><a href="{{ '/drugs/bumetanide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (29)
+## Related News (31)
 
 ### [Study Links Right Atrial Strain With Heart Failure in Dogs](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaGFiVHJrR2Jfd0hhWVlUeWNqZDBodjkxbDdTaWozeW83X2V0YlU5dUQyTFhZcGNtMi12bllNai10bXJVOEVzYjRJbWY1UDVXU201ZElMOVMyN1NwNTdjOWt4Rjdpa3l1dXhyTHRLZ3JtRXlodXFBcDNCTnpMSXIxbkpTd0NEMTlHLWtr?oc=5)
 
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Bumetanide with the latest h
 <span class="news-basis">Link: “heart failure” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaGFiVHJrR2Jfd0hhWVlUeWNqZDBodjkxbDdTaWozeW83X2V0YlU5dUQyTFhZcGNtMi12bllNai10bXJVOEVzYjRJbWY1UDVXU201ZElMOVMyN1NwNTdjOWt4Rjdpa3l1dXhyTHRLZ3JtRXlodXFBcDNCTnpMSXIxbkpTd0NEMTlHLWtr?oc=5)
+
+---
+
+### [A 15-Year-Old Soccer Lover Got So Tired He Couldn’t Climb Stairs. A Genetic Defect Had Caused Heart Failure, and After About a Month in the Hospital He Got a New Heart](https://news.google.com/rss/articles/CBMidkFVX3lxTE5vUS1KNW9uQy1XWjdKZ0EyT2xjZWRSd3p5aUdDTXN2UmMxb21JWGxxbVpYeUVOdEh4TDd1NXRuXzVLenhNSFhkaF9NMXFwdU5ud05Ka19VdzJ6YTdDVVZLRW1jdU83NHRiWFB3SkUzUmk0SFVPdnc?oc=5)
+
+2026-12-30 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → original (approved) indication</span>
+
+Source: [AOL.com](https://news.google.com/rss/articles/CBMidkFVX3lxTE5vUS1KNW9uQy1XWjdKZ0EyT2xjZWRSd3p5aUdDTXN2UmMxb21JWGxxbVpYeUVOdEh4TDd1NXRuXzVLenhNSFhkaF9NMXFwdU5ud05Ka19VdzJ6YTdDVVZLRW1jdU83NHRiWFB3SkUzUmk0SFVPdnc?oc=5)
 
 ---
 
@@ -112,6 +122,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxQY
 <span class="news-basis">Link: “heart failure” → original (approved) indication</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi9gFBVV95cUxON01wUk5GUlZQd1dmN05QdTUyS2FkRUFQVGdiU0Y5UExFR2lJNFgyaEVDUS1GaWdVMkdDRlpRNzZzSU0ySEI3Sllhc3NDLXhJNWNwS0VEMDhxUjJCVmJXTVVmUmctbmgxQlg0WUxBckZfVlRVMjRib3c0NjB2T3Y2UlFyMXNPTm5SMndiWm14X1VoV2R3WlVGN1ByVjhWbF9fMmpHOU9HVGVvb3R2R19OcmN2Q3lreHNNQ3FOUnlBN2oyclBmWk9WY3FNUzVad0tjSzVpN255d3l6R2haMl8zWTl5M2lSWlNKczhFYm5WSzlOanlMcGc?oc=5)
+
+---
+
+### [Woman Discovers She Has Stage 4 Heart Failure at 36 Weeks Pregnant: ‘If I Had a C-Section, I Might Die’ - Yahoo Health](https://news.google.com/rss/articles/CBMitwFBVV95cUxPdE1BQnlTUG1QVGo3aGowWFVWb0M3ZGxCZmRMX2ltZVpRTDU5R0NUS0dpUnk5dFRVTVh0WDBQaTNKZUMySnNyYmYzbmw3em90TGJGZjFlS2hUYXdGUDJCTmMxYUo3SnNob3N3VGpsWHJlNmdFRnpHLWR0UlQyVGpLMXZET1BvdkRiZ19zZU9mS0ZHQU5ydkJ0U1lpSk9KX0NJWDlQTlFCNGRLUU8yTERvQnFDZnRiMDA?oc=5)
+
+2026-12-28 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → original (approved) indication</span>
+
+Source: [Yahoo Health](https://news.google.com/rss/articles/CBMitwFBVV95cUxPdE1BQnlTUG1QVGo3aGowWFVWb0M3ZGxCZmRMX2ltZVpRTDU5R0NUS0dpUnk5dFRVTVh0WDBQaTNKZUMySnNyYmYzbmw3em90TGJGZjFlS2hUYXdGUDJCTmMxYUo3SnNob3N3VGpsWHJlNmdFRnpHLWR0UlQyVGpLMXZET1BvdkRiZ19zZU9mS0ZHQU5ydkJ0U1lpSk9KX0NJWDlQTlFCNGRLUU8yTERvQnFDZnRiMDA?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about Ethambutol?">
-<strong>Ethambutol</strong> currently has <strong>48 news articles</strong>, with 5 predicted indications.
+<strong>Ethambutol</strong> currently has <strong>46 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -29,7 +29,7 @@ This page combines the AI-predicted indications for Ethambutol with the latest h
 <li><strong>Predicted indications (5)</strong>:<ul>
 <li class="indication-matched">epiglottitis<span class="indication-tag">📰 epiglottitis</span></li>
 <li class="indication-matched">laryngitis<span class="indication-tag">📰 laryngitis</span></li>
-<li class="indication-matched">meningococcal infection<span class="indication-tag">📰 MenB</span></li>
+<li class="indication-matched">meningococcal infection<span class="indication-tag">📰 meningococcal disease</span></li>
 <li class="indication-matched">peritonitis<span class="indication-tag">📰 peritonitis</span></li>
 <li class="indication-matched">infectious otitis media<span class="indication-tag">📰 middle ear infection</span></li>
 </ul></li>
@@ -37,7 +37,7 @@ This page combines the AI-predicted indications for Ethambutol with the latest h
 <p><a href="{{ '/drugs/ethambutol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (48)
+## Related News (46)
 
 ### [Facial paralysis due to complications from middle ear infection.](https://news.google.com/rss/articles/CBMib0FVX3lxTFBJS3dSTmNoMXd6NFE4aTRfNnFPc2RwUldvVU9TVGhQMWo0SlRBV3VIY2NTQUs4SGxBLU5sLUFZZHpOcXFrSXdHd0k5em1KOFEtc0o5WUI1M0RxbXM4V056TkFrU2wwaVZDdjMyM09jTQ?oc=5)
 
@@ -496,26 +496,6 @@ Source: [Westmorland and Furness Council](https://news.google.com/rss/articles/C
 <span class="news-basis">Link: “meningococcal disease” → predicted indication “meningococcal infection” (L5)</span>
 
 Source: [Inside Halton](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNVl0UDVQTDd1WXRsRFhUUHhXZXY1Y0xEVmFab2dkVnVqd1VXSlJ2TWpnMzJHaV9STUtkQUFiS0dacVZSYUFZdnM5Smo2TGVUZ1Q5bGJJMHNZdTNHOTdPMXBiNEE1WkdtRnp1d0RPeHpNaE9lNUE3QWlYMURxWks4X2RiTVF3LWp0djlDS25CaFpzeEhUMkE2S2tYdXF4X0RXeEhMeWQ5T0c1dkVJRnduem1LVzFKSVFY?oc=5)
-
----
-
-### [Community risk 'low' following student's meningococcal disease diagnosis - Guelph News](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNlhDSVctZ2hmWEtrLXZOSlpCMXlmTElBTTdZQW5mSkdwdFloTG9rSFhDOUMwUHBZSHlGTTI4aURlSzY3cDVLRVY4UVBRQmZTYV9EZVdiTXd6c0V6QlJSZGdfamFlOTZzem1kS0g1XzlmSjZDeUQxMGRmQ19LelBqM2lmSFJFbU5lNHZEM3VqWGlnR2Y5RTFrQ21EbUc0cklBb3dfQkRaOFNCZGN3Rzl3RnJHb21mRTVl?oc=5)
-
-2026-12-02 <span class="news-indication-tag">meningococcal disease</span>
-
-<span class="news-basis">Link: “meningococcal disease” → predicted indication “meningococcal infection” (L5)</span>
-
-Source: [Guelph News](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNlhDSVctZ2hmWEtrLXZOSlpCMXlmTElBTTdZQW5mSkdwdFloTG9rSFhDOUMwUHBZSHlGTTI4aURlSzY3cDVLRVY4UVBRQmZTYV9EZVdiTXd6c0V6QlJSZGdfamFlOTZzem1kS0g1XzlmSjZDeUQxMGRmQ19LelBqM2lmSFJFbU5lNHZEM3VqWGlnR2Y5RTFrQ21EbUc0cklBb3dfQkRaOFNCZGN3Rzl3RnJHb21mRTVl?oc=5)
-
----
-
-### [UKHSA reports five meningitis cases in South East London, four confirmed as MenB - News Anyway](https://news.google.com/rss/articles/CBMiogFBVV95cUxNQXN0d1U0TzV3dHdyUGVXVDJxcEdqbTBKVXpBekdBM3NET19Dbm5jcG1OUjB6b3NqR29ZZWpIcEVXb2dMNWhSbk1CZFFLRUlnMTIxMU9TcmdwVk9oLWVJWHh0UVdKT2c1c0FFRVRkcTRjVWxuTDdiT0stMmlTQm9WcjluUExSa3ZOZ3dNOVUzc0JSY2ZGOTg4NlR0RzM1VHNxZ0E?oc=5)
-
-2026-12-02 <span class="news-indication-tag">MenB</span>
-
-<span class="news-basis">Link: “MenB” → predicted indication “meningococcal infection” (L5)</span>
-
-Source: [News Anyway](https://news.google.com/rss/articles/CBMiogFBVV95cUxNQXN0d1U0TzV3dHdyUGVXVDJxcEdqbTBKVXpBekdBM3NET19Dbm5jcG1OUjB6b3NqR29ZZWpIcEVXb2dMNWhSbk1CZFFLRUlnMTIxMU9TcmdwVk9oLWVJWHh0UVdKT2c1c0FFRVRkcTRjVWxuTDdiT0stMmlTQm9WcjluUExSa3ZOZ3dNOVUzc0JSY2ZGOTg4NlR0RzM1VHNxZ0E?oc=5)
 
 ---
 

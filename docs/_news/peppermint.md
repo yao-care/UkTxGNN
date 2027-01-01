@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Peppermint. 10 predicted indications."
 permalink: /news/peppermint/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # Peppermint News
@@ -29,7 +29,7 @@ This page combines the AI-predicted indications for Peppermint with the latest h
 <li><strong>Predicted indications (10)</strong>:<ul>
 <li>Leprosy</li>
 <li class="indication-matched">pneumocystosis<span class="indication-tag">📰 pneumocystis pneumonia</span></li>
-<li class="indication-matched">coronary artery disease<span class="indication-tag">📰 coronary artery disease</span></li>
+<li class="indication-matched">coronary artery disease<span class="indication-tag">📰 heart disease</span></li>
 <li>myocardial ischemia</li>
 <li>echinococcus granulosus infectious disease</li>
 <li>polyp of vocal cord</li>
@@ -43,6 +43,66 @@ This page combines the AI-predicted indications for Peppermint with the latest h
 </div>
 
 ## Related News (50)
+
+### [STUDY: Using artificial intelligence, liver scans help researchers gauge heart disease risk - Georgia Public Broadcasting](https://news.google.com/rss/articles/CBMisgFBVV95cUxPNGRjVzYxX2FURTFFcmZZVHJlM3VpdUhhUlByMG1rY3FYeFB3Qnk4TVE4emd5N2x3NWMwVDlaRThxcEJ4N2NEamc1RW5FbnoyRlduUFVpb0gzWWVyYllLbHpqZTlDc3paRmZzNnJzZVExTEpYd0g3R3VXbnBkR1BYWFdLaDN1aTRDeFlfc09rcEVicDFqLUMxOGZUUy15b2JBUGM2UjBPRm1jUE0wTTZLa2pR?oc=5)
+
+2027-01-01 <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “coronary artery disease” (L5)</span>
+
+Source: [Georgia Public Broadcasting](https://news.google.com/rss/articles/CBMisgFBVV95cUxPNGRjVzYxX2FURTFFcmZZVHJlM3VpdUhhUlByMG1rY3FYeFB3Qnk4TVE4emd5N2x3NWMwVDlaRThxcEJ4N2NEamc1RW5FbnoyRlduUFVpb0gzWWVyYllLbHpqZTlDc3paRmZzNnJzZVExTEpYd0g3R3VXbnBkR1BYWFdLaDN1aTRDeFlfc09rcEVicDFqLUMxOGZUUy15b2JBUGM2UjBPRm1jUE0wTTZLa2pR?oc=5)
+
+---
+
+### [Statins Could Reduce Heart Disease Risk in Younger People](https://news.google.com/rss/articles/CBMitAFBVV95cUxOUklMNlJCeC1QcjA4OGxDZkpUQk8yaVBDRWVkb2wwSVUxdGZ2Y3ZOZmFYUFN2R3dPcFhuaHdMaUg2Q05sOVI1SnNCbW9IWWZBYnZ2ekZlRlhWTVp1bW5vUHNLSC1SZGl5cUx0N2lMbGdLVGFiWDNtQ1hlYlZIa3RQTllYT2VfVXFDRnR3NkpMQXFnS3kyWTdGUnFCN2N3Rlk3T1hCWGc3cVNGV2dua0cyX211NEw?oc=5)
+
+2027-01-01 <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “coronary artery disease” (L5)</span>
+
+Source: [Labroots](https://news.google.com/rss/articles/CBMitAFBVV95cUxOUklMNlJCeC1QcjA4OGxDZkpUQk8yaVBDRWVkb2wwSVUxdGZ2Y3ZOZmFYUFN2R3dPcFhuaHdMaUg2Q05sOVI1SnNCbW9IWWZBYnZ2ekZlRlhWTVp1bW5vUHNLSC1SZGl5cUx0N2lMbGdLVGFiWDNtQ1hlYlZIa3RQTllYT2VfVXFDRnR3NkpMQXFnS3kyWTdGUnFCN2N3Rlk3T1hCWGc3cVNGV2dua0cyX211NEw?oc=5)
+
+---
+
+### [Maternal Heart Disease Tied to Psychiatric Risk in Offspring](https://news.google.com/rss/articles/CBMioAFBVV95cUxQS1ZjaHd6OTFUUlRsOUNEY08zckRiTUxWdGpTTVc4SXA1bVNJNnJJQUVtbk5FNkpEQks0eEdiV19zR3Z0Yk1lRW1ISW5HR2toeTlIVzlRUGd6clJXVGFQS3dHN2EyUVVpeVpWRVR3cWNSUzNGVm1aOTgzN1k3Nl9odlo2T202OTRTOE83cVNlV01WR2pIcmxCVFV6dldWX3Bw?oc=5)
+
+2027-01-01 <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “coronary artery disease” (L5)</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMioAFBVV95cUxQS1ZjaHd6OTFUUlRsOUNEY08zckRiTUxWdGpTTVc4SXA1bVNJNnJJQUVtbk5FNkpEQks0eEdiV19zR3Z0Yk1lRW1ISW5HR2toeTlIVzlRUGd6clJXVGFQS3dHN2EyUVVpeVpWRVR3cWNSUzNGVm1aOTgzN1k3Nl9odlo2T202OTRTOE83cVNlV01WR2pIcmxCVFV6dldWX3Bw?oc=5)
+
+---
+
+### [Cleveland Clinic Study Links Excess Niacin to Heart Disease](https://news.google.com/rss/articles/CBMickFVX3lxTE45M1VDcjNPYS1IQWxReVk0QnozaUhualRCNHREZjNHZDl5SDZSY1R2R0tpX00tZWljVGZjRU1RQmNPOGtCMWZKZlNaLXF6eFdBbm9wTk9pVnppdUktNFV6LVFmU0xTenFfREVHU0NVWHRJdw?oc=5)
+
+2027-01-01 <span class="news-drug-tag">Niacin</span> <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “coronary artery disease” (L5)</span>
+
+Source: [BeritaJejaring.co.id](https://news.google.com/rss/articles/CBMickFVX3lxTE45M1VDcjNPYS1IQWxReVk0QnozaUhualRCNHREZjNHZDl5SDZSY1R2R0tpX00tZWljVGZjRU1RQmNPOGtCMWZKZlNaLXF6eFdBbm9wTk9pVnppdUktNFV6LVFmU0xTenFfREVHU0NVWHRJdw?oc=5) · [Peradaban.id](https://news.google.com/rss/articles/CBMiXkFVX3lxTFA1SEhCMlpXTEhsVTdwTWd0NHNrWDdUS2c4MFdrODV0NE9DM01VSThCSVloQ211XzR4N09Eb1FmMXFiMnNvdXIxVlhaNERoMVdvSnpWdlpPMDZ3cVBEQ2c?oc=5)
+
+---
+
+### [Can Toxic Air Damage Your Blood Vessels Even If You Have No Heart Disease? - Times Now](https://news.google.com/rss/articles/CBMixgFBVV95cUxQaWxsR1lxWFB2ZXhRaHlBTTBQcFhZSVFVUzYtSEdNQk9HN1ViWlByRERDWHczQlMybk0wX29UcWt2d2g4M1VPTmo1SWhlZDlDTmluMkZWWnA0M2Y4MThybjlHSEZrMkU1RDJzOFo2dnBvSzM0VEI2ZVhoSmVMOU9BWUUyVTBvZjNFeU1OWHNadUFmWm1nV3N0NVpUd2pMYW5rdjNXNHNMMlVUTmxOby1ZV21JQW11ZThscGpKQ1p5T09ZMWhMbUHSAcsBQVVfeXFMTzF4anNLY1hYUDNYZ3VvdE5xYzFWLS1TVFU3VDN2cUI2cy00eE5scXU3Vk9qekFtcWFzY3ZNZUppNWJGc2JSblZvV3hvM0ZCQ2dzZlVfdmJEMlRyUlExVms4MmlVbjUwcUJYcUZsTDhad3hvaEhqUWdVSTllc3ZPT2pPRENZZDdSMThJUWpNcmkyRW0tcVRGNmZOaVN5TkgtbzJETGNVa0VPWGQxWi1WYkgxYjJ0eU5tNEZ3WDVpUVN5Snc2bWY2cnVKZkk?oc=5)
+
+2027-01-01 <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “coronary artery disease” (L5)</span>
+
+Source: [Times Now](https://news.google.com/rss/articles/CBMixgFBVV95cUxQaWxsR1lxWFB2ZXhRaHlBTTBQcFhZSVFVUzYtSEdNQk9HN1ViWlByRERDWHczQlMybk0wX29UcWt2d2g4M1VPTmo1SWhlZDlDTmluMkZWWnA0M2Y4MThybjlHSEZrMkU1RDJzOFo2dnBvSzM0VEI2ZVhoSmVMOU9BWUUyVTBvZjNFeU1OWHNadUFmWm1nV3N0NVpUd2pMYW5rdjNXNHNMMlVUTmxOby1ZV21JQW11ZThscGpKQ1p5T09ZMWhMbUHSAcsBQVVfeXFMTzF4anNLY1hYUDNYZ3VvdE5xYzFWLS1TVFU3VDN2cUI2cy00eE5scXU3Vk9qekFtcWFzY3ZNZUppNWJGc2JSblZvV3hvM0ZCQ2dzZlVfdmJEMlRyUlExVms4MmlVbjUwcUJYcUZsTDhad3hvaEhqUWdVSTllc3ZPT2pPRENZZDdSMThJUWpNcmkyRW0tcVRGNmZOaVN5TkgtbzJETGNVa0VPWGQxWi1WYkgxYjJ0eU5tNEZ3WDVpUVN5Snc2bWY2cnVKZkk?oc=5)
+
+---
+
+### [Health: Unhealthy fats linked to 46 heart disease cases daily](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQakpydGh6WWh2Z2w4MVNUQnd5UFc2R1pWLU1FRXJQdkFKOWxHVUdsd2hIempRM3pSTmZKRFJiVk0xSlFyTFFQcmpKQkxsZHlMVUVzYmUtbVZuYlY2QWVuamJMbnNTNEVsU2Z0NWs0YzNNNmpFVXJHTGplVDVua1V5WmJ4Y1BEaU5YWk8wZzR5dThaMjdGVHVyck9UbXY2dW5ETjh0UGlUSnhfZw?oc=5)
+
+2027-01-01 <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “coronary artery disease” (L5)</span>
+
+Source: [NewVision.co.ug](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQakpydGh6WWh2Z2w4MVNUQnd5UFc2R1pWLU1FRXJQdkFKOWxHVUdsd2hIempRM3pSTmZKRFJiVk0xSlFyTFFQcmpKQkxsZHlMVUVzYmUtbVZuYlY2QWVuamJMbnNTNEVsU2Z0NWs0YzNNNmpFVXJHTGplVDVua1V5WmJ4Y1BEaU5YWk8wZzR5dThaMjdGVHVyck9UbXY2dW5ETjh0UGlUSnhfZw?oc=5)
+
+---
 
 ### [Kpandai DCE supports chiefs, assembly members, leprosy patients and police with rice, cash and a cow](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWXp6aGZJZnFQd3FsS1BXNVh0cU1qS2VqZHpWQm9ldFBMcGxTaG1iWm8wQjNZel81eTQxRkxvR0RINjl4eDctYlNMM1hpZlFoY1hNSWZFc1lIMjB0bWl0U1BvRGZpdEhZYzA1VWhFU29DZEw5Rm5PTGFzeWFWZEpOTFhKQ3haNm0yLXJDcUxGX1lnelVYc0lzeXVLMldySlptZFJCYS04OGdrbHo0OUxWSTluTjcwNDg1NWRwZVVRMzI5Ykk?oc=5)
 
@@ -481,66 +541,6 @@ Source: [The South First](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQa
 <span class="news-basis">Link: “leprosy” → predicted indication “Leprosy” (L5)</span>
 
 Source: [Pan American Health Organization (PAHO)](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQXBZTGlVWVRaV2VDNDZXay1YRVhfSlB0UTNNRlR0NDlXVk83RFdKN2d4QU5aWnZpR3BmRmRpSVRwQWZOTmhTXzlHMElNV2dmS2RieXNvMlBHYmdEOVlsTVk5MmxsaEg4YVgxS3o2SGV3REt6dllMcXpnQzhROFQzVGNPNmpvYzNUT1dzaTdYbHlweDl5ZWt1YXhzb1N0MEo2NHI2RkZJQUhWMkRTdVp3UXd0RFR1LUNn?oc=5)
-
----
-
-### [Should Patients with Diabetes and Coronary Artery Disease Take Dual Antiplatelet Therapy? - NEJM Clinician](https://news.google.com/rss/articles/CBMigAFBVV95cUxQeUZRekdMSHZiTnZnRVAwZExSN2RGNWl4WXBlSkpxRGR5c3hzWDNaMGNVNUZONzhHdDhmMW9ZSmU1UzhzQ0JPUkhjd0lxN3pHLVdfa0xYdjh4OGRKNVNsbzNQX3BMVXA5UWJPYmU5dzAwNnBHdG9rTjdXU2tqNVA3bA?oc=5)
-
-2026-12-16 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">coronary artery disease</span>
-
-<span class="news-basis">Link: “coronary artery disease” → predicted indication “coronary artery disease” (L5)</span>
-
-Source: [NEJM Clinician](https://news.google.com/rss/articles/CBMigAFBVV95cUxQeUZRekdMSHZiTnZnRVAwZExSN2RGNWl4WXBlSkpxRGR5c3hzWDNaMGNVNUZONzhHdDhmMW9ZSmU1UzhzQ0JPUkhjd0lxN3pHLVdfa0xYdjh4OGRKNVNsbzNQX3BMVXA5UWJPYmU5dzAwNnBHdG9rTjdXU2tqNVA3bA?oc=5)
-
----
-
-### [MRI Study Finds Shared Brain Synchrony in Heart Disease With Depression](https://news.google.com/rss/articles/CBMinAFBVV95cUxOM1dsUm5uQnQ3Y2dReThscDVZSXFsU1A2RzF3TWRONzJjc3dibkFVa3U4NnUxNU9DYjdTVmdtcUZmNml4aHIyZ3VPeC1rWjRNc1c1c3dtWWp0c1cwUlgyQnIzN0VkU19xVk81UkNDNG95Q0VYRHl6NHAxTmdZSUVMQWNDRzJvVndHejNmSFNZT05DaG1yWmlOaHpnWFo?oc=5)
-
-2026-12-16 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">depression</span>
-
-<span class="news-basis">Link: “heart disease” → predicted indication “coronary artery disease” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxOM1dsUm5uQnQ3Y2dReThscDVZSXFsU1A2RzF3TWRONzJjc3dibkFVa3U4NnUxNU9DYjdTVmdtcUZmNml4aHIyZ3VPeC1rWjRNc1c1c3dtWWp0c1cwUlgyQnIzN0VkU19xVk81UkNDNG95Q0VYRHl6NHAxTmdZSUVMQWNDRzJvVndHejNmSFNZT05DaG1yWmlOaHpnWFo?oc=5)
-
----
-
-### [Erectile Dysfunction and Early Menopause May Signal Cardiovascular Disease Risk](https://news.google.com/rss/articles/CBMiigFBVV95cUxOQVF0ejNfcUxEamh0TUlxMEs3VHpma2ZRVjI0LVVLdFJTR2o3OFpiODNjMVZMMGZKMldvVGJFbGk1d3NOVkktcF9ScDYyTDhxU091d2NvOXAzNmFyNGdDOGRQbkdHcThNTnltb3BMWTFWQmw1aGttZkQ4OHdzNFdYdEo5QmF6MGFwLVE?oc=5)
-
-2026-12-13 <span class="news-indication-tag">early menopause</span> <span class="news-indication-tag">cardiovascular disease</span>
-
-<span class="news-basis">Link: “cardiovascular disease” → predicted indication “cardiovascular disease” (L5)</span>
-
-Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxOQVF0ejNfcUxEamh0TUlxMEs3VHpma2ZRVjI0LVVLdFJTR2o3OFpiODNjMVZMMGZKMldvVGJFbGk1d3NOVkktcF9ScDYyTDhxU091d2NvOXAzNmFyNGdDOGRQbkdHcThNTnltb3BMWTFWQmw1aGttZkQ4OHdzNFdYdEo5QmF6MGFwLVE?oc=5)
-
----
-
-### [Winter heart attack risk: Why cold weather can raise blood pressure, increase the heart's workload and put people with diabetes, high cholesterol or existing heart disease at greater risk, and what precautions can help protect your heart during the colder month - The Times of India](https://news.google.com/rss/articles/CBMizgNBVV95cUxPUmlwMVZqX0Z4bEdtbVpRQjlQNTJxRzd2cmtDdjNYSFQ2a2RXTDN4R0w0MDBvUVFhQUlGcUgtWTd5TUltcUltdFJTc3c0d3MyWnd2NEs2aXhSUWh4TVVCUFFWODR1QkpzWkNZUFF6dTRLTXYzeVB5UVdlQ1MxcW91bHdzX1VXOHl2c0NrWGxweWhUU1dyRzNWOGxEUVlPcHh1QzVWQ1ctSXRpUWxlQ1otaURKSkQzb2h0ZlA4T0ZSRXIxcmNrU3pJUEt0Y2dYck5SNlY0WEhIMjM2YlNGbUZHcjgzYTc1Vk9ONEhsdkZpWnZJSUFKM3VCTng1Q2xadmZOQmdSRUdQUU92ZklaellJZ0VqSlowREhMZFJpSDh1TnA3S25teF9JbzV1MmpEcnBfZ0ZaNWRGYUFjdkphYi1BYzZaRWFEb3Z6MjhVaTdqZ2VaT3l0eVhvYUc0UjNZU1YxeUtGOVRldEhqdGU5MW5fQmtMRWhHZFFzOGVaZzRnN2NqNUFscHMzVDlxbnE0dkxsdW5FRERFWjU2d3NSY3VCWm1GMDAySkNhLTY1TkdIY1RnYi1leFU0MGk4eHpleHM2N0hfVEoyRGdYZVVwdmfSAdYDQVVfeXFMTkxhNWlQT1NoaEpxNTJtb2xldG5uNG0xMEVPU3dISjBzREdPcTNLNjNveG9RbXpvNVV5bGxPUUVjcUJGdl9temI3dGlSQmtJZlp2NzJQS2JEMnBmQTJVWFV3UUd6eElUZUVucGdvdGZtS0pnanNPN09WZktDdVpyYUlYVlhESDM0ZmpwaEJWdmlwMHN0RFZCOXFiOEk1cFRUbWl6bE9WNnVvd3I4ODJDSTlWZlNJLWxZMHJjVnc2angtT29DWlJ5bzlFT1c5aUprTGp3dm9NWWRyRlY1M2JuMWdHNksweVJ6cWdlTjN3dWVwYUwzZUluRGQ3eVZuUmhfZmdtQnFzSkl4ZVNaNkE1Vl9ncnNPRFN6ZXM1a0VPRldJTlMzc2JvSGRHSUVfaDBnR0pjZWtwWmcyS1BJVGUzS0hEaG9JcF9Yb1B6aXdWVXM2cFhyNF9fLU5YZ205YnBWZERjd296NS1NSEd5Qm1jR3lENTVCMDZrMmhuZkpKUmU1VXNEaS0xZzJ1OV93UnRkWWlTc21icGdjbC1BM3ZiaXA2bGlkT1U5bjBGMk91MHMxNjZkSEFTeDJJeDMzcnZVOG5PdFg0ZDRabEpvdlRNUzd1dlp3LXc?oc=5)
-
-2026-12-12 <span class="news-drug-tag">Cholesterol</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">blood pressure</span> <span class="news-indication-tag">high cholesterol</span> <span class="news-indication-tag">heart disease</span>
-
-<span class="news-basis">Link: “heart disease” → predicted indication “coronary artery disease” (L5)</span>
-
-Source: [The Times of India](https://news.google.com/rss/articles/CBMizgNBVV95cUxPUmlwMVZqX0Z4bEdtbVpRQjlQNTJxRzd2cmtDdjNYSFQ2a2RXTDN4R0w0MDBvUVFhQUlGcUgtWTd5TUltcUltdFJTc3c0d3MyWnd2NEs2aXhSUWh4TVVCUFFWODR1QkpzWkNZUFF6dTRLTXYzeVB5UVdlQ1MxcW91bHdzX1VXOHl2c0NrWGxweWhUU1dyRzNWOGxEUVlPcHh1QzVWQ1ctSXRpUWxlQ1otaURKSkQzb2h0ZlA4T0ZSRXIxcmNrU3pJUEt0Y2dYck5SNlY0WEhIMjM2YlNGbUZHcjgzYTc1Vk9ONEhsdkZpWnZJSUFKM3VCTng1Q2xadmZOQmdSRUdQUU92ZklaellJZ0VqSlowREhMZFJpSDh1TnA3S25teF9JbzV1MmpEcnBfZ0ZaNWRGYUFjdkphYi1BYzZaRWFEb3Z6MjhVaTdqZ2VaT3l0eVhvYUc0UjNZU1YxeUtGOVRldEhqdGU5MW5fQmtMRWhHZFFzOGVaZzRnN2NqNUFscHMzVDlxbnE0dkxsdW5FRERFWjU2d3NSY3VCWm1GMDAySkNhLTY1TkdIY1RnYi1leFU0MGk4eHpleHM2N0hfVEoyRGdYZVVwdmfSAdYDQVVfeXFMTkxhNWlQT1NoaEpxNTJtb2xldG5uNG0xMEVPU3dISjBzREdPcTNLNjNveG9RbXpvNVV5bGxPUUVjcUJGdl9temI3dGlSQmtJZlp2NzJQS2JEMnBmQTJVWFV3UUd6eElUZUVucGdvdGZtS0pnanNPN09WZktDdVpyYUlYVlhESDM0ZmpwaEJWdmlwMHN0RFZCOXFiOEk1cFRUbWl6bE9WNnVvd3I4ODJDSTlWZlNJLWxZMHJjVnc2angtT29DWlJ5bzlFT1c5aUprTGp3dm9NWWRyRlY1M2JuMWdHNksweVJ6cWdlTjN3dWVwYUwzZUluRGQ3eVZuUmhfZmdtQnFzSkl4ZVNaNkE1Vl9ncnNPRFN6ZXM1a0VPRldJTlMzc2JvSGRHSUVfaDBnR0pjZWtwWmcyS1BJVGUzS0hEaG9JcF9Yb1B6aXdWVXM2cFhyNF9fLU5YZ205YnBWZERjd296NS1NSEd5Qm1jR3lENTVCMDZrMmhuZkpKUmU1VXNEaS0xZzJ1OV93UnRkWWlTc21icGdjbC1BM3ZiaXA2bGlkT1U5bjBGMk91MHMxNjZkSEFTeDJJeDMzcnZVOG5PdFg0ZDRabEpvdlRNUzd1dlp3LXc?oc=5)
-
----
-
-### [Incident heart failure prediction in older adults with coexisting diabetes and coronary heart disease: an interpretable retrospective cohort model](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQczZoTk9OQzkwVGp6T2MwWDFYUmJ6bFhNZFZMVzVCRzlNNzJ3OFM4dXVQWklvSURCa2RXdnpJREpDNy1Hc2V0QnhzRjhndmhwNWp3TTlMQTN1b0xNOEJSclRyZ0xnRmhBMTItbklOMW1BWUEyQTVyOGZvbFJjSU5MM3ZvOWFFOFpZYVJlRFR1WXp2UGZIRXgydk50SnItcjZZMXpEUGIwcnA3QQ?oc=5)
-
-2026-12-09 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">heart failure</span>
-
-<span class="news-basis">Link: “heart disease” → predicted indication “coronary artery disease” (L5)</span>
-
-Source: [springermedicine.com](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQczZoTk9OQzkwVGp6T2MwWDFYUmJ6bFhNZFZMVzVCRzlNNzJ3OFM4dXVQWklvSURCa2RXdnpJREpDNy1Hc2V0QnhzRjhndmhwNWp3TTlMQTN1b0xNOEJSclRyZ0xnRmhBMTItbklOMW1BWUEyQTVyOGZvbFJjSU5MM3ZvOWFFOFpZYVJlRFR1WXp2UGZIRXgydk50SnItcjZZMXpEUGIwcnA3QQ?oc=5)
-
----
-
-### [Blood transfusion strategy in ischemic heart failure with preserved ejection fraction and residual diffuse coronary artery disease - Baishideng Publishing Group](https://news.google.com/rss/articles/CBMiakFVX3lxTE42OWplc3ZxNmNGTUVUNXR4YTJ4c2h4THRFTG85YzBlbjJ4d1ZDSGdhZWNQcEJsZXZUOUtPd0lFRUhuOVFMLVNkdHljeHc3VTVFV0lmTzVvejRaT3JpaUJkYkllSFV2Nzh1OFE?oc=5)
-
-2026-12-09 <span class="news-indication-tag">coronary artery disease</span> <span class="news-indication-tag">heart failure</span>
-
-<span class="news-basis">Link: “coronary artery disease” → predicted indication “coronary artery disease” (L5)</span>
-
-Source: [Baishideng Publishing Group](https://news.google.com/rss/articles/CBMiakFVX3lxTE42OWplc3ZxNmNGTUVUNXR4YTJ4c2h4THRFTG85YzBlbjJ4d1ZDSGdhZWNQcEJsZXZUOUtPd0lFRUhuOVFMLVNkdHljeHc3VTVFV0lmTzVvejRaT3JpaUJkYkllSFV2Nzh1OFE?oc=5)
 
 ---
 

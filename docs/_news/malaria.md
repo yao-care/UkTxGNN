@@ -3,9 +3,9 @@ layout: default
 title: "malaria News"
 parent: Health News
 nav_exclude: true
-description: "Health news about malaria. 49 articles, 1 related drugs."
+description: "Health news about malaria. 48 articles, 1 related drugs."
 permalink: /news/malaria/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # malaria News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about malaria?">
-<strong>malaria</strong> currently has <strong>49 news articles</strong> and 1 related drugs.
+<strong>malaria</strong> currently has <strong>48 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “malaria” and lists t
 </ul>
 </div>
 
-## Related News (49)
+## Related News (48)
 
 ### [Returning from Angola after four years, the young man contracted severe malaria, with parasite levels reaching nearly 100,000/mm³ of blood.](https://news.google.com/rss/articles/CBMivgFBVV95cUxNU243YXA5OUEtZVowR0piMlVjcGJMVS1zMWpBVDdHVmdwOTVRNmN1MFFTRERITjN3OFBLTFAyWnpPM0pTcEJHSjZWYk12SlZmUnl1T3VONnVlV29Lc2tYbEE2MU94RHlPbkpONlRZcDc4ZU4yMFlteXduczdldGRjZTE1QzJidThhY0F1ZG8zSHdaRnNFRzZFUEZBekxKa3VRMGxEenY3LWtqNzJSX1BvZm4xMURtakk1Z0lYb3BR?oc=5)
 
@@ -413,14 +413,6 @@ Source: [The Times of India](https://news.google.com/rss/articles/CBMi2gFBVV95cU
 2026-12-03
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxPdnoxcFRiWGQ0c3NiUmt5ak9uRTFvYkpHSXUxZzJPdE5OOHVBWndxNnJGbG1YRk93NUhHXzVfUEdWVUU3V3FxSzByRHY1NDZpdVIybVBzUV8tQWtaaHVTdG9IVUJkYVpFb0tYQzdOZnhGbG8xSFBXSWZYOUFQUnhkc1BkdF9tR3V0bTdNUVJfNXNGb1BwRFR6b3JiMHRSOE5y?oc=5)
-
----
-
-### [Malaria prevention drug can clear common sexually transmitted infections in 28 days - The London School of Hygiene & Tropical Medicine](https://news.google.com/rss/articles/CBMivAFBVV95cUxPd0tjMFVnZ2dOeGVRTmg2ZmVtLWhWSFk0dV9nc2hYbVR2X2dwWWxiLVAtMkdDSGZHNTJta2lGNVV0VE9FelJCVjBIUXlCckRMdlA0Z2tUbk1jQWtEdk9jZUhEZU95S3ZQNVE1TFVvaXRIV2ZHSjliWjRiT1Jpb0owRlZZYkdxb011UEllY3JOa2JfalVRWkJ4V0UwQUcwVG5rRnlYOWNiNHJBNXQ1NmpJTXc2MW5ZdjlKYUNleg?oc=5)
-
-2026-12-02
-
-Source: [The London School of Hygiene & Tropical Medicine](https://news.google.com/rss/articles/CBMivAFBVV95cUxPd0tjMFVnZ2dOeGVRTmg2ZmVtLWhWSFk0dV9nc2hYbVR2X2dwWWxiLVAtMkdDSGZHNTJta2lGNVV0VE9FelJCVjBIUXlCckRMdlA0Z2tUbk1jQWtEdk9jZUhEZU95S3ZQNVE1TFVvaXRIV2ZHSjliWjRiT1Jpb0owRlZZYkdxb011UEllY3JOa2JfalVRWkJ4V0UwQUcwVG5rRnlYOWNiNHJBNXQ1NmpJTXc2MW5ZdjlKYUNleg?oc=5)
 
 ---
 

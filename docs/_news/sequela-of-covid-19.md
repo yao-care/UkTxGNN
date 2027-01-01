@@ -3,7 +3,7 @@ layout: default
 title: "long covid (sequela of covid-19) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about long covid (sequela of covid-19). 39 articles, 2 related drugs."
+description: "Health news about long covid (sequela of covid-19). 36 articles, 2 related drugs."
 permalink: /news/sequela-of-covid-19/
 last_modified_at: 2027-01-01
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about long covid (sequela of covid-19)?">
-<strong>long covid (sequela of covid-19)</strong> currently has <strong>39 news articles</strong> and 2 related drugs.
+<strong>long covid (sequela of covid-19)</strong> currently has <strong>36 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page brings together the latest health news about “long covid” and list
 </ul>
 </div>
 
-## Related News (39)
+## Related News (36)
 
 ### [Could ketamine ease long COVID symptoms? Texas researchers see promise - San Antonio Express](https://news.google.com/rss/articles/CBMirgFBVV95cUxOdHNWOE9PM2dNN3dlMWx1bEYzYmJ5TVFKcXhiLURxelJMR19iZ3lnOEUtUWdISXJqTFlEcmh0N2pENEhaaXItWjJqbHl0SC12R2dGRFRuaDNFck4wOFg4M2JpTElNT2NzU21IQTd1RnVWeWZJaXdhUThZNFdadThUOEV4VzJUeGFlQXhlUThnY08zZ05oRUx4N0hoQS0zUVdVTjVwSWRFeE1zT1lMVFE?oc=5)
 
@@ -318,30 +318,6 @@ Source: [www.novonordisk-us.com](https://news.google.com/rss/articles/CBMikwFBVV
 2026-12-02
 
 Source: [Health and Me](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWUNMUGM4aVNjMUkxYXFzM00zaEhPZnY3el9MTWhCaVpuZnhrWU8zYUZ1eVk0TkJHWjhpVlRFdXptUGZMYktZMUtBNUNPcG1KMEtTVGJQT3BrV0cwd2QtMzJZRnl1a3FyUjl4YnpFN2d3TkdhTVBDdWxKZDM5T3VLWHdIaURoLTZ3ZGZPMUFsRTZQdWNSUWdZbU53SzBmUDdaVTVtR3BMQlprdEVncnNvZ1hHRkktcDhzbks2TmQzSFdLM0JHVnpoZEF4N1F0c0wtN0NtZjkyS1Axdw?oc=5)
-
----
-
-### [Building At-Home Clinics to Diagnose Long COVID and More - University of California, Berkeley](https://news.google.com/rss/articles/CBMikAFBVV95cUxQMk9JaUVjdTEzR1NZczhzX2xTdU0zOVY3eWcyU01rRG40NGVUZGt2aEtIcmhybDA1aGJyQy1URDNvcEJNQmwwekh2cS1BZHloNTBWd3REZTgzbGJVQmp0ZWFyZTk0XzlGSXNzV3lFQ3FQTHJJeXVwN0oxbDUyM0dwTlEzUkNBaU5odHdNTkRmckU?oc=5)
-
-2026-12-02
-
-Source: [University of California, Berkeley](https://news.google.com/rss/articles/CBMikAFBVV95cUxQMk9JaUVjdTEzR1NZczhzX2xTdU0zOVY3eWcyU01rRG40NGVUZGt2aEtIcmhybDA1aGJyQy1URDNvcEJNQmwwekh2cS1BZHloNTBWd3REZTgzbGJVQmp0ZWFyZTk0XzlGSXNzV3lFQ3FQTHJJeXVwN0oxbDUyM0dwTlEzUkNBaU5odHdNTkRmckU?oc=5)
-
----
-
-### [Chronicle Bio & RTHM Announce Partnership To Advance Precision Medicine For Long COVID](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOdWNZLWM0TXVYdXRtamdQOXVqdnpJdnZNRXRvYlJWaHU4V3dVRGdlOWQwWVdSdzdrTUNrX3lXTDdJY2dYNFI1aEJxa2RmSlo0S1AxMi1DTGZ5cGxFT2RDX3ZZU3czS2RhSUpDYkpBU0NJYmotb1hjeUdHZU5PLUNJeEJQMlhKNmpGdU1YRXFaSnRkNXZiRk95dGJ5VDFFOUozeUMtYk9WX3lMbXIyUU9WMkxCQWU2bFB5TnB2c0FwSGw0LVlaZ295eHBEQnhDWEJna2hYZzc4MVYwQlBGUHo5Z2ZVR1VqekRNUGc?oc=5)
-
-2026-12-02
-
-Source: [TradingView](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOdWNZLWM0TXVYdXRtamdQOXVqdnpJdnZNRXRvYlJWaHU4V3dVRGdlOWQwWVdSdzdrTUNrX3lXTDdJY2dYNFI1aEJxa2RmSlo0S1AxMi1DTGZ5cGxFT2RDX3ZZU3czS2RhSUpDYkpBU0NJYmotb1hjeUdHZU5PLUNJeEJQMlhKNmpGdU1YRXFaSnRkNXZiRk95dGJ5VDFFOUozeUMtYk9WX3lMbXIyUU9WMkxCQWU2bFB5TnB2c0FwSGw0LVlaZ295eHBEQnhDWEJna2hYZzc4MVYwQlBGUHo5Z2ZVR1VqekRNUGc?oc=5)
-
----
-
-### [Chronicle Bio and RTHM Announce Strategic Partnership to Advance Precision Medicine for Long COVID and Complex Chronic Illnesses - Business Wire](https://news.google.com/rss/articles/CBMikwJBVV95cUxNVEhpcXJ3SElQbERwRFBJTkMyLWJxb0d0b1NMdEtKaWhPUS1Sa1JORUVpTWFLbURmUzI1T1BlZW4xQlB4RjZtdHQ5WkpkS3B4Wk9MNTFXeldueFBaaXkyd0twTFIxZXplYVFXbmpLUGlEalBTSTE2T1Y5bUphcHRUd0s4dTZGZHNLRGZDeVI2azAtUmdOZHpfbjBoSjR6SEtZNTFGT2pGYWtRWXVQV1FURVJUVnQtMXAxX2xyR21SbUVDRzJUYUo3Wjgtb09GVGc4enFXZ3JFN0pYVGROT09aMk1OTzlTdnNQRmxRVVZFRHE0VUYxNlFCMVNfcVQxdGtWRDltZ1QxV3ZoZS1mdlFtYXV3aw?oc=5)
-
-2026-12-02
-
-Source: [Business Wire](https://news.google.com/rss/articles/CBMikwJBVV95cUxNVEhpcXJ3SElQbERwRFBJTkMyLWJxb0d0b1NMdEtKaWhPUS1Sa1JORUVpTWFLbURmUzI1T1BlZW4xQlB4RjZtdHQ5WkpkS3B4Wk9MNTFXeldueFBaaXkyd0twTFIxZXplYVFXbmpLUGlEalBTSTE2T1Y5bUphcHRUd0s4dTZGZHNLRGZDeVI2azAtUmdOZHpfbjBoSjR6SEtZNTFGT2pGYWtRWXVQV1FURVJUVnQtMXAxX2xyR21SbUVDRzJUYUo3Wjgtb09GVGc4enFXZ3JFN0pYVGROT09aMk1OTzlTdnNQRmxRVVZFRHE0VUYxNlFCMVNfcVQxdGtWRDltZ1QxV3ZoZS1mdlFtYXV3aw?oc=5)
 
 ---
 

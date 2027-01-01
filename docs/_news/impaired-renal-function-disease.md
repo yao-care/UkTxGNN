@@ -3,7 +3,7 @@ layout: default
 title: "kidney disease (impaired renal function disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about kidney disease (impaired renal function disease). 37 articles, 1 related drugs."
+description: "Health news about kidney disease (impaired renal function disease). 36 articles, 1 related drugs."
 permalink: /news/impaired-renal-function-disease/
 last_modified_at: 2027-01-01
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about kidney disease (impaired renal function disease)?">
-<strong>kidney disease (impaired renal function disease)</strong> currently has <strong>37 news articles</strong> and 1 related drugs.
+<strong>kidney disease (impaired renal function disease)</strong> currently has <strong>36 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “kidney disease” and 
 </ul>
 </div>
 
-## Related News (37)
+## Related News (36)
 
 ### [Houston Zoo lioness Mattie euthanized after battle with kidney disease - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivwFBVV95cUxOa3U2NllqbmE2TzhuSTQxVVVWcFhiRG5vQzByYTR3M041T0cwMVIwV005ZjNRTk9fbXYwZXVZUU9CZXpjaWhjbExiNXRDOXhZNkhxUDJ3S3poZ1NNRFNDMkdxcFV0Uy16cTlqWER0YjlSNHRRXzMzSUxGSlY0dHFGRGp5ZlQ5c1VWOVY0Wl9JcGhhak1rN19WUm9BdXlRVU9Pa3BBcldacWFDdzlTOHdIUlcxTTN2VzRycktmSzgwTQ?oc=5)
 
@@ -317,14 +317,6 @@ Source: [파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWEFVX3lxTE
 2026-12-02
 
 Source: [NewsGhana](https://news.google.com/rss/articles/CBMibkFVX3lxTE1GR0g0VDhXYlBuV0ViNkVoelhvemVpandTQUhJM0NFNmVZRU91TzNRUU5lRjRLbklCS2YtSG52cVZSVzVXZGV0TzZxUzh3Y3owTkMxdEZ1REt1c2hxQVkxa0Q4Z1JFWFF6aGhYTUlR?oc=5)
-
----
-
-### [Imperial College London President calls for affordable kidney disease treatment](https://news.google.com/rss/articles/CBMikAFBVV95cUxPdlRFNmtLVEhhVDJkUTUwWGlNeDVaX00tZElpNE5vODczR0ZKZGRoSUtRRldZdmEwV2Vyb0tHd2FOOFhDYnZveTRfZXNMQ08xWDMzYjRuYzZFMVZsX1NJSWJRcGFyQUlIZkdFdDBtVFNtN3c5blNhVnVvYWp3cEhkX3BpSkd5QnB2YXAwdTh2NGY?oc=5)
-
-2026-12-02
-
-Source: [3News](https://news.google.com/rss/articles/CBMikAFBVV95cUxPdlRFNmtLVEhhVDJkUTUwWGlNeDVaX00tZElpNE5vODczR0ZKZGRoSUtRRldZdmEwV2Vyb0tHd2FOOFhDYnZveTRfZXNMQ08xWDMzYjRuYzZFMVZsX1NJSWJRcGFyQUlIZkdFdDBtVFNtN3c5blNhVnVvYWp3cEhkX3BpSkd5QnB2YXAwdTh2NGY?oc=5)
 
 ---
 

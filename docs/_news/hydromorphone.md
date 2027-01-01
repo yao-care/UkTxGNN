@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Hydromorphone. 6 predicted indications."
 permalink: /news/hydromorphone/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # Hydromorphone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Hydromorphone?">
-<strong>Hydromorphone</strong> currently has <strong>31 news articles</strong>, with 6 predicted indications.
+<strong>Hydromorphone</strong> currently has <strong>30 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page combines the AI-predicted indications for Hydromorphone with the lates
 <p><a href="{{ '/drugs/hydromorphone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (31)
+## Related News (30)
 
 ### [Woman with sore throat, cough, and fever at Brower Rd apartment, Lima OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQS0drd1ktQTBpam0tUjlCbnFhbTN5NTNlZGR6eWVaSURDWF9IbW05ZHFqQVpUN3BwT0tWcVVtMF9RVWVyc2Y4VWk1a185M092dXI4ajhyUFNVSFY5RVZ6V0xDY29sVFRFWkUzSVFoVWl5VE1CT1pTN0xaa05waDdJaDJNeUFDRkZaMTJBYmpZU1ZQemRYV0JNM1BIbGdSSTltT3FHUjJFYnljTFhkTGVtb20za0RNTnJuYVZ3TVVEdlc2dUk?oc=5)
 
@@ -337,16 +337,6 @@ Source: [PR Newswire](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOa3VKN
 <span class="news-basis">Link: “hives” → predicted indication “allergic urticaria” (L5)</span>
 
 Source: [Faculty of Health Sciences - McMaster University](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNaDEtLXlYTDdvWU9hYVJINFpycTRTSVRsTFh0cThtSHo5eVFJVXBtb1dDcnhDVHJwal9hV1U1bnJSYTZ1M0lTcGpQUXdsUjl6b3lLeW1hb2JBVHpuSGZLUkJIa1MzTjREdXpTMGxQSzZ3ZmpUU2JoZHlDeXQ5QzNhbEFLc21ZMk9NQ1dQakNQZ1BHNDJ6ZVpRc1lHcUxPdDl6anY3clpCd3l4Und5eGNCY2hJQnpMRHMwQkFfaDBBOTQ1NTJ6X3lkdzc5OUM2OUNKMFRIUlBHWXM3cGtacE93?oc=5)
-
----
-
-### [How less than Sh200,000 grew into a multi-million shilling honey, hives business - Business Daily](https://news.google.com/rss/articles/CBMiugFBVV95cUxPQ1N5Tkg5eV9wLVBEb0hNQ2hiWm9oQ3ZTdlJuRldQM2kwbVljblhkektWYkIyakwxUXlzX3NBLXBrYTVrcXg3UTkwQnl4QmVZTHBIa2tPMC02bmdCOWwwZTRxZWFzUVhPTE1qY25BR1lNLTZKOTRnV2dwcjJPVjg4MmJkTEI2Smx0bUFnRDVPV0dvU0U2c09ZdnZWMFhtYmNlUHFGQlU1WTBHNUVwSFJMYzBydmxxc3BJcFE?oc=5)
-
-2026-12-02 <span class="news-indication-tag">hives</span>
-
-<span class="news-basis">Link: “hives” → predicted indication “allergic urticaria” (L5)</span>
-
-Source: [Business Daily](https://news.google.com/rss/articles/CBMiugFBVV95cUxPQ1N5Tkg5eV9wLVBEb0hNQ2hiWm9oQ3ZTdlJuRldQM2kwbVljblhkektWYkIyakwxUXlzX3NBLXBrYTVrcXg3UTkwQnl4QmVZTHBIa2tPMC02bmdCOWwwZTRxZWFzUVhPTE1qY25BR1lNLTZKOTRnV2dwcjJPVjg4MmJkTEI2Smx0bUFnRDVPV0dvU0U2c09ZdnZWMFhtYmNlUHFGQlU1WTBHNUVwSFJMYzBydmxxc3BJcFE?oc=5)
 
 ---
 

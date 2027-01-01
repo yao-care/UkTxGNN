@@ -104,6 +104,16 @@ Source: [The Lancet](https://news.google.com/rss/articles/CBMikAFBVV95cUxQTlVTSX
 
 ---
 
+### [Japan’s year-end approvals: drugs for obesity, Sjögren’s, more - BioWorld News](https://news.google.com/rss/articles/CBMinwFBVV95cUxNRW9OMFFob0RpRG5ZRDFuX1FjZVpmM3pJSkdzOGFtemJYNWZPeW1COEFmUWlNYnhCN3VDdWFvLWtZYnV6NUVESUVTMDRrUlhkOWQ2QmJYUjdnWHEtc3BkVGtMZU1JdlR3M2hiSFNuOVJWY3lidEY2RThubDdBZ1JTclVCLVJjLUY2MHlERzNoS0dUOERwNW84MURUc3AtOUk?oc=5)
+
+2026-12-29 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
+
+Source: [BioWorld News](https://news.google.com/rss/articles/CBMinwFBVV95cUxNRW9OMFFob0RpRG5ZRDFuX1FjZVpmM3pJSkdzOGFtemJYNWZPeW1COEFmUWlNYnhCN3VDdWFvLWtZYnV6NUVESUVTMDRrUlhkOWQ2QmJYUjdnWHEtc3BkVGtMZU1JdlR3M2hiSFNuOVJWY3lidEY2RThubDdBZ1JTclVCLVJjLUY2MHlERzNoS0dUOERwNW84MURUc3AtOUk?oc=5)
+
+---
+
 ### [Heart Failure Links Were Strongest With Obesity in UK Biobank Study](https://news.google.com/rss/articles/CBMilwFBVV95cUxQY29oWEphZHViU2twb0p0M2k1SlhJVnQtT2tPY1R2S01tOHJPWlliZjhZTWoyaTdHOFJBNEt2WTNjZXltb2VtankxeHJMbkllaVRHN2QzdElIbXZWQ1N0VDIwLW1NMzJKNHB4UFQ2QTFTTDcyNjNDRVNadXR2aTlhOGtMY2RaRy0tUEFfS3lCOHhuQXE5OFhB?oc=5)
 
 2026-12-28 <span class="news-indication-tag">heart failure</span> <span class="news-indication-tag">obesity</span>
@@ -531,16 +541,6 @@ Source: [FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTE13
 <span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivwFBVV95cUxOaWpHZnlTVGItUzloejZVNWdEelNqZ29BdGxOTmFlRS0xQ08xLWhHT0FDVjJrMWV1LV9JV2VoT3FoZlZJT0xjNmNfSkNSbEZxemllZVdjMzB1QUNieXpvc1NaOTJMYkFVbW5Vei1mcWgtbUt4S3R5TmFmSWxXQWVWV2Nrd3oyZnRRSXVOaldiNTVaS2hKVk1QdFJ4X3AxRXVsWHhtYWN0ZTVtRVFKX2FIbG4zX1gxUF9zYURpQzV4QQ?oc=5)
-
----
-
-### [AstraZeneca nears deal to buy obesity drugmaker Rhythm for $10 billion, FT reports - Euronext Markets: Real-time Stock Market Data | live](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQM2NCT0JOSEp4dWs4Ukg3NXdSWFdqWDFKQWY5cmdneE0xU3d5am02eTR6TnhRQTdTcTRJVGgtOHBwZHY1RC1rcEFTbUlqaHlwVlV1WVJYWXYxQzZBNEtzMmotY1lmVzJ6NHVlbUJhWFRzNUdKc29fUi1KVi1sdDAxQ0p6WHBfWk9yN0ZvbERvX0liVDJsYVl3U3ViOGwzSmlHZnN5ZkpnQktzYUt3R2hFRDNvRHQ3QlFt?oc=5)
-
-2026-12-13 <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
-
-Source: [Euronext Markets: Real-time Stock Market Data | live](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQM2NCT0JOSEp4dWs4Ukg3NXdSWFdqWDFKQWY5cmdneE0xU3d5am02eTR6TnhRQTdTcTRJVGgtOHBwZHY1RC1rcEFTbUlqaHlwVlV1WVJYWXYxQzZBNEtzMmotY1lmVzJ6NHVlbUJhWFRzNUdKc29fUi1KVi1sdDAxQ0p6WHBfWk9yN0ZvbERvX0liVDJsYVl3U3ViOGwzSmlHZnN5ZkpnQktzYUt3R2hFRDNvRHQ3QlFt?oc=5)
 
 ---
 

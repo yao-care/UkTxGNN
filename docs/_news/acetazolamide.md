@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Acetazolamide. 10 predicted indications."
 permalink: /news/acetazolamide/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Acetazolamide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Acetazolamide?">
-<strong>Acetazolamide</strong> currently has <strong>33 news articles</strong>, with 10 predicted indications.
+<strong>Acetazolamide</strong> currently has <strong>32 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Acetazolamide with the lates
 <li>hypertrophic cardiomyopathy due to intensive athletic training</li>
 <li>distal myopathy, Tateyama type</li>
 <li>cirrhotic cardiomyopathy</li>
-<li class="indication-matched">cardiomyopathy<span class="indication-tag">📰 cardiomyopathy</span></li>
+<li class="indication-matched">cardiomyopathy<span class="indication-tag">📰 heart muscle disease</span></li>
 <li class="indication-matched">intestinal obstruction<span class="indication-tag">📰 bowel obstruction</span></li>
 <li class="indication-matched">glycogen storage disease due to acid maltase deficiency, late-onset<span class="indication-tag">📰 late-onset Pompe disease</span></li>
 <li>unclassified intestinal pseudoobstruction</li>
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Acetazolamide with the lates
 <p><a href="{{ '/drugs/acetazolamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (33)
+## Related News (32)
 
 ### [Transport of elderly woman with possible bowel obstruction, Oconomowoc WI - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxNb2UzOUxFbHB5X0ZsYVRTQm1uZUlWNEVXQlJKN1Eydm5wN21LV2FQM3ZlX2RaYnlab09fcmRPQkNINkM5X2FxYTlBYzdhbENCYWdneG9tX2tGV0NOVW92QkRUYkpDNkRsb0ZUNHJJcEd0WjFZUWdHOFQxR2paZ2ItelV0a1BaNTR3ODdWMkExOURWbHliUVBnN2R1TDc4VFZlWUtzOFVIbDRfVFNKUUJDbk9kWU5kdm1LdzNlMkJ0MVk0eFJNY0lDYTRn?oc=5)
 
@@ -361,16 +361,6 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMikgFBVV95cUxOamZGNE
 <span class="news-basis">Link: “heart muscle disease” → predicted indication “cardiomyopathy” (L5)</span>
 
 Source: [Stock Titan](https://news.google.com/rss/articles/CBMisgFBVV95cUxQZDRNQ2ZyUlRuT1Yxb01sX2FlUjlueUxEdWp5R2pCMVBwbXgzYXUyTktmQzNMeWJNMThKZU1VVUh6dnUzT2JzSWotVjFuS3FiM2dKVDFQNVd2QzJ2WV81RkxhOEpQM2ZCMFU2Wlh5c3NEa0VHTnE4SVh3b0hnYXVWa3R1emxENzhUMEFZV01UNnl5SmE1R29sMkg3STU2cFpMQ25mZ1JLaUtMU0dERnZTSmVB?oc=5)
-
----
-
-### [Variant Reclassification Lowers Genetic Yield in Pediatric Hypertrophic Cardiomyopathy Cohort](https://news.google.com/rss/articles/CBMiugFBVV95cUxNUkV6clZDQkwzaDdCQ1k2azBSVHpzNmJ1RTZpR19UbHJETXZyamQyOGFUY2ZITzM4RFFfTnA4Z0xQLVREYlRGbTVWN0Roc0hJcXlxUTBaS0JXcGNFS3NoOC05cDVDeFE3d3BDM1VTcjBxWFpiTGFmRDUwbmgtUVYtMWpsYldBMXpJS1NRUi0xZ09yLXJza0tlaFlWd1VyMlhqbmxzcTN2dGZCOWZtTjJHUThfdlVKR3VOWmc?oc=5)
-
-2026-12-02 <span class="news-indication-tag">hypertrophic cardiomyopathy</span> <span class="news-indication-tag">cardiomyopathy</span>
-
-<span class="news-basis">Link: “hypertrophic cardiomyopathy” → predicted indication “hypertrophic cardiomyopathy” (L5); “cardiomyopathy” → predicted indication “cardiomyopathy” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiugFBVV95cUxNUkV6clZDQkwzaDdCQ1k2azBSVHpzNmJ1RTZpR19UbHJETXZyamQyOGFUY2ZITzM4RFFfTnA4Z0xQLVREYlRGbTVWN0Roc0hJcXlxUTBaS0JXcGNFS3NoOC05cDVDeFE3d3BDM1VTcjBxWFpiTGFmRDUwbmgtUVYtMWpsYldBMXpJS1NRUi0xZ09yLXJza0tlaFlWd1VyMlhqbmxzcTN2dGZCOWZtTjJHUThfdlVKR3VOWmc?oc=5)
 
 ---
 

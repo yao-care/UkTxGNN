@@ -51,6 +51,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiowFBVV95cUxON
 
 ---
 
+### [Luteolin Improved Inflammation and Mitochondrial Measures in Gouty Arthritis Rats](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaUw1RTBySDZ1OEtkLXZoZi1NTWVyNUhVczNNOTNJZzUtcFp1QV9zYTdlUjhUUFJkcnZ6WjBqdU1GY3pzOUhWOWZ0MElWNmdoSnBIR0FtMUlfRUZDRERtZENxUXhZT2JXamlxSFJTY0RHbGRIR3hFQnIybnA1R3gzaWhUOEc1VkVYdUt2OXUwTE10am9ONUsyUUhFZlFzd0pyaXdPVS1MYlhtdw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaUw1RTBySDZ1OEtkLXZoZi1NTWVyNUhVczNNOTNJZzUtcFp1QV9zYTdlUjhUUFJkcnZ6WjBqdU1GY3pzOUhWOWZ0MElWNmdoSnBIR0FtMUlfRUZDRERtZENxUXhZT2JXamlxSFJTY0RHbGRIR3hFQnIybnA1R3gzaWhUOEc1VkVYdUt2OXUwTE10am9ONUsyUUhFZlFzd0pyaXdPVS1MYlhtdw?oc=5)
+
+---
+
 ### [WNT1’s Effects on Osteoarthritis Shift Across Disease Stages in Mice](https://news.google.com/rss/articles/CBMilwFBVV95cUxQN0F6dVlSYzQyX2hHN2dKV1ZaZDBaeDMtYU54TEZoSXlIa3YzZDNtQVJPd09STThfWG1BTldlSUdWN2ZURURMM2pRUkp2NGNBclNOSWUwZ1FMeDRlYmZpYmZRd0FNZnFrYWpTaDUydGViNl9VYUxBM3RtNXJPSFk0dEtDZXJoQzlvZkEwa3NZSjhsU3ZudWN3?oc=5)
 
 2026-12-31 <span class="news-indication-tag">osteoarthritis</span>
@@ -530,16 +540,6 @@ Source: [gadget.qoo10.co.id](https://news.google.com/rss/articles/CBMiiwFBVV95cU
 <span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
 
 Source: [Neurology® Journals](https://news.google.com/rss/articles/CBMiakFVX3lxTE41ZUhnMjFlSWszTDBTMkJIZTNaUnA4VkVlU1RDNS1IUGt5LTlFdlhIWXgtSmhKTDNXbFpuTXZmYm4zTnNBcmRnSlF1ckhITG9Cb2VFdFVZdXZYeWF1blpuQkFBc1pCS3A3bFE?oc=5)
-
----
-
-### [Aaron Wiggins Out At Least 10-14 Days With Achilles Tendinitis - Hoops Rumors](https://news.google.com/rss/articles/CBMipgFBVV95cUxOTHpnblFTbUNMZS0tYU9GNDlSejNaTDhWQldyLWRMVlV0cGFfOU9pLWpGSXBCMnlzUk95cm9KRWxoNmJZOWt1a1BjdjRfRFVReGlOQ3dfVmVTVHBndG9vYzI0MV83VzBpenJxZ3BFbno0cHRsTEJobWlweVczelhsaHZlVjFhSEZaOVI5MVVLeWRYdDBZOU9JMFp0WFZLOVA0ckYzWXV3?oc=5)
-
-2026-12-19 <span class="news-indication-tag">tendinitis</span>
-
-<span class="news-basis">Link: “tendinitis” → predicted indication “tendinitis” (L5)</span>
-
-Source: [Hoops Rumors](https://news.google.com/rss/articles/CBMipgFBVV95cUxOTHpnblFTbUNMZS0tYU9GNDlSejNaTDhWQldyLWRMVlV0cGFfOU9pLWpGSXBCMnlzUk95cm9KRWxoNmJZOWt1a1BjdjRfRFVReGlOQ3dfVmVTVHBndG9vYzI0MV83VzBpenJxZ3BFbno0cHRsTEJobWlweVczelhsaHZlVjFhSEZaOVI5MVVLeWRYdDBZOU9JMFp0WFZLOVA0ckYzWXV3?oc=5)
 
 ---
 

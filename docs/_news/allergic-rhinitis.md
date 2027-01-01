@@ -3,9 +3,9 @@ layout: default
 title: "allergies (allergic rhinitis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about allergies (allergic rhinitis). 14 articles, 2 related drugs."
+description: "Health news about allergies (allergic rhinitis). 13 articles, 2 related drugs."
 permalink: /news/allergic-rhinitis/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # allergies (allergic rhinitis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about allergies (allergic rhinitis)?">
-<strong>allergies (allergic rhinitis)</strong> currently has <strong>14 news articles</strong> and 2 related drugs.
+<strong>allergies (allergic rhinitis)</strong> currently has <strong>13 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page brings together the latest health news about “allergies” and lists
 </ul>
 </div>
 
-## Related News (14)
+## Related News (13)
 
 ### [Pediatrician teaches how to distinguish between colds and allergies during seasonal changes - The Standard (HK)](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOQjQxTVN6SG1GMHNPVVZJVGZXODNWd1lfbzlHeHZEVlQtMnBQSkR6UFQ2TW9RTjRrUThnRG1XYndnbVVVNFNpTVM5YUR0aGJneGlzY1lSNzlaeW5mbU0xMXFqamlfdENfSXM4aVR1S05rVFFLS29ibWdlbWZsdnZWSnBlek1hMWVJZHlWRlAtS1hwTGFzSlp6cW0ycElhVUk1ejZKQnBGRE43aWtEVllSWTQwb0hmbXVJZW10UHNZQ1ZSX0MzQ1RLR21FU3IweUhfMVhNUElXeE9KQkUxSHRR?oc=5)
 
@@ -134,14 +134,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOU
 2026-12-04
 
 Source: [Reality Blurb](https://news.google.com/rss/articles/CBMivgFBVV95cUxQTFJ1MzBmY05UT3hQSVRueC1hdmo5bWdfN0Y5VjlSQjV6R0RERjE3ekM1RVRWdm5YMzN5NlBoOWl4YjJkSzlteW1JS1dlVDBERTRCLWJHM2NCQkNvSjFfbjVQdWx0czhoSVdwU1c5dEM4MDVWNkprZ21CZHEzUE51cER6ZHdRLVBkSEYtc0xNazJ0cGN5eTh3VjNpU09Ld29RX0lYcE1Yd29idjBNZEdXNngtWnZjVmluR0xZckNR?oc=5)
-
----
-
-### [Teen with dairy allergies dies after eating pizza in Italy, prosecutors open probe - New York Post](https://news.google.com/rss/articles/CBMivwFBVV95cUxNY3IzM292THA3anZfTHVFcVY4c2Q0TnBWMHFaTmJzNE1MMEdMTF9ISHc3ck9teWpFLUhyTTBkanVqNzc2N3llOEh3U01Hazd3VF9mcHdLdnk5UFpkM1hoT3djNExsYlRLQTJfMkNKcDBfTUN6QXM2SkFwTl85TG9ESzFMT3M3ZG9hbTZqWEFZYWZkN2ZmRzVub0NNLWg3bU45LVB2bmNrZ1QtRFN3SzNhWlBQM3JSbXMycDlzNU9MYw?oc=5)
-
-2026-12-02
-
-Source: [New York Post](https://news.google.com/rss/articles/CBMivwFBVV95cUxNY3IzM292THA3anZfTHVFcVY4c2Q0TnBWMHFaTmJzNE1MMEdMTF9ISHc3ck9teWpFLUhyTTBkanVqNzc2N3llOEh3U01Hazd3VF9mcHdLdnk5UFpkM1hoT3djNExsYlRLQTJfMkNKcDBfTUN6QXM2SkFwTl85TG9ESzFMT3M3ZG9hbTZqWEFZYWZkN2ZmRzVub0NNLWg3bU45LVB2bmNrZ1QtRFN3SzNhWlBQM3JSbXMycDlzNU9MYw?oc=5)
 
 ---
 

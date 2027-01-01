@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Diphenhydramine. 1 predicted indications."
 permalink: /news/diphenhydramine/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Diphenhydramine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Diphenhydramine?">
-<strong>Diphenhydramine</strong> currently has <strong>36 news articles</strong>, with 1 predicted indications.
+<strong>Diphenhydramine</strong> currently has <strong>35 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Diphenhydramine with the lat
 <p><a href="{{ '/drugs/diphenhydramine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (36)
+## Related News (35)
 
 ### [Pediatrician teaches how to distinguish between colds and allergies during seasonal changes - The Standard (HK)](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOQjQxTVN6SG1GMHNPVVZJVGZXODNWd1lfbzlHeHZEVlQtMnBQSkR6UFQ2TW9RTjRrUThnRG1XYndnbVVVNFNpTVM5YUR0aGJneGlzY1lSNzlaeW5mbU0xMXFqamlfdENfSXM4aVR1S05rVFFLS29ibWdlbWZsdnZWSnBlek1hMWVJZHlWRlAtS1hwTGFzSlp6cW0ycElhVUk1ejZKQnBGRE43aWtEVllSWTQwb0hmbXVJZW10UHNZQ1ZSX0MzQ1RLR21FU3IweUhfMVhNUElXeE9KQkUxSHRR?oc=5)
 
@@ -382,16 +382,6 @@ Source: [Судово-юридична газета](https://news.google.com/rss
 <span class="news-basis">Link: “rhinitis” → original (approved) indication</span>
 
 Source: [파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1keXdTRjRCVlJ2cldLTEd2VnlBRHZLWm5zQV9fZXVMbWdFbjFId0x6bFc1SHZZeFhLdGhET3dWd2ZZa095bkJxRXExSzM0c04ycUtXQk9jR18?oc=5)
-
----
-
-### [Teen with dairy allergies dies after eating pizza in Italy, prosecutors open probe - New York Post](https://news.google.com/rss/articles/CBMivwFBVV95cUxNY3IzM292THA3anZfTHVFcVY4c2Q0TnBWMHFaTmJzNE1MMEdMTF9ISHc3ck9teWpFLUhyTTBkanVqNzc2N3llOEh3U01Hazd3VF9mcHdLdnk5UFpkM1hoT3djNExsYlRLQTJfMkNKcDBfTUN6QXM2SkFwTl85TG9ESzFMT3M3ZG9hbTZqWEFZYWZkN2ZmRzVub0NNLWg3bU45LVB2bmNrZ1QtRFN3SzNhWlBQM3JSbXMycDlzNU9MYw?oc=5)
-
-2026-12-02 <span class="news-indication-tag">allergies</span>
-
-<span class="news-basis">Link: “allergies” → original (approved) indication</span>
-
-Source: [New York Post](https://news.google.com/rss/articles/CBMivwFBVV95cUxNY3IzM292THA3anZfTHVFcVY4c2Q0TnBWMHFaTmJzNE1MMEdMTF9ISHc3ck9teWpFLUhyTTBkanVqNzc2N3llOEh3U01Hazd3VF9mcHdLdnk5UFpkM1hoT3djNExsYlRLQTJfMkNKcDBfTUN6QXM2SkFwTl85TG9ESzFMT3M3ZG9hbTZqWEFZYWZkN2ZmRzVub0NNLWg3bU45LVB2bmNrZ1QtRFN3SzNhWlBQM3JSbXMycDlzNU9MYw?oc=5)
 
 ---
 

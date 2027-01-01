@@ -3,9 +3,9 @@ layout: default
 title: "heart disease (coronary artery disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart disease (coronary artery disease). 37 articles, 2 related drugs."
+description: "Health news about heart disease (coronary artery disease). 43 articles, 2 related drugs."
 permalink: /news/coronary-artery-disease/
-last_modified_at: 2026-12-29
+last_modified_at: 2027-01-01
 ---
 
 # heart disease (coronary artery disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about heart disease (coronary artery disease)?">
-<strong>heart disease (coronary artery disease)</strong> currently has <strong>37 news articles</strong> and 2 related drugs.
+<strong>heart disease (coronary artery disease)</strong> currently has <strong>43 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,55 @@ This page brings together the latest health news about “heart disease” and l
 </ul>
 </div>
 
-## Related News (37)
+## Related News (43)
+
+### [STUDY: Using artificial intelligence, liver scans help researchers gauge heart disease risk - Georgia Public Broadcasting](https://news.google.com/rss/articles/CBMisgFBVV95cUxPNGRjVzYxX2FURTFFcmZZVHJlM3VpdUhhUlByMG1rY3FYeFB3Qnk4TVE4emd5N2x3NWMwVDlaRThxcEJ4N2NEamc1RW5FbnoyRlduUFVpb0gzWWVyYllLbHpqZTlDc3paRmZzNnJzZVExTEpYd0g3R3VXbnBkR1BYWFdLaDN1aTRDeFlfc09rcEVicDFqLUMxOGZUUy15b2JBUGM2UjBPRm1jUE0wTTZLa2pR?oc=5)
+
+2027-01-01
+
+Source: [Georgia Public Broadcasting](https://news.google.com/rss/articles/CBMisgFBVV95cUxPNGRjVzYxX2FURTFFcmZZVHJlM3VpdUhhUlByMG1rY3FYeFB3Qnk4TVE4emd5N2x3NWMwVDlaRThxcEJ4N2NEamc1RW5FbnoyRlduUFVpb0gzWWVyYllLbHpqZTlDc3paRmZzNnJzZVExTEpYd0g3R3VXbnBkR1BYWFdLaDN1aTRDeFlfc09rcEVicDFqLUMxOGZUUy15b2JBUGM2UjBPRm1jUE0wTTZLa2pR?oc=5)
+
+---
+
+### [Statins Could Reduce Heart Disease Risk in Younger People](https://news.google.com/rss/articles/CBMitAFBVV95cUxOUklMNlJCeC1QcjA4OGxDZkpUQk8yaVBDRWVkb2wwSVUxdGZ2Y3ZOZmFYUFN2R3dPcFhuaHdMaUg2Q05sOVI1SnNCbW9IWWZBYnZ2ekZlRlhWTVp1bW5vUHNLSC1SZGl5cUx0N2lMbGdLVGFiWDNtQ1hlYlZIa3RQTllYT2VfVXFDRnR3NkpMQXFnS3kyWTdGUnFCN2N3Rlk3T1hCWGc3cVNGV2dua0cyX211NEw?oc=5)
+
+2027-01-01
+
+Source: [Labroots](https://news.google.com/rss/articles/CBMitAFBVV95cUxOUklMNlJCeC1QcjA4OGxDZkpUQk8yaVBDRWVkb2wwSVUxdGZ2Y3ZOZmFYUFN2R3dPcFhuaHdMaUg2Q05sOVI1SnNCbW9IWWZBYnZ2ekZlRlhWTVp1bW5vUHNLSC1SZGl5cUx0N2lMbGdLVGFiWDNtQ1hlYlZIa3RQTllYT2VfVXFDRnR3NkpMQXFnS3kyWTdGUnFCN2N3Rlk3T1hCWGc3cVNGV2dua0cyX211NEw?oc=5)
+
+---
+
+### [Maternal Heart Disease Tied to Psychiatric Risk in Offspring](https://news.google.com/rss/articles/CBMioAFBVV95cUxQS1ZjaHd6OTFUUlRsOUNEY08zckRiTUxWdGpTTVc4SXA1bVNJNnJJQUVtbk5FNkpEQks0eEdiV19zR3Z0Yk1lRW1ISW5HR2toeTlIVzlRUGd6clJXVGFQS3dHN2EyUVVpeVpWRVR3cWNSUzNGVm1aOTgzN1k3Nl9odlo2T202OTRTOE83cVNlV01WR2pIcmxCVFV6dldWX3Bw?oc=5)
+
+2027-01-01
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMioAFBVV95cUxQS1ZjaHd6OTFUUlRsOUNEY08zckRiTUxWdGpTTVc4SXA1bVNJNnJJQUVtbk5FNkpEQks0eEdiV19zR3Z0Yk1lRW1ISW5HR2toeTlIVzlRUGd6clJXVGFQS3dHN2EyUVVpeVpWRVR3cWNSUzNGVm1aOTgzN1k3Nl9odlo2T202OTRTOE83cVNlV01WR2pIcmxCVFV6dldWX3Bw?oc=5)
+
+---
+
+### [Cleveland Clinic Study Links Excess Niacin to Heart Disease](https://news.google.com/rss/articles/CBMickFVX3lxTE45M1VDcjNPYS1IQWxReVk0QnozaUhualRCNHREZjNHZDl5SDZSY1R2R0tpX00tZWljVGZjRU1RQmNPOGtCMWZKZlNaLXF6eFdBbm9wTk9pVnppdUktNFV6LVFmU0xTenFfREVHU0NVWHRJdw?oc=5)
+
+2027-01-01
+
+Source: [BeritaJejaring.co.id](https://news.google.com/rss/articles/CBMickFVX3lxTE45M1VDcjNPYS1IQWxReVk0QnozaUhualRCNHREZjNHZDl5SDZSY1R2R0tpX00tZWljVGZjRU1RQmNPOGtCMWZKZlNaLXF6eFdBbm9wTk9pVnppdUktNFV6LVFmU0xTenFfREVHU0NVWHRJdw?oc=5) · [Peradaban.id](https://news.google.com/rss/articles/CBMiXkFVX3lxTFA1SEhCMlpXTEhsVTdwTWd0NHNrWDdUS2c4MFdrODV0NE9DM01VSThCSVloQ211XzR4N09Eb1FmMXFiMnNvdXIxVlhaNERoMVdvSnpWdlpPMDZ3cVBEQ2c?oc=5)
+
+---
+
+### [Can Toxic Air Damage Your Blood Vessels Even If You Have No Heart Disease? - Times Now](https://news.google.com/rss/articles/CBMixgFBVV95cUxQaWxsR1lxWFB2ZXhRaHlBTTBQcFhZSVFVUzYtSEdNQk9HN1ViWlByRERDWHczQlMybk0wX29UcWt2d2g4M1VPTmo1SWhlZDlDTmluMkZWWnA0M2Y4MThybjlHSEZrMkU1RDJzOFo2dnBvSzM0VEI2ZVhoSmVMOU9BWUUyVTBvZjNFeU1OWHNadUFmWm1nV3N0NVpUd2pMYW5rdjNXNHNMMlVUTmxOby1ZV21JQW11ZThscGpKQ1p5T09ZMWhMbUHSAcsBQVVfeXFMTzF4anNLY1hYUDNYZ3VvdE5xYzFWLS1TVFU3VDN2cUI2cy00eE5scXU3Vk9qekFtcWFzY3ZNZUppNWJGc2JSblZvV3hvM0ZCQ2dzZlVfdmJEMlRyUlExVms4MmlVbjUwcUJYcUZsTDhad3hvaEhqUWdVSTllc3ZPT2pPRENZZDdSMThJUWpNcmkyRW0tcVRGNmZOaVN5TkgtbzJETGNVa0VPWGQxWi1WYkgxYjJ0eU5tNEZ3WDVpUVN5Snc2bWY2cnVKZkk?oc=5)
+
+2027-01-01
+
+Source: [Times Now](https://news.google.com/rss/articles/CBMixgFBVV95cUxQaWxsR1lxWFB2ZXhRaHlBTTBQcFhZSVFVUzYtSEdNQk9HN1ViWlByRERDWHczQlMybk0wX29UcWt2d2g4M1VPTmo1SWhlZDlDTmluMkZWWnA0M2Y4MThybjlHSEZrMkU1RDJzOFo2dnBvSzM0VEI2ZVhoSmVMOU9BWUUyVTBvZjNFeU1OWHNadUFmWm1nV3N0NVpUd2pMYW5rdjNXNHNMMlVUTmxOby1ZV21JQW11ZThscGpKQ1p5T09ZMWhMbUHSAcsBQVVfeXFMTzF4anNLY1hYUDNYZ3VvdE5xYzFWLS1TVFU3VDN2cUI2cy00eE5scXU3Vk9qekFtcWFzY3ZNZUppNWJGc2JSblZvV3hvM0ZCQ2dzZlVfdmJEMlRyUlExVms4MmlVbjUwcUJYcUZsTDhad3hvaEhqUWdVSTllc3ZPT2pPRENZZDdSMThJUWpNcmkyRW0tcVRGNmZOaVN5TkgtbzJETGNVa0VPWGQxWi1WYkgxYjJ0eU5tNEZ3WDVpUVN5Snc2bWY2cnVKZkk?oc=5)
+
+---
+
+### [Health: Unhealthy fats linked to 46 heart disease cases daily](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQakpydGh6WWh2Z2w4MVNUQnd5UFc2R1pWLU1FRXJQdkFKOWxHVUdsd2hIempRM3pSTmZKRFJiVk0xSlFyTFFQcmpKQkxsZHlMVUVzYmUtbVZuYlY2QWVuamJMbnNTNEVsU2Z0NWs0YzNNNmpFVXJHTGplVDVua1V5WmJ4Y1BEaU5YWk8wZzR5dThaMjdGVHVyck9UbXY2dW5ETjh0UGlUSnhfZw?oc=5)
+
+2027-01-01
+
+Source: [NewVision.co.ug](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQakpydGh6WWh2Z2w4MVNUQnd5UFc2R1pWLU1FRXJQdkFKOWxHVUdsd2hIempRM3pSTmZKRFJiVk0xSlFyTFFQcmpKQkxsZHlMVUVzYmUtbVZuYlY2QWVuamJMbnNTNEVsU2Z0NWs0YzNNNmpFVXJHTGplVDVua1V5WmJ4Y1BEaU5YWk8wZzR5dThaMjdGVHVyck9UbXY2dW5ETjh0UGlUSnhfZw?oc=5)
+
+---
 
 ### [The Standard of Care in Heart Disease Prediction May Downplay Risk Among Breast Cancer Survivors - Cancer Health](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPLVhGNXFGQlVyT2tTMlZrandHRDlKVlJfOTJlc0s1Y1EwYUJXejYxcTNzbUVHVEdhTUdZcEVfeE1WWmdXMjRfSEg0dWVlLWxfS2ZpWHdFT1RzM000UnlvX0lRZFIxQVZSTmJqNWxhMktFUlRKREczM1lQblFMZi1HZ2tlYm1lUlBBcEc3ZW5zU0dmdm1wV21OVWlnSXk5SmQ0YUxsU1h3T3pzbkFrZHkzZGpGNXM1TnpNLUNDcExNYlY?oc=5)
 

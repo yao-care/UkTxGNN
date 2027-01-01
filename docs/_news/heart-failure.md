@@ -3,9 +3,9 @@ layout: default
 title: "heart failure News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart failure. 25 articles, 1 related drugs."
+description: "Health news about heart failure. 27 articles, 1 related drugs."
 permalink: /news/heart-failure/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # heart failure News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about heart failure?">
-<strong>heart failure</strong> currently has <strong>25 news articles</strong> and 1 related drugs.
+<strong>heart failure</strong> currently has <strong>27 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,21 @@ This page brings together the latest health news about “heart failure” and l
 </ul>
 </div>
 
-## Related News (25)
+## Related News (27)
 
 ### [Study Links Right Atrial Strain With Heart Failure in Dogs](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaGFiVHJrR2Jfd0hhWVlUeWNqZDBodjkxbDdTaWozeW83X2V0YlU5dUQyTFhZcGNtMi12bllNai10bXJVOEVzYjRJbWY1UDVXU201ZElMOVMyN1NwNTdjOWt4Rjdpa3l1dXhyTHRLZ3JtRXlodXFBcDNCTnpMSXIxbkpTd0NEMTlHLWtr?oc=5)
 
 2026-12-31
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaGFiVHJrR2Jfd0hhWVlUeWNqZDBodjkxbDdTaWozeW83X2V0YlU5dUQyTFhZcGNtMi12bllNai10bXJVOEVzYjRJbWY1UDVXU201ZElMOVMyN1NwNTdjOWt4Rjdpa3l1dXhyTHRLZ3JtRXlodXFBcDNCTnpMSXIxbkpTd0NEMTlHLWtr?oc=5)
+
+---
+
+### [A 15-Year-Old Soccer Lover Got So Tired He Couldn’t Climb Stairs. A Genetic Defect Had Caused Heart Failure, and After About a Month in the Hospital He Got a New Heart](https://news.google.com/rss/articles/CBMidkFVX3lxTE5vUS1KNW9uQy1XWjdKZ0EyT2xjZWRSd3p5aUdDTXN2UmMxb21JWGxxbVpYeUVOdEh4TDd1NXRuXzVLenhNSFhkaF9NMXFwdU5ud05Ka19VdzJ6YTdDVVZLRW1jdU83NHRiWFB3SkUzUmk0SFVPdnc?oc=5)
+
+2026-12-30
+
+Source: [AOL.com](https://news.google.com/rss/articles/CBMidkFVX3lxTE5vUS1KNW9uQy1XWjdKZ0EyT2xjZWRSd3p5aUdDTXN2UmMxb21JWGxxbVpYeUVOdEh4TDd1NXRuXzVLenhNSFhkaF9NMXFwdU5ud05Ka19VdzJ6YTdDVVZLRW1jdU83NHRiWFB3SkUzUmk0SFVPdnc?oc=5)
 
 ---
 
@@ -93,6 +101,14 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxQY
 2026-12-28
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi9gFBVV95cUxON01wUk5GUlZQd1dmN05QdTUyS2FkRUFQVGdiU0Y5UExFR2lJNFgyaEVDUS1GaWdVMkdDRlpRNzZzSU0ySEI3Sllhc3NDLXhJNWNwS0VEMDhxUjJCVmJXTVVmUmctbmgxQlg0WUxBckZfVlRVMjRib3c0NjB2T3Y2UlFyMXNPTm5SMndiWm14X1VoV2R3WlVGN1ByVjhWbF9fMmpHOU9HVGVvb3R2R19OcmN2Q3lreHNNQ3FOUnlBN2oyclBmWk9WY3FNUzVad0tjSzVpN255d3l6R2haMl8zWTl5M2lSWlNKczhFYm5WSzlOanlMcGc?oc=5)
+
+---
+
+### [Woman Discovers She Has Stage 4 Heart Failure at 36 Weeks Pregnant: ‘If I Had a C-Section, I Might Die’ - Yahoo Health](https://news.google.com/rss/articles/CBMitwFBVV95cUxPdE1BQnlTUG1QVGo3aGowWFVWb0M3ZGxCZmRMX2ltZVpRTDU5R0NUS0dpUnk5dFRVTVh0WDBQaTNKZUMySnNyYmYzbmw3em90TGJGZjFlS2hUYXdGUDJCTmMxYUo3SnNob3N3VGpsWHJlNmdFRnpHLWR0UlQyVGpLMXZET1BvdkRiZ19zZU9mS0ZHQU5ydkJ0U1lpSk9KX0NJWDlQTlFCNGRLUU8yTERvQnFDZnRiMDA?oc=5)
+
+2026-12-28
+
+Source: [Yahoo Health](https://news.google.com/rss/articles/CBMitwFBVV95cUxPdE1BQnlTUG1QVGo3aGowWFVWb0M3ZGxCZmRMX2ltZVpRTDU5R0NUS0dpUnk5dFRVTVh0WDBQaTNKZUMySnNyYmYzbmw3em90TGJGZjFlS2hUYXdGUDJCTmMxYUo3SnNob3N3VGpsWHJlNmdFRnpHLWR0UlQyVGpLMXZET1BvdkRiZ19zZU9mS0ZHQU5ydkJ0U1lpSk9KX0NJWDlQTlFCNGRLUU8yTERvQnFDZnRiMDA?oc=5)
 
 ---
 

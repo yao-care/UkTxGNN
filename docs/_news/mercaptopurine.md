@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Mercaptopurine. 8 predicted indications."
 permalink: /news/mercaptopurine/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Mercaptopurine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Mercaptopurine?">
-<strong>Mercaptopurine</strong> currently has <strong>44 news articles</strong>, with 8 predicted indications.
+<strong>Mercaptopurine</strong> currently has <strong>43 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,14 +33,14 @@ This page combines the AI-predicted indications for Mercaptopurine with the late
 <li>pulmonary blastoma</li>
 <li>Hodgkins lymphoma</li>
 <li>primary pulmonary lymphoma</li>
-<li class="indication-matched">small cell lung carcinoma<span class="indication-tag">📰 SCLC</span></li>
+<li class="indication-matched">small cell lung carcinoma<span class="indication-tag">📰 small cell lung cancer</span></li>
 <li>well-differentiated fetal adenocarcinoma of the lung</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/mercaptopurine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (44)
+## Related News (43)
 
 ### [Top 5 Non-Hodgkin Lymphoma Content of 2026 - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMid0FVX3lxTFBjdGJhTmZFcXBxTnUxMjgzZlZ1cUxZVW1leGxTRGVfanhSbk1tbGhaSm5fMUtDNW10TU5TOE5fcmNXeG5wanNKa3c4UlBLdmhqb2pmaGg5NS1Tb0h6bEVBclZUcmlocHozd3ZoQ2Nxci1sdVJlLTFR?oc=5)
 
@@ -469,16 +469,6 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9xdTZ5anRYOF
 <span class="news-basis">Link: “myeloid leukemia” → predicted indication “myeloid leukemia” (L3)</span>
 
 Source: [The Manila Times](https://news.google.com/rss/articles/CBMigANBVV95cUxQQkx4VndsT29uYzByU0pTMXlxR2ROY0NzcThhaFMwU216NVFuZnFhYVhiTEJaNl9idHdVY0RKWFRJN2tzRjZfUG1jYWQ4dHA4bTJwa0pFeVJsWFZhYzUtQjJTYU9tRU1jeGtTQUFtN0R1N3lYWVBPaEtFZzdXVjNoLWJsLWZMRlp0bkFnUHZZY2o0OGtZWHpCUm10UDNQR2VWR0Nud1J5X0tKelF1WjVIbzV3dkV0ZDk0bGIxdFFRNG1EOXFCclFlNWhLX2JJMmlmbkZ0OUlTM2hzY3diVlU0UDBMM2JHLU5ESEpwemlmNTBaQzFDeHM5czZBWndQSzQ2WkdRbVg1WkJUTkZMajFnNk5Da2hvdElSQ0U4MG1yY09nYU1iOExfcGE2UlZXTFlLODlEUXZrbEMyWFAyZmo3RG55QU5iaEc4V0VENF9EQVhic09Jd3otWmwyNFZNckM0MVZrc2ZleGVsNERobHJpNEwwaHdUel9TMXg0N3RSd0LSAYYDQVVfeXFMUHNuY05PMFJYS0prTHk2SXV6dkJNUlpCd1gwUjF0bFFTQTdsLWJIVmE5a0JuZXNuS1NwVGdFY0lSUy01VS1iaTBxRERDNzJDck5Eb2VBcHc2aXVRSWpYVmpsVFBzckJOMHFLN1hEcXF3UDFGNk1mR1lDMUhtNU9fSklDS0F1R1FPSzdkM3JhUmhkZEliS1A1MTFJZTlVbFpUeHVjQzZDUFZZTGxwNUl6Z0dJaVZFMDZIRTM0T0ZWWk96eG1ic2V1eWh3OUlqMTViMXZMLU9QRlJiQ3htR09waE44WFdJcm9sam54STItcHBMZkFUV2RxbXM4QzhnMVhkMDJrellNal9qbk1NZktuVjNDbWNYYlJlb3lVQVZFdUZmTDl0WEh0endaZVprdThac0lMV0Q0R2pJNXNpQVozbE00M2JNTXlyTHN2dV8tSlM0cWxGT0R4cFlBd2pTWFB2NWh2RHY5ZEdsdGxfaVBpVFlXd3dRb2FjNllfMEM3bmRxVnlHaldn?oc=5)
-
----
-
-### [Austria Completes EU JCA-Based HTAs of Imdylltra and Zepzelca for ES-SCLC - NAVLIN DAILY](https://news.google.com/rss/articles/CBMitgFBVV95cUxObXRjT3VaVUswNzVjWFJvd09pRHRLZ25sMFhGaktkRUFjQk01MElrQVZ3UHRIdHJMS1F1NEtuWEw4MTlkaWdSWXFWM3VfclVPdk9uOWlhdzBrczJfelVZNjFQcG9LTWl6blR6TnBuTDY2cE9VVWRqbzlIUWl3OFBoWTZTb1VwajJLam9yUkhRVENaSjJuWVVjNVhMUDhMNXF3blpYRGRLZXdSWS01UWd3eEVCSktRQQ?oc=5)
-
-2026-12-02 <span class="news-indication-tag">SCLC</span>
-
-<span class="news-basis">Link: “SCLC” → predicted indication “small cell lung carcinoma” (L5)</span>
-
-Source: [NAVLIN DAILY](https://news.google.com/rss/articles/CBMitgFBVV95cUxObXRjT3VaVUswNzVjWFJvd09pRHRLZ25sMFhGaktkRUFjQk01MElrQVZ3UHRIdHJMS1F1NEtuWEw4MTlkaWdSWXFWM3VfclVPdk9uOWlhdzBrczJfelVZNjFQcG9LTWl6blR6TnBuTDY2cE9VVWRqbzlIUWl3OFBoWTZTb1VwajJLam9yUkhRVENaSjJuWVVjNVhMUDhMNXF3blpYRGRLZXdSWS01UWd3eEVCSktRQQ?oc=5)
 
 ---
 

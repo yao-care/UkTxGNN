@@ -3,9 +3,9 @@ layout: default
 title: "heart muscle disease (cardiomyopathy) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart muscle disease (cardiomyopathy). 14 articles, 1 related drugs."
+description: "Health news about heart muscle disease (cardiomyopathy). 13 articles, 1 related drugs."
 permalink: /news/cardiomyopathy/
-last_modified_at: 2026-12-26
+last_modified_at: 2027-01-01
 ---
 
 # heart muscle disease (cardiomyopathy) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about heart muscle disease (cardiomyopathy)?">
-<strong>heart muscle disease (cardiomyopathy)</strong> currently has <strong>14 news articles</strong> and 1 related drugs.
+<strong>heart muscle disease (cardiomyopathy)</strong> currently has <strong>13 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about â€œheart muscle diseaseâ€
 </ul>
 </div>
 
-## Related News (14)
+## Related News (13)
 
 ### [Acute Ischaemic Stroke During Hospitalisation for Recurrent Takotsubo Cardiomyopathy: A Case Report](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMTVuZjVOSWZqYkIyN3k0UjFZdEttZkxkRlkwRkFUemRZaTVxSjNWNXVKYWlNdmpuM1p4cmI4OVloM3FCMlN4cWpreUZxMDBtUE1ETWtDang5YWpjWm53Sjl4VzR0UWRWS05VWmdVaTBaMndSWXBxYTNJUy1BV0VqUWdENWpWQ1FNN09PSGZ0djI1WnZsTE9VdXh5Ui02eGxqVWYyX0xZUEEyZTg1cnNKeHYtMmZNVjRPTXVRbDc1N1dERG1RLUZzU21WOFpEMG5RbUpB?oc=5)
 
@@ -133,14 +133,6 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMikgFBVV95cUxOamZGNE
 2026-12-03
 
 Source: [Stock Titan](https://news.google.com/rss/articles/CBMisgFBVV95cUxQZDRNQ2ZyUlRuT1Yxb01sX2FlUjlueUxEdWp5R2pCMVBwbXgzYXUyTktmQzNMeWJNMThKZU1VVUh6dnUzT2JzSWotVjFuS3FiM2dKVDFQNVd2QzJ2WV81RkxhOEpQM2ZCMFU2Wlh5c3NEa0VHTnE4SVh3b0hnYXVWa3R1emxENzhUMEFZV01UNnl5SmE1R29sMkg3STU2cFpMQ25mZ1JLaUtMU0dERnZTSmVB?oc=5)
-
----
-
-### [Variant Reclassification Lowers Genetic Yield in Pediatric Hypertrophic Cardiomyopathy Cohort](https://news.google.com/rss/articles/CBMiugFBVV95cUxNUkV6clZDQkwzaDdCQ1k2azBSVHpzNmJ1RTZpR19UbHJETXZyamQyOGFUY2ZITzM4RFFfTnA4Z0xQLVREYlRGbTVWN0Roc0hJcXlxUTBaS0JXcGNFS3NoOC05cDVDeFE3d3BDM1VTcjBxWFpiTGFmRDUwbmgtUVYtMWpsYldBMXpJS1NRUi0xZ09yLXJza0tlaFlWd1VyMlhqbmxzcTN2dGZCOWZtTjJHUThfdlVKR3VOWmc?oc=5)
-
-2026-12-02
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiugFBVV95cUxNUkV6clZDQkwzaDdCQ1k2azBSVHpzNmJ1RTZpR19UbHJETXZyamQyOGFUY2ZITzM4RFFfTnA4Z0xQLVREYlRGbTVWN0Roc0hJcXlxUTBaS0JXcGNFS3NoOC05cDVDeFE3d3BDM1VTcjBxWFpiTGFmRDUwbmgtUVYtMWpsYldBMXpJS1NRUi0xZ09yLXJza0tlaFlWd1VyMlhqbmxzcTN2dGZCOWZtTjJHUThfdlVKR3VOWmc?oc=5)
 
 ---
 

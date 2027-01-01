@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about Felbamate?">
-<strong>Felbamate</strong> currently has <strong>14 news articles</strong>, with 2 predicted indications.
+<strong>Felbamate</strong> currently has <strong>13 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Felbamate with the latest he
 <p><a href="{{ '/drugs/felbamate/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (14)
+## Related News (13)
 
 ### [Meta-Analysis Finds CBD Nearly Doubles Likelihood of Cutting Seizures by at Least Half in Two Forms of Epilepsy - The Marijuana Herald](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQNFhfcFZtbUktY1JIZnFkVDRQOW5ocHQ3cnNPVWNaOEhxZ0N3UFBqcXNleDRSdFhqd1JlV2FaQ0xKNTlVOVBYQ1FMMERHTjFMX1p1c3MwdkFpMDBfYVRNdzNPajgtdDNsZS1ibnlEYmxLZFJFaUZpNzBJRlpCMm55Q2k1MXREVlNWbHVaSnA4c2stcWRpdFYzSEhlRmFZZXJNYmNPM05QV2twQWw5UDl4a2V1bU9xLXVsY0JYLTZvREh3RV9mWksyQ1Y1dFpNZlhKclFKRXk0UzRhdzNOYXBHSWxfSjdLUQ?oc=5)
 
@@ -163,16 +163,6 @@ Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVU
 <span class="news-basis">Link: “epilepsy” → original (approved) indication</span>
 
 Source: [PR Newswire](https://news.google.com/rss/articles/CBMiwAFBVV95cUxONXd6THNPYmtpVWFSWXNjcC1SNWtQQmZ2dE1vTHBMZXRvajFzUFRmMkY2SXJIdmRVYzZRSzloVnROSWw2aGhtLXpjWjNCd0wxMHFKcUN5ZXBfa3hKTEplVGRsci1qa0RRM1VCbDlJZjFDZVBWWXhYNGotSHZCMUFhWElRd3RoQU1sRG9oUkpnVk1PVV9wTmRKVmlMaDhGbWRzalZoSGRzeGIyNHZwUUpVNllGYTVLWEphN1NUX3o4eEE?oc=5)
-
----
-
-### [Anxiety, Depression Understudied in Trigeminal Neuralgia - Pain Medicine News](https://news.google.com/rss/articles/CBMiywFBVV95cUxQN2FWNGwzN1JvOGU0VlpuUTlmWXJmaU91UGd5VnJrUWp4bHlSN25sR3dxbTByV1RPZ0kweUtXanoxYzZjeENrbjFtUm1ubkNnM3F4dFp0ZHRhalJVaWd4N3Q1dnpkTG1ObXhFSmJrbkFQQ3Rid1hrbTVLbVBQY25aZjhqZ29HY09BZ2htOE1adjlRT2o4OHIzYjN3T3hTdFRfamljaTZzNmZwRmJqM3ZrRDY3blV6YnZLdGtaQTZLRlVBWGdJS3VLX1p6Yw?oc=5)
-
-2026-12-02 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">neuralgia</span> <span class="news-indication-tag">trigeminal neuralgia</span>
-
-<span class="news-basis">Link: “trigeminal neuralgia” → predicted indication “trigeminal neuralgia” (L5)</span>
-
-Source: [Pain Medicine News](https://news.google.com/rss/articles/CBMiywFBVV95cUxQN2FWNGwzN1JvOGU0VlpuUTlmWXJmaU91UGd5VnJrUWp4bHlSN25sR3dxbTByV1RPZ0kweUtXanoxYzZjeENrbjFtUm1ubkNnM3F4dFp0ZHRhalJVaWd4N3Q1dnpkTG1ObXhFSmJrbkFQQ3Rid1hrbTVLbVBQY25aZjhqZ29HY09BZ2htOE1adjlRT2o4OHIzYjN3T3hTdFRfamljaTZzNmZwRmJqM3ZrRDY3blV6YnZLdGtaQTZLRlVBWGdJS3VLX1p6Yw?oc=5)
 
 ---
 
