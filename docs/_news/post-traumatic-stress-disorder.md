@@ -3,9 +3,9 @@ layout: default
 title: "PTSD (post-traumatic stress disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about PTSD (post-traumatic stress disorder). 35 articles, 1 related drugs."
+description: "Health news about PTSD (post-traumatic stress disorder). 40 articles, 1 related drugs."
 permalink: /news/post-traumatic-stress-disorder/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # PTSD (post-traumatic stress disorder) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about PTSD (post-traumatic stress disorder)?">
-<strong>PTSD (post-traumatic stress disorder)</strong> currently has <strong>35 news articles</strong> and 1 related drugs.
+<strong>PTSD (post-traumatic stress disorder)</strong> currently has <strong>40 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,47 @@ This page brings together the latest health news about “PTSD” and lists the 
 </ul>
 </div>
 
-## Related News (35)
+## Related News (40)
+
+### [Georgia Tech, Emory researchers build app to help veterans with PTSD - FOX 5 Atlanta](https://news.google.com/rss/articles/CBMilwFBVV95cUxQMUV1R0g5UkY1NFUwRzhYNGZaVEdSWmlGOThqeGhkM25xcFh2ZGJaVmt5S2xsaGNLOFpjNXZPY2Y0UWJhVnpZeHVnd0FqY1k5NmNmOUY2aGVyUnR0aExTRldPN3JxX0N6QmRkX3NJMXh4QUZsWm14X3lLOUJKcVBBY3FtM3FWR2VKR1FHM3pwR2YzVTZXRW5z0gGcAUFVX3lxTE9SMTNxclJ4djBiWVN6N3JEWDhWNG5xS0tqREF3dWluX05GNk5wSEh4QkZPZFd1OW8yRmJKM3RDd1EySHRHSG1FSnB2N3NjbUpyQU0wT3BLNlR1OFEzbGtHbjdqRGdzcVA1MzFTc3hfZUpEcFc4VV9sOGloWk5TVnM4QWJSUnNaVXpZajh1TXNjVDYzSllteUhfdjVIXw?oc=5)
+
+2027-01-02
+
+Source: [FOX 5 Atlanta](https://news.google.com/rss/articles/CBMilwFBVV95cUxQMUV1R0g5UkY1NFUwRzhYNGZaVEdSWmlGOThqeGhkM25xcFh2ZGJaVmt5S2xsaGNLOFpjNXZPY2Y0UWJhVnpZeHVnd0FqY1k5NmNmOUY2aGVyUnR0aExTRldPN3JxX0N6QmRkX3NJMXh4QUZsWm14X3lLOUJKcVBBY3FtM3FWR2VKR1FHM3pwR2YzVTZXRW5z0gGcAUFVX3lxTE9SMTNxclJ4djBiWVN6N3JEWDhWNG5xS0tqREF3dWluX05GNk5wSEh4QkZPZFd1OW8yRmJKM3RDd1EySHRHSG1FSnB2N3NjbUpyQU0wT3BLNlR1OFEzbGtHbjdqRGdzcVA1MzFTc3hfZUpEcFc4VV9sOGloWk5TVnM4QWJSUnNaVXpZajh1TXNjVDYzSllteUhfdjVIXw?oc=5)
+
+---
+
+### [Georgia Tech and Emory pair Fitbit with PTSD therapy - FOX 5 Atlanta](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBQSXVpX1pkdzJOS1l6RWJySHo3YXYxdXRJbTlBUlVKNHpGVnhsejZsUlViVm5jaVZuV212azRpMGJkNXNvekxpLTZRU3RhVzd3V0pEVElNMGNBSVJDeGhzenJONTnSAWpBVV95cUxOS2p5Vjc3dXEwOExLZ19XT0VNNnVTZXJJTlUwLWh0NFlySGtyUENHTnhsaG9VNGhlUkxKaXJEM1ROMVJiekYzcTVCVmxwMmdGb3lJWWcwM0N4MGlTNHhydTcyaVY4NHUyTkV3?oc=5)
+
+2027-01-02
+
+Source: [FOX 5 Atlanta](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBQSXVpX1pkdzJOS1l6RWJySHo3YXYxdXRJbTlBUlVKNHpGVnhsejZsUlViVm5jaVZuV212azRpMGJkNXNvekxpLTZRU3RhVzd3V0pEVElNMGNBSVJDeGhzenJONTnSAWpBVV95cUxOS2p5Vjc3dXEwOExLZ19XT0VNNnVTZXJJTlUwLWh0NFlySGtyUENHTnhsaG9VNGhlUkxKaXJEM1ROMVJiekYzcTVCVmxwMmdGb3lJWWcwM0N4MGlTNHhydTcyaVY4NHUyTkV3?oc=5) · [Yahoo](https://news.google.com/rss/articles/CBMihgFBVV95cUxPenNOODlYaGZibkRVLWNIWFZCT25QVXdQVVB2MXBaTlpIUTh2eEhXcy1vb3lmc25Qdi1sMUNsTjlCcGR0bVNXMVIyWjlIY3ZYbHZCamtRU0ZseE1GaGxTYnM2YUUzWk9DdkVUVE9XcDRoZ1MtZW83Qjk1Y2NLRXRMV1FBSU9mZw?oc=5)
+
+---
+
+### ['Los Salvajes Bravos': Winning therapy for PTSD - Philstar Life](https://news.google.com/rss/articles/CBMihAFBVV95cUxOQVRmWld1U2RPMHU5Rk5HLTI5WG90bi1wSWNnMzlMNW5SbktaYnRFRURlZzItZjg3aGJ6NTZMeWlzdGVRanAtUnRSVXJ5ZjR4SnNwcy1mckdNTTViOFZrdWlPNUtZeHM5TE16MEhxOTYwcm54MW53MVhCdmM3czJQbDR2ZjPSAYwBQVVfeXFMT2dsaE5rSGhTUW1JV3N1cm5hM1pwMlFTRjc1OTJSMktZQXZ1SVRuZjljVE5QUUFRLXA4Z2Q3d2x0NE9TdjVGdVRUcGFtNWU2UGtZd3h0NEh5X2J2NnZoRDdNNFIyQm80UVpyOFU5alEzdk1LcHNTQW1ldjlzUFFLYUFGZDloZDFxTm00UnU?oc=5)
+
+2027-01-01
+
+Source: [Philstar Life](https://news.google.com/rss/articles/CBMihAFBVV95cUxOQVRmWld1U2RPMHU5Rk5HLTI5WG90bi1wSWNnMzlMNW5SbktaYnRFRURlZzItZjg3aGJ6NTZMeWlzdGVRanAtUnRSVXJ5ZjR4SnNwcy1mckdNTTViOFZrdWlPNUtZeHM5TE16MEhxOTYwcm54MW53MVhCdmM3czJQbDR2ZjPSAYwBQVVfeXFMT2dsaE5rSGhTUW1JV3N1cm5hM1pwMlFTRjc1OTJSMktZQXZ1SVRuZjljVE5QUUFRLXA4Z2Q3d2x0NE9TdjVGdVRUcGFtNWU2UGtZd3h0NEh5X2J2NnZoRDdNNFIyQm80UVpyOFU5alEzdk1LcHNTQW1ldjlzUFFLYUFGZDloZDFxTm00UnU?oc=5)
+
+---
+
+### [Former Japanese Announcer Battling PTSD Gets Mixed Reactions After Sharing Her Feelings at Year-End](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ZSldsZTJuSV9yRU9vTXJUemxrQS12amF4dTNoOXJYeUVQY3AyckpWMi0xV0c0OFNldXlQaHBXUkcyd1luMWpDQVpMajl3dGI5SXRFd0VpcHE?oc=5)
+
+2026-12-31
+
+Source: [파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ZSldsZTJuSV9yRU9vTXJUemxrQS12amF4dTNoOXJYeUVQY3AyckpWMi0xV0c0OFNldXlQaHBXUkcyd1luMWpDQVpMajl3dGI5SXRFd0VpcHE?oc=5)
+
+---
+
+### [Jets fans you can blame your PTSD on Tom Brady - BVM Sports](https://news.google.com/rss/articles/CBMihwFBVV95cUxPSjJ1dWlJaGZYbkhaWUpsM1RNTTg4UjlrVzFJb2ZWWTIxVDFiek5SZnVvOUt5MXpiUkhOdDZxZ0l6MGdjb1oxeWU1SVhsdVNidG9NY0ZzOXBYd21lR19JQjVFR3J3OFFNMWVHcDhnSktpdXdrMVA0NEtOMTFkZTNjTHNwQjdjMGs?oc=5)
+
+2026-12-31
+
+Source: [BVM Sports](https://news.google.com/rss/articles/CBMihwFBVV95cUxPSjJ1dWlJaGZYbkhaWUpsM1RNTTg4UjlrVzFJb2ZWWTIxVDFiek5SZnVvOUt5MXpiUkhOdDZxZ0l6MGdjb1oxeWU1SVhsdVNidG9NY0ZzOXBYd21lR19JQjVFR3J3OFFNMWVHcDhnSktpdXdrMVA0NEtOMTFkZTNjTHNwQjdjMGs?oc=5)
+
+---
 
 ### [Fireworks bring celebration — and anxiety for veterans with PTSD](https://news.google.com/rss/articles/CBMinAFBVV95cUxPeHI0U3FDYUpIT1FjYV9KYldYQUJGV2NjaWR3a19lQmxscDlQY0VNLXhVUEROYVMwUWU2MmdGYVd1Z1NPa2hHUUhnM0tDLXJUR2VjZVlhUW16eDR4dHNxc3d3Z28yYlNmNkxXeGVxVmJuVW1nbHRYZlpkX0lyUDlXbURVSDdnRkdKNzVvczdJWXl1VDF0d1JLZXYwd0Y?oc=5)
 

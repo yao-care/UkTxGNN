@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ethambutol. 5 predicted indications."
 permalink: /news/ethambutol/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Ethambutol News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about Ethambutol?">
-<strong>Ethambutol</strong> currently has <strong>46 news articles</strong>, with 5 predicted indications.
+<strong>Ethambutol</strong> currently has <strong>45 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -29,7 +29,7 @@ This page combines the AI-predicted indications for Ethambutol with the latest h
 <li><strong>Predicted indications (5)</strong>:<ul>
 <li class="indication-matched">epiglottitis<span class="indication-tag">📰 epiglottitis</span></li>
 <li class="indication-matched">laryngitis<span class="indication-tag">📰 laryngitis</span></li>
-<li class="indication-matched">meningococcal infection<span class="indication-tag">📰 meningococcal disease</span></li>
+<li class="indication-matched">meningococcal infection<span class="indication-tag">📰 MenB</span></li>
 <li class="indication-matched">peritonitis<span class="indication-tag">📰 peritonitis</span></li>
 <li class="indication-matched">infectious otitis media<span class="indication-tag">📰 middle ear infection</span></li>
 </ul></li>
@@ -37,7 +37,7 @@ This page combines the AI-predicted indications for Ethambutol with the latest h
 <p><a href="{{ '/drugs/ethambutol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (46)
+## Related News (45)
 
 ### [Facial paralysis due to complications from middle ear infection.](https://news.google.com/rss/articles/CBMib0FVX3lxTFBJS3dSTmNoMXd6NFE4aTRfNnFPc2RwUldvVU9TVGhQMWo0SlRBV3VIY2NTQUs4SGxBLU5sLUFZZHpOcXFrSXdHd0k5em1KOFEtc0o5WUI1M0RxbXM4V056TkFrU2wwaVZDdjMyM09jTQ?oc=5)
 
@@ -486,16 +486,6 @@ Source: [Cumbria Crack](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdG8
 <span class="news-basis">Link: “MenB” → predicted indication “meningococcal infection” (L5)</span>
 
 Source: [Westmorland and Furness Council](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX3o3ZTZJTENtalk0dlpoOF9uNDBKZGktdEVSbXVCVi00d3Bzbk45M0NjakFuT2wyblo2akxvbkVROGF0Slhpa0JwZTV3QmRwU0Y3TFcwUTBzdy11Z1RQMGcxMFJZenkyUkNtMy1MMTAyM240S3pyNXdJbmQ2XzE3dUVoek1FakNINXRFeTRtMkt2Z3RvNHRwSjhvUGNBaVIwdHpSd2NKaGhMODExNjlnME1zR2JEdXJzOHNyZjFfNGpTT3BIbExZbDBodjZ5eDRWOEE?oc=5)
-
----
-
-### [Rare meningococcal disease case confirmed at Ontario school — Here’s what you need to know - Inside Halton](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNVl0UDVQTDd1WXRsRFhUUHhXZXY1Y0xEVmFab2dkVnVqd1VXSlJ2TWpnMzJHaV9STUtkQUFiS0dacVZSYUFZdnM5Smo2TGVUZ1Q5bGJJMHNZdTNHOTdPMXBiNEE1WkdtRnp1d0RPeHpNaE9lNUE3QWlYMURxWks4X2RiTVF3LWp0djlDS25CaFpzeEhUMkE2S2tYdXF4X0RXeEhMeWQ5T0c1dkVJRnduem1LVzFKSVFY?oc=5)
-
-2026-12-02 <span class="news-indication-tag">meningococcal disease</span>
-
-<span class="news-basis">Link: “meningococcal disease” → predicted indication “meningococcal infection” (L5)</span>
-
-Source: [Inside Halton](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNVl0UDVQTDd1WXRsRFhUUHhXZXY1Y0xEVmFab2dkVnVqd1VXSlJ2TWpnMzJHaV9STUtkQUFiS0dacVZSYUFZdnM5Smo2TGVUZ1Q5bGJJMHNZdTNHOTdPMXBiNEE1WkdtRnp1d0RPeHpNaE9lNUE3QWlYMURxWks4X2RiTVF3LWp0djlDS25CaFpzeEhUMkE2S2tYdXF4X0RXeEhMeWQ5T0c1dkVJRnduem1LVzFKSVFY?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "FIRES (febrile infection-related epilepsy syndrome) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about FIRES (febrile infection-related epilepsy syndrome). 43 articles, 1 related drugs."
+description: "Health news about FIRES (febrile infection-related epilepsy syndrome). 50 articles, 1 related drugs."
 permalink: /news/febrile-infection-related-epilepsy-syndrome/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # FIRES (febrile infection-related epilepsy syndrome) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about FIRES (febrile infection-related epilepsy syndrome)?">
-<strong>FIRES (febrile infection-related epilepsy syndrome)</strong> currently has <strong>43 news articles</strong> and 1 related drugs.
+<strong>FIRES (febrile infection-related epilepsy syndrome)</strong> currently has <strong>50 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,87 @@ This page brings together the latest health news about “FIRES” and lists the
 </ul>
 </div>
 
-## Related News (43)
+## Related News (50)
+
+### [Iran fires missiles after new joint US-Israeli attack - Al Jazeera](https://news.google.com/rss/articles/CBMioAFBVV95cUxOUUdwaFlyZ181TnNmRUtIekVha0RzaTRtd19yVTNnaGFQRUlQZl9pTWYtUWRENERPNDY0WFAtNU01ZkhXSzRXWFMyU3VpV2dBbTlNV0QwWHVWX3lwYjlRMU00QkRxYUxReDJNWDRjWTIxVU5zanRNeGt5aktOaTltM0twbWZmbFoxYVFPRGk0N1dOdjMyc2wxdlRhbW8wOHJj0gGmAUFVX3lxTFBaaHZhYy1McGNBcW4zcmFtMHBJei1IaFI2UUZSOFhnZjZGbFRDb0owbEdyVzNxZUxpUjRGQTdpSmEweE1aUnBMTnVYc2pjMmYtWFplNUlGN0ZDX1NkQWdMdTYyOFlZMHhHbE92VkdrblV6dkxvRGdMVnBpaUEwVWZHMzd3QlJaTEZlLVRsYzNwaTNfUGhoRjFWSGRMZFRfS0lteTZfY3c?oc=5)
+
+2027-01-02
+
+Source: [Al Jazeera](https://news.google.com/rss/articles/CBMioAFBVV95cUxOUUdwaFlyZ181TnNmRUtIekVha0RzaTRtd19yVTNnaGFQRUlQZl9pTWYtUWRENERPNDY0WFAtNU01ZkhXSzRXWFMyU3VpV2dBbTlNV0QwWHVWX3lwYjlRMU00QkRxYUxReDJNWDRjWTIxVU5zanRNeGt5aktOaTltM0twbWZmbFoxYVFPRGk0N1dOdjMyc2wxdlRhbW8wOHJj0gGmAUFVX3lxTFBaaHZhYy1McGNBcW4zcmFtMHBJei1IaFI2UUZSOFhnZjZGbFRDb0owbEdyVzNxZUxpUjRGQTdpSmEweE1aUnBMTnVYc2pjMmYtWFplNUlGN0ZDX1NkQWdMdTYyOFlZMHhHbE92VkdrblV6dkxvRGdMVnBpaUEwVWZHMzd3QlJaTEZlLVRsYzNwaTNfUGhoRjFWSGRMZFRfS0lteTZfY3c?oc=5)
+
+---
+
+### [Six cosy Hampshire pubs with roaring fires for winter - Bournemouth Echo](https://news.google.com/rss/articles/CBMinwFBVV95cUxQd3lBcmVydW9heDFSb20xS1REazFGOWpyVElteWwzMUU0MHl4aHF5b0E5YkhERGZVdVEzOVJFd0Y0ekRJT25oRm5KbFhOM0ZpOXE3aG9McGZNMUVLWDFtb1h0VTJmQzh2R3g2XzdFaDhKQW1CYXllQTMwVzBFajlIMFd6X3VSYUlDS1dTT25oLVJWcWlBU1JSdllrdFUtOTg?oc=5)
+
+2027-01-02
+
+Source: [Bournemouth Echo](https://news.google.com/rss/articles/CBMinwFBVV95cUxQd3lBcmVydW9heDFSb20xS1REazFGOWpyVElteWwzMUU0MHl4aHF5b0E5YkhERGZVdVEzOVJFd0Y0ekRJT25oRm5KbFhOM0ZpOXE3aG9McGZNMUVLWDFtb1h0VTJmQzh2R3g2XzdFaDhKQW1CYXllQTMwVzBFajlIMFd6X3VSYUlDS1dTT25oLVJWcWlBU1JSdllrdFUtOTg?oc=5)
+
+---
+
+### [Iran fires ballistic missiles at central, northern Israel - The Times of Israel](https://news.google.com/rss/articles/CBMimgFBVV95cUxOMEFXdUJnREN5N2dLdDBnemYyeUd6dnVLNVdjam1DZ0ZsSzVzTmhISjgyWmlsS3lpM05VMGNrVjgwUnZqY1lvb1lCMkFpMmtsa0E3S2Y3R2R3SzJFQU1pYmhHS3BlTDFnUllNOWhWWTJ3cGJLY1FPTTJpSUowUWJ6Ui1EVTVZN2J1ck1RZ3p4Tld6SUdUT2xyX213?oc=5)
+
+2027-01-02
+
+Source: [The Times of Israel](https://news.google.com/rss/articles/CBMimgFBVV95cUxOMEFXdUJnREN5N2dLdDBnemYyeUd6dnVLNVdjam1DZ0ZsSzVzTmhISjgyWmlsS3lpM05VMGNrVjgwUnZqY1lvb1lCMkFpMmtsa0E3S2Y3R2R3SzJFQU1pYmhHS3BlTDFnUllNOWhWWTJ3cGJLY1FPTTJpSUowUWJ6Ui1EVTVZN2J1ck1RZ3p4Tld6SUdUT2xyX213?oc=5)
+
+---
+
+### [Iran fires missiles at Israel in retaliation to US-Israeli strikes - Al Jazeera](https://news.google.com/rss/articles/CBMitwFBVV95cUxQNGRVMm9qdjMzWTRDZGNlWGRJUlZhWW9PZmEtc2gyM1l6c2dQNi1Qd2VwUG1UbVFkSW9wYzQ5UHlRWkhJWVhsQmhwWnRwWXp1Z1RFX3J3VUk5enJ6WXlINS1ES0M5d25rNXVrM0RrQmJvdVhyRi1yZmNuSEZJU1FYNkdNdVdPaUJoWHQ5R1FjZEI2V2RoQ2J6ZU5wcU4wWVo5Qjh4aGd6YUlPcW9FZkpqSi14Y0p2aVXSAbwBQVVfeXFMUFBQdWpqYXdjeS1QUTZ1bFRjSU5uYTg3cWE4WW1rYm9MRmN4aTlPRm9sczNDMnA4djZJUlhGTTZ3X1lGS19HSFVTdVEwb2hNaUxkN21HZnBlMjRMVS1mOVN1dmVVdnJUNjd3c1N1d2sweU5ILUp0enhRbTVTT290NGZiVDdjMnZvOEp5QU53eGpWMjJWdTg3Q0pMUjFUbnBnbDZsenVSa0hhZEdlU2FxVk5FOWN6ampmTnBiU1Q?oc=5)
+
+2027-01-02
+
+Source: [Al Jazeera](https://news.google.com/rss/articles/CBMitwFBVV95cUxQNGRVMm9qdjMzWTRDZGNlWGRJUlZhWW9PZmEtc2gyM1l6c2dQNi1Qd2VwUG1UbVFkSW9wYzQ5UHlRWkhJWVhsQmhwWnRwWXp1Z1RFX3J3VUk5enJ6WXlINS1ES0M5d25rNXVrM0RrQmJvdVhyRi1yZmNuSEZJU1FYNkdNdVdPaUJoWHQ5R1FjZEI2V2RoQ2J6ZU5wcU4wWVo5Qjh4aGd6YUlPcW9FZkpqSi14Y0p2aVXSAbwBQVVfeXFMUFBQdWpqYXdjeS1QUTZ1bFRjSU5uYTg3cWE4WW1rYm9MRmN4aTlPRm9sczNDMnA4djZJUlhGTTZ3X1lGS19HSFVTdVEwb2hNaUxkN21HZnBlMjRMVS1mOVN1dmVVdnJUNjd3c1N1d2sweU5ILUp0enhRbTVTT290NGZiVDdjMnZvOEp5QU53eGpWMjJWdTg3Q0pMUjFUbnBnbDZsenVSa0hhZEdlU2FxVk5FOWN6ampmTnBiU1Q?oc=5)
+
+---
+
+### [Trump launches another war as Iran fires dozens of missiles in response - Tehran Times](https://news.google.com/rss/articles/CBMipAFBVV95cUxOckl6UXdoUXF0a2E2MUJKRWp5YlZHU3ctM2xtbWVZN2dxUTZyTHV6eHVsNE0yTk56VzZpVDF6Mlk2ZFdZaVVuS0VKUVZDQmxCbHdZX2U1cHZydHViNmduRVdidFhwcllaYVZ2OFpNRHhucUJXVDdaNjhITGt6VzkzV0JzdERodkdqYzI2aXFKdVRRTnZDc2RXSUdVQXlpbVU4Z1BkQg?oc=5)
+
+2027-01-02
+
+Source: [Tehran Times](https://news.google.com/rss/articles/CBMipAFBVV95cUxOckl6UXdoUXF0a2E2MUJKRWp5YlZHU3ctM2xtbWVZN2dxUTZyTHV6eHVsNE0yTk56VzZpVDF6Mlk2ZFdZaVVuS0VKUVZDQmxCbHdZX2U1cHZydHViNmduRVdidFhwcllaYVZ2OFpNRHhucUJXVDdaNjhITGt6VzkzV0JzdERodkdqYzI2aXFKdVRRTnZDc2RXSUdVQXlpbVU4Z1BkQg?oc=5)
+
+---
+
+### [US And Israel Strike Iran As Tehran Fires Missiles In Retaliation](https://news.google.com/rss/articles/CBMimwFBVV95cUxQX0tabEZzaDZ6YWE5UGhYanNuZXRQTy00M0xGUzlMSkZKOGw3NW1HSktRcjR6N00yOVhCdFV4d1F5ZVl0QmYxUUt3MklOdGcyZHFnbVJOajRweTA3RlE4MnBySFB4bEJIYXZhYnNoSDFFUXliWTRpd0hWajd1dVQ2OEU0cm5oM0VMUFBMcmRrUmJYVWdhcXZhX3dSMA?oc=5)
+
+2027-01-02
+
+Source: [tovima.com](https://news.google.com/rss/articles/CBMimwFBVV95cUxQX0tabEZzaDZ6YWE5UGhYanNuZXRQTy00M0xGUzlMSkZKOGw3NW1HSktRcjR6N00yOVhCdFV4d1F5ZVl0QmYxUUt3MklOdGcyZHFnbVJOajRweTA3RlE4MnBySFB4bEJIYXZhYnNoSDFFUXliWTRpd0hWajd1dVQ2OEU0cm5oM0VMUFBMcmRrUmJYVWdhcXZhX3dSMA?oc=5)
+
+---
+
+### [Sirens set to sound in central Israel as Iran fires more missiles - The Times of Israel](https://news.google.com/rss/articles/CBMisAFBVV95cUxPb01faWxjSnM4TXpaa2NHSU1xMlRMVjZsdlhka3ExbUd1dXRwR2FFVGxERlZIbnd4N2JRSnpXTnFZWF9MRTdTNDlqWmNXSElkWWE1SEdnaUdXU0NVV253ckxhQW9ocGh0djBIbmhMQkkzOWIwMXl4cy1tTl8yWDNLTUo0Yl9Nb3FBVXJrWkk2SlUzXy1BUERuVnBnalRYX0xBbmpZeF9TYU8taVVwYlYzcw?oc=5)
+
+2027-01-02
+
+Source: [The Times of Israel](https://news.google.com/rss/articles/CBMisAFBVV95cUxPb01faWxjSnM4TXpaa2NHSU1xMlRMVjZsdlhka3ExbUd1dXRwR2FFVGxERlZIbnd4N2JRSnpXTnFZWF9MRTdTNDlqWmNXSElkWWE1SEdnaUdXU0NVV253ckxhQW9ocGh0djBIbmhMQkkzOWIwMXl4cy1tTl8yWDNLTUo0Yl9Nb3FBVXJrWkk2SlUzXy1BUERuVnBnalRYX0xBbmpZeF9TYU8taVVwYlYzcw?oc=5)
+
+---
+
+### [Iran retaliates for strikes and fires missiles towards Israel - Sky News](https://news.google.com/rss/articles/CBMinwFBVV95cUxPNkVUdkVwSmhFMjV2cU11LXlscU1tOGc5aDcwZmhIR0Raend3cEYySHQ2MFpSalZFY3lHc3c2d0JBT2RkX24taFRjNU9PREtaMDJGUkVjX0ozUnRHX2h1SUdTcjJKLWUzY3JHYUVJUTNBTUx5Z2J3cXhtODNqTjRuelNwZldDYWVSY3VfYUtHdlVFdDZwMmx4Mk9fT1JqQU0?oc=5)
+
+2027-01-02
+
+Source: [Sky News](https://news.google.com/rss/articles/CBMinwFBVV95cUxPNkVUdkVwSmhFMjV2cU11LXlscU1tOGc5aDcwZmhIR0Raend3cEYySHQ2MFpSalZFY3lHc3c2d0JBT2RkX24taFRjNU9PREtaMDJGUkVjX0ozUnRHX2h1SUdTcjJKLWUzY3JHYUVJUTNBTUx5Z2J3cXhtODNqTjRuelNwZldDYWVSY3VfYUtHdlVFdDZwMmx4Mk9fT1JqQU0?oc=5)
+
+---
+
+### [Iran fires missiles at Israel in retaliation for attacks - Egyptian Gazette](https://news.google.com/rss/articles/CBMioAFBVV95cUxPTTVUZlBNRC1FQncyZFhkaU9IYTAzdy1ZeGNWQ21INmtjMjF6SzIxei10YS1YaElfSm5LSDlubTBMUl9Hd3BhTmVIVjlDNlJpZVJVYkwzM1NqR2QtUWN5anZYTi04Z3ZMbjNKNXdtZkgyZWRwUUFNV0hFRGRxZWRlalo2aEV6QnRuZl9GUGFqWFJlTFB0OXo2WWdiMUdUa1BU?oc=5)
+
+2027-01-02
+
+Source: [Egyptian Gazette](https://news.google.com/rss/articles/CBMioAFBVV95cUxPTTVUZlBNRC1FQncyZFhkaU9IYTAzdy1ZeGNWQ21INmtjMjF6SzIxei10YS1YaElfSm5LSDlubTBMUl9Hd3BhTmVIVjlDNlJpZVJVYkwzM1NqR2QtUWN5anZYTi04Z3ZMbjNKNXdtZkgyZWRwUUFNV0hFRGRxZWRlalo2aEV6QnRuZl9GUGFqWFJlTFB0OXo2WWdiMUdUa1BU?oc=5)
+
+---
+
+### [Iran Fires Missiles After New U.S.-Israeli Strikes: What Is Confirmed and What Isn’t - Around Prague](https://news.google.com/rss/articles/CBMitAFBVV95cUxNdUFDQlVqVDFmSmV2VXFmc0pnOEY5Y2lwOExVUDU5LUVGZ3doUUlKU1BSdldlckpSdURmWmlIOG1zUFdTbElFYm8tUDY0d3FOMWVTMVF4TE1GTElVaXJOQ1EzcUxTQjlId29MVDR5ZlNIVzVQdkNPQU8wMm5hRk5nSWgzdDVNTlRVZXZCZ1k2ZGRPaWk3NlVmNm54Y2dOdnh5QUdKbXV4aTdTbVpDMlVTeDV6VXQ?oc=5)
+
+2027-01-02
+
+Source: [Around Prague](https://news.google.com/rss/articles/CBMitAFBVV95cUxNdUFDQlVqVDFmSmV2VXFmc0pnOEY5Y2lwOExVUDU5LUVGZ3doUUlKU1BSdldlckpSdURmWmlIOG1zUFdTbElFYm8tUDY0d3FOMWVTMVF4TE1GTElVaXJOQ1EzcUxTQjlId29MVDR5ZlNIVzVQdkNPQU8wMm5hRk5nSWgzdDVNTlRVZXZCZ1k2ZGRPaWk3NlVmNm54Y2dOdnh5QUdKbXV4aTdTbVpDMlVTeDV6VXQ?oc=5)
+
+---
 
 ### [IRGC Reports Explosions, Fires Aboard Four Tankers in Strait of Hormuz - WANA News Agency](https://news.google.com/rss/articles/CBMikwFBVV95cUxNNnc3MklkSmhoc2hsM0h6VTduSEZWLUhCNTlXbThkc015Vmh2bFM1WmVRYlJsZEVJdUY2bV92MzRaOFhvclVkOW1BSjVxSlJtVkJBVk0yR3FqamZQbVNtdlFLMFVNZzN6ZGY0Q1ZOVjU1akNSWFBsc2lOa28zaHNidUdqWWtTbmpLSVcySUJqR2gxbTg?oc=5)
 
@@ -349,30 +429,6 @@ Source: [NHL.com](https://news.google.com/rss/articles/CBMijgFBVV95cUxNbHhITVQ3c
 2026-12-14
 
 Source: [CSIRO](https://news.google.com/rss/articles/CBMingFBVV95cUxNTnkxeGxEdllxRFc0NUZHQ3U2Ul9aZFpiSmdHRzdMMXE1cHltY2pNY2c2ME9Kcm80NnM2MDAyNlZUanczQkRRYTdJNDRoTXB5MHFKOE9zdW9RM2pfbWI5U0d0YnRRb1ROT1hqVjN4Nk4wVUo4QjBQa19PNTV0dk1zbFVJZlp1TDVZd2FEVnFpWFgyeS1zcjI4ZTdObjZRUQ?oc=5)
-
----
-
-### [NXT Star Thea Hail Fires Back At Claims She Faked Alopecia - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUE5JNjlkVXJfN19VSGZjdVhuUV9YeFRhRUdTbktkN01CczBpWUhwOGl0YnM1UEJLQ2NXajNON3JKMlFjLWRvbjhJeExlTEJuSWVRZVdJdmpqTUhBc0hEY2F6clRqRll6UmZpT09VNF9vX18wWnVvbmJBZ1pSTUI0TnN2YnFiTmEyLXB0WHI3WVFrRUU4TE9KdXRTQWo5TEFMV2tJWnFtVjl3aDduYkRqUUpLenJ4ekg3?oc=5)
-
-2026-12-13
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUE5JNjlkVXJfN19VSGZjdVhuUV9YeFRhRUdTbktkN01CczBpWUhwOGl0YnM1UEJLQ2NXajNON3JKMlFjLWRvbjhJeExlTEJuSWVRZVdJdmpqTUhBc0hEY2F6clRqRll6UmZpT09VNF9vX18wWnVvbmJBZ1pSTUI0TnN2YnFiTmEyLXB0WHI3WVFrRUU4TE9KdXRTQWo5TEFMV2tJWnFtVjl3aDduYkRqUUpLenJ4ekg3?oc=5)
-
----
-
-### [NXT Star Thea Hail Fires Back At Claims She Faked Alopecia](https://news.google.com/rss/articles/CBMigAFBVV95cUxQNXR2dkl6OEhMZjF6cVd4UmJVazZyNzIxYjNOV3Q1VS1uRW82NUJNT3UxU3NfMUJqa000OGVZSG1QT2VBVWlTZnNPNE9jTlFQZ2ZIZmZtX25TYlEzdjJRbTREWXJySjdUSm5GLXB3NjZwWjREM1pIdk5vRHdqckl2ZQ?oc=5)
-
-2026-12-13
-
-Source: [SEScoops](https://news.google.com/rss/articles/CBMigAFBVV95cUxQNXR2dkl6OEhMZjF6cVd4UmJVazZyNzIxYjNOV3Q1VS1uRW82NUJNT3UxU3NfMUJqa000OGVZSG1QT2VBVWlTZnNPNE9jTlFQZ2ZIZmZtX25TYlEzdjJRbTREWXJySjdUSm5GLXB3NjZwWjREM1pIdk5vRHdqckl2ZQ?oc=5)
-
----
-
-### [Michigan fires football coach Kyle Whittingham after one season](https://news.google.com/rss/articles/CBMingFBVV95cUxNMUlrNFoxdWJ0WWctV2gxWnE1VWhwb3RGNWlLU3JOa0FxUEZac0h4bmlCTGR6UEZTOHFtY2VKWlpfdFRuZExXeXJSWnRYVmdadVViQUJ0WjdrenBFVzlUdHVHdW9xOFFTYXA2RGxGaExLNVUtdFk4ZG9HQnJ3Y296WDE0T2NfRVNnREcyMGgzUjFKbG5sVDNDWXhhQmJHZw?oc=5)
-
-2026-12-06
-
-Source: [WTVG](https://news.google.com/rss/articles/CBMingFBVV95cUxNMUlrNFoxdWJ0WWctV2gxWnE1VWhwb3RGNWlLU3JOa0FxUEZac0h4bmlCTGR6UEZTOHFtY2VKWlpfdFRuZExXeXJSWnRYVmdadVViQUJ0WjdrenBFVzlUdHVHdW9xOFFTYXA2RGxGaExLNVUtdFk4ZG9HQnJ3Y296WDE0T2NfRVNnREcyMGgzUjFKbG5sVDNDWXhhQmJHZw?oc=5)
 
 ---
 

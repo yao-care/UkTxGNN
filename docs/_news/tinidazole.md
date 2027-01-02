@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tinidazole. 10 predicted indications."
 permalink: /news/tinidazole/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # Tinidazole News
@@ -43,6 +43,46 @@ This page combines the AI-predicted indications for Tinidazole with the latest h
 </div>
 
 ## Related News (50)
+
+### [Philippines' HIV incidence quadruples over a decade; DOH launches U=U campaign vs AIDS epidemic - Manila Standard](https://news.google.com/rss/articles/CBMixwFBVV95cUxPR3h3cnl2dnVoRW1KVFloQld1dWtoRnZ2S3hCUTBlQ1Q2elhlWnpRNmVPN3YzYlh4RS1VTU4zS3FuTmhZM0R4enFuMFdFejNBdndOVmU1eEdYWjROblh2Xy1CT2d2X2hQTGFNVTRYOVg5TVpfMVVlcmVvbnA0MlIwb3NQQWR1elFYTzFIa1ByRXdULWE2aG95Z0p1RlpsY2g2TzhoRndFRDdYMTFwQjBwT1B4dG9kZnphY0FacTVDUTc0UlJ2aXdn?oc=5)
+
+2027-01-01 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “aids” → predicted indication “AIDS” (L5)</span>
+
+Source: [Manila Standard](https://news.google.com/rss/articles/CBMixwFBVV95cUxPR3h3cnl2dnVoRW1KVFloQld1dWtoRnZ2S3hCUTBlQ1Q2elhlWnpRNmVPN3YzYlh4RS1VTU4zS3FuTmhZM0R4enFuMFdFejNBdndOVmU1eEdYWjROblh2Xy1CT2d2X2hQTGFNVTRYOVg5TVpfMVVlcmVvbnA0MlIwb3NQQWR1elFYTzFIa1ByRXdULWE2aG95Z0p1RlpsY2g2TzhoRndFRDdYMTFwQjBwT1B4dG9kZnphY0FacTVDUTc0UlJ2aXdn?oc=5)
+
+---
+
+### [Living and loving with HIV: 10 films that take on AIDS](https://news.google.com/rss/articles/CBMijwFBVV95cUxQZXdVOFcyYXBIQWxrLWF0YUpoWmlhRGY0ZHlFZE1ndThjRHlRcTcxejRHeDFySW1td0FCTmp1UC1URjBxZWk3YW5aU2NqTW0wZHBzMVJxU1dCU2NHZ3ZINGRwemZQUVZyUmN2c3pRdU50eVJLdkdGbVp3cjZMN0FUM1dVNHNMaGQwcU9BQTktdw?oc=5)
+
+2027-01-01 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “aids” → predicted indication “AIDS” (L5)</span>
+
+Source: [DW.com](https://news.google.com/rss/articles/CBMijwFBVV95cUxQZXdVOFcyYXBIQWxrLWF0YUpoWmlhRGY0ZHlFZE1ndThjRHlRcTcxejRHeDFySW1td0FCTmp1UC1URjBxZWk3YW5aU2NqTW0wZHBzMVJxU1dCU2NHZ3ZINGRwemZQUVZyUmN2c3pRdU50eVJLdkdGbVp3cjZMN0FUM1dVNHNMaGQwcU9BQTktdw?oc=5)
+
+---
+
+### [Anambra Targets Zero HIV Infections, AIDS-Related Deaths by 2030 - Voice of Nigeria](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNU2tIRjRiWDlsT1kteWp2UUwtUTBTTm5LVjMzY1YzTDVaMW0ybzdHQnhaSHRxMUlJb2tWaVZRbW9kU25raG1WU2pGaEhiU2hoNkZ1UTNYZ29oRUVKWWJfWm5DTTNYVUYyb3VaTXJETjZrUnVWajNHbkJMRmktb3UxcGZKWGY0SllsX19N?oc=5)
+
+2027-01-01 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “aids” → predicted indication “AIDS” (L5)</span>
+
+Source: [Voice of Nigeria](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNU2tIRjRiWDlsT1kteWp2UUwtUTBTTm5LVjMzY1YzTDVaMW0ybzdHQnhaSHRxMUlJb2tWaVZRbW9kU25raG1WU2pGaEhiU2hoNkZ1UTNYZ29oRUVKWWJfWm5DTTNYVUYyb3VaTXJETjZrUnVWajNHbkJMRmktb3UxcGZKWGY0SllsX19N?oc=5)
+
+---
+
+### [What is NACA? Nigeria's HIV/AIDS agency, its role and how to get tested - Head Topics](https://news.google.com/rss/articles/CBMinwFBVV95cUxORUhGU0lvaWxIQkNmMG5tdzd5cGIza25xWUVjRHZPejgtVUd6WkpsOGdJTTVmdEF3MmJsckRGNWZFSlVoTTNLaDFxR0FfUHFxMTZVWlpDMllibS1nd0VlRzU4akdscHBpTnZQM0EyTWd4V3E1SEhXb3lNb3ViVU45QUtjTDBLdjRxR3o5cXQ3T1Ixb2N2LUNWLTVfTlBac2c?oc=5)
+
+2027-01-01 <span class="news-indication-tag">hiv/aids</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “aids” → predicted indication “AIDS” (L5)</span>
+
+Source: [Head Topics](https://news.google.com/rss/articles/CBMinwFBVV95cUxORUhGU0lvaWxIQkNmMG5tdzd5cGIza25xWUVjRHZPejgtVUd6WkpsOGdJTTVmdEF3MmJsckRGNWZFSlVoTTNLaDFxR0FfUHFxMTZVWlpDMllibS1nd0VlRzU4akdscHBpTnZQM0EyTWd4V3E1SEhXb3lNb3ViVU45QUtjTDBLdjRxR3o5cXQ3T1Ixb2N2LUNWLTVfTlBac2c?oc=5)
+
+---
 
 ### [Elton John: Against HIV/Aids](https://news.google.com/rss/articles/CBMic0FVX3lxTE5NekNhbjN4YkNuM0lXT0VBa3lXYno4U2Z2eTdQbnBlcllQSmtJV1ZFQjVLbE40SGFRVE1kamE1OUNiS21OSElCWTBrSHB6WV9MRGRZQ3o5LUVSd2JnVmhNSXhqUW1Bc1U3blN3azN5emw1ZU0?oc=5)
 
@@ -519,46 +559,6 @@ Source: [Britannica](https://news.google.com/rss/articles/CBMifEFVX3lxTE4yVG9TSG
 <span class="news-basis">Link: “aids” → predicted indication “AIDS” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirwFBVV95cUxQY0E3MVRMbGNlMVNjLThyOERMSUdrVHJuQ0t6OGxfYW14Y05DaXptcnE1dlZFUXZqOUV6aVJXSms1UDZYU1lLV0lCWlplek9CZ1BMZTVRckdHbDhNWDlJLVU4MTl3RFFDQUtXZ2J0Wk1DR1F4Z0pKTXNiTzhFd2x2dGZ1Q0RleWsxRFgyQWRES25kbUJnN3VwMWZMTlhtXzVJdFFqZkd1Z1FhWGlwVF9V?oc=5)
-
----
-
-### [Craig Mack Cause of Death: Bad Boy Rapper Died of HIV/AIDS at 47, Death Certificate Revealed](https://news.google.com/rss/articles/CBMitwFBVV95cUxOZlpVNTJqbmdwTHRLMFRnTW5CalNOVlk5ZGhTbjFGRnp5UWZwQU93Wk4zamViU054UW01UGQwQU01dXhxeFBJRVZncm9sN2hxOEl6elJNU2ZzeXY3eUxaR3ZEdXZhX1lCQURYOW82bXd3bWFsSkhXWUV5dGd2Z1ZQMFZXTXFsVDlzVncxdU01QWFWMWhMUHRCS1ZpUUpuYThrWExNR2YxVklVWlVndW9QaXBQdnJycUU?oc=5)
-
-2026-12-08 <span class="news-indication-tag">hiv/aids</span> <span class="news-indication-tag">aids</span>
-
-<span class="news-basis">Link: “aids” → predicted indication “AIDS” (L5)</span>
-
-Source: [www.mcgoo.com.au](https://news.google.com/rss/articles/CBMitwFBVV95cUxOZlpVNTJqbmdwTHRLMFRnTW5CalNOVlk5ZGhTbjFGRnp5UWZwQU93Wk4zamViU054UW01UGQwQU01dXhxeFBJRVZncm9sN2hxOEl6elJNU2ZzeXY3eUxaR3ZEdXZhX1lCQURYOW82bXd3bWFsSkhXWUV5dGd2Z1ZQMFZXTXFsVDlzVncxdU01QWFWMWhMUHRCS1ZpUUpuYThrWExNR2YxVklVWlVndW9QaXBQdnJycUU?oc=5)
-
----
-
-### [JIAS viewpoint for World AIDS Day | The end of AIDS exceptionalism: What must survive? - European AIDS Treatment Group](https://news.google.com/rss/articles/CBMiswFBVV95cUxOSjJybXhiTHdPdE1xQlJBRVFMZ2ZmcUVRTzh2V3NWTXd5Y29TLU82SzQyaGt4bXlyeU5fVWp6UnZZSzJTWkVWU0c5UkZ6N3JFN1ktYnpNNkNJQW5ka3JRbTNsNm10NnlidWQwOHkxcDRGV25JTlVhbGdrT2RFVUFPOTBsZURXSHlqamRldkpMdEJaMEtPb0YtUWxCZm5kVnhVQndxZGhXY203UFFpT0xTV2hEOA?oc=5)
-
-2026-12-04 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
-
-<span class="news-basis">Link: “aids” → predicted indication “AIDS” (L5)</span>
-
-Source: [European AIDS Treatment Group](https://news.google.com/rss/articles/CBMiswFBVV95cUxOSjJybXhiTHdPdE1xQlJBRVFMZ2ZmcUVRTzh2V3NWTXd5Y29TLU82SzQyaGt4bXlyeU5fVWp6UnZZSzJTWkVWU0c5UkZ6N3JFN1ktYnpNNkNJQW5ka3JRbTNsNm10NnlidWQwOHkxcDRGV25JTlVhbGdrT2RFVUFPOTBsZURXSHlqamRldkpMdEJaMEtPb0YtUWxCZm5kVnhVQndxZGhXY203UFFpT0xTV2hEOA?oc=5)
-
----
-
-### [World AIDS Day 2026 | Ending AIDS starts with access. We are still here - European AIDS Treatment Group](https://news.google.com/rss/articles/CBMimwFBVV95cUxPLXUzcFZDa0pvd3dsTmxReWJ5U252bzhNLXM2TWlsXzI2emJUNlQwZHYtazlPT1NhLW9Cd3FYeFlDRWsxVTFUSTl6RGZsMTdPbEV6TlVmTC1lUHZrZHpyd01FRm1PU041Zm9Tdjh4Q05CZWNGZGJfVzZaUHQ1Ql9JRHRna0pvdklMTUctdDNJZE1BUkJHRDBhVnZYSQ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
-
-<span class="news-basis">Link: “aids” → predicted indication “AIDS” (L5)</span>
-
-Source: [European AIDS Treatment Group](https://news.google.com/rss/articles/CBMimwFBVV95cUxPLXUzcFZDa0pvd3dsTmxReWJ5U252bzhNLXM2TWlsXzI2emJUNlQwZHYtazlPT1NhLW9Cd3FYeFlDRWsxVTFUSTl6RGZsMTdPbEV6TlVmTC1lUHZrZHpyd01FRm1PU041Zm9Tdjh4Q05CZWNGZGJfVzZaUHQ1Ql9JRHRna0pvdklMTUctdDNJZE1BUkJHRDBhVnZYSQ?oc=5)
-
----
-
-### [High Court Aids Foreign Arbitration Evidence - William Fry](https://news.google.com/rss/articles/CBMiigFBVV95cUxQcDg1VWJ4TDVuUFBMQlU4RTMxSU4wTmp1Nlluem0xTGc2dGZPMmo4bTduWUl0WGxOTG1zWUc5OUlOSVE5T3YwaS1QUjRKcXNkYU5LVTlhdnlYNDBNc2UzcFlJVWlwVDdQaTZ3WTZTRTBramtsVG5Nd0hVNnhLaXJyWXJ2c2I0VlVoeVE?oc=5)
-
-2026-12-04 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
-
-<span class="news-basis">Link: “aids” → predicted indication “AIDS” (L5)</span>
-
-Source: [William Fry](https://news.google.com/rss/articles/CBMiigFBVV95cUxQcDg1VWJ4TDVuUFBMQlU4RTMxSU4wTmp1Nlluem0xTGc2dGZPMmo4bTduWUl0WGxOTG1zWUc5OUlOSVE5T3YwaS1QUjRKcXNkYU5LVTlhdnlYNDBNc2UzcFlJVWlwVDdQaTZ3WTZTRTBramtsVG5Nd0hVNnhLaXJyWXJ2c2I0VlVoeVE?oc=5)
 
 ---
 

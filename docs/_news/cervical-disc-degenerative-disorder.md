@@ -3,9 +3,9 @@ layout: default
 title: "degenerative disc disease (cervical disc degenerative disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about degenerative disc disease (cervical disc degenerative disorder). 2 articles, 2 related drugs."
+description: "Health news about degenerative disc disease (cervical disc degenerative disorder). 3 articles, 2 related drugs."
 permalink: /news/cervical-disc-degenerative-disorder/
-last_modified_at: 2026-12-24
+last_modified_at: 2027-01-02
 ---
 
 # degenerative disc disease (cervical disc degenerative disorder) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about degenerative disc disease (cervical disc degenerative disorder)?">
-<strong>degenerative disc disease (cervical disc degenerative disorder)</strong> currently has <strong>2 news articles</strong> and 2 related drugs.
+<strong>degenerative disc disease (cervical disc degenerative disorder)</strong> currently has <strong>3 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “degenerative disc dise
 </ul>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Lyme Neuroborreliosis Presenting As Bilateral Brachial Plexopathy in an Older Adult With Cervical Degenerative Disc Disease: A Case Report](https://news.google.com/rss/articles/CBMihwJBVV95cUxPUXBpdVl6Nl92VGs4cDJJZVpBUUpVbmZ4YzIwY1o1M01CZ3dMOWhsM3d6YVlTbTVzb2lLa1ZhbWZIbDV4Sjg4QnJsallCbjBPZmVfd3FHQW9WN05wZ0NCeE5DXzRIVDlXRGEwcEpqMGtNSjlwMkRtekMxMHg2cnRuVmdDenY4OGRJSDJ0ekdzSldsakRINy1ZbXIwQU1IQ2xrSGMzSlJnM25Banp0cFdzRmFrNHdWT3MtWkxDQmpoVk9sa2p3VGNYbXhJQnlsc1R4T1pnQmxReDFzVnFJaFdWSU1PYUtYbjQzRlJZekhORUR1am9RaFlwX3NMOGRXenJGeDk2YXhKZw?oc=5)
+
+2027-01-01
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMihwJBVV95cUxPUXBpdVl6Nl92VGs4cDJJZVpBUUpVbmZ4YzIwY1o1M01CZ3dMOWhsM3d6YVlTbTVzb2lLa1ZhbWZIbDV4Sjg4QnJsallCbjBPZmVfd3FHQW9WN05wZ0NCeE5DXzRIVDlXRGEwcEpqMGtNSjlwMkRtekMxMHg2cnRuVmdDenY4OGRJSDJ0ekdzSldsakRINy1ZbXIwQU1IQ2xrSGMzSlJnM25Banp0cFdzRmFrNHdWT3MtWkxDQmpoVk9sa2p3VGNYbXhJQnlsc1R4T1pnQmxReDFzVnFJaFdWSU1PYUtYbjQzRlJZekhORUR1am9RaFlwX3NMOGRXenJGeDk2YXhKZw?oc=5)
+
+---
 
 ### [RIT Research Minute: Stem Cell Therapy for Degenerative Disc Disease - Rochester Institute of Technology](https://news.google.com/rss/articles/CBMimgFBVV95cUxQNHpFLTZoTXlpcUxlVzFrTXZyTWlhbkRiYkpqRWhrc1IyM1FQakZIY3M4b2RfWjUwdHVBeGZ4X2dPRXROd2FfMjFlZlJYQ1NRSWJPcjRPQmlwYTJ1enNaTWgxenRfbHp0OXBYeEZQNTZ6V0tnX3drcDc2NFJwZk1pbkJzd1RvWWlLdzh0OHZtNkpFYjJBOGRaVGhR?oc=5)
 

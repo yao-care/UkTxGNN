@@ -3,9 +3,9 @@ layout: default
 title: "leprosy News"
 parent: Health News
 nav_exclude: true
-description: "Health news about leprosy. 15 articles, 7 related drugs."
+description: "Health news about leprosy. 14 articles, 7 related drugs."
 permalink: /news/leprosy/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # leprosy News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about leprosy?">
-<strong>leprosy</strong> currently has <strong>15 news articles</strong> and 7 related drugs.
+<strong>leprosy</strong> currently has <strong>14 news articles</strong> and 7 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page brings together the latest health news about “leprosy” and lists t
 </ul>
 </div>
 
-## Related News (15)
+## Related News (14)
 
 ### [Kpandai DCE supports chiefs, assembly members, leprosy patients and police with rice, cash and a cow](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWXp6aGZJZnFQd3FsS1BXNVh0cU1qS2VqZHpWQm9ldFBMcGxTaG1iWm8wQjNZel81eTQxRkxvR0RINjl4eDctYlNMM1hpZlFoY1hNSWZFc1lIMjB0bWl0U1BvRGZpdEhZYzA1VWhFU29DZEw5Rm5PTGFzeWFWZEpOTFhKQ3haNm0yLXJDcUxGX1lnelVYc0lzeXVLMldySlptZFJCYS04OGdrbHo0OUxWSTluTjcwNDg1NWRwZVVRMzI5Ykk?oc=5)
 
@@ -153,14 +153,6 @@ Source: [Health Business](https://news.google.com/rss/articles/CBMisAJBVV95cUxPY
 2026-12-16
 
 Source: [Pan American Health Organization (PAHO)](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQXBZTGlVWVRaV2VDNDZXay1YRVhfSlB0UTNNRlR0NDlXVk83RFdKN2d4QU5aWnZpR3BmRmRpSVRwQWZOTmhTXzlHMElNV2dmS2RieXNvMlBHYmdEOVlsTVk5MmxsaEg4YVgxS3o2SGV3REt6dllMcXpnQzhROFQzVGNPNmpvYzNUT1dzaTdYbHlweDl5ZWt1YXhzb1N0MEo2NHI2RkZJQUhWMkRTdVp3UXd0RFR1LUNn?oc=5)
-
----
-
-### [The painless red patches that lasted for two years turned out to be leprosy.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNVJ1U1N3SEtoV1h2OGZ4RkdDQV8wQlpvWlVXcm1XblJiLTdvbG1Kb0Zxeng0VGRjWlNpZi1ROVNYYnNYbnJ0YlpyYmJRcUplTXlGTU5XQXNqWHZDVnEzeml6TVZ5Q3B4OFpiY2JfM0lyOHE1RG1qQmRZcEFXckJNMmI4MTFYVkxNekFV?oc=5)
-
-2026-12-03
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNVJ1U1N3SEtoV1h2OGZ4RkdDQV8wQlpvWlVXcm1XblJiLTdvbG1Kb0Zxeng0VGRjWlNpZi1ROVNYYnNYbnJ0YlpyYmJRcUplTXlGTU5XQXNqWHZDVnEzeml6TVZ5Q3B4OFpiY2JfM0lyOHE1RG1qQmRZcEFXckJNMmI4MTFYVkxNekFV?oc=5)
 
 ---
 

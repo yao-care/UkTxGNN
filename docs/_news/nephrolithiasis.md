@@ -3,9 +3,9 @@ layout: default
 title: "kidney stones (nephrolithiasis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about kidney stones (nephrolithiasis). 43 articles, 1 related drugs."
+description: "Health news about kidney stones (nephrolithiasis). 38 articles, 1 related drugs."
 permalink: /news/nephrolithiasis/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # kidney stones (nephrolithiasis) News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about kidney stones (nephrolithiasis)?">
-<strong>kidney stones (nephrolithiasis)</strong> currently has <strong>43 news articles</strong> and 1 related drugs.
+<strong>kidney stones (nephrolithiasis)</strong> currently has <strong>38 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “kidney stones” and l
 </ul>
 </div>
 
-## Related News (43)
+## Related News (38)
 
 ### [Dilution Is the Solution for Kidney Stones - Science, Public Health Policy & the Law](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZmkya1QzLTViVEdZNUgyZUg2WTFLNU9Ta2kwXzJkMnJPV0QyTmctMGQtWHoyWnAtbTFHQ29hVVI3XzFnY0xBUU81cGZzR3R2Vk9SQ3FjTEhEdG5XaWQ4UHlfTDlWYnBRWkFFdjFEelg3emM4NEpqR25GekFVbTFmc0ltM3BoSUY1?oc=5)
 
@@ -333,46 +333,6 @@ Source: [Yahoo Health](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUi1J
 2026-12-11
 
 Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiggFBVV95cUxPeDZrNVpFRW5LR1NzOXhtTy13OWFMak5jVlM3ZEQ3WHZWN1hxczFZTUVLUFVhUnQtUkROcENZRmk5U2I2X1l6c1ktZXBWaWJGQ0p0QjVjal9QVGxwdUhudkNWSXpBMEZ5ZkZTdmZjT3JNdHhMNVFWNFJTMHZXYWI1R0h3?oc=5)
-
----
-
-### [Hyderabad doctors remove 272 kidney stones from Meghalaya man - Hub News](https://news.google.com/rss/articles/CBMijAFBVV95cUxOZTdDZGRzdF9IblZmYXpuRk9fWWxkcmdwZWI4QTN3M3FPd1dTRE5nU19sV3Z3dzFVVnhaRTRBSFlXM2JsbHBzazFPOWZJTTd3TVdqLVc2eGYzelRfUW9pNFg0TzdKeTRfX254RE5meHhtOEVDX1ZONnlhYjVBa2ZfdUgzZ25oNEo3RDYzdA?oc=5)
-
-2026-12-03
-
-Source: [Hub News](https://news.google.com/rss/articles/CBMijAFBVV95cUxOZTdDZGRzdF9IblZmYXpuRk9fWWxkcmdwZWI4QTN3M3FPd1dTRE5nU19sV3Z3dzFVVnhaRTRBSFlXM2JsbHBzazFPOWZJTTd3TVdqLVc2eGYzelRfUW9pNFg0TzdKeTRfX254RE5meHhtOEVDX1ZONnlhYjVBa2ZfdUgzZ25oNEo3RDYzdA?oc=5)
-
----
-
-### [AMNM achieves a regional first in advanced minimally invasive kidney stone treatment - The Peninsula Qatar](https://news.google.com/rss/articles/CBMizgFBVV95cUxNVmtESzI0NzlWUkc3VzkzQ1BSV0w2a0tia1hoQk1MSkxadlZXaUFwX1NrcGRtRUpUZlZWcDY2S2ZlQ29RRlcxeEdlWUtyN01uNWVTYVI2SVNvLW1GMGY5U0ZQWkdfTFdoYUJLaUZqcFk1THFaLXpYT0RTeHMzNUZHQXNKd1V3WEE4NGRRVVNyWDZMMmZlNkJCTEZUU1FZR050MFlNbm0tMnhiNWZRVHNwclI0XzNsOU1UbWFPczNQU29HdjV4c0JvTlFkT0VVdw?oc=5)
-
-2026-12-03
-
-Source: [The Peninsula Qatar](https://news.google.com/rss/articles/CBMizgFBVV95cUxNVmtESzI0NzlWUkc3VzkzQ1BSV0w2a0tia1hoQk1MSkxadlZXaUFwX1NrcGRtRUpUZlZWcDY2S2ZlQ29RRlcxeEdlWUtyN01uNWVTYVI2SVNvLW1GMGY5U0ZQWkdfTFdoYUJLaUZqcFk1THFaLXpYT0RTeHMzNUZHQXNKd1V3WEE4NGRRVVNyWDZMMmZlNkJCTEZUU1FZR050MFlNbm0tMnhiNWZRVHNwclI0XzNsOU1UbWFPczNQU29HdjV4c0JvTlFkT0VVdw?oc=5)
-
----
-
-### [Kidney stone treatment made easier - The National | Your Number One Daily!](https://news.google.com/rss/articles/CBMidEFVX3lxTE9obnMxZUg5UkZUN1RWVWhUSmNZOEZkc2pENzc1RkM3MlkyOWJ4QjdJREFEM3I4N3JzX2ZSdllQVmFEWnNtOFVLcUc2REZwVjcxeEJWQk4wWVh6NjhhZnItNHNIVzJjUmFvNjhqRXRrdUhJWmg0?oc=5)
-
-2026-12-03
-
-Source: [The National | Your Number One Daily!](https://news.google.com/rss/articles/CBMidEFVX3lxTE9obnMxZUg5UkZUN1RWVWhUSmNZOEZkc2pENzc1RkM3MlkyOWJ4QjdJREFEM3I4N3JzX2ZSdllQVmFEWnNtOFVLcUc2REZwVjcxeEJWQk4wWVh6NjhhZnItNHNIVzJjUmFvNjhqRXRrdUhJWmg0?oc=5)
-
----
-
-### [Kidney stones force pro to WD while leading Q-School - Golf Channel](https://news.google.com/rss/articles/CBMimgFBVV95cUxNTUJqLXN0LTJDakRLdVA0VFR5LVVpVHlFZDRPQjMzNE0yVEt1eHdiTkgyYlFER3djVVUtdDJzeUQtZ0lSLVpBR2h1ckVCVHdCb3N6bTkza3FEblc1LXNxc0hZa0Yyd014V0JOYTVvWEItYVNjV2lqdTZwUmtUZFpuaU5iY2lmdXhwRDFZZHQxVEQtYkFkNEVGMzNn?oc=5)
-
-2026-12-03
-
-Source: [Golf Channel](https://news.google.com/rss/articles/CBMimgFBVV95cUxNTUJqLXN0LTJDakRLdVA0VFR5LVVpVHlFZDRPQjMzNE0yVEt1eHdiTkgyYlFER3djVVUtdDJzeUQtZ0lSLVpBR2h1ckVCVHdCb3N6bTkza3FEblc1LXNxc0hZa0Yyd014V0JOYTVvWEItYVNjV2lqdTZwUmtUZFpuaU5iY2lmdXhwRDFZZHQxVEQtYkFkNEVGMzNn?oc=5)
-
----
-
-### [Donations to fund new machine for non-invasive kidney stone treatment at Kona Community Hospital - Big Island Now](https://news.google.com/rss/articles/CBMizgFBVV95cUxPRVBKX2htQ0NJUVZhbk5lWlRsdm9hV3ExbHBwNnVqaG1QenkxXzdZUEFzeW1pYWZDOHY4MjRaZXV2ZjhVNE96N0ZHM2VicGhhWWFKYlI3QzJQOUh6c19nWDZhWlBRMmJvNUtocW5zSk1aZjhiVHNadFNDYURyQURURVRSUC0xaVNRb0ZhbzF5RU5qNUxhRFFIdTMtNlN0X2xmZk1Fc1kxNUhIMFM2YjVxTU4yd09WWGg1M1pYTmVnS1RfdHg3VGp2MFQzRF85QQ?oc=5)
-
-2026-12-02
-
-Source: [Big Island Now](https://news.google.com/rss/articles/CBMizgFBVV95cUxPRVBKX2htQ0NJUVZhbk5lWlRsdm9hV3ExbHBwNnVqaG1QenkxXzdZUEFzeW1pYWZDOHY4MjRaZXV2ZjhVNE96N0ZHM2VicGhhWWFKYlI3QzJQOUh6c19nWDZhWlBRMmJvNUtocW5zSk1aZjhiVHNadFNDYURyQURURVRSUC0xaVNRb0ZhbzF5RU5qNUxhRFFIdTMtNlN0X2xmZk1Fc1kxNUhIMFM2YjVxTU4yd09WWGg1M1pYTmVnS1RfdHg3VGp2MFQzRF85QQ?oc=5)
 
 ---
 

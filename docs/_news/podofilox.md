@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Podofilox. 9 predicted indications."
 permalink: /news/podofilox/
-last_modified_at: 2026-12-25
+last_modified_at: 2027-01-02
 ---
 
 # Podofilox News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about Podofilox?">
-<strong>Podofilox</strong> currently has <strong>6 news articles</strong>, with 9 predicted indications.
+<strong>Podofilox</strong> currently has <strong>5 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,14 +34,14 @@ This page combines the AI-predicted indications for Podofilox with the latest he
 <li>benign neoplasm of hypopharynx</li>
 <li class="indication-matched">cystic neoplasm<span class="indication-tag">📰 cystic neoplasm</span></li>
 <li>mesenchymoma</li>
-<li class="indication-matched">nasal cavity inverting papilloma<span class="indication-tag">📰 inverted papilloma</span></li>
+<li>nasal cavity inverting papilloma</li>
 <li>tumor of testis and paratestis</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/podofilox/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (5)
 
 ### [Jiangsu Kuangshun Photosensitivity New Material Stock Co. Ltd. Class A Market Cap – SZSE:300537](https://news.google.com/rss/articles/CBMiekFVX3lxTE5ST3JwWDU4REZmdU1ISEpOSmpQLVJhWmtpbllId05YZ2ljRlJ1ZU5hYUZ5alFqTFNGaDlOMzVIODRCRTVPQXViRHAtb19sUy1PM29zMzR1bi1kVTkwcGhTdEJwbDNraHRZRUN2QzhUbjdnTWtscURUWkpR?oc=5)
 
@@ -90,16 +90,6 @@ Source: [Wright State Newsroom](https://news.google.com/rss/articles/CBMi3wFBVV9
 <span class="news-basis">Link: “cystic neoplasm” → predicted indication “cystic neoplasm” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijgFBVV95cUxPWmpxRG9iYjgxZWZNTWhCc3AwY21ibEp3eldkbGdzVGtfTl9xOHBleGRRWTRnWXhndF9tOXZ2Mmp0bld2NEllWld4MmJiQUJDN20zNlVPelQwU1lWSXE5OWhhN3V6RkFEbUhhX3FhU1JLZGtybmFEdGo0SnpMQzdSekkzZWI4Q2hsbldrZ0lB?oc=5)
-
----
-
-### [Case report details nasal NUT carcinoma mimicking benign inverted papilloma](https://news.google.com/rss/articles/CBMiogFBVV95cUxQWDVyemMwaThPWTROeVZxd0tWdDNucVRMeGlKSlhPTkstRG4weW5sWXFmbjRsYUJwS2FyREFZbWMwOWU4V010T2dEdWJlMmxTRHFFWGJ2V3liVTFuUExoMloyTFJPakxrdzJfeWhmaC1pQm1DZzUwajg4aEt2Qk9zWVdid0NKcWFnU2hjUHhFZnI4Um1HUkdqd0llZ3ZpWVY2WHc?oc=5)
-
-2026-12-02 <span class="news-indication-tag">inverted papilloma</span>
-
-<span class="news-basis">Link: “inverted papilloma” → predicted indication “nasal cavity inverting papilloma” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxQWDVyemMwaThPWTROeVZxd0tWdDNucVRMeGlKSlhPTkstRG4weW5sWXFmbjRsYUJwS2FyREFZbWMwOWU4V010T2dEdWJlMmxTRHFFWGJ2V3liVTFuUExoMloyTFJPakxrdzJfeWhmaC1pQm1DZzUwajg4aEt2Qk9zWVdid0NKcWFnU2hjUHhFZnI4Um1HUkdqd0llZ3ZpWVY2WHc?oc=5)
 
 ---
 

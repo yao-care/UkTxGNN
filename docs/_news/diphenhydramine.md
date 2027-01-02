@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Diphenhydramine. 1 predicted indications."
 permalink: /news/diphenhydramine/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Diphenhydramine News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about Diphenhydramine?">
-<strong>Diphenhydramine</strong> currently has <strong>35 news articles</strong>, with 1 predicted indications.
+<strong>Diphenhydramine</strong> currently has <strong>34 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Diphenhydramine with the lat
 <p><a href="{{ '/drugs/diphenhydramine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (35)
+## Related News (34)
 
 ### [Pediatrician teaches how to distinguish between colds and allergies during seasonal changes - The Standard (HK)](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOQjQxTVN6SG1GMHNPVVZJVGZXODNWd1lfbzlHeHZEVlQtMnBQSkR6UFQ2TW9RTjRrUThnRG1XYndnbVVVNFNpTVM5YUR0aGJneGlzY1lSNzlaeW5mbU0xMXFqamlfdENfSXM4aVR1S05rVFFLS29ibWdlbWZsdnZWSnBlek1hMWVJZHlWRlAtS1hwTGFzSlp6cW0ycElhVUk1ejZKQnBGRE43aWtEVllSWTQwb0hmbXVJZW10UHNZQ1ZSX0MzQ1RLR21FU3IweUhfMVhNUElXeE9KQkUxSHRR?oc=5)
 
@@ -372,16 +372,6 @@ Source: [macau daily times 澳門每日時報](https://news.google.com/rss/artic
 <span class="news-basis">Link: “insomnia” → original (approved) indication</span>
 
 Source: [Судово-юридична газета](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPMUU0c0pEa1VPbGtwU09CU29QY0s0bEI5eE5DMTZ0YV9YZzlJOUdBTzZRckVxMXh1U1ktTXc3Nms1QXd4R3c3M1pqMzg5a2dZSkpjdVR3NTJxQnVjQ05TVkZ2YWh1RVJkd0o3NVpZQ1Vpa21RbHBQUkwzaTJKWDRLeFpGbjVJX2c4N3NDWlZ4YUtQbFRxWk0wZnljNmxtdzZQczFPQlJNT1Z3U0JlV24taVJMSHNCYVhsdlpTQkphTkJ2cGdqWUlfRWhOdjAxZC1LakZHQWRB?oc=5)
-
----
-
-### [Health Talk: Dual Use of Cigarettes and E-Cigarettes Linked to Higher Rhinitis Risk](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1keXdTRjRCVlJ2cldLTEd2VnlBRHZLWm5zQV9fZXVMbWdFbjFId0x6bFc1SHZZeFhLdGhET3dWd2ZZa095bkJxRXExSzM0c04ycUtXQk9jR18?oc=5)
-
-2026-12-03 <span class="news-indication-tag">rhinitis</span>
-
-<span class="news-basis">Link: “rhinitis” → original (approved) indication</span>
-
-Source: [파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1keXdTRjRCVlJ2cldLTEd2VnlBRHZLWm5zQV9fZXVMbWdFbjFId0x6bFc1SHZZeFhLdGhET3dWd2ZZa095bkJxRXExSzM0c04ycUtXQk9jR18?oc=5)
 
 ---
 

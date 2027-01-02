@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clobazam. 10 predicted indications."
 permalink: /news/clobazam/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # Clobazam News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Clobazam?">
-<strong>Clobazam</strong> currently has <strong>49 news articles</strong>, with 10 predicted indications.
+<strong>Clobazam</strong> currently has <strong>50 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,14 +35,114 @@ This page combines the AI-predicted indications for Clobazam with the latest hea
 <li>childhood onset epileptic encephalopathy</li>
 <li>benign occipital epilepsy</li>
 <li>early-onset epileptic encephalopathy and intellectual disability due to GRIN2A mutation</li>
-<li class="indication-matched">restless legs syndrome<span class="indication-tag">📰 restless legs syndrome</span></li>
+<li class="indication-matched">restless legs syndrome<span class="indication-tag">📰 restless legs</span></li>
 <li>polymicrogyria with optic nerve hypoplasia</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/clobazam/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (49)
+## Related News (50)
+
+### [Iran fires missiles after new joint US-Israeli attack - Al Jazeera](https://news.google.com/rss/articles/CBMioAFBVV95cUxOUUdwaFlyZ181TnNmRUtIekVha0RzaTRtd19yVTNnaGFQRUlQZl9pTWYtUWRENERPNDY0WFAtNU01ZkhXSzRXWFMyU3VpV2dBbTlNV0QwWHVWX3lwYjlRMU00QkRxYUxReDJNWDRjWTIxVU5zanRNeGt5aktOaTltM0twbWZmbFoxYVFPRGk0N1dOdjMyc2wxdlRhbW8wOHJj0gGmAUFVX3lxTFBaaHZhYy1McGNBcW4zcmFtMHBJei1IaFI2UUZSOFhnZjZGbFRDb0owbEdyVzNxZUxpUjRGQTdpSmEweE1aUnBMTnVYc2pjMmYtWFplNUlGN0ZDX1NkQWdMdTYyOFlZMHhHbE92VkdrblV6dkxvRGdMVnBpaUEwVWZHMzd3QlJaTEZlLVRsYzNwaTNfUGhoRjFWSGRMZFRfS0lteTZfY3c?oc=5)
+
+2027-01-02 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Link: “FIRES” → predicted indication “febrile infection-related epilepsy syndrome” (L5)</span>
+
+Source: [Al Jazeera](https://news.google.com/rss/articles/CBMioAFBVV95cUxOUUdwaFlyZ181TnNmRUtIekVha0RzaTRtd19yVTNnaGFQRUlQZl9pTWYtUWRENERPNDY0WFAtNU01ZkhXSzRXWFMyU3VpV2dBbTlNV0QwWHVWX3lwYjlRMU00QkRxYUxReDJNWDRjWTIxVU5zanRNeGt5aktOaTltM0twbWZmbFoxYVFPRGk0N1dOdjMyc2wxdlRhbW8wOHJj0gGmAUFVX3lxTFBaaHZhYy1McGNBcW4zcmFtMHBJei1IaFI2UUZSOFhnZjZGbFRDb0owbEdyVzNxZUxpUjRGQTdpSmEweE1aUnBMTnVYc2pjMmYtWFplNUlGN0ZDX1NkQWdMdTYyOFlZMHhHbE92VkdrblV6dkxvRGdMVnBpaUEwVWZHMzd3QlJaTEZlLVRsYzNwaTNfUGhoRjFWSGRMZFRfS0lteTZfY3c?oc=5)
+
+---
+
+### [Six cosy Hampshire pubs with roaring fires for winter - Bournemouth Echo](https://news.google.com/rss/articles/CBMinwFBVV95cUxQd3lBcmVydW9heDFSb20xS1REazFGOWpyVElteWwzMUU0MHl4aHF5b0E5YkhERGZVdVEzOVJFd0Y0ekRJT25oRm5KbFhOM0ZpOXE3aG9McGZNMUVLWDFtb1h0VTJmQzh2R3g2XzdFaDhKQW1CYXllQTMwVzBFajlIMFd6X3VSYUlDS1dTT25oLVJWcWlBU1JSdllrdFUtOTg?oc=5)
+
+2027-01-02 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Link: “FIRES” → predicted indication “febrile infection-related epilepsy syndrome” (L5)</span>
+
+Source: [Bournemouth Echo](https://news.google.com/rss/articles/CBMinwFBVV95cUxQd3lBcmVydW9heDFSb20xS1REazFGOWpyVElteWwzMUU0MHl4aHF5b0E5YkhERGZVdVEzOVJFd0Y0ekRJT25oRm5KbFhOM0ZpOXE3aG9McGZNMUVLWDFtb1h0VTJmQzh2R3g2XzdFaDhKQW1CYXllQTMwVzBFajlIMFd6X3VSYUlDS1dTT25oLVJWcWlBU1JSdllrdFUtOTg?oc=5)
+
+---
+
+### [Iran fires ballistic missiles at central, northern Israel - The Times of Israel](https://news.google.com/rss/articles/CBMimgFBVV95cUxOMEFXdUJnREN5N2dLdDBnemYyeUd6dnVLNVdjam1DZ0ZsSzVzTmhISjgyWmlsS3lpM05VMGNrVjgwUnZqY1lvb1lCMkFpMmtsa0E3S2Y3R2R3SzJFQU1pYmhHS3BlTDFnUllNOWhWWTJ3cGJLY1FPTTJpSUowUWJ6Ui1EVTVZN2J1ck1RZ3p4Tld6SUdUT2xyX213?oc=5)
+
+2027-01-02 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Link: “FIRES” → predicted indication “febrile infection-related epilepsy syndrome” (L5)</span>
+
+Source: [The Times of Israel](https://news.google.com/rss/articles/CBMimgFBVV95cUxOMEFXdUJnREN5N2dLdDBnemYyeUd6dnVLNVdjam1DZ0ZsSzVzTmhISjgyWmlsS3lpM05VMGNrVjgwUnZqY1lvb1lCMkFpMmtsa0E3S2Y3R2R3SzJFQU1pYmhHS3BlTDFnUllNOWhWWTJ3cGJLY1FPTTJpSUowUWJ6Ui1EVTVZN2J1ck1RZ3p4Tld6SUdUT2xyX213?oc=5)
+
+---
+
+### [Iran fires missiles at Israel in retaliation to US-Israeli strikes - Al Jazeera](https://news.google.com/rss/articles/CBMitwFBVV95cUxQNGRVMm9qdjMzWTRDZGNlWGRJUlZhWW9PZmEtc2gyM1l6c2dQNi1Qd2VwUG1UbVFkSW9wYzQ5UHlRWkhJWVhsQmhwWnRwWXp1Z1RFX3J3VUk5enJ6WXlINS1ES0M5d25rNXVrM0RrQmJvdVhyRi1yZmNuSEZJU1FYNkdNdVdPaUJoWHQ5R1FjZEI2V2RoQ2J6ZU5wcU4wWVo5Qjh4aGd6YUlPcW9FZkpqSi14Y0p2aVXSAbwBQVVfeXFMUFBQdWpqYXdjeS1QUTZ1bFRjSU5uYTg3cWE4WW1rYm9MRmN4aTlPRm9sczNDMnA4djZJUlhGTTZ3X1lGS19HSFVTdVEwb2hNaUxkN21HZnBlMjRMVS1mOVN1dmVVdnJUNjd3c1N1d2sweU5ILUp0enhRbTVTT290NGZiVDdjMnZvOEp5QU53eGpWMjJWdTg3Q0pMUjFUbnBnbDZsenVSa0hhZEdlU2FxVk5FOWN6ampmTnBiU1Q?oc=5)
+
+2027-01-02 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Link: “FIRES” → predicted indication “febrile infection-related epilepsy syndrome” (L5)</span>
+
+Source: [Al Jazeera](https://news.google.com/rss/articles/CBMitwFBVV95cUxQNGRVMm9qdjMzWTRDZGNlWGRJUlZhWW9PZmEtc2gyM1l6c2dQNi1Qd2VwUG1UbVFkSW9wYzQ5UHlRWkhJWVhsQmhwWnRwWXp1Z1RFX3J3VUk5enJ6WXlINS1ES0M5d25rNXVrM0RrQmJvdVhyRi1yZmNuSEZJU1FYNkdNdVdPaUJoWHQ5R1FjZEI2V2RoQ2J6ZU5wcU4wWVo5Qjh4aGd6YUlPcW9FZkpqSi14Y0p2aVXSAbwBQVVfeXFMUFBQdWpqYXdjeS1QUTZ1bFRjSU5uYTg3cWE4WW1rYm9MRmN4aTlPRm9sczNDMnA4djZJUlhGTTZ3X1lGS19HSFVTdVEwb2hNaUxkN21HZnBlMjRMVS1mOVN1dmVVdnJUNjd3c1N1d2sweU5ILUp0enhRbTVTT290NGZiVDdjMnZvOEp5QU53eGpWMjJWdTg3Q0pMUjFUbnBnbDZsenVSa0hhZEdlU2FxVk5FOWN6ampmTnBiU1Q?oc=5)
+
+---
+
+### [Trump launches another war as Iran fires dozens of missiles in response - Tehran Times](https://news.google.com/rss/articles/CBMipAFBVV95cUxOckl6UXdoUXF0a2E2MUJKRWp5YlZHU3ctM2xtbWVZN2dxUTZyTHV6eHVsNE0yTk56VzZpVDF6Mlk2ZFdZaVVuS0VKUVZDQmxCbHdZX2U1cHZydHViNmduRVdidFhwcllaYVZ2OFpNRHhucUJXVDdaNjhITGt6VzkzV0JzdERodkdqYzI2aXFKdVRRTnZDc2RXSUdVQXlpbVU4Z1BkQg?oc=5)
+
+2027-01-02 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Link: “FIRES” → predicted indication “febrile infection-related epilepsy syndrome” (L5)</span>
+
+Source: [Tehran Times](https://news.google.com/rss/articles/CBMipAFBVV95cUxOckl6UXdoUXF0a2E2MUJKRWp5YlZHU3ctM2xtbWVZN2dxUTZyTHV6eHVsNE0yTk56VzZpVDF6Mlk2ZFdZaVVuS0VKUVZDQmxCbHdZX2U1cHZydHViNmduRVdidFhwcllaYVZ2OFpNRHhucUJXVDdaNjhITGt6VzkzV0JzdERodkdqYzI2aXFKdVRRTnZDc2RXSUdVQXlpbVU4Z1BkQg?oc=5)
+
+---
+
+### [US And Israel Strike Iran As Tehran Fires Missiles In Retaliation](https://news.google.com/rss/articles/CBMimwFBVV95cUxQX0tabEZzaDZ6YWE5UGhYanNuZXRQTy00M0xGUzlMSkZKOGw3NW1HSktRcjR6N00yOVhCdFV4d1F5ZVl0QmYxUUt3MklOdGcyZHFnbVJOajRweTA3RlE4MnBySFB4bEJIYXZhYnNoSDFFUXliWTRpd0hWajd1dVQ2OEU0cm5oM0VMUFBMcmRrUmJYVWdhcXZhX3dSMA?oc=5)
+
+2027-01-02 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Link: “FIRES” → predicted indication “febrile infection-related epilepsy syndrome” (L5)</span>
+
+Source: [tovima.com](https://news.google.com/rss/articles/CBMimwFBVV95cUxQX0tabEZzaDZ6YWE5UGhYanNuZXRQTy00M0xGUzlMSkZKOGw3NW1HSktRcjR6N00yOVhCdFV4d1F5ZVl0QmYxUUt3MklOdGcyZHFnbVJOajRweTA3RlE4MnBySFB4bEJIYXZhYnNoSDFFUXliWTRpd0hWajd1dVQ2OEU0cm5oM0VMUFBMcmRrUmJYVWdhcXZhX3dSMA?oc=5)
+
+---
+
+### [Sirens set to sound in central Israel as Iran fires more missiles - The Times of Israel](https://news.google.com/rss/articles/CBMisAFBVV95cUxPb01faWxjSnM4TXpaa2NHSU1xMlRMVjZsdlhka3ExbUd1dXRwR2FFVGxERlZIbnd4N2JRSnpXTnFZWF9MRTdTNDlqWmNXSElkWWE1SEdnaUdXU0NVV253ckxhQW9ocGh0djBIbmhMQkkzOWIwMXl4cy1tTl8yWDNLTUo0Yl9Nb3FBVXJrWkk2SlUzXy1BUERuVnBnalRYX0xBbmpZeF9TYU8taVVwYlYzcw?oc=5)
+
+2027-01-02 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Link: “FIRES” → predicted indication “febrile infection-related epilepsy syndrome” (L5)</span>
+
+Source: [The Times of Israel](https://news.google.com/rss/articles/CBMisAFBVV95cUxPb01faWxjSnM4TXpaa2NHSU1xMlRMVjZsdlhka3ExbUd1dXRwR2FFVGxERlZIbnd4N2JRSnpXTnFZWF9MRTdTNDlqWmNXSElkWWE1SEdnaUdXU0NVV253ckxhQW9ocGh0djBIbmhMQkkzOWIwMXl4cy1tTl8yWDNLTUo0Yl9Nb3FBVXJrWkk2SlUzXy1BUERuVnBnalRYX0xBbmpZeF9TYU8taVVwYlYzcw?oc=5)
+
+---
+
+### [Iran retaliates for strikes and fires missiles towards Israel - Sky News](https://news.google.com/rss/articles/CBMinwFBVV95cUxPNkVUdkVwSmhFMjV2cU11LXlscU1tOGc5aDcwZmhIR0Raend3cEYySHQ2MFpSalZFY3lHc3c2d0JBT2RkX24taFRjNU9PREtaMDJGUkVjX0ozUnRHX2h1SUdTcjJKLWUzY3JHYUVJUTNBTUx5Z2J3cXhtODNqTjRuelNwZldDYWVSY3VfYUtHdlVFdDZwMmx4Mk9fT1JqQU0?oc=5)
+
+2027-01-02 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Link: “FIRES” → predicted indication “febrile infection-related epilepsy syndrome” (L5)</span>
+
+Source: [Sky News](https://news.google.com/rss/articles/CBMinwFBVV95cUxPNkVUdkVwSmhFMjV2cU11LXlscU1tOGc5aDcwZmhIR0Raend3cEYySHQ2MFpSalZFY3lHc3c2d0JBT2RkX24taFRjNU9PREtaMDJGUkVjX0ozUnRHX2h1SUdTcjJKLWUzY3JHYUVJUTNBTUx5Z2J3cXhtODNqTjRuelNwZldDYWVSY3VfYUtHdlVFdDZwMmx4Mk9fT1JqQU0?oc=5)
+
+---
+
+### [Iran fires missiles at Israel in retaliation for attacks - Egyptian Gazette](https://news.google.com/rss/articles/CBMioAFBVV95cUxPTTVUZlBNRC1FQncyZFhkaU9IYTAzdy1ZeGNWQ21INmtjMjF6SzIxei10YS1YaElfSm5LSDlubTBMUl9Hd3BhTmVIVjlDNlJpZVJVYkwzM1NqR2QtUWN5anZYTi04Z3ZMbjNKNXdtZkgyZWRwUUFNV0hFRGRxZWRlalo2aEV6QnRuZl9GUGFqWFJlTFB0OXo2WWdiMUdUa1BU?oc=5)
+
+2027-01-02 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Link: “FIRES” → predicted indication “febrile infection-related epilepsy syndrome” (L5)</span>
+
+Source: [Egyptian Gazette](https://news.google.com/rss/articles/CBMioAFBVV95cUxPTTVUZlBNRC1FQncyZFhkaU9IYTAzdy1ZeGNWQ21INmtjMjF6SzIxei10YS1YaElfSm5LSDlubTBMUl9Hd3BhTmVIVjlDNlJpZVJVYkwzM1NqR2QtUWN5anZYTi04Z3ZMbjNKNXdtZkgyZWRwUUFNV0hFRGRxZWRlalo2aEV6QnRuZl9GUGFqWFJlTFB0OXo2WWdiMUdUa1BU?oc=5)
+
+---
+
+### [Iran Fires Missiles After New U.S.-Israeli Strikes: What Is Confirmed and What Isn’t - Around Prague](https://news.google.com/rss/articles/CBMitAFBVV95cUxNdUFDQlVqVDFmSmV2VXFmc0pnOEY5Y2lwOExVUDU5LUVGZ3doUUlKU1BSdldlckpSdURmWmlIOG1zUFdTbElFYm8tUDY0d3FOMWVTMVF4TE1GTElVaXJOQ1EzcUxTQjlId29MVDR5ZlNIVzVQdkNPQU8wMm5hRk5nSWgzdDVNTlRVZXZCZ1k2ZGRPaWk3NlVmNm54Y2dOdnh5QUdKbXV4aTdTbVpDMlVTeDV6VXQ?oc=5)
+
+2027-01-02 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Link: “FIRES” → predicted indication “febrile infection-related epilepsy syndrome” (L5)</span>
+
+Source: [Around Prague](https://news.google.com/rss/articles/CBMitAFBVV95cUxNdUFDQlVqVDFmSmV2VXFmc0pnOEY5Y2lwOExVUDU5LUVGZ3doUUlKU1BSdldlckpSdURmWmlIOG1zUFdTbElFYm8tUDY0d3FOMWVTMVF4TE1GTElVaXJOQ1EzcUxTQjlId29MVDR5ZlNIVzVQdkNPQU8wMm5hRk5nSWgzdDVNTlRVZXZCZ1k2ZGRPaWk3NlVmNm54Y2dOdnh5QUdKbXV4aTdTbVpDMlVTeDV6VXQ?oc=5)
+
+---
 
 ### [IRGC Reports Explosions, Fires Aboard Four Tankers in Strait of Hormuz - WANA News Agency](https://news.google.com/rss/articles/CBMikwFBVV95cUxNNnc3MklkSmhoc2hsM0h6VTduSEZWLUhCNTlXbThkc015Vmh2bFM1WmVRYlJsZEVJdUY2bV92MzRaOFhvclVkOW1BSjVxSlJtVkJBVk0yR3FqamZQbVNtdlFLMFVNZzN6ZGY0Q1ZOVjU1akNSWFBsc2lOa28zaHNidUdqWWtTbmpLSVcySUJqR2gxbTg?oc=5)
 
@@ -441,96 +541,6 @@ Source: [Decanter](https://news.google.com/rss/articles/CBMipAFBVV95cUxQdW9yYnpz
 <span class="news-basis">Link: “FIRES” → predicted indication “febrile infection-related epilepsy syndrome” (L5)</span>
 
 Source: [Gard.no](https://news.google.com/rss/articles/CBMiekFVX3lxTFBoZC1fWXZjQmtvMVkyNGxxZl8yRmFYUG1Wckk0ZzMzMGM0RTRkZ2pTZ1pQUnNKZm1QNWRBWTMwcnhUdk9Ib2NmajhnblJaX1RRTDREOThETUJOemlKSVhDVzltRGZSejhWTVIza1JpR2JiNG9LZ1FoMV9R?oc=5)
-
----
-
-### ['House of horrors': Burned inmates sue state officials over catastrophic prison fires](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQY1dMSGJIMW5OVkREdks2cWdLM2FoUlhCY0ZXVnYtSUtuU2pCRTJ5cnNtcV9LN2RJQVhqSWdRdXhzMzRfNDAxZEozM1FLZmdzMTUwSDY1dllDQ0dZcWx4LU4yTVNFLS1raC1laUo1eHRWZWdIX0V0RmUwbzd4VUduSm1TX1BCVnpJQmNKTGZxQmkwVERiRzlOLTB0eExvNWtQcnlDLUY4Rk9YZlBsd1RQVUsyTkpDc0ZxOGRtMDNUMklsVHM3cHFYRnlaVVF1Z2VRdlM2VlRoeFZ4YWc0TFhfazFhVzVadzRHRlBKZXVRT2xZRzdOamc?oc=5)
-
-2026-12-15 <span class="news-indication-tag">FIRES</span>
-
-<span class="news-basis">Link: “FIRES” → predicted indication “febrile infection-related epilepsy syndrome” (L5)</span>
-
-Source: [IndyStar](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQY1dMSGJIMW5OVkREdks2cWdLM2FoUlhCY0ZXVnYtSUtuU2pCRTJ5cnNtcV9LN2RJQVhqSWdRdXhzMzRfNDAxZEozM1FLZmdzMTUwSDY1dllDQ0dZcWx4LU4yTVNFLS1raC1laUo1eHRWZWdIX0V0RmUwbzd4VUduSm1TX1BCVnpJQmNKTGZxQmkwVERiRzlOLTB0eExvNWtQcnlDLUY4Rk9YZlBsd1RQVUsyTkpDc0ZxOGRtMDNUMklsVHM3cHFYRnlaVVF1Z2VRdlM2VlRoeFZ4YWc0TFhfazFhVzVadzRHRlBKZXVRT2xZRzdOamc?oc=5)
-
----
-
-### [“Everything is about balance”: Friendly Fires on Dig Deeper and chasing musical alchemy - 1883 Magazine](https://news.google.com/rss/articles/CBMirwFBVV95cUxOWWxyUmNNNnVrRU1MQ0FZNEo0ZTV2NUducTctbVBXTm5JRk91TlVnZzFkUVVBYjZqQ3ozZlFkS0JDN1lJQ2VVb0hkUXZualc5RjdIU01wSjJ4NlNFVkdQNTdTSHN1aURZeV9BTnhmcWQ4dndDU2ZoM0NXYlFNZmFvZUtTX2QzNlVJSmg2TTNvT1JHaElaa2pwTG9QbmxvamY1bTRBZVhKa3pPdTNXY1lB?oc=5)
-
-2026-12-15 <span class="news-indication-tag">FIRES</span>
-
-<span class="news-basis">Link: “FIRES” → predicted indication “febrile infection-related epilepsy syndrome” (L5)</span>
-
-Source: [1883 Magazine](https://news.google.com/rss/articles/CBMirwFBVV95cUxOWWxyUmNNNnVrRU1MQ0FZNEo0ZTV2NUducTctbVBXTm5JRk91TlVnZzFkUVVBYjZqQ3ozZlFkS0JDN1lJQ2VVb0hkUXZualc5RjdIU01wSjJ4NlNFVkdQNTdTSHN1aURZeV9BTnhmcWQ4dndDU2ZoM0NXYlFNZmFvZUtTX2QzNlVJSmg2TTNvT1JHaElaa2pwTG9QbmxvamY1bTRBZVhKa3pPdTNXY1lB?oc=5)
-
----
-
-### [Fresno Fire says many cold-weather house fires can be prevented - ABC30 Fresno](https://news.google.com/rss/articles/CBMimAFBVV95cUxONVNOdllwRWl4YnZqWmdJMW5JekFFOEtsc3c5LVN0X3lzbnVZQTZMM2V5UnlidmwyU2p5ekVlNFNZbi1xVE42c3BLRnkyQVJzZ29pNDhuYlBXSHNoaVFrb2xoZFhKZzZYQmlfbS1qazZ5dWQxLVVORmhuLWViWnZ6NGdMUVhqYjNJazdkQVJ2OGRMbHBfZmEydtIBngFBVV95cUxQTkdUX1B1ZEgtUHB5RzM0Wkk5UUdkeDZWS01RUnp4d1l1NUpPaHo4VWU2U2I3NkV4RHA1SjFnNWRtdG9oU0ljakR4Y29TcUtzTkNBYXpUTHYzbTdnYWFoMkVubHJIUEQ1WWY1d2JQTEpYbTFjY3duQ0s2d0ZybzR3Tmhxclcwd3VuN1hZdG5DZEo4SUl1cUxQTXJqQklkdw?oc=5)
-
-2026-12-15 <span class="news-indication-tag">FIRES</span>
-
-<span class="news-basis">Link: “FIRES” → predicted indication “febrile infection-related epilepsy syndrome” (L5)</span>
-
-Source: [ABC30 Fresno](https://news.google.com/rss/articles/CBMimAFBVV95cUxONVNOdllwRWl4YnZqWmdJMW5JekFFOEtsc3c5LVN0X3lzbnVZQTZMM2V5UnlidmwyU2p5ekVlNFNZbi1xVE42c3BLRnkyQVJzZ29pNDhuYlBXSHNoaVFrb2xoZFhKZzZYQmlfbS1qazZ5dWQxLVVORmhuLWViWnZ6NGdMUVhqYjNJazdkQVJ2OGRMbHBfZmEydtIBngFBVV95cUxQTkdUX1B1ZEgtUHB5RzM0Wkk5UUdkeDZWS01RUnp4d1l1NUpPaHo4VWU2U2I3NkV4RHA1SjFnNWRtdG9oU0ljakR4Y29TcUtzTkNBYXpUTHYzbTdnYWFoMkVubHJIUEQ1WWY1d2JQTEpYbTFjY3duQ0s2d0ZybzR3Tmhxclcwd3VuN1hZdG5DZEo4SUl1cUxQTXJqQklkdw?oc=5)
-
----
-
-### [Dobson fires loose puck home](https://news.google.com/rss/articles/CBMijgFBVV95cUxNbHhITVQ3czlnMEx4QVFLM18tU1NDQ0E4OU9SYndhSGV5dk1IdEhmVXpUdTExei1ZcmVEa3RtcjFvTm5qWXc3c3NGYUp6N2Q2RUpPRTRobXZ2dTFwNVczelhEZElvdzU3YjBYODNQMmdCVl90cnBVcVI5VG5HUlNSVXNfaVVKanVvV1Bhd1dR?oc=5)
-
-2026-12-15 <span class="news-indication-tag">FIRES</span>
-
-<span class="news-basis">Link: “FIRES” → predicted indication “febrile infection-related epilepsy syndrome” (L5)</span>
-
-Source: [NHL.com](https://news.google.com/rss/articles/CBMijgFBVV95cUxNbHhITVQ3czlnMEx4QVFLM18tU1NDQ0E4OU9SYndhSGV5dk1IdEhmVXpUdTExei1ZcmVEa3RtcjFvTm5qWXc3c3NGYUp6N2Q2RUpPRTRobXZ2dTFwNVczelhEZElvdzU3YjBYODNQMmdCVl90cnBVcVI5VG5HUlNSVXNfaVVKanVvV1Bhd1dR?oc=5)
-
----
-
-### [Australia will be impacted by more fires, floods and warmer oceans: new report](https://news.google.com/rss/articles/CBMingFBVV95cUxNTnkxeGxEdllxRFc0NUZHQ3U2Ul9aZFpiSmdHRzdMMXE1cHltY2pNY2c2ME9Kcm80NnM2MDAyNlZUanczQkRRYTdJNDRoTXB5MHFKOE9zdW9RM2pfbWI5U0d0YnRRb1ROT1hqVjN4Nk4wVUo4QjBQa19PNTV0dk1zbFVJZlp1TDVZd2FEVnFpWFgyeS1zcjI4ZTdObjZRUQ?oc=5)
-
-2026-12-14 <span class="news-indication-tag">FIRES</span>
-
-<span class="news-basis">Link: “FIRES” → predicted indication “febrile infection-related epilepsy syndrome” (L5)</span>
-
-Source: [CSIRO](https://news.google.com/rss/articles/CBMingFBVV95cUxNTnkxeGxEdllxRFc0NUZHQ3U2Ul9aZFpiSmdHRzdMMXE1cHltY2pNY2c2ME9Kcm80NnM2MDAyNlZUanczQkRRYTdJNDRoTXB5MHFKOE9zdW9RM2pfbWI5U0d0YnRRb1ROT1hqVjN4Nk4wVUo4QjBQa19PNTV0dk1zbFVJZlp1TDVZd2FEVnFpWFgyeS1zcjI4ZTdObjZRUQ?oc=5)
-
----
-
-### [Restless Legs Syndrome Treatment: 5 Things Neurologists Should Know](https://news.google.com/rss/articles/CBMixwFBVV95cUxOdWlCc2oxY0lxMjZ2dGtaN1l4SGJ1LUxuaW1WLW9WT1dOMkNVNzhuTGdnZGd0MUZMRlpNbVhIT3hjNXVUcTJiQURONDhGTW9vOU1wa3pGR1RfMXFGZlMwZEdDRlA0Q2dpZE9oeXZTVTBELTBMU3Q1RlJKQ216T1hvUHFoMjFfTGlUZWljbDNmejJCV21sbXQtaHkyaVJjQUliMDloSTN1MDI2c1JxNThoMjN5WDJlODNHNmZkeWZCSk0yUzhLR0dN?oc=5)
-
-2026-12-14 <span class="news-indication-tag">restless legs syndrome</span>
-
-<span class="news-basis">Link: “restless legs syndrome” → predicted indication “restless legs syndrome” (L5)</span>
-
-Source: [practicalneurology.com](https://news.google.com/rss/articles/CBMixwFBVV95cUxOdWlCc2oxY0lxMjZ2dGtaN1l4SGJ1LUxuaW1WLW9WT1dOMkNVNzhuTGdnZGd0MUZMRlpNbVhIT3hjNXVUcTJiQURONDhGTW9vOU1wa3pGR1RfMXFGZlMwZEdDRlA0Q2dpZE9oeXZTVTBELTBMU3Q1RlJKQ216T1hvUHFoMjFfTGlUZWljbDNmejJCV21sbXQtaHkyaVJjQUliMDloSTN1MDI2c1JxNThoMjN5WDJlODNHNmZkeWZCSk0yUzhLR0dN?oc=5)
-
----
-
-### [NXT Star Thea Hail Fires Back At Claims She Faked Alopecia - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUE5JNjlkVXJfN19VSGZjdVhuUV9YeFRhRUdTbktkN01CczBpWUhwOGl0YnM1UEJLQ2NXajNON3JKMlFjLWRvbjhJeExlTEJuSWVRZVdJdmpqTUhBc0hEY2F6clRqRll6UmZpT09VNF9vX18wWnVvbmJBZ1pSTUI0TnN2YnFiTmEyLXB0WHI3WVFrRUU4TE9KdXRTQWo5TEFMV2tJWnFtVjl3aDduYkRqUUpLenJ4ekg3?oc=5)
-
-2026-12-13 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">FIRES</span>
-
-<span class="news-basis">Link: “FIRES” → predicted indication “febrile infection-related epilepsy syndrome” (L5)</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUE5JNjlkVXJfN19VSGZjdVhuUV9YeFRhRUdTbktkN01CczBpWUhwOGl0YnM1UEJLQ2NXajNON3JKMlFjLWRvbjhJeExlTEJuSWVRZVdJdmpqTUhBc0hEY2F6clRqRll6UmZpT09VNF9vX18wWnVvbmJBZ1pSTUI0TnN2YnFiTmEyLXB0WHI3WVFrRUU4TE9KdXRTQWo5TEFMV2tJWnFtVjl3aDduYkRqUUpLenJ4ekg3?oc=5)
-
----
-
-### [NXT Star Thea Hail Fires Back At Claims She Faked Alopecia](https://news.google.com/rss/articles/CBMigAFBVV95cUxQNXR2dkl6OEhMZjF6cVd4UmJVazZyNzIxYjNOV3Q1VS1uRW82NUJNT3UxU3NfMUJqa000OGVZSG1QT2VBVWlTZnNPNE9jTlFQZ2ZIZmZtX25TYlEzdjJRbTREWXJySjdUSm5GLXB3NjZwWjREM1pIdk5vRHdqckl2ZQ?oc=5)
-
-2026-12-13 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">FIRES</span>
-
-<span class="news-basis">Link: “FIRES” → predicted indication “febrile infection-related epilepsy syndrome” (L5)</span>
-
-Source: [SEScoops](https://news.google.com/rss/articles/CBMigAFBVV95cUxQNXR2dkl6OEhMZjF6cVd4UmJVazZyNzIxYjNOV3Q1VS1uRW82NUJNT3UxU3NfMUJqa000OGVZSG1QT2VBVWlTZnNPNE9jTlFQZ2ZIZmZtX25TYlEzdjJRbTREWXJySjdUSm5GLXB3NjZwWjREM1pIdk5vRHdqckl2ZQ?oc=5)
-
----
-
-### [Michigan fires football coach Kyle Whittingham after one season](https://news.google.com/rss/articles/CBMingFBVV95cUxNMUlrNFoxdWJ0WWctV2gxWnE1VWhwb3RGNWlLU3JOa0FxUEZac0h4bmlCTGR6UEZTOHFtY2VKWlpfdFRuZExXeXJSWnRYVmdadVViQUJ0WjdrenBFVzlUdHVHdW9xOFFTYXA2RGxGaExLNVUtdFk4ZG9HQnJ3Y296WDE0T2NfRVNnREcyMGgzUjFKbG5sVDNDWXhhQmJHZw?oc=5)
-
-2026-12-06 <span class="news-indication-tag">FIRES</span>
-
-<span class="news-basis">Link: “FIRES” → predicted indication “febrile infection-related epilepsy syndrome” (L5)</span>
-
-Source: [WTVG](https://news.google.com/rss/articles/CBMingFBVV95cUxNMUlrNFoxdWJ0WWctV2gxWnE1VWhwb3RGNWlLU3JOa0FxUEZac0h4bmlCTGR6UEZTOHFtY2VKWlpfdFRuZExXeXJSWnRYVmdadVViQUJ0WjdrenBFVzlUdHVHdW9xOFFTYXA2RGxGaExLNVUtdFk4ZG9HQnJ3Y296WDE0T2NfRVNnREcyMGgzUjFKbG5sVDNDWXhhQmJHZw?oc=5)
 
 ---
 

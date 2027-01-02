@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Oxybutynin. 3 predicted indications."
 permalink: /news/oxybutynin/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Oxybutynin News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about Oxybutynin?">
-<strong>Oxybutynin</strong> currently has <strong>24 news articles</strong>, with 3 predicted indications.
+<strong>Oxybutynin</strong> currently has <strong>23 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ This page combines the AI-predicted indications for Oxybutynin with the latest h
 <p><a href="{{ '/drugs/oxybutynin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (24)
+## Related News (23)
 
 ### [Ildong Pharmaceutical seeks approval for new peptic ulcer drug Curazan, moves toward commercialization](https://news.google.com/rss/articles/CBMibkFVX3lxTE1TSHlQbVpMUjk1cThmMDVJc2JtRjVYZTZuVHYwRW5xMXk1WjhzWExvVFpOOXc5TlhUdENpd0xsOVA1TXNmVGJ6TVJ4clRqVTd6NXVmMlQ2WG1vUl9oUjMtOVo0TnFYYjdUUEJxSEZn?oc=5)
 
@@ -264,16 +264,6 @@ Source: [Fact.MR](https://news.google.com/rss/articles/CBMiakFVX3lxTE5ybnh4UzNtQ
 <span class="news-basis">Link: “ulcer” → predicted indication “peptic ulcer disease” (L5)</span>
 
 Source: [EIN Presswire](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOQ01EZFRncmFZTjViUUVmWl9Qb1BsSDN1SkcxZzdaZVBXREYyQUJSVVF3VFhHUDRzWW5ZQ25uZEdDNENGN09HelhuQkk5LWZwZk5NX3doa2lEaTFLanFzV2NKM2RFSl9wNHc3YUxiSkdOVUF2VzV2VHBaeXl3eTVFTEFKMkZYTnNGVEladWVCSzhJMTlWZ0VuQlNqUDc5RDdTVHU1WmhOSUp0WVR2T2d3cG5QeG5vQTdraWREdmpkQXhweUR0UHotZzZkQUtpMXBWd0tjTDY2bG1ET2R5U0pyNmI4Q3dVTlZBT2F0V0hn?oc=5)
-
----
-
-### [Key Drivers of the Diabetic Foot Ulcer Market: Impact of the Aging](https://news.google.com/rss/articles/CBMiowFBVV95cUxNTjhaSUdVOElPN1BLdzc3NkNkTVBXNHVEajNUekxZQmFNUzc3a3pnMjV2bU1kVVhlbHZlekw4LVU2dl9uV25CdzdkYTVrRUg4RDBXUEpDNlFPNHZHQWM0el93azZVSWdxb1RjZmlWOHJXXzctSnlhemlHMU9NMTlZOXRiNjlvODBTUHI1ZFlvYXJRMXZNZXRNVnppZW1WOERHbnln?oc=5)
-
-2026-12-03 <span class="news-indication-tag">ulcer</span>
-
-<span class="news-basis">Link: “ulcer” → predicted indication “peptic ulcer disease” (L5)</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMiowFBVV95cUxNTjhaSUdVOElPN1BLdzc3NkNkTVBXNHVEajNUekxZQmFNUzc3a3pnMjV2bU1kVVhlbHZlekw4LVU2dl9uV25CdzdkYTVrRUg4RDBXUEpDNlFPNHZHQWM0el93azZVSWdxb1RjZmlWOHJXXzctSnlhemlHMU9NMTlZOXRiNjlvODBTUHI1ZFlvYXJRMXZNZXRNVnppZW1WOERHbnln?oc=5)
 
 ---
 

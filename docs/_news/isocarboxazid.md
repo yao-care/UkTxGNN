@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Isocarboxazid. 7 predicted indications."
 permalink: /news/isocarboxazid/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Isocarboxazid News
@@ -40,6 +40,56 @@ This page combines the AI-predicted indications for Isocarboxazid with the lates
 </div>
 
 ## Related News (50)
+
+### [Georgia Tech, Emory researchers build app to help veterans with PTSD - FOX 5 Atlanta](https://news.google.com/rss/articles/CBMilwFBVV95cUxQMUV1R0g5UkY1NFUwRzhYNGZaVEdSWmlGOThqeGhkM25xcFh2ZGJaVmt5S2xsaGNLOFpjNXZPY2Y0UWJhVnpZeHVnd0FqY1k5NmNmOUY2aGVyUnR0aExTRldPN3JxX0N6QmRkX3NJMXh4QUZsWm14X3lLOUJKcVBBY3FtM3FWR2VKR1FHM3pwR2YzVTZXRW5z0gGcAUFVX3lxTE9SMTNxclJ4djBiWVN6N3JEWDhWNG5xS0tqREF3dWluX05GNk5wSEh4QkZPZFd1OW8yRmJKM3RDd1EySHRHSG1FSnB2N3NjbUpyQU0wT3BLNlR1OFEzbGtHbjdqRGdzcVA1MzFTc3hfZUpEcFc4VV9sOGloWk5TVnM4QWJSUnNaVXpZajh1TXNjVDYzSllteUhfdjVIXw?oc=5)
+
+2027-01-02 <span class="news-indication-tag">PTSD</span>
+
+<span class="news-basis">Link: “PTSD” → predicted indication “post-traumatic stress disorder” (L5)</span>
+
+Source: [FOX 5 Atlanta](https://news.google.com/rss/articles/CBMilwFBVV95cUxQMUV1R0g5UkY1NFUwRzhYNGZaVEdSWmlGOThqeGhkM25xcFh2ZGJaVmt5S2xsaGNLOFpjNXZPY2Y0UWJhVnpZeHVnd0FqY1k5NmNmOUY2aGVyUnR0aExTRldPN3JxX0N6QmRkX3NJMXh4QUZsWm14X3lLOUJKcVBBY3FtM3FWR2VKR1FHM3pwR2YzVTZXRW5z0gGcAUFVX3lxTE9SMTNxclJ4djBiWVN6N3JEWDhWNG5xS0tqREF3dWluX05GNk5wSEh4QkZPZFd1OW8yRmJKM3RDd1EySHRHSG1FSnB2N3NjbUpyQU0wT3BLNlR1OFEzbGtHbjdqRGdzcVA1MzFTc3hfZUpEcFc4VV9sOGloWk5TVnM4QWJSUnNaVXpZajh1TXNjVDYzSllteUhfdjVIXw?oc=5)
+
+---
+
+### [Georgia Tech and Emory pair Fitbit with PTSD therapy - FOX 5 Atlanta](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBQSXVpX1pkdzJOS1l6RWJySHo3YXYxdXRJbTlBUlVKNHpGVnhsejZsUlViVm5jaVZuV212azRpMGJkNXNvekxpLTZRU3RhVzd3V0pEVElNMGNBSVJDeGhzenJONTnSAWpBVV95cUxOS2p5Vjc3dXEwOExLZ19XT0VNNnVTZXJJTlUwLWh0NFlySGtyUENHTnhsaG9VNGhlUkxKaXJEM1ROMVJiekYzcTVCVmxwMmdGb3lJWWcwM0N4MGlTNHhydTcyaVY4NHUyTkV3?oc=5)
+
+2027-01-02 <span class="news-indication-tag">PTSD</span>
+
+<span class="news-basis">Link: “PTSD” → predicted indication “post-traumatic stress disorder” (L5)</span>
+
+Source: [FOX 5 Atlanta](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBQSXVpX1pkdzJOS1l6RWJySHo3YXYxdXRJbTlBUlVKNHpGVnhsejZsUlViVm5jaVZuV212azRpMGJkNXNvekxpLTZRU3RhVzd3V0pEVElNMGNBSVJDeGhzenJONTnSAWpBVV95cUxOS2p5Vjc3dXEwOExLZ19XT0VNNnVTZXJJTlUwLWh0NFlySGtyUENHTnhsaG9VNGhlUkxKaXJEM1ROMVJiekYzcTVCVmxwMmdGb3lJWWcwM0N4MGlTNHhydTcyaVY4NHUyTkV3?oc=5) · [Yahoo](https://news.google.com/rss/articles/CBMihgFBVV95cUxPenNOODlYaGZibkRVLWNIWFZCT25QVXdQVVB2MXBaTlpIUTh2eEhXcy1vb3lmc25Qdi1sMUNsTjlCcGR0bVNXMVIyWjlIY3ZYbHZCamtRU0ZseE1GaGxTYnM2YUUzWk9DdkVUVE9XcDRoZ1MtZW83Qjk1Y2NLRXRMV1FBSU9mZw?oc=5)
+
+---
+
+### ['Los Salvajes Bravos': Winning therapy for PTSD - Philstar Life](https://news.google.com/rss/articles/CBMihAFBVV95cUxOQVRmWld1U2RPMHU5Rk5HLTI5WG90bi1wSWNnMzlMNW5SbktaYnRFRURlZzItZjg3aGJ6NTZMeWlzdGVRanAtUnRSVXJ5ZjR4SnNwcy1mckdNTTViOFZrdWlPNUtZeHM5TE16MEhxOTYwcm54MW53MVhCdmM3czJQbDR2ZjPSAYwBQVVfeXFMT2dsaE5rSGhTUW1JV3N1cm5hM1pwMlFTRjc1OTJSMktZQXZ1SVRuZjljVE5QUUFRLXA4Z2Q3d2x0NE9TdjVGdVRUcGFtNWU2UGtZd3h0NEh5X2J2NnZoRDdNNFIyQm80UVpyOFU5alEzdk1LcHNTQW1ldjlzUFFLYUFGZDloZDFxTm00UnU?oc=5)
+
+2027-01-01 <span class="news-indication-tag">PTSD</span>
+
+<span class="news-basis">Link: “PTSD” → predicted indication “post-traumatic stress disorder” (L5)</span>
+
+Source: [Philstar Life](https://news.google.com/rss/articles/CBMihAFBVV95cUxOQVRmWld1U2RPMHU5Rk5HLTI5WG90bi1wSWNnMzlMNW5SbktaYnRFRURlZzItZjg3aGJ6NTZMeWlzdGVRanAtUnRSVXJ5ZjR4SnNwcy1mckdNTTViOFZrdWlPNUtZeHM5TE16MEhxOTYwcm54MW53MVhCdmM3czJQbDR2ZjPSAYwBQVVfeXFMT2dsaE5rSGhTUW1JV3N1cm5hM1pwMlFTRjc1OTJSMktZQXZ1SVRuZjljVE5QUUFRLXA4Z2Q3d2x0NE9TdjVGdVRUcGFtNWU2UGtZd3h0NEh5X2J2NnZoRDdNNFIyQm80UVpyOFU5alEzdk1LcHNTQW1ldjlzUFFLYUFGZDloZDFxTm00UnU?oc=5)
+
+---
+
+### [Former Japanese Announcer Battling PTSD Gets Mixed Reactions After Sharing Her Feelings at Year-End](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ZSldsZTJuSV9yRU9vTXJUemxrQS12amF4dTNoOXJYeUVQY3AyckpWMi0xV0c0OFNldXlQaHBXUkcyd1luMWpDQVpMajl3dGI5SXRFd0VpcHE?oc=5)
+
+2026-12-31 <span class="news-indication-tag">PTSD</span>
+
+<span class="news-basis">Link: “PTSD” → predicted indication “post-traumatic stress disorder” (L5)</span>
+
+Source: [파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ZSldsZTJuSV9yRU9vTXJUemxrQS12amF4dTNoOXJYeUVQY3AyckpWMi0xV0c0OFNldXlQaHBXUkcyd1luMWpDQVpMajl3dGI5SXRFd0VpcHE?oc=5)
+
+---
+
+### [Jets fans you can blame your PTSD on Tom Brady - BVM Sports](https://news.google.com/rss/articles/CBMihwFBVV95cUxPSjJ1dWlJaGZYbkhaWUpsM1RNTTg4UjlrVzFJb2ZWWTIxVDFiek5SZnVvOUt5MXpiUkhOdDZxZ0l6MGdjb1oxeWU1SVhsdVNidG9NY0ZzOXBYd21lR19JQjVFR3J3OFFNMWVHcDhnSktpdXdrMVA0NEtOMTFkZTNjTHNwQjdjMGs?oc=5)
+
+2026-12-31 <span class="news-indication-tag">PTSD</span>
+
+<span class="news-basis">Link: “PTSD” → predicted indication “post-traumatic stress disorder” (L5)</span>
+
+Source: [BVM Sports](https://news.google.com/rss/articles/CBMihwFBVV95cUxPSjJ1dWlJaGZYbkhaWUpsM1RNTTg4UjlrVzFJb2ZWWTIxVDFiek5SZnVvOUt5MXpiUkhOdDZxZ0l6MGdjb1oxeWU1SVhsdVNidG9NY0ZzOXBYd21lR19JQjVFR3J3OFFNMWVHcDhnSktpdXdrMVA0NEtOMTFkZTNjTHNwQjdjMGs?oc=5)
+
+---
 
 ### [Fireworks bring celebration — and anxiety for veterans with PTSD](https://news.google.com/rss/articles/CBMinAFBVV95cUxPeHI0U3FDYUpIT1FjYV9KYldYQUJGV2NjaWR3a19lQmxscDlQY0VNLXhVUEROYVMwUWU2MmdGYVd1Z1NPa2hHUUhnM0tDLXJUR2VjZVlhUW16eDR4dHNxc3d3Z28yYlNmNkxXeGVxVmJuVW1nbHRYZlpkX0lyUDlXbURVSDdnRkdKNzVvczdJWXl1VDF0d1JLZXYwd0Y?oc=5)
 
@@ -488,56 +538,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMi-gFBVV95cUxONkU5TXRaME
 <span class="news-basis">Link: “post-traumatic stress disorder” → predicted indication “post-traumatic stress disorder” (L5)</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxPSnhpQ3lCVUtLSUo1U2tfelNWU09YM0VWTnN1eGhuMmxtNk1TVzdwMEE3WGNVV3JLblhmRUk1MXhqYXZOYU00ZjVFUURrQXNFZkxKS0g0WGtLQzVNd29VcGdlOXU1N1d0ZE81WC10THAwTkdnTnlHd0huSUo4a0FXUW1WMEtCNldlSWhxVlJYNnpuME9DY0JXWmM3Z2U?oc=5)
-
----
-
-### [‘Psycho-political child’ suffering from ‘Modi phobia’: Giriraj Singh targets Rahul Gandhi - The Economic Times](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9Vb2R6Yk1scHRnUWI0Qm54S3BtakVKdlZ6bXVrcnM2WnRHVUg0dWZrZVFVR1QzQ1pUYWhFOHRGYmhVd2s3YjFQcTBNNEREclNzUkxwVktCbll6aEVyNEJVb2xR?oc=5)
-
-2026-12-18 <span class="news-indication-tag">phobia</span>
-
-<span class="news-basis">Link: “phobia” → predicted indication “phobic disorder” (L5)</span>
-
-Source: [The Economic Times](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9Vb2R6Yk1scHRnUWI0Qm54S3BtakVKdlZ6bXVrcnM2WnRHVUg0dWZrZVFVR1QzQ1pUYWhFOHRGYmhVd2s3YjFQcTBNNEREclNzUkxwVktCbll6aEVyNEJVb2xR?oc=5)
-
----
-
-### [Six Amsterdam firefighters sue fire service for PTSD compensation - NL Times](https://news.google.com/rss/articles/CBMilgFBVV95cUxPNjFSVDhmTmgwS1hDX19NNGFOUEt3QVdhZEZTVDBzQ3dGMDU0aGhVRTJBQmZOTzYwcWZtVlZhUkhycnRMWmNFTk9ma1N5Tkp2RnFRbUxjUy1sRkZ5TF9wWWVUWklsREgzWFRoS0lGaDY3WFZSdnhkVE85SGlZcGlWalRNRGRJZE5teTlIcFRSNGtTczBnM2c?oc=5)
-
-2026-12-18 <span class="news-indication-tag">PTSD</span>
-
-<span class="news-basis">Link: “PTSD” → predicted indication “post-traumatic stress disorder” (L5)</span>
-
-Source: [NL Times](https://news.google.com/rss/articles/CBMilgFBVV95cUxPNjFSVDhmTmgwS1hDX19NNGFOUEt3QVdhZEZTVDBzQ3dGMDU0aGhVRTJBQmZOTzYwcWZtVlZhUkhycnRMWmNFTk9ma1N5Tkp2RnFRbUxjUy1sRkZ5TF9wWWVUWklsREgzWFRoS0lGaDY3WFZSdnhkVE85SGlZcGlWalRNRGRJZE5teTlIcFRSNGtTczBnM2c?oc=5)
-
----
-
-### [Verbal Intelligence Linked to PTSD Symptom Reduction in Trial](https://news.google.com/rss/articles/CBMijwFBVV95cUxNcUpTOUFfelU4SDZFTHZERzVoWk5xMDVFWWRUVGtIVnJ4a2ZUMGNIcHd5Qjl1SGh2TEtkMy1CZXpCWWtCVnF5b09YS3F1dUtpR2JvbkYwWHA0bTNqRkRpT3dsR2ViNVFNbVZqb3FsT1Ayc3Rra0xLNzh1Unhld3dhWG1oZm5wZlFnZklEVFA0QQ?oc=5)
-
-2026-12-18 <span class="news-indication-tag">PTSD</span>
-
-<span class="news-basis">Link: “PTSD” → predicted indication “post-traumatic stress disorder” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijwFBVV95cUxNcUpTOUFfelU4SDZFTHZERzVoWk5xMDVFWWRUVGtIVnJ4a2ZUMGNIcHd5Qjl1SGh2TEtkMy1CZXpCWWtCVnF5b09YS3F1dUtpR2JvbkYwWHA0bTNqRkRpT3dsR2ViNVFNbVZqb3FsT1Ayc3Rra0xLNzh1Unhld3dhWG1oZm5wZlFnZklEVFA0QQ?oc=5)
-
----
-
-### [A London bus ticket inspector developed post-traumatic stress disorder linked to his work and was dismissed after 11 years; he won £65,403 including interest, but a tribunal has rejected his bid for more - The Times of India](https://news.google.com/rss/articles/CBMihANBVV95cUxNempwRkRoOGd4WXE0aVdSX0FNdUlybjRfSUN0MFh3X0Z2bmtKMHNpR0RQUU55blF6d21EU1EyR3BTUWxyQUlXbXNyWUdrVHgtZFl6UDk5bTlyMDFlU2VIOERfME4wTmZiNjcwdnFOYlh3bFk0RDFaVFNFQ3lQVHk1Skg4T0VEUHJwZ0EyQnhKZE8wN3RQaFRISktuY0FDRkV0aUp4am40d0lOclFVVmMzUGRjUjBEOHBXcGtrZ1hzLW8wQV9kdGpseXdEaVNxNGNrWUpPQTJWMUw5QTVyeTRqUS1iWDhUNkt5dU1qZmNGc2VvY2pYNTJrOXRaTU8yczZ3cXVpQUZKWndmUnFBb1o5dWdhSjdDSmlUSzVaeTg3eW84Zm9lS1I3SzVVVXU5dzNQVU00ZGJxT09UeHFxX2wtaF8zQWtfOU9mVEFlRk1YNFlxUFRqTnlSZVZ1WjBKRW01MFhHaTdvSjQ1d1pKT2h4eWdCckZwU2I4Yl95N0plZFVXNG05?oc=5)
-
-2026-12-17 <span class="news-indication-tag">post-traumatic stress disorder</span>
-
-<span class="news-basis">Link: “post-traumatic stress disorder” → predicted indication “post-traumatic stress disorder” (L5)</span>
-
-Source: [The Times of India](https://news.google.com/rss/articles/CBMihANBVV95cUxNempwRkRoOGd4WXE0aVdSX0FNdUlybjRfSUN0MFh3X0Z2bmtKMHNpR0RQUU55blF6d21EU1EyR3BTUWxyQUlXbXNyWUdrVHgtZFl6UDk5bTlyMDFlU2VIOERfME4wTmZiNjcwdnFOYlh3bFk0RDFaVFNFQ3lQVHk1Skg4T0VEUHJwZ0EyQnhKZE8wN3RQaFRISktuY0FDRkV0aUp4am40d0lOclFVVmMzUGRjUjBEOHBXcGtrZ1hzLW8wQV9kdGpseXdEaVNxNGNrWUpPQTJWMUw5QTVyeTRqUS1iWDhUNkt5dU1qZmNGc2VvY2pYNTJrOXRaTU8yczZ3cXVpQUZKWndmUnFBb1o5dWdhSjdDSmlUSzVaeTg3eW84Zm9lS1I3SzVVVXU5dzNQVU00ZGJxT09UeHFxX2wtaF8zQWtfOU9mVEFlRk1YNFlxUFRqTnlSZVZ1WjBKRW01MFhHaTdvSjQ1d1pKT2h4eWdCckZwU2I4Yl95N0plZFVXNG05?oc=5)
-
----
-
-### [Giriraj Singh Calls Rahul Gandhi 'Psycho-Political Child', Says He Has 'Modi Phobia' - The Times of India](https://news.google.com/rss/articles/CBMi8gFBVV95cUxNUXZSRHNXaUJQY0tpMkxVMTlDcFZ6OUpkQnhOc0xQR216LURvTFE5UHhwQTJFVmJsZXZBN2dTdl9ENWRxSnI4SzNmc1hXeEtSSUZvRF9zZzJWVEQtbWs4cGtsWTVaT3FSV2F2OTI3b3RDbEQ0U3hoa2VUUmxyMFozUWk2a05iZmpNUGhVeURNaDZYa2FHbEtPb2R1R3VCZVQxNFducTNORm0xdXNuTXcwVlJTZlNQXzFvbjB0N1lha25LdGZ5RDhQRzZDYV9IcUVOMUNHcHhFd1FvTk5JbzlPX29RZ3F2eDVMVzJXM29QZDVqQQ?oc=5)
-
-2026-12-17 <span class="news-indication-tag">phobia</span>
-
-<span class="news-basis">Link: “phobia” → predicted indication “phobic disorder” (L5)</span>
-
-Source: [The Times of India](https://news.google.com/rss/articles/CBMi8gFBVV95cUxNUXZSRHNXaUJQY0tpMkxVMTlDcFZ6OUpkQnhOc0xQR216LURvTFE5UHhwQTJFVmJsZXZBN2dTdl9ENWRxSnI4SzNmc1hXeEtSSUZvRF9zZzJWVEQtbWs4cGtsWTVaT3FSV2F2OTI3b3RDbEQ0U3hoa2VUUmxyMFozUWk2a05iZmpNUGhVeURNaDZYa2FHbEtPb2R1R3VCZVQxNFducTNORm0xdXNuTXcwVlJTZlNQXzFvbjB0N1lha25LdGZ5RDhQRzZDYV9IcUVOMUNHcHhFd1FvTk5JbzlPX29RZ3F2eDVMVzJXM29QZDVqQQ?oc=5)
 
 ---
 

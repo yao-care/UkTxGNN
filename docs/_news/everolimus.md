@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Everolimus. 8 predicted indications."
 permalink: /news/everolimus/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-02
 ---
 
 # Everolimus News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Everolimus?">
-<strong>Everolimus</strong> currently has <strong>3 news articles</strong>, with 8 predicted indications.
+<strong>Everolimus</strong> currently has <strong>4 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ This page combines the AI-predicted indications for Everolimus with the latest h
 <p><a href="{{ '/drugs/everolimus/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Giredestrant Plus Everolimus Raises the Evidentiary Stakes for Endocrine Combinations–Is Your Trial Design Ready? - The Clinical Trial Vanguard](https://news.google.com/rss/articles/CBMiiAJBVV95cUxNeGZ4U2xzZldTbXVLSFdKa0V2bjlxYjdiQXp3ZFh6V2VZaUFaRXhKSEhQNmJjV1Q0Z21zOFllckIwWjRMU2lnR1dlRWtjX3A3Q2N0VDNXbVdwM2ZsQXNXTFBtMGtac2wyVFVQTVB3blUyY2RkWTVYRHVKX1FMakVWVzVnZWxKQk10OUhaQ2pCNEVPd0tKOWxIMlZUeHdpXzBJSndqbm9nelRfSHM1cG5GSTFWZkUwUTJqU1pBY0hfRFFWSUxQekUxVVFqWFhlZm5GM2xVMzZFSHdncENZSGktUkVaQXFwMW0tRHNSRXNtaWY5SVhsakdYR3pJSVNjSGZyVXpPdlEyS3E?oc=5)
+
+2027-01-01 <span class="news-drug-tag">Everolimus</span>
+
+<span class="news-basis">Link: “everolimus” → the news mentions this drug</span>
+
+Source: [The Clinical Trial Vanguard](https://news.google.com/rss/articles/CBMiiAJBVV95cUxNeGZ4U2xzZldTbXVLSFdKa0V2bjlxYjdiQXp3ZFh6V2VZaUFaRXhKSEhQNmJjV1Q0Z21zOFllckIwWjRMU2lnR1dlRWtjX3A3Q2N0VDNXbVdwM2ZsQXNXTFBtMGtac2wyVFVQTVB3blUyY2RkWTVYRHVKX1FMakVWVzVnZWxKQk10OUhaQ2pCNEVPd0tKOWxIMlZUeHdpXzBJSndqbm9nelRfSHM1cG5GSTFWZkUwUTJqU1pBY0hfRFFWSUxQekUxVVFqWFhlZm5GM2xVMzZFSHdncENZSGktUkVaQXFwMW0tRHNSRXNtaWY5SVhsakdYR3pJSVNjSGZyVXpPdlEyS3E?oc=5)
+
+---
 
 ### [Lifileucel Shows 50% Response Rate in Refractory UPS and Liposarcoma - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimAFBVV95cUxOaEctdTNTNzJFcGdDSE9VWVgtMXlEMzQ5SnBCMXhnbVBwUjZlRWtwY1pMV2Z6SElvMTNaWEc4SERkMUpZWE41SUZ5ajNwZUFDTlpjNVVxNUM4ck9Pem1rdXNHZGFhV3hFMV9IamUxMzlfSEhGM3h2cWJsbUl4V0VJQnM2TmNQLUhQWGVJcGR1cXU2TUpyVW9vMg?oc=5)
 

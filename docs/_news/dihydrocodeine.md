@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dihydrocodeine. 8 predicted indications."
 permalink: /news/dihydrocodeine/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Dihydrocodeine News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about Dihydrocodeine?">
-<strong>Dihydrocodeine</strong> currently has <strong>27 news articles</strong>, with 8 predicted indications.
+<strong>Dihydrocodeine</strong> currently has <strong>28 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ This page combines the AI-predicted indications for Dihydrocodeine with the late
 <p><a href="{{ '/drugs/dihydrocodeine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (27)
+## Related News (28)
+
+### [Lyme Neuroborreliosis Presenting As Bilateral Brachial Plexopathy in an Older Adult With Cervical Degenerative Disc Disease: A Case Report](https://news.google.com/rss/articles/CBMihwJBVV95cUxPUXBpdVl6Nl92VGs4cDJJZVpBUUpVbmZ4YzIwY1o1M01CZ3dMOWhsM3d6YVlTbTVzb2lLa1ZhbWZIbDV4Sjg4QnJsallCbjBPZmVfd3FHQW9WN05wZ0NCeE5DXzRIVDlXRGEwcEpqMGtNSjlwMkRtekMxMHg2cnRuVmdDenY4OGRJSDJ0ekdzSldsakRINy1ZbXIwQU1IQ2xrSGMzSlJnM25Banp0cFdzRmFrNHdWT3MtWkxDQmpoVk9sa2p3VGNYbXhJQnlsc1R4T1pnQmxReDFzVnFJaFdWSU1PYUtYbjQzRlJZekhORUR1am9RaFlwX3NMOGRXenJGeDk2YXhKZw?oc=5)
+
+2027-01-01 <span class="news-indication-tag">degenerative disc disease</span>
+
+<span class="news-basis">Link: “degenerative disc disease” → predicted indication “cervical disc degenerative disorder” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMihwJBVV95cUxPUXBpdVl6Nl92VGs4cDJJZVpBUUpVbmZ4YzIwY1o1M01CZ3dMOWhsM3d6YVlTbTVzb2lLa1ZhbWZIbDV4Sjg4QnJsallCbjBPZmVfd3FHQW9WN05wZ0NCeE5DXzRIVDlXRGEwcEpqMGtNSjlwMkRtekMxMHg2cnRuVmdDenY4OGRJSDJ0ekdzSldsakRINy1ZbXIwQU1IQ2xrSGMzSlJnM25Banp0cFdzRmFrNHdWT3MtWkxDQmpoVk9sa2p3VGNYbXhJQnlsc1R4T1pnQmxReDFzVnFJaFdWSU1PYUtYbjQzRlJZekhORUR1am9RaFlwX3NMOGRXenJGeDk2YXhKZw?oc=5)
+
+---
 
 ### [Bee hives for experiments on whether its possible to pick up organic compounds and bring it back to their hive are visible at the Forensic Science Research and Training Laboratory, known informally as a body farm, at George Mason University in Manassas, Vi - The Daily News | Texas' Oldest Newspaper](https://news.google.com/rss/articles/CBMijgJBVV95cUxOaDBQT0pCRFVQS2ZLMGZyZmt0RW40bVZJeEpHNzdnQ2ZQdXZNQ1JtcEtRTmJWZE9CT1V0ek9nMGYwbkEzdFduNldNZEp0RTI2WDc4ZHpVTUxuWnVIenZ0cmM4M1QycW43MmNBUE1nOFRDTnItQTJDcjU3WGQwTmZ3cHpTTWMwcDAtZmFDUEJ1LXdrbHVYdG81ZUxialBua1hLOG5jT0Z4d3ZraHVDZDdIUkd2VDNtSDJOUTVkNHNTTklzQklVaWJVTVY1ZUdiQUNsdlpMcF9yeS13Q2dVMG44Ukp1NjVpZ2MzYzBTT3YtcjZ5RjNJVTZVOE11WmpWdUpCdWt1OUdmeWNqM2tzZVE?oc=5)
 
